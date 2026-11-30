@@ -348,17 +348,16 @@ def main():
     p = os.path.join(D, 'data', 'overlaps.json')
     if os.path.exists(p):
         wso = wb.create_sheet('Пересечения')
-        header(wso, ['№', 'Что повторяется', 'Где встречается (тема: подтема — классы)', 'Где живёт урок (предложение)',
-                     'Что делать в остальных местах', 'Решение методиста'], [4, 30, 60, 34, 50, 24])
+        header(wso, ['№', 'Что повторяется', 'Где встречается (тема: подтема — классы)', 'Тип', 'Решение (утверждено 30.11)',
+                     'Где живёт урок (исходное предложение)', 'Что делать в остальных местах'], [4, 28, 56, 14, 60, 30, 44])
         wso.freeze_panes = 'C2'
         dvo = DataValidation(type='list', formula1='"согласна,по-другому (см. комментарий)"', allow_blank=True)
         wso.add_data_validation(dvo)
         for i, o in enumerate(json.load(open(p)), 1):
-            wso.append([i, o['what'], '\n'.join('• ' + x for x in o['places']), o['home'], o['others'], ''])
-            dvo.add(wso.cell(row=wso.max_row, column=6))
+            wso.append([i, o['what'], '\n'.join('• ' + x for x in o['places']), o.get('type', ''), o.get('decision', ''), o['home'], o['others']])
         body(wso)
         for row in wso.iter_rows(min_row=2):
-            row[1].font = row[3].font = Font(bold=True)
+            row[1].font = row[4].font = Font(bold=True)
 
     # --- Кандидаты в вебинары: подтемы без видео и без вебинара в расписании, по темам
     wsk = wb.create_sheet('Кандидаты в вебинары')
