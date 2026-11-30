@@ -154,7 +154,7 @@
 
 
 
-🔴 **47.** Экраны после правки — слова, сани, «Найди отличия», «Снежки» (`builds/newyear/4-6/ekrany_pravki.png`) — ок?
+🔴 **48.** Пройти урок 4–6 целиком: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
