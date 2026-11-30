@@ -97,8 +97,16 @@ audio = {f[:-4]: 'data:audio/mpeg;base64,' + base64.b64encode(open(os.path.join(
 
 # ── план урока ──
 rows = []
+PLAN_TOPICS = {'2. Дракоша': ['tobe'], 'Карта': ['city'], 'Собираем рюкзак': ['rooms', 'toys', 'school', 'clothes', 'have'],
+               'Где мишка?': ['prep'], 'Что пропало?': ['toys'], 'Парк': ['family', 'can', 'pcont'], 'Дракоша говорит': ['can'],
+               'Покорми бабушку': ['food', 'psimple'], 'Лес': ['habitats', 'they', 'prep', 'this'], 'Загадка и дерево': ['can'],
+               'Планеты': ['planets', 'tobe', 'travel']}
+TNAME = {t: n for _, ts in CHECKLIST for t, n in ts}
+plan_cov = set()
 def row(step, do, tl, ru, exp):
-    rows.append(f'<tr><td class="st">{step}</td><td>{do}</td><td class="tl">{tl}<br><span class="ru">{ru}</span></td><td class="sa">{exp}</td></tr>')
+    ts = PLAN_TOPICS.get(step, []); plan_cov.update(ts)
+    chk = ('<div class="chk">✅ Чек-лист: ' + ' · '.join(TNAME[t] for t in ts) + '</div>') if ts else ''
+    rows.append(f'<tr><td class="st">{step}</td><td>{do}{chk}</td><td class="tl">{tl}<br><span class="ru">{ru}</span></td><td class="sa">{exp}</td></tr>')
 def part(t): rows.append(f'<tr class="part"><td colspan="4">{t}</td></tr>')
 N = '<b>Next:</b> '
 row('1. Привет', 'Представьтесь, спросите имя. Скажите, что это игра и оценок нет; если ребёнок чего-то не знает, можно сказать «I don’t know». Узнайте, с чего он занимается: телефон, планшет, компьютер.',
@@ -113,8 +121,9 @@ row('Карта', 'Дракоша стоит в углу карты. Следу�
     'Look! What is it? Is it a house or a park? Where do you live? Let’s go!', 'Что это? Дом или парк? А ты где живёшь? Пойдём!', 'It’s a house. / It’s a park.')
 part('🏠 1. ДОМ — красный ключ')
 row('Собираем рюкзак', 'Предметы светятся. Ребёнок называет предмет — он улетает в рюкзак Дракоши. Спрашивайте и про комнату, и про то, что в рюкзаке. ' + N + 'следующий предмет летит в рюкзак.',
-    'What room is it? What is it? Is it a car or a plane? What do you have in your bag? Let’s say: I have a car!',
-    'Что это за комната? Что это? Машинка или самолёт? Что у тебя в рюкзаке? Скажи: I have a car!', 'It’s a bedroom. It’s a car. I have a ball.')
+    'What room is it? Is it a bathroom or a bedroom? What is it — a bed or a wardrobe? Is it a car or a plane? Is it a pencil or a ruler? Is it a hat or a T-shirt? What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?',
+    'Что это за комната — ванная или спальня? Что это — кровать или шкаф? Машинка или самолёт? Карандаш или линейка? Шапка или футболка? Что у тебя в рюкзаке? Скажи: I have a car! А дома у тебя есть робот?',
+    'It’s a bedroom. It’s a wardrobe. It’s a car. It’s a ruler. It’s a hat. I have a ball. No, I don’t have a robot.')
 row('Где мишка?', 'Мишка сидит в разных местах: на кровати, под кроватью, под столом, в коробке, рядом со стулом, на стуле. ' + N + 'мишка перепрыгивает на новое место.',
     'Where’s the teddy? Is it on the bed or under the bed?', 'Где мишка? На кровати или под кроватью?', 'It’s on the bed. It’s under the table.')
 row('Что пропало?', 'Пять вещей из рюкзака. ' + N + 'закрыть глаза — одна вещь пропадает; ещё Next — показать ответ. Два раунда.',
@@ -122,8 +131,9 @@ row('Что пропало?', 'Пять вещей из рюкзака. ' + N + 
 row('Ключ', N + 'ключ улетает в связку вверху; ещё Next — на карту.', 'You did it! It’s a key! What colour is the key?', 'Молодец! Это ключ! Какого он цвета?', 'It’s red.')
 part('🌸 2. ПАРК — зелёный ключ')
 row('Парк', 'Бабушка Дракоши на лавочке, вокруг дети, по небу летит птица. ' + N + 'герои по очереди подпрыгивают — спрашивайте про каждого.',
-    'Who’s this? Is it Granny? What is it? Is it a bird? Can it fly? Can it swim? What can you do? What is he doing?',
-    'Кто это? Бабушка? Что это? Птица? Она умеет летать? А плавать? Что умеешь ты? Что он делает?', 'It’s Granny. It can fly. I can run. He’s running.')
+    'Who’s this? Is it Granny? Who’s in your family? Have you got a sister? What is it? Is it a bird? Can it fly? Can it swim? What can you do? What is he doing? What is she doing?',
+    'Кто это? Бабушка? Кто есть в твоей семье? У тебя есть сестра? Что это? Птица? Она умеет летать? А плавать? Что умеешь ты? Что он делает? А она?',
+    'It’s Granny. My mum, my dad and my sister. It can fly. I can run. He’s running. She’s eating ice cream.')
 row('Дракоша говорит', 'Игра на движение: вы говорите команду, ребёнок выполняет и говорит «I can jump!». ' + N + 'следующее движение (прыгать, плавать, летать, бегать, танцевать, хлопать).',
     'Dragon says: jump! Can you jump?', 'Дракоша говорит: прыгай! Ты умеешь прыгать?', 'I can jump!')
 row('Покорми бабушку', 'Бабушка голодная и плачет. Четыре раунда: бабушка говорит, что любит, ребёнок показывает еду. Верно — еда летит на тарелку и бабушка её ест; неверно — бабушка морщится. Баллы за еду игра ставит сама. '
@@ -133,8 +143,9 @@ row('Покорми бабушку', 'Бабушка голодная и пла�
 row('Ключ', N + 'ключ в связку; ещё Next — на карту.', 'Thank you! Here is a key! What colour is the key?', 'Спасибо! Вот ключ! Какого он цвета?', 'It’s green.')
 part('🌳 3. ЛЕС — голубой ключ')
 row('Лес', 'Звери поодиночке и парами. Спрашивайте, кто это, где живёт и где сидит. Медведь вдали — для «that», котята впереди — для «these». ' + N + 'звери по очереди подпрыгивают.',
-    'What is it: jungle or forest? What is it? Is it a cat? What are they? Are they cats? Where is the owl? What’s this? What’s that?',
-    'Это джунгли или лес? Что это? Это кошка? Кто это (их двое)? Это кошки? Где сова? Что это (близко)? А что там (далеко)?', 'It’s a fox. They are ducks. It’s in the tree. That’s a bear.')
+    'What is it: jungle or forest? What is it? Is it a cat? Where does the fox live? Where do ducks live? What are they? Are they cats? Where is the owl? What are these? What’s that?',
+    'Это джунгли или лес? Что это? Это кошка? Где живёт лиса? А утки? Кто это (их двое)? Это кошки? Где сова? Кто это (близко)? А что там (далеко)?',
+    'It’s a fox. It lives in the forest. They live in the pond. They are ducks. No, they aren’t. It’s in the tree. These are kittens. That’s a bear.')
 row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a fox?', 'Кто прячется в кустах? Лиса?', 'It’s a fox! It’s a rabbit!')
 row('Загадка и дерево', 'Ключ висит на ветке, Дракоше не достать. Загадка с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — ключ опускается, но всё ещё высоко. «Станем деревьями»: руки вверх и трясём. '
     + N + 'верный ответ (бабочка), потом три встряски — ключ падает. «⏭ Skip» — сразу к ключу.',
@@ -155,6 +166,7 @@ row('Сундук', 'Ребёнок называет цвет — ключ эт�
     'Смотри, сундук с сокровищами! Что там? Золото? Какой ключ? Какого цвета? Что это?', 'The red key! It’s a book!')
 row('🎉 Финал', 'Это книга английского — наше сокровище, с Дракошей будем учиться дальше. Спросите по-русски, что понравилось и что нет, чего не хватило. Обязательно позовите родителя. Отчёт — в окне ✅ внизу.',
     'Well done! It’s a magic English book! Did you like it? Bye-bye!', 'Молодец! Это волшебная книга английского! Тебе понравилось? Пока!', '—')
+if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
 MUST = [
     ('Окна', 'Вверху урока две кнопки: ✅ открывает чек-лист, 📋 — этот план. Оба открываются отдельными окнами: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
     ('Как идёт урок', 'Дракоша нашёл карту сокровищ. Идём по местам строго по порядку: дом → парк → лес → космос → джунгли. На карте светится то место, куда идти сейчас. В каждом месте ребёнок отвечает на вопросы и играет, а в конце получает ключ. Ключи собираются в связку вверху слева, четыре ключа открывают сундук в джунглях.'),
@@ -174,7 +186,7 @@ PLAN_INNER = (
 )
 PLAN_STYLE = ('.must{background:#fff0ee;border:3px solid #d32f2f;border-radius:12px;padding:8px 18px 6px;margin:10px 0 16px}.must h2{margin:4px 0 8px;color:#c62828;font-size:18px}.must p{margin:6px 0;line-height:1.45}.ru{color:#555;font-style:normal}'
               'table.plan td.st{font-weight:700;white-space:nowrap}table.plan td.tl{color:#5a2d9a;font-style:italic;width:28%}'
-              'table.plan td.sa{color:#1f5fa8;width:18%}table.plan tr.part td{background:#4f2a9a;color:#ffe07a;font-weight:700}')
+              'table.plan td.sa{color:#1f5fa8;width:18%}table.plan tr.part td{background:#4f2a9a;color:#ffe07a;font-weight:700}.chk{margin-top:6px;font-size:12px;color:#4f2a9a;font-weight:600}')
 PLAN_HEAD = ("body{font-family:'Segoe UI',Arial,sans-serif;background:#f4effb;color:#2a1a3a;padding:18px 22px;max-width:1200px;margin:0 auto;font-size:14px}"
              'table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #d8cbee;padding:5px 8px;vertical-align:top}th{background:#7b4bd6;color:#fff;text-align:left}'
              '.dl a{display:inline-block;margin:0 8px 10px 0;padding:8px 16px;border-radius:10px;background:#7b4bd6;color:#fff;font-weight:700;text-decoration:none}.dl a.pdf{background:#e8631a}')

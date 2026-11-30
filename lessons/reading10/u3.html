@@ -31,11 +31,12 @@ img{display:block;max-width:100%}
 .xb{padding:6px 12px;border-radius:99px;font-weight:800;font-size:12px;background:rgba(255,255,255,.8);color:var(--or);box-shadow:var(--sh)}
 .xb.on{background:var(--or);color:#fff}
 main{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 18px}
-.card{background:#fff;border-radius:30px;box-shadow:var(--sh);width:min(1080px,100%);max-height:100%;overflow:auto;padding:26px 30px 28px;animation:in .35s ease}
+.card{background:#fff;border-radius:30px;box-shadow:var(--sh);width:min(1080px,100%);max-height:100%;overflow:hidden;padding:22px 30px 24px;animation:in .35s ease}
+#fit{transform-origin:top center}
 @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .lab{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:5px 12px;font-family:Montserrat;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--pur-s);color:var(--pur-d)}
 .lab.plus{background:var(--pink-s);color:#C7346A}.lab.x{background:var(--or-s);color:#B8621A}.lab.ok{background:var(--ok-s);color:#1E8A5C}
-h1{font-family:Montserrat;font-weight:900;font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin:12px 0 20px}
+h1{font-family:Montserrat;font-weight:900;font-size:clamp(26px,3.2vw,40px);line-height:1.1;margin:10px 0 16px}
 .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
 .tile{background:#FAF8FE;border:2px solid var(--line);border-radius:22px;padding:14px;text-align:center}
 .big{font-family:Montserrat;font-weight:900;font-size:clamp(64px,9vw,120px);line-height:1}
@@ -149,7 +150,7 @@ add({ t: 'Agent check', html: () => `${lab('⏱ Agent check')}<h1>Say the sounds
  <div class="row" style="gap:14px">${OLD.map(l => `<button class="ac" data-l="${l}">${glyph(l, 84)}<div class="lt"></div></button>`).join('')}</div>
  <div class="fb" id="acf"></div>`,
  after: () => { const upd = () => { const all = [...document.querySelectorAll('.ac')]; const ok = all.filter(b => b.classList.contains('ok')).length, er = all.filter(b => b.classList.contains('err')).length; document.getElementById('acf').innerHTML = ok + er ? `<span class="good">✔ ${ok}</span> &nbsp; <span class="bad">✘ ${er}</span>` : ''; };
-  document.querySelectorAll('.ac').forEach(b => b.onclick = () => { const l = b.dataset.l; if (!b.classList.contains('ok') && !b.classList.contains('err')) { b.classList.add('ok'); b.querySelector('.lt').textContent = l; sound(l); } else if (b.classList.contains('ok')) { b.classList.replace('ok', 'err'); } else { b.classList.remove('err'); b.querySelector('.lt').textContent = ''; } upd(); }); } });
+  document.querySelectorAll('.ac').forEach(b => b.onclick = () => { const l = b.dataset.l; if (!b.classList.contains('ok') && !b.classList.contains('err')) { b.classList.add('ok'); b.querySelector('.lt').textContent = l.toUpperCase() + l; sound(l); } else if (b.classList.contains('ok')) { b.classList.replace('ok', 'err'); } else { b.classList.remove('err'); b.querySelector('.lt').textContent = ''; } upd(); }); } });
 // 3
 add({ t: 'Tricky words', html: () => `${lab('Tricky words')}<h1>Read.</h1>
  <div class="row" style="gap:20px">${['I', 'the', 'a'].map(w => `<button class="tile word" style="min-width:170px;padding:26px" onclick="say('${w}')">${w}</button>`).join('')}</div>` });
@@ -157,7 +158,7 @@ add({ t: 'Tricky words', html: () => `${lab('Tricky words')}<h1>Read.</h1>
 add({ t: 'Chant', html: () => `${lab('Chant')}<h1>Read. Slow… then fast!</h1>
  <div class="chant" id="ch2">A dog, a pot, a map, a pan —<br>Dig it, Sam! Dig it, Dan!</div>${chantBtns('ch2')}` });
 // + speed run
-const SR = ['sat', 'pin', 'dog', 'map', 'top', 'dig', 'tap', 'sit', 'mop', 'pan', 'nod', 'pig', 'man', 'tin', 'dot', 'gap', 'sad', 'pot'];
+const SR = ['sat', 'PIN', 'dog', 'MAP', 'top', 'DIG', 'tap', 'SIT', 'mop', 'PAN', 'nod', 'PIG', 'man', 'TIN', 'dot', 'GAP', 'sad', 'POT'];
 add({ t: 'Speed run', plus: true, html: () => `${lab('+ Speed run', 'plus')}<h1>Read fast!</h1>
  <div class="tile" style="max-width:520px;margin:0 auto;padding:24px"><div class="big" id="sr" style="min-height:120px">⏱</div><div class="timer" id="srt">0.0 s</div>
  <div class="row" style="margin-top:14px"><button class="btn" id="srb">Start</button></div><div class="fb" id="srf"></div></div>`,
@@ -173,9 +174,9 @@ add({ t: 'Homework', html: () => `${lab('Homework')}<h1>Homework check ✔</h1><
 // 6–10 new code
 NEW.forEach((l, n) => add({ t: 'New code · ' + l, newl: l, html: () => `${lab(`New code · ${n + 1} / 5`)}<h1>Tap to unlock!</h1>
  <div class="row newcode" id="nc" style="gap:34px;cursor:pointer">
-  <div class="tile" style="width:280px;padding:22px"><div class="sym" id="sym" style="width:210px;height:210px">${glyph(l, 210)}</div><div class="big reveal" style="margin-top:10px">${l}</div></div>
-  <div class="reveal" style="text-align:center"><div style="font-size:22px;font-weight:700;margin-bottom:8px">This is <b>${l}</b>. Sound <b>/${ANCHOR[l][2]}/</b>.</div>
-   <div class="word" style="margin-top:6px;font-size:clamp(44px,6vw,72px)"><span style="color:var(--pink)">${ANCHOR[l][0][0]}</span>${ANCHOR[l][0].slice(1)}</div>
+  <div class="tile" style="width:280px;padding:22px"><div class="sym" id="sym" style="width:210px;height:210px">${glyph(l, 210)}</div><div class="big reveal" style="margin-top:10px">${l.toUpperCase()} ${l}</div></div>
+  <div class="reveal" style="text-align:center"><div style="font-size:22px;font-weight:700;margin-bottom:8px">Big <b>${l.toUpperCase()}</b>, small <b>${l}</b>. Sound <b>/${ANCHOR[l][2]}/</b>.</div>
+   <div class="word" style="margin-top:6px;font-size:clamp(44px,6vw,72px)"><span style="color:var(--red)">${ANCHOR[l][0][0]}</span>${ANCHOR[l][0].slice(1)}</div>
    <button class="btn soft" style="margin-top:10px" onclick="event.stopPropagation();sound('${l}')">🔊 /${ANCHOR[l][2]}/</button></div>
  </div>`, after: () => { const nc = document.getElementById('nc'); nc.onclick = () => { if (nc.classList.contains('open')) return; nc.classList.add('open'); document.getElementById('sym').classList.add('unlock'); sound(l); opened.add(l); renderKey([l]); }; } }));
 // 11
@@ -185,17 +186,17 @@ add({ t: 'Hear it', html: () => { const W = [['pen', 1], ['pin', 0], ['ten', 1],
   <div class="row" style="margin-top:10px;gap:8px"><button class="btn ok" style="padding:10px 14px" onclick="hearAns(this,${y},1,'${w}')">✔</button><button class="btn no" style="padding:10px 14px" onclick="hearAns(this,${y},0,'${w}')">✘</button></div><div class="fb"></div></div>`).join('')}</div>`; } });
 // 12
 add({ t: 'Write it', html: () => `${lab('Write it')}<h1>Look. Write.</h1>
- <div class="row" style="gap:12px">${NEW.map(l => `<div class="tile" style="padding:8px;width:min(300px,46%)"><img src="../../media/reading10/write/${l}.svg" alt="" style="width:100%;border-radius:12px"></div>`).join('')}</div>` });
+ <div class="row" style="gap:12px">${NEW.map(l => `<div class="tile" style="padding:6px;width:min(220px,18.5%)"><img src="../../media/reading10/write/${l}.svg" alt="" style="width:100%;border-radius:10px"></div>`).join('')}</div>` });
 // 13
 add({ t: 'Copy', html: () => `${lab('Write it')}<h1>Copy.</h1><div class="row" style="gap:26px">${['cat', 'red'].map(w => `<div class="tile" style="width:260px">${pic(w)}<div class="word">${w}</div></div>`).join('')}</div>` });
 add({ t: 'Copy more', plus: true, html: () => `${lab('+ Write it', 'plus')}<h1>Copy. Check.</h1><div class="row" style="gap:20px">${['sun', 'kid', 'pen'].map(w => `<div class="tile" style="width:220px">${pic(w)}<div class="word">${w}</div></div>`).join('')}</div>` });
 // 14
-const BW = ['cat', 'kid', 'pen', 'ten', 'sun', 'cup', 'red', 'run'];
+const BW = ['cat', 'KID', 'pen', 'TEN', 'sun', 'CUP', 'red', 'RUN'];
 add({ t: 'Blending', html: () => `${lab('Blending')}<h1>Tap. Blend. Read.</h1>
  <div class="tile" style="max-width:620px;margin:0 auto;padding:22px"><div class="row" id="bl"></div><div id="blp" style="min-height:190px;margin-top:10px;display:grid;place-items:center"></div>
  <div class="row"><button class="btn ok" id="blr">✔ I can read it!</button><button class="btn soft" id="bln">Next word →</button></div><div class="fb" id="blc"></div></div>`,
- after: () => { let n = 0; const show = () => { document.getElementById('bl').innerHTML = [...BW[n]].map(l => `<button class="sbtn" onclick="this.classList.add('hit');sound('${l}')">${l}</button>`).join(''); document.getElementById('blp').innerHTML = ''; document.getElementById('blc').textContent = `${n + 1} / ${BW.length}`; };
-  document.getElementById('blr').onclick = () => { document.getElementById('blp').innerHTML = pic(BW[n], 'max-width:180px'); say(BW[n]); };
+ after: () => { let n = 0; const show = () => { document.getElementById('bl').innerHTML = [...BW[n]].map(l => `<button class="sbtn" onclick="this.classList.add('hit');sound('${l.toLowerCase()}')">${l}</button>`).join(''); document.getElementById('blp').innerHTML = ''; document.getElementById('blc').textContent = `${n + 1} / ${BW.length}`; };
+  document.getElementById('blr').onclick = () => { document.getElementById('blp').innerHTML = pic(BW[n].toLowerCase(), 'max-width:180px'); say(BW[n].toLowerCase()); };
   document.getElementById('bln').onclick = () => { if (n === BW.length - 1) { go(i + 1); return; } n++; show(); if (n === BW.length - 1) document.getElementById('bln').textContent = '✔ Done →'; }; show(); } });
 const CH = ['rat', 'cat', 'cut', 'cup', 'pup', 'pop', 'pot', 'pet', 'pen', 'ten'];
 add({ t: 'Word chain', html: () => `${lab('Word chain')}<h1>Change one letter. Read!</h1>
@@ -232,7 +233,7 @@ add({ t: 'Dictation +', plus: true, html: () => `${lab('+ Dictation', 'plus')}<h
  <div class="tile" style="max-width:520px;margin:0 auto;padding:24px"><button class="btn soft" onclick="say('a red cup')">🔊</button><div id="phr" style="min-height:90px;display:grid;place-items:center"></div><button class="btn" onclick="document.getElementById('phr').innerHTML='<div class=&quot;word&quot;>a red cup</div>'">Check</button></div>` });
 // 19–22
 add({ t: 'Phrases', html: () => `${lab('Reading')}<h1>Read.</h1>
- <div class="row" style="gap:18px">${[['a red cup', 'cup'], ['a pet rat', 'rat'], ['Sam and Dan', null]].map(([p, im]) => `<div class="tile" style="width:290px">${im ? pic(im, 'max-width:170px') : `<div style="display:flex;justify-content:center;gap:4px"><img src="${IMG}sam_stand.webp" alt="" style="height:170px"><img src="${IMG}dan_stand.webp" alt="" style="height:170px"></div>`}<div class="word" style="font-size:36px">${p}</div></div>`).join('')}</div>` });
+ <div class="row" style="gap:18px">${[['a red cup', 'cup'], ['A PET RAT', 'rat'], ['Sam and Dan', null]].map(([p, im]) => `<div class="tile" style="width:290px">${im ? pic(im, 'max-width:170px') : `<div style="display:flex;justify-content:center;gap:4px"><img src="${IMG}sam_stand.webp" alt="" style="height:170px"><img src="${IMG}dan_stand.webp" alt="" style="height:170px"></div>`}<div class="word" style="font-size:36px">${p}</div></div>`).join('')}</div>` });
 add({ t: 'Decode', html: () => `${lab('🔐 Decode')}<h1>Tap the new code. Read!</h1>
  <div class="tile" style="padding:30px;background:var(--pur-s);border-color:#DCD3FF">${coded('Run! Get the red cup.', 'msg', 58, OLD)}</div><div class="fb" id="msgf"></div>`,
  after: () => { const left = () => document.querySelectorAll('#msg .gl.nw:not(.done)').length;
@@ -281,12 +282,22 @@ function wsInit() { const G = ['catpo', 'mupen', 'cupso', 'sunig', 'redmt']; con
   if (w && !found.has(w)) { found.add(w); cs.forEach(c => c.classList.add('found')); say(w); document.getElementById('wsl').innerHTML = ['cat', 'sun', 'red', 'cup', 'pen'].map(x => found.has(x) ? `<s style="color:var(--ok)">${x}</s>` : x).join('<br>'); document.getElementById('wsf').innerHTML = `<span class="good">${found.size} / 5</span>`; } }); }
 
 
+function fit() {
+ const sc = document.getElementById('scr'), f = document.getElementById('fit'); if (!f) return;
+ f.style.transform = ''; f.style.marginBottom = '';
+ const main = document.querySelector('main'), cs = getComputedStyle(sc);
+ const avail = main.clientHeight - 12 - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), h = f.scrollHeight;
+ if (h > avail) { const k = Math.max(.55, avail / h); f.style.transform = `scale(${k})`; f.style.marginBottom = `${-(h * (1 - k))}px`; }
+}
+addEventListener('resize', fit);
+new MutationObserver(() => requestAnimationFrame(fit)).observe(document.getElementById('scr'), { childList: true, subtree: true });
+document.addEventListener('load', e => { if (e.target.tagName === 'IMG') fit(); }, true);
 const list = () => extra ? X : S.filter(s => mode === 40 || !s.plus);
 function go(n) {
  clearInterval(window._tm); clearInterval(window._bt);
  const L = list(); i = Math.max(0, Math.min(L.length - 1, n)); const s = L[i];
  opened = new Set(OLD); const si = S.indexOf(s); if (extra) NEW.forEach(l => opened.add(l)); else S.forEach((x, k) => { if (x.newl && k < si) opened.add(x.newl); });
- const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = s.html(); if (s.after) s.after();
+ const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = `<div id="fit">${s.html()}</div>`; if (s.after) s.after(); fit();
  document.getElementById('dots').innerHTML = L.map((x, k) => `<i class="${k === i ? 'on' : ''} ${x.plus ? 'p' : ''}" title="${x.t}"></i>`).join('');
  document.getElementById('prev').style.visibility = i ? 'visible' : 'hidden';
  document.getElementById('next').textContent = i === L.length - 1 ? (extra ? '← Back' : '🏁 Finish') : 'Next →';
