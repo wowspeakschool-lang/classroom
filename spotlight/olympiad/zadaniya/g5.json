@@ -1,0 +1,568 @@
+{
+  "grade": 5,
+  "book": "Spotlight 5, 15-е изд., 2023",
+  "time_min": 40,
+  "timer_min": 55,
+  "sections": [
+    {
+      "id": "listening",
+      "title": "Аудирование",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Послушай рассказ о субботе Кейт. Запись прозвучит дважды. Выбери правильный ответ.",
+          "script": "Kate is twelve years old. She lives in York with her mum, her dad and her brother Ben. From Monday to Friday Kate gets up at seven o'clock. Ben gets up at half past seven, because his school is near their house. But on Saturdays Kate gets up late, at half past eight. Last Saturday Kate went to the zoo with her friend Lily. Ben wanted to go too, but he was ill, so he stayed at home. Next Saturday the children are going to visit their grandma, but last Saturday Grandma was busy. The girls wanted to go to the zoo by bus, but the bus was very late, so Kate's dad took them there by car. In the evening they went home on foot, because the zoo isn't far from Kate's house. Lily loves penguins and Kate loves monkeys, but last Saturday the girls' favourite animal was a baby giraffe. It was only two months old! It was a cold day, so the girls didn't have ice cream. Lily wanted a hot dog, but the café didn't have any. So the girls had some hot soup, and it was very nice.",
+          "items": [
+            {
+              "q": "What time does Kate get up on Saturdays?",
+              "options": [
+                "at seven o'clock",
+                "at half past seven",
+                "at half past eight"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6a Wake up!, с. 76–77 (время, распорядок дня)"
+            },
+            {
+              "q": "Who went to the zoo with Kate last Saturday?",
+              "options": [
+                "her friend Lily",
+                "her brother Ben",
+                "her grandma"
+              ],
+              "answer": 0,
+              "source": "Module 9, 9b It was great!, с. 108–109 (Past Simple, места отдыха)"
+            },
+            {
+              "q": "How did the girls get to the zoo?",
+              "options": [
+                "by bus",
+                "by car",
+                "on foot"
+              ],
+              "answer": 1,
+              "source": "Module 9, 9b–9c, с. 108–110 (Past Simple: went, took)"
+            },
+            {
+              "q": "What was the girls' favourite animal last Saturday?",
+              "options": [
+                "the penguins",
+                "the monkeys",
+                "a baby giraffe"
+              ],
+              "answer": 2,
+              "source": "Module 5, 5b At the zoo, с. 68–69"
+            },
+            {
+              "q": "What did the girls have at the zoo?",
+              "options": [
+                "ice cream",
+                "hot dogs",
+                "hot soup"
+              ],
+              "answer": 2,
+              "source": "Module 8, 8b Master chef, с. 98–99; 8c, с. 100 (soup); Starter, с. 10 (hot dog)"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "tf",
+          "instruction": "Послушай рассказ о семье на отдыхе. Запись прозвучит дважды. Верно (True) или неверно (False)?",
+          "script": "Tom and his sister Amy are on holiday in Spain with their mum and dad. They are staying at a big hotel near the sea. In summer it is usually hot and sunny in Spain, but today it is raining, so the family can't go to the beach. Amy wanted to go sailing today, but she can't. Now she is in her room and she is reading a magazine. Tom is playing ping-pong with Dad. Mum is writing postcards to Grandma and Grandpa. They are at home in London. The weather is going to be sunny tomorrow, so the family are going to go canoeing on the river. Tom and Amy are very excited!",
+          "items": [
+            {
+              "q": "The family are staying at their grandparents' house.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10a Travel & leisure, с. 116–117 (hotel, holiday)"
+            },
+            {
+              "q": "It is sunny today.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 7, 7a Year after year, с. 86–87 (погода: It's raining)"
+            },
+            {
+              "q": "Amy is reading a magazine in her room.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6b At work, с. 78–79 (Present Continuous); Module 7, 7b, с. 88–89"
+            },
+            {
+              "q": "Tom is playing ping-pong with his mum.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Starter, International Words, с. 11 (ping-pong); Module 7, 7c It's fun, с. 90 (postcard)"
+            },
+            {
+              "q": "Tomorrow the family are going to go canoeing.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 10, 10b Summer fun, с. 118–119 (canoeing, be going to)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Чтение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "tfns",
+          "instruction": "Прочитай, что Джек пишет о своей семье. Верно (True), неверно (False) или в тексте не сказано (Not stated)?",
+          "text": "Hi! My name is Jack and I'm eleven. I live in Glasgow with my mum, my dad and my little sister, Lucy. Lucy is six. She has got fair hair and big blue eyes, and she is very naughty! My dad is a pilot, so he isn't at home very often. He can speak three languages. My mum is a teacher. She is kind and funny, and she can play the piano very well. My grandparents live next door. Grandpa is tall and thin, and he has got a grey moustache. He can't play the piano, but he can cook very well. His cookies are the best! Every Sunday we all have dinner at my grandparents' house. I'm very happy about this Sunday, because it's Grandma's birthday!",
+          "items": [
+            {
+              "q": "Jack has got a younger sister.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4a My family!, с. 56–57"
+            },
+            {
+              "q": "Jack's dad is a teacher.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 4, 4a, с. 56–57 (pilot); Module 6, 6b At work, с. 78–79 (профессии)"
+            },
+            {
+              "q": "Jack's mum works at Jack's school.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 4, 4a, с. 56–57"
+            },
+            {
+              "q": "Grandpa has got a moustache.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4b Who's who, с. 58–59 (внешность)"
+            },
+            {
+              "q": "Grandpa can play the piano.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 4, 4a, с. 56–57 (can — умение)"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "mc",
+          "instruction": "Прочитай рекламу летнего лагеря и выбери правильный ответ.",
+          "text": "SUNNY LAKE SUMMER CAMP\nAre you between 10 and 14? Do you love the countryside? Then come to Sunny Lake! Our camp is in a beautiful forest next to a big lake. It is only one hour from London by coach.\nAt Sunny Lake you can try a lot of exciting activities: canoeing and sailing on the lake, hiking in the forest and rock climbing. In the evenings there are films, games and songs.\nChildren sleep in tents, four children in each tent. There are three meals a day and fresh fruit all day long.\nRemember: you must bring warm clothes, a whistle and a bottle of water. You mustn't bring food in your tent.\nPrices: one week – £250, two weeks – £450. Call us today for a free brochure!",
+          "items": [
+            {
+              "q": "Sunny Lake Summer Camp is for children aged …",
+              "options": [
+                "8–12",
+                "10–14",
+                "14–16"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10a Travel & leisure, с. 116–117 (рекламы отдыха)"
+            },
+            {
+              "q": "How can you get to the camp from London?",
+              "options": [
+                "by coach",
+                "by train",
+                "by ship"
+              ],
+              "answer": 0,
+              "source": "Module 10, 10a, с. 116–117 (coach)"
+            },
+            {
+              "q": "Which activity is NOT in the advert?",
+              "options": [
+                "sailing",
+                "rock climbing",
+                "scuba diving"
+              ],
+              "answer": 2,
+              "source": "Module 10, 10a–10b, с. 116–119 (canoeing, sailing, hiking, rock climbing, scuba diving)"
+            },
+            {
+              "q": "What must children bring to the camp?",
+              "options": [
+                "warm clothes",
+                "a mobile phone",
+                "food for the tent"
+              ],
+              "answer": 0,
+              "source": "Module 10, ER10 Safe Camping!, с. 123; Module 9, must/mustn't, с. 111"
+            },
+            {
+              "q": "How much is a two-week holiday at the camp?",
+              "options": [
+                "£250",
+                "£450",
+                "£500"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10a, с. 116–117 (price)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Лексика и грамматика",
+      "points": 25,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "gap_bank",
+          "instruction": "Прочитай текст о новой квартире Тома. Вставь в пропуски (1)–(7) слова из списка. Два слова лишние.",
+          "text": "Tom and his family have got a new flat. It is on the fifth (1) of a big block of flats. There is a (2), so they don't walk up all the steps. In the (3) there is a new cooker and a big (4) for the food. Tom's bedroom is small but very nice. His clothes are in the (5), and his books are in the (6) next to his bed. In the living room there is a big sofa and two (7). Tom's favourite place is the balcony – the view from there is amazing!",
+          "bank": [
+            "floor",
+            "lift",
+            "kitchen",
+            "fridge",
+            "wardrobe",
+            "bookcase",
+            "armchairs",
+            "garage",
+            "bath"
+          ],
+          "items": [
+            {
+              "q": "(1)",
+              "answer": "floor",
+              "source": "Module 3, 3a At home, с. 46–47 (floor, block of flats)"
+            },
+            {
+              "q": "(2)",
+              "answer": "lift",
+              "source": "Module 3, 3a At home, с. 46–47 (lift, step)"
+            },
+            {
+              "q": "(3)",
+              "answer": "kitchen",
+              "source": "Module 3, 3a At home, с. 46–47 (комнаты)"
+            },
+            {
+              "q": "(4)",
+              "answer": "fridge",
+              "source": "Module 3, 3b Move in!, с. 48–49 (appliances)"
+            },
+            {
+              "q": "(5)",
+              "answer": "wardrobe",
+              "source": "Module 3, 3b Move in!, с. 48–49 (мебель)"
+            },
+            {
+              "q": "(6)",
+              "answer": "bookcase",
+              "source": "Module 3, 3b–3c, с. 48–50 (мебель, My bedroom)"
+            },
+            {
+              "q": "(7)",
+              "answer": "armchairs",
+              "source": "Module 3, 3b Move in!, с. 48–49 (armchair); Module 2, 2b, с. 38–39 (множественное число)"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "gap_choice",
+          "instruction": "Прочитай текст о Мии. Выбери правильную форму для каждого пропуска (1)–(7).",
+          "text": "Mia is eleven. She lives in York with her parents and her little brother, Sam. Every Saturday Mia gets up late, (1) nine o'clock. Her dad usually (2) breakfast for all the family. But today is different. Dad is at work, so right now Mia and Sam (3) breakfast with Mum. There (4) some eggs in the fridge, but there isn't (5) milk. Last Saturday the family (6) to the zoo, and it was great fun. Next Saturday they (7) visit Grandma in Edinburgh.",
+          "items": [
+            {
+              "q": "(1)",
+              "options": [
+                "at",
+                "on",
+                "in"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6a, с. 76–77 (Prepositions of time: at … o'clock)"
+            },
+            {
+              "q": "(2)",
+              "options": [
+                "makes",
+                "make",
+                "is making"
+              ],
+              "answer": 0,
+              "source": "Module 5, 5a, с. 66–67 (Present Simple, 3-е лицо); Module 6, 6a (usually)"
+            },
+            {
+              "q": "(3)",
+              "options": [
+                "make",
+                "makes",
+                "are making"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6b, с. 78–79 (Present Continuous); Module 7, 7b, с. 88–89 (Present Simple vs Continuous)"
+            },
+            {
+              "q": "(4)",
+              "options": [
+                "is",
+                "are",
+                "am"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b, с. 48–49 (There is / There are)"
+            },
+            {
+              "q": "(5)",
+              "options": [
+                "some",
+                "any",
+                "many"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8b Master chef, с. 98–99 (some/any, исчисляемые/неисчисляемые)"
+            },
+            {
+              "q": "(6)",
+              "options": [
+                "go",
+                "goes",
+                "went"
+              ],
+              "answer": 2,
+              "source": "Module 9, 9c, с. 110 (Past Simple, неправильные глаголы)"
+            },
+            {
+              "q": "(7)",
+              "options": [
+                "is going to",
+                "are going to",
+                "going to"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10b, с. 118–119 (be going to)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Страноведение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Выбери правильный ответ. Где есть картинка, посмотри на неё.",
+          "items": [
+            {
+              "q": "This is a kiwi bird. Which country is it from?",
+              "options": [
+                "New Zealand",
+                "the USA",
+                "the UK"
+              ],
+              "answer": 0,
+              "image_desc": "птица киви — маленькая круглая коричневая птица без хвоста, с длинным тонким клювом, стоит на траве; без подписей",
+              "source": "Starter, We learn English, с. 11 (New Zealand: kiwi (bird))"
+            },
+            {
+              "q": "Tom is 14 years old. Where does he study in England?",
+              "options": [
+                "at primary school",
+                "at secondary school",
+                "at university"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1d Culture Corner «Schools in England», с. 31 (Secondary School 11–16 years old)"
+            },
+            {
+              "q": "This mug is a popular souvenir from the UK. The dragon on it is on the flag of …",
+              "options": [
+                "Wales",
+                "Scotland",
+                "England"
+              ],
+              "answer": 0,
+              "image_desc": "белая кружка с красным драконом, без флагов и подписей",
+              "source": "Module 2, 2d Culture Corner «UK souvenirs», с. 41 (The Welsh dragon is on the flag of Wales)"
+            },
+            {
+              "q": "What does the word «koala» mean?",
+              "options": [
+                "no water",
+                "little bear",
+                "sleepy tree"
+              ],
+              "answer": 0,
+              "image_desc": "коала сидит на ветке эвкалипта, без подписей",
+              "source": "Module 5, 5d Culture Corner «Furry Friends», с. 71 (koala means 'no water')"
+            },
+            {
+              "q": "Look at the picture. What is Big Ben?",
+              "options": [
+                "the clock tower",
+                "a bell inside the tower",
+                "the Houses of Parliament"
+              ],
+              "answer": 1,
+              "image_desc": "часовая башня с большими часами у здания Парламента в Лондоне, вид снаружи; без подписей",
+              "source": "Module 6, 6d Culture Corner «Landmarks», с. 81 (Big Ben is not the clock tower. It is one of the four huge bells inside the tower)"
+            },
+            {
+              "q": "Leicester Square in London is famous for its …",
+              "options": [
+                "cinemas",
+                "museums",
+                "markets"
+              ],
+              "answer": 0,
+              "source": "Module 9, 9d Culture Corner «Busy spots in London», с. 111 (The square is famous for its cinemas)"
+            },
+            {
+              "q": "Which animal is a national symbol of Russia?",
+              "options": [
+                "the tiger",
+                "the fox",
+                "the bear"
+              ],
+              "answer": 2,
+              "source": "Spotlight on Russia, Animals, с. 7 (The bear is a national symbol of Russia)"
+            },
+            {
+              "q": "Kizhi is a famous museum of old wooden buildings. Where is it?",
+              "options": [
+                "on an island in Lake Onega",
+                "in the centre of Moscow",
+                "near the Black Sea"
+              ],
+              "answer": 0,
+              "image_desc": "деревянная церковь с множеством куполов на берегу озера, без подписей",
+              "source": "Spotlight on Russia, Homes, с. 5 (Kizhi, on a beautiful island in Lake Onega in Karelia)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Письмо",
+      "points": 30,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "writing",
+          "instruction": "Прочитай письмо друга Алекса и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi, Alex!) и закончи подписью. 50–60 слов.",
+          "letter": "Hi!\n\nI hope you're well. Guess where I was last weekend! I went to a theme park with my cousin. The weather was great and there were a lot of people there. We tried a big roller coaster and ate candyfloss. It was fun!\n\nWhat about you? Where did you go last weekend? Who was with you? What did you do there?\n\nWrite back soon,\nAlex",
+          "words_min": 50,
+          "words_max": 60,
+          "source": "Module 9, 9b It was great!, с. 108–109 (образец — e-mail Sam, Ex. 2; задание Ex. 8, с. 109, about 60 words)"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "Starter": [
+      "culture 1 (1)",
+      "listening 2 (4)"
+    ],
+    "Module 1": [
+      "culture 1 (2)"
+    ],
+    "Module 2": [
+      "culture 1 (3)",
+      "use 1 (7)"
+    ],
+    "Module 3": [
+      "use 1 (1)–(7)",
+      "use 2 (4)"
+    ],
+    "Module 4": [
+      "reading 1 (1)–(5)"
+    ],
+    "Module 5": [
+      "listening 1 (4)",
+      "use 2 (2)",
+      "culture 1 (4)"
+    ],
+    "Module 6": [
+      "listening 1 (1)",
+      "listening 2 (3)",
+      "use 2 (1), (3)",
+      "culture 1 (5)"
+    ],
+    "Module 7": [
+      "listening 2 (2), (3)",
+      "use 2 (3)"
+    ],
+    "Module 8": [
+      "listening 1 (5)",
+      "use 2 (5)"
+    ],
+    "Module 9": [
+      "listening 1 (2), (3)",
+      "use 2 (6)",
+      "culture 1 (6)",
+      "reading 2 (4)",
+      "writing"
+    ],
+    "Module 10": [
+      "listening 2 (1), (5)",
+      "reading 2 (1)–(5)",
+      "use 2 (7)"
+    ],
+    "Spotlight on Russia": [
+      "culture 1 (7)",
+      "culture 1 (8)"
+    ]
+  },
+  "notes": [
+    "Культура (2): в England 11 лет — граница Primary (5–11) и Secondary (11–16) на диаграммах с. 31 совпадает, поэтому в вопросе возраст 14.",
+    "Культура (1): киви на с. 11 — только подпись к фото New Zealand (kiwi (bird)); других фактов о киви в учебнике нет, вопрос сделан на узнавание страны.",
+    "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: в тексте «became the Queen in 1953», годы на древе не читаются (OCR).",
+    "Слова вне Word List, но в текстах учебника: near, far, breakfast, lake, sunny, fifth — проверены по тексту модулей. «Edinburgh», «Glasgow», «York», «Spain», «London» — из Geographical Names.",
+    "Аудирование 1: «hot soup» — soup из 8c; «hot dog» — Starter, с. 10. Все три варианта каждого вопроса звучат в записи.",
+    "Чтение 2, вопрос 3: scuba diving из 10b, в рекламе его нет — однозначно неверный вариант.",
+    "Лексика 1: в банке 9 слов на 7 пропусков; garage и bath ни в один пропуск по смыслу не подходят.",
+    "Письмо: тема — прошлые выходные (9b, Past Simple), объём 50–60 по спецификации; в учебнике «about 60 words»."
+  ]
+}
