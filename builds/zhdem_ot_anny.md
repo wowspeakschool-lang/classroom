@@ -107,7 +107,7 @@
 
 **Что ждём от Анны**
 
-🔴 **31.** WD2 ДЗ 76 не совпадает с планом Lesson 76 (план - повторение "To space!": маяки, космос, звук sh; ДЗ - цвета, кристаллы, монстры с eyes). Пересобрать ДЗ 76 по плану или оставить?
+(сейчас ничего)
 
 
 **Что за мной**
@@ -154,7 +154,12 @@
 
 
 
-🔴 **48.** Пройти урок 4–6 целиком: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
+🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
+🔴 **58.** В SQL Editor: `drop policy tmp_newyear_words on storage.objects;` (отключённая временная политика загрузки слов).
+
+
+
+
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
@@ -183,7 +188,6 @@
 
 21. Посмотреть урок 3: https://classroom.wowteach.ru/lessons/reading10/u3.html
 23. В SQL Editor удалить временную политику загрузки: drop policy tmp_reading10_zvuki_insert on storage.objects;
-32. «Озвучить» в Homework 3 ещё раз: 5 слов на новых карточках и обновлённые фразы.
 
 ## Сделано
 - 19.10 сняты пороги у всех домашек (355 уроков, `pass_threshold = null`);

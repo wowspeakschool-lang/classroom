@@ -223,8 +223,8 @@ function build() {
     steps([() => taps >= 1 ? false : d.onclick(), () => taps >= 2 ? false : d.onclick(), () => mapT ? false : m.onclick()]);
   } });
   // 2. Карта: дом → парк → лес → космос → джунгли, светится следующее место
-  const PL = { house: [46.7, 76, 26], forest: [16.5, 57, 24], park: [73, 44, 26], jungle: [32, 20, 24], space: [85, 78, 15] };
-  const START = [6, 93];
+  const PL = { house: [21, 77, 22], park: [69, 77, 24], forest: [72, 44, 24], space: [24, 44, 22], jungle: [50, 17, 26] };   // новая карта 30.11: тропинки кольцом
+  const START = [5, 97];
   // порядок мест (решение Анны 27.11): светится только следующее, Next ведёт туда же
   const ORDER = ['house', 'park', 'forest', 'space', 'jungle'];
   const NEXTP = () => ORDER.find(p => p === 'jungle' || !S.visited[p]);   // Дракоша в начале стоит в левом нижнем углу карты, ни в одном месте
@@ -235,7 +235,6 @@ function build() {
     w.classList.add('walker'); w.style.transition = 'left 1.4s linear, top 1.4s linear';
     Object.entries(PL).forEach(([k, [x, y, r]]) => {
       const b = el('button', { cls: 'place' + (k === NEXTP() ? ' lit' : ''), style: `left:${x}%;top:${y}%;width:${r}%;height:${r * 1.6}%`, title: k });
-      if (k === 'space') b.append(el('img', { cls: 'pi', src: img('obj/planet_ring') }));   // планета на карте теперь яркая — космос обычное место
       if (S.visited[k]) b.append(el('span', { cls: 'ok' }, '✓'));
       if (KEYOF[k] && S.keys[KEYOF[k]]) b.append(el('img', { cls: 'vk', src: img('obj/key_' + KEYOF[k]) }));
       b.onclick = () => go(k, x, y);
