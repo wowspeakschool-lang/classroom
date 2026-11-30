@@ -113,3 +113,15 @@ Edit the attached picture, do not redraw it. Keep the dragon exactly the same: s
 ```
 Use the attached dragon picture as the character reference and keep him exactly the same: the same cute purple baby dragon, same face, same colours, same red knitted hat with the white pompom and the same red and white striped scarf, with nothing sticking out from under the hat. Use the attached sleigh picture as the reference for the sleigh: the same red sleigh with golden curly runners. Draw the dragon SITTING INSIDE the sleigh, side view, the sleigh and the dragon both facing right as if riding to the right; his body is inside the sleigh, the front edge of the sleigh covers his lower body, his head, arms, hat and scarf are above the edge, he is waving happily with one hand. Same cute 3D cartoon style, soft rounded shapes, bright friendly colours, clean studio lighting. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no snow, no shadow on the ground. The whole sleigh and the whole dragon complete, nothing cropped. No text, no letters, no labels, no numbers.
 ```
+
+## 20. «Найди отличия» — картинка А (приложить дракона как образец стиля)
+
+```
+Use the attached dragon picture only as a STYLE reference: the same cute 3D cartoon look, soft rounded shapes, bright friendly colours, warm cosy lighting. Draw a cosy New Year living room in a wide landscape picture, 16:9. On the left a decorated Christmas tree with a golden star on the very top and three wrapped presents under it: a red one, a blue one and a green one. In the middle a big round window with snowy night outside. On the right a stone fireplace with a warm fire. On the floor next to the fireplace a small snowman with a black top hat, a red scarf, three black buttons and an orange carrot nose. Next to the snowman a small Santa Claus waving. On the fireplace mantel a small elf sitting and smiling. Everything is clearly visible, nothing overlaps, the whole room is bright and calm. Full picture with background, no characters cut by the edge. No text, no letters, no labels, no numbers.
+```
+
+## 21. «Найди отличия» — картинка Б (правка картинки А; приложить картинку А)
+
+```
+Edit the attached picture, do not redraw it: keep everything exactly the same, every object in the same place, same colours, same size, same lighting. Make only these four small changes and nothing else: 1) remove the golden star from the top of the Christmas tree, the tree top stays green; 2) remove the orange carrot nose from the snowman, his face stays white with the same eyes and smile; 3) remove the green present under the tree, the red and the blue presents stay; 4) remove the small elf from the fireplace mantel, the mantel stays as it is. Do not change anything else at all. Full picture with background, same size 16:9. No text, no letters, no labels, no numbers.
+```
