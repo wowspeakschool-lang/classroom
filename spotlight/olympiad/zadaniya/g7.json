@@ -319,8 +319,8 @@
         {
           "title": "Задание 2",
           "type": "gap_choice",
-          "instruction": "Прочитай текст. Для каждого пропуска (1–7) выбери правильную форму.",
-          "text": "My grandad Bill is seventy, but he is still very active. When he was young, he (1) ___ in a small village by the sea, and every summer he went fishing with his father. One day, while they (2) ___ far from the beach, a terrible storm started. Luckily, they got home safely. Now grandad lives in the city, in a flat (3) ___ has big windows with a view of the river. He isn't at home right now. He (4) ___ to the park with his dog. Grandad says that life in the village was (5) ___ than life in the city, but he likes both. Next month he (6) ___ his old village – he has already bought the train tickets. He wants to show me the little boat that he built (7) ___ when he was only fifteen!",
+          "instruction": "Прочитай текст. Для каждого пропуска (1–9) выбери правильную форму.",
+          "text": "My grandad Bill is seventy, but he is still very active. When he was young, he (1) ___ in a small village by the sea, and every summer he went fishing with his father. One day, while they (2) ___ far from the beach, a terrible storm started. Luckily, they got home safely. Now grandad lives in the city, in a flat (3) ___ has big windows with a view of the river. He isn't at home right now. He (4) ___ to the park with his dog. Grandad says that life in the village was (5) ___ than life in the city, but he likes both. Next month he (6) ___ his old village – he has already bought the train tickets. He wants to show me the little boat that he built (7) ___ when he was only fifteen! If the weather (8) ___ good, we will sail it on the lake together. I'm sure it will be an (9) ___ day!",
           "items": [
             {
               "q": "(1)",
@@ -391,6 +391,26 @@
               ],
               "answer": 2,
               "source": "Module 10, 10b Accident-prone (reflexive pronouns), с. 98–99"
+            },
+            {
+              "q": "(8)",
+              "options": [
+                "is",
+                "will be",
+                "was"
+              ],
+              "answer": 0,
+              "source": "Module 5, 5a Predictions (conditionals type 0 & 1), с. 46–47"
+            },
+            {
+              "q": "(9)",
+              "options": [
+                "amazed",
+                "amazing",
+                "amaze"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b Who's who? (-ed/-ing participles), с. 28–29"
             }
           ]
         },
@@ -503,6 +523,26 @@
               "source": "Module 3, 3d Culture Corner (The Yeoman Warders), с. 31"
             },
             {
+              "q": "In British teenage magazines you can find a lot of teen slang. What does the word 'dosh' mean?",
+              "options": [
+                "money",
+                "boys",
+                "talk"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4d Culture Corner (Teenage Magazines), с. 41"
+            },
+            {
+              "q": "According to a survey, how do most British teens get their high-tech gadgets?",
+              "options": [
+                "as Christmas or birthday presents",
+                "with their own pocket money",
+                "with money they earn by working"
+              ],
+              "answer": 0,
+              "source": "Module 5, 5d Culture Corner (High Tech Teens), с. 51"
+            },
+            {
               "q": "What can you see in Miniland USA at Legoland California?",
               "options": [
                 "models of American landmarks made of LEGO bricks",
@@ -607,52 +647,54 @@
       "reading 2 (4)"
     ],
     "Module 3": [
-      "use 2 (3)",
+      "use 2 (3, 9)",
       "culture 3"
     ],
     "Module 4": [
       "reading 2 (1–6)",
-      "use 2 (2)"
+      "use 2 (2)",
+      "culture 4"
     ],
     "Module 5": [
-      "use 2 (6)"
+      "use 2 (6, 8)",
+      "culture 5"
     ],
     "Module 6": [
       "listening 1 (1–4)",
       "use 2 (4)",
       "use 3 (1, 6)",
-      "culture 4"
+      "culture 6"
     ],
     "Module 7": [
       "listening 1 (5–6)",
       "use 2 (5)",
       "use 3 (4, 7)",
-      "culture 5"
+      "culture 7"
     ],
     "Module 8": [
       "use 1 (1–6)",
-      "culture 6"
+      "culture 8"
     ],
     "Module 9": [
-      "culture 7",
+      "culture 9",
       "writing"
     ],
     "Module 10": [
       "listening 2 (1–6)",
       "use 2 (7)",
       "use 3 (3, 5)",
-      "culture 8"
+      "culture 10"
     ],
     "Spotlight on Russia": [
-      "culture 9",
-      "culture 10"
+      "culture 11",
+      "culture 12"
     ]
   },
   "notes": [
-    "Модуль 5 представлен одним пунктом (грамматика, пропуск 6). Если нужен весомее — заменить вопрос страноведения про RFDSA на факт из 5d (7 из 10 британских подростков — TV в комнате, с. 51); модуль 10 при этом остаётся в аудировании и грамматике.",
-    "Страноведение 10: дистрактор Valentina Tereshkova — не из учебника (в тексте с. 7 только Гагарин и Леонов); название музея нарочно не дано (на обложке SoR — RSC Energia, на с. 7 — Memorial Museum of Cosmonautics).",
+    "Добавлено по решению методиста (запас ~10 мин, «добавить чуток», упор на модули 1–5): страноведение 4 (сленг 'dosh', 4d, с. 41) и 5 (как подростки получают гаджеты — 9 из 10 в подарок на Рождество и день рождения, 5d, с. 51); лексика 2, пропуски (8) — Conditional type 1 (5a) и (9) — amazing/amazed (3b). Вопрос про TV/digital TV из 5d нарочно не взят (противоречие в книге). Пунктов стало 12 / 12 / 22 / 12 / письмо — ровно как в таблице спецификации для 7 класса; баллы разделов не меняются (считаются долей верных ответов).",
+    "Страноведение 12: дистрактор Valentina Tereshkova — не из учебника (в тексте с. 7 только Гагарин и Леонов); название музея нарочно не дано (на обложке SoR — RSC Energia, на с. 7 — Memorial Museum of Cosmonautics).",
     "Письмо: объём 60–80 — из спецификации; в учебнике e-mail другу 9c — 50–60 слов, 60–80 — у letter of advice 10c.",
     "Слова вне Word List 7, но из младших классов или общеупотребительные: deer (есть в 8d), scarf, crisp packets, fishing, bird boxes.",
-    "Время по расчёту — около 49–50 минут из 60 (запас ~10 мин при таймере 75): аудирование и лексика 1 лёгкие. Можно оставить запас или усложнить одно задание."
+    "Время после добавления 4 пунктов — около 51–52 минут из 60 (страноведение +2 вопроса ≈ 1 мин, лексика 2 +2 пропуска ≈ 1 мин); таймер 75."
   ]
 }
