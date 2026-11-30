@@ -13,7 +13,7 @@
           "title": "Задание 1",
           "type": "mc",
           "instruction": "Послушай рассказ о том, как Макс и Люси готовят праздник для Анны. Запись звучит дважды. Выбери правильный ответ.",
-          "script": "Anna is turning sixteen next Saturday, and her brother Max and her best friend Lucy are planning a surprise party for her. At first, Max wanted to have the party at a pizza restaurant in the city centre, but it was too expensive for their budget, so they decided to throw the party at home, in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week, and on Friday evening she is going to make a flower arrangement for the table. Max is organising the music. First he asked a DJ from his school, but the DJ is busy that weekend, so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party, and Max liked the idea of a disco, but in the end they chose a mask party, because Anna loves wearing masks at carnivals. Anna's grandma usually makes shortbread biscuits for family get-togethers, but this time she is baking the birthday cake. It will be a chocolate cake, not a fruit cake, because Anna can't stand dried fruit. Everyone is excited, but Max is a little nervous. Anna has a habit of coming home early, and all the guests must arrive by six o'clock. So Lucy is going to take Anna to the cinema at four, and they will come back home at seven. When Anna blows out the candles, Max is going to make a toast, and Lucy is going to take pictures of everything.",
+          "script": "Anna is turning sixteen next Saturday, and her brother Max and her best friend Lucy are planning a surprise party for her. At first, Max wanted to have the party at a pizza restaurant in the city centre, but it was too expensive for their budget, so they decided to throw the party at home, in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week, and on Friday evening she is going to make a flower arrangement for the table. Max is organising the music. He can't play the music himself, because he has to welcome the guests, so first he asked a DJ from his school, but the DJ is busy that weekend, so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party, and Max liked the idea of a disco, but in the end they chose a fancy dress party, because Anna loves dressing up at carnivals. Anna's grandma usually makes shortbread biscuits for family get-togethers, but this time she is baking the birthday cake. It will be a chocolate cake, not a fruit cake, because Anna can't stand dried fruit. Everyone is excited, but Max is a little nervous. Anna has a habit of coming home early, and all the guests must arrive by six o'clock. So Lucy is going to take Anna to the cinema at four, and they will come back home at seven. When Anna blows out the candles, Max is going to make a toast, and Lucy is going to take pictures of everything.",
           "items": [
             {
               "q": "Where will the party take place?",
@@ -40,10 +40,10 @@
               "options": [
                 "a pirate party",
                 "a disco",
-                "a mask party"
+                "a fancy dress party"
               ],
               "answer": 2,
-              "source": "Module 1, 1d Vocabulary & Speaking (Special Occasions), с. 16–17 (wear a mask); 1a, с. 10–11 (pirate)"
+              "source": "Module 1, 1a Reading & Vocabulary (fancy dress costume, dress up, pirate), с. 10–11; 1d (theme), с. 16–17"
             },
             {
               "q": "What is Anna's grandma going to bake?",
@@ -81,7 +81,7 @@
           "title": "Задание 2",
           "type": "tf",
           "instruction": "Послушай рассказ о Джеке и Меган, которые решили попробовать экстремальные виды спорта. Запись звучит дважды. Верны ли утверждения (True) или нет (False)?",
-          "script": "Last summer two cousins, Jack and Megan, decided to face a challenge: to try a new extreme sport every month. Jack has always been a risk-taker. In June he took up kitesurfing. He fell off his board many times, and once he sprained his ankle, but he didn't give up, and by August he could stay on the board for ten minutes. Megan is not a risk-taker at all, and she is afraid of heights. Her friends told her to try skydiving, but she said she would never jump out of a plane. Instead, she chose whitewater rafting with a local club. The river was fast and cold, and on her first trip the boat turned over. Megan was terrified, but the instructor pulled her out of the water, and she only had a few bruises. Now she says it was the most exciting day of her life. In August the cousins went trekking in the mountains together. They carried heavy rucksacks with a first aid kit, a penknife and insect repellent. On the second day there was a thunderstorm, and they had to build a shelter from sticks and a rope. Jack's phone had no signal, but Megan had a map, and she found the way back to the village. Next summer Megan wants to try rock climbing, and Jack says he is going to learn to walk a tightrope!",
+          "script": "Last summer two cousins, Jack and Megan, decided to face a challenge: to try an extreme sport for the first time. Jack has always been a risk-taker. In June he took up kitesurfing. He fell off his board many times, and once he sprained his ankle, but he didn't give up, and by August he could stay on the board for ten minutes. Megan is not a risk-taker at all, and she is afraid of heights. Her friends told her to try skydiving, but she said she would never jump out of a plane. Instead, she chose whitewater rafting with a local club. The river was fast and cold, and on her first trip the boat turned over. Megan was terrified, but the instructor pulled her out of the water, and she only had a few bruises. Now she says it was the most exciting day of her life. In August the cousins went trekking in the mountains together. They carried heavy rucksacks with a first aid kit, a penknife and insect repellent. On the second day there was a thunderstorm, and they had to build a shelter from sticks and a rope. Jack's phone had no signal, but Megan had a map, and she found the way back to the village. Next summer Megan wants to try rock climbing, and Jack says he is going to learn to walk a tightrope!",
           "items": [
             {
               "q": "Jack took up kitesurfing in June.",
@@ -150,7 +150,7 @@
           "title": "Текст 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Верны ли утверждения (True), неверны (False) или в тексте об этом не сказано (Not stated)?",
-          "text": "Helping Hands\n\nFifteen-year-old Daniel and his friend Sophie live in a small town in the north of England. Every Saturday morning, while most of their friends are still asleep, they are already at work at the local animal shelter. Neither of them gets any money for it — they are volunteers.\n\nDaniel started volunteering two years ago. A staff member from the shelter came to his school to give a talk about ways teens could help out in the community. \"I've always loved animals, so the shelter was the natural choice for me,\" he says. At first he only cleaned the cages, but now he also helps to feed and exercise the dogs and answers phone calls from members of the public.\n\nSophie joined him last year, after she found an abandoned puppy in a field near her house. The puppy was thin and frightened, and he had a bad cut on his leg. The staff at the shelter looked after him, and after a few weeks he made a full recovery. Later, a family from the next village gave him a new home. \"That's when I decided to get involved,\" Sophie explains.\n\nNot all the animals at the shelter are cats and dogs. At the moment there are two goats, a few hens and even a guinea pig called Biscuit. Most of them were brought by owners who could no longer take care of them, but some were removed from homes where they were neglected.\n\nLast month Daniel and Sophie organised a charity event at their school to raise money for the shelter. They sold cakes and old toys and collected £350. They also persuaded six classmates to become volunteers.\n\n\"Volunteering isn't always easy,\" Daniel says. \"Sometimes you see animals that have been badly treated, and it makes you want to burst into tears. But when an animal finds a loving home, you feel that your work has been really worthwhile.\"",
+          "text": "Helping Hands\n\nFifteen-year-old Daniel and his friend Sophie live in a small town in the north of England. Every Saturday morning, while most of their friends are still asleep, they are already at work at the local animal shelter. Neither of them gets any money for it — they are volunteers.\n\nDaniel started volunteering two years ago, after a staff member from the shelter came to his school to give a talk about ways teens could help out in the community. \"I've always loved animals, so the shelter was the natural choice for me,\" he says. At first he only cleaned the cages, but now he also helps to feed and exercise the dogs and answers phone calls from members of the public.\n\nSophie joined him last year, after she found an abandoned puppy in a field near her house. The puppy was thin and frightened, and he had a bad cut on his leg. The staff at the shelter looked after him, and after a few weeks he made a full recovery. Later, a family from the next village gave him a new home. \"That's when I decided to get involved,\" Sophie explains.\n\nNot all the animals at the shelter are cats and dogs. At the moment there are two goats, a few hens and even a guinea pig called Biscuit. Most of them were brought by owners who could no longer take care of them, but some were removed from homes where they were neglected.\n\nLast month Daniel and Sophie organised a charity event at their school to raise money for the shelter. They sold cakes and old toys and collected £350. They also persuaded six classmates to become volunteers.\n\n\"Volunteering isn't always easy,\" Daniel says. \"Sometimes you see animals that have been badly treated, and it makes you want to burst into tears. But when an animal finds a loving home, you feel that your work has been really worthwhile.\"",
           "items": [
             {
               "q": "Daniel and Sophie are paid for their work at the shelter.",
@@ -163,7 +163,7 @@
               "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
             },
             {
-              "q": "Daniel learnt about the shelter from a talk at his school.",
+              "q": "Daniel started volunteering after a talk at his school.",
               "options": [
                 "True",
                 "False",
@@ -228,7 +228,7 @@
           "title": "Текст 2",
           "type": "mc",
           "instruction": "Прочитай текст и выбери правильный ответ.",
-          "text": "Facing Your Fears\n\nMost of us are afraid of something — spiders, the dark or speaking in front of the class. Fear is a basic human emotion, and we actually need it to survive: when we meet danger, the brain instantly sends signals to the body, our heart beats faster and we get ready to fight or run away. But when a fear becomes so strong that it stops us from living a normal life, it is called a phobia.\n\nFourteen-year-old Oliver knows this well. When he was five, a stray dog bit him in the park. Since then, even a tiny puppy has made him freeze. \"I used to cross the road every time I saw a dog,\" he says. \"I missed out on lots of fun because I didn't want to visit friends who had pets.\" Last year Oliver decided to fight his fear. With the help of a doctor, he took small steps. First he looked at pictures of dogs, then he watched his cousin's dog from the window, and finally he stroked it. \"My legs turned to jelly the first time, but I did it!\" Now he is even thinking of helping out at an animal shelter.\n\nKate, sixteen, had a different problem — heights. On a school trip to a castle, all her classmates climbed to the top of the tower, but Kate stayed at the bottom with a long face. \"I was green with envy,\" she remembers. Her PE teacher suggested a climbing wall at the local sports centre. Kate started with just one metre and went a little higher every week. After three months she reached the top. \"I was over the moon!\" she says.\n\nExperts say that the most important thing is to stop avoiding the scary situation. It also helps to talk about your fear with someone you trust, to breathe slowly and to remember that the feeling will soon melt away. Fears don't disappear overnight, but, as Oliver and Kate show, they can be overcome.",
+          "text": "Facing Your Fears\n\nMost of us are afraid of something — spiders, the dark or speaking in front of the class. Fear is a basic human emotion, and we actually need it to survive: when we meet danger, the brain instantly sends signals to the body, our heart beats faster and we get ready to fight or run away. But when a fear becomes so strong that it stops us from living a normal life, it is called a phobia.\n\nFourteen-year-old Oliver knows this well. When he was five, a stray dog bit him in the park. After that, even a tiny puppy made him freeze. \"I used to cross the road every time I saw a dog,\" he says. \"I missed out on lots of fun because I didn't want to visit friends who had pets.\" Last year Oliver decided to fight his fear. With the help of a doctor, he took small steps. First he looked at pictures of dogs, then he watched his cousin's dog from the window, and finally he stroked it. \"My legs turned to jelly the first time, but I did it!\" Now he is even thinking of helping out at an animal shelter.\n\nKate, sixteen, had a different problem — heights. On a school trip to a castle, all her classmates climbed to the top of the tower, but Kate stayed at the bottom with a long face. \"I was green with envy,\" she remembers. Her PE teacher suggested a climbing wall at the local sports centre. Kate started with just one metre and went a little higher every week. After three months she reached the top. \"I was over the moon!\" she says.\n\nExperts say that the most important thing is to stop avoiding the scary situation. It also helps to talk about your fear with someone you trust, to breathe slowly and to remember that the feeling will soon melt away. Fears don't disappear overnight, but, as Oliver and Kate show, they can be overcome.",
           "items": [
             {
               "q": "According to the text, why do people need fear?",
@@ -461,7 +461,7 @@
           "title": "Задание 3",
           "type": "word_formation",
           "instruction": "Прочитай текст. Образуй от слов справа однокоренные слова, которые подходят по смыслу и грамматически, и впиши их в пропуски (1)–(8).",
-          "text": "Every summer our town holds a festival to raise money for the local animal shelter. Last year's (1) ..... was the biggest ever. The (2) ..... took months, and the volunteers worked with great (3) ...... On the day, the streets were full of (4) ..... children, and the colourful street parade was absolutely (5) ...... Unfortunately, the organisers had (6) ..... how many people would come, and the food stalls ran out of pancakes by midday! Next year they plan to invite more stallholders, and the town council has promised to (7) ..... that there is enough food for everyone. For many locals, the festival is more than just fun: it builds (8) ..... between neighbours and brings the whole community together.",
+          "text": "Every summer our town holds a festival to raise money for the local animal shelter. Last year's (1) ..... was the biggest ever. The (2) ..... took months, and the volunteers worked with great (3) ...... On the day, the streets were full of (4) ..... children, and the colourful street parade was absolutely (5) ...... Unfortunately, the organisers had (6) ..... how many people would come, and the food stalls ran out of pancakes by midday! Next year they plan to have more stalls, and the town council has promised to (7) ..... that there is enough food for everyone. For many locals, the festival is more than just fun: it builds (8) ..... between neighbours and brings the whole community together.",
           "items": [
             {
               "q": "(1)",
@@ -555,7 +555,7 @@
               "image_desc": "танцоры в ярких традиционных костюмах коренных американцев с перьями выходят на большую арену, без подписей"
             },
             {
-              "q": "Who was the first prime minister to receive 10 Downing Street as a gift?",
+              "q": "Who was 10 Downing Street originally given to as a gift?",
               "options": [
                 "Margaret Thatcher",
                 "Sir Robert Walpole",
@@ -618,11 +618,11 @@
               "image_desc": "большой бурый медведь гризли стоит у реки, без подписей"
             },
             {
-              "q": "Which word did Anne Sullivan spell into Helen Keller's hand when Helen's other hand was under the water?",
+              "q": "How many words did Helen Keller learn on the day Anne Sullivan spelled ‘W-A-T-E-R’ into her hand?",
               "options": [
-                "DOLL",
-                "CAKE",
-                "WATER"
+                "7 words",
+                "12 words",
+                "30 words"
               ],
               "answer": 2,
               "source": "Module 8, Culture Corner «Helen Keller (1880–1968)», с. 133"
@@ -660,7 +660,7 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай отрывок из письма твоей англоязычной подруги по переписке Эммы. Напиши ей ответное письмо и ответь на все три её вопроса. Соблюдай формат письма: обращение, вступление, основная часть, заключение, подпись. Объём — 100–120 слов.",
+          "instruction": "Прочитай письмо твоей англоязычной подруги по переписке Эммы. Напиши ей ответное письмо и ответь на все три её вопроса. Соблюдай формат письма: обращение, вступление, основная часть, заключение, подпись. Объём — 100–120 слов.",
           "letter": "Hi!\n\nThanks for your last letter. Guess what — my family has just moved to a new house! It's in a quiet village, and our neighbours seem really friendly. Mum says I have to help more around the house now, so I do the washing-up every evening and sweep the porch at the weekend. What is your neighbourhood like? What household chores do you do at home? What do you think makes a good neighbour?\n\nWrite back soon!\nEmma",
           "words_min": 100,
           "words_max": 120,
@@ -720,12 +720,9 @@
     ]
   },
   "notes": [
-    "Модуль 3 слабее остальных: грамматика (Past Perfect) и Culture Corner. Сложные прилагательные из 3f в словообразование не взяты: у них нет одного исходного слова, которое ученик мог бы изменить.",
-    "Use 1 (4): encourage sb to do есть и в 2c (Infinitive/-ing), и в 8c (reporting verbs). Записал в модуль 8.",
-    "Use 2: лишние слова — litter и industrial. По смыслу они не подходят ни к одному пропуску. Пропуски (5) sociable и (8) nosy различает вторая половина предложения (peeps through his curtains). Проверить, что школьник не поставит nosy в (5).",
-    "Use 3 (2): допускаются preparation и preparations. (7) ensure — в книге этот пример есть прямо в теории 7f (sure → ensure).",
-    "Страноведение: год рождения Ады Лавлейс, «tenth year» Gadget Show и фразу про святую Татьяну и мать Шувалова не использовал (раздел противоречий карты). Lord Grey и Queen Elizabeth I в вариантах взяты из CC3 и CC5 как правдоподобные, но однозначно неверные.",
-    "Аудирование 1: каждый вариант звучит в записи (ресторан, кинотеатр, диджей, пиратская вечеринка, диско, shortbread, fruit cake, четыре и шесть часов). Вариант «Max himself» опирается на фразу «Max is organising the music»: Макс отвечает за музыку, но сам не играет.",
-    "Факты страноведения сверены с текстом страниц учебника (распознанный текст): с. 21, 37, 53, 69, 85, 101, 117, 133 и SoR с. 3, 8."
+    "Модуль 3 слабее остальных: только Past Perfect (use 1 (2)) и Culture Corner 3. При желании добавить пункт из 3a/3d (например, вопрос в аудировании или чтении).",
+    "Use 2: лишние слова — litter и industrial. Пропуски (5) sociable и (8) nosy различает вторая половина предложения (peeps through his curtains); nosy в (5) грамматически возможен, но тогда (8) не заполнить — ключ однозначен по исключению.",
+    "Use 3 (6) ESTIMATE → underestimated: без приставки (had estimated) предложение тоже грамматично, верный ответ задаёт только смысл («Unfortunately… ran out of pancakes»). Пример в книге — тот же (5f, с. 84).",
+    "Страноведение: год рождения Ады Лавлейс, «tenth year» Gadget Show и фразу про святую Татьяну и мать Шувалова не использовал (раздел противоречий карты). Все 10 фактов сверены по сканам страниц 21, 37, 53, 69, 85, 101, 117, 133 и SoR 3, 8 (вычитка 30.11.2026)."
   ]
 }
