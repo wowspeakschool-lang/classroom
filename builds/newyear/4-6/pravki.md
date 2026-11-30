@@ -82,3 +82,12 @@
 Получено 30.11: `dragon_sleigh.webp` (дракон сидит в санях, промпт 19).
 Получено 30.11: звуки в бакете — `classroom-media/newyear/snowball.mp3`
 (0,6 с) и `classroom-media/newyear/sleigh_bells.mp3` (1,5 с).
+
+## Исправлено 30.11 (после «исправляй»)
+
+Урок пересобран на движке Halloween: `builds/newyear/4-6/template.html` +
+`build.py` (берёт CSS из `lessons/halloween/4-6.html`, вклеивает план урока
+и разметку снеговика из `parts.js`) → `lessons/newyear/4-6.html`.
+План в Word/PDF — `builds/newyear/make_plans.py` → `lessons/newyear/plans/`.
+Слова для «Поймай» и «Снежков» — Piper `en_US-amy`, лежат в бакете
+`classroom-media/newyear/words/`. Правки 1–25 закрыты.
