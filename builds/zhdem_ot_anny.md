@@ -141,7 +141,7 @@
 
 
 
-🔴 **45.** Снеговик с новыми шарфами (`builds/newyear/4-6/snegovik_prevyu.png`, `snegovik_krupno.png`) — ок?
+🔴 **46.** Шарфы ниже, верх шарфа по контуру головы (`builds/newyear/4-6/snegovik_sharf_krupno.png`) — ок?
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
