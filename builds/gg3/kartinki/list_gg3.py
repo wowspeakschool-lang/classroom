@@ -48,11 +48,11 @@ if __name__ == '__main__':
     for zag, it in vse:
         i = 0
         while i < len(it):
-            mesto = max(3, 24 - schet)
+            mesto = max(3, 20 - schet)
             chast = it[i:i + mesto]
             kusok.append((zag if i == 0 else zag + ' (продолжение)', chast))
             schet += len(chast); i += len(chast)
-            if schet >= 24:
+            if schet >= 20:
                 list_png(kusok, os.path.join(VYHOD, f'kontakt_gg3_{nomer}.png'))
                 kusok, schet = [], 0; nomer += 1
     if kusok:
