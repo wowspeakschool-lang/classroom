@@ -492,7 +492,7 @@
           "title": "Задание",
           "type": "writing",
           "instruction": "Прочитай письмо друга Алекса и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi, Alex!) и закончи подписью. 50–60 слов.",
-          "letter": "Hi!\n\nI hope you're well. Guess where I was last weekend! I went to a theme park with my cousin. The weather was great and there were a lot of people there. We tried a big roller coaster and ate candyfloss. It was fun!\n\nWhat about you? Where did you go last weekend? Who was with you? What did you do there?\n\nWrite back soon,\nAlex",
+          "letter": "Hi!\n\nHow are you? I had a great weekend! On Saturday my family and I had a picnic in the park near our house. Dad made sandwiches and my little sister and I played football. On Sunday I went to the cinema with my friend Ben. The film was very funny!\n\nAnd you? Where were you last weekend? Who were you with? What did you do there?\n\nWrite back soon,\nAlex",
           "words_min": 50,
           "words_max": 60,
           "source": "Module 9, 9b It was great!, с. 108–109 (образец — e-mail Sam, Ex. 2; задание Ex. 8, с. 109, about 60 words)"
@@ -557,7 +557,6 @@
   },
   "notes": [
     "Лексика 2: слабые отвлекающие — (4) «am» и (7) «going to» отпадают сразу. Добавлять «will» в (7) нельзя — получится второй верный ответ. Решить, оставлять ли как простые пункты.",
-    "Письмо: письмо Алекса почти дословно повторяет начало образца Sam из 9b (I hope you're well. Guess where I was last weekend! The weather was great… a lot of people). Как опора для ученика это хорошо; если нужно «не копировать учебник» — перефразировать.",
     "Страноведение (5) Big Ben: на картинке башня, ответ — колокол. Так задумано спецификацией; ловушка на главный факт с. 81, а не на мелочь.",
     "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: годы на древе не читаются (OCR)."
   ]
