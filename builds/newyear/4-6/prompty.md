@@ -107,3 +107,9 @@ Use the attached snowman picture as a reference for size and angle, and the atta
 ```
 Edit the attached picture, do not redraw it. Keep the dragon exactly the same: same pose, same face, same colours, same red knitted hat with the white pompom, same red and white striped scarf, same size and position. Change only one thing: remove the yellow and orange spikes and horns that stick out from under the hat on the top and the back of the head, so that nothing sticks out from under the hat at all; the hat simply sits on a smooth round head. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no shadow on the ground. No text, no letters, no labels, no numbers.
 ```
+
+## 19. Дракон сидит в санях — одной картинкой (приложить дракона в шапке и сани)
+
+```
+Use the attached dragon picture as the character reference and keep him exactly the same: the same cute purple baby dragon, same face, same colours, same red knitted hat with the white pompom and the same red and white striped scarf, with nothing sticking out from under the hat. Use the attached sleigh picture as the reference for the sleigh: the same red sleigh with golden curly runners. Draw the dragon SITTING INSIDE the sleigh, side view, the sleigh and the dragon both facing right as if riding to the right; his body is inside the sleigh, the front edge of the sleigh covers his lower body, his head, arms, hat and scarf are above the edge, he is waving happily with one hand. Same cute 3D cartoon style, soft rounded shapes, bright friendly colours, clean studio lighting. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no snow, no shadow on the ground. The whole sleigh and the whole dragon complete, nothing cropped. No text, no letters, no labels, no numbers.
+```
