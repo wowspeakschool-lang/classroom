@@ -145,7 +145,8 @@
 
 
 
-🔴 **46.** Шарфы ниже, верх шарфа по контуру головы (`builds/newyear/4-6/snegovik_sharf_krupno.png`) — ок?
+
+🔴 **47.** Экраны после правки — слова, сани, «Найди отличия», «Снежки» (`builds/newyear/4-6/ekrany_pravki.png`) — ок?
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
