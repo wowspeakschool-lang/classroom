@@ -170,7 +170,7 @@
 
 21. Посмотреть урок 3: https://classroom.wowteach.ru/lessons/reading10/u3.html
 23. В SQL Editor удалить временную политику загрузки: drop policy tmp_reading10_zvuki_insert on storage.objects;
-30. Нажать «Озвучить» в «Homework 3 · The Red Cup»: 3 новых образца (слова, фразы, история вслух).
+32. «Озвучить» в Homework 3 ещё раз: 5 слов на новых карточках и обновлённые фразы.
 
 ## Сделано
 - 19.10 сняты пороги у всех домашек (355 уроков, `pass_threshold = null`);
