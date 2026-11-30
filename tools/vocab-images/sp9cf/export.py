@@ -19,6 +19,7 @@ for t in terms:
     for d in DST: im.save(f'{d}/{stem}.webp', 'WEBP', quality=82, method=4)
     trs = sorted({r['translation'] for r in plan if r['term'] == t and r['image'] == 'new'})
     assert trs, t
+    if len(trs) > 1: print('ПРОВЕРИТЬ: у слова несколько переводов —', t, trs)  # theme: «тема» и «основная идея» — картинка одна не подходит
     rows += [(t, tr, URL + stem + '.webp') for tr in trs]
 q = lambda s: "'" + s.replace("'", "''") + "'"
 vals = ',\n'.join(f'({q(t)},{q(tr)},{q(u)})' for t, tr, u in rows)
