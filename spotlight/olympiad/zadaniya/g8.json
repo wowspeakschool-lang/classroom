@@ -1,0 +1,670 @@
+{
+  "grade": 8,
+  "book": "Spotlight 8, 12-е изд., 2021",
+  "time_min": 60,
+  "timer_min": 80,
+  "sections": [
+    {
+      "id": "listening",
+      "title": "Аудирование",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Послушай рассказ о Кейт, её брате Майке и их друге Сэме. Выбери правильный ответ. Запись звучит дважды.",
+          "script": "Kate and her younger brother Mike are both crazy about sport, but they hardly ever agree on anything. Last month a notice about new after-school clubs appeared on the noticeboard in the assembly hall. At first Mike wanted to join the rugby team, but he soon changed his mind because the training sessions were on Saturday mornings, and Mike likes to sleep late at the weekend. Kate advised him to try squash with her, but in the end he chose basketball, because his best friend Sam had already joined the team.\n\nKate took up squash. When she was younger, she did gymnastics and karate, but now she wanted something new. At first she thought the squash sessions started at four o'clock, but in fact they start at half past four and finish at half past five. So she has time to have a snack after lessons.\n\nThe membership fee was a nice surprise. Kate expected to pay about thirty pounds, but it only costs twenty-five pounds a year. She needed a new racquet, too. Sam told her not to look for one at the flea market or in the big department store in the town centre. Instead, he took her to a small second-hand sports shop, where she found a great racquet for just twenty pounds.\n\nSam is a real speed freak. Last summer he went rock climbing with his uncle, and now he dreams of trying sandboarding on real sand dunes. His parents say he can't go skydiving until he is eighteen, so sandboarding is his next goal.",
+          "items": [
+            {
+              "q": "Which club did Mike join?",
+              "options": [
+                "rugby",
+                "squash",
+                "basketball"
+              ],
+              "answer": 2,
+              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+            },
+            {
+              "q": "Why did Mike choose this club?",
+              "options": [
+                "The training was on Saturday mornings.",
+                "His best friend was already in the team.",
+                "His sister advised him to."
+              ],
+              "answer": 1,
+              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+            },
+            {
+              "q": "What time do the squash sessions start?",
+              "options": [
+                "at 4:00",
+                "at 4:30",
+                "at 5:30"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+            },
+            {
+              "q": "How much does the squash club membership cost a year?",
+              "options": [
+                "£20",
+                "£25",
+                "£30"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8e Writing Skills (membership, fee — объявление клуба), с. 130"
+            },
+            {
+              "q": "Where did Kate buy her new racquet?",
+              "options": [
+                "at a flea market",
+                "in a department store",
+                "in a second-hand sports shop"
+              ],
+              "answer": 2,
+              "source": "Module 2, 2b (places to shop), с. 28; Module 8, 8b (racquet), с. 124"
+            },
+            {
+              "q": "Which sport does Sam want to try next?",
+              "options": [
+                "rock climbing",
+                "sandboarding",
+                "skydiving"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8a Reading & Vocabulary «Out of the Ordinary», с. 122–123"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "tf",
+          "instruction": "Послушай рассказ о поездке Лоры и её двоюродного брата Бена. Определи, верны (True) или неверны (False) утверждения. Запись звучит дважды.",
+          "script": "Last summer Laura and her cousin Ben went on a trip to Scotland with Ben's parents. At first they wanted to fly to Edinburgh, but the plane tickets were too expensive, so they took the overnight train from London instead. Ben loved the journey, but Laura couldn't sleep at all because the train was so noisy.\n\nWhen they arrived at the guesthouse, the manager couldn't find their reservation. Luckily, there was one free room, so they didn't have to look for another place to stay, but all four of them had to share it for the first night.\n\nThe weather was terrible for the first two days. It rained all the time, but after that it was sunny and warm. On the third day they took a ferry to a small island. The sea was rough, and poor Laura got seasick, while Ben ate sandwiches and took photos the whole time.\n\nAfter they came back from the island, Ben's dad hired a car to visit an old castle, but halfway there they got a flat tyre. It took them two hours to change it, and by the time they reached the castle, it had already closed. What a shame!\n\nStill, they got home safe and sound, and both of them say it was the best holiday ever. Next summer Laura and Ben want to go backpacking, and this time they are going to book everything in advance.",
+          "items": [
+            {
+              "q": "Laura, Ben and Ben's parents flew from London to Edinburgh.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+            },
+            {
+              "q": "Ben enjoyed the journey on the overnight train.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+            },
+            {
+              "q": "It rained every day of the holiday.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6b, с. 92–93; Module 5, 5d (weather), с. 80–81"
+            },
+            {
+              "q": "Ben got seasick on the ferry.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+            },
+            {
+              "q": "When they reached the castle, it had already closed.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+            },
+            {
+              "q": "Next summer Laura and Ben want to book everything in advance.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6b, с. 92–93; 6f (in advance), с. 100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Чтение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "tfns",
+          "instruction": "Прочитай текст. Определи, какие утверждения верны (True), какие неверны (False), а о чём в тексте не сказано (Not stated).",
+          "text": "WHO FLEW FIRST?\n\nIf someone asked you who the first passengers of a hot-air balloon were, you would probably say \"brave scientists\". In fact, they were a sheep, a duck and a chicken!\n\nIt all began in 1777, when a young Frenchman, Joseph Montgolfier, was sitting by the fire. His shirts were drying nearby, and suddenly he noticed that one of them was floating upwards. Joseph was curious, so he started doing experiments. Together with his brother, he built a large balloon made of paper and cloth.\n\nAt first, the brothers thought that smoke lifted things into the air, but they soon realised that it was the heat. On 19th September 1783, they showed their balloon to the public. They were too nervous to fly in it themselves, so they put the three animals in a basket under the balloon. The animals travelled about two miles and landed safe and sound. Members of the French Royal Family were among the crowd that watched the flight.\n\nAfter this success, the king gave the brothers permission to send people up. On 21st November 1783, the first flight with human passengers took place in Paris. The balloon rose to about 150 metres above the city's rooftops.\n\nThat was the beginning of a long tradition of hot-air ballooning. And it all started with three animals that had no idea they were making history.",
+          "items": [
+            {
+              "q": "Joseph Montgolfier got his idea when he saw one of his shirts floating upwards.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            },
+            {
+              "q": "The first balloon was made of paper and leather.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            },
+            {
+              "q": "The Montgolfier brothers flew in their balloon on 19th September 1783.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            },
+            {
+              "q": "The animals' flight lasted about an hour.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            },
+            {
+              "q": "The first flight with people took place in Paris.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            },
+            {
+              "q": "The brothers became rich because of their invention.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 3, 3a Reading & Vocabulary «Animals in the Air», с. 42"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "match",
+          "instruction": "Прочитай текст. Подбери к каждому абзацу (1–6) подходящий заголовок (A–G). Один заголовок лишний.",
+          "text": "MY WEEK WITHOUT GADGETS\n\n1. Like most teenagers, Tom, 14, spends hours every day in front of a screen. He does his homework while he chats online, downloads music and checks his messages at the same time. \"I thought I was really good at multi-tasking,\" he says. Then his teacher, Mrs Hall, gave the class a strange task: to spend one week without a phone, a games console or a computer.\n\n2. The first day was the hardest. Tom kept reaching for the phone in his pocket, and at dinner he felt bored and nervous. \"I was sure I was missing something important,\" he admits.\n\n3. Without the Internet, Tom had to go to the library to do a history project. To his surprise, the books there had everything he needed. He even finished the project faster than usual, because nothing interrupted him.\n\n4. By Wednesday, things started to change. Tom played board games with his little sister, and on Thursday he met his friends in the park instead of texting them. \"We talked face-to-face for hours,\" he says.\n\n5. Tom also noticed that he slept much better. Before the experiment, he used to stay up late watching videos, and he often felt tired in class. Now he went to bed at ten and woke up full of energy.\n\n6. When the week was over, Tom switched his phone back on and found 143 new messages! But he also made a decision: no gadgets during homework and dinner. \"Gadgets are useful,\" he says, \"but now I know I can live without them.\"",
+          "options": [
+            "A  A strange task",
+            "B  Real conversations",
+            "C  New rules",
+            "D  A difficult start",
+            "E  A problem with the teacher",
+            "F  Better sleep, more energy",
+            "G  Homework the old way"
+          ],
+          "items": [
+            {
+              "q": "Paragraph 1",
+              "answer": "A",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+            },
+            {
+              "q": "Paragraph 2",
+              "answer": "D",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+            },
+            {
+              "q": "Paragraph 3",
+              "answer": "G",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+            },
+            {
+              "q": "Paragraph 4",
+              "answer": "B",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+            },
+            {
+              "q": "Paragraph 5",
+              "answer": "F",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107; used to — Module 5, 5c, с. 78–79"
+            },
+            {
+              "q": "Paragraph 6",
+              "answer": "C",
+              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Лексика и грамматика",
+      "points": 25,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "gap_choice",
+          "instruction": "Прочитай письмо. Выбери для каждого пропуска (1–8) правильную форму.",
+          "text": "Hi Paul,\n\nHow are things? You won't believe what happened here last Saturday! The weather forecast had warned about a huge storm, but nobody in my family paid much attention to it.\n\nBy the time Dad and I got home from the shops, it (1) ... to rain heavily. Then the lights went out. A power cut! We (2) ... having electricity all the time, so the evening felt really strange. Mum suggested (3) ... board games by candlelight, and it was actually fun.\n\nIn the middle of the game we heard a loud crash. The old tree in our garden (4) ... down by the wind! Luckily, it didn't fall on the house. Dad said he (5) ... call a tree specialist the next day.\n\nIn the morning the whole street was covered in branches, and there are still some on the road now. Our neighbour, Mrs Green, (6) ... be very upset: her car is still under one of them! Everybody came out to help clean up. If we (7) ... together, it would have taken us days.\n\nAnyway, I've learnt my lesson. If there is another storm warning, I (8) ... to it!\n\nWrite soon,\nNick",
+          "items": [
+            {
+              "q": "(1)",
+              "options": [
+                "already starts",
+                "had already started",
+                "has already started"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3c Grammar in Use (Past Perfect), с. 46–47"
+            },
+            {
+              "q": "(2)",
+              "options": [
+                "used to",
+                "are used to",
+                "use to"
+              ],
+              "answer": 1,
+              "source": "Module 5, 5c Grammar in Use (used to / be used to), с. 78–79"
+            },
+            {
+              "q": "(3)",
+              "options": [
+                "play",
+                "to play",
+                "playing"
+              ],
+              "answer": 2,
+              "source": "Module 5, 5c Grammar in Use (infinitive / -ing form: suggest + -ing), с. 78–79"
+            },
+            {
+              "q": "(4)",
+              "options": [
+                "had blown",
+                "was blown",
+                "blew"
+              ],
+              "answer": 1,
+              "source": "Module 4, 4c Grammar in Use (Passive Voice), с. 62–63"
+            },
+            {
+              "q": "(5)",
+              "options": [
+                "will",
+                "would",
+                "is going"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6c Grammar in Use (Reported Speech), с. 94–95"
+            },
+            {
+              "q": "(6)",
+              "options": [
+                "must",
+                "can't",
+                "needn't"
+              ],
+              "answer": 0,
+              "source": "Module 7, 7c Grammar in Use (modals: making deductions), с. 110–111"
+            },
+            {
+              "q": "(7)",
+              "options": [
+                "didn't work",
+                "hadn't worked",
+                "wouldn't work"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8c Grammar in Use (Conditionals Type 3), с. 126–127"
+            },
+            {
+              "q": "(8)",
+              "options": [
+                "will listen",
+                "would listen",
+                "listened"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8c Grammar in Use (Conditionals Type 1), с. 126–127"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "gap_bank",
+          "instruction": "Прочитай советы. Вставь в каждый пропуск (1–7) одно слово из списка. Два слова лишние.",
+          "text": "MAKING FRIENDS AT A NEW SCHOOL\n\nStarting at a new school can be scary, especially if you are shy. Here are some tips to help you.\n\nSmile! A smile is the easiest way to (1) ... the ice. Then don't be afraid to start a (2) ... with the person sitting next to you: ask about the homework or the teachers.\n\nBe (3) ... about things. Nobody wants to spend time with someone who complains about everything all day long.\n\nKeep your promises. People want friends who are (4) ..., so if you say you will help someone, do it.\n\nGet (5) ... in school clubs or teams. It's a great way to meet people who like the same things as you.\n\nThink about other people, not only about yourself. (6) ... people rarely keep their friends for long.\n\nFinally, be (7) ... and don't hurry. It takes time to get to know people, so don't worry if you don't find a best friend in the first week.",
+          "bank": [
+            "advise",
+            "break",
+            "conversation",
+            "involved",
+            "patient",
+            "positive",
+            "reliable",
+            "selfish",
+            "stranger"
+          ],
+          "items": [
+            {
+              "q": "(1)",
+              "answer": "break",
+              "source": "Module 1, 1a Reading & Vocabulary «Breaking the Ice» (break the ice), с. 10–11"
+            },
+            {
+              "q": "(2)",
+              "answer": "conversation",
+              "source": "Module 1, 1a (conversation), с. 10–11"
+            },
+            {
+              "q": "(3)",
+              "answer": "positive",
+              "source": "Module 1, 1a (positive; совет «Be positive»), с. 10–11"
+            },
+            {
+              "q": "(4)",
+              "answer": "reliable",
+              "source": "Module 1, 1a (character adjectives: reliable), с. 10–11"
+            },
+            {
+              "q": "(5)",
+              "answer": "involved",
+              "source": "Module 1, 1a (get involved in), с. 10–11"
+            },
+            {
+              "q": "(6)",
+              "answer": "selfish",
+              "source": "Module 1, 1a (character adjectives: selfish), с. 10–11"
+            },
+            {
+              "q": "(7)",
+              "answer": "patient",
+              "source": "Module 1, 1a (character adjectives: patient), с. 10–11"
+            }
+          ]
+        },
+        {
+          "title": "Задание 3",
+          "type": "word_formation",
+          "instruction": "Прочитай письмо. Образуй от слова справа слово, которое подходит по смыслу и грамматически, и впиши его в пропуск (1–7).",
+          "text": "Dear Mr and Mrs Baker,\n\nI am writing to thank you for your (1) ... during my three weeks in Brighton. You were always very (2) ... and made me feel at home.\n\nI will never forget the (3) ... English breakfast you cooked on my first morning, or our evening at the theatre: the (4) ... was fantastic! Before I came, I thought it would be (5) ... for me to understand people in a foreign country, but now I feel much more confident.\n\nI must also (6) ... once again for breaking your favourite cup. I still feel terrible about it. Please give my love to little Sam. I hope he doesn't (7) ... too much at school!\n\nThank you for everything. I hope we keep in touch.\n\nBest regards,\nIvan",
+          "items": [
+            {
+              "q": "(1)",
+              "base": "KIND",
+              "accept": [
+                "kindness"
+              ],
+              "source": "Module 6, 6f English in Use (forming nouns: -ness), с. 100; текст — 6e thank-you letter, с. 98–99"
+            },
+            {
+              "q": "(2)",
+              "base": "HELP",
+              "accept": [
+                "helpful"
+              ],
+              "source": "Module 1, 1f English in Use (forming adjectives: -ful), с. 20"
+            },
+            {
+              "q": "(3)",
+              "base": "TRADITION",
+              "accept": [
+                "traditional"
+              ],
+              "source": "Module 1, 1f English in Use (forming adjectives: -al), с. 20"
+            },
+            {
+              "q": "(4)",
+              "base": "PERFORM",
+              "accept": [
+                "performance"
+              ],
+              "source": "Module 5, 5f English in Use (forming nouns from verbs: -ance), с. 84"
+            },
+            {
+              "q": "(5)",
+              "base": "POSSIBLE",
+              "accept": [
+                "impossible"
+              ],
+              "source": "Module 4, 4f English in Use (opposite adjectives: im-), с. 68"
+            },
+            {
+              "q": "(6)",
+              "base": "APOLOGY",
+              "accept": [
+                "apologise",
+                "apologize"
+              ],
+              "source": "Module 3, 3f English in Use (forming verbs: -ise/-ize), с. 52"
+            },
+            {
+              "q": "(7)",
+              "base": "BEHAVE",
+              "accept": [
+                "misbehave"
+              ],
+              "source": "Module 2, 2f English in Use (mis-), с. 36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Страноведение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Выбери правильный ответ.",
+          "items": [
+            {
+              "q": "How do British people usually greet someone they meet for the first time?",
+              "options": [
+                "They give them a hug.",
+                "They shake hands.",
+                "They kiss them on the cheek."
+              ],
+              "answer": 1,
+              "source": "Module 1, Culture Corner 1 «Socialising in the UK» (Social Etiquette in the UK), с. 21"
+            },
+            {
+              "q": "Which charity opened the first charity shop in the United Kingdom?",
+              "options": [
+                "the RSPCA",
+                "Age Concern",
+                "Oxfam"
+              ],
+              "answer": 2,
+              "source": "Module 2, Culture Corner 2 «Charity Begins at Home», с. 37"
+            },
+            {
+              "q": "Which of these banknotes does NOT exist in Britain?",
+              "options": [
+                "£10",
+                "£50",
+                "£100"
+              ],
+              "answer": 2,
+              "source": "Module 3, Culture Corner 3 «British Banknotes», с. 53"
+            },
+            {
+              "q": "Where is this traditional costume from?",
+              "options": [
+                "Ireland",
+                "Scotland",
+                "Wales"
+              ],
+              "answer": 1,
+              "source": "Module 4, Culture Corner 4 «Traditional Costumes in the British Isles», с. 69",
+              "image_desc": "Мужчина в традиционном костюме: плиссированная шерстяная юбка до колен в крупную красно-зелёную клетку (тартан), спереди на поясе висит кожаная сумочка (споран), через одно плечо перекинут плащ из той же клетчатой ткани, гольфы до колен. Однотонный светлый фон, без подписей и флагов."
+            },
+            {
+              "q": "What do people in Scotland call this animal?",
+              "options": [
+                "a Highland coo",
+                "Nessie",
+                "a Hereford"
+              ],
+              "answer": 0,
+              "source": "Module 5, Culture Corner 5 «Highland Coos» (Pet the Coo!), с. 85",
+              "image_desc": "Рыжая лохматая корова с очень длинными изогнутыми рогами и длинной чёлкой, закрывающей глаза, стоит на зелёном пастбище. Без подписей."
+            },
+            {
+              "q": "How many times a year does Tower Bridge open to let ships through?",
+              "options": [
+                "about 100 times",
+                "about 215 times",
+                "about 1,000 times"
+              ],
+              "answer": 2,
+              "source": "Module 6, Culture Corner 6 «The Thames» (Liquid History), с. 101"
+            },
+            {
+              "q": "Which famous writers graduated from Trinity College Dublin?",
+              "options": [
+                "Charles Dickens and T. S. Eliot",
+                "Jonathan Swift and Oscar Wilde",
+                "Mark Twain and Helen Keller"
+              ],
+              "answer": 1,
+              "source": "Module 7, Culture Corner 7 «Trinity College Dublin» (Peter's Blog), с. 117"
+            },
+            {
+              "q": "Fred the Red is the mascot of which football club?",
+              "options": [
+                "Arsenal",
+                "Bradford City",
+                "Manchester United"
+              ],
+              "answer": 2,
+              "source": "Module 8, Culture Corner 8 «Mascots», с. 133"
+            },
+            {
+              "q": "How long did Yuri Gagarin's flight in Vostok 1 last?",
+              "options": [
+                "108 minutes",
+                "12 hours",
+                "3 days"
+              ],
+              "answer": 0,
+              "source": "Spotlight on Russia, Great Minds «Pioneers of space», с. 5 (к Module 3)"
+            },
+            {
+              "q": "Where does the Festival of the North take place?",
+              "options": [
+                "in Yakutia",
+                "in Murmansk and its surrounding regions",
+                "on the island of Kizhi"
+              ],
+              "answer": 1,
+              "source": "Spotlight on Russia, Pastimes «The Festival of the North», с. 10 (к Module 8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Письмо",
+      "points": 30,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "writing",
+          "instruction": "Ты получил(а) письмо от подруги по переписке Эммы из Англии. Прочитай его и напиши ответ. Ответь на все три вопроса Эммы. Соблюдай правила письма другу: обращение, вступление (почему пишешь, ответ на новости), основная часть с ответами на вопросы, заключение, подпись. Объём — 80–100 слов.",
+          "letter": "Hi!\n\nThanks for your last letter. Guess what? Last Sunday my family went to a new Italian restaurant in our town to celebrate my mum's birthday. The portions were huge, and I was really full when we finished!\n\nNow I want to know more about your life. Do you often eat out with your family? What is a traditional dish in your country and how do you cook it? Where do you like to go shopping in your town?\n\nWrite back soon,\nEmma",
+          "words_min": 80,
+          "words_max": 100,
+          "source": "Module 2, 2e Writing Skills — informal letters/emails, с. 34–35 (образец — письмо Evelyn, план из 3 абзацев); темы вопросов — 2d Ex. 9 (a family meal out), с. 33; 2a Ex. 9b (a traditional dish), с. 27; 2b (places to shop), с. 28"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "Module 1": [
+      "use 2 (1)–(7) — лексика 1a",
+      "use 3 (2), (3) — словообразование 1f",
+      "culture 1"
+    ],
+    "Module 2": [
+      "use 3 (7) — словообразование 2f",
+      "listening 1 (5) — places to shop 2b",
+      "culture 2",
+      "writing — 2e/2d/2a"
+    ],
+    "Module 3": [
+      "reading 1 (1)–(6) — 3a",
+      "use 1 (1) — Past Perfect 3c",
+      "use 3 (6) — словообразование 3f",
+      "culture 3",
+      "culture 9 — Spotlight on Russia, Great Minds"
+    ],
+    "Module 4": [
+      "use 1 (4) — Passive 4c",
+      "use 3 (5) — словообразование 4f",
+      "culture 4"
+    ],
+    "Module 5": [
+      "use 1 (2), (3) — used to / -ing 5c; лексика текста 5d",
+      "use 3 (4) — словообразование 5f",
+      "culture 5"
+    ],
+    "Module 6": [
+      "listening 2 (1)–(6) — 6b/6d",
+      "use 1 (5) — Reported Speech 6c",
+      "use 3 (1) — словообразование 6f; текст — 6e",
+      "culture 6"
+    ],
+    "Module 7": [
+      "reading 2 (1)–(6) — 7a",
+      "use 1 (6) — modals of deduction 7c",
+      "culture 7"
+    ],
+    "Module 8": [
+      "listening 1 (1)–(6) — 8a/8b/8e",
+      "use 1 (7), (8) — Conditionals 8c",
+      "culture 8",
+      "culture 10 — Spotlight on Russia, Pastimes"
+    ]
+  },
+  "notes": [
+    "Все факты страноведения сверены со сканом страниц: с. 21, 37, 53, 69, 85, 101, 117, 133 и Spotlight on Russia с. 5, 10. Места из списка противоречий карты не использованы (Going Green 8, 8e, год/«400 лет» Trinity College и т. п.).",
+    "Чтение 1: в тексте и вопросах не названо имя брата Жозефа Монгольфье — на с. 42 он Jacques, а в задании с. 43 письмо адресовано Jean-François; чтобы не плодить расхождение, имя опущено.",
+    "Лексика и грамматика 1, пропуск (2): ключ «are used to» (be used to + -ing, 5c). Вариант «were used to» в списке не дан, чтобы не было двух верных.",
+    "Лексика и грамматика 2: слова «positive» (3) и «patient» (7) разведены подсказками в тексте («about things … complains» и «don't hurry»). Проверить на живых детях, не путают ли.",
+    "Страноведение 4 и 5 — с картинками (описания в image_desc). Остальные вопросы без картинок; талисманов (вопрос 8) не рисуем, чтобы не копировать персонажей.",
+    "Страноведение 7: дистракторы — писатели, которые есть в учебнике в других местах (Dickens — CC6, T. S. Eliot — 4c, Mark Twain — 6d, Helen Keller — AtC 3).",
+    "Аудирование: оба рассказа — один рассказчик в третьем лице; в задании 1 каждый вариант ответа звучит в записи (у кого-то как отменённый, прошлый или чужой).",
+    "Грамматика, пропуск (1): вариант «already started» заменён на «already starts» — иначе верных ответов было бы два (Past Simple с by the time в живой речи допустим)."
+  ]
+}
