@@ -70,5 +70,7 @@
 Музыка получена 30.11 (лежит в загрузках сессии):
 - 4–6 и 7–9 — `b380bda6-4-6___7-9.mp3`, 2:04, 1 МБ;
 - 10–12 и 13+ — `cbf58bf5-10-12___13.mp3`, 2:28, 1,2 МБ.
-При пересборке — в бакет `classroom-media/newyear/` (как Halloween), играет
-по кругу на весь урок.
+Залиты в бакет 30.11: `https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/music_4-6_7-9.mp3`
+и `…/newyear/music_10-12_13.mp3`. Играет по кругу на весь урок. Временная
+политика `tmp_newyear_music_upload` обезврежена (`with check (false)`),
+удалить её — Анне в SQL Editor вместе с `tmp_mvu13_upload`.
