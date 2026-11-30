@@ -12,19 +12,24 @@ HW = []
 HW.append(('text', {'html': f'<p><img src="{img("sam_phone")}" alt="" style="height:auto;max-width:160px;float:right;margin:0 0 8px 12px">'
   '<b>Агент, ключ пополнился!</b></p><p>Сегодня ты открыл пять новых символов: <b>c k e u r</b>. '
   'Потренируйся, пока не пришло новое сообщение от Агента X.</p>'}))
-ANCH = [('c', None, 'кошка (cat) · звук /k/'), ('k', None, 'ключ (key) · звук /k/'), ('e', None, 'яйцо (egg) · звук /e/'), ('u', None, 'зонт (umbrella) · звук /ʌ/'), ('r', None, 'ракета (rocket) · звук /r/')]
-HW.append(('flashcards', {'title': 'Новые буквы. Нажми на карточку — услышишь звук буквы.',
-  'cards': [{'text': l, 'image': img(p) if p else 'https://classroom.wowteach.ru/media/reading10/cipher/' + l + '.webp', 'audio': Z + l + '.mp3', 'translation': t} for l, p, t in ANCH]}))
+ANCH = [('c', 'cat', 'кошка', 'k'), ('k', 'key', 'ключ', 'k'), ('e', 'egg', 'яйцо', 'e'), ('u', 'umbrella', 'зонт', 'ʌ'), ('r', 'rocket', 'ракета', 'r')]
+# Набор 1 — только буквы, большая и маленькая; набор 2 — слова со значком, первая буква красная (решение Анны 30.11.2026)
+HW.append(('flashcards', {'title': 'Новые буквы — большая и маленькая. Нажми на карточку — услышишь звук буквы.',
+  'cards': [{'text': f'{l.upper()} {l}', 'image': img('hw_letter_' + l), 'audio': Z + l + '.mp3', 'translation': f'звук /{snd}/'} for l, w, ru, snd in ANCH]}))
+HW.append(('flashcards', {'title': 'Слова на новые буквы. Нажми на карточку — услышишь слово и увидишь перевод.',
+  'cards': [{'text': w, 'image': img('hw_word_' + l), 'audio': '', 'audio_tts': tts(w), 'translation': ru} for l, w, ru, snd in ANCH]}))
 QZ = [('e', ['e', 'a', 'i']), ('u', ['o', 'u', 'a']), ('r', ['n', 'm', 'r']), ('c', ['c', 'd', 'g']), ('k', ['t', 'k', 'p'])]
 HW.append(('quiz', {'title': 'Послушай звук и выбери букву.',
   'questions': [{'q': '', 'type': 'single', 'audio': Z + s + '.mp3', 'correct': [o.index(s)], 'options': [{'text': x} for x in o]} for s, o in QZ]}))
-READW = ['cat', 'kid', 'pen', 'sun', 'red', 'cup', 'rat', 'net', 'dog', 'map', 'sit', 'tap']
+HW.append(('match', {'title': 'Соедини большую и маленькую букву.',
+  'pairs': [{'left': l.upper(), 'right': l} for l in 'ckeursdg']}))
+READW = ['cat', 'KID', 'pen', 'SUN', 'red', 'CUP', 'rat', 'NET', 'dog', 'MAP', 'sit', 'TAP']
 HW.append(('speaking', {'title': 'Прочитай слова вслух и запиши себя 🎤',
   'html': '<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">' + ' · '.join(READW) + '</p>',
-  'sample': '', 'sample_tts': tts(', '.join(READW)), 'needs_review': True}))
-MW = ['cat', 'sun', 'pen', 'cup', 'red', 'kid']
+  'sample': '', 'sample_tts': tts(', '.join(w.lower() for w in READW)), 'needs_review': True}))
+MW = ['cat', 'SUN', 'pen', 'cup', 'RED', 'kid']
 HW.append(('match', {'title': 'Прочитай слово и найди его картинку.',
-  'pairs': [{'left': w, 'right': 'картинка ' + w, 'right_image': img('red_paint' if w == 'red' else w)} for w in MW]}))
+  'pairs': [{'left': w, 'right': 'картинка ' + w.lower(), 'right_image': img('red_paint' if w.lower() == 'red' else w.lower())} for w in MW]}))
 HW.append(('sort', {'title': 'Прочитай слова и распредели их: в каком слове звук /e/, а в каком — звук /u/?',
   'groups': [{'name': 'e', 'items': [{'text': w} for w in ['pen', 'ten', 'red', 'net']]},
              {'name': 'u', 'items': [{'text': w} for w in ['sun', 'cup', 'run', 'mug']]}]}))
@@ -36,10 +41,10 @@ HW.append(('gaps', {'title': 'Послушай слово и впиши проп
   'text': '\n'.join(f'{w[0]}__{a}__{w[2]}' for w, a in GW),
   'line_audio': ['' for _ in GW], 'line_audio_tts': [tts(w) for w, _ in GW],
   'line_image': [img('red_paint' if w == 'red' else w) for w, _ in GW]}))
-PHR = ['a red cup', 'a pet rat', 'Sam and Dan', 'Get the pen!', 'Run, Dan, run!']
+PHR = ['a red cup', 'A PET RAT', 'Sam and Dan', 'GET THE PEN!', 'Run, Dan, run!']
 HW.append(('speaking', {'title': 'Прочитай фразы вслух и запиши себя 🎤',
   'html': '<p style="font-size:1.4em;line-height:1.8">' + '<br>'.join(PHR) + '</p>',
-  'sample': '', 'sample_tts': tts('. '.join(PHR)), 'needs_review': True}))
+  'sample': '', 'sample_tts': tts('. '.join(p.lower().capitalize() for p in PHR)), 'needs_review': True}))
 STORY = ('<p><img src="' + img('scene_cup') + '" alt="" style="height:auto;max-width:100%;border-radius:12px"></p>'
   '<p style="font-size:1.25em;line-height:1.6">“Run! Get the red cup!” said Sam.<br>The red cup sits on a mat.<br>'
   'Dan gets it. In the cup — a map!<br>Sam and Dan run.</p>')
@@ -65,12 +70,12 @@ ST = [
  ('4 · Chant', '0,5', 'Скороговорка урока 2, строки 3–4.', '"Read slowly… now fast!"', '"A dog, a pot, a map, a pan — Dig it, Sam! Dig it, Dan!"', 'Кнопки 🐢 / ⚡ подсвечивают слова в ритме.'),
  ('+ Speed run', '+3', 'Беглость: 18 слов на время.', '"Read fast! Go!"', 'sat, pin, dog, map…', 'Рекорд сохраняется. Сравниваем только с собой.'),
  ('5 · HW check', '1', 'Ошибки ДЗ.', '"Read this word. Sound by sound."', '"p-e-n — pen."', '1–2 слова из «Журнала ДЗ».'),
- ('6–10 · New code ×5', '3', 'Новые звуки c, k, e, u, r — экран на букву.', '"Tap to unlock! This is c. Sound /k/. Cat. Say /k/."', '"/k/ /k/ /k/ — cat."', 'c и k — одна буква-звук /k/ (скажите по-русски). e — короткое «э» без «й»; u — ближе к «а»; r — язык не дрожит. Значок попадает в ключ внизу.'),
+ ('6–10 · New code ×5', '3', 'Новые звуки c, k, e, u, r — экран на букву.', '"Tap to unlock! Big C, small c. Sound /k/. Cat. Say /k/."', '"/k/ /k/ /k/ — cat."', 'Каждую букву даём парой: большая и маленькая, звук один. c и k — один звук /k/ (скажите по-русски). e — короткое «э» без «й»; u — ближе к «а»; r — язык не дрожит. Значок попадает в ключ внизу.'),
  ('11 · Hear it', '1,5', 'Фонематический слух: есть ли звук /e/.', '"Listen. Do you hear /e/?"', '"Yes!" / "No!"', 'pen, pin, ten, tan, net, nut. Затем устно разделить: c-a-t, r-e-d.'),
  ('12 · Write it', '1,5', 'Письмо новых букв по прописям.', '"Look. Start at 1. Follow the arrows. Write c — three times."', '(пишет, говорит звук)', 'Ученик пишет и одновременно произносит звук — так буква запоминается быстрее.'),
  ('13 · Copy', '1', 'Списать слова.', '"Copy: cat, red. Show me!"', '(показывает тетрадь)', '—'),
  ('+ Copy more', '+2', 'Списать ещё 3 слова.', '"Copy and check."', 'sun, kid, pen', ''),
- ('14 · Blending', '3', 'Слияние звуков в слово.', '"Tap the letters. Say the sounds. Blend. Read!"', '"c-a… cat!"', 'Приём «слияние» — см. «Приёмы» выше. После последнего слова — «✔ Done →».'),
+ ('14 · Blending', '3', 'Слияние звуков в слово.', '"Tap the letters. Say the sounds. Blend. Read!"', '"c-a… cat!"', 'Приём «слияние» — см. «Приёмы» выше. Часть слов — заглавными (KID, TEN): звуки те же. После последнего слова — «✔ Done →».'),
  ('15 · Word chain', '1,5', 'Цепочка: меняется одна буква.', '"One letter is new. Read!"', 'rat → cat → cut → cup → pup → pop → pot → pet → pen → ten', 'Новая буква — розовая. Самый сильный приём на внимание к каждой букве.'),
  ('+ Real or fake?', '+3', 'Чтение без угадывания.', '"Read it. Real or fake?"', '"Dut — fake!"', 'Выдуманные слова тоже читаются вслух.'),
  ('16 · Word building', '1,5', 'Собрать слово из букв-магнитов.', '"Make the word."', 'c-a-t', 'Ошибся — нажать на последнюю букву в слове.'),
