@@ -158,6 +158,8 @@
 
 🔴 **48.** Пройти урок 4–6 целиком: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
 
+🔴 **50.** Промпт 18 — правка `dragon_winter` (из-под шапки ничего не торчит), приложить саму картинку.
+
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 

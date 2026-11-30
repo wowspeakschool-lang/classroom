@@ -101,3 +101,9 @@ Use the attached snowman picture as a reference for size and angle, and the atta
 ```
 Use the attached snowman picture as a reference for size and angle, and the attached dragon picture as a STYLE reference: the same cute 3D cartoon look, soft rounded shapes, bright friendly colours, clean studio lighting. Draw a sheet of three knitted scarves exactly as they look on this snowman's neck, but with the snowman removed. Row, left to right: 1) a red scarf; 2) a blue and white striped scarf; 3) a green scarf. Show ONLY the front part of the scarf that is visible in front of the neck: a thick soft band curving across the front like a smile, a knot at the front, one long end with a fringe hanging down and slightly to the side. NO back part of the loop, NO inside of the scarf, NO opening or hole at the top: the top edge of the band is a clean convex curve, as if the snowman's chin covers everything behind it. All three exactly the same shape and size. Transparent background, no background at all, cut-out PNG with alpha channel, no shadow. Wide empty gaps between the scarves, every scarf complete and not touching any other scarf or the edge. No text, no letters, no labels, no numbers.
 ```
+
+## 18. Правка `dragon_winter` — убрать то, что торчит из-под шапки (приложить саму картинку)
+
+```
+Edit the attached picture, do not redraw it. Keep the dragon exactly the same: same pose, same face, same colours, same red knitted hat with the white pompom, same red and white striped scarf, same size and position. Change only one thing: remove the yellow and orange spikes and horns that stick out from under the hat on the top and the back of the head, so that nothing sticks out from under the hat at all; the hat simply sits on a smooth round head. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no shadow on the ground. No text, no letters, no labels, no numbers.
+```
