@@ -155,7 +155,6 @@
 
 
 🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
-🔴 **57.** Послушать шесть слов голосом урока (star, snowman, present, Santa, elf, carrot) — так ок?
 🔴 **58.** В SQL Editor: `drop policy tmp_newyear_words on storage.objects;` (отключённая временная политика загрузки слов).
 
 
