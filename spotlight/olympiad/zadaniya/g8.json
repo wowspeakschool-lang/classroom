@@ -93,7 +93,7 @@
               "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
             },
             {
-              "q": "Ben enjoyed the journey on the overnight train.",
+              "q": "Ben liked travelling on the night train.",
               "options": [
                 "True",
                 "False"
@@ -120,16 +120,16 @@
               "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
             },
             {
-              "q": "When they reached the castle, it had already closed.",
+              "q": "The family saw the inside of the old castle.",
               "options": [
                 "True",
                 "False"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
             },
             {
-              "q": "Next summer Laura and Ben want to book everything in advance.",
+              "q": "Next time Laura and Ben are going to plan their trip earlier.",
               "options": [
                 "True",
                 "False"
@@ -150,7 +150,7 @@
           "title": "Задание 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Определи, какие утверждения верны (True), какие неверны (False), а о чём в тексте не сказано (Not stated).",
-          "text": "WHO FLEW FIRST?\n\nIf someone asked you who the first passengers of a hot-air balloon were, you would probably say \"brave scientists\". In fact, they were a sheep, a duck and a chicken!\n\nIt all began in 1777, when a young Frenchman, Joseph Montgolfier, was sitting by the fire. His shirts were drying nearby, and suddenly he noticed that one of them was floating upwards. Joseph was curious, so he started doing experiments. Together with his brother, he built a large balloon made of paper and cloth.\n\nAt first, the brothers thought that smoke lifted things into the air, but they soon realised that it was the heat. On 19th September 1783, they showed their balloon to the public. They were too nervous to fly in it themselves, so they put the three animals in a basket under the balloon. The animals travelled about two miles and landed safe and sound. Members of the French Royal Family were among the crowd that watched the flight.\n\nAfter this success, the king gave the brothers permission to send people up. On 21st November 1783, the first flight with human passengers took place in Paris. The balloon rose to about 150 metres above the city's rooftops.\n\nThat was the beginning of a long tradition of hot-air ballooning. And it all started with three animals that had no idea they were making history.",
+          "text": "WHO FLEW FIRST?\n\nIf someone asked you who the first passengers of a hot-air balloon were, you would probably say \"brave scientists\". In fact, they were a sheep, a duck and a chicken!\n\nIt all began in 1777, when a young Frenchman, Joseph Montgolfier, was sitting by the fire. His shirts were drying nearby, and suddenly he noticed that one of them was floating upwards. Joseph was curious, so he started doing experiments. Together with his brother, he built a large balloon made of paper and cloth.\n\nAt first, Joseph thought that smoke lifted things into the air, but the brothers soon realised that it was the heat. On 19th September 1783, they showed their balloon to the public. They were too nervous to fly in it themselves, so they put the three animals in a basket under the balloon. The animals travelled about two miles and landed safe and sound. Members of the French Royal Family were among the crowd that watched the flight.\n\nAfter this success, the king gave the brothers permission to send people up. On 21st November 1783, the first flight with human passengers took place in Paris. The balloon rose to about 150 metres above the city's rooftops.\n\nThat was the beginning of a long tradition of hot-air ballooning. And it all started with three animals that had no idea they were making history.",
           "items": [
             {
               "q": "Joseph Montgolfier got his idea when he saw one of his shirts floating upwards.",
@@ -414,7 +414,7 @@
           "title": "Задание 3",
           "type": "word_formation",
           "instruction": "Прочитай письмо. Образуй от слова справа слово, которое подходит по смыслу и грамматически, и впиши его в пропуск (1–7).",
-          "text": "Dear Mr and Mrs Baker,\n\nI am writing to thank you for your (1) ... during my three weeks in Brighton. You were always very (2) ... and made me feel at home.\n\nI will never forget the (3) ... English breakfast you cooked on my first morning, or our evening at the theatre: the (4) ... was fantastic! Before I came, I thought it would be (5) ... for me to understand people in a foreign country, but now I feel much more confident.\n\nI must also (6) ... once again for breaking your favourite cup. I still feel terrible about it. Please give my love to little Sam. I hope he doesn't (7) ... too much at school!\n\nThank you for everything. I hope we keep in touch.\n\nBest regards,\nIvan",
+          "text": "Dear Mr and Mrs Baker,\n\nI am writing to thank you for your (1) ... during my three weeks in Brighton. You were always very (2) ... and made me feel at home.\n\nI will never forget the (3) ... English breakfast you cooked on my first morning, or our evening at the theatre: the actors' (4) ... was fantastic! Before I came, I thought it would be (5) ... for me to understand people in a foreign country, but now I feel much more confident.\n\nI must also (6) ... once again for breaking your favourite cup. I still feel terrible about it. Please give my love to little Sam. I hope he doesn't (7) ... too much at school!\n\nThank you for everything. I hope we keep in touch.\n\nBest regards,\nIvan",
           "items": [
             {
               "q": "(1)",
@@ -583,7 +583,7 @@
               "q": "Where does the Festival of the North take place?",
               "options": [
                 "in Yakutia",
-                "in Murmansk and its surrounding regions",
+                "in Murmansk",
                 "on the island of Kizhi"
               ],
               "answer": 1,
@@ -602,7 +602,7 @@
           "title": "Задание",
           "type": "writing",
           "instruction": "Ты получил(а) письмо от подруги по переписке Эммы из Англии. Прочитай его и напиши ответ. Ответь на все три вопроса Эммы. Соблюдай правила письма другу: обращение, вступление (почему пишешь, ответ на новости), основная часть с ответами на вопросы, заключение, подпись. Объём — 80–100 слов.",
-          "letter": "Hi!\n\nThanks for your last letter. Guess what? Last Sunday my family went to a new Italian restaurant in our town to celebrate my mum's birthday. The portions were huge, and I was really full when we finished!\n\nNow I want to know more about your life. Do you often eat out with your family? What is a traditional dish in your country and how do you cook it? Where do you like to go shopping in your town?\n\nWrite back soon,\nEmma",
+          "letter": "Hi!\n\nThanks for your last letter. Guess what? Last Sunday my family went to a new Italian restaurant in our town to celebrate my mum's birthday. The portions were huge, and I was really full when we finished!\n\nNow I want to know more about your life. Do you often eat out with your family? What is your favourite traditional dish from your country? Where do you like to go shopping in your town?\n\nWrite back soon,\nEmma",
           "words_min": 80,
           "words_max": 100,
           "source": "Module 2, 2e Writing Skills — informal letters/emails, с. 34–35 (образец — письмо Evelyn, план из 3 абзацев); темы вопросов — 2d Ex. 9 (a family meal out), с. 33; 2a Ex. 9b (a traditional dish), с. 27; 2b (places to shop), с. 28"
@@ -658,13 +658,7 @@
     ]
   },
   "notes": [
-    "Все факты страноведения сверены со сканом страниц: с. 21, 37, 53, 69, 85, 101, 117, 133 и Spotlight on Russia с. 5, 10. Места из списка противоречий карты не использованы (Going Green 8, 8e, год/«400 лет» Trinity College и т. п.).",
-    "Чтение 1: в тексте и вопросах не названо имя брата Жозефа Монгольфье — на с. 42 он Jacques, а в задании с. 43 письмо адресовано Jean-François; чтобы не плодить расхождение, имя опущено.",
-    "Лексика и грамматика 1, пропуск (2): ключ «are used to» (be used to + -ing, 5c). Вариант «were used to» в списке не дан, чтобы не было двух верных.",
-    "Лексика и грамматика 2: слова «positive» (3) и «patient» (7) разведены подсказками в тексте («about things … complains» и «don't hurry»). Проверить на живых детях, не путают ли.",
-    "Страноведение 4 и 5 — с картинками (описания в image_desc). Остальные вопросы без картинок; талисманов (вопрос 8) не рисуем, чтобы не копировать персонажей.",
-    "Страноведение 7: дистракторы — писатели, которые есть в учебнике в других местах (Dickens — CC6, T. S. Eliot — 4c, Mark Twain — 6d, Helen Keller — AtC 3).",
-    "Аудирование: оба рассказа — один рассказчик в третьем лице; в задании 1 каждый вариант ответа звучит в записи (у кого-то как отменённый, прошлый или чужой).",
-    "Грамматика, пропуск (1): вариант «already started» заменён на «already starts» — иначе верных ответов было бы два (Past Simple с by the time в живой речи допустим)."
+    "Страноведение 4 и 5 — с картинками, их нужно нарисовать по image_desc (килт; хайлендская корова). Талисманов (вопрос 8) не рисуем, чтобы не копировать персонажей.",
+    "Письмо: второй вопрос Эммы был двойным («What is a traditional dish … and how do you cook it?») — заменён на один вопрос, чтобы вопросов было ровно три. Если нужен рецепт, учтите: на 80–100 слов четыре темы не помещаются."
   ]
 }

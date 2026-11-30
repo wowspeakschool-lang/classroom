@@ -71,7 +71,7 @@
           "title": "Задание 2",
           "type": "tf",
           "instruction": "Послушай рассказ о семье на отдыхе. Запись прозвучит дважды. Верно (True) или неверно (False)?",
-          "script": "Tom and his sister Amy are on holiday in Spain with their mum and dad. They are staying at a big hotel near the sea. In summer it is usually hot and sunny in Spain, but today it is raining, so the family can't go to the beach. Amy wanted to go sailing today, but she can't. Now she is in her room and she is reading a magazine. Tom is playing ping-pong with Dad. Mum is writing postcards to Grandma and Grandpa. They are at home in London. The weather is going to be sunny tomorrow, so the family are going to go canoeing on the river. Tom and Amy are very excited!",
+          "script": "Tom and his sister Amy are on holiday in Spain with their mum and dad. They are staying at a big hotel near the sea. In summer it is usually hot and sunny in Spain, but today it is raining, so the family can't go to the beach. Amy wanted to go sailing today, but she can't. Now she is in her room and she is reading a magazine. Tom is playing ping-pong with Dad. Mum is writing postcards to Grandma and Grandpa in London. Tomorrow the weather will be sunny, so the family are going to go canoeing on the river. Tom and Amy are very excited!",
           "items": [
             {
               "q": "The family are staying at their grandparents' house.",
@@ -116,7 +116,7 @@
                 "False"
               ],
               "answer": 0,
-              "source": "Module 10, 10b Summer fun, с. 118–119 (canoeing, be going to)"
+              "source": "Module 10, 10b Summer fun, с. 118–119 (canoeing; be going to — планы, will — прогноз)"
             }
           ]
         }
@@ -308,7 +308,7 @@
           "title": "Задание 2",
           "type": "gap_choice",
           "instruction": "Прочитай текст о Мии. Выбери правильную форму для каждого пропуска (1)–(7).",
-          "text": "Mia is eleven. She lives in York with her parents and her little brother, Sam. Every Saturday Mia gets up late, (1) nine o'clock. Her dad usually (2) breakfast for all the family. But today is different. Dad is at work, so right now Mia and Sam (3) breakfast with Mum. There (4) some eggs in the fridge, but there isn't (5) milk. Last Saturday the family (6) to the zoo, and it was great fun. Next Saturday they (7) visit Grandma in Edinburgh.",
+          "text": "Mia is eleven. She lives in London with her parents and her little brother, Sam. Every Saturday Mia gets up late, (1) nine o'clock. Her dad usually (2) breakfast for all the family. But today is different. Dad is at work, so right now Mia and Sam (3) breakfast with Mum. There (4) some eggs in the fridge, but there isn't (5) milk. Last Saturday the family (6) to a theme park, and it was great fun. Next Saturday they (7) visit Grandma in Edinburgh.",
           "items": [
             {
               "q": "(1)",
@@ -406,7 +406,7 @@
               "source": "Starter, We learn English, с. 11 (New Zealand: kiwi (bird))"
             },
             {
-              "q": "Tom is 14 years old. Where does he study in England?",
+              "q": "Tom lives in England. He is 14 years old. He is …",
               "options": [
                 "at primary school",
                 "at secondary school",
@@ -427,7 +427,7 @@
               "source": "Module 2, 2d Culture Corner «UK souvenirs», с. 41 (The Welsh dragon is on the flag of Wales)"
             },
             {
-              "q": "What does the word «koala» mean?",
+              "q": "What does the word 'koala' mean?",
               "options": [
                 "no water",
                 "little bear",
@@ -556,13 +556,9 @@
     ]
   },
   "notes": [
-    "Культура (2): в England 11 лет — граница Primary (5–11) и Secondary (11–16) на диаграммах с. 31 совпадает, поэтому в вопросе возраст 14.",
-    "Культура (1): киви на с. 11 — только подпись к фото New Zealand (kiwi (bird)); других фактов о киви в учебнике нет, вопрос сделан на узнавание страны.",
-    "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: в тексте «became the Queen in 1953», годы на древе не читаются (OCR).",
-    "Слова вне Word List, но в текстах учебника: near, far, breakfast, lake, sunny, fifth — проверены по тексту модулей. «Edinburgh», «Glasgow», «York», «Spain», «London» — из Geographical Names.",
-    "Аудирование 1: «hot soup» — soup из 8c; «hot dog» — Starter, с. 10. Все три варианта каждого вопроса звучат в записи.",
-    "Чтение 2, вопрос 3: scuba diving из 10b, в рекламе его нет — однозначно неверный вариант.",
-    "Лексика 1: в банке 9 слов на 7 пропусков; garage и bath ни в один пропуск по смыслу не подходят.",
-    "Письмо: тема — прошлые выходные (9b, Past Simple), объём 50–60 по спецификации; в учебнике «about 60 words»."
+    "Лексика 2: слабые отвлекающие — (4) «am» и (7) «going to» отпадают сразу. Добавлять «will» в (7) нельзя — получится второй верный ответ. Решить, оставлять ли как простые пункты.",
+    "Письмо: письмо Алекса почти дословно повторяет начало образца Sam из 9b (I hope you're well. Guess where I was last weekend! The weather was great… a lot of people). Как опора для ученика это хорошо; если нужно «не копировать учебник» — перефразировать.",
+    "Страноведение (5) Big Ben: на картинке башня, ответ — колокол. Так задумано спецификацией; ловушка на главный факт с. 81, а не на мелочь.",
+    "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: годы на древе не читаются (OCR)."
   ]
 }
