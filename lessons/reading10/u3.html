@@ -118,7 +118,7 @@ const PIC = { red: 'red_paint' };
 let mode = 40, extra = false, i = 0, opened = new Set(OLD);
 try { mode = +(localStorage.getItem('rc10_mode') || 40); } catch (e) {}
 
-const glyph = (ch, s = 44) => `<img src="${CIP}${ch.toLowerCase()}.webp" alt="" style="width:${s}px;height:${s}px;object-fit:contain">`;
+const glyph = (ch, s = 44) => `<img src="${CIP}${s <= 56 ? 'sm/' : ''}${ch.toLowerCase()}.webp" alt="" style="width:${s}px;height:${s}px;object-fit:contain">`;
 const TRICKY = ['i', 'the', 'a', 'said', 'are', 'you'];
 function coded(text, id, size = 46, known = []) {
   return `<div class="coded" id="${id}">` + text.split(' ').map(w => TRICKY.includes(w.toLowerCase().replace(/[^a-z]/g, '')) ? `<span class="w"><span class="tw" style="font-family:Montserrat;font-weight:900;font-size:${Math.round(size * .62)}px;background:#fff;border-radius:10px;padding:2px 10px;color:var(--pur-d)">${w}</span></span>` : `<span class="w">` + [...w].map(ch => /[a-z]/i.test(ch)
@@ -309,6 +309,13 @@ document.getElementById('extra').onclick = e => { extra = !extra; e.currentTarge
 document.querySelectorAll('#mode button').forEach(b => { b.classList.toggle('on', +b.dataset.m === mode); b.onclick = () => { const c = list()[i]; mode = +b.dataset.m; try { localStorage.setItem('rc10_mode', mode); } catch (e) {} document.querySelectorAll('#mode button').forEach(x => x.classList.toggle('on', x === b)); go(Math.max(0, list().indexOf(c))); }; });
 document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') document.getElementById('next').click(); if (e.key === 'ArrowLeft' && i) go(i - 1); });
 go(0);
+// картинки следующих экранов грузим заранее, пока идёт первый экран (30.11.2026: «очень долго подгружаются»)
+setTimeout(() => {
+ const L = [...'satpinmdogckeur'].map(l => CIP + l + '.webp')
+  .concat(['scene_cup', 'cat', 'kid', 'egg', 'umbrella', 'red_paint', 'pen', 'ten', 'sun', 'cup', 'run', 'rat', 'kit', 'sam_surprised', 'sam_stand', 'dan_stand', 'sam_wave', 'dan_wave'].map(f => IMG + f + '.webp'))
+  .concat([...'ckeur'].map(l => '../../media/reading10/write/' + l + '.svg'));
+ window._pre = L.map(u => { const im = new Image(); im.src = u; return im; });
+}, 300);
 </script>
 </body>
 </html>
