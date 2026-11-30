@@ -125,3 +125,9 @@ Use the attached dragon picture only as a STYLE reference: the same cute 3D cart
 ```
 Edit the attached picture, do not redraw it: keep everything exactly the same, every object in the same place, same colours, same size, same lighting. Make only these four small changes and nothing else: 1) remove the golden star from the top of the Christmas tree, the tree top stays green; 2) remove the orange carrot nose from the snowman, his face stays white with the same eyes and smile; 3) remove the green present under the tree, the red and the blue presents stay; 4) remove the small elf from the fireplace mantel, the mantel stays as it is. Do not change anything else at all. Full picture with background, same size 16:9. No text, no letters, no labels, no numbers.
 ```
+
+## 22. Комната с ёлкой без шаров — для «Волшебных шаров» (правка картинки room; приложить её)
+
+```
+Edit the attached picture, do not redraw it: keep the whole room exactly the same, same tree, same window, same fireplace, same rug, same colours, same lighting, same size. Change only the Christmas tree: remove all the coloured glass baubles from the tree, so the tree has only green branches and the golden bead garland, with empty places where the baubles were. Nothing else changes. Full picture with background, same size. No text, no letters, no labels, no numbers.
+```
