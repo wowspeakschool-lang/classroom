@@ -1,670 +1,658 @@
 {
- "grade": 7,
- "book": "Spotlight 7, 12-е изд., 2020",
- "time_min": 60,
- "timer_min": 75,
- "sections": [
-  {
-   "id": "listening",
-   "title": "Аудирование",
-   "points": 15,
-   "tasks": [
+  "grade": 7,
+  "book": "Spotlight 7, 12-е изд., 2020",
+  "time_min": 60,
+  "timer_min": 75,
+  "sections": [
     {
-     "title": "Задание 1",
-     "type": "mc",
-     "instruction": "Послушай рассказ о летних каникулах Люси, её брата Тома и их друга Сэма. Запись прозвучит дважды. Выбери правильный ответ.",
-     "script": "Last summer Lucy and her younger brother Tom spent two weeks at a teen camp in California. At first Lucy wanted to go to the Sports Camp, but in the end she booked a place at the Arts Camp, because she loves drawing. Tom chose the Adventure Camp. Lucy wanted to have photography classes, but there weren't any places left, so she took sculpture instead. She didn't want acting classes, because she is quite shy. Tom went rafting and hiking, and he learned to put up a tent and build a fire. His new friend Sam went rafting and hiking too, but his favourite activity was water skiing. On the last Saturday the three of them went to Legoland. Tom drove a fire truck in Fun Town, and Sam rode the Dragon Coaster three times. Lucy doesn't like roller coasters, so she spent most of the day in Miniland, looking at the models of American landmarks. In the evening they wanted to see a film. They arrived at the cinema at 6 pm. Sam suggested a horror film, but Lucy said she can't stand scary films. Tom wanted to see a thriller, but in the end they all agreed on a comedy. The 7 pm showing was sold out, so they bought tickets for the 9 pm showing. There was a discount for students, so the tickets were only five pounds each. Lucy says it was the best summer of her life, and she has already booked a place at the camp for next year.",
-     "items": [
-      {
-       "q": "Which camp did Lucy go to?",
-       "options": [
-        "the Sports Camp",
-        "the Arts Camp",
-        "the Adventure Camp"
-       ],
-       "answer": 1,
-       "source": "Module 6, 6b Teen camps, с. 58–59"
-      },
-      {
-       "q": "What classes did Lucy take at the camp?",
-       "options": [
-        "photography",
-        "sculpture",
-        "acting"
-       ],
-       "answer": 1,
-       "source": "Module 6, English in Use 6 (Reserving a place at a summer camp), с. 62"
-      },
-      {
-       "q": "What was Sam's favourite activity at the camp?",
-       "options": [
-        "rafting",
-        "hiking",
-        "water skiing"
-       ],
-       "answer": 2,
-       "source": "Module 6, 6b Teen camps, с. 58–59; 6c, с. 60"
-      },
-      {
-       "q": "What did Tom do at Legoland?",
-       "options": [
-        "He drove a fire truck.",
-        "He rode the Dragon Coaster.",
-        "He looked at the models in Miniland."
-       ],
-       "answer": 0,
-       "source": "Module 6, 6d Culture Corner (Legoland California), с. 61"
-      },
-      {
-       "q": "What kind of film did they watch?",
-       "options": [
-        "a horror film",
-        "a thriller",
-        "a comedy"
-       ],
-       "answer": 2,
-       "source": "Module 7, 7b DVD frenzy!, с. 68–69"
-      },
-      {
-       "q": "What time did their film start?",
-       "options": [
-        "at 6 pm",
-        "at 7 pm",
-        "at 9 pm"
-       ],
-       "answer": 2,
-       "source": "Module 7, English in Use 7 (Buying tickets at the cinema), с. 72"
-      }
-     ]
+      "id": "listening",
+      "title": "Аудирование",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Послушай рассказ о летних каникулах Люси, её брата Тома и их друга Сэма. Запись прозвучит дважды. Выбери правильный ответ.",
+          "script": "Last summer Lucy and her younger brother Tom spent two weeks at a teen camp in California. At first Lucy wanted to go to the Sports Camp, but in the end she booked a place at the Arts Camp, because she loves drawing. Tom chose the Adventure Camp. Lucy wanted to have photography classes, but there weren't any places left, so she took sculpture instead. She didn't want acting classes, because she is quite shy. Tom went rafting and hiking, and he learned to put up a tent and build a fire. His new friend Sam went rafting and hiking too, but his favourite activity was water skiing. On the last Saturday the three of them went to Legoland. Tom drove a fire truck in Fun Town, and Sam rode the Dragon Coaster three times. Lucy doesn't like roller coasters, so she went on an African safari trek in Explore Village and saw giraffes and lions made of LEGO. In the evening they wanted to see a film. They arrived at the cinema at 6 pm. Sam suggested a horror film, but Lucy can't stand scary films. Tom wanted to see a thriller, but in the end they all agreed on a comedy. The 7 pm showing was sold out, so they bought tickets for the 9 pm showing. There was a discount for students, so the tickets weren't expensive. Lucy says it was the best summer of her life, and she has already booked a place at the camp for next year.",
+          "items": [
+            {
+              "q": "Which camp did Lucy go to?",
+              "options": [
+                "the Sports Camp",
+                "the Arts Camp",
+                "the Adventure Camp"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6b Teen camps, с. 58–59"
+            },
+            {
+              "q": "What classes did Lucy take at the camp?",
+              "options": [
+                "photography",
+                "sculpture",
+                "acting"
+              ],
+              "answer": 1,
+              "source": "Module 6, English in Use 6 (Reserving a place at a summer camp), с. 62"
+            },
+            {
+              "q": "What was Sam's favourite activity at the camp?",
+              "options": [
+                "rafting",
+                "hiking",
+                "water skiing"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6b Teen camps, с. 58–59; 6c, с. 60"
+            },
+            {
+              "q": "What did Tom do at Legoland?",
+              "options": [
+                "He drove a fire truck.",
+                "He rode the Dragon Coaster.",
+                "He went on a safari trek."
+              ],
+              "answer": 0,
+              "source": "Module 6, 6d Culture Corner (Legoland California), с. 61"
+            },
+            {
+              "q": "What kind of film did they watch?",
+              "options": [
+                "a horror film",
+                "a thriller",
+                "a comedy"
+              ],
+              "answer": 2,
+              "source": "Module 7, 7b DVD frenzy!, с. 68–69"
+            },
+            {
+              "q": "What time did their film start?",
+              "options": [
+                "at 6 pm",
+                "at 7 pm",
+                "at 9 pm"
+              ],
+              "answer": 2,
+              "source": "Module 7, English in Use 7 (Buying tickets at the cinema), с. 72"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "tf",
+          "instruction": "Послушай рассказ о Марке и его сестре Эмме. Запись прозвучит дважды. Определи, верно (True) или неверно (False) каждое утверждение.",
+          "script": "Last Friday was a bad day for Mark and his older sister Emma. In the morning Mark was playing football in the school yard when he fell and twisted his ankle. It was nothing serious, but he couldn't walk well, so a friend helped him to the school nurse, Mrs Green. She put a cold pack on his ankle and wrapped it. Mark didn't need an ambulance: his dad came to school and took him home by car. Emma had a different problem. She felt dizzy, she had a sore throat and it hurt when she swallowed. The nurse took her temperature. Emma had a high fever. 'I don't think it's a cold,' said Mrs Green. 'I think you're coming down with flu.' She told Emma to go home, lie down and drink plenty of fluids, and she wrote a note for Emma's parents. At home their mum made Emma a hot cup of tea with honey. Mark wanted to watch TV all evening, but Mum said no: he had to rest his leg and do his homework in bed. Emma slept for twelve hours. On Monday Mark went back to school, but Emma stayed at home for the whole week.",
+          "items": [
+            {
+              "q": "Mark hurt his ankle while he was playing football.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 10, 10b Accident-prone, с. 98–99"
+            },
+            {
+              "q": "Mark went home in an ambulance.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10b Accident-prone, с. 98–99"
+            },
+            {
+              "q": "The nurse said that Emma had a cold.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 10, English in Use 10 (At the school nurse), с. 102"
+            },
+            {
+              "q": "The nurse wrote a note for Emma's parents.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 10, English in Use 10 (At the school nurse), с. 102"
+            },
+            {
+              "q": "Mum let Mark watch TV all evening.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 10, 10c Doctor, doctor!, с. 100"
+            },
+            {
+              "q": "Mark went back to school on Monday.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 10, 10b Accident-prone, с. 98–99"
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Задание 2",
-     "type": "tf",
-     "instruction": "Послушай рассказ о Марке и его сестре Эмме. Запись прозвучит дважды. Определи, верно (True) или неверно (False) каждое утверждение.",
-     "script": "Last Friday was a bad day for Mark and his older sister Emma. In the morning Mark was playing football in the school yard when he fell and twisted his ankle. It was nothing serious, but he couldn't walk well, so a friend helped him to the school nurse, Mrs Green. She put a cold pack on his ankle and wrapped it. Mark didn't need an ambulance: his dad came to school and took him home by car. Emma had a different problem. She felt dizzy, she had a sore throat and it hurt when she swallowed. The nurse took her temperature. Emma had a high fever. 'This isn't just a cold,' said Mrs Green. 'I think you're coming down with flu.' She told Emma to go home, lie down and drink plenty of fluids, and she wrote a note for Emma's parents. At home their mum made Emma a hot cup of tea with honey. Mark wanted to watch TV all evening, but Mum said no: he had to rest his leg and do his homework in bed. Emma slept for twelve hours. On Monday Mark went back to school, but Emma stayed at home for the whole week.",
-     "items": [
-      {
-       "q": "Mark hurt his ankle while he was playing football.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "source": "Module 10, 10b Accident-prone, с. 98–99"
-      },
-      {
-       "q": "Mark went home in an ambulance.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "source": "Module 10, 10b Accident-prone, с. 98–99"
-      },
-      {
-       "q": "The nurse said that Emma had a cold.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "source": "Module 10, English in Use 10 (At the school nurse), с. 102"
-      },
-      {
-       "q": "The nurse wrote a note for Emma's parents.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "source": "Module 10, English in Use 10 (At the school nurse), с. 102"
-      },
-      {
-       "q": "Mum let Mark watch TV all evening.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "source": "Module 10, 10c Doctor, doctor!, с. 100"
-      },
-      {
-       "q": "Mark went back to school on Monday.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "source": "Module 10, 10b Accident-prone, с. 98–99"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "reading",
-   "title": "Чтение",
-   "points": 15,
-   "tasks": [
-    {
-     "title": "Задание 1",
-     "type": "tfns",
-     "instruction": "Прочитай текст. Определи, верно (True), неверно (False) или в тексте не сказано (Not stated) каждое утверждение.",
-     "text": "A Week on a Farm\n\nLast month fourteen-year-old Oliver from London took part in a TV programme called \"Swap Your Life\". For one week he lived with the Campbell family on a farm in the north of Scotland, and their son Jamie, who is also fourteen, stayed with Oliver's family in London.\n\nFor Oliver, life on the farm was very different. There was no heavy traffic and no constant noise, only peace and quiet. Every morning he got up at six o'clock to feed the animals and help with the cows. He went to school by bus, and the journey took forty minutes. \"The landscape here is lovely, but the farm is so isolated,\" he said. \"The nearest shop is ten miles away. I missed my friends and I felt a bit homesick.\"\n\nJamie loved the hustle and bustle of the big city. He travelled everywhere by tube, visited museums and went shopping in Oxford Street. But he found the crowded streets stressful, and he was surprised by the high cost of living. \"A sandwich in London costs twice as much as at home!\" he said.\n\nAt the end of the week both boys were happy to go home. Now they chat online every weekend, and Oliver is going to visit the farm again in the summer.",
-     "items": [
-      {
-       "q": "Oliver and Jamie are the same age.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 0,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      },
-      {
-       "q": "On the farm Oliver had to get up early.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 0,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      },
-      {
-       "q": "Oliver walked to school every day.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 1,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      },
-      {
-       "q": "Oliver liked feeding the animals more than going to school.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 2,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      },
-      {
-       "q": "Jamie thought that London was a cheap city.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 1,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      },
-      {
-       "q": "Jamie had been to London before the TV programme.",
-       "options": [
-        "True",
-        "False",
-        "Not stated"
-       ],
-       "answer": 2,
-       "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
-      }
-     ]
+      "id": "reading",
+      "title": "Чтение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "tfns",
+          "instruction": "Прочитай текст. Определи, верно (True), неверно (False) или в тексте не сказано (Not stated) каждое утверждение.",
+          "text": "A Week on a Farm\n\nLast month fourteen-year-old Oliver from London took part in a TV programme called \"Swap Your Life\". For one week he lived with the Campbell family on a farm in the north of Scotland, and their son Jamie, who is also fourteen, stayed with Oliver's family in London.\n\nFor Oliver, life on the farm was very different. There was no heavy traffic and no constant noise, only peace and quiet. Every morning he got up at six o'clock to feed the animals and help with the cows. He went to school by bus, and the journey took forty minutes. \"The landscape here is lovely, but the farm is so isolated,\" he said. \"The nearest shop is ten miles away. I missed my friends and I felt a bit homesick.\"\n\nJamie loved the hustle and bustle of the big city. He travelled everywhere by tube, visited museums and went shopping in Oxford Street. But he found the crowded streets stressful, and he was surprised by the high cost of living. \"A sandwich in London costs twice as much as at home!\" he said.\n\nAt the end of the week both boys were happy to go home. Now they chat online every weekend, and Oliver is going to visit the farm again in the summer.",
+          "items": [
+            {
+              "q": "Oliver and Jamie are the same age.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            },
+            {
+              "q": "On the farm Oliver had to get up early.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            },
+            {
+              "q": "Oliver walked to school every day.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            },
+            {
+              "q": "Oliver liked feeding the animals more than going to school.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            },
+            {
+              "q": "Jamie thought that London was a cheap city.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            },
+            {
+              "q": "Jamie went to a football match in London.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 1, 1a A city mouse or a country mouse?, с. 6–7"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "match",
+          "instruction": "Прочитай новости из местной газеты (1–6) и подбери к каждой заголовок (A–G). Один заголовок лишний.",
+          "text": "Our Town News\n\n1. Mrs Helen Brown, 72, was having breakfast in her kitchen on Monday when she heard a strange noise in the garden. A young deer was eating her flowers! \"It wasn't afraid of me at all,\" she said. An hour later the deer went back to the woods.\n\n2. Students from Green Hill School came up with a great idea to stop pollution in our town. In one month they collected more than 2,000 plastic bottles for recycling. The mayor gave every member of the school eco club a medal.\n\n3. Our town's football team broke a record on Saturday. Striker Ben Collins, 15, scored six goals in one match! His team won 8-1, and the fans were cheering for him until the very end.\n\n4. The storm on Tuesday night caused a power cut in the town centre. People were watching TV or cooking dinner when all the lights went off. Engineers worked all night, and by 6 am everything was working again.\n\n5. Ten-year-old Lily Parker was walking home from school with her dog, Max, when a little boy suddenly ran into the road. Max ran after him and pulled him back by his coat. A second later a car drove past. \"Max is a real hero,\" said the boy's mother.\n\n6. Our town's first radio station for teenagers starts next week. Students will work as DJs, journalists and producers. You can listen to local news, music and interviews every afternoon from 4 pm.",
+          "options": [
+            "A  Unexpected guest at breakfast",
+            "B  Six goals for teen striker",
+            "C  Dog saves child",
+            "D  Wild animals escape from zoo",
+            "E  New radio station for teens",
+            "F  Town in the dark",
+            "G  Young eco-heroes win medals"
+          ],
+          "items": [
+            {
+              "q": "1",
+              "answer": "A",
+              "source": "Module 4, 4a News stories, с. 36–37"
+            },
+            {
+              "q": "2",
+              "answer": "G",
+              "source": "Module 4, 4c Take action!, с. 40"
+            },
+            {
+              "q": "3",
+              "answer": "B",
+              "source": "Module 4, 4a News stories, с. 36–37"
+            },
+            {
+              "q": "4",
+              "answer": "F",
+              "source": "Module 4, 4b Did you hear about…?, с. 38–39; Module 2, 2c Vanished!, с. 20"
+            },
+            {
+              "q": "5",
+              "answer": "C",
+              "source": "Module 4, 4a News stories, с. 36–37"
+            },
+            {
+              "q": "6",
+              "answer": "E",
+              "source": "Module 4, Across the Curriculum 4 (Turn on & Tune in), с. 43"
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Задание 2",
-     "type": "match",
-     "instruction": "Прочитай новости из местной газеты (1–6) и подбери к каждой заголовок (A–G). Один заголовок лишний.",
-     "text": "Our Town News\n\n1. Mrs Helen Brown, 72, was having breakfast in her kitchen on Monday when she heard a strange noise in the garden. A young deer was eating her flowers! \"It wasn't afraid of me at all,\" she said. An hour later the deer went back to the woods.\n\n2. Students from Green Hill School came up with a great idea to stop pollution in our town. In one month they collected more than 2,000 plastic bottles for recycling. The mayor gave every member of the school eco club a medal.\n\n3. Our town's football team broke a record on Saturday. Striker Ben Collins, 15, scored six goals in one match! His team won 8-1, and the fans were cheering for him until the very end.\n\n4. The storm on Tuesday night caused a power cut in the town centre. People were watching TV or cooking dinner when all the lights went off. Engineers worked all night, and by 6 am everything was working again.\n\n5. Ten-year-old Lily Parker was walking home from school when her dog, Max, suddenly ran into the road and stopped a little boy. A second later a car drove past. \"Max is a real hero,\" said the boy's mother.\n\n6. Our town's first radio station for teenagers starts next week. Students will work as DJs, journalists and producers. You can listen to local news, music and interviews every afternoon from 4 pm.",
-     "options": [
-      "A  Unexpected guest at breakfast",
-      "B  Six goals for teen striker",
-      "C  Dog saves child",
-      "D  Wild animals escape from zoo",
-      "E  Teens go on air",
-      "F  Town in the dark",
-      "G  Young eco-heroes win medals"
-     ],
-     "items": [
-      {
-       "q": "1",
-       "answer": "A",
-       "source": "Module 4, 4a News stories, с. 36–37"
-      },
-      {
-       "q": "2",
-       "answer": "G",
-       "source": "Module 4, 4c Take action!, с. 40"
-      },
-      {
-       "q": "3",
-       "answer": "B",
-       "source": "Module 4, 4a News stories, с. 36–37"
-      },
-      {
-       "q": "4",
-       "answer": "F",
-       "source": "Module 4, 4b Did you hear about…?, с. 38–39; Module 2, 2c Vanished!, с. 20"
-      },
-      {
-       "q": "5",
-       "answer": "C",
-       "source": "Module 4, 4a News stories, с. 36–37"
-      },
-      {
-       "q": "6",
-       "answer": "E",
-       "source": "Module 4, Across the Curriculum 4 (Turn on & Tune in), с. 43"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "use",
-   "title": "Лексика и грамматика",
-   "points": 25,
-   "tasks": [
-    {
-     "title": "Задание 1",
-     "type": "gap_bank",
-     "instruction": "Прочитай текст и заполни пропуски (1–6) словами из списка. Каждое слово можно использовать только один раз. Два слова лишние.",
-     "text": "Our eco club meets every second Saturday. Last weekend we were helping out in the park near our school. First, we put on our gardening (1) ___ and picked up all the (2) ___ around the lake: crisp packets, cans and old newspapers. We put the plastic bottles in a separate box, because we want to (3) ___ them. Then Tom climbed up a (4) ___ and put three bird boxes in the old trees, so that birds can make their (5) ___ there in spring. Finally, we planted some flowers near the gate, and the younger children gave them water with a (6) ___. We were tired but happy. Why don't you join us next time?",
-     "bank": [
-      "gloves",
-      "rubbish",
-      "recycle",
-      "ladder",
-      "nests",
-      "watering can",
-      "hammer",
-      "spade"
-     ],
-     "items": [
-      {
-       "q": "(1)",
-       "answer": "gloves",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      },
-      {
-       "q": "(2)",
-       "answer": "rubbish",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      },
-      {
-       "q": "(3)",
-       "answer": "recycle",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      },
-      {
-       "q": "(4)",
-       "answer": "ladder",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      },
-      {
-       "q": "(5)",
-       "answer": "nests",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      },
-      {
-       "q": "(6)",
-       "answer": "watering can",
-       "source": "Module 8, 8b Eco-helpers, с. 78–79"
-      }
-     ]
+      "id": "use",
+      "title": "Лексика и грамматика",
+      "points": 25,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "gap_bank",
+          "instruction": "Прочитай текст и заполни пропуски (1–6) словами из списка. Каждое слово можно использовать только один раз. Два слова лишние.",
+          "text": "Our eco club meets every second Saturday. Last weekend we were helping out in the park near our school. First, we put on our gardening (1) ___ and picked up all the (2) ___ around the lake: crisp packets, cans and old newspapers. We put the plastic bottles in a separate box, because we want to (3) ___ them. Then Tom climbed up a (4) ___ and put three bird boxes in the old trees, so that birds can make their (5) ___ there in spring. Finally, we planted some flowers near the gate, and the younger children gave them water with a (6) ___. We were tired but happy. Why don't you join us next time?",
+          "bank": [
+            "gloves",
+            "rubbish",
+            "recycle",
+            "ladder",
+            "nests",
+            "watering can",
+            "hammer",
+            "spade"
+          ],
+          "items": [
+            {
+              "q": "(1)",
+              "answer": "gloves",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            },
+            {
+              "q": "(2)",
+              "answer": "rubbish",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            },
+            {
+              "q": "(3)",
+              "answer": "recycle",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            },
+            {
+              "q": "(4)",
+              "answer": "ladder",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            },
+            {
+              "q": "(5)",
+              "answer": "nests",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            },
+            {
+              "q": "(6)",
+              "answer": "watering can",
+              "source": "Module 8, 8b Eco-helpers, с. 78–79"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "gap_choice",
+          "instruction": "Прочитай текст. Для каждого пропуска (1–7) выбери правильную форму.",
+          "text": "My grandad Bill is seventy, but he is still very active. When he was young, he (1) ___ in a small village by the sea, and every summer he went fishing with his father. One day, while they (2) ___ far from the beach, a terrible storm started. Luckily, they got home safely. Now grandad lives in the city, in a flat (3) ___ has big windows with a view of the river. He isn't at home right now. He (4) ___ to the park with his dog. Grandad says that life in the village was (5) ___ than life in the city, but he likes both. Next month he (6) ___ his old village – he has already bought the train tickets. He wants to show me the little boat that he built (7) ___ when he was only fifteen!",
+          "items": [
+            {
+              "q": "(1)",
+              "options": [
+                "used to live",
+                "is living",
+                "has lived"
+              ],
+              "answer": 0,
+              "source": "Module 2, 2b A classic read (used to), с. 18–19"
+            },
+            {
+              "q": "(2)",
+              "options": [
+                "are fishing",
+                "were fishing",
+                "have fished"
+              ],
+              "answer": 1,
+              "source": "Module 4, 4a–4b (Past Continuous; Past Simple vs Past Continuous), с. 36–39"
+            },
+            {
+              "q": "(3)",
+              "options": [
+                "who",
+                "which",
+                "whose"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3a Lead the way! (relative pronouns), с. 26–27"
+            },
+            {
+              "q": "(4)",
+              "options": [
+                "has been",
+                "has gone",
+                "have gone"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6c A whale of a time! (has gone – has been), с. 60"
+            },
+            {
+              "q": "(5)",
+              "options": [
+                "quiet",
+                "quieter",
+                "the quietest"
+              ],
+              "answer": 1,
+              "source": "Module 7, 7a Walk of fame (comparatives), с. 66–67"
+            },
+            {
+              "q": "(6)",
+              "options": [
+                "visited",
+                "is going to visit",
+                "has visited"
+              ],
+              "answer": 1,
+              "source": "Module 5, 5a Predictions (future forms), с. 46–47"
+            },
+            {
+              "q": "(7)",
+              "options": [
+                "him",
+                "his",
+                "himself"
+              ],
+              "answer": 2,
+              "source": "Module 10, 10b Accident-prone (reflexive pronouns), с. 98–99"
+            }
+          ]
+        },
+        {
+          "title": "Задание 3",
+          "type": "word_formation",
+          "instruction": "Прочитай текст. Образуй от слова справа новое слово, которое подходит в пропуск (1–7), и впиши его.",
+          "text": "Last month our class went on a trip to a theme park. It was an (1) ___ day! Before we left, our teacher told us to cross the roads (2) ___ and to stay together. The park was really (3) ___, with huge roller coasters and a (4) ___ lake in the middle. My friend Kate is very (5) ___: she made a funny film about our trip on her phone. At first I was scared and thought it was (6) ___ for me to ride the biggest roller coaster, but in the end I did it! Our teacher says the trip was very (7) ___, and next year we are going to visit Legoland.",
+          "items": [
+            {
+              "q": "(1)",
+              "base": "FORGETTABLE",
+              "accept": [
+                "unforgettable"
+              ],
+              "source": "Module 6, 6d Culture Corner, Word formation (un-, il-, im-, in-, ir-), с. 61"
+            },
+            {
+              "q": "(2)",
+              "base": "CAREFUL",
+              "accept": [
+                "carefully"
+              ],
+              "source": "Module 1, 1b Better safe than sorry, Word Formation (-ly), с. 8"
+            },
+            {
+              "q": "(3)",
+              "base": "IMPRESS",
+              "accept": [
+                "impressive"
+              ],
+              "source": "Module 10, 10d Culture Corner, Word formation (-ive, -ative), с. 101"
+            },
+            {
+              "q": "(4)",
+              "base": "BEAUTY",
+              "accept": [
+                "beautiful"
+              ],
+              "source": "Module 7, 7c In the charts!, Word formation (-ful, -less), с. 70"
+            },
+            {
+              "q": "(5)",
+              "base": "CREATE",
+              "accept": [
+                "creative"
+              ],
+              "source": "Module 10, 10d Culture Corner, Word formation (-ive, -ative), с. 101"
+            },
+            {
+              "q": "(6)",
+              "base": "POSSIBLE",
+              "accept": [
+                "impossible"
+              ],
+              "source": "Module 6, 6d Culture Corner, Word formation (un-, il-, im-, in-, ir-), с. 61"
+            },
+            {
+              "q": "(7)",
+              "base": "SUCCESS",
+              "accept": [
+                "successful"
+              ],
+              "source": "Module 7, 7c In the charts!, Word formation (-ful, -less), с. 70"
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Задание 2",
-     "type": "gap_choice",
-     "instruction": "Прочитай текст. Для каждого пропуска (1–7) выбери правильную форму.",
-     "text": "My grandad Bill is seventy, but he is still very active. When he was young, he (1) ___ in a small village by the sea, and every summer he went fishing with his father. One day, while they (2) ___ far from the beach, a terrible storm started. Luckily, they got home safely. Now grandad lives in the city, in a flat (3) ___ has big windows with a view of the river. He isn't at home right now. He (4) ___ to the park with his dog. Grandad says that life in the village was (5) ___ than life in the city, but he likes both. Next month he (6) ___ his old village – he has already bought the train tickets. He wants to show me the little boat that he built (7) ___ when he was only fifteen!",
-     "items": [
-      {
-       "q": "(1)",
-       "options": [
-        "used to live",
-        "is living",
-        "has lived"
-       ],
-       "answer": 0,
-       "source": "Module 2, 2b A classic read (used to), с. 18–19"
-      },
-      {
-       "q": "(2)",
-       "options": [
-        "are fishing",
-        "were fishing",
-        "have fished"
-       ],
-       "answer": 1,
-       "source": "Module 4, 4a–4b (Past Continuous; Past Simple vs Past Continuous), с. 36–39"
-      },
-      {
-       "q": "(3)",
-       "options": [
-        "who",
-        "which",
-        "whose"
-       ],
-       "answer": 1,
-       "source": "Module 3, 3a Lead the way! (relative pronouns), с. 26–27"
-      },
-      {
-       "q": "(4)",
-       "options": [
-        "has been",
-        "has gone",
-        "have gone"
-       ],
-       "answer": 1,
-       "source": "Module 6, 6c A whale of a time! (has gone – has been), с. 60"
-      },
-      {
-       "q": "(5)",
-       "options": [
-        "quiet",
-        "quieter",
-        "the quietest"
-       ],
-       "answer": 1,
-       "source": "Module 7, 7a Walk of fame (comparatives), с. 66–67"
-      },
-      {
-       "q": "(6)",
-       "options": [
-        "visited",
-        "is going to visit",
-        "has visited"
-       ],
-       "answer": 1,
-       "source": "Module 5, 5a Predictions (future forms), с. 46–47"
-      },
-      {
-       "q": "(7)",
-       "options": [
-        "him",
-        "his",
-        "himself"
-       ],
-       "answer": 2,
-       "source": "Module 10, 10b Accident-prone (reflexive pronouns), с. 98–99"
-      }
-     ]
+      "id": "culture",
+      "title": "Страноведение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "mc",
+          "instruction": "Выбери правильный ответ.",
+          "items": [
+            {
+              "q": "This famous castle was built on top of an extinct volcano. Which castle is it?",
+              "options": [
+                "Edinburgh Castle",
+                "Conwy Castle",
+                "Malahide Castle"
+              ],
+              "answer": 0,
+              "source": "Module 1, 1d Culture Corner (Landmarks of the British Isles), с. 11",
+              "image_desc": "Эдинбургский замок: старая каменная крепость на вершине высокой тёмной скалы над городом, без подписей"
+            },
+            {
+              "q": "Who is this character from Irish folk tales? He makes shoes and hides a crock of gold.",
+              "options": [
+                "a leprechaun",
+                "a Seanachai",
+                "a giant"
+              ],
+              "answer": 0,
+              "source": "Module 2, 2d Culture Corner (The Gift of Storytelling), с. 21",
+              "image_desc": "маленький человечек с рыжей бородой в зелёном костюме и высокой зелёной шляпе, рядом горшок с золотыми монетами; без подписей"
+            },
+            {
+              "q": "One theory says that the Yeoman Warders are called 'Beefeaters' because…",
+              "options": [
+                "they used to be paid with meat instead of money",
+                "they sold meat at the Tower of London",
+                "they ate only meat on formal occasions"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3d Culture Corner (The Yeoman Warders), с. 31"
+            },
+            {
+              "q": "What can you see in Miniland USA at Legoland California?",
+              "options": [
+                "models of American landmarks made of LEGO bricks",
+                "the Dragon Coaster ride through a castle",
+                "a place where you dig for dinosaur bones"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6d Culture Corner (Theme Parks), с. 61"
+            },
+            {
+              "q": "In 1815 this school created rules to make football less violent. Which school was it?",
+              "options": [
+                "Eton College",
+                "Cambridge University",
+                "University of Edinburgh"
+              ],
+              "answer": 0,
+              "source": "Module 7, 7d Culture Corner (The National Sport of England), с. 71"
+            },
+            {
+              "q": "Which of Scotland's nature reserves has the highest cliffs in Britain and over 1 million seabirds, such as the bird in the picture?",
+              "options": [
+                "St Kilda",
+                "Loch Lomond",
+                "Insh Marshes"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8d Culture Corner (Scotland's National Nature Reserves), с. 81",
+              "image_desc": "тупик (puffin) — чёрно-белая морская птица с большим ярким оранжево-красным клювом, сидит на скале у моря; без подписей"
+            },
+            {
+              "q": "Which food idiom does the picture show? We use it about a person who watches TV all day and doesn't move much.",
+              "options": [
+                "a couch potato",
+                "a hot potato",
+                "as cool as a cucumber"
+              ],
+              "answer": 0,
+              "source": "Module 9, 9d Culture Corner (Idioms and sayings about food), с. 91",
+              "image_desc": "весёлая картофелина с руками и ногами лежит на диване перед телевизором; без подписей"
+            },
+            {
+              "q": "Where do the Flying Doctors of the RFDSA help people?",
+              "options": [
+                "in the Australian Outback",
+                "on the islands of Scotland",
+                "in the mountains of Wales"
+              ],
+              "answer": 0,
+              "source": "Module 10, 10d Culture Corner (RFDSA), с. 101"
+            },
+            {
+              "q": "Sergey from Yakutsk writes that his father plays the khomus. What is the khomus?",
+              "options": [
+                "a traditional Yakut musical instrument",
+                "a national drink made from mare's milk",
+                "fur boots made of deer skin"
+              ],
+              "answer": 0,
+              "source": "Spotlight on Russia, Teens, с. 3"
+            },
+            {
+              "q": "In a space museum near Moscow you can touch the capsule in which the world's first cosmonaut flew in 1961. Who was this cosmonaut?",
+              "options": [
+                "Yuri Gagarin",
+                "Aleksei Leonov",
+                "Valentina Tereshkova"
+              ],
+              "answer": 0,
+              "source": "Spotlight on Russia, Space Museum, с. 7"
+            }
+          ]
+        }
+      ]
     },
     {
-     "title": "Задание 3",
-     "type": "word_formation",
-     "instruction": "Прочитай текст. Образуй от слова справа новое слово, которое подходит в пропуск (1–7), и впиши его.",
-     "text": "Last month our class went on a trip to a theme park. It was an (1) ___ day! Before we left, our teacher told us to cross the roads (2) ___ and to stay together. The park was really (3) ___, with huge roller coasters and a (4) ___ lake in the middle. My friend Kate is very (5) ___: she made a funny film about our trip on her phone. At first I was scared and thought it was (6) ___ for me to ride the biggest roller coaster, but in the end I did it! Our teacher says the trip was very (7) ___, and next year we are going to visit Legoland.",
-     "items": [
-      {
-       "q": "(1)",
-       "base": "FORGETTABLE",
-       "accept": [
-        "unforgettable",
-        "unforgetable"
-       ],
-       "source": "Module 6, 6d Culture Corner, Word formation (un-, il-, im-, in-, ir-), с. 61"
-      },
-      {
-       "q": "(2)",
-       "base": "CAREFUL",
-       "accept": [
-        "carefully",
-        "carefuly"
-       ],
-       "source": "Module 1, 1b Better safe than sorry, Word Formation (-ly), с. 8"
-      },
-      {
-       "q": "(3)",
-       "base": "IMPRESS",
-       "accept": [
-        "impressive",
-        "impresive"
-       ],
-       "source": "Module 10, 10d Culture Corner, Word formation (-ive, -ative), с. 101"
-      },
-      {
-       "q": "(4)",
-       "base": "BEAUTY",
-       "accept": [
-        "beautiful",
-        "beautifull",
-        "beatiful"
-       ],
-       "source": "Module 7, 7c In the charts!, Word formation (-ful, -less), с. 70"
-      },
-      {
-       "q": "(5)",
-       "base": "CREATE",
-       "accept": [
-        "creative"
-       ],
-       "source": "Module 10, 10d Culture Corner, Word formation (-ive, -ative), с. 101"
-      },
-      {
-       "q": "(6)",
-       "base": "POSSIBLE",
-       "accept": [
-        "impossible",
-        "imposible"
-       ],
-       "source": "Module 6, 6d Culture Corner, Word formation (un-, il-, im-, in-, ir-), с. 61"
-      },
-      {
-       "q": "(7)",
-       "base": "SUCCESS",
-       "accept": [
-        "successful",
-        "sucessful",
-        "succesful"
-       ],
-       "source": "Module 7, 7c In the charts!, Word formation (-ful, -less), с. 70"
-      }
-     ]
+      "id": "writing",
+      "title": "Письмо",
+      "points": 30,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "writing",
+          "instruction": "Прочитай письмо твоей подруги по переписке Эммы и ответь на него. Ответь на все три вопроса. Начни письмо с обращения и закончи подписью. 60–80 слов.",
+          "letter": "Hi!\n\nThanks for your last e-mail. Mum and I have just come back from a shopping trip to the city centre. I bought a striped woollen scarf for my granny's birthday, and she loves it!\n\nI know it's your birthday next week. What presents would you like to get? Where do you usually go shopping with your family? And what is the best present you have ever given to someone?\n\nWrite back soon,\nEmma",
+          "words_min": 60,
+          "words_max": 80,
+          "source": "Module 9, 9c Gifts for everyone!, с. 90 (образец e-mail Angela → Wendy, тема — подарки); объём 60–80 — Module 10, 10c, с. 100 (letter, 60–80 слов) по спецификации"
+        }
+      ]
     }
-   ]
+  ],
+  "coverage": {
+    "Module 1": [
+      "reading 1 (1–6)",
+      "use 3 (2)",
+      "culture 1"
+    ],
+    "Module 2": [
+      "use 2 (1)",
+      "culture 2",
+      "reading 2 (4)"
+    ],
+    "Module 3": [
+      "use 2 (3)",
+      "culture 3"
+    ],
+    "Module 4": [
+      "reading 2 (1–6)",
+      "use 2 (2)"
+    ],
+    "Module 5": [
+      "use 2 (6)"
+    ],
+    "Module 6": [
+      "listening 1 (1–4)",
+      "use 2 (4)",
+      "use 3 (1, 6)",
+      "culture 4"
+    ],
+    "Module 7": [
+      "listening 1 (5–6)",
+      "use 2 (5)",
+      "use 3 (4, 7)",
+      "culture 5"
+    ],
+    "Module 8": [
+      "use 1 (1–6)",
+      "culture 6"
+    ],
+    "Module 9": [
+      "culture 7",
+      "writing"
+    ],
+    "Module 10": [
+      "listening 2 (1–6)",
+      "use 2 (7)",
+      "use 3 (3, 5)",
+      "culture 8"
+    ],
+    "Spotlight on Russia": [
+      "culture 9",
+      "culture 10"
+    ]
   },
-  {
-   "id": "culture",
-   "title": "Страноведение",
-   "points": 15,
-   "tasks": [
-    {
-     "title": "Задание",
-     "type": "mc",
-     "instruction": "Выбери правильный ответ.",
-     "items": [
-      {
-       "q": "This famous castle in Scotland was built on top of an extinct volcano. Which castle is it?",
-       "options": [
-        "Edinburgh Castle",
-        "Conwy Castle",
-        "Malahide Castle"
-       ],
-       "answer": 0,
-       "source": "Module 1, 1d Culture Corner (Landmarks of the British Isles), с. 11",
-       "image_desc": "Эдинбургский замок: старая каменная крепость на вершине высокой тёмной скалы над городом, без подписей"
-      },
-      {
-       "q": "Who is this character from Irish folk tales? He makes shoes and hides a crock of gold.",
-       "options": [
-        "a leprechaun",
-        "a Seanachai",
-        "a giant"
-       ],
-       "answer": 0,
-       "source": "Module 2, 2d Culture Corner (The Gift of Storytelling), с. 21",
-       "image_desc": "маленький человечек с рыжей бородой в зелёном костюме и высокой зелёной шляпе, рядом горшок с золотыми монетами; без подписей"
-      },
-      {
-       "q": "One theory says that the Yeoman Warders are called 'Beefeaters' because…",
-       "options": [
-        "they used to be paid with meat instead of money",
-        "they sold meat at the Tower of London",
-        "they ate only meat on formal occasions"
-       ],
-       "answer": 0,
-       "source": "Module 3, 3d Culture Corner (The Yeoman Warders), с. 31"
-      },
-      {
-       "q": "What can you see in Miniland USA at Legoland California?",
-       "options": [
-        "models of American landmarks made of LEGO bricks",
-        "the Dragon Coaster ride through a castle",
-        "a place where you dig for dinosaur bones"
-       ],
-       "answer": 0,
-       "source": "Module 6, 6d Culture Corner (Theme Parks), с. 61"
-      },
-      {
-       "q": "In 1815 this school created rules to make football less violent. Which school was it?",
-       "options": [
-        "Eton College",
-        "Cambridge University",
-        "University of Edinburgh"
-       ],
-       "answer": 0,
-       "source": "Module 7, 7d Culture Corner (The National Sport of England), с. 71"
-      },
-      {
-       "q": "Which of Scotland's nature reserves has the highest cliffs in Britain and over 1 million seabirds, such as the bird in the picture?",
-       "options": [
-        "St Kilda",
-        "Loch Lomond",
-        "Insh Marshes"
-       ],
-       "answer": 0,
-       "source": "Module 8, 8d Culture Corner (Scotland's National Nature Reserves), с. 81",
-       "image_desc": "тупик (puffin) — чёрно-белая морская птица с большим ярким оранжево-красным клювом, сидит на скале у моря; без подписей"
-      },
-      {
-       "q": "Which food idiom does the picture show? We use it about a person who watches TV all day and doesn't move much.",
-       "options": [
-        "a couch potato",
-        "a hot potato",
-        "as cool as a cucumber"
-       ],
-       "answer": 0,
-       "source": "Module 9, 9d Culture Corner (Idioms and sayings about food), с. 91",
-       "image_desc": "весёлая картофелина с руками и ногами лежит на диване перед телевизором; без подписей"
-      },
-      {
-       "q": "Where do the Flying Doctors of the RFDSA help people?",
-       "options": [
-        "in the Australian Outback",
-        "on the islands of Scotland",
-        "in the mountains of Wales"
-       ],
-       "answer": 0,
-       "source": "Module 10, 10d Culture Corner (RFDSA), с. 101"
-      },
-      {
-       "q": "Sergey from Yakutsk writes that his father plays the khomus. What is the khomus?",
-       "options": [
-        "a traditional Yakut musical instrument",
-        "a national drink made from mare's milk",
-        "fur boots made of deer skin"
-       ],
-       "answer": 0,
-       "source": "Spotlight on Russia, Teens, с. 3"
-      },
-      {
-       "q": "In a space museum near Moscow you can touch the capsule in which the world's first cosmonaut flew in 1961. Who was he?",
-       "options": [
-        "Yuri Gagarin",
-        "Aleksei Leonov",
-        "Valentina Tereshkova"
-       ],
-       "answer": 0,
-       "source": "Spotlight on Russia, Space Museum, с. 7"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "writing",
-   "title": "Письмо",
-   "points": 30,
-   "tasks": [
-    {
-     "title": "Задание",
-     "type": "writing",
-     "instruction": "Прочитай письмо твоей подруги по переписке Эммы и ответь на него. Ответь на все три вопроса. Начни письмо с обращения и закончи подписью. 60–80 слов.",
-     "letter": "Hi!\n\nThanks for your last e-mail. Guess what? Mum and I have just come back from a shopping trip to the city centre. I bought a striped woollen scarf for my granny's birthday, and she loves it!\n\nIt's your birthday next week, isn't it? What presents would you like to get? Where do you usually go shopping with your family? And what is the best present you have ever given to someone?\n\nWrite back soon,\nEmma",
-     "words_min": 60,
-     "words_max": 80,
-     "source": "Module 9, 9c Gifts for everyone!, с. 90 (образец e-mail Angela → Wendy, тема — подарки); объём 60–80 — Module 10, 10c, с. 100 (letter, 60–80 слов) по спецификации"
-    }
-   ]
-  }
- ],
- "coverage": {
-  "Module 1": [
-   "reading 1 (1–6)",
-   "use 3 (2)",
-   "culture 1"
-  ],
-  "Module 2": [
-   "use 2 (1)",
-   "culture 2",
-   "reading 2 (4)"
-  ],
-  "Module 3": [
-   "use 2 (3)",
-   "culture 3"
-  ],
-  "Module 4": [
-   "reading 2 (1–6)",
-   "use 2 (2)"
-  ],
-  "Module 5": [
-   "use 2 (6)"
-  ],
-  "Module 6": [
-   "listening 1 (1–4)",
-   "use 2 (4)",
-   "use 3 (1, 6)",
-   "culture 4"
-  ],
-  "Module 7": [
-   "listening 1 (5–6)",
-   "use 2 (5)",
-   "use 3 (4, 7)",
-   "culture 5"
-  ],
-  "Module 8": [
-   "use 1 (1–6)",
-   "culture 6"
-  ],
-  "Module 9": [
-   "culture 7",
-   "writing"
-  ],
-  "Module 10": [
-   "listening 2 (1–6)",
-   "use 2 (7)",
-   "use 3 (3, 5)",
-   "culture 8"
-  ],
-  "Spotlight on Russia": [
-   "culture 9",
-   "culture 10"
+  "notes": [
+    "Модуль 5 представлен одним пунктом (грамматика, пропуск 6). Если нужен весомее — заменить вопрос страноведения про RFDSA на факт из 5d (7 из 10 британских подростков — TV в комнате, с. 51); модуль 10 при этом остаётся в аудировании и грамматике.",
+    "Страноведение 10: дистрактор Valentina Tereshkova — не из учебника (в тексте с. 7 только Гагарин и Леонов); название музея нарочно не дано (на обложке SoR — RSC Energia, на с. 7 — Memorial Museum of Cosmonautics).",
+    "Письмо: объём 60–80 — из спецификации; в учебнике e-mail другу 9c — 50–60 слов, 60–80 — у letter of advice 10c.",
+    "Слова вне Word List 7, но из младших классов или общеупотребительные: deer (есть в 8d), scarf, crisp packets, fishing, bird boxes.",
+    "Время по расчёту — около 49–50 минут из 60 (запас ~10 мин при таймере 75): аудирование и лексика 1 лёгкие. Можно оставить запас или усложнить одно задание."
   ]
- },
- "notes": [
-  "Словообразование: в Spotlight 7 его нет на страницах English in Use — рубрика Word formation стоит в уроках: 1b (с. 8, -ly), 6d (с. 61, un-/il-/im-/in-/ir-), 7c (с. 70, -ful/-less), 10d (с. 101, -ive/-ative). Задание собрано по этим четырём урокам; слова-основы взяты из упражнений учебника (careful, forgettable, possible, beauty, success, impress, create).",
-  "Модули 4 и 5 в страноведении не спрашиваются (10 вопросов на 8 модулей + 2 про Россию): модуль 4 покрыт чтением 2, модуль 5 — одним пунктом грамматики (use 2, пропуск 6). Если методист хочет модуль 5 весомее, можно заменить вопрос про RFDSA на факт из 5d (7 из 10 британских подростков — TV в комнате, с. 51).",
-  "Страноведение 10: в учебнике названы только Гагарин и Леонов; дистрактор Valentina Tereshkova — не из учебника (общеизвестный факт, однозначно неверный ответ). Название музея нарочно не дано: на обложке SoR «RSC Energia», на с. 7 — Memorial Museum of Cosmonautics (противоречие из карты).",
-  "Страноведение 3 (Beefeaters): спрашиваю только версию с мясом — она дословно в тексте с. 31; про King Henry VII/VIII не спрашиваю (расхождение текста и списка имён).",
-  "Письмо: в учебнике e-mail другу — 9c (50–60 слов), letter — 10c (60–80); объём 60–80 взят из спецификации. Тема — подарки и покупки (9c, 9b).",
-  "Аудирование 1: лагерь в Калифорнии и Legoland California — сведения о Legoland (Fun Town, Dragon Coaster, Miniland) совпадают с с. 61; цена билета со скидкой для студентов (£5) — как в афише English in Use 7, с. 72. Все варианты каждого вопроса звучат в записи.",
-  "Чтение 2: заголовок D (Wild animals escape from zoo) — лишний, перекликается с новостью 1 (олень пришёл из леса, а не из зоопарка).",
-  "Грамматика, пропуск 5: quiet в справочнике образует сравнительную степень двумя способами; в вариантах есть только quieter, поэтому ответ однозначен.",
-  "Слова вне Word List 7, но из младших классов или общеупотребительные: deer (есть в 8d), scarf, honey (9a), crisp packets (crisp — 9a), fishing."
- ]
 }
