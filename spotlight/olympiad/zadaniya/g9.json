@@ -1,0 +1,731 @@
+{
+  "grade": 9,
+  "book": "Spotlight 9, 10-е изд., 2019",
+  "time_min": 60,
+  "timer_min": 80,
+  "sections": [
+    {
+      "id": "listening",
+      "title": "Аудирование",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "mc",
+          "instruction": "Послушай рассказ о том, как Макс и Люси готовят праздник для Анны. Запись звучит дважды. Выбери правильный ответ.",
+          "script": "Anna is turning sixteen next Saturday, and her brother Max and her best friend Lucy are planning a surprise party for her. At first, Max wanted to have the party at a pizza restaurant in the city centre, but it was too expensive for their budget, so they decided to throw the party at home, in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week, and on Friday evening she is going to make a flower arrangement for the table. Max is organising the music. First he asked a DJ from his school, but the DJ is busy that weekend, so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party, and Max liked the idea of a disco, but in the end they chose a mask party, because Anna loves wearing masks at carnivals. Anna's grandma usually makes shortbread biscuits for family get-togethers, but this time she is baking the birthday cake. It will be a chocolate cake, not a fruit cake, because Anna can't stand dried fruit. Everyone is excited, but Max is a little nervous. Anna has a habit of coming home early, and all the guests must arrive by six o'clock. So Lucy is going to take Anna to the cinema at four, and they will come back home at seven. When Anna blows out the candles, Max is going to make a toast, and Lucy is going to take pictures of everything.",
+          "items": [
+            {
+              "q": "Where will the party take place?",
+              "options": [
+                "at a pizza restaurant",
+                "in the garden at home",
+                "at the cinema"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1d Vocabulary & Speaking (Special Occasions), с. 16–17; 1a, с. 10–11 (city centre)"
+            },
+            {
+              "q": "Who will play the music at the party?",
+              "options": [
+                "a DJ from Max's school",
+                "Max's cousin and his band",
+                "Max himself"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1d, с. 16–17 (band); 1c, с. 14–15 (DJ)"
+            },
+            {
+              "q": "What kind of party did they choose?",
+              "options": [
+                "a pirate party",
+                "a disco",
+                "a mask party"
+              ],
+              "answer": 2,
+              "source": "Module 1, 1d Vocabulary & Speaking (Special Occasions), с. 16–17 (wear a mask); 1a, с. 10–11 (pirate)"
+            },
+            {
+              "q": "What is Anna's grandma going to bake?",
+              "options": [
+                "shortbread biscuits",
+                "a fruit cake",
+                "a chocolate cake"
+              ],
+              "answer": 2,
+              "source": "Module 1, 1e Writing Skills («Hogmanay»: shortbread biscuit, fruit cake), с. 18–19"
+            },
+            {
+              "q": "Why is Max a little nervous?",
+              "options": [
+                "Anna often comes home early.",
+                "The DJ can't come.",
+                "The party is too expensive."
+              ],
+              "answer": 0,
+              "source": "Module 1, 1f English in Use (habit), с. 20; 1c (nervous), с. 14–15"
+            },
+            {
+              "q": "What time will Anna and Lucy come back home?",
+              "options": [
+                "at four o'clock",
+                "at six o'clock",
+                "at seven o'clock"
+              ],
+              "answer": 2,
+              "source": "Module 1, 1d Vocabulary & Speaking (Special Occasions), с. 16–17"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "tf",
+          "instruction": "Послушай рассказ о Джеке и Меган, которые решили попробовать экстремальные виды спорта. Запись звучит дважды. Верны ли утверждения (True) или нет (False)?",
+          "script": "Last summer two cousins, Jack and Megan, decided to face a challenge: to try a new extreme sport every month. Jack has always been a risk-taker. In June he took up kitesurfing. He fell off his board many times, and once he sprained his ankle, but he didn't give up, and by August he could stay on the board for ten minutes. Megan is not a risk-taker at all, and she is afraid of heights. Her friends told her to try skydiving, but she said she would never jump out of a plane. Instead, she chose whitewater rafting with a local club. The river was fast and cold, and on her first trip the boat turned over. Megan was terrified, but the instructor pulled her out of the water, and she only had a few bruises. Now she says it was the most exciting day of her life. In August the cousins went trekking in the mountains together. They carried heavy rucksacks with a first aid kit, a penknife and insect repellent. On the second day there was a thunderstorm, and they had to build a shelter from sticks and a rope. Jack's phone had no signal, but Megan had a map, and she found the way back to the village. Next summer Megan wants to try rock climbing, and Jack says he is going to learn to walk a tightrope!",
+          "items": [
+            {
+              "q": "Jack took up kitesurfing in June.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
+            },
+            {
+              "q": "Jack gave up kitesurfing after he sprained his ankle.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8a Reading & Vocabulary («Never Give Up!»: sprain, give up), с. 122–123"
+            },
+            {
+              "q": "Megan went skydiving because her friends told her to.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
+            },
+            {
+              "q": "On Megan's first rafting trip, the boat turned over.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125 (whitewater rafting)"
+            },
+            {
+              "q": "Jack used his phone to find the way back to the village.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 8, 8d Vocabulary & Speaking («Are You Lost in the Jungle?»: signal, shelter, rope), с. 128–129"
+            },
+            {
+              "q": "Megan wants to try rock climbing next summer.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Чтение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Текст 1",
+          "type": "tfns",
+          "instruction": "Прочитай текст. Верны ли утверждения (True), неверны (False) или в тексте об этом не сказано (Not stated)?",
+          "text": "Helping Hands\n\nFifteen-year-old Daniel and his friend Sophie live in a small town in the north of England. Every Saturday morning, while most of their friends are still asleep, they are already at work at the local animal shelter. Neither of them gets any money for it — they are volunteers.\n\nDaniel started volunteering two years ago. A staff member from the shelter came to his school to give a talk about ways teens could help out in the community. \"I've always loved animals, so the shelter was the natural choice for me,\" he says. At first he only cleaned the cages, but now he also helps to feed and exercise the dogs and answers phone calls from members of the public.\n\nSophie joined him last year, after she found an abandoned puppy in a field near her house. The puppy was thin and frightened, and he had a bad cut on his leg. The staff at the shelter looked after him, and after a few weeks he made a full recovery. Later, a family from the next village gave him a new home. \"That's when I decided to get involved,\" Sophie explains.\n\nNot all the animals at the shelter are cats and dogs. At the moment there are two goats, a few hens and even a guinea pig called Biscuit. Most of them were brought by owners who could no longer take care of them, but some were removed from homes where they were neglected.\n\nLast month Daniel and Sophie organised a charity event at their school to raise money for the shelter. They sold cakes and old toys and collected £350. They also persuaded six classmates to become volunteers.\n\n\"Volunteering isn't always easy,\" Daniel says. \"Sometimes you see animals that have been badly treated, and it makes you want to burst into tears. But when an animal finds a loving home, you feel that your work has been really worthwhile.\"",
+          "items": [
+            {
+              "q": "Daniel and Sophie are paid for their work at the shelter.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "Daniel learnt about the shelter from a talk at his school.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "Daniel's first job at the shelter was walking the dogs.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "The puppy that Sophie found was hurt.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "Sophie kept the puppy and took it home.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "Sophie's parents also work at the animal shelter.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+            },
+            {
+              "q": "The money from the charity event was spent on food for the animals.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91 (charity event)"
+            }
+          ]
+        },
+        {
+          "title": "Текст 2",
+          "type": "mc",
+          "instruction": "Прочитай текст и выбери правильный ответ.",
+          "text": "Facing Your Fears\n\nMost of us are afraid of something — spiders, the dark or speaking in front of the class. Fear is a basic human emotion, and we actually need it to survive: when we meet danger, the brain instantly sends signals to the body, our heart beats faster and we get ready to fight or run away. But when a fear becomes so strong that it stops us from living a normal life, it is called a phobia.\n\nFourteen-year-old Oliver knows this well. When he was five, a stray dog bit him in the park. Since then, even a tiny puppy has made him freeze. \"I used to cross the road every time I saw a dog,\" he says. \"I missed out on lots of fun because I didn't want to visit friends who had pets.\" Last year Oliver decided to fight his fear. With the help of a doctor, he took small steps. First he looked at pictures of dogs, then he watched his cousin's dog from the window, and finally he stroked it. \"My legs turned to jelly the first time, but I did it!\" Now he is even thinking of helping out at an animal shelter.\n\nKate, sixteen, had a different problem — heights. On a school trip to a castle, all her classmates climbed to the top of the tower, but Kate stayed at the bottom with a long face. \"I was green with envy,\" she remembers. Her PE teacher suggested a climbing wall at the local sports centre. Kate started with just one metre and went a little higher every week. After three months she reached the top. \"I was over the moon!\" she says.\n\nExperts say that the most important thing is to stop avoiding the scary situation. It also helps to talk about your fear with someone you trust, to breathe slowly and to remember that the feeling will soon melt away. Fears don't disappear overnight, but, as Oliver and Kate show, they can be overcome.",
+          "items": [
+            {
+              "q": "According to the text, why do people need fear?",
+              "options": [
+                "It helps us to sleep better.",
+                "It helps us to survive in danger.",
+                "It makes us stronger than other people."
+              ],
+              "answer": 1,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+            },
+            {
+              "q": "Why is Oliver afraid of dogs?",
+              "options": [
+                "His cousin's dog is aggressive.",
+                "He saw a scary film about dogs.",
+                "A dog bit him when he was little."
+              ],
+              "answer": 2,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+            },
+            {
+              "q": "Before Oliver decided to fight his fear, he…",
+              "options": [
+                "crossed the road when he saw a dog.",
+                "helped out at an animal shelter.",
+                "often visited friends who had pets."
+              ],
+              "answer": 0,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107 (miss out on)"
+            },
+            {
+              "q": "What was the LAST step Oliver took?",
+              "options": [
+                "He looked at pictures of dogs.",
+                "He watched his cousin's dog from the window.",
+                "He stroked his cousin's dog."
+              ],
+              "answer": 2,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107 (turn one's legs to jelly)"
+            },
+            {
+              "q": "How did Kate feel when she stayed at the bottom of the tower?",
+              "options": [
+                "jealous",
+                "relieved",
+                "over the moon"
+              ],
+              "answer": 0,
+              "source": "Module 7, 7a, Vocabulary: Emotions (be green with envy, have a long face), с. 107"
+            },
+            {
+              "q": "Who suggested the climbing wall to Kate?",
+              "options": [
+                "her doctor",
+                "her PE teacher",
+                "her classmates"
+              ],
+              "answer": 1,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+            },
+            {
+              "q": "Which piece of advice is NOT given in the text?",
+              "options": [
+                "Avoid the scary situation.",
+                "Talk to someone you trust.",
+                "Breathe slowly."
+              ],
+              "answer": 0,
+              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Лексика и грамматика",
+      "points": 25,
+      "tasks": [
+        {
+          "title": "Задание 1",
+          "type": "gap_choice",
+          "instruction": "Прочитай текст. Выбери правильную форму для каждого пропуска (1)–(8).",
+          "text": "Our school's Technology Club (1) ..... robots since September, and this month we finally finished our first one — Robbie. Before that, none of us (2) ..... a robot, so at first everything went wrong. Once Robbie crashed into the classroom door because we had forgotten (3) ..... the new program on the laptop. We were ready to give up, but our teacher, Mr Harris, encouraged us (4) ..... again. Now Robbie is much (5) ..... than he was in the autumn: he can move around obstacles and pick up small objects. Last week Robbie (6) ..... by a reporter from the local newspaper, and the article will appear on Friday. We still have a lot of work to do: by the end of May we (7) ..... three new programs for him. If our club (8) ..... more money, we would build a second robot to help in the school library!",
+          "items": [
+            {
+              "q": "(1)",
+              "options": [
+                "is building",
+                "has been building",
+                "was building"
+              ],
+              "answer": 1,
+              "source": "Module 1, 1c Grammar in Use (Present Perfect Continuous), с. 14–15"
+            },
+            {
+              "q": "(2)",
+              "options": [
+                "had built",
+                "has built",
+                "was building"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3c Grammar in Use (Past Perfect), с. 46–47"
+            },
+            {
+              "q": "(3)",
+              "options": [
+                "saving",
+                "save",
+                "to save"
+              ],
+              "answer": 2,
+              "source": "Module 2, 2c Grammar in Use (forget + to-inf / -ing), с. 30–31"
+            },
+            {
+              "q": "(4)",
+              "options": [
+                "to try",
+                "trying",
+                "try"
+              ],
+              "answer": 0,
+              "source": "Module 8, 8c Grammar in Use (reporting verbs: encourage sb to do), с. 126–127"
+            },
+            {
+              "q": "(5)",
+              "options": [
+                "the best",
+                "better",
+                "well"
+              ],
+              "answer": 1,
+              "source": "Module 5, 5c Grammar in Use (Comparatives & Superlatives), с. 78–79"
+            },
+            {
+              "q": "(6)",
+              "options": [
+                "interviewed",
+                "has interviewed",
+                "was interviewed"
+              ],
+              "answer": 2,
+              "source": "Module 6, 6c Grammar in Use (The Passive), с. 94–95"
+            },
+            {
+              "q": "(7)",
+              "options": [
+                "will have written",
+                "will be writing",
+                "have written"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4c Grammar in Use (Future Perfect), с. 62–63"
+            },
+            {
+              "q": "(8)",
+              "options": [
+                "has",
+                "had",
+                "would have"
+              ],
+              "answer": 1,
+              "source": "Module 7, 7c Grammar in Use (Conditionals Type 2), с. 110–111"
+            }
+          ]
+        },
+        {
+          "title": "Задание 2",
+          "type": "gap_bank",
+          "instruction": "Прочитай текст. Вставь в пропуски (1)–(8) слова из списка. Каждое слово можно использовать один раз; два слова лишние.",
+          "text": "Last summer my family moved from a crowded block of flats in the city centre to a detached house in the (1) ...... The house is much more (2) ..... than our old flat — I even have my own room in the (3) .....! Our street is quiet and (4) ....., and there is a small corner shop at the end of it. Most of our neighbours are friendly and (5) ...... Mrs Green next door often runs (6) ..... for my grandma, and in return my sister (7) ..... her little son on Saturdays. The only problem is Mr Brown across the road. He is a bit (8) ..... and always peeps through his curtains to see who is visiting us!",
+          "bank": [
+            "suburbs",
+            "spacious",
+            "attic",
+            "tree-lined",
+            "sociable",
+            "errands",
+            "babysits",
+            "nosy",
+            "litter",
+            "industrial"
+          ],
+          "items": [
+            {
+              "q": "(1)",
+              "answer": "suburbs",
+              "source": "Module 2, 2a Reading & Vocabulary (suburb, detached, block of flats), с. 26–27"
+            },
+            {
+              "q": "(2)",
+              "answer": "spacious",
+              "source": "Module 2, 2d Vocabulary & Speaking (Towns/Villages), с. 32–33"
+            },
+            {
+              "q": "(3)",
+              "answer": "attic",
+              "source": "Module 2, 2a, с. 26–27"
+            },
+            {
+              "q": "(4)",
+              "answer": "tree-lined",
+              "source": "Module 2, 2d, с. 32–33"
+            },
+            {
+              "q": "(5)",
+              "answer": "sociable",
+              "source": "Module 2, 2d (Neighbours), с. 32–33"
+            },
+            {
+              "q": "(6)",
+              "answer": "errands",
+              "source": "Module 2, 2d (run errands, in return), с. 32–33"
+            },
+            {
+              "q": "(7)",
+              "answer": "babysits",
+              "source": "Module 2, 2d (babysit), с. 32–33"
+            },
+            {
+              "q": "(8)",
+              "answer": "nosy",
+              "source": "Module 2, 2d (nosy, peep, curtain), с. 32–33"
+            }
+          ]
+        },
+        {
+          "title": "Задание 3",
+          "type": "word_formation",
+          "instruction": "Прочитай текст. Образуй от слов справа однокоренные слова, которые подходят по смыслу и грамматически, и впиши их в пропуски (1)–(8).",
+          "text": "Every summer our town holds a festival to raise money for the local animal shelter. Last year's (1) ..... was the biggest ever. The (2) ..... took months, and the volunteers worked with great (3) ...... On the day, the streets were full of (4) ..... children, and the colourful street parade was absolutely (5) ...... Unfortunately, the organisers had (6) ..... how many people would come, and the food stalls ran out of pancakes by midday! Next year they plan to invite more stallholders, and the town council has promised to (7) ..... that there is enough food for everyone. For many locals, the festival is more than just fun: it builds (8) ..... between neighbours and brings the whole community together.",
+          "items": [
+            {
+              "q": "(1)",
+              "base": "CELEBRATE",
+              "accept": [
+                "celebration"
+              ],
+              "source": "Module 4, 4f English in Use (Forming Nouns from Verbs: -ation), с. 68"
+            },
+            {
+              "q": "(2)",
+              "base": "PREPARE",
+              "accept": [
+                "preparation",
+                "preparations"
+              ],
+              "source": "Module 4, 4f English in Use (Forming Nouns from Verbs: -ation), с. 68"
+            },
+            {
+              "q": "(3)",
+              "base": "PATIENT",
+              "accept": [
+                "patience"
+              ],
+              "source": "Module 2, 2f English in Use (Forming Nouns from Adjectives: -ence), с. 36"
+            },
+            {
+              "q": "(4)",
+              "base": "EXCITE",
+              "accept": [
+                "excited"
+              ],
+              "source": "Module 1, 1f English in Use (Participles -ed/-ing), с. 20"
+            },
+            {
+              "q": "(5)",
+              "base": "AMAZE",
+              "accept": [
+                "amazing"
+              ],
+              "source": "Module 1, 1f English in Use (Participles -ed/-ing), с. 20"
+            },
+            {
+              "q": "(6)",
+              "base": "ESTIMATE",
+              "accept": [
+                "underestimated"
+              ],
+              "source": "Module 5, 5f English in Use (Forming Verbs with Prefixes: under-), с. 84"
+            },
+            {
+              "q": "(7)",
+              "base": "SURE",
+              "accept": [
+                "ensure"
+              ],
+              "source": "Module 7, 7f English in Use (Forming Verbs: en-/-en), с. 116"
+            },
+            {
+              "q": "(8)",
+              "base": "FRIEND",
+              "accept": [
+                "friendship",
+                "friendships"
+              ],
+              "source": "Module 6, 6f English in Use (Forming Abstract Nouns: -ship), с. 100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Страноведение",
+      "points": 15,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "mc",
+          "instruction": "Выбери правильный ответ.",
+          "items": [
+            {
+              "q": "How does the Albuquerque Pow-Wow in New Mexico begin?",
+              "options": [
+                "with the Grand Entry of Dancers",
+                "with prizes for the best singers",
+                "with the opening of the trader's market"
+              ],
+              "answer": 0,
+              "source": "Module 1, Culture Corner «Pow-Wow: The Gathering of Nations», с. 21",
+              "image_desc": "танцоры в ярких традиционных костюмах коренных американцев с перьями выходят на большую арену, без подписей"
+            },
+            {
+              "q": "Who was the first prime minister to receive 10 Downing Street as a gift?",
+              "options": [
+                "Margaret Thatcher",
+                "Sir Robert Walpole",
+                "Lord Grey"
+              ],
+              "answer": 1,
+              "source": "Module 2, Culture Corner «10 Downing Street», с. 37",
+              "image_desc": "чёрная дверь с белой цифрой 10 на фасаде из тёмного кирпича, без подписей"
+            },
+            {
+              "q": "Which ghost of Chillingham Castle wanders along the corridors looking for her husband?",
+              "options": [
+                "The Blue Boy",
+                "Lady Mary Berkeley",
+                "Queen Elizabeth I"
+              ],
+              "answer": 1,
+              "source": "Module 3, Culture Corner «The Most Haunted Castle in Britain», с. 53"
+            },
+            {
+              "q": "What can one lucky viewer win in The Gadget Show competition every week?",
+              "options": [
+                "all the latest gadgets",
+                "a part in the show",
+                "a trip to the studio"
+              ],
+              "answer": 0,
+              "source": "Module 4, Culture Corner «The Gadget Show on five», с. 69"
+            },
+            {
+              "q": "Why did people at the Globe Theatre get wet when it rained?",
+              "options": [
+                "They watched the play from a boat.",
+                "The theatre had no roof.",
+                "Water was used for special effects."
+              ],
+              "answer": 1,
+              "source": "Module 5, Culture Corner «William Shakespeare», с. 85",
+              "image_desc": "круглый деревянный театр под открытым небом, зрители стоят перед сценой, без подписей"
+            },
+            {
+              "q": "Where in Sydney can tourists have a two-hour surfing lesson?",
+              "options": [
+                "on Shark Island",
+                "in the Blue Mountains",
+                "on Bondi Beach"
+              ],
+              "answer": 2,
+              "source": "Module 6, Culture Corner «Welcome to Sydney, Australia», с. 101"
+            },
+            {
+              "q": "What should you do if a grizzly bear attacks you?",
+              "options": [
+                "Run away as fast as you can.",
+                "Climb a tree.",
+                "Lie face down and play dead."
+              ],
+              "answer": 2,
+              "source": "Module 7, Culture Corner «BEWARE The USA's Dangerous Wild Animals», с. 117",
+              "image_desc": "большой бурый медведь гризли стоит у реки, без подписей"
+            },
+            {
+              "q": "Which word did Anne Sullivan spell into Helen Keller's hand when Helen's other hand was under the water?",
+              "options": [
+                "DOLL",
+                "CAKE",
+                "WATER"
+              ],
+              "answer": 2,
+              "source": "Module 8, Culture Corner «Helen Keller (1880–1968)», с. 133"
+            },
+            {
+              "q": "When do Russian students celebrate Tatiana's Day?",
+              "options": [
+                "on 25th January",
+                "on 11th November",
+                "on 31st December"
+              ],
+              "answer": 0,
+              "source": "Spotlight on Russia, Special Days «Tatiana's Day», с. 3"
+            },
+            {
+              "q": "What is special about the Tsar Bell in the Moscow Kremlin?",
+              "options": [
+                "It rings every hour on Spasskaya Tower.",
+                "It has never been rung.",
+                "It was made in 1586."
+              ],
+              "answer": 1,
+              "source": "Spotlight on Russia, Beautiful Buildings «The Moscow Kremlin», с. 8",
+              "image_desc": "огромный колокол на каменном постаменте, рядом лежит отколовшийся кусок, без подписей"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Письмо",
+      "points": 30,
+      "tasks": [
+        {
+          "title": "Задание",
+          "type": "writing",
+          "instruction": "Прочитай отрывок из письма твоей англоязычной подруги по переписке Эммы. Напиши ей ответное письмо и ответь на все три её вопроса. Соблюдай формат письма: обращение, вступление, основная часть, заключение, подпись. Объём — 100–120 слов.",
+          "letter": "Hi!\n\nThanks for your last letter. Guess what — my family has just moved to a new house! It's in a quiet village, and our neighbours seem really friendly. Mum says I have to help more around the house now, so I do the washing-up every evening and sweep the porch at the weekend. What is your neighbourhood like? What household chores do you do at home? What do you think makes a good neighbour?\n\nWrite back soon!\nEmma",
+          "words_min": 100,
+          "words_max": 120,
+          "source": "Module 2, 2e Writing Skills (Informal Letters/Emails, образец — письмо Boris, задания 100–120 слов), с. 34–35; тема — 2a (household chores), с. 26–27, и 2d (Neighbours; THINK «What makes a good neighbour?»), с. 32–33; формат письма — также 6e, с. 98–99"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "Module 1": [
+      "listening 1 (1–6)",
+      "use 1 (1)",
+      "use 3 (4), (5)",
+      "culture 1"
+    ],
+    "Module 2": [
+      "use 1 (3)",
+      "use 2 (1–8)",
+      "use 3 (3)",
+      "culture 2",
+      "writing"
+    ],
+    "Module 3": [
+      "use 1 (2)",
+      "culture 3"
+    ],
+    "Module 4": [
+      "use 1 (7)",
+      "use 3 (1), (2)",
+      "culture 4"
+    ],
+    "Module 5": [
+      "use 1 (5)",
+      "use 3 (6)",
+      "culture 5"
+    ],
+    "Module 6": [
+      "reading 1 (1–7)",
+      "use 1 (6)",
+      "use 3 (8)",
+      "culture 6"
+    ],
+    "Module 7": [
+      "reading 2 (1–7)",
+      "use 1 (8)",
+      "use 3 (7)",
+      "culture 7"
+    ],
+    "Module 8": [
+      "listening 2 (1–6)",
+      "use 1 (4)",
+      "culture 8"
+    ],
+    "Spotlight on Russia": [
+      "culture 9",
+      "culture 10"
+    ]
+  },
+  "notes": [
+    "Модуль 3 слабее остальных: грамматика (Past Perfect) и Culture Corner. Сложные прилагательные из 3f в словообразование не взяты: у них нет одного исходного слова, которое ученик мог бы изменить.",
+    "Use 1 (4): encourage sb to do есть и в 2c (Infinitive/-ing), и в 8c (reporting verbs). Записал в модуль 8.",
+    "Use 2: лишние слова — litter и industrial. По смыслу они не подходят ни к одному пропуску. Пропуски (5) sociable и (8) nosy различает вторая половина предложения (peeps through his curtains). Проверить, что школьник не поставит nosy в (5).",
+    "Use 3 (2): допускаются preparation и preparations. (7) ensure — в книге этот пример есть прямо в теории 7f (sure → ensure).",
+    "Страноведение: год рождения Ады Лавлейс, «tenth year» Gadget Show и фразу про святую Татьяну и мать Шувалова не использовал (раздел противоречий карты). Lord Grey и Queen Elizabeth I в вариантах взяты из CC3 и CC5 как правдоподобные, но однозначно неверные.",
+    "Аудирование 1: каждый вариант звучит в записи (ресторан, кинотеатр, диджей, пиратская вечеринка, диско, shortbread, fruit cake, четыре и шесть часов). Вариант «Max himself» опирается на фразу «Max is organising the music»: Макс отвечает за музыку, но сам не играет.",
+    "Факты страноведения сверены с текстом страниц учебника (распознанный текст): с. 21, 37, 53, 69, 85, 101, 117, 133 и SoR с. 3, 8."
+  ]
+}
