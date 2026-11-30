@@ -157,7 +157,6 @@
 
 
 🔴 **48.** Пройти урок 4–6 целиком: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
-🔴 **55.** В SQL Editor: `drop policy tmp_newyear_music_upload on storage.objects; drop policy tmp_mvu13_upload on storage.objects;` — две отключённые временные политики загрузки.
 
 
 
