@@ -203,7 +203,6 @@ SM1 Unit 9 ДЗ 5 переделана на занятия юнита и пер�
 **Что ждём от Анны**
 
 21. Посмотреть урок 3: https://classroom.wowteach.ru/lessons/reading10/u3.html
-23. В SQL Editor удалить временную политику загрузки: drop policy tmp_reading10_zvuki_insert on storage.objects;
 
 ## Сделано
 - 19.10 сняты пороги у всех домашек (355 уроков, `pass_threshold = null`);
