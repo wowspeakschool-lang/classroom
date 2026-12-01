@@ -128,7 +128,7 @@ function say(text){
   const f = AUDIO[String(text).trim().toLowerCase()];
   if (!f) return sayTTS(text);
   try { if (player) player.pause(); } catch(e){}
-  player = new Audio('audio/' + f);
+  player = new Audio('https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/trener-starlight5/audio/' + f);
   player.play().catch(()=>sayTTS(text));
 }
 /* ---------- утилиты ---------- */
