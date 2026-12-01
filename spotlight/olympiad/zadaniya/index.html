@@ -105,8 +105,9 @@ function item(it,t){
   if(it.source)h+=`<div class="src">${esc(it.source)}</div>`;
   return h+'</li>';
 }
-function task(t,sid,g){
+function task(t,sid,g,ti){
   let h=`<article class="task"><h3>${esc(t.title||'Задание')}</h3><div class="typ">${esc(TYPES[t.type]||t.type||'')}${t.items?` · пунктов: ${t.items.length}`:''}</div><p class="ins">${esc(t.instruction)}</p>`;
+  if(sid==='listening')h+=`<audio controls preload="none" src="audio/g${g}_l${ti+1}.mp3" style="width:100%;margin:6px 0"></audio>`;
   if(t.script)h+=`<div class="txt script">${esc(t.script)}</div>`;
   if(t.text)h+=`<div class="txt">${esc(t.text)}</div>`;
   if(t.bank)h+=`<div class="bank">${t.bank.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
@@ -129,7 +130,7 @@ function render(g,d){
   h+=`<div class="bar" aria-label="Баллы по разделам">${secs.map(s=>`<a href="#g${g}-${s.id}" style="flex:${s.points} 1 0;background:${COL[s.id]||'#2A0CB8'}" onclick="event.preventDefault();document.getElementById('s-${s.id}').scrollIntoView({behavior:'smooth'})"><b>${s.points}</b>${esc(s.title)}</a>`).join('')}</div>`;
   h+=`<div class="tools"><button class="tgl" id="bk" aria-pressed="${keyOn}">Ключи</button><button class="tgl" id="bs" aria-pressed="${srcOn}">Источник в учебнике</button></div>`;
   h+=`<div id="body" class="${keyOn?'keyon':''} ${srcOn?'srcon':''}">`;
-  h+=secs.map(s=>`<section class="sec" id="s-${s.id}"><div class="sechead"><h2>${esc(s.title)}</h2><span class="pts">${s.points} баллов</span><span class="typ">${s.id==='writing'?'проверяет ИИ по критериям, спорное — методист':'пунктов: '+cnt(s)+' · проверка автоматическая'}</span></div>${(s.tasks||[]).map(t=>task(t,s.id,g)).join('')}</section>`).join('');
+  h+=secs.map(s=>`<section class="sec" id="s-${s.id}"><div class="sechead"><h2>${esc(s.title)}</h2><span class="pts">${s.points} баллов</span><span class="typ">${s.id==='writing'?'проверяет ИИ по критериям, спорное — методист':'пунктов: '+cnt(s)+' · проверка автоматическая'}</span></div>${(s.tasks||[]).map((t,ti)=>task(t,s.id,g,ti)).join('')}</section>`).join('');
   if(d.coverage)h+=`<section class="sec"><div class="sechead"><h2>Покрытие учебника</h2></div><div class="scroll"><table><thead><tr><th>Модуль</th><th>Где в олимпиаде</th></tr></thead><tbody>${Object.entries(d.coverage).map(([m,v])=>`<tr><td class="n">${esc(m)}</td><td>${esc([].concat(v).join(', '))}</td></tr>`).join('')}</tbody></table></div></section>`;
   view.innerHTML=h+'</div>';
   document.getElementById('bk').onclick=e=>{keyOn=!keyOn;e.target.setAttribute('aria-pressed',keyOn);document.getElementById('body').classList.toggle('keyon',keyOn)};

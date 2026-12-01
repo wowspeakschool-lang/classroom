@@ -15,9 +15,13 @@ os.makedirs(OUT, exist_ok=True)
 PIPER = os.path.join(PIPER_DIR, 'venv', 'bin', 'piper')
 MODEL = os.path.join(PIPER_DIR, 'en_GB-alba-medium.onnx')
 PAUSE = 4  # секунд между первым и вторым прослушиванием
+# Аббревиатуры синтез читает как слово («IT» — «ит»), поэтому в озвучке — по буквам
+SAY = {'IT': 'I T', 'PE': 'P E', 'UK': 'U K', 'TV': 'T V', 'DJ': 'D J', 'MP3': 'M P three'}
 
 
 def synth(text, wav, slow):
+    import re
+    text = re.sub(r'\b(' + '|'.join(SAY) + r')\b', lambda m: SAY[m.group(1)], text)
     subprocess.run([PIPER, '-m', MODEL, '-f', wav, '--length_scale', str(slow),
                     '--sentence_silence', '0.5'], input=text.encode(), check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
