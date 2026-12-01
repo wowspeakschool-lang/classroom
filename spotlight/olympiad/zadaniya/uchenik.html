@@ -1,0 +1,113 @@
+<meta charset="utf-8">
+<title>Олимпиада Spotlight — задания</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: комплект заданий глазами ученика
+   IDEA бланк олимпиады: шапка класса, разделы по порядку, поля для ответов
+   PICTURE сами задания с полями ответа и плеером записи
+   COLOUR всегда светлый (просьба Анны): белые листы на светлом фоне, индиго WowSpeak #2A0CB8, розовый акцент
+   TYPE Fira Sans Condensed 800 + Jost
+   LAYOUT шапка с переключателем классов, ниже разделы одной колонкой до 860px; на телефоне то же */
+:root{color-scheme:light;--bg:#F7F7F5;--card:#fff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--indbg:#ECE5FD;--pink:#c2268c;--yel:#F8EDA2}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Fira Sans Condensed",sans-serif;color:var(--ind);line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.lead{color:var(--ink2);margin:8px 0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{font:600 17px Jost,sans-serif;border:1.5px solid var(--ind);background:transparent;color:var(--ind);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ind);color:#fff}
+.tab:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 4px;color:var(--ink2)}
+.meta b{color:var(--ink);white-space:nowrap}
+.sec{margin-top:34px}
+.sechead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:2px solid var(--ind);padding-bottom:8px}
+.pts{font-weight:600;color:var(--ind);white-space:nowrap}
+.task{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,2.4vw,24px);margin-top:16px}
+.ins{font-weight:600;margin:6px 0 10px}
+audio{width:100%;margin:6px 0 4px}
+.txt{background:var(--indbg);border-radius:10px;padding:12px 16px;white-space:pre-wrap;margin:10px 0}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.bank span{border:1px solid var(--line);border-radius:8px;padding:2px 10px;background:#fff}
+ol.items{padding-left:1.4em;margin:12px 0 0}
+ol.items>li{margin:14px 0}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.opts label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;min-height:40px}
+.opts input{accent-color:var(--ind);width:18px;height:18px}
+.opts label:has(input:checked){border-color:var(--ind);background:var(--indbg)}
+select,input[type=text]{font:16px Jost,sans-serif;border:1px solid #bdb7cc;border-radius:8px;padding:6px 10px;min-height:40px;background:#fff;color:var(--ink);margin-top:6px;min-width:12em;max-width:100%}
+.img{background:var(--yel);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+.img::before{content:"Здесь будет картинка: ";font-weight:600}
+.letter{border:1px dashed var(--ind);border-radius:10px;padding:14px 18px;white-space:pre-wrap;font-family:Georgia,serif;background:#fff}
+textarea{width:100%;min-height:220px;font:16px/1.5 Jost,sans-serif;border:1px solid #bdb7cc;border-radius:10px;padding:12px;margin-top:12px;color:var(--ink)}
+.count{font-size:14px;color:var(--ink2);margin-top:4px}
+.count.ok{color:#1d7a46}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:30px;text-align:center;color:var(--ink2);margin-top:24px}
+.note{font-size:14px;color:var(--ink2)}
+</style>
+
+<header class="band top"><div class="wrap">
+<h1>Олимпиада по английскому Spotlight</h1>
+<p class="lead">Комплект заданий так, как его увидит ученик: без ответов. Ответы можно отмечать, но они никуда не отправляются.</p>
+<nav class="tabs" role="tablist" aria-label="Класс" id="tabs"></nav>
+</div></header>
+<main class="band"><div class="wrap" id="view"></div></main>
+
+<script>
+{
+const GRADES=[5,6,7,8,9];
+const cache={};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tabs=document.getElementById('tabs'),view=document.getElementById('view');
+tabs.innerHTML=GRADES.map(g=>`<button class="tab" role="tab" id="t${g}" data-g="${g}">${g} класс</button>`).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)location.hash='g'+b.dataset.g});
+// Перемешивание вариантов — как будет у ученика; одинаковое при каждом открытии страницы
+const rnd=seed=>()=>(seed=seed*16807%2147483647)/2147483647;
+function shuffle(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function item(it,t,name,r){
+  let h=`<li><div>${esc(it.q)}${it.base?` <b>(${esc(it.base)})</b>`:''}</div>`;
+  if(it.image_desc)h+=`<div class="img">${esc(it.image_desc)}</div>`;
+  const fixed=t.type==='tf'?['True','False']:t.type==='tfns'?['True','False','Not stated']:null;
+  if(t.type==='gap_choice')h+=`<select aria-label="${esc(it.q)}"><option value="">— выбери —</option>${shuffle(it.options,r).map(o=>`<option>${esc(o)}</option>`).join('')}</select>`;
+  else if(t.type==='gap_bank')h+=`<select aria-label="${esc(it.q)}"><option value="">— выбери слово —</option>${shuffle(t.bank,r).map(o=>`<option>${esc(o)}</option>`).join('')}</select>`;
+  else if(t.type==='match')h+=`<select aria-label="${esc(it.q)}"><option value="">— выбери —</option>${t.options.map(o=>`<option>${esc(o)}</option>`).join('')}</select>`;
+  else if(t.type==='word_formation')h+=`<input type="text" autocomplete="off" spellcheck="false" aria-label="${esc(it.q)}">`;
+  else{const o=fixed||shuffle(it.options||[],r);h+=`<div class="opts">${o.map(x=>`<label><input type="radio" name="${name}">${esc(x)}</label>`).join('')}</div>`}
+  return h+'</li>';
+}
+function task(t,sid,g,ti,r){
+  let h=`<article class="task"><h3>${esc(t.title||'Задание')}</h3><p class="ins">${esc(t.instruction)}</p>`;
+  if(sid==='listening')h+=`<audio controls preload="none" src="audio/g${g}_l${ti+1}.mp3"></audio><div class="note">Запись звучит два раза подряд.</div>`;
+  if(t.text)h+=`<div class="txt">${esc(t.text)}</div>`;
+  if(t.type==='gap_bank'&&t.bank)h+=`<div class="bank">${t.bank.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
+  if(t.type==='match'&&t.options)h+=`<div class="bank">${t.options.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
+  if(t.type==='writing'){
+    h+=`<div class="letter">${esc(t.letter)}</div><textarea data-min="${t.words_min}" data-max="${t.words_max}" aria-label="Твоё письмо"></textarea><div class="count">Слов: 0 (нужно ${t.words_min}–${t.words_max})</div>`;
+  }
+  if(t.items)h+=`<ol class="items">${t.items.map((it,k)=>item(it,t,`g${g}${sid}${ti}_${k}`,r)).join('')}</ol>`;
+  return h+'</article>';
+}
+function render(g,d){
+  if(!d){view.innerHTML=`<div class="empty"><h2>${g} класс</h2><p>Комплект готовится.</p></div>`;return}
+  const r=rnd(1000+g);
+  let h=`<h2>${g} класс</h2><div class="meta"><span>Учебник: <b>${esc(d.book)}</b></span><span>Время: <b>${esc(d.timer_min)} минут</b></span></div>`;
+  h+=(d.sections||[]).map(s=>`<section class="sec"><div class="sechead"><h2>${esc(s.title)}</h2><span class="pts">${s.points} баллов</span></div>${(s.tasks||[]).map((t,ti)=>task(t,s.id,g,ti,r)).join('')}</section>`).join('');
+  view.innerHTML=h;
+  view.querySelectorAll('textarea').forEach(ta=>{const c=ta.nextElementSibling;ta.addEventListener('input',()=>{const n=(ta.value.match(/[A-Za-z0-9'’-]+/g)||[]).length;c.textContent=`Слов: ${n} (нужно ${ta.dataset.min}–${ta.dataset.max})`;c.classList.toggle('ok',n>=+ta.dataset.min&&n<=+ta.dataset.max)})});
+}
+async function show(){
+  const m=/^#g([5-9])/.exec(location.hash);const g=m?+m[1]:5;
+  GRADES.forEach(x=>document.getElementById('t'+x).setAttribute('aria-selected',x===g));
+  if(!(g in cache)){view.innerHTML='<div class="empty">Загружаю…</div>';try{const res=await fetch(`g${g}.json`);cache[g]=res.ok?await res.json():null}catch(e){cache[g]=null}}
+  render(g,cache[g]);
+}
+addEventListener('hashchange',show);show();
+}
+</script>
