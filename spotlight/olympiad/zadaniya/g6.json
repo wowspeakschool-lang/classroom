@@ -189,7 +189,7 @@
           "title": "Текст 2",
           "type": "match",
           "instruction": "Прочитай страницу школьного сайта. Подбери к каждому абзацу 1–5 заголовок A–F. Один заголовок лишний.",
-          "text": "Greenfield School Sports Day\n1. Our annual Sports Day takes place on the fifteenth of May in Green Park, next to our school. It starts at half past nine in the morning and finishes at three o'clock.\n2. This week everyone at school is very busy. The students are making the decorations and the flags, the teachers are putting up big tents in the park, and the school band is learning three new songs.\n3. There are competitions for students of every age: the hill run, the shot put and, of course, the most popular event — tug of war between the classes! A marching band plays music all day.\n4. At lunchtime there are sandwiches, pizza and toffee apples at the school café, and there is lots of lemonade and orange juice. Bring a bottle of water, too — it is often hot in May!\n5. A lot of students come to school by bike. Always wear your bicycle helmet and use the bike lane. If you come on foot, cross the road at the zebra crossing and look both ways!",
+          "text": "Greenfield School Sports Day\n1. Our annual Sports Day takes place on the fifteenth of May in Green Park, next to our school. It starts at half past nine in the morning and finishes at three o'clock.\n2. This week everyone at school is very busy. The students are making the decorations and the flags, the teachers are putting up big tents in the park, and the school band is learning three new songs.\n3. There are competitions for students of every age: the hill run, the shot put and, of course, the most popular event — tug of war between the classes! A marching band plays music all day.\n4. At lunchtime there are sandwiches, pizza and toffee apples at the school café, and there is lots of lemonade and orange juice. Bring a bottle of water, too — it is sometimes hot in May!\n5. A lot of students come to school by bike. Always wear your bicycle helmet and use the bike lane. If you come on foot, cross the road at the zebra crossing and look both ways!",
           "options": [
             "A When and where",
             "B Getting ready",
@@ -237,7 +237,7 @@
           "title": "Задание 1",
           "type": "gap_bank",
           "instruction": "Прочитай текст. Вставь в пропуски 1–7 слова из списка. Каждое слово можно использовать один раз. Два слова лишние.",
-          "text": "Hi, I'm Daniel and I'm eleven. I live in a busy street in the city centre, so my parents always tell me to be careful. I usually go to school on (1) — it's only ten minutes from my house. I always walk on the (2) and never run onto the road. Near the school there is a zebra crossing with traffic (3). When they are red, I wait. When they turn green, I look both (4) and then I cross the road.\nOn rainy days Dad drives me to school. In the car I always wear my seat (5), and I never lean out of the (6), because it's dangerous.\nI don't buy lunch at school. Every morning Mum makes me a (7) lunch: a sandwich, an apple and some juice.",
+          "text": "Hi, I'm Daniel and I'm eleven. I live in a busy street in the city centre, so my parents always tell me to be careful. I usually go to school on (1) — it's only ten minutes from my house. I always walk on the (2) and never run onto the road. Near the school there is a pedestrian crossing with traffic (3). When they are red, I wait. When they turn green, I look both (4) and then I cross the road.\nOn rainy days Dad drives me to school. In the car I always wear my seat (5), and I never lean out of the (6), because it's dangerous.\nI don't buy lunch at school. Every morning Mum makes me a (7) lunch: a sandwich, an apple and some juice.",
           "bank": [
             "foot",
             "pavement",
@@ -533,11 +533,8 @@
     ]
   },
   "notes": [
-    "Баланс (решение Анны 01.12.2026): из 43 пунктов 36 (84 %) — модули 1–5 и Spotlight on Russia, 7 (16 %) — модули 6–10: аудирование 1 (4), лексика 1 (7), лексика 2 (4, 5), страноведение 5, 6, 7. Все крупные задания — на модулях 1–5; во втором задании по лексике два пункта второй половины (went, bigger), но обе формы ученики знают с 5 класса.",
-    "Письмо перенесено с 10c (планы на выходные) на 1a: письмо другу по переписке о себе и своей семье (образец — письмо Билла, с. 6; Portfolio Ex. 7, с. 7). Объём в учебнике для 1a не указан — 60–70 слов взяты из спецификации (такой же объём у письменных заданий модулей 1–5).",
-    "Аудирование 2, пункт 3 (put up their tent themselves) опирается на Reflexive pronouns со с. 40 (4c). В таблице грамматики g5_6.json этой темы нет, но на странице учебника она есть.",
-    "Про Россию один вопрос (White Nights, с. 7), и он лёгкий: картинка с разводным мостом сама подсказывает ответ. Спецификация допускает 1–2 вопроса — можно добавить второй (например, Moscow metro, с. 5) вместо вопроса по модулю 10 (Edinburgh), тогда доля второй половины станет ещё меньше.",
-    "Время по расчёту ≈ 41–42 мин при норме 40: аудирование 1 длинное (≈255 слов). Если нужно ужать — убрать непроверяемые фразы про подушки и вечернюю игру (≈40 слов).",
-    "Слова вне Word List 6 класса, но базовые (5 класс и раньше или из текстов уроков 6 класса): football, forest, campfire (текст 4c, с. 40), sandwich, juice, lemonade, museum, granny, radio; word games (Ауд. 1) — прозрачное сочетание."
+    "Сложность: новые крупные задания простые, часть пунктов повторяет текст дословно. Предлагаю заменить (ключи однозначные, лексика модулей 1–5): чтение 1, пункт 3 «Pablo and Leo are twins» → «Pablo and Leo are the same age» (True); чтение 1, пункт 4 → «Sofia's grandparents visit her family every summer» (False — это семья Софии ездит к ним); аудирование 2, пункт 5 → «The scouts cook dinner on the campfire» (False — шёл дождь, ели сэндвичи в палатке).",
+    "Про Россию один вопрос (White Nights, с. 7), и он лёгкий: разводной мост на картинке подсказывает ответ. Можно взять второй — Moscow metro (SoR, с. 5) — вместо вопроса по модулю 10 (Edinburgh); заодно уменьшится доля второй половины.",
+    "Время ≈ 42–43 мин при норме 40 (таймер 55). Если ужать — в аудировании 1 убрать фразы, по которым нет вопросов (подушки, вечерняя игра, ≈ 40 слов)."
   ]
 }
