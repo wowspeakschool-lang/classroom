@@ -1,0 +1,158 @@
+{
+ "sunburnt": {
+  "ru": "сгоревший на солнце",
+  "desc": "Close-up portrait of a teenage boy on a beach with a natural pink-red sunburn across his nose, cheeks and shoulders, clear tan line from his T-shirt strap, squinting in bright sun."
+ },
+ "veteran": {
+  "ru": "ветеран",
+  "desc": "Close-up portrait of a very old war veteran in a dark suit with rows of military medals on his chest, holding red carnations, dignified expression, Victory Day parade blurred behind."
+ },
+ "explode": {
+  "ru": "взорваться, разразиться",
+  "desc": "A huge firework exploding in the night sky into a giant ball of golden sparks, burst of light, close and dramatic."
+ },
+ "blow out candles": {
+  "ru": "задуть свечи",
+  "desc": "A teenage boy with puffed cheeks blowing out the candles on his birthday cake, the flames bending and going out, smoke rising, friends around."
+ },
+ "decorate a tree": {
+  "ru": "нарядить, украсить дерево",
+  "desc": "Teenagers hanging shiny baubles and garlands on a big Christmas tree in a living room, one on a step stool putting a star on top."
+ },
+ "informal": {
+  "ru": "неофициальный",
+  "desc": "Teenage friends in T-shirts, hoodies and jeans relaxing on beanbags at home, chatting and laughing, very casual and informal atmosphere."
+ },
+ "limousine": {
+  "ru": "лимузин",
+  "desc": "A long black stretch limousine with many side windows driving along a city street at night, full side view."
+ },
+ "point out": {
+  "ru": "заметить",
+  "desc": "A teenage girl pointing out a rare bird on a tree branch to her friend, who looks where she points."
+ },
+ "poppy": {
+  "ru": "мак",
+  "desc": "Macro photo of a single bright red poppy flower with a black centre in a green field."
+ },
+ "signal": {
+  "ru": "сигнализировать, показывать",
+  "desc": "A railway worker in an orange vest signalling with a green flag to a train driver."
+ },
+ "significance": {
+  "ru": "важность",
+  "desc": "A teenage boy carefully holding an old family photo album and a medal, his grandmother explaining their importance, serious moment."
+ },
+ "solemn": {
+  "ru": "торжественный",
+  "desc": "A solemn ceremony: a guard of honour standing very still and serious in front of an eternal flame, people silent."
+ },
+ "symbol": {
+  "ru": "символ",
+  "desc": "A white dove of peace symbol painted large on a blue wall, a teenager looking at it."
+ },
+ "wartime": {
+  "ru": "военное время",
+  "desc": "An old black-and-white style photo of a 1940s street: people queuing for bread, sandbags at doors, soldiers walking, historical atmosphere, no weapons."
+ },
+ "airless": {
+  "ru": "безвоздушный",
+  "desc": "An astronaut floating outside a spacecraft in the black airless vacuum of space, Earth below."
+ },
+ "busy schedule": {
+  "ru": "плотный график",
+  "desc": "A stressed teenage girl juggling a backpack, sports bag, violin case and books while running for a bus, very busy day."
+ },
+ "detached": {
+  "ru": "отдельно стоящий",
+  "desc": "A detached two-storey family house standing alone on its own green plot with a garden around it, no neighbours attached."
+ },
+ "drive": {
+  "ru": "подъездная дорога",
+  "desc": "A long gravel driveway leading from the road up to a house, a car parked at the end."
+ },
+ "droplet": {
+  "ru": "капля",
+  "desc": "Macro photo of a single clear water droplet on a green leaf."
+ },
+ "escape": {
+  "ru": "зд. избегать",
+  "desc": "A teenage boy sneaking quietly out of the kitchen while his mother is not looking, to escape doing the washing-up."
+ },
+ "football pitch": {
+  "ru": "футбольное поле",
+  "desc": "An empty green football pitch with white lines and goals, seen from above in sunlight."
+ },
+ "giant": {
+  "ru": "огромный",
+  "desc": "A giant pumpkin bigger than the teenager standing next to it at a farm show."
+ },
+ "household chore": {
+  "ru": "повседневная работа по дому",
+  "desc": "A teenage boy doing household chores: carrying a laundry basket while a vacuum cleaner stands nearby, tidy living room."
+ },
+ "lack": {
+  "ru": "недостаток",
+  "desc": "A dry cracked field with a few wilted plants, lack of water, an empty watering can lying on the ground."
+ },
+ "orbit": {
+  "ru": "вращаться по орбите",
+  "desc": "A satellite orbiting the Earth in space, curved path of its orbit glowing around the planet."
+ },
+ "porch": {
+  "ru": "крыльцо",
+  "desc": "A wooden porch of a country house with steps, a bench and potted flowers."
+ },
+ "rise": {
+  "ru": "всходить",
+  "desc": "The sun rising over the sea at dawn, half of the orange disc above the horizon."
+ },
+ "rowing machine": {
+  "ru": "гребной тренажер",
+  "desc": "A teenager working out on a rowing machine in a gym."
+ },
+ "set": {
+  "ru": "заходить",
+  "desc": "The sun setting behind mountains in the evening, orange sky, only a small part of the sun still visible."
+ },
+ "space": {
+  "ru": "космос",
+  "desc": "Deep space full of stars, a colourful nebula and a distant galaxy."
+ },
+ "space station": {
+  "ru": "космическая станция",
+  "desc": "The International Space Station with large solar panels orbiting above the blue Earth."
+ },
+ "spare room": {
+  "ru": "свободная комната",
+  "desc": "A small empty spare bedroom with a made bed, a chair and a window, ready for guests."
+ },
+ "suburb": {
+  "ru": "пригород",
+  "desc": "Aerial view of a quiet suburb: rows of similar houses with gardens and trees, the city skyline far away."
+ },
+ "vacuum cleaner": {
+  "ru": "пылесос",
+  "desc": "A modern vacuum cleaner standing on a carpet in a living room."
+ },
+ "vacuum hose": {
+  "ru": "вакуумный шланг",
+  "desc": "Close-up of the flexible hose and nozzle of a vacuum cleaner sucking up crumbs from a carpet."
+ },
+ "weird": {
+  "ru": "странный, причудливый",
+  "desc": "A weird house built upside down, roof on the ground, people looking at it in surprise."
+ },
+ "zero gravity": {
+  "ru": "невесомость",
+  "desc": "Astronauts floating in zero gravity inside a space station, a water ball and a pen floating in the air."
+ },
+ "do the ironing": {
+  "ru": "гладить белье",
+  "desc": "A teenage boy ironing a shirt on an ironing board, a pile of folded clothes beside him."
+ },
+ "dust the furniture": {
+  "ru": "протирать мебель",
+  "desc": "A teenage girl dusting a wooden shelf with a duster, dust particles visible in the sunlight."
+ }
+}
