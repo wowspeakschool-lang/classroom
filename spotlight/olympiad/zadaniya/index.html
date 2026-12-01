@@ -7,11 +7,10 @@
 /* VOICE work: рабочая вычитка комплекта методистом
    IDEA тетрадь проверяющего: лист заданий с ключами на полях
    PICTURE полоса-раскладка 100 баллов класса по разделам, ширина = баллы
-   COLOUR светлый лист, индиго WowSpeak #2A0CB8, розовый #F772C8 для ключей, жёлтый для пометок
+   COLOUR всегда светлый лист (просьба Анны), индиго WowSpeak #2A0CB8, розовый #F772C8 для ключей, жёлтый для пометок
    TYPE Fira Sans Condensed 800 заголовки + Jost текст (стиль WowSpeak)
    LAYOUT шапка с переключателем классов, под ней полоса баллов, ниже разделы одной колонкой; на телефоне всё в столбик */
-:root{color-scheme:light dark;--bg:light-dark(#F7F7F5,#14121f);--card:light-dark(#ffffff,#1e1b2e);--ink:light-dark(#3B3B44,#e8e6f2);--ink2:light-dark(#6B6B73,#a9a6bb);--line:light-dark(#E6E3EC,#34304a);--ind:light-dark(#2A0CB8,#a99bff);--indbg:light-dark(#ECE5FD,#2a2446);--pink:light-dark(#c2268c,#f78fd3);--pinkbg:light-dark(#fde8f5,#3a1f33);--yel:light-dark(#F8EDA2,#4a4220);--ok:light-dark(#1d7a46,#6fd39a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#F7F7F5;--card:#ffffff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--indbg:#ECE5FD;--pink:#c2268c;--pinkbg:#fde8f5;--yel:#F8EDA2;--ok:#1d7a46}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;margin:0;overflow-x:clip}
 .band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -132,7 +131,6 @@ function render(g,d){
   h+=`<div id="body" class="${keyOn?'keyon':''} ${srcOn?'srcon':''}">`;
   h+=secs.map(s=>`<section class="sec" id="s-${s.id}"><div class="sechead"><h2>${esc(s.title)}</h2><span class="pts">${s.points} баллов</span><span class="typ">${s.id==='writing'?'проверяет ИИ по критериям, спорное — методист':'пунктов: '+cnt(s)+' · проверка автоматическая'}</span></div>${(s.tasks||[]).map(t=>task(t,s.id,g)).join('')}</section>`).join('');
   if(d.coverage)h+=`<section class="sec"><div class="sechead"><h2>Покрытие учебника</h2></div><div class="scroll"><table><thead><tr><th>Модуль</th><th>Где в олимпиаде</th></tr></thead><tbody>${Object.entries(d.coverage).map(([m,v])=>`<tr><td class="n">${esc(m)}</td><td>${esc([].concat(v).join(', '))}</td></tr>`).join('')}</tbody></table></div></section>`;
-  if(d.notes&&d.notes.length)h+=`<div class="notes"><b>Проверить методисту</b><ul>${d.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`;
   view.innerHTML=h+'</div>';
   document.getElementById('bk').onclick=e=>{keyOn=!keyOn;e.target.setAttribute('aria-pressed',keyOn);document.getElementById('body').classList.toggle('keyon',keyOn)};
   document.getElementById('bs').onclick=e=>{srcOn=!srcOn;e.target.setAttribute('aria-pressed',srcOn);document.getElementById('body').classList.toggle('srcon',srcOn)};
