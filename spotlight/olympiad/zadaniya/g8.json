@@ -13,129 +13,129 @@
           "title": "Задание 1",
           "type": "mc",
           "instruction": "Послушай рассказ о Кейт, её брате Майке и их друге Сэме. Выбери правильный ответ. Запись звучит дважды.",
-          "script": "Kate and her younger brother Mike are both crazy about sport, but they hardly ever agree on anything. Last month a notice about new after-school clubs appeared on the noticeboard in the assembly hall. At first Mike wanted to join the rugby team, but he soon changed his mind because the training sessions were on Saturday mornings, and Mike likes to sleep late at the weekend. Kate advised him to try squash with her, but in the end he chose basketball, because his best friend Sam had already joined the team.\n\nKate took up squash. When she was younger, she did gymnastics and karate, but now she wanted something new. At first she thought the squash sessions started at four o'clock, but in fact they start at half past four and finish at half past five. So she has time to have a snack after lessons.\n\nThe membership fee was a nice surprise. Kate expected to pay about thirty pounds, but it only costs twenty-five pounds a year. She needed a new racquet, too. Sam told her not to look for one at the flea market or in the big department store in the town centre. Instead, he took her to a small second-hand sports shop, where she found a great racquet for just twenty pounds.\n\nSam is a real speed freak. Last summer he went rock climbing with his uncle, and now he dreams of trying sandboarding on real sand dunes. His parents say he can't go skydiving until he is eighteen, so sandboarding is his next goal.",
+          "script": "Last Saturday Kate and her younger brother Mike went shopping for a birthday present for their mum. Mike wanted to look in the department store next to the station, and Kate preferred the big shopping mall in the town centre. But their friend Sam told them about an open-air market by the river. He goes there almost every weekend because it is full of bargains, so in the end they all went to the market together.\n\nThe market opens at nine o'clock, but the three friends didn't get there until half past ten, because Mike couldn't find his jacket. Sam's dad promised to pick them up at the gate at one o'clock, so they didn't have much time.\n\nMike wanted to buy Mum a silver necklace, but it was too expensive. Kate liked a silk scarf, but she wasn't sure about the colour. In the end they chose a handcrafted wooden photo frame. It cost fifteen pounds, but it had a tiny crack on the back, so the vendor reduced the price to twelve pounds. Mike paid eight pounds from his pocket money, and Kate paid the rest.\n\nSam had planned to buy some old comics, but the comic stall was closed that day. Instead, he bought a second-hand cookery book for his dad, who loves cooking. Kate also found a small leather purse for herself.\n\nIn the evening Kate and Mike cooked dinner for Mum. Mike wanted to make spicy chicken, but Mum doesn't like spicy food. Kate suggested roast beef, but there wasn't enough time, so they made a vegetable omelette and a fruit salad. Mum loved the dinner and the present.",
           "items": [
             {
-              "q": "Which club did Mike join?",
+              "q": "Where did Kate and Mike go shopping in the end?",
               "options": [
-                "rugby",
-                "squash",
-                "basketball"
+                "to an open-air market",
+                "to the shopping mall",
+                "to the department store"
+              ],
+              "answer": 0,
+              "source": "Module 2, 2b Listening & Speaking (places to shop), с. 28–29; 2e (open-air market), с. 34–35"
+            },
+            {
+              "q": "What time did the friends get to the market?",
+              "options": [
+                "at 9:00",
+                "at 10:30",
+                "at 1:00"
+              ],
+              "answer": 1,
+              "source": "Module 2, 2e Writing Skills (open-air markets: when they are open), с. 34–35"
+            },
+            {
+              "q": "What present did Kate and Mike buy for their mum?",
+              "options": [
+                "a silver necklace",
+                "a silk scarf",
+                "a wooden photo frame"
               ],
               "answer": 2,
-              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+              "source": "Module 2, 2b (necklace, silver), с. 28–29; 2e (silk, handcrafted, wooden, frame), с. 34–35"
             },
             {
-              "q": "Why did Mike choose this club?",
+              "q": "How much did the photo frame cost in the end?",
               "options": [
-                "The training was on Saturday mornings.",
-                "His best friend was already in the team.",
-                "His sister advised him to."
+                "£8",
+                "£12",
+                "£15"
               ],
               "answer": 1,
-              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+              "source": "Module 2, 2e (vendor, reduced, tiny), с. 34–35; 2c (pocket money), с. 30–31"
             },
             {
-              "q": "What time do the squash sessions start?",
+              "q": "What did Sam buy at the market?",
               "options": [
-                "at 4:00",
-                "at 4:30",
-                "at 5:30"
+                "some old comics",
+                "a cookery book",
+                "a leather purse"
               ],
               "answer": 1,
-              "source": "Module 8, 8a Reading & Vocabulary, с. 122–123; 8b Listening & Speaking, с. 124–125; 8e Writing Skills, с. 130"
+              "source": "Module 2, 2b (comic, stall, second-hand), с. 28–29; 2e (leather, purse), с. 34–35"
             },
             {
-              "q": "How much does the squash club membership cost a year?",
+              "q": "What did Kate and Mike cook for dinner?",
               "options": [
-                "£20",
-                "£25",
-                "£30"
-              ],
-              "answer": 1,
-              "source": "Module 8, 8e Writing Skills (membership, fee — объявление клуба), с. 130"
-            },
-            {
-              "q": "Where did Kate buy her new racquet?",
-              "options": [
-                "at a flea market",
-                "in a department store",
-                "in a second-hand sports shop"
+                "spicy chicken",
+                "roast beef",
+                "a vegetable omelette"
               ],
               "answer": 2,
-              "source": "Module 2, 2b (places to shop), с. 28; Module 8, 8b (racquet), с. 124"
-            },
-            {
-              "q": "Which sport does Sam want to try next?",
-              "options": [
-                "rock climbing",
-                "sandboarding",
-                "skydiving"
-              ],
-              "answer": 1,
-              "source": "Module 8, 8a Reading & Vocabulary «Out of the Ordinary», с. 122–123"
+              "source": "Module 2, 2a (ways of cooking: roast, spicy), с. 26–27; 2d (omelette), с. 32–33"
             }
           ]
         },
         {
           "title": "Задание 2",
           "type": "tf",
-          "instruction": "Послушай рассказ о поездке Лоры и её двоюродного брата Бена. Определи, верны (True) или неверны (False) утверждения. Запись звучит дважды.",
-          "script": "Last summer Laura and her cousin Ben went on a trip to Scotland with Ben's parents. At first they wanted to fly to Edinburgh, but the plane tickets were too expensive, so they took the overnight train from London instead. Ben loved the journey, but Laura couldn't sleep at all because the train was so noisy.\n\nWhen they arrived at the guesthouse, the manager couldn't find their reservation. Luckily, there was one free room, so they didn't have to look for another place to stay, but all four of them had to share it for the first night.\n\nThe weather was terrible for the first two days. It rained all the time, but after that it was sunny and warm. On the third day they took a ferry to a small island. The sea was rough, and poor Laura got seasick, while Ben ate sandwiches and took photos the whole time.\n\nAfter they came back from the island, Ben's dad hired a car to visit an old castle, but halfway there they got a flat tyre. It took them two hours to change it, and by the time they reached the castle, it had already closed. What a shame!\n\nStill, they got home safe and sound, and both of them say it was the best holiday ever. Next summer Laura and Ben want to go backpacking, and this time they are going to book everything in advance.",
+          "instruction": "Послушай рассказ о Лоре и её двоюродном брате Бене. Определи, верны (True) или неверны (False) утверждения. Запись звучит дважды.",
+          "script": "Last week Laura's school had a Careers Day, and Laura invited her cousin Ben to come with her. Parents and other guests came to talk to the students about their jobs.\n\nLaura's mum was the first speaker. She is an architect and works full-time for a big company in the city. She loves her job, but it can be tough: when there is a deadline, she has to work overtime and sometimes gets home after ten o'clock.\n\nBen's dad is a vet. Not many people know that he didn't go to university straight after school. First he worked as a sales assistant in a pet shop for two years, and only then did he decide to study to become a vet. Now he works shifts at an animal hospital, so some weeks he works during the day and some weeks at night.\n\nThe last speaker was an air traffic controller. The job is well-paid, but it is very stressful, and Laura said she could never do it. She has wanted to be a graphic designer since she was eight, and Careers Day only made her more sure about it.\n\nBen, on the other hand, came home with a new plan. Before Careers Day he had dreamt of becoming a computer programmer, but now he says he would hate to sit at a desk all day. He loves fixing bikes with his grandfather, so he wants to become a mechanic.",
           "items": [
             {
-              "q": "Laura, Ben and Ben's parents flew from London to Edinburgh.",
+              "q": "Laura's mum has a part-time job.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45"
             },
             {
-              "q": "Ben liked travelling on the night train.",
+              "q": "Laura's mum sometimes comes home late because of her work.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45"
             },
             {
-              "q": "It rained every day of the holiday.",
+              "q": "Ben's dad started studying to be a vet right after he left school.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 6, 6b, с. 92–93; Module 5, 5d (weather), с. 80–81"
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45; Past Perfect / Past Simple — 3c, с. 46–47"
             },
             {
-              "q": "Ben got seasick on the ferry.",
-              "options": [
-                "True",
-                "False"
-              ],
-              "answer": 1,
-              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
-            },
-            {
-              "q": "The family saw the inside of the old castle.",
-              "options": [
-                "True",
-                "False"
-              ],
-              "answer": 1,
-              "source": "Module 6, 6b Listening & Speaking (holiday problems), с. 92–93; 6d (means of transport), с. 96–97"
-            },
-            {
-              "q": "Next time Laura and Ben are going to plan their trip earlier.",
+              "q": "Ben's dad doesn't always work at the same time of day.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 6, 6b, с. 92–93; 6f (in advance), с. 100"
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45 (shift)"
+            },
+            {
+              "q": "After Careers Day Laura still wants to be a graphic designer.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45; Present Perfect (since) — 2c, с. 30–31"
+            },
+            {
+              "q": "Ben would now like to have a desk job.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b Listening & Speaking (work & jobs), с. 44–45 (desk job, mechanic, computer programmer)"
             }
           ]
         }
@@ -218,46 +218,46 @@
           "title": "Задание 2",
           "type": "match",
           "instruction": "Прочитай текст. Подбери к каждому абзацу (1–6) подходящий заголовок (A–G). Один заголовок лишний.",
-          "text": "MY WEEK WITHOUT GADGETS\n\n1. Like most teenagers, Tom, 14, spends hours every day in front of a screen. He does his homework while he chats online, downloads music and checks his messages at the same time. \"I thought I was really good at multi-tasking,\" he says. Then his teacher, Mrs Hall, gave the class a strange task: to spend one week without a phone, a games console or a computer.\n\n2. The first day was the hardest. Tom kept reaching for the phone in his pocket, and at dinner he felt bored and nervous. \"I was sure I was missing something important,\" he admits.\n\n3. Without the Internet, Tom had to go to the library to do a history project. To his surprise, the books there had everything he needed. He even finished the project faster than usual, because nothing interrupted him.\n\n4. By Wednesday, things started to change. Tom played board games with his little sister, and on Thursday he met his friends in the park instead of texting them. \"We talked face-to-face for hours,\" he says.\n\n5. Tom also noticed that he slept much better. Before the experiment, he used to stay up late watching videos, and he often felt tired in class. Now he went to bed at ten and woke up full of energy.\n\n6. When the week was over, Tom switched his phone back on and found 143 new messages! But he also made a decision: no gadgets during homework and dinner. \"Gadgets are useful,\" he says, \"but now I know I can live without them.\"",
+          "text": "HAPPY IN MY OWN SKIN\n\n1. Like many teenagers, Jess, 15, spent hours looking at photos of film stars and models in magazines and adverts. She compared herself with them and always felt unhappy. Her hair was too frizzy, her nose was too big, and she was sure that she was overweight.\n\n2. So Jess decided to go on a diet. She stopped eating breakfast and often didn't have lunch at school. Soon she felt tired all the time, and she couldn't concentrate in class.\n\n3. Then, in an art lesson, her teacher showed the class how photos of stars are changed on a computer before they appear on posters and in adverts: skin is made smoother, legs are made longer and waists are made thinner. \"Even the models don't look like that in real life,\" the teacher explained.\n\n4. That evening Jess finally told her mum how she felt. Her mum didn't laugh at her. Instead, the next day they went to see the school counsellor together, and she helped Jess plan healthy, balanced meals.\n\n5. Jess also joined a dance class at the community centre. She wasn't the best dancer in the group, but she made new friends there and started to feel more confident.\n\n6. Today Jess still has frizzy hair and the same nose, but she doesn't mind. \"I've learnt to feel at home in my body,\" she says. \"Being healthy and happy is much more important than looking like a model.\"",
           "options": [
-            "A  A strange task",
-            "B  Real conversations",
-            "C  New rules",
-            "D  A difficult start",
-            "E  A problem with the teacher",
-            "F  Better sleep, more energy",
-            "G  Homework the old way"
+            "A  A trip to the beauty salon",
+            "B  Happy just as she is",
+            "C  Hungry and tired",
+            "D  The secret of the posters",
+            "E  Never good enough",
+            "F  Help from Mum and an expert",
+            "G  A new hobby"
           ],
           "items": [
             {
               "q": "Paragraph 1",
-              "answer": "A",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+              "answer": "E",
+              "source": "Module 4, 4a Reading & Vocabulary «Do You Feel at Home in Your Body?», с. 58–59 (compare, frizzy, overweight, advert)"
             },
             {
               "q": "Paragraph 2",
-              "answer": "D",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+              "answer": "C",
+              "source": "Module 4, 4a Reading & Vocabulary «Do You Feel at Home in Your Body?», с. 58–59 (go on a diet, concentrate)"
             },
             {
               "q": "Paragraph 3",
-              "answer": "G",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+              "answer": "D",
+              "source": "Module 4, 4d Vocabulary & Speaking «Altered Images», с. 64–65; Passive — 4c, с. 62–63"
             },
             {
               "q": "Paragraph 4",
-              "answer": "B",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+              "answer": "F",
+              "source": "Module 4, 4e Writing Skills «Aunt Claire Helpline» (counsellor), с. 66–67; balanced — 2a, с. 26–27"
             },
             {
               "q": "Paragraph 5",
-              "answer": "F",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107; used to — Module 5, 5c, с. 78–79"
+              "answer": "G",
+              "source": "Module 4, 4f (community centre), с. 68; confident — 1a, с. 10–11"
             },
             {
               "q": "Paragraph 6",
-              "answer": "C",
-              "source": "Module 7, 7a Reading & Vocabulary «Generation M», с. 106–107"
+              "answer": "B",
+              "source": "Module 4, 4a Reading & Vocabulary «Do You Feel at Home in Your Body?», с. 58–59 (feel at home)"
             }
           ]
         }
@@ -272,87 +272,87 @@
           "title": "Задание 1",
           "type": "gap_choice",
           "instruction": "Прочитай письмо. Выбери для каждого пропуска (1–8) правильную форму.",
-          "text": "Hi Paul,\n\nHow are things? You won't believe what happened here last Saturday! The weather forecast had warned about a huge storm, but nobody in my family paid much attention to it.\n\nBy the time Dad and I got home from the shops, it (1) ... to rain heavily. Then the lights went out. A power cut! We (2) ... having electricity all the time, so the evening felt really strange. Mum suggested (3) ... board games by candlelight, and it was actually fun.\n\nIn the middle of the game we heard a loud crash. The old tree in our garden (4) ... down by the wind! Luckily, it didn't fall on the house. Dad said he (5) ... call a tree specialist the next day.\n\nIn the morning the whole street was covered in branches, and there are still some on the road now. Our neighbour, Mrs Green, (6) ... be very upset: her car is still under one of them! Everybody came out to help clean up. If we (7) ... together, it would have taken us days.\n\nAnyway, I've learnt my lesson. If there is another storm warning, I (8) ... to it!\n\nWrite soon,\nNick",
+          "text": "Hi Paul,\n\nHow are things? I'm sorry I (1) ... you an email since August, but a lot has happened here!\n\nA new family (2) ... into the house next door last month. They have a son called Leo, who is the same age as me. When I first saw Leo, he (3) ... a huge box out of their van, and he almost dropped it on his foot. I offered to help, and we (4) ... good friends ever since.\n\nBefore they came here, Leo's family (5) ... in Canada for six years, so Leo has got lots of interesting stories. Their house is really old: it (6) ... in 1890. At the moment they (7) ... the whole house painted, and Leo says it smells of paint everywhere!\n\nLeo isn't (8) ... to living in a small town yet, so I'm showing him round. Why don't you come and meet him next weekend?\n\nWrite soon,\nNick",
           "items": [
             {
               "q": "(1)",
               "options": [
-                "already starts",
-                "had already started",
-                "has already started"
+                "haven't sent",
+                "didn't send",
+                "don't send"
               ],
-              "answer": 1,
-              "source": "Module 3, 3c Grammar in Use (Past Perfect), с. 46–47"
+              "answer": 0,
+              "source": "Module 2, 2c Grammar in Use (Present Perfect: since), с. 30–31"
             },
             {
               "q": "(2)",
               "options": [
-                "used to",
-                "are used to",
-                "use to"
+                "moved",
+                "has moved",
+                "moves"
               ],
-              "answer": 1,
-              "source": "Module 5, 5c Grammar in Use (used to / be used to), с. 78–79"
+              "answer": 0,
+              "source": "Module 1, 1c Grammar in Use (Past Simple), с. 14–15"
             },
             {
               "q": "(3)",
               "options": [
-                "play",
-                "to play",
-                "playing"
+                "carries",
+                "has carried",
+                "was carrying"
               ],
               "answer": 2,
-              "source": "Module 5, 5c Grammar in Use (infinitive / -ing form: suggest + -ing), с. 78–79"
+              "source": "Module 1, 1c Grammar in Use (Past Continuous), с. 14–15"
             },
             {
               "q": "(4)",
               "options": [
-                "had blown",
-                "was blown",
-                "blew"
+                "were",
+                "have been",
+                "are"
               ],
               "answer": 1,
-              "source": "Module 4, 4c Grammar in Use (Passive Voice), с. 62–63"
+              "source": "Module 2, 2c Grammar in Use (Present Perfect), с. 30–31"
             },
             {
               "q": "(5)",
               "options": [
-                "will",
-                "would",
-                "is going"
+                "had lived",
+                "have lived",
+                "are living"
               ],
-              "answer": 1,
-              "source": "Module 6, 6c Grammar in Use (Reported Speech), с. 94–95"
+              "answer": 0,
+              "source": "Module 3, 3c Grammar in Use (Past Perfect), с. 46–47"
             },
             {
               "q": "(6)",
               "options": [
-                "must",
-                "can't",
-                "needn't"
+                "built",
+                "has built",
+                "was built"
               ],
-              "answer": 0,
-              "source": "Module 7, 7c Grammar in Use (modals: making deductions), с. 110–111"
+              "answer": 2,
+              "source": "Module 4, 4c Grammar in Use (Passive Voice), с. 62–63"
             },
             {
               "q": "(7)",
               "options": [
-                "didn't work",
-                "hadn't worked",
-                "wouldn't work"
+                "are painting",
+                "are having",
+                "have painted"
               ],
               "answer": 1,
-              "source": "Module 8, 8c Grammar in Use (Conditionals Type 3), с. 126–127"
+              "source": "Module 4, 4d Vocabulary & Speaking (Causative Form), с. 64–65"
             },
             {
               "q": "(8)",
               "options": [
-                "will listen",
-                "would listen",
-                "listened"
+                "use",
+                "using",
+                "used"
               ],
-              "answer": 0,
-              "source": "Module 8, 8c Grammar in Use (Conditionals Type 1), с. 126–127"
+              "answer": 2,
+              "source": "Module 5, 5c Grammar in Use (be used to + -ing), с. 78–79"
             }
           ]
         },
@@ -601,64 +601,65 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Ты получил(а) письмо от подруги по переписке Эммы из Англии. Прочитай его и напиши ответ. Ответь на все три вопроса Эммы. Соблюдай правила письма другу: обращение, вступление (почему пишешь, ответ на новости), основная часть с ответами на вопросы, заключение, подпись. Объём — 80–100 слов.",
-          "letter": "Hi!\n\nThanks for your last letter. Guess what? Last Sunday my family went to a new Italian restaurant in our town to celebrate my mum's birthday. The portions were huge, and I was really full when we finished!\n\nNow I want to know more about your life. Do you often eat out with your family? What is your favourite traditional dish from your country? Where do you like to go shopping in your town?\n\nWrite back soon,\nEmma",
-          "words_min": 80,
-          "words_max": 100,
-          "source": "Module 2, 2e Writing Skills — informal letters/emails, с. 34–35 (образец — письмо Evelyn, план из 3 абзацев); темы вопросов — 2d Ex. 9 (a family meal out), с. 33; 2a Ex. 9b (a traditional dish), с. 27; 2b (places to shop), с. 28"
+          "instruction": "Ты получил(а) e-mail от подруги по переписке Эммы из Англии. Прочитай его и напиши ответ. Ответь на все три вопроса Эммы. Соблюдай правила письма другу: обращение, вступление (почему пишешь, ответ на новости), основная часть с ответами на вопросы, заключение, подпись. Объём — 60–80 слов.",
+          "letter": "Hi!\n\nThanks for your last email. Guess what? Next Saturday my cousin is having a big birthday party, and I've just bought a new dress for it. It's dark blue velvet with long sleeves, and I love it!\n\nNow tell me about you. What kind of clothes do you usually wear at the weekend? What do you wear when you go somewhere special, like a party? Do you try to keep up with the latest fashions?\n\nWrite back soon,\nEmma",
+          "words_min": 60,
+          "words_max": 80,
+          "source": "Тип и объём — Module 2, 2d Ex. 9 Portfolio (short email to your English-speaking pen friend, 60–80 words), с. 33; образец неформального письма — 2e, с. 34–35; тема и вопросы — Module 4, 4b Listening & Speaking (Clothes & Fashion, Ex. 2: «What kind of clothes do you wear when you go somewhere special?», «Do you try to keep up with the latest fashions?»), с. 60"
         }
       ]
     }
   ],
   "coverage": {
     "Module 1": [
+      "use 1 — тема письма (новый сосед, 1b); (2), (3) — Past Simple / Past Continuous 1c",
       "use 2 (1)–(7) — лексика 1a",
       "use 3 (2), (3) — словообразование 1f",
       "culture 1"
     ],
     "Module 2": [
+      "listening 1 (1)–(6) — 2a/2b/2d/2e (покупки на рынке, готовка)",
+      "use 1 (1), (4) — Present Perfect 2c",
       "use 3 (7) — словообразование 2f",
-      "listening 1 (5) — places to shop 2b",
       "culture 2",
-      "writing — 2e/2d/2a"
+      "writing — тип и объём по 2d Ex. 9 (e-mail другу, 60–80 слов)"
     ],
     "Module 3": [
+      "listening 2 (1)–(6) — профессии 3b",
       "reading 1 (1)–(6) — 3a",
-      "use 1 (1) — Past Perfect 3c",
+      "use 1 (5) — Past Perfect 3c",
       "use 3 (6) — словообразование 3f",
       "culture 3",
       "culture 9 — Spotlight on Russia, Great Minds"
     ],
     "Module 4": [
-      "use 1 (4) — Passive 4c",
+      "reading 2 (1)–(6) — 4a/4d/4e (внешность, самооценка)",
+      "use 1 (6), (7) — Passive 4c, Causative 4d",
       "use 3 (5) — словообразование 4f",
-      "culture 4"
+      "culture 4",
+      "writing — тема и вопросы 4b (одежда и мода)"
     ],
     "Module 5": [
-      "use 1 (2), (3) — used to / -ing 5c; лексика текста 5d",
+      "use 1 (8) — be used to 5c",
       "use 3 (4) — словообразование 5f",
       "culture 5"
     ],
     "Module 6": [
-      "listening 2 (1)–(6) — 6b/6d",
-      "use 1 (5) — Reported Speech 6c",
-      "use 3 (1) — словообразование 6f; текст — 6e",
+      "use 3 (1) — словообразование 6f (текст — благодарственное письмо 6e, лексика текста из модулей 1–4)",
       "culture 6"
     ],
     "Module 7": [
-      "reading 2 (1)–(6) — 7a",
-      "use 1 (6) — modals of deduction 7c",
       "culture 7"
     ],
     "Module 8": [
-      "listening 1 (1)–(6) — 8a/8b/8e",
-      "use 1 (7), (8) — Conditionals 8c",
       "culture 8",
       "culture 10 — Spotlight on Russia, Pastimes"
     ]
   },
   "notes": [
-    "Страноведение 4 и 5 — с картинками, их нужно нарисовать по image_desc (килт; хайлендская корова). Талисманов (вопрос 8) не рисуем, чтобы не копировать персонажей.",
-    "Письмо: второй вопрос Эммы был двойным («What is a traditional dish … and how do you cook it?») — заменён на один вопрос, чтобы вопросов было ровно три. Если нужен рецепт, учтите: на 80–100 слов четыре темы не помещаются."
+    "Баланс (решение Анны 01.12.2026; пройдены модули 1–4): из 57 пунктов 49 (86 %) опираются на модули 1–4, 8 — на модули 5–8: use 1 (8), use 3 (1) и (4), страноведение 5–8 и 10. Все крупные тексты — на темах модулей 1–4.",
+    "Письмо (решение методиста 01.12.2026): e-mail другу, тип и объём как в 2d Ex. 9 — 60–80 слов; тема не еда, а одежда и мода (4b, вопросы из Ex. 2 на с. 60). В спецификации (05_specifikaciya.md) для 8 класса пока записано 80–100 слов — поправить там, если решение окончательное.",
+    "Лексика и грамматика 3: текст — благодарственное письмо принимающей семье (жанр 6e), но лексика текста из модулей 1–4; из второй половины только (1) kindness (6f) и (4) performance (5f).",
+    "Страноведение 4 и 5 — с картинками, их нужно нарисовать по image_desc (килт; хайлендская корова). Талисманов (вопрос 8) не рисуем, чтобы не копировать персонажей."
   ]
 }

@@ -80,62 +80,62 @@
         {
           "title": "Задание 2",
           "type": "tf",
-          "instruction": "Послушай рассказ о Джеке и Меган, которые решили попробовать экстремальные виды спорта. Запись звучит дважды. Верны ли утверждения (True) или нет (False)?",
-          "script": "Last summer two cousins, Jack and Megan, decided to face a challenge: to try an extreme sport for the first time. Jack has always been a risk-taker. In June he took up kitesurfing. He fell off his board many times, and once he sprained his ankle, but he didn't give up, and by August he could stay on the board for ten minutes. Megan is not a risk-taker at all, and she is afraid of heights. Her friends told her to try skydiving, but she said she would never jump out of a plane. Instead, she chose whitewater rafting with a local club. The river was fast and cold, and on her first trip the boat turned over. Megan was terrified, but the instructor pulled her out of the water, and she only had a few bruises. Now she says it was the most exciting day of her life. In August the cousins went trekking in the mountains together. They carried heavy rucksacks with a first aid kit, a penknife and insect repellent. On the second day there was a thunderstorm, and they had to build a shelter from sticks and a rope. Jack's phone had no signal, but Megan had a map, and she found the way back to the village. Next summer Megan wants to try rock climbing, and Jack says he is going to learn to walk a tightrope!",
+          "instruction": "Послушай рассказ о Джеке и Меган, которые отправились искать Лох-Несское чудовище. Запись звучит дважды. Верны ли утверждения (True) или нет (False)?",
+          "script": "Last summer two cousins, Jack and Megan, spent a week with their aunt in Inverness, Scotland. Jack has always believed in mysterious creatures, so he wanted to go in search of the Loch Ness Monster. Megan thinks that such monsters are just fiction, but she agreed to come along. On the first morning they took a boat trip on the lake. The guide told them that the first modern sighting of Nessie was in 1933, when a couple who were driving home saw a strange creature in the water. Jack spent the whole trip staring at the water, but he only spotted a few birds. On the third day it was raining heavily, so instead of going to the lake, the cousins visited a museum about the monster. There they saw some old photos of Nessie, but Megan said that they couldn't be real. On their last evening, Jack and Megan were sitting on the shore when Jack suddenly caught a glimpse of something dark with a long neck in the waves. He shouted to Megan, but by the time she turned round, it had disappeared. Megan laughed and said that it must have been a piece of wood. Jack took a photo, but it was too dark, and you can't see anything in it. Now Jack wants to come back next year with a better camera, and Megan says she will come too, just to prove that he is wrong!",
           "items": [
             {
-              "q": "Jack took up kitesurfing in June.",
-              "options": [
-                "True",
-                "False"
-              ],
-              "answer": 0,
-              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
-            },
-            {
-              "q": "Jack gave up kitesurfing after he sprained his ankle.",
+              "q": "Before the trip, Megan believed in the Loch Ness Monster.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 8, 8a Reading & Vocabulary («Never Give Up!»: sprain, give up), с. 122–123"
+              "source": "Module 3, 3a Reading & Vocabulary («In Search of Nessie…»), с. 42–43 (creature, fiction, in search of)"
             },
             {
-              "q": "Megan went skydiving because her friends told her to.",
+              "q": "On the boat trip, Jack spotted the monster.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
+              "source": "Module 3, 3a, Vocabulary: Ways to Look (stare, spot), с. 43"
             },
             {
-              "q": "On Megan's first rafting trip, the boat turned over.",
+              "q": "The guide said that the first modern sighting of Nessie was in 1933.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125 (whitewater rafting)"
+              "source": "Module 3, 3a Reading & Vocabulary («In Search of Nessie…»), с. 42–43 (текст A: первое современное наблюдение — 1933, пара ехала домой; сверено по скану)"
             },
             {
-              "q": "Jack used his phone to find the way back to the village.",
+              "q": "On the third day, the cousins went to a museum because of the weather.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3a Reading & Vocabulary («In Search of Nessie…»), с. 42–43"
+            },
+            {
+              "q": "Megan also saw the dark creature in the waves.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 8, 8d Vocabulary & Speaking («Are You Lost in the Jungle?»: signal, shelter, rope), с. 128–129"
+              "source": "Module 3, 3a, Ways to Look (catch a glimpse of), с. 43; 3c Grammar in Use (Past Perfect: by the time … had disappeared), с. 46–47"
             },
             {
-              "q": "Megan wants to try rock climbing next summer.",
+              "q": "Megan is going to return to Loch Ness with Jack next year.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 8, 8b Listening & Speaking (Taking Risks), с. 124–125"
+              "source": "Module 3, 3a Reading & Vocabulary («In Search of Nessie…»), с. 42–43; 4c Grammar in Use (future forms), с. 62–63; в тексте также 3d (must have been — modal verbs of deduction), с. 48–49"
             }
           ]
         }
@@ -150,77 +150,77 @@
           "title": "Текст 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Верны ли утверждения (True), неверны (False) или в тексте об этом не сказано (Not stated)?",
-          "text": "Helping Hands\n\nFifteen-year-old Daniel and his friend Sophie live in a small town in the north of England. Every Saturday morning, while most of their friends are still asleep, they are already at work at the local animal shelter. Neither of them gets any money for it — they are volunteers.\n\nDaniel started volunteering two years ago, after a staff member from the shelter came to his school to give a talk about ways teens could help out in the community. \"I've always loved animals, so the shelter was the natural choice for me,\" he says. At first he only cleaned the cages, but now he also helps to feed and exercise the dogs and answers phone calls from members of the public.\n\nSophie joined him last year, after she found an abandoned puppy in a field near her house. The puppy was thin and frightened, and he had a bad cut on his leg. The staff at the shelter looked after him, and after a few weeks he made a full recovery. Later, a family from the next village gave him a new home. \"That's when I decided to get involved,\" Sophie explains.\n\nNot all the animals at the shelter are cats and dogs. At the moment there are two goats, a few hens and even a guinea pig called Biscuit. Most of them were brought by owners who could no longer take care of them, but some were removed from homes where they were neglected.\n\nLast month Daniel and Sophie organised a charity event at their school to raise money for the shelter. They sold cakes and old toys and collected £350. They also persuaded six classmates to become volunteers.\n\n\"Volunteering isn't always easy,\" Daniel says. \"Sometimes you see animals that have been badly treated, and it makes you want to burst into tears. But when an animal finds a loving home, you feel that your work has been really worthwhile.\"",
+          "text": "Switched Off\n\nLast month the Year 10 students at a school in Manchester faced an unusual challenge: to spend a whole week without their gadgets. No mobile phones, no games consoles and no surfing the Internet at home. They could only use the school computers, and only for their homework.\n\nFifteen-year-old Daniel admits that at first he wasn't sure he could do it. \"I'm hooked on online games,\" he says. \"I used to play for three or four hours every evening, and I often stayed up until midnight.\" On the first day he kept looking for his phone in his pocket, and in the evening he felt so bored that he went to bed at nine o'clock. By Wednesday, though, things had changed. He started playing football with his neighbours again and even helped his dad to repair an old bike. \"I realised that I had been wasting a lot of time,\" he says.\n\nSophie, his classmate, found the week much harder. She usually sends lots of instant messages to her friends every day, and without her phone she felt lonely. \"I was afraid I would lose touch with everyone,\" she explains. But she soon discovered that face-to-face communication can be more enjoyable. One afternoon she and her best friend met at a café after school and talked for two hours. \"We laughed much more than we do online,\" she says.\n\nNot everything went well. On Thursday Sophie's bus broke down on the way home, and she had no phone to call her mum, who got very worried. Daniel had to ask his teacher to help him look up some information for a history project.\n\nAt the end of the week the students wrote essays about the experience. Most of them agreed that modern technology makes our lives convenient, but that people rely on their devices too much. Daniel has decided to spend no more than one hour a day on games. Sophie, on the other hand, says she is very happy to have her phone back!",
           "items": [
             {
-              "q": "Daniel and Sophie are paid for their work at the shelter.",
-              "options": [
-                "True",
-                "False",
-                "Not stated"
-              ],
-              "answer": 1,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
-            },
-            {
-              "q": "Daniel started volunteering after a talk at his school.",
+              "q": "During the challenge, the students could use the school computers for their homework.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 0,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+              "source": "Module 4, 4d Reading & Vocabulary («Living in a Wired World»: surf the Internet), с. 64–65"
             },
             {
-              "q": "Daniel's first job at the shelter was walking the dogs.",
+              "q": "Before the challenge, Daniel played online games for less than an hour a day.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+              "source": "Module 4, 4e Writing Skills (opinion essay: hooked on, games console, instant messaging, face-to-face, rely on), с. 66–67; 3c (used to), с. 46–47"
             },
             {
-              "q": "The puppy that Sophie found was hurt.",
+              "q": "On the first evening, Daniel went to bed early because he was bored.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 0,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+              "source": "Module 4, 4e Writing Skills (opinion essay: hooked on, games console, instant messaging, face-to-face, rely on), с. 66–67"
             },
             {
-              "q": "Sophie kept the puppy and took it home.",
+              "q": "Daniel's dad also gave up his gadgets for the week.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "source": "Module 4, 4e Writing Skills (opinion essay: hooked on, games console, instant messaging, face-to-face, rely on), с. 66–67"
+            },
+            {
+              "q": "Sophie found the week easier than Daniel did.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
+              "source": "Module 4, 4e Writing Skills (opinion essay: hooked on, games console, instant messaging, face-to-face, rely on), с. 66–67"
             },
             {
-              "q": "Sophie's parents also work at the animal shelter.",
+              "q": "Sophie and her best friend chatted online for two hours.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "source": "Module 4, 4e Writing Skills (opinion essay: hooked on, games console, instant messaging, face-to-face, rely on), с. 66–67 (face-to-face communication)"
+            },
+            {
+              "q": "The students' essays were published in the school magazine.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 2,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91"
-            },
-            {
-              "q": "The money from the charity event was spent on food for the animals.",
-              "options": [
-                "True",
-                "False",
-                "Not stated"
-              ],
-              "answer": 2,
-              "source": "Module 6, 6a Reading & Vocabulary («Lending a Helping Hand»), с. 90–91 (charity event)"
+              "source": "Module 4, 4e Writing Skills (opinion essay «The modern world relies on technological devices too much»), с. 66–67"
             }
           ]
         },
@@ -228,77 +228,77 @@
           "title": "Текст 2",
           "type": "mc",
           "instruction": "Прочитай текст и выбери правильный ответ.",
-          "text": "Facing Your Fears\n\nMost of us are afraid of something — spiders, the dark or speaking in front of the class. Fear is a basic human emotion, and we actually need it to survive: when we meet danger, the brain instantly sends signals to the body, our heart beats faster and we get ready to fight or run away. But when a fear becomes so strong that it stops us from living a normal life, it is called a phobia.\n\nFourteen-year-old Oliver knows this well. When he was five, a stray dog bit him in the park. After that, even a tiny puppy made him freeze. \"I used to cross the road every time I saw a dog,\" he says. \"I missed out on lots of fun because I didn't want to visit friends who had pets.\" Last year Oliver decided to fight his fear. With the help of a doctor, he took small steps. First he looked at pictures of dogs, then he watched his cousin's dog from the window, and finally he stroked it. \"My legs turned to jelly the first time, but I did it!\" Now he is even thinking of helping out at an animal shelter.\n\nKate, sixteen, had a different problem — heights. On a school trip to a castle, all her classmates climbed to the top of the tower, but Kate stayed at the bottom with a long face. \"I was green with envy,\" she remembers. Her PE teacher suggested a climbing wall at the local sports centre. Kate started with just one metre and went a little higher every week. After three months she reached the top. \"I was over the moon!\" she says.\n\nExperts say that the most important thing is to stop avoiding the scary situation. It also helps to talk about your fear with someone you trust, to breathe slowly and to remember that the feeling will soon melt away. Fears don't disappear overnight, but, as Oliver and Kate show, they can be overcome.",
+          "text": "What Do Your Dreams Mean?\n\nEverybody dreams, even people who say that they never do. The truth is that we forget most of our dreams soon after we wake up. Some experts believe that dreams are messages from our subconscious: they show us feelings and worries that we don't notice during the day.\n\nSixteen-year-old Emily often has the same nightmare. She is running through a dark forest, and someone is chasing her. She can never see who it is. \"I always wake up shaking like a leaf, with my heart pounding,\" she says. She looked it up in a dream dictionary and found out that being chased means you feel confused and have a lot on your mind. \"That's true,\" she admits. \"I have to choose a new school for next year, and I can't decide.\"\n\nHer friend Ben, fifteen, has a different kind of dream. Before every important test, he dreams that he arrives at the exam and realises that he can't answer a single question. \"The funny thing is that I'm usually well prepared,\" he laughs. According to the dream dictionary, an exam dream means you are stressed out because you are unprepared for something. Ben doesn't agree. He thinks that the dream simply shows that he cares about his marks.\n\nNot all dreams are unpleasant, of course. Last week Emily dreamt that she was flying over her town. \"It was amazing! I could see my house and my school from the sky,\" she says. The dream dictionary says that flying means you are feeling confident.\n\nSo should we take our dreams seriously? Many scientists doubt that a dream dictionary can tell us much. However, they agree that a nightmare which comes back over and over again can be a sign of stress. Talking to someone you trust, getting enough sleep and relaxing before bed can help. And when you wake up after a nightmare, remember: it was only a dream!",
           "items": [
             {
-              "q": "According to the text, why do people need fear?",
+              "q": "Why do some people think that they never dream?",
               "options": [
-                "It helps us to sleep better.",
-                "It helps us to survive in danger.",
-                "It makes us stronger than other people."
+                "They sleep too little.",
+                "They forget their dreams soon after they wake up.",
+                "They are never under stress."
               ],
               "answer": 1,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45"
             },
             {
-              "q": "Why is Oliver afraid of dogs?",
+              "q": "What happens in Emily's nightmare?",
               "options": [
-                "His cousin's dog is aggressive.",
-                "He saw a scary film about dogs.",
-                "A dog bit him when he was little."
-              ],
-              "answer": 2,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
-            },
-            {
-              "q": "Before Oliver decided to fight his fear, he…",
-              "options": [
-                "crossed the road when he saw a dog.",
-                "helped out at an animal shelter.",
-                "often visited friends who had pets."
-              ],
-              "answer": 0,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107 (miss out on)"
-            },
-            {
-              "q": "What was the LAST step Oliver took?",
-              "options": [
-                "He looked at pictures of dogs.",
-                "He watched his cousin's dog from the window.",
-                "He stroked his cousin's dog."
-              ],
-              "answer": 2,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107 (turn one's legs to jelly)"
-            },
-            {
-              "q": "How did Kate feel when she stayed at the bottom of the tower?",
-              "options": [
-                "jealous",
-                "relieved",
-                "over the moon"
-              ],
-              "answer": 0,
-              "source": "Module 7, 7a, Vocabulary: Emotions (be green with envy, have a long face), с. 107"
-            },
-            {
-              "q": "Who suggested the climbing wall to Kate?",
-              "options": [
-                "her doctor",
-                "her PE teacher",
-                "her classmates"
+                "She gets lost in her town.",
+                "Someone chases her through a forest.",
+                "She is late for an exam."
               ],
               "answer": 1,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (being chased)"
             },
             {
-              "q": "Which piece of advice is NOT given in the text?",
+              "q": "When Emily wakes up 'shaking like a leaf', she is…",
               "options": [
-                "Avoid the scary situation.",
-                "Talk to someone you trust.",
-                "Breathe slowly."
+                "very frightened.",
+                "very cold.",
+                "very angry."
               ],
               "answer": 0,
-              "source": "Module 7, 7a Reading & Vocabulary («Fears and Phobias»), с. 106–107"
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (shaking like a leaf, heart pounding)"
+            },
+            {
+              "q": "What is worrying Emily at the moment?",
+              "options": [
+                "choosing a new school",
+                "her marks in exams",
+                "a problem with her best friend"
+              ],
+              "answer": 0,
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (have a lot on one's mind, confused)"
+            },
+            {
+              "q": "What happens in Ben's dream?",
+              "options": [
+                "He flies over his school.",
+                "He can't answer any of the exam questions.",
+                "He arrives late for the exam."
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (exams = stressed out, unprepared)"
+            },
+            {
+              "q": "What does Ben think his dream shows?",
+              "options": [
+                "that he is unprepared for the test",
+                "that he cares about his marks",
+                "that he is feeling confident"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45"
+            },
+            {
+              "q": "According to the text, what can help people who have the same nightmare over and over again?",
+              "options": [
+                "looking it up in a dream dictionary",
+                "talking to someone they trust",
+                "staying up late"
+              ],
+              "answer": 1,
+              "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (over and over, under stress)"
             }
           ]
         }
@@ -313,7 +313,7 @@
           "title": "Задание 1",
           "type": "gap_choice",
           "instruction": "Прочитай текст. Выбери правильную форму для каждого пропуска (1)–(8).",
-          "text": "Our school's Technology Club (1) ..... robots since September, and this month we finally finished our first one — Robbie. Before that, none of us (2) ..... a robot, so at first everything went wrong. Once Robbie crashed into the classroom door because we had forgotten (3) ..... the new program on the laptop. We were ready to give up, but our teacher, Mr Harris, encouraged us (4) ..... again. Now Robbie is much (5) ..... than he was in the autumn: he can move around obstacles and pick up small objects. Last week Robbie (6) ..... by a reporter from the local newspaper, and the article will appear on Friday. We still have a lot of work to do: by the end of May we (7) ..... three new programs for him. If our club (8) ..... more money, we would build a second robot to help in the school library!",
+          "text": "Our school's Technology Club (1) ..... robots since September, and this month we finally finished our first one — Robbie. Before that, none of us (2) ..... a robot, so at first everything went wrong. Once Robbie crashed into the classroom door because we had forgotten (3) ..... the new program on the laptop. We were ready to give up, but our teacher, Mr Harris, encouraged us (4) ..... again. In our first tests Robbie (5) ..... bump into everything, but now he can move around obstacles and pick up small objects. Last week Robbie (6) ..... by a reporter from the local newspaper, and the article will appear on Friday. We still have a lot of work to do: by the end of May we (7) ..... three new programs for him. If our club (8) ..... more money, we would build a second robot to help in the school library!",
           "items": [
             {
               "q": "(1)",
@@ -353,17 +353,17 @@
                 "try"
               ],
               "answer": 0,
-              "source": "Module 8, 8c Grammar in Use (reporting verbs: encourage sb to do), с. 126–127"
+              "source": "Module 2, 2c Grammar in Use (Infinitive / -ing form: encourage + obj + to-inf), с. 30–31"
             },
             {
               "q": "(5)",
               "options": [
-                "the best",
-                "better",
-                "well"
+                "used to",
+                "was using to",
+                "is used to"
               ],
-              "answer": 1,
-              "source": "Module 5, 5c Grammar in Use (Comparatives & Superlatives), с. 78–79"
+              "answer": 0,
+              "source": "Module 3, 3c Grammar in Use (used to), с. 46–47"
             },
             {
               "q": "(6)",
@@ -401,7 +401,7 @@
           "title": "Задание 2",
           "type": "gap_bank",
           "instruction": "Прочитай текст. Вставь в пропуски (1)–(8) слова из списка. Каждое слово можно использовать один раз; два слова лишние.",
-          "text": "Last summer my family moved from a crowded block of flats in the city centre to a detached house in the (1) ...... The house is much more (2) ..... than our old flat — I even have my own room in the (3) .....! Our street is quiet and (4) ....., and there is a small corner shop at the end of it. Most of our neighbours are friendly and (5) ...... Mrs Green next door often runs (6) ..... for my grandma, and in return my sister (7) ..... her little son on Saturdays. The only problem is Mr Brown across the road. He is a bit (8) ..... and always peeps through his curtains to see who is visiting us!",
+          "text": "Last summer my family moved from a crowded block of flats in the city centre to a detached house in the (1) ...... The house is much more (2) ..... than our old flat — I even have my own room in the (3) .....! Our street is quiet and (4) ....., so in autumn there are yellow leaves everywhere on the pavements. There is a small corner shop at the end of the road. Most of our neighbours are friendly and (5) ....., and they often invite us to their barbecues. Mrs Green next door often runs (6) ..... for my grandma, and in return my sister (7) ..... her little son on Saturdays. The only problem is Mr Brown across the road. He is a bit nosy and always (8) ..... through his curtains to see who is visiting us!",
           "bank": [
             "suburbs",
             "spacious",
@@ -410,7 +410,7 @@
             "sociable",
             "errands",
             "babysits",
-            "nosy",
+            "peeps",
             "litter",
             "industrial"
           ],
@@ -438,7 +438,7 @@
             {
               "q": "(5)",
               "answer": "sociable",
-              "source": "Module 2, 2d (Neighbours), с. 32–33"
+              "source": "Module 2, 2d Vocabulary & Speaking (Neighbours: sociable), с. 32–33"
             },
             {
               "q": "(6)",
@@ -452,8 +452,8 @@
             },
             {
               "q": "(8)",
-              "answer": "nosy",
-              "source": "Module 2, 2d (nosy, peep, curtain), с. 32–33"
+              "answer": "peeps",
+              "source": "Module 2, 2d Vocabulary & Speaking (Neighbours: nosy, peep, curtain), с. 32–33"
             }
           ]
         },
@@ -461,7 +461,7 @@
           "title": "Задание 3",
           "type": "word_formation",
           "instruction": "Прочитай текст. Образуй от слов справа однокоренные слова, которые подходят по смыслу и грамматически, и впиши их в пропуски (1)–(8).",
-          "text": "Every summer our town holds a festival to raise money for the local animal shelter. Last year's (1) ..... was the biggest ever. The (2) ..... took months, and the volunteers worked with great (3) ...... On the day, the streets were full of (4) ..... children, and the colourful street parade was absolutely (5) ...... Unfortunately, the organisers had (6) ..... how many people would come, and the food stalls ran out of pancakes by midday! Next year they plan to have more stalls, and the town council has promised to (7) ..... that there is enough food for everyone. For many locals, the festival is more than just fun: it builds (8) ..... between neighbours and brings the whole community together.",
+          "text": "Every summer our town holds a festival to raise money for the local animal shelter. Last year's (1) ..... was the biggest ever. The (2) ..... took months, and the volunteers worked with great (3) ...... On the day, the streets were full of (4) ..... children, and the colourful street parade was absolutely (5) ...... Unfortunately, nobody had expected the festival's huge (6) ....., and the food stalls ran out of pancakes by midday! Next year they plan to have more stalls, and the town council has promised to (7) ..... that there is enough food for everyone. For many locals, the festival is more than just fun: it builds (8) ..... between neighbours and brings the whole community together.",
           "items": [
             {
               "q": "(1)",
@@ -506,11 +506,11 @@
             },
             {
               "q": "(6)",
-              "base": "ESTIMATE",
+              "base": "POPULAR",
               "accept": [
-                "underestimated"
+                "popularity"
               ],
-              "source": "Module 5, 5f English in Use (Forming Verbs with Prefixes: under-), с. 84"
+              "source": "Module 2, 2f English in Use (Forming Nouns from Adjectives: -ity, sane — sanity), с. 36"
             },
             {
               "q": "(7)",
@@ -677,41 +677,38 @@
       "culture 1"
     ],
     "Module 2": [
-      "use 1 (3)",
+      "use 1 (3), (4)",
       "use 2 (1–8)",
-      "use 3 (3)",
+      "use 3 (3), (6)",
       "culture 2",
       "writing"
     ],
     "Module 3": [
-      "use 1 (2)",
+      "listening 2 (1–6)",
+      "reading 2 (1–7)",
+      "use 1 (2), (5)",
       "culture 3"
     ],
     "Module 4": [
+      "reading 1 (1–7)",
       "use 1 (7)",
       "use 3 (1), (2)",
       "culture 4"
     ],
     "Module 5": [
-      "use 1 (5)",
-      "use 3 (6)",
       "culture 5"
     ],
     "Module 6": [
-      "reading 1 (1–7)",
       "use 1 (6)",
       "use 3 (8)",
       "culture 6"
     ],
     "Module 7": [
-      "reading 2 (1–7)",
       "use 1 (8)",
       "use 3 (7)",
       "culture 7"
     ],
     "Module 8": [
-      "listening 2 (1–6)",
-      "use 1 (4)",
       "culture 8"
     ],
     "Spotlight on Russia": [
@@ -720,9 +717,11 @@
     ]
   },
   "notes": [
-    "Модуль 3 слабее остальных: только Past Perfect (use 1 (2)) и Culture Corner 3. При желании добавить пункт из 3a/3d (например, вопрос в аудировании или чтении).",
-    "Use 2: лишние слова — litter и industrial. Пропуски (5) sociable и (8) nosy различает вторая половина предложения (peeps through his curtains); nosy в (5) грамматически возможен, но тогда (8) не заполнить — ключ однозначен по исключению.",
-    "Use 3 (6) ESTIMATE → underestimated: без приставки (had estimated) предложение тоже грамматично, верный ответ задаёт только смысл («Unfortunately… ran out of pancakes»). Пример в книге — тот же (5f, с. 84).",
+    "Баланс (решение методиста 01.12.2026, пройдены модули 1–4): 51 пункт из 61 — модули 1–4 (84 %), 2 — Spotlight on Russia, 8 (13 %) — модули 5–8: use 1 (6) Passive, (8) Conditional 2; use 3 (7) ensure, (8) friendship; страноведение 5–8. Все крупные задания (аудирование 1–2, чтение 1–2, тексты use 1–3, письмо) стоят на модулях 1–4; в use 1 и use 3 — по 2 пункта из второй половины.",
+    "Переписаны 01.12.2026: аудирование 2 (было — экстремальный спорт, модуль 8; стало — поиски Несси, 3a), чтение 1 (было — волонтёры, модуль 6; стало — неделя без гаджетов, 4d–4e), чтение 2 (было — страхи, модуль 7; стало — сны и кошмары, 3b). Факт про 1933 год в аудировании 2 сверен по скану с. 43.",
+    "Use 2: nosy убран из банка (остался в тексте как подсказка), пропуск (8) теперь глагол peeps; (4) и (5) получили уточнение по смыслу. Лишние слова — litter (сущ.) и industrial (прил., не подходит ни по смыслу: улица тихая, дом в пригороде).",
+    "Use 3 (6): ESTIMATE → underestimated заменён на POPULAR → popularity (2f, -ity): существительное после huge, других форм нет.",
+    "Письмо оставлено: тема (переезд, соседи, домашние дела) — модуль 2 (2a, 2d), тип и объём — 2e, письмо другу 100–120 слов.",
     "Страноведение: год рождения Ады Лавлейс, «tenth year» Gadget Show и фразу про святую Татьяну и мать Шувалова не использовал (раздел противоречий карты). Все 10 фактов сверены по сканам страниц 21, 37, 53, 69, 85, 101, 117, 133 и SoR 3, 8 (вычитка 30.11.2026)."
   ]
 }

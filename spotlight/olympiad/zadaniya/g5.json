@@ -12,111 +12,111 @@
         {
           "title": "Задание 1",
           "type": "mc",
-          "instruction": "Послушай рассказ о субботе Кейт. Запись прозвучит дважды. Выбери правильный ответ.",
-          "script": "Kate is twelve years old. She lives in York with her mum, her dad and her brother Ben. From Monday to Friday Kate gets up at seven o'clock. Ben gets up at half past seven, because his school is near their house. But on Saturdays Kate gets up late, at half past eight. Last Saturday Kate went to the zoo with her friend Lily. Ben wanted to go too, but he was ill, so he stayed at home. Next Saturday the children are going to visit their grandma, but last Saturday Grandma was busy. The girls wanted to go to the zoo by bus, but the bus was very late, so Kate's dad took them there by car. In the evening they went home on foot, because the zoo isn't far from Kate's house. Lily loves penguins and Kate loves monkeys, but last Saturday the girls' favourite animal was a baby giraffe. It was only two months old! It was a cold day, so the girls didn't have ice cream. Lily wanted a hot dog, but the café didn't have any. So the girls had some hot soup, and it was very nice.",
+          "instruction": "Послушай рассказ о Максе и его друге Поле. Запись прозвучит дважды. Выбери правильный ответ.",
+          "script": "Max is twelve years old. He is from the UK and he lives in York with his family. Max's best friend at school is Paul. Paul isn't from the UK. He is from Canada, and his mum is from France, so Paul can speak English and French. Max's favourite subject is history. Paul likes maths, but his favourite subject is IT. On Mondays and Wednesdays the boys have PE, and on Tuesdays and Thursdays they have music. Paul can play the guitar, but he can't play the piano. Max can't play the guitar, but his little sister Lily can play the violin very well. On Fridays after school the boys eat at Max's house. Max loves pizza and Lily likes burgers, but Paul's favourite food is fish and chips.",
           "items": [
             {
-              "q": "What time does Kate get up on Saturdays?",
+              "q": "Where is Paul from?",
               "options": [
-                "at seven o'clock",
-                "at half past seven",
-                "at half past eight"
-              ],
-              "answer": 2,
-              "source": "Module 6, 6a Wake up!, с. 76–77 (время, распорядок дня)"
-            },
-            {
-              "q": "Who went to the zoo with Kate last Saturday?",
-              "options": [
-                "her friend Lily",
-                "her brother Ben",
-                "her grandma"
+                "Canada",
+                "France",
+                "the UK"
               ],
               "answer": 0,
-              "source": "Module 9, 9b It was great!, с. 108–109 (Past Simple, места отдыха)"
+              "source": "Module 2, 2a I'm from …, с. 36–37 (страны и национальности); 2d, с. 41 (the UK)"
             },
             {
-              "q": "How did the girls get to the zoo?",
+              "q": "What is Paul's favourite subject?",
               "options": [
-                "by bus",
-                "by car",
-                "on foot"
-              ],
-              "answer": 1,
-              "source": "Module 9, 9b–9c, с. 108–110 (Past Simple: went, took)"
-            },
-            {
-              "q": "What was the girls' favourite animal last Saturday?",
-              "options": [
-                "the penguins",
-                "the monkeys",
-                "a baby giraffe"
+                "history",
+                "maths",
+                "IT"
               ],
               "answer": 2,
-              "source": "Module 5, 5b At the zoo, с. 68–69"
+              "source": "Module 1, 1a School!, с. 26–27 (школьные предметы); 1c Favourite subjects, с. 30"
             },
             {
-              "q": "What did the girls have at the zoo?",
+              "q": "When do the boys have PE?",
               "options": [
-                "ice cream",
-                "hot dogs",
-                "hot soup"
+                "on Mondays and Wednesdays",
+                "on Tuesdays and Thursdays",
+                "on Fridays"
+              ],
+              "answer": 0,
+              "source": "Module 1, 1a School!, с. 26–27 (days of the week, timetable)"
+            },
+            {
+              "q": "What can Paul play?",
+              "options": [
+                "the guitar",
+                "the piano",
+                "the violin"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4a My family!, с. 56–57 (can — умение; piano, violin); Module 2, 2b, с. 38–39 (guitar)"
+            },
+            {
+              "q": "What is Paul's favourite food?",
+              "options": [
+                "pizza",
+                "burgers",
+                "fish and chips"
               ],
               "answer": 2,
-              "source": "Module 8, 8b Master chef, с. 98–99; 8c, с. 100 (soup); Starter, с. 10 (hot dog)"
+              "source": "Module 8, 8b Master chef, с. 98–99 (pizza, burger); Starter, We learn English, с. 10 (fish & chips)"
             }
           ]
         },
         {
           "title": "Задание 2",
           "type": "tf",
-          "instruction": "Послушай рассказ о семье на отдыхе. Запись прозвучит дважды. Верно (True) или неверно (False)?",
-          "script": "Tom and his sister Amy are on holiday in Spain with their mum and dad. They are staying at a big hotel near the sea. In summer it is usually hot and sunny in Spain, but today it is raining, so the family can't go to the beach. Amy wanted to go sailing today, but she can't. Now she is in her room and she is reading a magazine. Tom is playing ping-pong with Dad. Mum is writing postcards to Grandma and Grandpa in London. Tomorrow the weather will be sunny, so the family are going to go canoeing on the river. Tom and Amy are very excited!",
+          "instruction": "Послушай рассказ о Дженни и её животных. Запись прозвучит дважды. Верно (True) или неверно (False)?",
+          "script": "Jenny is eleven. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm: cows, sheep, hens and geese. Jenny's favourite animal is her dog, Rex. Rex is three years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has got a tortoise. His name is Monty and he is forty years old! Monty eats fruit and plants, and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London, so she can't have a dog. She has got a budgie. It is green and yellow, and it can talk! It says 'Hello!' and 'Good morning!'. Today it's raining heavily and it's very cold, so Jenny and Rex don't go for a walk. They stay at home.",
           "items": [
             {
-              "q": "The family are staying at their grandparents' house.",
+              "q": "Jenny and Tom live in a flat in London.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 10, 10a Travel & leisure, с. 116–117 (hotel, holiday)"
+              "source": "Module 3, 3a At home, с. 46–47 (flat); Module 5, 5c My pet, с. 70 (farm animals)"
             },
             {
-              "q": "It is sunny today.",
-              "options": [
-                "True",
-                "False"
-              ],
-              "answer": 1,
-              "source": "Module 7, 7a Year after year, с. 86–87 (погода: It's raining)"
-            },
-            {
-              "q": "Amy is reading a magazine in her room.",
+              "q": "Rex has got long brown fur.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 6, 6b At work, с. 78–79 (Present Continuous); Module 7, 7b, с. 88–89"
+              "source": "Module 5, 5b At the zoo, с. 68–69 (fur); Module 4, 4b Who's who, с. 58–59 (long)"
             },
             {
-              "q": "Tom is playing ping-pong with his mum.",
+              "q": "Monty is three years old.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Starter, International Words, с. 11 (ping-pong); Module 7, 7c It's fun, с. 90 (postcard)"
+              "source": "Module 5, 5c My pet, с. 70 (tortoise); Module 2, 2c, с. 40 (forty)"
             },
             {
-              "q": "Tomorrow the family are going to go canoeing.",
+              "q": "Amy's budgie can talk.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 10, 10b Summer fun, с. 118–119 (canoeing; be going to — планы, will — прогноз)"
+              "source": "Module 5, 5c My pet, с. 70 (budgie); Module 4, 4a, с. 56–57 (can)"
+            },
+            {
+              "q": "Today Jenny takes Rex for a walk.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "source": "Module 7, 7a Year after year, с. 86–87 (It's raining heavily, It's cold); Module 5, 5c, с. 70 (take sb for walks)"
             }
           ]
         }
@@ -131,7 +131,7 @@
           "title": "Задание 1",
           "type": "tfns",
           "instruction": "Прочитай, что Джек пишет о своей семье. Верно (True), неверно (False) или в тексте не сказано (Not stated)?",
-          "text": "Hi! My name is Jack and I'm eleven. I live in Glasgow with my mum, my dad and my little sister, Lucy. Lucy is six. She has got fair hair and big blue eyes, and she is very naughty! My dad is a pilot, so he isn't at home very often. He can speak three languages. My mum is a teacher. She is kind and funny, and she can play the piano very well. My grandparents live next door. Grandpa is tall and thin, and he has got a grey moustache. He can't play the piano, but he can cook very well. His cookies are the best! Every Sunday we all have dinner at my grandparents' house. I'm very happy about this Sunday, because it's Grandma's birthday!",
+          "text": "Hi! My name is Jack and I'm eleven. I live in Glasgow with my mum, my dad and my little sister, Lucy. Lucy is six. She has got fair hair and big blue eyes, and she is very naughty! My dad is a pilot. He can speak three languages. My mum is a teacher. She is kind and funny, and she can play the piano very well. My grandparents live next door. Grandpa is tall and thin, and he has got a grey moustache. He can't play the piano, but he can cook very well. His cookies are the best! Every Sunday we all have dinner at my grandparents' house. I'm very happy about this Sunday, because it's Grandma's birthday!",
           "items": [
             {
               "q": "Jack has got a younger sister.",
@@ -151,7 +151,7 @@
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 4, 4a, с. 56–57 (pilot); Module 6, 6b At work, с. 78–79 (профессии)"
+              "source": "Module 4, 4a My family!, с. 56–57 (pilot); Module 1, 1a, с. 26–27 (teacher)"
             },
             {
               "q": "Jack's mum works at Jack's school.",
@@ -188,58 +188,58 @@
         {
           "title": "Задание 2",
           "type": "mc",
-          "instruction": "Прочитай рекламу летнего лагеря и выбери правильный ответ.",
-          "text": "SUNNY LAKE SUMMER CAMP\nAre you between 10 and 14? Do you love the countryside? Then come to Sunny Lake! Our camp is in a beautiful forest next to a big lake. It is only one hour from London by coach.\nAt Sunny Lake you can try a lot of exciting activities: canoeing and sailing on the lake, hiking in the forest and rock climbing. In the evenings there are films, games and songs.\nChildren sleep in tents, four children in each tent. There are three meals a day and fresh fruit all day long.\nRemember: you must bring warm clothes, a whistle and a bottle of water. You mustn't bring food in your tent.\nPrices: one week – £250, two weeks – £450. Call us today for a free brochure!",
+          "instruction": "Прочитай рекламу зоопарка и выбери правильный ответ.",
+          "text": "VISIT YORK ZOO\nfor a great family day out!\nAddress: Park Road, York\nOpening times: Tuesday – Sunday, 9:30 am – 5:00 pm\nTickets: Adult £12, Child (3–15) £8\nAnimals: lions, tigers, elephants, giraffes, monkeys, penguins, crocodiles and lots more!\nNEW! Meet Lola, our baby giraffe! She is very cute and she has got a very long neck.\nPet Corner: Come and see our rabbits, goats and guinea pigs. Children can play with them.\nZoo rules: Don't give food to the animals. Don't be noisy – the animals don't like it!",
           "items": [
             {
-              "q": "Sunny Lake Summer Camp is for children aged …",
+              "q": "On which day is the zoo closed?",
               "options": [
-                "8–12",
-                "10–14",
-                "14–16"
-              ],
-              "answer": 1,
-              "source": "Module 10, 10a Travel & leisure, с. 116–117 (рекламы отдыха)"
-            },
-            {
-              "q": "How can you get to the camp from London?",
-              "options": [
-                "by coach",
-                "by train",
-                "by ship"
+                "on Monday",
+                "on Tuesday",
+                "on Sunday"
               ],
               "answer": 0,
-              "source": "Module 10, 10a, с. 116–117 (coach)"
+              "source": "Module 5, 5b At the zoo, с. 69 (Ex. 8, реклама London Zoo: opening times); Module 1, 1a, с. 26 (days of the week)"
             },
             {
-              "q": "Which activity is NOT in the advert?",
+              "q": "Mr and Mrs Smith and their son Tim (10) want to visit the zoo. How much are their tickets?",
               "options": [
-                "sailing",
-                "rock climbing",
-                "scuba diving"
+                "£24",
+                "£32",
+                "£20"
+              ],
+              "answer": 1,
+              "source": "Module 5, 5b, с. 69 (Tickets: Adult / Child (3–15)); Module 2, 2c, с. 40 (числа до 100)"
+            },
+            {
+              "q": "Which animal is NOT in the advert?",
+              "options": [
+                "penguins",
+                "crocodiles",
+                "koalas"
               ],
               "answer": 2,
-              "source": "Module 10, 10a–10b, с. 116–119 (canoeing, sailing, hiking, rock climbing, scuba diving)"
+              "source": "Module 5, 5a–5b, с. 66–69 (penguin, crocodile); 5d, с. 71 (koala)"
             },
             {
-              "q": "What must children bring to the camp?",
+              "q": "Who is Lola?",
               "options": [
-                "warm clothes",
-                "a mobile phone",
-                "food for the tent"
+                "a baby giraffe",
+                "a baby elephant",
+                "a guinea pig"
               ],
               "answer": 0,
-              "source": "Module 10, ER10 Safe Camping!, с. 123; Module 9, must/mustn't, с. 111"
+              "source": "Module 5, 5b At the zoo, с. 68–69 (giraffe, neck, cute); 5c, с. 70 (guinea pig)"
             },
             {
-              "q": "How much is a two-week holiday at the camp?",
+              "q": "What can children do at the zoo?",
               "options": [
-                "£250",
-                "£450",
-                "£500"
+                "play with the rabbits",
+                "give food to the giraffes",
+                "swim with the penguins"
               ],
-              "answer": 1,
-              "source": "Module 10, 10a, с. 116–117 (price)"
+              "answer": 0,
+              "source": "Module 5, 5c My pet, с. 70 (rabbit, goat, guinea pig); Module 4, 4b, с. 58–59 (Imperative: Don't …)"
             }
           ]
         }
@@ -307,78 +307,78 @@
         {
           "title": "Задание 2",
           "type": "gap_choice",
-          "instruction": "Прочитай текст о Мии. Выбери правильную форму для каждого пропуска (1)–(7).",
-          "text": "Mia is eleven. She lives in London with her parents and her little brother, Sam. Every Saturday Mia gets up late, (1) nine o'clock. Her dad usually (2) breakfast for all the family. But today is different. Dad is at work, so right now Mia and Sam (3) breakfast with Mum. There (4) some eggs in the fridge, but there isn't (5) milk. Last Saturday the family (6) to a theme park, and it was great fun. Next Saturday they (7) visit Grandma in Edinburgh.",
+          "instruction": "Прочитай текст об Ане. Выбери правильную форму для каждого пропуска (1)–(7).",
+          "text": "Anya is eleven. She is from Russia, but now (1) family lives in London. They live in a big house near the park, and there (2) a garden with a lot of flowers. Anya (3) got a brother, Ivan. He is nine. The children have got a lot of pets: a dog, a cat and two (4)! Anya (5) the dog for walks in the park every day. Ivan loves football and he plays with his friends every day. He (6) swim very well too. Next Saturday the children and their mum (7) visit London Zoo.",
           "items": [
             {
               "q": "(1)",
               "options": [
-                "at",
-                "on",
-                "in"
+                "her",
+                "his",
+                "she"
               ],
               "answer": 0,
-              "source": "Module 6, 6a, с. 76–77 (Prepositions of time: at … o'clock)"
+              "source": "Module 3, 3b Move in!, с. 48–49 (Possessive adjectives)"
             },
             {
               "q": "(2)",
-              "options": [
-                "makes",
-                "make",
-                "is making"
-              ],
-              "answer": 0,
-              "source": "Module 5, 5a, с. 66–67 (Present Simple, 3-е лицо); Module 6, 6a (usually)"
-            },
-            {
-              "q": "(3)",
-              "options": [
-                "make",
-                "makes",
-                "are making"
-              ],
-              "answer": 2,
-              "source": "Module 6, 6b, с. 78–79 (Present Continuous); Module 7, 7b, с. 88–89 (Present Simple vs Continuous)"
-            },
-            {
-              "q": "(4)",
               "options": [
                 "is",
                 "are",
                 "am"
               ],
+              "answer": 0,
+              "source": "Module 3, 3b Move in!, с. 48–49 (There is / There are); Starter, Places, с. 22 (in the garden)"
+            },
+            {
+              "q": "(3)",
+              "options": [
+                "has",
+                "have",
+                "is"
+              ],
+              "answer": 0,
+              "source": "Module 2, 2a I'm from …, с. 36–37 (have got)"
+            },
+            {
+              "q": "(4)",
+              "options": [
+                "mouses",
+                "mice",
+                "mouse"
+              ],
               "answer": 1,
-              "source": "Module 3, 3b, с. 48–49 (There is / There are)"
+              "source": "Module 2, 2b My things, с. 38–39 (Plurals (irregular): mouse — mice)"
             },
             {
               "q": "(5)",
               "options": [
-                "some",
-                "any",
-                "many"
+                "take",
+                "takes",
+                "taking"
               ],
               "answer": 1,
-              "source": "Module 8, 8b Master chef, с. 98–99 (some/any, исчисляемые/неисчисляемые)"
+              "source": "Module 5, 5a, с. 66–67 (Present Simple, 3-е лицо); 5c, с. 70 (take sb for walks)"
             },
             {
               "q": "(6)",
               "options": [
-                "go",
-                "goes",
-                "went"
+                "can",
+                "cans",
+                "can to"
               ],
-              "answer": 2,
-              "source": "Module 9, 9c, с. 110 (Past Simple, неправильные глаголы)"
+              "answer": 0,
+              "source": "Module 4, 4a My family!, с. 56–57 (can — умение)"
             },
             {
               "q": "(7)",
               "options": [
-                "is going to",
                 "are going to",
-                "going to"
+                "is going to",
+                "am going to"
               ],
-              "answer": 1,
-              "source": "Module 10, 10b, с. 118–119 (be going to)"
+              "answer": 0,
+              "source": "Module 10, 10b Summer fun, с. 118–119 (be going to)"
             }
           ]
         }
@@ -492,10 +492,10 @@
           "title": "Задание",
           "type": "writing",
           "instruction": "Прочитай письмо друга Алекса и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi, Alex!) и закончи подписью. 50–60 слов.",
-          "letter": "Hi!\n\nHow are you? I had a great weekend! On Saturday my family and I had a picnic in the park near our house. Dad made sandwiches and my little sister and I played football. On Sunday I went to the cinema with my friend Ben. The film was very funny!\n\nAnd you? Where were you last weekend? Who were you with? What did you do there?\n\nWrite back soon,\nAlex",
+          "letter": "Hi!\n\nHow are you? I've got a new friend at school. His name is Ben and he's from Australia. He's eleven, like me. Ben is tall and thin, and he's got short fair hair and green eyes. He's very funny and kind. Ben can play the guitar and he can sing very well! We play football together every Saturday.\n\nAnd you? Who is your best friend? What does he or she look like? What do you and your friend do together?\n\nWrite back soon,\nAlex",
           "words_min": 50,
           "words_max": 60,
-          "source": "Module 9, 9b It was great!, с. 108–109 (образец — e-mail Sam, Ex. 2; задание Ex. 8, с. 109, about 60 words)"
+          "source": "Module 4, 4b Who's who, с. 59 (Writing: a short paragraph describing your friend, 50–60 words; образец «John is 11 years old. He's tall and thin…»); форма e-mail — как письмо Rosie, 6c, с. 80"
         }
       ]
     }
@@ -503,51 +503,50 @@
   "coverage": {
     "Starter": [
       "culture 1 (1)",
-      "listening 2 (4)"
+      "listening 1 (5) — fish & chips"
     ],
     "Module 1": [
+      "listening 1 (2), (3)",
+      "reading 1 (2)",
       "culture 1 (2)"
     ],
     "Module 2": [
-      "culture 1 (3)",
-      "use 1 (7)"
+      "listening 1 (1)",
+      "listening 2 (3)",
+      "reading 2 (2)",
+      "use 2 (3), (4)",
+      "culture 1 (3)"
     ],
     "Module 3": [
       "use 1 (1)–(7)",
-      "use 2 (4)"
+      "use 2 (1), (2)",
+      "listening 2 (1)"
     ],
     "Module 4": [
-      "reading 1 (1)–(5)"
+      "reading 1 (1)–(5)",
+      "listening 1 (4)",
+      "use 2 (6)",
+      "writing (описание друга, 4b)"
     ],
     "Module 5": [
-      "listening 1 (4)",
-      "use 2 (2)",
+      "listening 2 (1)–(4)",
+      "reading 2 (1)–(5)",
+      "use 2 (5)",
       "culture 1 (4)"
     ],
     "Module 6": [
-      "listening 1 (1)",
-      "listening 2 (3)",
-      "use 2 (1), (3)",
       "culture 1 (5)"
     ],
     "Module 7": [
-      "listening 2 (2), (3)",
-      "use 2 (3)"
+      "listening 2 (5)"
     ],
     "Module 8": [
-      "listening 1 (5)",
-      "use 2 (5)"
+      "listening 1 (5)"
     ],
     "Module 9": [
-      "listening 1 (2), (3)",
-      "use 2 (6)",
-      "culture 1 (6)",
-      "reading 2 (4)",
-      "writing"
+      "culture 1 (6)"
     ],
     "Module 10": [
-      "listening 2 (1), (5)",
-      "reading 2 (1)–(5)",
       "use 2 (7)"
     ],
     "Spotlight on Russia": [
@@ -556,7 +555,9 @@
     ]
   },
   "notes": [
-    "Лексика 2: слабые отвлекающие — (4) «am» и (7) «going to» отпадают сразу. Добавлять «will» в (7) нельзя — получится второй верный ответ. Решить, оставлять ли как простые пункты.",
+    "Баланс (решение Анны 01.12.2026): из 43 пунктов 38 опираются на пройденное (Starter, модули 1–5), 5 — на модули 6–10 (аудирование 1 (5), аудирование 2 (5), лексика 2 (7), страноведение (5) и (6)) — 88 %. Все крупные задания стоят на модулях 1–5; в каждом тексте не больше одного пункта из второй половины. Если хочется больше второй половины — до четверти можно добавить без вреда отдельными пунктами (например, в страноведение).",
+    "Письмо перенесено с прошедших выходных (9b, Past Simple) на описание друга: в модулях 1–5 e-mail в учебнике не пишут, ближайший тип — 4b «a short paragraph describing your friend», 50–60 слов, ровно объём спецификации. Форма ответа — e-mail (как в 6c). Нужна вся грамматика 1–5 модулей: to be, have got, can, Present Simple.",
+    "Вопросы о России (Kizhi, с. 5 Homes; медведь, с. 7 Animals) засчитаны как пройденные: страницы журнала Spotlight on Russia идут к модулям 3 и 5. Если в школе журнал не проходили — это 2 пункта во вторую половину (тогда 84 %).",
     "Страноведение (5) Big Ben: на картинке башня, ответ — колокол. Так задумано спецификацией; ловушка на главный факт с. 81, а не на мелочь.",
     "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: годы на древе не читаются (OCR)."
   ]
