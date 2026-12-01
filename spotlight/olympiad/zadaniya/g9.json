@@ -102,7 +102,7 @@
               "source": "Module 3, 3a, Vocabulary: Ways to Look (stare, spot), с. 43"
             },
             {
-              "q": "The guide said that the first modern sighting of Nessie was in 1933.",
+              "q": "According to the guide, people first saw Nessie in modern times in the 1930s.",
               "options": [
                 "True",
                 "False"
@@ -150,7 +150,7 @@
           "title": "Текст 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Верны ли утверждения (True), неверны (False) или в тексте об этом не сказано (Not stated)?",
-          "text": "Switched Off\n\nLast month the Year 10 students at a school in Manchester faced an unusual challenge: to spend a whole week without their gadgets. No mobile phones, no games consoles and no surfing the Internet at home. They could only use the school computers, and only for their homework.\n\nFifteen-year-old Daniel admits that at first he wasn't sure he could do it. \"I'm hooked on online games,\" he says. \"I used to play for three or four hours every evening, and I often stayed up until midnight.\" On the first day he kept looking for his phone in his pocket, and in the evening he felt so bored that he went to bed at nine o'clock. By Wednesday, though, things had changed. He started playing football with his neighbours again and even helped his dad to repair an old bike. \"I realised that I had been wasting a lot of time,\" he says.\n\nSophie, his classmate, found the week much harder. She usually sends lots of instant messages to her friends every day, and without her phone she felt lonely. \"I was afraid I would lose touch with everyone,\" she explains. But she soon discovered that face-to-face communication can be more enjoyable. One afternoon she and her best friend met at a café after school and talked for two hours. \"We laughed much more than we do online,\" she says.\n\nNot everything went well. On Thursday Sophie's bus broke down on the way home, and she had no phone to call her mum, who got very worried. Daniel had to ask his teacher to help him look up some information for a history project.\n\nAt the end of the week the students wrote essays about the experience. Most of them agreed that modern technology makes our lives convenient, but that people rely on their devices too much. Daniel has decided to spend no more than one hour a day on games. Sophie, on the other hand, says she is very happy to have her phone back!",
+          "text": "Switched Off\n\nLast month the students of one class at a school in Manchester faced an unusual challenge: to spend a whole week without their gadgets. No mobile phones, no games consoles and no surfing the Internet at home. They could only use the school computers, and only for their homework.\n\nFifteen-year-old Daniel admits that at first he wasn't sure he could do it. \"I'm hooked on online games,\" he says. \"I used to play for three or four hours every evening, and I often stayed up until midnight.\" On the first day he kept looking for his phone in his pocket, and in the evening he felt so bored that he went to bed at nine o'clock. By Wednesday, though, things had changed. He started playing football with his neighbours again and even helped his dad to repair an old bike. \"I realised that I had been wasting a lot of time,\" he says.\n\nSophie, his classmate, found the week much harder. She usually sends lots of instant messages to her friends every day, and without her phone she felt lonely. \"I was afraid I would lose touch with everyone,\" she explains. But she soon discovered that face-to-face communication can be more enjoyable. One afternoon she and her best friend met at a café after school and talked for two hours. \"We laughed much more than we do online,\" she says.\n\nNot everything went well. On Thursday Sophie's bus broke down on the way home, and she had no phone to call her mum, who got very worried. Daniel had to ask his teacher to help him look up some information for a history project.\n\nAt the end of the week the students wrote essays about the experience. Most of them agreed that modern technology makes our lives more convenient, but that people rely on their devices too much. Daniel has decided to spend no more than one hour a day on games. Sophie, on the other hand, says she is very happy to have her phone back!",
           "items": [
             {
               "q": "During the challenge, the students could use the school computers for their homework.",
@@ -359,8 +359,8 @@
               "q": "(5)",
               "options": [
                 "used to",
-                "was using to",
-                "is used to"
+                "can",
+                "is going to"
               ],
               "answer": 0,
               "source": "Module 3, 3c Grammar in Use (used to), с. 46–47"
@@ -717,11 +717,7 @@
     ]
   },
   "notes": [
-    "Баланс (решение методиста 01.12.2026, пройдены модули 1–4): 51 пункт из 61 — модули 1–4 (84 %), 2 — Spotlight on Russia, 8 (13 %) — модули 5–8: use 1 (6) Passive, (8) Conditional 2; use 3 (7) ensure, (8) friendship; страноведение 5–8. Все крупные задания (аудирование 1–2, чтение 1–2, тексты use 1–3, письмо) стоят на модулях 1–4; в use 1 и use 3 — по 2 пункта из второй половины.",
-    "Переписаны 01.12.2026: аудирование 2 (было — экстремальный спорт, модуль 8; стало — поиски Несси, 3a), чтение 1 (было — волонтёры, модуль 6; стало — неделя без гаджетов, 4d–4e), чтение 2 (было — страхи, модуль 7; стало — сны и кошмары, 3b). Факт про 1933 год в аудировании 2 сверен по скану с. 43.",
-    "Use 2: nosy убран из банка (остался в тексте как подсказка), пропуск (8) теперь глагол peeps; (4) и (5) получили уточнение по смыслу. Лишние слова — litter (сущ.) и industrial (прил., не подходит ни по смыслу: улица тихая, дом в пригороде).",
-    "Use 3 (6): ESTIMATE → underestimated заменён на POPULAR → popularity (2f, -ity): существительное после huge, других форм нет.",
-    "Письмо оставлено: тема (переезд, соседи, домашние дела) — модуль 2 (2a, 2d), тип и объём — 2e, письмо другу 100–120 слов.",
-    "Страноведение: год рождения Ады Лавлейс, «tenth year» Gadget Show и фразу про святую Татьяну и мать Шувалова не использовал (раздел противоречий карты). Все 10 фактов сверены по сканам страниц 21, 37, 53, 69, 85, 101, 117, 133 и SoR 3, 8 (вычитка 30.11.2026)."
+    "Баланс (решение 01.12.2026, пройдены модули 1–4): 51 пункт из 61 (84 %) — модули 1–4 и Spotlight on Russia; 8 единичных пунктов — модули 5–8 (use 1 (6), (8); use 3 (7), (8); страноведение 5–8). Все крупные задания — на модулях 1–4. Подтвердить, что доля устраивает.",
+    "Время по расчёту ≈ 59–65 мин при норме 60 (таймер 80). Если перебор смущает — сократить один текст чтения до ~280 слов."
   ]
 }

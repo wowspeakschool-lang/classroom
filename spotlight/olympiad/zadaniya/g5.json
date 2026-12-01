@@ -71,7 +71,7 @@
           "title": "Задание 2",
           "type": "tf",
           "instruction": "Послушай рассказ о Дженни и её животных. Запись прозвучит дважды. Верно (True) или неверно (False)?",
-          "script": "Jenny is eleven. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm: cows, sheep, hens and geese. Jenny's favourite animal is her dog, Rex. Rex is three years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has got a tortoise. His name is Monty and he is forty years old! Monty eats fruit and plants, and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London, so she can't have a dog. She has got a budgie. It is green and yellow, and it can talk! It says 'Hello!' and 'Good morning!'. Today it's raining heavily and it's very cold, so Jenny and Rex don't go for a walk. They stay at home.",
+          "script": "Jenny is eleven. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm: cows, sheep, hens and geese. Jenny's favourite animal is her dog, Rex. Rex is three years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has got a tortoise. His name is Monty and he is forty years old! Monty eats fruit and plants, and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London, so she can't have a dog. She has got a budgie. It is green and yellow, and it can talk! It says 'Hello!' and 'Good morning!' Today it's raining heavily and it's very cold, so Jenny and Rex can't go for a walk.",
           "items": [
             {
               "q": "Jenny and Tom live in a flat in London.",
@@ -110,7 +110,7 @@
               "source": "Module 5, 5c My pet, с. 70 (budgie); Module 4, 4a, с. 56–57 (can)"
             },
             {
-              "q": "Today Jenny takes Rex for a walk.",
+              "q": "Jenny and Rex can go for a walk today.",
               "options": [
                 "True",
                 "False"
@@ -131,7 +131,7 @@
           "title": "Задание 1",
           "type": "tfns",
           "instruction": "Прочитай, что Джек пишет о своей семье. Верно (True), неверно (False) или в тексте не сказано (Not stated)?",
-          "text": "Hi! My name is Jack and I'm eleven. I live in Glasgow with my mum, my dad and my little sister, Lucy. Lucy is six. She has got fair hair and big blue eyes, and she is very naughty! My dad is a pilot. He can speak three languages. My mum is a teacher. She is kind and funny, and she can play the piano very well. My grandparents live next door. Grandpa is tall and thin, and he has got a grey moustache. He can't play the piano, but he can cook very well. His cookies are the best! Every Sunday we all have dinner at my grandparents' house. I'm very happy about this Sunday, because it's Grandma's birthday!",
+          "text": "Hi! My name is Jack and I'm eleven. I live in Glasgow with my mum, my dad and my little sister, Lucy. Lucy is six. She has got fair hair and big blue eyes, and she is very naughty! My dad is a pilot. He can speak three languages. My mum is a teacher. She is kind and funny, and she can play the piano very well. My grandparents live next door. Grandpa is tall and thin, and he has got a grey moustache. He can't play the piano, but he can cook very well. His cookies are the best! Every Sunday we all have dinner at my grandparents' house. And this Sunday is Grandma's birthday!",
           "items": [
             {
               "q": "Jack has got a younger sister.",
@@ -555,10 +555,9 @@
     ]
   },
   "notes": [
-    "Баланс (решение Анны 01.12.2026): из 43 пунктов 38 опираются на пройденное (Starter, модули 1–5), 5 — на модули 6–10 (аудирование 1 (5), аудирование 2 (5), лексика 2 (7), страноведение (5) и (6)) — 88 %. Все крупные задания стоят на модулях 1–5; в каждом тексте не больше одного пункта из второй половины. Если хочется больше второй половины — до четверти можно добавить без вреда отдельными пунктами (например, в страноведение).",
-    "Письмо перенесено с прошедших выходных (9b, Past Simple) на описание друга: в модулях 1–5 e-mail в учебнике не пишут, ближайший тип — 4b «a short paragraph describing your friend», 50–60 слов, ровно объём спецификации. Форма ответа — e-mail (как в 6c). Нужна вся грамматика 1–5 модулей: to be, have got, can, Present Simple.",
-    "Вопросы о России (Kizhi, с. 5 Homes; медведь, с. 7 Animals) засчитаны как пройденные: страницы журнала Spotlight on Russia идут к модулям 3 и 5. Если в школе журнал не проходили — это 2 пункта во вторую половину (тогда 84 %).",
-    "Страноведение (5) Big Ben: на картинке башня, ответ — колокол. Так задумано спецификацией; ловушка на главный факт с. 81, а не на мелочь.",
-    "Culture Corner 10d (Шотландия) не взят: ответы игры в учебнике не напечатаны. 4d (Royal Family) не взят: годы на древе не читаются (OCR)."
+    "Баланс: 38 из 43 пунктов (88 %) — на модулях Starter–5; во второй половине 5 единичных пунктов (аудирование 1 (5), аудирование 2 (5), лексика 2 (7), страноведение (5), (6)). Можно добавить ещё 3–5 таких пунктов (до четверти), если нужно.",
+    "Письмо — описание друга (4b, 50–60 слов) в форме e-mail: в модулях 1–5 e-mail в учебнике не пишут (6c, 9b — вторая половина). Подтвердить такой тип письма.",
+    "Россия (Кижи, медведь — Spotlight on Russia с. 5, 7) засчитана как пройденное. Если журнал не проходили — 84 % вместо 88 %.",
+    "Страноведение (5) Big Ben: на картинке башня, ответ — колокол (с. 81). Так по спецификации; оставить или нет — решить."
   ]
 }
