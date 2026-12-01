@@ -110,12 +110,12 @@
               "source": "Module 4, 4c, с. 40 (tie knots); Module 3, 3b, с. 28 (can — ability)"
             },
             {
-              "q": "In the evening Mr Green tells a story.",
+              "q": "The scouts cook dinner on the campfire.",
               "options": [
                 "True",
                 "False"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 4, 4c, с. 40 (tell a story, build a fire); 4a, с. 36 (laugh)"
             }
           ]
@@ -154,7 +154,7 @@
               "source": "Module 1, 1a Family members, с. 7 (Appearance: curly, straight, wavy)"
             },
             {
-              "q": "Pablo and Leo are twins.",
+              "q": "Pablo and Leo are the same age.",
               "options": [
                 "True",
                 "False",
@@ -164,13 +164,13 @@
               "source": "Module 1, 1a Family members, с. 6 (twins)"
             },
             {
-              "q": "Sofia's grandparents live in the capital of Spain.",
+              "q": "Sofia's grandparents visit her family every summer.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 1, 1c My country, с. 10 (Spain); 1a, с. 6 (grandparents, in their late sixties)"
             },
             {
@@ -533,7 +533,6 @@
     ]
   },
   "notes": [
-    "Сложность: новые крупные задания простые, часть пунктов повторяет текст дословно. Предлагаю заменить (ключи однозначные, лексика модулей 1–5): чтение 1, пункт 3 «Pablo and Leo are twins» → «Pablo and Leo are the same age» (True); чтение 1, пункт 4 → «Sofia's grandparents visit her family every summer» (False — это семья Софии ездит к ним); аудирование 2, пункт 5 → «The scouts cook dinner on the campfire» (False — шёл дождь, ели сэндвичи в палатке).",
     "Про Россию один вопрос (White Nights, с. 7), и он лёгкий: разводной мост на картинке подсказывает ответ. Можно взять второй — Moscow metro (SoR, с. 5) — вместо вопроса по модулю 10 (Edinburgh); заодно уменьшится доля второй половины.",
     "Время ≈ 42–43 мин при норме 40 (таймер 55). Если ужать — в аудировании 1 убрать фразы, по которым нет вопросов (подушки, вечерняя игра, ≈ 40 слов)."
   ]
