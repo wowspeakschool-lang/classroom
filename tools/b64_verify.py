@@ -8,7 +8,7 @@ import hashlib, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-SITE = 'https://classroom.wowteach.ru/media/'
+SITE = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 ROOT = Path(__file__).resolve().parent.parent / 'media'
 folders = sys.argv[1:] or ['sm0', 'sm1', 'wow-dragon-1', 'wow-dragon-2']
 files = [f for d in folders for f in sorted((ROOT / d / 'legacy').iterdir())]

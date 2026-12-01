@@ -15,6 +15,50 @@
 Макеты — `docs/makety/`, структурные миграции 028–034 — `docs/migrations/`,
 установка озвучки — `tts/`.
 
+## Всё новое — на app.wowteach.ru, не на classroom.wowteach.ru (решение Анны 01.12.2026)
+
+Руководитель: «всё должно храниться на app.wowteach.ru». 01.12.2026 («235 да») с
+classroom.wowteach.ru переехало всё, что там ещё отдавалось:
+
+| что | где теперь |
+|---|---|
+| картинки домашек и тестов (`media/`, 5324 файла) | хранилище платформы: `https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/…` — путь после `site/` тот же, что в репозитории |
+| интерактивные уроки (`lessons/`: Halloween, МВУ, Reading Club, Starlight 5, WD1 урок 42) | `https://app.wowteach.ru/lessons/…` — репозиторий `wowspeak-team`, ветка `gh-pages`, папка `lessons/`, копия в `wowspeak-platform/public/lessons/` |
+| планы уроков docx/pdf, звук Starlight | хранилище, `…/classroom-media/site/lessons/…` |
+| звук и видео | как и раньше — хранилище, `api.wowteach.ru` |
+
+**Правило для всех чатов:** ни одной новой ссылки на `classroom.wowteach.ru` в
+базе, в уроках и в документах для учителей. Новую картинку кладём в `media/`
+этого репозитория (это исходник) **и загружаем в хранилище**
+`tools/media_upload.py`; в блок пишем адрес хранилища. Новый интерактивный
+урок — в `wowspeak-team/gh-pages/lessons/` и `wowspeak-platform/public/lessons/`,
+картинки в нём — адресами хранилища. Хранилище отдаёт HTML как простой текст,
+поэтому страницы туда не кладём.
+
+Загрузка в хранилище: запись в бакет закрыта, на время загрузки заводим узкую
+политику и после закрываем:
+
+```sql
+create policy tmp_zagruzka_<дата> on storage.objects for insert to anon
+with check (bucket_id = 'classroom-media' and name like 'site/media/<курс>/%');
+-- после загрузки (drop через MCP зависает):
+alter policy tmp_zagruzka_<дата> on storage.objects with check (false);
+```
+
+Ключ для скрипта — публичный publishable (инструмент `get_publishable_keys`),
+кладём его в файл в скретчпаде, в репозиторий не коммитим. Уже загруженный файл
+не перезаписывается — перерисованную картинку кладём под новым именем (`…_v2.webp`).
+
+Проверка, что старых ссылок не прибавилось (в замороженных копиях учеников
+прежний адрес остаётся — это нормально, classroom.wowteach.ru пока работает
+запасным):
+
+```sql
+select count(*) from classroom_blocks where payload::text like '%classroom.wowteach.ru%';
+```
+
+classroom.wowteach.ru пока не выключаем. Пользоваться им для нового — нельзя.
+
 ## Переезд на платформу app.wowteach.ru (16–19.10.2026) — читать первым
 
 Учителя, методист и ученики работают **не на classroom.wowteach.ru, а на
@@ -27,8 +71,8 @@
 Что из этого следует для работы в этом репозитории:
 
 - **Контент — как раньше, здесь.** Конвейер `tools/`, картинки в `media/`
-  (classroom.wowteach.ru продолжает отдавать `/media/…`, сайт не выключать,
-  `media/` не переносить), уроки — миграцией в базу черновиками
+  (с 01.12.2026 отдаются из хранилища платформы, а не с classroom — см. раздел
+  выше; прежнее «`media/` не переносить» отменено), уроки — миграцией в базу черновиками
   (`is_published = false`). Всё, что ниже про юниты, промпты, проверку
   и файл «доработать руками», в силе.
 - **Интерфейс `index.html` здесь больше не правим** — до учителей и учеников
@@ -324,7 +368,8 @@ sort · flashcards · gaps · truefalse · speaking · sequence · hotspot`.
 
 ## Картинки
 
-Лежат в `media/` этого репозитория, отдаются с `https://classroom.wowteach.ru/media/`.
+Исходники лежат в `media/` этого репозитория, отдаются из хранилища платформы
+`https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/` (с 01.12.2026; загрузка — `tools/media_upload.py`, см. начало файла).
 
 ```
 media/shared/     приветствия, похвалы, 👍/👎 — общие для всех юнитов
@@ -339,7 +384,7 @@ media/sm2/u1/     картинки юнита
 В миграции путь собирается через плейсхолдер:
 
 ```sql
-v_media text := 'https://classroom.wowteach.ru/media/';
+v_media text := 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/';
 ...
 (v_lesson, 'match', replace($blk${"pairs": [{"left_image": "@@MEDIA@@sm2/u1/chair.webp",
   "right": "chair"}]}$blk$, '@@MEDIA@@', v_media)::jsonb, 6)
