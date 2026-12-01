@@ -70,53 +70,53 @@
         {
           "title": "Задание 2",
           "type": "tf",
-          "instruction": "Послушай рассказ о летних каникулах Мии и Лео. Запись прозвучит два раза. Отметь, верно (True) или неверно (False) каждое утверждение.",
-          "script": "This summer Mia and her brother Leo are going on holiday to the sea with their parents. Last summer the family stayed in a luxurious hotel, but it was very expensive, so this year they are going to rent a small cottage near the beach.\nMia loves the sea. She is going to swim every day and go on a boat cruise. Leo isn't fond of swimming. He is going to go sightseeing and buy souvenirs for his friends.\nThe radio says it is going to be sunny and boiling hot on Monday and Tuesday, but on Wednesday it is going to be rainy and windy. So Mum is taking shorts, T-shirts and sandals, and also a raincoat and a sweater for each of the children. Leo wanted to take his brand new trainers, but Mum says his old ones are fine for the beach.\nOn the last day of the holiday Dad is going to take everyone to a performance at the local theatre.",
+          "instruction": "Послушай рассказ о походе Макса и Эллы. Запись прозвучит два раза. Отметь, верно (True) или неверно (False) каждое утверждение.",
+          "script": "Max and his sister Ella are in the same scout club. Once a month the club goes camping in the forest. This Saturday they set off at eight o'clock in the morning. They usually go by bus, but this time Max's dad drives them there in his car.\nWhen they arrive, the scout leader, Mr Green, helps the younger children with their tents. But Max and Ella don't need help. They always put up their tent themselves.\nThen Mr Green teaches everyone how to tie knots. Ella can tie six different knots, but Max can only tie two.\nIn the afternoon the children go climbing. Max loves it, but Ella thinks climbing is boring, so she plays football with her friends.\nIn the evening it is raining, so the scouts don't cook dinner on the campfire. They have sandwiches in a big tent. After dinner Mr Green tells a funny story, and everyone laughs.",
           "items": [
             {
-              "q": "This summer the family is going to stay in a luxurious hotel.",
+              "q": "The scout club goes camping once a month.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "source": "Module 4, 4a Day in, day out, с. 36 (once a month, twice a week); 4c My favourite day, с. 40 (go camping, scout club)"
+            },
+            {
+              "q": "This time the children travel to the forest by bus.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 10, 10a Holiday plans, с. 96 (holiday activities, be going to)"
+              "source": "Module 3, 3b On the move, с. 28 (drive a car); 4c, с. 40 (set off)"
             },
             {
-              "q": "Mia is going to go on a boat cruise.",
+              "q": "Max and Ella put up their tent themselves.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 10, 10a Holiday plans, с. 96–97"
+              "source": "Module 4, 4c My favourite day, с. 40 (put up tents; Reflexive pronouns)"
             },
             {
-              "q": "Leo is fond of swimming.",
+              "q": "Max can tie six different knots.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 1,
-              "source": "Module 6, 6a Free time, с. 56 (be fond of); Module 10, 10a, с. 96"
+              "source": "Module 4, 4c, с. 40 (tie knots); Module 3, 3b, с. 28 (can — ability)"
             },
             {
-              "q": "On Wednesday the weather is going to be rainy and windy.",
+              "q": "In the evening Mr Green tells a story.",
               "options": [
                 "True",
                 "False"
               ],
               "answer": 0,
-              "source": "Module 10, 10b What's the weather like?, с. 98"
-            },
-            {
-              "q": "On the last day the family is going to see a performance.",
-              "options": [
-                "True",
-                "False"
-              ],
-              "answer": 0,
-              "source": "Module 10, 10a Holiday plans, с. 96 (attend a performance)"
+              "source": "Module 4, 4c, с. 40 (tell a story, build a fire); 4a, с. 36 (laugh)"
             }
           ]
         }
@@ -131,98 +131,98 @@
           "title": "Текст 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Отметь, верно (True), неверно (False) или в тексте об этом не сказано (Not stated).",
-          "text": "Grandma's toys\nLast Sunday Emma and her grandmother visited a toy museum in their town. The museum is in an old building near the town hall. Inside, there were toys from Victorian times: wooden dolls, a big doll's house and a beautiful rocking horse. Emma wanted to ride the horse, but it was very old, so visitors weren't allowed to touch it.\nThen Grandma found a small tool kit. 'I had one just like this when I was eight!' she said. 'My father gave it to me for my birthday.' In those days children didn't have computers or mobile phones. Grandma and her friends played hide and seek in the street, and in the evenings she made clothes for her dolls.\nAfter the museum Emma and Grandma had a snack at a café. Emma thought it was a wonderful day.",
+          "text": "Meet my family\nHi! My name is Sofia and I'm twelve. I'm Spanish, but now I live in Britain with my family. Our house is in the north-west of England, near the mountains.\nThere are five people in my family. My dad is in his mid forties. He's tall and slim with short dark hair. My mum is British. She's in her early forties, and she's got long, curly, fair hair. I've got two younger brothers, Pablo and Leo. They're twins and they're eight years old. They look exactly the same, so people often don't know who is Pablo and who is Leo!\nMy grandparents live in Madrid, the capital of Spain. They're in their late sixties. Every summer we visit them, and Grandma cooks a big dinner for the whole family. My aunt, Mum's sister, is married to a Polish man, so I've got two Polish cousins!",
           "items": [
             {
-              "q": "The toy museum is in a new building.",
+              "q": "Sofia's family lives in the south of England.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 7, 7a In the past, с. 66 (old/modern); Extensive Reading 7, с. 73"
+              "source": "Module 1, 1c My country, с. 10 (north, south, north-west; Britain, Spanish)"
             },
             {
-              "q": "Emma saw a rocking horse in the museum.",
-              "options": [
-                "True",
-                "False",
-                "Not stated"
-              ],
-              "answer": 0,
-              "source": "Module 7, Extensive Reading 7 «Toying with the past», с. 73"
-            },
-            {
-              "q": "Emma rode the rocking horse.",
+              "q": "Sofia's mum has got straight hair.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 7, 7b, с. 68 (Past Simple); Extensive Reading 7, с. 73"
+              "source": "Module 1, 1a Family members, с. 7 (Appearance: curly, straight, wavy)"
             },
             {
-              "q": "Grandma got a tool kit from her father.",
+              "q": "Pablo and Leo are twins.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 0,
-              "source": "Module 7, Extensive Reading 7 «Toying with the past», с. 73 (tool kit)"
+              "source": "Module 1, 1a Family members, с. 6 (twins)"
             },
             {
-              "q": "The tickets to the museum were cheap.",
+              "q": "Sofia's grandparents live in the capital of Spain.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "source": "Module 1, 1c My country, с. 10 (Spain); 1a, с. 6 (grandparents, in their late sixties)"
+            },
+            {
+              "q": "Sofia's dad is a doctor.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 2,
-              "source": "Module 7, 7a–7b, с. 66–68"
+              "source": "Module 1, 1a Family members, с. 6 (письмо Билла: uncle Mike is a doctor)"
             }
           ]
         },
         {
           "title": "Текст 2",
           "type": "match",
-          "instruction": "Прочитай памятку летнего лагеря. Подбери к каждому абзацу 1–5 заголовок A–F. Один заголовок лишний.",
-          "text": "Welcome to Green Lake Summer Camp!\n1. You are going to stay in one of our wooden cottages. There are four beds in every cottage, and each child has got his or her own wardrobe. We change the bedsheets every week.\n2. Breakfast is at eight o'clock, lunch is at one o'clock and dinner is at seven o'clock. Everyone eats together in the big dining room.\n3. Please keep your cottage tidy. You must make your bed every morning. You mustn't eat in the cottages, and you mustn't make noise after ten o'clock at night, because other children are sleeping.\n4. There is a swimming pool, a gym and a sports centre. You can play football or go windsurfing on the lake. In the evenings we build a fire and tell stories.\n5. A lot of children come to the camp by bike. There is a bike lane all the way from the town to the camp. Always wear your bicycle helmet and never ride on the pavement!",
+          "instruction": "Прочитай страницу школьного сайта. Подбери к каждому абзацу 1–5 заголовок A–F. Один заголовок лишний.",
+          "text": "Greenfield School Sports Day\n1. Our annual Sports Day takes place on the fifteenth of May in Green Park, next to our school. It starts at half past nine in the morning and finishes at three o'clock.\n2. This week everyone at school is very busy. The students are making the decorations and the flags, the teachers are putting up big tents in the park, and the school band is learning three new songs.\n3. There are competitions for students of every age: the hill run, the shot put and, of course, the most popular event — tug of war between the classes! A marching band plays music all day.\n4. At lunchtime there are sandwiches, pizza and toffee apples at the school café, and there is lots of lemonade and orange juice. Bring a bottle of water, too — it is often hot in May!\n5. A lot of students come to school by bike. Always wear your bicycle helmet and use the bike lane. If you come on foot, cross the road at the zebra crossing and look both ways!",
           "options": [
-            "A Where you sleep",
-            "B Meal times",
-            "C Rules for your cottage",
-            "D Things to do",
-            "E Getting to the camp safely",
+            "A When and where",
+            "B Getting ready",
+            "C Games and competitions",
+            "D Food and drink",
+            "E Getting to school safely",
             "F How much it costs"
           ],
           "items": [
             {
               "q": "Абзац 1",
               "answer": "A",
-              "source": "Module 8, 8a That's the rule, с. 76 (cottage, types of dwelling); 8c, с. 80 (bedsheet)"
+              "source": "Module 5, 5d Culture Corner, с. 51 (annual, take place); Module 2, 2a, с. 16 (даты, время)"
             },
             {
               "q": "Абзац 2",
               "answer": "B",
-              "source": "Module 2, 2a, с. 16 (время); 2b, с. 18 (dining room)"
+              "source": "Module 5, 5a Festive time, с. 46 (be busy, make the decorations; Present Continuous); 5c, с. 50 (put up decorations)"
             },
             {
               "q": "Абзац 3",
               "answer": "C",
-              "source": "Module 8, 8a, с. 76 (must/mustn't, make noise); 8c House Rules, с. 80 (tidy)"
+              "source": "Module 5, 5d Culture Corner «The Highland Games», с. 51 (hill run, shot put, tug of war, marching band)"
             },
             {
               "q": "Абзац 4",
               "answer": "D",
-              "source": "Module 8, 8b Shall we?, с. 78 (gym, swimming pool, sports centre); Module 4, 4c, с. 40 (build a fire, tell a story)"
+              "source": "Module 5, 5b Let's celebrate, с. 48 (toffee apple); Module 4, 4b, с. 38 (pizza)"
             },
             {
               "q": "Абзац 5",
               "answer": "E",
-              "source": "Module 3, 3a Road safety, с. 26 (bike lane, bicycle helmet, pavement)"
+              "source": "Module 3, 3a Road safety, с. 26–27 (bicycle helmet, bike lane, on foot, zebra crossing, look both ways)"
             }
           ]
         }
@@ -237,53 +237,53 @@
           "title": "Задание 1",
           "type": "gap_bank",
           "instruction": "Прочитай текст. Вставь в пропуски 1–7 слова из списка. Каждое слово можно использовать один раз. Два слова лишние.",
-          "text": "Hi, I'm Sophie and I'm twelve. My mum is a doctor, so on weekdays she has to (1) to work early, and we don't have a big breakfast — just a bowl of (2) with milk. At school I always have a (3) lunch from home: a sandwich, an apple and a packet of crisps.\nSunday is different. We get up late, and Dad cooks a traditional English breakfast: eggs, bacon and (4). After breakfast I do my (5), and then I help Mum in the kitchen. For lunch we have a Sunday roast — roast beef with potatoes, vegetables and lots of (6). In the evening we watch TV together. Dad loves the (7), but I prefer sitcoms — they are never boring!",
+          "text": "Hi, I'm Daniel and I'm eleven. I live in a busy street in the city centre, so my parents always tell me to be careful. I usually go to school on (1) — it's only ten minutes from my house. I always walk on the (2) and never run onto the road. Near the school there is a zebra crossing with traffic (3). When they are red, I wait. When they turn green, I look both (4) and then I cross the road.\nOn rainy days Dad drives me to school. In the car I always wear my seat (5), and I never lean out of the (6), because it's dangerous.\nI don't buy lunch at school. Every morning Mum makes me a (7) lunch: a sandwich, an apple and some juice.",
           "bank": [
-            "rush",
-            "cereal",
+            "foot",
+            "pavement",
+            "lights",
+            "ways",
+            "belt",
+            "window",
             "packed",
-            "sausages",
-            "homework",
-            "gravy",
-            "news",
-            "starter",
-            "cooker"
+            "helmet",
+            "driver"
           ],
           "items": [
             {
               "q": "(1)",
-              "answer": "rush",
-              "source": "Module 9, 9a Eating the British Way, с. 87 (rush to work)"
+              "answer": "foot",
+              "source": "Module 3, 3a Road safety, с. 26 (on foot)"
             },
             {
               "q": "(2)",
-              "answer": "cereal",
-              "source": "Module 9, 9a, с. 87"
+              "answer": "pavement",
+              "source": "Module 3, 3a Road safety, с. 26 (walk on the pavement)"
             },
             {
               "q": "(3)",
-              "answer": "packed",
-              "source": "Module 9, 9a, с. 87 (packed lunch)"
+              "answer": "lights",
+              "source": "Module 3, 3a, с. 26 (traffic lights); 3b, с. 28 (turn green)"
             },
             {
               "q": "(4)",
-              "answer": "sausages",
-              "source": "Module 9, 9a, с. 87 (traditional English breakfast)"
+              "answer": "ways",
+              "source": "Module 3, 3a, с. 26 (look both ways)"
             },
             {
               "q": "(5)",
-              "answer": "homework",
-              "source": "Module 4, 4a Day in, day out, с. 36 (do homework)"
+              "answer": "belt",
+              "source": "Module 3, 3a, с. 26 (wear a seat belt)"
             },
             {
               "q": "(6)",
-              "answer": "gravy",
-              "source": "Module 9, 9a, с. 87 (Sunday roast)"
+              "answer": "window",
+              "source": "Module 3, 3a, с. 26 (lean out of the window)"
             },
             {
               "q": "(7)",
-              "answer": "news",
-              "source": "Module 4, 4b How about…?, с. 38 (TV programmes: news, sitcom)"
+              "answer": "packed",
+              "source": "Module 9, 9a Eating the British Way, с. 87 (packed lunch)"
             }
           ]
         },
@@ -291,7 +291,7 @@
           "title": "Задание 2",
           "type": "gap_choice",
           "instruction": "Прочитай письмо. Для каждого пропуска 1–7 выбери правильный вариант.",
-          "text": "Hi Ann,\nIt's Friday evening, and everyone in our house is busy. Mum (1) a cake in the kitchen right now, and Dad is putting up the decorations in the garden. Tomorrow is our town festival! It (2) place every year on the first Saturday in June.\nLast year I (3) to the festival with my cousins, and we watched a wonderful fireworks display. This year the festival is going to be even (4) than last year: there are going to be three bands, not just one. How (5) people are coming? Dad says about two thousand!\nI (6) wear my new costume — it's a witch costume with a big hat. There is one important rule: children (7) go near the fireworks, because it's dangerous.\nWrite soon!\nLiz",
+          "text": "Hi Ann,\nIt's Friday evening, and everyone in our house is busy. Mum (1) a cake in the kitchen right now, and Dad is putting up the decorations in the garden. Tomorrow is our town festival! It (2) place every year (3) the first Saturday in June.\nLast year I (4) to the festival with my cousins, and we watched a wonderful fireworks display. This year the festival is even (5) than last year: there are three bands, not just one! Dad says there are still (6) tickets for the concert, so you can come with us.\nEveryone wears costumes at the festival. My sister has got a pumpkin costume. (7) is a witch costume with a big hat.\nSee you tomorrow!\nLiz",
           "items": [
             {
               "q": "(1)",
@@ -307,61 +307,61 @@
               "q": "(2)",
               "options": [
                 "is taking",
-                "took",
+                "take",
                 "takes"
               ],
               "answer": 2,
-              "source": "Module 6, 6b, с. 58 (Present Simple vs Present Continuous); take place — 2a, 5d"
+              "source": "Module 4, 4a Day in, day out, с. 36 (Present Simple — регулярные действия); take place — 2a, 5d"
             },
             {
               "q": "(3)",
+              "options": [
+                "in",
+                "on",
+                "at"
+              ],
+              "answer": 1,
+              "source": "Module 2, 2a Happy times, с. 16 (Prepositions of time: on + день/дата)"
+            },
+            {
+              "q": "(4)",
               "options": [
                 "went",
                 "go",
                 "goes"
               ],
               "answer": 0,
-              "source": "Module 7, 7b Halloween Spirit, с. 68 (Past Simple, неправильные глаголы)"
+              "source": "Module 7, 7b Halloween Spirit, с. 68 (Past Simple, неправильные глаголы); в 5 классе — 9b–9c"
             },
             {
-              "q": "(4)",
+              "q": "(5)",
               "options": [
                 "big",
                 "the biggest",
                 "bigger"
               ],
               "answer": 2,
-              "source": "Module 8, 8b Shall we?, с. 78 (Comparatives & Superlatives)"
-            },
-            {
-              "q": "(5)",
-              "options": [
-                "much",
-                "many",
-                "a little"
-              ],
-              "answer": 1,
-              "source": "Module 9, 9a Food & Drink, с. 86 (much / many / a few / a little)"
+              "source": "Module 8, 8b Shall we?, с. 78 (Comparatives & Superlatives); в 5 классе — 6–7"
             },
             {
               "q": "(6)",
               "options": [
-                "going to",
-                "am going to",
-                "is going to"
+                "some",
+                "any",
+                "a"
               ],
-              "answer": 1,
-              "source": "Module 10, 10a Holiday plans, с. 97 (be going to)"
+              "answer": 0,
+              "source": "Module 2, 2b My place, с. 18 (a/an/some/any)"
             },
             {
               "q": "(7)",
               "options": [
-                "mustn't",
-                "needn't",
-                "don't have to"
+                "My",
+                "Mine",
+                "Me"
               ],
-              "answer": 0,
-              "source": "Module 8, 8a, с. 76 (must/mustn't); 8c, с. 80 (have to, needn't)"
+              "answer": 1,
+              "source": "Module 1, 1b Who are you?, с. 8 (Possessive pronouns: mine, yours…)"
             }
           ]
         }
@@ -473,69 +473,71 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо подруги Сью и ответь на него. Ответь на все три вопроса. Начни с обращения и вступительной фразы (Thanks for your email…), закончи заключительной фразой (Write soon…) и подписью. 60–70 слов.",
-          "letter": "Hi!\nThanks for your email. It was nice to hear from you! School is over for this week, and I'm so happy. This weekend my family and I are going to have a picnic in the park, and on Sunday I'm going to visit my granny.\nWhat are you going to do this weekend? Who are you going to spend it with? And what is the weather going to be like where you live?\nWrite soon!\nLove,\nSue",
+          "instruction": "Прочитай письмо Люси, твоей новой подруги по переписке, и ответь на него. Ответь на все три вопроса. Начни с обращения (Dear Lucy,) и вступительной фразы (Thanks for your letter…), закончи заключительной фразой (Write soon… / Bye for now) и подписью. 60–70 слов.",
+          "letter": "Dear friend,\nHi! My name is Lucy and I'm twelve. I'm from Cardiff, the capital of Wales. I've got a big family: my mum, my dad, two brothers and lots of cousins. My dad is tall with short dark hair, and my mum has got long curly hair, like me!\nPlease tell me about you and your family. Who is in your family? What do they look like? Where do you live?\nWrite soon and send a photo, too!\nBye for now,\nLucy",
           "words_min": 60,
           "words_max": 70,
-          "source": "Module 10, 10c Weekend fun, с. 100 (образец e-mail Jane, Ex. 5: opening/closing remarks, Ex. 5b — e-mail о планах на выходные, about 70 words); 10a, с. 97 (Ex. 10, письмо другу, about 70 words)"
+          "source": "Module 1, 1a Family members, с. 6 (Ex. 3: образец — письмо Билла другу по переписке Мигелю: Dear…, Bye for now) и с. 7 (Ex. 7 Portfolio: письмо другу по переписке о себе и своей семье; Appearance — Ex. 4); Cardiff — 1d, с. 11"
         }
       ]
     }
   ],
   "coverage": {
     "Module 1": [
-      "culture 1 (флаг Уэльса)"
+      "reading 1 (1–5)",
+      "use 2 (7)",
+      "culture 1 (флаг Уэльса)",
+      "writing"
     ],
     "Module 2": [
       "listening 1 (1, 2, 3, 5)",
-      "reading 2 (2)",
+      "reading 2 (1)",
+      "use 2 (3, 6)",
       "culture 2"
     ],
     "Module 3": [
+      "listening 2 (2, 4)",
       "reading 2 (5)",
+      "use 1 (1–6)",
       "culture 3"
     ],
     "Module 4": [
-      "use 1 (5, 7)",
-      "reading 2 (4)"
+      "listening 2 (1–5)",
+      "reading 2 (4)",
+      "use 2 (2)"
     ],
     "Module 5": [
+      "reading 2 (1–4)",
       "use 2 (1)",
       "culture 4"
     ],
     "Module 6": [
       "listening 1 (4)",
-      "listening 2 (3)",
-      "use 2 (2)",
       "culture 5"
     ],
     "Module 7": [
-      "reading 1 (1–5)",
-      "use 2 (3)"
+      "use 2 (4)"
     ],
     "Module 8": [
-      "reading 2 (1, 3, 4)",
-      "use 2 (4, 7)",
+      "use 2 (5)",
       "culture 6"
     ],
     "Module 9": [
-      "use 1 (1, 2, 3, 4, 6)",
-      "use 2 (5)"
+      "use 1 (7)"
     ],
     "Module 10": [
-      "listening 2 (1–5)",
-      "use 2 (6)",
-      "culture 7",
-      "writing"
+      "culture 7"
     ],
     "Spotlight on Russia": [
       "culture 8"
     ]
   },
   "notes": [
-    "Модуль 1 представлен только одним вопросом (флаг Уэльса в страноведении). Если нужно шире — можно заменить вопрос про чёрное такси (Module 3 уже есть в чтении) на вопрос о столицах UK (с. 11).",
-    "Про Россию один вопрос (White Nights, с. 7), и он лёгкий: картинка с разводным мостом сама подсказывает ответ. Спецификация допускает 1–2 вопроса — можно добавить второй (например, Moscow metro, с. 5), убрав один из двух шотландских (Highland Games / Edinburgh).",
-    "Время по расчёту ≈ 42 мин (36–48) при норме 40: аудирование 1 длинное (≈255 слов). Если нужно ужать — убрать непроверяемые фразы про подушки и вечернюю игру (≈40 слов).",
-    "Слова вне Word List 6 класса, но базовые (5 класс и раньше): football, sea, lake, museum, doll, granny, radio; word games (Ауд. 1) — прозрачное сочетание."
+    "Баланс (решение Анны 01.12.2026): из 43 пунктов 36 (84 %) — модули 1–5 и Spotlight on Russia, 7 (16 %) — модули 6–10: аудирование 1 (4), лексика 1 (7), лексика 2 (4, 5), страноведение 5, 6, 7. Все крупные задания — на модулях 1–5; во втором задании по лексике два пункта второй половины (went, bigger), но обе формы ученики знают с 5 класса.",
+    "Письмо перенесено с 10c (планы на выходные) на 1a: письмо другу по переписке о себе и своей семье (образец — письмо Билла, с. 6; Portfolio Ex. 7, с. 7). Объём в учебнике для 1a не указан — 60–70 слов взяты из спецификации (такой же объём у письменных заданий модулей 1–5).",
+    "Аудирование 2, пункт 3 (put up their tent themselves) опирается на Reflexive pronouns со с. 40 (4c). В таблице грамматики g5_6.json этой темы нет, но на странице учебника она есть.",
+    "Про Россию один вопрос (White Nights, с. 7), и он лёгкий: картинка с разводным мостом сама подсказывает ответ. Спецификация допускает 1–2 вопроса — можно добавить второй (например, Moscow metro, с. 5) вместо вопроса по модулю 10 (Edinburgh), тогда доля второй половины станет ещё меньше.",
+    "Время по расчёту ≈ 41–42 мин при норме 40: аудирование 1 длинное (≈255 слов). Если нужно ужать — убрать непроверяемые фразы про подушки и вечернюю игру (≈40 слов).",
+    "Слова вне Word List 6 класса, но базовые (5 класс и раньше или из текстов уроков 6 класса): football, forest, campfire (текст 4c, с. 40), sandwich, juice, lemonade, museum, granny, radio; word games (Ауд. 1) — прозрачное сочетание."
   ]
 }
