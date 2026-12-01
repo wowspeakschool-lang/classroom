@@ -59,6 +59,15 @@ select count(*) from classroom_blocks where payload::text like '%classroom.wowte
 
 classroom.wowteach.ru пока не выключаем. Пользоваться им для нового — нельзя.
 
+Сделано 01.12.2026: 5573 файла в хранилище, адреса заменены в 4292 блоках и
+1191 копии учеников функцией `classroom__perenos_site(text)`; до замены
+сверено, что все 3679 нужных файлов на месте. Копии — `classroom_backup_perenos_site_20261201`,
+`classroom_backup_snap_perenos_site_20261201`. Временная политика
+`tmp_perenos_site_20261201` обезврежена (`with check (false)`), удалить её — в SQL Editor.
+**Осталось:** фон `page_bg` у 7 домашек Halloween (и в копиях) пока на classroom —
+выложенная платформа пускает фоном только этот адрес; код, который пускает и новый,
+уже в `main` платформы. После ближайшей выкладки — прогнать замену и по `page_bg`.
+
 ## Переезд на платформу app.wowteach.ru (16–19.10.2026) — читать первым
 
 Учителя, методист и ученики работают **не на classroom.wowteach.ru, а на
