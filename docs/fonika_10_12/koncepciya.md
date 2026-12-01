@@ -124,3 +124,4 @@
 домашки ссылаются на них. Временная политика загрузки
 `tmp_reading10_zvuki_insert` обезврежена (`with check (false)`), удалить её
 Анна может в SQL Editor: `drop policy tmp_reading10_zvuki_insert on storage.objects;`
+(01.12.2026 проверено: правила в базе уже нет — удалено.)

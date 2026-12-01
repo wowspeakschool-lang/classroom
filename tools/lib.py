@@ -147,7 +147,7 @@ f"""-- {COURSE.upper()} · {UNIT} · {self.title}
 do $mig$
 declare
   v_course uuid; v_unit uuid; v_lesson uuid;
-  v_media text := 'https://classroom.wowteach.ru/media/';
+  v_media text := 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/';
 begin
   select id into v_course from classroom_courses where slug = '{COURSE}';
   if v_course is null then raise exception 'course {COURSE} not found'; end if;

@@ -107,7 +107,7 @@ button{font-family:inherit;cursor:pointer}
 </div></div>
 <script>
 const D = /*DATA*/null;
-const img = n => D.media + n + '.webp';
+const img = n => D.media + n + ((D.v2 || []).includes(n) ? '_v2' : '') + '.webp';
 const $ = s => document.querySelector(s);
 const el = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === 'cls') e.className = a[k]; else if (k === 'html') e.innerHTML = a[k]; else if (k === 'style') e.style.cssText = a[k]; else if (k.startsWith('on')) e[k] = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(c => c != null && e.append(c)); return e; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -181,13 +181,14 @@ function put(node, name, x, y, h, cls = '', onclick) {
 // смена картинки героя — плавно, через затухание (без резкого скачка кадра)
 // смена картинки — наплыв: новая проявляется, старая гаснет одновременно. Кадры героя одного размера (tools/norm.py), поэтому без скачка
 function swap(d, name) {
-  const base = d.querySelector('img:not(.xf)'); d.querySelectorAll('img.xf').forEach(x => x.remove());
-  const fl = d.classList.contains('flip') ? 'transform:scaleX(-1);' : '';
-  const top = el('img', { cls: 'xf', src: img(name), style: `position:absolute;left:0;top:0;width:100%;height:100%;${fl}opacity:0;transition:opacity .45s ease` });
-  base.style.transition = 'opacity .45s ease';
+  // новая картинка проявляется поверх и остаётся, старая убирается — свечение не перезапускается, мигания нет
+  d.querySelectorAll('img.xf').forEach(x => x.remove());
+  const base = d.querySelector('img');
+  const top = el('img', { cls: 'xf', src: img(name), style: 'position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;transition:opacity .45s ease' });
   d.append(top);
-  requestAnimationFrame(() => requestAnimationFrame(() => { top.style.opacity = 1; base.style.opacity = 0; }));
-  setTimeout(() => { base.style.transition = 'none'; base.src = img(name); const fin = () => { base.style.opacity = 1; requestAnimationFrame(() => { top.remove(); base.style.transition = ''; }); }; (base.decode ? base.decode() : Promise.resolve()).then(fin, fin); }, 480);
+  const go = () => requestAnimationFrame(() => { top.style.opacity = 1; base.style.transition = 'opacity .45s ease'; base.style.opacity = 0; });
+  (top.decode ? top.decode() : Promise.resolve()).then(go, go);
+  setTimeout(() => { if (!top.isConnected) return; base.remove(); top.classList.remove('xf'); top.style.cssText = ''; }, 520);
 }
 function anim(d, frames, ms = 450) { let i = 0; const im = d.querySelector('img'); const t = setInterval(() => { if (!document.body.contains(im)) return clearInterval(t); i = (i + 1) % frames.length; im.src = img(frames[i]); }, ms); return t; }
 function flyTo(from, toRect, then) {
@@ -216,11 +217,11 @@ function build() {
     title(n, 'Hello, Dragon!');
     let sad = false;
     let taps = 0, mapT = false;
-    const d = put(n, 'hero/dragon_wave1', 38, 92, 62, 'glow', () => { taps++; sad = !sad; swap(d, sad ? 'hero/dragon_sad' : 'hero/dragon_wave1'); SND.pop(); });
+    const d = put(n, 'hero/dragon_wave1', 38, 92, 62, 'glow', () => { if (sad) return; taps++; sad = true; d.classList.remove('glow'); swap(d, 'hero/dragon_sad'); SND.pop(); });
     const m = el('div', { cls: 'it glow', style: 'left:72%;top:80%;height:36%' }, el('img', { src: img('bg/map'), style: 'border-radius:1em;box-shadow:0 .4em 1.4em rgba(0,0,0,.4)' }));
-    m.onclick = () => { mapT = true; m.classList.add('pulse'); SND.ok(); setTimeout(() => m.classList.remove('pulse'), 2200); };
+    m.onclick = () => { if (mapT) return; mapT = true; SND.whoosh(); m.style.transition = 'all .9s ease-in'; m.style.left = '50%'; m.style.top = '100%'; m.style.height = '100%'; m.style.zIndex = 40; setTimeout(() => show('map'), 950); };
     n.append(m);
-    steps([() => taps >= 1 ? false : d.onclick(), () => taps >= 2 ? false : d.onclick(), () => mapT ? false : m.onclick()]);
+    steps([() => sad ? false : d.onclick(), () => mapT ? false : m.onclick()]);
   } });
   // 2. Карта: дом → парк → лес → космос → джунгли, светится следующее место
   const PL = { house: [21, 77, 22], park: [69, 77, 24], forest: [72, 44, 24], space: [24, 44, 22], jungle: [50, 17, 26] };   // новая карта 30.11: тропинки кольцом
@@ -257,18 +258,18 @@ function build() {
     ['obj/teddy', 22, 53, 18, 'toys'], ['obj/plane', 10, 46.5, 9, 'toys'], ['obj/doll', 79, 20.5, 15, 'toys'], ['obj/robot', 91, 20.5, 16, 'toys'],
     ['obj/ball', 40, 91, 12, 'toys'], ['obj/car', 57, 93, 11, 'toys'],
     ['obj/pencil', 78, 47.5, 11, 'school'], ['obj/schoolbook', 86.5, 47.5, 10, 'school'], ['obj/ruler', 94.5, 47.5, 9, 'school'],
-    ['obj/tshirt', 33, 56, 10, 'clothes'], ['obj/hat', 50, 7, 10, 'clothes'], ['obj/sneakers', 23, 76, 9, 'clothes'], ['obj/socks', 68.5, 58.5, 8, 'clothes'],
+    ['obj/tshirt', 33, 56, 10, 'clothes'], ['obj/hat', 50, 7, 10, 'clothes'], ['obj/sneakers', 51, 71, 8, 'clothes'], ['obj/socks', 68.5, 58.5, 8, 'clothes'],
   ];
   add({ id: 'room', bg: 'bg/room', keysBar: true, mapBtn: true, next: 'teddy', render(n) {
     title(n, "Pack Dragon's bag!", 'left:27%;top:11%;white-space:nowrap');
     const bag = el('div', { cls: 'bag' }, el('img', { src: img('obj/backpack') }), el('span', { cls: 'bagn' }, '0'));
     n.append(bag); let k = 0;
-    put(n, 'hero/dragon_point', 68, 100, 40, 'flip');
+    put(n, 'hero/dragon_point', 25, 100, 34, '');   // палец смотрит влево — на рюкзак
     const its = ROOM.map(([nm, x, y, h]) => put(n, nm, x, y, h, 'glow', d => { if (d.dataset.done) return; d.dataset.done = 1; SND.pop(); flyTo(d, bag.getBoundingClientRect(), () => { bag.querySelector('.bagn').textContent = ++k; S.bag = (S.bag || []); if (!S.bag.includes(nm)) S.bag.push(nm); save(); }); }));
     steps(its.map(d => () => { if (d.dataset.done) return false; d.onclick(); }));
   } });
   // Б. Где мишка?
-  const TED = [['on the bed', 22, 53, 18], ['under the bed', 23, 76, 14], ['under the table', 86, 75, 16], ['in the box', 50, 70, 12, true], ['next to the chair', 58, 76, 15], ['on the chair', 68.5, 58.5, 13]];
+  const TED = [['on the bed', 22, 53, 18], ['under the table', 86, 75, 16], ['in the box', 50, 70, 12, true], ['next to the chair', 58, 76, 15]];   // решение Анны 30.11
   add({ id: 'teddy', bg: 'bg/room', keysBar: true, mapBtn: true, next: 'missing', render(n) {
     title(n, "Where's the teddy?", 'left:27%;top:11%;white-space:nowrap');
     let i = 0, d = null, box = null, moves = 0;
@@ -319,7 +320,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     put(n, 'obj/tree', 80, 88, 82, '');
     put(n, 'obj/owl', 86, 33, 17, g, d => tap(d));
     put(n, 'obj/squirrel', 70, 51, 15, g, d => tap(d));
-    put(n, 'obj/bird', 62, 37, 11, g, d => tap(d));
+    put(n, D.bird, 60, 34, 12, g + ' float', d => tap(d));
     put(n, 'obj/bear', 46, 53, 15, g, d => tap(d));        // далеко — that
     put(n, 'obj/pair_ducks', 12, 74, 16, g, d => tap(d));
     put(n, 'obj/pair_frogs', 24, 88, 14, g, d => tap(d));
@@ -344,14 +345,14 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   } });
   // загадка + ключ на верёвке + потряси дерево (Д)
   add({ id: 'riddle', bg: 'bg/forest', keysBar: true, mapBtn: true, skip: 'key_blue', next: null, render(n) {
-    title(n, "I'm small. I'm blue. I can fly. Who am I?");
+    title(n, "Who am I? 🤔");   // загадку говорит преподаватель (замечание Анны 01.12)
     const tree = put(n, 'obj/tree', 80, 88, 82, '');
     // верёвка висит с конца ветки, ключ высоко — Дракоша внизу прыгает, но не достаёт
     const rope = el('div', { cls: 'rope', style: 'left:63.6%;top:47%;height:3%' }); n.append(rope);
     const key = put(n, 'obj/key_blue', 63.8, 59, 9, ''); key.style.transition = 'top 1s'; key.style.zIndex = 22;
     put(n, 'hero/dragon_jump', 62, 99, 28, 'bounce');
     let solved = false, shakes = 0;
-    const cands = [['obj/butterfly', 16, 48, 17, true], ['obj/bird', 34, 42, 15], ['obj/owl', 22, 84, 22], ['obj/pair_frogs', 42, 90, 17]];
+    const cands = [['obj/butterfly', 16, 48, 17, true], [D.bird, 34, 40, 16], ['obj/owl', 22, 84, 22], ['obj/pair_frogs', 42, 90, 17]];
     let right = null;
     cands.forEach(([a, x, y, h, ok]) => { const dd = put(n, a, x, y, h, 'glow', d => {
       if (solved) return; if (!ok) { d.classList.add('shake'); SND.bad(); setTimeout(() => d.classList.remove('shake'), 500); return; }
@@ -478,9 +479,15 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
       const k = KD[i] = put(n, 'obj/key_' + c, 78 + (i % 2) * 13, 42 + Math.floor(i / 2) * 26, 15, 'glow', () => {
         if (k.dataset.done) return; k.dataset.done = 1;
         const r = chest.getBoundingClientRect(), st = $('#stage').getBoundingClientRect();
-        const kh = r.height * .1, kw = kh * 1.45, cx = r.left + r.width * HOLE[c], cy = r.top + r.height * HOLE_Y;   // ключ ложится центром на скважину
-        const tgt = { left: cx - kw / 2 - kw * .75, top: cy - kh / 2 - kh * .5, width: kw * 2.5, height: kh / .4 };
-        SND.pop(); flyTo(k, tgt, () => { n.append(el('img', { src: img('obj/key_' + c), style: `position:absolute;z-index:7;left:${tgt.left - st.left + tgt.width * .3}px;top:${tgt.top - st.top + tgt.height * .2}px;height:${tgt.height * .4}px;transform:rotate(90deg)` })); if (--left === 0) open(); });
+        const kh = r.height * .1, cx = r.left + r.width * HOLE[c], cy = r.top + r.height * HOLE_Y;   // ключ уходит в скважину маленьким
+        const tgt = { left: cx - kh * .66, top: cy - kh * .5, width: kh, height: kh * 1.25 };
+        SND.pop(); flyTo(k, tgt, () => {
+          const fl = el('div', { style: `position:absolute;z-index:7;left:${cx - st.left - kh}px;top:${cy - st.top - kh}px;width:${kh * 2}px;height:${kh * 2}px;border-radius:50%;background:radial-gradient(circle,rgba(255,230,120,1),rgba(255,200,60,0) 70%);transform:scale(.3);transition:transform .45s ease-out,opacity .6s ease .2s;pointer-events:none` });
+          n.append(fl); tone([[1200, .06, 'square'], [900, .08, 'square']]);
+          requestAnimationFrame(() => requestAnimationFrame(() => { fl.style.transform = 'scale(1.4)'; fl.style.opacity = 0; }));
+          setTimeout(() => fl.remove(), 900);
+          if (--left === 0) setTimeout(open, 500);
+        });
       });
     });
     async function open() {
