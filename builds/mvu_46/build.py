@@ -6,8 +6,10 @@ import json, os, re, sys, html, base64, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
 OUT = os.path.join(REPO, 'lessons', 'mvu_46'); os.makedirs(OUT + '/plans', exist_ok=True)
-SITE = 'https://classroom.wowteach.ru/lessons/mvu_46/plans/'
-MEDIA = 'https://classroom.wowteach.ru/media/mvu_46/'
+SITE = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/mvu_46/plans/'   # с 01.12.2026 всё на app.wowteach.ru
+MEDIA = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_46/'
+# картинки, изменённые после переноса 01.12: в хранилище уже лежит старая версия и не перезаписывается — грузим их как …_v2
+V2 = [l.strip() for l in open(os.path.join(HERE, 'storage_v2.txt')) if l.strip() and not l.startswith('#')]
 e = html.escape
 
 # ── чек-лист Анны (Wow Dragon assessment chart), без строки «Базовые навыки чтения» (решение 24.11, «50») ──
@@ -35,15 +37,15 @@ SCREEN_RU = {'hello': 'Привет', 'dragon': 'Дракоша', 'map': 'Кар
 P = lambda q, a='', *t: dict(q=q, a=a, topics=list(t))
 PROMPTS = {
     'hello': [P('Hi! What’s your name? How are you?', 'I’m Masha. / I’m fine.')],
-    'dragon': [P('Look! Is he happy or sad? (нажмите на Дракошу — станет грустным) Are you happy?', 'He’s happy. / He’s sad. / I’m happy.', 'tobe'),
-               P('What is it? (свиток справа)', 'It’s a map.')],
+    'dragon': [P('Look! Is he happy or sad? (Next — Дракоша грустнеет) Are you happy?', 'He’s happy. / He’s sad. / I’m happy.', 'tobe'),
+               P('What is it? (карта справа; Next — открываем её)', 'It’s a map.')],
     'map': [P('What is it? Is it a house or a park? Where do you live — in a house or a flat? Is there a park near your house?', 'It’s a house. / It’s a park. / I live in a flat.', 'city')],
     'room': [P('What room is it? Is it a bathroom or a bedroom? What is it? (bed, wardrobe, desk, chair)', 'It’s a bedroom. / It’s a bed.', 'rooms'),
              P('What is it? Is it a car or a plane? (игрушки)', 'It’s a car. / It’s a teddy bear.', 'toys'),
              P('What is it? (pencil, book, ruler)', 'It’s a pencil.', 'school'),
              P('What is it? (T-shirt, hat, socks, sneakers)', 'It’s a hat. / They’re socks.', 'clothes'),
              P('What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?', 'I have a car. / No, I don’t have a robot.', 'have')],
-    'teddy': [P('Where’s the teddy? Is it on the bed or under the bed? (нажмите на мишку — он перепрыгнет)', 'It’s {teddy}.', 'prep')],
+    'teddy': [P('Where’s the teddy? Is it on the bed or under the table? (Next или нажатие на мишку — он перепрыгнет)', 'It’s {teddy}.', 'prep')],
     'missing': [P('Close your eyes! … What’s missing?', 'The {missing}!', 'toys')],
     'key_red': [P('It’s a key! What colour is the key? (нажмите на ключ — он улетит в связку)', 'It’s red.')],
     'forest': [P('Look! What is it: jungle or forest?', 'It’s a forest.'),
@@ -111,7 +113,7 @@ def part(t): rows.append(f'<tr class="part"><td colspan="4">{t}</td></tr>')
 N = '<b>Next:</b> '
 row('1. Привет', 'Представьтесь, спросите имя. Скажите, что это игра и оценок нет; если ребёнок чего-то не знает, можно сказать «I don’t know». Узнайте, с чего он занимается: телефон, планшет, компьютер.',
     'Hi! My name is … Today we have an adventure! What’s your name?', 'Привет! Меня зовут … Сегодня у нас урок-приключение! Как тебя зовут?', 'I’m Masha.')
-row('2. Дракоша', 'Познакомьте с Дракошей, не забывайте TPR: показывайте «happy» и «sad» лицом. ' + N + 'Дракоша грустит → снова радуется → карта в руке подпрыгивает → дальше.',
+row('2. Дракоша', 'Познакомьте с Дракошей, не забывайте TPR: показывайте «happy» и «sad» лицом. ' + N + 'Дракоша грустит → карта открывается, идём на карту.',
     'Look! This is Wow Dragon. Is he happy or sad? Are you happy?', 'Это Волшебный Дракоша. Он весёлый или грустный? А ты?', 'He’s happy. I’m happy.')
 row('3. История', 'Расскажите историю. Для сильных — спросите, что у Дракоши в руках.',
     'Dragons guard treasure. Repeat: treasure! Dragon found an old treasure map. Let’s find four keys and open the treasure chest!',
@@ -124,8 +126,8 @@ row('Собираем рюкзак', 'Предметы светятся. Реб�
     'What room is it? Is it a bathroom or a bedroom? What is it — a bed or a wardrobe? Is it a car or a plane? Is it a pencil or a ruler? Is it a hat or a T-shirt? What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?',
     'Что это за комната — ванная или спальня? Что это — кровать или шкаф? Машинка или самолёт? Карандаш или линейка? Шапка или футболка? Что у тебя в рюкзаке? Скажи: I have a car! А дома у тебя есть робот?',
     'It’s a bedroom. It’s a wardrobe. It’s a car. It’s a ruler. It’s a hat. I have a ball. No, I don’t have a robot.')
-row('Где мишка?', 'Мишка сидит в разных местах: на кровати, под кроватью, под столом, в коробке, рядом со стулом, на стуле. ' + N + 'мишка перепрыгивает на новое место.',
-    'Where’s the teddy? Is it on the bed or under the bed?', 'Где мишка? На кровати или под кроватью?', 'It’s on the bed. It’s under the table.')
+row('Где мишка?', 'Мишка сидит в разных местах: на кровати, под столом, в коробке, возле стула. ' + N + 'мишка перепрыгивает на новое место.',
+    'Where’s the teddy? Is it on the bed or under the table? Is it in the box?', 'Где мишка? На кровати или под столом? В коробке?', 'It’s on the bed. It’s under the table.')
 row('Что пропало?', 'Пять вещей из рюкзака. ' + N + 'закрыть глаза — одна вещь пропадает; ещё Next — показать ответ. Два раунда.',
     'Close your eyes! … Open! What’s missing?', 'Закрой глазки! … Открой! Чего не хватает?', 'The ball!')
 row('Ключ', N + 'ключ улетает в связку вверху; ещё Next — на карту.', 'You did it! It’s a key! What colour is the key?', 'Молодец! Это ключ! Какого он цвета?', 'It’s red.')
@@ -147,7 +149,7 @@ row('Лес', 'Звери поодиночке и парами. Спрашива
     'Это джунгли или лес? Что это? Это кошка? Где живёт лиса? А утки? Кто это (их двое)? Это кошки? Где сова? Кто это (близко)? А что там (далеко)?',
     'It’s a fox. It lives in the forest. They live in the pond. They are ducks. No, they aren’t. It’s in the tree. These are kittens. That’s a bear.')
 row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a fox?', 'Кто прячется в кустах? Лиса?', 'It’s a fox! It’s a rabbit!')
-row('Загадка и дерево', 'Ключ висит на ветке, Дракоше не достать. Загадка с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — ключ опускается, но всё ещё высоко. «Станем деревьями»: руки вверх и трясём. '
+row('Загадка и дерево', 'Ключ висит на ветке, Дракоше не достать. На экране только «Who am I?» — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — ключ опускается, но всё ещё высоко. «Станем деревьями»: руки вверх и трясём. '
     + N + 'верный ответ (бабочка), потом три встряски — ключ падает. «⏭ Skip» — сразу к ключу.',
     'I’m small. I’m blue. I can fly. Who am I? It’s too high! Let’s be trees! Hands up! Shake, shake, shake!',
     'Я маленькая, синяя, умею летать. Кто я? Высоко! Давай станем деревьями: руки вверх и трясём!', 'A butterfly!')
@@ -170,7 +172,7 @@ if ALL - plan_cov: sys.exit('!! темы чек-листа, которых не�
 MUST = [
     ('Окна', 'Вверху урока две кнопки: ✅ открывает чек-лист, 📋 — этот план. Оба открываются отдельными окнами: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
     ('Как идёт урок', 'Дракоша нашёл карту сокровищ. Идём по местам строго по порядку: дом → парк → лес → космос → джунгли. На карте светится то место, куда идти сейчас. В каждом месте ребёнок отвечает на вопросы и играет, а в конце получает ключ. Ключи собираются в связку вверху слева, четыре ключа открывают сундук в джунглях.'),
-    ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: Дракоша грустит и радуется, предмет летит в рюкзак, мишка перепрыгивает, ключ улетает в связку, открывается планета. Так ничего не пропустится. Можно и нажимать на сами предметы — тогда Next пропустит уже сделанное и сразу пойдёт дальше. В плане ниже у каждого шага написано, что делает Next.'),
+    ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: Дракоша грустит, предмет летит в рюкзак, мишка перепрыгивает, ключ улетает в связку, открывается планета. Так ничего не пропустится. Можно и нажимать на сами предметы — тогда Next пропустит уже сделанное и сразу пойдёт дальше. В плане ниже у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Маленькая кнопка «⏭ Skip» внизу слева есть там, где ключ выдаётся только после задания: бабушка в парке, загадка в лесу, отсчёт и планеты в космосе. Если ребёнку трудно, нажмите её — ключ выдастся сразу, урок пойдёт дальше.'),
     ('Слабый ученик', 'Если ребёнок совсем ничего не знает, не мучаем: проходим ту же историю в обучающем формате — вместо вопросов цвета, числа, названия мест. Переключиться можно в любой момент. Сокровище находим всегда; в космосе слабые считают звёзды или планеты, дальше — «⏭ Skip».'),
     ('Баллы', 'Устные ответы оцениваете вы: вверху чек-листа есть рамка «Сейчас на экране» — в ней вопрос, ожидаемый ответ и кнопки 0 / 1 / 2. Еду в игре «Покорми бабушку» урок считает сам. Любой балл можно поменять прямо в таблице — ваш заменит посчитанный.'),
@@ -180,7 +182,7 @@ MUST = [
 ]
 PLAN_INNER = (
     '<h1 style="color:#4f2a9a;margin:4px 0 10px">🐉 План урока: Wow Dragon — Treasure Quest (вводный урок 4–6)</h1>'
-    f'<p class="dl"><a href="{SITE}mvu_46_plan.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_plan.pdf" download>⬇ Скачать план (PDF)</a></p>'
+    f'<p class="dl"><a href="{SITE}mvu_46_plan_20261201.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_plan_20261201.pdf" download>⬇ Скачать план (PDF)</a></p>'
     '<div class="must"><h2>❗ Как работать с уроком — прочитайте обязательно</h2>' + ''.join(f'<p><b>{h}.</b> {x}</p>' for h, x in MUST) + '</div>'
     '<table class="plan"><tr><th>Шаг</th><th>Что делать</th><th>Teacher’s language</th><th>Ожидаемые ответы</th></tr>' + ''.join(rows) + '</table>'
 )
@@ -197,7 +199,7 @@ BIRD = 'obj/bird_fly' if os.path.exists(os.path.join(REPO, 'media', 'mvu_46', 'o
 names.add(BIRD)
 TBOX = os.path.exists(os.path.join(REPO, 'media', 'mvu_46', 'obj', 'teddy_box.webp'))
 if TBOX: names.add('obj/teddy_box')
-D = dict(media=MEDIA, audio=audio, eat=EAT, bird=BIRD, teddybox=TBOX, pass_=PASS,
+D = dict(media=MEDIA, v2=V2, audio=audio, eat=EAT, bird=BIRD, teddybox=TBOX, pass_=PASS,
          checklist=[dict(title=t, topics=[[i, n] for i, n in ts]) for t, ts in CHECKLIST],
          topic_ru=TOPIC_RU, prompts=PROMPTS, screen_ru=SCREEN_RU, note=NOTE, preload=sorted(names))
 D['pass'] = D.pop('pass_')
