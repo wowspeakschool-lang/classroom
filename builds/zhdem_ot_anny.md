@@ -15,36 +15,112 @@
 
 **Что ждём от Анны**
 
-🔴 **231.** **Нажать «Озвучить пачкой» по SM3** — два задания юнита 1 ДЗ 1 и
-   одно юнита 3 ДЗ 1 переведены на слух (17 слов), до озвучки они молчат.
+🔴 **236.** Вычитать залитые юниты Go Getter 3 — всё черновиками, публикую только после вашего слова.
+   **Юнит 2 · Shopping:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=afc7b8bb-18a8-440f-9533-301d3b4c5bed&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=151f58d2-3a64-40e3-aeb2-007cfd4b5ccc&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=e5d38360-04c5-4ec6-8052-c890343bb6d3&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=160d97ff-9e16-4efe-ac34-2c5a8d791e6f&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=07ce714e-3f10-4ff6-896d-f902106e5403&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=1150560b-3a50-4fff-b7cb-d117964d0bcc&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=5009a28c-4777-427b-9db6-fa60fd370a09&preview=1
+   **Юнит 3 · Going on holiday:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=d88cc619-2537-4d69-9905-63ec13bafdde&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=fb19d402-d6e8-4ce0-891d-6ec34a192545&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=93cfcc6f-5c08-4172-b52d-a20a25955054&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=c0285263-a1bb-41f8-8d5f-088cb284505b&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=19e53a1d-64ae-4c86-8710-6ac42133b6d1&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=6a2cf173-dcd4-4d92-98e8-c9e97c5ca84f&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=bd86be8f-4539-4c54-9929-391e6a3e63c0&preview=1
+   **Юнит 4 · Useful things:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=d6e26328-0234-4f38-be05-cc72e7731830&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=5fb7546c-35db-439c-bfbc-b5284dabc502&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=2c068ce3-6a53-49e7-b35f-592f717414d3&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=6d6e6f45-e300-408c-83ba-c21ffa601136&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=7f27cd27-5f2f-40ce-b98d-4525e587087e&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=a6cf561f-0f94-4d66-a455-14ca70995276&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=9fdbbe82-dfa0-4250-9a00-e88938693862&preview=1
+
+   **Юнит 5 · Health matters:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=a17846f5-e05d-4553-9f0b-4a4f76b8dd64&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=a80af37e-cb36-4705-a9fa-c2fa11724dd6&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=7de62d09-e2ab-4052-9bba-bead189288ed&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=c4414d73-9fe9-4617-9908-4234f1df90fd&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=cc185db4-4148-4da5-bdc0-b1f8c8c15c37&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=6571b232-1b81-46ef-bd88-e6350aae42c4&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=96d974dd-6872-4046-b778-70c2a0c2804f&preview=1
+   **Юнит 6 · Cooking and eating:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=cff8650a-37fd-4f22-9511-23e09803eb3a&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=0ec42261-5b31-428a-9933-84ac303a3a1c&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=187d7f7f-436e-4a61-8e2c-fc85ca5227ae&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=0688534c-d2f0-4cbf-997e-cdee616e5af8&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=8ec6650d-f148-4e2f-834a-9502361ce4c4&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=a45e5a83-2a9c-442a-886a-a943dd0dbaeb&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=6dfa2410-af8c-479d-82b3-20a73470866a&preview=1
+   **Юнит 7 · Where I live:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=0bc9508b-1977-4e3b-ac70-191935591895&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=41fbe612-4f63-498d-a3f8-e7ee76f9a258&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=0f11e14a-905c-4b81-9ff6-6657728107ee&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=ceb10a00-5a91-4f4f-9e5f-802da1f97b0c&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=cebd8f9a-4c30-4654-b857-f9de1e039bda&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=6871e193-d790-46e4-a127-8b428babb5b0&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=ffb368e8-5777-49ae-b19a-32f396bdab67&preview=1
+   **Юнит 8 · A happy life:**
+   · ДЗ 1 — https://app.wowteach.ru/?run=da4a8843-48bd-4afb-bae3-36d95f94c66e&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=43d10177-c96f-4ff2-b282-8d6e036c5824&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=6eaee98b-a4b1-4ebe-8776-f045f4ef53ea&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=ae67294b-508f-4e5f-ba9f-867b9413c590&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=343824c1-7260-436a-acdf-bc400f659184&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=15eee8e9-acc7-4bae-86de-53ec91ec7856&preview=1
+   · ДЗ 7 — https://app.wowteach.ru/?run=4ea64841-1621-4e57-800a-a451fbccf75d&preview=1
+
+🔴 **240.** Посмотреть пять контактных листов (100 картинок юнитов 2–8) и сказать «ок»
+   или что переделать. Без вашего слова в карточки не ставлю.
+
+🔴 **242.** Решить по трём картинкам: `go_to_the_beach` (моря и песка нет, только
+   девочка в купальнике), `a_temperature` (градусник, компресс и рука на животе
+   сразу — спорит с карточками «болит голова» и «болит живот»), `learn_to_drive`
+   (машина обрезана странным обрубком). Перегенерировать или оставить?
+
+🔴 **243.** 28 имён совпали с картинками тестов GG3 — я их не трогал, новые лежат
+   рядом с суффиксом `_wb`. Менять ли заодно картинки в тестах на новые, чтобы
+   курс был однороднее?
+
+🔴 **237.** **Нажать «Озвучить пачкой» по Go Getter 3** — в залитых юнитах карточки
+   и образцы говорения размечены, но пока молчат.
 
 **Что за мной**
 
-🔴 **227.** Картинки карточек GG3 перегенерировать с рамкой «фигура целиком»:
-   лимит Cloudflare не сбросился (проверено 26.11), сделаю как отпустит и
-   покажу лист. В блок без её «ок» не ставим.
+🔴 **238.** Собрать таблички-правила для грамматических ДЗ юнитов 2–8 GG3
+   (ДЗ 2 и ДЗ 3 каждого юнита плюс фразы общения), показать превью одним листом
+   на согласование и только потом залить.
 
-🔴 **228.** Заменить старые детские картинки юнита 1 GG3 — вместе с готовыми
-   карточками, после 227.
+🔴 **239.** ~~Выставить домашки остальных юнитов GG3~~ — сделано: юниты 2–8,
+   49 домашек, все черновиками. Пункт закрою, когда вы подтвердите, что видите их
+   в библиотеке.
+
+🔴 **241.** Как придут картинки по пункту 240 — обрезать, положить на квадрат с полем 9 %,
+   показать контактным листом (не больше трёх в ряд) и после «ок» вписать в карточки
+   ДЗ 1 юнитов 2–8.
 
 🔴 **44.** После каждой «Озвучить пачкой» сверять правки того же дня и прогонять
    `classroom__zvuk_iz_zhivogo`.
 
 🔴 **196.** Таблички с правилами по SM1–SM3 — собрать, показать превью пачкой,
-   по курсу за раз. **Ждёт команды Анны.**
+   по курсу за раз; ждёт вашей команды.
 
 ## Чат «Запросы Алёны» (разбор запросов методисту)
 
 **Что ждём от Анны**
 
+(сейчас ничего)
+
 
 **Что за мной**
 
-🔴 **2.** Три раза в день, 9:52, 13:52 и 17:52 по Москве (задача `trig_013Bq42D66LzpAHcZAi9S82S`): кейсы и запросы CPD - разбор с черновиками; заявки по домашкам - чиню и закрываю сам, в чат итог с дословным текстом преподавателя.
+🔴 **2.** Четыре раза в день, 5:52, 9:52, 13:52 и 17:52 по Москве (задача `trig_013Bq42D66LzpAHcZAi9S82S`): кейсы и запросы CPD - разбор с черновиками; заявки по домашкам - чиню и закрываю сам, в чат итог с дословным текстом преподавателя.
 
 🔴 **3.** Пополнять `docs/stil_otvetov_aleny.md` правками Анны к черновикам.
-
-🔴 **18.** CPD 26.11 (тест SM0 Unit 2 не сдан): ответ отправлен; на вечернем разборе проверить, сдан ли тест.
 
 🔴 **6.** Запросы, которые Анна пересылает из Telegram, разбирать так же и держать в списке под номером до её «закрыто».
 
@@ -81,10 +157,19 @@
 
 ## Чат «Halloween (курс Holidays)» — теперь и New Year
 
-Концепция New Year — `builds/newyear/koncepciya.md`.
 
-🔴 **24.** Выбрать сюжет для каждого возраста (идеи — `builds/newyear/idei.md`).
-🔴 **23.** С какого урока начинаем (предложено 4–6)?
+
+
+🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
+🔴 **58.** В SQL Editor: `drop policy tmp_newyear_words on storage.objects;` (отключённая временная политика загрузки слов).
+
+
+
+
+
+Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
+
+
 
 ## Чат «SM1 — Super Minds 1»
 
@@ -102,7 +187,6 @@
 Урок 1 — «Демо 13+» (папка на Диске «Демо 13+»): три части в одном уроке,
 структура согласована 04.11.2026 (`builds/mvu_13plus/predmety.md`), урок принят Анной 20.11. Новая разбивка чек-листа частей 2–3 вставлена 20.11 (`builds/mvu_13plus/karty_kursa/`), вычитка 20.11 — замечание 64.
 55. ВУ 4–6: пройти урок https://classroom.wowteach.ru/lessons/mvu_46/ (✅ чек-лист, 📋 план) и прислать замечания.
-56. ВУ 4–6: подтвердить правило отчёта — модуль пройден при 4 из 6 и больше, рекомендуется первый непройденный модуль Wow Dragon 1–2.
 
 ## Чат «Фоника 10–12 лет»
 
@@ -110,7 +194,6 @@
 
 21. Посмотреть урок 3: https://classroom.wowteach.ru/lessons/reading10/u3.html
 23. В SQL Editor удалить временную политику загрузки: drop policy tmp_reading10_zvuki_insert on storage.objects;
-28. Значки шифра (26 штук, реалистичное фото) — ок?
 
 ## Сделано
 - 19.10 сняты пороги у всех домашек (355 уроков, `pass_threshold = null`);
