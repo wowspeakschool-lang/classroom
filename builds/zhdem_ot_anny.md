@@ -161,7 +161,6 @@
 
 
 🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
-🔴 **58.** В SQL Editor: `drop policy tmp_newyear_words on storage.objects;` (отключённая временная политика загрузки слов).
 
 
 
