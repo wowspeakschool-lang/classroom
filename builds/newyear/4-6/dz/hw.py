@@ -6,7 +6,7 @@ V="en_US-amy"
 def tts(t): return {"text":t+".","voice":V}
 def im(f): return M+f+".webp"
 B=[]
-B.append(("text",{"html":f'<h2>New Year · 4–6 лет</h2><p><img src="{im("dragon_winter")}" alt="" style="width:200px;height:auto"></p><p>Сегодня у нас домашняя работа про Новый год ⭐ Вспомним слова из урока и поиграем вместе с драконом.</p><p>Начинаем!</p>'}))
+B.append(("text",{"html":f'<h2>New Year · 4–6 лет</h2><p><img src="{im("dragon_winter2")}" alt="" style="width:200px;height:auto"></p><p>Сегодня у нас домашняя работа про Новый год ⭐ Вспомним слова из урока и поиграем вместе с драконом.</p><p>Начинаем!</p>'}))
 B.append(("flashcards",{"title":"Повторяем слова урока. Нажми на карточку — услышишь слово и повтори его.","cards":[{"text":w,"image":im(f),"audio":"","audio_tts":tts(w)} for w,f in W]}))
 # варианты зафиксированы — так лежит в базе
 QZ=[("star",["present","star","Santa"]),("Santa",["snowman","Santa","present"]),("snowman",["Santa","elf","snowman"]),
@@ -21,7 +21,7 @@ B.append(("quiz",{"title":"🔊 Послушай слово и посмотри 
    "options":[{"text":"Yes","image":im("emo_sm_happy")},{"text":"No","image":im("emo_sm_sad")}]} for s,p,ok in yn]}))
 assert all((s==p)==ok for s,p,ok in yn)
 B.append(("speaking",{"title":"🎤 Что ты видишь?","html":"<p>Нажми на запись и назови всё, что видишь на картинке.</p>","image":im("diff_a")}))
-B.append(("text",{"html":f'<p><img src="{im("dragon_winter2")}" alt="" style="width:200px;height:auto"></p><p>Все задания сделаны — отличная работа! ⭐👏</p><p>Happy New Year! Увидимся на уроке 👋</p>'}))
+B.append(("text",{"html":f'<p><img src="{im("dragon_sleigh")}" alt="" style="width:200px;height:auto"></p><p>Все задания сделаны — отличная работа! ⭐👏</p><p>Happy New Year! Увидимся на уроке 👋</p>'}))
 # проверки
 for t,p in B:
     for q in p.get("questions",[]):
