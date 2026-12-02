@@ -2468,5 +2468,55 @@
   "lesson": "",
   "status": "повторение",
   "detail": ""
+ },
+ {
+  "topic": "Semi-modals",
+  "subtopic": "Semi-modals: обзор — эквиваленты модальных (need, have (got) to, had better, be able to, used to)",
+  "order": 0,
+  "grade": 11,
+  "module": "Module 5 · Who are you?",
+  "lesson": "5c",
+  "status": "новое",
+  "detail": "обзор: need = must, have (got) to = must, had better = should, be able to = can, used to = would; каждое значение подробно — в своей теме"
+ },
+ {
+  "topic": "must/mustn't",
+  "subtopic": "Сравнение: mustn't и can't (запрет)",
+  "order": 7,
+  "grade": 5,
+  "module": "Module 10 · Holidays",
+  "lesson": "10a",
+  "status": "новое",
+  "detail": "урок-сравнение (решение методиста 30.11, пересечение №10): mustn't — запрет · can't — запрет"
+ },
+ {
+  "topic": "must/have to (obligation)",
+  "subtopic": "Сравнение: must и have to",
+  "order": 4,
+  "grade": 7,
+  "module": "Module 8 · Green issues",
+  "lesson": "",
+  "status": "новое",
+  "detail": "урок-сравнение (решение методиста 30.11, пересечение №11): must — обязанность, необходимость · значение — необходимость из-за обстоятельств (утверждение) · had to — прошедшее время"
+ },
+ {
+  "topic": "should/shouldn't",
+  "subtopic": "Сравнение: совет — should / ought to / had better",
+  "order": 11,
+  "grade": 11,
+  "module": "Module 5 · Who are you?",
+  "lesson": "5c",
+  "status": "новое",
+  "detail": "урок-сравнение (решение методиста 30.11, пересечение №12): значение — совет, рекомендация; утверждение should + глагол без to · ought to (= should) · had better (= should)"
+ },
+ {
+  "topic": "can (permission/request)",
+  "subtopic": "Сравнение: Can I…? / Shall I…? / Would you like…? (предложения)",
+  "order": 7,
+  "grade": 8,
+  "module": "Module 7 · Education",
+  "lesson": "7c",
+  "status": "новое",
+  "detail": "урок-сравнение (решение методиста 30.11, пересечение №15): предложение помощи — Can I…? · Shall I…? — предложение помощи"
  }
 ]

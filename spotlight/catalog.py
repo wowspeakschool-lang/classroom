@@ -8,16 +8,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill
 from build import D, header, body, modnum, lesnum
-from matrix import load_units, group, STFILL, SHORT
+from matrix import load_units, group, STFILL, SHORT, load_links, status_fn, link_text
 
 OUT = os.path.join(D, 'Spotlight_тренажёр_каталог.xlsx')
 
 
 def main():
     units = load_units()
-    j = lambda f: json.load(open(os.path.join(D, 'data', f))) if os.path.exists(os.path.join(D, 'data', f)) else {}
-    videos, planned, materials = j('videos.json'), j('planned.json'), j('materials.json')
-    overl = j('overlaps.json') or []
+    links = load_links()
+    status = status_fn(links)
     rows = []
     for n, u in units.items():
         if u['block'] != 'Грамматика':
@@ -45,7 +44,8 @@ def main():
         'Лист на каждый класс: модуль → грамматическая тема → урок (подтема). Так будет устроен тренажёр: Spotlight N → модуль → тема → урок.',
         '«В учебнике»: новое — подтема в Spotlight впервые; расш. — была, здесь добавлено; повт. — повторение (в тренажёре — короче, памятка свёрнута).',
         '«Видео»: видео — есть запись вебинара (в урок идёт самая последняя по теме); вебинар — запланирован; материалы — есть только материалы вебинара; нет — ничего. Видео одной группы (7–9 = Spotlight 2–4, 10+ = 5–11) идёт во все классы группы.',
-        'Лист «Сводка» — сколько уроков в каждом классе и у скольких есть видео.',
+        'Пересечения (решение методиста 30.11): если правило уже есть уроком в другой теме, строка серая — «ссылка → урок», своего урока нет и в счёт уроков она не идёт. Урок-сравнение похожих тем («Сравнение: …») — обычный урок.',
+        'Лист «Сводка» — сколько уроков в каждом классе, у скольких есть видео и сколько строк-ссылок.',
     ]:
         ws.append([line])
     ws['A1'].font = Font(bold=True, size=14); ws.column_dimensions['A'].width = 130
@@ -60,31 +60,39 @@ def main():
                [28, 10, 24, 50, 10, 11, 46, 60])
         w.freeze_panes = 'D2'
         prev_m = None
-        cnt = {'всего': 0, 'видео': 0, 'вебинар': 0, 'материалы': 0, 'нет': 0}
+        cnt = {'всего': 0, 'видео': 0, 'вебинар': 0, 'материалы': 0, 'нет': 0, 'ссылка': 0}
         for x in [i for i in items if i['g'] == g]:
             n = x['n']
-            v = videos.get(n, {}).get(grp, '')
-            p = planned.get(n, {}).get(grp, '')
-            mt = materials.get(n, {}).get(grp, '')
-            st = 'видео' if v else 'вебинар' if p else 'материалы' if mt else 'нет'
-            cnt['всего'] += 1; cnt[st] += 1
-            w.append([x['m'] if x['m'] != prev_m else '', ', '.join(x['les']), x['t'], n.split(': ', 1)[-1], SHORT.get(x['st'], x['st']), st,
-                      (v or p or ('материалы: ' + mt.replace('\n', '; ') if mt else '')), x['det']])
+            st, txt = status(n, grp)
+            if st != 'ссылка':
+                cnt['всего'] += 1
+            cnt[st] += 1
+            name = n if n.startswith('Сравнение: ') else n.split(': ', 1)[-1]
+            if st == 'ссылка':
+                name += '\n' + link_text(links[n])
+                p = links[n]['primary']
+                pst, ptxt = status(p, grp)
+                txt = f'{pst} (у урока, куда ведёт ссылка)' + (f': {ptxt}' if ptxt else '')
+            w.append([x['m'] if x['m'] != prev_m else '', ', '.join(x['les']), x['t'], name, SHORT.get(x['st'], x['st']), st,
+                      txt.replace('\n', '; '), x['det']])
             r = w.max_row
             w.cell(row=r, column=6).fill = STFILL[st]
+            if st == 'ссылка':
+                w.cell(row=r, column=4).font = Font(italic=True, color='666666')
             if x['m'] != prev_m:
                 w.cell(row=r, column=1).font = Font(bold=True)
             prev_m = x['m']
         body(w)
         w.auto_filter.ref = w.dimensions
-        summ.append([f'Spotlight {g}', grp, cnt['всего'], cnt['видео'], cnt['вебинар'], cnt['материалы'], cnt['нет']])
+        summ.append([f'Spotlight {g}', grp, cnt['всего'], cnt['видео'], cnt['вебинар'], cnt['материалы'], cnt['нет'], cnt['ссылка']])
     s = wb.create_sheet('Сводка', 1)
-    header(s, ['Класс', 'Группа', 'Уроков', 'С видео', 'Вебинар запланирован', 'Только материалы', 'Ничего'], [14, 8, 9, 9, 12, 12, 9])
+    header(s, ['Класс', 'Группа', 'Уроков', 'С видео', 'Вебинар запланирован', 'Только материалы', 'Ничего', 'Ссылок на уроки других тем'],
+           [14, 8, 9, 9, 12, 12, 9, 14])
     for r in summ:
         s.append(r)
     body(s)
     wb.save(OUT)
-    print(OUT, [(r[0], r[2], r[3]) for r in summ])
+    print(OUT, [(r[0], r[2], r[3], r[7]) for r in summ])
 
 
 if __name__ == '__main__':

@@ -2328,5 +2328,25 @@
   "lesson": "8c",
   "status": "новое",
   "detail": "Neither/Nor did James; NOT So didn't James"
+ },
+ {
+  "topic": "so / such",
+  "subtopic": "so / such: so … that / such … that (результат)",
+  "order": 4,
+  "grade": 9,
+  "module": "Module 4 · Technology",
+  "lesson": "4c",
+  "status": "новое",
+  "detail": "such (a/an) + (прил.) + сущ. + that; so + прил./нареч. + that; so + few/little/many/much + that; so popular a museum that"
+ },
+ {
+  "topic": "so / such",
+  "subtopic": "so / such: so … that / such … that (результат)",
+  "order": 4,
+  "grade": 11,
+  "module": "Module 2 · Where there's a will there's a way",
+  "lesson": "2c",
+  "status": "повторение",
+  "detail": "such (a/an) + (прил.) + сущ. + that; so + прил./нареч. + that; so + few/little/many/much + that; so popular a museum that"
  }
 ]

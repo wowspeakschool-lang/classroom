@@ -1,0 +1,310 @@
+{
+ "_comment": "Решение методиста 30.11.2026 о пересечениях (data/overlaps.json). Ключ — подтема-ссылка: своего урока нет, в плане и каталоге — «ссылка → primary». also — другие уроки, на которые ссылка тоже ведёт; _comparisons — уроки-сравнения для «похожих тем»; _added — подтемы, добавленные, чтобы урок было где держать.",
+ "Quantifiers: a few/few vs a little/little": {
+  "primary": "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»",
+  "case": 1
+ },
+ "Quantifiers: a lot of / lots of": {
+  "primary": "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+  "case": 2
+ },
+ "Quantifiers: much/many — отрицания и вопросы": {
+  "primary": "much/many/a lot of: much/many — отрицание",
+  "case": 2,
+  "also": [
+   "much/many/a lot of: much/many — вопросы"
+  ]
+ },
+ "Quantifiers: every vs each": {
+  "primary": "Determiners (every/each): every vs each — о двух vs о трёх и более",
+  "case": 3
+ },
+ "Quantifiers: hardly any": {
+  "primary": "Indefinite pronouns: hardly any",
+  "case": 4
+ },
+ "Countable / Uncountable: количество с неисчисляемыми (a jar of, a bottle of)": {
+  "primary": "Partitives: a bottle/glass/carton/cup/bowl/packet/slice/loaf/kilo/bar of",
+  "case": 5
+ },
+ "Countable / Uncountable: существительные без ед. числа (clothes, jeans)": {
+  "primary": "Plurals (only plural / collective nouns): только мн. ч. — одежда, приборы, инструменты, people, stairs",
+  "case": 6
+ },
+ "Plurals (irregular): существительные только во мн. ч. (jeans, scissors)": {
+  "primary": "Plurals (only plural / collective nouns): только мн. ч. — одежда, приборы, инструменты, people, stairs",
+  "case": 6
+ },
+ "Countable / Uncountable: собирательные (family, team) и составные (homework, countryside)": {
+  "primary": "Plurals (only plural / collective nouns): собирательные (team, family, police) — глагол в ед. или мн. ч.",
+  "case": 7,
+  "note": "составные (homework, countryside) — отдельной подтемой в Countable"
+ },
+ "Indefinite pronouns: any- — в вопросах": {
+  "primary": "a/an/some/any: any — в вопросах",
+  "case": 8
+ },
+ "Indefinite pronouns: not any- в отрицаниях; any после without, never, rarely": {
+  "primary": "a/an/some/any: any — в отрицаниях",
+  "case": 8,
+  "note": "any после without / never / rarely в a/an/some/any нет — добавить в этот урок"
+ },
+ "Indefinite pronouns: some- в вопросах — предложения и просьбы": {
+  "primary": "a/an/some/any: some в вопросах — просьба и предложение",
+  "case": 8
+ },
+ "Indefinite pronouns: some- — в утверждениях": {
+  "primary": "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+  "case": 8
+ },
+ "Indefinite pronouns: some/any/no + неисчисляемые и мн. ч.": {
+  "primary": "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+  "case": 8,
+  "also": [
+   "a/an/some/any: any — в отрицаниях",
+   "a/an/some/any: any — в вопросах"
+  ]
+ },
+ "Countable / Uncountable: There is/are + исчисляемые/неисчисляемые — вопрос": {
+  "primary": "There is / There are: вопросы — Is there…? / Are there…?",
+  "case": 9
+ },
+ "Countable / Uncountable: There is/are + исчисляемые/неисчисляемые — отрицание": {
+  "primary": "There is / There are: отрицание — there isn't / there aren't",
+  "case": 9
+ },
+ "Countable / Uncountable: There is/are + исчисляемые/неисчисляемые — утверждение": {
+  "primary": "There is / There are: there is — утверждение (ед. ч.)",
+  "case": 9,
+  "also": [
+   "There is / There are: there are — утверждение (мн. ч.)"
+  ]
+ },
+ "must/mustn't: can't как запрет (= mustn't)": {
+  "primary": "Сравнение: mustn't и can't (запрет)",
+  "case": 10
+ },
+ "must/have to (obligation): had to — прошедшее для must и have to": {
+  "primary": "have to: had to — прошедшее время",
+  "case": 11
+ },
+ "must/have to (obligation): must vs have to — субъективная vs объективная необходимость": {
+  "primary": "Сравнение: must и have to",
+  "case": 11
+ },
+ "must/have to (obligation): should/ought to — долг, слабая обязанность": {
+  "primary": "should/shouldn't: значение — обязательство, долг (слабая обязанность)",
+  "case": 11
+ },
+ "must/mustn't: must только в настоящем; в других временах — have to / had to": {
+  "primary": "Сравнение: must и have to",
+  "case": 11
+ },
+ "Modal verbs: значение — совет (should / ought to / shall)": {
+  "primary": "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to",
+  "case": 12,
+  "also": [
+   "should/shouldn't: ought to (= should)"
+  ]
+ },
+ "Semi-modals: had better (= should)": {
+  "primary": "should/shouldn't: had better (= should)",
+  "case": 12
+ },
+ "Modal verbs (deduction): критика — could/should/ought to (+ have V3)": {
+  "primary": "Modal verbs: значение — критика (could / should / ought to)",
+  "case": 13
+ },
+ "should/shouldn't: значение — критика (should / should have V3)": {
+  "primary": "Modal verbs: значение — критика (could / should / ought to)",
+  "case": 13
+ },
+ "Modal verbs: значение — вероятность (will 100% vs should/ought to 90%)": {
+  "primary": "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)",
+  "case": 14
+ },
+ "should/shouldn't: значение — вероятность ~90% (о будущем)": {
+  "primary": "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)",
+  "case": 14
+ },
+ "Modal verbs: значение — предложения (offers/suggestions)": {
+  "primary": "Сравнение: Can I…? / Shall I…? / Would you like…? (предложения)",
+  "case": 15
+ },
+ "can (permission/request): предложения (offers/suggestions) — can, could, would, shall": {
+  "primary": "Сравнение: Can I…? / Shall I…? / Would you like…? (предложения)",
+  "case": 15
+ },
+ "Modal verbs: эквиваленты модальных (need, had better, have (got) to, be able to, used to)": {
+  "primary": "Semi-modals: обзор — эквиваленты модальных (need, have (got) to, had better, be able to, used to)",
+  "case": 16
+ },
+ "Semi-modals: be able to (= can)": {
+  "primary": "can/could (ability past): be able to в других временах (will be able to)",
+  "case": 16
+ },
+ "Semi-modals: need (= must), have (got) to (= must)": {
+  "primary": "need/needn't: need (= must) как эквивалент модального",
+  "case": 16,
+  "also": [
+   "have to: have got to (= have to)"
+  ]
+ },
+ "Semi-modals: used to (= would)": {
+  "primary": "Сравнение: used to и would",
+  "case": 17
+ },
+ "used to и would (used to = would)": {
+  "primary": "Сравнение: used to и would",
+  "case": 17
+ },
+ "would vs used to: прошлые состояния — только used to": {
+  "primary": "Сравнение: used to и would",
+  "case": 17
+ },
+ "be going to vs will: план/признаки vs решение в момент речи/мнение": {
+  "primary": "Future forms: will vs be going to — решение в момент речи vs план",
+  "case": 18,
+  "also": [
+   "Future forms: will vs be going to — прогноз-мнение vs прогноз по признакам"
+  ]
+ },
+ "Irregular verbs: двойные и особые формы (burnt/burned, got/gotten, can – could)": {
+  "primary": "Past Simple: неправильные глаголы — утверждение",
+  "case": 19,
+  "also": [
+   "Present Perfect: V3 неправильных глаголов"
+  ],
+  "note": "памятка (файл) к урокам Past Simple и Present Perfect, не отдельный урок"
+ },
+ "Irregular verbs: таблица Infinitive – Past – Past Participle": {
+  "primary": "Past Simple: неправильные глаголы — утверждение",
+  "case": 19,
+  "also": [
+   "Present Perfect: V3 неправильных глаголов"
+  ],
+  "note": "памятка (файл) к урокам Past Simple и Present Perfect, не отдельный урок"
+ },
+ "Clauses of result: so … that": {
+  "primary": "so / such: so … that / such … that (результат)",
+  "case": 20
+ },
+ "Clauses of result: such … that": {
+  "primary": "so / such: so … that / such … that (результат)",
+  "case": 20
+ },
+ "Relative adverbs: when/that — время": {
+  "primary": "Relative clauses: относительные наречия when / where / why",
+  "case": 21
+ },
+ "Relative adverbs: where — место": {
+  "primary": "Relative clauses: относительные наречия when / where / why",
+  "case": 21
+ },
+ "Relative adverbs: why — причина (the reason why)": {
+  "primary": "Relative clauses: относительные наречия when / where / why",
+  "case": 21
+ },
+ "_comparisons": [
+  {
+   "case": 10,
+   "topic": "must/mustn't",
+   "subtopic": "Сравнение: mustn't и can't (запрет)",
+   "file": "C.json",
+   "lessons": [
+    "must/mustn't: mustn't — запрет",
+    "can (permission/request): can't — запрет"
+   ],
+   "places": [
+    "5 кл. · Module 10 · Holidays (10a)"
+   ]
+  },
+  {
+   "case": 11,
+   "topic": "must/have to (obligation)",
+   "subtopic": "Сравнение: must и have to",
+   "file": "C.json",
+   "lessons": [
+    "must/mustn't: must — обязанность, необходимость",
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: had to — прошедшее время"
+   ],
+   "places": [
+    "7 кл. · Module 8 · Green issues"
+   ]
+  },
+  {
+   "case": 12,
+   "topic": "should/shouldn't",
+   "subtopic": "Сравнение: совет — should / ought to / had better",
+   "file": "C.json",
+   "lessons": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to",
+    "should/shouldn't: ought to (= should)",
+    "should/shouldn't: had better (= should)"
+   ],
+   "places": [
+    "11 кл. · Module 5 · Who are you? (5c)"
+   ]
+  },
+  {
+   "case": 15,
+   "topic": "can (permission/request)",
+   "subtopic": "Сравнение: Can I…? / Shall I…? / Would you like…? (предложения)",
+   "file": "C.json",
+   "lessons": [
+    "can (permission/request): предложение помощи — Can I…?",
+    "should/shouldn't: Shall I…? — предложение помощи"
+   ],
+   "places": [
+    "8 кл. · Module 7 · Education (7c)"
+   ]
+  },
+  {
+   "case": 17,
+   "topic": "would (past habits)",
+   "subtopic": "Сравнение: used to и would",
+   "file": "A.json",
+   "lessons": [
+    "used to: значение — прошлые привычки и регулярные действия",
+    "would: значение — повторяющиеся действия в прошлом (would + V)"
+   ],
+   "places": [
+    "9 кл. · Module 3 · See it to believe it (3c)"
+   ]
+  },
+  {
+   "case": 23,
+   "topic": "Indirect questions",
+   "subtopic": "Сравнение: пересказ вопроса (Reported) и вежливый вопрос (Indirect)",
+   "file": "D.json",
+   "lessons": [
+    "Reported questions: специальные вопросы — то же вопросительное слово",
+    "Indirect questions: Could you tell me…? / Do you know…? — прямой порядок слов"
+   ],
+   "places": [
+    "8 кл. · Module 6 · Culture Exchanges (6c)"
+   ]
+  }
+ ],
+ "_added": [
+  {
+   "case": 7,
+   "subtopic": "Countable / Uncountable: составные неисчисляемые (homework, countryside, housework, seaside)",
+   "file": "E.json",
+   "why": "подтема «собирательные и составные» разделена: собирательные — ссылка на Plurals, составные остаются своим уроком в Countable"
+  },
+  {
+   "case": 20,
+   "subtopic": "so / such: so … that / such … that (результат)",
+   "file": "F.json",
+   "why": "урок «so … that / such … that» живёт в so / such, а своей подтемы там не было; места — те же, что у Clauses of result (9 кл. М4 4c, 11 кл. М2 2c)"
+  },
+  {
+   "case": 16,
+   "subtopic": "Semi-modals: обзор — эквиваленты модальных (need, have (got) to, had better, be able to, used to)",
+   "file": "C.json",
+   "why": "один обзорный урок в Semi-modals; четыре подтемы Semi-modals стали ссылками на свои темы (need, have to, should, can/could, used to)"
+  }
+ ]
+}

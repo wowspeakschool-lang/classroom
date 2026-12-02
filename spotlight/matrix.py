@@ -31,8 +31,56 @@ YES = PatternFill('solid', fgColor='92D050')
 NO = PatternFill('solid', fgColor='FF7C80')
 SOON = PatternFill('solid', fgColor='FFC000')
 PLAN = PatternFill('solid', fgColor='FFFF00')
-STFILL = {'видео': YES, 'вебинар': PLAN, 'материалы': SOON, 'нет': NO}
-STRANK = {'нет': 0, 'материалы': 1, 'вебинар': 2, 'видео': 3}
+STFILL = {'видео': YES, 'вебинар': PLAN, 'материалы': SOON, 'нет': NO, 'ссылка': GREY}
+STRANK = {'ссылка': -1, 'нет': 0, 'материалы': 1, 'вебинар': 2, 'видео': 3}
+
+
+def load_links():
+    """data/lesson_links.json — решение методиста 30.11 о пересечениях: {подтема-ссылка: {primary, case, also?, note?}}.
+    У подтемы-ссылки своего урока нет: в плане и каталоге — «ссылка → primary», в счёт уроков не идёт."""
+    p = os.path.join(D, 'data', 'lesson_links.json')
+    if not os.path.exists(p):
+        return {}
+    return {k: v for k, v in json.load(open(p)).items() if not k.startswith('_')}
+
+
+def link_text(x):
+    return 'ссылка → ' + x['primary'] + ''.join(f' + {a}' for a in x.get('also', []))
+
+
+def status_fn(links=None):
+    """status(подтема, группа) -> (видео | вебинар | материалы | нет | ссылка, текст).
+    Урок получает видео / вебинар / материалы и от своих подтем-ссылок, если у самого хуже."""
+    links = load_links() if links is None else links
+    j = lambda f: json.load(open(os.path.join(D, 'data', f))) if os.path.exists(os.path.join(D, 'data', f)) else {}
+    videos, planned, materials = j('videos.json'), j('planned.json'), j('materials.json')
+    back = {}
+    for s, x in links.items():
+        for p in [x['primary']] + x.get('also', []):
+            back.setdefault(p, []).append(s)
+
+    def own(n, gname):
+        have = videos.get(n, {}).get(gname, '')
+        if have:
+            return 'видео', have
+        mat = materials.get(n, {}).get(gname, '')
+        plan = planned.get(n, {}).get(gname, '')
+        if plan:
+            return 'вебинар', plan + ('\nматериалы: ' + mat.replace('\n', '; ') if mat else '')
+        if mat:
+            return 'материалы', 'материалы: ' + mat.replace('\n', '; ')
+        return 'нет', ''
+
+    def status(n, gname):
+        if n in links:
+            return 'ссылка', link_text(links[n])
+        best = own(n, gname)
+        for s in back.get(n, []):
+            st = own(s, gname)
+            if STRANK[st[0]] > STRANK[best[0]]:
+                best = (st[0], st[1] + f'\n(из подтемы-ссылки «{s}»)')
+        return best
+    return status
 
 WF = [  # модели словообразования, когда в строке нет явных суффиксов
     ('national', 'national'), ('compound noun', 'compound nouns'), ('сложные существ', 'compound nouns'),
@@ -114,29 +162,12 @@ def load_units():
 def main():
     units = load_units()
     grades = sorted({g for u in units.values() for g in u['cells']})
-    videos = {}
-    p = os.path.join(D, 'data', 'videos.json')
-    if os.path.exists(p):
-        videos = json.load(open(p))
-    planned, materials = {}, {}
-    p = os.path.join(D, 'data', 'materials.json')
-    if os.path.exists(p):
-        materials = json.load(open(p))
-    p = os.path.join(D, 'data', 'planned.json')
-    if os.path.exists(p):
-        planned = json.load(open(p))
-
-    def status(n, gname):
-        have = videos.get(n, {}).get(gname, '')
-        if have:
-            return 'видео', have
-        mat = materials.get(n, {}).get(gname, '')
-        plan = planned.get(n, {}).get(gname, '')
-        if plan:
-            return 'вебинар', plan + ('\nматериалы: ' + mat.replace('\n', '; ') if mat else '')
-        if mat:
-            return 'материалы', 'материалы: ' + mat.replace('\n', '; ')
-        return 'нет', ''
+    links = load_links()
+    for s, x in links.items():
+        for p in [s, x['primary']] + x.get('also', []):
+            if p not in units:
+                raise SystemExit(f'lesson_links.json: нет подтемы «{p}»')
+    status = status_fn(links)
 
     first = {}
     for n, u in units.items():
@@ -162,6 +193,7 @@ def main():
         '«Уроки»: один урок = подтема × группа. Если подтема повторяется в нескольких классах одной группы, это один и тот же урок (Мл-… для 7–9 лет, Ст-… для 10+): в колонке «Где используется» — все классы и модули. Видео подтягивается из «Темы × классы»; «Готовность» отмечается здесь.',
         '«Папки уроков»: Spotlight / класс / модуль / тема (папка) / подтема — какой урок (№) куда положить. Видео и готовность подтягиваются из «Уроков».',
         '«Пересечения»: одна и та же вещь в двух-трёх темах — где предлагаю держать урок, где поставить ссылку.',
+        'Пересечения (решение методиста 30.11): одно и то же правило в двух темах — один урок, в другой теме подтема-ссылка (серая, «ссылка → урок»); она остаётся в «Темах × классах» и «Папках уроков», но в «Уроки» и «Итоги» не идёт, а её видео / вебинар засчитываются уроку. Похожие, но разные темы (mustn\'t / can\'t, must / have to, used to / would…) — отдельный урок на каждую плюс урок-сравнение («Сравнение: …»). Разноска — data/lesson_links.json.',
         'Утверждение, отрицание и вопрос разделены там, где книга даёт их по отдельности; где справочник даёт их вместе (модальные глаголы старших классов) — одна подтема.',
         '«Кандидаты в вебинары»: по каждой группе — темы с красными подтемами (нет ни видео, ни материалов); отсортировано по классу, где тема появляется. Из них выбираем следующие вебинары.',
         '«Расписание вебинаров»: все вебинары по месяцам — дата, группа, тема, папка с материалами, какие подтемы закрывает; для тем, созданных заново (красных), — что именно должно быть в теме.',
@@ -207,7 +239,9 @@ def main():
             need = grp in (gname, 'обе')
             st, txt = status(n, gname)
             vid += [st if need else '—', txt if need else '']
-        ws.append([i, u['block'], u['cat'], u['topic'], n, grp] + cells + vid + [''])
+        lk = links.get(n)
+        note = f"{link_text(lk)} (пересечение №{lk['case']})" + (f"; {lk['note']}" if lk.get('note') else '') if lk else ''
+        ws.append([i, u['block'], u['cat'], u['topic'], n, grp] + cells + vid + [note])
         r = ws.max_row
         mrow[n] = r
         newtopic = u['topic'] != prev
@@ -236,7 +270,7 @@ def main():
         for off in (0, 2):
             c = ws.cell(row=r, column=V + off)
             c.alignment = Alignment(horizontal='center', vertical='top')
-            if c.value == '—':
+            if c.value in ('—', 'ссылка'):
                 c.fill = GREY; ws.cell(row=r, column=V + off + 1).fill = GREY
             else:
                 dv.add(c)
@@ -263,8 +297,9 @@ def main():
             gs = sorted(g for g in units[n]['cells'] if group(g) == gname)
             if not gs:
                 continue
-            k += 1
-            lessons[(n, gname)] = f'{PREFIX[gname]}-{k:03d}'
+            if n not in links:
+                k += 1
+                lessons[(n, gname)] = f'{PREFIX[gname]}-{k:03d}'
             pl = places.setdefault((n, gname), [])
             for g in gs:
                 mods = {}
@@ -317,8 +352,13 @@ def main():
     ws2.freeze_panes = 'F2'
     items = []
     for (n, gname), pl in places.items():
+        lk = links.get(n)
         for g, m, les, st, det in pl:
-            items.append((g, m, les, n, lessons[(n, gname)], st, det))
+            if lk:  # ссылка: № урока — того, куда ведёт ссылка (видео и готовность подтянутся от него)
+                lid = lessons.get((lk['primary'], gname), '')
+                items.append((g, m, les, n, lid, 'ссылка', link_text(lk) + (f'; {det}' if det else '')))
+            else:
+                items.append((g, m, les, n, lessons[(n, gname)], st, det))
     items.sort(key=lambda x: (x[0], modnum(x[1]), order.index(x[3])))
     L = "'Уроки'"
     for i, (g, m, les, n, lid, st, det) in enumerate(items, 2):
@@ -334,7 +374,7 @@ def main():
         grp = row[8].value
         row[0].fill = row[8].fill = PatternFill('solid', fgColor=LIGHT[grp])
         pal = {3: STRONG, 2: MID, 1: LIGHT}[RANK.get(row[6].value, 1)]
-        row[6].fill = PatternFill('solid', fgColor=pal[grp])
+        row[6].fill = GREY if row[6].value == 'ссылка' else PatternFill('solid', fgColor=pal[grp])
         row[4].font = Font(bold=True)
         row[4].fill = STFILL[status(row[4].value, row[8].value)[0]]
     rng = f'J2:J{ws2.max_row}'
@@ -349,12 +389,19 @@ def main():
     if os.path.exists(p):
         wso = wb.create_sheet('Пересечения')
         header(wso, ['№', 'Что повторяется', 'Где встречается (тема: подтема — классы)', 'Тип', 'Решение (утверждено 30.11)',
-                     'Где живёт урок (исходное предложение)', 'Что делать в остальных местах'], [4, 28, 56, 14, 60, 30, 44])
+                     'Как разнесено в плане (data/lesson_links.json)',
+                     'Где живёт урок (исходное предложение)', 'Что делать в остальных местах'], [4, 28, 56, 14, 60, 70, 30, 44])
+        lj = json.load(open(os.path.join(D, 'data', 'lesson_links.json'))) if os.path.exists(os.path.join(D, 'data', 'lesson_links.json')) else {}
+        def done(i):
+            out = [f'• {s} → {x["primary"]}' for s, x in links.items() if x['case'] == i]
+            out += [f'+ добавлена подтема «{a["subtopic"]}»' for a in lj.get('_added', []) if a['case'] == i]
+            out += [f'+ урок-сравнение «{c["subtopic"]}» — {"; ".join(c["places"])}' for c in lj.get('_comparisons', []) if c['case'] == i]
+            return '\n'.join(out) or 'без изменений: оба урока остаются'
         wso.freeze_panes = 'C2'
         dvo = DataValidation(type='list', formula1='"согласна,по-другому (см. комментарий)"', allow_blank=True)
         wso.add_data_validation(dvo)
         for i, o in enumerate(json.load(open(p)), 1):
-            wso.append([i, o['what'], '\n'.join('• ' + x for x in o['places']), o.get('type', ''), o.get('decision', ''), o['home'], o['others']])
+            wso.append([i, o['what'], '\n'.join('• ' + x for x in o['places']), o.get('type', ''), o.get('decision', ''), done(i), o['home'], o['others']])
         body(wso)
         for row in wso.iter_rows(min_row=2):
             row[1].font = row[4].font = Font(bold=True)
@@ -369,7 +416,7 @@ def main():
         for n in order:
             u = units[n]
             gs = [g for g in u['cells'] if group(g) == gname]
-            if not gs:
+            if not gs or n in links:
                 continue
             t = bytopic.setdefault((u['block'], u['topic']), {'no': [], 'new': 0, 'have': 0, 'plan': 0, 'soon': 0, 'first': 99})
             t['first'] = min(t['first'], min(gs))
@@ -421,8 +468,8 @@ def main():
     # --- Итоги
     ws3 = wb.create_sheet('Итоги')
     header(ws3, ['Группа', 'Классы', 'Уроков сделать', 'Есть видео (зелёные)', 'Вебинар в расписании (жёлтые)', 'Только материалы (оранжевые)', 'Ничего нет (красные)', 'Готовы', 'Опубликованы',
-                 'Мест в папках (урок × класс × модуль)'],
-           [10, 16, 12, 11, 14, 16, 11, 10, 13, 20])
+                 'Мест в папках (урок × класс × модуль)', 'Ссылок в папках (на урок другой темы)'],
+           [10, 16, 12, 11, 14, 16, 11, 10, 13, 20, 18])
     for gname in GROUPS:
         cls = ', '.join(str(g) for g in grades if group(g) == gname) or '—'
         ws3.append([gname, cls,
@@ -433,13 +480,14 @@ def main():
                     f'=COUNTIFS({L}!B:B,"{gname}",{L}!H:H,"нет")',
                     f'=COUNTIFS({L}!B:B,"{gname}",{L}!J:J,"готов*")',
                     f'=COUNTIFS({L}!B:B,"{gname}",{L}!J:J,"опубликован")',
-                    f"=COUNTIF('Папки уроков'!I:I,\"{gname}\")"])
+                    f"=COUNTIFS('Папки уроков'!I:I,\"{gname}\",'Папки уроков'!G:G,\"<>ссылка\")",
+                    f"=COUNTIFS('Папки уроков'!I:I,\"{gname}\",'Папки уроков'!G:G,\"ссылка\")"])
     body(ws3)
     for row in ws3.iter_rows(min_row=2):
         row[0].fill = PatternFill('solid', fgColor=LIGHT[row[0].value])
 
     wb.save(OUT)
-    print(OUT, len(order), 'подтем;', {g: sum(1 for k in lessons if k[1] == g) for g in GROUPS}, 'уроков;', len(items), 'мест в папках')
+    print(OUT, len(order), 'подтем,', len([n for n in order if n in links]), 'из них ссылки;', {g: sum(1 for k in lessons if k[1] == g) for g in GROUPS}, 'уроков;', len(items), 'мест в папках')
     return units, order
 
 
