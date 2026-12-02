@@ -223,7 +223,7 @@ function build() {
     title(n, 'Hello, Dragon!');
     let sad = false;
     let taps = 0, mapT = false;
-    const d = put(n, 'hero/dragon_wave1', 38, 92, 62, 'glow', () => { if (sad) return; taps++; sad = true; d.classList.remove('glow'); swap(d, 'hero/dragon_sad'); SND.pop(); });
+    const d = put(n, 'hero/dragon_wave1', 38, 95, 46, 'glow', () => { if (sad) return; taps++; sad = true; d.classList.remove('glow'); swap(d, 'hero/dragon_sad'); SND.pop(); });
     const m = el('div', { cls: 'it glow', style: 'left:72%;top:80%;height:36%' }, el('img', { src: img('bg/map'), style: 'border-radius:1em;box-shadow:0 .4em 1.4em rgba(0,0,0,.4)' }));
     m.onclick = () => {   // карта увеличивается до весь экран — через transform (плавно, без пересчёта раскладки)
       if (mapT) return; mapT = true; SND.whoosh();
@@ -279,7 +279,7 @@ function build() {
     title(n, "Pack Dragon's bag!", 'left:27%;top:11%;white-space:nowrap');
     const bag = el('div', { cls: 'bag' }, el('img', { src: img('obj/backpack') }), el('span', { cls: 'bagn' }, '0'));
     n.append(bag); let k = 0;
-    put(n, 'hero/dragon_point', 25, 100, 34, '');   // палец смотрит влево — на рюкзак
+    put(n, 'hero/dragon_point', 27, 100, 46, '');   // палец смотрит влево — на рюкзак
     const its = ROOM.map(([nm, x, y, h]) => put(n, nm, x, y, h, 'glow', d => { if (d.dataset.done) return; d.dataset.done = 1; SND.pop(); flyTo(d, bag.getBoundingClientRect(), () => { bag.querySelector('.bagn').textContent = ++k; S.bag = (S.bag || []); if (!S.bag.includes(nm)) S.bag.push(nm); save(); }); }));
     steps(its.map(d => () => { if (d.dataset.done) return false; d.onclick(); }));
   } });
@@ -315,7 +315,7 @@ function build() {
   // Next на экране ключа забирает ключ сам, даже если на него не нажали — иначе сундук потом не откроется
 const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next: () => { if (!S.keys[c]) { S.keys[c] = true; save(); SND.key(); } return 'map'; }, render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, "It's a key! What colour is it?");
-    const d = put(n, jump, 32, 92, 56, 'bounce');
+    const d = put(n, jump, 32, 95, 46, 'bounce');
     const k = put(n, 'obj/key_' + c, 66, 70, 26, 'glow bounce', () => {
       if (S.keys[c]) return; S.keys[c] = true; save(); SND.key(); confetti();
       flyTo(k, $('#keys').children[KEYS.indexOf(c)].getBoundingClientRect(), renderKeys);
@@ -360,7 +360,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     // верёвка висит с конца ветки, ключ высоко — Дракоша внизу прыгает, но не достаёт
     const rope = el('div', { cls: 'rope', style: 'left:62.6%;top:47%;height:4.9%' }); n.append(rope);   // доходит до кольца ключа
     const key = put(n, 'obj/key_blue', 63.8, 59, 9, ''); key.style.transition = 'top 1s'; key.style.zIndex = 22;
-    put(n, 'hero/dragon_jump', 61, 100, 34, 'bounce');   // Дракоша — самый крупный, но до ключа не достаёт
+    put(n, 'hero/dragon_jump', 61, 100, 46, 'bounce');   // Дракоша того же роста, что на всех экранах (46 %), макушка чуть ниже ключа
     let solved = false, shakes = 0;
     // те же звери, что в лесу, соразмерно Дракоше (замечание Анны 02.12)
     const cands = [['obj/butterfly', 30, 44, 9, true], ['obj/bear', 13, 88, 32], ['obj/pair_kittens', 32, 94, 16], ['obj/pair_frogs', 46, 88, 11]];
@@ -394,7 +394,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   add({ id: 'says', bg: 'bg/park', keysBar: true, mapBtn: true, next: 'feed', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, 'Dragon says…');
     let i = 0;
-    const d = put(n, SAYS[0][1], 50, 92, 62, 'glow bounce', () => { i = (i + 1) % SAYS.length; swap(d, SAYS[i][1]); S.says = SAYS[i][0]; SND.pop(); MW.refresh(); });
+    const d = put(n, SAYS[0][1], 50, 95, 46, 'glow bounce', () => { i = (i + 1) % SAYS.length; swap(d, SAYS[i][1]); S.says = SAYS[i][0]; SND.pop(); MW.refresh(); });
     S.says = SAYS[0][0];
     steps([() => i < SAYS.length - 1 ? d.onclick() : false]);
   } });
@@ -437,7 +437,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   add({ id: 'launch', bg: 'bg/launch', keysBar: true, mapBtn: true, skip: 'space', next: null, render(n) {
     title(n, "Let's count: 10 … 1!");
     const rocket = put(n, 'obj/rocket', 50, 72, 42, ''); rocket.style.transition = 'top 2.2s ease-in';
-    const d = put(n, 'hero/dragon_astro_wave', 27, 88, 44, 'bounce');
+    const d = put(n, 'hero/dragon_astro_wave', 27, 95, 46, 'bounce');
     let k = 10;
     const c = el('div', { cls: 'count', style: 'position:absolute;right:3%;top:30%;z-index:30' }, String(k)); n.append(c);
     c.onclick = () => {
@@ -453,7 +453,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     const SP = [[8, 18], [30, 12], [52, 20], [92, 40], [6, 70], [58, 60], [95, 75], [36, 62], [74, 14]];
     SP.slice(0, S.stars).forEach(([x, y], i) => { const s = put(n, 'obj/star', x, y, 8, 'glow', d => tap(d)); s.style.animationDelay = (i * .3) + 's'; });
     put(n, 'obj/planet_ring', 90, 22, 13, '');
-    const d = put(n, 'hero/dragon_astro_float', 28, 86, 40, 'float');
+    const d = put(n, 'hero/dragon_astro_float', 28, 92, 46, 'float');
     const opened = new Set();
     const PD = PLAN.map(([k, p, x, y, h, inside]) => put(n, p, x, y, h, 'glow', () => {
       opened.add(k); SND.whoosh();
@@ -476,7 +476,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     const all = KEYS.every(c => S.keys[c]);
     title(n, all ? 'Open the chest! Which key?' : 'We need four keys!');
     const chest = put(n, 'obj/chest_closed', 50, 90, 50, '');
-    const dr = put(n, 'hero/dragon_think', 21, 98, 58, 'flip');   // крупнее, смотрит на сундук (замечание Анны 02.12)
+    const dr = put(n, 'hero/dragon_think', 22, 98, 46, 'flip');   // рост как на всех экранах, смотрит на сундук (замечания Анны 02.12)
     if (!all) { const b = el('button', { cls: 'btn pur', style: 'position:absolute;left:50%;top:90%;transform:translateX(-50%);z-index:31' }, '🗺 Back to the map'); b.onclick = () => show('map'); n.append(b); return; }
     // скважины на сундуке: доли ширины картинки (по листу 9)
     const HOLE = { red: .25, blue: .414, green: .582, yellow: .751 }, HOLE_Y = .71;   // центры скважин в chest_closed (после выравнивания кадров)
@@ -520,7 +520,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   // 8. Финал
   add({ id: 'bye', bg: 'bg/jungle', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, 'Well done! Bye-bye!');
-    put(n, 'hero/dragon_wave2', 40, 94, 60, 'sway');
+    put(n, 'hero/dragon_wave2', 40, 95, 46, 'sway');
     put(n, 'obj/book', 66, 80, 34, 'glow');
     confetti();
   } });
