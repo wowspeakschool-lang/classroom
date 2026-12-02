@@ -5,14 +5,13 @@
   "text": "My best friend is Dima. Dima is not tall, he is short and plump. He have got short dark hair and broun eyes. He is very funy and clever, he can tell anecdotes. Dima like football very much and he play football very good. We are go to school together. I like my friend because he is kind.",
   "words": 58,
   "scores": {
-   "task": 10,
-   "org": 4,
-   "lex": 5,
-   "gram": 4,
-   "spell": 1,
-   "total": 24
+   "k1": 3,
+   "k2": 2,
+   "k3": 0,
+   "k4": 2,
+   "total": 7
   },
-  "comment": "Средняя. Задача 10: друг назван только по имени (2), внешность 4 признака (3), вместе — только «ходим в школу» (2); формат и объём 58 в норме (3). Связки and, because (2+2). Лексика: anecdotes, very good — 2 негрубые (3). Грамматика: формы to be, can, Present Simple (2); he have got, Dima like, he play, We are go — 4 негрубые (2). Орфография: broun, funy (1)."
+  "comment": "Средняя. К1 3: кто друг (Dima), внешность (short, plump, dark hair, brown eyes), что делают вместе (go to school together) — все три аспекта раскрыты.\nК2 2: логично, связки and, because.\nК3 0: he have got, Dima like, he play, play very good, We are go, tell anecdotes — 6 ошибок.\nК4 2: broun, funy — 2 ошибки."
  },
  {
   "id": "g5_b",
@@ -20,14 +19,13 @@
   "text": "My best friend is Masha. She is eleven and she lives next door. Masha is tall and thin. She has got long fair hair and blue eyes. She is kind and funny, but sometimes she is noisy! After school we ride our bikes in the park. At the weekend we watch cartoon or play board games. Masha is a great friend.",
   "words": 61,
   "scores": {
-   "task": 12,
-   "org": 4,
-   "lex": 6,
-   "gram": 5,
-   "spell": 2,
-   "total": 29
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
   },
-  "comment": "Сильная. Все три вопроса — по 2+ единицы, первое предложение называет друга, итог «Masha is a great friend», 61 слово в норме (12). Связки and, but, or (4). Лексика без ошибок (6). Грамматика: to be, have got, Present Simple; одна негрубая — watch cartoon (5)."
+  "comment": "Сильная. К1 3: Masha, 11, соседка; tall, thin, fair hair, blue eyes; велосипед, мультфильмы, настольные игры — все аспекты раскрыты.\nК2 2: логично, связки and, but, or.\nК3 3: watch cartoon — 1 ошибка.\nК4 2: ошибок нет."
  },
  {
   "id": "g5_c",
@@ -35,14 +33,13 @@
   "text": "My best frend is Kate. She is my neighbour, she is 10 yers old. Kate is very beautiful. She have long hair and green eys. she is not high. She like cats and dogs. She have got a cat Murka.",
   "words": 40,
   "scores": {
-   "task": 7,
-   "org": 3,
-   "lex": 5,
-   "gram": 3,
-   "spell": 0,
-   "total": 18
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
   },
-  "comment": "Слабая. 40 слов: выше порога 35, но ниже нормы 45 — минус балл за объём. Что делают вместе — ответа нет (0), нет завершающего предложения; кто друг (3), внешность (3) → 7. Связка только and (логика 2 + связки 1). Лексика: high вместо tall — негрубая (5). Грамматика: верно только to be (0); she have, she like — 2 негрубые (3). Орфография: frend, yers, eys, she с маленькой — 4 (0)."
+  "comment": "Слабая. 40 слов — меньше порога 45 (90 % от 50): 0 за всю работу, дальше не проверяется.\nДля справки: на вопрос «что делаете вместе» ответа нет."
  },
  {
   "id": "g6_a",
@@ -50,14 +47,13 @@
   "text": "Hello Lucy.\nMy name Dima. My family is big. Its my mum, my dad, my sister and my grandmother and grandfather. My mum is kind and my dad is clever. my sister is litle, she is 6. I am like football and computer games.\nBye Dima",
   "words": 46,
   "scores": {
-   "task": 5,
-   "org": 0,
-   "lex": 6,
-   "gram": 2,
-   "spell": 0,
-   "total": 13
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
   },
-  "comment": "Слабая. 46 слов — ниже нормы 54 (объём 0). Где живёт — ответа нет (0); о внешности написал характер — kind, clever (1); кто в семье (3). Нет вступительной фразы. Текст одним блоком + скачок к футболу, связка только and (0). Лексика без ошибок (6). Грамматика: верно только to be (0); My name Dima — грубая, Its my mum…, I am like — негрубые, итого 4 (2). Орфография: точка после обращения, my с маленькой, litle, нет запятой в Bye Dima — 4 (0)."
+  "comment": "Слабая. 46 слов — меньше порога 54 (90 % от 60): 0 за всю работу, дальше не проверяется.\nДля справки: нет ответа «где живёшь», вместо внешности — характер (kind, clever)."
  },
  {
   "id": "g6_b",
@@ -65,14 +61,13 @@
   "text": "Dear Lucy,\nThanks for your letter! I'm Anya and I'm twelve too.\nThere are four people in my family: my mum, my dad, my little brother and me. My dad is tall and slim with short dark hair. My mum has got wavy fair hair, like you! My brother is only five, but he is very funny.\nWe live in Kazan. It's a big city on the Volga.\nBye for now,\nAnya",
   "words": 72,
   "scores": {
-   "task": 12,
-   "org": 4,
-   "lex": 6,
-   "gram": 6,
-   "spell": 2,
-   "total": 30
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
   },
-  "comment": "Сильная, без ошибок. Семья (4 человека), внешность папы и мамы, Kazan + big city on the Volga — все по 2+ единицы; Dear Lucy, Thanks for your letter, Bye for now, подпись; 72 слова — выше 70, но в пределах допуска 77, балл за объём не снимается. Абзацы по формату, связки and, but, too."
+  "comment": "Сильная. К1 3: семья, внешность папы и мамы, Kazan — вопросы раскрыты; вежливость (Thanks for your letter, Bye for now) и стиль (Dear Lucy, Bye for now, Anya) раскрыты. 72 слова — в пределах 77.\nК2 2: абзацы, обращение, фраза и подпись на отдельных строках; связки and, but.\nК3 3, К4 2: ошибок нет."
  },
  {
   "id": "g6_c",
@@ -80,14 +75,13 @@
   "text": "Hi Lucy!\nThank you for you letter. I am Sasha, I am 12 years old and I learn in the 6th class. In my family are my mother, my father, my granny and me. My father is tall and he have got short hair. My mother is slim, she has got long straigt hair. My granny is old but very kind. We live in Russia.\nBye,\nSasha",
   "words": 67,
   "scores": {
-   "task": 11,
-   "org": 2,
-   "lex": 5,
-   "gram": 4,
-   "spell": 2,
-   "total": 24
+   "k1": 3,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 8
   },
-  "comment": "Средняя. Где живёт — только «in Russia» (2), остальные вопросы по 2+ (3+3), формат полный, 67 слов (3) → 11. Основная часть одним блоком (1), связки and, but — меньше трёх (1). Лексика: learn in the 6th class — негрубая (5). Грамматика: to be, have got, Present Simple (2); you letter, In my family are…, he have got — 3 негрубые (2). Орфография: straigt (2)."
+  "comment": "Средняя. К1 3: семья, внешность, in Russia — вопросы раскрыты; вежливость неполно (Thank you for your letter есть, надежды на контакты нет); стиль раскрыт (Hi Lucy!, Bye, Sasha) — 1 неполный аспект допускается.\nК2 2: вступление слито с ответами одним блоком — 1 ошибка.\nК3 1: you letter, learn in the 6th class, In my family are…, he have got — 4 ошибки.\nК4 2: straigt — 1 ошибка."
  },
  {
   "id": "g7_a",
@@ -95,14 +89,13 @@
   "text": "Hi Emma,\nThanks for your e-mail! Your uncle's farm sounds great.\nI live in a big city, Yekaterinburg. It's noisy and crowded, but there is a lot of intresting places. After school I usually hang out with my friends or surf the Net. This weekend I'm visiting my grandparents in the country. We are going to ski!\nWrite back soon,\nLena",
   "words": 61,
   "scores": {
-   "task": 12,
-   "org": 4,
-   "lex": 6,
-   "gram": 5,
-   "spell": 2,
-   "total": 29
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
   },
-  "comment": "Сильная. Город + noisy, crowded; после школы — hang out, surf the Net; выходные — visiting grandparents, going to ski; формат полный, 61 слово (12). Абзацы по формату, связки and, but, or (4). Лексика (6). Грамматика: to be, Present Simple, Present Continuous о планах, be going to (2); there is a lot of places — негрубая (3). Орфография: intresting (2)."
+  "comment": "Сильная. К1 3: Yekaterinburg, noisy, crowded; hang out, surf the Net; visiting grandparents, going to ski; Thanks for your e-mail + Write back soon; Hi Emma, / подпись — все 5 аспектов.\nК2 2: абзацы и строки по формату, связки and, but, or.\nК3 3: there is a lot of … places — 1 ошибка.\nК4 2: intresting — 1 ошибка."
  },
  {
   "id": "g7_b",
@@ -110,29 +103,27 @@
   "text": "Hi Emma!\nI live in city. My city is big and nice. There is many shops and parks. After scool I do my homework and I play computer. I like my city very much. I dont like village because there is boring.\nWrite soon",
   "words": 44,
   "scores": {
-   "task": 7,
-   "org": 2,
-   "lex": 5,
-   "gram": 3,
-   "spell": 1,
-   "total": 18
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
   },
-  "comment": "Слабая. 44 слова — ниже нормы 45 (объём 0). Планы на выходные — ответа нет (0); город (3), после школы (3). Нет подписи — балл за обращение и подпись 0; фраза Write soon есть — по правилу 7 класса балл за фразы ставится (1) → 7. Одним блоком (1), связки and, because (1). Лексика: play computer (5). Грамматика: to be, Present Simple (1); in city, There is many, there is boring — 3 негрубые (2). Орфография: scool, dont (1)."
+  "comment": "Слабая. 44 слова — меньше порога 45 (90 % от 50): 0 за всю работу, дальше не проверяется.\nДля справки: нет ответа про выходные, нет благодарности и подписи."
  },
  {
   "id": "g7_c",
   "grade": 7,
-  "text": "Hello Emma!\nHow are you? I live in the country, in a small village near Tula. Is very quiet and beautifull there. There is a river and a forest near my house. After school I like play football with my friends and feed my dog. This weekend I go to the cinema. We want to look a new film about space.\nBye,\nKostya",
-  "words": 63,
+  "text": "Hello Emma!\nThanks for your e-mail! I live in the country, in a small village near Tula. Is very quiet and beautifull there. There is a river and a forest near my house. After school I like play football with my friends and feed my dog. This weekend I go to the cinema. We want to look a new film about space.\nWrite soon,\nKostya",
+  "words": 65,
   "scores": {
-   "task": 12,
-   "org": 1,
-   "lex": 5,
-   "gram": 3,
-   "spell": 2,
-   "total": 23
+   "k1": 3,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 8
   },
-  "comment": "Средняя. Содержание полное: деревня + quiet, river, forest; футбол, собака; кино + фильм о космосе; Hello Emma!, How are you?, Bye, подпись; 63 слова (12). Но вступление слито с основной частью (1) и связка только and (0) → 1. Лексика: look a film (5). Грамматика: Present Simple, there is (1); This weekend I go — грубая (время при указателе), Is very quiet, like play — негрубые, итого 4 (2). Орфография: beautifull (2)."
+  "comment": "Средняя. К1 3: деревня под Тулой, quiet, river, forest; футбол, собака; кино в выходные; Thanks for your e-mail + Write soon; Hello Emma!, Write soon, Kostya — все 5 аспектов. 65 слов — в пределах 66.\nК2 2: вступление слито с ответами — 1 ошибка.\nК3 1: Is very quiet, like play, This weekend I go, look a new film — 4 ошибки.\nК4 2: beautifull — 1 ошибка."
  },
  {
   "id": "g8_a",
@@ -140,14 +131,13 @@
   "text": "Hello Emma!\nThank you for your letter. Your dress is very beautiful!\nAt the weekend I usually wear jeans and T-shirt. It is comfortable. When I go to the party I dress my black trousers and white shirt, my mum say it is classy. I don't try to keep up with fashion. I have bought new trainers last month, they are very cool.\nBest wishes,\nArtem",
   "words": 66,
   "scores": {
-   "task": 11,
-   "org": 3,
-   "lex": 5,
-   "gram": 2,
-   "spell": 2,
-   "total": 23
+   "k1": 3,
+   "k2": 2,
+   "k3": 0,
+   "k4": 2,
+   "total": 7
   },
-  "comment": "Средняя. Выходные и особый случай — по 2+ единицы (3+3); мода — только «I don't try to keep up with fashion» без причины (2); формат полный, 66 слов (3) → 11. Абзацы есть (2), связки and, when (1). Лексика: I dress my trousers вместо wear — негрубая (5). Грамматика: to be, Present Simple, наречие частоты — 3 формы при M=4 (1); I have bought … last month — грубая, jeans and T-shirt, It is comfortable, my mum say — негрубые, итого 5 (1)."
+  "comment": "Средняя. К1 3: джинсы и футболка; брюки и рубашка на праздник; I don't try to keep up with fashion — вопросы раскрыты; вежливость неполно (Thank you for your letter есть, надежды на контакты нет); стиль раскрыт — 1 неполный допускается.\nК2 2: абзацы и строки по формату, связки and, when.\nК3 0: jeans and T-shirt, It is comfortable, I dress my trousers, my mum say, I have bought … last month — 5 ошибок.\nК4 2: ошибок нет."
  },
  {
   "id": "g8_b",
@@ -155,14 +145,13 @@
   "text": "Hi Emma,\nYour dress is nice. In weekend I wear jeans and hoodie and sneakers. Its comfortable. On holidays I wear dress. My favorite colour is black and grey. I dont like fashion because is expensive. Write me about your party.\nBye\nVika",
   "words": 43,
   "scores": {
-   "task": 8,
-   "org": 2,
-   "lex": 5,
-   "gram": 2,
-   "spell": 1,
-   "total": 18
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
   },
-  "comment": "Слабая. 43 слова — выше порога 42, ниже нормы 54 (объём 0). Выходные (3); особый случай — только dress (2); о моде — «не люблю, дорого» вместо «следишь ли» (1); обращение и подпись, отклик на новость и Bye есть (2) → 8. Одним блоком (1), связки and, because (1). Лексика: on holidays вместо at parties — грубая, смысл меняется (3). Грамматика: to be, Present Simple (1); 6 негрубых — In weekend, hoodie, Its, dress, because is, Write me (1). Орфография: dont, нет запятой после Bye (1); favorite + colour — не ошибка."
+  "comment": "Слабая. 43 слова — меньше порога 54 (90 % от 60): 0 за всю работу, дальше не проверяется.\nДля справки: на вопрос о моде ответ неточный (не люблю, дорого), нет благодарности."
  },
  {
   "id": "g8_c",
@@ -170,14 +159,13 @@
   "text": "Hi Emma,\nThanks for your email! Your new dress sounds really elegant. I'm sure you'll look great at the party.\nAt the weekend I usually wear casual clothes: jeans, a sweater and trainers, because they're comfortible. When I go somewhere special, I get dressed up and wear smart dress.\nTo be honest, I don't try to keep up with the latest fashions. I think feeling comfortable is more important. Also, trendy clothes are often too expensive.\nWrite back soon,\nPolina",
   "words": 80,
   "scores": {
-   "task": 12,
-   "org": 4,
-   "lex": 6,
-   "gram": 5,
-   "spell": 2,
-   "total": 29
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
   },
-  "comment": "Сильная. На каждый вопрос 2+ единицы (casual clothes + because; get dressed up + smart dress; no + две причины); отклик на новость, Write back soon, подпись; 80 слов (12). Связки and, because, when, also (4). Лексика темы 4b (6). Грамматика: Present Simple, will, сравнительная степень, too, -ing (2); wear smart dress — негрубая (5). Орфография: comfortible (2)."
+  "comment": "Сильная. К1 3: casual + because; get dressed up, smart dress; no + две причины; Thanks for your email + Write back soon; Hi Emma, / подпись — все 5 аспектов. 80 слов.\nК2 2: абзацы, связки because, when, also.\nК3 3: wear smart dress — 1 ошибка.\nК4 2: comfortible — 1 ошибка."
  },
  {
   "id": "g9_a",
@@ -185,14 +173,13 @@
   "text": "Hi Emma,\nThank you for your letter. I am happy about you new house. I live in a block of flats in the center of Omsk. My neighbourhood is noisy because there is a lot of cars and shops, but it is comfortable, everething is near. At home I make my bed and wash the dishes every day. Yesterday I go to shop for my mum and buy bread and milk. I think it is not difficult. Thats all for now.\nBye,\nNikita",
   "words": 83,
   "scores": {
-   "task": 8,
-   "org": 2,
-   "lex": 4,
-   "gram": 1,
-   "spell": 1,
-   "total": 16
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
   },
-  "comment": "Слабая. 83 слова — ниже нормы 90 (объём 0). Что делает соседа хорошим — ответа нет (0); район (3), дела по дому (3); формат есть (2) → 8. Одним блоком (1), связки because, but, and (1). Лексика: тематических слов 9 при K=10 (1), comfortable вместо convenient (3). Грамматика: to be, Present Simple (1); Yesterday I go … and buy — 2 грубые, you new house, there is a lot of cars, to shop — 3 негрубые, итого 7 (0). Орфография: everething, Thats (1); center — не ошибка."
+  "comment": "Слабая. 83 слова — меньше порога 90 (90 % от 100): 0 за всю работу, дальше не проверяется.\nДля справки: нет ответа, что делает соседа хорошим; Yesterday I go … and buy."
  },
  {
   "id": "g9_b",
@@ -200,14 +187,13 @@
   "text": "Dear Emma,\nThanks for your letter. Its great that you moved to the new house! I hope you will like the village.\nI live in a small town near Novosibirsk. My neighbourhood is quiet and green, there are many trees and a big park. But there is not cinema, so we go to the city at weekends.\nAt home I have to do some chores. I take out the rubbish every evening and I am feeding our cat. On Sundays I help my mum to make cleaning, I hate vacuuming!\nI think a good neighbour must be helpfull.\nWrite back soon,\nLena",
   "words": 102,
   "scores": {
-   "task": 11,
-   "org": 3,
-   "lex": 5,
-   "gram": 4,
-   "spell": 1,
-   "total": 24
+   "k1": 3,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 8
   },
-  "comment": "Средняя. Район и дела по дому — по 2+ (3+3); хороший сосед — только helpful (2); формат полный, 102 слова (3) → 11. Абзацы по формату (2), связки and, but, so — меньше четырёх (1). Лексика: make cleaning (5). Грамматика: 5+ форм (2); I am feeding … every evening — грубая, the new house, there is not cinema — негрубые, итого 4 (2). Орфография: Its, helpfull (1)."
+  "comment": "Средняя. К1 3: small town, quiet, park, no cinema; rubbish, cat, cleaning; good neighbour must be helpful; Thanks for your letter + Write back soon; Dear Emma, / подпись — все 5 аспектов.\nК2 2: абзацы, связки and, but, so.\nК3 1: the new house, I am feeding … every evening, make cleaning, there is not cinema — 4 ошибки.\nК4 2: Its, helpfull — 2 ошибки."
  },
  {
   "id": "g9_c",
@@ -215,13 +201,12 @@
   "text": "Dear Emma,\nThanks for your letter! I'm so happy that your family has moved to a new house. A quiet village sounds lovely.\nAs for me, I live in a block of flats in the suburbs of Samara. My neighbourhood is quite modern, with a park, a corner shop and a café, so it's convinient.\nI have to do some household chores too. I make my bed every morning, take out the rubbish and sometimes do the washing-up. At the weekend I help my dad to vacuum the flat.\nIn my opinion, good neighbour is someone who is friendly and helpful but not nosy. For example, our neighbour feeds our cat when we are away.\nWrite back soon!\nBest wishes,\nMasha",
   "words": 121,
   "scores": {
-   "task": 12,
-   "org": 4,
-   "lex": 6,
-   "gram": 5,
-   "spell": 2,
-   "total": 29
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
   },
-  "comment": "Сильная. Район, дела по дому, хороший сосед + пример — всё по 2+ единицы; отклик на новость, Write back soon, Best wishes, подпись; 121 слово — выше 120, но в допуске 132 (12). Абзацы, связки as for me, so, too, but, for example, when (4). Лексика 2a, 2d (6). Грамматика: Present Perfect, have to, help to do, who-придаточное и др. (2); good neighbour без артикля — негрубая (5). Орфография: convinient (2)."
+  "comment": "Сильная. К1 3: район, дела по дому, хороший сосед + пример; Thanks for your letter + Write back soon; Dear Emma, Best wishes, Masha — все 5 аспектов. 121 слово — в пределах 132.\nК2 2: абзацы, связки as for me, so, too, but, for example.\nК3 3: good neighbour без артикля — 1 ошибка.\nК4 2: convinient — 1 ошибка."
  }
 ]

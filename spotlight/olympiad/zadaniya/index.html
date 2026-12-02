@@ -84,7 +84,9 @@ footer{color:var(--ink2);font-size:14px}
 const GRADES=[5,6,7,8,9];
 const COL={listening:'#2A0CB8',reading:'#6a4ee0',use:'#9E7EF5',culture:'#e0559f',writing:'#c2268c'};
 const TYPES={mc:'выбор ответа',tf:'верно / неверно',tfns:'верно / неверно / не сказано',match:'соотнесение',gap_choice:'пропуски, выбор варианта',gap_bank:'пропуски, слова из списка',word_formation:'словообразование',writing:'письмо'};
-const CRIT=[['Решение задачи: ответ на все три вопроса, формат текста (у письма — обращение и подпись), объём',12],['Связность: абзацы, связки (and, but, because…)',4],['Лексика: слова к месту, по теме',6],['Грамматика',6],['Орфография и пунктуация',2]];
+// Шкала ОГЭ, задание 35 (ФИПИ): 10 баллов, в итог олимпиады ×3 (решение методиста 02.12.2026)
+const CRIT=[['К1 Решение коммуникативной задачи: ответы на три вопроса, нормы вежливости, стиль (обращение, завершающая фраза, подпись)',3],['К2 Организация текста: логика, абзацы, средства связи, обращение / фраза / подпись на отдельных строках',2],['К3 Лексико-грамматическое оформление: по уровню учебника класса; 1 ошибка — 3, 2–3 — 2, 4 — 1, 5+ — 0',3],['К4 Орфография и пунктуация: 0–2 ошибки — 2, 3–4 — 1, 5+ — 0',2]];
+const CRIT5='К1 Решение коммуникативной задачи: ответы на три вопроса',CRIT5_2='К2 Организация текста: логика, средства связи';
 const cache={};
 let keyOn=true,srcOn=true;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -116,8 +118,8 @@ function task(t,sid,g,ti){
   if(t.type==='match'&&t.options)h+=`<div class="bank">${t.options.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
   if(t.type==='writing'){
     h+=`<div class="letter">${esc(t.letter)}</div><p class="typ">Объём: ${esc(t.words_min)}–${esc(t.words_max)} слов</p>`;
-    h+=`<div class="scroll"><table><thead><tr><th>Критерий</th><th>Баллы</th></tr></thead><tbody>${CRIT.map(c=>`<tr><td>${c[0]}</td><td class="n">${c[1]}</td></tr>`).join('')}<tr><td><b>Итого</b></td><td class="n"><b>30</b></td></tr></tbody></table></div>`;
-    h+=`<p class="typ">0 за решение задачи — 0 за всё письмо. Меньше ${Math.ceil((t.words_min||0)*0.7)} слов (70 % нижней границы) — 0. Сверх ${esc(t.words_max)} слов проверяется только начало.</p>`;
+    h+=`<div class="scroll"><table><thead><tr><th>Критерий</th><th>Баллы</th></tr></thead><tbody>${CRIT.map((c,i)=>`<tr><td>${g===5&&i<2?[CRIT5,CRIT5_2][i]:c[0]}</td><td class="n">${c[1]}</td></tr>`).join('')}<tr><td><b>Итого</b> (в итог олимпиады ×3)</td><td class="n"><b>10 → 30</b></td></tr></tbody></table></div>`;
+    h+=`<p class="typ">0 по К1 — 0 за всё письмо. Меньше ${Math.ceil((t.words_min||0)*0.9)} слов (90 % нижней границы) — 0 за всё. Больше ${Math.floor((t.words_max||0)*1.1)} слов — проверяются только первые ${esc(t.words_max)}.</p>`;
   }
   if(t.items)h+=`<ol class="items">${t.items.map(it=>item(it,t)).join('')}</ol>`;
   if(t.source)h+=`<div class="src">${esc(t.source)}</div>`;

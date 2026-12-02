@@ -81,7 +81,7 @@ function render(){
   const box=document.getElementById('recs');
   box.innerHTML=data.map(r=>{
     const sus=r.words.filter(w=>w.sus).length;
-    return `<section class="rec"><h2>${r.grade} класс · аудирование ${r.task}</h2><audio controls preload="none" src="${esc(r.audio)}"></audio><div class="cnt">${sus?`Распознавание сомневается в ${sus} ${sus%10===1&&sus%100!==11?'слове':'словах'} — они подчёркнуты.`:'Распознавание расхождений не нашло, но послушать всё равно стоит.'}</div><div class="text">${r.words.map((w,i)=>{const k=r.id+':'+i;return `<button class="w${w.sus?' sus':''}${sel[k]?' on':''}" data-k="${k}" aria-pressed="${!!sel[k]}"${w.sus?` title="Распознавание услышало: ${esc(w.as||'— (пропущено)')}"`:''}>${esc(w.w)}</button>`}).join(' ')}</div></section>`}).join('');
+    return `<section class="rec"><h2>${r.grade} класс · аудирование ${r.task}</h2><div class="cnt">${r.live?'Ваша озвучка':'Синтез школьного сервера — ждёт вашей озвучки'}</div><audio controls preload="none" src="${esc(r.audio)}"></audio><div class="cnt">${sus?`Распознавание сомневается в ${sus} ${sus%10===1&&sus%100!==11?'слове':'словах'} — они подчёркнуты.`:'Распознавание расхождений не нашло, но послушать всё равно стоит.'}</div><div class="text">${r.words.map((w,i)=>{const k=r.id+':'+i;return `<button class="w${w.sus?' sus':''}${sel[k]?' on':''}" data-k="${k}" aria-pressed="${!!sel[k]}"${w.sus?` title="Распознавание услышало: ${esc(w.as||'— (пропущено)')}"`:''}>${esc(w.w)}</button>`}).join(' ')}</div></section>`}).join('');
   refresh();
 }
 document.getElementById('recs').addEventListener('click',e=>{const b=e.target.closest('.w');if(!b)return;const k=b.dataset.k;

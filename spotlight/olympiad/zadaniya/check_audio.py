@@ -30,7 +30,10 @@ for g in range(5, 10):
         tts = re.sub(r'\b(' + '|'.join(SAY) + r')\b', lambda m: SAY[m.group(1)], text)
         with tempfile.TemporaryDirectory() as tmp:
             w16 = os.path.join(tmp, 'b.wav')
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(HERE, 'audio', f'g{g}_l{i}.mp3'),
+            live = os.path.join(HERE, 'audio', 'src', f'g{g}_l{i}.mp3')  # живая озвучка: текст звучит один раз
+            src = live if os.path.exists(live) else os.path.join(HERE, 'audio', f'g{g}_l{i}.mp3')
+            passes = 1 if os.path.exists(live) else 2
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src,
                             '-ar', '16000', '-ac', '1', w16], check=True)
             import wave, numpy as np
             with wave.open(w16) as wf:
@@ -39,19 +42,21 @@ for g in range(5, 10):
             # каждый проход распознаём отдельно: на склейке двух проходов Whisper терял начало
             half = int((len(pcm) / 16000 - 4) / 2 * 16000)
             heard_words = []
-            for part in (pcm[:half + 8000], pcm[half + 4 * 16000 - 8000:]):
-                segs, _ = wm.transcribe(part, language='en', beam_size=5, word_timestamps=True)
-                heard_words += [w for s in segs for w in s.words]
-        heard = ' '.join(w.word.strip() for w in heard_words)
+            parts = (pcm,) if passes == 1 else (pcm[:half + 8000], pcm[half + 4 * 16000 - 8000:])
+            for part in parts:
+                # режим со словами (word_timestamps) терял куски длинного текста — берём текст сегментов
+                segs, _ = wm.transcribe(part, language='en', beam_size=5, condition_on_previous_text=False)
+                heard_words += [w for s in segs for w in s.text.split()]
+        heard = ' '.join(heard_words)
         # слова сценария с позициями; сравниваем нормализованные
         toks1 = re.findall(r"\S+", text)
-        toks = toks1 * 2  # в файле текст звучит дважды
+        toks = toks1 * passes  # в синтезированном файле текст звучит дважды
         a = [norm(x) for x in toks]
         hb = []
         for w in heard_words:
-            for p in norm(w.word).split() or ['']:
+            for p in norm(w).split() or ['']:
                 hb.append(p)
-            if '£' in w.word:
+            if '£' in w:
                 hb.append('pounds')
         # аббревиатуры и числа в сценарии сравниваем с тем, как их произносят
         a_cmp = []
@@ -93,10 +98,10 @@ for g in range(5, 10):
         n = len(toks1)
         words = []
         for k, w in enumerate(toks1):
-            f1, f2 = flag[k], flag[k + n]
-            h = ' / '.join(x for x in (heardas[k], heardas[k + n]) if x)
+            f1 = flag[k]; f2 = flag[k + n] if passes == 2 else False
+            h = ' / '.join(x for x in (heardas[k], heardas[k + n] if passes == 2 else '') if x)
             words.append({'w': w, 'sus': f1 or f2, 'as': h, 'both': f1 and f2})
-        out.append({'id': f'g{g}_l{i}', 'grade': g, 'task': i, 'title': t.get('title', ''),
+        out.append({'id': f'g{g}_l{i}', 'grade': g, 'task': i, 'title': t.get('title', ''), 'live': passes == 1,
                     'audio': f'audio/g{g}_l{i}.mp3', 'heard': heard, 'words': words})
         print(f'g{g}_l{i}: подозрительных слов {sum(x["sus"] for x in words)} из {n}')
 

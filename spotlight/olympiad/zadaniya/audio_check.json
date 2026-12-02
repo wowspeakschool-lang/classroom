@@ -4,8 +4,9 @@
   "grade": 5,
   "task": 1,
   "title": "Задание 1",
+  "live": true,
   "audio": "audio/g5_l1.mp3",
-  "heard": "Max is 12 years old. He is from the UK and he lives in York with his family. Max's best friend at school is Paul. Paul isn't from the UK. He is from Canada and his mum is from France so Paul can speak English and French. Max's favourite subject is history. Paul likes maths but his favourite subject is IT. On Mondays and Wednesdays the boys have PE and on Tuesdays and Thursdays they have music. Paul can play the guitar but he can't play the piano. Max can't play the guitar but his little sister Lily can play the violin very well. On Fridays after school the boys eat at Max's house. Max loves pizza and Lily likes burgers but Paul's favourite food is fish and chips. Max is 12 years old. He is from the UK and he lives in York with his family. Max's best friend at school is Paul. Paul isn't from the UK. He is from Canada and his mum is from France so Paul can speak English and French. Max's favourite subject is history. Paul likes maths but his favourite subject is IT. On Mondays and Wednesdays the boys have PE and on Tuesdays and Thursdays they have music. Paul can play the guitar but he can't play the piano. Max can't play the guitar but his little sister Lily can play the violin very well. On Fridays after school the boys eat at Max's house. Max loves pizza and Lily likes burgers but Paul's favourite food is fish and chips.",
+  "heard": "Max is 12 years old. He is from the UK, and he lives in York with his family. Max's best friend at school is Paul. Paul isn't from the UK. He is from Canada, and his mum is from France. So Paul can speak English and French. Max's favourite subject is history. Paul likes maths, but his favourite subject is IT. On Mondays and Wednesdays, the boys have PE, and on Tuesdays and Thursdays, they have music. Paul can play the guitar, but he can't play the piano. Max can't play the guitar, but his little sister Lily can play the violin very well. On Fridays after school, the boys eat at Max's house. Max loves pizza, and Lily likes burgers. But Paul's favourite food is fish and chips.",
   "words": [
    {
     "w": "Max",
@@ -788,8 +789,9 @@
   "grade": 5,
   "task": 2,
   "title": "Задание 2",
+  "live": true,
   "audio": "audio/g5_l2.mp3",
-  "heard": "Jenny is 11. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm, cows, sheep hens and geese. Jenny's favourite animal is her dog Rex. Rex is three years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has got a tortoise. His name is Monty and he is 40 years old. Monty eats fruit and plants and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London, so she can't have a dog. She has got a budgie. It is green and yellow and it can talk. It says hello and good morning. Today it is raining heavily and it is very cold, so Jenny and Rex can't go for a walk. Jenny is 11. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm, cows, sheep hens and geese. Jenny's favourite animal is her dog Rex. Rex is 3 years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has got a tortoise. His name is Monty and he is 40 years old. Monty eats fruit and plants and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London so she can't have a dog. She has got a budgie. It is green and Today it is raining heavily. It is very cold so Jenny and Rex can't go for a walk.",
+  "heard": "Jenny is 11. She lives on a farm in Ireland with her mum, her dad and her brother Tom. There are a lot of animals on the farm. Cows, sheep, hens and geese. Jenny's favourite animal is her dog Rex. Rex is three years old. He is big and he has got long brown fur. Jenny takes him for walks in the fields every day. Tom hasn't got a dog. He has has got a tortoise. His name is Monty and he is 40 years old. Monty eats fruit and plants and he sleeps a lot. Jenny and Tom's cousin Amy lives in a flat in London so she can't have a dog. She has got a budgie. It is green and yellow and it can talk. It says hello and good morning. Today it's raining heavily and it's very cold so Jenny and Rex can't go for a walk.",
   "words": [
    {
     "w": "Jenny",
@@ -1519,67 +1521,67 @@
    },
    {
     "w": "yellow,",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "and",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "it",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "can",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "talk!",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "It",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "says",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "'Hello!'",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "and",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "'Good",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "morning!'",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
@@ -1609,7 +1611,7 @@
    },
    {
     "w": "and",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
@@ -1692,8 +1694,9 @@
   "grade": 6,
   "task": 1,
   "title": "Задание 1",
+  "live": true,
   "audio": "audio/g6_l1.mp3",
-  "heard": "Nick Brown is 12 His birthday is on the 21st of March and this year it is on a Saturday Nick's cousin Tom has his birthday in March 2 on the 20th and Nick's sister Kate has her birthday in May Last year the two boys had one big party together, but this year Tom is away at a scout camp So Nick is having his own party. Nick wanted to start the party at half past 2 But on Saturdays Nick plays football until 2 o 'clock and he needs time to get home So the party starts at a quarter past 4 on Saturday morning Nick and Kate go shopping in their neighborhood They don't go to the supermarket because it is always crowded at the weekend First they buy a big chocolate cake at the bakers Kate wants a birthday card, but the newsagents is closed. So she buys one at the post office Kate's present is a board game She wanted to buy Scrabble, but Nick isn't keen on word games Jess is no good either because Nick has already got a chess board So she chooses Monopoly and Nick is mad about it Nick's bedroom is too small for 10 people and mum is cooking in the kitchen. So the party is in the living room Kate moves the armchairs to the walls and puts big cushions on the floor in the evening The friends don't watch a film They play Monopoly for three hours and in the end Kate wins Nick Brown is 12. His birthday is on the 21st of March and this year it is on a Saturday. Nick's cousin Tom has his birthday in March 2 on the 20th and Nick's sister Kate has her birthday in May. Last year the two boys had one big party together but this year Tom is away at a scout camp so Nick is having his own party. Nick wanted to start the party at half past two. But on Saturdays Nick plays football until two o 'clock and he needs time to get home so the party starts at a quarter past four on Saturday morning Nick and Kate go shopping in their neighbourhood. They don't go to the supermarket because it is always crowded at the weekend. First they buy a big chocolate cake at the bakers. Kate wants a birthday card but the newsagents is closed so she buys one at the post office. Kate's present is a board game. She wanted to buy Scrabble but Nick isn't keen on word games. Jess is no good either because Nick has already got a Jess board. So she chooses Monopoly and Nick is mad about it. Nick's bedroom is too small for 10 people and mum is cooking in the kitchen so the party is in the living room. Kate moves the armchairs to the walls and puts big cushions on the floor. In the evening the friends don't watch a film. They play Monopoly for three hours and in the end Kate wins.",
+  "heard": "Nick Brown is 12. His birthday is on the 21st of March, and this year it is on a Saturday. Nick's cousin Tom has his birthday in March too, on the 20th, and Nick's sister Kate has her birthday in May. Last year, the two boys had one big party together, but this year Tom is away at a scout camp, so Nick is having his own party. Nick wanted to start the party at half-past two. But on Saturdays, Nick plays football until two o'clock and he needs time to get home. So the party starts at a quarter-past four. On Saturday morning, Nick and Kate go shopping in their neighbourhood. They don't go to the supermarket because it is always crowded at the weekend. First, they buy a big chocolate cake at the baker's. Kate wants a birthday card, but the news agents is closed, so she buys one at the post office. Kate's present is a board game. She wanted to buy Scrabble, but Nick isn't keen on word games. Chess is no good either, because Nick has already got a chessboard. So she chooses Monopoly, and Nick is mad about it. Nick's bedroom is too small for ten people, and mum is cooking in the kitchen, so the party is in the living room. Kate moves the armchairs to the walls and puts big cushions on the floor. In the evening, the friends don't watch a film. They play Monopoly for three hours and in the end, Kate wins.",
   "words": [
    {
     "w": "Nick",
@@ -1865,9 +1868,9 @@
    },
    {
     "w": "too,",
-    "sus": true,
-    "as": "two / two",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "on",
@@ -2519,9 +2522,9 @@
    },
    {
     "w": "baker's.",
-    "sus": true,
-    "as": "bakers / bakers",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "Kate",
@@ -2568,8 +2571,8 @@
    {
     "w": "newsagent's",
     "sus": true,
-    "as": "newsagents / newsagents",
-    "both": true
+    "as": "news agents",
+    "both": false
    },
    {
     "w": "is",
@@ -2741,9 +2744,9 @@
    },
    {
     "w": "Chess",
-    "sus": true,
-    "as": "jess / jess",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "is",
@@ -2807,8 +2810,8 @@
    },
    {
     "w": "chess",
-    "sus": true,
-    "as": "jess",
+    "sus": false,
+    "as": "",
     "both": false
    },
    {
@@ -3232,8 +3235,9 @@
   "grade": 6,
   "task": 2,
   "title": "Задание 2",
+  "live": true,
   "audio": "audio/g6_l2.mp3",
-  "heard": "Max and his sister, Eller, are in the same scout club. Once a month the club goes camping in the forest. This Saturday they set off at eight o 'clock in the morning. They usually go by bus, but this time Max says Dad drives them there in his car. When they arrive, the scout leader, Mr Green, helps the younger children with their tents. But Max and Eller don't need help. They always put up their tent themselves. Then Mr Green teaches everyone how to tie knots. Eller can tie six different knots, but Max can only tie two. In the afternoon the children go climbing. Max loves it, but Eller thinks climbing is boring, so she plays football with her friends. In the evening it is raining, so the scouts don't cook dinner on the campfire. They have sandwiches in a big tent. After dinner Mr Green tells a funny story and everyone laughs. Max and his sister Ellar are in the same scout club. Once a month the club goes camping in the forest. This Saturday they set off at eight o 'clock in the morning. They usually go by bus but this time Max's dad drives them there in his car. When they arrive the scout leader Mr. Green helps the younger children with their tents but Max and Ellar don't need help. They always put up their tent themselves. Then Mr. Green teaches everyone how to tie knots. Ellar can tie six different knots but Max can only tie two. In the afternoon the children go climbing. Max loves it but Ellar thinks climbing is boring so she plays football with her friends. In the evening it is raining so the scouts don't cook dinner on the campfire. They have sandwiches in a big tent. After dinner Mr. Green tells a funny story and everyone laughs.",
+  "heard": "Max and his sister Ella are in the same scout club. Once a month, the club goes camping in the forest. This Saturday, they set off at eight o'clock in the morning. They usually go by bus, but this time Max's dad drives them there in his car. When they arrive, the scout leader, Mr Green, helps the younger children with their tents. But Max and Ella don't need help. They always put up their tent themselves. Then, Mr Green teaches everyone how to tie knots. Ella can tie six different knots, but Max can only tie two. In the afternoon, the children go climbing. Max loves it, but Ella thinks climbing is boring, so she plays football with her friends. In the evening, it is raining, so the scouts don't cook dinner on the campfire. They have sandwiches in a big tent. After dinner, Mr. Green tells a funny story and everyone laughs.",
   "words": [
    {
     "w": "Max",
@@ -3261,9 +3265,9 @@
    },
    {
     "w": "Ella",
-    "sus": true,
-    "as": "eller / ellar",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "are",
@@ -3633,9 +3637,9 @@
    },
    {
     "w": "Ella",
-    "sus": true,
-    "as": "eller / ellar",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "don't",
@@ -3753,9 +3757,9 @@
    },
    {
     "w": "Ella",
-    "sus": true,
-    "as": "eller / ellar",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "can",
@@ -3891,9 +3895,9 @@
    },
    {
     "w": "Ella",
-    "sus": true,
-    "as": "eller / ellar",
-    "both": true
+    "sus": false,
+    "as": "",
+    "both": false
    },
    {
     "w": "thinks",
@@ -4166,8 +4170,9 @@
   "grade": 7,
   "task": 1,
   "title": "Задание 1",
+  "live": true,
   "audio": "audio/g7_l1.mp3",
-  "heard": "Kate is 13 and she lives in London with her older brother, Ben. Kate used to do fencing, but she gave it up last year because the lessons finished very late in the evening. Now her favourite hobby is chess. Her granny wanted to teach her to knit, but Kate wasn't interested. Last Saturday, Kate and Ben wanted to go go karting, but it was raining, so they went to the Science Museum instead. There was an amazing exhibition about robots. Their dad wanted to take them there by car, but they went by tube because there was heavy traffic and the buses were very slow. After the museum Ben went shopping. He already has a digital camera, so he wanted a new MP3 player, but it was too expensive. In the end he bought some headphones. Their friend Ollie didn't go with them because he had a cold. He wanted to watch a football match on TV, but the match didn't happen because of the rain. So he watched a wildlife documentary about dolphins, and he loved it. His mum was watching her favourite soap opera in the kitchen, but Ollie thinks soap operas are boring. Next Saturday, the three friends are going to a theme park. Ollie wanted to go to the cinema, and Kate suggested skateboarding in the park, but in the end they all agreed on the theme park. Ben can't wait to ride the biggest roller coaster. Kate is 13 and she lives in London with her older brother Ben. Kate used to do fencing but she gave it up last year because the lessons finished very late in the evening. Now her favourite hobby is chess. Her granny wanted to teach her to knit but Kate wasn't interested. Last Saturday Kate and Ben wanted to go go karting but it was raining so they went to the science museum instead. There was an amazing exhibition about robots. Their dad wanted to take them there by car but they went by tube because there was heavy traffic and the buses were very slow. After the museum Ben went shopping. He already has a digital camera so he wanted a new mp3 player but it was too expensive. In the end he bought some headphones. Their He wanted to watch a football match on TV but the match didn't happen because of the rain. So he watched a wildlife documentary about dolphins and he loved it. His mum was watching her favourite soap opera in the kitchen but Ollie thinks soap operas are boring. Next Saturday the three friends are going to a theme park. Ollie wanted to go to the cinema and Kate suggested skateboarding in the park but in the end they all agreed on the theme park. Ben can't wait to ride the biggest rollercoaster.",
+  "heard": "Kate is 13, and she lives in London with her older brother Ben. Kate used to do fencing, but she gave it up last year because the lessons finished very late in the evening. Now her favourite hobby is chess. Her grammy wanted to teach her to knit, but Kate wasn't interested. Last Saturday, Kate and Ben wanted to go go-karting, but it was raining, so they went to the science museum instead. There was an amazing exhibition about robots. Their Their dad wanted to take them there by car, but they went by tube because there was heavy traffic and the buses were very slow. After the museum, Ben went shopping. He already has a digital camera, so he wanted a new MP3 player, but it was too expensive. In the end, he bought some headphones. Their friend Ollie didn't go with them because he had a cold. He wanted to watch a football match on TV, but the match didn't happen because of the rain. So he watched a wildlife documentary about dolphins, and he loved it. His mum was watching her favourite soap opera in the kitchen, but Ollie thinks soap operas are boring. Next Saturday, the three friends are going to a theme park. Ollie wanted to go to the cinema and Kate suggested skateboarding in the park, but in the end they all agreed on the theme park. can't wait to ride the biggest rollercoaster.",
   "words": [
    {
     "w": "Kate",
@@ -4417,8 +4422,8 @@
    },
    {
     "w": "granny",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "grammy",
     "both": false
    },
    {
@@ -4904,8 +4909,8 @@
    {
     "w": "MP3",
     "sus": true,
-    "as": "mp3 / mp3",
-    "both": true
+    "as": "mp3",
+    "both": false
    },
    {
     "w": "player,",
@@ -4993,67 +4998,67 @@
    },
    {
     "w": "friend",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "Ollie",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "didn't",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "go",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "with",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "them,",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "because",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "he",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "had",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "a",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
    {
     "w": "cold.",
-    "sus": true,
+    "sus": false,
     "as": "",
     "both": false
    },
@@ -5563,7 +5568,7 @@
    },
    {
     "w": "Ben",
-    "sus": false,
+    "sus": true,
     "as": "",
     "both": false
    },
@@ -5616,8 +5621,9 @@
   "grade": 7,
   "task": 2,
   "title": "Задание 2",
+  "live": false,
   "audio": "audio/g7_l2.mp3",
-  "heard": "Mir Collins is 14 and she lives in a small town in Wales with her parents and her younger brother, Harry. Mir is very creative and she is never bored. Her grandmother is elderly and lives alone so she often feels lonely. Last year Mir designed and built a robot pet for her, a small dog that can bark, follow people around and play simple games. Last month Mir took part in a national science competition for teenagers. On the day of the competition she was very worried because at first her robot dog didn't work. She was still pressing the button again and again when it was her turn to show it. Luckily she fixed the problem just in time. A boy from Scotland won first prize with his flying car but Mir won second prize. A week later there was an awards ceremony at the town hall and the Mir gave Mir a medal. Harry made a funny video about his sister and put it on the internet and a journalist from the local newspaper interviewed Mir for an article. Now Mir is working on a new invention, a robotic housemaid that can help with the housework. She says it will be ready next summer. Mir Collins is 14 and she lives in a small town in Wales with her parents and her younger brother, Harry. Mir is very creative and she is never bored. Her grandmother is elderly and lives alone so she often feels lonely. Last year Mir designed and built a robot pet for her, a small dog that can bark, follow people around and play simple games. Last month Mir took part in a national science competition for teenagers. On the day of the competition she was very worried because at first her robot dog didn't work. She was still pressing the button again and again when it was her turn to show it. Luckily she fixed the problem just in time. A boy from Scotland won first prize with his flying car but Mir won second prize. A week later there was an awards ceremony at the town hall and the Mir gave Mir a medal. Harry made a funny video about his sister and put it on the internet and a journalist from the local newspaper interviewed Mir for an article. Now Mir is working on a new invention, a robotic housemaid that can help with the housework. She says it will be ready next summer.",
+  "heard": "Mir Collins is 14 and she lives in a small town in Wales with her parents and her younger brother, Harry. Mir is very creative and she is never bored. Her grandmother is elderly and lives alone so she often feels lonely. Last year Mir designed and built a robot pet for her, a small dog that can bark, follow people around and play simple games. Last month Mir took part in a national science competition for teenagers. On the day of the competition she was very worried because at first her robot dog didn't work. She was still pressing the button again and again when it was her turn to show it. Luckily she fixed the problem just in time. A boy from Scotland won first prize with his flying car but Mere won second prize. A week later there was an awards ceremony at the town hall and the Mere gave Mere a medal. Harry made a funny video about his sister and put it on the internet and a journalist from the local newspaper interviewed Mir for an article. Now Mir is working on a new invention, a robotic housemaid that can help with the housework. She says it will be ready next summer. Mir Collins is 14 and she lives in a small town in Wales with her parents and her younger brother, Harry. Mir is very creative and she is never bored. Her grandmother is elderly and lives alone so she often feels lonely. Last year Mir designed and built a robot pet for her, a small dog that can bark, follow people around and play simple games. Last month Mir took part in a national science competition for teenagers. On the day of the competition, she was very worried because at first her robot dog didn't work. She was still pressing the button again and again when it was her turn to show it. Luckily, she fixed the problem just in time. A boy from Scotland won first prize with his flying car, but Mere won second prize. A week later, there was an awards ceremony at the town hall and the Mere gave Mere a medal. Harry made a funny video about his sister and put it on the internet and a journalist from the local newspaper interviewed Mir for an article. Now Mir is working on a new invention, a robotic housemaid that can help with the housework. She says it will be ready next summer.",
   "words": [
    {
     "w": "Mia",
@@ -6420,7 +6426,7 @@
    {
     "w": "Mia",
     "sus": true,
-    "as": "mir / mir",
+    "as": "mere / mere",
     "both": true
    },
    {
@@ -6528,7 +6534,7 @@
    {
     "w": "mayor",
     "sus": true,
-    "as": "mir / mir",
+    "as": "mere / mere",
     "both": true
    },
    {
@@ -6540,7 +6546,7 @@
    {
     "w": "Mia",
     "sus": true,
-    "as": "mir / mir",
+    "as": "mere / mere",
     "both": true
    },
    {
@@ -6868,8 +6874,9 @@
   "grade": 8,
   "task": 1,
   "title": "Задание 1",
+  "live": false,
   "audio": "audio/g8_l1.mp3",
-  "heard": "Last Saturday, Kate and her younger brother Mike went shopping for a birthday present for their mum. Mike wanted to look in the department store next to the station, and Kate preferred the big shopping mall in the town centre. But their friend Sam told them about an open air market by the river. He goes there almost every weekend because it is full of bargains, so in the end they all went to the market together. The market opens at nine o 'clock, but the three friends didn't get there until half past ten because Mike couldn't find his jacket. Sam's dad promised to pick them up at the gate at one o 'clock, so he didn't have much time. Mike wanted to buy mum a silver necklace, but it was too expensive. Kate liked a silk scarf, but she wasn't sure about the colour. In the end they chose a handcrafted wooden photo frame. It cost £15, but the vendor was very friendly and reduced the price to £12. Mike paid it pounds from his pocket money, and Kate paid the rest. Sam had planned to buy some old comics, but the comics doll was closed that day. Instead, he bought a secondhand cookbook for his dad, who loves cooking. Kate also found a small leather purse for herself, in the evening Kate and Mike cooked dinner for mum. Mike wanted to make spicy chicken, but mum doesn't like spicy food. Kate suggested roast beef, but there wasn't enough time, so they made a vegetable omelette and a fruit salad. Mum loved the dinner and the present. Last Saturday Kate and her younger brother Mike went shopping for a birthday present for their mum. Mike wanted to look in the department store next to the station and Kate preferred the big shopping mall in the town centre. But their friend Sam told them about an open -air market by the river. He goes there almost every weekend because it is full of bargains, so in the end they all went to the market together. The market opens at nine o 'clock but the three friends didn't get there until half past ten because Mike couldn't find his jacket. Sam's dad promised to pick them up at the gate at one o 'clock so they didn't have much time. Mike wanted to buy mum a silver necklace but it was too expensive. Kate liked a silk scarf but she wasn't sure about the colour. In the end they chose a handcrafted wooden photo frame. It cost £15 but the vendor was very friendly and reduced the price to £12. Mike paid it pounds from his pocket money and Kate paid the rest. Sam had planned to buy some old comics but the comics doll was closed that day. Instead he bought a secondhand cookbook for his dad who loves cooking. Kate also found a small leather purse for herself in the evening Kate and Mike cooked dinner for mum. Mike wanted to make spicy chicken but mum doesn't like spicy food. Kate suggested roast beef but there wasn't enough time so they made a vegetable omelette and a fruit salad. Mum loved the dinner and the present.",
+  "heard": "Last Saturday, Kate and her younger brother Mike went shopping for a birthday present for their mum. Mike wanted to look in the department store next to the station, and Kate preferred the big shopping mall in the town centre. But their friend Sam told them about an open air market by the river. He goes there almost every weekend because it is full of bargains, so in the end they all went to the market together. market opens at 9 o'clock but the three friends didn't get there until half past 10 because Mike couldn't find his jacket. Sam's dad promised to pick them up at the gate at 1 o'clock so they didn't have much time. Mike wanted to buy mum a silver necklace but it was too expensive. Kate liked a silk scarf but she wasn't sure about the colour. In the end they chose a handcrafted wooden photo frame. It cost £15 but the vendor was very friendly and reduced priced £12. Mike paid it pounds from his pocket money and Kate paid the rest. Sam had planned to buy some old comics but the comic's doll was closed that day. Instead he bought a secondhand cookery book for his dad who loves cooking. Kate also found a small leather purse for herself in the evening Kate and Mike cooked dinner for mum. Mike wanted to make spicy chicken but mum Mum doesn't like spicy food. Kate suggested roast beef, but there wasn't enough time, so they made a vegetable omelette and a fruit salad. Mum loved the dinner and the present. Last Saturday Kate and her younger brother Mike went shopping for a birthday present for their mum. Mike wanted to look in the department store next to the station and Kate preferred the big shopping mall in the town centre. But their friend Sam told them about an open-air market by the river. He goes there almost every weekend because it is full of bargains, so in the end they all went to the market together. The market opens at 9 o'clock, but the three friends didn't get there until half past 10, because Mike couldn't find his jacket. Sam's dad promised to pick them up at the gate at 1 o'clock, so they didn't have much time. Mike wanted to buy Mum a silver necklace, but it was too expensive. Kate liked a silk scarf, but she wasn't sure about the colour. In the end they chose a hand-crafted wooden photo frame. It cost £15, but the vendor was very friendly and reduced the price to £12. Mike paid it pounds from his pocket money and Kate paid the rest. Sam had planned to buy some old comics, but the comics doll was closed that day. Instead, he bought a secondhand cookbook for his dad, who loves cooking. Kate also found a small leather purse for herself, in the evening Kate and Mike cooked dinner for Mum. Mike wanted to make spicy chicken, but mum doesn't like spicy food. Kate suggested roast beef, but there wasn't enough time, so they made a vegetable omelette and a fruit salad. Mum loved the dinner and the present.",
   "words": [
    {
     "w": "Last",
@@ -7329,7 +7336,7 @@
    },
    {
     "w": "The",
-    "sus": false,
+    "sus": true,
     "as": "",
     "both": false
    },
@@ -7551,8 +7558,8 @@
    },
    {
     "w": "they",
-    "sus": true,
-    "as": "he",
+    "sus": false,
+    "as": "",
     "both": false
    },
    {
@@ -7863,20 +7870,20 @@
    },
    {
     "w": "the",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "priced",
     "both": false
    },
    {
     "w": "price",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "priced",
     "both": false
    },
    {
     "w": "to",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "priced",
     "both": false
    },
    {
@@ -8032,13 +8039,13 @@
    {
     "w": "comic",
     "sus": true,
-    "as": "comics doll / comics doll",
-    "both": true
+    "as": "comics doll",
+    "both": false
    },
    {
     "w": "stall",
     "sus": true,
-    "as": "comics doll / comics doll",
+    "as": "doll / comics doll",
     "both": true
    },
    {
@@ -8098,14 +8105,14 @@
    {
     "w": "cookery",
     "sus": true,
-    "as": "cookbook / cookbook",
-    "both": true
+    "as": "cookbook",
+    "both": false
    },
    {
     "w": "book",
     "sus": true,
-    "as": "cookbook / cookbook",
-    "both": true
+    "as": "cookbook",
+    "both": false
    },
    {
     "w": "for",
@@ -8492,8 +8499,9 @@
   "grade": 8,
   "task": 2,
   "title": "Задание 2",
+  "live": false,
   "audio": "audio/g8_l2.mp3",
-  "heard": "Last week Laura's school had a careers day and Laura invited her cousin Ben to come with her Parents and other guests came to talk to the students about their jobs Laura's mum was the first speaker She's an architect and works full -time for a big company in the city She loves her job, but it can be tough when there's a deadline She has to work overtime and sometimes gets home after 10 o 'clock Ben's dad is a vet Not many people know that he didn't go to university straight after school First he worked as a sales assistant in a pet shop for two years and only then did he decide to study to become a vet Now he works shifts at an animal hospital So some weeks he works during the day and some weeks at night. The last speaker was an air traffic controller The job is well paid, but it is very stressful and Laura said she could never do it She has wanted to be a graphic designer since she was eight and careers day only made her more sure about it Ben on the other hand came home with a new plan Before careers day he had dreamt of becoming a computer programmer, but now he says he would hate to sit at a desk all day He loves fixing bikes with his grandfather. So he wants to become a mechanic Last week Laura's school had a careers day and Laura invited her cousin Ben to come with her. Parents and other guests came to talk to the students about their jobs. Laura's mum was the first speaker. She is an architect and works full time for a big company in the city. She loves her job but it can be tough when there is a deadline. She has to work overtime and sometimes gets home after 10 o 'clock. Ben's dad is a vet. Not many people know that he didn't go to university straight after school. First he worked as a sales assistant in a pet shop for two years and only then did he decide to study to become a vet. Now he works shifts at an animal hospital so some weeks he works during the day and some weeks at night. The last speaker was an air traffic controller. The job is well paid but it is very stressful and Laura said she could never do it. She has wanted to be a graphic designer since she was eight and careers day only made her more sure about it. Ben on the other hand came home with a new plan. Before careers day he had dreamt of becoming a computer programmer but now he says he would hate to sit at a desk all day. He loves fixing bikes with his grandfather so he wants to become a mechanic.",
+  "heard": "Last week Laura's school had a careers day and Laura invited her cousin Ben to come with her Parents and other guests came to talk to the students about their jobs Laura's mum was the first speaker She's an architect and works full-time for a big company in the city She loves her job, but it can be tough when there's a deadline She has to work overtime and sometimes gets home after 10 o'clock Ben's dad is a vet Not many people know that he didn't go to university straight after school. First he worked as a sales assistant in a pet shop for two years, and only then did he decide to study to become a vet. Now he works shifts at an animal hospital, so some weeks he works during the day and some weeks at night. The last speaker was an air traffic controller. The job is well paid, but it is very stressful, and Laura said she could never do it. She has wanted to be a graphic designer since she was eight and careers day only made her more sure about it Ben on the other hand came home with a new plan Before careers day he had dreamt of becoming a computer programmer, but now he says he would hate to sit at a desk all day He loves fixing bikes with his grandfather. So he wants to become a mechanic Last week Laura's school had a careers day and Laura invited her cousin Ben to come with her. Parents and other guests came to talk to the students about their jobs. Laura's mum was the first speaker. She is an architect and works full time for a big company in the city. She loves her job but it can be tough when there is a deadline. She has to work overtime and sometimes gets home after 10 o'clock. Ben's dad is a vet. Not many people know that he didn't go to university straight after school. First he worked as a sales assistant in a pet shop for two years and only then did he decide to study to become a vet. Now he works shifts at an animal hospital so some weeks he works during the day and some weeks at night. The last speaker was an air traffic controller. The job is well paid but it is very stressful and Laura said she could never do it. She has wanted to be a graphic designer since she was eight, and Careers Day only made her more sure about it. Ben, on the other hand, came home with a new plan. Before Careers Day, he had dreamt of becoming a computer programmer, but now he says he would hate to sit at a desk all day. He loves fixing bikes with his grandfather, so he wants to become a mechanic.",
   "words": [
    {
     "w": "Last",
@@ -9936,8 +9944,9 @@
   "grade": 9,
   "task": 1,
   "title": "Задание 1",
+  "live": false,
   "audio": "audio/g9_l1.mp3",
-  "heard": "Anna is turning 16 next Saturday and her brother Max and her best friend Lucy are planning a surprise party for her. At first Max wanted to have the party at a pizza restaurant in the city centre but it was too expensive for their budget so they decided to throw the party at home in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week and on Friday evening she's going to make a flower arrangement for the table. Max is organising the music. He can't play the music himself because he had to welcome the guests so first he asked a DJ from his school but the DJ is busy that weekend so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party and Max liked the idea of a disco but in the end they chose a fancy dress party because Anna loves dressing up at carnivals. Anna's grandma usually makes shortbread biscuits for family get -togethers but this time she's baking the birthday cake. It will be a chocolate cake not her fruitcake because Anna can't stand dried fruit. Everyone is excited but Max is a little nervous. Anna has a habit of coming home early and all the guests must arrive by six o 'clock. So Lucy is going to take Anna to the cinema at four and they will come back home at seven. When Anna blows out the candles Max is going to make a toast and Lucy is going to take pictures of everything. Anna is turning 16 next Saturday and her brother Max and her best friend Lucy are planning a surprise party for her. At first, Max wanted to have the party at a pizza restaurant in the city centre but it was too expensive for their budget so they decided to throw the party at home in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week and on Friday evening she's going to make a flower arrangement for the table. Max is organising the music. He can't play the music himself because he had to welcome the guests so first he asked a DJ from his school but the DJ is busy that weekend so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party and Max liked the idea of a disco but in the end they chose a fancy dress party because Anna loves dressing up at carnivals. Anna's grandma usually makes shortbread biscuits for family get -togethers but this time she's baking the birthday cake. It will be a chocolate cake, not her fruit cake because Anna can't stand dried fruit. Everyone is excited but Max is a little nervous. Anna has a habit of coming home early and all the guests must arrive by six o 'clock. So Lucy is going to take Anna to the cinema at four and they will come back home at seven. When Anna blows out the candles Max is going to make a toast and Lucy is going to take pictures of everything.",
+  "heard": "Anna is turning 16 next Saturday and her brother Max and her best friend Lucy are planning a surprise party for her. At first Max wanted to have the party at a pizza restaurant in the city centre but it was too expensive for their budget so they decided to throw the party at home in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week and on Friday evening she's going to make a flower arrangement for the table. Max is organizing the music. He can't play the music himself because he had to welcome the guests so first he asked a DJ from his school but the DJ is busy that weekend so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a pirate party and Max liked the idea of a disco but in the end they chose a fancy dress party because Anna Anna loves dressing up at carnivals. Anna's Grandma usually makes shortbread biscuits for family get-togethers, but this time she's baking the birthday cake. It will be a chocolate cake, not her fruitcake, because Anna can't stand dried fruit. Everyone is excited, but Max is a little nervous. Anna has a habit of coming home early, and all the guests must arrive by six o'clock. So Lucy is going to take Anna to the cinema at 4 and they will come back home at 7. When Anna blows out the candles, Max is going to make a toast and Lucy is going to take pictures of everything. Anna is turning 16 next Saturday and her brother Max and her best friend Lucy are planning a surprise party for her. At first, Max wanted to have the party at a pizza restaurant in the city centre but it was too expensive for their budget so they decided to throw the party at home in the garden. Lucy is in charge of the decorations. She bought colourful streamers and balloons last week, and on Friday evening she's going to make a flower arrangement for the table. Max is organising the music. He can't play the music himself because he had to welcome the guests, so first he asked a DJ from his school, but the DJ is busy that weekend, so Max's cousin is going to bring his band instead. Choosing the theme was not easy. Lucy suggested a part party, and Max liked the idea of a disco, but in the end they chose a fancy dress party because Anna loves dressing up at carnivals. Anna's Grandma usually makes shortbread biscuits for family get-togethers, but this time she's baking the birthday cake. It will be a chocolate cake, not her fruit cake, because Anna can't stand dried fruit. Everyone is excited, but Max is a little nervous. Anna has a habit of coming home early and all the guests must arrive by six o'clock. So Lucy is going to take Anna to the cinema at four and they will come back home at seven. When Anna blows out the candles, Max is going to make a toast and Lucy is going to take pictures of everything.",
   "words": [
    {
     "w": "Anna",
@@ -10481,8 +10490,8 @@
    },
    {
     "w": "organising",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "organizing",
     "both": false
    },
    {
@@ -10787,8 +10796,8 @@
    },
    {
     "w": "pirate",
-    "sus": false,
-    "as": "",
+    "sus": true,
+    "as": "part",
     "both": false
    },
    {
@@ -11566,8 +11575,9 @@
   "grade": 9,
   "task": 2,
   "title": "Задание 2",
+  "live": false,
   "audio": "audio/g9_l2.mp3",
-  "heard": "Last summer, two cousins, Jack and Meghan, spent a week with their aunt in Inverness, Scotland. Jack has always believed in mysterious creatures, so he wanted to go in search of the Loch Ness Monster. Meghan thinks that such monsters are just fiction, but she agreed to come along. On the first morning, they took a boat trip on the lake. The guide told them that the first modern sighting of Nessie was in 1933, when a couple who were driving home saw a strange creature in the water. Jack spent the whole trip staring at the water, but he only spotted a few birds. On the third day, it was raining heavily, so instead of going to the lake, the cousins visited a museum about the monster. They saw some old photos of Nessie, but Meghan said that they couldn't be real. On their last evening, Jack and Meghan were sitting on the shore when Jack suddenly caught a glimpse of something dark with a long neck in the waves. He shouted to Meghan, but by the time she turned round, it had disappeared. Meghan laughed and said that it must have been a piece of wood. Jack took a photo, but it was too dark, and you can't see anything in it. Now Jack wants to come back next year with a better camera, and Meghan says she will come too, just to prove that he is wrong. Last summer two cousins, Jack and Megan, spent a week with their aunt in Inverness, Scotland. Jack has always believed in mysterious creatures, so he wanted to go in search of the Loch Ness Monster. Megan thinks that such monsters are just fiction, but she agreed to come along. On the first morning they took a boat trip on the lake. The guide told them that the first modern sighting of Nessie was in 1933, when a couple who were driving home saw a strange creature in the water. Jack spent the whole trip staring at the water, but he only spotted a few birds. On the third day it was raining heavily, so instead of going to the lake, the cousins visited a museum about the monster. They saw some old photos of Nessie, but Megan said that they couldn't be real. On their last evening, Jack and Megan were sitting on the shore when Jack suddenly caught a glimpse of something dark with a long neck in the waves. He shouted to Megan, but by the time she turned round, it had disappeared. Megan laughed and said that it must have been a piece of wood. Jack took a photo, but it was too dark, and you can't see anything in it. Now Jack wants to come back next year with a better camera, and Megan says she will come too, just to prove that he is wrong.",
+  "heard": "Last summer, two cousins, Jack and Meghan, spent a week with their aunt in Inverness, Scotland. Jack has always believed in mysterious creatures, so he wanted to go in search of the Loch Ness Monster. Meghan thinks that such monsters are just fiction, but she agreed to come along. On the first morning, they took a boat trip on the lake. The guide told them that the first modern sighting of Nessie was in 1933, when a couple who were driving home saw a strange creature in the water. Jack spent the whole trip staring at the water but he only spotted a few birds. On the third day it was raining heavily so instead of going to the lake the cousins visited a museum about the monster. They saw some old photos of Nessie but Megan said that they couldn't be real. On their last evening Jack and Megan were sitting on the shore when Jack suddenly caught a glimpse of something dark with a long neck in the waves. He shouted to Megan but by the time she turned round it had disappeared. Megan laughed and said that it must have been a piece of wood. Jack took a photo but it was too dark and you can't see anything in it. Now Jack wants to come back next year with a better camera and Megan says she will come too just to prove that is wrong. Last summer two cousins, Jack and Megan, spent a week with their aunt in Inverness, Scotland. Jack has always believed in mysterious creatures, so he wanted to go in search of the Loch Ness Monster. Megan thinks that such monsters are just fiction, but she agreed to come along. On the first morning they took a boat trip on the lake. The guide told them that the first modern sighting of Nessie was in 1933 when a couple who were driving home saw a strange creature in the water. Jack spent the whole trip staring at the water but he only spotted a few birds. On the third day it was raining heavily so instead of going to the lake the cousins visited a museum about the monster. They saw some old photos of Nessie but Megan said that they couldn't be real. On their last evening Jack and Megan were sitting on the shore when Jack suddenly caught a glimpse of something dark with a long neck in the waves. He shouted to Megan but by the time she turned round it had disappeared. Megan laughed and said that it must have been a piece of wood. Jack took a photo but it was too dark and you can't see anything in it. Now Jack wants to come back next year with a better camera and Megan says she will come too, just to prove that he is wrong.",
   "words": [
    {
     "w": "Last",
@@ -12999,7 +13009,7 @@
    },
    {
     "w": "he",
-    "sus": false,
+    "sus": true,
     "as": "",
     "both": false
    },
