@@ -3,6 +3,7 @@ import json
 M="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/4-6/"
 W=[("star","star"),("snowman","snowman"),("present","present"),("Santa","santa"),("elf","elf"),("carrot","carrot")]
 V="en_US-amy"
+SH="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/"
 def tts(t): return {"text":t+".","voice":V}
 def im(f): return M+f+".webp"
 B=[]
@@ -16,9 +17,9 @@ qs=[{"q":"","type":"single","audio":"","audio_tts":tts(a),"correct":[o.index(a)]
 B.append(("quiz",{"title":"🔊 Послушай и выбери картинку","questions":qs}))
 B.append(("match",{"title":"🔊 Нажми на динамик слева, послушай слово и найди его картинку справа","pairs":[{"left":"🔊","right":w,"left_audio":"","left_audio_tts":tts(w),"right_image":im(f)} for w,f in W]}))
 yn=[(4,4,True),(1,0,False),(2,2,True),(5,3,False),(0,0,True),(3,5,False),(1,1,True),(4,2,False)]
-B.append(("quiz",{"title":"🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми на весёлого снеговика, нет — на грустного",
+B.append(("quiz",{"title":"🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми 👍, нет — нажми 👎",
   "questions":[{"q":"","type":"single","audio":"","audio_tts":tts(W[s][0]),"image":im(W[p][1]),"correct":[0 if ok else 1],
-   "options":[{"text":"Yes","image":im("emo_sm_happy")},{"text":"No","image":im("emo_sm_sad")}]} for s,p,ok in yn]}))
+   "options":[{"text":"Yes","image":SH+"yes_thumb_up.webp"},{"text":"No","image":SH+"no_thumb_down.webp"}]} for s,p,ok in yn]}))
 assert all((s==p)==ok for s,p,ok in yn)
 B.append(("speaking",{"title":"🎤 Что ты видишь?","html":"<p>Нажми на запись и назови всё, что видишь на картинке.</p>","image":im("diff_a")}))
 B.append(("text",{"html":f'<p><img src="{im("dragon_sleigh")}" alt="" style="width:200px;height:auto"></p><p>Все задания сделаны — отличная работа! ⭐👏</p><p>Happy New Year! Увидимся на уроке 👋</p>'}))
@@ -39,3 +40,4 @@ on conflict (lesson_id,sort_order) do update set type=excluded.type,payload=excl
 end $$;"""
 open("builds/newyear/sql/01_newyear_4_6_hw.sql","w").write(sql);print(len(sql))
 # В плане урока «New Year · 4–6» блок 4 (sort_order 3) — «Домашнее задание», как у Halloween (миграция newyear_4_6_plan_hw_block).
+# 02.12.2026: «да/нет» — 👍/👎 из media/shared (снеговик — слово урока, путал). То же в Halloween Homework · 4–6, копия — classroom_backup_da_net_palec_20261202.
