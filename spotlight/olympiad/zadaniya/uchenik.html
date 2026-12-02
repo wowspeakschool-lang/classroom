@@ -89,7 +89,7 @@ function task(t,sid,g,ti,r){
   if(t.type==='gap_bank'&&t.bank)h+=`<div class="bank">${t.bank.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
   if(t.type==='match'&&t.options)h+=`<div class="bank">${t.options.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
   if(t.type==='writing'){
-    h+=`<div class="letter">${esc(t.letter)}</div><textarea data-min="${t.words_min}" data-max="${t.words_max}" aria-label="Твоё письмо"></textarea><div class="count">Слов: 0 (нужно ${t.words_min}–${t.words_max})</div>`;
+    h+=`<div class="letter">${esc(t.letter)}</div><textarea data-min="${t.words_min}" data-max="${t.words_max}" aria-label="Твой текст"></textarea><div class="count">Слов: 0 (нужно ${t.words_min}–${t.words_max})</div>`;
   }
   if(t.items)h+=`<ol class="items">${t.items.map((it,k)=>item(it,t,`g${g}${sid}${ti}_${k}`,r)).join('')}</ol>`;
   return h+'</article>';

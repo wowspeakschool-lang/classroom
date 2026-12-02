@@ -1,0 +1,96 @@
+<meta charset="utf-8">
+<title>Проверка озвучки олимпиады</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: прослушивание записей и пометка слов
+   IDEA текст сценария как партитура: слушаешь и отмечаешь слово, которое прозвучало не так
+   PICTURE сами тексты: каждое слово — кнопка, подозрительные подчёркнуты распознаванием
+   COLOUR всегда светлый (просьба Анны); индиго WowSpeak #2A0CB8, розовый для выбранного, оранжевый пунктир — подсказка распознавания
+   TYPE Fira Sans Condensed 800 + Jost
+   LAYOUT записи одна под другой, снизу закреплённая панель с выбранными словами и кнопкой «Скопировать» */
+:root{color-scheme:light;--bg:#F7F7F5;--card:#fff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--indbg:#ECE5FD;--pink:#c2268c;--pinkbg:#fde8f5;--sus:#e07b00}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;margin:0;overflow-x:clip;padding-bottom:180px}
+.band{padding-block:clamp(20px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+h1,h2{font-family:"Fira Sans Condensed",sans-serif;color:var(--ind);line-height:1.05;margin:0}
+h1{font-size:clamp(28px,4vw,42px);font-weight:800}
+h2{font-size:22px;font-weight:700}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.lead{color:var(--ink2);margin:10px 0 0;max-width:70ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:15px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.rec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,2.4vw,24px);margin-top:18px}
+.rec audio{width:100%;margin:10px 0 6px}
+.cnt{font-size:14px;color:var(--ink2)}
+.text{margin-top:8px;line-height:2}
+.w{border:0;background:none;font:inherit;color:inherit;padding:1px 2px;border-radius:5px;cursor:pointer}
+.w:hover{background:var(--indbg)}
+.w.sus{text-decoration:underline dotted var(--sus) 2px;text-underline-offset:4px}
+.w.on{background:var(--pinkbg);color:var(--pink);font-weight:600;outline:1.5px solid var(--pink)}
+.w:focus-visible{outline:2px solid var(--ind)}
+.dot{display:inline-block;width:28px;height:0;border-bottom:2px dotted var(--sus)}
+.chip{display:inline-block;padding:0 8px;border-radius:5px;background:var(--pinkbg);color:var(--pink);font-weight:600;outline:1.5px solid var(--pink)}
+.panel{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--ind);padding:12px max(5vw,16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(42,12,184,.08)}
+.panel .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:start}
+.list{max-height:96px;overflow:auto;font-size:15px;white-space:pre-wrap}
+.empty{color:var(--ink2)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button.b{font:600 16px Jost,sans-serif;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;border:1.5px solid var(--ind)}
+.b.main{background:var(--ind);color:#fff}
+.b.sec{background:#fff;color:var(--ind)}
+.ok{font-size:14px;color:#1d7a46;min-height:1.2em}
+textarea.fallback{width:100%;height:90px;margin-top:6px;font:14px Jost,sans-serif}
+@media(max-width:600px){.panel .wrap{grid-template-columns:1fr}}
+</style>
+
+<header class="band top"><div class="wrap">
+<h1>Проверка озвучки олимпиады</h1>
+<p class="lead">Послушайте запись и нажмите на слово, которое прозвучало неправильно или проглотилось: оно выделится и появится внизу. Нажмите ещё раз, чтобы снять. Когда закончите, нажмите «Скопировать» и пришлите текст в чат. В каждой записи текст звучит два раза подряд.</p>
+<div class="legend"><span><span class="dot"></span>распознавание услышало слово иначе — проверить на слух в первую очередь (наведите, чтобы увидеть, что услышано)</span><span><span class="chip">слово</span>отмечено вами</span></div>
+</div></header>
+<main class="band"><div class="wrap" id="recs"></div></main>
+<div class="panel" role="region" aria-label="Выбранные слова"><div class="wrap">
+<div><b>Выбрано: <span id="n">0</span></b><div class="list" id="list"><span class="empty">Пока ничего не отмечено.</span></div><div class="ok" id="ok" aria-live="polite"></div></div>
+<div class="btns"><button class="b main" id="copy">Скопировать</button><button class="b sec" id="clear">Очистить</button></div>
+</div></div>
+
+<script>
+{
+const KEY='olymp-audio-marks';
+let sel={};try{sel=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(sel))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let data=[];
+function listText(){
+  const out=[];
+  data.forEach(r=>{const ks=Object.keys(sel).filter(k=>k.startsWith(r.id+':')).map(k=>+k.split(':')[1]).sort((a,b)=>a-b);
+    if(!ks.length)return;
+    out.push(`${r.grade} класс, аудирование ${r.task} (${r.id}): `+ks.map(i=>{const w=r.words;const ctx=w.slice(Math.max(0,i-2),i+3).map(x=>x.w).join(' ');return `«${w[i].w}» (…${ctx}…)`}).join('; '));});
+  return out.join('\n');
+}
+function refresh(){
+  const t=listText();const n=Object.keys(sel).length;
+  document.getElementById('n').textContent=n;
+  const l=document.getElementById('list');
+  if(n){l.textContent=t}else{l.innerHTML='<span class="empty">Пока ничего не отмечено.</span>'}
+}
+function render(){
+  const box=document.getElementById('recs');
+  box.innerHTML=data.map(r=>{
+    const sus=r.words.filter(w=>w.sus).length;
+    return `<section class="rec"><h2>${r.grade} класс · аудирование ${r.task}</h2><audio controls preload="none" src="${esc(r.audio)}"></audio><div class="cnt">${sus?`Распознавание сомневается в ${sus} ${sus%10===1&&sus%100!==11?'слове':'словах'} — они подчёркнуты.`:'Распознавание расхождений не нашло, но послушать всё равно стоит.'}</div><div class="text">${r.words.map((w,i)=>{const k=r.id+':'+i;return `<button class="w${w.sus?' sus':''}${sel[k]?' on':''}" data-k="${k}" aria-pressed="${!!sel[k]}"${w.sus?` title="Распознавание услышало: ${esc(w.as||'— (пропущено)')}"`:''}>${esc(w.w)}</button>`}).join(' ')}</div></section>`}).join('');
+  refresh();
+}
+document.getElementById('recs').addEventListener('click',e=>{const b=e.target.closest('.w');if(!b)return;const k=b.dataset.k;
+  if(sel[k])delete sel[k];else sel[k]=1;b.classList.toggle('on',!!sel[k]);b.setAttribute('aria-pressed',!!sel[k]);save();refresh()});
+document.getElementById('clear').onclick=()=>{if(!Object.keys(sel).length)return;sel={};save();render();document.getElementById('ok').textContent='Отметки сняты.'};
+document.getElementById('copy').onclick=async()=>{const t=listText();const ok=document.getElementById('ok');
+  if(!t){ok.textContent='Сначала отметьте слова.';return}
+  try{await navigator.clipboard.writeText(t);ok.textContent='Скопировано — вставьте в чат.'}
+  catch(e){ok.innerHTML='Скопировать автоматически не вышло — выделите текст ниже и скопируйте вручную:';const ta=document.createElement('textarea');ta.className='fallback';ta.value=t;ok.appendChild(ta);ta.select()}};
+fetch('audio_check.json').then(r=>r.json()).then(d=>{data=d;render()}).catch(()=>{document.getElementById('recs').textContent='Не удалось загрузить тексты записей.'});
+}
+</script>

@@ -491,11 +491,11 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо друга Алекса и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi, Alex!) и закончи подписью. 50–60 слов.",
-          "letter": "Hi!\n\nHow are you? I've got a new friend at school. His name is Ben and he's from Australia. He's eleven, like me. Ben is tall and thin, and he's got short fair hair and green eyes. He's very funny and kind. Ben can play the guitar and he can sing very well! We play football together every Saturday.\n\nAnd you? Who is your best friend? What does he or she look like? What do you and your friend do together?\n\nWrite back soon,\nAlex",
+          "instruction": "Напиши короткий текст о своём лучшем друге или подруге. Ответь на все три вопроса. 50–60 слов.",
+          "letter": "Write about your best friend:\n\n• Who is your best friend?\n• What does he or she look like?\n• What do you and your friend do together?",
           "words_min": 50,
           "words_max": 60,
-          "source": "Module 4, 4b Who's who, с. 59 (Writing: a short paragraph describing your friend, 50–60 words; образец «John is 11 years old. He's tall and thin…»); форма e-mail — как письмо Rosie, 6c, с. 80"
+          "source": "Module 4, 4b Who's who, с. 59 (Writing: a short paragraph describing your friend, 50–60 words; образец «John is 11 years old. He's tall and thin…»). E-mail в 5 классе пишут только в 6c и 9b — во второй половине учебника, поэтому здесь абзац, а не письмо (решение Анны 02.12.2026)"
         }
       ]
     }
@@ -556,7 +556,6 @@
   },
   "notes": [
     "Баланс: 38 из 43 пунктов (88 %) — на модулях Starter–5; во второй половине 5 единичных пунктов (аудирование 1 (5), аудирование 2 (5), лексика 2 (7), страноведение (5), (6)). Можно добавить ещё 3–5 таких пунктов (до четверти), если нужно.",
-    "Письмо — описание друга (4b, 50–60 слов) в форме e-mail: в модулях 1–5 e-mail в учебнике не пишут (6c, 9b — вторая половина). Подтвердить такой тип письма.",
     "Россия (Кижи, медведь — Spotlight on Russia с. 5, 7) засчитана как пройденное. Если журнал не проходили — 84 % вместо 88 %.",
     "Страноведение (5) Big Ben: на картинке башня, ответ — колокол (с. 81). Так по спецификации; оставить или нет — решить."
   ]
