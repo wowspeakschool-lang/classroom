@@ -105,11 +105,11 @@
  },
  "have to: значение — необходимость из-за обстоятельств (утверждение)": {
   "10+": "Extreme sports have to and don't have to (по названию)\nExtreme sports have to don't have to (по названию)\nMustn't have to do+rules about animals (по названию)",
-  "7–9": "Have to don't have to + chores"
+  "7–9": "Have to don't have to + chores\nHave to don_t have to + chores (19.10)"
  },
  "have to: don't / doesn't have to — отсутствие необходимости": {
   "10+": "Extreme sports have to and don't have to (по названию)\nExtreme sports have to don't have to (по названию)\nMustn't have to do+rules about animals (по названию)",
-  "7–9": "Have to don't have to + chores"
+  "7–9": "Have to don't have to + chores\nHave to don_t have to + chores (19.10)"
  },
  "Countable / Uncountable: различие исчисляемых и неисчисляемых": {
   "10+": "Food Quantifiers, countables-uncountables\nSingular vs plural no... countable uncountable",
@@ -302,7 +302,7 @@
   "10+": "Possesive pronounce+f...tification_09.06.2026"
  },
  "Present Perfect: утверждение (have/has + V3)": {
-  "10+": "Pr.Perfect already+just+yet+summer camp\nPresent Perfect for since + experiences\nPresent PerfectvsPast Simple+films\nTense overview (Prese...mple, Present Perfect)\nTenses overview 1\nShopping+Present Per...nt Perfect Continuous"
+  "10+": "Pr.Perfect already+just+yet+summer camp\nPresent Perfect for since + experiences\nPresent PerfectvsPast Simple+films\nTense overview (Prese...mple, Present Perfect)\nTenses overview 1\nShopping+Present Per...nt Perfect Continuous\nPresent Perfect vs Present Perfect Continuous (06.11)"
  },
  "Present Perfect: отрицание (haven't/hasn't)": {
   "10+": "Pr.Perfect already+just+yet+summer camp\nPresent PerfectvsPast Simple+films"
@@ -317,7 +317,7 @@
   "10+": "Pr.Perfect already+just+yet+summer camp"
  },
  "Present Perfect Continuous: образование (have/has been + V-ing)": {
-  "10+": "Present Perfect Contin... eco-helping activities\nShopping+Present Per...nt Perfect Continuous"
+  "10+": "Present Perfect Contin... eco-helping activities\nShopping+Present Per...nt Perfect Continuous\nPresent Perfect vs Present Perfect Continuous (06.11)"
  },
  "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)": {
   "10+": "Present Perfect Contin... eco-helping activities\nPresent tenses (review...cter and relationships"
@@ -555,10 +555,10 @@
   "10+": "Science, word formation (adjectives) (по названию)"
  },
  "Present Perfect vs Present Perfect Continuous: результат vs длительность": {
-  "10+": "Shopping+Present Per...nt Perfect Continuous"
+  "10+": "Shopping+Present Per...nt Perfect Continuous\nPresent Perfect vs Present Perfect Continuous (06.11)"
  },
  "Present Perfect vs Present Perfect Continuous: результат завершённого действия vs следы процесса": {
-  "10+": "Shopping+Present Per...nt Perfect Continuous"
+  "10+": "Shopping+Present Per...nt Perfect Continuous\nPresent Perfect vs Present Perfect Continuous (06.11)"
  },
  "Countable / Uncountable: количество с неисчисляемыми (a jar of, a bottle of)": {
   "10+": "Singular vs plural no... countable uncountable"
@@ -675,20 +675,20 @@
   "7–9": "Plurals+regular(s)+What is it? What are they?"
  },
  "Possessive adjectives: формы my, your, his, her, its, our, their": {
-  "7–9": "Possesive adjectives+extended Family\nPossesive adjectives+extened"
+  "7–9": "Possesive adjectives+extended Family\nPossesive adjectives+extened\nPossessive adjectives+extended family 2"
  },
  "Possessive adjectives: значение — принадлежность и отношения между людьми": {
-  "7–9": "Possesive adjectives+extended Family\nPossesive adjectives+extened"
+  "7–9": "Possesive adjectives+extended Family\nPossesive adjectives+extened\nPossessive adjectives+extended family 2"
  },
  "Possessive case ('s): 's в ед. ч. — принадлежность": {
-  "7–9": "Possessive case ('s) + Whose is this + toys",
+  "7–9": "Possessive case ('s) + Whose is this + toys\nPossessive case s + Whose is this + toys",
   "10+": "Possessive 's vs of"
  },
  "Possessive case ('s): вопрос Whose?": {
-  "7–9": "Possessive case ('s) + Whose is this + toys"
+  "7–9": "Possessive case ('s) + Whose is this + toys\nPossessive case s + Whose is this + toys"
  },
  "Question words: Whose? — чья вещь": {
-  "7–9": "Possessive case ('s) + Whose is this + toys"
+  "7–9": "Possessive case ('s) + Whose is this + toys\nPossessive case s + Whose is this + toys"
  },
  "Prepositions of place: next to, in front of, behind": {
   "7–9": "Prepositions of place+extended+object"
@@ -852,5 +852,20 @@
  },
  "should/shouldn't: had better (= should)": {
   "10+": "Should ought to had better"
+ },
+ "Conditionals Type 2: форма If + Past Simple — would/could/might + V": {
+  "10+": "Health+Conditionals 2, 3 27.11"
+ },
+ "Conditionals Type 2: значение — воображаемая/маловероятная ситуация в настоящем/будущем": {
+  "10+": "Health+Conditionals 2, 3 27.11"
+ },
+ "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3": {
+  "10+": "Health+Conditionals 2, 3 27.11"
+ },
+ "Conditionals Type 3: значение — нереальная ситуация в прошлом": {
+  "10+": "Health+Conditionals 2, 3 27.11"
+ },
+ "Conditionals Type 3: значение — сожаление, критика": {
+  "10+": "Health+Conditionals 2, 3 27.11"
  }
 }

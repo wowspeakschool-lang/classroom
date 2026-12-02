@@ -2,6 +2,16 @@
    lessons/spN/<slug>.js (сверяет check_lessons.py). */
 window.TRAINER_CATALOG = {
  "grades": {
+  "2": {
+   "group": "7-9",
+   "modules": [
+    {"module": "Module 2 · My Birthday!", "topics": [
+     {"topic": "a/an", "lessons": [
+      {"id": "sp2-a-an", "title": "a / an", "href": "lessons/sp2/a-an.html", "video": true}
+     ]}
+    ]}
+   ]
+  },
   "3": {
    "group": "7-9",
    "modules": [

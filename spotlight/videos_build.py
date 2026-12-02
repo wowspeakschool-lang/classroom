@@ -86,8 +86,13 @@ def main():
         for v in json.load(open(fn)):
             g = '7–9' if v['group'] == '7-9' else '10+'
             subs = [s for s, x in planned.items() if any(l.endswith(': ' + v['webinar']) for l in x.get(g, '').split('\n'))]
+            if not subs and v.get('folder'):
+                # вебинар шёл по папке, к которой уже было видео: новая запись закрывает те же подтемы
+                same = {x['video'] for x in json.load(open(os.path.join(D, 'data', 'video_map.json')))
+                        if x['group'] == v['group'] and x['folder'] == v['folder'] and x['video'] != v['video']}
+                subs = [s for s, x in videos.items() if any(n.replace(' (по названию)', '') in same for n in x.get(g, '').split('\n'))]
             if not subs:
-                print(f"  {v['video']}: подтемы вебинара «{v['webinar']}» уже закрыты прежним видео по этой папке")
+                print(f"  {v['video']}: не нашла подтем для вебинара «{v['webinar']}»")
             for s in subs:
                 add(videos, s, g, v['video'])
     json.dump(videos, open(os.path.join(D, 'data', 'videos.json'), 'w'), ensure_ascii=False, indent=1)

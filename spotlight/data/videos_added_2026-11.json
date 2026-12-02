@@ -142,5 +142,13 @@
   "webinar": "May I + dinner table situations",
   "date": "2026-10-15",
   "folder": "May I + dinner table situations"
+ },
+ {
+  "group": "10+",
+  "video": "Health+Conditionals 2, 3 27.11",
+  "yd_folder": "(загружено в Supabase напрямую)",
+  "webinar": "Conditionals 2 и 3 + health",
+  "date": "2026-11-27",
+  "folder": "Health + Conditionals 2-3"
  }
 ]
