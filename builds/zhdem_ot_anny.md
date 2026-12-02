@@ -138,7 +138,7 @@
 
 
 🔴 **66.** «Да» на выкладку урока New Year 4–6 на app.wowteach.ru (`/lessons/newyear/4-6.html`).
-🔴 **67.** В SQL Editor: `drop policy tmp_zagruzka_newyear_20261202 on storage.objects;`
+🔴 **68.** Сгенерировать комнату шире (два промпта в чате 02.12: room и room_bare).
 🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
 
 
