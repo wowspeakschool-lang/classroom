@@ -20,7 +20,7 @@ for n in ['Normal', 'Body Text', 'First Paragraph', 'Compact']:
     except KeyError: pass
 d.save(W + 'ref_land.docx')
 for f in sorted(glob.glob(L + '*.html')):
-    name = 'newyear_' + os.path.basename(f)[:-5]
+    name = 'newyear_' + os.path.basename(f)[:-5] + '_v2'  # прежние файлы в хранилище не перезаписываются
     h = json.loads(re.search(r'const PLAN_HTML=("(?:[^"\\]|\\.)*");', open(f).read()).group(1))
     h = re.sub(r'<p class="dl".*?</p>', '', h, flags=re.S)
     open(W + name + '.html', 'w').write(h)

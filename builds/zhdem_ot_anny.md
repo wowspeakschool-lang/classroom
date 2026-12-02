@@ -74,12 +74,6 @@
    · ДЗ 6 — https://app.wowteach.ru/?run=15eee8e9-acc7-4bae-86de-53ec91ec7856&preview=1
    · ДЗ 7 — https://app.wowteach.ru/?run=4ea64841-1621-4e57-800a-a451fbccf75d&preview=1
 
-🔴 **248.** Посмотреть, как теперь выглядят таблички SM1 и SM2 — HTML-страницей
-   в чате (54 штуки, уже на платформе). Если что-то поправить — скажите что.
-
-🔴 **242.** Сгенерировать три картинки взамен забракованных — промпты в чате
-   (пляж, температура, вождение). Наш лимит Cloudflare молчит шестой день.
-
 **Что за мной**
 
 🔴 **238.** Собрать таблички-правила для грамматических ДЗ юнитов 2–8 GG3
@@ -143,13 +137,12 @@
 
 
 
-🔴 **66.** «Да» на выкладку урока New Year 4–6 на app.wowteach.ru (`/lessons/newyear/4-6.html`).
-🔴 **67.** В SQL Editor: `drop policy tmp_zagruzka_newyear_20261202 on storage.objects;`
-🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
 
 
 
 
+
+🔴 **70.** Посмотреть урок New Year 4–6 в «Показе»: https://app.wowteach.ru/?show=601ba7fa-050e-4138-bc59-f7076cf65af0 — и включить публикацию, когда решите.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 

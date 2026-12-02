@@ -14,7 +14,7 @@ ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 keys = ['room', 'room_bare', 'forest_day', 'forest_night', 'road', 'frame', 'santa', 'elf', 'star_face', 'snowman_base',
         'present', 'present_blue', 'present_green', 'carrot', 'star', 'snowman', 'snowdrift', 'bauble', 'dragon_sleigh',
         'emo_sm_happy', 'emo_sm_sad', 'emo_sm_angry', 'wu_umbrella', 'wu_scarf', 'wu_pan', 'wu_hat', 'wu_pot', 'wu_basket',
-        'diff_a', 'diff_b', 'dragon_frozen', 'snowman_noface']
+        'diff_a', 'diff_b', 'dragon_frozen', 'snowman_noface', 'room_wide', 'room_bare_wide']
 keys += ['star_' + c for c in ['pink', 'blue', 'green', 'purple', 'silver']]
 keys += ['bauble_' + c for c in ['blue', 'green', 'purple', 'gold', 'pink']]
 keys += ['sm_' + k for k in ['nose', 'tophat', 'beanie', 'elfhat', 'bucket', 'scarf_red', 'scarf_blue', 'scarf_green',
@@ -46,19 +46,19 @@ rows = [
         '"Look! This is the dragon\'s tree." "Where is the star?" "Let\'s help the dragon!"'),
     row(3, '<b>Разминка: ветер.</b> Дракон идёт в лес, ему холодно. Учитель спрашивает, что поможет: зонтик, шарф или сковородка? Потом — кастрюля, корзинка или шапка? Ученик выбирает, учитель нажимает. Верно — дракон одевается.' + D,
         '"Brrr! It\'s cold! What helps?" "An umbrella? No!" "A scarf! Yes!" "A hat! Now he is warm!"'),
-    row(4, '<b>Новые слова.</b> star, snowman, present, Santa, elf, carrot. Появляется картинка — учитель говорит слово и показывает жест, ученик повторяет. Следующее слово — кнопка Next (или нажать на картинку). <i>Жесты:</i> star — «мигаем» пальцами; snowman — рисуем три круга; present — руками коробку; Santa — «Ho-ho-ho!», руки на животе; elf — острые ушки; carrot — кулак к носу.' + D,
+    row(4, '<b>Новые слова.</b> star, snowman, present, Santa, elf, carrot. Появляется картинка, урок сам произносит слово; учитель повторяет его и показывает жест, ученик повторяет за ним. Следующее слово — кнопка Next (или нажать на картинку). <i>Жесты:</i> star — «мигаем» пальцами; snowman — рисуем три круга; present — руками коробку; Santa — «Ho-ho-ho!», руки на животе; elf — острые ушки; carrot — кулак к носу.' + D,
         '"Look! It\'s a star!" "Say: star!" "Show me a snowman!"'),
     row(5, '<b>Что под снегом? (4 раунда).</b> Карточка засыпана снегом. Ученик (или учитель по просьбе ученика) стирает снег мышкой/пальцем — открывается картинка. Ученик называет.' + D,
         '"What\'s under the snow?" "Wipe it!" "What is it?" "Yes! It\'s a carrot!"'),
     row(6, '<b>История: снеговик.</b> В ночном лесу дракон встречает снеговика — у него нет носа. Учитель: <i>«Снеговик потерял свой нос. Поможем найти?»</i>',
         '"Look! A snowman!" "Where is his nose?" "Let\'s find it!"'),
-    row(7, '<b>Фонарик (4 раунда).</b> Лес тёмный, картинки спрятаны — без фонарика их не видно. Вверху маленькая картинка — что ищем. Учитель говорит «Find the …!», водит фонарик мышкой, ученик подсказывает, куда светить. Нашли — учитель нажимает на картинку под фонариком. Последней ищем морковку.' + D,
+    row(7, '<b>Фонарик (4 раунда).</b> Лес тёмный, картинки спрятаны — без фонарика их не видно. Урок произносит слово, которое ищем (кнопка 🔊 слева повторяет). Учитель говорит «Find the …!», водит фонарик мышкой, ученик подсказывает, куда светить. Нашли — учитель нажимает на картинку под фонариком. Последней ищем морковку.' + D,
         '"Find the star!" "Is it here?" "No, it\'s an elf!" "Yes! A carrot! A nose for the snowman!"'),
-    row(8, '<b>Собери снеговика.</b> Ученик выбирает нос, шапку, шарф, пуговицы, руки и говорит, что берёт (red scarf, black buttons…). Учитель перетаскивает детали (или просто нажимает) — каждая сама встаёт на место. Снеговик пойдёт в сертификат. Снеговик дарит дракону подарок.' + G,
+    row(8, '<b>Собери снеговика.</b> Ученик выбирает нос, глаза, улыбку, шапку, шарф, пуговицы и руки (веточки, в варежках или машущие) и говорит, что берёт (red scarf, black buttons…). Не понравилась деталь — нажмите на неё на снеговике, она снимется. Учитель перетаскивает детали (или просто нажимает) — каждая сама встаёт на место. Снеговик пойдёт в сертификат. Снеговик дарит дракону подарок.' + G,
         '"Give him a nose!" "Which hat? This one?" "A red scarf or a blue scarf?" "Thank you! A present!"'),
     row(9, '<b>История: эльф.</b> Эльф уронил подарки, они падают с неба. Учитель: <i>«Поможем эльфу их поймать?»</i>',
         '"Oh no! The presents!" "Let\'s help the elf!"'),
-    row(10, '<b>Поймай!</b> Урок произносит слово (кнопка 🔊 повторяет). Сверху падают картинки, эльф с мешком ездит за мышкой/пальцем. Нужное в мешок — подарок на шкале вверху загорается; не то — один подарок гаснет. Игра идёт, пока шкала не заполнится. Ученик говорит, куда двигать эльфа, и называет пойманное.' + G,
+    row(10, '<b>Поймай!</b> Урок произносит слово (кнопка 🔊 повторяет). Сверху падают картинки, эльф с мешком ездит за мышкой/пальцем. Нужное в мешок — подарок на шкале вверху загорается; если два раза подряд в мешок попало не то — один подарок гаснет. Игра идёт, пока шкала не заполнится. Ученик говорит, куда двигать эльфа, и называет пойманное.' + G,
         '"Listen! Catch the snowman!" "Left! Right!" "Got it!" "Oops, it\'s a carrot!"'),
     row(11, '<b>История: Санта.</b> Санта в гостях у дракона. Учитель: <i>«Санта хочет поиграть. Давай рисовать по очереди!»</i>',
         '"Look! Who is it?" "It\'s Santa!" "Let\'s draw!"'),
@@ -68,9 +68,9 @@ rows = [
         '"What is it?" "A present! Push!" "Jingle bells!" "Ho-ho-ho! A present for you!"'),
     row(14, '<b>Найди пары — найди нашу звёздочку.</b> Под снежинками звёздочки разных цветов, у каждой есть пара. Ученик открывает по две и называет цвет. У одной звёздочки пары нет — это и есть наша звезда! Она откроется, когда все пары найдены.' + D,
         '"A pink star and… a blue star. No!" "Two green stars! Yes!" "Look! Our star!"'),
-    row(15, '<b>Финал.</b> Звёздочка летит на макушку ёлки, загораются огоньки. Под ёлкой — три подарка: от снеговика, эльфа и Санты.',
+    row(15, '<b>Финал.</b> Звёздочка летит на макушку ёлки, загораются огоньки. Под ёлкой — три подарка: от снеговика, эльфа и Санты (каждый подарок, ложась под ёлку, вспыхивает).',
         '"Look! The star is on the tree!" "Happy New Year!" "How many presents? One, two, three!"'),
-    row(16, '<b>Бонусные игры (если есть время).</b> Любые, в любом порядке, или сразу <b>Finish 🏁</b>. Кнопка «🎮 ←» возвращает к списку.<br>• <b>🔍 Найди 4 отличия</b> — звезда, подарок, морковка, эльф; ученик говорит, что пропало.<br>• <b>❄️ Снежки</b> — урок произносит слово, ученик говорит, в кого бросить, учитель нажимает. После попадания — новое слово.<br>• <b>🎄 Волшебные шары</b> — ученик выбирает шар, внутри слово — называет, шар улетает на ёлку.<br>• <b>🌫️ Что в тумане?</b> — угадать как можно раньше; 👀 — открыть.',
+    row(16, '<b>Бонусные игры (если есть время).</b> Любые, в любом порядке, или сразу <b>Finish 🏁</b>. Кнопка «🎮 ←» возвращает к списку. Кружочки внизу слева показывают, на какой странице урока вы находитесь.<br>• <b>🔍 Найди 4 отличия</b> — звезда, подарок, морковка, эльф; ученик говорит, что пропало.<br>• <b>❄️ Снежки</b> — урок произносит слово, ученик говорит, в кого бросить, учитель нажимает. После попадания — новое слово.<br>• <b>🎄 Волшебные шары</b> — ученик выбирает шар, внутри слово — называет, шар улетает на ёлку.<br>• <b>🌫️ Что в тумане?</b> — угадать как можно раньше; 👀 — открыть, урок назовёт слово.',
         '"What\'s different?" "The star!" "Throw at the elf!" "Open a ball! What is it?"'),
     row(17, '<b>Сертификат.</b> Впишите имя ученика — сертификат с его снеговиком, драконом и ёлкой. «Save» — скачать и отправить ученику/родителям. Стрелка ← возвращает к бонусным играм.',
         '"Happy New Year!" "Well done!" "Goodbye!"'),
@@ -83,8 +83,8 @@ plan = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Пл�
         'tr:nth-child(even){background:#f6f9ff}\n.pg{font-weight:700;color:#e8403b;font-size:18px;text-align:center;width:50px}\n.tl{color:#1a7a3a;font-style:italic}\n'
         '.voc{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}\n@media print{body{background:#fff}}\n</style></head><body>\n'
         '<h1>⭐ План урока: New Year — Звёздочка для ёлки дракона (4–6 лет)</h1>'
-        '<p class="dl" style="margin:0 0 14px"><a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6.docx" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;background:#e8403b;color:#fff;font-weight:700;text-decoration:none">⬇ Скачать план (Word)</a>'
-        '<a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6.pdf" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:#2c6bed">⬇ Скачать план (PDF)</a></p>\n'
+        '<p class="dl" style="margin:0 0 14px"><a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6_v2.docx" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;background:#e8403b;color:#fff;font-weight:700;text-decoration:none">⬇ Скачать план (Word)</a>'
+        '<a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6_v2.pdf" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:#2c6bed">⬇ Скачать план (PDF)</a></p>\n'
         '<div class="meta"><b>Цель:</b> ввести 6 слов (star, snowman, present, Santa, elf, carrot), повторить эмоции и цвета. &nbsp; <b>Длительность:</b> 25–35 мин. &nbsp; '
         '<b>Уровень:</b> 4–6, нулевой — ученик не читает, на экране слов-инструкций нет, всё говорит учитель. &nbsp; <b>Мотивация:</b> найти звёздочку для ёлки дракона, собрать три подарка, в конце — сертификат со своим снеговиком.</div>\n\n'
         '<table>\n<tr><th>Стр.</th><th>Задание и инструкция</th><th>Teacher\'s language (англ.)</th></tr>\n' + ''.join(rows) + '</table>\n\n'
