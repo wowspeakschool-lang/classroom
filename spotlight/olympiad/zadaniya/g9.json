@@ -563,7 +563,8 @@
               ],
               "answer": 1,
               "source": "Module 2, Culture Corner «10 Downing Street», с. 37",
-              "image_desc": "чёрная дверь с белой цифрой 10 на фасаде из тёмного кирпича, без подписей"
+              "image_desc": "чёрная дверь с белой цифрой 10 на фасаде из тёмного кирпича, без подписей",
+              "image": "img/door_10.webp"
             },
             {
               "q": "Which ghost of Chillingham Castle wanders along the corridors looking for her husband?",
@@ -614,7 +615,8 @@
               ],
               "answer": 2,
               "source": "Module 7, Culture Corner «BEWARE The USA's Dangerous Wild Animals», с. 117",
-              "image_desc": "большой бурый медведь гризли стоит у реки, без подписей"
+              "image_desc": "большой бурый медведь гризли стоит у реки, без подписей",
+              "image": "img/grizzly.webp"
             },
             {
               "q": "How many words did Helen Keller learn on the day Anne Sullivan spelled ‘W-A-T-E-R’ into her hand?",
@@ -645,7 +647,8 @@
               ],
               "answer": 1,
               "source": "Spotlight on Russia, Beautiful Buildings «The Moscow Kremlin», с. 8",
-              "image_desc": "огромный колокол на каменном постаменте, рядом лежит отколовшийся кусок, без подписей"
+              "image_desc": "огромный колокол на каменном постаменте, рядом лежит отколовшийся кусок, без подписей",
+              "image": "img/tsar_bell.webp"
             }
           ]
         }

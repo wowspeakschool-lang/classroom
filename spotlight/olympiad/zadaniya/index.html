@@ -67,6 +67,7 @@ td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
 footer{color:var(--ink2);font-size:14px}
 @media(max-width:600px){.bar{height:auto;flex-wrap:wrap}.bar a{flex:1 1 45%!important;padding:8px 10px}table{font-size:13px}th,td{padding:6px 4px}}
 @media(prefers-reduced-motion:no-preference){.tab{transition:background .15s,color .15s}}
+.pic{display:block;max-width:min(100%,340px);max-height:300px;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--line);background:#fff}
 </style>
 
 <header class="band top"><div class="wrap">
@@ -101,7 +102,8 @@ function item(it,t){
   else if(typeof it.answer==='number'&&opts)key=opts[it.answer];
   else key=it.answer;
   h+=`<div class="key">Ответ: ${esc(key)}</div>`;
-  if(it.image_desc)h+=`<div class="img">${esc(it.image_desc)}</div>`;
+  if(it.image)h+=`<img class="pic" src="${esc(it.image)}" alt="${esc(it.image_desc||'')}" loading="lazy">`;
+  else if(it.image_desc)h+=`<div class="img">${esc(it.image_desc)}</div>`;
   if(it.source)h+=`<div class="src">${esc(it.source)}</div>`;
   return h+'</li>';
 }
