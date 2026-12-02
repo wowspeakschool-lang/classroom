@@ -170,7 +170,8 @@
 
 Урок 1 — «Демо 13+» (папка на Диске «Демо 13+»): три части в одном уроке,
 структура согласована 04.11.2026 (`builds/mvu_13plus/predmety.md`), урок принят Анной 20.11. Новая разбивка чек-листа частей 2–3 вставлена 20.11 (`builds/mvu_13plus/karty_kursa/`), вычитка 20.11 — замечание 64.
-55. ВУ 4–6: пройти урок https://classroom.wowteach.ru/lessons/mvu_46/ (✅ чек-лист, 📋 план) и прислать замечания.
+55. ВУ 4–6: пройти урок с правками 02.12 https://classroom.wowteach.ru/lessons/mvu_46/ (Ctrl+F5; ✅ и 📋 — на первом экране, дальше клавиши C и P) и прислать замечания.
+64. ВУ 4–6 на app.wowteach.ru: попросить чат переноса скопировать `lessons/mvu_46/index.html` и `plans/mvu_46_plan.html` в `wowspeak-team` (gh-pages) и `wowspeak-platform/public/lessons`, или дать этому чату доступ к `wowspeak-team`.
 
 ## Чат «Фоника 10–12 лет»
 
