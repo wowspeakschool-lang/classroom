@@ -630,7 +630,7 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо твоей подруги по переписке Эммы и ответь на него. Ответь на все три вопроса. Начни письмо с обращения и закончи подписью. 50–60 слов.",
+          "instruction": "Прочитай письмо твоей подруги по переписке Эммы и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi Emma,) и вступительной фразы (Thanks for your e-mail…), закончи заключительной фразой (Write soon… / Bye for now) и подписью. 50–60 слов.",
           "letter": "Hi!\n\nThanks for your last e-mail. Last week I spent three days on my uncle's farm in Scotland. It was very quiet there, and every morning I helped him feed the animals. It was fun, but I missed the city!\n\nDo you live in a city or in the country? What do you like doing there after school? And what are you doing this weekend?\n\nWrite back soon,\nEmma",
           "words_min": 50,
           "words_max": 60,

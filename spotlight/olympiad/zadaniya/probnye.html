@@ -1,0 +1,102 @@
+<meta charset="utf-8">
+<title>Сверка оценок письма</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: методист оценивает пробные работы вслепую, потом сравнивает с ИИ
+   IDEA лист проверяющего: работа ученика слева, клетки баллов справа, оценка ИИ закрыта до нажатия
+   PICTURE сама работа и строка баллов по пяти критериям с итогом
+   COLOUR всегда светлый (просьба Анны); индиго WowSpeak, розовый для оценки ИИ, зелёный/красный для расхождения
+   TYPE Fira Sans Condensed 800 + Jost
+   LAYOUT переключатель классов; по работе на карточку: текст, баллы; снизу панель «Скопировать мои оценки» */
+:root{color-scheme:light;--bg:#F7F7F5;--card:#fff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--indbg:#ECE5FD;--pink:#c2268c;--pinkbg:#fde8f5;--ok:#1d7a46;--bad:#c0392b}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;margin:0;overflow-x:clip;padding-bottom:150px}
+.band{padding-block:clamp(18px,3vw,34px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:960px;margin:0 auto}
+h1,h2,h3{font-family:"Fira Sans Condensed",sans-serif;color:var(--ind);line-height:1.05;margin:0}
+h1{font-size:clamp(28px,4vw,42px);font-weight:800}h2{font-size:24px}h3{font-size:19px}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.lead{color:var(--ink2);margin:10px 0 14px;max-width:72ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{font:600 17px Jost,sans-serif;border:1.5px solid var(--ind);background:transparent;color:var(--ind);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ind);color:#fff}
+.task{background:var(--indbg);border-radius:12px;padding:12px 16px;margin:14px 0;white-space:pre-wrap;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,2.4vw,24px);margin-top:16px}
+.work{font-family:Georgia,serif;white-space:pre-wrap;border-left:3px solid var(--ind);padding:4px 0 4px 14px;margin:10px 0}
+.meta{font-size:14px;color:var(--ink2)}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.scores label{display:flex;flex-direction:column;font-size:14px;color:var(--ink2);gap:4px}
+.scores input{font:600 17px Jost,sans-serif;width:100%;max-width:110px;border:1px solid #bdb7cc;border-radius:8px;padding:6px 10px;min-height:40px}
+.tot{font-weight:600;margin-top:10px}
+.ai{display:none;background:var(--pinkbg);border-radius:10px;padding:10px 14px;margin-top:12px;font-size:15px}
+.ai.on{display:block}
+.ai b{color:var(--pink)}
+.diff{font-weight:600}.diff.same{color:var(--ok)}.diff.far{color:var(--bad)}
+button.b{font:600 15px Jost,sans-serif;border-radius:10px;padding:8px 14px;min-height:40px;cursor:pointer;border:1.5px solid var(--pink);background:#fff;color:var(--pink);margin-top:10px}
+.panel{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--ind);padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px))}
+.panel .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.main{font:600 16px Jost,sans-serif;border-radius:10px;padding:10px 18px;min-height:44px;cursor:pointer;border:0;background:var(--ind);color:#fff}
+.ok{font-size:14px;color:var(--ok)}
+textarea.fb{width:100%;height:80px;font:14px Jost,sans-serif}
+details{margin-top:10px}summary{cursor:pointer;color:var(--ind);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}
+</style>
+
+<header class="band top"><div class="wrap">
+<h1>Сверка оценок письма</h1>
+<p class="lead">15 пробных работ, по три на класс. Поставьте баллы по критериям, не открывая оценку ИИ. Потом нажмите «Показать оценку ИИ» и посмотрите расхождения. В конце скопируйте свои оценки и пришлите в чат — уточним шкалу там, где разошлись.</p>
+<details><summary>Критерии коротко (полностью — в файле «Критерии письма»)</summary><div class="scroll"><table>
+<tr><th>Критерий</th><th>Макс.</th><th>Коротко</th></tr>
+<tr><td>Решение задачи</td><td>12</td><td>по 3 балла за каждый вопрос (две единицы информации — 3, одна — 2, не совсем то — 1, нет — 0) + 3 за формат и объём; 0 здесь — 0 за всё</td></tr>
+<tr><td>Организация</td><td>4</td><td>логика и абзацы — 2, разные связки к месту — 2</td></tr>
+<tr><td>Лексика</td><td>6</td><td>разнообразие (тематические слова) — 2, точность — 4</td></tr>
+<tr><td>Грамматика</td><td>6</td><td>разнообразие форм — 2, точность — 4 (грубая ошибка −2, негрубая −1)</td></tr>
+<tr><td>Орфография и пунктуация</td><td>2</td><td>0–1 ошибка — 2, 2–3 — 1, больше — 0</td></tr>
+</table></div></details>
+<nav class="tabs" id="tabs" style="margin-top:14px"></nav>
+</div></header>
+<main class="band"><div class="wrap" id="view"></div></main>
+<div class="panel"><div class="wrap"><div><b>Оценено работ: <span id="n">0</span> из 15</b><div class="ok" id="ok" aria-live="polite"></div></div><button class="main" id="copy">Скопировать мои оценки</button></div></div>
+
+<script>
+{
+const C=[['task','Решение задачи',12],['org','Организация',4],['lex','Лексика',6],['gram','Грамматика',6],['spell','Орфография',2]];
+const KEY='olymp-letters-scores';let mine={};try{mine=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let works=[],tasks={},grade=5;
+const tabs=document.getElementById('tabs'),view=document.getElementById('view');
+tabs.innerHTML=[5,6,7,8,9].map(g=>`<button class="tab" data-g="${g}">${g} класс</button>`).join('');
+tabs.onclick=e=>{const b=e.target.closest('.tab');if(b){grade=+b.dataset.g;render()}};
+const total=id=>{const m=mine[id]||{};if(C.some(c=>m[c[0]]===undefined||m[c[0]]===''))return null;return m.task==0?0:C.reduce((a,c)=>a+(+m[c[0]]),0)};
+function render(){
+  tabs.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',+b.dataset.g===grade));
+  const t=tasks[grade]||{};const ws=works.filter(w=>w.grade===grade);
+  view.innerHTML=`<h2>${grade} класс</h2><div class="task"><b>Задание:</b> ${esc(t.instruction)}\n\n${esc(t.letter)}</div>`+ws.map((w,i)=>{
+    const m=mine[w.id]||{};const tt=total(w.id);
+    return `<article class="card" data-id="${w.id}"><h3>Работа ${i+1}</h3><div class="meta">Слов: ${w.words}</div><div class="work">${esc(w.text)}</div>
+    <div class="scores">${C.map(c=>`<label>${c[1]} (0–${c[2]})<input type="number" min="0" max="${c[2]}" step="1" inputmode="numeric" data-k="${c[0]}" value="${m[c[0]]??''}"></label>`).join('')}</div>
+    <div class="tot">Ваш итог: <span class="mt">${tt??'—'}</span> из 30</div>
+    <button class="b" data-ai>Показать оценку ИИ</button>
+    <div class="ai"><b>ИИ:</b> ${C.map(c=>`${c[1].toLowerCase()} ${w.scores[c[0]]}`).join(', ')} — <b>итого ${w.scores.total}</b>. <span class="diff"></span><br>${esc(w.comment)}</div></article>`}).join('');
+  view.querySelectorAll('.card').forEach(upd);
+  document.getElementById('n').textContent=works.filter(w=>total(w.id)!==null).length;
+}
+function upd(card){const id=card.dataset.id,w=works.find(x=>x.id===id),tt=total(id);card.querySelector('.mt').textContent=tt??'—';
+  const d=card.querySelector('.diff');if(tt===null){d.textContent='';return}const df=tt-w.scores.total;
+  d.textContent=df===0?'Совпало.':`Расхождение ${df>0?'+':''}${df}.`;d.className='diff '+(Math.abs(df)<=2?'same':'far')}
+view.addEventListener('input',e=>{const i=e.target.closest('input');if(!i)return;const card=i.closest('.card');const id=card.dataset.id;
+  let v=i.value===''?'':Math.max(0,Math.min(+i.max,Math.round(+i.value)));if(v!==''&&String(v)!==i.value)i.value=v;
+  (mine[id]=mine[id]||{})[i.dataset.k]=v;save();upd(card);document.getElementById('n').textContent=works.filter(w=>total(w.id)!==null).length});
+view.addEventListener('click',e=>{const b=e.target.closest('[data-ai]');if(!b)return;const a=b.nextElementSibling;a.classList.toggle('on');b.textContent=a.classList.contains('on')?'Скрыть оценку ИИ':'Показать оценку ИИ'});
+document.getElementById('copy').onclick=async()=>{const ok=document.getElementById('ok');
+  const lines=works.filter(w=>total(w.id)!==null).map(w=>{const m=mine[w.id];return `${w.grade} кл., работа ${works.filter(x=>x.grade===w.grade).indexOf(w)+1} (${w.id}): ${C.map(c=>`${c[1].toLowerCase()} ${m[c[0]]}`).join(', ')}; итого ${total(w.id)} (ИИ ${w.scores.total})`});
+  if(!lines.length){ok.textContent='Сначала оцените хотя бы одну работу.';return}
+  const t=lines.join('\n');try{await navigator.clipboard.writeText(t);ok.textContent='Скопировано — вставьте в чат.'}catch(e){ok.innerHTML='Скопируйте вручную:';const ta=document.createElement('textarea');ta.className='fb';ta.value=t;ok.appendChild(ta);ta.select()}};
+Promise.all([fetch('probnye_pisma.json').then(r=>r.json()),...[5,6,7,8,9].map(g=>fetch(`g${g}.json`).then(r=>r.json()))]).then(([p,...gs])=>{
+  works=p;gs.forEach((d,i)=>{tasks[i+5]=d.sections.find(s=>s.id==='writing').tasks[0]});render()}).catch(()=>{view.textContent='Не удалось загрузить работы.'});
+}
+</script>
