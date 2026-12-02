@@ -41,3 +41,4 @@ end $$;"""
 open("builds/newyear/sql/01_newyear_4_6_hw.sql","w").write(sql);print(len(sql))
 # В плане урока «New Year · 4–6» блок 4 (sort_order 3) — «Домашнее задание», как у Halloween (миграция newyear_4_6_plan_hw_block).
 # 02.12.2026: «да/нет» — 👍/👎 из media/shared (снеговик — слово урока, путал). То же в Halloween Homework · 4–6, копия — classroom_backup_da_net_palec_20261202.
+# 02.12.2026: у блока «Домашнее задание» в плане урока audience — колонка блока (classroom_blocks.audience = teacher), а не ключ payload.
