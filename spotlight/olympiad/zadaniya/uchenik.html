@@ -63,6 +63,7 @@ textarea{width:100%;min-height:220px;font:16px/1.5 Jost,sans-serif;border:1px so
 <script>
 {
 const GRADES=[5,6,7,8,9];
+const AUDIO=false;
 const cache={};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tabs=document.getElementById('tabs'),view=document.getElementById('view');
@@ -84,7 +85,8 @@ function item(it,t,name,r){
 }
 function task(t,sid,g,ti,r){
   let h=`<article class="task"><h3>${esc(t.title||'Задание')}</h3><p class="ins">${esc(t.instruction)}</p>`;
-  if(sid==='listening')h+=`<audio controls preload="none" src="audio/g${g}_l${ti+1}.mp3"></audio><div class="note">Запись звучит два раза подряд.</div>`;
+  // Аудио временно убрано (02.12.2026): записи переозвучиваются живым голосом, вернуть — AUDIO=true
+  if(sid==='listening')h+=AUDIO?`<audio controls preload="none" src="audio/g${g}_l${ti+1}.mp3"></audio><div class="note">Запись звучит два раза подряд.</div>`:`<div class="note">Здесь будет запись (звучит два раза подряд).</div>`;
   if(t.text)h+=`<div class="txt">${esc(t.text)}</div>`;
   if(t.type==='gap_bank'&&t.bank)h+=`<div class="bank">${t.bank.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
   if(t.type==='match'&&t.options)h+=`<div class="bank">${t.options.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;
