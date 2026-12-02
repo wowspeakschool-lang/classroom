@@ -9,7 +9,8 @@ def norm(s): return re.sub(r'[^a-z]', '', s.lower())
 
 def ocr(path):
     try:
-        im = Image.open(path).convert('RGB')
+        im = Image.open(path).convert('RGBA')
+        bg = Image.new('RGBA', im.size, 'white'); bg.alpha_composite(im); im = bg.convert('RGB')  # прозрачный фон → белый
         im = im.resize((im.width * 2, im.height * 2))
         with tempfile.NamedTemporaryFile(suffix='.png') as f:
             im.save(f.name)
