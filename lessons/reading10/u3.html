@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reading Club 10+ · Mission 3 · The Red Cup</title>
 <style>
-@font-face{font-family:Montserrat;font-weight:800;src:url(../../media/reading10/fonts/montserrat-latin-800-normal.woff2) format("woff2")}
-@font-face{font-family:Montserrat;font-weight:900;src:url(../../media/reading10/fonts/montserrat-latin-900-normal.woff2) format("woff2")}
-@font-face{font-family:Golos;font-weight:500;src:url(../../media/reading10/fonts/golos-text-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:Golos;font-weight:700;src:url(../../media/reading10/fonts/golos-text-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;src:url(https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:900;src:url(https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/fonts/montserrat-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:Golos;font-weight:500;src:url(https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/fonts/golos-text-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Golos;font-weight:700;src:url(https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/fonts/golos-text-latin-700-normal.woff2) format("woff2")}
 :root{--ink:#1F1A3D;--mute:#6F6A8A;--line:#EEEAF3;--pink:#F7628C;--pink-s:#FFE6EE;--pur:#6A4DF4;--pur-d:#5236DB;--pur-s:#EFEBFF;--ok:#2FB57C;--ok-s:#E3F7EE;--or:#E8862A;--or-s:#FFF0DE;--red:#E5484D;--red-s:#FFE8E8;--sh:0 10px 30px rgba(43,37,69,.09)}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
@@ -109,9 +109,9 @@ h1{font-family:Montserrat;font-weight:900;font-size:clamp(26px,3.2vw,40px);line-
  </div>
 </div>
 <script>
-const SND = 'https://vtcxghsqymwkyiogpndf.supabase.co/storage/v1/object/public/classroom-media/reading10/zvuki/';
-const IMG = '../../media/reading10/u3/';
-const CIP = '../../media/reading10/cipher/';
+const SND = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/zvuki/';
+const IMG = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/u3/';
+const CIP = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/cipher/';
 const OLD = 'satpinmdog'.split(''), NEW = 'ckeur'.split(''), ALPHA = 'abcdefghijklmnopqrstuvwxyz'.split('');
 const ANCHOR = { c: ['cat', null, 'k'], k: ['key', null, 'k'], e: ['egg', null, 'e'], u: ['umbrella', null, 'ʌ'], r: ['rocket', null, 'r'] };
 const PIC = { red: 'red_paint' };
@@ -186,7 +186,7 @@ add({ t: 'Hear it', html: () => { const W = [['pen', 1], ['pin', 0], ['ten', 1],
   <div class="row" style="margin-top:10px;gap:8px"><button class="btn ok" style="padding:10px 14px" onclick="hearAns(this,${y},1,'${w}')">✔</button><button class="btn no" style="padding:10px 14px" onclick="hearAns(this,${y},0,'${w}')">✘</button></div><div class="fb"></div></div>`).join('')}</div>`; } });
 // 12
 add({ t: 'Write it', html: () => `${lab('Write it')}<h1>Look. Write.</h1>
- <div class="row" style="gap:12px">${NEW.map(l => `<div class="tile" style="padding:6px;width:min(220px,18.5%)"><img src="../../media/reading10/write/${l}.svg" alt="" style="width:100%;border-radius:10px"></div>`).join('')}</div>` });
+ <div class="row" style="gap:12px">${NEW.map(l => `<div class="tile" style="padding:6px;width:min(220px,18.5%)"><img src="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/write/${l}.svg" alt="" style="width:100%;border-radius:10px"></div>`).join('')}</div>` });
 // 13
 add({ t: 'Copy', html: () => `${lab('Write it')}<h1>Copy.</h1><div class="row" style="gap:26px">${['cat', 'red'].map(w => `<div class="tile" style="width:260px">${pic(w)}<div class="word">${w}</div></div>`).join('')}</div>` });
 add({ t: 'Copy more', plus: true, html: () => `${lab('+ Write it', 'plus')}<h1>Copy. Check.</h1><div class="row" style="gap:20px">${['sun', 'kid', 'pen'].map(w => `<div class="tile" style="width:220px">${pic(w)}<div class="word">${w}</div></div>`).join('')}</div>` });
@@ -313,7 +313,7 @@ go(0);
 setTimeout(() => {
  const L = [...'satpinmdogckeur'].map(l => CIP + l + '.webp')
   .concat(['scene_cup', 'cat', 'kid', 'egg', 'umbrella', 'red_paint', 'pen', 'ten', 'sun', 'cup', 'run', 'rat', 'kit', 'sam_surprised', 'sam_stand', 'dan_stand', 'sam_wave', 'dan_wave'].map(f => IMG + f + '.webp'))
-  .concat([...'ckeur'].map(l => '../../media/reading10/write/' + l + '.svg'));
+  .concat([...'ckeur'].map(l => 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/write/' + l + '.svg'));
  window._pre = L.map(u => { const im = new Image(); im.src = u; return im; });
 }, 300);
 </script>
