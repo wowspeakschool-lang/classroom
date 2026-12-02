@@ -403,7 +403,8 @@
               ],
               "answer": 0,
               "image_desc": "птица киви — маленькая круглая коричневая птица без хвоста, с длинным тонким клювом, стоит на траве; без подписей",
-              "source": "Starter, We learn English, с. 11 (New Zealand: kiwi (bird))"
+              "source": "Starter, We learn English, с. 11 (New Zealand: kiwi (bird))",
+              "image": "img/kiwi.webp"
             },
             {
               "q": "Tom lives in England. He is 14 years old. He is …",
@@ -436,7 +437,8 @@
               ],
               "answer": 0,
               "image_desc": "коала сидит на ветке эвкалипта, без подписей",
-              "source": "Module 5, 5d Culture Corner «Furry Friends», с. 71 (koala means 'no water')"
+              "source": "Module 5, 5d Culture Corner «Furry Friends», с. 71 (koala means 'no water')",
+              "image": "img/koala.webp"
             },
             {
               "q": "Look at the picture. What is Big Ben?",
@@ -447,7 +449,8 @@
               ],
               "answer": 1,
               "image_desc": "часовая башня с большими часами у здания Парламента в Лондоне, вид снаружи; без подписей",
-              "source": "Module 6, 6d Culture Corner «Landmarks», с. 81 (Big Ben is not the clock tower. It is one of the four huge bells inside the tower)"
+              "source": "Module 6, 6d Culture Corner «Landmarks», с. 81 (Big Ben is not the clock tower. It is one of the four huge bells inside the tower)",
+              "image": "img/big_ben.webp"
             },
             {
               "q": "Leicester Square in London is famous for its …",
@@ -478,7 +481,8 @@
               ],
               "answer": 0,
               "image_desc": "деревянная церковь с множеством куполов на берегу озера, без подписей",
-              "source": "Spotlight on Russia, Homes, с. 5 (Kizhi, on a beautiful island in Lake Onega in Karelia)"
+              "source": "Spotlight on Russia, Homes, с. 5 (Kizhi, on a beautiful island in Lake Onega in Karelia)",
+              "image": "img/kizhi.webp"
             }
           ]
         }

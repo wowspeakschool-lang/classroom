@@ -499,7 +499,8 @@
               ],
               "answer": 0,
               "source": "Module 1, 1d Culture Corner (Landmarks of the British Isles), с. 11",
-              "image_desc": "Эдинбургский замок: старая каменная крепость на вершине высокой тёмной скалы над городом, без подписей"
+              "image_desc": "Эдинбургский замок: старая каменная крепость на вершине высокой тёмной скалы над городом, без подписей",
+              "image": "img/edinburgh_castle.webp"
             },
             {
               "q": "Who is this character from Irish folk tales? He makes shoes and hides a crock of gold.",
@@ -572,7 +573,8 @@
               ],
               "answer": 0,
               "source": "Module 8, 8d Culture Corner (Scotland's National Nature Reserves), с. 81",
-              "image_desc": "тупик (puffin) — чёрно-белая морская птица с большим ярким оранжево-красным клювом, сидит на скале у моря; без подписей"
+              "image_desc": "тупик (puffin) — чёрно-белая морская птица с большим ярким оранжево-красным клювом, сидит на скале у моря; без подписей",
+              "image": "img/puffin.webp"
             },
             {
               "q": "Which food idiom does the picture show? We use it about a person who watches TV all day and doesn't move much.",

@@ -386,7 +386,8 @@
               ],
               "answer": 1,
               "image_desc": "флаг Уэльса — красный дракон на бело-зелёном поле (верх белый, низ зелёный), без подписей",
-              "source": "Module 1, 1d Culture Corner «The United Kingdom», с. 11"
+              "source": "Module 1, 1d Culture Corner «The United Kingdom», с. 11",
+              "image": "img/flag_wales.webp"
             },
             {
               "q": "Where can you see the handprints and footprints of famous actors on the pavement?",
@@ -419,7 +420,8 @@
               ],
               "answer": 1,
               "image_desc": "две команды мужчин в килтах тянут толстый канат в разные стороны на зелёном поле (перетягивание каната), без подписей",
-              "source": "Module 5, 5d Culture Corner «The Highland Games», с. 51"
+              "source": "Module 5, 5d Culture Corner «The Highland Games», с. 51",
+              "image": "img/tug_of_war.webp"
             },
             {
               "q": "Who invented the game Monopoly?",
@@ -460,7 +462,8 @@
               ],
               "answer": 2,
               "image_desc": "разводной мост над широкой рекой в светлую белую ночь, старые здания на набережной, без подписей",
-              "source": "Spotlight on Russia, «White Nights», с. 7"
+              "source": "Spotlight on Russia, «White Nights», с. 7",
+              "image": "img/white_nights.webp"
             }
           ]
         }

@@ -538,7 +538,8 @@
               ],
               "answer": 0,
               "source": "Module 5, Culture Corner 5 «Highland Coos» (Pet the Coo!), с. 85",
-              "image_desc": "Рыжая лохматая корова с очень длинными изогнутыми рогами и длинной чёлкой, закрывающей глаза, стоит на зелёном пастбище. Без подписей."
+              "image_desc": "Рыжая лохматая корова с очень длинными изогнутыми рогами и длинной чёлкой, закрывающей глаза, стоит на зелёном пастбище. Без подписей.",
+              "image": "img/highland_cow.webp"
             },
             {
               "q": "How many times a year does Tower Bridge open to let ships through?",
