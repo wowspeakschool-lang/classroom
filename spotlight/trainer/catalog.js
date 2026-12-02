@@ -1,0 +1,36 @@
+/* Каталог тренажёра: класс → модули → темы → уроки. id, названия и ссылки уроков — как в
+   lessons/spN/<slug>.js (сверяет check_lessons.py). */
+window.TRAINER_CATALOG = {
+ "grades": {
+  "3": {
+   "group": "7-9",
+   "modules": [
+    {"module": "Module 1 · School days", "topics": [
+     {"topic": "to be (Present)", "lessons": [
+      {"id": "sp3-to-be-negatives-questions", "title": "To be: отрицание и вопросы", "href": "lessons/sp3/to-be-negatives-questions.html", "video": true}
+     ]}
+    ]},
+    {"module": "Module 4 · Come in and play!", "topics": [
+     {"topic": "a/an", "lessons": [
+      {"id": "sp3-a-an", "title": "a / an", "href": "lessons/sp3/a-an.html", "video": true}
+     ]}
+    ]}
+   ]
+  },
+  "7": {
+   "group": "10+",
+   "modules": [
+    {"module": "Module 3 · Profiles", "topics": [
+     {"topic": "Relative pronouns / Relative clauses", "lessons": [
+      {"id": "sp7-relative-clauses", "title": "Relative clauses: who, which, that, whose, when, where, why", "href": "lessons/sp7/relative-clauses.html", "video": true}
+     ]}
+    ]},
+    {"module": "Module 6 · Having fun", "topics": [
+     {"topic": "Present Perfect", "lessons": [
+      {"id": "sp7-pp-already-just-yet", "title": "Present Perfect: already / just / yet", "href": "lessons/sp7/present-perfect-already-just-yet.html", "video": true}
+     ]}
+    ]}
+   ]
+  }
+ }
+};
