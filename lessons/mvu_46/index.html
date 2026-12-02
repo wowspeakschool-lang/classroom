@@ -363,7 +363,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     put(n, 'hero/dragon_jump', 61, 100, 34, 'bounce');   // Дракоша — самый крупный, но до ключа не достаёт
     let solved = false, shakes = 0;
     // те же звери, что в лесу, соразмерно Дракоше (замечание Анны 02.12)
-    const cands = [['obj/butterfly', 30, 44, 9, true], ['obj/bear', 14, 84, 20], ['obj/pair_kittens', 32, 94, 16], ['obj/pair_frogs', 46, 88, 11]];
+    const cands = [['obj/butterfly', 30, 44, 9, true], ['obj/bear', 13, 88, 32], ['obj/pair_kittens', 32, 94, 16], ['obj/pair_frogs', 46, 88, 11]];
     let right = null;
     cands.forEach(([a, x, y, h, ok]) => { const dd = put(n, a, x, y, h, 'glow', d => {
       if (solved) return; if (!ok) { d.classList.add('shake'); SND.bad(); setTimeout(() => d.classList.remove('shake'), 500); return; }
