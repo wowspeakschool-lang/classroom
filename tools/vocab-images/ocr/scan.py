@@ -21,6 +21,7 @@ def ocr(path):
 def term_of(path):
     s = os.path.splitext(os.path.basename(path))[0]
     s = re.sub(r'_v\d+$', '', s)
+    if '__' in s: s = s.split('__', 1)[1]  # <id слова>__<слово> — картинки из базы
     return s.replace('_', ' ')
 
 if __name__ == '__main__':
