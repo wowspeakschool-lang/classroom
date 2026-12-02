@@ -202,7 +202,8 @@ SM1 Unit 9 ДЗ 5 переделана на занятия юнита и пер�
 
 **Что ждём от Анны**
 
-21. Посмотреть урок 3: https://classroom.wowteach.ru/lessons/reading10/u3.html
+21. Посмотреть урок 3 (после выкладки по п. 22): https://app.wowteach.ru/lessons/reading10/u3.html
+22. «Да» на выкладку свежего урока 3 на app.wowteach.ru (main classroom + main платформы + сайт) — перенос 01.12 взял старую копию.
 
 ## Сделано
 - 19.10 сняты пороги у всех домашек (355 уроков, `pass_threshold = null`);
