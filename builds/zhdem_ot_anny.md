@@ -142,6 +142,7 @@
 
 
 
+🔴 **72.** Починить так же задержку картинок в семи уроках Halloween на платформе? (да / нет)
 🔴 **70.** Посмотреть урок New Year 4–6 в «Показе»: https://app.wowteach.ru/?show=601ba7fa-050e-4138-bc59-f7076cf65af0 — и включить публикацию, когда решите.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.

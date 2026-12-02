@@ -92,13 +92,18 @@ plan = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Пл�
         '<div class="voc" style="font-size:13px;color:#777"><b>Навигация:</b> стрелки ← → внизу экрана — вернуться или пропустить страницу (любую игру можно пропустить); центральная кнопка Next загорается, когда задание выполнено, а до этого открывает следующий раунд. '
         'Номера страниц внизу справа соответствуют этой таблице. 📋 — этот план, 🎵 — фоновая музыка (вкл/выкл и громкость).</div>\n</body></html>\n')
 
-pre = sorted(set(A.values()))
+# Хранилище отдаёт файлы с «cache-control: no-cache» — браузер переспрашивает сервер о каждой
+# картинке при каждом показе, и картинки появляются с задержкой. Поэтому при загрузке урок один раз
+# скачивает всё (картинки, слова, звуки, музыку) в память и дальше берёт оттуда (B(url) → blob:).
+pre = sorted(set(A.values())) + sorted(set(WORD_AUDIO.values())) + sorted(set(SFX.values())) + [MUSIC]
 pre_html = ('<div id="hwPre" style="position:fixed;inset:0;z-index:99999;background:#0e1a3a;color:#e9f1ff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 22px Arial,sans-serif;gap:14px">'
             '<div>Loading…</div><div style="width:260px;height:10px;border-radius:6px;background:#263a6e;overflow:hidden"><div id="hwPreBar" style="height:100%;width:0;background:#ffc63a"></div></div></div>'
-            '<script>(function(){var U=' + json.dumps(pre) + ',n=0,done=false,K=window.__hwImgs=[];function fin(){if(done)return;done=true;var e=document.getElementById("hwPre");if(e)e.remove();}'
+            '<script>window.__blob={};window.B=function(u){return (u&&window.__blob[u])||u};(function(){var U=' + json.dumps(pre) + ',n=0,done=false;'
+            'function fin(){if(done)return;done=true;var e=document.getElementById("hwPre");if(e)e.remove();}'
             'function one(){n++;var b=document.getElementById("hwPreBar");if(b)b.style.width=Math.round(100*n/U.length)+"%";if(n>=U.length)fin();}'
-            "U.forEach(function(u){var i=Object.assign(new Image(),{crossOrigin:'anonymous'});i.onload=function(){(i.decode?i.decode():Promise.resolve()).then(one,one)};i.onerror=one;i.src=u;K.push(i);});"
-            'if(!U.length)fin();setTimeout(fin,20000);})();</script>')
+            'U.forEach(function(u){fetch(u,{mode:"cors"}).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(b){window.__blob[u]=URL.createObjectURL(b);'
+            'if(b.type.indexOf("image")===0){var i=new Image();i.src=window.__blob[u];return (i.decode?i.decode():Promise.resolve()).catch(function(){})}}).then(one,one)});'
+            'if(!U.length)fin();setTimeout(fin,25000);})();</script>')
 
 t = t.replace('/*HW_CSS*/', css, 1).replace('<!--PRELOAD-->', pre_html, 1)
 t = t.replace('/*ASSETS*/', json.dumps(A), 1).replace('/*MUSIC*/', json.dumps(MUSIC), 1)
