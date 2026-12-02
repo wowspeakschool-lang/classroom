@@ -42,8 +42,8 @@ PROMPTS = {
     'map': [P('What is it? Is it a house or a park? Where do you live — in a house or a flat? Is there a park near your house?', 'It’s a house. / It’s a park. / I live in a flat.', 'city')],
     'room': [P('What room is it? Is it a bathroom or a bedroom? What is it? (bed, wardrobe, desk, chair)', 'It’s a bedroom. / It’s a bed.', 'rooms'),
              P('What is it? Is it a car or a plane? (игрушки)', 'It’s a car. / It’s a teddy bear.', 'toys'),
-             P('What is it? (pencil, book, ruler)', 'It’s a pencil.', 'school'),
-             P('What is it? (T-shirt, hat, socks, sneakers)', 'It’s a hat. / They’re socks.', 'clothes'),
+             P('What is it? (pencil, book)', 'It’s a pencil.', 'school'),
+             P('What is it? (T-shirt, socks)', 'It’s a T-shirt. / They’re socks.', 'clothes'),
              P('What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?', 'I have a car. / No, I don’t have a robot.', 'have')],
     'teddy': [P('Where’s the teddy? Is it on the bed or under the table? (Next или нажатие на мишку — он перепрыгнет)', 'It’s {teddy}.', 'prep')],
     'missing': [P('Close your eyes! … What’s missing?', 'The {missing}!', 'toys')],
@@ -52,13 +52,13 @@ PROMPTS = {
                P('What is it? Is it a cat? Where does it live? (медведь — в лесу, лягушки — в пруду)', 'It’s a bear. / It lives in the forest. / They live in the pond.', 'habitats'),
                P('What are they? Are they cats? (пары: лягушки, котята)', 'They are frogs. / No, they aren’t.', 'they'),
                P('What’s this? (котята — близко) What’s that? (медведь — далеко)', 'These are kittens. / That’s a bear.', 'this')],
-    'bushes': [P('Who’s behind the bush? (нажмите на куст — зверь выглянет)', 'It’s a fox!')],
+    'bushes': [P('Who’s behind the bush? (нажмите на куст — зверь выглянет)', 'It’s a bear! / They’re frogs!')],
     'riddle': [P('I’m small. I’m blue. I can fly. Who am I?', 'A butterfly!', 'can'),
                P('Let’s be trees! Hands up, shake! (нажмите на дерево три раза — ключ упадёт)', '—')],
     'key_blue': [P('What colour is the key?', 'It’s blue.')],
     'park': [P('Who’s this? Is it Granny? Who’s in your family?', 'It’s Granny. / This is my mum.', 'family'),
              P('What is it? Is it a bird? Can it fly? Can it swim? What can you do?', 'Yes, it can. / I can run.', 'can'),
-             P('What is he doing? What is she doing?', 'He’s running. / She’s eating ice cream.', 'pcont')],
+             P('What is he doing? What is she doing?', 'He’s riding a bike. / She’s eating ice cream.', 'pcont')],
     'says': [P('Dragon says: {says}! (ребёнок делает движение и говорит: I can {says}) — нажмите на Дракошу, будет следующее', 'I can {says}!', 'can')],
     'feed': [P('Listen and feed Granny! (Next — послушать, ребёнок показывает еду; Next ещё раз — дать верную)', 'Баллы ставит игра.'),
              P('What do you like?', 'I like pizza.', 'food'),
@@ -121,20 +121,20 @@ part('🗺 КАРТА — порядок мест: дом → парк → ле�
 row('Карта', 'Дракоша стоит в углу карты. Следующее место светится — туда и идём. Пройденные места отмечены галочкой и ключом. ' + N + 'Дракоша идёт в светящееся место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
     'Look! What is it? Is it a house or a park? Where do you live? Let’s go!', 'Что это? Дом или парк? А ты где живёшь? Пойдём!', 'It’s a house. / It’s a park.')
 part('🏠 1. ДОМ — красный ключ')
-row('Собираем рюкзак', 'Предметы светятся. Ребёнок называет предмет — он улетает в рюкзак Дракоши. Спрашивайте и про комнату, и про то, что в рюкзаке. ' + N + 'следующий предмет летит в рюкзак.',
-    'What room is it? Is it a bathroom or a bedroom? What is it — a bed or a wardrobe? Is it a car or a plane? Is it a pencil or a ruler? Is it a hat or a T-shirt? What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?',
-    'Что это за комната — ванная или спальня? Что это — кровать или шкаф? Машинка или самолёт? Карандаш или линейка? Шапка или футболка? Что у тебя в рюкзаке? Скажи: I have a car! А дома у тебя есть робот?',
-    'It’s a bedroom. It’s a wardrobe. It’s a car. It’s a ruler. It’s a hat. I have a ball. No, I don’t have a robot.')
+row('Собираем рюкзак', 'Семь предметов: игрушки (мишка, машинка, кукла), школа (карандаш, книга), одежда (футболка под столом, носки). Ребёнок называет предмет — он улетает в рюкзак Дракоши. Спрашивайте и про комнату, и про то, что в рюкзаке. ' + N + 'следующий предмет летит в рюкзак.',
+    'What room is it? Is it a bathroom or a bedroom? What is it — a bed or a wardrobe? Is it a car or a plane? Is it a pencil or a book? Where is the T-shirt? Is it a T-shirt or a hat? What are they — shoes or socks? What do you have in your bag? Let’s say: I have a car! Do you have a robot at home?',
+    'Что это за комната — ванная или спальня? Что это — кровать или шкаф? Машинка или самолёт? Карандаш или книга? Где футболка? Футболка или шапка? Что это — ботинки или носки? Что у тебя в рюкзаке? Скажи: I have a car! А дома у тебя есть робот?',
+    'It’s a bedroom. It’s a wardrobe. It’s a car. It’s a book. It’s under the table. It’s a T-shirt. They’re socks. I have a car. No, I don’t have a robot.')
 row('Где мишка?', 'Мишка сидит в разных местах: на кровати, под столом, в коробке, возле стула. ' + N + 'мишка перепрыгивает на новое место.',
     'Where’s the teddy? Is it on the bed or under the table? Is it in the box?', 'Где мишка? На кровати или под столом? В коробке?', 'It’s on the bed. It’s under the table.')
-row('Что пропало?', 'Пять вещей из рюкзака. ' + N + 'закрыть глаза — одна вещь пропадает; ещё Next — показать ответ. Два раунда.',
+row('Что пропало?', 'Пять из семи вещей рюкзака. ' + N + 'закрыть глаза — одна вещь пропадает; ещё Next — показать ответ. Два раунда.',
     'Close your eyes! … Open! What’s missing?', 'Закрой глазки! … Открой! Чего не хватает?', 'The ball!')
 row('Ключ', N + 'ключ улетает в связку вверху; ещё Next — на карту.', 'You did it! It’s a key! What colour is the key?', 'Молодец! Это ключ! Какого он цвета?', 'It’s red.')
 part('🌸 2. ПАРК — зелёный ключ')
-row('Парк', 'Бабушка Дракоши на лавочке, вокруг дети, по небу летит птица. ' + N + 'герои по очереди подпрыгивают — спрашивайте про каждого.',
+row('Парк', 'Бабушка Дракоши на лавочке, мальчик на велосипеде, девочка с мороженым, по небу летит птица. ' + N + 'герои по очереди подпрыгивают — спрашивайте про каждого.',
     'Who’s this? Is it Granny? Who’s in your family? Have you got a sister? What is it? Is it a bird? Can it fly? Can it swim? What can you do? What is he doing? What is she doing?',
     'Кто это? Бабушка? Кто есть в твоей семье? У тебя есть сестра? Что это? Птица? Она умеет летать? А плавать? Что умеешь ты? Что он делает? А она?',
-    'It’s Granny. My mum, my dad and my sister. It can fly. I can run. He’s running. She’s eating ice cream.')
+    'It’s Granny. My mum, my dad and my sister. It can fly. I can run. He’s riding a bike. She’s eating ice cream.')
 row('Дракоша говорит', 'Игра на движение: вы говорите команду, ребёнок выполняет и говорит «I can jump!». ' + N + 'следующее движение (прыгать, плавать, летать, бегать, танцевать, хлопать).',
     'Dragon says: jump! Can you jump?', 'Дракоша говорит: прыгай! Ты умеешь прыгать?', 'I can jump!')
 row('Покорми бабушку', 'Бабушка голодная и плачет. Четыре раунда: бабушка говорит, что любит, ребёнок показывает еду. Верно — еда летит на тарелку и бабушка её ест; неверно — бабушка морщится. Баллы за еду игра ставит сама. '
@@ -147,7 +147,7 @@ row('Лес', 'Зверей четверо: бабочка, медведь, па
     'What is it: jungle or forest? What is it? Is it a cat? Where does the bear live? Where do frogs live? What are they? Are they cats? What are these? What’s that?',
     'Это джунгли или лес? Что это? Это кошка? Где живёт медведь? А лягушки? Кто это (их двое)? Это кошки? Кто это (близко)? А что там (далеко)?',
     'It’s a bear. It lives in the forest. They live in the pond. They are frogs. No, they aren’t. These are kittens. That’s a bear.')
-row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a fox?', 'Кто прячется в кустах? Лиса?', 'It’s a fox! It’s a rabbit!')
+row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a bear? Are they frogs or kittens?', 'Кто прячется в кустах? Медведь? Это лягушки или котята?', 'It’s a bear! They’re frogs! They’re kittens!')
 row('Загадка и дерево', 'Ключ висит на ветке, Дракоше не достать. На экране только «Who am I?» — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — но ключ всё ещё высоко, Дракоше не допрыгнуть. «Станем деревьями»: руки вверх и трясём. '
     + N + 'верный ответ (бабочка), потом три встряски — ключ падает. «⏭ Skip» — сразу к ключу.',
     'I’m small. I’m blue. I can fly. Who am I? It’s too high! Let’s be trees! Hands up! Shake, shake, shake!',

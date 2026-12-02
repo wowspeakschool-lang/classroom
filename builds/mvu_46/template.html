@@ -269,11 +269,11 @@ function build() {
 
   // 3. Дом: собрать рюкзак
   const ROOM = [ // [картинка, x, низ y, высота, тема]
-    // новая комната (27.11): под кроватью и под столом пусто, стул сбоку от стола
-    ['obj/teddy', 22, 53, 18, 'toys'], ['obj/plane', 10, 46.5, 9, 'toys'], ['obj/doll', 77, 20.5, 15, 'toys'], ['obj/robot', 88, 21.6, 16, 'toys'],
-    ['obj/ball', 40, 91, 12, 'toys'], ['obj/car', 57, 93, 11, 'toys'],
-    ['obj/pencil', 78, 47.5, 11, 'school'], ['obj/schoolbook', 86.5, 47.5, 10, 'school'], ['obj/ruler', 94.5, 47.5, 9, 'school'],
-    ['obj/tshirt', 13, 63, 14, 'clothes'], ['obj/hat', 50, 7, 10, 'clothes'], ['obj/sneakers', 51, 71, 8, 'clothes'], ['obj/socks', 68.5, 58.5, 8, 'clothes'],
+    // по 2 предмета на тему (решение Анны 02.12): игрушки, школа, одежда
+    // уточнение 02.12: мишка, машинка, кукла · карандаш, книга · футболка (под столом), носки
+    ['obj/teddy', 22, 53, 18, 'toys'], ['obj/car', 57, 93, 11, 'toys'], ['obj/doll', 77, 20.5, 15, 'toys'],
+    ['obj/pencil', 78, 47.5, 11, 'school'], ['obj/schoolbook', 86.5, 47.5, 10, 'school'],
+    ['obj/tshirt', 85, 77, 12, 'clothes'], ['obj/socks', 68.5, 58.5, 8, 'clothes'],
   ];
   add({ id: 'room', bg: 'bg/room', keysBar: true, mapBtn: true, next: 'teddy', render(n) {
     title(n, "Pack Dragon's bag!", 'left:27%;top:11%;white-space:nowrap');
@@ -296,7 +296,7 @@ function build() {
   // А. Что пропало?
   add({ id: 'missing', bg: 'bg/room', keysBar: true, mapBtn: true, next: 'key_red', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, "What's missing?");
-    const pool = (S.bag && S.bag.length >= 5 ? S.bag : ROOM.map(r => r[0])).slice();
+    const pool = ROOM.map(r => r[0]);   // все вещи рюкзака, из них пять на столе
     const set = shuffle(pool).slice(0, 5);
     const row = el('div', { cls: 'row' }), slots = set.map(nm => el('div', { cls: 'slot' }, el('img', { src: img(nm) })));
     row.append(...slots);
@@ -345,7 +345,7 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
     title(n, "Who's behind the bush?");
     put(n, 'obj/tree', 80, 88, 82, '');
     const bs = [];
-    [['obj/fox', 20], ['obj/rabbit', 48], ['obj/hedgehog', 75]].forEach(([a, x]) => {
+    [['obj/bear', 20], ['obj/pair_frogs', 48], ['obj/pair_kittens', 75]].forEach(([a, x]) => {   // те же звери, что в лесу (02.12)
       const an = put(n, a, x, 86, 26, '');
       an.style.transition = 'top .6s'; an.style.zIndex = 4;
       const b = put(n, 'obj/bush' + (1 + [20, 48, 75].indexOf(x)), x, 100, 34, 'glow', () => { an.style.top = '66%'; b.classList.remove('glow'); SND.ok(); });
@@ -383,12 +383,9 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   add({ id: 'park', bg: 'bg/park', keysBar: true, mapBtn: true, next: 'says', render(n) {
     title(n, 'In the park');
     const g = put(n, 'hero/granny_sad', 17, 82, 36, 'glow', d => tap(d));
-    put(n, 'obj/kid_run', 48, 90, 28, 'glow', d => tap(d));
-    put(n, 'obj/kid_bike', 70, 84, 26, 'glow', d => tap(d));
-    // девочки на качелях нет — решение Анны 27.11 («60 убираем»)
-    put(n, 'obj/kid_skip', 58, 62, 22, 'glow', d => tap(d));
-    put(n, 'obj/kid_football', 88, 99, 28, 'glow', d => tap(d));
-    put(n, 'obj/kid_icecream', 92, 60, 22, 'glow', d => tap(d));
+    // по решению Анны 02.12 остались мальчик на велосипеде и девочка с мороженым (+ бабушка и птица)
+    put(n, 'obj/kid_bike', 58, 86, 27, 'glow', d => tap(d));
+    put(n, 'obj/kid_icecream', 84, 66, 24, 'glow', d => tap(d));
     steps([...n.querySelectorAll('.it.glow')].map(d => () => d.dataset.tapped ? false : tap(d)));
     n.append(el('div', { cls: 'flyer' + (D.bird === 'obj/bird' ? '' : ' right'), style: 'top:14%;height:' + (D.bird === 'obj/bird' ? 9 : 12) + '%' }, el('img', { src: img(D.bird) })));   // птица летит клювом вперёд, плавно вверх-вниз
   } });
