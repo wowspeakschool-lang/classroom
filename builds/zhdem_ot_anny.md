@@ -137,9 +137,6 @@
 
 
 
-🔴 **66.** «Да» на выкладку урока New Year 4–6 на app.wowteach.ru (`/lessons/newyear/4-6.html`).
-🔴 **69.** В SQL Editor: `drop policy tmp_zagruzka_newyear2_20261202 on storage.objects;`
-🔴 **56.** Пройти пересобранный урок 4–6: https://classroom.wowteach.ru/lessons/newyear/4-6.html — что поправить.
 
 
 

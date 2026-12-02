@@ -223,3 +223,11 @@
     подарки, дракон, Санта, огоньки, шары на голой ёлке. Полоска прогресса
     переехала вниз влево. Сертификат рисуется на прежней комнате 16:9.
     Проверено на 1920×930, 1920×1080, 1366×650.
+
+## 02.12 — выставлено черновиком («56 всё супер, выставляем, но не опубликовываем»)
+Урок — app.wowteach.ru/lessons/newyear/4-6.html (wowspeak-team gh-pages + копия
+в wowspeak-platform/public/lessons). План урока для учителя обновлён под все
+правки (Word/PDF — `…/site/lessons/newyear/plans/newyear_4-6_v2.*`). В базе —
+юнит «New Year» курса holidays, урок «New Year · 4–6» (`kind='lesson'`,
+`is_published=false`): embed урока, «как провести», план (teacher).
+Сборка — `builds/newyear/4-6/db.py` → `builds/newyear/sql/00_newyear_4_6.sql`.
