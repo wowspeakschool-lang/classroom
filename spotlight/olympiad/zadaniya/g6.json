@@ -477,8 +477,8 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо Люси, твоей новой подруги по переписке, и ответь на него. Ответь на все три вопроса. Начни с обращения (Dear Lucy,) и вступительной фразы (Thanks for your letter…), закончи заключительной фразой (Write soon… / Bye for now) и подписью. 60–70 слов.",
-          "letter": "Dear friend,\nHi! My name is Lucy and I'm twelve. I'm from Cardiff, the capital of Wales. I've got a big family: my mum, my dad, two brothers and lots of cousins. My dad is tall with short dark hair, and my mum has got long curly hair, like me!\nPlease tell me about you and your family. Who is in your family? What do they look like? Where do you live?\nWrite soon and send a photo, too!\nBye for now,\nLucy",
+          "instruction": "Прочитай отрывок из письма Люси, твоей новой подруги по переписке, и напиши ей ответ. Ответь на все три вопроса. Не забудь все части письма: обращение, благодарность за письмо, ответы на вопросы, завершающую фразу и подпись. 60–70 слов.",
+          "letter": "…My name is Lucy and I'm twelve. I'm from Cardiff, the capital of Wales. I've got a big family: my mum, my dad, two brothers and lots of cousins. My dad is tall with short dark hair, and my mum has got long curly hair, like me!\n\nPlease tell me about you and your family. Who is in your family? What do they look like? Where do you live?…",
           "words_min": 60,
           "words_max": 70,
           "source": "Module 1, 1a Family members, с. 6 (Ex. 3: образец — письмо Билла другу по переписке Мигелю: Dear…, Bye for now) и с. 7 (Ex. 7 Portfolio: письмо другу по переписке о себе и своей семье; Appearance — Ex. 4); Cardiff — 1d, с. 11"

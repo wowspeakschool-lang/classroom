@@ -663,8 +663,8 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо твоей англоязычной подруги по переписке Эммы. Напиши ей ответное письмо и ответь на все три её вопроса. Соблюдай формат письма: обращение, вступление, основная часть, заключение, подпись. Объём — 100–120 слов.",
-          "letter": "Hi!\n\nThanks for your last letter. Guess what — my family has just moved to a new house! It's in a quiet village, and our neighbours seem really friendly. Mum says I have to help more around the house now, so I do the washing-up every evening and sweep the porch at the weekend. What is your neighbourhood like? What household chores do you do at home? What do you think makes a good neighbour?\n\nWrite back soon!\nEmma",
+          "instruction": "Прочитай отрывок из письма Эммы, твоей англоязычной подруги по переписке, и напиши ей ответ. Ответь на все три её вопроса. Соблюдай правила письма другу. 100–120 слов.",
+          "letter": "…Guess what — my family has just moved to a new house! It's in a quiet village, and our neighbours seem really friendly. Mum says I have to help more around the house now, so I do the washing-up every evening and sweep the porch at the weekend.\n\nWhat is your neighbourhood like? What household chores do you do at home? What do you think makes a good neighbour?…",
           "words_min": 100,
           "words_max": 120,
           "source": "Module 2, 2e Writing Skills (Informal Letters/Emails, образец — письмо Boris, задания 100–120 слов), с. 34–35; тема — 2a (household chores), с. 26–27, и 2d (Neighbours; THINK «What makes a good neighbour?»), с. 32–33; формат письма — также 6e, с. 98–99"

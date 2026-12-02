@@ -603,8 +603,8 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Ты получил(а) e-mail от подруги по переписке Эммы из Англии. Прочитай его и напиши ответ. Ответь на все три вопроса Эммы. Соблюдай правила письма другу: обращение, вступление (почему пишешь, ответ на новости), основная часть с ответами на вопросы, заключение, подпись. Объём — 60–80 слов.",
-          "letter": "Hi!\n\nThanks for your last email. Guess what? Next Saturday my cousin is having a big birthday party, and I've just bought a new dress for it. It's dark blue velvet with long sleeves, and I love it!\n\nNow tell me about you. What kind of clothes do you usually wear at the weekend? What do you wear when you go somewhere special, like a party? Do you try to keep up with the latest fashions?\n\nWrite back soon,\nEmma",
+          "instruction": "Прочитай отрывок из e-mail Эммы, твоей подруги по переписке из Англии, и напиши ей ответ. Ответь на все три её вопроса. Соблюдай правила письма другу. 60–80 слов.",
+          "letter": "…Guess what? Next Saturday my cousin is having a big birthday party, and I've just bought a new dress for it. It's dark blue velvet with long sleeves, and I love it!\n\nNow tell me about you. What kind of clothes do you usually wear at the weekend? What do you wear when you go somewhere special, like a party? Do you try to keep up with the latest fashions?…",
           "words_min": 60,
           "words_max": 80,
           "source": "Тип и объём — Module 2, 2d Ex. 9 Portfolio (short email to your English-speaking pen friend, 60–80 words), с. 33; образец неформального письма — 2e, с. 34–35; тема и вопросы — Module 4, 4b Listening & Speaking (Clothes & Fashion, Ex. 2: «What kind of clothes do you wear when you go somewhere special?», «Do you try to keep up with the latest fashions?»), с. 60"

@@ -630,8 +630,8 @@
         {
           "title": "Задание",
           "type": "writing",
-          "instruction": "Прочитай письмо твоей подруги по переписке Эммы и ответь на него. Ответь на все три вопроса. Начни с обращения (Hi Emma,) и вступительной фразы (Thanks for your e-mail…), закончи заключительной фразой (Write soon… / Bye for now) и подписью. 50–60 слов.",
-          "letter": "Hi!\n\nThanks for your last e-mail. Last week I spent three days on my uncle's farm in Scotland. It was very quiet there, and every morning I helped him feed the animals. It was fun, but I missed the city!\n\nDo you live in a city or in the country? What do you like doing there after school? And what are you doing this weekend?\n\nWrite back soon,\nEmma",
+          "instruction": "Прочитай отрывок из e-mail Эммы, твоей подруги по переписке, и напиши ей ответ. Ответь на все три вопроса. Не забудь все части письма: обращение, благодарность за письмо, ответы на вопросы, завершающую фразу и подпись. 50–60 слов.",
+          "letter": "…Last week I spent three days on my uncle's farm in Scotland. It was very quiet there, and every morning I helped him feed the animals. It was fun, but I missed the city!\n\nDo you live in a city or in the country? What do you like doing there after school? And what are you doing this weekend?…",
           "words_min": 50,
           "words_max": 60,
           "source": "Module 1, 1a A city mouse or a country mouse?, Ex. 7, с. 7 (e-mail другу по переписке: где живёшь, распорядок дня, чем занят сейчас и в ближайшие дни); объём 50–60 — как у e-mail другу в учебнике (9c, с. 90), решение методиста 01.12.2026"
