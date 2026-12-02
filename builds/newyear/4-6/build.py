@@ -8,17 +8,18 @@ hw = open(R + '/lessons/halloween/4-6.html').read()
 css = re.search(r'<style>\n(.*?)</style>', hw, re.S).group(1)
 t = open(H + '/template.html').read()
 
-M = 'https://classroom.wowteach.ru/media/'
+M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 NY = M + 'newyear/4-6/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 keys = ['room', 'room_bare', 'forest_day', 'forest_night', 'road', 'frame', 'santa', 'elf', 'star_face', 'snowman_base',
         'present', 'present_blue', 'present_green', 'carrot', 'star', 'snowman', 'snowdrift', 'bauble', 'dragon_sleigh',
         'emo_sm_happy', 'emo_sm_sad', 'emo_sm_angry', 'wu_umbrella', 'wu_scarf', 'wu_pan', 'wu_hat', 'wu_pot', 'wu_basket',
-        'diff_a', 'diff_b', 'dragon_frozen']
+        'diff_a', 'diff_b', 'dragon_frozen', 'snowman_noface']
 keys += ['star_' + c for c in ['pink', 'blue', 'green', 'purple', 'silver']]
 keys += ['bauble_' + c for c in ['blue', 'green', 'purple', 'gold', 'pink']]
 keys += ['sm_' + k for k in ['nose', 'tophat', 'beanie', 'elfhat', 'bucket', 'scarf_red', 'scarf_blue', 'scarf_green',
-                             'buttons_black', 'buttons_red', 'arm_left', 'arm_right']]
+                             'buttons_black', 'buttons_red', 'arm_left', 'arm_right', 'arm_left_mitten', 'arm_right_mitten', 'arm_left_up', 'arm_right_up',
+                             'eyes_coal', 'eyes_big', 'eyes_happy', 'mouth_dots', 'mouth_open', 'mouth_small']]
 A = {k: NY + k + '.webp' for k in keys}
 A['santa'] = NY + 'santa.webp'
 A['dragon_winter'] = NY + 'dragon_winter2.webp'
@@ -82,8 +83,8 @@ plan = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Пл�
         'tr:nth-child(even){background:#f6f9ff}\n.pg{font-weight:700;color:#e8403b;font-size:18px;text-align:center;width:50px}\n.tl{color:#1a7a3a;font-style:italic}\n'
         '.voc{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}\n@media print{body{background:#fff}}\n</style></head><body>\n'
         '<h1>⭐ План урока: New Year — Звёздочка для ёлки дракона (4–6 лет)</h1>'
-        '<p class="dl" style="margin:0 0 14px"><a href="https://classroom.wowteach.ru/lessons/newyear/plans/newyear_4-6.docx" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;background:#e8403b;color:#fff;font-weight:700;text-decoration:none">⬇ Скачать план (Word)</a>'
-        '<a href="https://classroom.wowteach.ru/lessons/newyear/plans/newyear_4-6.pdf" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:#2c6bed">⬇ Скачать план (PDF)</a></p>\n'
+        '<p class="dl" style="margin:0 0 14px"><a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6.docx" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;background:#e8403b;color:#fff;font-weight:700;text-decoration:none">⬇ Скачать план (Word)</a>'
+        '<a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_4-6.pdf" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:#2c6bed">⬇ Скачать план (PDF)</a></p>\n'
         '<div class="meta"><b>Цель:</b> ввести 6 слов (star, snowman, present, Santa, elf, carrot), повторить эмоции и цвета. &nbsp; <b>Длительность:</b> 25–35 мин. &nbsp; '
         '<b>Уровень:</b> 4–6, нулевой — ученик не читает, на экране слов-инструкций нет, всё говорит учитель. &nbsp; <b>Мотивация:</b> найти звёздочку для ёлки дракона, собрать три подарка, в конце — сертификат со своим снеговиком.</div>\n\n'
         '<table>\n<tr><th>Стр.</th><th>Задание и инструкция</th><th>Teacher\'s language (англ.)</th></tr>\n' + ''.join(rows) + '</table>\n\n'
