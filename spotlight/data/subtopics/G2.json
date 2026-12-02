@@ -1,0 +1,712 @@
+[
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): утверждение — am/is/are, полные и краткие формы",
+  "order": 1,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "новое",
+  "detail": "I'm + имя, He/She is + имя; только утверждение, без правила"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): утверждение — am/is/are, полные и краткие формы",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 2: Where's Chuckles?",
+  "status": "расширение",
+  "detail": "+ he's/she's, they are при указании места: She is in the kitchen, He's in the bedroom"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): утверждение — am/is/are, полные и краткие формы",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 4: My Birthday!",
+  "status": "расширение",
+  "detail": "+ you're, they are; be + прилагательное/число: I'm happy, I'm five, They are candles"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): вопросы и краткие ответы",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 1: My Home!",
+  "status": "новое",
+  "detail": "только с it: Is it a chair? — Yes, it is / No, it isn't"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): вопросы и краткие ответы",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 3: In the Bath!",
+  "status": "расширение",
+  "detail": "+ he: Is he in the kitchen? — Yes, he is / No, he isn't"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): речевой образец — I'm + имя, My name is …",
+  "order": 4,
+  "grade": 2,
+  "module": "Let's Go!",
+  "lesson": "",
+  "status": "новое",
+  "detail": "только I'm + имя (Hello, I'm Anna), What's your name? — My name is …; How are you? — Fine, thanks — готовой фразой"
+ },
+ {
+  "topic": "to be (Present)",
+  "subtopic": "to be (Present): речевой образец — I'm + имя, My name is …",
+  "order": 4,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "повторение",
+  "detail": "I'm Larry; His/her name is …"
+ },
+ {
+  "topic": "Demonstratives (this/that/these/those)",
+  "subtopic": "Demonstratives: this — these (ед. и мн. ч.)",
+  "order": 1,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "новое",
+  "detail": "только this is + ед. ч.: This is my sister Lulu; these/that/those нет"
+ },
+ {
+  "topic": "Demonstratives (this/that/these/those)",
+  "subtopic": "Demonstratives: this — these (ед. и мн. ч.)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 3: In the Bath!",
+  "status": "расширение",
+  "detail": "впервые these are + мн. ч.: These are his footprints"
+ },
+ {
+  "topic": "Demonstratives (this/that/these/those)",
+  "subtopic": "Demonstratives: this — these (ед. и мн. ч.)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 10: My Toys!",
+  "status": "повторение",
+  "detail": "This is my teddy bear; These are my dolls"
+ },
+ {
+  "topic": "Possessive adjectives",
+  "subtopic": "Possessive adjectives: формы my, your, his, her, its, our, their",
+  "order": 1,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "новое",
+  "detail": "my, your, his, her в образцах: What's his/her name? — His/her name is …"
+ },
+ {
+  "topic": "Possessive adjectives",
+  "subtopic": "Possessive adjectives: формы my, your, his, her, its, our, their",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 8: I Can Jump!",
+  "status": "повторение",
+  "detail": "his/her по полу: His/Her name is Chuckles/Cherry"
+ },
+ {
+  "topic": "Possessive adjectives",
+  "subtopic": "Possessive adjectives: формы my, your, his, her, its, our, their",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 15: A Magic Island!",
+  "status": "расширение",
+  "detail": "+ our, their: We're on our holiday, They're in their house; its нет"
+ },
+ {
+  "topic": "Possessive adjectives",
+  "subtopic": "Possessive adjectives: значение — принадлежность и отношения между людьми",
+  "order": 2,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "новое",
+  "detail": "This is my sister, my friend, my pen"
+ },
+ {
+  "topic": "Imperative",
+  "subtopic": "Imperative: утверждение — инфинитив без to",
+  "order": 1,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "Hello!",
+  "status": "новое",
+  "detail": "классные команды и песня: Stand up, sit down! Open/Close your books; Don't … нет"
+ },
+ {
+  "topic": "Imperative",
+  "subtopic": "Imperative: утверждение — инфинитив без to",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 13: My Holidays!",
+  "status": "повторение",
+  "detail": "Put on your hat! Take off your jacket!; Don't be sad — только в диалоге"
+ },
+ {
+  "topic": "Imperative",
+  "subtopic": "Imperative: утверждение — инфинитив без to",
+  "order": 1,
+  "grade": 2,
+  "module": "Extra Unit · Showtime!",
+  "lesson": "",
+  "status": "повторение",
+  "detail": "песни: Eat your eggs! Put on your hat! Turn off the lights!; don't — только в песне"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: How much? / How many?",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "новое",
+  "detail": "только How many …? : How many puppets are there on the wall?"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "My Family!",
+  "status": "новое",
+  "detail": "what: What colour is …? — It's green; What's your name? — с Let's Go!"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 1: My Home!",
+  "status": "повторение",
+  "detail": "What's this? — It's a radio"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 2: Where's Chuckles?",
+  "status": "расширение",
+  "detail": "where: Where's Mummy? — She is in the kitchen; Where are …? — They are …"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 4: My Birthday!",
+  "status": "расширение",
+  "detail": "how old: How old are you? How old is Lulu? — I'm five"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 6: My Favourite Food!",
+  "status": "повторение",
+  "detail": "What's your favourite food? — My favourite food is pizza"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 10: My Toys!",
+  "status": "повторение",
+  "detail": "Where's …? — It's …; Where are …? — They are …"
+ },
+ {
+  "topic": "Question words",
+  "subtopic": "Question words: who / what / where / when / why / how",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 14: It's Windy!",
+  "status": "расширение",
+  "detail": "What's the weather like? — It's cold"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: утверждение — have got / has got (полные и краткие формы)",
+  "order": 1,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "My Family!",
+  "status": "новое",
+  "detail": "только краткие формы I've / you've / he's / she's got a …"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: утверждение — have got / has got (полные и краткие формы)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 1: My Home!",
+  "status": "расширение",
+  "detail": "+ we've / they've got; she's got a white bed"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: утверждение — have got / has got (полные и краткие формы)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "повторение",
+  "detail": "I've got green eyes; She's got blue eyes; My ballerina's got …"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: утверждение — have got / has got (полные и краткие формы)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "расширение",
+  "detail": "+ полная форма has got (The Town Mouse has got …), it's got"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: отрицание — haven't got / hasn't got",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "новое",
+  "detail": "только I haven't got toes — в песне"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: отрицание — haven't got / hasn't got",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "расширение",
+  "detail": "+ he: He hasn't got a nose; Teddy hasn't got any eyes"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: вопросы и краткие ответы",
+  "order": 3,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "My Family!",
+  "status": "новое",
+  "detail": "только Have you got a …? — Yes, I have / No, I haven't"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: вопросы и краткие ответы",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "расширение",
+  "detail": "краткий ответ Yes, he has; вопроса Has he got …? нет"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: значение — принадлежность (иметь)",
+  "order": 4,
+  "grade": 2,
+  "module": "Starter Module · Hello! My Family!",
+  "lesson": "My Family!",
+  "status": "новое",
+  "detail": "I've got a …"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: значение — описание внешности людей, животных, предметов",
+  "order": 5,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "новое",
+  "detail": "She's got blue eyes, He's got dark hair"
+ },
+ {
+  "topic": "have got",
+  "subtopic": "have got: значение — описание внешности людей, животных, предметов",
+  "order": 5,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "повторение",
+  "detail": "He's got two big eyes, a small black nose"
+ },
+ {
+  "topic": "a/an",
+  "subtopic": "a/an: неопределённый артикль — только с исчисляемыми в ед. ч.",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 1: My Home!",
+  "status": "новое",
+  "detail": "только a перед сущ. в ед. ч.: It's a radio, a red chair; an нет"
+ },
+ {
+  "topic": "a/an",
+  "subtopic": "a/an: a перед согласной, an перед гласной",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 5: Yummy Chocolate!",
+  "status": "новое",
+  "detail": "впервые an: an apple, an egg — a sandwich, a burger; правило не сформулировано"
+ },
+ {
+  "topic": "a/an",
+  "subtopic": "a/an: a перед согласной, an перед гласной",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 14: It's Windy!",
+  "status": "повторение",
+  "detail": "a garden — an island; It's an island!"
+ },
+ {
+  "topic": "Adjectives (general)",
+  "subtopic": "Adjectives: место — перед существительным, после be / look, smell, sound, feel, taste",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 1: My Home!",
+  "status": "новое",
+  "detail": "только цвет перед существительным: a red chair, a white bed; без правила"
+ },
+ {
+  "topic": "Adjectives (general)",
+  "subtopic": "Adjectives: место — перед существительным, после be / look, smell, sound, feel, taste",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 12: Teddy's Wonderful!",
+  "status": "расширение",
+  "detail": "размер и цвет, два прилагательных подряд: a small black nose, big eyes; порядок не объясняется"
+ },
+ {
+  "topic": "Prepositions of place",
+  "subtopic": "Prepositions of place: in, on, under",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 2: Where's Chuckles?",
+  "status": "новое",
+  "detail": "только in с комнатами: in the kitchen, in the garden"
+ },
+ {
+  "topic": "Prepositions of place",
+  "subtopic": "Prepositions of place: in, on, under",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 1 · My Home!",
+  "lesson": "Unit 3: In the Bath!",
+  "status": "расширение",
+  "detail": "+ on в песне: on the floor, on the wall, on the stairs"
+ },
+ {
+  "topic": "Prepositions of place",
+  "subtopic": "Prepositions of place: in, on, under",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 10: My Toys!",
+  "status": "расширение",
+  "detail": "основной ввод in, on, under: It's on the table, They are under the shelf"
+ },
+ {
+  "topic": "Prepositions of place",
+  "subtopic": "Prepositions of place: near, beside",
+  "order": 4,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 10: My Toys!",
+  "status": "новое",
+  "detail": "только near: The ballerinas are near the beds"
+ },
+ {
+  "topic": "Cardinal numbers",
+  "subtopic": "Cardinal numbers: 1–12 (one — twelve)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 4: My Birthday!",
+  "status": "новое",
+  "detail": "one — twelve в возрасте: How old are you? — I'm five"
+ },
+ {
+  "topic": "Plurals (regular)",
+  "subtopic": "Plurals (regular): основное правило — + -s",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 5: Yummy Chocolate!",
+  "status": "новое",
+  "detail": "apple — apples, egg — eggs; правило выводится из образца"
+ },
+ {
+  "topic": "Plurals (regular)",
+  "subtopic": "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 5: Yummy Chocolate!",
+  "status": "новое",
+  "detail": "только -ch: sandwich — sandwiches"
+ },
+ {
+  "topic": "Present Simple",
+  "subtopic": "Present Simple: глагол like — I like / he likes, I don't like / she doesn't like",
+  "order": 15,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 5: Yummy Chocolate!",
+  "status": "новое",
+  "detail": "только like: I like burgers, I don't like eggs, He/She likes …, doesn't like …; правило -s не дано"
+ },
+ {
+  "topic": "Present Simple",
+  "subtopic": "Present Simple: глагол like — I like / he likes, I don't like / she doesn't like",
+  "order": 15,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 6: My Favourite Food!",
+  "status": "повторение",
+  "detail": "I like chips! I don't like bananas! He/She likes …"
+ },
+ {
+  "topic": "Present Simple",
+  "subtopic": "Present Simple: глагол like — вопросы Do you like …? / Does she like …? и краткие ответы",
+  "order": 16,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 5: Yummy Chocolate!",
+  "status": "новое",
+  "detail": "только с you: Do you like cheese? — Yes, I do / No, I don't"
+ },
+ {
+  "topic": "Present Simple",
+  "subtopic": "Present Simple: глагол like — вопросы Do you like …? / Does she like …? и краткие ответы",
+  "order": 16,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 6: My Favourite Food!",
+  "status": "расширение",
+  "detail": "+ she: Does she like …? — Yes, she does / No, she doesn't"
+ },
+ {
+  "topic": "Possessive case ('s)",
+  "subtopic": "Possessive case ('s): 's в ед. ч. — принадлежность",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 6: My Favourite Food!",
+  "status": "новое",
+  "detail": "один образец: Nanny's favourite food is …; правило не дано"
+ },
+ {
+  "topic": "can (permission/request)",
+  "subtopic": "can (permission/request): спросить разрешения — Can I…?",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 14: It's Windy!",
+  "status": "новое",
+  "detail": "Can I wear my jeans? Can I play at home? Can we go in the boat?; ответов-образцов нет"
+ },
+ {
+  "topic": "can (permission/request)",
+  "subtopic": "can (permission/request): просьба — Can you…? / Can I have…?",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 2 · My Birthday!",
+  "lesson": "Unit 6: My Favourite Food!",
+  "status": "новое",
+  "detail": "только Can I have a/an …, please?; ответов нет"
+ },
+ {
+  "topic": "can (ability)",
+  "subtopic": "can (ability): значение — умение; утверждение can + глагол без to",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 7: My Animals!",
+  "status": "новое",
+  "detail": "I can jump, A frog can jump, Larry can dance; I и 3-е лицо"
+ },
+ {
+  "topic": "can (ability)",
+  "subtopic": "can (ability): отрицание — cannot / can't",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 8: I Can Jump!",
+  "status": "новое",
+  "detail": "только can't: Larry can't climb, It can't fly; cannot не дан"
+ },
+ {
+  "topic": "can (ability)",
+  "subtopic": "can (ability): вопросы и краткие ответы",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 8: I Can Jump!",
+  "status": "новое",
+  "detail": "Can you jump? — Yes, I can / No, I can't; Can a horse run? — Yes, it can"
+ },
+ {
+  "topic": "Infinitive / -ing form",
+  "subtopic": "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 8: I Can Jump!",
+  "status": "новое",
+  "detail": "только like + -ing: I like dancing / swimming / climbing trees; правило -ing не дано"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: there is — утверждение (ед. ч.)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 9: At the Circus!",
+  "status": "новое",
+  "detail": "There is a clown / a rabbit; There's a very funny clown (песня)"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: there is — утверждение (ед. ч.)",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "повторение",
+  "detail": "There is a ball under the bed"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: there are — утверждение (мн. ч.)",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 3 · My Animals!",
+  "lesson": "Unit 9: At the Circus!",
+  "status": "новое",
+  "detail": "There are dogs / horses at the circus"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: there are — утверждение (мн. ч.)",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "повторение",
+  "detail": "There are toys in the toy box"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: отрицание — there isn't / there aren't",
+  "order": 3,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 10: My Toys!",
+  "status": "новое",
+  "detail": "только краткие: There isn't a cat / There aren't dogs in the toy box; any нет"
+ },
+ {
+  "topic": "There is / There are",
+  "subtopic": "There is / There are: вопросы — Is there…? / Are there…?",
+  "order": 4,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "новое",
+  "detail": "Is there a ball? Are there cars? + краткие ответы Yes, there is / No, there aren't"
+ },
+ {
+  "topic": "Plurals (irregular)",
+  "subtopic": "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "Unit 11: She's got blue eyes!",
+  "status": "новое",
+  "detail": "только foot — feet, mouse — mice, child — children, man — men"
+ },
+ {
+  "topic": "Let's",
+  "subtopic": "Let's + глагол — предложение сделать что-то вместе",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 4 · My Toys!",
+  "lesson": "",
+  "status": "новое",
+  "detail": "Let's go to the cinema. We can see a film there"
+ },
+ {
+  "topic": "Impersonal it",
+  "subtopic": "Impersonal it: погода и явления природы",
+  "order": 2,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 13: My Holidays!",
+  "status": "новое",
+  "detail": "It's sunny / hot / raining (Unit 13), It's windy / cold (Unit 14)"
+ },
+ {
+  "topic": "Present Continuous",
+  "subtopic": "Present Continuous: только wear — I'm / He's / She's wearing …",
+  "order": 12,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 13: My Holidays!",
+  "status": "новое",
+  "detail": "I'm wearing my hat, He's wearing his jacket, She's wearing her coat; значение — что надето сейчас"
+ },
+ {
+  "topic": "Present Continuous",
+  "subtopic": "Present Continuous: только wear — I'm / He's / She's wearing …",
+  "order": 12,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 15: A Magic Island!",
+  "status": "расширение",
+  "detail": "+ полная форма: The Kangaroo King is wearing …; выбор I'm/He's/She's + my/his/her; We're having/playing — только в песне"
+ },
+ {
+  "topic": "Personal pronouns (subject)",
+  "subtopic": "Personal pronouns: формы I, you, he, she, it, we, you, they",
+  "order": 1,
+  "grade": 2,
+  "module": "Module 5 · My Holidays!",
+  "lesson": "Unit 15: A Magic Island!",
+  "status": "новое",
+  "detail": "we и they противопоставлены: We're … / They're …; I/you/he/she/it — в образцах с Starter"
+ }
+]

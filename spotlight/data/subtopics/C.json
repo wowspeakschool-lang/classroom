@@ -6,8 +6,8 @@
   "grade": 5,
   "module": "Module 1 · School days",
   "lesson": "1a",
-  "status": "новое",
-  "detail": "Stand up! Open your books."
+  "status": "расширение",
+  "detail": "Stand up! Open your books. (впервые — во 2 кл.)"
  },
  {
   "topic": "Imperative",
@@ -656,8 +656,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "there's — краткая форма"
+  "status": "повторение",
+  "detail": "there's — краткая форма (впервые — во 2 кл.)"
  },
  {
   "topic": "There is / There are",
@@ -676,8 +676,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "There are two beds…"
+  "status": "повторение",
+  "detail": "There are two beds… (впервые — во 2 кл.)"
  },
  {
   "topic": "There is / There are",
@@ -696,8 +696,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "There isn't / There aren't"
+  "status": "расширение",
+  "detail": "There isn't / There aren't (впервые — во 2 кл.)"
  },
  {
   "topic": "There is / There are",
@@ -716,8 +716,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "Is there…? / Are there…? (кратких ответов нет)"
+  "status": "повторение",
+  "detail": "Is there…? / Are there…? (кратких ответов нет) (впервые — во 2 кл.)"
  },
  {
   "topic": "There is / There are",
@@ -746,8 +746,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "все лица; способность, умение"
+  "status": "повторение",
+  "detail": "все лица; способность, умение (впервые — во 2 кл.)"
  },
  {
   "topic": "can (ability)",
@@ -776,8 +776,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "cannot (полное), can't (краткое)"
+  "status": "расширение",
+  "detail": "cannot (полное), can't (краткое) (впервые — во 2 кл.)"
  },
  {
   "topic": "can (ability)",
@@ -806,8 +806,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "Yes, I can / No, he can't"
+  "status": "повторение",
+  "detail": "Yes, I can / No, he can't (впервые — во 2 кл.)"
  },
  {
   "topic": "can (ability)",
@@ -836,8 +836,8 @@
   "grade": 5,
   "module": "Module 10 · Holidays",
   "lesson": "10a",
-  "status": "новое",
-  "detail": "Can I borrow your book?"
+  "status": "повторение",
+  "detail": "Can I borrow your book? (впервые — во 2 кл.)"
  },
  {
   "topic": "can (permission/request)",
@@ -856,8 +856,8 @@
   "grade": 5,
   "module": "Module 10 · Holidays",
   "lesson": "10a",
-  "status": "новое",
-  "detail": "Can you pass me the salt, please?"
+  "status": "расширение",
+  "detail": "Can you pass me the salt, please? (впервые — во 2 кл.)"
  },
  {
   "topic": "can (permission/request)",
@@ -1136,8 +1136,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "все лица, полные и краткие (I've got, he's got)"
+  "status": "расширение",
+  "detail": "все лица, полные и краткие (I've got, he's got) (впервые — во 2 кл.)"
  },
  {
   "topic": "have got",
@@ -1166,8 +1166,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "полные и краткие"
+  "status": "расширение",
+  "detail": "полные и краткие (впервые — во 2 кл.)"
  },
  {
   "topic": "have got",
@@ -1196,8 +1196,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "Have you got…? Has he got…?; got в ответе опускается"
+  "status": "расширение",
+  "detail": "Have you got…? Has he got…?; got в ответе опускается (впервые — во 2 кл.)"
  },
  {
   "topic": "have got",
@@ -1226,8 +1226,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "She has got a rabbit"
+  "status": "повторение",
+  "detail": "She has got a rabbit (впервые — во 2 кл.)"
  },
  {
   "topic": "have got",
@@ -1256,8 +1256,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "It's got a big mouth"
+  "status": "повторение",
+  "detail": "It's got a big mouth (впервые — во 2 кл.)"
  },
  {
   "topic": "have got",
@@ -2386,8 +2386,8 @@
   "grade": 3,
   "module": "Module 1 · School days",
   "lesson": "",
-  "status": "новое",
-  "detail": "все лица; I am/I'm, he is/he's, we are/we're…"
+  "status": "расширение",
+  "detail": "все лица; I am/I'm, he is/he's, we are/we're… (впервые — во 2 кл.)"
  },
  {
   "topic": "to be (Present)",
@@ -2446,8 +2446,8 @@
   "grade": 3,
   "module": "Module 1 · School days",
   "lesson": "",
-  "status": "новое",
-  "detail": "Am I? Is he? Are you?; Yes, I am / No, I'm not"
+  "status": "расширение",
+  "detail": "Am I? Is he? Are you?; Yes, I am / No, I'm not (впервые — во 2 кл.)"
  },
  {
   "topic": "to be (Present)",
