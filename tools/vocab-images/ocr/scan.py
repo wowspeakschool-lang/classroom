@@ -8,13 +8,17 @@ from PIL import Image
 def norm(s): return re.sub(r'[^a-z]', '', s.lower())
 
 def ocr(path):
+    """Два прохода: ×3 разреженный текст и ×4 блоком, серое с автоконтрастом — так читаются вывески (MUSEUM)."""
+    from PIL import ImageOps
     try:
         im = Image.open(path).convert('RGBA')
-        bg = Image.new('RGBA', im.size, 'white'); bg.alpha_composite(im); im = bg.convert('RGB')  # прозрачный фон → белый
-        im = im.resize((im.width * 2, im.height * 2))
-        with tempfile.NamedTemporaryFile(suffix='.png') as f:
-            im.save(f.name)
-            out = subprocess.run(['tesseract', f.name, '-', '--psm', '11', '-l', 'eng'], capture_output=True, text=True, timeout=60).stdout
+        bg = Image.new('RGBA', im.size, 'white'); bg.alpha_composite(im); im = bg.convert('L')  # прозрачный фон → белый
+        out = ''
+        for sc, psm in ((3, '11'), (4, '6')):
+            x = ImageOps.autocontrast(im.resize((im.width * sc, im.height * sc), Image.LANCZOS))
+            with tempfile.NamedTemporaryFile(suffix='.png') as f:
+                x.save(f.name)
+                out += ' ' + subprocess.run(['tesseract', f.name, '-', '--psm', psm, '-l', 'eng'], capture_output=True, text=True, timeout=90).stdout
     except Exception as e:
         return path, '', f'ERR {e}'
     return path, out, ''
