@@ -14,9 +14,9 @@ ACCOUNT = os.environ.get("CF_ACCOUNT_ID", "de106aecd4f629fa2e8c12e6184b5f4f")
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
 URL = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/ai/run/{MODEL}"
 # 27.11.2026, Анна: Spotlight 9–11 — ученикам 15-16 лет, картинки реалистичные
-STYLE = ("Realistic photograph, natural light, sharp focus, true-to-life colours, shallow depth of field. "
- "Not illustration, not cartoon, not 3D render. ")
-RULES = (" One clear scene that fills the frame. No text, no letters, no words, no captions, no logos, no frame. "
+STYLE = ("Photorealistic DSLR photograph of real people and real objects, natural light, sharp focus, true-to-life colours. "
+ "NOT an illustration, NOT a cartoon, NOT a 3D render, NOT Pixar style, NOT anime. ")
+RULES = (" One clear scene that fills the frame. Absolutely no text anywhere: no letters, no numbers, no signs, no shop names, no logos or brand names on clothes or objects, no captions, no frame. "
  "Child-friendly: covered clothing, normal anatomy with five fingers, no weapons, no alcohol, no tears.")
 here = os.path.dirname(os.path.abspath(__file__))
 jobs = json.load(open(sys.argv[1]))
