@@ -14,7 +14,7 @@ ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 keys = ['room', 'room_bare', 'forest_day', 'forest_night', 'road', 'frame', 'santa', 'elf', 'star_face', 'snowman_base',
         'present', 'present_blue', 'present_green', 'carrot', 'star', 'snowman', 'snowdrift', 'bauble', 'dragon_sleigh',
         'emo_sm_happy', 'emo_sm_sad', 'emo_sm_angry', 'wu_umbrella', 'wu_scarf', 'wu_pan', 'wu_hat', 'wu_pot', 'wu_basket',
-        'diff_a', 'diff_b', 'dragon_frozen', 'snowman_noface']
+        'diff_a', 'diff_b', 'dragon_frozen', 'snowman_noface', 'room_wide', 'room_bare_wide']
 keys += ['star_' + c for c in ['pink', 'blue', 'green', 'purple', 'silver']]
 keys += ['bauble_' + c for c in ['blue', 'green', 'purple', 'gold', 'pink']]
 keys += ['sm_' + k for k in ['nose', 'tophat', 'beanie', 'elfhat', 'bucket', 'scarf_red', 'scarf_blue', 'scarf_green',
