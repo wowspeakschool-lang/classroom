@@ -546,8 +546,8 @@
   "grade": 3,
   "module": "Module 4 · Come in and play!",
   "lesson": "",
-  "status": "новое",
-  "detail": ""
+  "status": "расширение",
+  "detail": "(впервые — во 2 кл.)"
  },
  {
   "topic": "Demonstratives (this/that/these/those)",
@@ -1186,8 +1186,8 @@
   "grade": 5,
   "module": "Module 1 · School days",
   "lesson": "1b",
-  "status": "новое",
-  "detail": ""
+  "status": "повторение",
+  "detail": "(впервые — во 2 кл.)"
  },
  {
   "topic": "Personal pronouns (subject)",
@@ -1246,8 +1246,8 @@
   "grade": 3,
   "module": "Module 5 · Furry friends!",
   "lesson": "",
-  "status": "новое",
-  "detail": "+ woman — women"
+  "status": "расширение",
+  "detail": "+ woman — women (впервые — во 2 кл.)"
  },
  {
   "topic": "Plurals (irregular)",
@@ -1316,8 +1316,8 @@
   "grade": 3,
   "module": "Module 2 · Family moments",
   "lesson": "",
-  "status": "новое",
-  "detail": "только это правило: pen — pens, book — books"
+  "status": "повторение",
+  "detail": "только это правило: pen — pens, book — books (впервые — во 2 кл.)"
  },
  {
   "topic": "Plurals (regular)",
@@ -1356,8 +1356,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "-s, -ss, -o, -x: buses, glasses, potatoes, boxes"
+  "status": "расширение",
+  "detail": "-s, -ss, -o, -x: buses, glasses, potatoes, boxes (впервые — во 2 кл.)"
  },
  {
   "topic": "Plurals (regular)",
@@ -1466,8 +1466,8 @@
   "grade": 3,
   "module": "Module 2 · Family moments",
   "lesson": "",
-  "status": "новое",
-  "detail": "полная таблица I — my … they — their"
+  "status": "повторение",
+  "detail": "полная таблица I — my … they — their (впервые — во 2 кл.)"
  },
  {
   "topic": "Possessive adjectives",
@@ -1496,8 +1496,8 @@
   "grade": 3,
   "module": "Module 2 · Family moments",
   "lesson": "",
-  "status": "новое",
-  "detail": "перед существительным: This is my mother"
+  "status": "повторение",
+  "detail": "перед существительным: This is my mother (впервые — во 2 кл.)"
  },
  {
   "topic": "Possessive adjectives",
@@ -1536,8 +1536,8 @@
   "grade": 3,
   "module": "Module 4 · Come in and play!",
   "lesson": "",
-  "status": "новое",
-  "detail": "Lulu's rocking horse, the dog's house; только ед. ч."
+  "status": "повторение",
+  "detail": "Lulu's rocking horse, the dog's house; только ед. ч. (впервые — во 2 кл.)"
  },
  {
   "topic": "Possessive case ('s)",
@@ -1696,8 +1696,8 @@
   "grade": 3,
   "module": "Module 6 · Home, sweet home!",
   "lesson": "",
-  "status": "новое",
-  "detail": "схемами"
+  "status": "расширение",
+  "detail": "схемами (впервые — во 2 кл.)"
  },
  {
   "topic": "Prepositions of place",
@@ -1796,8 +1796,8 @@
   "grade": 6,
   "module": "Module 2 · Here we are!",
   "lesson": "2b",
-  "status": "новое",
-  "detail": ""
+  "status": "расширение",
+  "detail": "(впервые — во 2 кл.)"
  },
  {
   "topic": "Prepositions of place",
@@ -2566,8 +2566,8 @@
   "grade": 3,
   "module": "Module 4 · Come in and play!",
   "lesson": "",
-  "status": "новое",
-  "detail": "the не дан"
+  "status": "расширение",
+  "detail": "the не дан (впервые — во 2 кл.)"
  },
  {
   "topic": "a/an",
@@ -2586,8 +2586,8 @@
   "grade": 3,
   "module": "Module 4 · Come in and play!",
   "lesson": "",
-  "status": "новое",
-  "detail": "a ball, an elephant"
+  "status": "повторение",
+  "detail": "a ball, an elephant (впервые — во 2 кл.)"
  },
  {
   "topic": "a/an",
