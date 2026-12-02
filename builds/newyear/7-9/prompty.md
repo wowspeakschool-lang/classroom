@@ -82,7 +82,7 @@ Match the art style of the attached reference picture of the purple dragon: the 
 Match the art style of the attached reference picture of the purple dragon: the same cute cartoon look, the same soft colourful shading, clean outlines and colour palette. The dragon is only a style reference — do NOT draw the dragon in this picture. Cute cartoon illustration for children, painterly soft shading, rich colours. A sheet of separate items, arranged in a grid with wide empty gaps between the items, every item complete and not touching any other item or the edge, all items in the same scale and the same style. Left: a black ice-hockey puck seen slightly from above. Middle: a wooden ice-hockey stick. Right: a round light-blue ice spot with a sparkly white edge, seen slightly from above (a target mark on the ice). Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no shadow on the ground. No text, no letters, no labels, no numbers.
 ```
 
-## 15. Улица днём для «Фотоохоты»
+## 15. Улица вечером для «Фотоохоты»
 ```
 Match the art style of the attached reference picture of the purple dragon: the same cute cartoon look, the same soft colourful shading, clean outlines and colour palette. The dragon is only a style reference — do NOT draw the dragon in this picture. Cute cartoon illustration for children, painterly soft shading, rich colours. Cozy winter evening, all windows glow warm yellow, street lamps are lit. A very wide snowy town street with small colourful houses in the back, a few fir trees, a lamp post, a snowy pavement in the foreground with plenty of empty space where characters can walk. No characters, no people, no animals, no snowmen. Wide 21:9 panorama. No text, no letters, no labels, no numbers.
 ```
