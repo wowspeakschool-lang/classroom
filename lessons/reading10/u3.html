@@ -21,7 +21,7 @@ button:active{transform:scale(.96)}
 img{display:block;max-width:100%}
 #app{position:relative;z-index:1;display:flex;flex-direction:column;height:100vh}
 .top{display:flex;align-items:center;gap:10px;padding:12px 18px}
-.brand{display:flex;align-items:center;gap:8px;font-family:Montserrat;font-weight:900;font-size:17px}
+.brand{display:flex;align-items:center;gap:8px;font-family:Montserrat;font-weight:900;font-size:17px;background:rgba(255,255,255,.92);padding:5px 14px 5px 5px;border-radius:999px;box-shadow:0 4px 14px rgba(31,26,61,.12)}
 .brand .dot{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--pur),var(--pink));display:grid;place-items:center;color:#fff;font-size:16px}
 .pill{background:rgba(255,255,255,.8);border-radius:99px;padding:6px 12px;font-weight:700;font-size:13px;box-shadow:var(--sh)}
 .sp{flex:1}
@@ -91,6 +91,9 @@ h1{font-family:Montserrat;font-weight:900;font-size:clamp(26px,3.2vw,40px);line-
 .dots i{width:9px;height:9px;border-radius:50%;background:#E4DFF0}.dots i.on{background:var(--pur);transform:scale(1.25)}.dots i.p{background:#FFC2D4}.dots i.p.on{background:var(--pink)}
 .ph{width:100%;max-width:220px;aspect-ratio:1;margin:0 auto;border:2px dashed #D9D3EA;border-radius:18px;display:grid;place-items:center;font-size:56px}
 @media (max-width:700px){.card{padding:18px}.k{width:30px}.k img{width:22px;height:22px}.mag,.slot{width:56px;height:66px;font-size:34px}.sbtn{min-width:60px;height:72px;font-size:40px}.brand span{display:none}}
+
+/* Фон — «стол агента» (выбор Анны 02.12.2026) */
+body{background:#E9C59A url(../../media/reading10/bg/desk.webp) center/cover no-repeat}body::before,body::after{display:none}
 </style>
 </head>
 <body>
