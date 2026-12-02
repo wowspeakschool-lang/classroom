@@ -230,8 +230,8 @@ const MUSIC=/*MUSIC*/;
 const SFX=/*SFX*/;
 const WORD_AUDIO=/*WORDAUDIO*/;
 const $=id=>document.getElementById(id);
-function img(k){return ASSETS[k]||"";}
-$("bgMusic").src=MUSIC;
+function img(k){return window.B?B(ASSETS[k]||""):(ASSETS[k]||"");}
+
 const PLAN_HTML=/*PLAN*/;
 </script>
 <script>"use strict";
@@ -261,7 +261,7 @@ const sPick=()=>tone(700,.08,"triangle",.1);
 const sPop=()=>{tone(500,.08,"sine",.1,760);setTimeout(()=>tone(300,.08,"sine",.1),80);};
 const sReveal=()=>{tone(523,.1,"sine",.1);setTimeout(()=>tone(784,.14,"sine",.1),100);};
 function sCheer(){[523,659,784,1046,1319].forEach((f,i)=>setTimeout(()=>tone(f,.18,"triangle",.11),i*100));}
-function playFile(url,vol){try{const a=new Audio(url);a.volume=vol||1;a.play().catch(()=>{});return a;}catch(e){}}
+function playFile(url,vol){try{const a=new Audio(window.B?B(url):url);a.volume=vol||1;a.play().catch(()=>{});return a;}catch(e){}}
 const sBells=()=>playFile(SFX.bells,.8);
 const sSnowball=()=>playFile(SFX.snowball,.9);
 let sayCur=null;
@@ -786,7 +786,7 @@ $("musicVol").addEventListener("input",function(){setMusicVol(this.value/100);})
 
 /* ---- START ---- */
 $("startDragon").src=img("dragon_winter");
-$("startBtn").onclick=()=>{audio();musicOn=true;playMusic();buildSteps();goStep(0);};
+$("startBtn").onclick=()=>{audio();if(!$("bgMusic").src)$("bgMusic").src=window.B?B(MUSIC):MUSIC;musicOn=true;playMusic();buildSteps();goStep(0);};
 </script>
 </body>
 </html>
