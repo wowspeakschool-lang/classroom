@@ -146,7 +146,9 @@
 
 
 
-🔴 **86.** New Year 7–9: урок собран (скриншоты в чате 03.12) — выкладываем на app.wowteach.ru черновиком, чтобы вы прошли его сами? (да / нет)
+🔴 **87.** New Year 7–9: пройти урок в «Показе» и прислать правки:
+   · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
+   · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
