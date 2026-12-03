@@ -138,3 +138,10 @@ Edit the attached frosted glass picture. Keep EVERYTHING the same: the same fros
 ```
 Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a curvy string of Christmas fairy-light bulbs, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
 ```
+
+# Значки бонусных игр (03.12.2026, правка 9)
+
+## З1. Три значка на одном листе — прикрепить `media/newyear/7-9/w_house.webp`
+```
+Match the art style of the attached reference picture exactly: the same detailed storybook cartoon illustration, the same textures, warm cinematic lighting, rich deep colours and level of detail. The reference is ONLY a style reference — do NOT draw the house. A row of three separate game icons side by side on one image, evenly spaced, with wide empty gaps between them, every icon complete and not touching any other icon or the edge, all in the same scale. Left: a wooden ice-hockey stick with red tape crossed with a black hockey puck, a little snow on them. Middle: a cute vintage photo camera with a big round lens and a small flash on top. Right: a thermometer with a round red bulb at the bottom and red liquid inside, a tiny snowflake on one side and a tiny sun on the other side. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no shadow on the ground. No text, no letters, no labels, no numbers.
+```
