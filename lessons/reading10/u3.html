@@ -105,6 +105,30 @@ h1{font-size:clamp(30px,3.6vw,48px)}
 .tile.word{min-width:clamp(170px,17vw,250px)!important;padding:34px 30px!important}
 .tile{background:rgba(255,255,255,.85);border:2px solid rgba(255,255,255,.95);box-shadow:0 6px 18px rgba(60,35,10,.12)}
 .lab{background:rgba(106,77,244,.14)}
+
+/* Цвета «чернила и сургуч» вместо фиолетового платформы (Анна 03.12.2026: фиолетовый сюда «не лепится») */
+:root{--ink:#1E2433;--mute:#6B6458;--line:#E6DCCB;--pur:#1F3352;--pur-d:#15243C;--pur-s:#E3E8F0;--pink:#B8322A;--pink-s:#F6E0DA;--ok:#3C8A5A;--ok-s:#E1F0E5;--or:#C08A2E;--or-s:#F5EAD3;--red:#C0392B;--red-s:#F8E0DC}
+.brand .dot{background:linear-gradient(135deg,#1F3352,#B8322A)}
+.btn{box-shadow:0 6px 16px rgba(31,51,82,.28)}.btn.ok{box-shadow:0 6px 16px rgba(60,138,90,.28)}.btn.or{box-shadow:0 6px 16px rgba(192,138,46,.28)}
+.gl.nw{outline-color:rgba(184,50,42,.45)}.dots i{background:rgba(255,255,255,.75)}.dots i.p{background:#E9B9B2}
+.k.off .q{background:#EFE7DA;color:#A99C86}
+/* 36: подписи разделов — ярлыки на папке с делом */
+.lab,#fit>.lab{background:#EBD5A6;color:#5E3B12;border-radius:9px;padding:6px 14px;letter-spacing:.14em;box-shadow:inset 0 0 0 1.5px rgba(94,59,18,.22),0 2px 0 rgba(94,59,18,.18)}
+.lab.plus{background:#F2D2C8;color:#8E2A20}.lab.x{background:#F3DFB4;color:#7A5212}.lab.ok{background:#D6E8D6;color:#2E6B43}
+/* 36: штампы */
+.card{position:relative}
+.stamp{position:absolute;z-index:5;pointer-events:none;font-family:Lexend;font-weight:800;letter-spacing:.12em;color:#B8322A;border:5px solid #B8322A;border-radius:12px;padding:8px 22px;font-size:clamp(28px,3.4vw,46px);transform:rotate(-12deg);opacity:.88;mix-blend-mode:multiply;box-shadow:inset 0 0 0 3px rgba(255,255,255,.6),inset 0 0 0 6px #B8322A;animation:stampIn .35s cubic-bezier(.2,1.6,.4,1) both}
+.stamp.top{top:26px;right:40px}
+.stamp.dec{left:50%;top:50%;transform:translate(-50%,-50%) rotate(-10deg);color:#2E7A4C;border-color:#2E7A4C;box-shadow:inset 0 0 0 3px rgba(255,255,255,.6),inset 0 0 0 6px #2E7A4C;font-size:clamp(40px,5vw,70px);animation-name:stampIn2}
+@keyframes stampIn{0%{opacity:0;transform:rotate(-12deg) scale(2.2)}100%{opacity:.88;transform:rotate(-12deg) scale(1)}}
+@keyframes stampIn2{0%{opacity:0;transform:translate(-50%,-50%) rotate(-10deg) scale(2.2)}100%{opacity:.9;transform:translate(-50%,-50%) rotate(-10deg) scale(1)}}
+main{padding:2px 18px 6px}.card{padding:22px 40px 22px}
+/* 35: панель, лента ключа и навигация крупнее — видно и в Zoom на ноутбуке */
+.top{padding:10px 20px}.brand{font-size:21px;padding:6px 18px 6px 6px}.brand .dot{width:38px;height:38px;font-size:20px;border-radius:12px}
+.pill{font-size:17px;padding:8px 16px}.ctl button{font-size:16px;padding:7px 15px}.xb{font-size:16px;padding:8px 16px}
+.keybar{padding:6px 12px;gap:5px;border-radius:22px;margin-bottom:6px}.k{width:46px}.k img{width:34px;height:34px}.k b{font-size:15px;line-height:18px}.k.off .q{width:34px;height:34px;line-height:34px;font-size:17px}.bot{padding:4px 18px 10px}
+.dots{gap:7px}.dots i{width:12px;height:12px}
+.nb{width:58px;height:58px;font-size:26px}.nb.go{font-size:21px;padding:0 34px}
 </style>
 </head>
 <body>
@@ -306,7 +330,15 @@ function wsInit() { const G = ['catpo', 'mupen', 'cupso', 'sunig', 'redmt']; con
 function fit() {
  const sc = document.getElementById('scr'), f = document.getElementById('fit'); if (!f) return;
  f.style.transform = ''; f.style.marginBottom = ''; f.style.minHeight = '0';
- const cs = getComputedStyle(sc), avail = sc.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), h = f.scrollHeight;
+ // 34: содержимое задания (всё, кроме ярлыка и заголовка) растягиваем на свободное место доски, до 1.5 раза.
+ // Внутри одного экрана масштаб только уменьшается — чтобы при открытии картинки задание не прыгало.
+ const kids = [...f.children].filter(c => !c.matches('.lab,h1,script,style'));
+ const cs = getComputedStyle(sc), avail = sc.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+ let z = +(f.dataset.z || 1.5);
+ const set = k => kids.forEach(c => c.style.zoom = k);
+ set(z); while (z > 1 && f.scrollHeight > avail - 50) { z = Math.max(1, +(z - .05).toFixed(2)); set(z); }
+ f.dataset.z = z;
+ const h = f.scrollHeight;
  if (h > avail) { const k = Math.max(.55, avail / h); f.style.transform = `scale(${k})`; f.style.marginBottom = `${-(h * (1 - k))}px`; }
  else f.style.minHeight = avail + 'px';
 }
@@ -318,7 +350,7 @@ function go(n) {
  clearInterval(window._tm); clearInterval(window._bt);
  const L = list(); i = Math.max(0, Math.min(L.length - 1, n)); const s = L[i];
  opened = new Set(OLD); const si = S.indexOf(s); if (extra) NEW.forEach(l => opened.add(l)); else S.forEach((x, k) => { if (x.newl && k < si) opened.add(x.newl); });
- const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = `<div id="fit">${s.html()}</div>`; if (s.after) s.after(); fit();
+ const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = `<div id="fit">${s.html()}</div>` + (s.t === 'Mission' ? '<div class="stamp top">TOP SECRET</div>' : ''); if (s.after) s.after(); fit();
  document.getElementById('dots').innerHTML = L.map((x, k) => `<i class="${k === i ? 'on' : ''} ${x.plus ? 'p' : ''}" title="${x.t}"></i>`).join('');
  document.getElementById('prev').style.visibility = i ? 'visible' : 'hidden';
  document.getElementById('next').textContent = i === L.length - 1 ? (extra ? '← Back' : '🏁 Finish') : 'Next →';
@@ -334,7 +366,18 @@ function nextStep() {
  const els = [...document.querySelectorAll('#scr [data-step]')].filter(e => !e.classList.contains('stepped') && !e.disabled && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden').sort((a, b) => pr(a) - pr(b));
  if (!els.length) return false; els[0].click(); return true;
 }
-document.getElementById('next').onclick = () => { if (nextStep()) return; const L = list(); if (i === L.length - 1) { if (extra) { extra = false; document.getElementById('extra').classList.remove('on'); go(0); } } else go(i + 1); };
+// 36: экран с заданием закрыт — штамп DECODED ✓ и звук печати, потом следующий экран (один раз на экран)
+const stamped = new Set(); let stamping = false;
+function thud() { try { const a = window._ac || (window._ac = new AudioContext()), n = a.createBufferSource(), b = a.createBuffer(1, a.sampleRate * .18, a.sampleRate), d = b.getChannelData(0);
+ for (let k = 0; k < d.length; k++) d[k] = (Math.random() * 2 - 1) * Math.pow(1 - k / d.length, 3);
+ const lp = a.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 900; const g = a.createGain(); g.gain.value = .9; n.buffer = b; n.connect(lp).connect(g).connect(a.destination); n.start(); } catch (e) {} }
+function decoded() {
+ const s = list()[i], sc = document.getElementById('scr');
+ if (stamping || stamped.has(s) || !sc.querySelector('[data-step]')) return false;
+ stamped.add(s); stamping = true; sc.insertAdjacentHTML('beforeend', '<div class="stamp dec">DECODED ✓</div>'); thud();
+ setTimeout(() => { stamping = false; document.getElementById('next').click(); }, 900); return true;
+}
+document.getElementById('next').onclick = () => { if (stamping) return; if (nextStep()) return; if (decoded()) return; const L = list(); if (i === L.length - 1) { if (extra) { extra = false; document.getElementById('extra').classList.remove('on'); go(0); } } else go(i + 1); };
 document.getElementById('extra').onclick = e => { extra = !extra; e.currentTarget.classList.toggle('on', extra); go(0); };
 document.querySelectorAll('#mode button').forEach(b => { b.classList.toggle('on', +b.dataset.m === mode); b.onclick = () => { const c = list()[i]; mode = +b.dataset.m; try { localStorage.setItem('rc10_mode', mode); } catch (e) {} document.querySelectorAll('#mode button').forEach(x => x.classList.toggle('on', x === b)); go(Math.max(0, list().indexOf(c))); }; });
 document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') document.getElementById('next').click(); if (e.key === 'ArrowLeft' && i) go(i - 1); });
