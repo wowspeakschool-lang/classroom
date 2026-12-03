@@ -15,6 +15,7 @@ from matrix import load_units, group
 # видео, которые методист решила не засчитывать ни за одну подтему
 EXCLUDE = {
     'Get be used to + Global issues': 'не подходит к теме: в материалах только used to, be/get used to нет — не засчитываем',
+    'Fashion trends+Causative have': 'в папке запись урока Irregular plurals (тот же файл, что 7–9 «Irregular plurals», чат Zoom про mice/men/children; методист подтвердила 03.12) — записи Causative have нет, остаются материалы',
 }
 
 

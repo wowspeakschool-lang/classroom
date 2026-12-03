@@ -189,6 +189,9 @@ for st,g in v.items():
         if any(not date(o)[0] for o in alts): issues['alt_undated'].append((grp,st,best,[o for o in alts if not date(o)[0]]))
 # a/an для 7–9 — ролик NotebookLM, снятый под уроки a/an (решение 02.12); запись вебинара — только для this/that
 res['a/an: a перед согласной, an перед гласной']['7–9']={'object':P7+'a, an.mp4','date':'2026-11-30','alternatives':[P7+'A, an+This, that+various subjects.mp4']}
+for st in list(res):
+    if '10+' in res[st] and 'Fashion trends+Causative have' in res[st]['10+']['object']: del res[st]['10+']
+    if not res[st]: del res[st]
 print('UNMAPPED',unmapped)
 json.dump(res,open(D+'lesson_videos.json','w'),ensure_ascii=False,indent=1)
 c=collections.Counter(g for s in res.values() for g in s)
