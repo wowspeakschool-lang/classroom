@@ -1,65 +1,82 @@
 <meta charset="utf-8">
 <title>Олимпиада Spotlight — задания</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday: комплект заданий глазами ученика
-   IDEA бланк олимпиады: шапка класса, разделы по порядку, поля для ответов
-   PICTURE сами задания с полями ответа и плеером записи
-   COLOUR всегда светлый (просьба Анны): белые листы на светлом фоне, индиго WowSpeak #2A0CB8, розовый акцент
-   TYPE Fira Sans Condensed 800 + Jost
-   LAYOUT шапка с переключателем классов, ниже разделы одной колонкой до 860px; на телефоне то же */
-:root{color-scheme:light;--bg:#F7F7F5;--card:#fff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--indbg:#ECE5FD;--pink:#c2268c;--yel:#F8EDA2}
+/* Дизайн — вариант А, выбран Анной 03.12.2026: стиль сайта WowSpeak (LANDING_DESIGN.md).
+   Голубая шапка с кругами, заголовок капсом Fira Sans Condensed, жёлтая плашка,
+   карточки-стикеры с цифрами, разделы капсом с розовой пилюлей, задания — белые карточки с «скотчем».
+   Всегда светлая (просьба Анны). */
+:root{color-scheme:light;--bg:#F7F7F5;--card:#fff;--ink:#3B3B44;--ink2:#6B6B73;--line:#E6E3EC;--ind:#2A0CB8;--ind2:#1C0785;--indbg:#ECE5FD;--pink:#F772C8;--pinkd:#c2268c;--yel:#FBE12F;--sky:#6DCDFB;--sky2:#B7E4FB;--lil:#D6C8F9}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;margin:0;overflow-x:clip}
-.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:860px;margin:0 auto}
-h1,h2,h3{font-family:"Fira Sans Condensed",sans-serif;color:var(--ind);line-height:1.05;margin:0}
-h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}
-h2{font-size:clamp(22px,2.6vw,30px);font-weight:800}
-h3{font-size:19px;font-weight:700}
-.top{background:var(--card);border-bottom:1px solid var(--line)}
-.lead{color:var(--ink2);margin:8px 0 18px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tab{font:600 17px Jost,sans-serif;border:1.5px solid var(--ind);background:transparent;color:var(--ind);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:960px;margin:0 auto;position:relative;z-index:1}
+h1,h2,h3{font-family:"Fira Sans Condensed",sans-serif;color:var(--ind);line-height:1.02;margin:0}
+.hero{background:var(--sky);position:relative;overflow:hidden;padding-top:clamp(28px,4vw,44px);padding-bottom:78px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:var(--sky2)}
+.hero::before{width:420px;height:420px;right:-130px;top:-170px}
+.hero::after{width:260px;height:260px;left:44%;bottom:-180px}
+.logo{font:900 20px "Fira Sans Condensed",sans-serif;color:var(--ind);letter-spacing:.03em}
+h1{font-size:clamp(38px,6.4vw,72px);font-weight:900;text-transform:uppercase;margin:14px 0 6px}
+h1 mark{background:var(--yel);color:var(--ind);padding:0 .12em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hand{font:700 clamp(24px,3vw,30px) Caveat,cursive;color:var(--ind2);display:inline-block;transform:rotate(-2deg);border-bottom:3px solid var(--pink);line-height:1.1}
+.lead{margin:16px 0 0;max-width:620px;color:var(--ind2)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tab{font:600 18px Jost,sans-serif;border:2px solid var(--ind);background:#fff;color:var(--ind);border-radius:999px;padding:8px 22px;min-height:46px;cursor:pointer}
 .tab[aria-selected=true]{background:var(--ind);color:#fff}
-.tab:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 4px;color:var(--ink2)}
-.meta b{color:var(--ink);white-space:nowrap}
-.sec{margin-top:34px}
-.sechead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:2px solid var(--ind);padding-bottom:8px}
-.pts{font-weight:600;color:var(--ind);white-space:nowrap}
-.task{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,2.4vw,24px);margin-top:16px}
+.tab:focus-visible{outline:3px solid var(--pinkd);outline-offset:2px}
+main{padding-bottom:60px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-48px;position:relative;z-index:2}
+.st{background:#fff;border:2px solid var(--ind);border-radius:16px;padding:12px 18px;box-shadow:0 3px 0 var(--ind);transform:rotate(var(--r,0deg))}
+.st b{display:block;font:900 34px/1.1 "Fira Sans Condensed",sans-serif;color:var(--ind)}
+.book{margin:18px 0 0;color:var(--ink2)}
+.book b{color:var(--ink)}
+.sec{margin-top:44px}
+.sechead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.sechead h2{font-size:clamp(26px,3.4vw,36px);font-weight:900;text-transform:uppercase}
+.pts{background:var(--pink);color:var(--ind2);font-weight:600;border-radius:999px;padding:3px 14px;white-space:nowrap}
+.task{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:24px clamp(16px,2.6vw,28px) 20px;margin-top:22px;position:relative}
+.task::before{content:"";position:absolute;top:-12px;left:clamp(24px,5%,44px);width:88px;height:22px;background:var(--yel);opacity:.9;transform:rotate(-4deg)}
+.task:nth-of-type(even)::before{background:var(--lil);transform:rotate(3deg);left:auto;right:clamp(24px,5%,44px)}
+.task h3{font-size:21px;font-weight:800}
 .ins{font-weight:600;margin:6px 0 10px}
-audio{width:100%;margin:6px 0 4px}
-.txt{background:var(--indbg);border-radius:10px;padding:12px 16px;white-space:pre-wrap;margin:10px 0}
+audio{width:100%;margin:6px 0 4px;border-radius:999px;background:var(--lil)}
+.txt{background:var(--indbg);border-radius:12px;padding:14px 18px;white-space:pre-wrap;margin:10px 0}
 .bank{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.bank span{border:1px solid var(--line);border-radius:8px;padding:2px 10px;background:#fff}
-ol.items{padding-left:1.4em;margin:12px 0 0}
-ol.items>li{margin:14px 0}
+.bank span{border:2px solid var(--lil);border-radius:10px;padding:2px 12px;background:#fff;font-weight:500}
+ol.items{padding-left:1.5em;margin:12px 0 0}
+ol.items>li{margin:16px 0}
+ol.items>li::marker{font-weight:600;color:var(--ind)}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.opts label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;min-height:40px}
+.opts label{display:flex;align-items:center;gap:6px;border:2px solid var(--line);border-radius:12px;padding:6px 14px;cursor:pointer;min-height:42px;background:#fff}
+.opts label:hover{border-color:var(--lil)}
 .opts input{accent-color:var(--ind);width:18px;height:18px}
 .opts label:has(input:checked){border-color:var(--ind);background:var(--indbg)}
-select,input[type=text]{font:16px Jost,sans-serif;border:1px solid #bdb7cc;border-radius:8px;padding:6px 10px;min-height:40px;background:#fff;color:var(--ink);margin-top:6px;min-width:12em;max-width:100%}
-.img{background:var(--yel);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+select,input[type=text]{font:16px Jost,sans-serif;border:2px solid var(--line);border-radius:12px;padding:6px 12px;min-height:42px;background:#fff;color:var(--ink);margin-top:6px;min-width:12em;max-width:100%}
+select:focus,input[type=text]:focus,textarea:focus{outline:none;border-color:var(--ind)}
+.img{background:#F8EDA2;border-radius:10px;padding:6px 10px;font-size:14px;margin-top:6px}
 .img::before{content:"Здесь будет картинка: ";font-weight:600}
-.letter{border:1px dashed var(--ind);border-radius:10px;padding:14px 18px;white-space:pre-wrap;font-family:Georgia,serif;background:#fff}
-textarea{width:100%;min-height:220px;font:16px/1.5 Jost,sans-serif;border:1px solid #bdb7cc;border-radius:10px;padding:12px;margin-top:12px;color:var(--ink)}
+.letter{border:2px dashed var(--vio,#9E7EF5);border-radius:14px;padding:14px 18px;white-space:pre-wrap;font-family:Georgia,serif;background:#fff}
+textarea{width:100%;min-height:220px;font:16px/1.5 Jost,sans-serif;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;color:var(--ink)}
 .count{font-size:14px;color:var(--ink2);margin-top:4px}
-.count.ok{color:#1d7a46}
-.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:30px;text-align:center;color:var(--ink2);margin-top:24px}
+.count.ok{color:#1d7a46;font-weight:600}
+.empty{background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:30px;text-align:center;color:var(--ink2);margin-top:24px}
 .note{font-size:14px;color:var(--ink2)}
-.pic{display:block;max-width:min(100%,340px);max-height:300px;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--line);background:#fff}
+.pic{display:block;max-width:min(100%,340px);max-height:300px;height:auto;margin:8px 0;border-radius:12px;border:2px solid var(--line);background:#fff}
+@media (max-width:560px){.tab{font-size:16px;padding:6px 14px;min-height:44px}.tabs{gap:8px}.facts{grid-template-columns:1fr 1fr}.st b{font-size:28px}.hero{padding-bottom:70px}}
 </style>
 
-<header class="band top"><div class="wrap">
-<h1>Олимпиада по английскому Spotlight</h1>
-<p class="lead">Комплект заданий так, как его увидит ученик: без ответов. Ответы можно отмечать, но они никуда не отправляются.</p>
+<header class="hero pad"><div class="wrap">
+<div class="logo">WOW SPEAK</div>
+<h1>Олимпиада <mark>по английскому</mark></h1>
+<span class="hand">по учебникам Spotlight · 5–9 классы</span>
+<p class="lead">Задания так, как их увидит ученик. Ответы можно отмечать, но они никуда не отправляются.</p>
 <nav class="tabs" role="tablist" aria-label="Класс" id="tabs"></nav>
 </div></header>
-<main class="band"><div class="wrap" id="view"></div></main>
+<main class="pad"><div class="wrap" id="view"></div></main>
 
 <script>
 {
@@ -101,7 +118,10 @@ function task(t,sid,g,ti,r){
 function render(g,d){
   if(!d){view.innerHTML=`<div class="empty"><h2>${g} класс</h2><p>Комплект готовится.</p></div>`;return}
   const r=rnd(1000+g);
-  let h=`<h2>${g} класс</h2><div class="meta"><span>Учебник: <b>${esc(d.book)}</b></span><span>Время: <b>${esc(d.timer_min)} минут</b></span></div>`;
+  const secs=d.sections||[],total=secs.reduce((n,x)=>n+(+x.points||0),0),rot=['-1.5deg','1deg','-.5deg','1.5deg'];
+  const facts=[[secs.length,'разделов'],[d.timer_min,'минут'],[total,'баллов'],[1,'попытка']];
+  let h=`<div class="facts">${facts.map((f,i)=>`<div class="st" style="--r:${rot[i]}"><b>${esc(f[0])}</b>${f[1]}</div>`).join('')}</div>`;
+  h+=`<p class="book">${g} класс · учебник <b>${esc(d.book)}</b></p>`;
   h+=(d.sections||[]).map(s=>`<section class="sec"><div class="sechead"><h2>${esc(s.title)}</h2><span class="pts">${s.points} баллов</span></div>${(s.tasks||[]).map((t,ti)=>task(t,s.id,g,ti,r)).join('')}</section>`).join('');
   view.innerHTML=h;
   view.querySelectorAll('textarea').forEach(ta=>{const c=ta.nextElementSibling;ta.addEventListener('input',()=>{const n=(ta.value.match(/[A-Za-z0-9'’-]+/g)||[]).length;c.textContent=`Слов: ${n} (нужно ${ta.dataset.min}–${ta.dataset.max})`;c.classList.toggle('ok',n>=+ta.dataset.min&&n<=+ta.dataset.max)})});
