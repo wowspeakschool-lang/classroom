@@ -160,6 +160,27 @@ window.TRAINER_CATALOG = {
     }
    ]
   },
+  "9": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 4 · Technology",
+     "topics": [
+      {
+       "topic": "Future Continuous",
+       "lessons": [
+        {
+         "id": "sp9-future-continuous-future-perfect",
+         "title": "Future Continuous и Future Perfect",
+         "href": "lessons/sp9/future-continuous-future-perfect.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "11": {
    "group": "10+",
    "modules": [

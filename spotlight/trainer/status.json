@@ -115,6 +115,21 @@
     "Adverbs of degree: средняя степень — pretty, quite, rather",
     "Adverbs of degree: слабая степень — a little, a bit"
    ]
+  },
+  {
+   "id": "sp9-future-continuous-future-perfect",
+   "grade": 9,
+   "title": "Future Continuous и Future Perfect",
+   "file": "lessons/sp9/future-continuous-future-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-03",
+   "subtopics": [
+    "Future Continuous: образование (will be + V-ing)",
+    "Future Continuous: значение — действие в процессе в момент будущего",
+    "Future Perfect: образование (will have + V3)",
+    "Future Perfect: значение — завершится к моменту в будущем",
+    "Future forms: Future Continuous/Future Perfect в системе будущих форм"
+   ]
   }
  ]
 }
