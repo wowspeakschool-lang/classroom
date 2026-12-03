@@ -89,3 +89,7 @@
 `newyear/words/to_red|blue|yellow.mp3` (Piper amy) — в хранилище. Ждём «да» на выкладку; после неё —
 gh-pages wowspeak-team, wowspeak-platform, и обновить план в базе (02_newyear_7_9.sql пересобран, но
 он только insert — для уже залитых уроков нужен update блока плана).
+- **03.12 выложено** («94 ок»): gh-pages wowspeak-team и wowspeak-platform/public/lessons/newyear,
+  проверено через net.http_get (200, длины 148446 / 148828, новый код на месте). План урока в базе
+  обновлён `03_newyear_7_9_plan_upd.sql`. Pages classroom.wowteach.ru в тот день файл не выложил
+  (15 минут 404) — SQL забран базой с raw.githubusercontent.com, md5 сверен.
