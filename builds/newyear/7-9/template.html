@@ -122,6 +122,26 @@ body{background:#0e1a3a}
 .thermo .lvl{position:absolute;left:0;right:0;bottom:0;transition:height .6s,background .6s}
 .thermo .face{font-size:clamp(34px,6vh,56px)}
 .cert-name{font-family:var(--disp);font-weight:700;font-size:clamp(20px,3vh,30px);text-align:center;border-radius:16px;border:4px solid var(--gold);padding:6px 14px;width:min(420px,70vw);outline:none;color:var(--ink)}
+/* ===== frosted glass instead of white cards (Anna 03.12.2026) ===== */
+.word-pop,.roll-card,.dec-tray,.mg-tray,.thermo,.choice,.chant-row .cc,.read-pick{background:rgba(255,255,255,.14)!important;backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);
+  border:2px solid rgba(255,255,255,.55)!important;box-shadow:0 10px 30px rgba(5,10,40,.35),inset 0 1px 0 rgba(255,255,255,.4)!important}
+.roll-opts .opt,.dec-slot,.mg-slot{background:rgba(255,255,255,.18)!important;border:2px solid rgba(255,255,255,.45)!important;color:#fff!important;text-shadow:0 2px 6px rgba(0,0,0,.55)}
+.roll-opts .opt.right{border-color:#7dff8a!important;box-shadow:0 0 0 4px rgba(125,255,138,.6),0 0 22px rgba(125,255,138,.7)!important}
+.roll-opts .opt.word{width:auto;min-width:clamp(150px,20vh,220px);padding:0 22px;font-size:clamp(30px,5.4vh,50px)}
+.mg-slot.sel{border-color:#7dff8a!important;box-shadow:0 0 14px rgba(125,255,138,.7)}
+.roll-word{color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.6)}
+.roll-word b{color:#ffd84d;border-bottom-color:#ffd84d}
+.pc-card{background:rgba(10,20,55,.55)!important;background-image:none!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:2px solid rgba(255,255,255,.5)!important;color:#fff!important;text-shadow:0 2px 4px rgba(0,0,0,.45)}
+.pc-gap{border-bottom-color:#ffd84d!important;color:#ffd84d!important}.pc-gap.ok{color:#9dff9d!important;border-bottom-color:#9dff9d!important}.pc-gap.sel{background:rgba(255,216,77,.2)}
+.pc-chip{background:rgba(255,255,255,.18)!important;border:2px solid rgba(255,255,255,.6)!important;color:#fff;backdrop-filter:blur(8px)}.pc-chip.sel{background:#ffd84d!important;color:#2a1550;border-color:#ffd84d!important}
+.thermo .tube{background:rgba(255,255,255,.3)!important}
+.cap{font-family:var(--disp);font-weight:700;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7);font-size:clamp(22px,3.8vh,40px);text-align:center;margin-top:6px;letter-spacing:.03em}
+.chant-row .cc{flex-direction:column}
+.frost-cap{position:absolute;left:51.5%;top:72%;transform:translateX(-50%);font-size:clamp(34px,6vh,60px)}
+/* reading switch for beginners — the teacher chooses before the start */
+.read-pick{display:flex;gap:14px;padding:10px 14px;border-radius:22px;margin-top:14px}
+.read-pick button{font-family:var(--disp);font-weight:700;font-size:clamp(16px,2.4vh,22px);color:#fff;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.5);border-radius:16px;padding:8px 16px;cursor:pointer}
+.read-pick button.on{background:#ffd84d;color:#2a1550;border-color:#ffd84d}
 </style>
 </head>
 <body>
@@ -148,6 +168,7 @@ body{background:#0e1a3a}
     <button class="tb plan" id="planBtnStart" title="План урока" style="position:absolute;top:12px;right:16px;z-index:41">📋</button>
     <img class="dragon-hero" id="startHero" alt="snowman" style="height:min(46vh,420px)">
     <div class="big-title">Inside the Snow Globe ❄️</div>
+    <div class="read-pick" id="readPick"><button data-r="0" class="on">🙈 Ребёнок не читает</button><button data-r="1">📖 Ребёнок читает</button></div>
     <button class="btn pulse" id="startBtn" style="margin-top:22px">Start! ⭐</button>
   </div>
   <div class="screen" id="emo"><div class="emo-big-row" id="emoRow"></div></div>
@@ -201,6 +222,7 @@ const PLAN_HTML=/*PLAN*/;
 </script>
 <script>"use strict";
 const ADV=LEVEL==="adv";
+let READ=ADV;   /* beginners: the teacher says before the start whether the child reads */
 const W6=["snow","house","tree","star","bell","snowman"];
 const WORDS=ADV?W6.concat(["window","lights"]):W6;
 const PIC={snow:"w_snow",house:"w_house",tree:"w_tree",star:"w_star",bell:"w_bell",snowman:"w_snowman",window:"w_window",lights:"w_lights"};
@@ -248,6 +270,7 @@ function clearGameTimers(){gameTimers.forEach(clearTimeout);gameTimers=[];rafs.f
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function el(tag,cls,css){const e=document.createElement(tag);if(cls)e.className=cls;if(css)e.style.cssText=css;return e;}
 function pic(key,cls,css){const e=el("img",cls,css);e.src=img(key);e.alt="";e.draggable=false;return e;}
+function cap(w){const c=el("div","cap");c.textContent=w;return c;}
 function put(stage,key,x,y,w,opt){opt=opt||{};const e=pic(key,opt.cls||"st-abs");
   e.style.left=x+"%";e.style.top=y+"%";e.style.width=w+"%";e.style.transform=opt.tf||"translate(-50%,-100%)";if(opt.z)e.style.zIndex=opt.z;stage.appendChild(e);return e;}
 function stageBg(stage,key,wide){stage.innerHTML="";stage.appendChild(pic(key,"room-bg"));stage.classList.toggle("fit",wide!==false);return stage;}
@@ -316,7 +339,7 @@ SETUP.dark=()=>{const s=stageBg($("darkStage"),"square_dark");showScreen("dark")
   const next=()=>{s.querySelectorAll(".glow-spot,.word-pop").forEach(e=>e.remove());if(darkIdx>=order.length){markStepDone();return;}
     const p=SP[darkIdx%SP.length];const g=el("div","glow-spot");g.style.left=p[0]+"%";g.style.top=p[1]+"%";s.appendChild(g);
     g.onclick=()=>{g.remove();open();};};
-  const open=()=>{const w=order[darkIdx];const c=el("div","word-pop present-card cc");c.innerHTML='<img src="'+img(PIC[w])+'">';c.classList.add("pop");s.appendChild(c);
+  const open=()=>{const w=order[darkIdx];const c=el("div","word-pop present-card cc");c.innerHTML='<img src="'+img(PIC[w])+'">';if(READ)c.appendChild(cap(w));c.classList.add("pop");s.appendChild(c);
     sReveal();later(()=>say(w),300);darkIdx++;setDots(order.length,darkIdx);c.onclick=next;if(darkIdx>=order.length)markStepDone();};
   next();
   roundNext=()=>{const g=s.querySelector(".glow-spot");if(g)g.click();else next();};};
@@ -332,7 +355,7 @@ const BALL_X=[24,24,24],BALL_W=[13,10,7.4],BALL_Y=[93,79.5,69];
 function newBall(){const b=put(rl.s,"snowball",4,93,2.4,{cls:"ball"});rl.ball=b;}
 function ask(){const w=rl.order[rl.i];const c=$("rollCard");c.innerHTML="";c.style.display="";rl.busy=false;
   if(!ADV){const row=el("div","roll-opts");showSay(true);later(()=>say(w),300);
-    shuffle([w].concat(shuffle(WORDS.filter(x=>x!==w)).slice(0,2))).forEach(o=>{const d=el("div","opt");d.dataset.ok=o===w?"1":"0";d.appendChild(pic(PIC[o]));d.onclick=()=>pickRoll(d,o===w);row.appendChild(d);});
+    shuffle([w].concat(shuffle(WORDS.filter(x=>x!==w)).slice(0,2))).forEach(o=>{const d=el("div","opt");d.dataset.ok=o===w?"1":"0";if(READ){d.classList.add("word");d.textContent=o;}else d.appendChild(pic(PIC[o]));d.onclick=()=>pickRoll(d,o===w);row.appendChild(d);});
     c.appendChild(row);}
   else{const g=GAPS[w];c.appendChild(pic(PIC[w],"roll-pic"));const t=el("div","roll-word");t.innerHTML=g[0].replace("_","<b>&nbsp;</b>");c.appendChild(t);
     const row=el("div","roll-opts");shuffle(g[2].split("")).forEach(ch=>{const d=el("div","opt");d.textContent=ch;d.dataset.ok=ch===g[1]?"1":"0";
@@ -391,6 +414,7 @@ SETUP.frost=()=>{const s=stageBg($("frostStage"),"frost_window",false);showScree
   const show=()=>{busy=false;sil.style.transition="none";sil.src=img(PIC[order[n]]);sil.style.filter="brightness(0) invert(1) blur(22px)";sil.style.opacity=.0;void sil.offsetWidth;
     sil.style.transition="filter 9s ease-out, opacity 2s";sil.style.opacity=.92;sil.style.filter="brightness(0) invert(1) blur(2px) drop-shadow(0 0 6px #9fc3ff)";$("frostShow").style.display="";};
   $("frostShow").onclick=()=>{if(busy)return;busy=true;sil.style.transition="filter .9s, opacity .9s";sil.style.filter="none";sil.style.opacity=1;$("frostShow").style.display="none";
+    if(READ){const c=cap(order[n]);c.classList.add("frost-cap");s.appendChild(c);later(()=>c.remove(),2900);}
     later(()=>{sRight();say(order[n]);n++;setDots(total,n);if(n>=total)markStepDone();else later(show,2200);},800);};
   show();roundNext=()=>$("frostShow").click();};
 
@@ -421,7 +445,7 @@ const CHANT=ADV?[["snow","snow","tree","house"],["bell","bell","star","snowman"]
 let chantOn=false;
 SETUP.chant=()=>{document.getElementById("chant").style.background="linear-gradient(rgba(10,20,50,.35),rgba(10,20,50,.35)),url("+img("square_dark")+") center/cover";showScreen("chant");
   chantOn=false;drawChant(0);setDots(CHANT.length,0);roundNext=()=>runChant();};
-function drawChant(li){const r=$("chantRow");r.innerHTML="";CHANT[li].forEach(w=>{const c=el("div","cc");c.appendChild(pic(PIC[w]));r.appendChild(c);});}
+function drawChant(li){const r=$("chantRow");r.innerHTML="";CHANT[li].forEach(w=>{const c=el("div","cc");c.appendChild(pic(PIC[w]));if(READ){c.appendChild(cap(w));c.querySelector("img").style.maxHeight="62%";}r.appendChild(c);});}
 function runChant(){if(chantOn)return;chantOn=true;let li=0,bi=-1;const BEAT=700;
   const step=()=>{if(!$("chant").classList.contains("active")){chantOn=false;return;}
     bi++;if(bi>=4){bi=-1;li++;setDots(CHANT.length,li);if(li>=CHANT.length){chantOn=false;sCheer();confetti();markStepDone();return;}drawChant(li);later(step,BEAT);return;}
@@ -576,6 +600,8 @@ $("musicBtn").onclick=function(){musicOn=!musicOn;this.textContent="🎵 "+(musi
 $("musicVol").addEventListener("input",function(){musicVol=this.value/100;$("bgMusic").volume=musicVol;});
 ["emo","iftime","start"].forEach(id=>{const e=$(id);if(e)e.style.background="linear-gradient(rgba(10,20,50,.35),rgba(10,20,50,.35)),url("+img("square_dark")+") center/cover";});
 $("startHero").src=img("guide_wave");
+if(ADV)$("readPick").style.display="none";
+$("readPick").querySelectorAll("button").forEach(b=>b.onclick=()=>{READ=b.dataset.r==="1";$("readPick").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));sPick();});
 $("startBtn").onclick=()=>{audio();if(!$("bgMusic").src)$("bgMusic").src=window.B(MUSIC);musicOn=true;playMusic();buildSteps();lightsOn=0;goStep(0);};
 </script>
 </body>
