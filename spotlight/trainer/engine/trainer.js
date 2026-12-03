@@ -21,8 +21,15 @@
  *   sort      {cols: [...], cards: [{t, c: индекс столбца, why}], why}
  *   fix       {s, bad: индекс слова, fix: [...], opts: [...] (кнопки вместо ввода), why,
  *              wrong: [{a: [...], why}], pick: {"индекс": why}}
- * Балл за задание: 1 (match/sort — доля верных; fix — 0,5, если ошибка найдена, но исправлена неверно),
- * с подсказкой — половина. Ошибки → раунд «Исправь свои ошибки» на item.retry.
+ *   truefalse {q, rows: [{s, ok: true|false, why, brief}], labels: ["Верно","Неверно"], why}
+ *              — 3–6 утверждений; why — почему так (показ при ошибке), brief — коротко при верном ответе
+ *   highlight {task, text: "слова через пробел", ok: [индексы слов], notes: {"индекс": why}, why}
+ *              — индекс = номер слова в text.split(' ') с 0; знаки по краям слова к нему не относятся
+ *   dialogue  {names: ["Tom", "Ann"], scene, lines: [{who: 0|1, t}, {who, t: "... ___ ...", opts: [{t, ok: true, why}, {t, why}]}], why}
+ *   odd       {q, cards: [{t, ok: true, why: "почему лишнее"}, {t, why: "почему подходит"}, ...], why}
+ * Балл за задание: 1 (match/sort/truefalse/dialogue — доля верных; highlight — (попадания − лишние нажатия) / нужные;
+ * fix — 0,5, если ошибка найдена, но исправлена неверно), с подсказкой — половина.
+ * Ошибки → раунд «Исправь свои ошибки» на item.retry.
  */
 (function () {
   'use strict';
@@ -521,6 +528,202 @@
           fb: [line('bad', 'Слово ' + q(split(toks[sel]).core) + ' здесь стоит правильно.' + pickWhy +
                 ' Ошибка в слове ' + q(parts.core) + '.'), fixLine]
         };
+      }
+    };
+  };
+
+  /* --- truefalse: серия утверждений «Верно / Неверно» --- */
+  TYPES.truefalse = function (it, body, ctx) {
+    var labels = it.labels || ['Верно', 'Неверно'];
+    var ans = new Array(it.rows.length).fill(null), locked = false, rows = [];
+    if (it.q) body.appendChild(h('div', { class: 'q', html: fmt(it.q) }));
+    var list = h('div', { class: 'tf-list' });
+    it.rows.forEach(function (r, i) {
+      var bYes = h('button', { type: 'button', class: 'opt tf-btn tf-yes' }, labels[0]);
+      var bNo = h('button', { type: 'button', class: 'opt tf-btn tf-no' }, labels[1]);
+      var row = h('div', { class: 'tf-row' },
+        h('div', { class: 'tf-s' }, h('span', { class: 'tf-n' }, (i + 1) + '.'), h('span', { html: fmt(r.s) })),
+        h('div', { class: 'tf-btns' }, bYes, bNo));
+      function pick(v) {
+        if (locked) return;
+        ans[i] = v;
+        bYes.classList.toggle('sel', v === true); bNo.classList.toggle('sel', v === false);
+        ctx.changed();
+      }
+      bYes.addEventListener('click', function () { pick(true); });
+      bNo.addEventListener('click', function () { pick(false); });
+      rows.push({ row: row, yes: bYes, no: bNo });
+      list.appendChild(row);
+    });
+    body.appendChild(list);
+    return {
+      ready: function () { return ans.every(function (a) { return a !== null; }); },
+      check: function () {
+        locked = true;
+        var good = 0, fb = [];
+        it.rows.forEach(function (r, i) {
+          var R = rows[i], ok = ans[i] === !!r.ok;
+          R.yes.disabled = true; R.no.disabled = true;
+          R.yes.classList.remove('sel'); R.no.classList.remove('sel');
+          var picked = ans[i] ? R.yes : R.no, right = r.ok ? R.yes : R.no;
+          right.classList.add('right');
+          if (!ok) picked.classList.add('wrong');
+          R.row.classList.add(ok ? 'tf-ok' : 'tf-bad');
+          var truth = r.ok ? labels[0] : labels[1];
+          var s = q(r.s.replace(/\*/g, ''));
+          if (ok) { good++; fb.push(line('ok', s + ' — ' + esc(truth.toLowerCase()) + '. ' + fmt(r.brief || r.why))); }
+          else fb.push(line('bad', s + ' — не ' + esc(labels[ans[i] ? 0 : 1].toLowerCase()) + ', а <b>' + esc(truth.toLowerCase()) + '</b>. ' + fmt(r.why)));
+        });
+        if (it.why) fb.push(line('info', fmt(it.why)));
+        return { frac: good / it.rows.length, fb: fb };
+      }
+    };
+  };
+
+  /* --- highlight: отметить в тексте все слова по заданию --- */
+  // слово текста: «ядро» — кнопка, кавычки/скобки и знаки препинания по краям — просто текст
+  function tokParts(t) {
+    var m = /^([("«“]*)(.*?)([.,!?;:)»”"]*)$/.exec(t);
+    if (!m[2]) return { lead: '', core: t, tail: '' };
+    return { lead: m[1], core: m[2], tail: m[3] };
+  }
+  TYPES.highlight = function (it, body, ctx) {
+    var toks = it.text.split(' '), picked = {}, locked = false, nodes = [];
+    var okSet = {}; it.ok.forEach(function (i) { okSet[i] = true; });
+    var notes = it.notes || {};
+    if (it.task) body.appendChild(h('div', { class: 'task-note hl-task', html: fmt(it.task) }));
+    body.appendChild(h('div', { class: 'how' }, 'Нажимай на слова. Нажмёшь ещё раз — отметка снимется.'));
+    var box = h('div', { class: 'q hl-text' });
+    toks.forEach(function (t, i) {
+      var p = tokParts(t);
+      if (p.lead) box.appendChild(document.createTextNode(p.lead));
+      var b = h('button', { type: 'button', class: 'hl-w' }, p.core);
+      b.addEventListener('click', function () {
+        if (locked) return;
+        if (picked[i]) delete picked[i]; else picked[i] = true;
+        b.classList.toggle('sel', !!picked[i]);
+        b.setAttribute('aria-pressed', picked[i] ? 'true' : 'false');
+        ctx.changed();
+      });
+      nodes[i] = b;
+      box.appendChild(b);
+      box.appendChild(document.createTextNode(p.tail + (i < toks.length - 1 ? ' ' : '')));
+    });
+    body.appendChild(box);
+    return {
+      ready: function () { return Object.keys(picked).length > 0; },
+      check: function () {
+        locked = true;
+        var hits = 0, falseTaps = [], missed = [], fb = [];
+        nodes.forEach(function (b, i) {
+          b.disabled = true; b.classList.remove('sel');
+          if (picked[i] && okSet[i]) { hits++; b.classList.add('right'); }
+          else if (picked[i]) { falseTaps.push(i); b.classList.add('wrong'); }
+          else if (okSet[i]) { missed.push(i); b.classList.add('missed'); }
+        });
+        var w = function (i) { return q(tokParts(toks[i]).core); };
+        var note = function (i) { return notes[String(i)] ? ' ' + fmt(notes[String(i)]) : ''; };
+        falseTaps.forEach(function (i) { fb.push(line('bad', w(i) + ' — отмечать не нужно.' + note(i))); });
+        missed.forEach(function (i) { fb.push(line('bad', w(i) + ' — пропущено, его нужно было отметить.' + note(i))); });
+        if (!falseTaps.length && !missed.length) fb.push(line('ok', 'Все нужные слова отмечены: ' + it.ok.map(w).join(', ') + '.'));
+        else fb.push(line('ok', 'Нужно было отметить: ' + it.ok.map(w).join(', ') + '.'));
+        if (it.why) fb.push(line('info', fmt(it.why)));
+        var frac = Math.max(0, hits - falseTaps.length) / it.ok.length;
+        return { frac: frac, fb: fb };
+      }
+    };
+  };
+
+  /* --- dialogue: мини-диалог в «пузырях», в части реплик — выбор варианта --- */
+  TYPES.dialogue = function (it, body, ctx) {
+    var gaps = [], locked = false;
+    if (it.scene) body.appendChild(h('div', { class: 'ru-hint', html: fmt(it.scene) }));
+    var chat = h('div', { class: 'chat' });
+    it.lines.forEach(function (ln, li) {
+      var who = ln.who === 1 ? 1 : 0, name = it.names[who];
+      var bubble = h('div', { class: 'bubble' });
+      var msg = h('div', { class: 'msg msg-' + who },
+        h('div', { class: 'ava', 'aria-hidden': 'true' }, String(name).charAt(0).toUpperCase()),
+        h('div', { class: 'msg-col' }, h('div', { class: 'msg-name' }, name), bubble));
+      if (!ln.opts) {
+        bubble.appendChild(h('span', { html: fmt(ln.t) }));
+      } else {
+        var g = { ln: ln, sel: -1, btns: [], node: h('span', { class: 'gap' }, '…'), name: name };
+        bubble.appendChild(h('div', { class: 'bubble-t' }, withGap(ln.t, g.node)));
+        var box = h('div', { class: 'opts bubble-opts' });
+        shuffled(ln.opts.length, ln.t + ln.opts.map(function (o) { return o.t; }).join('|')).forEach(function (i) {
+          var b = h('button', { type: 'button', class: 'opt', html: fmt(ln.opts[i].t) });
+          b.addEventListener('click', function () {
+            if (locked) return;
+            g.sel = i;
+            g.btns.forEach(function (x) { if (x) x.classList.toggle('sel', x === b); });
+            g.node.innerHTML = fmt(ln.opts[i].t);
+            g.node.classList.add('filled');
+            ctx.changed();
+          });
+          g.btns[i] = b; box.appendChild(b);
+        });
+        bubble.appendChild(box);
+        msg.classList.add('has-gap');
+        gaps.push(g);
+      }
+      chat.appendChild(msg);
+    });
+    body.appendChild(chat);
+    return {
+      ready: function () { return gaps.every(function (g) { return g.sel >= 0; }); },
+      check: function () {
+        locked = true;
+        var good = 0, fb = [];
+        gaps.forEach(function (g) {
+          var ci = g.ln.opts.findIndex(function (o) { return o.ok; }), ok = g.sel === ci;
+          g.btns.forEach(function (b) { b.disabled = true; b.classList.remove('sel'); });
+          g.btns[ci].classList.add('right');
+          if (!ok) g.btns[g.sel].classList.add('wrong');
+          g.node.classList.add(ok ? 'right' : 'wrong');
+          var c = g.ln.opts[ci], s = g.ln.opts[g.sel];
+          var full = esc(g.name) + ': ' + fmt(g.ln.t.replace('___', '*' + c.t.replace(/\*/g, '') + '*'));
+          if (ok) { good++; fb.push(line('ok', full + ' — ' + fmt(c.why))); }
+          else fb.push(line('bad', esc(g.name) + ': твой ответ ' + qd(s.t.replace(/\*/g, '')) + fmt(s.why) +
+            '<br>Правильно: ' + full + ' — ' + fmt(c.why)));
+        });
+        if (it.why) fb.push(line('info', fmt(it.why)));
+        return { frac: good / gaps.length, fb: fb };
+      }
+    };
+  };
+
+  /* --- odd: найди лишнее (одна карточка не подходит под правило) --- */
+  TYPES.odd = function (it, body, ctx) {
+    var sel = -1, locked = false, btns = [];
+    if (it.q) body.appendChild(h('div', { class: 'q', html: fmt(it.q) }));
+    body.appendChild(h('div', { class: 'how' }, 'Нажми на карточку, которая не подходит к остальным.'));
+    var grid = h('div', { class: 'odd-grid odd-' + it.cards.length });
+    shuffled(it.cards.length, it.cards.map(function (c) { return c.t; }).join('|')).forEach(function (i) {
+      var b = h('button', { type: 'button', class: 'odd-card', html: fmt(it.cards[i].t) });
+      b.addEventListener('click', function () {
+        if (locked) return;
+        sel = i;
+        btns.forEach(function (x) { if (x) x.classList.toggle('sel', x === b); });
+        ctx.changed();
+      });
+      btns[i] = b; grid.appendChild(b);
+    });
+    body.appendChild(grid);
+    return {
+      ready: function () { return sel >= 0; },
+      check: function () {
+        locked = true;
+        var ci = it.cards.findIndex(function (c) { return c.ok; }), ok = sel === ci;
+        btns.forEach(function (b) { b.disabled = true; b.classList.remove('sel'); });
+        btns[ci].classList.add('right');
+        if (!ok) btns[sel].classList.add('wrong');
+        var c = it.cards[ci], s = it.cards[sel];
+        var fb = ok ? [line('ok', 'Лишнее — ' + qd(c.t.replace(/\*/g, '')) + fmt(c.why))]
+          : [line('bad', 'Ты выбрал(-а) ' + q(s.t.replace(/\*/g, '')) + ', но оно подходит к остальным. ' + fmt(s.why)),
+             line('ok', 'Лишнее — ' + qd(c.t.replace(/\*/g, '')) + fmt(c.why))];
+        if (it.why) fb.push(line('info', fmt(it.why)));
+        return { frac: ok ? 1 : 0, fb: fb };
       }
     };
   };

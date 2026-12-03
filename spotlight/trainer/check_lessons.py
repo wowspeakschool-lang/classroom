@@ -4,9 +4,10 @@
     python3 spotlight/trainer/check_lessons.py          # проверить все уроки
     python3 spotlight/trainer/check_lessons.py --show   # плюс список исправлений в заданиях fix — глазами
 
-Что проверяется (ENGINE_SPEC.md): у каждого задания есть ответ; у каждого неверного варианта choice —
-своё объяснение; ответы gap/transform не пустые; order склеивается в предложение; нет дублей вариантов;
-у каждого задания есть retry того же вида. Плюс: объём урока по возрасту, модуль и тема есть
+Что проверяется (ENGINE_SPEC.md): у каждого задания есть ответ; у каждого неверного варианта choice,
+dialogue, odd и у каждого утверждения truefalse — своё объяснение; ответы gap/transform не пустые; order
+склеивается в предложение; индексы highlight в пределах текста; нет дублей вариантов; у каждого задания
+есть retry того же вида; правило «Разнообразие» (число и чередование типов). Плюс: объём урока по возрасту, модуль и тема есть
 в data/gN.json, страница урока подключает данные и движок, урок есть в catalog.js.
 Код выхода 1, если есть ошибки (предупреждения не мешают).
 """
@@ -18,8 +19,13 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, '..', 'data')
-TYPES = {'choice', 'gap', 'transform', 'order', 'match', 'sort', 'fix'}
+TYPES = {'choice', 'gap', 'transform', 'order', 'match', 'sort', 'fix',
+         'truefalse', 'highlight', 'dialogue', 'odd'}
 TYPING = {'gap', 'transform'}
+# Правило «Разнообразие» (ENGINE_SPEC.md) действует для уроков, сделанных после него.
+# Уроки, написанные раньше, по нему только предупреждаются — их содержание не трогаем.
+LEGACY_VARIETY = {'sp2-a-an', 'sp3-a-an', 'sp3-to-be-negatives-questions',
+                  'sp7-pp-already-just-yet', 'sp7-relative-clauses'}
 
 errors, warnings = [], []
 
@@ -72,6 +78,24 @@ def check_wrong(w, it, accepted):
         for a in alist:
             if norm(a) in accepted:
                 err(w, 'вариант %r помечен и верным, и неверным' % a)
+
+
+def check_opts(w, opts, lo, hi, cards=False):
+    """Варианты вида [{t, ok, why}]: lo–hi штук, ровно один ok, у каждого why, без дублей."""
+    one, many, gen = ('карточка', 'карточек', 'карточки') if cards else ('вариант', 'вариантов', 'варианта')
+    if not lo <= len(opts) <= hi:
+        err(w, '%s должно быть %d–%d, сейчас %d' % (many, lo, hi, len(opts)))
+    oks = [o for o in opts if o.get('ok')]
+    if len(oks) != 1:
+        err(w, 'ok: true должно быть ровно у одного (%s), сейчас у %d' % (one, len(oks)))
+    for o in opts:
+        if not nonempty(o.get('t')):
+            err(w, 'пустая %s' % one if cards else 'пустой вариант')
+        if not nonempty(o.get('why')):
+            err(w, 'у %s %r нет объяснения why' % (gen, o.get('t')))
+    ts = [norm(o.get('t')) for o in opts]
+    if len(set(ts)) != len(ts):
+        err(w, 'дубли среди %s: %s' % (many, ts))
 
 
 def check_item(w, t, it, show):
@@ -192,6 +216,86 @@ def check_item(w, t, it, show):
         if show:
             fixed = ' '.join(('[%s → %s]' % (core, fix[0]) if i == bad else x) for i, x in enumerate(toks))
             print('   fix %s: %s' % (w.split(' ', 1)[-1], fixed))
+    elif t == 'truefalse':
+        rows = it.get('rows') or []
+        if not 3 <= len(rows) <= 6:
+            err(w, 'утверждений должно быть 3–6, сейчас %d' % len(rows))
+        for r in rows:
+            if not nonempty(r.get('s')):
+                err(w, 'пустое утверждение')
+            if not isinstance(r.get('ok'), bool):
+                err(w, 'у утверждения %r нет ответа ok: true/false' % r.get('s'))
+            if not nonempty(r.get('why')):
+                err(w, 'у утверждения %r нет why (объяснение при ошибке)' % r.get('s'))
+            if 'brief' in r and not nonempty(r.get('brief')):
+                err(w, 'пустой brief у %r' % r.get('s'))
+        ss = [norm(r.get('s')) for r in rows]
+        if len(set(ss)) != len(ss):
+            err(w, 'дубли утверждений')
+        if rows and len({r.get('ok') for r in rows}) < 2:
+            warn(w, 'все ответы одинаковые (%s) — так угадывается' % ('Верно' if rows[0].get('ok') else 'Неверно'))
+        lab = it.get('labels')
+        if lab is not None and not (isinstance(lab, list) and len(lab) == 2 and all(nonempty(x) for x in lab)):
+            err(w, 'labels — две непустые надписи кнопок')
+    elif t == 'highlight':
+        toks = (it.get('text') or '').split(' ')
+        if not nonempty(it.get('text')):
+            err(w, 'нет text')
+            return
+        if '  ' in it['text']:
+            err(w, 'двойной пробел в text — индексы слов съедут')
+        ok = it.get('ok')
+        if not isinstance(ok, list) or not ok:
+            err(w, 'нет ok — индексов слов, которые надо отметить')
+            return
+        if not all(isinstance(i, int) and 0 <= i < len(toks) for i in ok):
+            err(w, 'индексы ok вне текста (слов %d, индексы с 0): %s' % (len(toks), ok))
+            return
+        if len(set(ok)) != len(ok):
+            err(w, 'дубли в ok')
+        if len(ok) == len(toks):
+            err(w, 'отмечать надо все слова — задание бессмысленно')
+        for k, v in (it.get('notes') or {}).items():
+            if not re.fullmatch(r'\d+', str(k)) or not 0 <= int(k) < len(toks):
+                err(w, 'notes[%r] — такого слова нет (слов %d)' % (k, len(toks)))
+            if not nonempty(v):
+                err(w, 'пустое объяснение notes[%r]' % k)
+        if not nonempty(it.get('why')):
+            err(w, 'нет why (общее объяснение)')
+        if not nonempty(it.get('task')):
+            warn(w, 'нет task — инструкция возьмётся только из say задания')
+        nsent = len(re.findall(r'[.?!](\s|$)', it['text']))
+        if not 2 <= nsent <= 5:
+            warn(w, 'в тексте %d предложений, по ТЗ 2–5' % nsent)
+        if show:
+            print('   highlight %s: %s' % (w.split(' ', 1)[-1], ', '.join(toks[i] for i in ok)))
+    elif t == 'dialogue':
+        names = it.get('names') or []
+        if len(names) != 2 or not all(nonempty(n) for n in names) or names[0] == names[1]:
+            err(w, 'names — два разных имени')
+        lines = it.get('lines') or []
+        if len(lines) < 2:
+            err(w, 'реплик меньше двух')
+        n_gaps = 0
+        for k, ln in enumerate(lines, 1):
+            if ln.get('who') not in (0, 1):
+                err(w, 'реплика %d: who должно быть 0 или 1' % k)
+            text = ln.get('t') or ''
+            if not nonempty(text):
+                err(w, 'реплика %d пустая' % k)
+            if 'opts' in ln:
+                n_gaps += 1
+                if text.count('___') != 1:
+                    err(w, 'реплика %d с вариантами: нужен ровно один пропуск ___' % k)
+                check_opts('%s реплика %d' % (w, k), ln.get('opts') or [], 2, 3)
+            elif '___' in text:
+                err(w, 'реплика %d: пропуск ___ без вариантов opts' % k)
+        if not n_gaps:
+            err(w, 'нет ни одной реплики с выбором (opts)')
+        if lines and len({ln.get('who') for ln in lines}) < 2:
+            err(w, 'говорит только один собеседник')
+    elif t == 'odd':
+        check_opts(w, it.get('cards') or [], 4, 5, cards=True)
 
 
 def check_lesson(path, catalog, gdata, ids, show):
@@ -241,8 +345,26 @@ def check_lesson(path, catalog, gdata, ids, show):
     if not lo <= len(exs) <= hi:
         err(rel, 'заданий для группы %s должно быть %d–%d, сейчас %d' % (group, lo, hi, len(exs)))
     types = [e.get('type') for e in exs]
-    if not 3 <= len(set(types)) <= 5:
-        err(rel, 'разных типов заданий должно быть 3–5, сейчас %d: %s' % (len(set(types)), sorted(set(types))))
+    # «Разнообразие»: 10+ — не меньше 6 разных типов, 7–9 — не меньше 5; один тип — не больше двух раз
+    # и никогда два задания одного типа подряд. Старые уроки (LEGACY_VARIETY) — только предупреждение.
+    variety = []
+    need = 5 if group == '7-9' else 6
+    if len(set(types)) < need:
+        variety.append('разных типов %d, нужно не меньше %d' % (len(set(types)), need))
+    many = sorted(t for t in set(types) if types.count(t) > 2)
+    if many:
+        variety.append('больше двух раз: %s' % ', '.join('%s ×%d' % (t, types.count(t)) for t in many))
+    row = sorted({types[i] for i in range(1, len(types)) if types[i] == types[i - 1]})
+    if row:
+        variety.append('два задания подряд одного типа: %s' % ', '.join(row))
+    if variety:
+        if L.get('id') in LEGACY_VARIETY:
+            if len(set(types)) < 3:
+                err(rel, 'разных типов заданий меньше 3')
+            warn(rel, 'урок до правила «Разнообразие»: ' + '; '.join(variety))
+        else:
+            for v in variety:
+                err(rel, 'Разнообразие: ' + v)
     if group == '7-9':
         typing = [t for t in types if t in TYPING] + [e['type'] for e in exs if e.get('type') == 'fix' and not all(i.get('opts') for i in e['items'])]
         if typing:
@@ -272,6 +394,8 @@ def check_lesson(path, catalog, gdata, ids, show):
                 continue
             if 'retry' in r:
                 err(w, 'у retry не должно быть своего retry')
+            if r.get('type', it.get('type', t)) != it.get('type', t):
+                err(w, 'retry другого типа (%s), а нужен %s' % (r.get('type'), it.get('type', t)))
             if json.dumps(r, sort_keys=True) == json.dumps({k: v for k, v in it.items() if k != 'retry'}, sort_keys=True):
                 err(w, 'retry совпадает с самим заданием — нужно другое предложение')
             check_item(w + ' retry', t, r, show)
