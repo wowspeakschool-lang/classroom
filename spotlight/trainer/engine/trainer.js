@@ -790,7 +790,7 @@
     document.body.classList.add(young ? 'age-young' : 'age-teen');
     document.title = L.title + ' — Spotlight ' + L.grade;
     root.innerHTML = '';
-    var home = '../../sp' + L.grade + '.html';
+    var home = '../../index.html#sp' + L.grade;
     var prev = load(L.id);
 
     var all = []; // {st}
@@ -798,7 +798,7 @@
     var progBar = h('span', { class: 'bar-fill' });
     var toRes = h('a', { href: '#results', class: 'to-res', hidden: true }, 'Итог ↓');
     var top = h('div', { class: 'topbar' },
-      h('a', { href: home, class: 'back' }, '← Spotlight ' + L.grade),
+      h('a', { href: home, class: 'back' }, '← Все уроки'),
       h('div', { class: 'prog' }, h('span', { class: 'bar' }, progBar), progTxt), toRes);
     root.appendChild(top);
 
@@ -950,23 +950,37 @@
   }
 
   function mountIndex(root) {
+    // все классы и все уроки на одной странице; сверху — счёт по классам со ссылками-якорями
     var C = window.TRAINER_CATALOG || { grades: {} };
     document.body.classList.add('age-teen');
     root.innerHTML = '';
     root.appendChild(h('header', { class: 'lesson-head' },
       h('div', { class: 'crumbs' }, 'Spotlight'), h('h1', null, 'Тренажёр грамматики')));
-    var list = h('ul', { class: 'grade-list' });
+    var list = h('ul', { class: 'grade-list' }), secs = [];
     for (var g = 2; g <= 11; g++) {
       var G = C.grades[g];
       if (!G) { list.appendChild(h('li', { class: 'off' }, h('span', null, 'Spotlight ' + g), h('span', { class: 'status' }, 'скоро'))); continue; }
       var ids = [];
       G.modules.forEach(function (m) { m.topics.forEach(function (t) { t.lessons.forEach(function (l) { ids.push(l.id); }); }); });
       var done = ids.filter(function (id) { var r = load(id); return r && r.best; }).length;
-      list.appendChild(h('li', null, h('a', { href: 'sp' + g + '.html' }, 'Spotlight ' + g),
-        h('span', { class: 'tag' }, 'группа ' + G.group.replace('-', '–')),
+      var grp = 'группа ' + G.group.replace('-', '–');
+      list.appendChild(h('li', null, h('a', { href: '#sp' + g }, 'Spotlight ' + g),
+        h('span', { class: 'tag' }, grp),
         h('span', { class: 'status' + (done ? ' status-done' : '') }, 'пройдено ' + done + ' из ' + ids.length)));
+      var sec = h('section', { class: 'module', id: 'sp' + g },
+        h('h2', null, h('a', { href: 'sp' + g + '.html' }, 'Spotlight ' + g), ' ', h('span', { class: 'tag' }, grp)));
+      G.modules.forEach(function (mod) {
+        sec.appendChild(h('h3', null, mod.module));
+        mod.topics.forEach(function (tp) {
+          sec.appendChild(h('ul', { class: 'lesson-list' }, tp.lessons.map(function (ls) {
+            return h('li', null, h('a', { href: ls.href }, ls.title), ls.video ? h('span', { class: 'tag' }, 'видео') : null, lessonStatus(ls.id));
+          })));
+        });
+      });
+      secs.push(sec);
     }
     root.appendChild(list);
+    secs.forEach(function (x) { root.appendChild(x); });
   }
 
   window.Trainer = { mountLesson: mountLesson, mountClass: mountClass, mountIndex: mountIndex, norm: norm, TYPES: TYPES };
