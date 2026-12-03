@@ -144,10 +144,7 @@
 
 
 
-🔴 **87.** New Year 7–9: пройти урок в «Показе» и прислать правки:
-   · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
-   · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
-
+🔴 **94.** New Year 7–9: правки 1–11 внесены (скриншоты и видео в чате 03.12) — «да» на выкладку на app.wowteach.ru.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
