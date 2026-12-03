@@ -102,6 +102,19 @@
     "Possessive pronouns: формы mine, yours, his, hers, its, ours, theirs — без существительного",
     "Possessive pronouns: my vs mine — сопоставление основной и абсолютной формы"
    ]
+  },
+  {
+   "id": "sp8-adverbs-of-degree",
+   "grade": 8,
+   "title": "Adverbs of degree: really, very, extremely, pretty, quite, rather, a little, a bit",
+   "file": "lessons/sp8/adverbs-of-degree.html",
+   "status": "вычитать",
+   "since": "2026-12-03",
+   "subtopics": [
+    "Adverbs of degree: сильная степень — really, very, extremely",
+    "Adverbs of degree: средняя степень — pretty, quite, rather",
+    "Adverbs of degree: слабая степень — a little, a bit"
+   ]
   }
  ]
 }

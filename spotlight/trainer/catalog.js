@@ -139,6 +139,27 @@ window.TRAINER_CATALOG = {
     }
    ]
   },
+  "8": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 1 · Socialising",
+     "topics": [
+      {
+       "topic": "Adverbs of degree",
+       "lessons": [
+        {
+         "id": "sp8-adverbs-of-degree",
+         "title": "Adverbs of degree: really, very, extremely, pretty, quite, rather, a little, a bit",
+         "href": "lessons/sp8/adverbs-of-degree.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "11": {
    "group": "10+",
    "modules": [
