@@ -1,0 +1,15 @@
+{
+ "_readme": "Статус уроков тренажёра. status: «вычитать» — урок сделан, методист смотрела структуру, но текст не вычитан; «готово» — вычитан. Подтемы — точные названия из каталога (Spotlight_тренажёр_каталог.xlsx). Всё, чего здесь нет, — «нужно сделать».",
+ "lessons": [
+  {"id": "sp2-a-an", "grade": 2, "title": "a / an", "file": "lessons/sp2/a-an.html", "status": "вычитать", "since": "2026-12-02",
+   "subtopics": ["a/an: a перед согласной, an перед гласной"]},
+  {"id": "sp3-a-an", "grade": 3, "title": "a / an", "file": "lessons/sp3/a-an.html", "status": "вычитать", "since": "2026-11-30",
+   "subtopics": ["a/an: a перед согласной, an перед гласной"]},
+  {"id": "sp3-to-be-negatives-questions", "grade": 3, "title": "To be: отрицание и вопросы", "file": "lessons/sp3/to-be-negatives-questions.html", "status": "вычитать", "since": "2026-11-30",
+   "subtopics": ["to be (Present): отрицание — am not / isn't / aren't", "to be (Present): вопросы и краткие ответы"]},
+  {"id": "sp7-pp-already-just-yet", "grade": 7, "title": "Present Perfect: already / just / yet", "file": "lessons/sp7/present-perfect-already-just-yet.html", "status": "вычитать", "since": "2026-11-30",
+   "subtopics": ["Present Perfect: слова-маркеры already / yet / just / ever / never"]},
+  {"id": "sp7-relative-clauses", "grade": 7, "title": "Relative clauses: who, which, that, whose, when, where, why", "file": "lessons/sp7/relative-clauses.html", "status": "вычитать", "since": "2026-11-30",
+   "subtopics": ["Relative clauses: who(m) / which / that — люди и предметы", "Relative clauses: whose — принадлежность", "Relative clauses: опущение who/which/that (дополнение vs подлежащее)", "Relative clauses: относительные наречия when / where / why"]}
+ ]
+}
