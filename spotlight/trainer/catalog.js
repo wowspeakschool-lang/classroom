@@ -81,6 +81,27 @@ window.TRAINER_CATALOG = {
     }
    ]
   },
+  "5": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 5 · World animals",
+     "topics": [
+      {
+       "topic": "Question tags",
+       "lessons": [
+        {
+         "id": "sp5-question-tags",
+         "title": "Question tags: разделительные вопросы",
+         "href": "lessons/sp5/question-tags.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "6": {
    "group": "10+",
    "modules": [

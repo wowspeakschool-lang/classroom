@@ -130,6 +130,20 @@
     "Future Perfect: значение — завершится к моменту в будущем",
     "Future forms: Future Continuous/Future Perfect в системе будущих форм"
    ]
+  },
+  {
+   "id": "sp5-question-tags",
+   "grade": 5,
+   "title": "Question tags: разделительные вопросы",
+   "file": "lessons/sp5/question-tags.html",
+   "status": "вычитать",
+   "since": "2026-12-03",
+   "subtopics": [
+    "Question tags: образование — вспомогательный глагол + местоимение (do/does)",
+    "Question tags: с be и модальными глаголами (isn't she, can't she)",
+    "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный",
+    "Question tags: there is → is there?"
+   ]
   }
  ]
 }
