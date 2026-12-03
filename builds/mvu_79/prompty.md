@@ -1,0 +1,158 @@
+# ВУ 7–9 — промпты на картинки (03.12.2026)
+
+Генерирует Анна в ChatGPT, к каждому промпту прикладывается образец из `builds/mvu_79/obrazcy/` (указан у промпта).
+Торт ×19 для вопроса 1 и стрелки часов в вопросах 7 и 8 собираем сами. Карта — из презентации, как есть.
+
+## 1. `bg_sign` — указатель (чтение)
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A sunny green meadow at the edge of a magic fairy-tale land: a winding sandy path goes into the distance towards hills, a waterfall and a small rainbow far away. In the middle stands one wooden signpost with two big smooth wooden arrow boards: the upper arrow points left, the lower arrow points right. Both boards are completely blank and empty, nothing written or drawn on them. Leave free sky on the right side of the picture. Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 2. `bg_library` — замок, библиотека («Match the words»)
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+Inside a fairy-tale castle library: tall wooden bookshelves full of colourful books, a rolling wooden ladder, an arched window with sunshine, pink stone walls and pointed arches like the pink castle with green towers on the attached map, a round soft carpet. Two long shelves in the front middle are completely empty (free space for books). No people, no animals. Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 3. `bg_town` — город, «Where is Tom?»
+Приложить: **gorod_dlya_chatgpt.png**
+
+```
+Redraw the attached town picture as close to the original as possible: the same composition, the same fountain with the cake, the same blue houses, the unicorn in the window, the mermaid, the dolphin, the cat on the bench, the dog on the roof, the snowman, the puddle with the toy, all the small funny details. Make it a little cleaner and brighter. Change only this: remove the boy in the red hat and green jacket next to the snowman (keep the snowman), remove the yellow car, the small bike and the girl on it, and keep the road in front of the fountain empty. Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark. Remove the logo in the corner.
+```
+
+## 4. `bg_forest` — лес, квиз «Answer the questions»
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A magic fairy-tale forest like the forest on the attached map: tall rounded trees in many shades of green, flowers and mushrooms, soft sunbeams. A winding forest path with ten big flat round stepping stones goes from the front of the picture into the distance. One big tree with a thick trunk stands in the front on the right side. No people, no animals. Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 5. `bg_wizard` — дом волшебника: дракончик и мультфильм
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A cosy wizard's room in a round tower: a fireplace with a warm fire, a big soft armchair, shelves with potion bottles and spell books, a round window with stars, a small round rug in front of the fireplace. On the wall in the middle hangs a big rectangular magic mirror in a golden frame, wide like a TV screen (16:9), its glass completely empty, plain light blue. No people, no animals. Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 6. `bg_underwater` — река, сокровище
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+Underwater at the bottom of the magic river from the attached map: soft sandy bottom, colourful water plants and pebbles, small cute fish, bubbles, sunbeams coming down through the water. Leave a big empty sandy space in the centre bottom (for a treasure chest). Wide 16:9 landscape image, full scene from edge to edge. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 7. `list_slova_1` — библиотека: dog, frog, bird, cake, egg, ball; торт — и для вопроса «nineteen cakes»
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A sheet of six separate items in two rows. Row 1, left to right: a cute brown dog sitting; a green frog; a small blue bird. Row 2, left to right: one small round birthday cake with pink icing and a cherry on top; one white egg; a colourful beach ball. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 8. `list_slova_2` — библиотека: kite, house, kitchen, bedroom
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A sheet of four separate items in two rows. Row 1, left to right: a colourful kite with a long tail; a small house with a blue roof, like the houses on the attached map. Row 2, left to right: a small cut-out corner of a kitchen (a stove, a sink, a cupboard and a table with cups, shown like a little diorama); a small cut-out corner of a bedroom (a bed with a pillow and blanket, a bedside lamp and a rug, shown like a little diorama). Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 9. `list_butylka` — бутылка с запиской в каждом месте, свиток, подсказки на карте, дерево в лесу
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A sheet of eight separate items in two rows. Row 1, left to right: a glass bottle lying on its side with a rolled paper note inside and a cork in its neck; the same bottle without the cork (open); the cork alone; the rolled paper note tied with a red string. Row 2, left to right: a big open blank parchment scroll, completely empty; a small house with a blue roof; a round green tree; a goldfish in a round glass fish bowl. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 10. `list_transport` — город: транспорт
+Приложить: **gorod_dlya_chatgpt.png**
+
+```
+A sheet of three separate vehicles in one row, all seen from the side and facing right. Left to right: a red town bus with windows; a small yellow car; a green bicycle (nobody on it). Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 11. `list_malchiki` — город: Том и два похожих мальчика (ищем на слух)
+Приложить: **gorod_dlya_chatgpt.png**
+
+```
+A row of three separate children side by side on one image, evenly spaced, with wide empty gaps between them, each a full figure from head to feet. Each child is building a small snowman, and his own small snowman stands right next to him. Left: a boy in a red woolly hat and a green winter jacket. Middle: a boy in a green woolly hat and a red winter jacket. Right: a boy in a red woolly hat and a blue winter jacket. All three wear the same brown trousers and boots, have the same age and the same happy face, in the style of the children in the attached town picture. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 12. `list_sunduk` — сокровище: сундук и монеты
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A sheet of three separate items in one row. Left to right: a closed wooden treasure chest with gold metal corners and a lock; the same treasure chest wide open, full of shining gold coins; one single big shiny gold coin. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 13. `list_drakosha` — дом волшебника: дракончик сидит и дышит огнём
+Приложить: **drakosha_dlya_chatgpt.png**
+
+```
+Draw exactly this purple dragon from the attached picture — the same face, colours, horns and wings — in two separate poses side by side, with a wide empty gap between them. Left: the dragon sitting on the floor, smiling. Right: the same dragon standing and breathing a small puff of orange fire, happy. Keep his cartoon look. Transparent background, no background at all, cut-out PNG with alpha channel, no floor, no wall, no shadow on the ground. Wide empty gaps between the items, every item complete and not touching any other item or the edge of the image. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 14. `q2_football` — квиз 2: I play football on Mondays
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A boy in a football kit kicking a black-and-white football on a green field in a park. Only one ball, no other sports. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 15. `q3_monsters` — квиз 3: There are three monsters on the sofa
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+Exactly three cute friendly monsters (pink, green and orange) sitting together on a big sofa in a cosy living room. No bed in the picture. Exactly three monsters, no more. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 16. `q4_shorts` — квиз 4: They are wearing shorts and T-shirts
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A boy and a girl standing side by side on a sunny day, both wearing shorts and T-shirts. No dresses, no skirts, no jackets, no sweaters. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 17. `q5_game` — квиз 5: Are they playing a game now?
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+Three children sitting around a table playing a board game with dice and coloured pieces, laughing. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 18. `q6_monster` — квиз 6: The blue monster has got three legs and one eye
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+One cute friendly blue monster standing: exactly three legs, exactly one big eye, one head, two arms with five fingers on each hand. Count carefully: three legs, one eye. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 19. `q7_getup` — квиз 7: She gets up at 8 o'clock (стрелки часов дорисуем сами)
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A girl waking up and stretching in her bed in the morning, sun in the window. A big round alarm clock on the bedside table, its face completely blank: no hands, no numbers. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 20. `q8_bed` — квиз 8: He doesn't go to bed at 8 o'clock (часы — на 10, дорисуем сами)
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A boy in pyjamas getting into his bed at night, a dark window with the moon and stars. A big round clock on the wall, its face completely blank: no hands, no numbers. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 21. `q9_playground` — квиз 9: It's a playground + дракончик (подсказка)
+Приложить: **drakosha_dlya_chatgpt.png**
+
+```
+A colourful playground with a slide, swings, a sandbox and a climbing frame, in the style of the attached map. The purple dragon from the attached dragon picture (exactly his face, colours, horns and wings) is happily sliding down the slide. No hospital, no swimming pool. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```
+
+## 22. `q10_face` — квиз 10 (новый): лицо — She has got blue eyes and a small nose
+Приложить: **karta_dlya_chatgpt.png**
+
+```
+A close-up portrait of a smiling girl's face: big blue eyes, a small nose, a big happy smile, small ears, long red hair. The face is large and clear, from the top of the head to the chin. Square 1:1 picture card, simple soft light background of the same scene, the main subject large and clear in the centre. Style: hand-drawn children's storybook illustration in exactly the same style as the attached map picture — soft crayon and gouache texture, bright cheerful fairy-tale colours, thin brown outlines, cute rounded shapes, cosy magic-land mood, for children 7–9 years old. No text, no letters, no words, no numbers, no labels, no logos, no watermark.
+```

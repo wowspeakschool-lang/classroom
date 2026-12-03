@@ -37,3 +37,8 @@ dog · frog · bird · cake · egg · ball · kite · kitchen · bedroom · hous
   душа в нём нет. Вопросы SM3 привязываем к кадрам этого трейлера (лес и Осёл, Фиона, дракон с огнём
   ~1:48, полёт, ясное небо ~1:02), вопрос про утро и have to — без кадра.
 - Ролики сжимаем в 720p и кладём в хранилище `classroom-media/site/lessons/mvu_79/`, в урок — плеер.
+
+## Квиз, вопрос 10 (новый, решение 76 — лицо, SM2 U4–6)
+
+картинка: лицо девочки (big blue eyes, small nose, big smile, small ears, long red hair)
+A She has got blue eyes and a small nose. ✓ · B She has got green eyes and a big nose. · C She has got blue eyes and big ears.
