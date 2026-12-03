@@ -2041,6 +2041,14 @@ where b.type not in ('text','video','embed','flashcards')
 Копия — `classroom_backup_russkie_zagolovki_20261105`, сборка —
 `builds/russkie_instrukcii/zagolovki_20261105.sql`.
 
+**Исключение одно — Go Getter 4** (решение Анны 03.12.2026, «254 для Go Getter 4»).
+Там уровень языка выше, и инструкции заданий пишутся **по-английски**, коротко и
+просто: «Look at the picture and write the word.», «Match the object and the
+material it is made of.», «Listen and choose the correct answer.» Русской остаётся
+только подсказка значения в диктанте (картинка плюс слово по-русски — правило от
+05.11). **Во всех остальных курсах, включая GG1–GG3, инструкции по-прежнему
+русские** — правило выше не отменено, обратно его не возвращать.
+
 ## Аудирование: несколько героев, все варианты звучат (решение Анны 05.11.2026)
 
 «Нужно там про нескольких детей… does she like pizza? No, she doesn't. And she
