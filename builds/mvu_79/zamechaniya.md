@@ -1,0 +1,3 @@
+# ВУ 7–9 — замечания Анны, ждут команды «исправляй»
+
+- 03.12.2026, первый экран: строку «Let’s find the treasure in the magic land!» убрать — это говорит преподаватель (то же было в 4–6). Остаётся только «Treasure Hunt». Заодно пройти все экраны: на экране — только короткое название места или задания, а реплики учителя («Look! A clue! What is it?», «Hi! I’m Tom! Go to the forest!», «Hooray! How many coins? Let’s count!», «Did you like the lesson? Give it stars!», «Look! A dragon! It’s a pet!», «We found the way! Look — a dragon!») — убрать с экрана и оставить в плане и в рамке «Сейчас на экране».
