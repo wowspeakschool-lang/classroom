@@ -144,6 +144,19 @@
     "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный",
     "Question tags: there is → is there?"
    ]
+  },
+  {
+   "id": "sp10-conditionals-type-3",
+   "grade": 10,
+   "title": "Conditionals Type 3: If I had known…, I would have…",
+   "file": "lessons/sp10/conditionals-type-3.html",
+   "status": "вычитать",
+   "since": "2026-12-03",
+   "subtopics": [
+    "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3",
+    "Conditionals Type 3: значение — нереальная ситуация в прошлом",
+    "Conditionals Type 3: значение — сожаление, критика"
+   ]
   }
  ]
 }

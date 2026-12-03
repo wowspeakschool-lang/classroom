@@ -202,6 +202,27 @@ window.TRAINER_CATALOG = {
     }
    ]
   },
+  "10": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 6 · Food & Health",
+     "topics": [
+      {
+       "topic": "Conditionals (Type 3)",
+       "lessons": [
+        {
+         "id": "sp10-conditionals-type-3",
+         "title": "Conditionals Type 3: If I had known…, I would have…",
+         "href": "lessons/sp10/conditionals-type-3.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "11": {
    "group": "10+",
    "modules": [
