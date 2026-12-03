@@ -150,7 +150,7 @@
    · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
    · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
 
-🔴 **88.** New Year 7–9: сгенерировать по промптам из чата 03.12 (копия — `builds/newyear/7-9/prompty.md`): М0 морозное стекло, М1–М8 спрятанные рисунки, З1 значки бонусных игр.
+🔴 **88.** New Year 7–9: сгенерировать З1 (значки бонусных игр) и З2 (фотоаппарат для фотоохоты) — промпты в чате 03.12, прикрепить домик `dlya_Z1_w_house.png`. Промпты М0–М8 пока не нужны.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
