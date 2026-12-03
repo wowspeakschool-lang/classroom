@@ -117,6 +117,27 @@ window.TRAINER_CATALOG = {
      ]
     }
    ]
+  },
+  "11": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 8 · Travel",
+     "topics": [
+      {
+       "topic": "Determiners (both/either/neither/all/none)",
+       "lessons": [
+        {
+         "id": "sp11-both-either-neither-all-none",
+         "title": "Both, either, neither, all, none, whole",
+         "href": "lessons/sp11/both-either-neither-all-none.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 };
