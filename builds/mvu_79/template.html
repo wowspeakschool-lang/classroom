@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treasure Hunt — 7–9</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1a3a;--pur:#7b4bd6;--pur2:#a77cf0;--gold:#ffc93c;--ok:#3fbf6a;--bad:#e25555;--panel:rgba(255,255,255,.92)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1c1230;color:var(--ink);font-family:'Baloo 2',Arial,sans-serif;overflow:hidden}
+button{font-family:inherit;cursor:pointer}
+#app{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:min(100vw,calc(100vh*16/9));height:min(100vh,calc(100vw*9/16));overflow:hidden;border-radius:8px;background:#000;font-size:min(2.2vh,1.24vw)}
+.screen{position:absolute;inset:0}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dim{position:absolute;inset:0;background:rgba(30,15,60,.35)}
+.it{position:absolute;transform:translate(-50%,-100%);cursor:pointer;transition:transform .25s}
+.it img{height:100%;width:auto;display:block;pointer-events:none}
+.it.glow img{animation:glow 2s ease-in-out infinite}
+.it:hover{transform:translate(-50%,-100%) scale(1.08)}
+.it.off{pointer-events:none}
+.it.flip img{transform:scaleX(-1)}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 .2em rgba(255,230,120,.4))}50%{filter:drop-shadow(0 0 1.1em rgba(255,230,120,1)) brightness(1.08)}}
+.pulse{animation:pulse .7s ease-in-out 3}
+@keyframes pulse{50%{transform:translate(-50%,-106%)}}
+.shake{animation:shake .5s}
+@keyframes shake{0%,100%{transform:translate(-50%,-100%) rotate(0)}25%{transform:translate(-50%,-100%) rotate(-6deg)}75%{transform:translate(-50%,-100%) rotate(6deg)}}
+.bounce{animation:bounce 2.4s ease-in-out infinite}
+@keyframes bounce{50%{transform:translate(-50%,-102.5%)}}
+.sway{transform-origin:50% 100%;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:translate(-50%,-100%) rotate(-2.5deg)}50%{transform:translate(-50%,-101.5%) rotate(2.5deg)}}
+.breathe{transform-origin:50% 100%;animation:breathe 3.2s ease-in-out infinite}
+@keyframes breathe{50%{transform:translate(-50%,-100%) scale(1.02,.985)}}
+.walkbob{transform-origin:50% 100%;animation:walkbob .5s ease-in-out infinite}
+@keyframes walkbob{0%,100%{transform:translate(-50%,-100%) rotate(-3deg)}50%{transform:translate(-50%,-104%) rotate(3deg)}}
+.it img{transition:opacity .2s ease}
+.flyer{position:absolute;z-index:3;pointer-events:none;animation:across 11s linear infinite}
+@keyframes across{0%{left:-12%}100%{left:108%}}
+.flyer img{height:100%;display:block;transform:scaleX(-1);animation:flap 1.6s ease-in-out infinite}
+.flyer.right img{animation-name:flapr}
+@keyframes flapr{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-35%) rotate(4deg)}}
+@keyframes flap{0%,100%{transform:scaleX(-1) translateY(0) rotate(-4deg)}50%{transform:scaleX(-1) translateY(-35%) rotate(4deg)}}
+.float{animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-50%,-106%) rotate(4deg)}}
+.title{position:absolute;left:50%;top:2.5%;transform:translateX(-50%);font-weight:800;font-size:2.3em;color:#fff;white-space:normal;max-width:62%;text-align:center;line-height:1.1;z-index:30;pointer-events:none;-webkit-text-stroke:.16em #4f2a9a;paint-order:stroke fill;text-shadow:0 .12em .25em rgba(0,0,0,.35);letter-spacing:.01em}
+.big{font-size:4.2em;font-weight:800;color:#fff;text-shadow:0 .08em .2em rgba(0,0,0,.5)}
+.btn{background:linear-gradient(180deg,#ffe07a,var(--gold));color:var(--ink);border:0;border-radius:1em;padding:.35em 1.1em;font-size:1.6em;font-weight:800;box-shadow:0 .2em 0 #c98d00}
+.btn:active{transform:translateY(.1em);box-shadow:0 .1em 0 #c98d00}
+.btn.pur{background:linear-gradient(180deg,var(--pur2),var(--pur));color:#fff;box-shadow:0 .2em 0 #4f2a9a}
+.btn.ghost{background:rgba(255,255,255,.85);box-shadow:none;border:2px solid var(--pur2)}
+.ctr{position:absolute;left:50%;transform:translateX(-50%);z-index:30;display:flex;gap:.8em;align-items:center}
+/* верх и низ */
+#topbar{position:absolute;right:1%;top:1.5%;z-index:60;display:flex;gap:.5em}
+.tb{background:linear-gradient(180deg,#ffe07a,var(--gold));border:0;border-radius:.8em;padding:.15em .6em;font-size:1.7em}
+#nav{position:absolute;right:1%;bottom:2%;z-index:60;display:flex;gap:.5em}
+#nav .btn{font-size:1.5em}
+#mapBtn{position:absolute;left:1%;bottom:2%;z-index:60;display:none}
+#skipBtn{position:absolute;left:11%;bottom:2.4%;z-index:60;display:none;font-size:1.05em;padding:.25em .8em;opacity:.8}
+#keys{position:absolute;left:1%;top:1.5%;z-index:60;display:flex;gap:.35em;background:rgba(255,255,255,.85);border-radius:1em;padding:.25em .5em}
+#keys span{width:4.4em;height:3em;display:flex;align-items:center;justify-content:center;border-radius:.6em;border:2px dashed #c9b6ea}
+#keys span img{width:100%;height:100%;object-fit:contain}
+#keys span.got{border:2px solid transparent;animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.4)}}
+/* карта */
+.place{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent}
+.place.lit{box-shadow:0 0 0 .25em rgba(255,255,255,.0);animation:ring 2s ease-in-out infinite}
+@keyframes ring{50%{box-shadow:0 0 0 .3em rgba(255,215,90,.9),0 0 2em rgba(255,215,90,.8)}}
+.place .ok{position:absolute;right:12%;top:16%;z-index:2;width:2.2em;height:2.2em;border-radius:50%;background:var(--ok);color:#fff;font-weight:800;font-size:1.4em;display:flex;align-items:center;justify-content:center;box-shadow:0 .1em .3em rgba(0,0,0,.4)}
+.place .pi{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.place .vk{position:absolute;right:18%;top:2%;width:45%;filter:drop-shadow(0 .2em .3em rgba(0,0,0,.4))}
+.walker{position:absolute;transform:translate(-50%,-100%);z-index:20;pointer-events:none}
+.walker img{height:100%;display:block}
+/* окна-поверх */
+.ov{position:absolute;inset:0;background:rgba(20,10,40,.55);z-index:40;display:flex;align-items:center;justify-content:center}
+.card{background:var(--panel);border-radius:1.4em;padding:1em 1.6em;text-align:center;box-shadow:0 .5em 2em rgba(0,0,0,.4)}
+.bag{position:absolute;left:1.5%;bottom:2%;z-index:25;width:15%;}
+.bag img{width:100%;display:block}
+.bagn{position:absolute;right:-.4em;top:-.4em;background:var(--pur);color:#fff;border-radius:1em;font-weight:800;padding:0 .5em;font-size:1.6em}
+.fly{position:absolute;z-index:50;transition:all .8s ease-in-out;pointer-events:none}
+.fly img{height:100%;display:block}
+.row{display:flex;gap:1.6em;align-items:flex-end;justify-content:center}
+.row img{height:12em;max-width:12em;object-fit:contain}
+.slot{width:12em;height:12em;display:flex;align-items:flex-end;justify-content:center;transition:opacity .3s}
+.curtain{position:absolute;inset:0;background:var(--pur);border-radius:1.4em;display:flex;align-items:center;justify-content:center;color:#fff;font-size:3em;font-weight:800}
+.rope{position:absolute;width:.25em;background:#8a5a2b;transform-origin:top;z-index:21;transition:height 1s}
+.porthole{position:relative;height:72%;aspect-ratio:1}
+.porthole>img.pf{width:100%;height:100%}
+.porthole .in{position:absolute;left:50%;top:60%;transform:translate(-50%,-50%);max-height:32%;max-width:50%}
+.count{font-size:12em;font-weight:800;color:#fff;text-shadow:0 .05em .2em rgba(0,0,0,.6);cursor:pointer;user-select:none}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:70;width:100%;height:100%}
+#loader{position:fixed;inset:0;background:#1c1230;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em;z-index:99;font-size:22px}
+#loader .b{width:40vw;height:12px;background:#3b2a5c;border-radius:6px;overflow:hidden}#loader i{display:block;height:100%;width:0;background:var(--gold)}
+.holelit{position:absolute;z-index:7;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;background:radial-gradient(ellipse 38% 48% at 50% 50%,rgba(255,250,200,1) 0,rgba(255,215,80,.95) 35%,rgba(255,190,40,.45) 60%,rgba(255,190,40,0) 75%);animation:holeglow 1.8s ease-in-out infinite;transition:opacity .6s}
+.holelit.off{opacity:0}
+.holelit i{position:absolute;font-style:normal;color:#fffbe0;font-size:1.3em;text-shadow:0 0 .3em #ffd23c;animation:twinkle 1.5s ease-in-out infinite}
+@keyframes holeglow{50%{filter:brightness(1.15);transform:translate(-50%,-50%) scale(1.06)}}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.screen{animation:scrin .4s ease}
+@keyframes scrin{from{opacity:0}to{opacity:1}}
+.wob img{animation:wob 1.6s ease-in-out infinite,glow 2s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-7deg)}}
+.scrollbox{position:absolute;transform:translateX(-50%);cursor:pointer;z-index:12}
+.scrollbox img{width:100%;display:block}
+.scrollbox .sc{position:absolute;inset:16% 13% 20% 13%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5em;text-align:center;color:#5a3412;font-weight:800}
+.scrollbox.note{position:relative;transform:none;left:auto;width:46%}
+.scrollbox.note .sc{font-size:1.9em;line-height:1.25}
+.hp{animation:hp 1s ease 2}
+@keyframes hp{50%{transform:translateX(-50%) scale(1.12)}}
+.unroll{animation:unroll .55s cubic-bezier(.3,1.3,.5,1)}
+@keyframes unroll{from{transform:scaleY(.1);opacity:0}to{transform:scaleY(1);opacity:1}}
+.sl{font-size:2.1em;line-height:1.15}.sl.letters{font-size:3em;letter-spacing:.1em}
+.popin{animation:popin .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes popin{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+.boardtxt{position:absolute;transform:translate(-50%,-50%);font-size:2.3em;font-weight:800;color:#6b3a12;text-shadow:0 .05em 0 rgba(255,230,180,.7);white-space:nowrap;pointer-events:none}
+.cnt{position:absolute;transform:translate(-50%,-50%);width:2.6em;height:2.6em;border-radius:50%;border:.2em dashed #fff;background:rgba(255,255,255,.18);font-size:1.25em;font-weight:800;color:#fff;animation:ring 2s ease-in-out infinite;padding:0}
+.cnt.on{border-style:solid;animation:pop .4s}.cnt.blue.on{background:#3b6fd8}.cnt.yel.on{background:#f2b705;color:#4a3200}
+.spot{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent;padding:0}
+.spot.glow{animation:ring 2s ease-in-out infinite}
+.spot.hit{animation:hit .7s ease}
+@keyframes hit{40%{box-shadow:0 0 0 .4em rgba(255,215,90,.95),0 0 2.4em rgba(255,215,90,.9)}}
+.pic.glow img{animation:glow 2s ease-in-out infinite}
+.book{position:absolute;transform:translate(-50%,-50%);border:0;border-radius:.35em .6em .6em .35em;padding:.25em .9em;font-size:1.55em;font-weight:800;color:#fff;box-shadow:inset .35em 0 0 rgba(0,0,0,.22),0 .2em .4em rgba(0,0,0,.3);transition:transform .2s;z-index:20}
+.book.c0{background:#d9534f}.book.c1{background:#3b82c4}.book.c2{background:#3fa55b}.book.c3{background:#8e5bd1}.book.c4{background:#e08a1e}
+.book.sel{transform:translate(-50%,-75%) scale(1.12);outline:.18em solid #ffe07a}
+.book.tag{transform:translate(-50%,0) scale(.72);cursor:default}
+.hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
+.stone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;transition:box-shadow .6s,background .6s}
+.stone.lit{background:radial-gradient(ellipse at center,rgba(255,236,140,.75),rgba(255,210,60,.25) 60%,rgba(255,210,60,0) 72%);box-shadow:0 0 1.6em .6em rgba(255,220,90,.55)}
+.qcard{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:78%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.35);transition:opacity .5s,transform .5s}
+.qcard.hide{opacity:0;transform:translate(-50%,-46%)}
+.qn{font-weight:800;color:#4f2a9a;font-size:1.3em;margin-bottom:.5em}
+.qb{display:flex;gap:1.4em;align-items:center}
+.qimg{height:22em;width:22em;object-fit:cover;border-radius:.9em;flex:none}
+.qo{display:flex;flex-direction:column;gap:.7em;flex:1}
+.opt{text-align:left;border:.15em solid #d8cbee;background:#faf7ff;border-radius:.8em;padding:.55em .8em;font-size:1.45em;font-weight:700;color:#2a1a3a}
+.opt b{display:inline-block;width:1.6em;color:#7b4bd6}
+.opt.good{background:#3fbf6a;color:#fff;border-color:#3fbf6a}.opt.good b{color:#fff}
+.opt.bad{background:#fde3e3;border-color:#e25555;animation:shake .5s}
+.mirror{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em}
+.vbtn{font-size:1.5em}
+.mvid{position:absolute;object-fit:cover;background:#000;border-radius:.4em}
+.coin{z-index:20}.coin .cn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:2em;font-weight:800;color:#7a4a00;text-shadow:0 0 .2em #fff}
+.stars{position:absolute;left:50%;top:13%;transform:translateX(-50%);display:flex;gap:.4em;background:rgba(255,255,255,.88);border-radius:1em;padding:.2em .8em;z-index:31}
+.stars button{border:0;background:transparent;font-size:3.2em;color:#cfc6dd;line-height:1}.stars button.on{color:#ffc93c;text-shadow:0 0 .2em #ffb300}
+.hl{outline:.25em solid var(--gold);border-radius:1em}
+</style>
+</head>
+<body>
+<div id="loader"><div>Loading…</div><div class="b"><i id="lbar"></i></div></div>
+<div id="app"><div id="stage">
+  <div id="screens"></div>
+  <div id="keys"></div>
+  <div id="topbar"><button class="tb" id="checkBtn" title="Чек-лист (для преподавателя)">✅</button><button class="tb" id="planBtn" title="План урока (для преподавателя)">📋</button></div>
+  <button class="btn ghost" id="mapBtn">🗺 Map</button><button class="btn ghost" id="skipBtn" title="Пропустить задание и получить подсказку">⏭ Skip</button>
+  <div id="nav"><button class="btn ghost" id="restartBtn" title="Начать урок заново">↻</button><button class="btn ghost" id="backBtn">←</button><button class="btn" id="nextBtn">Next ➜</button></div>
+  <canvas id="fx"></canvas>
+</div></div>
+<script>
+const D = /*DATA*/null;
+const img = n => D.media + n + ((D.v2 || []).includes(n) ? '_v2' : '') + '.webp';
+const $ = s => document.querySelector(s);
+const el = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === 'cls') e.className = a[k]; else if (k === 'html') e.innerHTML = a[k]; else if (k === 'style') e.style.cssText = a[k]; else if (k.startsWith('on')) e[k] = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(c => c != null && e.append(c)); return e; };
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const CLUES = [['castle', 'obj/clue_house'], ['town', 'obj/clue_tree'], ['forest', 'obj/dragon_sit'], ['wizard', 'obj/clue_fish']];
+
+/* ───────── состояние ───────── */
+const S0 = () => ({ student: { name: '', gender: 'm', age: '' }, auto: {}, oral: {}, override: {}, keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start' });
+let S = S0();
+let RESETTING = false;
+function save() { if (RESETTING) return; try { localStorage.setItem('mvu79', JSON.stringify(S)); } catch (e) {} }
+function load() { try { const s = JSON.parse(localStorage.getItem('mvu79')); if (s && s.student) Object.assign(S, s); } catch (e) {} }
+function hardReset() { RESETTING = true; try { localStorage.removeItem('mvu79'); } catch (e) {} try { if (MW.w && !MW.w.closed) MW.w.close(); } catch (e) {} location.reload(); }
+
+/* ───────── оценка ───────── */
+function autoMark(t, ok) { const a = S.auto[t] || (S.auto[t] = { ok: 0, n: 0 }); a.n++; if (ok) a.ok++; save(); MW.refresh(); }
+function oralMark(key, topics, v) { if (v === null) delete S.oral[key]; else S.oral[key] = { topics, v }; save(); MW.refresh(); }
+function topicScore(t) {
+  if (t in S.override) return { v: S.override[t], src: 'manual', from: [] };
+  const vals = [], from = new Set();
+  const a = S.auto[t]; if (a && a.n) { vals.push(a.ok === a.n ? 2 : a.ok * 2 >= a.n ? 1 : 0); from.add('из игры'); }
+  for (const k in S.oral) if (S.oral[k].topics.includes(t)) { vals.push(S.oral[k].v); from.add('устно'); }
+  if (!vals.length) return { v: null, src: '', from: [] };
+  return { v: Math.round(vals.reduce((x, y) => x + y, 0) / vals.length), src: 'auto', from: [...from] };
+}
+
+/* ───────── звук ───────── */
+let AC = null;
+function tone(seq) { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); let t = AC.currentTime; seq.forEach(([f, d, type]) => { const o = AC.createOscillator(), g = AC.createGain(); o.type = type || 'sine'; o.frequency.value = f; g.gain.setValueAtTime(.18, t); g.gain.exponentialRampToValueAtTime(.001, t + d); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + d); t += d * .8; }); } catch (e) {} }
+const SND = { key: () => tone([[784, .15], [988, .15], [1319, .35]]), ok: () => tone([[660, .12], [880, .25]]), bad: () => tone([[220, .3, 'triangle']]), pop: () => tone([[520, .08], [780, .1]]), whoosh: () => tone([[300, .1, 'sawtooth'], [500, .1, 'sawtooth'], [800, .2, 'sawtooth']]) };
+function say(name) { const a = new Audio(D.audio[name]); a.play().catch(() => {}); }
+
+/* ───────── экраны ───────── */
+const SCREENS = [], SID = {};
+let cur = 0, hist = [];
+function add(s) { s.idx = SCREENS.length; SCREENS.push(s); SID[s.id] = s.idx; return s; }
+function show(i, push = true) {
+  if (typeof i === 'string') i = SID[i];
+  if (push && cur !== i) hist.push(cur);
+  cur = i; const s = SCREENS[i];
+  const box = $('#screens'); box.innerHTML = '';
+  const node = el('div', { cls: 'screen' }); box.append(node);
+  if (s.bg) node.append(el('img', { cls: 'bg', src: img(s.bg) }));
+  s.render(node);
+  $('#nextBtn').style.display = (s.next || s.step) ? '' : 'none';
+  $('#mapBtn').style.display = s.mapBtn ? '' : 'none';
+  $('#skipBtn').style.display = s.skip ? '' : 'none';
+  $('#topbar').style.display = s.id === 'hello' ? '' : 'none';   // кнопки преподавателя — только на первом экране (решение Анны 02.12)
+  renderKeys(); MW.refresh();
+}
+// Next сначала делает следующий шаг сцены (прыжок, ключ, следующий предмет), и только когда шагов нет — ведёт дальше
+function next() { const s = SCREENS[cur]; if (s.step && s.step()) return; if (s.next) show(typeof s.next === 'function' ? s.next() : s.next); }
+$('#nextBtn').onclick = () => next();
+$('#backBtn').onclick = () => { if (hist.length) show(hist.pop(), false); };
+$('#mapBtn').onclick = () => show('map');
+$('#skipBtn').onclick = () => { const s = SCREENS[cur]; if (s.skip) show(s.skip); };
+$('#restartBtn').onclick = () => { if (confirm('Начать урок заново? Пройденные места и баллы чек-листа будут сброшены. Окно чек-листа закроется — откройте его снова кнопкой ✅.')) hardReset(); };
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') $('#backBtn').click(); if (/^[cCсС]$/.test(e.key)) MW.open(); if (/^[pPзЗ]$/.test(e.key)) $('#planBtn').click(); });
+
+function renderKeys() {
+  const k = $('#keys'); k.innerHTML = '';
+  const s = SCREENS[cur]; k.style.display = s && s.keysBar ? 'flex' : 'none';
+  CLUES.forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));
+}
+// предмет на сцене: x — центр, y — низ (в % сцены), h — высота в % сцены
+function put(node, name, x, y, h, cls = '', onclick) {
+  const d = el('div', { cls: 'it ' + cls, style: `left:${x}%;top:${y}%;height:${h}%` }, el('img', { src: img(name) }));
+  if (onclick) d.onclick = () => onclick(d); else d.style.pointerEvents = 'none';
+  node.append(d); return d;
+}
+// анимация из кадров: ['hero/dragon_wave1','hero/dragon_wave2']
+// смена картинки героя — плавно, через затухание (без резкого скачка кадра)
+// смена картинки — наплыв: новая проявляется, старая гаснет одновременно. Кадры героя одного размера (tools/norm.py), поэтому без скачка
+function swap(d, name) {
+  // новая картинка проявляется поверх и остаётся, старая убирается — свечение не перезапускается, мигания нет
+  d.querySelectorAll('img.xf').forEach(x => x.remove());
+  const base = d.querySelector('img');
+  const top = el('img', { cls: 'xf', src: img(name), style: 'position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;transition:opacity .45s ease' });
+  d.append(top);
+  const go = () => requestAnimationFrame(() => { top.style.opacity = 1; base.style.transition = 'opacity .45s ease'; base.style.opacity = 0; });
+  (top.decode ? top.decode() : Promise.resolve()).then(go, go);
+  setTimeout(() => { if (!top.isConnected) return; base.remove(); top.classList.remove('xf'); top.style.cssText = ''; }, 520);
+}
+function anim(d, frames, ms = 450) { let i = 0; const im = d.querySelector('img'); const t = setInterval(() => { if (!document.body.contains(im)) return clearInterval(t); i = (i + 1) % frames.length; im.src = img(frames[i]); }, ms); return t; }
+function flyTo(from, toRect, then) {
+  const st = $('#stage').getBoundingClientRect(), r = from.getBoundingClientRect();
+  const f = el('div', { cls: 'fly', style: `left:${r.left - st.left}px;top:${r.top - st.top}px;height:${r.height}px` }, el('img', { src: from.querySelector('img').src }));
+  $('#stage').append(f); from.style.visibility = 'hidden'; from.classList.remove('glow'); from.style.pointerEvents = 'none';
+  requestAnimationFrame(() => requestAnimationFrame(() => { f.style.left = (toRect.left - st.left + toRect.width * .3) + 'px'; f.style.top = (toRect.top - st.top + toRect.height * .2) + 'px'; f.style.height = (toRect.height * .4) + 'px'; f.style.opacity = '.2'; }));
+  setTimeout(() => { f.remove(); then && then(); }, 850);
+}
+function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width = c.clientWidth; c.height = c.clientHeight; const ps = [...Array(160)].map(() => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height, v: 2 + Math.random() * 3, s: 5 + Math.random() * 7, c: ['#ffc93c', '#a77cf0', '#3fbf6a', '#e25555', '#6aa8ff'][Math.floor(Math.random() * 5)], r: Math.random() * 6 })); let f = 0; (function step() { g.clearRect(0, 0, c.width, c.height); ps.forEach(p => { p.y += p.v; p.r += .1; g.fillStyle = p.c; g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * .6); g.restore(); }); if (++f < 260) requestAnimationFrame(step); else g.clearRect(0, 0, c.width, c.height); })(); }
+// шаги сцены для кнопки Next: список функций, каждая — один шаг; кончились — Next ведёт дальше
+// шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
+function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
+const title = (node, t, st = '') => node.append(el('div', { cls: 'title', style: st }, t));
+
+/* ───────── сцены ВУ 7–9 ───────── */
+// бутылка с запиской: светится → пробка вылетает → записка разворачивается в свиток с заданием → закрыли → after()
+function bottle(n, x, y, h, text, after) {
+  let st = 0, ov = null;
+  const b = put(n, 'obj/bottle', x, y, h, 'glow wob', () => open());
+  b.style.zIndex = 8;
+  function open() {
+    if (st) return; st = 1; b.classList.remove('glow', 'wob'); SND.pop();
+    const sr = $('#stage').getBoundingClientRect(), r = b.getBoundingClientRect();
+    const ck = el('div', { cls: 'fly', style: `left:${r.right - sr.left - r.width * .12}px;top:${r.top - sr.top + r.height * .08}px;height:${r.height * .3}px;transition:transform .7s ease-out,opacity .7s ease .3s` }, el('img', { src: img('obj/cork') }));
+    $('#stage').append(ck); swap(b, 'obj/bottle_open');
+    requestAnimationFrame(() => requestAnimationFrame(() => { ck.style.transform = 'translate(3em,-6em) rotate(320deg)'; ck.style.opacity = 0; }));
+    setTimeout(() => ck.remove(), 1100);
+    const nt = el('div', { cls: 'fly', style: `left:${r.left - sr.left + r.width * .3}px;top:${r.top - sr.top + r.height * .25}px;height:${r.height * .5}px;transition:all .8s cubic-bezier(.45,0,.25,1)` }, el('img', { src: img('obj/note') }));
+    $('#stage').append(nt);
+    setTimeout(() => { nt.style.left = (sr.width * .42) + 'px'; nt.style.top = (sr.height * .38) + 'px'; nt.style.height = (sr.height * .2) + 'px'; }, 350);
+    setTimeout(() => {
+      nt.remove(); SND.whoosh();
+      ov = el('div', { cls: 'ov' }, el('div', { cls: 'scrollbox note unroll' }, el('img', { src: img('obj/scroll') }), el('div', { cls: 'sc' }, text)));
+      ov.onclick = () => close(); n.append(ov); st = 2;
+    }, 1250);
+  }
+  function close() { if (st !== 2) return; st = 3; ov.remove(); b.style.opacity = .55; after && after(); }
+  return () => st === 0 ? (open(), true) : st === 1 ? true : st === 2 ? (close(), true) : false;
+}
+// метка-кольцо на предмете фона (нажимается, подпрыгивает)
+function spot(n, x, y, r) { const s = el('button', { cls: 'spot', style: `left:${x}%;top:${y}%;width:${r}%;height:${r * 16 / 9}%` }); s.onclick = () => { s.dataset.t = 1; s.classList.remove('hit'); void s.offsetWidth; s.classList.add('hit'); SND.pop(); }; n.append(s); return s; }
+const textOn = (n, t, x, y, cls, st = '') => { const d = el('div', { cls, style: `left:${x}%;top:${y}%;${st}` }, t); n.append(d); return d; };
+function popIn(d) { d.style.visibility = 'visible'; d.classList.remove('popin'); void d.offsetWidth; d.classList.add('popin'); SND.pop(); }
+
+function build() {
+  // 0. Привет
+  add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
+    n.append(el('div', { cls: 'dim' }));
+    title(n, 'Treasure Hunt', 'top:28%;font-size:3.2em');
+    title(n, 'Let’s find the treasure in the magic land!', 'top:47%;font-size:1.7em');
+  } });
+  // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному
+  add({ id: 'sign', bg: 'bg/sign', next: 'count', render(n) {
+    textOn(n, 'magic land', 46, 32.5, 'boardtxt', 'transform:translate(-50%,-50%) rotate(-2deg)');
+    textOn(n, 'home', 51, 52, 'boardtxt');
+    const sc = el('div', { cls: 'scrollbox', style: 'left:82%;top:3%;width:33%' }, el('img', { src: img('obj/scroll') }));
+    const inner = el('div', { cls: 'sc' }); sc.append(inner); n.append(sc);
+    const L = [el('div', { cls: 'sl letters' }, 'A   C   R   W'), el('div', { cls: 'sl' }, 'cat   pine   tree   house'), el('div', { cls: 'sl' }, 'Go left to the magic land!')];
+    L.forEach(x => { x.style.visibility = 'hidden'; inner.append(x); });
+    let k = 0; const more = () => { if (k >= L.length) return false; popIn(L[k++]); return true; };
+    sc.onclick = more; SCREENS[cur].step = more;
+  } });
+  // 2. Карта: считаем домики
+  const BLUE = [[31.5, 34], [33.8, 30.5], [37.3, 30.5], [39.5, 34.5]], YEL = [[64.8, 49], [67.7, 46.5], [70.2, 48], [73.2, 45.5], [75.5, 49.5], [72, 52.5]];
+  add({ id: 'count', bg: 'bg/map', next: 'map', render(n) {
+    title(n, 'How many houses?');
+    const mk = (arr, cls) => { let c = 0; return arr.map(([x, y]) => { const b = el('button', { cls: 'cnt ' + cls, style: `left:${x}%;top:${y}%` }); b.onclick = () => { if (b.dataset.n) return; b.dataset.n = ++c; b.textContent = c; b.classList.add('on'); SND.pop(); }; n.append(b); return b; }); };
+    const bs = [...mk(BLUE, 'blue'), ...mk(YEL, 'yel')];
+    steps(bs.map(b => () => b.dataset.n ? false : b.onclick()));
+  } });
+  // 3. Карта: места по порядку, светится следующее; подсказка с прошлого места стоит на следующем
+  const PL = { castle: [17, 55, 10], town: [35.8, 32, 9], forest: [24, 81, 12], wizard: [76, 24, 9], river: [57, 87, 10] };
+  const ORDER = ['castle', 'town', 'forest', 'wizard', 'river'];
+  const GO = { castle: 'library', town: 'town', forest: 'forest', wizard: 'wizard', river: 'river' };
+  const CLUE = { town: 'obj/clue_house', forest: 'obj/clue_tree', wizard: 'obj/dragon_sit', river: 'obj/clue_fish' };
+  const NEXTP = () => ORDER.find(p => !S.done[p]) || 'river';
+  add({ id: 'map', bg: 'bg/map', keysBar: true, render(n) {
+    let busy = false;
+    const open = k => S.done[k] || k === NEXTP();
+    Object.entries(PL).forEach(([k, [x, y, r]]) => {
+      if (!open(k)) return;
+      const b = el('button', { cls: 'place' + (k === NEXTP() && !S.done[k] ? ' lit' : ''), style: `left:${x}%;top:${y}%;width:${r}%;height:${r * 1.6}%`, title: k });
+      if (S.done[k]) b.append(el('span', { cls: 'ok' }, '✓'));
+      if (CLUE[k]) b.append(el('img', { cls: 'vk', src: img(CLUE[k]) }));
+      b.onclick = () => go(k);
+      n.append(b);
+    });
+    function go(k) {
+      if (busy) return; busy = true; SND.whoosh(); S.at = k; save();
+      const [x, y] = PL[k];
+      n.style.transformOrigin = `${x}% ${y}%`; n.style.transition = 'transform 1s cubic-bezier(.45,0,.25,1), opacity .3s ease .75s';
+      requestAnimationFrame(() => requestAnimationFrame(() => { n.style.transform = 'scale(3)'; n.style.opacity = 0; }));
+      setTimeout(() => show(GO[k]), 1000);
+    }
+    SCREENS[cur].step = () => { go(NEXTP()); return true; };
+  } });
+
+  // 4. Замок, библиотека: бутылка → «расставь книги» — слово к картинке, две полки по пять
+  const LIB = [['dog', 'frog', 'bird', 'cake', 'egg'], ['ball', 'kite', 'kitchen', 'bedroom', 'house']];
+  const SLOT = [[39.5, 45.5], [48, 45.5], [56.5, 45.5], [43.5, 61.5], [52.5, 61.5]];
+  add({ id: 'library', bg: 'bg/library', keysBar: true, mapBtn: true, skip: 'clue_house', next: 'clue_house', render(n) {
+    title(n, 'The castle library');
+    let round = -1, sel = null, pics = [], books = [];
+    const bot = bottle(n, 24, 93, 10, el('div', {}, el('b', {}, 'Put the books on the shelves!'), el('br'), 'Read the words and match them with the pictures.'), () => startRound());
+    function startRound() {
+      round++; if (round > 1) { $('.title').textContent = 'Well done! 📚'; return; }
+      $('.title').textContent = 'Read and match!';
+      const ws = LIB[round], dx = round * 30;
+      pics = shuffle(ws).map((w, i) => { const [x, y] = SLOT[i]; const p = put(n, 'obj/' + w, x + dx, y, 12.5, 'pic', () => pick(p)); p.dataset.w = w; p.style.pointerEvents = 'auto'; return p; });
+      books = shuffle(ws).map((w, i) => { const b = el('button', { cls: 'book c' + i, style: `left:${30 + i * 10}%;top:90%` }, w); b.dataset.w = w; b.onclick = () => { if (b.dataset.done) return; books.forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); SND.pop(); }; n.append(b); return b; });
+    }
+    function pick(p) {
+      if (p.dataset.done || !sel) return;
+      if (sel.dataset.w !== p.dataset.w) { p.classList.add('shake'); sel.classList.add('shake'); SND.bad(); const s = sel; setTimeout(() => { p.classList.remove('shake'); s.classList.remove('shake'); }, 500); return; }
+      place(sel, p);
+    }
+    function place(b, p) {
+      b.dataset.done = 1; p.dataset.done = 1; b.classList.remove('sel'); sel = null; SND.ok();
+      const pr = p.getBoundingClientRect(), sr = n.getBoundingClientRect();
+      b.style.transition = 'left .6s ease, top .6s ease, transform .6s ease'; b.style.zIndex = 30;
+      b.style.left = ((pr.left + pr.width / 2 - sr.left) / sr.width * 100) + '%'; b.style.top = ((pr.bottom - sr.top) / sr.height * 100 + 1.2) + '%';
+      b.classList.add('tag'); p.classList.remove('glow');
+      if (books.every(x => x.dataset.done)) setTimeout(startRound, 900);
+    }
+    SCREENS[cur].step = () => {
+      if (round < 0) return bot();
+      if (round > 1) return false;
+      const b = books.find(x => !x.dataset.done); if (!b) return true;
+      place(b, pics.find(p => p.dataset.w === b.dataset.w)); return true;
+    };
+  } });
+  // подсказка: большая картинка, «A clue! What is it?»; Next — место пройдено, на карту
+  const clueScreen = (id, bg, pic, place, h = 46) => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
+    n.append(el('div', { cls: 'dim' })); title(n, 'Look! A clue! What is it?');
+    put(n, pic, 50, 90, h, 'glow bounce');
+  } });
+  clueScreen('clue_house', 'bg/library', 'obj/clue_house', 'castle');
+
+  // 5. Город: бутылка на крыше → предметы и звери → транспорт проезжает
+  const SPOTS = [[43.8, 53.8, 6], [55.3, 54.2, 5.5], [12.6, 50, 7], [21.8, 55.3, 6], [69.4, 52, 5], [82.8, 56.3, 6], [88, 58.6, 4]];   // мяч, уточка, собака, кошка, птица, книга, карандаш
+  const CARS = [['obj/bus', 27, 76.5, 12], ['obj/bike', 51, 77, 12], ['obj/car', 79, 75.5, 11]];
+  add({ id: 'town', bg: 'bg/town', keysBar: true, mapBtn: true, next: 'tom', render(n) {
+    title(n, 'In the town');
+    let stage = 0;
+    const bot = bottle(n, 73, 12.5, 7.5, el('div', {}, el('b', {}, 'Tom lives in this town.'), el('br'), 'He knows the way to the treasure. Find Tom!'), () => { stage = 1; ss.forEach(s => s.classList.add('glow')); cs.forEach(c => c.classList.add('glow')); });
+    const ss = SPOTS.map(([x, y, r]) => spot(n, x, y, r));
+    const cs = CARS.map(([p, x, y, h]) => { const c = put(n, p, x, y, h, '', () => drive(c)); c.style.pointerEvents = 'auto'; c.style.zIndex = 6; return c; });
+    function drive(c) {
+      if (c.dataset.go) return; c.dataset.go = 1; c.dataset.t = 1; c.classList.remove('glow'); SND.whoosh();
+      c.style.transition = 'left 1.3s ease-in'; const x0 = c.style.left; c.style.left = '120%';
+      setTimeout(() => { c.style.transition = 'none'; c.style.left = '-20%'; requestAnimationFrame(() => requestAnimationFrame(() => { c.style.transition = 'left 1.3s ease-out'; c.style.left = x0; })); }, 1350);
+      setTimeout(() => delete c.dataset.go, 2800);
+    }
+    SCREENS[cur].step = () => {
+      if (stage === 0) return bot();
+      const s = ss.find(x => !x.dataset.t); if (s) { s.onclick(); return true; }
+      const c = cs.find(x => !x.dataset.t); if (c) { drive(c); return true; }
+      return false;
+    };
+  } });
+  // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
+  add({ id: 'tom', bg: 'bg/town', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
+    title(n, 'Where is Tom? Listen!');
+    const hear = el('button', { cls: 'btn pur hear' }, '🔊 Listen'); n.append(hear);
+    let heard = false, found = false, first = true;
+    const play = () => { heard = true; say('tom'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
+    hear.onclick = play;
+    const xs = shuffle([16, 45, 73]);
+    const boys = ['tom', 'boy_green_hat', 'boy_blue_jacket'].map((b, i) => { const d = put(n, 'obj/' + b, xs[i], 96, 31, 'glow', () => pick(d, b === 'tom')); return d; });
+    function pick(d, ok, auto) {
+      if (found) return;
+      if (!ok) { first = false; d.classList.add('shake'); SND.bad(); setTimeout(() => d.classList.remove('shake'), 500); return; }
+      found = true; if (!auto) autoMark('hasgot', first); SND.ok(); confetti(); boys.forEach(b => b.classList.remove('glow')); d.classList.add('bounce');
+      $('.title').textContent = 'Hi! I’m Tom! Go to the forest!';
+    }
+    setTimeout(() => { if (SCREENS[cur].id === 'tom') play(); }, 600);
+    SCREENS[cur].step = () => { if (!heard) { play(); return true; } if (!found) { pick(boys[0], true, true); return true; } return false; };
+  } });
+  clueScreen('clue_tree', 'bg/town', 'obj/clue_tree', 'town');
+
+  // 6. Лес: бутылка у дерева → квиз на тропинке, за верный ответ загорается камень
+  add({ id: 'forest', bg: 'bg/forest', keysBar: true, mapBtn: true, next: 'quiz', render(n) {
+    title(n, 'In the forest');
+    const bot = bottle(n, 70.5, 72, 8, el('div', {}, el('b', {}, 'The forest is dark!'), el('br'), 'Choose the right answers and find the way.'), () => next());
+    SCREENS[cur].step = bot;
+  } });
+  const STONES = [[63, 86], [49, 79], [37, 70], [33, 61], [40, 53], [47, 46], [54, 41], [58, 37], [56, 34], [54, 31.5]];
+  add({ id: 'quiz', bg: 'bg/forest', keysBar: true, mapBtn: true, skip: 'clue_dragon', next: 'clue_dragon', render(n) {
+    const st = STONES.map(([x, y], i) => { const s = el('div', { cls: 'stone', style: `left:${x}%;top:${y}%;width:${9 - i * .6}%;height:${(9 - i * .6) * .6 * 16 / 9}%` }); n.append(s); return s; });
+    let q = 0, done = false, first = true, busy = false;
+    const card = el('div', { cls: 'qcard' }); n.append(card);
+    function render() {
+      const Q = D.quiz[q]; first = true; busy = false; card.innerHTML = ''; card.classList.remove('hide');
+      card.append(el('div', { cls: 'qn' }, `${q + 1} / ${D.quiz.length}  ·  Choose the correct answer.`));
+      const body = el('div', { cls: 'qb' }, el('img', { cls: 'qimg', src: img(Q.img) }));
+      const opts = el('div', { cls: 'qo' }); body.append(opts); card.append(body);
+      Q.opts.forEach((t, i) => { const b = el('button', { cls: 'opt' }, el('b', {}, 'ABC'[i]), t); b.onclick = () => answer(i, b); opts.append(b); });
+      MW.refresh();
+    }
+    function answer(i, b) {
+      if (busy || done) return; const Q = D.quiz[q];
+      if (i !== Q.ok) { first = false; b.classList.add('bad'); SND.bad(); setTimeout(() => b.classList.remove('bad'), 600); return; }
+      busy = true; b.classList.add('good'); SND.ok(); if (b.dataset.auto !== '1') Q.topics.forEach(t => autoMark(t, first));
+      setTimeout(() => { card.classList.add('hide'); st[q].classList.add('lit'); }, 700);
+      setTimeout(() => { q++; S.quizAt = q; if (q < D.quiz.length) render(); else finish(); }, 1500);
+    }
+    function finish() { done = true; card.remove(); confetti(); title(n, 'We found the way! Look — a dragon!'); }
+    S.quizAt = 0; render();
+    SCREENS[cur].step = () => { if (done) return false; if (busy) return true; const bs = card.querySelectorAll('.opt'); const b = bs[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
+  } });
+  clueScreen('clue_dragon', 'bg/forest', 'obj/dragon_sit', 'forest', 50);
+
+  // 7. Дом волшебника: дракончик дышит огнём, мультфильм в зеркале
+  const MIRROR = 'left:35.8%;top:18.9%;width:38.2%;height:38.7%';
+  add({ id: 'wizard', bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'pets', render(n) {
+    title(n, 'Look! A dragon! It’s a pet!');
+    let fire = false, tapped = false;
+    const d = put(n, 'obj/dragon_sit', 52, 97, 38, 'glow', () => { tapped = true; fire = !fire; swap(d, fire ? 'obj/dragon_fire' : 'obj/dragon_sit'); fire ? SND.whoosh() : SND.pop(); d.classList.remove('glow'); });
+    const box = el('div', { cls: 'mirror', style: MIRROR },
+      el('button', { cls: 'btn vbtn', onclick: () => show('pets') }, '▶ The Secret Life of Pets'),
+      el('button', { cls: 'btn pur vbtn', onclick: () => show('shrek') }, '▶ Shrek'));
+    n.append(box);
+    SCREENS[cur].step = () => { if (!tapped) { d.onclick(); return true; } return false; };
+  } });
+  ['pets', 'shrek'].forEach(v => add({ id: v, bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'clue_fish', render(n) {
+    const vd = el('video', { cls: 'mvid', style: MIRROR, src: D.video[v], controls: '', preload: 'auto', playsinline: '' }); n.append(vd);
+    put(n, 'obj/dragon_sit', 22, 99, 30, '');
+    vd.play().catch(() => {});
+  } }));
+  clueScreen('clue_fish', 'bg/wizard', 'obj/clue_fish', 'wizard');
+
+  // 8. Река: сундук на дне, монеты считаем, звёзды уроку
+  add({ id: 'river', bg: 'bg/underwater', keysBar: true, mapBtn: true, next: 'bye', render(n) {
+    title(n, 'The treasure! Open the chest!');
+    let stage = 0; const coins = [];
+    const ch = put(n, 'obj/chest_closed', 50, 84, 36, 'glow', () => openChest());
+    const N = S.coins || (S.coins = 6 + Math.floor(Math.random() * 4)); save();
+    const POS = [[22, 70], [32, 80], [68, 80], [78, 70], [28, 92], [72, 92], [15, 84], [85, 84], [40, 94]];
+    function openChest() {
+      if (stage) return; stage = 1; ch.classList.remove('glow'); swap(ch, 'obj/chest_open'); SND.key(); confetti();
+      $('.title').textContent = 'Hooray! How many coins? Let’s count!';
+      let c = 0;
+      POS.slice(0, N).forEach(([x, y], i) => setTimeout(() => {
+        const k = put(n, 'obj/coin', 50, 70, 8, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
+        k.style.pointerEvents = 'auto'; k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1)';
+        requestAnimationFrame(() => requestAnimationFrame(() => { k.style.left = x + '%'; k.style.top = y + '%'; })); coins.push(k); SND.pop();
+      }, 400 + i * 160));
+    }
+    let sbox = null;
+    function stars() {
+      if (sbox) return; stage = 2; $('.title').textContent = 'Did you like the lesson? Give it stars!';
+      sbox = el('div', { cls: 'stars' }); n.append(sbox);
+      [1, 2, 3, 4, 5].forEach(i => { const b = el('button', {}, '★'); b.onclick = () => { S.rating = i; save(); SND.ok(); sbox.querySelectorAll('button').forEach((x, j) => x.classList.toggle('on', j < i)); MW.refresh(); }; sbox.append(b); });
+    }
+    SCREENS[cur].step = () => {
+      if (stage === 0) { openChest(); return true; }
+      if (stage === 1) { const k = coins.find(x => !x.dataset.n); if (k) { k.onclick(); return true; } if (coins.length < N) return true; stars(); return true; }
+      return false;
+    };
+  } });
+  // 9. Финал
+  add({ id: 'bye', bg: 'bg/map', render(n) {
+    n.append(el('div', { cls: 'dim' })); title(n, 'Well done! See you soon!', 'top:20%;font-size:2.8em');
+    put(n, 'obj/chest_open', 50, 92, 44, 'bounce');
+    confetti();
+  } });
+}
+
+/* ───────── окно преподавателя ───────── */
+const MW = {
+  w: null,
+  open(go) {
+    const W = Math.min(1100, screen.availWidth - 80), H = Math.min(900, screen.availHeight - 80);
+    const w = window.open('', 'wowspeak_mvu79', `popup=yes,width=${W},height=${H},left=${screen.availWidth - W - 20},top=30,resizable=yes,scrollbars=yes`);
+    if (!w) { alert('Разрешите всплывающие окна, чтобы открыть чек-лист и план.'); return; }
+    this.w = w;
+    w.APP = { S, D, topicScore, img, oralMark, save, report, where, go: id => { show(id); w.focus(); }, screen: () => SCREENS[cur], setOverride: (t, v) => { if (v === null) delete S.override[t]; else S.override[t] = v; save(); MW.refresh(); }, reset: hardReset };
+    w.document.open(); w.document.write(D.mw_html); w.document.close();
+    setTimeout(() => { this.refresh(); if (go && w.goReport) w.goReport(); }, 150);
+  },
+  refresh() { if (this.w && !this.w.closed && this.w.render) this.w.render(); },
+};
+$('#checkBtn').onclick = () => MW.open();
+$('#planBtn').onclick = () => {
+  const W = Math.min(1100, screen.availWidth - 80), H = Math.min(900, screen.availHeight - 80);
+  const w = window.open('', 'wowspeak_mvu79_plan', `popup=yes,width=${W},height=${H},left=30,top=30,resizable=yes,scrollbars=yes`);
+  if (!w) { alert('Разрешите всплывающие окна, чтобы открыть план урока.'); return; }
+  w.document.open(); w.document.write(D.plan_html); w.document.close();
+};
+// где проверяется тема: экраны, в чьих устных вопросах она есть
+function where(t) { const r = []; Object.entries(D.prompts).forEach(([sid, ps]) => { if (ps.some(p => (p.topics || []).includes(t)) && !r.some(x => x.id === sid)) r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); ((D.autowhere || {})[t] || []).forEach(sid => { if (!r.some(x => x.id === sid)) r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }
+function report() {
+  const RU = D.topic_ru, by = { 2: [], 1: [], 0: [] }, mods = [];
+  D.checklist.forEach(m => { let sum = 0, filled = 0; m.topics.forEach(([id]) => { const v = topicScore(id).v; if (v !== null) { by[v].push(RU[id]); sum += v; filled++; } }); mods.push({ name: m.title, prog: m.prog, sum, filled }); });
+  const fi = mods.findIndex(m => m.sum < D.pass), first = fi >= 0 ? mods[fi] : null;
+  const list = a => a.length ? a.join(', ') : '—';
+  const st = S.student || {}, f = st.gender === 'f';
+  const age = String(st.age || '').trim(), yrs = n => { n = +n; const d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'год' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'года' : 'лет'; };
+  const who = [(st.name || '').trim(), age ? (/^\d+$/.test(age) ? `${age} ${yrs(age)}` : age) : ''].filter(Boolean).join(', ');
+  const lines = [
+    ...(who ? [`${f ? 'Ученица' : 'Ученик'}: ${who}.`] : []),
+    `Уверенно знает темы: ${list(by[2])}. ${f ? 'Знакома' : 'Знаком'} с темами: ${list(by[1])}. Пока не знает: ${list(by[0])}.`,
+    `Рекомендованная программа: ${first ? first.prog : 'Super Minds 3 пройден целиком — следующая ступень'}.`,
+  ];
+  // правило чек-листа: не с нуля (минимум SM1 Unit 4), но не читает — сначала Reading Course Module 1
+  const rd = topicScore('read').v;
+  if (rd === 0 && fi !== 0 && fi !== 1) lines.push(`Читать ${f ? 'не умеет' : 'не умеет'}: перед основной программой — Reading Course Module 1.`);
+  if (S.rating) lines.push(`Оценка урока ${f ? 'ученицей' : 'учеником'}: ${'★'.repeat(S.rating)} (${S.rating} из 5).`);
+  if ((S.comment || '').trim()) lines.push(`Комментарий преподавателя: ${S.comment.trim()}`);
+  return lines.join('\n');
+}
+
+/* ───────── загрузка ───────── */
+const CACHE = [];
+function preload(urls, done) { let k = 0; if (!urls.length) return done(); urls.forEach(u => { const i = new Image(); CACHE.push(i); const fin = () => { k++; $('#lbar').style.width = (k / urls.length * 100) + '%'; if (k === urls.length) done(); }; i.onload = fin; i.onerror = fin; i.src = u; }); }
+load();
+preload(D.preload.map(img), () => { build(); show(0, false); $('#loader').style.display = 'none'; });
+</script>
+</body>
+</html>
