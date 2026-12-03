@@ -18,14 +18,15 @@ UP = {
  'u': ['M28 20 L28 80 C28 104 43 112 54 112 C66 112 80 104 80 80 L80 20'],
  'r': ['M30 20 L30 110', 'M30 20 L58 20 C81 20 81 64 58 64 L30 64', 'M52 64 L82 110'],
 }
-COL = ['#6A4DF4', '#F7628C', '#E8862A', '#2FB57C']
+# Цвета «чернила и сургуч» под фон урока (решение Анны 03.12.2026, «38 лучше да»)
+COL = ['#1F3352', '#B8322A', '#C08A2E', '#3C8A5A']
 def start_point(d):
     p = d[1:].replace('C', ' ').replace('L', ' ').split()
     return float(p[0]), float(p[1])
 def cell(paths, ox):
     g = [f'<g transform="translate({ox},0)">']
     for d in paths:  # сама буква — толстая светлая линия
-        g.append(f'<path d="{d}" fill="none" stroke="#E4DCFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>')
+        g.append(f'<path d="{d}" fill="none" stroke="#E8DFD2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>')
     for k, d in enumerate(paths):  # направление — тонкая цветная линия со стрелкой
         c = COL[k % len(COL)]
         g.append(f'<path d="{d}" fill="none" stroke="{c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar{k % len(COL)})"/>')
@@ -35,10 +36,10 @@ def cell(paths, ox):
     g.append('</g>'); return ''.join(g)
 def svg(l):
     W = 230
-    lines = (f'<line x1="4" y1="{TOP}" x2="{W - 4}" y2="{TOP}" stroke="#D9D3EA" stroke-width="1.2"/>'
-             f'<line x1="4" y1="{MID}" x2="{W - 4}" y2="{MID}" stroke="#D9D3EA" stroke-width="1.2" stroke-dasharray="5 5"/>'
-             f'<line x1="4" y1="{BASE}" x2="{W - 4}" y2="{BASE}" stroke="#B9B0D6" stroke-width="2"/>'
-             f'<line x1="4" y1="{DESC}" x2="{W - 4}" y2="{DESC}" stroke="#EEEAF3" stroke-width="1.2"/>')
+    lines = (f'<line x1="4" y1="{TOP}" x2="{W - 4}" y2="{TOP}" stroke="#DCD2C2" stroke-width="1.2"/>'
+             f'<line x1="4" y1="{MID}" x2="{W - 4}" y2="{MID}" stroke="#DCD2C2" stroke-width="1.2" stroke-dasharray="5 5"/>'
+             f'<line x1="4" y1="{BASE}" x2="{W - 4}" y2="{BASE}" stroke="#B8AA92" stroke-width="2"/>'
+             f'<line x1="4" y1="{DESC}" x2="{W - 4}" y2="{DESC}" stroke="#EEE7DB" stroke-width="1.2"/>')
     marks = ''.join(f'<marker id="ar{k}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="{c}"/></marker>' for k, c in enumerate(COL))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 140" width="{W * 3}" height="420"><defs>{marks}</defs>'
             f'<rect width="{W}" height="140" fill="#fff"/>{lines}{cell(UP[l], 8)}{cell(LOW[l], 118)}</svg>')
