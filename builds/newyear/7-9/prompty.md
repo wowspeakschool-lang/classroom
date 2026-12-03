@@ -88,3 +88,53 @@ Match the art style of the attached reference picture exactly: the same detailed
 ```
 Match the art style of the attached reference picture exactly: the same detailed storybook cartoon illustration, the same textures, warm cinematic lighting, rich deep colours and level of detail. The reference is ONLY a style reference — do NOT copy anything from it: no Halloween elements, no pumpkins, no bats, no ghosts, no witches, no spiders. Cozy winter evening, all windows glow warm yellow, street lamps are lit. A very wide snowy town street with small colourful houses in the back, a few fir trees, a lamp post, a snowy pavement in the foreground with plenty of empty space where characters can walk. No characters, no people, no animals, no snowmen. Wide 21:9 panorama. No text, no letters, no labels, no numbers.
 ```
+
+# Морозный рисунок v2 (03.12.2026, правка 4)
+
+Сначала база (прикрепить `media/newyear/7-9/frost_window.webp` как образец стиля), потом 8 правок базы —
+к каждой прикрепить готовую базу.
+
+## М0. База — морозное стекло без рамки
+```
+Match the art style of the attached reference picture exactly: the same detailed storybook illustration, the same white and pale-blue feathery frost patterns and ice crystals, the same warm light. A close-up of frosted window glass that fills the ENTIRE picture from edge to edge: NO window frame, no wooden bars, no wall, no lamp, no plants — only glass completely covered with beautiful white and pale-blue frost patterns, ice crystals and feather-like ferns, with a soft warm golden light glowing faintly from behind the glass. The pattern is even across the whole picture, without any recognisable objects. Wide 21:9 panorama. No text, no letters, no labels, no numbers.
+```
+
+## М1. house — `frost_house.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a small house with a pointed roof, a chimney, a door and two windows, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М2. tree — `frost_tree.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a tall fir tree, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М3. star — `frost_star.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a big five-pointed star, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М4. bell — `frost_bell.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a bell with a bow on top, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М5. snowman — `frost_snowman.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a snowman made of three snowballs with a hat, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М6. snow — `frost_snow.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of three big snowflakes falling over a small snowy hill, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М7. window — `frost_window.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a square window with a cross in the middle and curtains on both sides, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
+
+## М8. lights — `frost_lights.webp`
+```
+Edit the attached frosted glass picture. Keep EVERYTHING the same: the same frost style, colours, light and composition. Change only one thing: in the middle of the picture the frost patterns themselves form a large hidden picture of a curvy string of Christmas fairy-light bulbs, about half the height of the picture. It is drawn only with frost — white feathery ice lines and crystals, slightly denser and brighter inside its outline — no colours, no solid white fill, no dark outline. It is camouflaged in the pattern, not obvious at first glance, but clearly recognisable when you look closely. No text, no letters, no labels, no numbers.
+```
