@@ -31,7 +31,7 @@ def date(obj):
 P7='7+/'; P10='10+/10+/'; P13='10+/10+/13+/'
 M={('7–9',k):v for k,v in {
  'A day in my life+adver...ency in Present Simple':[P7+'A day in my life+adverbs of frequency in Present Simple.mp4'],
- 'A,An+This,That+various subjects':[P7+'a, an.mp4'],
+ 'A,An+This,That+various subjects':[P7+'A, an+This, that+various subjects.mp4'],
  'At the weekend+ prepositions of time':[P7+'At the weekend+prepositions of time.mp4'],
  'Can questions + actions':[P7+'Can questions + actions.mp4'],
  'Can requests+dinner':[P7+'Can requests+dinner.mp4'],
@@ -187,6 +187,8 @@ for st,g in v.items():
         res.setdefault(st,{})[grp]={'object':best,'date':d,'alternatives':alts}
         if d is None: issues['undated'].append((grp,st,best))
         if any(not date(o)[0] for o in alts): issues['alt_undated'].append((grp,st,best,[o for o in alts if not date(o)[0]]))
+# a/an для 7–9 — ролик NotebookLM, снятый под уроки a/an (решение 02.12); запись вебинара — только для this/that
+res['a/an: a перед согласной, an перед гласной']['7–9']={'object':P7+'a, an.mp4','date':'2026-11-30','alternatives':[P7+'A, an+This, that+various subjects.mp4']}
 print('UNMAPPED',unmapped)
 json.dump(res,open(D+'lesson_videos.json','w'),ensure_ascii=False,indent=1)
 c=collections.Counter(g for s in res.values() for g in s)

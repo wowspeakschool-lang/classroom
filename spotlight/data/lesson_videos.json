@@ -1134,8 +1134,10 @@
   },
   "7–9": {
    "object": "7+/a, an.mp4",
-   "date": null,
-   "alternatives": []
+   "date": "2026-11-30",
+   "alternatives": [
+    "7+/A, an+This, that+various subjects.mp4"
+   ]
   }
  },
  "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to": {
@@ -1623,8 +1625,8 @@
  },
  "Demonstratives: this/these vs that/those — близко vs далеко": {
   "7–9": {
-   "object": "7+/a, an.mp4",
-   "date": null,
+   "object": "7+/A, an+This, that+various subjects.mp4",
+   "date": "2026-06-18",
    "alternatives": [
     "7+/These those + room items.mp4"
    ]
