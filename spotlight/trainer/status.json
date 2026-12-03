@@ -90,6 +90,18 @@
     "Determiners: whole vs all (the whole morning = all morning)",
     "Determiners: both/neither vs all/none — о двух vs о многих"
    ]
+  },
+  {
+   "id": "sp6-possessive-pronouns",
+   "grade": 6,
+   "title": "Possessive pronouns: my или mine?",
+   "file": "lessons/sp6/possessive-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-03",
+   "subtopics": [
+    "Possessive pronouns: формы mine, yours, his, hers, its, ours, theirs — без существительного",
+    "Possessive pronouns: my vs mine — сопоставление основной и абсолютной формы"
+   ]
   }
  ]
 }

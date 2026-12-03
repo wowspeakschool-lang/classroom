@@ -81,6 +81,27 @@ window.TRAINER_CATALOG = {
     }
    ]
   },
+  "6": {
+   "group": "10+",
+   "modules": [
+    {
+     "module": "Module 1 · Who's who?",
+     "topics": [
+      {
+       "topic": "Possessive pronouns",
+       "lessons": [
+        {
+         "id": "sp6-possessive-pronouns",
+         "title": "Possessive pronouns: my или mine?",
+         "href": "lessons/sp6/possessive-pronouns.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "7": {
    "group": "10+",
    "modules": [
