@@ -28,7 +28,8 @@ def make_docx(head_lines, rows):
         setattr(sec, side, Cm(1.5))
     doc.styles['Normal'].font.name = 'Calibri'
     doc.styles['Normal'].font.size = Pt(10.5)
-    h = doc.add_heading('План урока «Пингвинёнок идёт домой» (Splat Kids × WowSpeak)', 1)
+    doc.add_picture(os.path.join(ROOT, 'brand', 'logo_pair.png'), height=Cm(1.4))   # общий логотип (04.12.2026)
+    h = doc.add_heading('План урока «Пингвинёнок идёт домой» (SPLAT Kids × WowSpeak)', 1)
     def runs(par, text):
         for k, part in enumerate(re.split(r'\*\*(.+?)\*\*', text)):
             for j, sub in enumerate(re.split(r'\*(.+?)\*', part)):
