@@ -83,8 +83,8 @@ body{background:#0e1a3a}
 .dec-lights svg{width:100%;height:auto;display:block;overflow:visible}
 .dec-lights .bl{animation:blink 1.4s ease-in-out infinite}.dec-lights .bl.b1{animation-delay:-.7s}.dec-lights .bl.b2{animation-delay:-.35s}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.28}}
-.tree-lights{position:absolute;pointer-events:none}
-.tree-lights i{position:absolute;width:2.6%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);animation:blink 1.6s ease-in-out infinite}
+.light-row{position:absolute;aspect-ratio:6/1}
+.light-row i{position:absolute;width:5.2%;pointer-events:none;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);animation:blink 1.6s ease-in-out infinite}
 .dec-slot .dec-lights{width:86%;pointer-events:none}
 .drag-ghost{position:fixed;z-index:80;pointer-events:none;will-change:transform;left:0;top:0;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
 /* chant */
@@ -575,33 +575,33 @@ function mkLights(cls){const d=el("div","dec-lights"+(cls?" "+cls:""));const C=[
   for(let i=0;i<n;i++){const [x,y]=P((i+.5)/n);const c=C[i%C.length];b+='<g class="bl b'+(i%3)+'"><circle cx="'+x.toFixed(1)+'" cy="'+(y+3).toFixed(1)+'" r="30" fill="'+c+'" opacity=".5" filter="url(#lg)"/><circle cx="'+x.toFixed(1)+'" cy="'+(y+3).toFixed(1)+'" r="18" fill="'+c+'"/><circle cx="'+(x-5).toFixed(1)+'" cy="'+(y-2).toFixed(1)+'" r="5.5" fill="#fff" opacity=".8"/></g>';}
   d.innerHTML='<svg viewBox="-24 -34 248 120"><defs><filter id="lg" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="9"/></filter></defs><path d="M4 6 Q100 46 196 6" fill="none" stroke="#c9e6c0" stroke-width="4" opacity=".85"/>'+b+'</svg>';return d;}
 /* lights on the tree: neat rows of small glowing bulbs that follow the tree's shape and twinkle */
-function mkTreeLights(half){const d=el("div","dec-item tree-lights");const C=["#ff4d4d","#ffd23f","#4ddc6a","#4db8ff","#ff7ad9"];let k=0;
-  [27,41,55,69,81].forEach((fy,row)=>{const hw=half(fy)*0.86,n=Math.max(4,Math.round(hw/4.2));for(let i=0;i<=n;i++){const u=i/n*2-1;const b=document.createElement("i");const c=C[(k++)%C.length];
-    b.style.left=(50+u*hw)+"%";b.style.top=(fy+2.6*(1-u*u))+"%";b.style.background="radial-gradient(circle at 35% 30%,#fff 0 18%,"+c+" 45%)";b.style.boxShadow="0 0 6px 2px "+c+",0 0 14px 4px "+c+"88";
-    b.style.animationDelay=(-(k%3)*0.53)+"s";d.appendChild(b);}});return d;}
+function mkLightRow(){const d=el("div","dec-item light-row");const C=["#ff4d4d","#ffd23f","#4ddc6a","#4db8ff","#ff7ad9"];let k=0;
+  {const n=10;for(let i=0;i<=n;i++){const u=i/n*2-1;const b=document.createElement("i");const c=C[(k++)%C.length];
+    b.style.left=(50+u*46)+"%";b.style.top=(22+50*(1-u*u))+"%";b.style.background="radial-gradient(circle at 35% 30%,#fff 0 18%,"+c+" 45%)";b.style.boxShadow="0 0 6px 2px "+c+",0 0 14px 4px "+c+"88";
+    b.style.animationDelay=(-(k%3)*0.53)+"s";d.appendChild(b);}}return d;}
 /* 9 DECORATE THE TREE — the very tree of the square; the teacher says what to put; drag (or tap) a thing onto the tree */
 const DEC=["w_star","bell_gold","bell_red","bell_blue","bell_silver","w_lights"];
 SETUP.decorate=()=>{const s=stageBg($("decStage"),"square_notree");showScreen("decorate");
-  const t=el("div","dec-tree");t.id="decTree";s.appendChild(t);t.appendChild(pic("tree_big","base"));const tray=$("decTray");tray.innerHTML="";let star=false,count=0;
+  const t=el("div","dec-tree");t.id="decTree";s.appendChild(t);t.appendChild(pic("tree_big","base"));const tray=$("decTray");tray.innerHTML="";let star=false,count=0,cheered=false;
   const half=fy=>4+(fy-8)*0.55;
   const inTree=(fx,fy)=>fy>=8&&fy<=86&&Math.abs(fx-50)<half(fy);
   const lightsOk=(fx,fy)=>fy>12&&fy<88&&Math.abs(fx-50)<half(fy)+20;
   const lit=()=>t.classList.toggle("lit",star&&count>=2);
   const toPct=(cx,cy)=>{const r=t.getBoundingClientRect();return[(cx-r.left)/r.width*100,(cy-r.top)/r.height*100];};
-  const setPos=(e,k,fx,fy)=>{if(k==="w_star"){fx=50.3;fy=6;}else if(k==="w_lights"){fx=50;fy=50;e.style.width="100%";e.style.height="100%";}
+  const setPos=(e,k,fx,fy)=>{if(k==="w_star"){fx=50.3;fy=6;}else if(k==="w_lights"){fy=Math.max(22,Math.min(80,fy));fx=50;e.style.width=(2*half(fy)*0.92)+"%";}
     e.style.left=fx+"%";e.style.top=fy+"%";e.style.zIndex=k==="w_lights"?2:(k==="w_star"?4:3);};
   const remove=e=>{e.remove();if(e.dataset.star)star=false;else count--;sPop();lit();};
-  const place=(k,fx,fy)=>{if(k==="w_lights"){const old=t.querySelector(".tree-lights");if(old){old.remove();count--;}}const e=k==="w_lights"?mkTreeLights(half):pic(k,"dec-item");if(k==="w_star"){t.querySelectorAll('[data-star]').forEach(x=>x.remove());e.dataset.star=1;star=true;e.style.width="20%";}
+  const place=(k,fx,fy)=>{const e=k==="w_lights"?mkLightRow():pic(k,"dec-item");if(k==="w_star"){t.querySelectorAll('[data-star]').forEach(x=>x.remove());e.dataset.star=1;star=true;e.style.width="20%";}
       else if(k!=="w_lights")e.style.width="12%";
       setPos(e,k,fx,fy);t.appendChild(e);sPop();
       e.animate([{transform:"translate(-50%,-50%) scale(1.4)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:300});
       /* a hung toy can be moved; dragged off the tree — it comes off */
-      e.addEventListener("pointerdown",ev=>{ev.preventDefault();ev.stopPropagation();if(k==="w_star"||k==="w_lights")return;const sx=ev.clientX,sy=ev.clientY;let moved=false,p=null;e.style.cursor="grabbing";
+      e.addEventListener("pointerdown",ev=>{ev.preventDefault();ev.stopPropagation();if(k==="w_star")return;const sx=ev.clientX,sy=ev.clientY;let moved=false,p=null;e.style.cursor="grabbing";
         const mv=m=>{if(Math.hypot(m.clientX-sx,m.clientY-sy)>4)moved=true;if(!moved)return;p=toPct(m.clientX,m.clientY);setPos(e,k,p[0],p[1]);e.style.opacity=(k==="w_lights"?lightsOk(p[0],p[1]):inTree(p[0],p[1]))?1:.45;};
         const up=()=>{document.removeEventListener("pointermove",mv);document.removeEventListener("pointerup",up);e.style.cursor="";e.style.opacity=1;
           if(moved&&p&&!(k==="w_lights"?lightsOk(p[0],p[1]):inTree(p[0],p[1])))remove(e);else if(moved)tone(600,.06,"triangle",.08);};
         document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);});
-      if(k!=="w_star")count++;lit();if(star&&count>=3&&!stepComplete){sCheer();confetti();markStepDone();}};
+      if(k!=="w_star")count++;lit();if(star&&count>=3&&!cheered){cheered=true;sCheer();confetti();$("doneCheck").classList.add("show");}};
   DEC.forEach(k=>{const c=el("div","dec-slot");c.appendChild(k==="w_lights"?mkLights():pic(k));tray.appendChild(c);
     c.addEventListener("pointerdown",e=>{e.preventDefault();const g=k==="w_lights"?mkLights("drag-ghost"):pic(k,"drag-ghost");const sz=Math.max(70,window.innerHeight*(k==="w_lights"?0.18:0.1));g.style.width=sz+"px";document.body.appendChild(g);
       let x=e.clientX,y=e.clientY,moved=false;const sx=x,sy=y;const draw=()=>g.style.transform="translate("+(x-sz/2)+"px,"+(y-sz/3)+"px)";draw();sPick();
@@ -611,7 +611,8 @@ SETUP.decorate=()=>{const s=stageBg($("decStage"),"square_notree");showScreen("d
         if(!moved){fy=20+Math.random()*55;fx=50+(Math.random()*2-1)*half(fy)*0.8;}
         if(k==="w_star"||inTree(fx,fy)||(k==="w_lights"&&lightsOk(fx,fy)))place(k,fx,fy);else sWrong();};
       document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);});});
-  roundNext=()=>{place("w_star");place("bell_gold",44,40);place("bell_red",58,58);place("w_lights",50,48);};};
+  /* the child decorates as they like (or not at all): Next just goes on */
+  markReady();roundNext=null;};
 
 /* 10 THE SPELL — the child chants, the teacher clicks: every click lights the next picture */
 const CHANT=ADV?[["snowflake","snowflake","Christmas tree","gingerbread house"],["bell","bell","star","snowman"],["window","window","lights","lights"]]
@@ -676,7 +677,7 @@ SETUP.myglobe=()=>{const s=stageBg($("mgStage"),"globe_desk");showScreen("myglob
     if(a==="f"||a==="b"){const i=MYG.indexOf(sel),j=i+(a==="f"?1:-1);if(j>=0&&j<MYG.length){[MYG[i],MYG[j]]=[MYG[j],MYG[i]];tone(a==="f"?700:450,.07,"triangle",.07);}else{sWrong();}}
     else if(a==="x"){MYG=MYG.filter(z=>z!==sel);sel=null;sPop();}else{sel.s=Math.max(.5,Math.min(2.2,sel.s*(a==="+"?1.18:0.85)));sPick();}render();check();}));
   s.addEventListener("pointerdown",e=>{if(e.target.closest(".mg-it,.mg-tools"))return;if(sel){sel=null;render();}});
-  const check=()=>{if(MYG.length>=3&&!stepComplete){sCheer();markStepDone();}};
+  let cheered=false;const check=()=>{if(MYG.length>=3&&!cheered){cheered=true;sCheer();$("doneCheck").classList.add("show");}};
   const add=(k,x,y)=>{const it={k,x,y,s:1};MYG.push(it);sel=it;sPop();render();const c=items.querySelector(".mg-it.sel");if(c)c.animate([{transform:"translate(-50%,-50%) scale(1.4)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:300});check();};
   const tray=$("mgTray");tray.innerHTML="";
   MG_ITEMS.forEach(k=>{const c=el("div","mg-slot");c.appendChild(pic(k));tray.appendChild(c);
@@ -688,7 +689,8 @@ SETUP.myglobe=()=>{const s=stageBg($("mgStage"),"globe_desk");showScreen("myglob
         const p=toPct(x,y);if(inBall(p[0],p[1]))add(k,p[0],p[1]);else sWrong();};
       document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);});});
   render();
-  roundNext=()=>{if(!MYG.length){MYG=[{k:"g_tree_lights",x:34,y:62,s:1},{k:"g_house_red",x:56,y:70,s:1},{k:"g_snowman_hat",x:72,y:76,s:1},{k:"g_star",x:50,y:28,s:1}];}sel=null;render();check();};};
+  /* the globe is the child's: Next never fills it for them */
+  markReady();roundNext=null;};
 
 /* ---- IF-TIME ---- */
 let bonusDone={hockey:false,photo:false,trail:false},curBonus=null;
