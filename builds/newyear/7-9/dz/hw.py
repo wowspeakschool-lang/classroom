@@ -59,7 +59,8 @@ A = [hello(", продолжающие"), cards(WA),
      ("exact_input", {"title": "Переставь буквы по порядку и напиши слово", "items": [
          {"image": im(PIC[w]), "prompt": p, "accept": [w, w.capitalize()]} for w, p in AN]}),
      ("gaps", {"title": "Мой снежный шар: прочитай и расставь слова по пропускам", "mode": "drag", "text": GAPS,
-               "bank": ["house", "windows", "snowman", "tree", "star", "lights", "snowflakes", "bells", "doors"]}),
+               "bank": ["house", "windows", "snowman", "tree", "star", "lights", "snowflakes", "bells", "doors"],
+               "line_image": [im(PIC[w]) for w in ["house", "window", "snowman", "Christmas tree", "lights", "snowflake"]]}),
      ("speaking", {"title": "🎤 Расскажи про свой снежный шар", "html": "<p>Нажми на запись и расскажи, что есть в твоём снежном шаре.</p>"
                    "<p><i>In my snow globe there is a … There are …</i></p>", "image": im("globe_desk")}),
      BYE]
