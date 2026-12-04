@@ -658,7 +658,10 @@ SETUP.myglobe=()=>{const s=stageBg($("mgStage"),"globe_desk");showScreen("myglob
   const gl=el("div","mg-glass");gl.appendChild(pic("g_globe"));ball.appendChild(gl);
   const tools=el("div","mg-tools");tools.innerHTML='<button data-a="b" title="На шаг назад">⇩</button><button data-a="f" title="На шаг вперёд">⇧</button><button data-a="-">−</button><button data-a="+">+</button><button data-a="x" class="x">✕</button>';ball.appendChild(tools);
   /* the glass is a circle cut off where it sits in the wooden stand */
-  const clip=()=>{const W=ball.offsetWidth,r=W/2,cut=W*0.835,dx=Math.sqrt(r*r-(cut-r)*(cut-r));ball.style.setProperty("--mgclip",'"M '+(r-dx)+' '+cut+' A '+r+' '+r+' 0 1 1 '+(r+dx)+' '+cut+' Z"');};clip();later(clip,300);
+  /* glass outline: the circle above, and below it the front edge of the stand's rim (an ellipse measured on globe_desk) */
+  const clip=()=>{const W=ball.offsetWidth,r=W/2,cy=W*0.769,ea=W*0.40,eb=W*0.043,dx=Math.sqrt(r*r-(cy-r)*(cy-r));
+    ball.style.setProperty("--mgclip",'"M '+(r-dx)+' '+cy+' A '+r+' '+r+' 0 1 1 '+(r+dx)+' '+cy+' L '+(r+ea)+' '+cy+' A '+ea+' '+eb+' 0 0 1 '+(r-ea)+' '+cy+' Z"');};
+  addEventListener("resize",clip);clip();later(clip,300);
   const fl=el("div","mg-flakes");ball.insertBefore(fl,items);for(let i=0;i<26;i++){const f=el("div","fall-flake");const sz=2+Math.random()*4;f.style.width=f.style.height=sz+"px";f.style.left=(12+Math.random()*76)+"%";fl.appendChild(f);
     f.animate([{top:"-2%"},{top:"80%"}],{duration:6000+Math.random()*6000,delay:-Math.random()*12000,iterations:Infinity});}
   let sel=null;
