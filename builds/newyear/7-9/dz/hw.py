@@ -49,11 +49,15 @@ TF = [("There is a snowman next to the Christmas tree.", True), ("The snowman ha
       ("There is a star on the top of the tree.", True), ("There are no bells on the tree.", False), ("Snowflakes are falling.", True)]
 GAPS = ("In my snow globe there is a little __house__.\nIt has got three __windows__.\nNext to the house there is a __snowman__.\n"
         "There is a big Christmas __tree__ with a __star__ on the top.\nThe __lights__ on the tree are on.\nAnd a lot of __snowflakes__ are falling!")
-A = [hello(", продолжающие"), cards(WA), match_pw(WA),
+QA = [("snowflake", ["snowflake", "star", "snowman"]), ("gingerbread house", ["window", "gingerbread house", "Christmas tree"]),
+      ("bell", ["lights", "star", "bell"]), ("window", ["window", "bell", "gingerbread house"]), ("lights", ["snowman", "lights", "snowflake"]),
+      ("Christmas tree", ["star", "lights", "Christmas tree"]), ("snowman", ["snowman", "snowflake", "window"]), ("star", ["bell", "star", "lights"])]
+A = [hello(", продолжающие"), cards(WA),
+     ("quiz", {"title": "🔊 Послушай и выбери картинку", "questions": [
+         {"q": "", "type": "single", "audio": "", "audio_tts": tts(a), "correct": [o.index(a)], "options": [{"text": w, "image": im(PIC[w])} for w in o]} for a, o in QA]}),
+     match_pw(WA),
      ("exact_input", {"title": "Переставь буквы по порядку и напиши слово", "items": [
          {"image": im(PIC[w]), "prompt": p, "accept": [w, w.capitalize()]} for w, p in AN]}),
-     ("quiz", {"title": "Посмотри на картинку и прочитай предложение. Верно или неверно?", "material": TOWN, "questions": [
-         {"q": f"<p><b>{q}</b></p>", "type": "single", "correct": [0 if ok else 1], "options": [{"text": "Верно"}, {"text": "Неверно"}]} for q, ok in TF]}),
      ("gaps", {"title": "Мой снежный шар: прочитай и расставь слова по пропускам", "mode": "drag", "text": GAPS,
                "bank": ["house", "windows", "snowman", "tree", "star", "lights", "snowflakes", "bells", "doors"]}),
      ("speaking", {"title": "🎤 Расскажи про свой снежный шар", "html": "<p>Нажми на запись и расскажи, что есть в твоём снежном шаре.</p>"
