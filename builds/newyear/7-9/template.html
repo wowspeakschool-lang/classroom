@@ -95,7 +95,7 @@ body{background:#0e1a3a}
 .chant-btns{display:flex;gap:16px;margin-top:4vh;z-index:10}
 /* postcard */
 .pc-wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2.5vw;z-index:10;padding:60px 3vw 90px}
-.pc-pic{width:38vw;max-height:70vh;object-fit:cover;border-radius:18px;border:6px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.35);aspect-ratio:4/5}
+.pc-pic{width:44vw;max-height:70vh;object-fit:cover;border-radius:18px;border:6px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.35);aspect-ratio:16/9}
 .pc-card{background:#fffdf6;border-radius:18px;border:6px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.35);padding:2.4vh 2vw;max-width:46vw;font-family:var(--disp);font-size:clamp(17px,2.6vh,26px);line-height:1.75;color:#2a1550;
   background-image:repeating-linear-gradient(transparent,transparent calc(1.75em - 2px),#dfe6f7 calc(1.75em - 2px),#dfe6f7 1.75em)}
 .pc-gap{display:inline-block;min-width:5.2em;border-bottom:3px dashed #e8403b;text-align:center;cursor:pointer;color:#e8403b;font-weight:700}
@@ -645,9 +645,10 @@ SETUP.finale=()=>{const s=stageBg($("finaleStage"),"square_dark");const lit=pic(
   roundNext=null;};
 
 /* 12 POSTCARD (advanced) — fill the gaps with the words of the lesson */
-const PC_TEXT="Hello from Snow Town! There is a big {Christmas tree} in the square. There is a {star} on the top and there are a lot of {bells}. Look at the little {gingerbread house}! There are two {windows} and the {lights} are on. My friend the {snowman} has got a green scarf. {Snowflakes} are falling. Happy New Year!";
+const PC_TEXT="Hello from Snow Town! There is a big {Christmas tree} in the square. There is a {star} on the top and there are a lot of {bells}. Look at the little {gingerbread house}! There are two {windows} and the {lights} are on. My friend the {snowman} has got a green hat. {Snowflakes} are falling. Happy New Year!";
 SETUP.postcard=()=>{document.getElementById("postcard").style.background="linear-gradient(rgba(10,20,50,.5),rgba(10,20,50,.5)),url("+img("square_lit")+") center/cover";showScreen("postcard");
-  $("pcPic").src=img("square_lit");$("pcPic").style.objectPosition="50% 50%";
+  $("pcPic").src=img("postcard_town");   /* everything in the text is in this picture */
+  $("pcPic").style.objectPosition="50% 50%";
   const card=$("pcCard"),chips=$("pcChips");card.innerHTML="";chips.innerHTML="";let sel=null,left=0;
   /* any word can go into any gap; «Check» shows what is right: right words stay, wrong ones come back */
   const unput=g=>{if(g.chip){g.chip.classList.remove("used");g.chip=null;}g.innerHTML="&nbsp;";g.classList.remove("filled");};
