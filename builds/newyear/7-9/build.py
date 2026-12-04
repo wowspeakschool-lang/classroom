@@ -14,7 +14,7 @@ N4 = M + 'newyear/4-6/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 k7 = ['square_dark', 'square_lit', 'globe_desk', 'guide_wave', 'guide_point', 'guide_jump',
       'street_closed', 'street_open', 'tree_big', 'forest_hop', 'cam_back', 'ico_hockey', 'ico_camera',
-      'square_notree', 'gnome_wave', 'gnome_point', 'gnome_jump', 'w_gingerhouse',
+      'square_notree', 'rink_nogoal', 'hk_goal', 'goalie', 'gnome_wave', 'gnome_point', 'gnome_jump', 'w_gingerhouse',
       'g_fort', 'g_gift', 'g_candy', 'g_gingerman', 'g_lamp', 'g_sled', 'g_skates', 'g_deer', 'g_owl', 'parcel_red_v2', 'parcel_green_v2', 'parcel_blue_v2', 'mail_sack_v2', 'rink', 'puck', 'ice_spot', 'street_evening',
       'g_globe', 'g_house_red', 'g_house_blue', 'g_house_yellow', 'g_tree', 'g_tree_lights', 'g_snowman', 'g_snowman_hat', 'g_star']
 k7 += ['w_' + w for w in ['house', 'tree', 'star', 'bell', 'snowman', 'snow', 'window', 'lights']]
