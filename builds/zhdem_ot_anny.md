@@ -159,7 +159,6 @@
 
 
 
-🔴 **110.** New Year 7–9: пройти урок заново — правки 24–32 выложены 04.12 вечером (адрес с ?v=2026120403).
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 

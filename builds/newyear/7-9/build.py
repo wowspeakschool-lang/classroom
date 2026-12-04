@@ -82,6 +82,9 @@ def plan(adv):
             'tr:nth-child(even){background:#f6f9ff}\n.pg{font-weight:700;color:#e8403b;font-size:18px;text-align:center;width:50px}\n.tl{color:#1a7a3a;font-style:italic}\n'
             '.voc{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}\n</style></head><body>\n'
             '<h1>❄️ План урока: New Year — Внутри снежного шара (7–9 лет, ' + lvl + ')</h1>\n'
+            '<p class="dl" style="margin:0 0 14px"><a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_7-9_' + lvl + '_v2.docx" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;background:#e8403b;color:#fff;font-weight:700;text-decoration:none">⬇ Скачать план (Word)</a>'
+            '<a href="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/newyear_7-9_' + lvl + '_v2.pdf" download style="display:inline-block;margin:0 8px 0 0;padding:8px 16px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:#2c6bed">⬇ Скачать план (PDF)</a></p>\n'
+
             '<div class="meta">' + meta + '</div>\n'
             '<table>\n<tr><th>Стр.</th><th>Задание и инструкция</th><th>Teacher\'s language (англ.)</th></tr>\n' + ''.join(r) + '</table>\n'
             '<div class="voc"><b>🗂️ Лексика урока:</b> ' + words + ' • happy, sad, angry • colours • "Shake it!", "Open the … house!", "Put the … on the tree!", "Happy New Year!"</div>\n'
