@@ -258,3 +258,4 @@ snowflake); 15 звон дольше с нотками; 16 фон square_notree 
     (50) Выбран А: картинка Анны — media/newyear/7-9/postcard_town.webp (широкая 16:9), рамка слева под неё; «green scarf» → «green hat». Не выложено, в хранилище не загружено.
     (50) Анна: «a big ___» тянет на snowman — пропуск теперь только «tree»: «There is a big Christmas {tree} in the square». Фразу про lights («On it лучше») — уточнить у Анны.
 - 122 да, 123 нет (подсказок в открытке не делаем): postcard_town в хранилище, открытка выложена 04.12, ?v=2026120409 (10_newyear_7_9_upd.sql). Фраза про lights — ждёт 124.
+- 124: фразу про lights оставили как есть.
