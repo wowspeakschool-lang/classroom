@@ -498,6 +498,12 @@ body{background:#0e1a3a}
 .hop-badge.can{border:3px solid #ffd84d;box-shadow:0 0 0 4px rgba(255,216,77,.4),0 0 26px rgba(255,216,77,.9);animation:hopp 1.3s ease-in-out infinite}
 .hop-badge.far{opacity:.55}
 @keyframes hopp{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.1)}}
+.snow-walker img{width:100%;display:block;position:relative;z-index:2}
+.snow-walker .foot{position:absolute;top:89.5%;width:24%;height:10%;border:1px solid #c9d7ef;border-radius:50%;z-index:3;
+  background:radial-gradient(ellipse at 40% 30%,#fff 0 45%,#e6eefb 70%,#c3d2ec 100%);box-shadow:0 2px 3px rgba(40,60,110,.35)}
+.snow-walker .foot.l{left:29%}.snow-walker .foot.r{left:51%}
+.snow-walker.walk .foot.l{animation:stepL .36s ease-in-out infinite}.snow-walker.walk .foot.r{animation:stepL .36s ease-in-out infinite -.18s}
+@keyframes stepL{0%,100%{transform:translateY(0)}50%{transform:translateY(-35%)}}
 .hop-sm{position:absolute;transform:translate(-50%,-100%);z-index:6;pointer-events:none;filter:drop-shadow(0 8px 8px rgba(0,0,0,.35))}
 </style>
 </head>
@@ -980,7 +986,9 @@ function startHockey(){const s=stageBg($("bonusStage"),"rink_nogoal","cov");s.st
   line.setAttribute("fill","none");line.setAttribute("stroke","#3fb8ff");line.setAttribute("stroke-linecap","round");line.setAttribute("vector-effect","non-scaling-stroke");
   line.style.strokeWidth="7px";line.style.strokeDasharray="14 12";line.style.filter="drop-shadow(0 0 4px #fff) drop-shadow(0 0 2px #fff)";svg.appendChild(line);s.appendChild(svg);
   /* goalie patrols in front of the goal */
-  const gkX=()=>(hk.busy&&hk.planned==="save")?hk.saveX:hk.gx+Math.sin((performance.now()-hk.t0)/650)*5.5;
+  const gkX=()=>{if(hk.busy&&hk.planned==="save")return hk.saveX;
+    if(hk.busy&&hk.planned==="goal"){const k=Math.min(1,(performance.now()-hk.shotT)/350);return hk.gkFrom+(hk.gkTo-hk.gkFrom)*k;}
+    return hk.gx+Math.sin((performance.now()-hk.t0)/650)*5.5;};
   const tick=()=>{if(!hk||!hk.on)return;const tg=gkX();hk.gkc=hk.gkc==null?tg:hk.gkc+(tg-hk.gkc)*(hk.busy?0.3:0.2);gk.style.left=hk.gkc+"%";gk.style.top=(HK_LINE+7)+"%";hk.raf=requestAnimationFrame(tick);};hk.raf=requestAnimationFrame(tick);
   /* trajectory: straight, bouncing off the side boards, until the far line */
   const path=(x,y,tx,ty)=>{const k=K();let X=x*k,Y=y,dx=tx*k-X,dy=ty-Y;const L=Math.hypot(dx,dy);if(L<0.5||dy>-0.5)return null;dx/=L;dy/=L;
@@ -991,27 +999,31 @@ function startHockey(){const s=stageBg($("bonusStage"),"rink_nogoal","cov");s.st
     const p=path(hk.px,hk.py,tx,ty);hk.aim=p;line.setAttribute("points",p?p.map(q=>q.join(",")).join(" "):"");};
   s.onpointerdown=e=>{if(!hk||hk.busy||hk.cur==null||!hk.aim||e.target.closest(".hk-spot"))return;hkShoot(hk.aim);};
   hk.line=line;hk.placeGoal=placeGoal;hk.gkX=gkX;hk.drifts=drifts;hk.newDrifts=newDrifts;hk.s=s;}
+const hkW=y=>1.5+Math.max(0,Math.min(1,(y-HK_LINE)/(93-HK_LINE)))*2.1;   /* puck width, % — far = small */
 function hkGo(i){if(!hk||hk.busy)return;const sp=hk.spots[i];if(sp.d.classList.contains("done"))return;hk.cur=i;const pk=hk.puck;
-  pk.style.transition="left .5s ease-out,top .5s ease-out";hk.px=sp.x;hk.py=sp.y-4;pk.style.left=hk.px+"%";pk.style.top=hk.py+"%";tone(300,.1,"triangle",.08);sRight();say(sp.w);
+  pk.style.transition="left .5s ease-out,top .5s ease-out,width .5s";hk.px=sp.x;hk.py=sp.y-4;pk.style.left=hk.px+"%";pk.style.top=hk.py+"%";pk.style.width=hkW(hk.py)+"%";pk.style.zIndex=8;tone(300,.1,"triangle",.08);sRight();say(sp.w);
   hk.line.setAttribute("points","");}
 function hkShoot(pts){hk.busy=true;pts=pts.map(q=>q.slice());
   /* the shot is helped into the goal; now and then (at most twice a game) the snowman saves it */
   const lp=pts[pts.length-1];const far=Math.abs(lp[0]-hk.gx)>32;hk.saves=hk.saves||0;
   const save=!far&&hk.got<5&&hk.saves<2&&Math.random()<0.2;
-  if(!far){lp[0]=hk.gx+(Math.random()*2-1)*HK_GW*0.15;}
+  const gk0=hk.gkc==null?hk.gx:hk.gkc;const side=gk0>hk.gx?-1:gk0<hk.gx?1:(Math.random()<.5?-1:1);
+  hk.gkFrom=gk0;hk.gkTo=hk.gx-side*4;hk.shotT=performance.now();   /* the goalie guesses wrong and dives the other way */
+  if(!far){lp[0]=save?hk.gx+(Math.random()*2-1)*HK_GW*0.15:hk.gx+side*HK_GW*0.36;}
   if(save){hk.saves++;hk.saveX=lp[0];const a=pts[pts.length-2];const f=(a[1]-(HK_LINE+6))/(a[1]-lp[1]);lp[0]=a[0]+(lp[0]-a[0])*f;lp[1]=HK_LINE+6;}
-  hk.planned=far?"miss":save?"save":"goal";hk.line.setAttribute("points","");const pk=hk.puck;pk.style.transition="none";tone(900,.06,"square",.08);
+  hk.planned=far?"miss":save?"save":"goal";
+  if(hk.planned==="goal")pts.push([lp[0],HK_LINE-3]);hk.line.setAttribute("points","");const pk=hk.puck;pk.style.transition="none";tone(900,.06,"square",.08);
   let seg=0,t=0;const SPEED=0.75;let last=performance.now();const sp=hk.spots[hk.cur];
   const end=res=>{if(res==="goal"){sRight();const g=el("div","goal-txt");g.textContent="GOAL!";hk.s.appendChild(g);g.animate([{transform:"translate(-50%,-50%) scale(.3)"},{transform:"translate(-50%,-50%) scale(1.2)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:500});
       sparks(hk.s,hk.gx,HK_LINE-6,14);sp.d.classList.add("done");hk.got++;setDots(6,hk.got);
-      later(()=>{g.remove();pk.style.left="50%";pk.style.top="93%";hk.px=50;hk.py=93;hk.cur=null;
+      later(()=>{g.remove();pk.style.left="50%";pk.style.top="93%";pk.style.width=hkW(93)+"%";hk.px=50;hk.py=93;hk.cur=null;
         let nx;do{nx=HK_GOAL_X[Math.floor(Math.random()*HK_GOAL_X.length)];}while(nx===hk.gx);hk.placeGoal(nx);hk.newDrifts();hk.busy=false;if(hk.got>=6)bonusFinished();},1500);}
     else{const m=el("div","goal-txt");m.textContent=res==="save"?"SAVE!":"Miss!";m.style.fontSize="clamp(34px,7vh,70px)";hk.s.appendChild(m);sWrong();
-      later(()=>{m.remove();pk.style.transition="left .5s,top .5s";hk.px=sp.x;hk.py=sp.y-4;pk.style.left=hk.px+"%";pk.style.top=hk.py+"%";hk.busy=false;},1100);}};
+      later(()=>{m.remove();pk.style.transition="left .5s,top .5s";hk.px=sp.x;hk.py=sp.y-4;pk.style.left=hk.px+"%";pk.style.top=hk.py+"%";pk.style.width=hkW(hk.py)+"%";hk.busy=false;},1100);}};
   const step=now=>{if(!hk||!hk.on)return;const dt=Math.min(40,now-last);last=now;t+=SPEED*dt/10;
     while(seg<pts.length-1){const a=pts[seg],b=pts[seg+1];const L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(t<=L)break;t-=L;seg++;if(seg<pts.length-1)tone(500,.04,"triangle",.06);}
     if(seg>=pts.length-1){end(hk.planned);return;}
-    const a=pts[seg],b=pts[seg+1],L=Math.hypot(b[0]-a[0],b[1]-a[1])||1;const x=a[0]+(b[0]-a[0])*t/L,y=a[1]+(b[1]-a[1])*t/L;pk.style.left=x+"%";pk.style.top=y+"%";
+    const a=pts[seg],b=pts[seg+1],L=Math.hypot(b[0]-a[0],b[1]-a[1])||1;const x=a[0]+(b[0]-a[0])*t/L,y=a[1]+(b[1]-a[1])*t/L;pk.style.left=x+"%";pk.style.top=y+"%";pk.style.width=hkW(y)+"%";pk.style.zIndex=(hk.planned==="goal"&&y<HK_LINE+7)?4:8;
 
     requestAnimationFrame(step);};
   requestAnimationFrame(step);}
@@ -1060,7 +1072,9 @@ function startTrail(){const s=stageBg($("bonusStage"),"forest_hop");s.style.cssT
   const N=6,DOOR=[81.5,49];let cur=[20,96],step=0,busy=false,prevW=null;setDots(N,0);
   const fog=el("div","blizzard");s.appendChild(fog);
   const snow=()=>{if(!$("bonusStage").contains(fog))return;snowfall(s,14,2600);later(snow,1300);};snow();
-  const gn=pic("guide_wave","hop-sm");s.appendChild(gn);
+  /* our snowman, with two little snowball feet that step while he walks */
+  const gn=el("div","hop-sm snow-walker");const gi=pic("guide_wave");gn.appendChild(gi);["l","r"].forEach(c=>gn.appendChild(el("div","foot "+c)));s.appendChild(gn);
+  const walk=ms=>{gn.classList.add("walk");later(()=>gn.classList.remove("walk"),ms);};
   const setG=(x,y)=>{const w=Math.max(5,3.4+(y-45)/50*4.2);gn.style.left=x+"%";gn.style.top=y+"%";gn.style.width=w+"%";gn.style.zIndex=9;};setG(cur[0],cur[1]);
   const prints=(a,b,cls)=>{const out=[];const dx=b[0]-a[0],dy=(b[1]-a[1])/K();const len=Math.hypot(dx,dy),n=Math.max(4,Math.round(len/2.6));const ang=Math.atan2(dy,dx)*180/Math.PI+90;
     const px=-dy/len,py=dx/len;for(let i=1;i<=n;i++){const t=i/(n+1),side=i%2?1:-1;const y=a[1]+(b[1]-a[1])*t;const sz=0.8+(y-45)/50*1.2;
@@ -1081,14 +1095,14 @@ function startTrail(){const s=stageBg($("bonusStage"),"forest_hop");s.style.cssT
     opts.filter(x=>x!==o).forEach(x=>{x.bd.remove();x.fps.forEach(f=>f.style.opacity=0);});
     o.fps.forEach((f,j)=>later(()=>f.style.opacity=.85,j*90));o.bd.remove();
     const from=cur.slice();cur=o.p;const dur=Math.max(900,o.fps.length*90);
-    gn.animate([{left:from[0]+"%",top:from[1]+"%"},{left:cur[0]+"%",top:cur[1]+"%"}],{duration:dur,easing:"ease-in-out"});setG(cur[0],cur[1]);
+    gn.animate([{left:from[0]+"%",top:from[1]+"%"},{left:cur[0]+"%",top:cur[1]+"%"}],{duration:dur,easing:"ease-in-out"});walk(dur);setG(cur[0],cur[1]);
     step++;setDots(N,step);fog.style.opacity=String(Math.max(0,1-step/N));
     later(()=>{opts.forEach(x=>x.fps.forEach(f=>f.style.opacity=f.style.opacity==="0"?0:.35));if(step>=N)home();else fork();},dur+250);};
   const whoosh=o=>{tone(700,.5,"sine",.04,200);const g=el("div","","position:absolute;inset:0;z-index:8;pointer-events:none;background:radial-gradient(circle at "+o.p[0]+"% "+o.p[1]+"%,rgba(255,255,255,.9),rgba(255,255,255,0) 30%)");s.appendChild(g);
     g.animate([{opacity:0},{opacity:1,offset:.3},{opacity:0}],{duration:1100}).onfinish=()=>g.remove();later(()=>o.fps.forEach(f=>f.style.opacity=0),350);};
   const home=()=>{const fps=prints(cur,DOOR,"fh");fps.forEach((f,j)=>later(()=>f.style.opacity=.85,j*90));fog.style.opacity=0;
-    const dur=Math.max(900,fps.length*90);gn.animate([{left:cur[0]+"%",top:cur[1]+"%"},{left:DOOR[0]+"%",top:DOOR[1]+"%"}],{duration:dur,easing:"ease-in-out"});setG(DOOR[0],DOOR[1]);
-    later(()=>{gn.src=img("guide_jump");sparks(s,DOOR[0],DOOR[1]-8,16);sBell(1);later(()=>sBell(1.3),250);bonusFinished();},dur+100);};
+    const dur=Math.max(900,fps.length*90);gn.animate([{left:cur[0]+"%",top:cur[1]+"%"},{left:DOOR[0]+"%",top:DOOR[1]+"%"}],{duration:dur,easing:"ease-in-out"});walk(dur);setG(DOOR[0],DOOR[1]);
+    later(()=>{gi.src=img("guide_jump");sparks(s,DOOR[0],DOOR[1]-8,16);sBell(1);later(()=>sBell(1.3),250);bonusFinished();},dur+100);};
   fog.style.opacity=1;fork();}
 
 $("toFinish").onclick=()=>goStep(steps.findIndex(s=>s.id==="finish"));
