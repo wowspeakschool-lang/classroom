@@ -10,7 +10,7 @@ core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79'")
 core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79')")
 core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu79')")
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start'")
-core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = [['castle', 'obj/clue_house'], ['town', 'obj/clue_tree'], ['forest', 'obj/dragon_sit'], ['wizard', 'obj/clue_fish']];")
+core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = [['castle', 'obj/clue_house_v2'], ['town', 'obj/clue_tree_v2'], ['forest', 'obj/dragon_sit'], ['wizard', 'obj/clue_fish']];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
                "CLUES.forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));")
 core = R(core, 'title="Пропустить задание и получить ключ"', 'title="Пропустить задание и получить подсказку"')
@@ -28,7 +28,14 @@ CSS = """.screen{animation:scrin .4s ease}
 @keyframes hp{50%{transform:translateX(-50%) scale(1.12)}}
 .unroll{animation:unroll .55s cubic-bezier(.3,1.3,.5,1)}
 @keyframes unroll{from{transform:scaleY(.1);opacity:0}to{transform:scaleY(1);opacity:1}}
-.sl{font-size:2.1em;line-height:1.15}.sl.letters{font-size:3em;letter-spacing:.1em}
+.sl{font-size:2.1em;line-height:1.15}.sl.letters{font-size:3.1em;letter-spacing:.04em;word-spacing:0}
+.scrollbox.tall img{height:100%}.scrollbox.tall .sc{inset:14% 12% 17% 12%;gap:.35em}
+.sl.words{font-size:3em;line-height:1.12}.sl.sent{font-size:2.5em;line-height:1.15}
+.scrollbox.note .sc .nbig{font-size:2.3em;line-height:1}
+.cluecard{position:absolute;right:1.5%;top:14%;width:17%;background:rgba(255,250,235,.96);border:.25em solid #e0a92e;border-radius:1em;padding:.4em .6em .7em;z-index:25;text-align:center;box-shadow:0 .4em 1.2em rgba(0,0,0,.35)}
+.cluecard .cl{font-weight:800;font-size:2em;color:#5a3412;margin-bottom:.2em}.cluecard img{width:100%;max-height:13em;object-fit:contain;filter:drop-shadow(0 .2em .3em rgba(0,0,0,.3))}
+@keyframes pshake{0%,100%{transform:translate(-50%,-50%) rotate(0)}25%{transform:translate(-50%,-50%) rotate(-8deg)}75%{transform:translate(-50%,-50%) rotate(8deg)}}\n.place.no{animation:pshake .5s;box-shadow:0 0 0 .3em rgba(226,85,85,.9)}
+.nothere{position:absolute;left:50%;top:-1.6em;transform:translateX(-50%);background:#e25555;color:#fff;font-weight:800;font-size:1.4em;padding:.15em .6em;border-radius:.6em;white-space:nowrap;z-index:3}
 .popin{animation:popin .5s cubic-bezier(.3,1.5,.5,1)}
 @keyframes popin{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
 .boardtxt{position:absolute;transform:translate(-50%,-50%);font-size:2.3em;font-weight:800;color:#6b3a12;text-shadow:0 .05em 0 rgba(255,230,180,.7);white-space:nowrap;pointer-events:none}
@@ -42,7 +49,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .book{position:absolute;transform:translate(-50%,-50%);border:0;border-radius:.35em .6em .6em .35em;padding:.25em .9em;font-size:1.55em;font-weight:800;color:#fff;box-shadow:inset .35em 0 0 rgba(0,0,0,.22),0 .2em .4em rgba(0,0,0,.3);transition:transform .2s;z-index:20}
 .book.c0{background:#d9534f}.book.c1{background:#3b82c4}.book.c2{background:#3fa55b}.book.c3{background:#8e5bd1}.book.c4{background:#e08a1e}
 .book.sel{transform:translate(-50%,-75%) scale(1.12);outline:.18em solid #ffe07a}
-.book.tag{transform:translate(-50%,0) scale(.72);cursor:default}
+.book.tag{transform:translate(-50%,-50%);cursor:default;background:#fff3d6;color:#5a3412;border:.12em solid #8a5a1e;border-radius:.4em;padding:.05em .45em;font-size:1.3em;box-shadow:0 .1em .25em rgba(0,0,0,.35)}.book.tag.long{font-size:1em}
 .hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
 .stone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;transition:box-shadow .6s,background .6s}
 .stone.lit{background:radial-gradient(ellipse at center,rgba(255,236,140,.75),rgba(255,210,60,.25) 60%,rgba(255,210,60,0) 72%);box-shadow:0 0 1.6em .6em rgba(255,220,90,.55)}

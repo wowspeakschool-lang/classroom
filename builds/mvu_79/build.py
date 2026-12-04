@@ -11,7 +11,7 @@ ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_79/'
 MEDIA = ST + 'media/mvu_79/'
 VIDEO = {'pets': SITE + 'video/pets_20261203_v2.mp4', 'shrek': SITE + 'video/shrek_20261203_v2.mp4'}
-PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_plan_20261203.docx', SITE + 'plans/mvu_79_plan_20261203.pdf'
+PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_plan_20261204.docx', SITE + 'plans/mvu_79_plan_20261204.pdf'
 
 # ── чек-лист Анны (Demo 7-9 Assessment chart): SM1 Unit 0 и девять модулей SM1–SM3 ──
 CHECKLIST = [
@@ -64,8 +64,8 @@ PROMPTS = {
     'count': [P('What is it? (на карте: a bird, a cat, a house)', 'It’s a house. / It’s a bird.'),
               P('What colour are the houses? (blue, yellow)', 'Blue. / Yellow.', 'colours'),
               P('How many blue houses? How many yellow houses? (нажимайте на домики — появится число)', 'Four. / Six.', 'count')],
-    'map': [P('Where is the treasure? Let’s go! (светится следующее место; Next — туда)', '—')],
-    'library': [P('Look, a bottle! Open the bottle! (Next — бутылка открывается, записка с заданием)', '—'),
+    'map': [P('Where do we go next? Look at the clue! (подсказка — карточка справа; ребёнок сам нажимает место, Next — туда)', 'To the town! / To the forest!')],
+    'library': [P('Look, a bottle! Open the bottle! Read! Let’s match the words and the books! (Next — бутылка открывается, записка «Match!»)', '—'),
                 P('What is it? Read! (сначала прочитать все слова)', 'Dog, frog, bird…', 'read', 'toys'),
                 P('Have you got a pet? Have you got a cat? A dog? A frog?', 'Yes, I have. / I’ve got a dog.', 'there'),
                 P('Has your friend got a cat? A dog?', 'Yes, he has. / She has got a dog.', 'hasgot'),
@@ -79,11 +79,11 @@ PROMPTS = {
              P('Where is the ball? Is it in the water? Where is the dog — on the chair or under the chair?', 'In the water. / On the chair.', 'prep'),
              P('What is it doing? (кошка, уточка, птичка)', 'It’s eating. / It’s swimming. / It’s drinking.', 'pcont'),
              P('What do you like doing?', 'I like swimming.', 'likeing'),
-             P('What is it? How do you go to school? (автобус, машина, велосипед — нажмите, проедут)', 'It’s a bus. / By car. / I walk.', 'transport')],
-    'tom': [P('Listen! Where is Tom? (🔊 — ещё раз; ребёнок показывает мальчика)', 'Урок считает сам.'),
+             P('What is it? How do you go to school? What is the girl doing? (автобус, машина, девочка на велосипеде — подсвечиваются)', 'It’s a bus. / By car. / She’s riding a bike.', 'transport')],
+    'tom': [P('Listen! Where is Tom? (в записи только описание; 🔊 — ещё раз; ребёнок показывает мальчика)', 'Урок считает сам.'),
             P('What’s he wearing? (про других мальчиков)', 'He’s wearing a green hat and a red jacket.', 'hasgot')],
     'clue_tree': [P('Tom gives us a clue! What is it?', 'A tree!')],
-    'forest': [P('Where is the bottle?', 'Behind the tree. / Next to the tree.', 'prep')],
+    'forest': [P('Where is the bottle? Open it! The forest is dark! Answer the questions and find the way!', 'Behind the tree. / Next to the tree.', 'prep')],
     'quiz': [P('Read the answers! Which one is right? (A, B или C — ребёнок называет или нажимает)', 'Баллы ставит игра.', 'read'),
              P('Do you play football? What sport do you like?', 'Yes, I do. / I like swimming.', 'sport'),
              P('What can you see in your room? (sofa, bed, chair)', 'There is a bed.', 'furniture')],
@@ -104,13 +104,13 @@ PROMPTS = {
               P('(1:10–1:30) What did Shrek do? — после показа действий', 'He ate / ran / walked / fought.', 'pastreg', 'pastirr'),
               P('(1:30–конец) What’s the weather like in this scene?', 'It’s sunny.', 'weather')],
     'clue_fish': [P('The last clue! What is it?', 'A fish!')],
-    'river': [P('Look! The treasure! Are you happy? (Next — сундук открывается)', 'Yes, I am!'),
+    'river': [P('Look! The treasure! Open the chest! Are you happy? (Next — сундук открывается)', 'Yes, I am!'),
               P('How many coins? Let’s count!', 'Seven!', 'count'),
               P('Would you like a coin?', 'Yes, please!', 'wouldlike'),
-              P('Give the lesson stars! (ребёнок сам нажимает звёзды)', '—')],
+              P('Did you like the lesson? Give it stars! (ребёнок сам нажимает звёзды)', '—')],
     'bye': [P('Did you like it? (по-русски: что понравилось, что нет). Позовите родителя!', '—')],
 }
-NOTE = {'map': 'Порядок: замок → город → лес → дом волшебника → река. Светится следующее место, пройденные — с галочкой. Next ведёт туда сам.',
+NOTE = {'map': 'Порядок: замок → город → лес → дом волшебника → река. Ничего не светится: справа карточка «A clue!» с подсказкой, ребёнок сам догадывается, куда идти. Не то место — оно качается: «Not here!». Пройденные — с галочкой. Next ведёт в верное место.',
         'quiz': 'Квиз урок считает сам: верно с первой попытки — балл. Слабым можно сразу «⏭ Skip» — подсказка выдастся.',
         'tom': 'Тома урок считает сам: угадал с первой попытки — балл за одежду.',
         'shrek': 'Задавайте по порядку, пока ребёнок отвечает; не знает темы — дальше не продолжайте.'}
@@ -121,7 +121,7 @@ if ALL - used: sys.exit('!! темы без вопроса: ' + str(ALL - used))
 # ── картинки: всё, что упомянуто в шаблоне и квизе, должно лежать в media/mvu_79 ──
 tpl = open(os.path.join(HERE, 'template.html')).read()
 names = set(re.findall(r"'((?:bg|obj|quiz)/[a-z0-9_]+)'", tpl)) | {q[0] for q in QUIZ}
-names |= {'obj/' + w for w in 'dog frog bird cake egg ball kite kitchen bedroom house tom boy_green_hat boy_blue_jacket'.split()}
+names |= {'obj/' + w for w in 'dog frog bird cake egg ball kite kitchen bedroom house tom_v3 boy_green_hat_v3 boy_blue_jacket_v3'.split()}
 names = {n for n in names if not n.endswith('_')}
 missing = sorted(n for n in names if not os.path.exists(os.path.join(REPO, 'media', 'mvu_79', n + '.webp')))
 if missing: sys.exit('!! нет картинок: ' + str(missing))
@@ -141,7 +141,7 @@ plan_cov = set()
 def row(step, do, tl, ru, exp):
     ts = PLAN_TOPICS.get(step, []); plan_cov.update(ts)
     chk = ('<div class="chk">✅ Чек-лист: ' + ' · '.join(TNAME[t] for t in ts) + '</div>') if ts else ''
-    rows.append(f'<tr><td class="st">{step}</td><td>{do}{chk}</td><td class="tl">{tl}<br><span class="ru">{ru}</span></td><td class="sa">{exp}</td></tr>')
+    rows.append(f'<tr><td class="st">{step}</td><td>{do}{chk}</td><td class="tl">{tl}</td><td class="sa">{exp}</td></tr>')
 def part(t): rows.append(f'<tr class="part"><td colspan="4">{t}</td></tr>')
 N = '<b>Next:</b> '
 row('1. Привет', 'Поздоровайтесь, узнайте имя. Скажите, что сегодня урок-приключение и оценок не будет; если ребёнок чего-то не знает, можно сказать «I don’t know». Узнайте, с чего он занимается: телефон, планшет, компьютер. Включите демонстрацию экрана со звуком.',
@@ -151,34 +151,34 @@ row('Указатель', 'Проверяем чтение. Спросите, з
 row('Карта: домики', 'Рассмотрите карту волшебной страны. Ребёнок считает домики — нажмите на домик, над ним появится число. ' + N + 'следующий домик.',
     'Look! What is it? What colour is it? How many blue houses? How many yellow houses?', 'Что это? Какого цвета? Сколько синих домиков? А жёлтых?', 'It’s a house. Blue. Four. Six.')
 part('🗺 КАРТА — порядок мест: замок → город → лес → дом волшебника → река')
-row('Карта', 'Следующее место светится — туда и идём, нажатие приближает карту. На каждом месте, кроме первого, стоит подсказка, полученная в прошлом. Пройденные места — с галочкой, подсказки собираются в строку вверху слева. ' + N + 'в светящееся место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
-    'Where is the treasure? Let’s go!', 'Где же сокровище? Идём!', '—')
+row('Карта', 'Подсветки нет. Справа карточка «A clue!» с подсказкой, полученной на прошлом месте (в начале её нет — идём в замок). Спросите, куда идти дальше: ребёнок сам догадывается по подсказке и нажимает место. Верное — карта приближается, неверное — место качается («Not here!»). Пройденные места — с галочкой, подсказки собираются в строку вверху слева. ' + N + 'в верное место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
+    'Where is the treasure? Let’s go! Look at the clue! Where do we go next?', '', 'To the castle! To the town!')
 part('🏰 1. ЗАМОК — подсказка: домик')
-row('Библиотека', 'На полу бутылка с запиской: ребёнок «открывает» её (нажатие), записка разворачивается — задание: расставить книги. Сначала попросите прочитать все слова на книгах. Ребёнок нажимает книгу, потом картинку на полке; две полки по пять слов. Задавайте вопросы по словам. Последнее слово — house — это подсказка. '
+row('Библиотека', 'На полу бутылка с запиской: ребёнок «открывает» её (нажатие), записка разворачивается — «Match!». Объясните задание: в двух шкафах стоят книги с картинками на обложках, на ковре лежат слова — каждое слово ставим названием на свою книгу. Сначала попросите прочитать все слова. Ребёнок нажимает слово, потом книгу; сначала левый шкаф, потом правый, по пять слов. Задавайте вопросы по словам. Последнее слово — house — это подсказка. '
     + N + 'открыть бутылку, закрыть записку, потом следующая книга встаёт на место. «⏭ Skip» — сразу к подсказке.',
     'Look, a bottle! Open the bottle! What is it? Read! Have you got a pet? Has your friend got a dog? Can you swim? Can a frog swim? Do you like eggs? Would you like a cake?',
     'Смотри, бутылка! Открой её! Что это? Прочитай! У тебя есть питомец? А у друга? Ты умеешь плавать? А лягушка? Ты любишь яйца? Хочешь торт?',
     'Dog, frog… I’ve got a cat. Yes, I can. It can swim. I like eggs. Yes, please.')
-row('Подсказка', N + 'на карту, домик встанет на город.', 'Look! A clue! What is it?', 'Смотри, подсказка! Что это?', 'A house!')
+row('Подсказка', N + 'на карту, домик появится на карточке «A clue!».', 'Look! A clue! What is it?', '', 'A house!')
 part('🏘 2. ГОРОД — подсказка: дерево')
-row('Город', 'Бутылка на крыше — ребёнок говорит, где она, и открывает. Записка: здесь живёт мальчик Том, он знает дорогу. Предметы и звери на площади подсвечиваются по очереди — спрашивайте про каждого. По улице стоят автобус, машина и велосипед: нажмите — проедут. '
+row('Город', 'Бутылка на крыше — ребёнок говорит, где она, и открывает. Записка — «Find Tom!»: скажите, что здесь живёт мальчик Том, он знает дорогу к сокровищу. Предметы и звери на площади подсвечиваются по очереди — спрашивайте про каждого. На улице нарисованы автобус, машина и девочка на велосипеде — они тоже подсвечиваются. '
     + N + 'бутылка, записка, потом предметы и транспорт по очереди.',
-    'Where is the bottle? What is it? Do you like this book? Do you like cats? Where is the ball? Where is the dog? What is it doing? What do you like doing? What is it? How do you go to school?',
-    'Где бутылка? Что это? Тебе нравится эта книга? Ты любишь кошек? Где мяч? Где собака? Что она делает? Что ты любишь делать? Что это? На чём ты ездишь в школу?',
-    'On the roof. It’s a book. I like cats. In the water. On the chair. It’s eating / swimming / drinking. I like swimming. It’s a bus. By car.')
-row('Где Том?', 'Звучит запись: «Tom is wearing a red hat and a green jacket». Три мальчика лепят снеговиков; у двух других те же цвета, но в другом сочетании — по одному цвету не угадать. Ребёнок показывает Тома (🔊 — послушать ещё раз). Урок считает сам: угадал с первой попытки — балл за одежду. Спросите, во что одеты другие мальчики. '
+    'Where is the bottle? What is it? Do you like this book? Do you like cats? Where is the ball? Where is the dog? What is it doing? What do you like doing? What is it? How do you go to school? What is the girl doing?',
+    '',
+    'On the roof. It’s a book. I like cats. In the water. On the chair. It’s eating / swimming / drinking. I like swimming. It’s a bus. By car. She’s riding a bike.')
+row('Где Том?', 'Сначала скажите сами: «Listen! Where is Tom?» — звучит запись: «Tom is wearing a red hat and a green jacket». Три мальчика лепят снеговиков; у двух других те же цвета, но в другом сочетании — по одному цвету не угадать. Ребёнок показывает Тома (🔊 — послушать ещё раз). Урок считает сам: угадал с первой попытки — балл за одежду. Спросите, во что одеты другие мальчики. '
     + N + 'послушать, ещё Next — показать Тома. «⏭ Skip» — сразу к подсказке.',
     'Listen! Where is Tom? What’s he wearing?', 'Послушай! Где Том? Во что он одет?', 'Here! He’s wearing a green hat and a red jacket.')
-row('Подсказка', N + 'на карту, дерево встанет на лес.', 'Tom gives us a clue! What is it?', 'Том даёт подсказку! Что это?', 'A tree!')
+row('Подсказка', N + 'на карту, дерево появится на карточке «A clue!».', 'Tom gives us a clue! What is it?', '', 'A tree!')
 part('🌳 3. ЛЕС — подсказка: дракон')
-row('Лес', 'Бутылка у большого дерева. Записка: в лесу темно, выбирай верные ответы — и найдём дорогу. ' + N + 'бутылка, записка, потом квиз.',
-    'Where is the bottle? Open it!', 'Где бутылка? Открой!', 'Behind the tree. / Next to the tree.')
+row('Лес', 'Бутылка у большого дерева. Записка — «Answer!»: скажите, что в лесу темно, верные ответы освещают дорогу. ' + N + 'бутылка, записка, потом квиз.',
+    'Where is the bottle? Open it! The forest is dark! Answer the questions and find the way!', '', 'Behind the tree. / Next to the tree.')
 row('Квиз на тропинке', 'Десять вопросов: картинка и три ответа A, B, C. Ребёнок сам читает варианты и выбирает — нажатием, через удалённое управление или называет букву. За верный ответ на тропинке загорается камень. Урок считает баллы сам: верно с первой попытки. В последнем вопросе на площадке — дракон, это подсказка. '
     + N + 'показать верный ответ (без балла). Ребёнку трудно — «⏭ Skip»: сразу к подсказке.',
     'Read the answers! Which one is right? Do you play football? What sport do you like? What can you see in your room?',
     'Прочитай ответы! Какой правильный? Ты играешь в футбол? Какой спорт любишь? Что есть у тебя в комнате?',
     'Nineteen cakes. I play football on Mondays. … It’s a playground.')
-row('Подсказка', N + 'на карту, дракон встанет на дом волшебника.', 'Look! A clue! What is it? Is it big or small?', 'Подсказка! Что это? Большой или маленький?', 'A dragon! It’s small.')
+row('Подсказка', N + 'на карту, дракон появится на карточке «A clue!».', 'Look! A clue! What is it? Is it big or small?', 'Подсказка! Что это? Большой или маленький?', 'A dragon! It’s small.')
 part('🧙 4. ДОМ ВОЛШЕБНИКА — подсказка: рыбка')
 row('Дом волшебника', 'Это не дикий, а домашний дракончик волшебника. Нажмите на него — дышит огнём. В волшебном зеркале два мультфильма — выберите один. ' + N + 'дракончик дышит огнём, потом «Pets».',
     'Is it a wild dragon? No! It’s a pet! Is it big or small? What can you see in the room? Let’s see what pets do when their owners go out!',
@@ -192,7 +192,7 @@ row('Мультфильм: Shrek', 'Вариант для сильных — п�
     '(0:29) What does Shrek do in the morning? What do you have to do in the morning? How often do you brush your teeth? (0:31–0:50) Was Shrek in the forest? Was he in the house? Who is funnier — Donkey or Shrek? Who is the tallest? (0:51–1:10) What is the dragon going to do? (1:10–1:30) What did Shrek do? (1:30–конец) What’s the weather like?',
     'Что Шрек делает утром? Что ты должен делать утром? Как часто чистишь зубы? Шрек был в лесу? Кто смешнее? Кто самый высокий? Что собирается сделать дракон? Что делал Шрек? Какая погода?',
     'He has a shower. I have to get up. Twice a day. Yes, he was. Donkey is funnier. It’s going to fly. He ran. It’s sunny.')
-row('Подсказка', N + 'на карту, рыбка встанет на реку.', 'The last clue! What is it?', 'Последняя подсказка! Что это?', 'A fish!')
+row('Подсказка', N + 'на карту, рыбка появится на карточке «A clue!».', 'The last clue! What is it?', 'Последняя подсказка! Что это?', 'A fish!')
 part('🌊 5. РЕКА — сокровище')
 row('Сокровище', 'На дне реки сундук. Нажмите — откроется, монеты высыпятся на песок; считайте вместе (нажатие на монету — число). Потом ребёнок сам ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. ' + N + 'открыть сундук, следующая монета, звёзды.',
     'Look! The treasure! Are you happy? How many coins? Let’s count! Would you like a coin? Did you like the lesson? Give it stars!',
@@ -202,7 +202,7 @@ row('🎉 Финал', 'Спросите по-русски, что понрав�
 if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
 MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
-    ('Как идёт урок', 'Ищем сокровище в волшебной стране. Места строго по порядку: замок → город → лес → дом волшебника → река. На карте светится то место, куда идти сейчас. В каждом месте бутылка с запиской-заданием; выполнили — получаем подсказку (домик, дерево, дракон, рыбка), она показывает следующее место. В реке — сокровище.'),
+    ('Как идёт урок', 'Ищем сокровище в волшебной стране. Места строго по порядку: замок → город → лес → дом волшебника → река. На карте ничего не светится: справа карточка «A clue!» с последней подсказкой (домик, дерево, дракон, рыбка), и ребёнок сам догадывается, куда идти дальше. В каждом месте бутылка с запиской — одно-два слова («Match!», «Find Tom!», «Answer!»); само задание объясняете вы. На экране только названия мест и заданий — все вопросы и реплики в этом плане и в рамке «Сейчас на экране» окна ✅.'),
     ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: открывает бутылку, ставит книгу на полку, подсвечивает предмет, показывает верный ответ в квизе. Можно нажимать и на сами предметы — тогда Next пропустит сделанное. В плане у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Маленькая кнопка «⏭ Skip» внизу слева есть там, где подсказка выдаётся только после задания: библиотека, «Где Том?», квиз в лесу. Если ребёнку трудно, нажмите её — подсказка выдастся сразу, урок пойдёт дальше.'),
     ('Если ребёнок не читает', 'Чтение проверяем на указателе, на книгах в библиотеке и в квизе. Если ребёнок не читает, все остальные задания всё равно проходим, но в обучающем стиле: вы сами читаете и задаёте вопросы, помогаете. Если ребёнок не с нуля (минимум Super Minds 1, Unit 4), но не читает — отчёт сам добавит: перед основной программой Reading Course Module 1.'),
