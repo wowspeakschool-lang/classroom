@@ -11,7 +11,7 @@ ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_79/'
 MEDIA = ST + 'media/mvu_79/'
 VIDEO = {'pets': SITE + 'video/pets_20261203_v2.mp4', 'shrek': SITE + 'video/shrek_20261203_v2.mp4'}
-PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_plan_20261204b.docx', SITE + 'plans/mvu_79_plan_20261204b.pdf'
+PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_plan_20261204c.docx', SITE + 'plans/mvu_79_plan_20261204c.pdf'
 
 # ── чек-лист Анны (Demo 7-9 Assessment chart): SM1 Unit 0 и девять модулей SM1–SM3 ──
 CHECKLIST = [
@@ -73,13 +73,13 @@ PROMPTS = {
                 P('Do you like eggs? What food do you like?', 'Yes, I do. / I like cake.', 'like'),
                 P('Would you like a cake?', 'Yes, please. / I’d like a cake.', 'wouldlike')],
     'clue_house': [P('Look! A clue! What is it?', 'A house!')],
-    'town': [P('Where is the bottle?', 'On the roof. / On the house.', 'prep'),
-             P('What is it? (book, pencil)', 'It’s a book. / It’s a pencil.', 'toys'),
+    'town': [P('What is it? (book, pencil) — обведите в Zoom', 'It’s a book. / It’s a pencil.', 'toys'),
              P('Do you like this book? Do you like cats? Dogs?', 'I like cats. / I don’t like dogs.', 'like'),
              P('Where is the ball? Is it in the water? Where is the dog — on the chair or under the chair?', 'In the water. / On the chair.', 'prep'),
              P('What is it doing? (кошка, уточка, птичка)', 'It’s eating. / It’s swimming. / It’s drinking.', 'pcont'),
              P('What do you like doing?', 'I like swimming.', 'likeing'),
-             P('What is it? How do you go to school? What is the girl doing? (автобус, машина, девочка на велосипеде — подсвечиваются)', 'It’s a bus. / By car. / She’s riding a bike.', 'transport')],
+             P('What is it? How do you go to school? What is the girl doing? (обведите автобус, машину, девочку на велосипеде)', 'It’s a bus. / By car. / She’s riding a bike.', 'transport'),
+             P('Next — на крыше бутылка. Where is the bottle?', 'On the roof. / On the house.', 'prep')],
     'tom': [P('Listen! Where is Tom? (в записи только описание; 🔊 — ещё раз; ребёнок показывает мальчика)', 'Урок считает сам.'),
             P('What’s he wearing? (про других мальчиков)', 'He’s wearing a green hat and a red jacket.', 'hasgot')],
     'clue_tree': [P('Tom gives us a clue! What is it?', 'A tree!')],
@@ -161,8 +161,8 @@ row('Библиотека', 'На полу бутылка с запиской: �
     'Dog, frog… I’ve got a cat. Yes, I can. It can swim. I like eggs. Yes, please.')
 row('Подсказка', N + 'на карту, домик появится на карточке «A clue!».', 'Look! A clue! What is it?', '', 'A house!')
 part('🏘 2. ГОРОД — подсказка: дерево')
-row('Город', 'Бутылка на крыше — ребёнок говорит, где она, и открывает. Записка — «Find Tom!»: скажите, что здесь живёт мальчик Том, он знает дорогу к сокровищу. Предметы и звери на площади подсвечиваются по очереди — спрашивайте про каждого. На улице нарисованы автобус, машина и девочка на велосипеде — они тоже подсвечиваются. '
-    + N + 'бутылка, записка, потом предметы и транспорт по очереди.',
+row('Город', 'Сначала рассматриваем весь город: на экране ничего не подсвечивается — обводите предметы, зверей и транспорт сами (комментирование в Zoom) и спрашивайте про каждого: мяч, уточка, собака, кошка, птичка, книга, карандаш, автобус, машина, девочка на велосипеде. Когда закончили — Next: на крыше появляется бутылка, ребёнок говорит, где она, и открывает. Записка — «Find Tom!»: скажите, что здесь живёт мальчик Том, он знает дорогу к сокровищу; урок сам переходит к заданию «Где Том?». '
+    + N + 'показать бутылку, открыть её, закрыть записку — и сразу «Где Том?».',
     'Where is the bottle? What is it? Do you like this book? Do you like cats? Where is the ball? Where is the dog? What is it doing? What do you like doing? What is it? How do you go to school? What is the girl doing?',
     '',
     'On the roof. It’s a book. I like cats. In the water. On the chair. It’s eating / swimming / drinking. I like swimming. It’s a bus. By car. She’s riding a bike.')
@@ -203,7 +203,7 @@ if ALL - plan_cov: sys.exit('!! темы чек-листа, которых не�
 MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
     ('Как идёт урок', 'Ищем сокровище в волшебной стране. Места строго по порядку: замок → город → лес → дом волшебника → река. На карте ничего не светится: справа карточка «A clue!» с последней подсказкой (домик, дерево, дракон, рыбка), и ребёнок сам догадывается, куда идти дальше. В каждом месте бутылка с запиской — одно-два слова («Match!», «Find Tom!», «Answer!»); само задание объясняете вы. На экране только названия мест и заданий — все вопросы и реплики в этом плане и в рамке «Сейчас на экране» окна ✅.'),
-    ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: открывает бутылку, ставит книгу на полку, подсвечивает предмет, показывает верный ответ в квизе. Можно нажимать и на сами предметы — тогда Next пропустит сделанное. В плане у каждого шага написано, что делает Next.'),
+    ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: открывает бутылку, ставит слово на книгу, показывает верный ответ в квизе. Можно нажимать и на сами предметы — тогда Next пропустит сделанное. В плане у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Маленькая кнопка «⏭ Skip» внизу слева есть там, где подсказка выдаётся только после задания: библиотека, «Где Том?», квиз в лесу. Если ребёнку трудно, нажмите её — подсказка выдастся сразу, урок пойдёт дальше.'),
     ('Если ребёнок не читает', 'Чтение проверяем на указателе, на книгах в библиотеке и в квизе. Если ребёнок не читает, все остальные задания всё равно проходим, но в обучающем стиле: вы сами читаете и задаёте вопросы, помогаете. Если ребёнок не с нуля (минимум Super Minds 1, Unit 4), но не читает — отчёт сам добавит: перед основной программой Reading Course Module 1.'),
     ('Слабый ученик', 'Если ребёнок совсем ничего не знает, не мучаем: проходим ту же историю в обучающем формате — вместо заданий спрашиваем про цвета (What colour is the house?), числа, простые слова, можно выучить названия мест на карте (castle, town, forest, river). Переключиться можно в любой момент. Сокровище находим всегда — даже с самыми слабыми.'),

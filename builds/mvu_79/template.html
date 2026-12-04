@@ -397,19 +397,14 @@ function build() {
   } });
   clueScreen('clue_house', 'bg/library_books', 'obj/clue_house_v2', 'castle');
 
-  // 5. Город (town_v2): бутылка на крыше → предметы, звери и нарисованный транспорт подсвечиваются по очереди
-  const SPOTS = [[42.9, 49.7, 5.5], [57.1, 49.1, 4.5], [12.9, 45.7, 6], [17.9, 53.1, 5], [68.2, 47.8, 4.5], [85.5, 50, 6], [89, 53.5, 3.5],   // мяч, уточка, собака, кошка, птица, книга, карандаш
-                 [16.4, 69, 13], [48, 69, 10], [83, 71, 12]];   // автобус, девочка на велосипеде, машина
+  // 5. Город (town_v2): сначала весь город (преподаватель сам обводит предметы в Zoom и спрашивает); Next — бутылка на крыше → «Find Tom!» → сразу «Где Том?» (замечание Анны 04.12)
   add({ id: 'town', bg: 'bg/town_v2', keysBar: true, mapBtn: true, next: 'tom', render(n) {
     title(n, 'The town');
-    let stage = 0;
-    const bot = bottle(n, 72.5, 22.5, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => { stage = 1; ss.forEach(s => s.classList.add('glow')); });
-    const ss = SPOTS.map(([x, y, r]) => spot(n, x, y, r));
-    SCREENS[cur].step = () => {
-      if (stage === 0) return bot();
-      const s = ss.find(x => !x.dataset.t); if (s) { s.onclick(); return true; }
-      return false;
-    };
+    let shown = false;
+    const bot = bottle(n, 72.5, 22.5, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => setTimeout(() => { if (SCREENS[cur].id === 'town') show('tom'); }, 300));
+    const bEl = n.lastElementChild; bEl.style.visibility = 'hidden';
+    const show = () => { shown = true; popIn(bEl); };
+    SCREENS[cur].step = () => { if (!shown) { show(); return true; } return bot(); };
   } });
   // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
   add({ id: 'tom', bg: 'bg/town_v2', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
