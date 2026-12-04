@@ -85,7 +85,7 @@ function build() {
     SCREENS[cur].step = () => { go(nx); return true; };
   } });
 
-  // 4. Замок, библиотека: бутылка → «Match!» — слово на обложку книги; два шкафа по пять книг, картинки на обложках
+  // 4. Замок, библиотека: бутылка → «Match!» — слово на обложку книги; все десять слов сразу (просьба Анны 04.12), картинки на обложках
   const LIB = [['dog', 'frog', 'bird', 'cake', 'egg'], ['ball', 'kite', 'kitchen', 'bedroom', 'house']];
   // обложки книг на фоне library_books (px в 1672×941): x0, y0, x1, y1
   const COV = [[393, 300, 535, 487], [563, 300, 705, 487], [727, 300, 869, 487], [448, 527, 611, 725], [655, 527, 817, 725],
@@ -98,13 +98,13 @@ function build() {
     const pics = words.map((w, i) => { const c = COV[i]; const p = put(n, 'obj/' + w, cx(c), cy(c, .7), ch(c) * .56, 'pic', () => pick(p)); p.dataset.w = w; p.style.pointerEvents = 'auto'; return p; });
     const bot = bottle(n, 12, 96, 10, el('div', { cls: 'nbig' }, 'Match!'), () => startRound());
     function startRound() {
-      round++; if (round > 1) { $('.title').textContent = 'Well done!'; return; }
+      round++; if (round > 0) { $('.title').textContent = 'Well done!'; return; }
       $('.title').textContent = 'Match!';
-      pics.forEach((p, i) => p.classList.toggle('glow', Math.floor(i / 5) === round && !p.dataset.done));
-      books = shuffle(LIB[round]).map((w, i) => { const b = el('button', { cls: 'book c' + i, style: `left:${22 + i * 12}%;top:91%` }, w); b.dataset.w = w; b.onclick = () => { if (b.dataset.done) return; books.forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); SND.pop(); }; n.append(b); return b; });
+      pics.forEach(p => p.classList.add('glow'));
+      books = shuffle(words).map((w, i) => { const b = el('button', { cls: 'book c' + (i % 5), style: `left:${20 + (i % 5) * 11.5}%;top:${i < 5 ? 86.5 : 94.5}%` }, w); b.dataset.w = w; b.onclick = () => { if (b.dataset.done) return; books.forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); SND.pop(); }; n.append(b); return b; });
     }
     function pick(p) {
-      if (p.dataset.done || !sel || round < 0 || round > 1) return;
+      if (p.dataset.done || !sel || round !== 0) return;
       if (sel.dataset.w !== p.dataset.w) { p.classList.add('shake'); sel.classList.add('shake'); SND.bad(); const s = sel; setTimeout(() => { p.classList.remove('shake'); s.classList.remove('shake'); }, 500); return; }
       place(sel, p);
     }
@@ -118,7 +118,7 @@ function build() {
     }
     SCREENS[cur].step = () => {
       if (round < 0) return bot();
-      if (round > 1) return false;
+      if (round > 0) return false;
       const b = books.find(x => !x.dataset.done); if (!b) return true;
       place(b, pics.find(p => p.dataset.w === b.dataset.w)); return true;
     };
@@ -222,7 +222,11 @@ function build() {
     const N = S.coins || (S.coins = 6 + Math.floor(Math.random() * 4)); save();
     const POS = [[22, 70], [32, 80], [68, 80], [78, 70], [28, 92], [72, 92], [15, 84], [85, 84], [40, 94]];
     function openChest() {
-      if (stage) return; stage = 1; ch.classList.remove('glow'); swap(ch, 'obj/chest_open'); SND.key(); confetti();
+      if (stage) return; stage = 1; ch.classList.remove('glow');
+      // открытый сундук — своей картинкой и своей высотой: ширина и низ те же, что у закрытого (замечание Анны 04.12 — сундук сужался)
+      const op = put(n, 'obj/chest_open', 50, 84, 40.6); op.style.opacity = 0; op.style.transition = 'opacity .45s ease';
+      ch.style.transition = 'opacity .45s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; ch.style.opacity = 0; }));
+      SND.key(); confetti();
       let c = 0;
       POS.slice(0, N).forEach(([x, y], i) => setTimeout(() => {
         const k = put(n, 'obj/coin', 50, 70, 8, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
