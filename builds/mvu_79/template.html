@@ -401,10 +401,10 @@ function build() {
   add({ id: 'town', bg: 'bg/town_v2', keysBar: true, mapBtn: true, next: 'tom', render(n) {
     title(n, 'The town');
     let shown = false;
-    const bot = bottle(n, 72.5, 22.5, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => setTimeout(() => { if (SCREENS[cur].id === 'town') show('tom'); }, 300));
+    const bot = bottle(n, 72.5, 22.5, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
     const bEl = n.lastElementChild; bEl.style.visibility = 'hidden';
-    const show = () => { shown = true; popIn(bEl); };
-    SCREENS[cur].step = () => { if (!shown) { show(); return true; } return bot(); };
+    const showBottle = () => { shown = true; bEl.style.visibility = 'visible'; bEl.style.opacity = 0; bEl.style.transition = 'opacity .4s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { bEl.style.opacity = 1; })); SND.pop(); };
+    SCREENS[cur].step = () => { if (!shown) { showBottle(); return true; } return bot(); };
   } });
   // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
   add({ id: 'tom', bg: 'bg/town_v2', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
