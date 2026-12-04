@@ -156,6 +156,8 @@
 
 
 
+🔴 **104.** New Year 7–9: сгенерировать П-Ф — площадь без ёлки (прикрепить square_dark из чата 04.12).
+
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
