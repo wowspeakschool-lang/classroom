@@ -148,6 +148,8 @@
    · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
    · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
 
+🔴 **96.** New Year 7–9: кто будет проводником вместо снеговика (варианты в чате 04.12) — и сказать, когда приступать к правкам.
+
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
