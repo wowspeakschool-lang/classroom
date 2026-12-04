@@ -52,8 +52,6 @@ GAPS = ("In my snow globe there is a little __house__.\nIt has got three __windo
 A = [hello(", продолжающие"), cards(WA), match_pw(WA),
      ("exact_input", {"title": "Переставь буквы по порядку и напиши слово", "items": [
          {"image": im(PIC[w]), "prompt": p, "accept": [w, w.capitalize()]} for w, p in AN]}),
-     ("quiz", {"title": "Посмотри на картинку и выбери is или are", "material": TOWN, "questions": [
-         {"q": q, "type": "single", "correct": [c], "options": [{"text": "is"}, {"text": "are"}]} for q, c in ISARE]}),
      ("quiz", {"title": "Посмотри на картинку и прочитай предложение. Верно или неверно?", "material": TOWN, "questions": [
          {"q": f"<p><b>{q}</b></p>", "type": "single", "correct": [0 if ok else 1], "options": [{"text": "Верно"}, {"text": "Неверно"}]} for q, ok in TF]}),
      ("gaps", {"title": "Мой снежный шар: прочитай и расставь слова по пропускам", "mode": "drag", "text": GAPS,
@@ -81,6 +79,7 @@ if v_l is null then insert into classroom_lessons(unit_id,title,kind,sort_order,
 insert into classroom_blocks(lesson_id,type,payload,sort_order) values
 {vals}
 on conflict (lesson_id,sort_order) do update set type=excluded.type,payload=excluded.payload;
+delete from classroom_blocks where lesson_id=v_l and sort_order>={len(blocks)};
 """
 PLAN_HW = '-- в планах уроков 7–9 — блок «Домашнее задание» (для учителя), как у 4–6\ninsert into classroom_blocks(lesson_id,type,payload,sort_order,audience) values\n(\'c3099f27-dcaf-49b9-a5a7-ad85d92917e2\',\'text\',$j${"html": "<h3>Домашнее задание</h3><p>Материал <b>«New Year Homework · 7–9 · beginners»</b> в этом же юните. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>"}$j$::jsonb,3,\'teacher\'),\n(\'7ac0de0c-e32c-4a22-951d-37d47e660398\',\'text\',$j${"html": "<h3>Домашнее задание</h3><p>Материал <b>«New Year Homework · 7–9 · advanced»</b> в этом же юните. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>"}$j$::jsonb,3,\'teacher\')\non conflict (lesson_id,sort_order) do update set type=excluded.type,payload=excluded.payload,audience=excluded.audience;\n'
 out = ("do $$ declare v_u uuid; v_l uuid; begin\n"
