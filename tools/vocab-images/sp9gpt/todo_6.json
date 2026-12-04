@@ -1,0 +1,617 @@
+[
+{
+"term": "a couple of",
+"ru": "немного",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "a variety of",
+"ru": "множество",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "abandoned",
+"ru": "зд. брошенный, покинутый",
+"deck": "6a Animals & Volunteer Work · описание"
+},
+{
+"term": "animal shelter",
+"ru": "приют для животных",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "burst into tears",
+"ru": "расплакаться",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "campaign",
+"ru": "кампания",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "charity event",
+"ru": "благотворительная акция",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "community",
+"ru": "общество, община",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "farm",
+"ru": "ферма",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "foster home",
+"ru": "приют",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "get involved with sth",
+"ru": "принимать участие",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "lend (sb) a helping hand",
+"ru": "помогать, протянуть руку помощи",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "llama",
+"ru": "лама",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "make a full recovery",
+"ru": "выздоравливать",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "neglect",
+"ru": "зд. бросить, покинуть",
+"deck": "6a Animals & Volunteer Work · действия"
+},
+{
+"term": "staff member",
+"ru": "штатный сотрудник",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "talk",
+"ru": "речь",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "worthwhile",
+"ru": "стоящий",
+"deck": "6a Animals & Volunteer Work · описание"
+},
+{
+"term": "a long way",
+"ru": "далеко от",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "cycle lane",
+"ru": "велосипедная дорожка",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "cycle trail",
+"ru": "велосипедная тропа",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "directions",
+"ru": "указание, как дойти куда-либо",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "exit",
+"ru": "выход",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "nature reserve",
+"ru": "заповедник",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "park and ride",
+"ru": "временная стоянка",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "parking meter",
+"ru": "счетчик времени стоянки автомобиля",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "passerby",
+"ru": "прохожий",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "rubbish bin",
+"ru": "мусорный бак",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "run",
+"ru": "зд. ездить по маршруту",
+"deck": "6b Map Symbols & Road Features · действия"
+},
+{
+"term": "sightseeing",
+"ru": "осмотр достопримечательностей",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "stay",
+"ru": "пребывание",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "tourist information office",
+"ru": "справочное бюро для туристов",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "town hall",
+"ru": "здание муниципалитета",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "all the same",
+"ru": "все равно",
+"deck": "6c · фразы"
+},
+{
+"term": "attempt",
+"ru": "попытка",
+"deck": "6c · понятия"
+},
+{
+"term": "bell tower",
+"ru": "колокольня",
+"deck": "6c · понятия"
+},
+{
+"term": "break out",
+"ru": "начаться, разразиться",
+"deck": "6c · фразы"
+},
+{
+"term": "busload",
+"ru": "зд. полный автобус",
+"deck": "6c · понятия"
+},
+{
+"term": "endanger",
+"ru": "подвергать опасности",
+"deck": "6c · действия"
+},
+{
+"term": "fence",
+"ru": "ограда",
+"deck": "6c · понятия"
+},
+{
+"term": "foundations",
+"ru": "фундамент",
+"deck": "6c · фразы"
+},
+{
+"term": "lab",
+"ru": "лаборатория",
+"deck": "6c · понятия"
+},
+{
+"term": "mow",
+"ru": "косить",
+"deck": "6c · действия"
+},
+{
+"term": "omit",
+"ru": "зд. опускать",
+"deck": "6c · действия"
+},
+{
+"term": "pass a law",
+"ru": "принять закон",
+"deck": "6c · фразы"
+},
+{
+"term": "pharaoh",
+"ru": "фараон",
+"deck": "6c · понятия"
+},
+{
+"term": "reinforce",
+"ru": "укреплять",
+"deck": "6c · действия"
+},
+{
+"term": "renovate",
+"ru": "реставрировать",
+"deck": "6c · действия"
+},
+{
+"term": "rod",
+"ru": "стержень",
+"deck": "6c · понятия"
+},
+{
+"term": "sandstone",
+"ru": "песчаник",
+"deck": "6c · фразы"
+},
+{
+"term": "tile",
+"ru": "черепица",
+"deck": "6c · понятия"
+},
+{
+"term": "attendant",
+"ru": "обслуживающий персонал",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "detailed",
+"ru": "детальный, тщательный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "draw out",
+"ru": "снимать деньги со счета",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "efficient",
+"ru": "эффективный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "enjoy oneself",
+"ru": "хорошо проводить время",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "fire station",
+"ru": "пожарное депо",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "first class",
+"ru": "первый класс",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "forensic scientist",
+"ru": "судмедэксперт",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "in charge (of sth)",
+"ru": "ответственный за что-либо",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "incident",
+"ru": "инцидент, происшествие",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "overdue",
+"ru": "просроченный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "pay in",
+"ru": "класть деньги на счет",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "postal worker",
+"ru": "почтальон, почтовый работник",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "public service",
+"ru": "зд. государственные службы",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "return ticket",
+"ru": "обратный билет",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "savings account",
+"ru": "сберегательный счет",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "second class",
+"ru": "второй класс",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "single ticket",
+"ru": "билет в один конец",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "skilful",
+"ru": "умелый, опытный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "snatch",
+"ru": "хватать",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "speed",
+"ru": "спешить, быстро идти",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "surgeon",
+"ru": "хирург",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "withdraw",
+"ru": "снимать деньги со счета",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "artefact",
+"ru": "артефакт, памятник старины",
+"deck": "6e · понятия"
+},
+{
+"term": "filthy",
+"ru": "очень грязный",
+"deck": "6e · описание"
+},
+{
+"term": "hieroglyphics",
+"ru": "иероглифы",
+"deck": "6e · фразы"
+},
+{
+"term": "Iron Age",
+"ru": "Железный век",
+"deck": "6e · фразы"
+},
+{
+"term": "muddy",
+"ru": "грязный",
+"deck": "6e · описание"
+},
+{
+"term": "wander (around)",
+"ru": "бродить",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "action group",
+"ru": "инициативная группа",
+"deck": "6f"
+},
+{
+"term": "register",
+"ru": "регистрировать(ся)",
+"deck": "6f"
+},
+{
+"term": "walker",
+"ru": "ходок",
+"deck": "6f"
+},
+{
+"term": "aboriginal",
+"ru": "аборигенский",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · описание"
+},
+{
+"term": "approximate",
+"ru": "приблизительный",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · описание"
+},
+{
+"term": "arch",
+"ru": "арка",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "catch a glimpse",
+"ru": "увидеть мельком",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "commentary",
+"ru": "комментарий",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "eco-tour",
+"ru": "экологический тур",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "head",
+"ru": "идти/ехать прямо",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "humpback whale",
+"ru": "горбатый кит",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "look out for",
+"ru": "остерегаться",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "migrate",
+"ru": "мигрировать",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "seaplane",
+"ru": "гидроплан",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "skyline",
+"ru": "горизонт",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "splash out",
+"ru": "тратить деньги на что-либо",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "a huge hit",
+"ru": "большой хит",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "adopt",
+"ru": "принимать",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "carpooling",
+"ru": "поочередное использование личных автомобилей группой владельцев для общественных нужд",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "despair",
+"ru": "отчаиваться",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "docking station",
+"ru": "место, где можно оставить велосипед, машину",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "environmentally-friendly",
+"ru": "не приносящий вреда окружающей среде",
+"deck": "Going Green 6 – Green Transport · описание"
+},
+{
+"term": "exhaust emissions",
+"ru": "выхлопные газы",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "for rent",
+"ru": "в аренду",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "form",
+"ru": "вид",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "handlebar",
+"ru": "велосипедный руль",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "headlight",
+"ru": "фара",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "hood",
+"ru": "складной верх",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "hop (off)",
+"ru": "спрыгнуть",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "individual design",
+"ru": "индивидуальный дизайн",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "locals",
+"ru": "местные жители",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "network of rivers and canals",
+"ru": "сеть рек и каналов",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "number plate",
+"ru": "номерной знак",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "on the way",
+"ru": "по пути",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "operate",
+"ru": "работать",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "power",
+"ru": "приводить в действие",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "rickshaw",
+"ru": "рикша",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "river taxi",
+"ru": "паром",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "steering wheel",
+"ru": "руль",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "the authorities",
+"ru": "власти",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "the human race",
+"ru": "человечество",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "windscreen",
+"ru": "переднее стекло",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "windscreen wiper",
+"ru": "дворник",
+"deck": "Going Green 6 – Green Transport · понятия"
+}
+]

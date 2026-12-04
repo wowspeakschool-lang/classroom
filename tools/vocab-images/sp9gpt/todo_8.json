@@ -1,0 +1,627 @@
+[
+{
+"term": "brain damage",
+"ru": "повреждение мозга",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "champion",
+"ru": "зд. отличный",
+"deck": "8a Body, Injuries & Experiences · описание"
+},
+{
+"term": "come into sight",
+"ru": "попасть в поле зрения, стать видимым",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "disability",
+"ru": "инвалидность",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "experience a disaster",
+"ru": "пережить бедствие, несчастье",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "face a challenge",
+"ru": "справиться со сложной задачей, проблемой",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "fall off",
+"ru": "отвалиться от чего-либо, отпасть",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "feel sorry for sb",
+"ru": "сожалеть, жалеть кого-либо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "film",
+"ru": "снимать на камеру",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "frighten away",
+"ru": "спугнуть",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "gigantic",
+"ru": "гигантский",
+"deck": "8a Body, Injuries & Experiences · описание"
+},
+{
+"term": "keep my mind on",
+"ru": "сосредотачиваться на чем-либо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "motto",
+"ru": "девиз, лозунг",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "paddle",
+"ru": "грести",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "perfectly still",
+"ru": "совершенно неподвижный",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "positive attitude",
+"ru": "положительное отношение, настрой",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "rip (off)",
+"ru": "вырвать силой, насильно",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "roll (down)",
+"ru": "катить(ся)",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "scare (sb off)",
+"ru": "спугнуть",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "seriously bruised",
+"ru": "получивший серьезные повреждения, серьезно раненый",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "set up",
+"ru": "настраивать, устанавливать",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "slam",
+"ru": "захлопывать",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "spine",
+"ru": "позвоночник",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "squawk",
+"ru": "пронзительно кричать",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "survive an accident",
+"ru": "пережить несчастный случай, аварию",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "terrifying experience",
+"ru": "ужасное событие, случай",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "total miracle",
+"ru": "настоящее чудо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "trip (over)",
+"ru": "спотыкаться",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "wannabe",
+"ru": "человек, стремящийся стать известным",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "wireless remote control",
+"ru": "беспроводной пульт дистанционного управления",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "kitesurfing",
+"ru": "кайтинг",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "risk-taker",
+"ru": "человек, идущий на риск; рисковый человек",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "seek",
+"ru": "искать",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "stick to",
+"ru": "придерживаться чего-либо, продолжать делать что-либо",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "tightrope",
+"ru": "натянутый канат",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "trek",
+"ru": "переход, путешествие",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "under the weather",
+"ru": "плохо себя чувствовать, выглядеть нездоровым, больным",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "whitewater rafting",
+"ru": "сплав на плоту по реке с порогами",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "command",
+"ru": "команда, приказ, указание",
+"deck": "8c"
+},
+{
+"term": "painkiller",
+"ru": "болеутоляющее средство, обезболивающее",
+"deck": "8c"
+},
+{
+"term": "plaster",
+"ru": "пластырь",
+"deck": "8c"
+},
+{
+"term": "shrink",
+"ru": "уменьшаться, сжиматься",
+"deck": "8c"
+},
+{
+"term": "sore throat",
+"ru": "больное горло",
+"deck": "8c"
+},
+{
+"term": "antiseptic cream",
+"ru": "антисептический крем",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "bandage",
+"ru": "бинт, повязка",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "creepy-crawly",
+"ru": "ползучая тварь (о насекомом), страшное противное насекомое",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "do the trick",
+"ru": "добиться своего, достичь цели",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "graze",
+"ru": "оцарапать, ободрать",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "hang on",
+"ru": "держаться, продержаться, выжить",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "hold (sth) up",
+"ru": "поддерживать что-либо",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "ice pack",
+"ru": "пузырь со льдом",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "insect repellent",
+"ru": "средство для отпугивания насекомых",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "low in fat",
+"ru": "содержащий мало жира, нежирный",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "mudslide",
+"ru": "оползень",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "ointment",
+"ru": "мазь",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "part",
+"ru": "разделять, отделять",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "peek",
+"ru": "быстро взглянуть",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "penknife",
+"ru": "перочинный нож",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "sling",
+"ru": "перевязь (для сломанной руки), повязка",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "steep hillside",
+"ru": "крутой склон",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "thick",
+"ru": "густой, частый",
+"deck": "8d Survival & Equipment · описание"
+},
+{
+"term": "turn your nose up",
+"ru": "воротить нос, пренебрегать",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "vegetation",
+"ru": "растительность",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "apply",
+"ru": "обращаться с просьбой, заявлением",
+"deck": "8e · действия"
+},
+{
+"term": "enclose",
+"ru": "прилагать, вкладывать",
+"deck": "8e · действия"
+},
+{
+"term": "evidence",
+"ru": "доказательство",
+"deck": "8e · фразы"
+},
+{
+"term": "fluent",
+"ru": "хорошо говорящий",
+"deck": "8e · описание"
+},
+{
+"term": "opening",
+"ru": "вакансия",
+"deck": "8e · понятия"
+},
+{
+"term": "studies",
+"ru": "обучение, занятия",
+"deck": "8e · фразы"
+},
+{
+"term": "suitable",
+"ru": "пригодный, подходящий",
+"deck": "8e · описание"
+},
+{
+"term": "crab trap",
+"ru": "ловушка для крабов",
+"deck": "8f · фразы"
+},
+{
+"term": "dash",
+"ru": "мчаться, нестись",
+"deck": "8f · действия"
+},
+{
+"term": "from side to side",
+"ru": "из стороны в сторону",
+"deck": "8f · фразы"
+},
+{
+"term": "harmed",
+"ru": "травмированный",
+"deck": "8f · описание"
+},
+{
+"term": "hatch",
+"ru": "вылупляться",
+"deck": "8f · действия"
+},
+{
+"term": "head toward",
+"ru": "направляться, следовать куда-либо",
+"deck": "8f · фразы"
+},
+{
+"term": "inability",
+"ru": "неспособность",
+"deck": "8f · фразы"
+},
+{
+"term": "injured",
+"ru": "поврежденный, раненый",
+"deck": "8f · описание"
+},
+{
+"term": "moonlit",
+"ru": "залитый лунным светом",
+"deck": "8f · описание"
+},
+{
+"term": "parachute",
+"ru": "парашют",
+"deck": "8f · понятия"
+},
+{
+"term": "predator",
+"ru": "хищник",
+"deck": "8f · понятия"
+},
+{
+"term": "promising",
+"ru": "многообещающий, подающий надежды",
+"deck": "8f · описание"
+},
+{
+"term": "severe",
+"ru": "серьезный",
+"deck": "8f · описание"
+},
+{
+"term": "silicone",
+"ru": "силикон",
+"deck": "8f · фразы"
+},
+{
+"term": "survival",
+"ru": "выживание",
+"deck": "8f · фразы"
+},
+{
+"term": "think (sth) up",
+"ru": "придумывать, выдумывать что-либо",
+"deck": "8f · фразы"
+},
+{
+"term": "deaf-blind",
+"ru": "слепоглухой",
+"deck": "Culture Corner 8 – Helen Keller · описание"
+},
+{
+"term": "feel",
+"ru": "трогать, прикасаться",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "give a lecture",
+"ru": "читать лекцию",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "progress",
+"ru": "развиваться, совершенствоваться",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "raise money",
+"ru": "собирать деньги",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "spell out",
+"ru": "произносить по буквам",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "type",
+"ru": "печатать",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "typewriter",
+"ru": "пишущая машинка",
+"deck": "Culture Corner 8 – Helen Keller · понятия"
+},
+{
+"term": "adventurous tourist",
+"ru": "экстремальный турист",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "all-expenses-paid",
+"ru": "включающий или покрывающий все расходы, оплаченный заранее",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "base",
+"ru": "база",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "break off",
+"ru": "отламывать(ся), обрывать",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "bring out",
+"ru": "производить",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "burn fossil fuels",
+"ru": "сжигать ископаемое топливо",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "burst its banks",
+"ru": "размывать берега",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "bury",
+"ru": "зарывать(ся) в землю",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "cardboard",
+"ru": "картон",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "CO2 emission",
+"ru": "выделение углекислого газа (CO2) в атмосферу",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "direct",
+"ru": "направлять, нацеливать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "draw",
+"ru": "привлекать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "glacier",
+"ru": "ледник",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "ice sheet",
+"ru": "ледяной щит",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "ice shelf",
+"ru": "шельфовый ледник",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "iceberg",
+"ru": "айсберг",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "laboratory",
+"ru": "лаборатория",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "limpet",
+"ru": "блюдечко",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "melting ice",
+"ru": "тающие льды",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "mollusk",
+"ru": "моллюск",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "polar",
+"ru": "полярный",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+},
+{
+"term": "range",
+"ru": "зд. варьироваться",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "result in",
+"ru": "приводить к, давать в результате",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "rising world temperatures",
+"ru": "повышение температуры на Земле",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "rot",
+"ru": "гнить, разлагаться",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "scallop",
+"ru": "гребешок",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "set down",
+"ru": "записывать",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "unspoilt",
+"ru": "неиспорченный",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+},
+{
+"term": "vanish",
+"ru": "исчезать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "wilderness",
+"ru": "дикая местность, пустыня",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "worrying",
+"ru": "тревожный, вызывающий беспокойство",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+}
+]

@@ -1,0 +1,602 @@
+[
+{
+"term": "ability",
+"ru": "способность",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "and so on",
+"ru": "и так далее",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "artificial",
+"ru": "искусственный",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "assistant",
+"ru": "помощник, ассистент",
+"deck": "4a Technology · люди и профессии"
+},
+{
+"term": "cater for",
+"ru": "удовлетворять",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "consciousness",
+"ru": "сознание, разум",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "divided",
+"ru": "зд. разделяющийся",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "emotional response",
+"ru": "эмоциональная реакция",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "except for",
+"ru": "кроме",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "figurative speech",
+"ru": "образная речь",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "function",
+"ru": "функция",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "in theory",
+"ru": "теоретически",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "inaction",
+"ru": "бездействие",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "ironing",
+"ru": "глаженье",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "mobility",
+"ru": "мобильность",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "mow the lawn",
+"ru": "косить лужайку",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "nuclear power",
+"ru": "атомная энергия",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "power of reasoning",
+"ru": "способность к умозаключениям",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "reasoning",
+"ru": "умозаключение",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "roboticist",
+"ru": "инженер, создающий роботов",
+"deck": "4a Technology · люди и профессии"
+},
+{
+"term": "be divided",
+"ru": "зд. разделяться",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "become a reality",
+"ru": "становиться реальным",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "build",
+"ru": "строить",
+"deck": "Vocabulary: Technology · действия"
+},
+{
+"term": "cater for one's needs",
+"ru": "удовлетворять чьи-либо нужды",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "clear",
+"ru": "убирать",
+"deck": "Vocabulary: Technology · действия"
+},
+{
+"term": "functioning",
+"ru": "функционирующий",
+"deck": "Vocabulary: Technology · описание"
+},
+{
+"term": "microwave",
+"ru": "микроволновая печь",
+"deck": "Vocabulary: Technology · понятия"
+},
+{
+"term": "obstruction",
+"ru": "заграждение, барьер",
+"deck": "Vocabulary: Technology · понятия"
+},
+{
+"term": "overcome a problem",
+"ru": "решить проблему",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "perform a task",
+"ru": "выполнять задание",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "anti-virus",
+"ru": "антивирусный",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "basics",
+"ru": "основы",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "cursor",
+"ru": "курсор",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "delete",
+"ru": "удалять",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "disc drive",
+"ru": "дисковод",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "document",
+"ru": "файловый документ",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "frozen",
+"ru": "«зависший»",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "give sb a hand",
+"ru": "помогать кому-либо",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "Internet connection",
+"ru": "связь с Интернетом",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "Internet service provider (ISP)",
+"ru": "Интернет-провайдер",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "monitor",
+"ru": "монитор",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "reboot",
+"ru": "зд. перезагружать компьютер",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "related to",
+"ru": "относящийся к чему-либо",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "run a search",
+"ru": "зд. искать информацию в Интернете",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "run out",
+"ru": "кончаться",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "scan",
+"ru": "зд. проверять компьютер на наличие вирусов",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "scanner",
+"ru": "сканер",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "sort out",
+"ru": "решить",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "spill",
+"ru": "проливать",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "transfer",
+"ru": "зд. передавать",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "web site",
+"ru": "Интернет-сайт",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "bowling",
+"ru": "боулинг",
+"deck": "4c"
+},
+{
+"term": "broke",
+"ru": "обанкротившийся, без денег",
+"deck": "4c"
+},
+{
+"term": "orchestra",
+"ru": "оркестр",
+"deck": "4c"
+},
+{
+"term": "academic",
+"ru": "ученый",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "access (to)",
+"ru": "доступ",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "bridge the divide",
+"ru": "уменьшать разницу",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "broadband",
+"ru": "зд. широкополосный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "browse",
+"ru": "просматривать Интернет-сайты",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "convenient",
+"ru": "удобный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "coordinate",
+"ru": "согласовывать",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "crossword",
+"ru": "кроссворд",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "distant",
+"ru": "далекий, удаленный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "email account",
+"ru": "электронный почтовый адрес",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "institution",
+"ru": "большая организация",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "modem",
+"ru": "модем",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "phone line",
+"ru": "телефонная линия, телефонное соединение",
+"deck": "4d The Internet · техника и СМИ"
+},
+{
+"term": "product",
+"ru": "товар, продукт",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "regular",
+"ru": "обычный, регулярный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "schedule",
+"ru": "расписание",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "search engine",
+"ru": "поисковая система",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "server",
+"ru": "сервер",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "surf",
+"ru": "проводить время",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "take over",
+"ru": "брать под контроль, контролировать",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "upgrade",
+"ru": "улучшать",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "advance",
+"ru": "продвигаться",
+"deck": "4e · действия"
+},
+{
+"term": "antisocial",
+"ru": "недружелюбный",
+"deck": "4e · описание"
+},
+{
+"term": "communication",
+"ru": "общение",
+"deck": "4e · понятия"
+},
+{
+"term": "concentrate on",
+"ru": "концентрироваться на чем-либо",
+"deck": "4e · фразы"
+},
+{
+"term": "distracted",
+"ru": "отвлеченный",
+"deck": "4e · описание"
+},
+{
+"term": "hooked on",
+"ru": "«подсесть» на что-либо",
+"deck": "4e · фразы"
+},
+{
+"term": "instant messaging",
+"ru": "обмениваться мгновенными сообщениями через Интернет",
+"deck": "4e · фразы"
+},
+{
+"term": "multi-task",
+"ru": "делать несколько вещей одновременно",
+"deck": "4e · действия"
+},
+{
+"term": "online",
+"ru": "подключенный к Интернету",
+"deck": "4e · описание"
+},
+{
+"term": "rely (on)",
+"ru": "рассчитывать, надеяться на что-либо",
+"deck": "4e · действия"
+},
+{
+"term": "resource",
+"ru": "ресурс",
+"deck": "4e · понятия"
+},
+{
+"term": "effect",
+"ru": "достигать",
+"deck": "4f"
+},
+{
+"term": "electric",
+"ru": "электрический",
+"deck": "4f"
+},
+{
+"term": "electronic",
+"ru": "электронный",
+"deck": "4f"
+},
+{
+"term": "air",
+"ru": "транслировать в прямом эфире",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "available on",
+"ru": "доступный",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "brand",
+"ru": "торговая марка, бренд",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "category",
+"ru": "категория",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "challenge",
+"ru": "испытание",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "to the limit",
+"ru": "до предела",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "viewer",
+"ru": "телезритель",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "back up",
+"ru": "поддержать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "big deal",
+"ru": "важно",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "cadmium",
+"ru": "кадмий",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "chromium",
+"ru": "хром",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "component",
+"ru": "компонент",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "convince",
+"ru": "убеждать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "drip",
+"ru": "капать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "dump",
+"ru": "бросать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "e-waste",
+"ru": "мусор, состоящий из электрических приборов",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "fume",
+"ru": "дым, испарение",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "leak",
+"ru": "протекать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "little by little",
+"ru": "понемногу",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "manufacturer",
+"ru": "производитель",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "mercury",
+"ru": "ртуть",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "no doubt about it",
+"ru": "без сомнений",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "ooze",
+"ru": "медленно течь",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "outdated",
+"ru": "устаревший",
+"deck": "Going Green 4 – E-waste… Why so much junk? · описание"
+},
+{
+"term": "pace",
+"ru": "скорость",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "print cartridge",
+"ru": "картридж для принтера",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "refill",
+"ru": "заправлять",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "tax",
+"ru": "налог",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "toxic",
+"ru": "ядовитый, токсичный",
+"deck": "Going Green 4 – E-waste… Why so much junk? · описание"
+},
+{
+"term": "toxic gas",
+"ru": "ядовитый газ",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "treaty",
+"ru": "соглашение",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+}
+]

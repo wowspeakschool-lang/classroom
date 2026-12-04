@@ -1,0 +1,492 @@
+[
+{
+"term": "ape",
+"ru": "(человекообразная) обезьяна, примат",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "blunt",
+"ru": "тупой",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "bottom",
+"ru": "дно",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "doubt",
+"ru": "сомнение",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "extinct",
+"ru": "вымерший",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "fiction",
+"ru": "выдумка",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "folklore",
+"ru": "фольклор",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "force",
+"ru": "сила",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "hairy",
+"ru": "волосатый",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "horrifying",
+"ru": "ужасный, страшный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "humped",
+"ru": "горбатый",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "in search of",
+"ru": "в поиске",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "investigator",
+"ru": "исследователь",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "mythical",
+"ru": "мифический",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "off the coast",
+"ru": "недалеко от берега",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "recorded",
+"ru": "зд. зафиксированный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "remain",
+"ru": "оставаться",
+"deck": "3a Describing Monsters · действия"
+},
+{
+"term": "shocking",
+"ru": "шокирующий",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "sighting",
+"ru": "наблюдение",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "skeleton",
+"ru": "скелет",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "snake-like",
+"ru": "змееподобный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "squid",
+"ru": "кальмар",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "tentacle",
+"ru": "щупальце",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "whirlpool",
+"ru": "водоворот",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "catch a glimpse of",
+"ru": "увидеть мельком",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "glance",
+"ru": "бросить быстрый взгляд",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "glare",
+"ru": "пристально смотреть",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "get out of the wrong side of the bed",
+"ru": "встать «не с той ноги»",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "lose one's way",
+"ru": "зд. запутаться, потеряться",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "over and over",
+"ru": "много раз подряд, снова и снова",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "shake like a leaf",
+"ru": "дрожать",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "situation",
+"ru": "ситуация",
+"deck": "3b Dreams & Nightmares · понятия"
+},
+{
+"term": "speculate",
+"ru": "размышлять",
+"deck": "3b Dreams & Nightmares · действия"
+},
+{
+"term": "stressed out",
+"ru": "нервный, напряженный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "subconscious",
+"ru": "подсознательный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "under stress",
+"ru": "находиться в напряженном состоянии, в стрессе",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "unprepared",
+"ru": "неподготовленный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "come along",
+"ru": "прибывать",
+"deck": "3c · фразы"
+},
+{
+"term": "company",
+"ru": "компания",
+"deck": "3c · понятия"
+},
+{
+"term": "earring",
+"ru": "серьга",
+"deck": "3c · понятия"
+},
+{
+"term": "make fun of",
+"ru": "смеяться (над кем-либо), высмеивать",
+"deck": "3c · фразы"
+},
+{
+"term": "complicated",
+"ru": "сложный для понимания",
+"deck": "3d"
+},
+{
+"term": "individual",
+"ru": "индивидуальный",
+"deck": "3d"
+},
+{
+"term": "optical illusion",
+"ru": "оптическая иллюзия",
+"deck": "3d"
+},
+{
+"term": "play tricks on",
+"ru": "обманывать, дурачить",
+"deck": "3d"
+},
+{
+"term": "series",
+"ru": "ряд, последовательность",
+"deck": "3d"
+},
+{
+"term": "take in",
+"ru": "принимать, пропускать",
+"deck": "3d"
+},
+{
+"term": "train track",
+"ru": "железнодорожный путь",
+"deck": "3d"
+},
+{
+"term": "assumption",
+"ru": "предположение",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "canvas",
+"ru": "холст",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "cart",
+"ru": "повозка, телега",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "demonstration",
+"ru": "показ, демонстрация",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "field worker",
+"ru": "полевой рабочий",
+"deck": "Vocabulary: The mind · места и здания"
+},
+{
+"term": "foreground",
+"ru": "передний план",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "illusion",
+"ru": "иллюзия, обман зрения",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "lose touch with reality",
+"ru": "утратить представление о действительности, жить в мире грез",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "maid",
+"ru": "служанка",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "reflection",
+"ru": "отражение",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "shade",
+"ru": "оттенок",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "take up",
+"ru": "зд. занимать",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "test",
+"ru": "проверка, тест",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "climax event",
+"ru": "кульминация",
+"deck": "3e · понятия"
+},
+{
+"term": "contrasting",
+"ru": "контрастирующий",
+"deck": "3e · описание"
+},
+{
+"term": "horror",
+"ru": "ужас",
+"deck": "3e · фразы"
+},
+{
+"term": "inn",
+"ru": "маленькая гостиница",
+"deck": "3e · понятия"
+},
+{
+"term": "it gets dark",
+"ru": "темнеет",
+"deck": "3e · фразы"
+},
+{
+"term": "lounge",
+"ru": "комната отдыха",
+"deck": "3e · понятия"
+},
+{
+"term": "passer-by",
+"ru": "прохожий",
+"deck": "3e · понятия"
+},
+{
+"term": "set the scene",
+"ru": "зд. описывать место действия",
+"deck": "3e · фразы"
+},
+{
+"term": "simplistic",
+"ru": "упрощенческий",
+"deck": "3e · описание"
+},
+{
+"term": "stay the night",
+"ru": "остаться на ночь в каком-либо месте",
+"deck": "3e · фразы"
+},
+{
+"term": "tale",
+"ru": "рассказ",
+"deck": "3e · понятия"
+},
+{
+"term": "alike",
+"ru": "одинаковый, похожий",
+"deck": "3f · описание"
+},
+{
+"term": "same",
+"ru": "такой же, одинаковый",
+"deck": "3f · описание"
+},
+{
+"term": "sight",
+"ru": "зрение, видимость",
+"deck": "3f · понятия"
+},
+{
+"term": "spine-chilling",
+"ru": "ужасающий",
+"deck": "3f · описание"
+},
+{
+"term": "sword",
+"ru": "меч",
+"deck": "3f · понятия"
+},
+{
+"term": "well-preserved",
+"ru": "хорошо сохранившийся",
+"deck": "3f · описание"
+},
+{
+"term": "bang",
+"ru": "очень громкий звук",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "bend",
+"ru": "изгиб",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "consider",
+"ru": "полагать, считать",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "corridor",
+"ru": "коридор",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "date back to",
+"ru": "относиться к",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "go bump in the night",
+"ru": "издавать странные звуки по ночам",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "hunt",
+"ru": "преследовать",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "leave sb with a broken heart",
+"ru": "разбить кому-либо сердце",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "lurk",
+"ru": "прятаться",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "rustling",
+"ru": "шуршащий",
+"deck": "Module 3 · другие слова · описание"
+},
+{
+"term": "show up",
+"ru": "появляться",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "torture chamber",
+"ru": "комната пыток",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "turn",
+"ru": "поворот",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "angle",
+"ru": "угол",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "break sth down",
+"ru": "разделять что-либо",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "cube",
+"ru": "куб",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "cylinder",
+"ru": "цилиндр",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "layer",
+"ru": "слой",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "rectangle",
+"ru": "прямоугольник",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "shape",
+"ru": "форма",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+}
+]

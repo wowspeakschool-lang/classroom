@@ -1,0 +1,3796 @@
+{
+"Module 2": [
+{
+"term": "matter",
+"ru": "дело",
+"deck": "2b · понятия"
+},
+{
+"term": "slave",
+"ru": "раб",
+"deck": "2b · понятия"
+},
+{
+"term": "keep",
+"ru": "продолжать",
+"deck": "2d Towns, Villages & Neighbours · действия"
+},
+{
+"term": "input",
+"ru": "полученная информация",
+"deck": "2e · фразы"
+},
+{
+"term": "Cabinet",
+"ru": "Кабинет министров",
+"deck": "2f · понятия"
+},
+{
+"term": "gentleness",
+"ru": "доброта, мягкость",
+"deck": "2f · фразы"
+},
+{
+"term": "government minister",
+"ru": "министр",
+"deck": "2f · понятия"
+},
+{
+"term": "past",
+"ru": "предыдущий, прошлый",
+"deck": "2f · описание"
+},
+{
+"term": "sane",
+"ru": "здравый",
+"deck": "2f · описание"
+},
+{
+"term": "sanity",
+"ru": "здравый ум",
+"deck": "2f · фразы"
+},
+{
+"term": "urgency",
+"ru": "срочность",
+"deck": "2f · фразы"
+},
+{
+"term": "washing",
+"ru": "стирка",
+"deck": "2f · фразы"
+},
+{
+"term": "become extinct",
+"ru": "вымирать",
+"deck": "Going Green 2 – In Danger · фразы"
+},
+{
+"term": "deforestation",
+"ru": "вырубка леса",
+"deck": "Going Green 2 – In Danger · фразы"
+},
+{
+"term": "fin",
+"ru": "плавник",
+"deck": "Going Green 2 – In Danger · понятия"
+},
+{
+"term": "grain",
+"ru": "зд. песчинка",
+"deck": "Going Green 2 – In Danger · понятия"
+},
+{
+"term": "hedgerow",
+"ru": "живая изгородь",
+"deck": "Going Green 2 – In Danger · понятия"
+},
+{
+"term": "homeless",
+"ru": "бездомный",
+"deck": "Module 2 · другие слова · описание"
+},
+{
+"term": "local council",
+"ru": "местная власть",
+"deck": "Going Green 2 – In Danger · понятия"
+},
+{
+"term": "poisonous",
+"ru": "ядовитый",
+"deck": "Module 2 · другие слова · описание"
+},
+{
+"term": "pond",
+"ru": "пруд",
+"deck": "Going Green 2 – In Danger · понятия"
+},
+{
+"term": "remain unspoiled",
+"ru": "оставаться неиспорченным",
+"deck": "Going Green 2 – In Danger · фразы"
+},
+{
+"term": "woodland",
+"ru": "лес",
+"deck": "Going Green 2 – In Danger · понятия"
+}
+],
+"Module 3": [
+{
+"term": "ape",
+"ru": "(человекообразная) обезьяна, примат",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "blunt",
+"ru": "тупой",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "bottom",
+"ru": "дно",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "doubt",
+"ru": "сомнение",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "extinct",
+"ru": "вымерший",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "fiction",
+"ru": "выдумка",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "folklore",
+"ru": "фольклор",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "force",
+"ru": "сила",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "hairy",
+"ru": "волосатый",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "horrifying",
+"ru": "ужасный, страшный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "humped",
+"ru": "горбатый",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "in search of",
+"ru": "в поиске",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "investigator",
+"ru": "исследователь",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "mythical",
+"ru": "мифический",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "off the coast",
+"ru": "недалеко от берега",
+"deck": "3a Describing Monsters · фразы"
+},
+{
+"term": "recorded",
+"ru": "зд. зафиксированный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "remain",
+"ru": "оставаться",
+"deck": "3a Describing Monsters · действия"
+},
+{
+"term": "shocking",
+"ru": "шокирующий",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "sighting",
+"ru": "наблюдение",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "skeleton",
+"ru": "скелет",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "snake-like",
+"ru": "змееподобный",
+"deck": "3a Describing Monsters · описание"
+},
+{
+"term": "squid",
+"ru": "кальмар",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "tentacle",
+"ru": "щупальце",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "whirlpool",
+"ru": "водоворот",
+"deck": "3a Describing Monsters · понятия"
+},
+{
+"term": "catch a glimpse of",
+"ru": "увидеть мельком",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "glance",
+"ru": "бросить быстрый взгляд",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "glare",
+"ru": "пристально смотреть",
+"deck": "Vocabulary: ways to look"
+},
+{
+"term": "get out of the wrong side of the bed",
+"ru": "встать «не с той ноги»",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "lose one's way",
+"ru": "зд. запутаться, потеряться",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "over and over",
+"ru": "много раз подряд, снова и снова",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "shake like a leaf",
+"ru": "дрожать",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "situation",
+"ru": "ситуация",
+"deck": "3b Dreams & Nightmares · понятия"
+},
+{
+"term": "speculate",
+"ru": "размышлять",
+"deck": "3b Dreams & Nightmares · действия"
+},
+{
+"term": "stressed out",
+"ru": "нервный, напряженный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "subconscious",
+"ru": "подсознательный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "under stress",
+"ru": "находиться в напряженном состоянии, в стрессе",
+"deck": "3b Dreams & Nightmares · фразы"
+},
+{
+"term": "unprepared",
+"ru": "неподготовленный",
+"deck": "3b Dreams & Nightmares · описание"
+},
+{
+"term": "come along",
+"ru": "прибывать",
+"deck": "3c · фразы"
+},
+{
+"term": "company",
+"ru": "компания",
+"deck": "3c · понятия"
+},
+{
+"term": "earring",
+"ru": "серьга",
+"deck": "3c · понятия"
+},
+{
+"term": "make fun of",
+"ru": "смеяться (над кем-либо), высмеивать",
+"deck": "3c · фразы"
+},
+{
+"term": "complicated",
+"ru": "сложный для понимания",
+"deck": "3d"
+},
+{
+"term": "individual",
+"ru": "индивидуальный",
+"deck": "3d"
+},
+{
+"term": "optical illusion",
+"ru": "оптическая иллюзия",
+"deck": "3d"
+},
+{
+"term": "play tricks on",
+"ru": "обманывать, дурачить",
+"deck": "3d"
+},
+{
+"term": "series",
+"ru": "ряд, последовательность",
+"deck": "3d"
+},
+{
+"term": "take in",
+"ru": "принимать, пропускать",
+"deck": "3d"
+},
+{
+"term": "train track",
+"ru": "железнодорожный путь",
+"deck": "3d"
+},
+{
+"term": "assumption",
+"ru": "предположение",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "canvas",
+"ru": "холст",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "cart",
+"ru": "повозка, телега",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "demonstration",
+"ru": "показ, демонстрация",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "field worker",
+"ru": "полевой рабочий",
+"deck": "Vocabulary: The mind · места и здания"
+},
+{
+"term": "foreground",
+"ru": "передний план",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "illusion",
+"ru": "иллюзия, обман зрения",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "lose touch with reality",
+"ru": "утратить представление о действительности, жить в мире грез",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "maid",
+"ru": "служанка",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "reflection",
+"ru": "отражение",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "shade",
+"ru": "оттенок",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "take up",
+"ru": "зд. занимать",
+"deck": "Vocabulary: The mind · фразы"
+},
+{
+"term": "test",
+"ru": "проверка, тест",
+"deck": "Vocabulary: The mind · понятия"
+},
+{
+"term": "climax event",
+"ru": "кульминация",
+"deck": "3e · понятия"
+},
+{
+"term": "contrasting",
+"ru": "контрастирующий",
+"deck": "3e · описание"
+},
+{
+"term": "horror",
+"ru": "ужас",
+"deck": "3e · фразы"
+},
+{
+"term": "inn",
+"ru": "маленькая гостиница",
+"deck": "3e · понятия"
+},
+{
+"term": "it gets dark",
+"ru": "темнеет",
+"deck": "3e · фразы"
+},
+{
+"term": "lounge",
+"ru": "комната отдыха",
+"deck": "3e · понятия"
+},
+{
+"term": "passer-by",
+"ru": "прохожий",
+"deck": "3e · понятия"
+},
+{
+"term": "set the scene",
+"ru": "зд. описывать место действия",
+"deck": "3e · фразы"
+},
+{
+"term": "simplistic",
+"ru": "упрощенческий",
+"deck": "3e · описание"
+},
+{
+"term": "stay the night",
+"ru": "остаться на ночь в каком-либо месте",
+"deck": "3e · фразы"
+},
+{
+"term": "tale",
+"ru": "рассказ",
+"deck": "3e · понятия"
+},
+{
+"term": "alike",
+"ru": "одинаковый, похожий",
+"deck": "3f · описание"
+},
+{
+"term": "same",
+"ru": "такой же, одинаковый",
+"deck": "3f · описание"
+},
+{
+"term": "sight",
+"ru": "зрение, видимость",
+"deck": "3f · понятия"
+},
+{
+"term": "spine-chilling",
+"ru": "ужасающий",
+"deck": "3f · описание"
+},
+{
+"term": "sword",
+"ru": "меч",
+"deck": "3f · понятия"
+},
+{
+"term": "well-preserved",
+"ru": "хорошо сохранившийся",
+"deck": "3f · описание"
+},
+{
+"term": "bang",
+"ru": "очень громкий звук",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "bend",
+"ru": "изгиб",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "consider",
+"ru": "полагать, считать",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "corridor",
+"ru": "коридор",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "date back to",
+"ru": "относиться к",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "go bump in the night",
+"ru": "издавать странные звуки по ночам",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "hunt",
+"ru": "преследовать",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "leave sb with a broken heart",
+"ru": "разбить кому-либо сердце",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "lurk",
+"ru": "прятаться",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · действия"
+},
+{
+"term": "rustling",
+"ru": "шуршащий",
+"deck": "Module 3 · другие слова · описание"
+},
+{
+"term": "show up",
+"ru": "появляться",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · фразы"
+},
+{
+"term": "torture chamber",
+"ru": "комната пыток",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "turn",
+"ru": "поворот",
+"deck": "Culture Corner 3 – The Most Haunted Castle in Britain · понятия"
+},
+{
+"term": "angle",
+"ru": "угол",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "break sth down",
+"ru": "разделять что-либо",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "cube",
+"ru": "куб",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "cylinder",
+"ru": "цилиндр",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "layer",
+"ru": "слой",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "rectangle",
+"ru": "прямоугольник",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+},
+{
+"term": "shape",
+"ru": "форма",
+"deck": "Across the Curriculum 3 – History: Painting Styles"
+}
+],
+"Module 4": [
+{
+"term": "ability",
+"ru": "способность",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "and so on",
+"ru": "и так далее",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "artificial",
+"ru": "искусственный",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "assistant",
+"ru": "помощник, ассистент",
+"deck": "4a Technology · люди и профессии"
+},
+{
+"term": "cater for",
+"ru": "удовлетворять",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "consciousness",
+"ru": "сознание, разум",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "divided",
+"ru": "зд. разделяющийся",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "emotional response",
+"ru": "эмоциональная реакция",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "except for",
+"ru": "кроме",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "figurative speech",
+"ru": "образная речь",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "function",
+"ru": "функция",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "in theory",
+"ru": "теоретически",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "inaction",
+"ru": "бездействие",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "ironing",
+"ru": "глаженье",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "mobility",
+"ru": "мобильность",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "mow the lawn",
+"ru": "косить лужайку",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "nuclear power",
+"ru": "атомная энергия",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "power of reasoning",
+"ru": "способность к умозаключениям",
+"deck": "4a Technology · фразы"
+},
+{
+"term": "reasoning",
+"ru": "умозаключение",
+"deck": "4a Technology · понятия"
+},
+{
+"term": "roboticist",
+"ru": "инженер, создающий роботов",
+"deck": "4a Technology · люди и профессии"
+},
+{
+"term": "be divided",
+"ru": "зд. разделяться",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "become a reality",
+"ru": "становиться реальным",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "build",
+"ru": "строить",
+"deck": "Vocabulary: Technology · действия"
+},
+{
+"term": "cater for one's needs",
+"ru": "удовлетворять чьи-либо нужды",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "clear",
+"ru": "убирать",
+"deck": "Vocabulary: Technology · действия"
+},
+{
+"term": "functioning",
+"ru": "функционирующий",
+"deck": "Vocabulary: Technology · описание"
+},
+{
+"term": "microwave",
+"ru": "микроволновая печь",
+"deck": "Vocabulary: Technology · понятия"
+},
+{
+"term": "obstruction",
+"ru": "заграждение, барьер",
+"deck": "Vocabulary: Technology · понятия"
+},
+{
+"term": "overcome a problem",
+"ru": "решить проблему",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "perform a task",
+"ru": "выполнять задание",
+"deck": "Vocabulary: Technology · фразы"
+},
+{
+"term": "anti-virus",
+"ru": "антивирусный",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "basics",
+"ru": "основы",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "cursor",
+"ru": "курсор",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "delete",
+"ru": "удалять",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "disc drive",
+"ru": "дисковод",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "document",
+"ru": "файловый документ",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "frozen",
+"ru": "«зависший»",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "give sb a hand",
+"ru": "помогать кому-либо",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "Internet connection",
+"ru": "связь с Интернетом",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "Internet service provider (ISP)",
+"ru": "Интернет-провайдер",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "monitor",
+"ru": "монитор",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "reboot",
+"ru": "зд. перезагружать компьютер",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "related to",
+"ru": "относящийся к чему-либо",
+"deck": "Module 4 · другие слова · описание"
+},
+{
+"term": "run a search",
+"ru": "зд. искать информацию в Интернете",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "run out",
+"ru": "кончаться",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "scan",
+"ru": "зд. проверять компьютер на наличие вирусов",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "scanner",
+"ru": "сканер",
+"deck": "4b Computer problems · понятия"
+},
+{
+"term": "sort out",
+"ru": "решить",
+"deck": "4b Computer problems · фразы"
+},
+{
+"term": "spill",
+"ru": "проливать",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "transfer",
+"ru": "зд. передавать",
+"deck": "4b Computer problems · действия"
+},
+{
+"term": "web site",
+"ru": "Интернет-сайт",
+"deck": "4b Computer problems · техника и СМИ"
+},
+{
+"term": "bowling",
+"ru": "боулинг",
+"deck": "4c"
+},
+{
+"term": "broke",
+"ru": "обанкротившийся, без денег",
+"deck": "4c"
+},
+{
+"term": "orchestra",
+"ru": "оркестр",
+"deck": "4c"
+},
+{
+"term": "academic",
+"ru": "ученый",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "access (to)",
+"ru": "доступ",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "bridge the divide",
+"ru": "уменьшать разницу",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "broadband",
+"ru": "зд. широкополосный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "browse",
+"ru": "просматривать Интернет-сайты",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "convenient",
+"ru": "удобный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "coordinate",
+"ru": "согласовывать",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "crossword",
+"ru": "кроссворд",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "distant",
+"ru": "далекий, удаленный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "email account",
+"ru": "электронный почтовый адрес",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "institution",
+"ru": "большая организация",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "modem",
+"ru": "модем",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "phone line",
+"ru": "телефонная линия, телефонное соединение",
+"deck": "4d The Internet · техника и СМИ"
+},
+{
+"term": "product",
+"ru": "товар, продукт",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "regular",
+"ru": "обычный, регулярный",
+"deck": "4d The Internet · описание"
+},
+{
+"term": "schedule",
+"ru": "расписание",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "search engine",
+"ru": "поисковая система",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "server",
+"ru": "сервер",
+"deck": "4d The Internet · понятия"
+},
+{
+"term": "surf",
+"ru": "проводить время",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "take over",
+"ru": "брать под контроль, контролировать",
+"deck": "4d The Internet · фразы"
+},
+{
+"term": "upgrade",
+"ru": "улучшать",
+"deck": "4d The Internet · действия"
+},
+{
+"term": "advance",
+"ru": "продвигаться",
+"deck": "4e · действия"
+},
+{
+"term": "antisocial",
+"ru": "недружелюбный",
+"deck": "4e · описание"
+},
+{
+"term": "communication",
+"ru": "общение",
+"deck": "4e · понятия"
+},
+{
+"term": "concentrate on",
+"ru": "концентрироваться на чем-либо",
+"deck": "4e · фразы"
+},
+{
+"term": "distracted",
+"ru": "отвлеченный",
+"deck": "4e · описание"
+},
+{
+"term": "hooked on",
+"ru": "«подсесть» на что-либо",
+"deck": "4e · фразы"
+},
+{
+"term": "instant messaging",
+"ru": "обмениваться мгновенными сообщениями через Интернет",
+"deck": "4e · фразы"
+},
+{
+"term": "multi-task",
+"ru": "делать несколько вещей одновременно",
+"deck": "4e · действия"
+},
+{
+"term": "online",
+"ru": "подключенный к Интернету",
+"deck": "4e · описание"
+},
+{
+"term": "rely (on)",
+"ru": "рассчитывать, надеяться на что-либо",
+"deck": "4e · действия"
+},
+{
+"term": "resource",
+"ru": "ресурс",
+"deck": "4e · понятия"
+},
+{
+"term": "effect",
+"ru": "достигать",
+"deck": "4f"
+},
+{
+"term": "electric",
+"ru": "электрический",
+"deck": "4f"
+},
+{
+"term": "electronic",
+"ru": "электронный",
+"deck": "4f"
+},
+{
+"term": "air",
+"ru": "транслировать в прямом эфире",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "available on",
+"ru": "доступный",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "brand",
+"ru": "торговая марка, бренд",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "category",
+"ru": "категория",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "challenge",
+"ru": "испытание",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "to the limit",
+"ru": "до предела",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "viewer",
+"ru": "телезритель",
+"deck": "Culture Corner 4 – The Gadget Show on five"
+},
+{
+"term": "back up",
+"ru": "поддержать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "big deal",
+"ru": "важно",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "cadmium",
+"ru": "кадмий",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "chromium",
+"ru": "хром",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "component",
+"ru": "компонент",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "convince",
+"ru": "убеждать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "drip",
+"ru": "капать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "dump",
+"ru": "бросать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "e-waste",
+"ru": "мусор, состоящий из электрических приборов",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "fume",
+"ru": "дым, испарение",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "leak",
+"ru": "протекать",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "little by little",
+"ru": "понемногу",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "manufacturer",
+"ru": "производитель",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "mercury",
+"ru": "ртуть",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "no doubt about it",
+"ru": "без сомнений",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "ooze",
+"ru": "медленно течь",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "outdated",
+"ru": "устаревший",
+"deck": "Going Green 4 – E-waste… Why so much junk? · описание"
+},
+{
+"term": "pace",
+"ru": "скорость",
+"deck": "Going Green 4 – E-waste… Why so much junk? · фразы"
+},
+{
+"term": "print cartridge",
+"ru": "картридж для принтера",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "refill",
+"ru": "заправлять",
+"deck": "Going Green 4 – E-waste… Why so much junk? · действия"
+},
+{
+"term": "tax",
+"ru": "налог",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "toxic",
+"ru": "ядовитый, токсичный",
+"deck": "Going Green 4 – E-waste… Why so much junk? · описание"
+},
+{
+"term": "toxic gas",
+"ru": "ядовитый газ",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+},
+{
+"term": "treaty",
+"ru": "соглашение",
+"deck": "Going Green 4 – E-waste… Why so much junk? · понятия"
+}
+],
+"Module 5": [
+{
+"term": "add value (to)",
+"ru": "увеличить стоимость",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "animal behaviourist",
+"ru": "ветеринар-бихевиорист",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "artistic creativity",
+"ru": "художественное творчество",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "auction",
+"ru": "аукцион; выставлять что-либо на аукцион",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "auction house",
+"ru": "здание, где проходит аукцион",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "breathing",
+"ru": "дыхание",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "city council",
+"ru": "городской совет",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "creator",
+"ru": "создатель",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "exclude",
+"ru": "исключать",
+"deck": "5a Types of Art · действия"
+},
+{
+"term": "eyelash",
+"ru": "ресница",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "fetch",
+"ru": "выручать (о деньгах), зарабатывать",
+"deck": "5a Types of Art · действия"
+},
+{
+"term": "heartbeat",
+"ru": "сердцебиение",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "hold",
+"ru": "проводить",
+"deck": "5a Types of Art · действия"
+},
+{
+"term": "identity",
+"ru": "зд. имя",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "irresponsible",
+"ru": "безответственный",
+"deck": "5a Types of Art · описание"
+},
+{
+"term": "learning difficulties",
+"ru": "необучаемость",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "material(s)",
+"ru": "материал(ы)",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "miniature sculpture",
+"ru": "миниатюрная скульптура",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "owner",
+"ru": "владелец",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "pinhead",
+"ru": "головка булавки",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "private property",
+"ru": "частная собственность",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "remain anonymous",
+"ru": "оставаться неизвестным",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "significant",
+"ru": "важный",
+"deck": "5a Types of Art · описание"
+},
+{
+"term": "stay perfectly still",
+"ru": "замирать",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "take a look (at)",
+"ru": "посмотреть",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "the public",
+"ru": "публика",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "toothpick",
+"ru": "зубочистка",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "turn up",
+"ru": "появляться",
+"deck": "5a Types of Art · фразы"
+},
+{
+"term": "valueless",
+"ru": "ничего не стоящий",
+"deck": "5a Types of Art · описание"
+},
+{
+"term": "warehouse",
+"ru": "склад",
+"deck": "5a Types of Art · понятия"
+},
+{
+"term": "well-known",
+"ru": "известный",
+"deck": "5a Types of Art · описание"
+},
+{
+"term": "chisel",
+"ru": "стамеска, долото",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "clay",
+"ru": "глина",
+"deck": "Vocabulary: Types of art · фразы"
+},
+{
+"term": "colour in",
+"ru": "раскрашивать",
+"deck": "Vocabulary: Types of art · фразы"
+},
+{
+"term": "easel",
+"ru": "мольберт",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "kiln",
+"ru": "печь для обжига и сушки глиняных изделий",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "model making",
+"ru": "построение модели, моделирование",
+"deck": "Vocabulary: Types of art · фразы"
+},
+{
+"term": "oil paint",
+"ru": "масляная краска",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "outline",
+"ru": "набросок, эскиз",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "paintbrush",
+"ru": "кисть",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "portray",
+"ru": "изображать",
+"deck": "Vocabulary: Types of art · действия"
+},
+{
+"term": "potter's wheel",
+"ru": "гончарный круг",
+"deck": "Vocabulary: Types of art · фразы"
+},
+{
+"term": "spidergram",
+"ru": "схема",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "spray painting",
+"ru": "рисование с помощью аэрозоля",
+"deck": "Vocabulary: Types of art · фразы"
+},
+{
+"term": "subject",
+"ru": "сюжет",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "tripod",
+"ru": "штатив",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "watercolour",
+"ru": "акварель",
+"deck": "Vocabulary: Types of art · понятия"
+},
+{
+"term": "broad",
+"ru": "широкий",
+"deck": "Module 5 · другие слова · описание и полезные слова"
+},
+{
+"term": "content",
+"ru": "содержание",
+"deck": "5b Music · фразы"
+},
+{
+"term": "count sb in",
+"ru": "включать кого-либо, брать с собой",
+"deck": "5b Music · фразы"
+},
+{
+"term": "funky",
+"ru": "классный",
+"deck": "Module 5 · другие слова · описание и полезные слова"
+},
+{
+"term": "hum",
+"ru": "напевать",
+"deck": "5b Music · действия"
+},
+{
+"term": "line",
+"ru": "строчка",
+"deck": "5b Music · понятия"
+},
+{
+"term": "practice",
+"ru": "практика, тренировка",
+"deck": "5b Music · фразы"
+},
+{
+"term": "preference",
+"ru": "предпочтение",
+"deck": "5b Music · понятия"
+},
+{
+"term": "theme tune",
+"ru": "главная музыкальная тема",
+"deck": "5b Music · фразы"
+},
+{
+"term": "by far",
+"ru": "намного",
+"deck": "5c · фразы"
+},
+{
+"term": "can afford",
+"ru": "позволить",
+"deck": "5c · фразы"
+},
+{
+"term": "child prodigy",
+"ru": "одаренный ребенок",
+"deck": "5c · понятия"
+},
+{
+"term": "compile",
+"ru": "составлять",
+"deck": "5c · действия"
+},
+{
+"term": "composer",
+"ru": "композитор",
+"deck": "5c · понятия"
+},
+{
+"term": "composition",
+"ru": "зд. музыкальная композиция",
+"deck": "5c · понятия"
+},
+{
+"term": "decrease",
+"ru": "уменьшать(ся)",
+"deck": "5c · действия"
+},
+{
+"term": "equal",
+"ru": "одинаковый",
+"deck": "5c · описание"
+},
+{
+"term": "go out",
+"ru": "гаснуть",
+"deck": "5c · фразы"
+},
+{
+"term": "hardworking",
+"ru": "работающий не покладая рук",
+"deck": "5c · описание"
+},
+{
+"term": "opera house",
+"ru": "оперный театр",
+"deck": "5c · понятия"
+},
+{
+"term": "output",
+"ru": "музыкальные произведения",
+"deck": "5c · фразы"
+},
+{
+"term": "repertoire",
+"ru": "репертуар",
+"deck": "5c · понятия"
+},
+{
+"term": "action-packed",
+"ru": "насыщенный действием",
+"deck": "5d Films & Cinema · описание"
+},
+{
+"term": "all-star",
+"ru": "состоящий только из звезд",
+"deck": "5d Films & Cinema · описание"
+},
+{
+"term": "box office",
+"ru": "билетная касса",
+"deck": "5d Films & Cinema · фразы"
+},
+{
+"term": "graphics",
+"ru": "компьютерная графика",
+"deck": "5d Films & Cinema · фразы"
+},
+{
+"term": "ignore",
+"ru": "игнорировать",
+"deck": "5d Films & Cinema · действия"
+},
+{
+"term": "kidnapper",
+"ru": "похититель",
+"deck": "5d Films & Cinema · понятия"
+},
+{
+"term": "low-budget",
+"ru": "малобюджетный",
+"deck": "5d Films & Cinema · описание"
+},
+{
+"term": "plenty (of)",
+"ru": "много",
+"deck": "5d Films & Cinema · фразы"
+},
+{
+"term": "predictable",
+"ru": "предсказуемый",
+"deck": "5d Films & Cinema · описание"
+},
+{
+"term": "scenery",
+"ru": "декорации",
+"deck": "5d Films & Cinema · фразы"
+},
+{
+"term": "shoot",
+"ru": "снимать фильм",
+"deck": "5d Films & Cinema · действия"
+},
+{
+"term": "stunt",
+"ru": "каскадерский трюк",
+"deck": "5d Films & Cinema · понятия"
+},
+{
+"term": "villain",
+"ru": "отрицательный герой",
+"deck": "5d Films & Cinema · понятия"
+},
+{
+"term": "waxwork",
+"ru": "восковая фигура",
+"deck": "5d Films & Cinema · понятия"
+},
+{
+"term": "evil genius",
+"ru": "злой гений",
+"deck": "5e · фразы"
+},
+{
+"term": "intriguing",
+"ru": "интригующий",
+"deck": "5e · описание"
+},
+{
+"term": "irritating",
+"ru": "раздражающий",
+"deck": "5e · описание"
+},
+{
+"term": "likeable",
+"ru": "приятный, милый",
+"deck": "5e · описание"
+},
+{
+"term": "precise",
+"ru": "точный",
+"deck": "5e · описание"
+},
+{
+"term": "satisfying",
+"ru": "приносящий удовлетворение",
+"deck": "5e · описание"
+},
+{
+"term": "senior officer",
+"ru": "старший офицер",
+"deck": "5e · фразы"
+},
+{
+"term": "shallow",
+"ru": "поверхностный",
+"deck": "5e · описание"
+},
+{
+"term": "slow-paced",
+"ru": "медленно развивающийся",
+"deck": "5e · описание"
+},
+{
+"term": "surprising",
+"ru": "неожиданный",
+"deck": "5e · описание"
+},
+{
+"term": "unimaginative",
+"ru": "лишенный воображения",
+"deck": "5e · описание"
+},
+{
+"term": "well-developed",
+"ru": "хорошо сформировавшийся",
+"deck": "5e · описание"
+},
+{
+"term": "act",
+"ru": "акт",
+"deck": "5f"
+},
+{
+"term": "arrange",
+"ru": "расставлять, приводить в порядок",
+"deck": "5f"
+},
+{
+"term": "charge",
+"ru": "запрашивать цену",
+"deck": "5f"
+},
+{
+"term": "estimate",
+"ru": "оценивать",
+"deck": "5f"
+},
+{
+"term": "exhibit",
+"ru": "выставочный экземпляр",
+"deck": "5f"
+},
+{
+"term": "knock down",
+"ru": "сбивать с ног",
+"deck": "5f"
+},
+{
+"term": "rehearsal",
+"ru": "репетиция",
+"deck": "5f"
+},
+{
+"term": "rehearse",
+"ru": "репетировать",
+"deck": "5f"
+},
+{
+"term": "situated",
+"ru": "расположенный",
+"deck": "5f"
+},
+{
+"term": "take a photograph",
+"ru": "делать снимок, фотографировать",
+"deck": "5f"
+},
+{
+"term": "bloody",
+"ru": "кровавый",
+"deck": "Module 5 · другие слова · описание и полезные слова"
+},
+{
+"term": "deception",
+"ru": "обман, ложь",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "destiny",
+"ru": "судьба",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "disguise",
+"ru": "менять внешность, маскироваться",
+"deck": "Culture Corner 5 – William Shakespeare · действия"
+},
+{
+"term": "fate",
+"ru": "судьба",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "flesh",
+"ru": "плоть",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "merchant",
+"ru": "купец",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "mix-up",
+"ru": "путаница",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "moneylender",
+"ru": "ростовщик",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "pay back",
+"ru": "отдавать долг",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "reflect",
+"ru": "зд. показывать",
+"deck": "Culture Corner 5 – William Shakespeare · действия"
+},
+{
+"term": "reign",
+"ru": "правление, царствование",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "replica",
+"ru": "точная копия",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "revenge",
+"ru": "месть",
+"deck": "Culture Corner 5 – William Shakespeare · фразы"
+},
+{
+"term": "tragedy",
+"ru": "трагедия",
+"deck": "Culture Corner 5 – William Shakespeare · понятия"
+},
+{
+"term": "authorise",
+"ru": "официально разрешать",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · действия"
+},
+{
+"term": "change your mind",
+"ru": "передумать",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "confiscate",
+"ru": "конфисковывать",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · действия"
+},
+{
+"term": "contract",
+"ru": "договор, контракт",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "emotion",
+"ru": "эмоция",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "fraction",
+"ru": "частица",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "get engaged",
+"ru": "обручиться",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "heiress",
+"ru": "наследница",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "judgement",
+"ru": "решение суда",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "justice",
+"ru": "справедливость",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "loan",
+"ru": "заем, ссуда",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "ounce",
+"ru": "унция",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "penalty",
+"ru": "наказание",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "possessions",
+"ru": "имущество",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "praise",
+"ru": "восхвалять",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · действия"
+},
+{
+"term": "quote",
+"ru": "цитата",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "rest assured",
+"ru": "не волнуйся",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "righteous",
+"ru": "справедливый",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · описание"
+},
+{
+"term": "scale",
+"ru": "весы",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "seize",
+"ru": "зд. конфисковывать",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · действия"
+},
+{
+"term": "take part (in)",
+"ru": "принимать участие",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "trade",
+"ru": "торговля",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · фразы"
+},
+{
+"term": "trial",
+"ru": "суд",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+},
+{
+"term": "upright",
+"ru": "честный",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · описание"
+},
+{
+"term": "warning",
+"ru": "предупреждение",
+"deck": "Across the Curriculum 5 – Literature: The Merchant of Venice · понятия"
+}
+],
+"Module 6": [
+{
+"term": "a couple of",
+"ru": "немного",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "a variety of",
+"ru": "множество",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "abandoned",
+"ru": "зд. брошенный, покинутый",
+"deck": "6a Animals & Volunteer Work · описание"
+},
+{
+"term": "animal shelter",
+"ru": "приют для животных",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "burst into tears",
+"ru": "расплакаться",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "campaign",
+"ru": "кампания",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "charity event",
+"ru": "благотворительная акция",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "community",
+"ru": "общество, община",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "farm",
+"ru": "ферма",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "foster home",
+"ru": "приют",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "get involved with sth",
+"ru": "принимать участие",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "lend (sb) a helping hand",
+"ru": "помогать, протянуть руку помощи",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "llama",
+"ru": "лама",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "make a full recovery",
+"ru": "выздоравливать",
+"deck": "6a Animals & Volunteer Work · фразы"
+},
+{
+"term": "neglect",
+"ru": "зд. бросить, покинуть",
+"deck": "6a Animals & Volunteer Work · действия"
+},
+{
+"term": "staff member",
+"ru": "штатный сотрудник",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "talk",
+"ru": "речь",
+"deck": "6a Animals & Volunteer Work · понятия"
+},
+{
+"term": "worthwhile",
+"ru": "стоящий",
+"deck": "6a Animals & Volunteer Work · описание"
+},
+{
+"term": "a long way",
+"ru": "далеко от",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "cycle lane",
+"ru": "велосипедная дорожка",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "cycle trail",
+"ru": "велосипедная тропа",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "directions",
+"ru": "указание, как дойти куда-либо",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "exit",
+"ru": "выход",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "nature reserve",
+"ru": "заповедник",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "park and ride",
+"ru": "временная стоянка",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "parking meter",
+"ru": "счетчик времени стоянки автомобиля",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "passerby",
+"ru": "прохожий",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "rubbish bin",
+"ru": "мусорный бак",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "run",
+"ru": "зд. ездить по маршруту",
+"deck": "6b Map Symbols & Road Features · действия"
+},
+{
+"term": "sightseeing",
+"ru": "осмотр достопримечательностей",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "stay",
+"ru": "пребывание",
+"deck": "6b Map Symbols & Road Features · фразы"
+},
+{
+"term": "tourist information office",
+"ru": "справочное бюро для туристов",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "town hall",
+"ru": "здание муниципалитета",
+"deck": "6b Map Symbols & Road Features · понятия"
+},
+{
+"term": "all the same",
+"ru": "все равно",
+"deck": "6c · фразы"
+},
+{
+"term": "attempt",
+"ru": "попытка",
+"deck": "6c · понятия"
+},
+{
+"term": "bell tower",
+"ru": "колокольня",
+"deck": "6c · понятия"
+},
+{
+"term": "break out",
+"ru": "начаться, разразиться",
+"deck": "6c · фразы"
+},
+{
+"term": "busload",
+"ru": "зд. полный автобус",
+"deck": "6c · понятия"
+},
+{
+"term": "endanger",
+"ru": "подвергать опасности",
+"deck": "6c · действия"
+},
+{
+"term": "fence",
+"ru": "ограда",
+"deck": "6c · понятия"
+},
+{
+"term": "foundations",
+"ru": "фундамент",
+"deck": "6c · фразы"
+},
+{
+"term": "lab",
+"ru": "лаборатория",
+"deck": "6c · понятия"
+},
+{
+"term": "mow",
+"ru": "косить",
+"deck": "6c · действия"
+},
+{
+"term": "omit",
+"ru": "зд. опускать",
+"deck": "6c · действия"
+},
+{
+"term": "pass a law",
+"ru": "принять закон",
+"deck": "6c · фразы"
+},
+{
+"term": "pharaoh",
+"ru": "фараон",
+"deck": "6c · понятия"
+},
+{
+"term": "reinforce",
+"ru": "укреплять",
+"deck": "6c · действия"
+},
+{
+"term": "renovate",
+"ru": "реставрировать",
+"deck": "6c · действия"
+},
+{
+"term": "rod",
+"ru": "стержень",
+"deck": "6c · понятия"
+},
+{
+"term": "sandstone",
+"ru": "песчаник",
+"deck": "6c · фразы"
+},
+{
+"term": "tile",
+"ru": "черепица",
+"deck": "6c · понятия"
+},
+{
+"term": "attendant",
+"ru": "обслуживающий персонал",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "detailed",
+"ru": "детальный, тщательный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "draw out",
+"ru": "снимать деньги со счета",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "efficient",
+"ru": "эффективный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "enjoy oneself",
+"ru": "хорошо проводить время",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "fire station",
+"ru": "пожарное депо",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "first class",
+"ru": "первый класс",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "forensic scientist",
+"ru": "судмедэксперт",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "in charge (of sth)",
+"ru": "ответственный за что-либо",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "incident",
+"ru": "инцидент, происшествие",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "overdue",
+"ru": "просроченный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "pay in",
+"ru": "класть деньги на счет",
+"deck": "6d Public Services & Jobs · фразы"
+},
+{
+"term": "postal worker",
+"ru": "почтальон, почтовый работник",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "public service",
+"ru": "зд. государственные службы",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "return ticket",
+"ru": "обратный билет",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "savings account",
+"ru": "сберегательный счет",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "second class",
+"ru": "второй класс",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "single ticket",
+"ru": "билет в один конец",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "skilful",
+"ru": "умелый, опытный",
+"deck": "6d Public Services & Jobs · описание"
+},
+{
+"term": "snatch",
+"ru": "хватать",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "speed",
+"ru": "спешить, быстро идти",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "surgeon",
+"ru": "хирург",
+"deck": "6d Public Services & Jobs · понятия"
+},
+{
+"term": "withdraw",
+"ru": "снимать деньги со счета",
+"deck": "6d Public Services & Jobs · действия"
+},
+{
+"term": "artefact",
+"ru": "артефакт, памятник старины",
+"deck": "6e · понятия"
+},
+{
+"term": "filthy",
+"ru": "очень грязный",
+"deck": "6e · описание"
+},
+{
+"term": "hieroglyphics",
+"ru": "иероглифы",
+"deck": "6e · фразы"
+},
+{
+"term": "Iron Age",
+"ru": "Железный век",
+"deck": "6e · фразы"
+},
+{
+"term": "muddy",
+"ru": "грязный",
+"deck": "6e · описание"
+},
+{
+"term": "wander (around)",
+"ru": "бродить",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "action group",
+"ru": "инициативная группа",
+"deck": "6f"
+},
+{
+"term": "register",
+"ru": "регистрировать(ся)",
+"deck": "6f"
+},
+{
+"term": "walker",
+"ru": "ходок",
+"deck": "6f"
+},
+{
+"term": "aboriginal",
+"ru": "аборигенский",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · описание"
+},
+{
+"term": "approximate",
+"ru": "приблизительный",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · описание"
+},
+{
+"term": "arch",
+"ru": "арка",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "catch a glimpse",
+"ru": "увидеть мельком",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "commentary",
+"ru": "комментарий",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "eco-tour",
+"ru": "экологический тур",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "head",
+"ru": "идти/ехать прямо",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "humpback whale",
+"ru": "горбатый кит",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "look out for",
+"ru": "остерегаться",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "migrate",
+"ru": "мигрировать",
+"deck": "Module 6 · другие слова"
+},
+{
+"term": "seaplane",
+"ru": "гидроплан",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "skyline",
+"ru": "горизонт",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · понятия"
+},
+{
+"term": "splash out",
+"ru": "тратить деньги на что-либо",
+"deck": "Culture Corner 6 – Welcome to Sydney, Australia · фразы"
+},
+{
+"term": "a huge hit",
+"ru": "большой хит",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "adopt",
+"ru": "принимать",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "carpooling",
+"ru": "поочередное использование личных автомобилей группой владельцев для общественных нужд",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "despair",
+"ru": "отчаиваться",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "docking station",
+"ru": "место, где можно оставить велосипед, машину",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "environmentally-friendly",
+"ru": "не приносящий вреда окружающей среде",
+"deck": "Going Green 6 – Green Transport · описание"
+},
+{
+"term": "exhaust emissions",
+"ru": "выхлопные газы",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "for rent",
+"ru": "в аренду",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "form",
+"ru": "вид",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "handlebar",
+"ru": "велосипедный руль",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "headlight",
+"ru": "фара",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "hood",
+"ru": "складной верх",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "hop (off)",
+"ru": "спрыгнуть",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "individual design",
+"ru": "индивидуальный дизайн",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "locals",
+"ru": "местные жители",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "network of rivers and canals",
+"ru": "сеть рек и каналов",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "number plate",
+"ru": "номерной знак",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "on the way",
+"ru": "по пути",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "operate",
+"ru": "работать",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "power",
+"ru": "приводить в действие",
+"deck": "Going Green 6 – Green Transport · действия"
+},
+{
+"term": "rickshaw",
+"ru": "рикша",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "river taxi",
+"ru": "паром",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "steering wheel",
+"ru": "руль",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "the authorities",
+"ru": "власти",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "the human race",
+"ru": "человечество",
+"deck": "Going Green 6 – Green Transport · фразы"
+},
+{
+"term": "windscreen",
+"ru": "переднее стекло",
+"deck": "Going Green 6 – Green Transport · понятия"
+},
+{
+"term": "windscreen wiper",
+"ru": "дворник",
+"deck": "Going Green 6 – Green Transport · понятия"
+}
+],
+"Module 7": [
+{
+"term": "come true",
+"ru": "зд. сбыться",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "enclosed",
+"ru": "закрытый",
+"deck": "7a Fears & Emotions · описание"
+},
+{
+"term": "fight one's fears",
+"ru": "перебороть страхи",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "human emotion",
+"ru": "человеческая эмоция",
+"deck": "7a Fears & Emotions · понятия"
+},
+{
+"term": "irrational",
+"ru": "нелогичный, абсурдный",
+"deck": "7a Fears & Emotions · описание"
+},
+{
+"term": "melt away",
+"ru": "исчезать",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "miss out on",
+"ru": "зд. избегать",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "public place",
+"ru": "общественное место",
+"deck": "7a Fears & Emotions · понятия"
+},
+{
+"term": "pump",
+"ru": "качать",
+"deck": "7a Fears & Emotions · действия"
+},
+{
+"term": "run away",
+"ru": "убегать",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "set off",
+"ru": "вызывать что-либо",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "sound",
+"ru": "зд. иметь отношение, звучать",
+"deck": "7a Fears & Emotions · действия"
+},
+{
+"term": "trigger",
+"ru": "вызывать что-либо",
+"deck": "7a Fears & Emotions · действия"
+},
+{
+"term": "turn one's legs to jelly",
+"ru": "зд. подкоситься",
+"deck": "7a Fears & Emotions · фразы"
+},
+{
+"term": "be green with envy",
+"ru": "позеленеть от зависти",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "be over the moon",
+"ru": "быть безмерно счастливым",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "be scared to death",
+"ru": "быть напуганным до смерти",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "confusion",
+"ru": "замешательство",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "frown",
+"ru": "хмуриться",
+"deck": "Module 7 · другие слова · действия и полезные слова"
+},
+{
+"term": "go bright red",
+"ru": "краснеть",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "go through the roof",
+"ru": "сильно разозлиться",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "have a long face",
+"ru": "выглядеть несчастным",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "have butterflies in one's stomach",
+"ru": "сильно нервничать",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "jealousy",
+"ru": "зависть",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "joy",
+"ru": "радость",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "nervousness",
+"ru": "нервозность",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "phobia",
+"ru": "страх, фобия",
+"deck": "Module 7 · другие слова · предметы и понятия"
+},
+{
+"term": "tell (sb) off",
+"ru": "отчитывать, ругать кого-либо",
+"deck": "Vocabulary: Emotions · фразы"
+},
+{
+"term": "cave rescue",
+"ru": "служба спасения спелеологов",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "dial",
+"ru": "набирать номер",
+"deck": "7b Emergency Services · действия"
+},
+{
+"term": "handset",
+"ru": "телефонная трубка",
+"deck": "Module 7 · другие слова · предметы и понятия"
+},
+{
+"term": "hold the line",
+"ru": "не вешать трубку, оставаться на линии",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "knock (off)",
+"ru": "зд. сбросить, сбить",
+"deck": "7b Emergency Services · действия"
+},
+{
+"term": "make a false call",
+"ru": "делать ложный вызов",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "mountain rescue",
+"ru": "служба спасения альпинистов",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "on one's way",
+"ru": "по пути",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "put (sb) through",
+"ru": "соединить с кем-либо",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "the coastguard",
+"ru": "береговая охрана",
+"deck": "7b Emergency Services · фразы"
+},
+{
+"term": "trace",
+"ru": "проследить звонок",
+"deck": "7b Emergency Services · действия"
+},
+{
+"term": "unconscious",
+"ru": "без сознания",
+"deck": "Module 7 · другие слова · действия и полезные слова"
+},
+{
+"term": "desert island",
+"ru": "необитаемый остров",
+"deck": "7c"
+},
+{
+"term": "endangered species",
+"ru": "вымирающие виды",
+"deck": "7c"
+},
+{
+"term": "proper",
+"ru": "подходящий",
+"deck": "7c"
+},
+{
+"term": "set the alarm clock",
+"ru": "ставить будильник",
+"deck": "7c"
+},
+{
+"term": "accompanied",
+"ru": "сопровождаемый",
+"deck": "7d Food & Health · описание"
+},
+{
+"term": "be a recipe for disaster",
+"ru": "залог провала",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "be part of",
+"ru": "быть частью чего-либо",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "burn calories",
+"ru": "сжигать калории",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "cut down on sth",
+"ru": "сокращать что-либо",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "dairy produce",
+"ru": "молочная продукция",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "dairy product",
+"ru": "молочный продукт",
+"deck": "7d Food & Health · понятия"
+},
+{
+"term": "follow a diet",
+"ru": "придерживаться диеты",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "go on a diet",
+"ru": "садиться на диету",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "keep sth up",
+"ru": "продолжать что-либо",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "keep to sth",
+"ru": "придерживаться чего-либо",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "let off steam",
+"ru": "«выпустить пар», успокоиться",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "locker",
+"ru": "шкафчик",
+"deck": "7d Food & Health · понятия"
+},
+{
+"term": "lose weight",
+"ru": "терять вес",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "low in",
+"ru": "зд. содержащий небольшое количество чего-либо",
+"deck": "7d Food & Health · описание"
+},
+{
+"term": "nutrition",
+"ru": "питание",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "once in a while",
+"ru": "время от времени",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "put on weight",
+"ru": "набирать вес",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "revision",
+"ru": "повторение",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "rich in",
+"ru": "зд. содержащий большое количество чего-либо",
+"deck": "7d Food & Health · описание"
+},
+{
+"term": "sip",
+"ru": "медленно потягивать",
+"deck": "7d Food & Health · действия"
+},
+{
+"term": "starving",
+"ru": "сильно голодный",
+"deck": "7d Food & Health · описание"
+},
+{
+"term": "steamed",
+"ru": "приготовленный на пару",
+"deck": "7d Food & Health · описание"
+},
+{
+"term": "stress out",
+"ru": "сильно нервничать",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "talk through",
+"ru": "детально обсуждать что-либо",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "treat oneself",
+"ru": "зд. баловать себя",
+"deck": "7d Food & Health · фразы"
+},
+{
+"term": "work",
+"ru": "зд. приносить результат",
+"deck": "7d Food & Health · действия"
+},
+{
+"term": "coordination",
+"ru": "координация",
+"deck": "7e · фразы"
+},
+{
+"term": "identify with",
+"ru": "зд. сопоставлять кого-либо с чем/кем-либо",
+"deck": "7e · фразы"
+},
+{
+"term": "invincible",
+"ru": "непобедимый",
+"deck": "7e · описание"
+},
+{
+"term": "justification",
+"ru": "зд. обоснование",
+"deck": "7e · понятия"
+},
+{
+"term": "opposed to",
+"ru": "выступающий против чего-либо",
+"deck": "7e · описание"
+},
+{
+"term": "outlet",
+"ru": "зд. отдушина, выход",
+"deck": "7e · понятия"
+},
+{
+"term": "self-defence",
+"ru": "самозащита",
+"deck": "7e · фразы"
+},
+{
+"term": "tension",
+"ru": "напряжение",
+"deck": "7e · фразы"
+},
+{
+"term": "good shape",
+"ru": "в хорошей форме",
+"deck": "Module 7 · другие слова · действия и полезные слова"
+},
+{
+"term": "lead a quiet, busy etc. life",
+"ru": "вести (спокойный, занятый) образ жизни",
+"deck": "Module 7 · другие слова · действия и полезные слова"
+},
+{
+"term": "manner",
+"ru": "способ, метод",
+"deck": "7f · понятия"
+},
+{
+"term": "out of sight",
+"ru": "вне поля зрения",
+"deck": "Module 7 · другие слова · действия и полезные слова"
+},
+{
+"term": "poor",
+"ru": "зд. скудный",
+"deck": "7f · описание"
+},
+{
+"term": "ruin",
+"ru": "уничтожать",
+"deck": "7f · действия"
+},
+{
+"term": "shaky",
+"ru": "нестабильный",
+"deck": "7f · описание"
+},
+{
+"term": "beware",
+"ru": "быть осторожным",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · действия"
+},
+{
+"term": "cat flap",
+"ru": "маленькая входная дверца в дом для кошек",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "cub",
+"ru": "детеныш",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "ferocious",
+"ru": "свирепый",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · описание"
+},
+{
+"term": "go through",
+"ru": "зд. расходовать",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · фразы"
+},
+{
+"term": "grizzly bear",
+"ru": "гризли",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "motionless",
+"ru": "неподвижный",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · описание"
+},
+{
+"term": "prey",
+"ru": "добыча",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · фразы"
+},
+{
+"term": "rabies",
+"ru": "бешенство",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · фразы"
+},
+{
+"term": "raccoon",
+"ru": "енот",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "rattlesnake",
+"ru": "гремучая змея",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "slow-moving river",
+"ru": "спокойная река",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "spit",
+"ru": "плевать(ся)",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · действия"
+},
+{
+"term": "sting",
+"ru": "жалить",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · действия"
+},
+{
+"term": "swamp",
+"ru": "болото",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · понятия"
+},
+{
+"term": "unpredictable",
+"ru": "непредсказуемый",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · описание"
+},
+{
+"term": "venom",
+"ru": "яд",
+"deck": "Culture Corner 7 – BEWARE! The USA's Dangerous Wild Animals · фразы"
+},
+{
+"term": "common sense",
+"ru": "здравый смысл",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "department",
+"ru": "отдел",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "get across",
+"ru": "донести идею",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "get down",
+"ru": "приседать",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "in the same way",
+"ru": "точно так же",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "instinct",
+"ru": "инстинкт",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "insulting",
+"ru": "оскорбительный",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · описание"
+},
+{
+"term": "intuition",
+"ru": "интуиция",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "look to",
+"ru": "надеяться, рассчитывать на",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "mode",
+"ru": "метод, режим",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "mugger",
+"ru": "грабитель",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "put up a fight",
+"ru": "оказать сопротивление",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "region",
+"ru": "регион",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "run around",
+"ru": "бегать туда-сюда",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "run up (a debt or bill)",
+"ru": "задолжать кому-либо",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "short cut",
+"ru": "кратчайший путь",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "vulnerable target",
+"ru": "уязвимая цель",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · понятия"
+},
+{
+"term": "watch out",
+"ru": "быть осторожным",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · фразы"
+},
+{
+"term": "well-lit",
+"ru": "хорошо освещенный",
+"deck": "Across the Curriculum 7 – PSHE: Protect yourself · описание"
+}
+],
+"Module 8": [
+{
+"term": "brain damage",
+"ru": "повреждение мозга",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "champion",
+"ru": "зд. отличный",
+"deck": "8a Body, Injuries & Experiences · описание"
+},
+{
+"term": "come into sight",
+"ru": "попасть в поле зрения, стать видимым",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "disability",
+"ru": "инвалидность",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "experience a disaster",
+"ru": "пережить бедствие, несчастье",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "face a challenge",
+"ru": "справиться со сложной задачей, проблемой",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "fall off",
+"ru": "отвалиться от чего-либо, отпасть",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "feel sorry for sb",
+"ru": "сожалеть, жалеть кого-либо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "film",
+"ru": "снимать на камеру",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "frighten away",
+"ru": "спугнуть",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "gigantic",
+"ru": "гигантский",
+"deck": "8a Body, Injuries & Experiences · описание"
+},
+{
+"term": "keep my mind on",
+"ru": "сосредотачиваться на чем-либо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "motto",
+"ru": "девиз, лозунг",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "paddle",
+"ru": "грести",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "perfectly still",
+"ru": "совершенно неподвижный",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "positive attitude",
+"ru": "положительное отношение, настрой",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "rip (off)",
+"ru": "вырвать силой, насильно",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "roll (down)",
+"ru": "катить(ся)",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "scare (sb off)",
+"ru": "спугнуть",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "seriously bruised",
+"ru": "получивший серьезные повреждения, серьезно раненый",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "set up",
+"ru": "настраивать, устанавливать",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "slam",
+"ru": "захлопывать",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "spine",
+"ru": "позвоночник",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "squawk",
+"ru": "пронзительно кричать",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "survive an accident",
+"ru": "пережить несчастный случай, аварию",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "terrifying experience",
+"ru": "ужасное событие, случай",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "total miracle",
+"ru": "настоящее чудо",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "trip (over)",
+"ru": "спотыкаться",
+"deck": "8a Body, Injuries & Experiences · действия"
+},
+{
+"term": "wannabe",
+"ru": "человек, стремящийся стать известным",
+"deck": "8a Body, Injuries & Experiences · понятия"
+},
+{
+"term": "wireless remote control",
+"ru": "беспроводной пульт дистанционного управления",
+"deck": "8a Body, Injuries & Experiences · фразы"
+},
+{
+"term": "kitesurfing",
+"ru": "кайтинг",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "risk-taker",
+"ru": "человек, идущий на риск; рисковый человек",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "seek",
+"ru": "искать",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "stick to",
+"ru": "придерживаться чего-либо, продолжать делать что-либо",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "tightrope",
+"ru": "натянутый канат",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "trek",
+"ru": "переход, путешествие",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "under the weather",
+"ru": "плохо себя чувствовать, выглядеть нездоровым, больным",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "whitewater rafting",
+"ru": "сплав на плоту по реке с порогами",
+"deck": "8b Risks & Feelings"
+},
+{
+"term": "command",
+"ru": "команда, приказ, указание",
+"deck": "8c"
+},
+{
+"term": "painkiller",
+"ru": "болеутоляющее средство, обезболивающее",
+"deck": "8c"
+},
+{
+"term": "plaster",
+"ru": "пластырь",
+"deck": "8c"
+},
+{
+"term": "shrink",
+"ru": "уменьшаться, сжиматься",
+"deck": "8c"
+},
+{
+"term": "sore throat",
+"ru": "больное горло",
+"deck": "8c"
+},
+{
+"term": "antiseptic cream",
+"ru": "антисептический крем",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "bandage",
+"ru": "бинт, повязка",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "creepy-crawly",
+"ru": "ползучая тварь (о насекомом), страшное противное насекомое",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "do the trick",
+"ru": "добиться своего, достичь цели",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "graze",
+"ru": "оцарапать, ободрать",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "hang on",
+"ru": "держаться, продержаться, выжить",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "hold (sth) up",
+"ru": "поддерживать что-либо",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "ice pack",
+"ru": "пузырь со льдом",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "insect repellent",
+"ru": "средство для отпугивания насекомых",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "low in fat",
+"ru": "содержащий мало жира, нежирный",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "mudslide",
+"ru": "оползень",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "ointment",
+"ru": "мазь",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "part",
+"ru": "разделять, отделять",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "peek",
+"ru": "быстро взглянуть",
+"deck": "8d Survival & Equipment · действия"
+},
+{
+"term": "penknife",
+"ru": "перочинный нож",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "sling",
+"ru": "перевязь (для сломанной руки), повязка",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "steep hillside",
+"ru": "крутой склон",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "thick",
+"ru": "густой, частый",
+"deck": "8d Survival & Equipment · описание"
+},
+{
+"term": "turn your nose up",
+"ru": "воротить нос, пренебрегать",
+"deck": "8d Survival & Equipment · фразы"
+},
+{
+"term": "vegetation",
+"ru": "растительность",
+"deck": "8d Survival & Equipment · понятия"
+},
+{
+"term": "apply",
+"ru": "обращаться с просьбой, заявлением",
+"deck": "8e · действия"
+},
+{
+"term": "enclose",
+"ru": "прилагать, вкладывать",
+"deck": "8e · действия"
+},
+{
+"term": "evidence",
+"ru": "доказательство",
+"deck": "8e · фразы"
+},
+{
+"term": "fluent",
+"ru": "хорошо говорящий",
+"deck": "8e · описание"
+},
+{
+"term": "opening",
+"ru": "вакансия",
+"deck": "8e · понятия"
+},
+{
+"term": "studies",
+"ru": "обучение, занятия",
+"deck": "8e · фразы"
+},
+{
+"term": "suitable",
+"ru": "пригодный, подходящий",
+"deck": "8e · описание"
+},
+{
+"term": "crab trap",
+"ru": "ловушка для крабов",
+"deck": "8f · фразы"
+},
+{
+"term": "dash",
+"ru": "мчаться, нестись",
+"deck": "8f · действия"
+},
+{
+"term": "from side to side",
+"ru": "из стороны в сторону",
+"deck": "8f · фразы"
+},
+{
+"term": "harmed",
+"ru": "травмированный",
+"deck": "8f · описание"
+},
+{
+"term": "hatch",
+"ru": "вылупляться",
+"deck": "8f · действия"
+},
+{
+"term": "head toward",
+"ru": "направляться, следовать куда-либо",
+"deck": "8f · фразы"
+},
+{
+"term": "inability",
+"ru": "неспособность",
+"deck": "8f · фразы"
+},
+{
+"term": "injured",
+"ru": "поврежденный, раненый",
+"deck": "8f · описание"
+},
+{
+"term": "moonlit",
+"ru": "залитый лунным светом",
+"deck": "8f · описание"
+},
+{
+"term": "parachute",
+"ru": "парашют",
+"deck": "8f · понятия"
+},
+{
+"term": "predator",
+"ru": "хищник",
+"deck": "8f · понятия"
+},
+{
+"term": "promising",
+"ru": "многообещающий, подающий надежды",
+"deck": "8f · описание"
+},
+{
+"term": "severe",
+"ru": "серьезный",
+"deck": "8f · описание"
+},
+{
+"term": "silicone",
+"ru": "силикон",
+"deck": "8f · фразы"
+},
+{
+"term": "survival",
+"ru": "выживание",
+"deck": "8f · фразы"
+},
+{
+"term": "think (sth) up",
+"ru": "придумывать, выдумывать что-либо",
+"deck": "8f · фразы"
+},
+{
+"term": "deaf-blind",
+"ru": "слепоглухой",
+"deck": "Culture Corner 8 – Helen Keller · описание"
+},
+{
+"term": "feel",
+"ru": "трогать, прикасаться",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "give a lecture",
+"ru": "читать лекцию",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "progress",
+"ru": "развиваться, совершенствоваться",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "raise money",
+"ru": "собирать деньги",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "spell out",
+"ru": "произносить по буквам",
+"deck": "Culture Corner 8 – Helen Keller · фразы"
+},
+{
+"term": "type",
+"ru": "печатать",
+"deck": "Culture Corner 8 – Helen Keller · действия"
+},
+{
+"term": "typewriter",
+"ru": "пишущая машинка",
+"deck": "Culture Corner 8 – Helen Keller · понятия"
+},
+{
+"term": "adventurous tourist",
+"ru": "экстремальный турист",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "all-expenses-paid",
+"ru": "включающий или покрывающий все расходы, оплаченный заранее",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "base",
+"ru": "база",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "break off",
+"ru": "отламывать(ся), обрывать",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "bring out",
+"ru": "производить",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "burn fossil fuels",
+"ru": "сжигать ископаемое топливо",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "burst its banks",
+"ru": "размывать берега",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "bury",
+"ru": "зарывать(ся) в землю",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "cardboard",
+"ru": "картон",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "CO2 emission",
+"ru": "выделение углекислого газа (CO2) в атмосферу",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "direct",
+"ru": "направлять, нацеливать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "draw",
+"ru": "привлекать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "glacier",
+"ru": "ледник",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "ice sheet",
+"ru": "ледяной щит",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "ice shelf",
+"ru": "шельфовый ледник",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "iceberg",
+"ru": "айсберг",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "laboratory",
+"ru": "лаборатория",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "limpet",
+"ru": "блюдечко",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "melting ice",
+"ru": "тающие льды",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "mollusk",
+"ru": "моллюск",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "polar",
+"ru": "полярный",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+},
+{
+"term": "range",
+"ru": "зд. варьироваться",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "result in",
+"ru": "приводить к, давать в результате",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "rising world temperatures",
+"ru": "повышение температуры на Земле",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "rot",
+"ru": "гнить, разлагаться",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "scallop",
+"ru": "гребешок",
+"deck": "Going Green 8 – The Challenge of Antarctica · понятия"
+},
+{
+"term": "set down",
+"ru": "записывать",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "unspoilt",
+"ru": "неиспорченный",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+},
+{
+"term": "vanish",
+"ru": "исчезать",
+"deck": "Going Green 8 – The Challenge of Antarctica · действия"
+},
+{
+"term": "wilderness",
+"ru": "дикая местность, пустыня",
+"deck": "Going Green 8 – The Challenge of Antarctica · фразы"
+},
+{
+"term": "worrying",
+"ru": "тревожный, вызывающий беспокойство",
+"deck": "Going Green 8 – The Challenge of Antarctica · описание"
+}
+]
+}
