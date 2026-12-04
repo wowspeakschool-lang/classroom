@@ -831,7 +831,9 @@ function startPhoto(){const s=stageBg($("bonusStage"),"street_evening");s.style.
 
 /* bonus: TRACKS IN THE BLIZZARD — the snowman lost his way to the friends' cottage; at every fork two paths with pictures; the right word shows the way */
 let tr=null;
-function startTrail(){const s=stageBg($("bonusStage"),"forest_hop");s.style.cssText="";const K=()=>{const r=s.getBoundingClientRect();return r.width/r.height;};
+function startTrail(){const s=stageBg($("bonusStage"),"forest_hop");s.style.cssText="";
+  /* readers (and advanced) read the word where to go; non-readers hear it (Listen) */
+  const plate=el("div","post-addr");plate.style.display="none";$("bonusBody").appendChild(plate);const K=()=>{const r=s.getBoundingClientRect();return r.width/r.height;};
   const N=6,DOOR=[81.5,49];let cur=[20,96],step=0,busy=false,prevW=null;setDots(N,0);
   const fog=el("div","blizzard");s.appendChild(fog);
   const snow=()=>{if(!$("bonusStage").contains(fog))return;snowfall(s,14,2600);later(snow,1300);};snow();
@@ -851,10 +853,11 @@ function startTrail(){const s=stageBg($("bonusStage"),"forest_hop");s.style.cssT
     pts.forEach((p,i)=>{const word=i===okI?w:wrong;const fps=prints(cur,p,"f"+step);fps.forEach((f,j)=>{if(j<fps.length*0.45)later(()=>f.style.opacity=.85,j*80);});
       const bd=el("div","trail-badge");bd.style.left=p[0]+"%";bd.style.top=(p[1]-4)+"%";bd.style.width=(4+(p[1]-45)/50*3)+"%";bd.appendChild(pic(PIC[word]));s.appendChild(bd);
       const o={p,word,fps,bd,ok:i===okI};opts.push(o);bd.onclick=()=>choose(o,opts);});
-    if(!ADV){showSay(true);later(()=>say(w),400);}};
+    if(ADV||READ){plate.innerHTML="<span>"+w+"</span>";plate.style.display="";plate.animate([{transform:"translateX(-50%) scale(.6)",opacity:0},{transform:"translateX(-50%) scale(1)",opacity:1}],{duration:400,easing:"cubic-bezier(.3,1.5,.5,1)"});}
+    else{showSay(true);later(()=>say(w),400);}};
   const choose=(o,opts)=>{if(busy)return;
     if(!o.ok){sWrong();o.bd.classList.add("no");whoosh(o);return;}
-    busy=true;sRight();showSay(false);if(ADV)say(o.word);
+    busy=true;sRight();showSay(false);plate.style.display="none";
     opts.filter(x=>x!==o).forEach(x=>{x.bd.remove();x.fps.forEach(f=>f.style.opacity=0);});
     o.fps.forEach((f,j)=>later(()=>f.style.opacity=.85,j*90));o.bd.remove();
     const from=cur.slice();cur=o.p;const dur=Math.max(900,o.fps.length*90);
