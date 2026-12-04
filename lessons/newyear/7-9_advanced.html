@@ -741,7 +741,7 @@ function ask(){const w=rl.order[rl.i];const c=$("rollCard");showSay(false);c.inn
     const row=el("div","roll-opts");shuffle(g[2].split("")).forEach(ch=>{const d=el("div","opt");d.textContent=ch;d.dataset.ok=ch===g[1]?"1":"0";
       d.onclick=()=>{if(ch===g[1])t.innerHTML=g[0].replace("_","<b>"+ch+"</b>");pickRoll(d,ch===g[1]);};row.appendChild(d);});c.appendChild(row);}}
 function pickRoll(d,ok){if(rl.busy)return;if(!ok){sWrong();d.classList.add("wrong");later(()=>d.classList.remove("wrong"),400);return;}
-  rl.busy=true;sRight();d.classList.add("right");if(ADV||READ)later(()=>say(rl.order[rl.i]),200);
+  rl.busy=true;sRight();d.classList.add("right");   /* no voice here: the child reads / names the word */
   rl.i++;setDots(6,rl.i);const k=(rl.i-1)%2;const bi=rl.balls.length;   /* two answers per ball */
   const b=rl.ball;b.style.left=(8+ (k+1)*7)+"%";b.style.width=(BALL_W[bi]*(k?1:0.6))+"%";
   if(k===1){later(()=>{b.style.left=BALL_X[bi]+"%";b.style.top=BALL_Y[bi]+"%";b.style.width=BALL_W[bi]+"%";b.style.zIndex=6+bi;rl.balls.push(b);sPop();
