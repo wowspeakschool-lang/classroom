@@ -162,6 +162,7 @@
 
 🔴 **126.** New Year 7–9: посмотреть домашки (черновики) — beginners https://app.wowteach.ru/?run=f4e2c438-5513-48c1-973c-c7e3de609867&preview=1 , advanced https://app.wowteach.ru/?run=7966009c-170a-49fb-9fb1-e6ee1c23a60a&preview=1
 🔴 **127.** New Year 7–9: нажать «Озвучить пачкой» для обеих домашек («Контент» → «Медиа»), после проверки — опубликовать.
+🔴 **129.** Передать в чат платформы ТЗ «Holidays без Unit N в названии» — `docs/tz_platforma_holidays_bez_unit.md`.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
