@@ -896,7 +896,7 @@ SETUP.finale=()=>{const s=stageBg($("finaleStage"),"square_dark");const lit=pic(
   roundNext=null;};
 
 /* 12 POSTCARD (advanced) — fill the gaps with the words of the lesson */
-const PC_TEXT="Hello from Snow Town! There is a big {Christmas tree} in the square. There is a {star} on the top and there are a lot of {bells}. Look at the little {gingerbread house}! There are two {windows} and the {lights} are on. My friend the {snowman} has got a green hat. {Snowflakes} are falling. Happy New Year!";
+const PC_TEXT="Hello from Snow Town! There is a big Christmas {tree} in the square. There is a {star} on the top and there are a lot of {bells}. Look at the little {gingerbread house}! There are two {windows} and the {lights} are on. My friend the {snowman} has got a green hat. {Snowflakes} are falling. Happy New Year!";
 SETUP.postcard=()=>{document.getElementById("postcard").style.background="linear-gradient(rgba(10,20,50,.5),rgba(10,20,50,.5)),url("+img("square_lit")+") center/cover";showScreen("postcard");
   $("pcPic").src=img("postcard_town");   /* everything in the text is in this picture */
   $("pcPic").style.objectPosition="50% 50%";
