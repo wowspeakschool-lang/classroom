@@ -30,7 +30,7 @@ B = [hello(", начинающие"), cards(WB),
          {"q": "", "type": "single", "audio": "", "audio_tts": tts(a), "correct": [o.index(a)], "options": [{"text": w, "image": im(PIC[w])} for w in o]} for a, o in QB]}),
      ("quiz", {"title": "🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми 👍, нет — нажми 👎", "questions": [
          {"q": "", "type": "single", "audio": "", "audio_tts": tts(s), "image": im(PIC[p]), "correct": [0 if ok else 1],
-          "options": [{"text": "Yes", "image": im("yes_thumb_up_sm")}, {"text": "No", "image": im("no_thumb_down_sm")}]} for s, p, ok in YN]}),
+          "options": [{"text": "Yes", "image": SH + "yes_thumb_up_sm.webp"}, {"text": "No", "image": SH + "no_thumb_down_sm.webp"}]} for s, p, ok in YN]}),
      ("match", {"title": "🔊 Нажми на динамик слева, послушай слово и найди его картинку справа", "pairs": [
          {"left": "🔊", "right": w, "left_audio": "", "left_audio_tts": tts(w), "right_image": im(PIC[w])} for w in WB]}),
      ("speaking", {"title": "🎤 Повтори слова", "html": "<p>Нажми на запись и скажи по-английски все слова по порядку.</p>" + "".join(

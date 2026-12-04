@@ -266,3 +266,4 @@ snowflake); 15 звон дольше с нотками; 16 фон square_notree 
 - Домашка advanced, текст «Мой снежный шар»: у каждой строки картинка-подсказка (line_image) — «сложно догадаться» (Анна).
 - Домашка beginners: 👍/👎 «очень огромные» — свои уменьшенные копии с белым полем (media/newyear/7-9/yes_thumb_up_sm, no_thumb_down_sm), в хранилище; общие картинки media/shared не тронуты.
   ВНИМАНИЕ: домашки уже озвучены (Анна нажала «Озвучить пачкой») — 11_newyear_7_9_hw.sql больше целиком не перезапускать, он сотрёт звук; правки — точечным update. 👍/👎 заменены точечным update блока 3 beginners.
+- 128 да: уменьшенные 👍/👎 — media/shared/*_sm.webp, поставлены в New Year Homework 4–6, Halloween Homework 4–6 и New Year 7–9 beginners (копия — classroom_backup_palec_sm_20261204). Wow Dragon (Homework 2, 7, 21, 23, 26) — не трогал, другой чат.
