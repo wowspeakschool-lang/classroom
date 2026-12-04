@@ -572,7 +572,8 @@ SETUP.post=()=>{stageBg($("postStage"),"square_dark");showScreen("post");const L
     pe.style.transition="left .55s ease-in,top .55s ease-in,transform .55s ease-in,opacity .55s";pe.style.left=tx;pe.style.top=ty;pe.style.transform="translate(-50%,-50%) scale(.25)";pe.style.opacity=0;
     const done=pe;later(()=>{done.remove();d.classList.add("lit");sBell(1.1);const lr=L.getBoundingClientRect();
       const sx=(q.left+q.width/2-lr.left)/lr.width*100,sy=(q.top+q.height*.4-lr.top)/lr.height*100;const sp=el("div","",'position:absolute;inset:0;pointer-events:none;z-index:15');L.appendChild(sp);sparks(sp,sx,sy,12);later(()=>sp.remove(),1500);
-      later(()=>say(cur.w),250);n++;setDots(total,n);if(n>=total){showSay(false);sCheer();confetti();addr.style.display="none";markStepDone();}else later(next,1500);},560);};
+      n++;   /* no voice after delivery: the child names the picture on the parcel */
+      setDots(total,n);if(n>=total){showSay(false);sCheer();confetti();addr.style.display="none";markStepDone();}else later(next,1500);},560);};
   next();
   roundNext=()=>{const h=hs.find(d=>d.dataset.c===(cur&&cur.c));if(h)deliver(h);};};
 
