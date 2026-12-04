@@ -160,8 +160,7 @@
 
 
 
-🔴 **127.** New Year 7–9: опубликовать обе домашки — Анна сама, когда решит.
-🔴 **129.** Передать в чат платформы ТЗ «Holidays без Unit N в названии» — `docs/tz_platforma_holidays_bez_unit.md`.
+🔴 **130.** New Year 10–12: согласовать черновик сценария (в чате, `builds/newyear/scenarii.md`) и сказать, найден ли клип «Один дома» для разминки.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
