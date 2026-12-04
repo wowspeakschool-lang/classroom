@@ -508,7 +508,8 @@ SETUP.meet=()=>{const s=stageBg($("meetStage"),"square_dark");put(s,"guide_point
 /* 6 WINDOWS — open a window: who/what is inside? (advanced: how many?) */
 const WIN_X=[13.8,32.65,51.15,69.7,88.2],WIN_W=6.6,WIN_T=35,WIN_B=51.5;
 SETUP.windows=()=>{const s=stageBg($("winStage"),"street_closed");s.classList.remove("fit");s.classList.add("fitw");
-  document.getElementById("windows").style.background="linear-gradient(rgba(10,20,50,.55),rgba(10,20,50,.55)),url("+img("street_closed")+") center/cover";showScreen("windows");
+  /* above the street — its own night sky, continuing the picture's top edge (no dark band on wide screens) */
+  document.getElementById("windows").style.background="#0c1140 url("+img("street_sky")+") center calc(100vh - 42.85vw - 47vw + 3px)/100% auto no-repeat";showScreen("windows");
   const items=shuffle(WORDS.filter(w=>w!=="window"&&w!=="house")).concat(shuffle(WORDS)).slice(0,5);let n=0;setDots(5,0);
   WIN_X.forEach((x,i)=>{const op=pic("street_open","win-open");const L=x-WIN_W/2-1.4,R=100-(x+WIN_W/2+1.4);
     op.style.clipPath="inset("+(WIN_T-4)+"% "+R+"% "+(100-WIN_B-2)+"% "+L+"%)";s.appendChild(op);
