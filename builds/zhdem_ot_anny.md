@@ -155,7 +155,6 @@
 
 
 
-🔴 **103.** New Year 7–9: сгенерировать П-Ш2 (фонарь, санки, коньки, олень, сова для шара advanced), образец — домик.
 
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 

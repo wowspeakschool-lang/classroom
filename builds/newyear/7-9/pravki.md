@@ -173,3 +173,4 @@ gh-pages wowspeak-team, wowspeak-platform, и обновить план в ба�
   g_gingerman, w_gingerhouse.
 - **101 да:** шар advanced — пряничный домик, фонарь, санки, коньки, олень, сова, подарок, конфета-трость.
   Не хватает фонаря, санок, коньков, оленя, совы — лист П-Ш2 (вопрос 103).
+- **103 готово:** `rezka8.py` → g_lamp, g_sled, g_skates, g_deer, g_owl (шар advanced).
