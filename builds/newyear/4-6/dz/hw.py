@@ -19,7 +19,7 @@ B.append(("match",{"title":"🔊 Нажми на динамик слева, по
 yn=[(4,4,True),(1,0,False),(2,2,True),(5,3,False),(0,0,True),(3,5,False),(1,1,True),(4,2,False)]
 B.append(("quiz",{"title":"🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми 👍, нет — нажми 👎",
   "questions":[{"q":"","type":"single","audio":"","audio_tts":tts(W[s][0]),"image":im(W[p][1]),"correct":[0 if ok else 1],
-   "options":[{"text":"Yes","image":SH+"yes_thumb_up.webp"},{"text":"No","image":SH+"no_thumb_down.webp"}]} for s,p,ok in yn]}))
+   "options":[{"text":"Yes","image":SH+"yes_thumb_up_sm.webp"},{"text":"No","image":SH+"no_thumb_down_sm.webp"}]} for s,p,ok in yn]}))
 assert all((s==p)==ok for s,p,ok in yn)
 B.append(("speaking",{"title":"🎤 Что ты видишь?","html":"<p>Нажми на запись и назови всё, что видишь на картинке.</p>","image":im("diff_a")}))
 B.append(("text",{"html":f'<p><img src="{im("dragon_sleigh")}" alt="" style="width:200px;height:auto"></p><p>Все задания сделаны — отличная работа! ⭐👏</p><p>Happy New Year! Увидимся на уроке 👋</p>'}))
