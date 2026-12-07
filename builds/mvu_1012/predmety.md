@@ -35,6 +35,30 @@
 moustache or beard. He is wearing a blue T-shirt, a red jacket and black trousers. He looks bossy.»
 Это правый на снимке у ростомера (в очках, красная куртка).
 
+## Игры Wordwall — содержимое (скриншоты Анны 07.12.2026)
+
+**Criminal (Unjumble), 8 вопросов:** Where are you from? · How old are you? · What is your
+favourite school subject? · Do you wear glasses? · Where were you yesterday? · What food did you
+eat yesterday? · What do you do? · What do you like?
+
+**Answers, answers (колесо, 11 картинок без текста):** слон, ящерица/хамелеон, ещё животное, повар,
+человек за компьютером, полицейский, ныряльщик, бегун, баскетбол, школьные места. Анна: «очень
+странное задание, тяжёлое для учеников… я бы его как-то заменила. Но важно, чтобы эти темы тоже
+проверились» (животные, спорт, места в школе, Present Continuous, профессии).
+Замена: «Ответь за подозреваемого» — по одной карточке: вопрос + картинка-подсказка, ребёнок
+отвечает полным предложением.
+
+**Crime 2 (квиз, код сейфа), 7 вопросов, верный — в скобках:**
+1. What is he doing? — He am / He are / (He is) running now.
+2. Choose correct — He eated / (He ate) / He eat breakfast yesterday.
+3. What is he going to do? — He am going to / (He is going to) sleep / He is go to sleep / He is going to run.
+4. How many books has he got? — (He has got a lot of books.) / He have got many books. / He has got a few books.
+5. The brown dog is (taller) / shorter / more tall than the grey dog.
+6. The theater is in front of / next to / (behind) the post office.
+7. Which is true? This cat can fly / can talk / (can catch fish).
+
+Портрет преступника (91311257, только сильным) — содержимого нет.
+
 ## Открыто
 
 - Игры Wordwall (вопросы, ответы, код сейфа, портрет) из контейнера не открываются — состав
