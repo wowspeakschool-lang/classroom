@@ -17,8 +17,8 @@ L[1] = dict(
  read_tricky=['I sit.', 'I tap.'],
  dict=['sat', 'tip', 'pit', 'tap'], dict_plus='I sat.',
  phrases=['I sat.', 'Tap it!', 'Pat it.'],
- story=['I sit.', 'I tap it: tap, tap, tap!', 'I tip it.', 'I sat. I pat it.'],
- tf=[('I sit.', 1), ('I tap it.', 1), ('I sip it.', 0)],
+ story=['Tap, tap, tap! I tap it.', 'I tip it.', 'I sit.', 'I sat. I sip it.'],
+ tf=[('I tap it.', 1), ('I sit.', 1), ('I pat it.', 0)],
  chant='Tap, tap, tap it! Sit, sit, sit! / Pat, pat, pat it — tip, tip, tip!',
  note='Урок 1 другой: повторять нечего. Брифинг длиннее: кто такой Агент X, что такое шифр и ключ. Экранов Agent check, Speed run и Homework check нет. История — короткая записка самого Агента X (только I и пять букв).',
 )
@@ -38,8 +38,8 @@ L[2] = dict(
  read_tricky=['the dog', 'a map', 'the man and the dog'],
  dict=['dog', 'map', 'pig', 'top'], dict_plus='the dog',
  phrases=['Sam and Dan', 'a pig in a pit', 'Dig in the pit!'],
- story=['Sam and Dan dig in the pit.', 'Dig, dig, dig!', 'Dan stops. A tin!', 'In the tin — a mini dog.', 'On the dog — a tag: «Sam and Dan».'],
- tf=[('Sam and Dan dig.', 1), ('In the tin — a pig.', 0), ('On the tag: «Sam and Dan».', 1)],
+ story=['Sam and Dan dig in the pit.', 'Dig, dig, dig!', 'Dan stops. A tin!', 'In the tin — a top!', 'Dan spins it: spin, spin, spin!'],
+ tf=[('Sam and Dan dig.', 1), ('In the tin — a pig.', 0), ('Dan spins the top.', 1)],
  chant='Dig, Dan, dig! Dig in the pit! / Mop it, Sam! Mop it, mop it!',
 )
 L[4] = dict(
@@ -72,7 +72,7 @@ L[5] = dict(
  hear=('/w/', [('wet', 1), ('vet', 0), ('win', 1), ('van', 0), ('web', 1), ('vest', 0)]),
  copy=['van', 'box'], copy_more=['yes', 'zip', 'quiz'],
  blend=['van', 'wet', 'box', 'yes', 'zip', 'quiz', 'web', 'fox'],
- chain=['zap', 'tap', 'tip', 'tin', 'win', 'wig', 'wag', 'wax', 'fax', 'fox'],
+ chain=['zip', 'zap', 'tap', 'tip', 'tin', 'win', 'wig', 'wag', 'wax'],
  fake=[('van', 1), ('wib', 0), ('box', 1), ('yed', 0), ('zip', 1), ('vop', 0), ('web', 1), ('zun', 0)],
  build=['van', 'box', 'fox', 'web'],
  read_tricky=['My van.', 'Go, go, go!', 'No! It was in the box.'],
@@ -100,8 +100,8 @@ L[6] = dict(
  phrases=['TV', 'PE', 'DJ', 'Sam: S-A-M', 'Dan: D-A-N'],
  story=['Sam spells it: S-A-M.', 'Dan spells it: D-A-N.', 'Dan has the list from the box: A to Z!', 'Sam and Dan can crack it!'],
  tf=[('Sam spells: S-A-M.', 1), ('Dan spells: D-O-G.', 0), ('The list is from the box.', 1)],
- chant='A, B, C, D, E, F, G … / From A to Z — the code is open!',
- note='Урок 6 устроен иначе: вместо New code — «Имя и звук» (у каждой буквы два лица), порядок букв (какая пропущена), гласные a e i o u (сортировка), «Spell it» (диктовать слово по именам букв), сокращения TV, PE, DJ, BBC. Диктант — по именам букв. Алфавитную песню (традиционная, без автора) — по желанию учителя. Строка «the code is open» в чанте — устно, со слуха (code — урок 7).',
+ chant='A, B, C, D, E, F, G … / H, I, J, K … from A to Z!',
+ note='Урок 6 устроен иначе: вместо New code — «Имя и звук» (у каждой буквы два лица), порядок букв (какая пропущена), гласные a e i o u (сортировка), «Spell it» (диктовать слово по именам букв), сокращения TV, PE, DJ, BBC. Диктант — по именам букв. Алфавитную песню (традиционная, без автора) — по желанию учителя. ',
 )
 L[7] = dict(
  new='«волшебная e»: a_e i_e o_e u_e', anchors=[('a_e', 'tape', '/eɪ/'), ('i_e', 'bike', '/aɪ/'), ('o_e', 'bone', '/əʊ/'), ('u_e', 'cube', '/juː/')],
@@ -173,7 +173,7 @@ L[10] = dict(
  speed=['tree', 'SHIP', 'cake', 'BOX', 'moon', 'CHIP', 'bike', 'VAN', 'park', 'FISH', 'home', 'JAM', 'book', 'THIN', 'cute', 'ZIP', 'car', 'SEE'],
  hear=None, copy=[], copy_more=[],
  blend=['sat', 'dog', 'cup', 'bus', 'fox', 'bike', 'ship', 'tree'],
- chain=['cat', 'hat', 'hate', 'gate', 'game', 'same', 'shame', 'shape', 'sheep', 'sheet'],
+ chain=['cat', 'hat', 'hate', 'gate', 'game', 'same', 'shame', 'shake', 'snake'],
  fake=[('ship', 1), ('chup', 0), ('cake', 1), ('moop', 0), ('park', 1), ('thab', 0), ('kite', 1), ('veep', 0)],
  build=['sheep', 'cake', 'fox', 'star'],
  read_tricky=['Who are you?', 'Come to the club!', 'You did it!'],
