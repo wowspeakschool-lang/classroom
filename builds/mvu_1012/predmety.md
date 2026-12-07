@@ -57,11 +57,21 @@ eat yesterday? · What do you do? · What do you like?
 6. The theater is in front of / next to / (behind) the post office.
 7. Which is true? This cat can fly / can talk / (can catch fish).
 
-Портрет преступника (91311257, только сильным) — содержимого нет.
+**Портрет преступника (Speaking cards «Demo 10-12», только сильным), 8 карточек:**
+1. What chores do you usually do at home? What chores do your family members do?
+2. What are you doing right now? What do you usually do on Saturdays?
+3. Which is better: shopping online or shopping in a mall? Why?
+4. Where did you go last summer? What did you do there?
+5. What were you doing yesterday at 7 p.m.? Were you using your phone? How?
+6. Have you ever cooked dinner for your family? What did you make?
+7. What kind of house would you like to live in?
+8. What will your life be like in 10 years?
+
+**Код сейфа — цифры** (Анна 07.12: «может цифры?»): у каждого верного ответа своя цифра,
+код набирается на клавиатуре сейфа. Предложено 4 9 2 7 1 6 3.
 
 ## Открыто
 
 - Игры Wordwall (вопросы, ответы, код сейфа, портрет) из контейнера не открываются — состав
   собираем сами по плану и картинкам презентации, как в 7–9.
-- Код сейфа — предлагаем слово FORMULA (семь вопросов — семь букв).
 - Слайды 1–3 презентации (комментирование в Zoom, «Демо-урок», «не экзамен») — в план, не на экран.
