@@ -166,6 +166,7 @@
 
 
 
+🔴 **133.** New Year 10–12: сгенерировать картинки по промптам (в чате 07.12, образец приложен) и прислать.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
