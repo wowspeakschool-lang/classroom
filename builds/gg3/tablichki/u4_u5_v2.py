@@ -110,15 +110,15 @@ telo = (
     + chipy(['quickly', 'carefully', 'slowly', 'quietly', 'loudly', 'happily',
              'politely', 'easily', 'fast', 'well', 'badly'], ORA_T, ORA_CH)
     + stroki_fraz([
-        ('Grandpa is old. He walks <b>slowly</b>.', 'Дедушка старенький. Он ходит медленно.'),
-        ('I was doing the exercise <b>carefully</b>.', 'Я выполнял упражнение внимательно.'),
-        ('Dave does his homework <b>easily</b>.', 'Дэйв делает домашку легко.'),
+        ('Grandpa is old. He walks <u>slowly</u>.', 'Дедушка старенький. Он ходит медленно.'),
+        ('I was doing the exercise <u>carefully</u>.', 'Я выполнял упражнение внимательно.'),
+        ('Dave does his homework <u>easily</u>.', 'Дэйв делает домашку легко.'),
     ], ORA_T)
     + podskazka(ROZ, ROZ_F, '⚠️', 'Частая ошибка',
-                f'Три наречия делаются не по правилу: <b>good → '
-                f'<b style="color:{ORA_T}">well</b></b>, '
-                f'<b>fast → <b style="color:{ORA_T}">fast</b></b> (без -ly), '
-                f'<b>bad → <b style="color:{ORA_T}">badly</b></b>.<br>'
+                f'Три наречия делаются не по правилу: good → '
+                f'<b style="color:{ORA_T}">well</b>, '
+                f'fast → <b style="color:{ORA_T}">fast</b> (без -ly), '
+                f'bad → <b style="color:{ORA_T}">badly</b>.<br>'
                 '<b>He runs fastly</b> ✗ &nbsp;·&nbsp; <b>She speaks English good</b> ✗ → '
                 f'<b style="color:{ORA_T}">She speaks English well</b> ✓')
 )
