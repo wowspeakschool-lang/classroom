@@ -40,12 +40,12 @@
 
 **История:**
 
-- I sit.
-- I tap it: tap, tap, tap!
+- Tap, tap, tap! I tap it.
 - I tip it.
-- I sat. I pat it.
+- I sit.
+- I sat. I sip it.
 
-**Верно или неверно:** I sit. — верно · I tap it. — верно · I sip it. — неверно
+**Верно или неверно:** I tap it. — верно · I sit. — верно · I pat it. — неверно
 
 **Чант:** Tap, tap, tap it! Sit, sit, sit! / Pat, pat, pat it — tip, tip, tip!
 
@@ -86,10 +86,10 @@
 - Sam and Dan dig in the pit.
 - Dig, dig, dig!
 - Dan stops. A tin!
-- In the tin — a mini dog.
-- On the dog — a tag: «Sam and Dan».
+- In the tin — a top!
+- Dan spins it: spin, spin, spin!
 
-**Верно или неверно:** Sam and Dan dig. — верно · In the tin — a pig. — неверно · On the tag: «Sam and Dan». — верно
+**Верно или неверно:** Sam and Dan dig. — верно · In the tin — a pig. — неверно · Dan spins the top. — верно
 
 **Чант:** Dig, Dan, dig! Dig in the pit! / Mop it, Sam! Mop it, mop it!
 
@@ -165,7 +165,7 @@
 | Hear it — поймай /w/ | wet ✔ · vet ✘ · win ✔ · van ✘ · web ✔ · vest ✘ (устно) |
 | Copy — списать | van, box · +40 мин: yes, zip, quiz |
 | Blending | van · wet · box · yes · zip · quiz · web · fox |
-| Word chain | zap → tap → tip → tin → win → wig → wag → wax → fax → fox |
+| Word chain | zip → zap → tap → tip → tin → win → wig → wag → wax |
 | Real or fake (40 мин) | van ✔ · wib ✘ · box ✔ · yed ✘ · zip ✔ · vop ✘ · web ✔ · zun ✘ |
 | Word building | van, box, fox, web |
 | Читаем слова-исключения | My van. / Go, go, go! / No! It was in the box. |
@@ -193,7 +193,7 @@
 
 **Сообщение Агента X:** `From A to Z.`
 
-**Особенность.** Урок 6 устроен иначе: вместо New code — «Имя и звук» (у каждой буквы два лица), порядок букв (какая пропущена), гласные a e i o u (сортировка), «Spell it» (диктовать слово по именам букв), сокращения TV, PE, DJ, BBC. Диктант — по именам букв. Алфавитную песню (традиционная, без автора) — по желанию учителя. Строка «the code is open» в чанте — устно, со слуха (code — урок 7).
+**Особенность.** Урок 6 устроен иначе: вместо New code — «Имя и звук» (у каждой буквы два лица), порядок букв (какая пропущена), гласные a e i o u (сортировка), «Spell it» (диктовать слово по именам букв), сокращения TV, PE, DJ, BBC. Диктант — по именам букв. Алфавитную песню (традиционная, без автора) — по желанию учителя. 
 
 | экран | что на экране |
 |---|---|
@@ -217,7 +217,7 @@
 
 **Верно или неверно:** Sam spells: S-A-M. — верно · Dan spells: D-O-G. — неверно · The list is from the box. — верно
 
-**Чант:** A, B, C, D, E, F, G … / From A to Z — the code is open!
+**Чант:** A, B, C, D, E, F, G … / H, I, J, K … from A to Z!
 
 ---
 
@@ -367,7 +367,7 @@
 | Чант-повторение | Look, look, look at the moon! / Meet, meet, meet at the park at noon! |
 | Speed run (40 мин) | tree · SHIP · cake · BOX · moon · CHIP · bike · VAN · park · FISH · home · JAM · book · THIN · cute · ZIP · car · SEE |
 | Blending | sat · dog · cup · bus · fox · bike · ship · tree |
-| Word chain | cat → hat → hate → gate → game → same → shame → shape → sheep → sheet |
+| Word chain | cat → hat → hate → gate → game → same → shame → shake → snake |
 | Real or fake (40 мин) | ship ✔ · chup ✘ · cake ✔ · moop ✘ · park ✔ · thab ✘ · kite ✔ · veep ✘ |
 | Word building | sheep, cake, fox, star |
 | Читаем слова-исключения | Who are you? / Come to the club! / You did it! |
