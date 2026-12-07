@@ -1,9 +1,20 @@
 # WORD BANK — vocabulary already used across WOW Speak speaking-club themes
 
-Purpose: when choosing words for a NEW theme, scan this to make sure the *theme* is not a
-repeat. Anna's rule (updated): **repeated words are fine.** What must not happen is two
-lessons on the same subject whose word lists nearly coincide — two "clothes" lessons, say.
-One clothing item turning up inside a different theme is not a problem at all.
+Purpose: when choosing words for a NEW theme, scan this so the WORD LIST is not a repeat.
+
+Anna's rule, 07.12.2026: «даже повтор темы допустим, но если с другими словами. Если у нас
+зимних хобби много, то почему бы не сделать ещё одну часть про зимние хобби, но выучить
+новые слова».
+
+Значит сторожим словарь, а не название. Вторая часть пройденной темы законна и даже полезна,
+если слова новые. Недопустимо другое: новая тема, чей список почти совпадает с уже
+пройденным. Повтор отдельного слова между разными темами — не проблема вообще.
+
+Одинаковое название при этом создаёт техническую беду: файлы перезапишут друг друга.
+Второй части нужен признак в названии («… part 2», «… more words»).
+
+`wowspeak_lint.py` проверяет это сам: сравнивает словарь каждой темы со всеми строками ниже
+и ругается, если совпало четыре слова или половина списка.
 Words are merged across all 4 versions of each theme (Beginners icons + Advanced definitions).
 
 ## Themes already built (theme → words used)

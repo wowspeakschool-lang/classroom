@@ -232,25 +232,55 @@ def words_of(S):
         out |= {w.lower() for w,_ in (S.get(k) or [])}
     return out
 
+def _bank_themes():
+    """Банк как {тема: множество слов}. Строка банка: «- **Тема** — a, b, c»."""
+    bank = os.path.join(HERE, 'WORD_BANK.md')
+    if not os.path.exists(bank): return {}
+    out = {}
+    for name, words in re.findall(r'^- \*\*(.+?)\*\* — (.+)$',
+                                  open(bank, encoding='utf-8').read(), re.M):
+        out[name] = {w.strip().lower() for w in words.split(',') if w.strip()}
+    return out
+
 def check_bank(specs, bad):
-    bank = os.path.join(HERE,'WORD_BANK.md')
-    known = open(bank,encoding='utf-8').read().lower() if os.path.exists(bank) else ''
+    """Аня, 07.12.2026: «даже повтор темы допустим, но если с другими словами.
+    Если у нас зимних хобби много, то почему бы не сделать ещё одну часть про
+    зимние хобби, но выучить новые слова».
+
+    Значит сторожим НЕ название, а словарь: новая тема не должна почти совпасть
+    по словам ни с одной уже пройденной. Одинаковое название при этом законно -
+    но файлы тогда перезапишут друг друга, и это проверяется отдельно.
+    """
+    bank = _bank_themes()
     titles = {}
-    for name,S in specs:
+    for name, S in specs:
         t = S['theme'].strip().lower()
-        if t in titles: bad(f'{name}: тема «{S["theme"]}» уже есть в {titles[t]}')
+        if t in titles:
+            bad(f'{name}: такое же название темы, как в {titles[t]} - файлы перезапишут '
+                f'друг друга. Повтор темы разрешён, но названию нужен признак части')
         titles[t] = name
-        # ищем именно строку банка «- **Тема** — слова», а не любое вхождение:
-        # «Christmas» встречается в банке внутри чужих слов и проходила молча
-        if f'**{S["theme"]}**'.lower() not in known:
+        if f'**{S["theme"]}**' not in open(os.path.join(HERE,'WORD_BANK.md'),
+                                            encoding='utf-8').read():
             bad(f'{name}: темы «{S["theme"]}» нет в WORD_BANK.md - допиши строку')
+
+        mine = words_of(S)
+        if len(mine) < 6: continue
+        for other, their in bank.items():
+            if other.strip().lower() == t: continue
+            common = mine & their
+            # «почти совпадает» = половина нового словаря или четыре слова подряд
+            if len(common) >= max(4, len(mine)//2):
+                bad(f'{name}: словарь почти совпадает с темой «{other}» - '
+                    f'{len(common)} общих слов ({", ".join(sorted(common)[:6])}). '
+                    f'Повтор темы можно, повтор слов - нет: меняй слова')
+
     for i in range(len(specs)):
-        for j in range(i+1,len(specs)):
-            (n1,s1),(n2,s2) = specs[i],specs[j]
+        for j in range(i + 1, len(specs)):
+            (n1, s1), (n2, s2) = specs[i], specs[j]
             common = words_of(s1) & words_of(s2)
             if len(common) >= 4:
                 bad(f'{n1} и {n2}: общих слов {len(common)} '
-                    f'({", ".join(sorted(common)[:6])}) - темы начинают сливаться')
+                    f'({", ".join(sorted(common)[:6])}) - темы сливаются')
 
 # ------------------------------------------------------------------- запуск
 def load(path):
