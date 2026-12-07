@@ -80,3 +80,9 @@
   VK Видео или Rutube (встраиваются так же). На случай, если плеер не загрузится, на экране кнопка
   «пропустить» и наш короткий комикс по кадрам с тем же событием.
 - 07.12: видео Анна пришлёт файлами (не ссылками): ny_10-12_v1_zavyazka.mp4, ny_10-12_v2_final.mp4 → бакет classroom-media/newyear/10-12/, в урок — адресом api.wowteach.ru.
+- 07.12: видео пришли. v1 — завязка (1:42, Кевин за столом «я заставил семью исчезнуть», пустой дом, сундук с вещами брата),
+  v2 — финал (0:43, полиция выводит воров, Кевин в окне). Лежат в бакете:
+  https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/10-12/ny_10-12_v1_zavyazka.mp4
+  https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/10-12/ny_10-12_v2_final.mp4
+- Extra 10–12 и 13+: четвёртым — «New Year bucket list» (как Halloween bucket list в 10–12 и 13+: карточки-дела,
+  нажал — в список, можно дописать своё; вопросы What do you want to do this New Year? Why?). Решение Анны 07.12.
