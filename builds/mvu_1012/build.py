@@ -42,8 +42,8 @@ UNJUMBLE = [('Where are you from?', ['tobe']), ('How old are you?', ['tobe']), (
             ('Do you wear glasses?', ['ps1']), ('Where were you yesterday?', ['past']), ('What food did you eat yesterday?', ['past']),
             ('What do you do?', ['ps1']), ('What do you like?', ['ps1'])]
 # ── ответы подозреваемого: картинка-подсказка (замена колеса «Answers, answers», решение Анны 07.12) ──
-ANSWERS = [('Where are you from?', ['obj/a_flag']), ('How old are you?', ['obj/a_cake']), ('What is your favourite school subject?', ['obj/a_lab']),
-           ('Do you wear glasses?', ['obj/a_yes']), ('Where were you yesterday?', ['obj/a_farm']), ('What food did you eat yesterday?', ['obj/candy']),
+ANSWERS = [('Where are you from?', ['obj/a_flag_v2']), ('How old are you?', ['obj/a_cake_v2', 'txt:26']), ('What is your favourite school subject?', ['obj/a_lab_v2']),
+           ('Do you wear glasses?', ['txt:YES!']), ('Where were you yesterday?', ['obj/a_farm_v2']), ('What food did you eat yesterday?', ['obj/candy_v2']),
            ('What do you do?', ['obj/cook']), ('What do you like?', ['obj/elephant', 'obj/basketball']), ('What are you doing now?', ['obj/runner'])]
 # ── сейф: код из цифр (игра Анны «Crime 2»; «next to» заменено на «opposite», ответ Анны 07.12) ──
 QUIZ = [  # картинка, вопрос, варианты, верный, цифра, темы, широкая картинка
@@ -76,8 +76,8 @@ PROMPTS = {
               P('Do you know Sherlock Holmes?', 'Yes, I do.')],
     'theft': [P('Расскажите историю: злой доктор украл из лаборатории формулу мгновенного изучения английского. Мы детективы — найдём её! Let’s start!', '—')],
     'key': [P('We found a key! What is it? Where is it? (нажмите на ключ — он уйдёт в строку улик)', 'It’s a key. / It’s on the street.', 'things')],
-    'diff': [P('Let’s find the differences! In picture 1 there is a mask. In picture 2 there isn’t a mask. (ребёнок называет, вы или он нажимаете на место; Next — следующее отличие)', 'In picture 2 there is a cap on the table.', 'there'),
-             P('What is it? What colour is it? How many gloves can you see?', 'It’s a cap. It’s black. There are six gloves.', 'things'),
+    'diff': [P('Let’s find the differences! Before there was a bottle on the table. Now there isn’t. (кнопка «Before / Now» переключает картинку; ребёнок называет, вы или он нажимаете на вещь; Next — следующий шаг)', 'Now there is a cap on the chair. There are gloves on the floor.', 'there'),
+             P('What is it? What colour is it? How many gloves can you see?', 'It’s a cap. It’s black. There are two gloves.', 'things'),
              P('Is the mask in picture 2? Are the glasses in picture 1?', 'No, it isn’t. / No, they aren’t.', 'tobe'),
              P('Where is the candy? Where is the cap?', 'Under the table. / On the table.', 'there'),
              P('Let’s name our clues again! (Next — появится детектив)', 'Gloves, a mask, glasses, a cap, a candy.', 'things')],
@@ -112,7 +112,7 @@ used = {t for ps in PROMPTS.values() for p in ps for t in p['topics']} | AUTO
 if ALL - used: sys.exit('!! темы без вопроса: ' + str(ALL - used))
 
 tpl = open(os.path.join(HERE, 'template.html')).read()
-names = set(re.findall(r"'((?:bg|obj)/[a-z0-9_]+)'", tpl)) | {q[0] for q in QUIZ} | {p for _, ps in ANSWERS for p in ps}
+names = set(re.findall(r"'((?:bg|obj)/[a-z0-9_]+)'", tpl)) | {q[0] for q in QUIZ} | {p for _, ps in ANSWERS for p in ps if not p.startswith('txt:')}
 names |= {'obj/key_v2'} | {'obj/' + k for k in 'key gloves mask glasses cap candy'.split()}
 missing = sorted(n for n in names if not os.path.exists(os.path.join(REPO, 'media', 'mvu_1012', n + '.webp')))
 if missing: sys.exit('!! нет картинок: ' + str(missing))
@@ -143,7 +143,7 @@ row('Кража', 'Расскажите историю: в лаборатори�
 row('Улика: ключ', 'Как настоящие детективы, мы нашли ключ от лаборатории — преступник выронил его, когда убегал. Нажмите на ключ — он уйдёт в строку улик вверху слева. ' + N + 'ключ в строку улик, потом к лаборатории.',
     'Look! A clue! What is it? Where is it?', 'Смотри, улика! Что это? Где она?', 'It’s a key. It’s on the street.')
 part('🔬 ЛАБОРАТОРИЯ')
-row('What’s different?', 'Две фотографии лаборатории — до и после преступления. Найдите отличия: ребёнок называет, нажимаете вы или он сам (комментирование). Найденное отличие обводится красным, а улики встают в ряд под фотографиями. Отличий четыре: перчаток было шесть, стало четыре; вместо маски — очки; под столом конфета; на столе кепка. Кто-то взял маску и перчатки, но забыл очки, кепку и конфету. Если нужно, помогайте вопросами и примерами. В конце попросите ещё раз назвать все улики по-английски — они понадобятся. '
+row('What’s different?', 'Лаборатория на весь экран. Кнопка «Before / Now» показывает её до кражи (на столе формула) и сейчас (формулы нет, зато преступник оставил вещи). Ребёнок переключает картинку и находит, что появилось: перчатки на полу, маска и очки на столе, кепка на табурете, конфета у стола. Нажимаете вы или он сам (комментирование); найденная вещь обводится красным и улетает в строку улик наверху. Если нужно, помогайте вопросами и примерами. В конце попросите ещё раз назвать все улики по-английски — они понадобятся. '
     + N + 'следующее отличие, в конце появляется детектив.',
     'Let’s find the difference! In picture 1 there is a mask, in picture 2 there isn’t a mask. What is it? What colour is it? How many gloves can you see? Where is the candy? Let’s name our clues again!',
     'Найди отличия! Что это? Какого цвета? Сколько перчаток? Где конфета? Назовём улики ещё раз!',
@@ -163,7 +163,7 @@ row('Сейф: код', 'Чтобы открыть сейф, нужен код. 
     + N + 'показать верный ответ (без балла). «⏭ Skip» — сразу к паролю.',
     'Take a pen and paper! Let’s start! What is he doing? What is he going to do? Tell me the password!', 'Бери ручку и листок! Скажи пароль!',
     'He is running now. He ate breakfast yesterday. He is going to sleep. He has got a lot of books. Taller. Behind the post office. This cat can catch fish. — 4 9 2 7 1 6 3')
-row('Enter a password', 'На сейфе клавиатура. Если у ребёнка есть комментирование — пусть наберёт код сам; если нет — диктует, набираете вы (код 4927163). Верно — замок отлетает, сейф открывается; неверно — табло дрожит и очищается. ' + N + 'следующая цифра.',
+row('Enter a password', 'На сейфе клавиатура. Если у ребёнка есть комментирование — пусть наберёт код сам; если нет — диктует, набираете вы (код 4927163). Верно — сейф открывается; неверно — табло дрожит и очищается. ' + N + 'следующая цифра.',
     'Enter the password!', 'Введи пароль!', 'Four, nine, two, seven, one, six, three.')
 part('🕵 ПРЕСТУПНИК')
 row('Кто преступник?', 'В сейфе видеозапись, эксперты составили по ней описание преступника. Нажмите «🔊 Listen» (можно несколько раз): «He is a thin man. He has got brown hair. He hasn’t got a moustache or a beard. He is wearing a blue T-shirt, a red jacket and black trousers. He looks bossy.» Ребёнок выбирает одного из трёх у ростомера — нажатием или называет номер. Урок считает сам: угадал с первой попытки — балл за внешность. Спросите про одежду и характер. '

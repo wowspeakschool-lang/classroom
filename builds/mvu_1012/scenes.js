@@ -1,5 +1,5 @@
 /* ───────── сцены ВУ 10–12 · Mystery ───────── */
-const EVIMG = { key: 'obj/key_v2' }; const evImg = k => EVIMG[k] || 'obj/' + k;
+const EVIMG = { key: 'obj/key_v2', gloves: 'obj/gloves_v2', mask: 'obj/mask_v2', glasses: 'obj/glasses_v2', cap: 'obj/cap_v2', candy: 'obj/candy_v2', formula: 'obj/formula_v2' }; const evImg = k => EVIMG[k] || 'obj/' + k;
 const textOn = (n, t, x, y, cls, st = '') => { const d = el('div', { cls, style: `left:${x}%;top:${y}%;${st}` }, t); n.append(d); return d; };
 function popIn(d) { d.style.visibility = 'visible'; d.classList.remove('popin'); void d.offsetWidth; d.classList.add('popin'); SND.pop(); }
 function gotEv(names) { names.forEach(k => S.ev[k] = true); save(); renderKeys(); }
@@ -27,23 +27,29 @@ function build() {
     steps([() => { if (S.ev.key || k.style.visibility === 'hidden') return false; k.onclick(); }]);
   } });
   // 3. «What’s different?» — лаборатория до и после; нашли отличие — улики встают в ряд под фотографиями
-  const LA = 1.5, LB = 50.5, LW = 48, LT = 21, LH = 47.8;
-  const DIFF = [ // [доля x, доля y, радиус в % ширины, улики]
-    [.09, .87, 9, ['gloves']], [.63, .56, 7, ['mask', 'glasses']], [.50, .55, 5.5, ['cap']], [.62, .86, 4.5, ['candy']]];
-  add({ id: 'diff', bg: 'bg/lab_dark', keysBar: true, next: 'interrogation', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'What’s different?');
-    [['bg/lab_a', LA, '1'], ['bg/lab_b', LB, '2']].forEach(([p, x, t]) => n.append(el('div', { cls: 'labpic', style: `left:${x}%;top:${LT}%;width:${LW}%;height:${LH}%` }, el('img', { src: img(p) }), el('span', {}, t))));
-    const row = el('div', { cls: 'evrow' }); n.append(row);
-    const EV = ['gloves', 'mask', 'glasses', 'cap', 'candy'], cells = {};
-    EV.forEach(k => { const c = el('div', { cls: 'evc', style: 'visibility:hidden' }, el('img', { src: img(evImg(k)) })); cells[k] = c; row.append(c); });
-    let found = 0, det = null;
-    const spots = DIFF.map(([fx, fy, r, ev]) => {
-      const pair = [LA, LB].map(x0 => { const s = el('button', { cls: 'spot dspot', style: `left:${x0 + fx * LW}%;top:${LT + fy * LH}%;width:${r}%;height:${r * 16 / 9}%` }); s.onclick = () => hit(); n.append(s); return s; });
-      const hit = () => { if (pair[0].dataset.t) return; found++; pair.forEach(s => { s.dataset.t = 1; s.classList.add('found'); }); SND.ok(); ev.forEach(k => popIn(cells[k])); gotEv(ev); if (found === DIFF.length) setTimeout(() => confetti(), 400); };
-      return hit;
+  // До кражи на столе стоит формула; сейчас её нет, зато преступник оставил вещи. Кнопка переключает «Before / Now».
+  const BEFORE = [['formula', 46, 47.5, 15]];
+  const NOW = [ // [улика, x, низ, высота] — в % сцены
+    ['gloves', 17, 89, 13], ['mask', 31, 48, 9], ['glasses', 63, 47.5, 7.5], ['cap', 87.5, 59.5, 11], ['candy', 58, 91, 6.5]];
+  add({ id: 'diff', bg: 'bg/lab_day', keysBar: true, next: 'interrogation', render(n) {
+    title(n, 'What’s different?');
+    const lay = () => el('div', { style: 'position:absolute;inset:0;transition:opacity .35s ease' });
+    const LB = lay(), LN = lay(); n.append(LB, LN); LB.style.opacity = 0;
+    BEFORE.forEach(([k, x, y, h]) => put(LB, evImg(k), x, y, h, 'gift'));
+    NOW.forEach(([k, x, y, h]) => put(LN, evImg(k), x, y, h, ''));
+    const tag = el('div', { cls: 'whentag' }, 'NOW'); n.append(tag);
+    let before = false;
+    const flip = () => { before = !before; LB.style.opacity = before ? 1 : 0; LN.style.opacity = before ? 0 : 1; LN.style.pointerEvents = before ? 'none' : ''; tag.textContent = before ? 'BEFORE' : 'NOW'; tag.classList.toggle('bef', before); sw.textContent = before ? '👁 Now' : '👁 Before'; SND.whoosh(); };
+    const sw = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:10%' }, '👁 Before'); sw.onclick = flip; n.append(sw);
+    let found = 0;
+    const hits = NOW.map(([k, x, y, h]) => {
+      const r = Math.max(h * 9 / 16 * 1.5, 6);
+      const sp = el('button', { cls: 'spot dspot', style: `left:${x}%;top:${y - h / 2}%;width:${r}%;height:${r * 16 / 9}%` }); LN.append(sp);
+      const hit = () => { if (sp.dataset.t) return; if (before) flip(); found++; sp.dataset.t = 1; sp.classList.add('found'); SND.ok(); gotEv([k]); if (found === NOW.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
+      sp.onclick = hit; return hit;
     });
-    steps([...spots.map((h, i) => () => n.querySelectorAll('.dspot')[i * 2].dataset.t ? false : h()),
-      () => { if (det) return false; det = put(n, 'obj/detective', 91, 104, 40, 'popin'); SND.whoosh(); }]);
+    let peeked = false;
+    steps([() => { if (peeked) return false; peeked = true; if (!before) flip(); }, () => { if (!before) return false; flip(); }, ...hits.map((h, i) => () => n.querySelectorAll('.dspot')[i].dataset.t ? false : h())]);
   } });
   // 4. Комната допроса: «Make the questions!» — вопрос из перемешанных слов
   add({ id: 'interrogation', bg: 'bg/interrogation_v2', keysBar: true, skip: 'answers', next: 'answers', render(n) {
@@ -79,7 +85,7 @@ function build() {
     const showK = () => {
       const A = D.answers[k]; scr.innerHTML = '';
       scr.append(el('div', { cls: 'mtag' }, 'CASE FILE'), el('div', { cls: 'mq' }, el('span', { cls: 'mn' }, `${k + 1}/${D.answers.length}`), A.q),
-        el('div', { cls: 'mpics popin' }, ...A.img.map(p => el('img', { src: img(p) }))));
+        el('div', { cls: 'mpics popin' }, ...A.img.map(p => p.startsWith('txt:') ? el('div', { cls: 'mtxt' }, p.slice(4)) : el('img', { src: img(p) }))));
       SND.pop(); MW.refresh();
     };
     scr.append(el('div', { cls: 'mtag' }, 'CASE FILE'), el('div', { cls: 'mq' }, 'Who are you?'));
@@ -136,7 +142,7 @@ function build() {
       if (typed !== CODE) { disp.classList.remove('shake2'); void disp.offsetWidth; disp.classList.add('shake2'); SND.bad(); setTimeout(() => { typed = ''; draw(); }, 700); return; }
       open = true; disp.classList.add('good'); SND.key();
       setTimeout(() => {
-        const op = put(n, 'obj/safe_open', 39.5, 93, 67); op.style.opacity = 0; op.style.transition = 'opacity .5s ease';
+        const op = put(n, 'obj/safe_open_v2', 35, 96, 64); op.style.opacity = 0; op.style.transition = 'opacity .5s ease';
         sf.style.transition = 'opacity .5s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; sf.style.opacity = 0; }));
         confetti(); SND.ok();
       }, 700);
@@ -172,10 +178,10 @@ function build() {
   // 10. Формула найдена: преступник отдаёт очки, перчатки, конфету; в сейфе флакон, фейерверк, звёзды уроку
   add({ id: 'formula', bg: 'bg/lab_night', keysBar: true, next: 'bye', render(n) {
     title(n, 'We found him!');
-    const sf = put(n, 'obj/safe_open', 50, 95, 66, '');
+    const sf = put(n, 'obj/safe_open_v2', 50, 96, 66, '');
     let stage = 0, sbox = null;
-    const give = () => { stage = 1; [['glasses', 6], ['gloves', 10], ['candy', 8]].forEach(([k, h], i) => setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350)); };
-    const formula = () => { stage = 2; $('.title').textContent = 'The formula!'; put(n, 'obj/formula', 45.5, 74, 30, 'popin glow'); SND.key(); confetti(); };
+    const give = () => { stage = 1; [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350)); };
+    const formula = () => { stage = 2; $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 45.5, 72, 26, 'popin glow'); SND.key(); confetti(); };
     SCREENS[cur].step = () => { if (stage === 0) { give(); return true; } if (stage === 1) { formula(); return true; } if (!sbox) { sbox = starsBox(n); stage = 3; return true; } return false; };
   } });
   // 11. Финал

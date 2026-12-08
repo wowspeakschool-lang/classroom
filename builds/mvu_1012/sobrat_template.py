@@ -27,6 +27,8 @@ CSS = """.screen{animation:scrin .4s ease}
 .hp{animation:hp 1s ease 2}
 @keyframes hp{50%{transform:translateX(-50%) scale(1.12)}}
 .hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
+.whentag{position:absolute;left:2%;top:11%;z-index:31;font-weight:800;font-size:1.6em;letter-spacing:.12em;color:#fff;background:#d23a3a;padding:.15em .7em;border-radius:.4em;box-shadow:0 .2em .6em rgba(0,0,0,.5)}
+.whentag.bef{background:#3a7bd2}
 .labpic{position:absolute;border:.3em solid #fff;border-radius:.6em;overflow:hidden;box-shadow:0 .5em 1.5em rgba(0,0,0,.6)}
 .labpic img{width:100%;height:100%;display:block;object-fit:cover}
 .labpic span{position:absolute;left:.4em;top:.3em;background:#ffc93c;color:#2a1a3a;font-weight:800;font-size:1.6em;border-radius:50%;width:1.6em;height:1.6em;display:flex;align-items:center;justify-content:center}
@@ -46,6 +48,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .shake2{animation:shake2 .45s}
 @keyframes shake2{25%{transform:translateX(-.4em)}75%{transform:translateX(.4em)}}
 .mscreen{position:absolute;left:24%;top:16%;width:52%;height:70%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;z-index:5;background:#f3e6c8;border-radius:.4em .4em .8em .8em;box-shadow:0 .6em 2.4em rgba(0,0,0,.7),inset 0 0 3em rgba(140,100,40,.35);border-top:1.4em solid #c89a55;padding:1em 2em;box-sizing:border-box}
+.mtxt{font-size:5em;font-weight:900;color:#b3261e;border:.1em solid #b3261e;border-radius:.25em;padding:0 .3em;transform:rotate(-8deg);line-height:1.1}
 .mtag{position:absolute;top:.5em;right:1em;color:#b3261e;border:.15em solid #b3261e;border-radius:.3em;padding:.1em .5em;font-weight:800;letter-spacing:.1em;transform:rotate(-6deg);opacity:.85}
 .mq{font-size:2.3em;font-weight:800;color:#2a1a3a;text-align:center;line-height:1.1}
 .mn{display:inline-block;margin-right:.6em;font-size:.6em;color:#7b4bd6;vertical-align:middle}
