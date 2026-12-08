@@ -12,7 +12,7 @@ core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, ev: {}, code: [], comment: '', repEdit: null, rating: null, at: 'start'")
 core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const EVID = ['key', 'gloves', 'mask', 'glasses', 'cap', 'candy'];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
-               "EVID.forEach(p => k.append(el('span', { cls: S.ev[p] ? 'got' : '' }, S.ev[p] ? el('img', { src: img('obj/' + p) }) : null)));")
+               "EVID.forEach(p => k.append(el('span', { cls: S.ev[p] ? 'got' : '' }, S.ev[p] ? el('img', { src: img(evImg(p)) }) : null)));")
 core = R(core, 'title="Пропустить задание и получить ключ"', 'title="Пропустить задание и получить подсказку"')
 core = R(core, "Ключи и баллы чек-листа будут сброшены", "Пройденные места и баллы чек-листа будут сброшены")
 CSS = """.screen{animation:scrin .4s ease}
@@ -36,7 +36,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .evc{width:9.5em;height:7em;background:rgba(255,255,255,.92);border-radius:.8em;display:flex;align-items:center;justify-content:center;padding:.4em;box-shadow:0 .3em .8em rgba(0,0,0,.4)}
 .evc img{max-width:100%;max-height:100%;object-fit:contain}
 #keys span{background:#fff}
-.ucard{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);width:80%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.5)}
+.ucard{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);width:80%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.5)}
 .uline{display:flex;flex-wrap:wrap;gap:.5em;justify-content:center;min-height:3.4em;margin:.4em 0 1.2em;padding:.5em;border-radius:.8em;background:#f2edf9}
 .uline.good{background:#d9f5e2}
 .uslot{min-width:4em;height:2em;border-bottom:.18em solid #b9a6dc;font-size:1.9em;font-weight:800;color:#2a1a3a;text-align:center;line-height:2em}
@@ -45,7 +45,8 @@ CSS = """.screen{animation:scrin .4s ease}
 .tile{border:0;border-radius:.6em;background:linear-gradient(180deg,#ffe07a,#ffc93c);box-shadow:0 .2em 0 #c98d00;font-size:1.9em;font-weight:800;color:#2a1a3a;padding:.2em .8em}
 .shake2{animation:shake2 .45s}
 @keyframes shake2{25%{transform:translateX(-.4em)}75%{transform:translateX(.4em)}}
-.mscreen{position:absolute;left:25.6%;top:16.5%;width:48.8%;height:51%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;z-index:5}
+.mscreen{position:absolute;left:24%;top:16%;width:52%;height:70%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;z-index:5;background:#f3e6c8;border-radius:.4em .4em .8em .8em;box-shadow:0 .6em 2.4em rgba(0,0,0,.7),inset 0 0 3em rgba(140,100,40,.35);border-top:1.4em solid #c89a55;padding:1em 2em;box-sizing:border-box}
+.mtag{position:absolute;top:.5em;right:1em;color:#b3261e;border:.15em solid #b3261e;border-radius:.3em;padding:.1em .5em;font-weight:800;letter-spacing:.1em;transform:rotate(-6deg);opacity:.85}
 .mq{font-size:2.3em;font-weight:800;color:#2a1a3a;text-align:center;line-height:1.1}
 .mn{display:inline-block;margin-right:.6em;font-size:.6em;color:#7b4bd6;vertical-align:middle}
 .mpics{display:flex;gap:1em;align-items:center;justify-content:center;height:68%}
