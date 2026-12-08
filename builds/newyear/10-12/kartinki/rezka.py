@@ -20,7 +20,7 @@ SHEETS = {
     'l9_bucket2': ['b_gingerbread', 'b_sledge', 'b_card', 'b_party', 'b_cocoa', 'b_movie'],
     'l10_emotions': ['boy_happy', 'boy_sad', 'boy_angry'],
 }
-SCENES = ['s1_house_dark', 's2_house_lit', 's3_front_dark', 's5_shop', 's6_comic_feathers', 's7_comic_slime',
+SCENES = ['s1_house_dark', 's2_house_lit', 's3_front_dark', 's4_front_party', 's5_shop', 's6_comic_feathers', 's7_comic_slime',
           's8_comic_balloons', 's9_comic_net', 's10_boy_alone', 's11_police']
 
 
