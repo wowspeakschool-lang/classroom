@@ -113,7 +113,7 @@ if ALL - used: sys.exit('!! темы без вопроса: ' + str(ALL - used))
 
 tpl = open(os.path.join(HERE, 'template.html')).read()
 names = set(re.findall(r"'((?:bg|obj)/[a-z0-9_]+)'", tpl)) | {q[0] for q in QUIZ} | {p for _, ps in ANSWERS for p in ps}
-names |= {'obj/' + k for k in 'key gloves mask glasses cap candy'.split()}
+names |= {'obj/key_v2'} | {'obj/' + k for k in 'key gloves mask glasses cap candy'.split()}
 missing = sorted(n for n in names if not os.path.exists(os.path.join(REPO, 'media', 'mvu_1012', n + '.webp')))
 if missing: sys.exit('!! нет картинок: ' + str(missing))
 AUD = os.path.join(HERE, 'audio')
