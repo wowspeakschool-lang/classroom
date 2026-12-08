@@ -116,15 +116,14 @@ function build() {
       }, 500);
       setTimeout(() => { q++; if (q < D.quiz.length) render(); else finish(); }, 1900);
     }
-    function finish() { done = true; card.remove(); confetti(); put(n, 'obj/safe', 50, 92, 44, 'popin glow'); }
+    function finish() { done = true; card.remove(); confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow'); }
     if (q < D.quiz.length) render(); else finish();
     SCREENS[cur].step = () => { if (done) return false; if (busy) return true; const b = card.querySelectorAll('.opt')[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
   } });
   // 7. «Enter a password» — код набирается на клавиатуре сейфа, замок отлетает, сейф открывается
-  add({ id: 'password', bg: 'bg/lab_dark', keysBar: true, next: 'lineup', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Enter a password');
-    const sf = put(n, 'obj/safe', 34, 90, 50, '');
-    const lk = put(n, 'obj/padlock', 31, 66, 20, ''); lk.style.transition = 'transform 1s cubic-bezier(.4,0,.6,1), opacity 1s ease .3s';
+  add({ id: 'password', bg: 'bg/lab_night', keysBar: true, next: 'lineup', render(n) {
+    title(n, 'Enter a password');
+    const sf = put(n, 'obj/safe_v2', 33, 96, 64, '');
     const CODE = D.quiz.map(q => q.digit).join('');
     let typed = '', open = false;
     const disp = el('div', { cls: 'pdisp' }); for (let i = 0; i < CODE.length; i++) disp.append(el('span', {}));
@@ -136,7 +135,6 @@ function build() {
     function check() {
       if (typed !== CODE) { disp.classList.remove('shake2'); void disp.offsetWidth; disp.classList.add('shake2'); SND.bad(); setTimeout(() => { typed = ''; draw(); }, 700); return; }
       open = true; disp.classList.add('good'); SND.key();
-      lk.style.transform = 'translate(-50%,-100%) translate(-6em,-14em) rotate(-200deg)'; lk.style.opacity = 0;
       setTimeout(() => {
         const op = put(n, 'obj/safe_open', 39.5, 93, 67); op.style.opacity = 0; op.style.transition = 'opacity .5s ease';
         sf.style.transition = 'opacity .5s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; sf.style.opacity = 0; }));
@@ -146,13 +144,14 @@ function build() {
     SCREENS[cur].step = () => { if (open) return false; if (typed.length < CODE.length && CODE.startsWith(typed)) { press(CODE[typed.length]); return true; } typed = ''; draw(); return true; };
   } });
   // 8. Кто преступник? — описание на слух, трое у ростомера (верный — справа, в очках и красной куртке)
-  const MEN = [[21.5, 'm1'], [46, 'm2'], [73, 'crim']];
-  add({ id: 'lineup', bg: 'bg/lineup', keysBar: true, next: 'portrait', render(n) {
+  const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
+  add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'portrait', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
-    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%' }, '🔊 Listen'); n.append(hear);
+    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:9%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
     const play = () => { heard = true; say('criminal'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
     hear.onclick = play;
+    MEN.forEach(([x, , p]) => put(n, p, x, 93, 74, ''));
     const zones = MEN.map(([x, id]) => { const z = el('button', { cls: 'man', style: `left:${x}%` }); z.onclick = () => pick(z, id === 'crim'); n.append(z); return z; });
     function pick(z, ok, auto) {
       if (found) return;
@@ -171,18 +170,17 @@ function build() {
     SCREENS[cur].step = () => { if (k >= D.portrait.length - 1) return false; k++; showK(); return true; };
   } });
   // 10. Формула найдена: преступник отдаёт очки, перчатки, конфету; в сейфе флакон, фейерверк, звёзды уроку
-  add({ id: 'formula', bg: 'bg/lab_dark', keysBar: true, next: 'bye', render(n) {
+  add({ id: 'formula', bg: 'bg/lab_night', keysBar: true, next: 'bye', render(n) {
     title(n, 'We found him!');
     const sf = put(n, 'obj/safe_open', 50, 95, 66, '');
     let stage = 0, sbox = null;
     const give = () => { stage = 1; [['glasses', 6], ['gloves', 10], ['candy', 8]].forEach(([k, h], i) => setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350)); };
-    const formula = () => { stage = 2; $('.title').textContent = 'The formula!'; put(n, 'obj/fireworks', 20, 60, 50, 'popin'); put(n, 'obj/fireworks', 82, 55, 46, 'popin'); put(n, 'obj/formula', 45.5, 74, 30, 'popin glow'); SND.key(); confetti(); };
+    const formula = () => { stage = 2; $('.title').textContent = 'The formula!'; put(n, 'obj/formula', 45.5, 74, 30, 'popin glow'); SND.key(); confetti(); };
     SCREENS[cur].step = () => { if (stage === 0) { give(); return true; } if (stage === 1) { formula(); return true; } if (!sbox) { sbox = starsBox(n); stage = 3; return true; } return false; };
   } });
   // 11. Финал
-  add({ id: 'bye', bg: 'bg/street', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Case closed! Well done, detective!', 'top:22%;left:40%;max-width:60%;font-size:3em');
-    put(n, 'obj/detective', 78, 100, 74, 'breathe'); put(n, 'obj/formula', 30, 92, 36, 'bounce');
+  add({ id: 'bye', bg: 'bg/bye', render(n) {
+    title(n, 'Case closed! Well done, detective!', 'top:16%;left:25%;max-width:46%;font-size:3.2em');
     confetti();
   } });
 }
