@@ -356,8 +356,13 @@ def run(s,outdir):
     os.makedirs(outdir,exist_ok=True)
     rot=s.get('rot')
     if rot is None: rot=sum(map(ord,s['theme']))%8
+    # У части январских тем название у Beginners и Advanced разное: лексика одна,
+    # файлов два, каждый под своим названием. theme_beg / theme_adv задают их;
+    # если не заданы, берётся общий theme.
+    T_BEG=s.get('theme_beg') or s['theme']
+    T_ADV=s.get('theme_adv') or s['theme']
     def beg(sub,words,items,ico,games,mini=None,prop=None):
-        return {'level':'beg','theme':s['theme'],'emoji':s['emoji'],'title_bg':s.get('bg','FFF7D4'),
+        return {'level':'beg','theme':T_BEG,'emoji':s['emoji'],'title_bg':s.get('bg','FFF7D4'),
             'subtitle':sub,'mood_q':s['mood_beg'],'moods':s['moods_beg'],
             'lead_in':s['lead'],'video_url':s.get('video'),'video_qs':s['vq'],
             'vocab_title':s['vocab_title'],
@@ -368,7 +373,7 @@ def run(s,outdir):
             'prop':prop,'bye':s['bye']}
     def adv(sub,vocab,disc,board,games,prop=None):
         u=USEFUL_BY_FORMAT.get(s.get('useful_kind'))
-        return {'useful':u,'level':'adv','theme':s['theme'],'emoji':s['emoji'],'title_bg':s.get('bg','FFF7D4'),
+        return {'useful':u,'level':'adv','theme':T_ADV,'emoji':s['emoji'],'title_bg':s.get('bg','FFF7D4'),
             'subtitle':sub,'mood_q':s['mood_adv'],'moods':s['moods_adv'],
             'lead_in':s['lead_adv'],'video_url':s.get('video'),'video_qs':s['vq'],
             'vocab_title':s['vocab_title'],'vocab':vocab,
@@ -403,6 +408,13 @@ def run(s,outdir):
        game_specs(ga2,s,s['adv13'],s['board13']),
        _prop(s,'adv13',ICO,'13')),S5_ADV,S6_ADV,s['s9_adv13'],ga2),
     ]
+    # Тема может идти не на все группы: «Dream gadgets» только у Advanced,
+    # «Buildings & Architecture» вообще у одной. only=('10-12 Advanced', ...)
+    only=s.get('only')
+    if only:
+        unknown=set(only)-{v[0] for v in versions}
+        assert not unknown, f'неизвестная группа в only: {sorted(unknown)}'
+        versions=[v for v in versions if v[0] in only]
     for grp,cfg,s5,s6,s9,games in versions:
         cfg.update(stage); cfg['kinds']=kinds
         for k in ('speak_note_en','prop_note_en'):
