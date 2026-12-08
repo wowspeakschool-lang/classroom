@@ -165,6 +165,7 @@
 
 
 
+🔴 **137.** New Year 10–12: посмотреть урок (файлы 10-12_beginners.html и 10-12_advanced.html в чате 08.12, открыть в браузере) — правки или «да» на выкладку.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
