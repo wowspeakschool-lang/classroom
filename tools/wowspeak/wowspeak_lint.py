@@ -210,6 +210,19 @@ def check_before_vocab(S, bad):
             for w, t in leaked:
                 bad(f'{lvl}: «{w}» встречается до слайда слов - «{t}»')
 
+# ----------------------------------------- 2в-bis. артикль в слове Beginners
+# Аня, 08.12.2026: «в самих презах мы же вроде без артиклей». Так и есть:
+# на 196 словах Beginners во всех темах артикля нет ни одного. Слово на
+# карточке - подпись к картинке, артикль там лишний и ломает рамки:
+# «We walk the a dog». У Advanced артикль допустим, если он часть фразы
+# («a waste of money», «the best part»).
+
+def check_articles(S, bad):
+    for key in ('w1012','w13'):
+        for w in S.get(key) or []:
+            if re.match(r'^(a|an|the)\s', w, re.I):
+                bad(f'слово Beginners «{w}» с артиклем - на карточке он лишний')
+
 # ------------------------------------------- 2г. «лишнее слово» без раундов
 # Аня, 25.11.2026: «что лишнее - иногда прям очень понятно, аж странно, будто
 # ученики прям супер тупые». Автонабор ставит постороннее слово, и выбрать
@@ -311,6 +324,7 @@ def main(paths):
         check_template(S,bad)
         check_word_form(S,bad)
         check_before_vocab(S,bad)
+        check_articles(S,bad)
         check_odd(S,bad)
         if found:
             print(f'=== {name}')

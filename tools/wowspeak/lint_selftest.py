@@ -73,6 +73,10 @@ case('лид-ин раздаёт весь словарь', lambda: run_pre(dict(
 case('целевое слово в подписи разминки', lambda: run_pre(dict(BASE,
     adv1012=[('freezing','x')], moods_adv=[('🥶','Freezing')])))
 
+def run_art(S):
+    out=[]; L.check_articles(S,out.append); return out
+case('артикль в слове Beginners', lambda: run_art({'w1012':['hat','a sore throat'],'w13':[]}))
+
 print('эталон: безупречный реквизит и шаблон')
 clean = run_prop({'kind':'week','people':['A','B','C'],
                   'busy':{'A':['Mon','Wed','Fri'],'B':['Tue','Wed','Sat'],
@@ -87,7 +91,8 @@ clean = run_prop({'kind':'week','people':['A','B','C'],
                   'w13':[],'frames':['I am good at ___ .'],
                   'it1012':[('I practise ___ times a week.','x')],'lead':[]}) \
       + run_pre(dict(BASE, lead=[('What do you wear when it is cold?','x')],
-                     moods_beg=[('🙂','Fine')]))
+                     moods_beg=[('🙂','Fine')])) \
+      + run_art({'w1012':['hat','gloves'],'w13':['thermos']})
 print('  на исправном:', '; '.join(clean) if clean else 'замечаний нет')
 
 caught=0
