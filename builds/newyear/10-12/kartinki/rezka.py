@@ -19,6 +19,9 @@ SHEETS = {
     'l8_bucket1': ['b_decorate', 'b_skating', 'b_fireworks', 'b_wish', 'b_presents', 'b_snowman'],
     'l9_bucket2': ['b_gingerbread', 'b_sledge', 'b_card', 'b_party', 'b_cocoa', 'b_movie'],
     'l10_emotions': ['boy_happy', 'boy_sad', 'boy_angry'],
+    'g1_girl': ['girl_wave', 'girl_think', 'girl_jump'],
+    'g2_girl_b': ['girl_basket', 'girl_torch'],
+    'g3_girl_emo': ['girl_happy', 'girl_sad', 'girl_angry'],
 }
 SCENES = ['s1_house_dark', 's2_house_lit', 's3_front_dark', 's4_front_party', 's5_shop', 's6_comic_feathers', 's7_comic_slime',
           's8_comic_balloons', 's9_comic_net', 's10_boy_alone', 's11_police']
