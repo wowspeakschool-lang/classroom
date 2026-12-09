@@ -240,7 +240,7 @@ window.LESSON = {
       },
       {
        "t": "why",
-       "why": "*why* — о причине, обычно после the reason."
+       "why": "*why* — о причине (обычно после the reason). А дом — это место."
       }
      ],
      "retry": {
@@ -257,7 +257,7 @@ window.LESSON = {
        },
        {
         "t": "why",
-        "why": "*why* — о причине, обычно после the reason."
+        "why": "*why* — о причине (обычно после the reason). А кафе — это место."
        }
       ]
      }
@@ -413,7 +413,7 @@ window.LESSON = {
       "answers": [
        "whose"
       ],
-      "why": "«Кошка, *чей* хвост» — принадлежность, *whose*. Оно бывает и с животными.",
+      "why": "«Кошка, *чей* хвост» — принадлежность, *whose*. Да, whose бывает и с животными.",
       "wrong": [
        {
         "a": [
@@ -639,7 +639,9 @@ window.LESSON = {
       "src": "Here's the photo. It won the competition.",
       "answers": [
        "Here's the photo which won the competition.",
-       "Here's the photo that won the competition."
+       "Here's the photo that won the competition.",
+       "Here is the photo which won the competition.",
+       "Here is the photo that won the competition."
       ],
       "why": "*It* превращается в *which* (или that).",
       "wrong": [
@@ -663,7 +665,8 @@ window.LESSON = {
     {
      "src": "That's the man. His son is a famous actor.",
      "answers": [
-      "That's the man whose son is a famous actor."
+      "That's the man whose son is a famous actor.",
+      "That is the man whose son is a famous actor."
      ],
      "why": "*His* превращается в *whose*: «чей сын».",
      "wrong": [
@@ -680,7 +683,8 @@ window.LESSON = {
      "retry": {
       "src": "She's the girl. Her drawing won first prize.",
       "answers": [
-       "She's the girl whose drawing won first prize."
+       "She's the girl whose drawing won first prize.",
+       "She is the girl whose drawing won first prize."
       ],
       "why": "*Her* превращается в *whose*: «чей рисунок».",
       "wrong": [
@@ -973,7 +977,7 @@ window.LESSON = {
       },
       {
        "t": "That's the woman whose her daughter is a famous singer.",
-       "why": "*whose* уже значит «её» — her не нужно."
+       "why": "*whose* уже заменяет her («её») — второй раз her не нужно."
       }
      ],
      "retry": {
@@ -989,7 +993,7 @@ window.LESSON = {
        },
        {
         "t": "He's the writer whose his books are popular all over the world.",
-        "why": "*whose* уже значит «его» — his не нужно."
+        "why": "*whose* уже заменяет his («его») — второй раз his не нужно."
        }
       ]
      }

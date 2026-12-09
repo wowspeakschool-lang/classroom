@@ -58,7 +58,7 @@ window.LESSON = {
    },
    {
     "en": "Have you already finished? You only started five minutes ago!",
-    "ru": "Ты что, уже закончил? Ты же начал пять минут назад!"
+    "ru": "Ты что, уже закончил? Ты же начал всего пять минут назад!"
    }
   ]
  },
@@ -268,7 +268,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "— Can we go swimming now? — Not ___. The instructor hasn't arrived.",
+     "q": "— Can we go swimming now? — Not ___. The instructor hasn't arrived yet.",
      "opts": [
       {
        "t": "yet",
@@ -303,7 +303,7 @@ window.LESSON = {
    "hint": "*just* — «только что», между have/has и V3. *yet* — в вопросах и отрицаниях, в конце. *ever* — «когда-нибудь», в вопросах: Have you ever…?",
    "items": [
     {
-     "q": "Your hair is wet! — Yes, I've ___ come out of the lake.",
+     "q": "— Your hair is wet! — Yes, I've ___ come out of the lake.",
      "opts": [
       {
        "t": "just",
@@ -493,7 +493,8 @@ window.LESSON = {
      "answers": [
       "I have already booked the tickets.",
       "I've already booked the tickets.",
-      "I have booked the tickets already."
+      "I have booked the tickets already.",
+      "I've booked the tickets already."
      ],
      "why": "*already* обычно ставим между have и V3 (можно и в конце).",
      "wrong": [
@@ -510,7 +511,8 @@ window.LESSON = {
       "answers": [
        "She has already seen this film.",
        "She's already seen this film.",
-       "She has seen this film already."
+       "She has seen this film already.",
+       "She's seen this film already."
       ],
       "why": "*already* обычно ставим между has и V3 (можно и в конце).",
       "wrong": [
@@ -528,16 +530,19 @@ window.LESSON = {
      "src": "They haven't put up the tent. (yet)",
      "answers": [
       "They haven't put up the tent yet.",
-      "They have not put up the tent yet."
+      "They have not put up the tent yet.",
+      "They haven't put the tent up yet.",
+      "They have not put the tent up yet.",
+      "They haven't yet put up the tent.",
+      "They have not yet put up the tent."
      ],
-     "why": "Отрицание + *yet* в конце: «ещё не поставили».",
+     "why": "Отрицание + *yet* в конце: «ещё не поставили». (Вариант haven't yet put up тоже верный, но книжный — обычно yet ставят в конец.)",
      "wrong": [
       {
        "a": [
-        "They haven't yet put up the tent.",
         "They haven't put yet up the tent."
        ],
-       "why": "*yet* — в самом конце предложения."
+       "why": "*yet* не разрывает put up — его место в самом конце предложения."
       }
      ],
      "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце.",
@@ -545,15 +550,17 @@ window.LESSON = {
       "src": "We haven't visited the castle. (yet)",
       "answers": [
        "We haven't visited the castle yet.",
-       "We have not visited the castle yet."
+       "We have not visited the castle yet.",
+       "We haven't yet visited the castle.",
+       "We have not yet visited the castle."
       ],
-      "why": "Отрицание + *yet* в конце: «ещё не были».",
+      "why": "Отрицание + *yet* в конце: «ещё не были». (Вариант haven't yet visited тоже верный, но книжный — обычно yet ставят в конец.)",
       "wrong": [
        {
         "a": [
-         "We haven't yet visited the castle."
+         "We haven't visited yet the castle."
         ],
-        "why": "*yet* — в самом конце предложения."
+        "why": "*yet* не встаёт между глаголом и тем, что после него, — его место в самом конце предложения."
        }
       ],
       "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце."
@@ -1052,9 +1059,10 @@ window.LESSON = {
      "bad": 2,
      "fix": [
       "just",
-      "already"
+      "already",
+      "never"
      ],
-     "why": "*yet* не бывает в утверждениях. Подойдёт *just* («только что») или *already* («уже»).",
+     "why": "*yet* не бывает в утверждениях. Подойдёт *just* («только что») или *already* («уже»); по смыслу возможно и never («никогда»).",
      "wrong": [
       {
        "a": [
@@ -1068,9 +1076,10 @@ window.LESSON = {
       "bad": 3,
       "fix": [
        "already",
-       "just"
+       "just",
+       "never"
       ],
-      "why": "*yet* не бывает в утверждениях. Подойдёт *already* («уже») или *just* («только что»).",
+      "why": "*yet* не бывает в утверждениях. Подойдёт *already* («уже») или *just* («только что»); по смыслу возможно и never («никогда»).",
       "wrong": [
        {
         "a": [
