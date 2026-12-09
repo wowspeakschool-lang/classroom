@@ -67,9 +67,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "*I'm* wearing …",
-      "*He's* wearing …",
-      "*She's* wearing …"
+      "*I'm* wearing",
+      "*He's* wearing",
+      "*She's* wearing"
      ],
      "cards": [
       {
@@ -106,9 +106,9 @@ window.LESSON = {
      "why": "I'm wearing *my* …, He's wearing *his* …, She's wearing *her* … .",
      "retry": {
       "cols": [
-       "*I'm* wearing …",
-       "*He's* wearing …",
-       "*She's* wearing …"
+       "*I'm* wearing",
+       "*He's* wearing",
+       "*She's* wearing"
       ],
       "cards": [
        {
@@ -158,7 +158,7 @@ window.LESSON = {
       "Lulu",
       "Larry"
      ],
-     "scene": "Лулу и Ларри идут на пляж. Кто что надел?",
+     "scene": "Лулу и Ларри идут на пляж.",
      "lines": [
       {
        "who": 0,

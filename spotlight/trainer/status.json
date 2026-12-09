@@ -454,6 +454,39 @@
    "subtopics": [
     "Cardinal numbers: 1–12 (one — twelve)"
    ]
+  },
+  {
+   "id": "sp2-lets",
+   "grade": 2,
+   "title": "Let's play!",
+   "file": "lessons/sp2/lets.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Let's + глагол — предложение сделать что-то вместе"
+   ]
+  },
+  {
+   "id": "sp2-its-sunny",
+   "grade": 2,
+   "title": "It's sunny! It's hot!",
+   "file": "lessons/sp2/its-sunny.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Impersonal it: погода и явления природы"
+   ]
+  },
+  {
+   "id": "sp2-wearing",
+   "grade": 2,
+   "title": "I'm wearing…",
+   "file": "lessons/sp2/wearing.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Present Continuous: только wear — I'm / He's / She's wearing …"
+   ]
   }
  ]
 }

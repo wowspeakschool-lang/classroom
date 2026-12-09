@@ -282,6 +282,44 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Let's",
+       "lessons": [
+        {
+         "id": "sp2-lets",
+         "title": "Let's play!",
+         "href": "lessons/sp2/lets.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · My Holidays!",
+     "topics": [
+      {
+       "topic": "Impersonal it (weather)",
+       "lessons": [
+        {
+         "id": "sp2-its-sunny",
+         "title": "It's sunny! It's hot!",
+         "href": "lessons/sp2/its-sunny.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp2-wearing",
+         "title": "I'm wearing…",
+         "href": "lessons/sp2/wearing.html",
+         "video": false
+        }
+       ]
       }
      ]
     }
