@@ -62,7 +62,22 @@
 3. Take the bike at nine —
 4. hide the code at the big pine!
 
-Строки 3–4 урока 7 открывают урок 8 (`chant_old` в `dannye.py`). Уроки 8–10 — пишем по ходу сборки, тем же правилом.
+**Урок 8** · сочетания sh ch th (два звука th) · do, some, come
+1. Shh, shh, shh — a fish in a dish!
+2. Chip, chip, chop — at the chip shop!
+3. Thin and thick, this and that —
+4. a moth on a big red hat!
+
+**Урок 9** · сочетания ee oo (два звука) ar · your, who
+1. Look, look, look at the moon!
+2. Meet, meet, meet at the park at noon!
+3. Sheep in the green, stars in the dark —
+4. who is in the car at the park?
+
+Строки 3–4 каждого урока открывают следующий (`chant_old` в `dannye.py`): урок 8 начинается
+строками урока 7, урок 9 — «Thin and thick…», урок 10 — «Sheep in the green…». В строках 3–4
+урока 8 оба звука th (thin, thick, moth — this, that) и человек в шляпе; урока 9 — все три
+новых сочетания и зацепка «кто в машине». Урок 10 — пишем при его сборке, тем же правилом.
 
 **Подтверждено Анной 20.11.2026:** «очень важно, чтобы были только те слова,
 которые мы уже учили… чтобы ничего нового не было». Каждую скороговорку
