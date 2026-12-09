@@ -248,6 +248,10 @@ HYPERNYMS = {
     'room':     {'kitchen','bedroom','bathroom','hall'},
     'subject':  {'maths','history','english','science','art'},
     'sport':    {'football','tennis','swimming','basketball','hockey'},
+    # разновидности одного предмета: на картинке их не различить
+    'ticket':   {'single','return','season ticket'},
+    'bag':      {'rucksack','tote bag','shopping bag','suitcase'},
+    'shoe':     {'trainers','boots','skates'},
 }
 
 def _bare(w):

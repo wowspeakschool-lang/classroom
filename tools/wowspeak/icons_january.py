@@ -45,6 +45,38 @@ SHEETS=[
 ("Buildings & Architecture — 10-12","1012","",["a small town house seen from the front","a tiled pitched roof section","a tall round stone tower","a single window with a frame and a sill","a wooden front door with a handle","a straight flight of stairs seen from the side"]),
 ("Buildings & Architecture — 13+","13","",["a modern glass office building","a tiled pitched roof section","a tall round stone tower","a balcony with a railing sticking out from a wall","an arched stone bridge over nothing","a round glass dome on a flat base"]),
 ]
+# Имя файла иконки для каждого предмета листа, в том же порядке.
+# Держим рядом с промптом: раньше промпт и список слов расходились,
+# и предмет на листе переставал отвечать слову на карточке.
+NAMES={
+ 1:('mars/1012',   ['red planet','rocket','spacesuit','oxygen','robot','Earth']),
+ 2:('mars/13',     ['red planet','rocket','spacesuit','oxygen tank','space station','Earth']),
+ 3:('lucky/1012',  ['black cat','ladder','mirror','clover','horseshoe','number 13']),
+ 4:('lucky/13',    ['black cat','mirror','clover','horseshoe','umbrella','number 13']),
+ 5:('cats/1012',   ['cat','dog','food','lead','brush','toy']),
+ 6:('cats/13',     ['cat','dog','bowl','lead','vet','collar']),
+ 7:('dinner/1012', ['invitation','place card','dinner table','question','autograph','menu']),
+ 8:('dinner/13',   ['invitation','place card','dinner table','question','autograph','empty chair']),
+ 9:('trainers/1012',['trainers','logo','laces','shoebox','sole','insole']),
+10:('trainers/13', ['trainers','logo','laces','shoebox','sole','heel']),
+11:('online/1012', ['laptop','webcam','desk at home','school desk','classmates','headphones']),
+12:('online/13',   ['laptop','webcam','desk at home','school desk','mute','headphones']),
+13:('planet/1012', ['bin','bottle','plastic bag','light switch','tap','bike']),
+14:('planet/13',   ['recycling bin','bottle','tote bag','light switch','tap','paper straw']),
+15:('doctor/1012', ['doctor','sore throat','headache','temperature','medicine','cough']),
+16:('doctor/13',   ['doctor','sore throat','headache','temperature','medicine','prescription']),
+17:('shop/1012',   ['size','receipt','money','bag','delivery','parcel']),
+18:('shop/13',     ['parcel','delivery','item','receipt','exchange','queue']),
+19:('train/1012',  ['ticket','train','platform','station','timetable','seat']),
+20:('train/13',    ['ticket','platform','station','timetable','luggage','seat number']),
+21:('collect/1012',['badge','sticker','coin','collection','album','box']),
+22:('collect/13',  ['display case','postcard','coin','shelf','album','keyring']),
+23:('gadgets/1012',['smart watch','remote','tablet','button','battery','charger']),
+24:('gadgets/13',  ['smart glasses','remote','touchscreen','button','battery','charger']),
+25:('buildings/1012',['house','roof','tower','window','door','stairs']),
+26:('buildings/13',['office block','roof','tower','balcony','bridge','dome']),
+}
+
 def render():
     out=[]
     for i,(name,age,exc,objs) in enumerate(SHEETS,1):

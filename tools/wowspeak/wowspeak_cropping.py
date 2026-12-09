@@ -308,6 +308,56 @@ def crop_alpha(path,names,outdir,f=3,thr=120,min_area=90,gap=None,pad=10,
     return out
 
 
+def crop_alpha_grid(path,names,outdir,rows=2,cols=3,thr=120,pad=10,wall=None,verbose=True):
+    """Нарезать прозрачный лист по сетке rows x cols, когда предметы слиплись.
+
+    crop_alpha читает сами предметы и потому путается, если лампа одного
+    задевает голову другого. Здесь сетка задана руками: лист режется по самым
+    пустым полосам, каждая клетка обрезается по своему содержимому.
+    """
+    flat=[n for row in names for n in row] if names and isinstance(names[0],(list,tuple)) else list(names)
+    assert len(flat)==rows*cols, f'{len(flat)} имён на сетку {rows}x{cols}'
+    os.makedirs(outdir,exist_ok=True)
+    im=Image.open(path).convert('RGBA'); W,H=im.size
+    arr=np.asarray(im).copy(); a=arr[:,:,3].astype(float)
+    if wall:
+        lo,hi=wall; a=np.clip((a-lo)*255.0/(hi-lo),0,255)
+        arr[:,:,3]=a.astype(np.uint8); im=Image.fromarray(arr,'RGBA')
+    m=a>thr
+
+    def cuts(profile,k,span):
+        """k-1 разрезов: середины самых широких пустых полос."""
+        empty=profile==0
+        runs=[]; i=0
+        while i<len(empty):
+            if empty[i]:
+                j=i
+                while j<len(empty) and empty[j]: j+=1
+                # полосу у самого края не считаем: это поле, а не разрез
+                if i>span*0.08 and j<len(empty)-span*0.08: runs.append((j-i,(i+j)//2))
+                i=j
+            else: i+=1
+        runs.sort(reverse=True)
+        if len(runs)<k-1: raise RuntimeError(f'{path}: не нашлось {k-1} пустых полос')
+        return sorted(c for _,c in runs[:k-1])
+
+    ys=[0]+cuts(m.sum(axis=1),rows,H)+[H]
+    xs=[0]+cuts(m.sum(axis=0),cols,W)+[W]
+    out=[]
+    for r in range(rows):
+        for c in range(cols):
+            name=flat[r*cols+c]
+            cell=m[ys[r]:ys[r+1], xs[c]:xs[c+1]]
+            if not cell.any(): raise RuntimeError(f'{path}: клетка {name} пустая')
+            yy=np.where(cell.any(axis=1))[0]; xx=np.where(cell.any(axis=0))[0]
+            y0=max(0,ys[r]+yy[0]-pad); y1=min(H,ys[r]+yy[-1]+pad)
+            x0=max(0,xs[c]+xx[0]-pad); x1=min(W,xs[c]+xx[-1]+pad)
+            dst=os.path.join(outdir,f'{name}.png')
+            im.crop((x0,y0,x1,y1)).save(dst); out.append(dst)
+            if verbose: print(f'   {name:<16} {x1-x0}x{y1-y0}')
+    return out
+
+
 def drop_specks(path,max_frac=0.05,min_gap=12,f=2,thr=26):
     """Paint out a stray speck that rode into the crop - a raindrop from the icon
     above, a crumb from the neighbour. Only a component that is BOTH tiny and
