@@ -111,3 +111,7 @@ icerink · plans · gifts · christmas · newyear · myths · rolemodel.
 - **Online school vs real school** — laptop, webcam, desk at home, school desk, classmates, headphones, mute, focus, advantages, at home, miss out, on mute, break, drawbacks, self-discipline, screen time
 - **My favourite trainers** — trainers, logo, laces, shoebox, sole, insole, heel, brand, price, trend, worth it, comfortable, save up, limited edition, hype, resell, out of style
 - **At the doctor's** — doctor, sore throat, headache, temperature, medicine, cough, prescription, it hurts here, how long have you had it, take this twice a day, allergic, swallow, come back
+- **Small things to help the planet** — bin, bottle, plastic bag, light switch, tap, bike, recycling bin, tote bag, paper straw, waste, recycle, reuse, save energy, turn off, litter, single-use, cut down on, carbon footprint, make a difference, greenwashing, throwaway culture
+- **Buying train tickets** — ticket, train, platform, station, timetable, seat, luggage, seat number, a return ticket to, single or return, what time is the next train, which platform, do I have to change, delayed
+- **Dinner with three famous guests** — invitation, place card, dinner table, question, autograph, menu, empty chair, invite, guest, inspire, would like to meet, in person, seating plan, bring together, awkward
+- **At the shop: it doesn't fit** — size, receipt, money, bag, delivery, parcel, item, exchange, queue, I would like to return this, it does not fit, can I get a refund, delivery note, it was a present

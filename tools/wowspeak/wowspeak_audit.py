@@ -27,7 +27,7 @@ HARD_FOR_A1=['rather than','in spite of','despite','nevertheless','whereas']
 # Грамматика выше A1: Present Perfect во всех видах, used to, перфектные модальные.
 # Наречие между have и причастием: «I have ever done», «has never seen».
 # Неправильные причастия этого не допускали, и строка проходила мимо.
-ADV=r"(?:ever\s+|never\s+|just\s+|already\s+|also\s+|always\s+)?"
+ADV=r"(?:not\s+|n't\s+|ever\s+|never\s+|just\s+|already\s+|also\s+|always\s+|still\s+)?"
 HARD_RE=[(r"\b(have|has|'ve|'s)\s+"+ADV+r"(been|seen|done|had|got|made|gone|taken|given|"
           r"found|bought|eaten|written|read|met|told|heard|lost|won|kept|left|"
           r"brought|thought|spent|slept|driven|flown|broken|chosen|forgotten|"
@@ -35,7 +35,7 @@ HARD_RE=[(r"\b(have|has|'ve|'s)\s+"+ADV+r"(been|seen|done|had|got|made|gone|take
           r"drunk|stood|sat|put|sent|paid|held)\b",'Present Perfect'),
          # правильные причастия список не ловил: «has rented», «has invented»
          # проходили мимо, а это ровно тот же Present Perfect
-         (r"\b(have|has)\s+(ever\s+|never\s+|just\s+|already\s+)?\w+ed\b",'Present Perfect'),
+         (r"\b(have|has)\s+"+ADV+r"\w+ed\b",'Present Perfect'),
          (r'\bused to\b','used to'),
          (r"\b(would|could|should|must)\s+have\b",'перфектный модальный')]
 BAD_TYPO=[' teh ',' adn ',' recieve ',' seperate ',' alot ',' thier ']
