@@ -18,6 +18,23 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "have got",
+       "lessons": [
+        {
+         "id": "sp2-have-got-possession",
+         "title": "I've got: у меня есть",
+         "href": "lessons/sp2/have-got-possession.html",
+         "video": true
+        },
+        {
+         "id": "sp2-have-got-questions",
+         "title": "Have you got …? Вопросы и ответы",
+         "href": "lessons/sp2/have-got-questions.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -54,6 +71,17 @@ window.TRAINER_CATALOG = {
          "title": "a red chair · It's red",
          "href": "lessons/sp2/adjectives-position.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "have got",
+       "lessons": [
+        {
+         "id": "sp2-have-got-has-got",
+         "title": "Has got, hasn't got: какой он?",
+         "href": "lessons/sp2/have-got-has-got.html",
+         "video": true
         }
        ]
       }

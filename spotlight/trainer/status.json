@@ -319,6 +319,41 @@
    "subtopics": [
     "Imperative: утверждение — инфинитив без to"
    ]
+  },
+  {
+   "id": "sp2-have-got-possession",
+   "grade": 2,
+   "title": "I've got: у меня есть",
+   "file": "lessons/sp2/have-got-possession.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "have got: значение — принадлежность (иметь)"
+   ]
+  },
+  {
+   "id": "sp2-have-got-has-got",
+   "grade": 2,
+   "title": "Has got, hasn't got: какой он?",
+   "file": "lessons/sp2/have-got-has-got.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "have got: утверждение — have got / has got (полные и краткие формы)",
+    "have got: отрицание — haven't got / hasn't got",
+    "have got: значение — описание внешности людей, животных, предметов"
+   ]
+  },
+  {
+   "id": "sp2-have-got-questions",
+   "grade": 2,
+   "title": "Have you got …? Вопросы и ответы",
+   "file": "lessons/sp2/have-got-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "have got: вопросы и краткие ответы"
+   ]
   }
  ]
 }
