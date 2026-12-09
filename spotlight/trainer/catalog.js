@@ -35,6 +35,34 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "to be (Present)",
+       "lessons": [
+        {
+         "id": "sp2-to-be-am-is-are",
+         "title": "To be: am, is, are",
+         "href": "lessons/sp2/to-be-am-is-are.html",
+         "video": true
+        },
+        {
+         "id": "sp2-pronouns-my-name-is",
+         "title": "I, you, he, she… и My name is …",
+         "href": "lessons/sp2/pronouns-my-name-is.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Question words",
+       "lessons": [
+        {
+         "id": "sp2-question-words",
+         "title": "What? Where? How old? — вопросы",
+         "href": "lessons/sp2/question-words.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -81,6 +109,17 @@ window.TRAINER_CATALOG = {
          "id": "sp2-have-got-has-got",
          "title": "Has got, hasn't got: какой он?",
          "href": "lessons/sp2/have-got-has-got.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "to be (Present)",
+       "lessons": [
+        {
+         "id": "sp2-to-be-questions",
+         "title": "To be: вопросы Is it…? Is he…?",
+         "href": "lessons/sp2/to-be-questions.html",
          "video": true
         }
        ]
@@ -137,6 +176,17 @@ window.TRAINER_CATALOG = {
          "title": "Много: + -es",
          "href": "lessons/sp2/plurals-es.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Cardinal numbers",
+       "lessons": [
+        {
+         "id": "sp2-numbers-1-12",
+         "title": "Числа 1–12: How old are you?",
+         "href": "lessons/sp2/numbers-1-12.html",
+         "video": false
         }
        ]
       }
@@ -218,6 +268,17 @@ window.TRAINER_CATALOG = {
          "id": "sp2-plurals-irregular",
          "title": "men, children, feet, mice",
          "href": "lessons/sp2/plurals-irregular.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Question words",
+       "lessons": [
+        {
+         "id": "sp2-how-much-how-many",
+         "title": "How many? — Сколько?",
+         "href": "lessons/sp2/how-much-how-many.html",
          "video": true
         }
        ]

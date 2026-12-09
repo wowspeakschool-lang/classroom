@@ -387,6 +387,73 @@
    "subtopics": [
     "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"
    ]
+  },
+  {
+   "id": "sp2-to-be-am-is-are",
+   "grade": 2,
+   "title": "To be: am, is, are",
+   "file": "lessons/sp2/to-be-am-is-are.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "to be (Present): утверждение — am/is/are, полные и краткие формы"
+   ]
+  },
+  {
+   "id": "sp2-to-be-questions",
+   "grade": 2,
+   "title": "To be: вопросы Is it…? Is he…?",
+   "file": "lessons/sp2/to-be-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "to be (Present): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp2-pronouns-my-name-is",
+   "grade": 2,
+   "title": "I, you, he, she… и My name is …",
+   "file": "lessons/sp2/pronouns-my-name-is.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Personal pronouns: формы I, you, he, she, it, we, you, they",
+    "to be (Present): речевой образец — I'm + имя, My name is …"
+   ]
+  },
+  {
+   "id": "sp2-question-words",
+   "grade": 2,
+   "title": "What? Where? How old? — вопросы",
+   "file": "lessons/sp2/question-words.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Question words: who / what / where / when / why / how"
+   ]
+  },
+  {
+   "id": "sp2-how-much-how-many",
+   "grade": 2,
+   "title": "How many? — Сколько?",
+   "file": "lessons/sp2/how-much-how-many.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Question words: How much? / How many?"
+   ]
+  },
+  {
+   "id": "sp2-numbers-1-12",
+   "grade": 2,
+   "title": "Числа 1–12: How old are you?",
+   "file": "lessons/sp2/numbers-1-12.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Cardinal numbers: 1–12 (one — twelve)"
+   ]
   }
  ]
 }
