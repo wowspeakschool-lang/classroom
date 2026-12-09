@@ -50,7 +50,19 @@
 3. A van, a vet, a wet red web —
 4. Quick, quick, quick! Go, go, go!
 
-Уроки 6–10 — пишем по ходу сборки, тем же правилом.
+**Урок 6** · алфавит: имена букв, гласные a e i o u · все 26 букв
+1. A, B, C, D — from A to Z!
+2. S-A-M, Sam! D-A-N, Dan!
+3. A, E, I, O, U —
+4. Spell it! I can! Can you?
+
+**Урок 7** · волшебная e: a_e i_e o_e u_e · have, one
+1. Tap — tape! Pin — pine!
+2. Hop — hope! Cub — cube!
+3. Take the bike at nine —
+4. hide the code at the big pine!
+
+Строки 3–4 урока 7 открывают урок 8 (`chant_old` в `dannye.py`). Уроки 8–10 — пишем по ходу сборки, тем же правилом.
 
 **Подтверждено Анной 20.11.2026:** «очень важно, чтобы были только те слова,
 которые мы уже учили… чтобы ничего нового не было». Каждую скороговорку
