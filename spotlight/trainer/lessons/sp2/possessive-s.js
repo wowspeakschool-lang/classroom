@@ -304,7 +304,7 @@ window.LESSON = {
        "11": "Бутерброды Нэнни — нужен апостроф: *Nanny's* sandwiches.",
        "12": "*sandwiches* — это просто «бутерброды», их много. Апостроф не нужен."
       },
-      "why": "*'s* (апостроф и s) показывает, *чей* предмет: Lulu's birthday. Если предметов просто много (presents, sandwiches), апостроф не нужен."
+      "why": "*'s* (апостроф и s) показывает, *чей* предмет: Mummy's cake. Если предметов просто много (presents, sandwiches), апостроф не нужен."
      }
     }
    ]
@@ -373,8 +373,8 @@ window.LESSON = {
        "why": "Машинка Ларри — тут сказано, чья она."
       },
       {
-       "t": "Grandma's doll",
-       "why": "Кукла бабушки — тут сказано, чья она."
+       "t": "Grandma's book",
+       "why": "Книга бабушки — тут сказано, чья она."
       },
       {
        "t": "six dolls",
@@ -469,60 +469,60 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Любимая еда Нэнни — пицца.",
+     "ru": "Любимая еда Нэнни — шоколад.",
      "words": [
       "Nanny's",
       "favourite",
       "food",
       "is",
-      "pizza"
+      "chocolate"
      ],
      "extra": [
       "Nanny"
      ],
-     "answer": "Nanny's favourite food is pizza.",
+     "answer": "Nanny's favourite food is chocolate.",
      "alt": [
-      "Pizza is Nanny's favourite food."
+      "Chocolate is Nanny's favourite food."
      ],
      "why": "Любимая еда Нэнни — *Nanny's* favourite food.",
      "wrong": [
       {
-       "a": "favourite food Nanny's is pizza",
+       "a": "favourite food Nanny's is chocolate",
        "why": "Сначала хозяйка, потом предмет: *Nanny's favourite food*."
       },
       {
-       "a": "is Nanny's favourite food pizza",
-       "why": "Так получился вопрос «Любимая еда Нэнни — пицца?». А нам нужно просто сказать: Nanny's favourite food is pizza."
+       "a": "is Nanny's favourite food chocolate",
+       "why": "Так получился вопрос «Любимая еда Нэнни — шоколад?». А нам нужно просто сказать: Nanny's favourite food is chocolate."
       }
      ],
      "extraWhy": {
       "Nanny": "Без *'s* непонятно, чья это любимая еда. Нужно *Nanny's* favourite food."
      },
      "retry": {
-      "ru": "Любимая еда Ларри — шоколад.",
+      "ru": "Любимая еда Ларри — пицца.",
       "words": [
        "Larry's",
        "favourite",
        "food",
        "is",
-       "chocolate"
+       "pizza"
       ],
       "extra": [
        "Larry"
       ],
-      "answer": "Larry's favourite food is chocolate.",
+      "answer": "Larry's favourite food is pizza.",
       "alt": [
-       "Chocolate is Larry's favourite food."
+       "Pizza is Larry's favourite food."
       ],
       "why": "Любимая еда Ларри — *Larry's* favourite food.",
       "wrong": [
        {
-        "a": "favourite food Larry's is chocolate",
+        "a": "favourite food Larry's is pizza",
         "why": "Сначала хозяин, потом предмет: *Larry's favourite food*."
        },
        {
-        "a": "is Larry's favourite food chocolate",
-        "why": "Так получился вопрос «Любимая еда Ларри — шоколад?». А нам нужно просто сказать: Larry's favourite food is chocolate."
+        "a": "is Larry's favourite food pizza",
+        "why": "Так получился вопрос «Любимая еда Ларри — пицца?». А нам нужно просто сказать: Larry's favourite food is pizza."
        }
       ],
       "extraWhy": {

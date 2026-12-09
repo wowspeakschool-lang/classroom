@@ -159,7 +159,7 @@ window.LESSON = {
      },
      "why": "*near* — «рядом с», *on* — «на», *under* — «под». Сравни каждое предложение с тем, где лежит игрушка.",
      "retry": {
-      "task": "Мяч — в коробке, мишка — рядом с коробкой, кукла — под кроватью. Ларри рассказывает об этом. Нажми на слова, где Ларри ошибся.",
+      "task": "Мяч — в коробке, мишка — рядом с коробкой, кукла — под кроватью. Лулу рассказывает об этом. Нажми на слова, где Лулу ошиблась.",
       "text": "The ball is near the box. The teddy bear is near the box. The doll is near the bed.",
       "ok": [
        3,
@@ -431,8 +431,20 @@ window.LESSON = {
       "why": "«Рядом со стулом» — *near* the chair. Слово with тут не нужно.",
       "extraWhy": {
        "with": "По-русски «рядом *со*», а по-английски просто *near*: near the chair, без with."
+      },
+      "wrong": [
+       {
+        "a": "the chair is near the teddy bear",
+        "why": "Так получилось «Стул рядом с мишкой». Сначала то, о чём говорим: The teddy bear is near the chair."
+       }
+      ]
+     },
+     "wrong": [
+      {
+       "a": "the box is near the doll",
+       "why": "Так получилось «Коробка рядом с куклой». Сначала то, о чём говорим: The doll is near the box."
       }
-     }
+     ]
     },
     {
      "ru": "Солдатики рядом с кроватью.",
@@ -470,7 +482,13 @@ window.LESSON = {
       "why": "Балерин много — *are*. «Рядом с кроватями» — *near* the beds.",
       "extraWhy": {
        "is": "Балерин много — нужно *are*, а не is."
-      }
+      },
+      "wrong": [
+       {
+        "a": "the beds are near the ballerinas",
+        "why": "Так получилось «Кровати рядом с балеринами». Сначала то, о чём говорим: The ballerinas are near the beds."
+       }
+      ]
      }
     }
    ]

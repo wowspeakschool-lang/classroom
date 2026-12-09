@@ -573,8 +573,14 @@ window.LESSON = {
       "why": "Меня зовут — *My name is*: My name is Anna.",
       "extraWhy": {
        "I'm": "*I'm* = I am. «I'm name is» — так не говорят: *My name is* Anna."
-      }
-     }
+      },
+      "alt": [
+       "Anna is my name."
+      ]
+     },
+     "alt": [
+      "Lulu is my name."
+     ]
     },
     {
      "ru": "Привет, я Ларри.",
@@ -641,15 +647,27 @@ window.LESSON = {
       "why": "Мы — *we*: We are in the kitchen.",
       "extraWhy": {
        "They": "*They* — «они». А здесь «мы» — *We*."
+      },
+      "wrong": [
+       {
+        "a": "are we in the kitchen",
+        "why": "Когда *are* стоит первым, получается вопрос «Мы на кухне?». А нам надо рассказать: We *are* in the kitchen."
+       }
+      ]
+     },
+     "wrong": [
+      {
+       "a": "are they in the garden",
+       "why": "Когда *are* стоит первым, получается вопрос «Они в саду?». А нам надо рассказать: They *are* in the garden."
       }
-     }
+     ]
     }
    ]
   },
   {
    "type": "truefalse",
    "title": "Верно или неверно?",
-   "hint": "Мальчик — *he*, девочка — *she*, двое — *they*. «Я» — *I'm*, с большой буквы. Меня зовут — *My name is*.",
+   "hint": "Мальчик — *he*, девочка — *she*, двое — *they*. «Я» — *I*, всегда с большой буквы. Меня зовут — *My name is*.",
    "items": [
     {
      "q": "Правильно ли сказано?",
