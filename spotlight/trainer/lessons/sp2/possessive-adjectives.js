@@ -61,7 +61,7 @@ window.LESSON = {
    },
    {
     "en": "His name is Chuckles.",
-    "ru": "Его зовут Чаклс."
+    "ru": "Его зовут Чаклз."
    },
    {
     "en": "Her name is Nanny Shine.",
@@ -228,7 +228,7 @@ window.LESSON = {
       {
        "t": "Chuckles",
        "c": 0,
-       "why": "Чаклс — «он»: *His* name is Chuckles."
+       "why": "Чаклз — «он»: *His* name is Chuckles."
       },
       {
        "t": "Nanny Shine",
@@ -374,7 +374,7 @@ window.LESSON = {
        "Larry",
        "Chuckles"
       ],
-      "scene": "Ларри знакомит обезьянку Чаклса со своей семьёй.",
+      "scene": "Ларри знакомит обезьянку Чаклза со своей семьёй.",
       "lines": [
        {
         "who": 0,
@@ -387,7 +387,7 @@ window.LESSON = {
          },
          {
           "t": "your",
-          "why": "*your* — «твоя». Но это сестра Ларри, а не Чаклса: *my* sister."
+          "why": "*your* — «твоя». Но это сестра Ларри, а не Чаклза: *my* sister."
          },
          {
           "t": "I",
@@ -402,7 +402,7 @@ window.LESSON = {
          {
           "t": "her",
           "ok": true,
-          "why": "Чаклс спрашивает Ларри про сестру — девочку: «как её зовут?» — *her* name."
+          "why": "Чаклз спрашивает Ларри про сестру — девочку: «как её зовут?» — *her* name."
          },
          {
           "t": "his",

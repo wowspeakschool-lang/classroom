@@ -360,7 +360,7 @@ window.LESSON = {
        "Nanny Shine",
        "Lulu"
       ],
-      "scene": "Няня Шайн и Лулу на кухне.",
+      "scene": "Нэнни Шайн и Лулу на кухне.",
       "lines": [
        {
         "who": 0,

@@ -57,7 +57,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "Hello, I'm Nanny Shine.",
-    "ru": "Привет, я няня Шайн."
+    "ru": "Привет, я Нэнни Шайн."
    },
    {
     "en": "What's your name? — My name is Anna.",
@@ -111,7 +111,7 @@ window.LESSON = {
       "cards": [
        {
         "t": "Nanny Shine",
-        "why": "Няня Шайн — она: *she*."
+        "why": "Нэнни Шайн — она: *she*."
        },
        {
         "t": "Lulu",
@@ -143,7 +143,7 @@ window.LESSON = {
       },
       {
        "t": "Chuckles",
-       "why": "Чаклс — он: *he*."
+       "why": "Чаклз — он: *he*."
       },
       {
        "t": "Lulu",
@@ -194,7 +194,7 @@ window.LESSON = {
       {
        "t": "Chuckles",
        "ok": true,
-       "why": "Чаклс один — это *he*. *They* — когда их двое и больше."
+       "why": "Чаклз один — это *he*. *They* — когда их двое и больше."
       }
      ],
      "why": "*they* — «они», когда их двое и больше.",
@@ -203,7 +203,7 @@ window.LESSON = {
       "cards": [
        {
         "t": "Lulu and Nanny Shine",
-        "why": "Лулу и няня Шайн — их двое: *they*."
+        "why": "Лулу и Нэнни Шайн — их двое: *they*."
        },
        {
         "t": "Dad and Larry",
@@ -310,7 +310,7 @@ window.LESSON = {
       "Nanny Shine",
       "Anna"
      ],
-     "scene": "Аня пришла в гости к Ларри и Лулу. Её встречает няня Шайн.",
+     "scene": "Аня пришла в гости к Ларри и Лулу. Её встречает Нэнни Шайн.",
      "lines": [
       {
        "who": 0,
@@ -350,15 +350,15 @@ window.LESSON = {
         {
          "t": "He's",
          "ok": true,
-         "why": "Чаклс — он: *He's* a monkey."
+         "why": "Чаклз — он: *He's* a monkey."
         },
         {
          "t": "She's",
-         "why": "*she* — она. А Чаклс — он, нужно *He's*."
+         "why": "*she* — она. А Чаклз — он, нужно *He's*."
         },
         {
          "t": "They're",
-         "why": "*they* — они, когда их много. Чаклс один — *He's*."
+         "why": "*they* — они, когда их много. Чаклз один — *He's*."
         }
        ]
       },
@@ -498,7 +498,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Он или она?",
-   "hint": "Мальчик, папа, дедушка, Чаклс — *he*. Девочка, мама, бабушка — *she*.",
+   "hint": "Мальчик, папа, дедушка, Чаклз — *he*. Девочка, мама, бабушка — *she*.",
    "items": [
     {
      "task": "Нажми на все слова, вместо которых можно сказать *he*.",
@@ -513,7 +513,7 @@ window.LESSON = {
       "2": "Папа — он: *He* is in the garden.",
       "7": "Мама — она: *She* is in the kitchen, а не he.",
       "12": "Ларри — мальчик, он: *He* is in the bedroom.",
-      "17": "Чаклс — он: *He* is in the bath!"
+      "17": "Чаклз — он: *He* is in the bath!"
      },
      "why": "Он — *he*: Dad, Larry, Chuckles. Она — *she*: Lulu, Mum.",
      "retry": {
@@ -598,7 +598,7 @@ window.LESSON = {
       "my": "*my* — «мой». Здесь нужно *I'm* — «я»."
      },
      "retry": {
-      "ru": "Привет, я няня Шайн.",
+      "ru": "Привет, я Нэнни Шайн.",
       "words": [
        "Hello,",
        "I'm",
@@ -746,8 +746,8 @@ window.LESSON = {
        {
         "s": "This is Chuckles. He's a monkey.",
         "ok": true,
-        "why": "Чаклс — он: *he*. Всё верно.",
-        "brief": "Чаклс — he. Верно."
+        "why": "Чаклз — он: *he*. Всё верно.",
+        "brief": "Чаклз — he. Верно."
        }
       ],
       "why": "I — я, you — ты, he — он, she — она, it — он/она/оно (предмет), we — мы, they — они. Меня зовут — My name is …"

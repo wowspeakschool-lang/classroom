@@ -64,7 +64,7 @@ window.LESSON = {
    "hint": "Действие — это то, что надо сделать: встать, сесть, повернуться. В команде оно обычно стоит первым.",
    "items": [
     {
-     "task": "Няня Шайн даёт команды. Нажми на все *слова-действия*.",
+     "task": "Нэнни Шайн даёт команды. Нажми на все *слова-действия*.",
      "text": "Good morning, children! Stand up, please! Turn around! Touch the ground! Now sit down!",
      "ok": [
       3,
@@ -85,7 +85,7 @@ window.LESSON = {
      },
      "why": "Команда начинается со слова-действия — того, что нужно сделать. Здесь это *stand, turn, touch, sit*.",
      "retry": {
-      "task": "Няня Шайн будит Ларри. Нажми на все *слова-действия*.",
+      "task": "Нэнни Шайн будит Ларри. Нажми на все *слова-действия*.",
       "text": "Hello, Larry! Open your eyes! Eat your eggs, please! Drink your juice! Put on your coat!",
       "ok": [
        2,
@@ -164,7 +164,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Доброе утро, Ларри!",
-   "say": "Выбери, что скажет няня Шайн.",
+   "say": "Выбери, что скажет Нэнни Шайн.",
    "hint": "Подумай, что нужно сделать по смыслу. Пары: open — close, stand up — sit down, put on — take off.",
    "items": [
     {
@@ -172,7 +172,7 @@ window.LESSON = {
       "Nanny Shine",
       "Larry"
      ],
-     "scene": "Утро. Няня Шайн будит Ларри.",
+     "scene": "Утро. Нэнни Шайн будит Ларри.",
      "lines": [
       {
        "who": 0,
@@ -446,7 +446,7 @@ window.LESSON = {
    "hint": "Вспомни пары: stand up — sit down, open — close, put on — take off.",
    "items": [
     {
-     "q": "Няня Шайн даёт команды. Верно ли переведено?",
+     "q": "Нэнни Шайн даёт команды. Верно ли переведено?",
      "labels": [
       "Верно",
       "Неверно"

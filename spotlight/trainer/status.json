@@ -194,7 +194,8 @@
     "There is / There are: there is — утверждение (ед. ч.)",
     "There is / There are: there are — утверждение (мн. ч.)",
     "There is / There are: отрицание — there isn't / there aren't"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-is-there-are-there",
@@ -205,7 +206,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "There is / There are: вопросы — Is there…? / Are there…?"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-prepositions-in-on-under",
@@ -216,7 +218,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Prepositions of place: in, on, under"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-can-ability",
@@ -228,7 +231,8 @@
    "subtopics": [
     "can (ability): значение — умение; утверждение can + глагол без to",
     "can (ability): отрицание — cannot / can't"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-can-questions",
@@ -239,7 +243,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "can (ability): вопросы и краткие ответы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-can-i-can-you",
@@ -251,7 +256,8 @@
    "subtopics": [
     "can (permission/request): просьба — Can you…? / Can I have…?",
     "can (permission/request): спросить разрешения — Can I…?"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-prepositions-near",
@@ -262,7 +268,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Prepositions of place: near, beside"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-a-an-countable",
@@ -273,7 +280,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "a/an: неопределённый артикль — только с исчисляемыми в ед. ч."
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-adjectives-position",
@@ -284,7 +292,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Adjectives: место — перед существительным, после be / look, smell, sound, feel, taste"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-like-present-simple",
@@ -296,7 +305,8 @@
    "subtopics": [
     "Present Simple: глагол like — I like / he likes, I don't like / she doesn't like",
     "Present Simple: глагол like — вопросы Do you like …? / Does she like …? и краткие ответы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-like-ing",
@@ -307,7 +317,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-imperative",
@@ -318,7 +329,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Imperative: утверждение — инфинитив без to"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-have-got-possession",
@@ -329,7 +341,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "have got: значение — принадлежность (иметь)"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-have-got-has-got",
@@ -342,7 +355,8 @@
     "have got: утверждение — have got / has got (полные и краткие формы)",
     "have got: отрицание — haven't got / hasn't got",
     "have got: значение — описание внешности людей, животных, предметов"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-have-got-questions",
@@ -353,7 +367,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "have got: вопросы и краткие ответы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-plurals-s",
@@ -364,7 +379,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Plurals (regular): основное правило — + -s"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-plurals-es",
@@ -375,7 +391,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-plurals-irregular",
@@ -386,7 +403,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-to-be-am-is-are",
@@ -397,7 +415,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "to be (Present): утверждение — am/is/are, полные и краткие формы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-to-be-questions",
@@ -408,7 +427,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "to be (Present): вопросы и краткие ответы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-pronouns-my-name-is",
@@ -420,7 +440,8 @@
    "subtopics": [
     "Personal pronouns: формы I, you, he, she, it, we, you, they",
     "to be (Present): речевой образец — I'm + имя, My name is …"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-question-words",
@@ -431,7 +452,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Question words: who / what / where / when / why / how"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-how-much-how-many",
@@ -442,7 +464,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Question words: How much? / How many?"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-numbers-1-12",
@@ -453,7 +476,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Cardinal numbers: 1–12 (one — twelve)"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-lets",
@@ -464,7 +488,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Let's + глагол — предложение сделать что-то вместе"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-its-sunny",
@@ -475,7 +500,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Impersonal it: погода и явления природы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-wearing",
@@ -486,7 +512,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Present Continuous: только wear — I'm / He's / She's wearing …"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-this-these",
@@ -497,7 +524,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Demonstratives: this — these (ед. и мн. ч.)"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-possessive-adjectives",
@@ -509,7 +537,8 @@
    "subtopics": [
     "Possessive adjectives: формы my, your, his, her, its, our, their",
     "Possessive adjectives: значение — принадлежность и отношения между людьми"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp2-possessive-s",
@@ -520,7 +549,8 @@
    "since": "2026-12-09",
    "subtopics": [
     "Possessive case ('s): 's в ед. ч. — принадлежность"
-   ]
+   ],
+   "proof": "09.12"
   }
  ]
 }

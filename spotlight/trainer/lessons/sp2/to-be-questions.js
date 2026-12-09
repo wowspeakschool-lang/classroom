@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "To be: вопросы Is it…? Is he…?",
  "video": "7+/To_be_Negatives_Questions.mp4",
  "memo": {
-  "rule": "По-русски вопрос мы задаём голосом: «Это стул?» А по-английски меняем порядок слов: *is* встаёт в начало.\nIt is a chair. → *Is it* a chair?\nHe is in the kitchen. → *Is he* in the kitchen?\nКороткий ответ: *Yes, it is.* — «Да». *No, it isn't.* — «Нет». isn't = is not.\nПро мальчика, папу, дедушку или Чаклса отвечаем *he*: Yes, he is. / No, he isn't.",
+  "rule": "По-русски вопрос мы задаём голосом: «Это стул?» А по-английски меняем порядок слов: *is* встаёт в начало.\nIt is a chair. → *Is it* a chair?\nHe is in the kitchen. → *Is he* in the kitchen?\nКороткий ответ: *Yes, it is.* — «Да». *No, it isn't.* — «Нет». isn't = is not.\nПро мальчика, папу, дедушку или Чаклза отвечаем *he*: Yes, he is. / No, he isn't.",
   "table": {
    "head": [
     "Говорим",
@@ -46,7 +46,7 @@ window.LESSON = {
    },
    {
     "en": "Is Chuckles in the kitchen? — No, he isn't.",
-    "ru": "Чаклс на кухне? — Нет."
+    "ru": "Чаклз на кухне? — Нет."
    },
    {
     "en": "Is he in the bathroom? — Yes, he is!",
@@ -57,16 +57,16 @@ window.LESSON = {
  "exercises": [
   {
    "type": "dialogue",
-   "title": "Где Чаклс?",
+   "title": "Где Чаклз?",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "В вопросе *Is* стоит первым. Про Чаклса и Ларри говорим *he*. В ответе «да» не сокращаем.",
+   "hint": "В вопросе *Is* стоит первым. Про Чаклза и Ларри говорим *he*. В ответе «да» не сокращаем.",
    "items": [
     {
      "names": [
       "Larry",
       "Lulu"
      ],
-     "scene": "Чаклс спрятался. Ларри и Лулу ищут его по всему дому.",
+     "scene": "Чаклз спрятался. Ларри и Лулу ищут его по всему дому.",
      "lines": [
       {
        "who": 0,
@@ -83,7 +83,7 @@ window.LESSON = {
         },
         {
          "t": "Are",
-         "why": "*Are* — для you, we, they. Чаклс один — это *he*, нужно *Is*."
+         "why": "*Are* — для you, we, they. Чаклз один — это *he*, нужно *Is*."
         }
        ]
       },
@@ -94,7 +94,7 @@ window.LESSON = {
         {
          "t": "he isn't.",
          "ok": true,
-         "why": "Чаклс — это *he*, а «нет» — *isn't*: No, he isn't."
+         "why": "Чаклз — это *he*, а «нет» — *isn't*: No, he isn't."
         },
         {
          "t": "he is.",
@@ -102,7 +102,7 @@ window.LESSON = {
         },
         {
          "t": "it isn't.",
-         "why": "*it* — про предмет. Чаклс — это *he*: No, he isn't."
+         "why": "*it* — про предмет. Чаклз — это *he*: No, he isn't."
         }
        ]
       },
@@ -239,14 +239,14 @@ window.LESSON = {
    "type": "sort",
    "title": "Какой ответ к какому вопросу?",
    "say": "Разложи ответы под вопросами.",
-   "hint": "Спрашивают про предмет — в ответе *it*. Спрашивают про Чаклса, Ларри, дедушку — в ответе *he*.",
+   "hint": "Спрашивают про предмет — в ответе *it*. Спрашивают про Чаклза, Ларри, дедушку — в ответе *he*.",
    "items": [
     {
      "cols": [
       "Is *it* a radio?",
       "Is *Chuckles* in the bath?"
      ],
-     "why": "Про предмет отвечаем *it*: Yes, it is. Про Чаклса — *he*: Yes, he is.",
+     "why": "Про предмет отвечаем *it*: Yes, it is. Про Чаклза — *he*: Yes, he is.",
      "cards": [
       {
        "t": "Yes, it is.",
@@ -266,17 +266,17 @@ window.LESSON = {
       {
        "t": "Yes, he is.",
        "c": 1,
-       "why": "Чаклс — это *he*: Yes, he is."
+       "why": "Чаклз — это *he*: Yes, he is."
       },
       {
        "t": "No, he isn't.",
        "c": 1,
-       "why": "Чаклс — это *he*: No, he isn't."
+       "why": "Чаклз — это *he*: No, he isn't."
       },
       {
        "t": "He's in the kitchen.",
        "c": 1,
-       "why": "Ответ про Чаклса: «Нет, он на кухне» — He's in the kitchen."
+       "why": "Ответ про Чаклза: «Нет, он на кухне» — He's in the kitchen."
       }
      ],
      "retry": {
@@ -361,7 +361,7 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Чаклс в гостиной?",
+     "ru": "Чаклз в гостиной?",
      "words": [
       "Is",
       "Chuckles",
@@ -374,7 +374,7 @@ window.LESSON = {
      "wrong": [
       {
        "a": "Chuckles is in the living room",
-       "why": "Так получилось «Чаклс в гостиной.» — это не вопрос. В вопросе *Is* встаёт перед Chuckles."
+       "why": "Так получилось «Чаклз в гостиной.» — это не вопрос. В вопросе *Is* встаёт перед Chuckles."
       }
      ],
      "retry": {
@@ -438,7 +438,7 @@ window.LESSON = {
    "type": "odd",
    "title": "Какой ответ не подходит?",
    "say": "Три ответа подходят к вопросу, один — нет.",
-   "hint": "Спросили про предмет — в ответе *it*. Спросили про Ларри, папу, дедушку или Чаклса — в ответе *he*.",
+   "hint": "Спросили про предмет — в ответе *it*. Спросили про Ларри, папу, дедушку или Чаклза — в ответе *he*.",
    "items": [
     {
      "q": "Is it a table?",
@@ -458,7 +458,7 @@ window.LESSON = {
       {
        "t": "Yes, he is.",
        "ok": true,
-       "why": "*he* — «он»: про Ларри, папу, Чаклса. Стол — предмет, нужно *it*: Yes, it is."
+       "why": "*he* — «он»: про Ларри, папу, Чаклза. Стол — предмет, нужно *it*: Yes, it is."
       }
      ],
      "why": "Про предмет: *Yes, it is.* / *No, it isn't.* Про него (he): *Yes, he is.* / *No, he isn't.*",
@@ -480,7 +480,7 @@ window.LESSON = {
        {
         "t": "No, he isn't.",
         "ok": true,
-        "why": "*he* — «он»: про Ларри, папу, Чаклса. Радио — предмет, нужно *it*: No, it isn't."
+        "why": "*he* — «он»: про Ларри, папу, Чаклза. Радио — предмет, нужно *it*: No, it isn't."
        }
       ],
       "why": "Про предмет: *Yes, it is.* / *No, it isn't.* Про него (he): *Yes, he is.* / *No, he isn't.*"
@@ -507,7 +507,7 @@ window.LESSON = {
        "why": "*it* — про предмет. Ларри — мальчик, нужно *he*: Yes, he is."
       }
      ],
-     "why": "Про Ларри, папу, дедушку, Чаклса: *Yes, he is.* / *No, he isn't.*",
+     "why": "Про Ларри, папу, дедушку, Чаклза: *Yes, he is.* / *No, he isn't.*",
      "retry": {
       "q": "Is Dad in the kitchen?",
       "cards": [
@@ -529,7 +529,7 @@ window.LESSON = {
         "why": "*it* — про предмет. Папа — это *he*: No, he isn't."
        }
       ],
-      "why": "Про Ларри, папу, дедушку, Чаклса: *Yes, he is.* / *No, he isn't.*"
+      "why": "Про Ларри, папу, дедушку, Чаклза: *Yes, he is.* / *No, he isn't.*"
      }
     }
    ]
@@ -582,7 +582,7 @@ window.LESSON = {
       {
        "t": "Yes, he is.",
        "ok": true,
-       "why": "Чаклс в ванне — значит «да». Чаклс — *he*: Yes, he is."
+       "why": "Чаклз в ванне — значит «да». Чаклз — *he*: Yes, he is."
       },
       {
        "t": "Yes, he's.",
@@ -590,7 +590,7 @@ window.LESSON = {
       },
       {
        "t": "Yes, it is.",
-       "why": "Чаклс — это *he*, а не it: Yes, he is."
+       "why": "Чаклз — это *he*, а не it: Yes, he is."
       }
      ],
      "retry": {
@@ -685,8 +685,8 @@ window.LESSON = {
       {
        "s": "Is Chuckles in the bath? — Yes, it is.",
        "ok": false,
-       "why": "Чаклс — это *he*: Yes, he is.",
-       "brief": "Чаклс — he."
+       "why": "Чаклз — это *he*: Yes, he is.",
+       "brief": "Чаклз — he."
       },
       {
        "s": "Is he in the garden? — No, he isn't. He's in the kitchen.",

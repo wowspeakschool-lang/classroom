@@ -58,7 +58,7 @@ window.LESSON = {
    },
    {
     "en": "Does Nanny Shine like pizza? — No, she doesn't.",
-    "ru": "Няня Шайн любит пиццу? — Нет."
+    "ru": "Нэнни Шайн любит пиццу? — Нет."
    }
   ]
  },

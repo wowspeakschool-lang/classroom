@@ -140,7 +140,7 @@ window.LESSON = {
        {
         "t": "Chuckles",
         "c": 1,
-        "why": "Чаклс один, это *he*, значит *is*: Chuckles is."
+        "why": "Чаклз один, это *he*, значит *is*: Chuckles is."
        },
        {
         "t": "Grandma",
@@ -178,7 +178,7 @@ window.LESSON = {
       "Nanny Shine",
       "Larry"
      ],
-     "scene": "У Ларри день рождения. Няня Шайн пришла на праздник.",
+     "scene": "У Ларри день рождения. Нэнни Шайн пришла на праздник.",
      "lines": [
       {
        "who": 0,
@@ -551,7 +551,7 @@ window.LESSON = {
       {
        "t": "Chuckles are in the bath.",
        "ok": true,
-       "why": "Чаклс один — это *he*, нужно *is*: Chuckles is in the bath."
+       "why": "Чаклз один — это *he*, нужно *is*: Chuckles is in the bath."
       }
      ],
      "why": "Один — *is*, двое и больше — *are*, I — *am*.",
