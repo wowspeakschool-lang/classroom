@@ -354,6 +354,39 @@
    "subtopics": [
     "have got: вопросы и краткие ответы"
    ]
+  },
+  {
+   "id": "sp2-plurals-s",
+   "grade": 2,
+   "title": "Много: + -s",
+   "file": "lessons/sp2/plurals-s.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Plurals (regular): основное правило — + -s"
+   ]
+  },
+  {
+   "id": "sp2-plurals-es",
+   "grade": 2,
+   "title": "Много: + -es",
+   "file": "lessons/sp2/plurals-es.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o"
+   ]
+  },
+  {
+   "id": "sp2-plurals-irregular",
+   "grade": 2,
+   "title": "men, children, feet, mice",
+   "file": "lessons/sp2/plurals-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"
+   ]
   }
  ]
 }

@@ -122,6 +122,23 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Plurals (regular)",
+       "lessons": [
+        {
+         "id": "sp2-plurals-s",
+         "title": "Много: + -s",
+         "href": "lessons/sp2/plurals-s.html",
+         "video": true
+        },
+        {
+         "id": "sp2-plurals-es",
+         "title": "Много: + -es",
+         "href": "lessons/sp2/plurals-es.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -191,6 +208,17 @@ window.TRAINER_CATALOG = {
          "title": "near — рядом",
          "href": "lessons/sp2/prepositions-near.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (irregular)",
+       "lessons": [
+        {
+         "id": "sp2-plurals-irregular",
+         "title": "men, children, feet, mice",
+         "href": "lessons/sp2/plurals-irregular.html",
+         "video": true
         }
        ]
       }
