@@ -11,7 +11,8 @@ T = open(H + '/template.html').read()
 M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 A = {os.path.basename(p)[:-5]: M + 'newyear/10-12/' + os.path.basename(p) for p in sorted(glob.glob(R + '/media/newyear/10-12/*.webp'))}
-A['frame'] = M + 'newyear/4-6/frame.webp'
+for k in ['tree_big', 'w_star', 'bell_gold', 'bell_red', 'bell_blue', 'bell_silver', 'w_lights']:
+    A['n79_' + k] = M + 'newyear/7-9/' + k + '.webp'
 for k in A:
     assert os.path.exists(R + '/media/' + A[k].replace(M, '')), k
 BEG = ['door', 'window', 'lamp', 'bell', 'balloon', 'snowball', 'phone', 'house']
