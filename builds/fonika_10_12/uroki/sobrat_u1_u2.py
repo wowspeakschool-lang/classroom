@@ -372,4 +372,5 @@ def build(n):
     open(os.path.join(ROOT, f'lessons/reading10/u{n}.html'), 'w', encoding='utf-8').write(s)
     print(f'u{n}.html', len(s))
 
-for n in (1, 2): build(n)
+if __name__ == '__main__':
+    for n in (1, 2): build(n)

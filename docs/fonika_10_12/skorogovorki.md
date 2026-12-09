@@ -38,7 +38,19 @@
 3. A red cat, a red pen,
 4. Ten red cups — run, run, run!
 
-Уроки 4–10 — пишем по ходу сборки, тем же правилом.
+**Урок 4** · + h b f l j · is, he, she, to
+1. Hop, hop, hop on the big red bus!
+2. Hot dog, hot dog — fun, fun, fun!
+3. A big hat, a hot hen, a bug on a bun —
+4. Run to the bus! Run, run, run!
+
+**Урок 5** · + v w x y z qu · was, my, go, no
+1. Zip, zap, zip, zap — zip up the box!
+2. A fox in a box — yes, yes, yes!
+3. A van, a vet, a wet red web —
+4. Quick, quick, quick! Go, go, go!
+
+Уроки 6–10 — пишем по ходу сборки, тем же правилом.
 
 **Подтверждено Анной 20.11.2026:** «очень важно, чтобы были только те слова,
 которые мы уже учили… чтобы ничего нового не было». Каждую скороговорку
