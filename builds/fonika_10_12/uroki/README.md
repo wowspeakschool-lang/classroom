@@ -3,15 +3,22 @@
 | файл | что делает |
 |---|---|
 | `sobrat_u1_u2.py` | страницы уроков 1–2 (`lessons/reading10/u1.html`, `u2.html`); из него же берётся общий каркас |
-| `sobrat.py` | страницы уроков с 4-го: `python3 sobrat.py 4 5` |
+| `sobrat.py` | страницы уроков с 4-го: `python3 sobrat.py 4 5`, `python3 sobrat.py 6 7` |
 | `plan_dz.py` | план учителя + ДЗ уроков с 4-го → `sql/u4_u5.sql`: `python3 plan_dz.py 4 5` |
 | `plan_dz_u1_u2.py` | то же для уроков 1–2 → `sql/u1_u2.sql` |
 | `kartochki.py` | карточки ДЗ (буквы `hw_letter_*_v2`, слова `hw_word_*`): `python3 kartochki.py hbflj` |
+| `kartochki_magic.py` | карточки ДЗ 7 «волшебная e» `hw_magic_{a,i,o,u}`: `python3 kartochki_magic.py` |
 | `../propisi/risuem.py` | прописи `media/reading10/write2/<буква>.svg` |
 
 Урок 3 — образец, собран вручную (`lessons/reading10/u3.html`, `../urok3/`), его не пересобираем.
 
-## Новая пара уроков (6–7, 8–9, 10)
+## Новая пара уроков (8–9, 10)
+
+Уроки без новых букв (6 — алфавит, 7 — волшебная e) задают в `META[n]` `new=''`: тогда экранов
+New code нет, их место занимают свои экраны тренировки (`Name and sound`, `Magic e`), а данные,
+которые надо заменить у `dannye.py`, лежат в `META[n]['over']`. Строки плана для таких экранов —
+`ROW67` в `plan_dz.py`.
+
 
 1. Тексты — `../teksty/dannye.py` (`L[n]`), проверка букв — `cd ../teksty && python3 proverka.py`.
    Скороговорка: строки 3–4 прошлого урока → `chant_old` нового (`docs/fonika_10_12/skorogovorki.md`).
