@@ -43,7 +43,7 @@ META = {
          sf=['Zip up the box.', 'The fox is in the box.', 'My dog is wet.', 'Go to the van!'],
          bingo=['van', 'wet', 'box', 'yes', 'zip', 'web', 'fox', 'jet', 'wig'],
          memory=['van', 'box', 'zip', 'web'],
-         fix=[['van', 'vun'], ['box', 'bix'], ['fox', 'fux'], ['web', 'wib'], ['zip', 'zep']],
+         fix=[['van', 'vun'], ['box', 'bix'], ['fox', 'fux'], ['jet', 'jat'], ['zip', 'zep']],
          ws=dict(g=['vanyf', 'boxwo', 'zipex', 'quybk', 'hglmd'], w=['van', 'box', 'zip', 'web', 'fox'])),
  # Урок 6 — алфавит: новых звуков нет, вместо New code — «Имя и звук» по группам букв, порядок букв, гласные.
  # Сообщение и Decode — целиком шифром: ключ уже собран, ученик читает всё сам (мастер-ключ).
@@ -84,12 +84,12 @@ META = {
          can=['read sh, ch, th: ship, chips, thin, this', 'read do, some, come'],
          train=['Double code', 'write', 'Listen & choose', 'Blending', 'Word chain', 'tricky', 'Spot the mistake', 'Bingo', 'dict'],
          extra=['Real or fake?', 'Word search', 'Secret word'],
-         lc=[['ship', ['sip', 'ship', 'chip']], ['chop', ['shop', 'cop', 'chop']], ['thin', ['thin', 'tin', 'fin']], ['fish', ['fist', 'fit', 'fish']], ['much', ['mush', 'much', 'mud']]],
-         fix=[['ship', 'thip'], ['chips', 'ships'], ['fish', 'fith'], ['bath', 'bash'], ['thumb', 'chumb']],
+         lc=[['ship', ['sip', 'ship', 'chip']], ['chop', ['shop', 'cop', 'chop']], ['thin', ['thin', 'tin', 'fin']], ['fish', ['fist', 'fit', 'fish']], ['much', ['mum', 'much', 'mud']]],
+         fix=[['ship', 'thip'], ['chips', 'thips'], ['fish', 'fich'], ['bath', 'bakh'], ['thumb', 'chumb']],  # ошибка — не слово (не ships, не bash)
          bingo=['ship', 'chips', 'bath', 'thumb', 'chin', 'fish', 'cake', 'bike', 'bus'], bingoPic=True,
          ws=dict(g=['chinkc', 'shipoh', 'fishlo', 'thinmp', 'gumbdy'], w=['ship', 'fish', 'chin', 'thin', 'chop']),
          secret=['ship', 'chin', 'moth', 'dish', 'chop'],
-         over=dict(chain=['chin', 'chip', 'ship', 'shop', 'chop', 'chap', 'chat', 'that', 'then', 'them'])),
+         over=dict(chain=['chop', 'shop', 'ship', 'chip', 'chin', 'thin', 'then', 'them'])),  # без chap и chat — незнакомых слов
  # Урок 9 — ee · oo (moon / book) · ar: тот же Double code; Blending — «камни через ручей».
  9: dict(title='The Green Car', scene_msg='sceny/u9_msg', scene_story='sceny/u9_story',
          msg_from='🍟 From the chip shop', words='250+', next='🗺️ Next mission: who is Agent X?', new='', glyphs=['ee', 'oo', 'ar'], dg_all=['sh', 'ch', 'th', 'ee', 'oo', 'ar'],
@@ -106,6 +106,23 @@ META = {
          rhyme=[['moon', 'soon'], ['car', 'star'], ['tree', 'bee'], ['book', 'look'], ['park', 'dark'], ['food', 'mood']],
          memory=['tree', 'sheep', 'moon', 'car']),
 }
+
+# Урок 10 — финал: повторение всего шифра по миссиям, Агент X раскрыт (лицом — только здесь), сертификат дешифровщика.
+# Тренировка — любимые механики курса «под новым соусом»: ключ по миссиям, Blending «штамп», лестница слов.
+META[10] = dict(title='Agent X', scene_msg='sceny/u9_story', scene_story='sceny/u10_final',
+         msg_from='📚 From the green car', words='300+', next='🏆 Welcome to the Code Club, decoder!', new='',
+         glyphs=['sh', 'ch', 'th', 'ee', 'oo', 'ar'], dg_all=['sh', 'ch', 'th', 'ee', 'oo', 'ar'],
+         read=[['Who are you?', ''], ['Come to the club!', ''], ['You did it!', '']],
+         can=['read all the code: a to z, magic e, sh ch th, ee oo ar', 'read a story by myself'],
+         train=['Code review', 'Blending', 'Real or fake?', 'Word ladder', 'Word building', 'Read', 'Sentence builder', 'dict'],
+         extra=['Code breaker', 'Bingo', 'Spot the mistake'],
+         groups=[[1, 's a t p i'], [2, 'n m d o g'], [3, 'c k e u r'], [4, 'h b f l j'], [5, 'v w x y z qu'], [7, 'a_e i_e o_e u_e'], [8, 'sh ch th'], [9, 'ee oo ar']],
+         sb=[['a cute fox in a box', 'obj/fox'], ['fish and chips at the shop', 'obj/chips'], ['Meet at the park at noon!', 'sceny/u9_msg']],
+         cb=['sheep', 'chips', 'bike', 'moon', 'park', 'fox'],
+         bingo=['ship', 'moon', 'cake', 'fox', 'tree', 'chin', 'bike', 'car', 'jam'],
+         fix=[['cake', 'cike'], ['moon', 'maon'], ['fish', 'fosh'], ['car', 'cer'], ['ship', 'shep']],
+         # star — без картинки: вместо него chips (teksty: sheep cake fox star)
+         over=dict(build=['sheep', 'cake', 'fox', 'chips']))
 
 CSS = B.CSS + r'''
 /* урок 4: Blending «лифт»; урок 5: Blending «кодовый замок», Sentence fixer */
@@ -124,7 +141,8 @@ CSS = B.CSS + r'''
 @keyframes pulse{50%{transform:scale(1.08)}}
 .ac.sm{width:88px;padding:6px 4px}
 .htile{width:150px;cursor:pointer;position:relative}
-.tfstory.long{white-space:normal;flex:0 1 52%}.tfq{min-width:430px}
+.tfstory.long{white-space:normal;flex:0 1 60%;font-size:clamp(16px,1.75vw,22px);line-height:1.45}.tfq{min-width:380px}
+.story.long{font-size:clamp(19px,2.1vw,26px);line-height:1.42}
 .htile .mk{position:absolute;top:6px;right:10px;font-size:34px}
 /* урок 6: имя и звук, поезд «имя → звук → слово»; урок 7: волшебная e, плитки + e */
 .nmb{padding:8px 18px;font-size:24px}
@@ -141,6 +159,34 @@ CSS = B.CSS + r'''
 .tli.te{opacity:0;transform:scale(.3);width:0;margin-left:-12px;border-width:0}
 .tl.mag .tli.te{opacity:1;transform:none;width:104px;margin-left:0;border-width:3px;color:var(--pur);border-color:var(--pur);background:var(--pur-s)}
 .tl.mag .tli.te.dim{opacity:.22}
+'''
+
+CSS += r'''
+/* урок 10: ключ по миссиям, штамп, лестница, Агент X, сертификат */
+.tile.wsm{font:800 36px Lexend;color:var(--ink);cursor:pointer}
+.crg{display:grid;grid-template-columns:repeat(4,250px);gap:12px;justify-content:center}
+.crc{padding:10px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+.crm{font:800 15px Lexend;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.crl{font:800 21px Lexend;color:var(--pur);padding:0 3px}
+.crt{font:800 22px Lexend;color:var(--ink);opacity:0;transition:opacity .4s}.crc.open .crt{opacity:1}.crc.open{border-color:var(--ok)}
+.spu{min-width:100px;height:124px;padding:0 10px;border:4px dashed #D8CFE8;border-radius:16px;display:grid;place-items:center;font:800 72px Lexend;color:transparent;transition:color .2s}
+.spu.on{color:var(--red);border:4px solid var(--red);background:#FFF3F1;transform:rotate(-4deg);animation:stamp .35s}
+.spu.mute{color:#C9C2D9;border:4px solid #E4DFEE}
+.stp.read .spu.on{color:var(--ink);border-color:var(--pur);background:#fff;transform:none}
+@keyframes stamp{0%{transform:scale(1.7) rotate(-14deg);opacity:0}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+.ldr{display:flex;flex-direction:column-reverse;gap:4px;border-left:7px solid #C08A2E;border-right:7px solid #C08A2E;padding:4px 10px;min-height:330px;width:170px;justify-content:flex-start}
+.ldr div{font:800 24px/1.2 Lexend;border-bottom:4px solid #C08A2E;text-align:center;color:var(--mute);padding:2px 0}
+.ldr div.now{color:var(--pur)}
+.sbtn.wide{min-width:96px}
+.axr{position:relative;padding:12px;cursor:pointer}.axr img{height:330px;filter:brightness(0) opacity(.75);transition:filter 1.2s}
+.axr .axq{position:absolute;inset:0;display:grid;place-items:center;font:800 150px Lexend;color:#fff;transition:opacity .6s}
+.axr.open img{filter:none}.axr.open .axq{opacity:0}
+.cert{position:relative;display:flex;align-items:center;gap:24px;max-width:900px;margin:0 auto;padding:22px 30px;background:linear-gradient(135deg,#FFF8E8,#EFE6FF);border:8px double var(--pur);border-radius:22px;text-align:left}
+.cimg{height:230px;order:2}.cbody{flex:1}
+.ct1{font:700 20px Lexend;color:var(--pur)}.ct2{font:800 48px/1.1 Lexend;color:var(--ink);text-transform:uppercase}
+.ct3{font:700 30px Lexend;margin-top:8px}.ct3 input{font:800 30px Lexend;width:300px;border:0;border-bottom:3px dashed var(--pur);background:transparent;padding:2px 6px}
+.ct4{font:800 40px Lexend;color:var(--red)}.ct5{font:600 19px/1.5 Lexend;color:var(--mute);margin-top:6px}
+.cstamp{position:absolute;right:16px;bottom:12px;font:800 30px Lexend;color:var(--red);border:4px solid var(--red);padding:2px 12px;transform:rotate(-10deg);opacity:.8}
 '''
 
 JS_TRAIN = r'''
@@ -315,6 +361,40 @@ if (D.n === 7) TR.Blending = () => add({ t: 'Blending', html: () => `${lab('Blen
   nextBtn('tln', W, show); } });
 function htAns(t, w, y) { say(w); if (t.classList.contains('hit')) return; if (y) { t.classList.add('hit'); t.style.borderColor = 'var(--ok)'; t.style.background = 'var(--ok-s)'; t.querySelector('.mk').textContent = '✔'; } else { t.querySelector('.mk').textContent = '✘'; t.style.borderColor = 'var(--red)'; setTimeout(() => { t.style.borderColor = ''; t.querySelector('.mk').textContent = ''; }, 800); }
  const left = [...document.querySelectorAll('.htile[data-step]')].filter(x => !x.classList.contains('hit')).length; document.getElementById('htf').innerHTML = left ? '' : '<span class="good">✔ All found!</span>'; }
+
+// ===== Урок 10: ключ по миссиям, Blending «штамп», лестница слов, фразы с исключениями =====
+if (D.n === 10) {
+ TR['Code review'] = () => add({ t: 'Code review', html: () => `${lab('Code review')}<h1>The whole code! Tap a mission. Say the sounds.</h1>
+  <div class="crg">${D.groups.map(([m, g], k) => `<button class="tile crc" data-step data-k="${k}"><div class="crm">Mission ${m}</div><div class="row" style="gap:4px;flex-wrap:nowrap">${g.split(' ').map(u => u.includes('_') ? `<span class="crl">${u}</span>` : u.length > 1 && u !== 'qu' ? `<span class="dg">${[...u].map(c => glyph(c, 34)).join('')}</span>` : glyph(u[0], 34)).join('')}</div><div class="crt">${g.split(' ').map(u => `<b>${u}</b>`).join(' ')}</div></button>`).join('')}</div>`,
+  after: () => document.querySelectorAll('.crc').forEach(c => c.onclick = () => { c.classList.add('open'); const U = D.groups[+c.dataset.k][1].split(' ');
+   U.forEach((u, j) => setTimeout(() => u.includes('_') ? nm(u[0]) : sound(u === 'th' ? 'th_thin' : u === 'oo' ? 'oo_moon' : u), j * 750)); }) });
+ // Blending «штамп»: каждое нажатие ставит печать — звук; у слова с волшебной e буква e серая с самого начала, гласная звучит именем
+ TR.Blending = () => add({ t: 'Blending', html: () => `${lab('Blending')}<h1>Stamp the sounds. Blend. Read!</h1>
+  <div class="tile" style="max-width:900px;margin:0 auto;padding:26px 30px"><div class="row stp" id="sp" style="gap:16px;min-height:150px"></div>
+  <div class="row" style="margin-top:18px"><button class="btn" id="spb" data-step>🔴 Stamp</button><button class="btn soft" id="spn" data-step="r">Next word →</button></div><div class="fb" id="spc"></div></div>`,
+  after: () => { const W = D.blend; let k = 0, cur = 0, U = [], mg = false; const el = document.getElementById('sp'), b = document.getElementById('spb');
+   const show = n => { cur = n; k = 0; U = units(W[n]); mg = /^[^aeiou]+[aeiou][^aeiou]e$/.test(W[n]); el.className = 'row stp'; el.innerHTML = U.map((u, j) => `<span class="spu${u.length > 1 ? ' two' : ''}${mg && j === U.length - 1 ? ' mute' : ''}">${u}</span>`).join(''); b.textContent = '🔴 Stamp'; b.classList.remove('stepped'); document.getElementById('spc').textContent = `${n + 1} / ${W.length}`; };
+   b.onclick = () => { const Ss = el.querySelectorAll('.spu'), last = mg ? U.length - 1 : U.length;
+    if (k < last) { Ss[k].classList.add('on'); if (mg && k === U.length - 3) nm(U[k]); else sound(dgFile(U[k], W[cur])); k++; b.textContent = k < last ? '🔴 Stamp' : '🔊 Read!'; keep(b); return; }
+    if (!el.classList.contains('read')) { el.classList.add('read'); say(W[cur]); b.textContent = '✔ ' + W[cur]; } };
+   nextBtn('spn', W, show); } });
+ // Word ladder: слово меняется на один значок (сочетание — один значок), hat → hate — добавляется e; пройденные слова — ступеньки слева
+ TR['Word ladder'] = () => add({ t: 'Word ladder', html: () => `${lab('Word ladder')}<h1>Climb up! Tap the pink code. Read the new word!</h1>
+  <div class="row" style="gap:36px;align-items:center;flex-wrap:nowrap"><div class="ldr" id="ldr"></div><div class="tile" style="padding:24px 30px;min-width:470px"><div class="row" id="wl" style="gap:10px;min-height:110px"></div><div class="fb" id="wlf"></div>
+  <div class="row"><button class="btn soft" id="wln" data-step="r">Next →</button></div></div></div>`,
+  after: () => { const CH = D.chain, el = document.getElementById('wl');
+   const show = n => { const w = CH[n], nx = CH[n + 1], a = units(w), z = units(nx), add1 = z.length > a.length, ch = add1 ? [a.length] : a.map((u, j) => u !== z[j] ? j : -1).filter(j => j >= 0);
+    el.innerHTML = (add1 ? [...a, '+'] : a).map((u, j) => `<button class="sbtn${u.length > 1 ? ' wide' : ''} ${ch.includes(j) ? 'chg' : ''}" ${ch.includes(j) ? 'data-step' : ''} data-j="${j}">${u}</button>`).join('');
+    document.getElementById('ldr').innerHTML = CH.slice(0, n + 1).map((x, j) => `<div class="${j === n ? 'now' : ''}">${x}</div>`).join('');
+    document.getElementById('wlf').textContent = `${n + 1} / ${CH.length - 1}`; say(w);
+    el.querySelectorAll('.chg').forEach(x => x.onclick = () => { if (!x.classList.contains('chg')) return; x.classList.remove('chg'); x.classList.add('hit'); const u = z[+x.dataset.j]; x.textContent = u; if (!(add1 && u === 'e')) sound(dgFile(u, nx));
+     if (!el.querySelector('.chg')) { setTimeout(() => say(nx), 700); document.getElementById('wlf').innerHTML = `<span class="good">${w} → ${nx}</span>`; document.getElementById('ldr').insertAdjacentHTML('beforeend', `<div class="now">${nx}</div>`); } }); };
+   nextBtn('wln', CH.slice(0, -1), show); } });
+ // Read: все слова-исключения курса + три фразы с ними
+ TR.Read = () => add({ t: 'Read', html: () => `${lab('Tricky words')}<h1>All the tricky words! Read.</h1>
+  <div class="row" style="gap:8px;max-width:1000px;margin:0 auto 18px">${D.trickyOld.map(w => `<button class="chip" style="font-size:26px;padding:6px 14px;color:var(--pur-d)" onclick="say('${w}')">${w}</button>`).join('')}</div>
+  <div class="row" style="gap:16px">${D.read.map(([p]) => `<div class="tile" data-step onclick="say('${p.replace(/'/g, '')}')" style="padding:18px 22px;cursor:pointer"><div class="word" style="font-size:38px">${tw(p)}</div></div>`).join('')}</div>` });
+}
 D.train.forEach(k => TR[k]());
 '''
 
@@ -342,8 +422,8 @@ const XT = {
  'Memory': () => X.push({ t: 'Memory', html: () => `${lab('⭐ Extra', 'x')}<h1>Memory: word + picture</h1><div id="mm" style="display:grid;grid-template-columns:repeat(4,150px);gap:12px;justify-content:center"></div><div class="fb" id="mmf"></div>`,
   after: () => { const c = []; D.memory.forEach(w => { c.push({ key: w, w, html: `<span style="font:800 40px Lexend">${w}</span>` }); c.push({ key: w, w: '', html: img(PIC[w], 'max-width:130px;max-height:130px') }); });
    pairGame('mm', c.sort(() => Math.random() - .5), d => { document.getElementById('mmf').innerHTML = `<span class="good">${d} / ${D.memory.length}</span>`; }); } }),
- 'Spot the mistake': () => X.push({ t: 'Spot the mistake', html: () => `${lab('⭐ Extra', 'x')}<h1>Spot the mistake! Tap the wrong letter.</h1><div style="max-width:700px;margin:0 auto">
-  ${D.fix.map(([w, bad]) => `<div class="tf" style="grid-template-columns:110px 1fr 60px;padding-top:4px;padding-bottom:4px"><span>${img(PIC[w], 'max-height:72px;max-width:96px')}</span><span class="row" style="justify-content:flex-start;gap:8px">${[...bad].map((l, k) => `<button class="sbtn" style="height:64px;min-width:62px;font-size:40px" onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><span class="fb"></span></div>`).join('')}</div>` }),
+ 'Spot the mistake': () => X.push({ t: 'Spot the mistake', html: () => `${lab('⭐ Extra', 'x')}<h1>Spot the mistake! Tap the wrong letter.</h1><div class="row" style="gap:14px;max-width:1100px;margin:0 auto">
+  ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:200px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:5px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 6px;font-size:36px" onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` }),
  'Word search': () => X.push({ t: 'Word search', html: () => `${lab('⭐ Extra', 'x')}<h1>Find ${D.ws.w.length} words!</h1><div class="row" style="gap:30px"><div class="ws" id="ws"></div><div class="word" style="font-size:28px;line-height:1.5" id="wsl">${D.ws.w.join('<br>')}</div></div><div class="fb" id="wsf"></div>`, after: () => wsInit() }),
  // уроки 6–7
  'Secret word': () => X.push({ t: 'Secret word', html: () => `${lab('⭐ Extra', 'x')}<h1>Secret word! Tap. ${D.n >= 8 ? 'Say the sounds.' : ''} Read.</h1>
@@ -425,7 +505,7 @@ if (D.n >= 8) TR.write = () => add({ t: 'Write it', html: () => `${lab('Write it
 // Listen & choose урока 8: слово звучит, варианты отличаются сочетанием (ship — sip — chip)
 if (D.n === 8) TR['Listen & choose'] = () => add({ t: 'Listen & choose', html: () => `${lab('Listen & choose')}<h1>Listen. Tap the word.</h1>
  <div style="max-width:820px;margin:0 auto">${D.lc.map(([w, o], k) => `<div class="tf" style="grid-template-columns:auto 1fr"><button class="btn soft" data-step="${2 * k + 1}" onclick="say('${w}')">🔊 ${k + 1}</button><span class="row" style="justify-content:flex-start;gap:12px">${o.map(x => `<button class="chip" ${x === w ? `data-step="${2 * k + 2}"` : ''} onclick="lcAns(this,'${x}','${w}')">${x}</button>`).join('')}</span></div>`).join('')}</div>` });
-// Spot the mistake в тренировке урока 8: ошибка — в сочетании (thip → ship, ships → chips)
+// Spot the mistake в тренировке урока 8: ошибка — в сочетании (thip → ship, thips → chips)
 if (D.n === 8) TR['Spot the mistake'] = () => add({ t: 'Spot the mistake', html: () => `${lab('Spot the mistake')}<h1>Look at the picture. Tap the wrong letter!</h1><div class="row" style="gap:14px;max-width:1100px;margin:0 auto">
  ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:200px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:5px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 6px;font-size:36px" ${w[k] !== l ? 'data-step' : ''} onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` });
 // Blending урока 8 — «магнит»: две буквы сочетания стоят порознь и по нажатию слипаются в одну плитку
@@ -460,7 +540,7 @@ if (D.n === 9) TR['Sound sort'] = () => add({ t: 'Sound sort', html: () => `${la
   document.querySelectorAll('.ssc').forEach(c => c.onclick = () => { if (!sel) return; if (sel.dataset.c === c.dataset.c) put(sel); else { c.classList.add('miss'); setTimeout(() => c.classList.remove('miss'), 600); } });
   document.getElementById('ssa').onclick = () => { const x = document.querySelector('#ssw .chip'); if (x) put(x); else go(i + 1); }; } });
 // Word building урока 9: по картинке, сочетание — один магнит
-if (D.n === 9) TR['Word building'] = () => add({ t: 'Word building', html: () => `${lab('Word building')}<h1>Look. Make the word.</h1>
+if (D.n >= 9) TR['Word building'] = () => add({ t: 'Word building', html: () => `${lab('Word building')}<h1>Look. Make the word.</h1>
  <div class="row" style="gap:30px;align-items:center"><div id="wbp" style="width:260px;display:grid;place-items:center;min-height:200px"></div><div><div class="row" id="wbs"></div><div class="row" id="wbt" style="margin-top:16px"></div><div class="fb" id="wbf"></div>
  <div class="row"><button class="btn soft" id="wbn" data-step="r">Next →</button></div></div></div>`,
  after: () => { const W = D.build, C = ['#B8322A', '#1F3352', '#C08A2E', '#3C8A5A', '#2F6E7A']; let got = [], U = [];
@@ -475,7 +555,7 @@ if (D.n === 9) TR['Word building'] = () => add({ t: 'Word building', html: () =>
    if (ok) say(w); };
   nextBtn('wbn', W, draw); } });
 // Sentence builder урока 9: слова-карточки пришли шифром — расшифровать и сложить фразу
-if (D.n === 9) TR['Sentence builder'] = () => add({ t: 'Sentence builder', html: () => `${lab('Sentence builder')}<h1>Read the code. Make the sentence.</h1>
+if (D.n >= 9) TR['Sentence builder'] = () => add({ t: 'Sentence builder', html: () => `${lab('Sentence builder')}<h1>Read the code. Make the sentence.</h1>
  <div class="row" style="gap:28px;align-items:center"><div id="sbp" style="width:220px;display:grid;place-items:center"></div><div style="max-width:800px"><div class="row" id="sbs" style="gap:8px;min-height:84px"></div><div class="row" id="sbt" style="margin-top:16px;gap:10px"></div><div class="fb" id="sbf"></div>
  <div class="row"><button class="btn soft" id="sba" data-step>👁 Answer</button><button class="btn soft" id="sbn" data-step="r">Next →</button></div></div></div>`,
  after: () => { const W = D.sb; let got = [], toks = [];
@@ -513,7 +593,35 @@ function rfx(b, y, a, w) { const t = b.closest('.tile'); if (y === a) { t.style.
 JS_TRAIN = JS_TRAIN.replace("D.train.forEach(k => TR[k]());", JS89 + "D.train.forEach(k => TR[k]());")
 JS_EXTRA = JS_EXTRA.replace("D.extra.forEach(k => XT[k]());", XT89 + "D.extra.forEach(k => XT[k]());")
 
-def js():
+REVEAL10 = r"""add({ t: 'Agent X', html: () => `${lab('🕵️ Agent X')}<h1>Who is Agent X?</h1>
+ <div class="row" style="gap:44px;align-items:center"><button class="tile axr" id="axr" data-step><img src="${MED}geroi/agx_arms.webp" alt=""><span class="axq">?</span></button>
+ <div style="max-width:440px;text-align:center"><div class="big" id="axt" style="opacity:0;transition:opacity .8s;color:var(--pur)">${tw('I am Agent X!')}</div><div class="fb" style="font-size:22px">Tap!</div></div></div>`,
+ after: () => { const b = document.getElementById('axr'); b.onclick = () => { b.classList.add('open'); document.getElementById('axt').style.opacity = 1; say('I am Agent X!'); }; } });
+"""
+CERT10 = r"""add({ t: 'Certificate', html: () => `${lab('🏆 Code Club', 'ok')}<h1>You are a decoder!</h1>
+ <div class="cert"><img src="${MED}geroi/agx_card.webp" alt="" class="cimg"><div class="cbody"><div class="ct1">Reading Club 10+ · Code Club</div><div class="ct2">Certificate</div>
+ <div class="ct3">Agent <input id="cname" placeholder="your name" autocomplete="off" maxlength="22"></div><div class="ct4">is a <b>DECODER</b></div>
+ <div class="ct5">can read ${D.words} words<br>a – z · magic e · sh ch th · ee oo ar</div></div><div class="cstamp">DECODED</div></div>
+ <div class="row" style="margin-top:14px"><button class="btn" id="cdl">⬇ Save the certificate</button></div><div class="fb" id="cdf"></div>`,
+ after: () => { document.getElementById('cdl').onclick = certSave; } });
+// сертификат картинкой: canvas 1600×900 (как в Halloween), картинки с crossOrigin — иначе canvas не сохранить
+function certSave() { const c = document.createElement('canvas'); c.width = 1600; c.height = 900; const x = c.getContext('2d'), nmv = (document.getElementById('cname').value || '').trim() || 'Agent';
+ const im = Object.assign(new Image(), { crossOrigin: 'anonymous' });
+ const draw = ok => { const g = x.createLinearGradient(0, 0, 1600, 900); g.addColorStop(0, '#FFF8E8'); g.addColorStop(1, '#EFE6FF'); x.fillStyle = g; x.fillRect(0, 0, 1600, 900);
+  x.strokeStyle = '#5B3FB0'; x.lineWidth = 14; x.strokeRect(30, 30, 1540, 840); x.strokeStyle = '#C08A2E'; x.lineWidth = 4; x.strokeRect(58, 58, 1484, 784);
+  if (ok) { const h = 720, w = h * im.width / im.height; x.drawImage(im, 1500 - w, 110, w, h); }
+  x.fillStyle = '#5B3FB0'; x.font = '700 44px Lexend, sans-serif'; x.fillText('Reading Club 10+ · Code Club', 120, 180);
+  x.fillStyle = '#1F1A33'; x.font = '800 110px Lexend, sans-serif'; x.fillText('CERTIFICATE', 120, 320);
+  x.font = '700 50px Lexend, sans-serif'; x.fillText('Agent ' + nmv, 120, 450); x.font = '800 74px Lexend, sans-serif'; x.fillStyle = '#B8322A'; x.fillText('is a DECODER', 120, 560);
+  x.fillStyle = '#6F6A8A'; x.font = '600 36px Lexend, sans-serif'; x.fillText('can read ' + D.words + ' words', 120, 650); x.fillText('a – z · magic e · sh ch th · ee oo ar', 120, 705);
+  x.font = '500 30px Lexend, sans-serif'; x.fillText(new Date().toLocaleDateString('en-GB'), 120, 800);
+  x.save(); x.translate(860, 760); x.rotate(-.18); x.strokeStyle = '#B8322A'; x.lineWidth = 8; x.strokeRect(-170, -56, 340, 100); x.fillStyle = '#B8322A'; x.font = '800 60px Lexend, sans-serif'; x.textAlign = 'center'; x.fillText('DECODED', 0, 18); x.restore();
+  try { const a = document.createElement('a'); a.href = c.toDataURL('image/png'); a.download = 'Decoder_' + nmv.replace(/[^\\wА-Яа-яЁё]+/g, '_') + '.png'; a.click(); document.getElementById('cdf').innerHTML = '<span class="good">✔ Saved!</span>'; }
+  catch (e) { document.getElementById('cdf').textContent = 'Take a screenshot 📸'; } };
+ im.onload = () => draw(true); im.onerror = () => draw(false); im.src = MED + 'geroi/agx_card.webp'; }
+"""
+
+def js(n=0):
     J = B.JS
     head = J[:J.index("if (D.n === 1) {\n add({ t: 'Hear it'")]
     plot = J[J.index('// ===== сюжет'):J.index('const X = [];')]
@@ -536,7 +644,7 @@ def js():
     a = "${['read ' + NEW.map(LO).join(', '), ...D.can, 'write new letters and words', 'decode a secret message']"; assert a in plot
     plot = plot.replace(a, "${[...(NEW.length ? ['read ' + NEW.map(LO).join(', ')] : []), ...D.can, NEW.length ? 'write new letters and words' : 'write words I hear', 'decode a secret message']")
     a = "${NEW.map(l => glyph(l, 40)).join('')}"; assert a in plot
-    plot = plot.replace(a, "${(NEW.length ? NEW : [...D.glyphs]).map(l => l.length > 1 ? `<span class=\"dg\">${[...l].map(c => glyph(c, 40)).join('')}</span>` : glyph(l, 40)).join('')}")
+    plot = plot.replace(a, "${(NEW.length ? NEW : [...D.glyphs]).map(l => l.length > 1 ? `<span class=\"dg\">${[...l].map(c => glyph(c, D.glyphs.length > 3 ? 26 : 40)).join('')}</span>` : glyph(l, 40)).join('')}")
     # мастер-ключ (с урока 6): сообщение целиком шифром, в Decode нажатие открывает слово целиком
     a = "coded(D.message, 'msg', 58, OLD)"; assert a in plot
     plot = plot.replace(a, "coded(D.message, 'msg', D.n >= 6 ? 50 : 58, D.n >= 6 ? [] : OLD)")
@@ -551,6 +659,8 @@ def js():
     # Copy урока 6 — сокращения TV, PE, DJ: читаем именами букв
     a = "say(words[n].toLowerCase()); };"; assert a in head, 'copy'
     head = head.replace(a, "say(/^[A-Z]+$/.test(words[n]) ? words[n].split('').join(' ') : words[n].toLowerCase()); };")
+    a = '<div class="story" style="flex:1;min-width:280px'; assert a in plot
+    plot = plot.replace(a, '<div class="story${D.story.length > 5 ? \' long\' : \'\'}" style="flex:1;min-width:280px')
     a = 'style="width:min(420px,100%);border-radius:22px'; assert a in plot
     plot = plot.replace(a, 'style="width:min(${D.story.length > 5 ? 300 : 420}px,100%);border-radius:22px')
     # длинная история (урок 4 — 7 строк) в True or false переносится, иначе вопросы сжимаются в столбик
@@ -559,6 +669,14 @@ def js():
     # Agent check: с урока 5 в ключе 20+ значков — плитки мельче, чтобы влезли в два ряда
     a = "<button class=\"ac\" data-step data-l=\"${l}\">${glyph(l, 84)}"; assert a in head, a
     head = head.replace(a, a.replace('glyph(l, 84)', 'glyph(l, OLD.length > 24 ? 50 : OLD.length > 15 ? 60 : 84)').replace('class="ac"', 'class="ac${OLD.length > 15 ? \' sm\' : \'\'}"'))
+    if n == 10:  # Агент X лицом и сертификат — только в уроке 10
+        a = "add({ t: 'Story'"; assert plot.count(a) == 1; plot = plot.replace(a, REVEAL10 + a)
+        a = "add({ t: 'Homework'"; assert plot.count(a) == 1; plot = plot.replace(a, CERT10 + a)
+    # урок 10: в повторе все 21 слово-исключение — плитки мельче (иначе экран ужимается до 55 %)
+    a = '<button class="tile word" data-step style="min-width:170px;padding:26px" onclick="say'; assert head.count(a) == 1, 'tricky old'
+    a2 = '<div class="row" style="gap:20px">${D.trickyOld.map('; assert head.count(a2) == 1, 'tricky row'
+    head = head.replace(a2, '<div style="display:${D.trickyOld.length > 18 ? \'flex;flex-wrap:wrap;gap:10px;justify-content:center;width:860px;margin:0 auto\' : \'flex;flex-wrap:wrap;gap:20px;justify-content:center\'}">${D.trickyOld.map(')
+    head = head.replace(a, '<button class="tile ${D.trickyOld.length > 18 ? \'wsm\' : \'word\'}" data-step style="min-width:${D.trickyOld.length > 18 ? 112 : 170}px;padding:${D.trickyOld.length > 18 ? \'10px 14px\' : \'26px\'}" onclick="say')
     return head + JS_TRAIN + plot + helpers + JS_EXTRA + fix
 
 def build(n):
@@ -577,14 +695,14 @@ def build(n):
         story=d['story'], tf=d['tf'], can=m['can'], words=m['words'], next=m['next'], hwTasks=m.get('hw_tasks', HW_TASKS.get(n, 10)),
         train=m['train'], extra=m['extra'], ws=m.get('ws', dict(g=['xxxxx'], w=[])),
         glyphs=m.get('glyphs', ''),
-        **{k: m[k] for k in ('sort', 'sb', 'cb', 'rhyme', 'bingo', 'odd', 'sf', 'memory', 'fix', 'abc', 'lc', 'secret', 'ml', 'magic', 'ls', 'oddH', 'dg', 'dsort', 'rocket', 'mlOpts', 'bingoPic') if k in m},
+        **{k: m[k] for k in ('sort', 'sb', 'cb', 'rhyme', 'bingo', 'odd', 'sf', 'memory', 'fix', 'abc', 'lc', 'secret', 'ml', 'magic', 'ls', 'oddH', 'dg', 'dsort', 'rocket', 'mlOpts', 'bingoPic', 'groups') if k in m},
         dgAll=m.get('dg_all', []))
     data.update(m.get('over', {}))
     s = B.SRC
     s = s.replace('<title>Reading Club 10+ · Mission 3 · The Red Cup</title>', f'<title>Reading Club 10+ · Mission {n} · {m["title"]}</title>')
     s = s.replace('<span class="pill">Mission 3</span>', f'<span class="pill">Mission {n}</span>')
     a = s.index("const SND = "); b = s.index("function hearAns")
-    s = s[:a] + js().replace('__D__', json.dumps(data, ensure_ascii=False)).lstrip('\n') + '\n' + s[b:]
+    s = s[:a] + js(n).replace('__D__', json.dumps(data, ensure_ascii=False)).lstrip('\n') + '\n' + s[b:]
     k = s.index('</style>'); s = s[:k] + CSS + s[k:]
     s = s.replace("const G = ['catpo', 'mupen', 'cupso', 'sunig', 'redmt'];", "const G = D.ws.g;")
     s = s.replace("el.style.gridTemplateColumns = 'repeat(5,52px)'", "el.style.gridTemplateColumns = `repeat(${G[0].length},52px)`")
@@ -593,14 +711,14 @@ def build(n):
     s = s.replace("`<span class=\"good\">${found.size} / 5</span>`", "`<span class=\"good\">${found.size} / ${D.ws.w.length}</span>`")
     a = s.index("setTimeout(() => {\n const L = [...'satpinmdogckeur']"); b = s.index("}, 300);", a)
     pre = ("setTimeout(() => {\n const L = [...OLD, ...NEW].map(l => CIP + l + '.webp')\n"
-           "  .concat([...new Set([D.sceneMsg, D.sceneStory, ...Object.values(PIC), ...D.read.map(r => r[1]), ...(D.sb || []).map(r => r[1]).filter(Boolean), 'u3t/sam_wave', 'u3t/dan_wave'])].map(f => MED + f + '.webp'))\n"
+           "  .concat([...new Set([D.sceneMsg, D.sceneStory, ...Object.values(PIC), ...D.read.map(r => r[1]).filter(Boolean), ...(D.sb || []).map(r => r[1]).filter(Boolean), 'u3t/sam_wave', 'u3t/dan_wave'])].map(f => MED + f + '.webp'))\n"
            "  .concat(NEW.map(l => MED + 'write2/' + l + '.svg'));\n"
            " window._pre = L.map(u => { const im = new Image(); im.src = u; return im; });\n")
     s = s[:a] + pre + s[b:]
     for bad in ('Mission 3', 'rc10_best_u3', 'Red Cup', "'catpo'"):
         assert bad not in s, (n, bad)
     # Агента X с лицом не показываем: единственное упоминание — экран урока 1 (ветка D.n === 1, здесь не работает)
-    assert 'agx_' not in s and 'agx_' not in json.dumps(data), n  # Агент X лицом — только в уроке 10 (Анна, 09.12.2026)
+    assert n == 10 or ('agx_' not in s and 'agx_' not in json.dumps(data)), n  # Агент X лицом — только в уроке 10 (Анна, 09.12.2026)
     # данные: только пройденные буквы и слова-исключения в том, что ученик читает
     known = set(old + new)
     tr = set(tricky_all) | {'sam', 'dan'}
@@ -616,7 +734,7 @@ def build(n):
             assert set(x.lower()) <= known, (n, x, t)
     for w in [x[2] for x in m.get('ml', [])] + [w for w, _ in m.get('ls', [])]: assert w in PIC, w
     for w in m.get('bingo', []) if m.get('bingoPic') else []: assert w in PIC, w
-    for w in m.get('build', d['build']) if n == 9 else []: assert w in PIC, w
+    for w in data['build'] if n >= 9 else []: assert w in PIC, w
     for key in ('memory',):
         for w in m.get(key, []): assert w in PIC, w
     for w, _ in m.get('fix', []): assert w in PIC, w
@@ -626,7 +744,7 @@ def build(n):
     open(os.path.join(ROOT, f'lessons/reading10/u{n}.html'), 'w', encoding='utf-8').write(s)
     print(f'u{n}.html', len(s))
 
-HW_TASKS = {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}  # сверяется с plan_dz.py
+HW_TASKS = {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10, 10: 10}  # сверяется с plan_dz.py
 
 if __name__ == '__main__':
     for n in (int(x) for x in sys.argv[1:] or ['4', '5']): build(n)
