@@ -460,8 +460,9 @@ body{background:#0e1a3a}
 
   <div class="screen active" id="start">
     <button class="tb plan" id="planBtnStart" title="План урока" style="position:absolute;top:12px;right:16px;z-index:41">📋</button>
-    <img class="dragon-hero" id="startHero" alt="" style="height:min(46vh,420px);width:auto">
+    <div id="startHeroes" style="display:flex;gap:2vw;align-items:flex-end;height:min(46vh,420px)"></div>
     <div class="big-title">Home Alone 🏠🎄</div>
+    <div class="read-pick" id="heroPick"><button data-h="boy" class="on">👦 Мальчик</button><button data-h="girl">👧 Девочка</button><button data-h="both">👦👧 Оба (группа)</button></div>
     <div class="read-pick" id="readPick"><button data-r="0" class="on">🙈 Ребёнок не читает</button><button data-r="1">📖 Ребёнок читает</button></div>
     <button class="btn pulse" id="startBtn" style="margin-top:22px">Start! ⭐</button>
   </div>
@@ -518,7 +519,11 @@ const PLAN_HTML=/*PLAN*/;
 </script>
 <script>"use strict";
 const ADV=LEVEL==="adv";
-let READ=ADV;   /* beginners: the teacher says before the start whether the child reads */
+let READ=ADV;
+let HERO="boy";   /* "boy" | "girl" | "both" — the teacher chooses on the first screen */
+const heroes=()=>HERO==="both"?["girl","boy"]:[HERO];
+/* put the hero(es) on a stage: one in the middle of x, two side by side */
+function putHeroes(s,pose,x,y,w,opt){const hs=heroes();return hs.map((h,i)=>put(s,h+"_"+pose,x+(i-(hs.length-1)/2)*w*1.05,y,w,opt));}   /* beginners: the teacher says before the start whether the child reads */
 const WORDS=ADV?["burglar","bucket","feathers","rug","toy","net","stairs","police"]:["door","window","lamp","bell","balloon","snowball","phone","house"];
 const PIC={door:"w_door",window:"w_window",lamp:"w_lamp",bell:"w_bell",balloon:"w_balloon",snowball:"w_snowball",phone:"w_phone",house:"w_house",
   burglar:"burglar_tall_sneak",bucket:"w_bucket",feathers:"w_feathers",rug:"w_rug",toy:"w_toy",net:"w_net",stairs:"w_stairs",police:"w_badge"};
@@ -651,7 +656,7 @@ function bump(e){e.classList.remove("no");void e.offsetWidth;e.classList.add("no
 
 /* 1 HOW ARE YOU */
 SETUP.emo=()=>{const box=$("emoRow");box.innerHTML="";bgScreen("emo","s2_house_lit",.45);
-  ["boy_happy","boy_sad","boy_angry"].forEach(k=>{const d=el("div","choice");d.innerHTML='<img src="'+img(k)+'">';
+  heroes().flatMap(h=>[h+"_happy",h+"_sad",h+"_angry"]).forEach(k=>{const d=el("div","choice");d.innerHTML='<img src="'+img(k)+'">';if(HERO==="both")d.querySelector("img").style.cssText="width:clamp(90px,11vw,140px);height:clamp(90px,11vw,140px)";
     d.onclick=()=>{sPick();box.querySelectorAll(".choice").forEach(c=>c.classList.remove("sel"));d.classList.add("sel");};box.appendChild(d);});
   showScreen("emo");markReady();};
 
@@ -758,7 +763,7 @@ SETUP.treeq=()=>{showScreen("treeq");livingRoom("treeq");const sc=$("treeq");sc.
 
 /* 3 THE MESSAGE — the boy is home alone; a text: two burglars are coming at 9 o'clock */
 SETUP.msg=()=>{const s=stageBg($("msgStage"),"s1_house_dark");showScreen("msg");
-  put(s,"boy_think",27,96,9,{cls:"hero-r",z:5});
+  putHeroes(s,"think",27,96,9,{cls:"hero-r",z:5});
   const ph=el("div","sms");ph.innerHTML='<div class="top">20:00 · Messages</div>';s.parentNode.appendChild(ph);stopper.push(()=>ph.remove());
   ph.style.opacity=0;let st=0;
   const one=()=>{if(st>0)return;st=1;tone(1320,.12,"sine",.1);setTimeout(()=>tone(1760,.18,"sine",.1),140);ph.style.opacity=1;ph.animate([{transform:"translate(-50%,-30%) scale(.6)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:500,easing:"cubic-bezier(.3,1.4,.5,1)"});
@@ -794,7 +799,7 @@ const ROOMS=[[11.5,16.5,33.5,49.5],[33.5,16.5,43,49.5],[43,16.5,62,49.5],[62,16.
 SETUP.shop=()=>{const s=stageBg($("shopStage"),"s5_shop");showScreen("shop");
   const SLOTS=[[37,27.5],[52,27.5],[67,27.5],[37,42.5],[52,42.5],[67,42.5],[37,58],[52,58],[67,58]];
   const want=ADV?SHOP_LIST.slice():shuffle(SHOP_ASK).slice(0,5);const items=shuffle(want.concat(shuffle(SHOP_ITEMS.filter(w=>!want.includes(w))).slice(0,9-want.length)));
-  const boy=put(s,"boy_basket",22,99,10,{cls:"basket-boy"});
+  const kids=putHeroes(s,"basket",22,99,10,{cls:"basket-boy"});let kidN=0;
   const wal=el("div","wallet plate");for(let i=0;i<want.length*2;i++)wal.appendChild(el("i"));s.parentNode.appendChild(wal);stopper.push(()=>wal.remove());
   let i=0,coin=0,list=null,ask=null;const bought=[];setDots(want.length,0);
   if(ADV){list=el("div","shop-list");list.innerHTML="<h4>Shopping list 🛒</h4>"+want.map(w=>'<div data-w="'+w+'">'+(LIST_TXT[w]||w)+"</div>").join("");s.parentNode.appendChild(list);stopper.push(()=>list.remove());}
@@ -802,7 +807,7 @@ SETUP.shop=()=>{const s=stageBg($("shopStage"),"s5_shop");showScreen("shop");
   const nextAsk=()=>{if(ADV||i>=want.length)return;askWord(ask,want[i],"Buy: ");};
   const buy=(w,d)=>{d.classList.add("gone");sRight();bought.push(w);
     const r=s.getBoundingClientRect(),dr=d.getBoundingClientRect();const fly=pic(PIC[w],"drag-ghost");fly.style.width=dr.width+"px";document.body.appendChild(fly);
-    const br=boy.getBoundingClientRect();fly.animate([{transform:"translate("+dr.left+"px,"+dr.top+"px)"},{transform:"translate("+(br.left+br.width*.45)+"px,"+(br.top+br.height*.02)+"px) scale(.45)"}],{duration:700,easing:"ease-in",fill:"forwards"}).onfinish=()=>{fly.remove();tone(300,.08,"sine",.1);};
+    const boy=kids[kidN++%kids.length];const br=boy.getBoundingClientRect();fly.animate([{transform:"translate("+dr.left+"px,"+dr.top+"px)"},{transform:"translate("+(br.left+br.width*.45)+"px,"+(br.top+br.height*.02)+"px) scale(.45)"}],{duration:700,easing:"ease-in",fill:"forwards"}).onfinish=()=>{fly.remove();tone(300,.08,"sine",.1);};
     for(let k=0;k<2;k++){const c=wal.children[coin++];if(c)later(()=>{c.classList.add("spent");tone(1500,.06,"square",.04);},250+k*150);}
     i++;setDots(want.length,i);if(list){const li=list.querySelector('[data-w="'+w+'"]');if(li)li.classList.add("ok");}
     if(i>=want.length){showSay(false);if(ask)ask.innerHTML="🛒 ✓";later(()=>receipt(s,bought),900);markStepDone();}else later(nextAsk,800);};
@@ -880,7 +885,7 @@ SETUP.lights=()=>{const s=stageBg($("litStage"),"s3_front_dark");showScreen("lig
 
 /* 8 CATCH! — the boy with a basket; catch only the named thing */
 SETUP.catch=()=>{const s=stageBg($("catchStage"),"s2_house_lit");showScreen("catch");const veil=el("div","st-abs");veil.style.cssText="inset:0;background:rgba(10,15,40,.45);z-index:2";s.appendChild(veil);
-  const scr=$("catch");const boy=pic("boy_basket","catch-boy");scr.appendChild(boy);stopper.push(()=>boy.remove());
+  const scr=$("catch");const hs=heroes();let hk=0;const boy=pic(hs[0]+"_basket","catch-boy");scr.appendChild(boy);stopper.push(()=>boy.remove());
   const ask=el("div","plate catch-ask");scr.appendChild(ask);stopper.push(()=>{ask.remove();showSay(false);});
   const sc=el("div","plate catch-score");scr.appendChild(sc);stopper.push(()=>sc.remove());
   const NEED=6;let got=0,bad=0,bx=50,on=true,cur=null,last=0;const falls=[];stopper.push(()=>{on=false;falls.forEach(f=>f.e.remove());});
@@ -895,7 +900,7 @@ SETUP.catch=()=>{const s=stageBg($("catchStage"),"s2_house_lit");showScreen("cat
     for(let k=falls.length-1;k>=0;k--){const f=falls[k];f.y+=f.v*dt;f.e.style.left=f.x+"vw";f.e.style.top=f.y+"vh";
       const fx=f.x/100*window.innerWidth,fy=f.y/100*window.innerHeight;
       if(fy>br.top+br.height*.05&&fy<br.top+br.height*.4&&fx>br.left-br.width*.05&&fx<br.right+br.width*.05){f.e.remove();falls.splice(k,1);
-        if(f.w===cur){bad=0;got++;sRight();const p=el("div","pop-txt");p.textContent="+1";p.style.left=fx+"px";p.style.top=fy+"px";p.style.position="fixed";scr.appendChild(p);
+        if(f.w===cur){bad=0;got++;sRight();if(hs.length>1)boy.src=img(hs[++hk%hs.length]+"_basket");const p=el("div","pop-txt");p.textContent="+1";p.style.left=fx+"px";p.style.top=fy+"px";p.style.position="fixed";scr.appendChild(p);
           p.animate([{transform:"translate(-50%,-50%)",opacity:1},{transform:"translate(-50%,-180%)",opacity:0}],{duration:900}).onfinish=()=>p.remove();
           setDots(NEED,got);draw();if(got>=NEED){on=false;showSay(false);ask.innerHTML="🧺 ✓";falls.forEach(z=>z.e.remove());sCheer();confetti();markStepDone();return;}newAsk();}
         else{bad++;tone(240,.12,"triangle",.07);
@@ -947,7 +952,7 @@ const COMIC=[{k:"s6_comic_feathers",trap:"t_feathers",bang:"WHOOSH!",fx:()=>sWho
   {k:"s8_comic_balloons",trap:"t_balloons",bang:"POP! POP!",fx:sPops},{k:"s9_comic_net",trap:"t_garland",bang:"GOT YOU!",fx:sJingle}];
 
 /* 10 CALL THE POLICE — dial 9-9-9 and say «Help! Police!» */
-SETUP.police=()=>{const s=stageBg($("policeStage"),"s3_front_dark");showScreen("police");put(s,"boy_wave",22,99,6.5,{cls:"hero-r",z:3});
+SETUP.police=()=>{const s=stageBg($("policeStage"),"s3_front_dark");showScreen("police");putHeroes(s,"wave",22,99,6.5,{cls:"hero-r",z:3});
   const ph=el("div","phone");ph.innerHTML='<div class="scr" id="dial"></div><div class="keys"></div><button class="call">📞 Call</button>';s.parentNode.appendChild(ph);stopper.push(()=>ph.remove());
   const line=el("div","plate say-line");line.innerHTML=ADV?'Say: <span class="gold">“Help! Police! Two burglars are in my house!”</span>':'Say: <span class="gold">“Help! Police!”</span> 🚓';s.parentNode.appendChild(line);stopper.push(()=>line.remove());
   let num="";const scr=ph.querySelector(".scr");scr.textContent="9 9 9";scr.style.color="#555";
@@ -979,10 +984,10 @@ SETUP.report=()=>{bgScreen("report","s2_house_lit",.55);showScreen("report");
 
 /* 13 FINALE — the burglars are gone, the party, fireworks */
 SETUP.finale=()=>{const s=stageBg($("finaleStage"),"s4_front_party");$("finaleTitle").style.opacity=0;showScreen("finale");
-  const boy=put(s,"boy_jump",50,99,9,{cls:"hero-r",z:5});
+  const kids=putHeroes(s,"jump",50,99,9,{cls:"hero-r",z:5});
   const fw=()=>{const x=15+Math.random()*70,y=8+Math.random()*25;sparks(s,x,y,14);tone(200,.3,"sawtooth",.04,80);later(()=>tone(1400+Math.random()*600,.3,"sine",.05,600),120);};
   for(let i=0;i<10;i++)later(fw,300+i*650);
-  later(()=>{boy.animate([{transform:"translate(-50%,-100%)"},{transform:"translate(-50%,-115%)"},{transform:"translate(-50%,-100%)"}],{duration:700,iterations:4});sCheer();confetti();$("finaleTitle").style.opacity=1;markReady();},1200);};
+  later(()=>{kids.forEach((boy,i)=>boy.animate([{transform:"translate(-50%,-100%)"},{transform:"translate(-50%,-115%)"},{transform:"translate(-50%,-100%)"}],{duration:700,iterations:4,delay:i*200}));sCheer();confetti();$("finaleTitle").style.opacity=1;markReady();},1200);};
 
 /* ---- BONUS ---- */
 let bonusDone={snow:false,diff:false,shadow:false,bucket:false},curBonus=null;
@@ -1058,12 +1063,12 @@ SETUP.finish=()=>{showScreen("finish");$("topbar").style.display="none";$("navba
 function loadImg(k){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=img(k);});}
 /* the certificate: the party house at night, a dark vignette and a thin gold frame — no cartoon border */
 async function composeCert(){const cv=$("photoCanvas"),W=1672,H=941;cv.width=W;cv.height=H;const x=cv.getContext("2d");
-  const L={};for(const k of ["s4_front_party","boy_jump","police_officer","burglar_tall_scared","burglar_round_scared"])L[k]=await loadImg(k);
+  const L={};for(const k of ["s4_front_party","boy_jump","girl_jump","police_officer","burglar_tall_scared","burglar_round_scared"])L[k]=await loadImg(k);
   if(L.s4_front_party){const iw=L.s4_front_party.width,ih=L.s4_front_party.height,sw=ih*W/H;x.drawImage(L.s4_front_party,(iw-sw)/2,0,sw,ih,0,0,W,H);}
   let g=x.createRadialGradient(W/2,H*.55,H*.25,W/2,H*.55,W*.62);g.addColorStop(0,"rgba(8,12,35,.05)");g.addColorStop(1,"rgba(8,12,35,.82)");x.fillStyle=g;x.fillRect(0,0,W,H);
   g=x.createLinearGradient(0,0,0,H*.42);g.addColorStop(0,"rgba(8,12,35,.85)");g.addColorStop(1,"rgba(8,12,35,0)");x.fillStyle=g;x.fillRect(0,0,W,H*.42);
   const fig=(k,cx,h)=>{const im=L[k];if(!im)return;const w=h*im.width/im.height;x.save();x.shadowColor="rgba(0,0,0,.55)";x.shadowBlur=24;x.shadowOffsetY=10;x.drawImage(im,cx-w/2,0.95*H-h,w,h);x.restore();};
-  fig("burglar_tall_scared",0.15*W,0.44*H);fig("burglar_round_scared",0.29*W,0.40*H);fig("boy_jump",0.56*W,0.6*H);fig("police_officer",0.84*W,0.54*H);
+  fig("burglar_tall_scared",0.15*W,0.44*H);fig("burglar_round_scared",0.29*W,0.40*H);const hs=heroes();hs.forEach((h,i)=>fig(h+"_jump",(0.56+(i-(hs.length-1)/2)*0.14)*W,0.6*H));fig("police_officer",0.84*W,0.54*H);
   /* gold frame: two thin lines and small corner diamonds */
   const gold=x.createLinearGradient(0,0,W,H);gold.addColorStop(0,"#f7d77a");gold.addColorStop(.5,"#c9962e");gold.addColorStop(1,"#f7d77a");
   x.strokeStyle=gold;x.lineWidth=5;x.strokeRect(26,26,W-52,H-52);x.lineWidth=1.6;x.strokeRect(42,42,W-84,H-84);
@@ -1090,7 +1095,9 @@ $("planBtn").onclick=openPlan;$("planBtnStart").onclick=openPlan;
 $("musicBtn").onclick=function(){musicOn=!musicOn;this.textContent="🎵 "+(musicOn?"ON":"OFF");if(musicOn)playMusic();else stopMusic();};
 $("musicVol").addEventListener("input",function(){musicVol=this.value/100;$("bgMusic").volume=musicVol;});
 ["iftime","start"].forEach(id=>bgScreen(id,"s1_house_dark",.35));
-$("startHero").src=img("boy_wave");
+function drawStartHeroes(){const b=$("startHeroes");b.innerHTML="";heroes().forEach(h=>{const i=pic(h+"_wave");i.style.height="100%";b.appendChild(i);});}
+drawStartHeroes();
+$("heroPick").querySelectorAll("button").forEach(b=>b.onclick=()=>{HERO=b.dataset.h;$("heroPick").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));drawStartHeroes();sPick();});
 if(ADV)$("readPick").style.display="none";
 $("readPick").querySelectorAll("button").forEach(b=>b.onclick=()=>{READ=b.dataset.r==="1";$("readPick").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));sPick();});
 $("startBtn").onclick=()=>{audio();if(!$("bgMusic").src)$("bgMusic").src=window.B(MUSIC);musicOn=true;playMusic();buildSteps();lightsOn=0;goStep(0);};
