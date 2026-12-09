@@ -353,3 +353,144 @@ S.append(dict(
               say={'Guided discovery': ['Прочитайте. Что стоит после love, enjoy, hate?', 'Что случилось с буквой e в skating?'],
                    'Правило': ['После love, enjoy, hate глагол с -ing: I love skating.']}),
 ))
+
+# ---------------- 25.01 Past Simple: questions ----------------
+S.append(dict(
+    date='25.01', group=G, imgdir=D, slug='Past_Simple_Questions', topic='Past Simple questions', theme='My weekend',
+    theme_ru='выходные', pill='Where did you go?', title_emoji=['👋', '🎬', '🎲', '🍪'],
+    warmup=dict(type='emoji', title='Guess the word', chat='Type the words!',
+                rows=[('🎬 🍿', 'cinema'), ('🦁 🐒', 'zoo'), ('🍪 🥛', 'cookies')]),
+    leadin=dict(type='guess', title='Guess', img='cinema', q='Where did I go last weekend?', emoji='🤔', answer='You went to the cinema!',
+                chat='Type your guess!'),
+    today=(('🎬  My weekend', 'cinema · visit Granny · board games · bake cookies · zoo · go swimming'),
+           ('❓  What / Where / Who / When + did', 'Where did you go?  ·  What did you do?')),
+    lexis=[('cinema', 'cinema'), ('visit_granny', 'visit Granny'), ('board_games', 'board games'), ('bake_cookies', 'bake cookies'),
+           ('zoo', 'zoo'), ('swims', 'go swimming')],
+    game=dict(type='peek', items=[('board_games', 'board games'), ('bake_cookies', 'bake cookies')]),
+    discovery=dict(lines=[('cinema', '{Where did} you {go}?  —  I [went] to the cinema.'),
+                          ('bake_cookies', '{What did} you {do}?  —  I [baked] cookies.'),
+                          ('visit_granny', '{Who did} you {visit}?  —  I [visited] Granny.'),
+                          ('zoo', '{When did} you {go} to the zoo?  —  On [Saturday].')],
+                   q='What comes after where, what, who, when? Is it go or went?  🤔'),
+    rule=[('{Where} / {What} / {Who} / {When} + {did} + you + глагол', 'Where did you go? What did you do?'),
+          ('После did глагол без изменений:  did you {go},  did she {play}', 'Не: Where did you went?'),
+          ('В ответе — прошедшее время:  I [went] …,  I [played] …,  I [baked] …', 'went — неправильный глагол, его запоминаем.')],
+    self_rule=[('{Where did} you {go}?  —  I [went] to the zoo.', 'Куда ты ходил? — Я ходил в зоопарк.'),
+               ('{What did} she {do}?  —  She [baked] cookies.', 'Что она делала? — Она пекла печенье.'),
+               ('{Who did} you {visit}?  —  I [visited] Granny.', 'Кого ты навещал? — Я навещал бабушку.')],
+    ccq=[('Can we say "Where did you {went}"?', 1), ('Can we say "What did you {do}"?', 0)],
+    drills=[dict(kind='gap', title='Choose', s='___ did you go?  —  To the cinema.', img='cinema', opts=['Where', 'Who', 'When'], ok=0),
+            dict(kind='gap', title='Choose', s='What did you ___ on Sunday?', opts=['do', 'did', 'doing'], ok=0),
+            dict(kind='gap', title='Find the mistake', s='Where did you went?', opts=['Where', 'did', 'went'], ok=2),
+            dict(kind='match', title='Match the question and the answer',
+                 left=['Where did you go?', 'Who did you visit?', 'When did you go?'],
+                 right=['On Sunday.', 'Granny.', 'To the zoo.'], answer='1 — c  ·  2 — b  ·  3 — a', chat=MATCH_CHAT),
+            dict(kind='gap', title='Choose', s='___ did you play with?  —  My sister.', img='board_games', opts=['Who', 'Where', 'What'], ok=0),
+            dict(kind='wide', title='Choose the right answer', s='What did she do on Saturday?', img='bake_cookies',
+                 opts=['She baked cookies.', 'She bake cookies.', 'She baking cookies.'], ok=0),
+            dict(kind='write', title='Make a question', s='you / where / go / did ?', answer='{Where did} you {go}?'),
+            dict(kind='wide', title='Correct the question', s='What you did yesterday?',
+                 opts=['What did you do yesterday?', 'What did you did yesterday?', 'What you do yesterday?'], ok=0)],
+    iftime=[dict(kind='gap', title='Choose', s='___ did you go swimming?  —  Yesterday.', img='swims', opts=['When', 'Who', 'Where'], ok=0),
+            dict(kind='write', title='Make a question', s='he / who / visit / did ?', answer='{Who did} he {visit}?'),
+            dict(kind='gap', title='True or False?', s='"What did you do?" is a correct question.', opts=['True', 'False'], ok=0)],
+    freer=[dict(title='Ask your friend', q='Write 2 questions about the weekend.',
+                imgs=[('cinema', 'cinema'), ('visit_granny', 'visit Granny'), ('board_games', 'board games'), ('zoo', 'zoo'), ('swims', 'swimming')],
+                example='{Where did} you {go}? {What did} you {do}?'),
+           dict(title='Your weekend', q='Answer: Where did you go? What did you do?', example='I [went] to the zoo. I [saw] a lion!')],
+    ican=['I can ask: {Where did} you {go}?', 'I can ask: {What did} you {do}?', 'I can answer: I [went] to the cinema.'],
+    self=dict(title='Where did you go?', sub='What / Where / Who / When + did',
+              ex=[dict(type='pics', en='Look and write the question word.', ru='Посмотри на картинку и впиши вопросительное слово.',
+                       items=[('cinema', '___ did you go? — To the cinema.', '{Where} did you go?'),
+                              ('bake_cookies', '___ did you do? — I baked cookies.', '{What} did you do?'),
+                              ('visit_granny', '___ did you visit? — Granny.', '{Who} did you visit?'),
+                              ('zoo', '___ did you go to the zoo? — On Saturday.', '{When} did you go?'),
+                              ('board_games', '___ did you play? — Board games.', '{What} did you play?'),
+                              ('swims', '___ did you go swimming? — Yesterday.', '{When} did you go?')]),
+                  dict(type='match', en='Match the question and the answer.', ru='Соедини вопрос и ответ.',
+                       left=['Where did you go?', 'What did you do?', 'Who did you see?', 'When did you go?'],
+                       right=['My friend Tom.', 'On Sunday.', 'To the park.', 'I played football.'], key=[2, 3, 0, 1]),
+                  dict(type='list', en='Find the mistake. Write the question correctly.', ru='Найди ошибку и напиши вопрос правильно.',
+                       items=[('Where did you went?', 'Where did you {go}?'), ('What you did on Sunday?', 'What {did you do} on Sunday?'),
+                              ('Who did she visited?', 'Who did she {visit}?'), ('When you went to the zoo?', 'When {did you go} to the zoo?'),
+                              ('What did they played?', 'What did they {play}?')])]),
+    plan=dict(grammar='Past Simple: вопросы с What / Where / Who / When + did + глагол без изменений; ответы в прошедшем времени.',
+              say={'Guided discovery': ['Прочитайте вопросы. Какое слово стоит после where, what?', 'В вопросе go или went? А в ответе?'],
+                   'Правило': ['Where did you go? После did глагол не меняется. В ответе — went, played.']}),
+))
+
+# ---------------- 28.01 Possessive pronouns ----------------
+S.append(dict(
+    date='28.01', group=G, imgdir=D, slug='Possessive_Pronouns', topic='Possessive pronouns', theme='In the classroom',
+    theme_ru='вещи в классе', pill="It's mine", title_emoji=['👋', '✏️', '📏', '✂️'],
+    warmup=dict(type='odd', title='Find the odd one out', chat='Type the odd word!',
+                rows=[(['pen', 'book', 'apple'], 2), (['red', 'cat', 'blue'], 1), (['mum', 'dad', 'desk'], 2)]),
+    leadin=dict(type='question', title='Think', q="What's in your pencil case? Name three things.", emoji='✏️  📏  ✂️',
+                chat='Type three things!'),
+    today=(('✏️  In the classroom', 'pencil case · ruler · rubber · scissors · glue stick · notebook'),
+           ('🙋  Whose is it?', "It's mine.  ·  It's yours.  ·  It's hers.")),
+    lexis=[('pencil_case', 'pencil case'), ('ruler', 'ruler'), ('rubber', 'rubber'), ('scissors', 'scissors'), ('glue_stick', 'glue stick'),
+           ('notebook', 'notebook')],
+    game=dict(type='missing', gone=['rubber', 'glue_stick']),
+    discovery=dict(lines=[('ruler', "This is [my] ruler.  →  It's {mine}."), ('notebook', "Is it [your] notebook?  →  Is it {yours}?"),
+                          ('scissors', "They're [her] scissors.  →  They're {hers}."), ('rubber', "It's [his] rubber.  →  It's {his}."),
+                          ('pencil_case', "It's [our] pencil case.  →  It's {ours}."), ('glue_stick', "It's [their] glue stick.  →  It's {theirs}.")],
+                   q='What is the difference: my ruler — mine?  🤔'),
+    rule=[('[my] → {mine},  [your] → {yours},  [his] → {his},  [her] → {hers}', '[our] → {ours},  [their] → {theirs}'),
+          ('[my] + предмет:  my ruler.   {mine} — без предмета:  It\'s mine.', 'Не: It\'s mine ruler.'),
+          ('{Whose} is it?  —  It\'s {mine}.', 'Чей это? — Мой.')],
+    self_rule=[("It's [my] ruler. It's {mine}.", 'Это моя линейка. Она моя.'), ('{Whose} is it?  —  It\'s {hers}.', 'Чьё это? — Её.'),
+               ("They're [our] books. They're {ours}.", 'Это наши книги. Они наши.')],
+    ccq=[('Can we say "It\'s {mine} ruler"?', 1), ('Can we say "The ruler is {mine}"?', 0)],
+    drills=[dict(kind='gap', title='Choose', s="It's my ruler. It's ___.", img='ruler', opts=['mine', 'my', 'me'], ok=0),
+            dict(kind='gap', title='Choose', s="These are Anna's scissors. They're ___.", img='scissors', opts=['her', 'hers', 'she'], ok=1),
+            dict(kind='match', title='Match', left=['my', 'our', 'their'], right=['theirs', 'mine', 'ours'],
+                 answer='1 — b  ·  2 — c  ·  3 — a', chat=MATCH_CHAT),
+            dict(kind='gap', title='Find the mistake', s="It's yours notebook.", img='notebook', opts=["It's", 'yours', 'notebook'], ok=1),
+            dict(kind='gap', title='Choose', s='___ is this pencil case?  —  It\'s Tom\'s.', img='pencil_case', opts=['Whose', 'Who', 'What'], ok=0),
+            dict(kind='wide', title='Choose the right answer', s='Is this your rubber?', img='rubber',
+                 opts=["Yes, it's mine.", "Yes, it's my.", "Yes, it's me."], ok=0),
+            dict(kind='write', title='Write it another way', s="It's our glue stick.  →  It's ___.", img='glue_stick', answer="It's {ours}."),
+            dict(kind='wide', title='Correct the sentence', s="This notebook is your's.",
+                 opts=['This notebook is yours.', 'This notebook is your.', 'This notebook is you.'], ok=0)],
+    iftime=[dict(kind='write', title='Write it another way', s="They're their books.  →  They're ___.", answer="They're {theirs}."),
+            dict(kind='gap', title='True or False?', s='"It\'s his." is a correct sentence.', opts=['True', 'False'], ok=0),
+            dict(kind='gap', title='Choose', s="It isn't my pen. It's ___.", opts=['your', 'yours', 'you'], ok=1)],
+    freer=[dict(title='Whose is it?', q='Write 2 sentences about things in your classroom.',
+                imgs=[('pencil_case', 'pencil case'), ('ruler', 'ruler'), ('rubber', 'rubber'), ('scissors', 'scissors'), ('notebook', 'notebook')],
+                example="The ruler is {mine}. The scissors are {hers}."),
+           dict(title='Lost and found', q="Ask and answer: Whose is it?", example="{Whose} is this notebook? — It's {his}!")],
+    ican=["I can ask: {Whose} is it?", "I can say: It's {mine}.", "I can say: They're {hers}."],
+    self=dict(title="It's mine!", sub='mine · yours · his · hers · ours · theirs',
+              ex=[dict(type='pics', en='Look and write.', ru='Посмотри на картинку и впиши нужное слово.',
+                       items=[('ruler', "It's my ruler. It's ___.", "It's {mine}."), ('scissors', "They're her scissors. They're ___.", "They're {hers}."),
+                              ('rubber', "It's his rubber. It's ___.", "It's {his}."), ('notebook', "It's your notebook. It's ___.", "It's {yours}."),
+                              ('pencil_case', "It's our pencil case. It's ___.", "It's {ours}."), ('glue_stick', "It's their glue stick. It's ___.", "It's {theirs}.")]),
+                  dict(type='match', en='Match.', ru='Соедини пары.', left=['my', 'her', 'our', 'their'],
+                       right=['ours', 'theirs', 'mine', 'hers'], key=[2, 3, 0, 1]),
+                  dict(type='sort', en='Sort: before a thing or alone?', ru='Распредели: перед предметом или без предмета?',
+                       chips=['my', 'mine', 'your', 'yours', 'our', 'ours'],
+                       groups=[('+ thing: my ruler', ['my', 'your', 'our']), ("alone: It's mine", ['mine', 'yours', 'ours'])])]),
+    plan=dict(grammar='притяжательные местоимения mine / yours / his / hers / ours / theirs; Whose is it? — It\'s mine.',
+              say={'Guided discovery': ['Прочитайте пары. My ruler и mine — в чём разница?', 'После mine есть предмет?'],
+                   'Правило': ['My + предмет: my ruler. Mine — одно, без предмета: It\'s mine.']}),
+))
+
+
+# Правильный ответ не всегда под A: сдвигаем варианты (кроме категорий и «Найди ошибку»).
+def _balance(S):
+    for sp in S:
+        d0 = int(sp['date'][:2])
+        for i, dr in enumerate(sp['drills'] + sp.get('iftime', [])):
+            o = dr.get('opts')
+            if not o or 'ok' not in dr or dr['kind'] not in ('gap', 'wide'):
+                continue
+            t = dr['title']
+            if 'mistake' in t or ' or ' in t or t.endswith('?') or o == ['True', 'False']:
+                continue
+            k = (i + d0) % len(o)
+            dr['opts'] = o[k:] + o[:k]
+            dr['ok'] = (dr['ok'] - k) % len(o)
+
+
+_balance(S)
