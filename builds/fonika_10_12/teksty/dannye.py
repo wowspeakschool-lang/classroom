@@ -19,7 +19,8 @@ L[1] = dict(
  phrases=['I sat.', 'Tap it!', 'Pat it.'],
  story=['Tap, tap, tap! I tap it.', 'I tip it.', 'I sit.', 'I sat. I sip it.'],
  tf=[('I tap it.', 1), ('I sit.', 1), ('I pat it.', 0)],
- chant='Tap, tap, tap it! Sit, sit, sit! / Pat, pat, pat it — tip, tip, tip!',
+ # скороговорка — четыре строки (docs/fonika_10_12/skorogovorki.md): строки 1–2 — конец урока, 3–4 — начало следующего
+ chant='Tap, tap, tap! / I sit. I tap. / Pat sits. Pat taps. / Tap it, Pat! Tap it!',
  note='Урок 1 другой: повторять нечего. Брифинг длиннее: кто такой Агент X, что такое шифр и ключ. Экранов Agent check, Speed run и Homework check нет. История — короткая записка самого Агента X (только I и пять букв).',
 )
 L[2] = dict(
@@ -27,11 +28,11 @@ L[2] = dict(
  tricky=['the', 'a'], tricky_old=['I'],
  plot='Надпись на стене школьного двора — теперь ребята могут прочитать свои имена.',
  message='Sam and Dan: dig in the pit!',
- chant_old='Tap it, tap it, tap, tap, tap! / Sit, sit, sit — tip, tip, tip!',
+ chant_old='Pat sits. Pat taps. / Tap it, Pat! Tap it!',
  speed=['sat', 'PIT', 'tap', 'SIP', 'pat', 'TIP', 'sit', 'TAP', 'sap', 'PAT', 'tip', 'SIT', 'pit', 'SAT', 'sip', 'AT', 'it', 'TAPS'],
  hear=('/ɒ/', [('dog', 1), ('dig', 0), ('top', 1), ('tip', 0), ('pot', 1), ('pit', 0)]),
  copy=['dog', 'man'], copy_more=['map', 'dig', 'pond'],
- blend=['man', 'dog', 'dig', 'map', 'pot', 'mop', 'Sam', 'Dan'],
+ blend=['man', 'dog', 'dig', 'map', 'pot', 'pig', 'Sam', 'Dan'],
  chain=['dog', 'dig', 'pig', 'pin', 'pan', 'man', 'map', 'mop', 'top', 'tip'],
  fake=[('dog', 1), ('mip', 0), ('pot', 1), ('nog', 0), ('man', 1), ('dat', 0), ('top', 1), ('gim', 0)],
  build=['dog', 'pig', 'map', 'pot'],
@@ -40,7 +41,7 @@ L[2] = dict(
  phrases=['Sam and Dan', 'a pig in a pit', 'Dig in the pit!'],
  story=['Sam and Dan dig in the pit.', 'Dig, dig, dig!', 'Dan stops. A tin!', 'In the tin — a top!', 'Dan spins it: spin, spin, spin!'],
  tf=[('Sam and Dan dig.', 1), ('In the tin — a pig.', 0), ('Dan spins the top.', 1)],
- chant='Dig, Dan, dig! Dig in the pit! / Mop it, Sam! Mop it, mop it!',
+ chant='Sam and Dan, Sam and Dan! / Dig, dig, dig in the sand! / A dog, a pot, a map, a pan — / Dig it, Sam! Dig it, Dan!',
 )
 L[4] = dict(
  new='h b f l j', anchors=[('h', 'headphones', '/h/'), ('b', 'basketball', '/b/'), ('f', 'fire', '/f/'), ('l', 'laptop', '/l/'), ('j', 'jeans', '/dʒ/')],

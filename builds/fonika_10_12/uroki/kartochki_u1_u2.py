@@ -27,14 +27,18 @@ JS = """const { chromium } = require('playwright');
  await b.close(); })();"""
 open(f'{tmp}/k.js', 'w').write(JS)
 subprocess.run(['node', f'{tmp}/k.js', tmp] + [f'L{l}' for l in W] + [f'W{l}' for l in W], check=True, cwd=tmp)
-# буквы: общая рамка — объединение рамок всех десяти пар, чтобы кегль был одинаковый, а поле — как у урока 3
-LI = {l: Image.open(f'{tmp}/L{l}.png').convert('RGBA') for l in W}
-bxs = [im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox() for im in LI.values()]
-x0, y0, x1, y1 = min(b[0] for b in bxs), min(b[1] for b in bxs), max(b[2] for b in bxs), max(b[3] for b in bxs)
-side = max(x1 - x0, y1 - y0); side += int(side * 0.12); cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
-for l, im in LI.items():
-    big = Image.new('RGBA', (1200, 1200), (0, 0, 0, 0)); big.paste(im, (300, 300))
-    big.crop((cx + 300 - side // 2, cy + 300 - side // 2, cx + 300 + side // 2, cy + 300 + side // 2)).resize((410, 410), Image.LANCZOS).save(f'{M}/hw/hw_letter_{l}.webp', quality=88)
+# буквы v2 (Анна 09.12.2026): размер как у урока 3 — пара занимает ~47 % высоты карточки и не шире 91 %.
+# Прежняя общая рамка по самой широкой паре Mm делала остальные буквы мельче, чем в уроке 3.
+A8 = lambda im: im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+ref = A8(Image.open(f'{tmp}/Ln.png').convert('RGBA'))  # Nn — без выносных элементов: по ней кегль и строка
+K = 410 * 0.47 / (ref[3] - ref[1])
+for l in W:
+    im = Image.open(f'{tmp}/L{l}.png').convert('RGBA'); bb = A8(im); w = bb[2] - bb[0]
+    k = min(K, 410 * 0.91 / w)  # Mm шире всех — только её ужимаем по ширине
+    part = im.crop((bb[0], ref[1] - 60, bb[2], ref[3] + 90)); part = part.resize((round(part.width * k), round(part.height * k)), Image.LANCZOS)
+    bg = Image.new('RGBA', (410, 410), (0, 0, 0, 0)); y = round(205 - (ref[3] - ref[1]) * k / 2 - 60 * k)
+    bg.paste(part, ((410 - part.width) // 2, y), part)
+    bg.save(f'{M}/hw/hw_letter_{l}_v2.webp', quality=88)
 for l in W:
     trim(open(f'{tmp}/W{l}.png', 'rb').read(), 500).save(f'{M}/hw/hw_word_{l}.webp', quality=88)
 print('ok')
