@@ -115,3 +115,6 @@ icerink · plans · gifts · christmas · newyear · myths · rolemodel.
 - **Buying train tickets** — ticket, train, platform, station, timetable, seat, luggage, seat number, a return ticket to, single or return, what time is the next train, which platform, do I have to change, delayed
 - **Dinner with three famous guests** — invitation, place card, dinner table, question, autograph, menu, empty chair, invite, guest, inspire, would like to meet, in person, seating plan, bring together, awkward
 - **At the shop: it doesn't fit** — size, receipt, money, bag, delivery, parcel, item, exchange, queue, I would like to return this, it does not fit, can I get a refund, delivery note, it was a present
+- **Something I collect** — badge, sticker, coin, collection, album, box, display case, postcard, shelf, keyring, collect, swap, rare, complete, look after, display, track down, worth something, obsessed, part with
+- **Dream gadgets: what are they?** — smart watch, remote, tablet, button, battery, charger, smart glasses, touchscreen, gadget, invent, useful, save time, charge, come up with, pointless, battery life, time-saving, gimmick, catch on
+- **Buildings & Architecture** — house, roof, tower, window, door, stairs, office block, balcony, bridge, dome, building, modern, old-fashioned, ugly, view, fit in, landmark, out of place, restore, skyline, eyesore, knock down
