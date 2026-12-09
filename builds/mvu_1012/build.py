@@ -11,7 +11,7 @@ OUT = os.path.join(REPO, 'lessons', 'mvu_1012'); os.makedirs(OUT + '/plans', exi
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_1012/'
 MEDIA = ST + 'media/mvu_1012/'
-PLAN_NAME = 'mvu_1012_plan_20261207'
+PLAN_NAME = 'mvu_1012_plan_20261209'
 PLAN_DOCX, PLAN_PDF = SITE + f'plans/{PLAN_NAME}.docx', SITE + f'plans/{PLAN_NAME}.pdf'
 
 # ── чек-лист Анны (Demo 10-12 Assessment chart): девять блоков GG1–GG3; чтение — отдельной строкой, в выбор программы не идёт ──
