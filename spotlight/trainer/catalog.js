@@ -63,6 +63,28 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Demonstratives (this/that/these/those)",
+       "lessons": [
+        {
+         "id": "sp2-this-these",
+         "title": "This is / These are",
+         "href": "lessons/sp2/this-these.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Possessive adjectives",
+       "lessons": [
+        {
+         "id": "sp2-possessive-adjectives",
+         "title": "my, your, his, her, our, their",
+         "href": "lessons/sp2/possessive-adjectives.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -187,6 +209,17 @@ window.TRAINER_CATALOG = {
          "title": "Числа 1–12: How old are you?",
          "href": "lessons/sp2/numbers-1-12.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Possessive case ('s)",
+       "lessons": [
+        {
+         "id": "sp2-possessive-s",
+         "title": "Larry's ball: 's",
+         "href": "lessons/sp2/possessive-s.html",
+         "video": true
         }
        ]
       }

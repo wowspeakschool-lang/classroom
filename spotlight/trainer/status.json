@@ -487,6 +487,40 @@
    "subtopics": [
     "Present Continuous: только wear — I'm / He's / She's wearing …"
    ]
+  },
+  {
+   "id": "sp2-this-these",
+   "grade": 2,
+   "title": "This is / These are",
+   "file": "lessons/sp2/this-these.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Demonstratives: this — these (ед. и мн. ч.)"
+   ]
+  },
+  {
+   "id": "sp2-possessive-adjectives",
+   "grade": 2,
+   "title": "my, your, his, her, our, their",
+   "file": "lessons/sp2/possessive-adjectives.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Possessive adjectives: формы my, your, his, her, its, our, their",
+    "Possessive adjectives: значение — принадлежность и отношения между людьми"
+   ]
+  },
+  {
+   "id": "sp2-possessive-s",
+   "grade": 2,
+   "title": "Larry's ball: 's",
+   "file": "lessons/sp2/possessive-s.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Possessive case ('s): 's в ед. ч. — принадлежность"
+   ]
   }
  ]
 }
