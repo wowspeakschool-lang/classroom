@@ -79,17 +79,21 @@ T = [
    ('a teenage girl ill in bed under a blanket with tissues', 'flu')]),
 ]
 
-def prompt(g, items):
+def prompt(g, items, name=''):
     n = len(items)
     cols = 3 if n in (3, 5, 6) else 2
     rows = [items[i:i + cols] for i in range(0, n, cols)]
     grid = f'{cols}×{len(rows)}'
     rt = ' '.join(f'Row {k + 1}, left to right: ' + '; '.join(d for d, _ in r) + '.' for k, r in enumerate(rows))
-    return f'A {grid} grid of {NUM[n]} separate illustrations {BG} {rt} {ST[g]} {END}'
+    st = ST[g]
+    if 'childhood' in name:   # 08.01: дети на картинке — по теме (детство), не подростки
+        st = ('Style: semi-realistic 3D render, natural proportions, detailed fabric and hair, soft cinematic lighting, '
+              'restrained natural colours, the same style for every item.')
+    return f'A {grid} grid of {NUM[n]} separate illustrations {BG} {rt} {st} {END}'
 
 if __name__ == '__main__':
     out = []
     for g, name, items in T:
-        out.append(f'### {g} · {name}\n```\n{prompt(g, items)}\n```\n' + ' · '.join(f'{k + 1} {w}' for k, (_, w) in enumerate(items)) + '\n')
+        out.append(f'### {g} · {name}\n```\n{prompt(g, items, name)}\n```\n' + ' · '.join(f'{k + 1} {w}' for k, (_, w) in enumerate(items)) + '\n')
     open('january/prompty.md', 'w').write('\n'.join(out))
     print('\n'.join(out))
