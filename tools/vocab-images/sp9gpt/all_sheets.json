@@ -1,0 +1,1494 @@
+[
+{
+"msg": 0,
+"k": 1,
+"module": 2,
+"terms": [
+"control",
+"solve",
+"exercise bike",
+"pinball",
+"gift"
+]
+},
+{
+"msg": 0,
+"k": 2,
+"module": 2,
+"terms": [
+"admit",
+"have a point",
+"gross",
+"it's not worth",
+"corner shop",
+"easily annoyed",
+"errand",
+"grocer's",
+"in return"
+]
+},
+{
+"msg": 0,
+"k": 3,
+"module": 2,
+"terms": [
+"kid",
+"make friends with sb",
+"nosy",
+"peep",
+"spacious",
+"tree-lined",
+"wedding anniversary",
+"cheer sb up"
+]
+},
+{
+"msg": 0,
+"k": 4,
+"module": 2,
+"terms": [
+"games arcade",
+"pen friend",
+"alteration",
+"be sick and tired",
+"brush",
+"civil servant",
+"cleaning",
+"décor"
+]
+},
+{
+"msg": 0,
+"k": 5,
+"module": 2,
+"terms": [
+"furnished",
+"grave",
+"official function",
+"prime minister",
+"recognise",
+"security",
+"state dinner",
+"urgent"
+]
+},
+{
+"msg": 1,
+"k": 1,
+"module": 2,
+"terms": [
+"slave",
+"poisonous"
+]
+},
+{
+"msg": 1,
+"k": 2,
+"module": 2,
+"terms": [
+"matter",
+"keep",
+"input",
+"Cabinet",
+"gentleness",
+"government minister",
+"past",
+"sane"
+]
+},
+{
+"msg": 1,
+"k": 3,
+"module": 2,
+"terms": [
+"sanity",
+"urgency",
+"washing",
+"become extinct",
+"deforestation",
+"fin",
+"grain",
+"hedgerow"
+]
+},
+{
+"msg": 1,
+"k": 4,
+"module": 2,
+"terms": [
+"homeless",
+"local council",
+"pond",
+"remain unspoiled",
+"woodland"
+]
+},
+{
+"msg": 1,
+"k": 5,
+"module": 3,
+"terms": [
+"ape",
+"blunt",
+"extinct",
+"hairy",
+"humped",
+"mythical",
+"skeleton",
+"snake-like"
+]
+},
+{
+"msg": 2,
+"k": 1,
+"module": 3,
+"terms": [
+"squid",
+"earring",
+"optical illusion",
+"series",
+"canvas",
+"cart",
+"shade",
+"contrasting"
+]
+},
+{
+"msg": 2,
+"k": 2,
+"module": 3,
+"terms": [
+"simplistic",
+"same",
+"sword",
+"well-preserved",
+"date back to",
+"angle",
+"break sth down",
+"cube"
+]
+},
+{
+"msg": 2,
+"k": 3,
+"module": 3,
+"terms": [
+"cylinder",
+"layer",
+"rectangle",
+"shape"
+]
+},
+{
+"msg": 2,
+"k": 4,
+"module": 3,
+"terms": [
+"bottom",
+"doubt",
+"fiction",
+"folklore",
+"force",
+"horrifying",
+"in search of",
+"investigator"
+]
+},
+{
+"msg": 2,
+"k": 5,
+"module": 3,
+"terms": [
+"off the coast",
+"recorded",
+"remain",
+"shocking",
+"sighting",
+"tentacle",
+"whirlpool",
+"catch a glimpse of"
+]
+},
+{
+"msg": 3,
+"k": 1,
+"module": 3,
+"terms": [
+"glance",
+"glare",
+"get out of the wrong side of the bed",
+"lose one's way",
+"over and over",
+"shake like a leaf",
+"situation",
+"speculate"
+]
+},
+{
+"msg": 3,
+"k": 2,
+"module": 3,
+"terms": [
+"stressed out",
+"subconscious",
+"under stress",
+"unprepared",
+"come along",
+"company",
+"make fun of",
+"complicated"
+]
+},
+{
+"msg": 3,
+"k": 3,
+"module": 3,
+"terms": [
+"individual",
+"play tricks on",
+"take in",
+"train track",
+"assumption",
+"demonstration",
+"field worker",
+"foreground"
+]
+},
+{
+"msg": 3,
+"k": 4,
+"module": 3,
+"terms": [
+"illusion",
+"lose touch with reality",
+"maid",
+"reflection",
+"take up",
+"test",
+"climax event",
+"horror"
+]
+},
+{
+"msg": 3,
+"k": 5,
+"module": 3,
+"terms": [
+"inn",
+"it gets dark",
+"lounge",
+"passer-by",
+"set the scene",
+"stay the night",
+"tale",
+"alike"
+]
+},
+{
+"msg": 4,
+"k": 1,
+"module": 3,
+"terms": [
+"sight",
+"spine-chilling",
+"bang",
+"bend",
+"consider",
+"corridor",
+"go bump in the night",
+"hunt"
+]
+},
+{
+"msg": 4,
+"k": 2,
+"module": 3,
+"terms": [
+"leave sb with a broken heart",
+"lurk",
+"rustling",
+"show up",
+"torture chamber",
+"turn"
+]
+},
+{
+"msg": 4,
+"k": 3,
+"module": 4,
+"terms": [
+"artificial",
+"divided",
+"except for",
+"function",
+"functioning",
+"microwave",
+"anti-virus",
+"cursor"
+]
+},
+{
+"msg": 4,
+"k": 4,
+"module": 4,
+"terms": [
+"delete",
+"disc drive",
+"document",
+"monitor",
+"reboot",
+"run out",
+"scan",
+"scanner"
+]
+},
+{
+"msg": 4,
+"k": 5,
+"module": 4,
+"terms": [
+"web site",
+"broadband",
+"crossword",
+"email account",
+"modem",
+"product",
+"search engine",
+"resource"
+]
+},
+{
+"msg": 5,
+"k": 1,
+"module": 4,
+"terms": [
+"electric",
+"electronic",
+"category",
+"cadmium",
+"chromium",
+"component",
+"little by little",
+"mercury"
+]
+},
+{
+"msg": 5,
+"k": 2,
+"module": 4,
+"terms": [
+"outdated",
+"print cartridge",
+"toxic"
+]
+},
+{
+"msg": 5,
+"k": 3,
+"module": 4,
+"terms": [
+"ability",
+"assistant",
+"cater for",
+"consciousness",
+"emotional response",
+"in theory",
+"inaction",
+"ironing"
+]
+},
+{
+"msg": 5,
+"k": 4,
+"module": 4,
+"terms": [
+"mobility",
+"mow the lawn",
+"nuclear power",
+"power of reasoning",
+"reasoning",
+"roboticist",
+"be divided",
+"become a reality"
+]
+},
+{
+"msg": 5,
+"k": 5,
+"module": 4,
+"terms": [
+"build",
+"cater for one's needs",
+"clear",
+"obstruction",
+"overcome a problem",
+"perform a task",
+"basics",
+"frozen"
+]
+},
+{
+"msg": 6,
+"k": 1,
+"module": 4,
+"terms": [
+"give sb a hand",
+"Internet connection",
+"Internet service provider (ISP)",
+"run a search",
+"sort out",
+"spill",
+"transfer",
+"bowling"
+]
+},
+{
+"msg": 6,
+"k": 2,
+"module": 4,
+"terms": [
+"broke",
+"orchestra",
+"academic",
+"access (to)",
+"bridge the divide",
+"browse",
+"convenient",
+"coordinate"
+]
+},
+{
+"msg": 6,
+"k": 3,
+"module": 4,
+"terms": [
+"distant",
+"institution",
+"phone line",
+"regular",
+"server",
+"surf",
+"take over",
+"upgrade"
+]
+},
+{
+"msg": 6,
+"k": 4,
+"module": 4,
+"terms": [
+"advance",
+"antisocial",
+"communication",
+"concentrate on",
+"distracted",
+"hooked on",
+"instant messaging",
+"multi-task"
+]
+},
+{
+"msg": 6,
+"k": 5,
+"module": 4,
+"terms": [
+"online",
+"rely (on)",
+"effect",
+"air",
+"available on",
+"challenge",
+"to the limit",
+"viewer"
+]
+},
+{
+"msg": 7,
+"k": 1,
+"module": 4,
+"terms": [
+"back up",
+"big deal",
+"convince",
+"drip",
+"dump",
+"e-waste",
+"fume",
+"leak"
+]
+},
+{
+"msg": 7,
+"k": 2,
+"module": 4,
+"terms": [
+"manufacturer",
+"ooze",
+"pace",
+"refill",
+"toxic gas",
+"treaty"
+]
+},
+{
+"msg": 7,
+"k": 3,
+"module": 5,
+"terms": [
+"material(s)",
+"miniature sculpture",
+"pinhead",
+"toothpick",
+"valueless",
+"chisel",
+"clay",
+"easel"
+]
+},
+{
+"msg": 7,
+"k": 4,
+"module": 5,
+"terms": [
+"oil paint",
+"outline",
+"paintbrush",
+"potter's wheel",
+"spidergram",
+"tripod",
+"watercolour",
+"decrease"
+]
+},
+{
+"msg": 7,
+"k": 5,
+"module": 5,
+"terms": [
+"equal",
+"go out",
+"plenty (of)",
+"precise",
+"well-developed",
+"exhibit",
+"flesh",
+"fraction"
+]
+},
+{
+"msg": 8,
+"k": 1,
+"module": 5,
+"terms": [
+"justice",
+"scale"
+]
+},
+{
+"msg": 8,
+"k": 2,
+"module": 5,
+"terms": [
+"add value (to)",
+"animal behaviourist",
+"artistic creativity",
+"auction",
+"auction house",
+"breathing",
+"city council",
+"creator"
+]
+},
+{
+"msg": 8,
+"k": 3,
+"module": 5,
+"terms": [
+"exclude",
+"eyelash",
+"fetch",
+"heartbeat",
+"hold",
+"identity",
+"irresponsible",
+"learning difficulties"
+]
+},
+{
+"msg": 8,
+"k": 4,
+"module": 5,
+"terms": [
+"owner",
+"private property",
+"remain anonymous",
+"significant",
+"stay perfectly still",
+"take a look (at)",
+"the public",
+"turn up"
+]
+},
+{
+"msg": 8,
+"k": 5,
+"module": 5,
+"terms": [
+"warehouse",
+"well-known",
+"colour in",
+"kiln",
+"model making",
+"portray",
+"spray painting",
+"subject"
+]
+},
+{
+"msg": 9,
+"k": 1,
+"module": 5,
+"terms": [
+"broad",
+"count sb in",
+"funky",
+"hum",
+"practice",
+"preference",
+"theme tune",
+"by far"
+]
+},
+{
+"msg": 9,
+"k": 2,
+"module": 5,
+"terms": [
+"can afford",
+"child prodigy",
+"compile",
+"composer",
+"composition",
+"hardworking",
+"opera house",
+"output"
+]
+},
+{
+"msg": 9,
+"k": 3,
+"module": 5,
+"terms": [
+"repertoire",
+"action-packed",
+"all-star",
+"box office",
+"graphics",
+"ignore",
+"kidnapper",
+"low-budget"
+]
+},
+{
+"msg": 9,
+"k": 4,
+"module": 5,
+"terms": [
+"predictable",
+"scenery",
+"shoot",
+"stunt",
+"villain",
+"waxwork",
+"evil genius",
+"intriguing"
+]
+},
+{
+"msg": 9,
+"k": 5,
+"module": 5,
+"terms": [
+"irritating",
+"likeable",
+"satisfying",
+"senior officer",
+"shallow",
+"slow-paced",
+"surprising",
+"unimaginative"
+]
+},
+{
+"msg": 10,
+"k": 1,
+"module": 5,
+"terms": [
+"act",
+"arrange",
+"charge",
+"estimate",
+"knock down",
+"rehearsal",
+"rehearse",
+"situated"
+]
+},
+{
+"msg": 10,
+"k": 2,
+"module": 5,
+"terms": [
+"take a photograph",
+"deception",
+"destiny",
+"disguise",
+"fate",
+"merchant",
+"mix-up",
+"moneylender"
+]
+},
+{
+"msg": 10,
+"k": 3,
+"module": 5,
+"terms": [
+"pay back",
+"reflect",
+"reign",
+"replica",
+"revenge",
+"tragedy",
+"authorise",
+"change your mind"
+]
+},
+{
+"msg": 10,
+"k": 4,
+"module": 5,
+"terms": [
+"confiscate",
+"contract",
+"emotion",
+"get engaged",
+"heiress",
+"judgement",
+"loan",
+"penalty"
+]
+},
+{
+"msg": 10,
+"k": 5,
+"module": 5,
+"terms": [
+"possessions",
+"praise",
+"rest assured",
+"righteous",
+"seize",
+"take part (in)",
+"trade",
+"trial"
+]
+},
+{
+"msg": 11,
+"k": 1,
+"module": 5,
+"terms": [
+"upright",
+"warning"
+]
+},
+{
+"msg": 11,
+"k": 2,
+"module": 6,
+"terms": [
+"a couple of",
+"a variety of",
+"llama",
+"parking meter",
+"rubbish bin",
+"fence",
+"omit",
+"pharaoh"
+]
+},
+{
+"msg": 11,
+"k": 3,
+"module": 6,
+"terms": [
+"rod",
+"sandstone",
+"tile",
+"detailed",
+"artefact",
+"hieroglyphics",
+"muddy",
+"approximate"
+]
+},
+{
+"msg": 11,
+"k": 4,
+"module": 6,
+"terms": [
+"seaplane",
+"handlebar",
+"headlight",
+"hood",
+"rickshaw",
+"steering wheel",
+"windscreen wiper"
+]
+},
+{
+"msg": 11,
+"k": 5,
+"module": 6,
+"terms": [
+"abandoned",
+"animal shelter",
+"burst into tears",
+"campaign",
+"charity event",
+"community",
+"farm",
+"foster home"
+]
+},
+{
+"msg": 12,
+"k": 1,
+"module": 6,
+"terms": [
+"get involved with sth",
+"lend (sb) a helping hand",
+"make a full recovery",
+"neglect",
+"staff member",
+"talk",
+"worthwhile",
+"a long way"
+]
+},
+{
+"msg": 12,
+"k": 2,
+"module": 6,
+"terms": [
+"cycle lane",
+"cycle trail",
+"directions",
+"exit",
+"nature reserve",
+"park and ride",
+"passerby",
+"run"
+]
+},
+{
+"msg": 12,
+"k": 3,
+"module": 6,
+"terms": [
+"sightseeing",
+"stay",
+"tourist information office",
+"town hall",
+"attempt",
+"bell tower",
+"break out",
+"busload"
+]
+},
+{
+"msg": 12,
+"k": 4,
+"module": 6,
+"terms": [
+"endanger",
+"foundations",
+"lab",
+"mow",
+"pass a law",
+"reinforce",
+"renovate",
+"attendant"
+]
+},
+{
+"msg": 12,
+"k": 5,
+"module": 6,
+"terms": [
+"draw out",
+"efficient",
+"enjoy oneself",
+"fire station",
+"first class",
+"forensic scientist",
+"in charge (of sth)",
+"incident"
+]
+},
+{
+"msg": 13,
+"k": 1,
+"module": 6,
+"terms": [
+"overdue",
+"pay in",
+"postal worker",
+"public service",
+"savings account",
+"second class",
+"skilful",
+"snatch"
+]
+},
+{
+"msg": 13,
+"k": 2,
+"module": 6,
+"terms": [
+"speed",
+"surgeon",
+"withdraw",
+"filthy",
+"Iron Age",
+"wander (around)",
+"action group",
+"register"
+]
+},
+{
+"msg": 13,
+"k": 3,
+"module": 6,
+"terms": [
+"walker",
+"aboriginal",
+"arch",
+"catch a glimpse",
+"commentary",
+"eco-tour",
+"head",
+"humpback whale"
+]
+},
+{
+"msg": 13,
+"k": 4,
+"module": 6,
+"terms": [
+"look out for",
+"migrate",
+"skyline",
+"splash out",
+"a huge hit",
+"adopt",
+"carpooling",
+"despair"
+]
+},
+{
+"msg": 13,
+"k": 5,
+"module": 6,
+"terms": [
+"docking station",
+"environmentally-friendly",
+"exhaust emissions",
+"for rent",
+"form",
+"hop (off)",
+"individual design",
+"locals"
+]
+},
+{
+"msg": 14,
+"k": 1,
+"module": 6,
+"terms": [
+"network of rivers and canals",
+"on the way",
+"operate",
+"power",
+"river taxi",
+"the authorities",
+"the human race",
+"windscreen"
+]
+},
+{
+"msg": 14,
+"k": 2,
+"module": 7,
+"terms": [
+"handset",
+"dairy produce",
+"dairy product",
+"locker",
+"low in",
+"nutrition",
+"rich in",
+"steamed"
+]
+},
+{
+"msg": 14,
+"k": 3,
+"module": 7,
+"terms": [
+"poor",
+"shaky",
+"cub",
+"ferocious",
+"grizzly bear",
+"raccoon",
+"rattlesnake",
+"sting"
+]
+},
+{
+"msg": 14,
+"k": 4,
+"module": 7,
+"terms": [
+"venom"
+]
+},
+{
+"msg": 14,
+"k": 5,
+"module": 7,
+"terms": [
+"come true",
+"enclosed",
+"fight one's fears",
+"human emotion",
+"irrational",
+"melt away",
+"miss out on",
+"public place"
+]
+},
+{
+"msg": 15,
+"k": 1,
+"module": 7,
+"terms": [
+"pump",
+"run away",
+"set off",
+"sound",
+"trigger",
+"turn one's legs to jelly",
+"be green with envy",
+"be over the moon"
+]
+},
+{
+"msg": 15,
+"k": 2,
+"module": 7,
+"terms": [
+"be scared to death",
+"confusion",
+"frown",
+"go bright red",
+"go through the roof",
+"have a long face",
+"have butterflies in one's stomach",
+"jealousy"
+]
+},
+{
+"msg": 15,
+"k": 3,
+"module": 7,
+"terms": [
+"joy",
+"nervousness",
+"phobia",
+"tell (sb) off",
+"cave rescue",
+"dial",
+"hold the line",
+"knock (off)"
+]
+},
+{
+"msg": 15,
+"k": 4,
+"module": 7,
+"terms": [
+"make a false call",
+"mountain rescue",
+"on one's way",
+"put (sb) through",
+"the coastguard",
+"trace",
+"unconscious",
+"desert island"
+]
+},
+{
+"msg": 15,
+"k": 5,
+"module": 7,
+"terms": [
+"endangered species",
+"proper",
+"set the alarm clock",
+"accompanied",
+"be a recipe for disaster",
+"be part of",
+"burn calories",
+"cut down on sth"
+]
+},
+{
+"msg": 16,
+"k": 1,
+"module": 7,
+"terms": [
+"follow a diet",
+"go on a diet",
+"keep sth up",
+"keep to sth",
+"let off steam",
+"lose weight",
+"put on weight",
+"revision"
+]
+},
+{
+"msg": 16,
+"k": 2,
+"module": 7,
+"terms": [
+"sip",
+"starving",
+"stress out",
+"talk through",
+"treat oneself",
+"work",
+"coordination",
+"identify with"
+]
+},
+{
+"msg": 16,
+"k": 3,
+"module": 7,
+"terms": [
+"invincible",
+"justification",
+"opposed to",
+"outlet",
+"self-defence",
+"tension",
+"good shape",
+"lead a quiet, busy etc. life"
+]
+},
+{
+"msg": 16,
+"k": 4,
+"module": 7,
+"terms": [
+"manner",
+"out of sight",
+"ruin",
+"beware",
+"cat flap",
+"go through",
+"motionless",
+"prey"
+]
+},
+{
+"msg": 16,
+"k": 5,
+"module": 7,
+"terms": [
+"rabies",
+"slow-moving river",
+"spit",
+"swamp",
+"unpredictable",
+"common sense",
+"department",
+"get across"
+]
+},
+{
+"msg": 17,
+"k": 1,
+"module": 7,
+"terms": [
+"get down",
+"instinct",
+"insulting",
+"intuition",
+"look to",
+"mugger",
+"put up a fight",
+"region"
+]
+},
+{
+"msg": 17,
+"k": 2,
+"module": 7,
+"terms": [
+"run around",
+"run up (a debt or bill)",
+"short cut",
+"vulnerable target",
+"watch out",
+"well-lit"
+]
+},
+{
+"msg": 17,
+"k": 3,
+"module": 8,
+"terms": [
+"spine",
+"squawk",
+"wireless remote control",
+"painkiller",
+"plaster",
+"antiseptic cream",
+"bandage",
+"creepy-crawly"
+]
+},
+{
+"msg": 17,
+"k": 4,
+"module": 8,
+"terms": [
+"ice pack",
+"low in fat",
+"ointment",
+"penknife",
+"crab trap",
+"hatch",
+"predator",
+"silicone"
+]
+},
+{
+"msg": 17,
+"k": 5,
+"module": 8,
+"terms": [
+"typewriter",
+"cardboard",
+"limpet",
+"mollusk",
+"range",
+"rot",
+"scallop"
+]
+},
+{
+"msg": 18,
+"k": 1,
+"module": 8,
+"terms": [
+"brain damage",
+"champion",
+"come into sight",
+"disability",
+"experience a disaster",
+"face a challenge",
+"fall off",
+"feel sorry for sb"
+]
+},
+{
+"msg": 18,
+"k": 2,
+"module": 8,
+"terms": [
+"film",
+"frighten away",
+"gigantic",
+"keep my mind on",
+"paddle",
+"perfectly still",
+"positive attitude",
+"rip (off)"
+]
+},
+{
+"msg": 18,
+"k": 3,
+"module": 8,
+"terms": [
+"roll (down)",
+"scare (sb off)",
+"seriously bruised",
+"set up",
+"slam",
+"survive an accident",
+"terrifying experience",
+"total miracle"
+]
+},
+{
+"msg": 18,
+"k": 4,
+"module": 8,
+"terms": [
+"trip (over)",
+"wannabe",
+"kitesurfing",
+"risk-taker",
+"seek",
+"stick to",
+"tightrope",
+"trek"
+]
+},
+{
+"msg": 18,
+"k": 5,
+"module": 8,
+"terms": [
+"under the weather",
+"whitewater rafting",
+"command",
+"shrink",
+"sore throat",
+"do the trick",
+"graze",
+"hang on"
+]
+},
+{
+"msg": 19,
+"k": 1,
+"module": 8,
+"terms": [
+"hold (sth) up",
+"insect repellent",
+"mudslide",
+"part",
+"peek",
+"sling",
+"steep hillside",
+"thick"
+]
+},
+{
+"msg": 19,
+"k": 2,
+"module": 8,
+"terms": [
+"turn your nose up",
+"vegetation",
+"apply",
+"enclose",
+"evidence",
+"fluent",
+"studies",
+"suitable"
+]
+},
+{
+"msg": 19,
+"k": 3,
+"module": 8,
+"terms": [
+"dash",
+"from side to side",
+"harmed",
+"head toward",
+"inability",
+"injured",
+"moonlit",
+"parachute"
+]
+},
+{
+"msg": 19,
+"k": 4,
+"module": 8,
+"terms": [
+"promising",
+"severe",
+"survival",
+"think (sth) up",
+"deaf-blind",
+"feel",
+"give a lecture",
+"progress"
+]
+},
+{
+"msg": 19,
+"k": 5,
+"module": 8,
+"terms": [
+"raise money",
+"type",
+"adventurous tourist",
+"base",
+"break off",
+"bring out",
+"burn fossil fuels",
+"burst its banks"
+]
+},
+{
+"msg": 20,
+"k": 1,
+"module": 8,
+"terms": [
+"bury",
+"CO2 emission",
+"direct",
+"draw",
+"glacier",
+"ice sheet",
+"ice shelf",
+"iceberg"
+]
+},
+{
+"msg": 20,
+"k": 2,
+"module": 8,
+"terms": [
+"laboratory",
+"melting ice",
+"polar",
+"result in",
+"rising world temperatures",
+"set down",
+"unspoilt",
+"vanish"
+]
+},
+{
+"msg": 20,
+"k": 3,
+"module": 8,
+"terms": [
+"wilderness",
+"worrying"
+]
+}
+]
