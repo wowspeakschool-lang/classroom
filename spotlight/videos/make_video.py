@@ -5,13 +5,16 @@
 
 Сценарий: {"title", "slides":[{"html": "...", "steps":[{"show": N, "say":[["ru"|"en", "текст"] | ["pause", сек]]}]}]}.
 В html элементы с data-step="k" появляются на шаге k (на шаге show видны все с k <= show).
-Голос — Yandex SpeechKit (ключ подставляет прокси среды), ru — alena, en — john.
+Голос — Yandex SpeechKit v3 (ключ подставляет прокси среды), ru — marina, en — john.
+В русских репликах ставить ударение «+» перед ударной гласной во всех словах, где диктор может ошибиться.
+Английское — целыми фразами (It's a cat.), не отдельными словами «a.»: так ударение и интонация верные.
 Готовый mp4 — в Supabase Storage, не в репозиторий.
 """
-import json, os, subprocess, sys, urllib.parse, urllib.request
+import base64, json, os, subprocess, sys, urllib.parse, urllib.request
 
-SPEECH = 'https://tts.api.cloud.yandex.net/speech/v1/tts:synthesize'
-VOICE = {'ru': ('ru-RU', 'alena', '0.95'), 'en': ('en-US', 'john', '0.85')}
+SPEECH = 'https://tts.api.cloud.yandex.net/tts/v3/utteranceSynthesis'
+VOICE = {'ru': 'marina', 'en': 'john'}
+SPEED = {'ru': 0.95, 'en': 0.85}
 W, H = 1280, 720
 
 CSS = """
@@ -33,12 +36,16 @@ p{font-size:36px;line-height:1.35}
 """
 
 def tts(lang, text, out):
-    lng, voice, speed = VOICE[lang]
-    data = urllib.parse.urlencode({'text': text, 'lang': lng, 'voice': voice, 'speed': speed, 'format': 'mp3',
-                                   'folderId': os.environ['YANDEX_FOLDER_ID']}).encode()
-    req = urllib.request.Request(SPEECH, data=data, headers={'Authorization': 'Api-Key proxy-injected'})
+    """SpeechKit API v3. В русском тексте ударение — «+» перед ударной гласной."""
+    voice = VOICE[lang]
+    body = {'text': text, 'outputAudioSpec': {'containerAudio': {'containerAudioType': 'WAV'}},
+            'hints': [{'voice': voice}, {'speed': SPEED[lang]}], 'loudnessNormalizationType': 'LUFS'}
+    req = urllib.request.Request(SPEECH, data=json.dumps(body).encode(),
+                                 headers={'Authorization': 'Api-Key proxy-injected', 'x-folder-id': os.environ['YANDEX_FOLDER_ID']})
     with urllib.request.urlopen(req, timeout=60) as r:
-        open(out, 'wb').write(r.read())
+        raw = r.read().decode()
+    data = b''.join(base64.b64decode(json.loads(l)['result']['audioChunk']['data']) for l in raw.splitlines() if l.strip())
+    open(out, 'wb').write(data)
 
 def run(*a):
     subprocess.run(a, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -73,8 +80,8 @@ await b.close();})();""")
             if kind == 'pause':
                 run('ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(val), a)
             else:
-                mp3 = a[:-4] + '.mp3'; tts(kind, val, mp3)
-                run('ffmpeg', '-y', '-i', mp3, '-ar', '48000', '-ac', '1', '-af', 'apad=pad_dur=0.35', a)
+                raw = a[:-4] + '_raw.wav'; tts(kind, val, raw)
+                run('ffmpeg', '-y', '-i', raw, '-ar', '48000', '-ac', '1', '-af', 'apad=pad_dur=0.35', a)
             auds.append(a)
         lst = os.path.join(tmp, f'l{i:03d}.txt'); open(lst, 'w').write(''.join(f"file '{x}'\n" for x in auds))
         wav = os.path.join(tmp, f'st{i:03d}.wav')
