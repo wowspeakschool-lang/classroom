@@ -658,9 +658,10 @@ body{background:#0e1a3a}
 /* bonus: bucket list */
 .bl-wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2.5vw;z-index:10;padding:max(9vh,76px) 3vw max(11vh,88px)}
 .bl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2vh}
-.bl-card{width:clamp(86px,15vh,150px);aspect-ratio:1;cursor:pointer;border-radius:22px;transition:transform .2s,box-shadow .2s;position:relative}
-.bl-card img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
-.bl-card.on{transform:scale(.9);box-shadow:0 0 0 4px #7dff8a,0 0 22px #7dff8a}
+.bl-card{width:clamp(86px,14vh,140px);cursor:pointer;border-radius:22px;transition:transform .2s,box-shadow .2s;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px}
+.bl-card img{width:100%;aspect-ratio:1;object-fit:contain;display:block;pointer-events:none}
+.bl-card .t{font:700 clamp(12px,1.9vh,17px)/1.15 var(--disp),sans-serif;color:#fff;text-align:center;text-shadow:0 2px 6px rgba(0,0,0,.8);min-height:2.3em;pointer-events:none}
+.bl-card.on{transform:scale(.94)}.bl-card.on img{border-radius:22px;box-shadow:0 0 0 4px #7dff8a,0 0 22px #7dff8a}
 .bl-card.on::after{content:"✓";position:absolute;right:6%;top:4%;background:#4fc04f;color:#fff;border-radius:50%;width:1.6em;height:1.6em;display:flex;align-items:center;justify-content:center;font:800 18px/1 Arial}
 .bl-note{width:min(36vw,440px);min-height:56vh;background:#fffdf6;border-radius:12px;padding:18px 22px;color:#2a1550;box-shadow:0 12px 30px rgba(0,0,0,.45);transform:rotate(1.5deg);
   font:700 clamp(16px,2.5vh,24px)/1.6 var(--disp),sans-serif;background-image:repeating-linear-gradient(transparent,transparent calc(1.6em - 2px),#dfe6f7 calc(1.6em - 2px),#dfe6f7 1.6em)}
@@ -1190,7 +1191,7 @@ function startBucket(){$("bonusStage").style.display="none";const body=$("bonusB
   const note=el("div","bl-note");note.innerHTML='<h3>My New Year bucket list ✨</h3><ol></ol><div class="add"><input maxlength="40" placeholder="✏️ …"><button>+</button></div><div class="bl-q">What do you want to do this New Year? Why?</div>';w.appendChild(note);
   const ol=note.querySelector("ol");
   const add=(txt,card)=>{const li=el("li");li.textContent=txt;if(card)li.dataset.k=card;ol.appendChild(li);sPick();if(ol.children.length>=3)bonusDone.bucket=true;};
-  BUCKET.forEach(([k,t])=>{const c=el("div","bl-card");c.appendChild(pic(k));g.appendChild(c);
+  BUCKET.forEach(([k,t])=>{const c=el("div","bl-card");c.appendChild(pic(k));const tx=el("div","t");tx.textContent=t;c.appendChild(tx);g.appendChild(c);
     c.onclick=()=>{if(c.classList.toggle("on")){add(t,k);if(!READ&&BUCKET_AUDIO[k])playFile(BUCKET_AUDIO[k],1);}else{const li=ol.querySelector('[data-k="'+k+'"]');if(li)li.remove();sPop();}};});
   const inp=note.querySelector("input");const btn=note.querySelector("button");btn.onclick=()=>{const v=inp.value.trim();if(v){add(v);inp.value="";}};inp.onkeydown=e=>{if(e.key==="Enter")btn.click();};}
 
