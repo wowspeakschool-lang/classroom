@@ -49,6 +49,10 @@ CSS = """.screen{animation:scrin .4s ease}
 @keyframes shake2{25%{transform:translateX(-.4em)}75%{transform:translateX(.4em)}}
 .mscreen{position:absolute;left:24%;top:16%;width:52%;height:70%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;z-index:5;background:#f3e6c8;border-radius:.4em .4em .8em .8em;box-shadow:0 .6em 2.4em rgba(0,0,0,.7),inset 0 0 3em rgba(140,100,40,.35);border-top:1.4em solid #c89a55;padding:1em 2em;box-sizing:border-box}
 .mtxt{font-size:5em;font-weight:900;color:#b3261e;border:.1em solid #b3261e;border-radius:.25em;padding:0 .3em;transform:rotate(-8deg);line-height:1.1}
+.sfile{position:absolute;left:84%;top:66%;transform:translate(-50%,-50%) rotate(-5deg);z-index:20;width:11em;height:8em;border:0;border-radius:.3em .3em .6em .6em;border-top:1.2em solid #b07a3a;background:#e3c48c;box-shadow:0 .5em 1.5em rgba(0,0,0,.6);font-weight:900;font-size:1.1em;letter-spacing:.06em;color:#7a1f14;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2em;cursor:pointer;animation:sfb 2.4s ease-in-out infinite}
+@keyframes sfb{50%{transform:translate(-50%,-50%) rotate(-5deg) scale(1.05)}}
+.sfile span{font-size:2em}
+.sfile:hover{filter:brightness(1.1)}
 .mtag{position:absolute;top:.5em;right:1em;color:#b3261e;border:.15em solid #b3261e;border-radius:.3em;padding:.1em .5em;font-weight:800;letter-spacing:.1em;transform:rotate(-6deg);opacity:.85}
 .mq{font-size:2.3em;font-weight:800;color:#2a1a3a;text-align:center;line-height:1.1}
 .mn{display:inline-block;margin-right:.6em;font-size:.6em;color:#7b4bd6;vertical-align:middle}

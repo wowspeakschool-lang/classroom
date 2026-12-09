@@ -19,7 +19,7 @@ function build() {
   // 2. Детектив находит ключ — ключ улетает в строку улик
   add({ id: 'key', bg: 'bg/key_street', keysBar: true, next: 'diff', render(n) {
     title(n, 'A clue!', 'left:40%');
-    const k = put(n, evImg('key'), 30, 92, 14, 'glow bounce', () => {
+    const k = put(n, evImg('key'), 30, 91, 10, 'glow bounce', () => {
       if (S.ev.key) return; SND.key(); confetti();
       flyTo(k, $('#keys').children[0].getBoundingClientRect(), () => gotEv(['key']));
     });
@@ -44,9 +44,9 @@ function build() {
       const r = Math.max(h * PH / PW * 9 / 16 * 1.6, 9);
       const pair = [PB, PN].map(P => { const sp = el('button', { cls: 'spot dspot', style: `left:${px(x)}%;top:${y - h / 2}%;width:${r}%;height:${r * PW / PH * 16 / 9}%` }); P.append(sp); return sp; });
       const hit = () => { if (pair[0].dataset.t) return; found++; pair.forEach(sp => { sp.dataset.t = 1; sp.classList.add('found'); }); SND.ok(); gotEv([k]); if (found === NOW.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
-      pair.forEach(sp => sp.onclick = hit); return hit;
+      pair.forEach(sp => sp.onclick = hit); hit.done = () => !!pair[0].dataset.t; return hit;
     });
-    steps(hits.map((h, i) => () => n.querySelectorAll('.dspot')[i * 2].dataset.t ? false : h()));
+    steps(hits.map(h => () => h.done() ? false : h()));
   } });
   // 4. Комната допроса: «Make the questions!» — вопрос из перемешанных слов
   add({ id: 'interrogation', bg: 'bg/interrogation_v2', keysBar: true, skip: 'answers', next: 'answers', render(n) {
@@ -163,7 +163,7 @@ function build() {
   } });
   // 8. Кто преступник? — описание на слух, трое у ростомера (верный — справа, в очках и красной куртке)
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
-  add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'portrait', render(n) {
+  add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
     const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:9%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
@@ -179,8 +179,8 @@ function build() {
     SCREENS[cur].step = () => { if (!heard) { play(); return true; } if (!found) { pick(zones[2], true, true); return true; } return false; };
   } });
   // 9. Психологический портрет — только сильным (Skip): вопросы по одному, ребёнок отвечает за преступника
-  add({ id: 'portrait', bg: 'bg/interrogation_v2', keysBar: true, skip: 'formula', next: 'formula', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Answer for the criminal!');
+  add({ id: 'portrait', bg: 'bg/interrogation_v2', keysBar: true, next: 'formula', render(n) {
+    n.append(el('div', { cls: 'dim' })); title(n, 'Secret file! Answer for the criminal!', 'max-width:60%;font-size:2.6em');
     const b = el('div', { cls: 'bubble' }); n.append(b);
     let k = 0;
     const showK = () => { b.innerHTML = ''; b.append(el('div', { cls: 'qn' }, `${k + 1} / ${D.portrait.length}`), el('div', { cls: 'bq popin' }, D.portrait[k])); SND.pop(); };
@@ -190,11 +190,16 @@ function build() {
   // 10. Формула найдена: преступник отдаёт очки, перчатки, конфету; в сейфе флакон, фейерверк, звёзды уроку
   add({ id: 'formula', bg: 'bg/lab_night', keysBar: true, next: 'bye', render(n) {
     title(n, 'We found him!');
-    const sf = put(n, 'obj/safe_open_v2', 50, 96, 66, '');
+    put(n, 'obj/safe_open_v2', 50, 96, 66, '');
     let stage = 0, sbox = null;
-    const give = () => { stage = 1; [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350)); };
-    const formula = () => { stage = 2; $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 45.5, 72, 26, 'popin glow'); SND.key(); confetti(); };
-    SCREENS[cur].step = () => { if (stage === 0) { give(); return true; } if (stage === 1) { formula(); return true; } if (!sbox) { sbox = starsBox(n); stage = 3; return true; } return false; };
+    const set = v => { stage = v; S.fstage = Math.max(S.fstage || 0, v); save(); };
+    const give = quick => { set(1); [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => { if (quick) { put(n, evImg(k), [12, 24, 33][i], 62, h, 'gift'); return; } setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350); }); };
+    const formula = quick => { set(2); $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 45.5, 72, 26, quick ? 'glow' : 'popin glow'); if (!quick) { SND.key(); confetti(); } };
+    const stars = () => { set(3); sbox = starsBox(n); if (S.rating) sbox.querySelectorAll('button').forEach((x, j) => x.classList.toggle('on', j < S.rating)); };
+    // бонус для сильных: папка открывает вопросы «за преступника», Next с них возвращает сюда
+    const sf = el('button', { cls: 'sfile' }, el('span', {}, '🔒'), 'SECRET FILE'); sf.onclick = () => { SND.pop(); show('portrait'); }; n.append(sf);
+    const was = S.fstage || 0; if (was >= 1) give(true); if (was >= 2) formula(true); if (was >= 3) stars();
+    SCREENS[cur].step = () => { if (stage === 0) { give(); return true; } if (stage === 1) { formula(); return true; } if (!sbox) { stars(); return true; } return false; };
   } });
   // 11. Финал
   add({ id: 'bye', bg: 'bg/bye', render(n) {

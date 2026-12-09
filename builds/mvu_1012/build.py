@@ -11,7 +11,7 @@ OUT = os.path.join(REPO, 'lessons', 'mvu_1012'); os.makedirs(OUT + '/plans', exi
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_1012/'
 MEDIA = ST + 'media/mvu_1012/'
-PLAN_NAME = 'mvu_1012_plan_20261209'
+PLAN_NAME = 'mvu_1012_plan_20261209_v2'
 PLAN_DOCX, PLAN_PDF = SITE + f'plans/{PLAN_NAME}.docx', SITE + f'plans/{PLAN_NAME}.pdf'
 
 # ── чек-лист Анны (Demo 10-12 Assessment chart): девять блоков GG1–GG3; чтение — отдельной строкой, в выбор программы не идёт ──
@@ -106,7 +106,7 @@ PROMPTS = {
 NOTE = {'interrogation': 'Вопросы урок считает сам: собран без ошибок — балл. Если ребёнок совсем не может — Next доставляет слова, попросите прочитать вопрос.',
         'safe': 'Код урок считает сам: верно с первой попытки — балл. Неверный ответ цифры не даёт.',
         'lineup': 'Преступника урок считает сам: угадал с первой попытки — балл за внешность.',
-        'portrait': 'Только если ребёнок явно сильный и знает GG1–GG2. Иначе — «⏭ Skip».'}
+        'portrait': 'Только если ребёнок явно сильный и знает GG1–GG2: открывается папкой «🔒 SECRET FILE» на экране формулы.'}
 ALL = {t for _, _, ts, _ in CHECKLIST for t, _ in ts}
 used = {t for ps in PROMPTS.values() for p in ps for t in p['topics']} | AUTO
 if ALL - used: sys.exit('!! темы без вопроса: ' + str(ALL - used))
@@ -170,12 +170,12 @@ row('Кто преступник?', 'В сейфе видеозапись, эк�
     + N + 'послушать, ещё Next — показать преступника.',
     'Listen! Who is the criminal? What is he wearing? Has he got a beard? He looks bossy. What is he like?', 'Послушай! Кто преступник? Во что он одет? Какой он по характеру?',
     'Number three! He’s wearing a red jacket. No, he hasn’t. He’s bossy.')
-row('Портрет преступника', '<b>Только если ребёнок явно сильный и знает материал GG1–GG2</b>, иначе «⏭ Skip». «Подожди! Нужно убедиться, что преступник подходит под психологический портрет. Вдруг мы взяли не того? Отвечай на вопросы за него.» Восемь вопросов по одному; когда видно, что темы ребёнок не знает, дальше не продолжайте. Оценки — в окне ✅. '
-    + N + 'следующий вопрос. «⏭ Skip» — к формуле.',
+row('Формула найдена', 'Ура, мы нашли его! Он отдаёт очки, перчатки и конфету, а в сейфе — флакон с формулой. Ребёнок ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. Справа папка «🔒 SECRET FILE» — бонусные вопросы для сильных (см. ниже). ' + N + 'улики, формула, звёзды.',
+    'We found him! Are you happy? Did you like the lesson? Give it stars!', 'Мы его нашли! Ты рад? Поставь уроку звёзды!', 'Yes, I am!')
+row('Портрет преступника', '<b>Бонус, только если ребёнок явно сильный и знает материал GG1–GG2.</b> На экране «Формула найдена» лежит папка «🔒 SECRET FILE» — откройте её; остальным просто не нажимайте. «Подожди! Нужно убедиться, что преступник подходит под психологический портрет. Вдруг мы взяли не того? Отвечай на вопросы за него.» Восемь вопросов по одному; когда видно, что темы ребёнок не знает, дальше не продолжайте. Оценки — в окне ✅. '
+    + N + 'следующий вопрос; после последнего — обратно к формуле.',
     'Wait! Answer the questions for the criminal! What chores do you usually do at home? What are you doing right now? Which is better: shopping online or in a mall? Where did you go last summer? What were you doing yesterday at 7 p.m.? Have you ever cooked dinner? What kind of house would you like? What will your life be like in 10 years?',
     'Подожди! Отвечай за преступника!', 'I usually tidy my room. I’m talking to you. Online — it’s faster. I went to the sea. I was watching TV. Yes, I have. A big house. I will be a doctor.')
-row('Формула найдена', 'Ура, мы нашли его! Он отдаёт очки, перчатки и конфету, а в сейфе — флакон с формулой. Ребёнок ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. ' + N + 'улики, формула, звёзды.',
-    'We found him! Are you happy? Did you like the lesson? Give it stars!', 'Мы его нашли! Ты рад? Поставь уроку звёзды!', 'Yes, I am!')
 row('🎉 Финал', 'Спросите по-русски, что понравилось и что нет. Обязательно позовите родителя — он может подключиться к Zoom, если его нет дома. Отчёт — внизу окна ✅. Дальше — продающая часть.',
     'Well done, detective! Case closed! Bye!', 'Молодец, детектив! Дело закрыто!', '—')
 if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
