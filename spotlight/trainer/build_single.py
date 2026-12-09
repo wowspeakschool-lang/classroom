@@ -58,9 +58,9 @@ STUDENT_ROUTER = r'''
 (function () {
   var root = document.getElementById('app');
   function tidy() {
-    // ученику не показываем группу; класс и урок — в новом окне
+    // ученику не показываем группу
     [].forEach.call(root.querySelectorAll('.tag'), function (t) { if (/группа/.test(t.textContent)) t.remove(); });
-    [].forEach.call(root.querySelectorAll('a[href^="#sp"], a[href^="#lesson/"]'), function (a) { a.setAttribute('target', '_blank'); });
+    // ссылки — обычные: клик открывает в этом же окне, колёсико — в новой вкладке (решение 09.12)
   }
   function route() {
     var hsh = location.hash, m = hsh.match(/^#lesson\/(.+)$/), g = hsh.match(/^#sp(\d+)$/);
