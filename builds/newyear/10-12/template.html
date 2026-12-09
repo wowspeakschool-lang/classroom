@@ -257,6 +257,11 @@ body{background:#0e1a3a}
 @keyframes stepL{0%,100%{transform:translateY(0)}50%{transform:translateY(-35%)}}
 .hop-sm{position:absolute;transform:translate(-50%,-100%);z-index:6;pointer-events:none;filter:drop-shadow(0 8px 8px rgba(0,0,0,.35))}
 /* ===== New Year 10–12 «Home Alone» ===== */
+/* 21:9 scenes: never crop more than 12.5% on each side (4:3 screens too); the space above is a blurred copy */
+.stage.fit{z-index:1;width:max(100vw,min(233.4vh,125vw));height:calc(max(100vw,min(233.4vh,125vw))*.4286);left:calc((100vw - max(100vw,min(233.4vh,125vw)))*.5);top:auto;bottom:0;transform:none}
+.bdrop{position:absolute;inset:-30px;background:center/cover no-repeat;filter:blur(16px) brightness(.55);z-index:0;pointer-events:none}
+.comic{grid-template-columns:repeat(2,min(44vw,calc((100vh - max(12vh,104px) - max(13vh,96px) - 2vh)/2*1.7778)))!important;justify-content:center;align-content:center}
+.cpanel{aspect-ratio:16/9}
 .clock-bar{position:absolute;top:12px;left:18px;z-index:42;display:none;align-items:center;gap:12px;background:rgba(10,16,40,.6);padding:8px 18px;border-radius:22px;
   font:700 clamp(20px,3.2vh,30px)/1 var(--disp),sans-serif;color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:2px solid rgba(255,255,255,.35)}
 .clock-bar .face{width:clamp(34px,5vh,48px);height:clamp(34px,5vh,48px);border-radius:50%;background:#fffdf6;border:3px solid #ffd84d;position:relative;box-shadow:0 0 14px rgba(255,216,77,.6)}
@@ -527,7 +532,7 @@ function pic(key,cls,css){const e=el("img",cls,css);e.src=img(key);e.alt="";e.dr
 function cap(w){const c=el("div","cap");c.textContent=w;return c;}
 function put(stage,key,x,y,w,opt){opt=opt||{};const e=pic(key,opt.cls||"st-abs");
   e.style.left=x+"%";e.style.top=y+"%";e.style.width=w+"%";e.style.transform=opt.tf||"translate(-50%,-100%)";if(opt.z)e.style.zIndex=opt.z;stage.appendChild(e);return e;}
-function stageBg(stage,key,mode){stage.innerHTML="";stage.getAnimations().forEach(a=>a.cancel());stage.style.transform="";stage.appendChild(pic(key,"room-bg"));
+function stageBg(stage,key,mode){{const sc=stage.parentNode;let bd=sc.querySelector(":scope>.bdrop");if(!bd){bd=el("div","bdrop");sc.insertBefore(bd,sc.firstChild);}bd.style.backgroundImage="url("+img(key)+")";}stage.innerHTML="";stage.getAnimations().forEach(a=>a.cancel());stage.style.transform="";stage.appendChild(pic(key,"room-bg"));
   stage.classList.remove("fit","fitw","cov");if(mode==="cov")stage.classList.add("cov");else if(mode!==false)stage.classList.add("fit");return stage;}
 function snowfall(stage,n,ms){for(let i=0;i<n;i++){const f=el("div","fall-flake");const sz=3+Math.random()*7;f.style.width=f.style.height=sz+"px";f.style.left=Math.random()*100+"%";stage.appendChild(f);
   f.animate([{top:"-4%",opacity:.9},{top:"104%",opacity:.9}],{duration:ms*(0.6+Math.random()*.6),delay:Math.random()*ms*.5,easing:"linear",fill:"forwards"}).onfinish=()=>f.remove();}}
@@ -629,7 +634,7 @@ SETUP.dark=()=>{const s=stageBg($("darkStage"),"s1_house_dark");showScreen("dark
 /* 5 THE TRAP SHOP — find the thing and put it into the basket; every thing costs 2 coins */
 SETUP.shop=()=>{const s=stageBg($("shopStage"),"s5_shop");showScreen("shop");
   const SLOTS=[[37,27.5],[52,27.5],[67,27.5],[37,42.5],[52,42.5],[67,42.5],[37,58],[52,58],[67,58]];
-  const items=shuffle(SHOP_ITEMS).slice(0,9);const want=ADV?SHOP_LIST.slice():shuffle(SHOP_ASK).slice(0,5);
+  const want=ADV?SHOP_LIST.slice():shuffle(SHOP_ASK).slice(0,5);const items=shuffle(want.concat(shuffle(SHOP_ITEMS.filter(w=>!want.includes(w))).slice(0,9-want.length)));
   const boy=put(s,"boy_basket",22,99,10,{cls:"basket-boy"});
   const wal=el("div","wallet plate");for(let i=0;i<want.length*2;i++)wal.appendChild(el("i"));s.parentNode.appendChild(wal);stopper.push(()=>wal.remove());
   let i=0,coin=0,list=null,ask=null;setDots(want.length,0);
@@ -701,12 +706,12 @@ SETUP.catch=()=>{const s=stageBg($("catchStage"),"s2_house_lit");showScreen("cat
   const draw=()=>{boy.style.left=bx+"vw";sc.textContent="🧺 "+got+" / "+NEED;};draw();setDots(NEED,0);
   scr.onpointermove=e=>{bx=Math.max(6,Math.min(94,e.clientX/window.innerWidth*100));draw();};scr.onpointerdown=scr.onpointermove;
   const newAsk=()=>{cur=CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];askWord(ask,cur,"Catch: ");};
-  const spawn=()=>{if(!on)return;const want=Math.random()<.45;const w=want?cur:CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];
+  const spawn=()=>{if(!on)return;const want=Math.random()<.5;const w=want?cur:CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];
     const e=pic(PIC[w],"fall-it");const sz=Math.min(window.innerWidth*.09,window.innerHeight*.15);e.style.width=sz+"px";scr.appendChild(e);
-    falls.push({e,w,x:8+Math.random()*84,y:-8,v:.14+Math.random()*.05});};
-  const tick=t=>{if(!on)return;if(t-last>1300){last=t;spawn();}
+    falls.push({e,w,x:8+Math.random()*84,y:-8,v:17+Math.random()*5});};
+  let prev=0;const tick=t=>{if(!on)return;const dt=prev?Math.min(.05,(t-prev)/1000):0;prev=t;if(t-last>1050){last=t;spawn();}
     const br=boy.getBoundingClientRect();
-    for(let k=falls.length-1;k>=0;k--){const f=falls[k];f.y+=f.v;f.e.style.left=f.x+"vw";f.e.style.top=f.y+"vh";
+    for(let k=falls.length-1;k>=0;k--){const f=falls[k];f.y+=f.v*dt;f.e.style.left=f.x+"vw";f.e.style.top=f.y+"vh";
       const fx=f.x/100*window.innerWidth,fy=f.y/100*window.innerHeight;
       if(fy>br.top+br.height*.05&&fy<br.top+br.height*.4&&fx>br.left-br.width*.05&&fx<br.right+br.width*.05){f.e.remove();falls.splice(k,1);
         if(f.w===cur){got++;sRight();const p=el("div","pop-txt");p.textContent="+1";p.style.left=fx+"px";p.style.top=fy+"px";p.style.position="fixed";scr.appendChild(p);
@@ -734,7 +739,7 @@ const COMIC=[{k:"s6_comic_feathers",q:"bucket + feathers",bang:"WHOOSH!",fx:()=>
   {k:"s8_comic_balloons",q:"balloons",bang:"POP! POP!",fx:sPops},{k:"s9_comic_net",q:"net",bang:"GOT YOU!",fx:sJingle}];
 
 /* 10 CALL THE POLICE — dial 9-9-9 and say «Help! Police!» */
-SETUP.police=()=>{const s=stageBg($("policeStage"),"s3_front_dark");showScreen("police");put(s,"boy_happy",24,100,13,{cls:"hero-r",z:3});
+SETUP.police=()=>{const s=stageBg($("policeStage"),"s3_front_dark");showScreen("police");put(s,"boy_wave",22,99,6.5,{cls:"hero-r",z:3});
   const ph=el("div","phone");ph.innerHTML='<div class="scr" id="dial"></div><div class="keys"></div><button class="call">📞 Call</button>';s.parentNode.appendChild(ph);stopper.push(()=>ph.remove());
   const line=el("div","plate say-line");line.innerHTML=ADV?'Say: <span class="gold">“Help! Police! Two burglars are in my house!”</span>':'Say: <span class="gold">“Help! Police!”</span> 🚓';s.parentNode.appendChild(line);stopper.push(()=>line.remove());
   let num="";const scr=ph.querySelector(".scr");scr.textContent="9 9 9";scr.style.color="#555";
