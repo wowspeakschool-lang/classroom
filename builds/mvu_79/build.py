@@ -37,7 +37,7 @@ PASS = 4   # модуль пройден, если 4 из 6 и больше — 
 
 # ── квиз в лесу (игра Анны «Demo 7-9», вопрос 10 про лицо добавлен 03.12, «76 вопрос в квизе») ──
 QUIZ = [
-    ('quiz/q1_cakes', ['Seventeen cakes.', 'Eleven cakes.', 'Nineteen cakes.'], 2, ['num20']),
+    ('quiz/q1_cakes12', ['Eleven cakes.', 'Twenty cakes.', 'Twelve cakes.'], 2, ['num20']),
     ('quiz/q2_football', ['I play football on Mondays.', 'I plays football on Mondays.', 'I play volleyball on Mondays.'], 0, ['psiyou', 'sport']),
     ('quiz/q3_monsters', ['There is three monsters on the sofa.', 'There are three monsters on the sofa.', 'There are three monsters on the bed.'], 1, ['there', 'furniture']),
     ('quiz/q4_shorts', ['They are wearing shorts and T-shirts.', 'They are wearing shorts and dresses.', 'They are wearing jackets and sweaters.'], 0, ['hasgot']),
