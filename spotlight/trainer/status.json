@@ -6,13 +6,13 @@
    "grade": 2,
    "title": "a / an",
    "file": "lessons/sp2/a-an.html",
-   "status": "готово",
-   "since": "2026-12-02",
+   "status": "вычитать",
+   "since": "2026-12-09",
    "subtopics": [
     "a/an: a перед согласной, an перед гласной"
    ],
    "proof": "09.12",
-   "approved": "09.12"
+   "note": "переделан под разнообразие 09.12"
   },
   {
    "id": "sp3-a-an",

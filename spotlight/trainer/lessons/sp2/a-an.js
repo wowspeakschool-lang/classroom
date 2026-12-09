@@ -143,13 +143,108 @@ window.LESSON = {
         "t": "island",
         "c": 1,
         "why": "*island* начинается с гласной *i* → *an* island."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "odd",
+   "title": "Найди лишнее слово",
+   "say": "Скажи каждое слово с *a* или *an*.",
+   "hint": "Посмотри на первую букву каждого слова. Гласная или нет?",
+   "items": [
+    {
+     "q": "С тремя словами говорим одно и то же: *a* или *an*. Какое слово лишнее?",
+     "cards": [
+      {
+       "t": "chair",
+       "why": "*chair* начинается с буквы *c* — не с гласной. Значит, *a* chair."
+      },
+      {
+       "t": "radio",
+       "why": "*radio* начинается с буквы *r* — не с гласной. Значит, *a* radio."
+      },
+      {
+       "t": "elephant",
+       "why": "*elephant* начинается с гласной *e* — нужно *an* elephant. А с другими словами — *a*.",
+       "ok": true
+      },
+      {
+       "t": "doll",
+       "why": "*doll* начинается с буквы *d* — не с гласной. Значит, *a* doll."
+      }
+     ],
+     "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами.",
+     "retry": {
+      "q": "С тремя словами говорим одно и то же: *a* или *an*. Какое слово лишнее?",
+      "cards": [
+       {
+        "t": "table",
+        "why": "*table* начинается с буквы *t* — не с гласной. Значит, *a* table."
        },
        {
         "t": "apple",
-        "c": 1,
-        "why": "*apple* начинается с гласной *a* → *an* apple."
+        "why": "*apple* начинается с гласной *a* — нужно *an* apple. А с другими словами — *a*.",
+        "ok": true
+       },
+       {
+        "t": "bed",
+        "why": "*bed* начинается с буквы *b* — не с гласной. Значит, *a* bed."
+       },
+       {
+        "t": "ball",
+        "why": "*ball* начинается с буквы *b* — не с гласной. Значит, *a* ball."
        }
-      ]
+      ],
+      "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами."
+     }
+    },
+    {
+     "q": "С тремя словами говорим одно и то же: *a* или *an*. Какое слово лишнее?",
+     "cards": [
+      {
+       "t": "apple",
+       "why": "*apple* начинается с гласной *a*. Значит, *an* apple."
+      },
+      {
+       "t": "egg",
+       "why": "*egg* начинается с гласной *e*. Значит, *an* egg."
+      },
+      {
+       "t": "sandwich",
+       "why": "*sandwich* начинается с буквы *s* — нужно *a* sandwich. А с другими словами — *an*.",
+       "ok": true
+      },
+      {
+       "t": "island",
+       "why": "*island* начинается с гласной *i*. Значит, *an* island."
+      }
+     ],
+     "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами.",
+     "retry": {
+      "q": "С тремя словами говорим одно и то же: *a* или *an*. Какое слово лишнее?",
+      "cards": [
+       {
+        "t": "orange",
+        "why": "*orange* начинается с гласной *o*. Значит, *an* orange."
+       },
+       {
+        "t": "fish",
+        "why": "*fish* начинается с буквы *f* — нужно *a* fish. А с другими словами — *an*.",
+        "ok": true
+       },
+       {
+        "t": "ice cream",
+        "why": "*ice cream* начинается с гласной *i*. Значит, *an* ice cream."
+       },
+       {
+        "t": "elephant",
+        "why": "*elephant* начинается с гласной *e*. Значит, *an* elephant."
+       }
+      ],
+      "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами."
      }
     }
    ]
@@ -274,121 +369,218 @@ window.LESSON = {
    ]
   },
   {
-   "type": "choice",
-   "title": "Как правильно сказать?",
-   "say": "Выбери правильное предложение.",
+   "type": "dialogue",
+   "title": "Поговорим!",
+   "say": "Выбери *a* или *an* для каждого пропуска.",
+   "hint": "Смотри на слово сразу после пропуска: с какой буквы оно начинается?",
+   "items": [
+    {
+     "names": [
+      "Larry",
+      "Lulu"
+     ],
+     "scene": "Ларри и Лулу обедают.",
+     "lines": [
+      {
+       "who": 0,
+       "t": "Have ___ apple, Lulu!",
+       "opts": [
+        {
+         "t": "an",
+         "ok": true,
+         "why": "*apple* начинается с гласной *a* → *an* apple."
+        },
+        {
+         "t": "a",
+         "why": "Перед гласной *a* говорим не a, а *an*: an apple."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "No, thank you. Can I have ___ banana, please?",
+       "opts": [
+        {
+         "t": "a",
+         "ok": true,
+         "why": "*banana* начинается с буквы *b* → *a* banana."
+        },
+        {
+         "t": "an",
+         "why": "*an* — только перед гласной (a, e, i, o, u). *b* — не гласная, поэтому *a* banana."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "Here you are. And ___ egg?",
+       "opts": [
+        {
+         "t": "an",
+         "ok": true,
+         "why": "*egg* начинается с гласной *e* → *an* egg."
+        },
+        {
+         "t": "a",
+         "why": "Перед гласной *e* говорим не a, а *an*: an egg."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "Yes, please! Thank you, Larry!"
+      }
+     ],
+     "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами.",
+     "retry": {
+      "names": [
+       "Larry",
+       "Mummy"
+      ],
+      "scene": "Ларри и мама на каникулах.",
+      "lines": [
+       {
+        "who": 0,
+        "t": "Look, Mummy! ___ island!",
+        "opts": [
+         {
+          "t": "An",
+          "ok": true,
+          "why": "*island* начинается с гласной *i* → *an* island."
+         },
+         {
+          "t": "A",
+          "why": "Перед гласной *i* говорим не a, а *an*: an island."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Yes! And look! ___ fish!",
+        "opts": [
+         {
+          "t": "A",
+          "ok": true,
+          "why": "*fish* начинается с буквы *f* → *a* fish."
+         },
+         {
+          "t": "An",
+          "why": "*an* — только перед гласной (a, e, i, o, u). *f* — не гласная, поэтому *a* fish."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Can I have ___ ice cream, please?",
+        "opts": [
+         {
+          "t": "an",
+          "ok": true,
+          "why": "*ice cream* начинается с гласной *i* → *an* ice cream."
+         },
+         {
+          "t": "a",
+          "why": "Перед гласной *i* говорим не a, а *an*: an ice cream."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Here you are!"
+       }
+      ],
+      "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами."
+     }
+    }
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Верно или неверно?",
    "hint": "Перед гласной (*a, e, i, o, u*) — *an*. Перед другими буквами — *a*.",
    "items": [
     {
-     "q": "Это яйцо.",
-     "opts": [
+     "q": "Правильно ли сказано?",
+     "rows": [
       {
-       "t": "It's an egg.",
+       "s": "It's a radio.",
        "ok": true,
-       "why": "*egg* начинается с гласной *e* → *an* egg."
+       "why": "*radio* начинается с буквы *r* → *a* radio. Всё верно.",
+       "brief": "*a* radio — верно."
       },
       {
-       "t": "It's a egg.",
-       "why": "Перед гласной *e* нужно *an*: an egg."
-      }
-     ],
-     "retry": {
-      "q": "Это яблоко.",
-      "opts": [
-       {
-        "t": "It's an apple.",
-        "ok": true,
-        "why": "*apple* начинается с гласной *a* → *an* apple."
-       },
-       {
-        "t": "It's a apple.",
-        "why": "Перед гласной *a* нужно *an*: an apple."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Это банан.",
-     "opts": [
-      {
-       "t": "It's a banana.",
-       "ok": true,
-       "why": "*banana* начинается с буквы *b* → *a* banana."
+       "s": "I've got a apple.",
+       "ok": false,
+       "why": "*apple* начинается с гласной *a* — нужно *an* apple, а не a.",
+       "brief": "Нужно *an* apple."
       },
       {
-       "t": "It's an banana.",
-       "why": "*banana* начинается не с гласной — *an* тут не нужно, нужно *a* banana."
-      }
-     ],
-     "retry": {
-      "q": "Это бургер.",
-      "opts": [
-       {
-        "t": "It's a burger.",
-        "ok": true,
-        "why": "*burger* начинается с буквы *b* → *a* burger."
-       },
-       {
-        "t": "It's an burger.",
-        "why": "*burger* начинается не с гласной — *an* тут не нужно, нужно *a* burger."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Смотри! Остров!",
-     "opts": [
-      {
-       "t": "Look! An island!",
+       "s": "Look! An island!",
        "ok": true,
-       "why": "*island* начинается с гласной *i* → *an* island."
+       "why": "*island* начинается с гласной *i* → *an* island. Всё верно.",
+       "brief": "*an* island — верно."
       },
       {
-       "t": "Look! A island!",
-       "why": "Перед гласной *i* нужно *an*: an island."
-      }
-     ],
-     "retry": {
-      "q": "Смотри! Слон!",
-      "opts": [
-       {
-        "t": "Look! An elephant!",
-        "ok": true,
-        "why": "*elephant* начинается с гласной *e* → *an* elephant."
-       },
-       {
-        "t": "Look! A elephant!",
-        "why": "Перед гласной *e* нужно *an*: an elephant."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Смотри! Сад!",
-     "opts": [
-      {
-       "t": "Look! A garden!",
-       "ok": true,
-       "why": "*garden* начинается с буквы *g* → *a* garden."
+       "s": "It's an chair.",
+       "ok": false,
+       "why": "*chair* начинается с буквы *c* — это не гласная. Нужно *a* chair, а не an.",
+       "brief": "Нужно *a* chair."
       },
       {
-       "t": "Look! An garden!",
-       "why": "*garden* начинается не с гласной — *an* тут не нужно, нужно *a* garden."
+       "s": "Can I have a sandwich, please?",
+       "ok": true,
+       "why": "*sandwich* начинается с буквы *s* → *a* sandwich. Всё верно.",
+       "brief": "*a* sandwich — верно."
+      },
+      {
+       "s": "Look! A elephant!",
+       "ok": false,
+       "why": "*elephant* начинается с гласной *e* — нужно *an* elephant, а не a.",
+       "brief": "Нужно *an* elephant."
       }
      ],
+     "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами.",
      "retry": {
-      "q": "Смотри! Рыбка!",
-      "opts": [
+      "q": "Правильно ли сказано?",
+      "rows": [
        {
-        "t": "Look! A fish!",
+        "s": "It's a table.",
         "ok": true,
-        "why": "*fish* начинается с буквы *f* → *a* fish."
+        "why": "*table* начинается с буквы *t* → *a* table. Всё верно.",
+        "brief": "*a* table — верно."
        },
        {
-        "t": "Look! An fish!",
-        "why": "*fish* начинается не с гласной — *an* тут не нужно, нужно *a* fish."
+        "s": "I've got an doll.",
+        "ok": false,
+        "why": "*doll* начинается с буквы *d* — это не гласная. Нужно *a* doll, а не an.",
+        "brief": "Нужно *a* doll."
+       },
+       {
+        "s": "It's an egg.",
+        "ok": true,
+        "why": "*egg* начинается с гласной *e* → *an* egg. Всё верно.",
+        "brief": "*an* egg — верно."
+       },
+       {
+        "s": "Can I have a ice cream, please?",
+        "ok": false,
+        "why": "*ice cream* начинается с гласной *i* — нужно *an* ice cream, а не a.",
+        "brief": "Нужно *an* ice cream."
+       },
+       {
+        "s": "Look! A garden!",
+        "ok": true,
+        "why": "*garden* начинается с буквы *g* → *a* garden. Всё верно.",
+        "brief": "*a* garden — верно."
+       },
+       {
+        "s": "It's an banana.",
+        "ok": false,
+        "why": "*banana* начинается с буквы *b* — это не гласная. Нужно *a* banana, а не an.",
+        "brief": "Нужно *a* banana."
        }
-      ]
+      ],
+      "why": "*an* — перед гласной: a, e, i, o, u. *a* — перед другими буквами."
      }
     }
    ]
@@ -494,125 +686,6 @@ window.LESSON = {
       "why": "*ball* начинается с буквы *b* → *a* ball.",
       "extraWhy": {
        "an": "*ball* начинается с буквы *b* — нужно *a*, а не an."
-      }
-     }
-    }
-   ]
-  },
-  {
-   "type": "fix",
-   "title": "Найди ошибку и исправь",
-   "hint": "Перед гласной (*a, e, i, o, u*) — *an*. Перед другими буквами — *a*.",
-   "items": [
-    {
-     "s": "It's a egg.",
-     "bad": 1,
-     "fix": [
-      "an"
-     ],
-     "opts": [
-      "an"
-     ],
-     "why": "*egg* начинается с гласной *e* → *an* egg.",
-     "pick": {
-      "2": "Ошибка не в самом слове, а в маленьком слове перед ним."
-     },
-     "retry": {
-      "s": "It's a apple.",
-      "bad": 1,
-      "fix": [
-       "an"
-      ],
-      "opts": [
-       "an"
-      ],
-      "why": "*apple* начинается с гласной *a* → *an* apple.",
-      "pick": {
-       "2": "Ошибка не в самом слове, а в маленьком слове перед ним."
-      }
-     }
-    },
-    {
-     "s": "Look! An garden!",
-     "bad": 1,
-     "fix": [
-      "A"
-     ],
-     "opts": [
-      "A"
-     ],
-     "why": "*garden* начинается с буквы *g* → *a* garden.",
-     "pick": {
-      "2": "Ошибка не в самом слове, а в маленьком слове перед ним."
-     },
-     "retry": {
-      "s": "Look! A island!",
-      "bad": 1,
-      "fix": [
-       "An"
-      ],
-      "opts": [
-       "An"
-      ],
-      "why": "*island* начинается с гласной *i* → *an* island.",
-      "pick": {
-       "2": "Ошибка не в самом слове, а в маленьком слове перед ним."
-      }
-     }
-    },
-    {
-     "s": "I've got an doll.",
-     "bad": 2,
-     "fix": [
-      "a"
-     ],
-     "opts": [
-      "a"
-     ],
-     "why": "*doll* начинается с буквы *d* → *a* doll.",
-     "pick": {
-      "3": "Ошибка не в самом слове, а в маленьком слове перед ним."
-     },
-     "retry": {
-      "s": "I've got an radio.",
-      "bad": 2,
-      "fix": [
-       "a"
-      ],
-      "opts": [
-       "a"
-      ],
-      "why": "*radio* начинается с буквы *r* → *a* radio.",
-      "pick": {
-       "3": "Ошибка не в самом слове, а в маленьком слове перед ним."
-      }
-     }
-    },
-    {
-     "s": "Can I have a ice cream, please?",
-     "bad": 3,
-     "fix": [
-      "an"
-     ],
-     "opts": [
-      "an"
-     ],
-     "why": "*ice cream* начинается с гласной *i* → *an* ice cream.",
-     "pick": {
-      "4": "Ошибка не в самом слове, а в маленьком слове перед ним."
-     },
-     "retry": {
-      "s": "Can I have an burger, please?",
-      "bad": 3,
-      "fix": [
-       "a"
-      ],
-      "opts": [
-       "a"
-      ],
-      "why": "*burger* начинается с буквы *b* → *a* burger.",
-      "pick": {
-       "4": "Ошибка не в самом слове, а в маленьком слове перед ним."
       }
      }
     }
