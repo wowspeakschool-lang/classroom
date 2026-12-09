@@ -484,6 +484,9 @@ window.LESSON = {
       "isn't"
      ],
      "answer": "There aren't dogs in the toy box.",
+     "alt": [
+      "In the toy box there aren't dogs."
+     ],
      "why": "Собак нет, а их много — *There aren't* dogs.",
      "extraWhy": {
       "isn't": "*isn't* — когда нет одного. *dogs* — много, поэтому *aren't*."
@@ -503,6 +506,9 @@ window.LESSON = {
        "aren't"
       ],
       "answer": "There isn't a cat in the garden.",
+      "alt": [
+       "In the garden there isn't a cat."
+      ],
       "why": "Кошки нет, а кошка одна (*a* cat) — *There isn't*.",
       "extraWhy": {
        "aren't": "*aren't* — когда нет многих. Кошка одна (*a* cat) — *isn't*."

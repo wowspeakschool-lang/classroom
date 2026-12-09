@@ -332,7 +332,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "I'm hungry, Larry. Can I have ___, please?",
+       "t": "Larry, can I have ___, please?",
        "opts": [
         {
          "t": "a banana",

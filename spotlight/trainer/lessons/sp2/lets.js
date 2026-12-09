@@ -262,7 +262,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Lulu, ___ play with my train!",
+       "t": "Lulu, ___ play with my car!",
        "opts": [
         {
          "t": "let's",
@@ -271,7 +271,7 @@ window.LESSON = {
         },
         {
          "t": "lets",
-         "why": "Без апострофа так не пишут. Правильно: *let's* — со значком *'*."
+         "why": "*lets* без апострофа — это другое слово. Зовём вместе — *let's*, со значком *'*."
         }
        ]
       },
@@ -318,22 +318,22 @@ window.LESSON = {
        "t": "Yes! And then let's ___ an ice cream!",
        "opts": [
         {
-         "t": "have",
+         "t": "eat",
          "ok": true,
-         "why": "После *let's* — простое слово: *let's have* an ice cream."
+         "why": "После *let's* — простое слово: *let's eat* an ice cream."
         },
         {
-         "t": "having",
-         "why": "После *let's* не добавляем *-ing*: не having, а *have*."
+         "t": "eating",
+         "why": "После *let's* не добавляем *-ing*: не eating, а *eat*."
         },
         {
-         "t": "to have",
-         "why": "Слово *to* после let's не нужно: *let's have*."
+         "t": "to eat",
+         "why": "Слово *to* после let's не нужно: *let's eat*."
         }
        ]
       }
      ],
-     "why": "Зовём вместе — *Let's* (с апострофом). После него — простое действие: Let's go! Let's have an ice cream!",
+     "why": "Зовём вместе — *Let's* (с апострофом). После него — простое действие: Let's go! Let's eat an ice cream!",
      "retry": {
       "names": [
        "Chuckles",
@@ -352,7 +352,7 @@ window.LESSON = {
          },
          {
           "t": "lets",
-          "why": "Без апострофа так не пишут. Правильно: *let's* — со значком *'*."
+          "why": "*lets* без апострофа — это другое слово. Зовём вместе — *let's*, со значком *'*."
          }
         ]
        },
@@ -609,7 +609,7 @@ window.LESSON = {
       "q": "Правильно ли написано?",
       "rows": [
        {
-        "s": "Let's play with my train!",
+        "s": "Let's play with my car!",
         "ok": true,
         "why": "Let's + play — всё верно.",
         "brief": "Let's + простое действие."

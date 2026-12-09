@@ -159,9 +159,9 @@ window.LESSON = {
        "why": "Лошадь не умеет летать: A horse *can't* fly."
       },
       {
-       "t": "frog — talk",
+       "t": "frog — fly",
        "c": 1,
-       "why": "Лягушка не умеет разговаривать: A frog *can't* talk."
+       "why": "Лягушка не умеет летать: A frog *can't* fly."
       }
      ],
      "retry": {
@@ -486,7 +486,7 @@ window.LESSON = {
    "hint": "То, что умеют делать, стоит после *can*. То, чего не умеют, — после *can't*.",
    "items": [
     {
-     "task": "Нажми на всё, что Chuckles *умеет* делать.",
+     "task": "Нажми на всё, что Чаклз *умеет* делать.",
      "text": "Chuckles is a monkey. He can climb and he can jump. He can't fly. He can run, but he can't dance!",
      "ok": [
       6,
@@ -494,13 +494,13 @@ window.LESSON = {
       16
      ],
      "notes": {
-      "13": "*fly* стоит после *can't* — летать Chuckles не умеет.",
-      "20": "*dance* стоит после *can't* — танцевать Chuckles не умеет.",
+      "13": "*fly* стоит после *can't* — летать Чаклз не умеет.",
+      "20": "*dance* стоит после *can't* — танцевать Чаклз не умеет.",
       "5": "*can* — это «умеет», а само действие — следующее слово.",
       "9": "*can* — это «умеет», а само действие — следующее слово.",
       "15": "*can* — это «умеет», а само действие — следующее слово."
      },
-     "why": "Chuckles умеет: *climb, jump, run* — они стоят после can. Не умеет: fly, dance — они стоят после can't.",
+     "why": "Чаклз умеет: *climb, jump, run* — они стоят после can. Не умеет: fly, dance — они стоят после can't.",
      "retry": {
       "task": "Нажми на всё, что лошадь *умеет* делать.",
       "text": "Grandpa has got a horse. It can run and it can jump. It can't fly. It can't climb trees, but it can swim!",

@@ -81,7 +81,7 @@ window.LESSON = {
       "*is*",
       "*are*"
      ],
-     "why": "I → am. He, she, it (один) → is. We, you, they (их много) → are.",
+     "why": "I → am. He, she, it (один) → is. We, you, they → are.",
      "cards": [
       {
        "t": "I",
@@ -125,7 +125,7 @@ window.LESSON = {
        "*is*",
        "*are*"
       ],
-      "why": "I → am. He, she, it (один) → is. We, you, they (их много) → are.",
+      "why": "I → am. He, she, it (один) → is. We, you, they → are.",
       "cards": [
        {
         "t": "I",
@@ -444,7 +444,7 @@ window.LESSON = {
   },
   {
    "type": "highlight",
-   "title": "Лулу рассказывает о семье",
+   "title": "Рассказ о семье",
    "hint": "Проверь каждое am, is, are: кто стоит перед ним? Один — *is*, много — *are*, I — *am*.",
    "items": [
     {

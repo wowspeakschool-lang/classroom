@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "can (permission/request)",
  "title": "Can I have…? Can you…? Просьбы",
  "memo": {
-  "rule": "*Can I have …, please?* — «Можно мне …, пожалуйста?» Так просим что-то для себя.\n*Can I* + действие? — «Можно мне …?» Так спрашиваем разрешения: Can I play?\n*Can you …, please?* — «Ты можешь …, пожалуйста?» Так просим другого что-то сделать.\n*Can* всегда стоит в начале. После can — действие без to. И не забудь волшебное слово *please*!",
+  "rule": "*Can I have …, please?* — «Можно мне …, пожалуйста?» Так просим что-то для себя.\n*Can I* + действие? — «Можно мне …?» Так спрашиваем разрешения: Can I play?\n*Can you …, please?* — «Ты можешь …, пожалуйста?» Так просим другого что-то сделать.\n*Can* ставим перед *I*, *you* или *we*. После can — действие без to. И не забудь волшебное слово *please*!",
   "table": {
    "head": [
     "Что хотим",
@@ -326,7 +326,7 @@ window.LESSON = {
    "type": "order",
    "title": "Собери просьбу",
    "say": "Одно слово лишнее!",
-   "hint": "*Can* — в начале. Потом *I* или *you*, потом действие.",
+   "hint": "*Can* — в начале (можно после имени: Mum, can I …?). Потом *I* или *you*, потом действие.",
    "items": [
     {
      "ru": "Можно мне мороженое, пожалуйста?",
@@ -343,7 +343,8 @@ window.LESSON = {
      ],
      "answer": "Can I have an ice cream, please?",
      "alt": [
-      "Please can I have an ice cream?"
+      "Please can I have an ice cream?",
+      "Can I please have an ice cream?"
      ],
      "why": "*Can* → *I* → *have* → что просим → please.",
      "wrong": [
@@ -370,7 +371,8 @@ window.LESSON = {
       ],
       "answer": "Can I have a banana, please?",
       "alt": [
-       "Please can I have a banana?"
+       "Please can I have a banana?",
+       "Can I please have a banana?"
       ],
       "why": "*Can* → *I* → *have* → что просим → please.",
       "wrong": [
@@ -445,7 +447,8 @@ window.LESSON = {
      ],
      "answer": "Can you help me, please?",
      "alt": [
-      "Please can you help me?"
+      "Please can you help me?",
+      "Can you please help me?"
      ],
      "why": "Просим другого: *Can you* + действие (*help*)?",
      "extraWhy": {
@@ -466,7 +469,8 @@ window.LESSON = {
       ],
       "answer": "Can you open the door, please?",
       "alt": [
-       "Please can you open the door?"
+       "Please can you open the door?",
+       "Can you please open the door?"
       ],
       "why": "Просим другого: *Can you* + действие (*open*)?",
       "extraWhy": {

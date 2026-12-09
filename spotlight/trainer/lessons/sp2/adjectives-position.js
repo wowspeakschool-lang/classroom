@@ -489,7 +489,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "It's lovely! What colour is the bed?"
+       "t": "What colour is the bed?"
       },
       {
        "who": 0,
@@ -601,7 +601,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Oh, a small teddy bear! It's lovely!"
+        "t": "Oh, a small teddy bear! I like it!"
        }
       ],
       "why": "Признак — перед предметом (a big ball) или после is (My teddy bear is small). Нет предмета — нет и a: It's blue."

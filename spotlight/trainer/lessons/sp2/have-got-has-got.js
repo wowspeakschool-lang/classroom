@@ -61,7 +61,7 @@ window.LESSON = {
       "*have got*",
       "*has got*"
      ],
-     "why": "I, you, we, they и «их двое» — *have got*. Один человек, игрушка или зверёк — *has got*.",
+     "why": "I, you, we, they и двое или больше — *have got*. Один человек, игрушка или зверёк — *has got*.",
      "cards": [
       {
        "t": "I",
@@ -109,7 +109,7 @@ window.LESSON = {
        "*have got*",
        "*has got*"
       ],
-      "why": "I, you, we, they и «их двое» — *have got*. Один человек, игрушка или зверёк — *has got*.",
+      "why": "I, you, we, they и двое или больше — *have got*. Один человек, игрушка или зверёк — *has got*.",
       "cards": [
        {
         "t": "she",
@@ -597,7 +597,7 @@ window.LESSON = {
        "a": [
         "aren't"
        ],
-       "why": "*aren't* — от are (to be), и с I его не бывает. «У меня нет» — *haven't got*."
+       "why": "*aren't* — это «не» от are, и с I так не говорят. «У меня нет» — *haven't got*."
       }
      ],
      "retry": {

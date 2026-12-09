@@ -681,7 +681,7 @@ window.LESSON = {
        "why": "No, I haven't — верно, а дальше можно рассказать, что у тебя есть. Подходит."
       }
      ],
-     "why": "На *Have you got …?* отвечаем полностью: Yes, I have. / No, I haven't. «Yes, I've» не бывает.",
+     "why": "На *Have you got …?* отвечаем так: Yes, I have. / No, I haven't. «Yes, I've» не бывает.",
      "retry": {
       "q": "Have you got a brother?",
       "cards": [
@@ -703,7 +703,7 @@ window.LESSON = {
         "why": "В ответе «да» не сокращаем: не Yes, I've, а *Yes, I have*. Этот ответ лишний."
        }
       ],
-      "why": "На *Have you got …?* отвечаем полностью: Yes, I have. / No, I haven't. «Yes, I've» не бывает."
+      "why": "На *Have you got …?* отвечаем так: Yes, I have. / No, I haven't. «Yes, I've» не бывает."
      }
     }
    ]
