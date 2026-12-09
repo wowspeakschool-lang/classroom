@@ -397,7 +397,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Hello! What's ___ name, Larry?",
+        "t": "Oh! What's ___ name, Larry?",
         "opts": [
          {
           "t": "her",
