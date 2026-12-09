@@ -101,7 +101,7 @@ L[6] = dict(
  phrases=['TV', 'PE', 'DJ', 'Sam: S-A-M', 'Dan: D-A-N'],
  story=['Sam spells it: S-A-M.', 'Dan spells it: D-A-N.', 'Dan has the list from the box: A to Z!', 'Sam and Dan can crack it!'],
  tf=[('Sam spells: S-A-M.', 1), ('Dan spells: D-O-G.', 0), ('The list is from the box.', 1)],
- chant='A, B, C, D, E, F, G … / H, I, J, K … from A to Z!',
+ chant='A, B, C, D — from A to Z! / S-A-M, Sam! D-A-N, Dan! / A, E, I, O, U — / Spell it! I can! Can you?',
  note='Урок 6 устроен иначе: вместо New code — «Имя и звук» (у каждой буквы два лица), порядок букв (какая пропущена), гласные a e i o u (сортировка), «Spell it» (диктовать слово по именам букв), сокращения TV, PE, DJ, BBC. Диктант — по именам букв. Алфавитную песню (традиционная, без автора) — по желанию учителя. ',
 )
 L[7] = dict(
@@ -109,7 +109,7 @@ L[7] = dict(
  tricky=['have', 'one'], tricky_old=['was', 'my', 'go', 'no', 'said', 'are', 'you'],
  plot='«Хитрость немой буквы»: символ e в конце гаснет и заставляет гласную сказать своё имя. Ребята прячут код у сосны.',
  message='Hide the code at nine. Take the bike.',
- chant_old='A, B, C, D, E, F, G … / From A to Z!',
+ chant_old='A, E, I, O, U — / Spell it! I can! Can you?',
  speed=['jet', 'QUIZ', 'fox', 'YES', 'van', 'WEB', 'hug', 'BED', 'six', 'ZIP', 'wet', 'BOX', 'yum', 'VET', 'jam', 'FUN', 'lid', 'HOT'],
  hear=('долгий звук (имя)', [('tape', 1), ('tap', 0), ('pine', 1), ('pin', 0), ('hope', 1), ('hop', 0)]),
  copy=['tape', 'bike'], copy_more=['home', 'cube', 'nine'],
@@ -122,14 +122,14 @@ L[7] = dict(
  phrases=['a cute cub', 'I like my bike.', 'one big cake'],
  story=['Sam and Dan have one bike.', '«Take the bike!» said Sam.', 'Dan rides it to the big pine.', 'Sam hides the code in a hole at the pine.', '«At nine — at the pine!» said Dan.'],
  tf=[('Sam and Dan have one bike.', 1), ('Sam rides the bike.', 0), ('The code is in a hole.', 1)],
- chant='Tap — tape! Pin — pine! / Hop — hope! Cub — cube!',
+ chant='Tap — tape! Pin — pine! / Hop — hope! Cub — cube! / Take the bike at nine — / hide the code at the big pine!',
 )
 L[8] = dict(
  new='sh · ch · th', anchors=[('sh', 'ship', '/ʃ/'), ('ch', 'chips', '/tʃ/'), ('th', 'thumb', '/θ/'), ('th', 'this', '/ð/')],
  tricky=['do', 'some', 'come'], tricky_old=['have', 'one', 'was', 'my', 'said', 'you'],
  plot='«Двойные коды»: два знакомых символа, склеенные вместе, звучат по-новому. В кафе «fish and chips» — тот самый человек в шляпе.',
  message='Shh! Chat at the chip shop. Then run!',
- chant_old='Tap — tape! Pin — pine! / Hop — hope! Cub — cube!',
+ chant_old='Take the bike at nine — / hide the code at the big pine!',
  speed=['tape', 'BIKE', 'home', 'CUBE', 'nine', 'CAKE', 'kite', 'BONE', 'ride', 'HOPE', 'time', 'NOTE', 'cute', 'LAKE', 'pine', 'ROPE', 'game', 'FIVE'],
  hear=('/ʃ/', [('ship', 1), ('sip', 0), ('shop', 1), ('sock', 0), ('fish', 1), ('fist', 0)]),
  copy=['ship', 'chip'], copy_more=['fish', 'thin', 'much'],
