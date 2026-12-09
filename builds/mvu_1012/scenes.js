@@ -1,5 +1,5 @@
 /* ───────── сцены ВУ 10–12 · Mystery ───────── */
-const EVIMG = { key: 'obj/key_v2', gloves: 'obj/gloves_v2', mask: 'obj/mask_v2', glasses: 'obj/glasses_v2', cap: 'obj/cap_v2', candy: 'obj/candy_v2', formula: 'obj/formula_v2' }; const evImg = k => EVIMG[k] || 'obj/' + k;
+const EVIMG = { key: 'obj/key_v3', gloves: 'obj/gloves_v2', mask: 'obj/mask_v2', glasses: 'obj/glasses_v2', cap: 'obj/cap_v2', candy: 'obj/candy_v2', formula: 'obj/formula_v2' }; const evImg = k => EVIMG[k] || 'obj/' + k;
 const textOn = (n, t, x, y, cls, st = '') => { const d = el('div', { cls, style: `left:${x}%;top:${y}%;${st}` }, t); n.append(d); return d; };
 function popIn(d) { d.style.visibility = 'visible'; d.classList.remove('popin'); void d.offsetWidth; d.classList.add('popin'); SND.pop(); }
 function gotEv(names) { names.forEach(k => S.ev[k] = true); save(); renderKeys(); }
@@ -19,7 +19,7 @@ function build() {
   // 2. Детектив находит ключ — ключ улетает в строку улик
   add({ id: 'key', bg: 'bg/key_street', keysBar: true, next: 'diff', render(n) {
     title(n, 'A clue!', 'left:40%');
-    const k = put(n, evImg('key'), 31, 92, 11, 'glow bounce', () => {
+    const k = put(n, evImg('key'), 30, 92, 14, 'glow bounce', () => {
       if (S.ev.key) return; SND.key(); confetti();
       flyTo(k, $('#keys').children[0].getBoundingClientRect(), () => gotEv(['key']));
     });
