@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Adverbs of degree: really, very, extremely, pretty, quite, rather, a little, a bit",
  "video": "10+/10+/13+/Adverbs of degree + physical appearance and relationships/Adverbs of degree + physical appearance and relationships.mp4",
  "memo": {
-  "rule": "Наречия степени показывают, *насколько* сильно проявляется качество: очень, довольно или немного. Они отвечают на вопрос «насколько?» (How much …? How little …?).\nСтоят прямо *перед* прилагательным или другим наречием: extremely *tall*, really *quickly*.\n*Сильная степень* — really, very, extremely; *средняя* — pretty, quite, rather; *слабая* — a little, a bit.",
+  "rule": "Наречия степени показывают, *насколько* сильно проявляется качество: очень, довольно или немного. Они отвечают на вопрос «насколько?» (How tall? How quickly?).\nСтоят прямо *перед* прилагательным или другим наречием: extremely *tall*, really *quickly*.\n*Сильная степень* — really, very, extremely; *средняя* — pretty, quite, rather; *слабая* — a little, a bit.",
   "table": {
    "head": [
     "Степень",
@@ -565,6 +565,9 @@ window.LESSON = {
        "few": "*a few* — «несколько», его ставят перед существительным (a few friends). «Немного» перед прилагательным — *a bit* или *a little*."
       },
       "answer": "Ben is a little shy at parties.",
+      "alt": [
+       "At parties Ben is a little shy."
+      ],
       "why": "*a little* («немного») стоит прямо перед прилагательным shy.",
       "wrong": [
        {
@@ -1111,7 +1114,7 @@ window.LESSON = {
         "many",
         "a lot"
        ],
-       "why": "*much* — «много», перед прилагательным его не ставят. «Очень» — *very* или *really*."
+       "why": "*much, many, a lot* — «много», перед прилагательным их не ставят. «Очень» — *very* или *really*."
       },
       {
        "a": [
@@ -1141,7 +1144,7 @@ window.LESSON = {
          "many",
          "a lot"
         ],
-        "why": "*much* — «много», перед прилагательным его не ставят. «Очень» — *very* или *really*."
+        "why": "*much, many, a lot* — «много», перед прилагательным их не ставят. «Очень» — *very* или *really*."
        },
        {
         "a": [

@@ -52,3 +52,24 @@
 ## sp2 a/an, sp3 a/an, sp4 much/many — исправлений нет
 ## sp3 to be: отрицание и вопросы — 1 исправление
 1. Правило в памятке давало «No, he is» (не сказано про not) → добавлено: «В ответе «нет» добавляем not: No, it isn't.»
+## sp5 Question tags — 4 исправления
+1–4. В «Переделай» не принималась полная форма хвоста (is there not?, does it not?), хотя урок сам её показывает — добавлена как верная (в заданиях и запасных).
+## sp6 Possessive pronouns — исправлений нет
+## sp7 Relative clauses — 6 исправлений
+1–4. Не принимались верные ответы с предлогом: the café in which…, the day on which…, the year in which… — добавлены.
+5. «I know a café we can have lunch in / in which we can have lunch» — верно, не принималось; добавлено.
+6. Объяснение говорило про which/that, которого в показанном предложении нет → «Здесь опущено which/that…».
+## sp7 Present Perfect — исправлений нет
+## sp8 Adverbs of degree — 3 исправления
+1. Памятка: наречия степени отвечают на «насколько?» — примеры How much? How little? заменены на How tall? How quickly? (так спрашивают о степени перед прилагательным).
+2. Объяснение ошибки much/many/a lot теперь про все три слова.
+3. Принят второй верный порядок: «At parties Ben is a little shy.»
+## sp9 Future Continuous / Perfect — 4 исправления
+1–2. Принимаются краткие формы 'll be testing / 'll be chatting.
+3–4. «Найди лишнее»: вопрос «какое выражение НЕ подходит для Future Perfect» был неверным (This time tomorrow I'll have arrived — верно) → «какое выражение — сигнал Future Continuous, а не Future Perfect?»; то же в запасном.
+## sp10 Conditionals Type 3 — исправлений нет
+## sp11 both/either/neither — 4 исправления
+1–3. Приняты верные варианты: for the whole morning / for the whole day; Neither of them has/have a visa.
+4. «Найди ошибку»: принят и «a whole week».
+
+Итого после двух проверок: 51 + 22 = 73 исправления; в ключах ответов ошибок, которые засчитывали неверное как верное, во второй проверке не найдено — только добавлены верные варианты, которые не принимались.

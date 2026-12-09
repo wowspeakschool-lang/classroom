@@ -435,7 +435,8 @@ window.LESSON = {
     {
      "q": "Is this the café ___ you met your best friend?",
      "answers": [
-      "where"
+      "where",
+      "in which"
      ],
      "why": "О месте — *where*.",
      "wrong": [
@@ -456,7 +457,8 @@ window.LESSON = {
      "retry": {
       "q": "This is the park ___ we play football after school.",
       "answers": [
-       "where"
+       "where",
+       "in which"
       ],
       "why": "О месте — *where*.",
       "wrong": [
@@ -480,7 +482,8 @@ window.LESSON = {
      "q": "I'll never forget the day ___ I won the competition.",
      "answers": [
       "when",
-      "that"
+      "that",
+      "on which"
      ],
      "why": "О времени — *when* (можно that или вообще опустить: the day I won).",
      "wrong": [
@@ -501,7 +504,8 @@ window.LESSON = {
       "q": "2020 was the year ___ my little sister was born.",
       "answers": [
        "when",
-       "that"
+       "that",
+       "in which"
       ],
       "why": "О времени — *when* (можно that или вообще опустить: the year my sister was born).",
       "wrong": [
@@ -703,7 +707,11 @@ window.LESSON = {
     {
      "src": "I know a café. We can have lunch there.",
      "answers": [
-      "I know a café where we can have lunch."
+      "I know a café where we can have lunch.",
+      "I know a café we can have lunch in.",
+      "I know a café that we can have lunch in.",
+      "I know a café which we can have lunch in.",
+      "I know a café in which we can have lunch."
      ],
      "why": "*There* превращается в *where*.",
      "wrong": [
@@ -935,7 +943,7 @@ window.LESSON = {
       {
        "t": "The present you gave me is lovely.",
        "ok": true,
-       "why": "*which/that* здесь — дополнение (после него идёт you), поэтому его можно опустить."
+       "why": "Здесь опущено *which/that*: оно дополнение (после него шло бы новое подлежащее you), поэтому его можно не ставить."
       },
       {
        "t": "The present what you gave me is lovely.",
@@ -951,7 +959,7 @@ window.LESSON = {
        {
         "t": "The photos we took in Paris are amazing.",
         "ok": true,
-        "why": "*which/that* здесь — дополнение (после него идёт we), поэтому его можно опустить."
+        "why": "Здесь опущено *which/that*: оно дополнение (после него шло бы новое подлежащее we), поэтому его можно не ставить."
        },
        {
         "t": "The photos what we took in Paris are amazing.",

@@ -1083,7 +1083,8 @@ window.LESSON = {
      "src": "There is a lion at the zoo.",
      "answers": [
       "There is a lion at the zoo, isn't there?",
-      "There's a lion at the zoo, isn't there?"
+      "There's a lion at the zoo, isn't there?",
+      "There is a lion at the zoo, is there not?"
      ],
      "why": "*There is* → хвостик *isn't there?*",
      "wrong": [
@@ -1107,7 +1108,8 @@ window.LESSON = {
       "src": "There is a monkey in the tree.",
       "answers": [
        "There is a monkey in the tree, isn't there?",
-       "There's a monkey in the tree, isn't there?"
+       "There's a monkey in the tree, isn't there?",
+       "There is a monkey in the tree, is there not?"
       ],
       "why": "*There is* → хвостик *isn't there?*",
       "wrong": [
@@ -1182,7 +1184,8 @@ window.LESSON = {
     {
      "src": "Your rabbit likes carrots.",
      "answers": [
-      "Your rabbit likes carrots, doesn't it?"
+      "Your rabbit likes carrots, doesn't it?",
+      "Your rabbit likes carrots, does it not?"
      ],
      "why": "*likes* — обычный глагол с -s, кролик один — *it*: *doesn't it?*",
      "wrong": [
@@ -1209,7 +1212,8 @@ window.LESSON = {
      "retry": {
       "src": "Your parrot eats seeds.",
       "answers": [
-       "Your parrot eats seeds, doesn't it?"
+       "Your parrot eats seeds, doesn't it?",
+       "Your parrot eats seeds, does it not?"
       ],
       "why": "*eats* — обычный глагол с -s, попугай один — *it*: *doesn't it?*",
       "wrong": [

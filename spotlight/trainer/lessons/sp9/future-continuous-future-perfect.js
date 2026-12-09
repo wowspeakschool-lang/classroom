@@ -193,7 +193,8 @@ window.LESSON = {
     {
      "q": "This time next week, we ___ (test) our robot at the science fair.",
      "answers": [
-      "will be testing"
+      "will be testing",
+      "'ll be testing"
      ],
      "why": "*This time next week* — момент в будущем, действие будет идти: *will be testing*.",
      "wrong": [
@@ -249,7 +250,8 @@ window.LESSON = {
     {
      "q": "At 9 pm I ___ (chat) with my cousin in Canada on a video call.",
      "answers": [
-      "will be chatting"
+      "will be chatting",
+      "'ll be chatting"
      ],
      "why": "*At 9 pm* — момент, разговор будет идти: *will be chatting*. В chat согласная удваивается: chat — chatting.",
      "wrong": [
@@ -428,7 +430,7 @@ window.LESSON = {
    "hint": "Future Perfect — «к какому-то моменту»: *by, by then, by the time, before*; форма *will have + V3*. Future Continuous — «в какой-то момент»: *this time tomorrow, at 5 pm*; форма *will be + V-ing*.",
    "items": [
     {
-     "q": "Какое выражение времени НЕ подходит для Future Perfect?",
+     "q": "Какое выражение времени — сигнал Future Continuous, а не Future Perfect?",
      "cards": [
       {
        "t": "this time tomorrow",
@@ -453,7 +455,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Какое выражение времени НЕ подходит для Future Continuous?",
+      "q": "Какое выражение времени — сигнал Future Perfect, а не Future Continuous?",
       "cards": [
        {
         "t": "by Sunday",

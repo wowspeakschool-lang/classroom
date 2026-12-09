@@ -839,6 +839,7 @@ window.LESSON = {
      "task": "Перепиши со словом whole.",
      "answers": [
       "We waited at the airport the whole morning.",
+      "We waited at the airport for the whole morning.",
       "We waited the whole morning at the airport."
      ],
      "why": "all morning = *the whole morning*.",
@@ -856,7 +857,8 @@ window.LESSON = {
       "src": "It rained all day.",
       "task": "Перепиши со словом whole.",
       "answers": [
-       "It rained the whole day."
+       "It rained the whole day.",
+       "It rained for the whole day."
       ],
       "why": "all day = *the whole day*.",
       "wrong": [
@@ -892,7 +894,9 @@ window.LESSON = {
       "task": "Одно предложение, начни с Neither of them…",
       "answers": [
        "Neither of them has got a visa.",
-       "Neither of them have got a visa."
+       "Neither of them have got a visa.",
+       "Neither of them has a visa.",
+       "Neither of them have a visa."
       ],
       "why": "*Neither* уже отрицание, поэтому has got без not (после neither of можно и have).",
       "wrong": [
@@ -1162,9 +1166,10 @@ window.LESSON = {
      "bad": 4,
      "fix": [
       "all",
-      "the whole"
+      "the whole",
+      "a whole"
      ],
-     "why": "Без артикля нельзя: *all week* (или the whole week).",
+     "why": "Без артикля нельзя: *all week* (или the whole week, a whole week).",
      "wrong": [
       {
        "a": [
