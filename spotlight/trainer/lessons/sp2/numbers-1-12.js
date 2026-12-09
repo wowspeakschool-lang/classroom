@@ -636,6 +636,10 @@ window.LESSON = {
       {
        "a": "my sister six is",
        "why": "*is* стоит перед числом: My sister is six."
+      },
+      {
+       "a": "is my sister six",
+       "why": "Так получился вопрос. А нужно просто сказать: My sister is six."
       }
      ],
      "retry": {
@@ -658,6 +662,10 @@ window.LESSON = {
        {
         "a": "my brother eleven is",
         "why": "*is* стоит перед числом: My brother is eleven."
+       },
+       {
+        "a": "is my brother eleven",
+        "why": "Так получился вопрос. А нужно просто сказать: My brother is eleven."
        }
       ]
      }

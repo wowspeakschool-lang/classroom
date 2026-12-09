@@ -511,6 +511,12 @@ window.LESSON = {
      ],
      "answer": "They are candles.",
      "why": "Свечей много: *they are* и слово с -s — *candles*.",
+     "wrong": [
+      {
+       "a": "are they candles",
+       "why": "Так получился вопрос. А нужно просто сказать: They are candles."
+      }
+     ],
      "extraWhy": {
       "candle": "*candle* — одна свеча. А их много — нужно *candles*."
      },
@@ -526,6 +532,12 @@ window.LESSON = {
       ],
       "answer": "They are presents.",
       "why": "Подарков много: *they are* и слово с -s — *presents*.",
+      "wrong": [
+       {
+        "a": "are they presents",
+        "why": "Так получился вопрос. А нужно просто сказать: They are presents."
+       }
+      ],
       "extraWhy": {
        "present": "*present* — один подарок. А их много — нужно *presents*."
       }

@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Много: + -es",
  "video": "7+/Plurals -es, -ies, -ves.mp4",
  "memo": {
-  "rule": "Когда предметов *много*, обычно добавляем *-s*: cats, dolls.\nНо если слово кончается на *s, ss, sh, ch, x* или *o*, добавляем *-es*: bus — buses, box — boxes.\nПосле s, ss, sh, ch, x с -es слово легче сказать: «бас-из», «бокс-из». А слова на o пока просто запомни: tomato — tomatoes, potato — potatoes.",
+  "rule": "Когда предметов *много*, обычно добавляем *-s*: cats, dolls.\nНо если слово кончается на *s, ss, sh, ch* или *x*, добавляем *-es*: bus — buses, box — boxes. С -es такое слово легче сказать: «бас-из», «бокс-из».\nИ запомни два слова на *o*: tomato — tomatoes, potato — potatoes.",
   "table": {
    "head": [
     "Конец слова",
@@ -43,7 +43,7 @@ window.LESSON = {
      "box*es*"
     ],
     [
-     "o",
+     "o (запомни)",
      "a tomato",
      "tomato*es*"
     ]
@@ -74,7 +74,7 @@ window.LESSON = {
    "type": "choice",
    "title": "-s или -es?",
    "say": "Выбери, что добавить к слову.",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x, o* → *-es*. Другие буквы → просто *-s*.",
+   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
    "items": [
     {
      "q": "Look! Two bus___!",
@@ -147,12 +147,12 @@ window.LESSON = {
        "t": "-es",
        "fill": "es",
        "ok": true,
-       "why": "*tomato* кончается на *o* → *-es*: tomatoes."
+       "why": "Запомни: tomato — *tomatoes*, с -es."
       },
       {
        "t": "-s",
        "fill": "s",
-       "why": "*tomato* кончается на *o*. Запомни: tomato — *tomatoes*, с -es."
+       "why": "Просто -s тут не годится. Запомни: tomato — *tomatoes*, с -es."
       }
      ],
      "retry": {
@@ -162,12 +162,12 @@ window.LESSON = {
         "t": "-es",
         "fill": "es",
         "ok": true,
-        "why": "*potato* кончается на *o* → *-es*: potatoes."
+        "why": "Запомни: potato — *potatoes*, с -es."
        },
        {
         "t": "-s",
         "fill": "s",
-        "why": "*potato* кончается на *o*. Запомни: potato — *potatoes*, с -es."
+        "why": "Просто -s тут не годится. Запомни: potato — *potatoes*, с -es."
        }
       ]
      }
@@ -210,7 +210,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Пикник с Няней Шайн",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x, o* → *-es*. Другие буквы → просто *-s*.",
+   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
    "items": [
     {
      "names": [
@@ -260,7 +260,7 @@ window.LESSON = {
         {
          "t": "tomatoes",
          "ok": true,
-         "why": "*tomato* кончается на *o* → *-es*: tomatoes."
+         "why": "Запомни: tomato — *tomatoes*, с -es."
         },
         {
          "t": "tomatos",
@@ -288,7 +288,7 @@ window.LESSON = {
        "t": "They're in the box!"
       }
      ],
-     "why": "После *ch, ss, o* (и ещё *s, sh, x*) добавляем *-es*: sandwiches, peaches, tomatoes, glasses.",
+     "why": "После *ch, ss* (и ещё *s, sh, x*) добавляем *-es*: sandwiches, peaches, glasses. И запомни: tomatoes.",
      "retry": {
       "names": [
        "Grandpa",
@@ -350,7 +350,7 @@ window.LESSON = {
         "t": "Four watches? Funny monkey!"
        }
       ],
-      "why": "После *s, ss, ch* (и ещё *sh, x, o*) добавляем *-es*: buses, dresses, watches."
+      "why": "После *s, ss, ch* (и ещё *sh, x*) добавляем *-es*: buses, dresses, watches."
      }
     }
    ]
@@ -359,14 +359,14 @@ window.LESSON = {
    "type": "sort",
    "title": "Разложи слова",
    "say": "Что добавим, когда предметов много: -s или -es?",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x, o* → *-es*. Другие буквы → просто *-s*.",
+   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
    "items": [
     {
      "cols": [
       "+ *-s*",
       "+ *-es*"
      ],
-     "why": "Слово кончается на *s, ss, sh, ch, x, o* → *-es*. На другие буквы → просто *-s*.",
+     "why": "Слово кончается на *s, ss, sh, ch, x* → *-es*. И ещё tomato → *tomatoes*. Остальные слова → просто *-s*.",
      "cards": [
       {
        "t": "cat",
@@ -414,7 +414,7 @@ window.LESSON = {
        "+ *-s*",
        "+ *-es*"
       ],
-      "why": "Слово кончается на *s, ss, sh, ch, x, o* → *-es*. На другие буквы → просто *-s*.",
+      "why": "Слово кончается на *s, ss, sh, ch, x* → *-es*. И ещё tomato → *tomatoes*. Остальные слова → просто *-s*.",
       "cards": [
        {
         "t": "dog",
@@ -454,7 +454,7 @@ window.LESSON = {
        {
         "t": "tomato",
         "c": 1,
-        "why": "*tomato* кончается на *o* → tomatoes."
+        "why": "tomato — запоминаем: *tomatoes*, с -es."
        }
       ]
      }
@@ -464,7 +464,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Найди -es",
-   "hint": "-es бывает только после *s, ss, sh, ch, x, o*. Проверь, на что кончалось слово до окончания.",
+   "hint": "-es бывает после *s, ss, sh, ch, x* и ещё в двух словах на o — вспомни памятку. Проверь, на что кончалось слово до окончания.",
    "items": [
     {
      "task": "Нажми на все слова-предметы, к которым добавили *-es*.",
@@ -482,7 +482,7 @@ window.LESSON = {
       "18": "banana + *s* — тут просто -s: banana кончается на a.",
       "13": "Chuckles — это имя обезьянки, а не много предметов."
      },
-     "why": "*-es* добавляем после *s, ss, sh, ch, x, o*: dresses, boxes, peaches. К другим словам — просто *-s*: dolls, bananas.",
+     "why": "*-es* добавляем после *s, ss, sh, ch, x*: dresses, boxes, peaches. К другим словам — просто *-s*: dolls, bananas.",
      "retry": {
       "task": "Нажми на все слова-предметы, к которым добавили *-es*.",
       "text": "Mum has got six tomatoes and two cakes. Grandpa has got three watches. Larry likes sandwiches!",
@@ -492,13 +492,13 @@ window.LESSON = {
        15
       ],
       "notes": {
-       "4": "tomato + *es* — после o.",
+       "4": "tomato + *es* — это слово запоминаем: tomatoes.",
        "12": "watch + *es* — после ch.",
        "15": "sandwich + *es* — после ch.",
        "7": "cake + *s* — тут просто -s: cake кончается на e.",
        "14": "likes — это не предмет, а «любит». И -es тут нет: like + s."
       },
-      "why": "*-es* добавляем после *s, ss, sh, ch, x, o*: tomatoes, watches, sandwiches. К другим словам — просто *-s*: cakes."
+      "why": "*-es* добавляем после *s, ss, sh, ch, x*: watches, sandwiches. И запомни: tomatoes. К другим словам — просто *-s*: cakes."
      }
     }
    ]
@@ -506,7 +506,7 @@ window.LESSON = {
   {
    "type": "fix",
    "title": "Найди ошибку и исправь",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x, o* → *-es*. Другие буквы → просто *-s*.",
+   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
    "items": [
     {
      "s": "I've got three boxs.",
@@ -564,7 +564,7 @@ window.LESSON = {
       "tomatoes",
       "tomato"
      ],
-     "why": "*tomato* кончается на *o* → *-es*: tomatoes.",
+     "why": "Запомни: tomato — *tomatoes*, с -es.",
      "wrong": [
       {
        "a": [
@@ -586,7 +586,7 @@ window.LESSON = {
        "potatoes",
        "potato"
       ],
-      "why": "*potato* кончается на *o* → *-es*: potatoes.",
+      "why": "Запомни: potato — *potatoes*, с -es.",
       "wrong": [
        {
         "a": [
@@ -691,7 +691,7 @@ window.LESSON = {
   {
    "type": "odd",
    "title": "Найди лишнее",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x, o* → *-es*. Другие буквы → просто *-s*.",
+   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
    "items": [
     {
      "q": "В трёх словах в конце *-es*, а в одном — просто *-s*. Найди его.",
@@ -714,7 +714,7 @@ window.LESSON = {
        "why": "peach кончается на *ch* → peaches, с -es."
       }
      ],
-     "why": "*-es* — после s, ss, sh, ch, x, o: boxes, buses, peaches. doll кончается на l — dolls.",
+     "why": "*-es* — после s, ss, sh, ch, x: boxes, buses, peaches. doll кончается на l — dolls.",
      "retry": {
       "q": "В трёх словах в конце *-es*, а в одном — просто *-s*. Найди его.",
       "cards": [
@@ -733,10 +733,10 @@ window.LESSON = {
        },
        {
         "t": "potatoes",
-        "why": "potato кончается на *o* → potatoes, с -es."
+        "why": "potato — запоминаем: potatoes, с -es."
        }
       ],
-      "why": "*-es* — после s, ss, sh, ch, x, o: brushes, foxes, potatoes. car кончается на r — cars."
+      "why": "*-es* — после s, ss, sh, ch, x: brushes, foxes. И запомни: potatoes. car кончается на r — cars."
      }
     },
     {
@@ -748,7 +748,7 @@ window.LESSON = {
       },
       {
        "t": "tomatoes",
-       "why": "tomato кончается на *o* → tomatoes. Верно."
+       "why": "tomato — tomatoes, это слово запоминаем. Верно."
       },
       {
        "t": "balles",

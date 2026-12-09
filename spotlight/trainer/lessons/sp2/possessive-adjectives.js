@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "my, your, his, her, our, their",
  "video": "7+/Possessive adjectives+extended family 2.mp4",
  "memo": {
-  "rule": "Чтобы сказать, *чей* это предмет или *чья* это мама или сестра, перед словом ставим маленькое слово: *my, your, his, her, our, their*.\nПро мальчика (он) — *his*, про девочку (она) — *her*.",
+  "rule": "Чтобы сказать, *чей* это мяч или *чья* это сестра, перед словом ставим маленькое слово: *my, your, his, her, our, their*.\nПро мальчика (он) — *his*, про девочку (она) — *her*.",
   "table": {
    "head": [
     "Кто?",
@@ -460,7 +460,7 @@ window.LESSON = {
    "hint": "Мальчик — *his*, девочка — *her*. Чей? — *your*, *our*, *their*, а не you, we, they.",
    "items": [
     {
-     "q": "Правильно ли составлено предложение?",
+     "q": "Правильно ли сказано?",
      "rows": [
       {
        "s": "This is my sister. Her name is Lulu.",
@@ -501,7 +501,7 @@ window.LESSON = {
      ],
      "why": "I — *my*, you — *your*, he — *his*, she — *her*, we — *our*, they — *their*.",
      "retry": {
-      "q": "Правильно ли составлено предложение?",
+      "q": "Правильно ли сказано?",
       "rows": [
        {
         "s": "This is my friend. His name is Tom.",

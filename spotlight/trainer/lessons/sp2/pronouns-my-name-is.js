@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "to be (Present)",
  "title": "I, you, he, she… и My name is …",
  "memo": {
-  "rule": "Чтобы не повторять имя, говорим короткое слово — *местоимение*: Larry is in the garden. → *He* is in the garden.\n*I* — я, *you* — ты, *he* — он, *she* — она, *it* — это (про предмет), *we* — мы, *they* — они.\n*I* всегда пишем с большой буквы.\nЗнакомимся: *I'm Lulu.* или *My name is Lulu.* — «Я Лулу», «Меня зовут Лулу».",
+  "rule": "Чтобы не повторять имя, говорим короткое слово — *местоимение*: Larry is in the garden. → *He* is in the garden.\n*I* — я, *you* — ты, *he* — он, *she* — она, *it* — он, она, оно (про предмет), *we* — мы, *they* — они.\n*I* всегда пишем с большой буквы.\nЗнакомимся: *I'm Lulu.* или *My name is Lulu.* — «Я Лулу», «Меня зовут Лулу».",
   "table": {
    "head": [
     "По-русски",
@@ -37,7 +37,7 @@ window.LESSON = {
      "She's in the kitchen."
     ],
     [
-     "это (предмет)",
+     "он, она, оно (предмет)",
      "*it*",
      "It's a ball."
     ],
@@ -670,7 +670,7 @@ window.LESSON = {
    "hint": "Мальчик — *he*, девочка — *she*, двое — *they*. «Я» — *I*, всегда с большой буквы. Меня зовут — *My name is*.",
    "items": [
     {
-     "q": "Правильно ли сказано?",
+     "q": "Правильно ли написано?",
      "rows": [
       {
        "s": "My name is Lulu.",
@@ -709,9 +709,9 @@ window.LESSON = {
        "brief": "Бабушка — she. Верно."
       }
      ],
-     "why": "I — я, you — ты, he — он, she — она, it — это, we — мы, they — они. Меня зовут — My name is …",
+     "why": "I — я, you — ты, he — он, she — она, it — он/она/оно (предмет), we — мы, they — они. Меня зовут — My name is …",
      "retry": {
-      "q": "Правильно ли сказано?",
+      "q": "Правильно ли написано?",
       "rows": [
        {
         "s": "I'm Nanny Shine.",
@@ -750,7 +750,7 @@ window.LESSON = {
         "brief": "Чаклс — he. Верно."
        }
       ],
-      "why": "I — я, you — ты, he — он, she — она, it — это, we — мы, they — они. Меня зовут — My name is …"
+      "why": "I — я, you — ты, he — он, she — она, it — он/она/оно (предмет), we — мы, they — они. Меня зовут — My name is …"
      }
     }
    ]

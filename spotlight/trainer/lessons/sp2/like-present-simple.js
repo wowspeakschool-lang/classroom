@@ -646,6 +646,12 @@ window.LESSON = {
      ],
      "answer": "Larry doesn't like cheese.",
      "why": "Larry — он, поэтому *doesn't*. После doesn't — просто *like*.",
+     "wrong": [
+      {
+       "a": "doesn't Larry like cheese",
+       "why": "Так получился вопрос. А нужно просто сказать: Larry doesn't like cheese."
+      }
+     ],
      "extraWhy": {
       "likes": "После *doesn't* буква -s не нужна: Larry doesn't like cheese."
      },
@@ -662,6 +668,12 @@ window.LESSON = {
       ],
       "answer": "Grandma doesn't like eggs.",
       "why": "Grandma — она, поэтому *doesn't*. После doesn't — просто *like*.",
+      "wrong": [
+       {
+        "a": "doesn't Grandma like eggs",
+        "why": "Так получился вопрос. А нужно просто сказать: Grandma doesn't like eggs."
+       }
+      ],
       "extraWhy": {
        "likes": "После *doesn't* буква -s не нужна: Grandma doesn't like eggs."
       }
