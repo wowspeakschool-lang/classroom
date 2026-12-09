@@ -6,8 +6,8 @@ from wow import count_anims
 from PIL import Image
 
 grp = sys.argv[1]; dates = sys.argv[2:]
-mod = importlib.import_module('specs_10plus' if grp == '10plus' else 'specs_7_9')
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vyhod', grp)
+mod = importlib.import_module(os.environ.get('SPECS') or ('specs_10plus' if grp == '10plus' else 'specs_7_9'))
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vyhod', os.environ.get('MONTH', ''), grp)
 CHK = os.environ.get('CHK', '/tmp/chk')
 for sp in mod.S:
     if dates and sp['date'] not in dates:

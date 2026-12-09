@@ -53,7 +53,8 @@ class Lesson:
         self.keys = {}        # этап -> [ключи]
 
     def P(self, n):
-        for d in (self.img, os.path.join(ROOT, 'kartinki', '10plus'), os.path.join(ROOT, 'kartinki', '7-9'),
+        for d in (self.img, os.path.join(ROOT, 'kartinki', 'jan', '10plus'), os.path.join(ROOT, 'kartinki', 'jan', '7-9'),
+                  os.path.join(ROOT, 'kartinki', '10plus'), os.path.join(ROOT, 'kartinki', '7-9'),
                   os.path.join(ROOT, 'kartinki', 'scenes')):
             p = os.path.join(d, n + '.png')
             if os.path.exists(p):
@@ -280,6 +281,18 @@ class Lesson:
     def drill(self, dr, star=False, stage='controlled'):
         s = self.head(dr['title'], star=star)
         kind = dr.get('kind', 'gap')
+        if kind == 'match':   # «Соедини половинки»: слева 1–3, справа a–c, ответ под крышкой
+            for k, t in enumerate(dr['left']):
+                text(s, 0.8, 1.6 + k * 1.15, 5.7, 0.95, [(f'{k+1}  ', PINK)] + mk(t), size=22, fill=WHITE, line=PINK, align='l')
+            for k, t in enumerate(dr['right']):
+                text(s, 6.8, 1.6 + k * 1.15, 5.7, 0.95, [('abc'[k] + '  ', TEAL2)] + mk(t), size=22, fill=WHITE, line=TEAL, align='l')
+            cv = self.cover_answer(s, 2.2, 5.15, 8.9, 0.95, dr['answer'], size=26)
+            if not star:
+                click(s, timer(s, 6.38, 15))
+            click(s, ('hide', cv))
+            self.key(stage, plain(dr['answer']))
+            chat(s, dr.get('chat', 'Type: 1 — ?, 2 — ?, 3 — ?'))
+            return
         imgs = dr.get('imgs') or ([dr['img']] if dr.get('img') else [])
         if imgs:
             if len(imgs) == 1:
