@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Один файл со всем тренажёром: главная + все уроки внутри (переходы по #lesson/<id>).
 
-    python3 -I build_single.py [путь_вывода] [--student]
+    python3 -I build_single.py            → spotlight/Тренажёр_Spotlight.html (как видит ученик) — ЕДИНСТВЕННЫЙ файл для методиста
+    python3 -I build_single.py [путь] [--teacher|--review]  — служебные варианты, методисту не отправлять
 --student — версия для ученика: без пометки группы (7–9 / 10+); главная — только список классов,
 класс и урок открываются каждый в новом окне (вкладке).
 --review — файл для методиста: только уроки со статусом «вычитать» (status.json), каждый один раз,
@@ -13,10 +14,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from check_lessons import read_js_object
 
-STUDENT = '--student' in sys.argv
+STUDENT = '--teacher' not in sys.argv and '--review' not in sys.argv  # по умолчанию — как видит ученик (решение 09.12)
 REVIEW = '--review' in sys.argv
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
-OUT = args[0] if args else os.path.join(HERE, 'Тренажёр_все_уроки.html')
+OUT = args[0] if args else os.path.join(HERE, '..', 'Тренажёр_Spotlight.html')
 css = open(os.path.join(HERE, 'engine', 'trainer.css'), encoding='utf-8').read()
 js = open(os.path.join(HERE, 'engine', 'trainer.js'), encoding='utf-8').read()
 cat = read_js_object(os.path.join(HERE, 'catalog.js'), 'TRAINER_CATALOG')
