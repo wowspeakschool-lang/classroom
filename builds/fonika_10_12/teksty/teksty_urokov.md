@@ -47,7 +47,7 @@
 
 **Верно или неверно:** I tap it. — верно · I sit. — верно · I pat it. — неверно
 
-**Чант:** Tap, tap, tap it! Sit, sit, sit! / Pat, pat, pat it — tip, tip, tip!
+**Чант:** Tap, tap, tap! / I sit. I tap. / Pat sits. Pat taps. / Tap it, Pat! Tap it! _(строки 1–2 — в конце урока, 3–4 — в начале урока 2; как в `docs/fonika_10_12/skorogovorki.md`, 09.12.2026)_
 
 ---
 
@@ -69,7 +69,7 @@
 
 | экран | что на экране |
 |---|---|
-| Чант-повторение | Tap it, tap it, tap, tap, tap! / Sit, sit, sit — tip, tip, tip! |
+| Чант-повторение | Pat sits. Pat taps. / Tap it, Pat! Tap it! (строки 3–4 скороговорки урока 1) |
 | Speed run (40 мин) | sat · PIT · tap · SIP · pat · TIP · sit · TAP · sap · PAT · tip · SIT · pit · SAT · sip · AT · it · TAPS |
 | Hear it — поймай /ɒ/ | dog ✔ · dig ✘ · top ✔ · tip ✘ · pot ✔ · pit ✘ (устно) |
 | Copy — списать | dog, man · +40 мин: map, dig, pond |
@@ -91,7 +91,7 @@
 
 **Верно или неверно:** Sam and Dan dig. — верно · In the tin — a pig. — неверно · Dan spins the top. — верно
 
-**Чант:** Dig, Dan, dig! Dig in the pit! / Mop it, Sam! Mop it, mop it!
+**Чант:** Sam and Dan, Sam and Dan! / Dig, dig, dig in the sand! / A dog, a pot, a map, a pan — / Dig it, Sam! Dig it, Dan! _(строки 3–4 — в начале урока 3)_
 
 ---
 
