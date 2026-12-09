@@ -33,8 +33,8 @@ window.LESSON = {
     [
      "we, you, they",
      "we are not = we *aren't*",
-     "*Are* you …?",
-     "Yes, we are. / No, we aren't."
+     "*Are* they …?",
+     "Yes, they are. / No, they aren't."
     ]
    ]
   },
@@ -421,7 +421,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Соедини пары",
-   "hint": "Отвечаем тем же словом, что в вопросе: *Is …?* → Yes, he/she/it *is*. *Are you …?* → Yes, I *am*.",
+   "hint": "Обычно отвечаем тем же словом, что в вопросе: *Is …?* → Yes, he/she/it *is*. Но на *Are you …?* отвечаем про себя: Yes, I *am*.",
    "items": [
     {
      "pairs": [
