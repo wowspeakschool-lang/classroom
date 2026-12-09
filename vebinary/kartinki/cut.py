@@ -20,6 +20,8 @@ def cut(src, names, rows, cols, outdir, pad=0.08):
         cells[c] = b if c not in cells else (min(cells[c][0], b[0]), max(cells[c][1], b[1]), min(cells[c][2], b[2]), max(cells[c][3], b[3]))
     out = []
     for idx, nm in enumerate(names):
+        if nm is None:   # пустая клетка листа
+            continue
         y0, y1, x0, x1 = cells[divmod(idx, cols)]
         y0 = max(0, y0 + 5); x0 = max(0, x0 + 5); y1 = min(H, y1 - 5); x1 = min(W, x1 - 5)
         crop = im.crop((x0, y0, x1, y1)); w, h = crop.size; p = int(max(w, h) * pad)
