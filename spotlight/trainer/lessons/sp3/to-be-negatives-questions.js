@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "To be: отрицание и вопросы",
  "video": "7+/To_be_Negatives_Questions.mp4",
  "memo": {
-  "rule": "*am, is, are* — это глагол *to be*: «быть, находиться».\n*Отрицание:* после am, is, are ставим *not*: I am not, she is not.\n*Вопрос:* am, is, are встают *в начало*, перед тем, о ком спрашиваем: Is she …?\n*Краткий ответ:* Yes или No + он, она, они… + am, is, are. В ответе «да» не сокращаем: Yes, it is.",
+  "rule": "*am, is, are* — это глагол *to be*: «быть, находиться».\n*Отрицание:* после am, is, are ставим *not*: I am not, she is not.\n*Вопрос:* am, is, are встают *в начало*, перед тем, о ком спрашиваем: Is she …?\n*Краткий ответ:* Yes или No + он, она, они… + am, is, are. В ответе «нет» добавляем *not*: No, it isn't. В ответе «да» не сокращаем: Yes, it is.",
   "table": {
    "head": [
     "Кто",
