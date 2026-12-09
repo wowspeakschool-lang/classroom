@@ -27,29 +27,26 @@ function build() {
     steps([() => { if (S.ev.key || k.style.visibility === 'hidden') return false; k.onclick(); }]);
   } });
   // 3. «What’s different?» — лаборатория до и после; нашли отличие — улики встают в ряд под фотографиями
-  // До кражи на столе стоит формула; сейчас её нет, зато преступник оставил вещи. Кнопка переключает «Before / Now».
+  // До кражи на столе стоит формула; сейчас её нет, зато преступник оставил вещи. Обе картинки рядом, отличие можно нажать на любой.
   const BEFORE = [['formula', 46, 47.5, 15]];
-  const NOW = [ // [улика, x, низ, высота] — в % сцены
-    ['gloves', 17, 89, 13], ['mask', 31, 48, 9], ['glasses', 63, 47.5, 7.5], ['cap', 87.5, 59.5, 11], ['candy', 58, 91, 6.5]];
-  add({ id: 'diff', bg: 'bg/lab_day', keysBar: true, next: 'interrogation', render(n) {
-    title(n, 'What’s different?');
-    const lay = () => el('div', { style: 'position:absolute;inset:0;transition:opacity .35s ease' });
-    const LB = lay(), LN = lay(); n.append(LB, LN); LB.style.opacity = 0;
-    BEFORE.forEach(([k, x, y, h]) => put(LB, evImg(k), x, y, h, 'gift'));
-    NOW.forEach(([k, x, y, h]) => put(LN, evImg(k), x, y, h, ''));
-    const tag = el('div', { cls: 'whentag' }, 'NOW'); n.append(tag);
-    let before = false;
-    const flip = () => { before = !before; LB.style.opacity = before ? 1 : 0; LN.style.opacity = before ? 0 : 1; LN.style.pointerEvents = before ? 'none' : ''; tag.textContent = before ? 'BEFORE' : 'NOW'; tag.classList.toggle('bef', before); sw.textContent = before ? '👁 Now' : '👁 Before'; SND.whoosh(); };
-    const sw = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:10%' }, '👁 Before'); sw.onclick = flip; n.append(sw);
+  const NOW = [ // [улика, x, низ, высота] — в % картинки
+    ['gloves', 24, 89, 13], ['mask', 31, 48, 9], ['glasses', 63, 47.5, 7.5], ['cap', 79, 47.5, 10], ['candy', 58, 91, 6.5]];
+  const PW = 49.2, PT = 15, PH = 64, VW = PW * 16 / (PH * 9) / (16 / 9) * 100, X0 = 52.5 - VW / 2; // окно картинки: X0…X0+VW % ширины
+  const px = x => (x - X0) / VW * 100;
+  add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, next: 'interrogation', render(n) {
+    n.append(el('div', { cls: 'dim' })); title(n, 'What’s different?');
+    const panel = (x, t, cls) => { const d = el('div', { cls: 'labpic', style: `left:${x}%;top:${PT}%;width:${PW}%;height:${PH}%` }, el('img', { src: img('bg/lab_day'), style: `position:absolute;top:0;height:100%;width:${10000 / VW}%;left:${-X0 / VW * 100}%;max-width:none` }), el('div', { cls: 'whentag ' + cls }, t)); n.append(d); return d; };
+    const PB = panel(.5, 'BEFORE', 'bef'), PN = panel(100 - PW - .5, 'NOW', '');
+    BEFORE.forEach(([k, x, y, h]) => put(PB, evImg(k), px(x), y, h, ''));
+    NOW.forEach(([k, x, y, h]) => put(PN, evImg(k), px(x), y, h, ''));
     let found = 0;
     const hits = NOW.map(([k, x, y, h]) => {
-      const r = Math.max(h * 9 / 16 * 1.5, 6);
-      const sp = el('button', { cls: 'spot dspot', style: `left:${x}%;top:${y - h / 2}%;width:${r}%;height:${r * 16 / 9}%` }); LN.append(sp);
-      const hit = () => { if (sp.dataset.t) return; if (before) flip(); found++; sp.dataset.t = 1; sp.classList.add('found'); SND.ok(); gotEv([k]); if (found === NOW.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
-      sp.onclick = hit; return hit;
+      const r = Math.max(h * PH / PW * 9 / 16 * 1.6, 9);
+      const pair = [PB, PN].map(P => { const sp = el('button', { cls: 'spot dspot', style: `left:${px(x)}%;top:${y - h / 2}%;width:${r}%;height:${r * PW / PH * 16 / 9}%` }); P.append(sp); return sp; });
+      const hit = () => { if (pair[0].dataset.t) return; found++; pair.forEach(sp => { sp.dataset.t = 1; sp.classList.add('found'); }); SND.ok(); gotEv([k]); if (found === NOW.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
+      pair.forEach(sp => sp.onclick = hit); return hit;
     });
-    let peeked = false;
-    steps([() => { if (peeked) return false; peeked = true; if (!before) flip(); }, () => { if (!before) return false; flip(); }, ...hits.map((h, i) => () => n.querySelectorAll('.dspot')[i].dataset.t ? false : h())]);
+    steps(hits.map((h, i) => () => n.querySelectorAll('.dspot')[i * 2].dataset.t ? false : h()));
   } });
   // 4. Комната допроса: «Make the questions!» — вопрос из перемешанных слов
   add({ id: 'interrogation', bg: 'bg/interrogation_v2', keysBar: true, skip: 'answers', next: 'answers', render(n) {
@@ -101,12 +98,23 @@ function build() {
     let q = 0, done = false, first = true, busy = false;
     while (q < D.quiz.length && S.code[q] != null) q++;
     const card = el('div', { cls: 'qcard', style: 'top:58%' }); n.append(card);
-    function render() {
-      const Q = D.quiz[q]; first = true; busy = false; card.innerHTML = ''; card.classList.remove('hide');
-      card.append(el('div', { cls: 'qn' }, `${q + 1} / ${D.quiz.length} · ${Q.q}`));
+    // v — какой вопрос на экране: можно вернуться к уже решённым (просмотр, без нового ответа)
+    function render(v = q) {
+      const Q = D.quiz[v], past = v < q; if (!past) { first = true; busy = false; }
+      card.innerHTML = ''; card.classList.remove('hide'); card.dataset.v = v;
+      const nav = el('div', { cls: 'qnav' });
+      const back = el('button', { cls: 'qarr' }, '‹'); back.disabled = v === 0; back.onclick = () => render(v - 1);
+      const fwd = el('button', { cls: 'qarr' }, '›'); fwd.disabled = v >= q || done && v >= D.quiz.length - 1; fwd.onclick = () => v + 1 < D.quiz.length ? render(v + 1) : (card.classList.add('hide'), card.style.display = 'none');
+      nav.append(back, fwd);
+      card.append(el('div', { cls: 'qn' }, nav, `${v + 1} / ${D.quiz.length} · ${Q.q}`));
       const body = el('div', { cls: 'qb' }, el('img', { cls: 'qimg ' + (Q.wide ? 'wide' : 'ctn'), src: img(Q.img) }));
       const opts = el('div', { cls: 'qo' }); body.append(opts); card.append(body);
-      Q.opts.forEach((t, i) => { const b = el('button', { cls: 'opt' }, el('b', {}, 'ABC'[i]), t); b.onclick = () => answer(i, b); opts.append(b); });
+      Q.opts.forEach((t, i) => {
+        const b = el('button', { cls: 'opt' }, el('b', {}, 'ABC'[i]), t);
+        if (past) { if (i === Q.ok) { b.classList.add('good'); b.append(el('span', { cls: 'digit' }, Q.digit)); } b.disabled = true; }
+        else b.onclick = () => answer(i, b);
+        opts.append(b);
+      });
       MW.refresh();
     }
     function answer(i, b) {
@@ -122,9 +130,13 @@ function build() {
       }, 500);
       setTimeout(() => { q++; if (q < D.quiz.length) render(); else finish(); }, 1900);
     }
-    function finish() { done = true; card.remove(); confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow'); }
+    function finish() {
+      done = true; card.style.display = 'none'; confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow');
+      const rv = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:12%' }, '‹ Questions'); n.append(rv);
+      rv.onclick = () => { if (card.style.display === 'none') { card.style.display = ''; render(D.quiz.length - 1); } else card.style.display = 'none'; };
+    }
     if (q < D.quiz.length) render(); else finish();
-    SCREENS[cur].step = () => { if (done) return false; if (busy) return true; const b = card.querySelectorAll('.opt')[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
+    SCREENS[cur].step = () => { if (done) return false; if (busy) return true; if (+card.dataset.v !== q) { render(); return true; } const b = card.querySelectorAll('.opt')[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
   } });
   // 7. «Enter a password» — код набирается на клавиатуре сейфа, замок отлетает, сейф открывается
   add({ id: 'password', bg: 'bg/lab_night', keysBar: true, next: 'lineup', render(n) {

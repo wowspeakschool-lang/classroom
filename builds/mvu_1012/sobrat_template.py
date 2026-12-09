@@ -27,10 +27,10 @@ CSS = """.screen{animation:scrin .4s ease}
 .hp{animation:hp 1s ease 2}
 @keyframes hp{50%{transform:translateX(-50%) scale(1.12)}}
 .hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
-.whentag{position:absolute;left:2%;top:11%;z-index:31;font-weight:800;font-size:1.6em;letter-spacing:.12em;color:#fff;background:#d23a3a;padding:.15em .7em;border-radius:.4em;box-shadow:0 .2em .6em rgba(0,0,0,.5)}
+.whentag{position:absolute;left:1.5%;top:2.5%;z-index:31;font-weight:800;font-size:1.3em;letter-spacing:.12em;color:#fff;background:#d23a3a;padding:.15em .7em;border-radius:.4em;box-shadow:0 .2em .6em rgba(0,0,0,.5)}
 .whentag.bef{background:#3a7bd2}
-.labpic{position:absolute;border:.3em solid #fff;border-radius:.6em;overflow:hidden;box-shadow:0 .5em 1.5em rgba(0,0,0,.6)}
-.labpic img{width:100%;height:100%;display:block;object-fit:cover}
+.labpic{position:absolute;box-sizing:border-box;border:.25em solid #fff;border-radius:.6em;overflow:hidden;box-shadow:0 .5em 1.5em rgba(0,0,0,.6)}
+.labpic > img{width:100%;height:100%;display:block;object-fit:cover}
 .labpic span{position:absolute;left:.4em;top:.3em;background:#ffc93c;color:#2a1a3a;font-weight:800;font-size:1.6em;border-radius:50%;width:1.6em;height:1.6em;display:flex;align-items:center;justify-content:center}
 .spot{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent;padding:0;z-index:5}
 .spot.found{border:.3em solid #ff3b3b;box-shadow:0 0 1em rgba(255,60,60,.8);animation:pop .4s}
@@ -60,6 +60,9 @@ CSS = """.screen{animation:scrin .4s ease}
 .qcard{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:78%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.35);transition:opacity .5s,transform .5s}
 .qcard.hide{opacity:0}
 .qn{font-weight:800;color:#4f2a9a;font-size:1.4em;margin-bottom:.5em}
+.qnav{float:right;display:flex;gap:.4em}
+.qarr{font-size:1.3em;font-weight:900;width:2em;height:1.6em;border:0;border-radius:.5em;background:#7b4bd6;color:#fff;cursor:pointer;line-height:1}
+.qarr:disabled{opacity:.25;cursor:default}
 .qb{display:flex;gap:1.4em;align-items:center}
 .qimg{height:19em;width:19em;object-fit:contain;border-radius:.9em;flex:none;background:#eee6f7}
 .qimg.wide{width:30em;object-fit:cover}
