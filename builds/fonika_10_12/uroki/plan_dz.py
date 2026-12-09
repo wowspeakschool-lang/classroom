@@ -1,0 +1,295 @@
+# План учителя (kind=lesson) + домашка (kind=homework) уроков Reading Club 10+ с урока 4 → sql/u4_u5.sql
+# Запуск: python3 builds/fonika_10_12/uroki/plan_dz.py 4 5
+# Этапы плана идут по списку тренировки из sobrat.py (META[n]['train']) — план и страница не расходятся.
+# Наборы заданий ДЗ свои у каждого урока (Анна 09.12.2026, «50 ок»): общие только карточки новых букв со звуком
+# и чтение вслух. Порядок — буквы → слова → фразы и текст (02.12.2026).
+import json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import sobrat as S
+from dannye import L
+MED = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/'
+Z = 'https://vtcxghsqymwkyiogpndf.supabase.co/storage/v1/object/public/classroom-media/reading10/zvuki/'
+V = 'en_GB-alba'
+img = lambda p: MED + p + '.webp'
+tts = lambda t: {'text': t if t.endswith(('.', '!', '?')) else t + '.', 'voice': V}
+PIC = S.PIC
+RU = {'headphones': 'наушники', 'basketball': 'баскетбольный мяч', 'fire': 'огонь', 'laptop': 'ноутбук', 'jeans': 'джинсы',
+      'volcano': 'вулкан', 'watch': 'часы', 'fox': 'лиса', 'yacht': 'яхта', 'zebra': 'зебра', 'queen': 'королева'}
+SND = {'h': 'h', 'b': 'b', 'f': 'f', 'l': 'l', 'j': 'dʒ', 'v': 'v', 'w': 'w', 'x': 'ks', 'y': 'j', 'z': 'z', 'qu': 'kw'}
+TRICKY = {4: {'i', 'the', 'a', 'said', 'are', 'you', 'is', 'he', 'she', 'to'}}
+TRICKY[5] = TRICKY[4] | {'was', 'my', 'go', 'no'}
+LEARNED = {4: set('satpinmdogckeurhbflj'), 5: set('satpinmdogckeurhbfljvwxyzq')}
+
+C = {
+ 4: dict(hello=('geroi/sam_sit', 'Агент, ключ пополнился!', 'Сегодня ты открыл пять новых символов: <b>h b f l j</b>. Потренируйся — человек в шляпе оставил сумку в автобусе, и скоро мы узнаем, что в ней.'),
+   bye=('geroi/dan_bag', 'Сумка у Дэна. Что в ней — узнаем на следующем уроке. До встречи, агент!'),
+   sort=[('h', ['hat', 'hen', 'hug']), ('b', ['bed', 'bag', 'bus']), ('l', ['leg', 'log'])],
+   pq=[('hat', ['hat', 'hen', 'bus']), ('bus', ['bed', 'bus', 'bag']), ('jam', ['jet', 'leg', 'jam']), ('leg', ['leg', 'log', 'hug']), ('hen', ['hat', 'hen', 'pen'])],
+   dict=['bus', 'hat', 'leg', 'jam', 'bed', 'fun'],
+   readw=['hat', 'BUS', 'fun', 'LEG', 'jam', 'BED', 'hen', 'LOG', 'bag', 'HUG', 'fin', 'BUN'],
+   gch=[('a big red __bus__', ['bed', 'bun']), ('a hen in a __hat__', ['hut', 'hit']), ('He is on the __bus__.', ['bun', 'bag']), ('Run to the __bus__ stop!', ['bat', 'bug']), ('a bag on a __bed__', ['bad', 'bud'])]),
+ 5: dict(hello=('geroi/dan_bike', 'Агент, ключ почти собран!', 'Сегодня ты открыл шесть новых символов: <b>v w x y z qu</b>. В коробке оказался весь алфавит — скоро узнаем, зачем он нам.'),
+   bye=('geroi/sam_paper', 'Теперь у тебя весь ключ от A до Z. На следующем уроке — мастер-ключ. До встречи, агент!'),
+   lm=[('v', 'van'), ('w', 'web'), ('x', 'box'), ('z', 'zip')],
+   rf=(['van', 'box', 'zip', 'web', 'yes', 'wet'], ['wib', 'yed', 'vop', 'zun', 'quan', 'vux']),
+   lq=[('van', ['van', 'vet', 'win']), ('wet', ['web', 'wet', 'yet']), ('box', ['fox', 'box', 'bix']), ('zip', ['zap', 'yip', 'zip']), ('quiz', ['quiz', 'quit', 'fizz'])],
+   gtype=[('The __fox__ is in the box.', 'obj/fox'), ('Zip up the __box__.', 'obj/box_zip'), ('A __van__ is at the stop.', 'obj/van'), ('A __web__ is wet.', 'obj/web')],
+   readw=['van', 'WET', 'box', 'YES', 'zip', 'QUIZ', 'web', 'FOX', 'jet', 'SIX', 'yum', 'ZAP'],
+   phr_img=[('a fox in a box', 'obj/fox'), ('Zip up the box.', 'obj/box_zip'), ('My van is red.', 'obj/van')]),
+}
+
+def story_html(n, d):
+    body = '<br>'.join(d['story'])
+    return (f'<p><img src="{img("sceny/u%d_story" % n)}" alt="" style="height:auto;max-width:100%;border-radius:12px"></p>'
+            f'<p style="font-size:1.25em;line-height:1.6">{body}</p>')
+
+def homework(n):
+    d, c = L[n], C[n]; new = d['new'].split(); HW = []; STORY = story_html(n, d)
+    h = c['hello']
+    HW.append(('text', {'html': f'<p><img src="{img(h[0])}" alt="" style="height:auto;max-width:160px;float:right;margin:0 0 8px 12px"><b>{h[1]}</b></p><p>{h[2]}</p>'}))
+    key = lambda l: 'q' if l == 'qu' else l
+    HW.append(('flashcards', {'title': 'Новые буквы — большая и маленькая. Нажми на карточку — услышишь звук буквы.',
+      'cards': [{'text': '', 'image': img('hw/hw_letter_' + key(l) + '_v2'), 'audio': Z + l + '.mp3', 'translation': f'звук /{SND[l]}/'} for l in new]}))
+    if n == 4:
+        # ДЗ 4: слова-опоры · картинки по первому звуку · слово → картинка · диктант на слух · фразы с выбором слова
+        HW.append(('flashcards', {'title': 'Слова на новые буквы. Нажми на карточку — услышишь слово и увидишь перевод.',
+          'cards': [{'text': '', 'image': img('hw/hw_word_' + l), 'audio': '', 'audio_tts': tts(w), 'translation': RU[w]} for l, w, _ in d['anchors']]}))
+        items, groups = [], []
+        for g, (l, ws) in enumerate(c['sort']):
+            groups.append({'name': l, 'audio': Z + l + '.mp3'})
+            items += [{'text': '', 'image': img(PIC[w]), 'group': g} for w in ws]
+        HW.append(('sort', {'title': 'Скажи, что на картинке, и разложи картинки по первому звуку. Нажми 🔊 у столбика — услышишь звук.',
+          'groups': groups, 'items': items}))
+        HW.append(('quiz', {'title': 'Прочитай слово и выбери картинку.',
+          'questions': [{'q': w, 'type': 'single', 'correct': [o.index(w)], 'options': [{'text': '', 'image': img(PIC[x])} for x in o]} for w, o in c['pq']]}))
+        HW.append(('exact_input', {'title': 'Послушай слово и напиши его.',
+          'items': [{'prompt': '', 'audio': '', 'audio_tts': tts(w), 'accept': [w, w.capitalize()]} for w in c['dict']]}))
+        HW.append(('speaking', {'title': 'Прочитай слова вслух и запиши себя 🎤',
+          'html': '<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">' + ' · '.join(c['readw']) + '</p>',
+          'sample': '', 'sample_tts': tts(', '.join(w.lower() for w in c['readw'])), 'needs_review': True}))
+        G = c['gch']
+        HW.append(('gaps', {'title': 'Прочитай фразу и выбери слово, которое подходит.', 'mode': 'choice',
+          'text': '\n'.join(t for t, _ in G), 'choices': [ch for _, ch in G]}))
+        HW.append(('truefalse', {'title': 'Прочитай историю и ответь: верно или неверно?', 'material': STORY,
+          'statements': [{'text': q, 'correct': bool(y)} for q, y in d['tf']]}))
+    else:
+        # ДЗ 5: буква ↔ картинка · настоящее или выдуманное · послушай, выбери слово · впиши слово по картинке · собери фразу · строки истории по порядку
+        HW.append(('match', {'title': 'Соедини букву с картинкой: в каком слове есть эта буква?',
+          'pairs': [{'left': l, 'right': w, 'right_image': img(PIC[w])} for l, w in c['lm']]}))
+        real, fake = c['rf']
+        HW.append(('sort', {'title': 'Прочитай слова вслух. Это настоящее слово или выдуманное? Разложи по группам.',
+          'groups': [{'name': '✅ настоящее'}, {'name': '❌ выдуманное'}],
+          'items': [{'text': w, 'group': 0} for w in real] + [{'text': w, 'group': 1} for w in fake]}))
+        HW.append(('quiz', {'title': 'Послушай слово и выбери, как оно пишется.',
+          'questions': [{'q': '', 'type': 'single', 'audio': '', 'audio_tts': tts(w), 'correct': [o.index(w)], 'options': [{'text': x} for x in o]} for w, o in c['lq']]}))
+        HW.append(('gaps', {'title': 'Посмотри на картинку и впиши пропущенное слово.', 'mode': 'type',
+          'text': '\n'.join(t for t, _ in c['gtype']), 'line_image': [img(p) for _, p in c['gtype']]}))
+        HW.append(('speaking', {'title': 'Прочитай слова вслух и запиши себя 🎤',
+          'html': '<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">' + ' · '.join(c['readw']) + '</p>',
+          'sample': '', 'sample_tts': tts(', '.join(w.lower() for w in c['readw'])), 'needs_review': True}))
+        HW.append(('order', {'title': 'Посмотри на картинку и собери фразу.',
+          'items': [{'words': s.split(' '), 'sentence': s, 'image': img(im)} for s, im in c['phr_img']]}))
+        HW.append(('sequence', {'title': 'Строки истории перепутались. Прочитай и расставь их по порядку.',
+          'items': [{'text': s} for s in d['story']]}))
+    HW.append(('speaking', {'title': 'Прочитай историю вслух и запиши себя 🎤', 'html': STORY, 'sample': '',
+      'sample_tts': tts(' '.join(d['story'])), 'needs_review': True}))
+    chant = d['chant'].replace(' / ', '\n')
+    HW.append(('speaking', {'title': 'Прочитай вслух скороговорку и запиши себя 🎤',
+      'html': '<p style="font-size:1.3em;line-height:1.6">' + chant.replace('\n', '<br>') + '</p>',
+      'sample': '', 'sample_tts': tts(chant.replace('\n', ' ')), 'needs_review': True}))
+    HW.append(('text', {'html': f'<p><img src="{img(c["bye"][0])}" alt="" style="height:auto;max-width:140px;float:right;margin:0 0 8px 12px"><b>Миссия выполнена!</b></p><p>{c["bye"][1]}</p>'}))
+    check(n, HW)
+    return HW
+
+def check(n, HW):
+    words = []
+    for t, p in HW:
+        js = json.dumps(p, ensure_ascii=False)
+        if 'title' in p: assert re.search('[А-Яа-я]', p['title']), p['title']  # инструкция по-русски
+        if t == 'quiz':
+            for q in p['questions']:
+                assert 0 <= q['correct'][0] < len(q['options'])
+                keys = [o['text'] or o.get('image') for o in q['options']]; assert len(set(keys)) == len(keys), q
+                words += [o['text'] for o in q['options']] + [q['q']]
+            if any(q.get('image') for q in p['questions']): assert all(q.get('image') for q in p['questions'])
+        if t == 'order':
+            assert 'audio' not in js  # звук в «Составь предложение» — только в SM0
+            for it in p['items']: assert ' '.join(it['words']) == it['sentence']; words.append(it['sentence'])
+            assert len({bool(it.get('image')) for it in p['items']}) == 1
+        if t == 'gaps':
+            k = len(re.findall(r'__[^_]+__', p['text'])); assert k == len(p['text'].split('\n')), p
+            if p['mode'] == 'choice':
+                assert len(p['choices']) == k
+                for ch, a in zip(p['choices'], re.findall(r'__([^_]+)__', p['text'])): assert a not in ch; words += ch
+            for key in ('line_image', 'line_audio_tts'):
+                if key in p: assert len(p[key]) == k
+            words.append(p['text'].replace('_', ' '))
+        if t == 'exact_input': words += [it['accept'][0] for it in p['items']]
+        if t == 'sequence': words += [x['text'] for x in p['items']]
+        if t == 'truefalse': words += [x['text'] for x in p['statements']]
+        if t == 'match':
+            assert len({x['right'] for x in p['pairs']}) == len(p['pairs'])
+        if t == 'sort' and p['items'][0]['text']: words += [x['text'] for x in p['items'] if x['group'] == 0]
+    # точка в конце каждой разметки озвучки (Анна 11.11.2026) и британский голос
+    for m in re.finditer(r'"text": "([^"]*)", "voice": "([^"]*)"', json.dumps(HW, ensure_ascii=False)):
+        assert m.group(1).endswith(('.', '!', '?')) and m.group(2) == V, m.group(0)
+    # ссылки на картинки — на существующие файлы
+    for u in re.findall(r'site/media/reading10/([a-z0-9_/]+\.webp)', json.dumps(HW)):
+        assert os.path.exists(os.path.join(HERE, '../../../media/reading10', u)), u
+    d = L[n]
+    texts = ' '.join(words + d['story'] + C[n]['readw'] + [d['chant']])
+    for w in re.findall(r'[A-Za-z]+', texts):
+        lw = w.lower()
+        if lw in TRICKY[n] or lw in ('sam', 'dan'): continue
+        assert set(lw) <= LEARNED[n], (n, w)
+
+# ---------- план ----------
+TRAIN_ROWS = {
+ 'Hear it': lambda d: ('Hear it', '1,5', f'Фонематический слух: есть ли в слове звук {d["hear"][0]}.', f'"Say the word. Do you hear {d["hear"][0]}?"', '"Hat — yes! Cat — no!"',
+     'На экране шесть картинок. Ученик называет предмет и нажимает на те, где слышит звук; верная — зелёная галочка, неверная — красный крестик и гаснет. Картинки озвучиваются по нажатию. Механика урока 1 была «✔ / ✘ под каждым словом» — здесь сами картинки.'),
+ 'Word building': lambda d: ('Word building', '2', 'Прочитать слово по шифру и собрать его из букв-магнитов.', '"Read the code. Make the word."', '"b-u-s… bus!"',
+     'Слово показано значками шифра без букв — ученик расшифровывает его по ключу внизу и собирает из магнитов (два магнита лишние). Ошибся — нажать на последнюю букву в слове. Собрал — значки открываются и появляется картинка.'),
+ 'Sound sort': lambda d: ('Sound sort', '2', 'Сортировка по первому звуку: /b/ или /d/.', '"Read. b or d?"', '"Bed — b!"',
+     'Самая частая путаница — b и d. Ученик выбирает слово и нажимает на колонку; 🔊 у колонки — звук. «👁 Show one» (или Next) ставит следующее слово само. Подсказка: «b — сначала палочка, потом животик».'),
+ 'Sentence builder': lambda d: ('Sentence builder', '2', 'Собрать фразу из слов-карточек.', '"Make the sentence."', '"A big red bus."', 'Картинка подсказывает смысл. Ошибся — нажать на последнее слово. «👁 Answer» — показать ответ.'),
+ 'Odd one out': lambda d: ('Odd one out', '1,5', 'Лишнее слово: начинается с другого звука.', '"Read. Which one starts with a different sound?"', '"Web! /w/, not /v/."',
+     'В уроке 2 лишнее искали по гласной, здесь — по первому звуку. Ученик читает всю строку вслух и только потом выбирает. Особенно v и w: v — зубы на губе, w — губы трубочкой.'),
+ 'Word chain': lambda d: ('Word chain', '2', 'Цепочка слов: меняется одна буква.', '"Tap the pink letter. Read the new word!"', '"zip — zap — tap…"',
+     'Буква, которая сейчас поменяется, мигает розовым. Нажатие — она переворачивается со звуком, и звучит новое слово. Ученик читает слово до нажатия и после.'),
+ 'Sentence fixer': lambda d: ('Sentence fixer', '2', 'Найти два слова не на своих местах и поменять их.', '"Two words are mixed up. Fix it!"', '"Zip up the box."',
+     'Ученик нажимает на два слова — они меняются местами. Предложение без заглавной буквы и точки, чтобы они не подсказывали. «👁 Answer» — показать ответ.'),
+ 'Bingo': lambda d: ('Bingo', '2', 'Расшифровать слово и найти его в сетке 3×3.', '"Read the code. Find it. Bingo!"', '"Fox! Bingo!"',
+     '«🔐 New code» показывает слово значками шифра — ученик расшифровывает и находит его в сетке. Не нашёл — следующее нажатие подсветит слово само. В уроке 1 бинго было на слух, здесь — по шифру.'),
+}
+BLEND = {4: ('Слияние звуков в слово — «лифт».', '"Lift the letters. Say the sounds. Read!"',
+             'Механика урока 4 — «лифт»: буквы стоят внизу, серые; каждое нажатие ⬆ Lift поднимает следующую букву в строку со звуком, после последней — 🔊 Read!: звучит слово и появляется картинка. Приём тот же (см. «Приёмы»).'),
+         5: ('Слияние звуков в слово — «кодовый замок».', '"Crack the lock. Say the sounds. Read!"',
+             'Механика урока 5 — «кодовый замок»: в окошках «?»; каждое нажатие 🔢 Click открывает следующую букву со звуком, после последней — 🔓 Open!: замок открывается и звучит слово. qu — одно окошко, один звук /kw/. Картинок нет: читаем по звукам.')}
+XDESC = {'Code breaker': 'Code breaker — слово в шифре, ученик набирает его на клавиатуре на время',
+         'Rhyme pairs': 'Find the rhymes — пары рифм (hat — bat, fun — bun…)',
+         'Bingo': 'Bingo — учитель или 🔊 называет слово, ученик находит его в сетке',
+         'Memory': 'Memory — пары «слово ↔ картинка» (van, box, zip, web)',
+         'Spot the mistake': 'Spot the mistake — под картинкой слово с одной неверной буквой, нажать на неё (vun → van)',
+         'Word search': 'Word search — найти 5 слов в сетке букв'}
+PREV = {4: ('урока 3', 'said, are, you', 'cat, RED, sun, CUP…'), 5: ('урока 4', 'is, he, she, to', 'hat, BUS, fun, LEG…')}
+TIP = {4: 'Каждую букву даём парой: большая и маленькая, звук один. h — просто выдох, без хрипа («х» не нужен); f — верхние зубы на нижней губе; l — язык за верхними зубами; j — /dʒ/, как «дж», одним звуком; b — губы вместе, без «э».',
+       5: 'Каждую букву даём парой: большая и маленькая, звук один. v — верхние зубы на губе, голос; w — губы трубочкой, «уа»; x — два звука /ks/; y — /j/, как «й»; z — звонкое «з»; qu — всегда вместе, /kw/: «кв».'}
+GOAL = {4: 'называет звуки h b f l j, читает слова из двадцати пройденных букв (hat, bus, jam), не путает b и d, пишет слова на слух, читает историю из семи строк.',
+        5: 'называет звуки v w x y z qu, читает слова на все буквы алфавита (van, box, quiz), пишет их на слух, читает историю из шести строк.'}
+
+def plan(n):
+    d, m = L[n], S.META[n]; T = m['title']; new = d['new']
+    ST = [('1 · Mission', '1', 'Мотивация: новое сообщение, часть значков ещё не знаем.', '"A new message! Look — some code is new."', '"We can\'t read it!"',
+           'Сюжет по-русски: ' + d['plot'] + ' Старые буквы в сообщении уже вписаны, новые — серые. Прочитаем в конце урока.'),
+          ('2 · Agent check', '1,5', 'Минутная проверка: ученик называет звуки всех значков в ключе.', '"Say the sounds! Go!"', '/s/, /æ/, /t/…',
+           'Нажатие — зелёная рамка и звук. Ошибся — нажмите ещё раз: рамка станет красной. Красные — повторить в уроке и отметить для себя.'),
+          ('3 · Tricky words', '0,5', 'Повтор слов-исключений.', '"Read the tricky words."', '"' + ', '.join(d['tricky_old']) + '"', 'Читаются целиком, по звукам не разбираем.'),
+          ('4 · Chant', '0,5', f'Скороговорка {PREV[n][0]}.', '"Read slowly… now fast!"', '"' + d['chant_old'].replace(' / ', ' ') + '"', f'Строки 3–4 скороговорки {PREV[n][0]}. Ученик читает сам: сначала медленно, потом быстро. Подсветки слов нет.'),
+          ('+ Speed run', '+3', 'Беглость: 18 слов на время.', '"Read fast! Go!"', PREV[n][2], 'Рекорд сохраняется. Сравниваем только с собой. По финишу «↺ Again» — отдельная кнопка ниже карточки.'),
+          ('5 · HW check', '1', 'Ошибки ДЗ.', '"Read this word. Sound by sound."', '"b-e-d — bed."', '1–2 слова из «Журнала ДЗ».')]
+    k = 6; nl = len(new.split())
+    a0 = d['anchors'][0]
+    ST.append((f'{k}–{k + nl - 1} · New code ×{nl}', '3', f'Новые звуки {", ".join(new.split())} — экран на букву.', f'"Tap to unlock! Big {a0[0].upper()}, small {a0[0]}. Sound {a0[2]}. {a0[1].capitalize()}. Say {a0[2]}."',
+               f'"{a0[2]} {a0[2]} {a0[2]} — {a0[1]}."', TIP[n] + ' Слова-опоры: ' + ', '.join(w for _, w, _ in d['anchors']) + '. Значок попадает в ключ внизу.'))
+    k += nl
+    def s(name, mins, what, tl, sl, note=''):
+        nonlocal k
+        ST.append((f'{k} · {name}', mins, what, tl, sl, note)); k += 1
+    for t in m['train']:
+        if t == 'write':
+            s('Write it', '1,5', 'Письмо новых букв по прописям.', f'"Look. Start at 1. Follow the arrows. Write {new.split()[0]} — three times."', '(пишет, говорит звук)',
+              'Ученик пишет и одновременно произносит звук.' + (' qu пишем вместе: q всегда с u.' if n == 5 else ''))
+        elif t == 'tricky':
+            s('Tricky words', '1', 'Новые слова-исключения.', '"These words are tricky. Remember them!"', '"' + ' · '.join(d['tricky']) + '"',
+              {4: 'По-русски: «читаются не по правилам, запоминаем целиком». he, she — «хи», «ши»; is — «из»; to — «ту».',
+               5: 'По-русски: «читаются не по правилам, запоминаем целиком». was — «уоз»; my — «май»; go, no — «гоу», «ноу».'}[n])
+            s('Read', '0,5', 'Слова-исключения во фразе.', '"Read."', ' · '.join(d['read_tricky']))
+        elif t == 'dict':
+            s('Dictation', '3', 'Письмо на слух.', '"Listen and write."', ' · '.join(d['dict']), 'Приём «звуки на пальцах»: ученик говорит слово, отгибает палец на каждый звук, пишет по звуку. Check — сверка.')
+            ST.append(('+ Dictation', '+2', 'Фраза на слух.', '"Listen and write."', d['dict_plus'], ''))
+        elif t == 'Blending':
+            b = BLEND[n]; w = d['blend'][0]
+            s('Blending', '3', b[0], b[1], f'"{"-".join(w)}… {w}!"', b[2])
+        else:
+            s(*TRAIN_ROWS[t](d))
+    s('Decode', '1', 'Расшифровка: старые буквы вписаны, новые открывает ученик.', '"Tap the new code. Read the message!"', f'"{d["message"]}"', 'Слова-исключения стоят в сообщении целиком.')
+    s('Story', '2', 'Чтение текста.', '"Read the story."', f'(читает {len(d["story"])} строк)',
+      {4: 'Перед чтением по-русски: ребята прочитали подсказку и садятся в автобус — кто там сидит наверху?',
+       5: 'Перед чтением по-русски: у Дэна сумка человека в шляпе, а у остановки фургон — что в нём?'}[n])
+    s('True or false?', '1', 'Понимание. История — слева на экране.', '"True or false?"', '"True!" / "False!"')
+    s('Chant', '0,5', f'Скороговорка урока {n}: строки 1–2.', '"Read slowly… now fast!"', '"' + ' '.join(d['chant'].split(' / ')[:2]) + '"',
+      'Строки 3–4 прочитаем в начале следующего урока; целиком скороговорка — в ДЗ. Подсветки слов нет: ученик читает сам.')
+    s('Now I can', '1', 'Итог (I CAN).', '"What can you do now?"', f'"I can read {", ".join(new.split())}!"', 'Ученик отмечает галочки; счётчик слов. По-русски: что получилось сегодня.')
+    s('Assign HW', '1', 'Выдать ДЗ.', '"Your homework: read aloud!"', '—', f'«Материалы» → «Задать ДЗ» → «Homework {n} · {T}». Скажите: в ДЗ много чтения вслух.')
+    s('Finishing', '2', 'Обратная связь в обе стороны, оценка урока.', '"Well done, agent! How was the mission?"', '"Easy!" / "OK" / "Hard"',
+      'Монетки — за что. Что получилось хорошо + над чем поработать. Звёзды. Зацепка: ' + {4: '«Что в сумке человека в шляпе?» — Mission 5.', 5: '«В коробке весь алфавит. Зачем?» — Mission 6.'}[n])
+    td = 'style="border:1px solid #CFE6F4;padding:6px 8px;vertical-align:top"'
+    th = 'style="background:#0A5C86;color:#fff;padding:7px 8px;text-align:left"'
+    rows = ''.join(f'<tr><td {td}><b>{a}</b><br><span style="color:#6F6A8A">{b} мин</span></td><td {td}>{cc}</td><td {td}><i>{dd}</i></td><td {td}>{e}</td><td {td}>{f}</td></tr>' for a, b, cc, dd, e, f in ST)
+    PRIEMY = ('<div style="background:#fff;border:1px solid #CFE6F4;border-radius:12px;padding:12px 16px;margin:10px 0">'
+     '<b>Приёмы — одинаковые на всех уроках</b>'
+     '<p style="margin:6px 0"><b>Слияние (blending).</b> Звуки не «рубим» по одному. Тянущиеся звуки (s, m, n, f, l, v, z, a, e…) тянем и сразу ведём к следующему: «ffu-u-n → fun». Короткие (b, d, g, j, t, p, k) не тянутся — соединяем с гласной: «bu… s → bus». Учитель показывает (I do) → вместе (We do) → ученик сам (You do).</p>'
+     '<p style="margin:6px 0"><b>Ошибка.</b> Не называть слово за ученика. Показать на букву: <i>"What sound?"</i> → ученик называет → <i>"Blend again."</i> → читает слово заново. Ошибся в звуке дважды — отметить для «Agent check» следующего урока.</p>'
+     '<p style="margin:6px 0"><b>Звуки.</b> Звук, а не имя буквы: «б», а не «би». Без призвука «э» на конце (не «бэ», а «б»).</p>'
+     '<p style="margin:6px 0"><b>Экран ученика</b> — только короткие инструкции по-английски. Историю, задания и объяснения даёт учитель.</p></div>')
+    xs = ' · '.join(XDESC[x] for x in m['extra'])
+    old = ' '.join(S.META and ''.join(sorted(set(''.join(L[j]['new'].replace(' ', '') for j in L if j < n and j <= 5)) | set('ckeur'), key='satpinmdogckeurhbfljvwxyzq'.index)))
+    hwdesc = {4: '<b>буквы</b> (карточки со звуком, слова-опоры, разложи картинки по первому звуку) → <b>слова</b> (прочитай слово — выбери картинку, послушай — напиши слово, слова вслух) → <b>фразы и текст</b> (выбери слово для фразы, «верно / неверно» с историей слева, история вслух, скороговорка вслух).',
+              5: '<b>буквы</b> (карточки со звуком, соедини букву с картинкой) → <b>слова</b> (настоящее или выдуманное, послушай — выбери, как пишется, впиши слово по картинке, слова вслух) → <b>фразы и текст</b> (собери фразу по картинке, строки истории по порядку, история вслух, скороговорка вслух).'}[n]
+    PLAN = [
+     ('embed', {'url': f'https://app.wowteach.ru/lessons/reading10/u{n}.html'}),
+     ('text', {'html': '<div style="padding:16px 18px;background:#F2FAFE;border-radius:14px;border:2px solid #CFE6F4">'
+       '<h3 style="margin:0 0 6px;color:#0A5C86">🔐 Как провести урок</h3>'
+       '<p style="margin:0 0 8px">«Планы уроков» → этот урок → <b>«▶ Показ»</b>: урок откроется на весь экран. Демонстрируйте в Zoom <b>эту вкладку</b>. На экране ученика — только короткие инструкции по-английски: историю, задания и объяснения даёт учитель по этому плану.</p>'
+       '<p style="margin:0 0 8px">Вверху справа выберите <b>30</b> или <b>40</b> минут — в режиме 40 появятся дополнительные экраны (розовые точки внизу). '
+       '<b>⭐ Extra</b> — игры «If time», если осталось время: ' + ', '.join(m['extra']) + '. Листать можно стрелками на клавиатуре.</p>'
+       '<p style="margin:0">Ученику к уроку нужны <b>тетрадь и ручка</b> — напомните заранее. Звуки букв играют по нажатию; слова можно произносить самому.</p></div>'}),
+     ('text', {'html': f'<h3>План урока · Lesson {n} · {T}</h3>'
+       '<div style="background:#fff;border:1px solid #CFE6F4;border-radius:12px;padding:12px 16px;margin:10px 0">'
+       f'<b>Пройдено:</b> {old} · {", ".join(d["tricky_old"])}. &nbsp; <b>Новое:</b> {new} · {", ".join(d["tricky"])}. &nbsp; '
+       f'<b>Длительность:</b> 30 мин (40 — с экранами «+»). &nbsp; <b>История:</b> {d["plot"]} Сообщение: «{d["message"]}» &nbsp; <b>К концу урока ученик:</b> {GOAL[n]} &nbsp; <b>Материалы:</b> тетрадь и ручка у ученика.</div>'
+       + PRIEMY +
+       f'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th {th}>Этап</th><th {th}>Что делаем</th><th {th}>Teacher\'s language</th><th {th}>Student\'s language</th><th {th}>Примечания</th></tr>{rows}</table>'
+       f'<p style="margin-top:10px"><b>If time (⭐ Extra):</b> {xs}</p>'}),
+     ('text', {'html': f'<h3>Домашнее задание</h3><p>Материал <b>«Homework {n} · {T}»</b> в этом же юните. От простого к сложному: {hwdesc}'
+       ' Набор заданий у каждой домашки свой — домашки не повторяют друг друга. В ДЗ много чтения вслух. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>'}),
+    ]
+    return PLAN, ST
+
+def blk(var, rows):
+    out = []
+    for k, (t, p) in enumerate(rows):
+        js = json.dumps(p, ensure_ascii=False); assert '$blk$' not in js
+        out.append(f"  ({var}, '{t}', $blk${js}$blk$::jsonb, {k})")
+    return ',\n'.join(out)
+
+if __name__ == '__main__':
+    NS = [int(x) for x in sys.argv[1:]] or [4, 5]
+    parts = []; used = set()
+    for n in NS:
+        HW = homework(n); PLAN, ST = plan(n); T = S.META[n]['title']
+        assert len(HW) - 2 == S.HW_TASKS[n], (n, len(HW) - 2)  # число заданий на экране «Your homework»
+        used |= set(re.findall(r'site/media/reading10/([a-z0-9_/]+\.(?:webp|svg))', json.dumps([HW, PLAN])))
+        print(f'урок {n}: заданий ДЗ {len(HW) - 2}, этапов плана {len(ST)}')
+        parts.append(f"""  select id into v_plan from classroom_lessons where unit_id = v_unit and sort_order = {n - 1} and kind = 'lesson';
+  if v_plan is null then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published) values (v_unit, 'Lesson {n} · {T}', 'lesson', {n - 1}, false) returning id into v_plan;
+  end if;
+  select id into v_hw from classroom_lessons where unit_id = v_unit and sort_order = {10 + n - 1} and kind = 'homework';
+  if v_hw is null then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published) values (v_unit, 'Homework {n} · {T}', 'homework', {10 + n - 1}, false) returning id into v_hw;
+  end if;
+  insert into classroom_blocks (lesson_id, type, payload, sort_order) values
+{blk('v_plan', PLAN)}
+  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;
+  insert into classroom_blocks (lesson_id, type, payload, sort_order) values
+{blk('v_hw', HW)}
+  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;""")
+    name = 'u' + '_u'.join(map(str, NS))
+    sql = (f"-- Reading Club 10+ · уроки {', '.join(map(str, NS))}: план (kind=lesson) и ДЗ (kind=homework). Черновики (is_published=false), без порога.\n"
+           "-- Повторный запуск идемпотентен: уроки находятся по (юнит, sort_order, kind), блоки — on conflict (lesson_id, sort_order).\n"
+           "do $$\ndeclare v_unit uuid := '20fab441-430d-432f-b515-cb3575d424b0'; v_plan uuid; v_hw uuid;\nbegin\n"
+           "  if not exists (select 1 from classroom_units where id = v_unit) then raise exception 'нет юнита'; end if;\n" + '\n'.join(parts) + "\nend $$;\n")
+    open(os.path.join(HERE, 'sql', name + '.sql'), 'w').write(sql); print(name + '.sql', len(sql), 'байт; картинок', len(used))
+    print(sorted(used))
