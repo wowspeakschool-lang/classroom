@@ -896,7 +896,7 @@ const MOLES=["burglar_tall_sneak","burglar_round_sack","burglar_tall_scared","bu
 function startSnow(){const s=stageBg($("bonusStage"),"s4_front_party");const NEED=6;let got=0,cur=null,busy=false;setDots(NEED,0);
   const ask=el("div","plate top");$("bonusBody").appendChild(ask);
   const holes=HOLES.map(h=>{const m=el("div","mole");m.style.left=h[0]+"%";m.style.top=h[1]+"%";m.style.width=(h[2]-h[0])+"%";m.style.height=(h[3]-h[1])+"%";const b=el("img","b");b.alt="";m.appendChild(b);s.appendChild(m);
-    const c=el("div","mole-card");c.style.left=((h[0]+h[2])/2)+"%";c.style.top=(h[1]-.5)+"%";c.appendChild(el("img"));s.appendChild(c);return {m,b,c,h,w:null};});
+    const c=el("div","mole-card");c.style.left=(h[2]+3.4)+"%";c.style.top=((h[1]+h[3])/2+5)+"%";c.appendChild(el("img"));s.appendChild(c);return {m,b,c,h,w:null};});
   const hideAll=()=>holes.forEach(o=>{o.m.classList.remove("up");o.c.classList.remove("up");o.w=null;});
   const round=()=>{hideAll();busy=false;cur=CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];
     const hs=shuffle(holes).slice(0,3);const others=shuffle(CATCH_WORDS.filter(w=>w!==cur));const ws=shuffle([cur,others[0],others[1]]);
