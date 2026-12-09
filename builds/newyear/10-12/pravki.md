@@ -9,7 +9,7 @@
   (окна загораются гостями из s4) → «Поймай» (мальчик с корзиной) → 9:00, комикс из 4 кадров →
   звонок 9-9-9 → видео-финал (запасная s11) → [adv] отчёт для полиции с пропусками и Check →
   финал с салютом → бонусы (снежки, найди отличия, тень за шторой, bucket list) → сертификат «Home Alone Hero».
-- Слова: beg door, window, light, bell, balloon, snowball, phone, house;
+- Слова: beg door, window, lamp (было light, решение Анны 09.12 «139 лучше lamp»), bell, balloon, snowball, phone, house;
   adv burglar, bucket, feathers, rug, toy, net, stairs, police. Озвучка Piper amy → `newyear/words/*.mp3`.
 - Картинки загружены в хранилище `site/media/newyear/10-12/` (60 файлов), политика закрыта `with check (false)`.
 

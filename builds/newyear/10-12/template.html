@@ -502,12 +502,12 @@ const PLAN_HTML=/*PLAN*/;
 <script>"use strict";
 const ADV=LEVEL==="adv";
 let READ=ADV;   /* beginners: the teacher says before the start whether the child reads */
-const WORDS=ADV?["burglar","bucket","feathers","rug","toy","net","stairs","police"]:["door","window","light","bell","balloon","snowball","phone","house"];
-const PIC={door:"w_door",window:"w_window",light:"w_lamp",bell:"w_bell",balloon:"w_balloon",snowball:"w_snowball",phone:"w_phone",house:"w_house",
+const WORDS=ADV?["burglar","bucket","feathers","rug","toy","net","stairs","police"]:["door","window","lamp","bell","balloon","snowball","phone","house"];
+const PIC={door:"w_door",window:"w_window",lamp:"w_lamp",bell:"w_bell",balloon:"w_balloon",snowball:"w_snowball",phone:"w_phone",house:"w_house",
   burglar:"burglar_tall_sneak",bucket:"w_bucket",feathers:"w_feathers",rug:"w_rug",toy:"w_toy",net:"w_net",stairs:"w_stairs",police:"w_badge"};
 /* the trap shop */
-const SHOP_ITEMS=["bell","balloon","snowball","light","phone","toy","bucket","net","rug"].concat(ADV?["feathers"]:[]);
-const SHOP_ASK=["bell","balloon","snowball","light","phone"];
+const SHOP_ITEMS=["bell","balloon","snowball","lamp","phone","toy","bucket","net","rug"].concat(ADV?["feathers"]:[]);
+const SHOP_ASK=["bell","balloon","snowball","lamp","phone"];
 const SHOP_LIST=["bucket","feathers","rug","toy","net"];
 const LIST_TXT={bucket:"a bucket",feathers:"feathers",rug:"a rug",toy:"toys",net:"a net"};
 /* the traps and the places for them in the house (% of the picture) */
@@ -519,8 +519,8 @@ const TRAP_TXT={t_feathers:"bucket of feathers",w_bell:"bell",t_rug:"sticky rug"
 const PREPS=["on","under","behind","next to","over"];
 /* for every place: the prepositions that fit and the thing it is near */
 const SPOT_TXT=[[["over"],"door"],[["on"],"door"],[["next to"],"door"],[["behind","next to"],"door"],[["on","next to","under"],"stairs"],[["on"],"floor"],[["next to","under"],"window"],[["next to","under"],"window"]];
-const LIGHT_WORDS=ADV?["bucket","feathers","rug","toy","net","stairs","police","burglar"]:["bell","balloon","snowball","phone","light","house","door"];
-const CATCH_WORDS=ADV?["bucket","feathers","rug","toy","net","police"]:["bell","balloon","snowball","phone","light","house"];
+const LIGHT_WORDS=ADV?["bucket","feathers","rug","toy","net","stairs","police","burglar"]:["bell","balloon","snowball","phone","lamp","house","door"];
+const CATCH_WORDS=ADV?["bucket","feathers","rug","toy","net","police"]:["bell","balloon","snowball","phone","lamp","house"];
 const SHADOW_WORDS=WORDS.slice();
 const DIFFS=[{k:"w_balloon",x:24,y:39,w:3.4},{k:"w_toy",x:45,y:83,w:2.8},{k:"w_bell",x:19.5,y:60,w:2.4},{k:"t_speaker",x:37.5,y:81,w:3.2},
   {k:"w_phone",x:79,y:73,w:3},{k:"w_snowball",x:69,y:86,w:2.6},{k:"t_balloons",x:74,y:40,w:3.6},{k:"w_lamp",x:57,y:40,w:2.6}];

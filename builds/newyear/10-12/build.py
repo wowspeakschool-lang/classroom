@@ -14,7 +14,7 @@ A = {os.path.basename(p)[:-5]: M + 'newyear/10-12/' + os.path.basename(p) for p 
 A['frame'] = M + 'newyear/4-6/frame.webp'
 for k in A:
     assert os.path.exists(R + '/media/' + A[k].replace(M, '')), k
-BEG = ['door', 'window', 'light', 'bell', 'balloon', 'snowball', 'phone', 'house']
+BEG = ['door', 'window', 'lamp', 'bell', 'balloon', 'snowball', 'phone', 'house']
 ADVW = ['burglar', 'bucket', 'feathers', 'rug', 'toy', 'net', 'stairs', 'police']
 WORD_AUDIO = {w: ST + 'words/' + w + '.mp3' for w in BEG + ADVW}
 MUSIC = ST + 'music_10-12_13.mp3'
