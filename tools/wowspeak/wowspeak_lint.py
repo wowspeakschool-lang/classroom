@@ -223,6 +223,50 @@ def check_articles(S, bad):
             if re.match(r'^(a|an|the)\s', w, re.I):
                 bad(f'слово Beginners «{w}» с артиклем - на карточке он лишний')
 
+# ------------------------------------- 2в. слово набора - вид другого слова
+# Аня прислала лист к «Would you live on Mars?»: в наборе Beginners стояли
+# planet и Earth. На слайде слов это ничего, но в игре «Which one is planet?»
+# Земля - тоже планета, и ученик, который думает, а не вспоминает пару
+# картинка-слово, тычет не туда и слышит «неверно». Набор картинок должен
+# разбираться без знания того, какую картинку учитель показал под каким словом.
+
+HYPERNYMS = {
+    'planet':   {'earth','mars','jupiter','venus','saturn'},
+    'pet':      {'cat','dog','hamster','rabbit','parrot'},
+    'animal':   {'cat','dog','horse','bird','fish','cow'},
+    'fruit':    {'apple','banana','orange','pear','grapes'},
+    'vegetable':{'carrot','potato','tomato','onion'},
+    'drink':    {'tea','coffee','water','juice','milk'},
+    'food':     {'pizza','bread','soup','sandwich','rice','pasta'},
+    'clothes':  {'shirt','coat','trainers','scarf','hat','jumper','dress'},
+    'shoes':    {'trainers','boots','skates','sandals'},
+    'transport':{'bus','train','car','bike','plane','tram'},
+    'building': {'house','school','shop','tower','museum','castle'},
+    'gadget':   {'phone','laptop','tablet','watch','camera','headphones'},
+    'toy':      {'ball','doll','teddy','puzzle'},
+    'weather':  {'rain','snow','sun','wind','fog'},
+    'room':     {'kitchen','bedroom','bathroom','hall'},
+    'subject':  {'maths','history','english','science','art'},
+    'sport':    {'football','tennis','swimming','basketball','hockey'},
+}
+
+def _bare(w):
+    """«a red planet», «the oxygen tank» -> «red planet», «oxygen tank»."""
+    return re.sub(r'^(a|an|the)\s+', '', w.strip().lower())
+
+def check_hypernym(S, bad):
+    for key, age in (('w1012','10-12'), ('w13','13+')):
+        words = [_bare(w) for w in (S.get(key) or [])]
+        for i, w in enumerate(words):
+            kinds = HYPERNYMS.get(w)
+            if not kinds: continue
+            for other in words[:i] + words[i+1:]:
+                # «red planet» - уже не родовое слово, Земля под него не лезет
+                if other in kinds:
+                    bad(f'{age}: «{other}» - это тоже «{w}», а оба стоят в наборе '
+                        f'картинок. В игре «Which one is \u00ab{w}\u00bb?» ответ '
+                        f'неоднозначен - сузить родовое слово или заменить вид')
+
 # ------------------------------------------- 2г. «лишнее слово» без раундов
 # Аня, 25.11.2026: «что лишнее - иногда прям очень понятно, аж странно, будто
 # ученики прям супер тупые». Автонабор ставит постороннее слово, и выбрать
@@ -325,6 +369,7 @@ def main(paths):
         check_word_form(S,bad)
         check_before_vocab(S,bad)
         check_articles(S,bad)
+        check_hypernym(S,bad)
         check_odd(S,bad)
         if found:
             print(f'=== {name}')

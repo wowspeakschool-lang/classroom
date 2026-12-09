@@ -245,6 +245,69 @@ def crop_grid_auto(path,names,outdir,f=3,thr=26,min_area=90,gap=None,pad=10,row_
     if verbose: print(f'  -> {len(paths)} icons in {outdir}')
     return paths
 
+def crop_alpha(path,names,outdir,f=3,thr=120,min_area=90,gap=None,pad=10,
+               wall=None,verbose=True):
+    """Нарезать лист, у которого фон УЖЕ прозрачный, сохранив прозрачность.
+
+    Отличие от crop_grid_auto: предметы ищутся по альфа-каналу, а не по
+    непохожести на белое. Белое внутри контура (снеговик, носки, лист бумаги)
+    при этом остаётся белым - именно ради этого и нужна отдельная функция.
+
+    wall=(lo,hi): генератор нарисовал полупрозрачный фон (стену, градиент).
+    Всё ниже lo уходит в ноль, выше hi - в непрозрачное, между ними мягкий
+    переход. Разово спасает лист, который иначе пришлось бы перегенерировать.
+    """
+    flat=[n for row in names for n in row] if names and isinstance(names[0],(list,tuple)) else list(names)
+    os.makedirs(outdir,exist_ok=True)
+    im=Image.open(path).convert('RGBA'); W,H=im.size
+    arr=np.asarray(im).copy()
+    a=arr[:,:,3].astype(float)
+    if wall:
+        lo,hi=wall
+        a=np.clip((a-lo)*255.0/(hi-lo),0,255)
+        arr[:,:,3]=a.astype(np.uint8)
+        im=Image.fromarray(arr,'RGBA')
+    full=a>thr
+    sh,sw=H//f,W//f
+    small=full[:sh*f,:sw*f].reshape(sh,f,sw,f).max(axis=(1,3))
+    lab,n=_label(small); boxes=_boxes(lab,n,min_area)
+    if not boxes: raise RuntimeError(f'{path}: ничего не найдено - лист пустой?')
+    area={k:(x1-x0)*(y1-y0) for k,(x0,y0,x1,y1) in boxes.items()}
+    def ink(g): return sum(area[k] for k in g)
+    if gap is None:
+        gap=8
+        for g in (2,3,4,5,6,8,10,12,14,16):
+            cs=sorted(_merge(boxes,g),key=ink,reverse=True)
+            if len(cs)<len(flat): continue
+            if len(cs)==len(flat) or ink(cs[len(flat)])<0.1*ink(cs[len(flat)-1]):
+                gap=g; break
+    groups=sorted(_merge(boxes,gap),key=ink,reverse=True)[:len(flat)]
+    cl=[]
+    for g in groups:
+        x0=min(boxes[k][0] for k in g); y0=min(boxes[k][1] for k in g)
+        x1=max(boxes[k][2] for k in g); y1=max(boxes[k][3] for k in g)
+        cl.append({'box':(x0,y0,x1,y1),'cy':(y0+y1)/2,'cx':(x0+x1)/2,'h':y1-y0})
+    if not cl: raise RuntimeError(f'{path}: предметов не найдено')
+    # по строкам: новая строка, когда центр уехал больше чем на треть высоты
+    cl.sort(key=lambda c:c['cy'])
+    rows=[[cl[0]]]
+    for c in cl[1:]:
+        if abs(c['cy']-rows[-1][-1]['cy'])>0.35*max(c['h'],rows[-1][-1]['h']): rows.append([c])
+        else: rows[-1].append(c)
+    order=[c for r in rows for c in sorted(r,key=lambda c:c['cx'])]
+    if len(order)!=len(flat):
+        raise RuntimeError(f'{path}: нашлось {len(order)} предметов, а имён {len(flat)}')
+    out=[]
+    for name,c in zip(flat,order):
+        x0,y0,x1,y1=[v*f for v in c['box']]
+        x0=max(0,x0-pad); y0=max(0,y0-pad); x1=min(W,x1+pad); y1=min(H,y1+pad)
+        dst=os.path.join(outdir,f'{name}.png')
+        im.crop((x0,y0,x1,y1)).save(dst)
+        out.append(dst)
+        if verbose: print(f'   {name:<16} {x1-x0}x{y1-y0}')
+    return out
+
+
 def drop_specks(path,max_frac=0.05,min_gap=12,f=2,thr=26):
     """Paint out a stray speck that rode into the crop - a raindrop from the icon
     above, a crumb from the neighbour. Only a component that is BOTH tiny and

@@ -78,7 +78,7 @@ Words are merged across all 4 versions of each theme (Beginners icons + Advanced
 - **New Year** — fireworks, clock, midnight, party, balloons, wish, countdown, sparkler, photo, stay up, make a wish, noisy, crowded, favourite moment, low-key, nothing special
 - **Myths & Legends** — dragon, giant, hero, castle, sword, monster, island, king, legend, magic, brave, save, creature, myth, curse, prove, believe
 - **My Role Model** — mum, dad, teacher, sister, football player, singer, parent, older brother, athlete, blogger, hard-working, talented, brave, never give up, look up to, famous, achieve, famous for, set an example, make it
-- **Would you live on Mars?** — planet, rocket, spacesuit, oxygen, robot, Earth, oxygen tank, space station, survive, far away, dangerous, miss, volunteer, one-way, one-way trip, risk, leave behind, cut off
+- **Would you live on Mars?** — red planet, rocket, spacesuit, oxygen, robot, Earth, oxygen tank, space station, survive, far away, dangerous, miss, volunteer, one-way, one-way trip, risk, leave behind, cut off
 
 ## Heavily reused words — try to AVOID these in new themes
 `cozy/cosy`, `atmosphere`, `nostalgic`, `remind`, `chill`, `vibe`, `friends`, `score`, `team`, `magical`, `spacious`, `relaxing`, `mood`.

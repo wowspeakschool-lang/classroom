@@ -77,6 +77,13 @@ def run_art(S):
     out=[]; L.check_articles(S,out.append); return out
 case('артикль в слове Beginners', lambda: run_art({'w1012':['hat','a sore throat'],'w13':[]}))
 
+def run_hyp(S):
+    out=[]; L.check_hypernym(S,out.append); return out
+case('вид и род в одном наборе картинок',
+     lambda: run_hyp({'w1012':['planet','rocket','Earth','oxygen'],'w13':[]}))
+case('вид и род в наборе 13+',
+     lambda: run_hyp({'w1012':[],'w13':['clothes','scarf','ticket','mug']}))
+
 print('эталон: безупречный реквизит и шаблон')
 clean = run_prop({'kind':'week','people':['A','B','C'],
                   'busy':{'A':['Mon','Wed','Fri'],'B':['Tue','Wed','Sat'],
@@ -92,7 +99,8 @@ clean = run_prop({'kind':'week','people':['A','B','C'],
                   'it1012':[('I practise ___ times a week.','x')],'lead':[]}) \
       + run_pre(dict(BASE, lead=[('What do you wear when it is cold?','x')],
                      moods_beg=[('🙂','Fine')])) \
-      + run_art({'w1012':['hat','gloves'],'w13':['thermos']})
+      + run_art({'w1012':['hat','gloves'],'w13':['thermos']}) \
+      + run_hyp({'w1012':['red planet','rocket','Earth','oxygen'],'w13':['scarf','mug']})
 print('  на исправном:', '; '.join(clean) if clean else 'замечаний нет')
 
 caught=0
