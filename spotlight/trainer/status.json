@@ -285,6 +285,40 @@
    "subtopics": [
     "Adjectives: место — перед существительным, после be / look, smell, sound, feel, taste"
    ]
+  },
+  {
+   "id": "sp2-like-present-simple",
+   "grade": 2,
+   "title": "I like / he likes, Do you like…?",
+   "file": "lessons/sp2/like-present-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Present Simple: глагол like — I like / he likes, I don't like / she doesn't like",
+    "Present Simple: глагол like — вопросы Do you like …? / Does she like …? и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp2-like-ing",
+   "grade": 2,
+   "title": "I like swimming",
+   "file": "lessons/sp2/like-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение"
+   ]
+  },
+  {
+   "id": "sp2-imperative",
+   "grade": 2,
+   "title": "Sit down! Stand up!",
+   "file": "lessons/sp2/imperative.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Imperative: утверждение — инфинитив без to"
+   ]
   }
  ]
 }

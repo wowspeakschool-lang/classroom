@@ -6,6 +6,22 @@ window.TRAINER_CATALOG = {
    "group": "7-9",
    "modules": [
     {
+     "module": "Starter Module · Hello! My Family!",
+     "topics": [
+      {
+       "topic": "Imperative",
+       "lessons": [
+        {
+         "id": "sp2-imperative",
+         "title": "Sit down! Stand up!",
+         "href": "lessons/sp2/imperative.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 1 · My Home!",
      "topics": [
       {
@@ -67,6 +83,17 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp2-like-present-simple",
+         "title": "I like / he likes, Do you like…?",
+         "href": "lessons/sp2/like-present-simple.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -98,6 +125,17 @@ window.TRAINER_CATALOG = {
          "title": "Can you swim? Вопросы с can",
          "href": "lessons/sp2/can-questions.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Infinitive / -ing form",
+       "lessons": [
+        {
+         "id": "sp2-like-ing",
+         "title": "I like swimming",
+         "href": "lessons/sp2/like-ing.html",
+         "video": false
         }
        ]
       }
