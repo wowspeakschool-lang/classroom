@@ -6,6 +6,22 @@ window.TRAINER_CATALOG = {
    "group": "7-9",
    "modules": [
     {
+     "module": "Module 1 · My Home!",
+     "topics": [
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp2-prepositions-in-on-under",
+         "title": "in, on, under",
+         "href": "lessons/sp2/prepositions-in-on-under.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 2 · My Birthday!",
      "topics": [
       {
@@ -16,6 +32,66 @@ window.TRAINER_CATALOG = {
          "title": "a / an",
          "href": "lessons/sp2/a-an.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp2-can-i-can-you",
+         "title": "Can I have…? Can you…? Просьбы",
+         "href": "lessons/sp2/can-i-can-you.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 3 · My Animals!",
+     "topics": [
+      {
+       "topic": "There is / There are",
+       "lessons": [
+        {
+         "id": "sp2-there-is-there-are",
+         "title": "There is / There are / there isn't",
+         "href": "lessons/sp2/there-is-there-are.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "can (ability)",
+       "lessons": [
+        {
+         "id": "sp2-can-ability",
+         "title": "can и can't: умею — не умею",
+         "href": "lessons/sp2/can-ability.html",
+         "video": false
+        },
+        {
+         "id": "sp2-can-questions",
+         "title": "Can you swim? Вопросы с can",
+         "href": "lessons/sp2/can-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 4 · My Toys!",
+     "topics": [
+      {
+       "topic": "There is / There are",
+       "lessons": [
+        {
+         "id": "sp2-is-there-are-there",
+         "title": "Is there…? Are there…?",
+         "href": "lessons/sp2/is-there-are-there.html",
+         "video": false
         }
        ]
       }

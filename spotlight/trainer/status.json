@@ -182,6 +182,76 @@
    ],
    "proof": "09.12",
    "approved": "09.12"
+  },
+  {
+   "id": "sp2-there-is-there-are",
+   "grade": 2,
+   "title": "There is / There are / there isn't",
+   "file": "lessons/sp2/there-is-there-are.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "There is / There are: there is — утверждение (ед. ч.)",
+    "There is / There are: there are — утверждение (мн. ч.)",
+    "There is / There are: отрицание — there isn't / there aren't"
+   ]
+  },
+  {
+   "id": "sp2-is-there-are-there",
+   "grade": 2,
+   "title": "Is there…? Are there…?",
+   "file": "lessons/sp2/is-there-are-there.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "There is / There are: вопросы — Is there…? / Are there…?"
+   ]
+  },
+  {
+   "id": "sp2-prepositions-in-on-under",
+   "grade": 2,
+   "title": "in, on, under",
+   "file": "lessons/sp2/prepositions-in-on-under.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Prepositions of place: in, on, under"
+   ]
+  },
+  {
+   "id": "sp2-can-ability",
+   "grade": 2,
+   "title": "can и can't: умею — не умею",
+   "file": "lessons/sp2/can-ability.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "can (ability): значение — умение; утверждение can + глагол без to",
+    "can (ability): отрицание — cannot / can't"
+   ]
+  },
+  {
+   "id": "sp2-can-questions",
+   "grade": 2,
+   "title": "Can you swim? Вопросы с can",
+   "file": "lessons/sp2/can-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "can (ability): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp2-can-i-can-you",
+   "grade": 2,
+   "title": "Can I have…? Can you…? Просьбы",
+   "file": "lessons/sp2/can-i-can-you.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "can (permission/request): просьба — Can you…? / Can I have…?",
+    "can (permission/request): спросить разрешения — Can I…?"
+   ]
   }
  ]
 }
