@@ -137,7 +137,7 @@ window.LESSON = {
       },
       {
        "t": "Either",
-       "why": "*Either* — «любой из двух», так о том, что кто-то что-то любит, не говорят. Смысл — «никто из двоих не любит»: *neither*."
+       "why": "*Either* — «любой из двух»: в утвердительном предложении о том, как есть на самом деле, так не говорят. Смысл — «никто из двоих не любит»: *neither*."
       }
      ],
      "retry": {
@@ -154,7 +154,7 @@ window.LESSON = {
        },
        {
         "t": "Either",
-        "why": "*Either* — «любая из двух», о том, что было, так не говорят. Смысл — «ни в одной»: *neither*."
+        "why": "*Either* — «любая из двух»: в утвердительном предложении о том, что было на самом деле, так не говорят. Смысл — «ни в одной»: *neither*."
        }
       ]
      }
@@ -563,7 +563,7 @@ window.LESSON = {
         "a": [
          "both"
         ],
-        "why": "*both* — «оба», о двух. «Весь день» — the *whole* afternoon."
+        "why": "*both* — «оба», о двух. «Всю вторую половину дня» — the *whole* afternoon."
        }
       ],
       "other": "Перед пропуском стоит the — какое слово ставится после него?"
@@ -665,7 +665,7 @@ window.LESSON = {
         "either",
         "neither"
        ],
-       "why": "Смысл «мы обе хотим» — *both*. either / neither здесь не подходят."
+       "why": "Смысл «хотим и я, и сестра» — *both*. either / neither здесь не подходят."
       }
      ],
      "other": "Сестра и я — двое, и оба хотим. Какое это слово?",
@@ -838,7 +838,8 @@ window.LESSON = {
      "src": "We waited at the airport all morning.",
      "task": "Перепиши со словом whole.",
      "answers": [
-      "We waited at the airport the whole morning."
+      "We waited at the airport the whole morning.",
+      "We waited the whole morning at the airport."
      ],
      "why": "all morning = *the whole morning*.",
      "wrong": [

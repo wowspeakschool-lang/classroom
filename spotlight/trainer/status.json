@@ -10,7 +10,8 @@
    "since": "2026-12-02",
    "subtopics": [
     "a/an: a перед согласной, an перед гласной"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp3-a-an",
@@ -22,7 +23,8 @@
    "subtopics": [
     "a/an: a перед согласной, an перед гласной",
     "a/an: неопределённый артикль — только с исчисляемыми в ед. ч."
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp3-to-be-negatives-questions",
@@ -34,7 +36,8 @@
    "subtopics": [
     "to be (Present): отрицание — am not / isn't / aren't",
     "to be (Present): вопросы и краткие ответы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp7-pp-already-just-yet",
@@ -45,7 +48,8 @@
    "since": "2026-11-30",
    "subtopics": [
     "Present Perfect: слова-маркеры already / yet / just / ever / never"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp7-relative-clauses",
@@ -59,7 +63,8 @@
     "Relative clauses: whose — принадлежность",
     "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
     "Relative clauses: относительные наречия when / where / why"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp4-much-many-a-lot-of",
@@ -74,7 +79,8 @@
     "much/many/a lot of: much/many — вопросы",
     "much/many/a lot of: How much? / How many?",
     "much/many/a lot of: краткие ответы и a lot / lots без существительного"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp11-both-either-neither-all-none",
@@ -90,7 +96,8 @@
     "Determiners: none / none of",
     "Determiners: whole vs all (the whole morning = all morning)",
     "Determiners: both/neither vs all/none — о двух vs о многих"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp6-possessive-pronouns",
@@ -102,7 +109,8 @@
    "subtopics": [
     "Possessive pronouns: формы mine, yours, his, hers, its, ours, theirs — без существительного",
     "Possessive pronouns: my vs mine — сопоставление основной и абсолютной формы"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp8-adverbs-of-degree",
@@ -115,7 +123,8 @@
     "Adverbs of degree: сильная степень — really, very, extremely",
     "Adverbs of degree: средняя степень — pretty, quite, rather",
     "Adverbs of degree: слабая степень — a little, a bit"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp9-future-continuous-future-perfect",
@@ -130,7 +139,8 @@
     "Future Perfect: образование (will have + V3)",
     "Future Perfect: значение — завершится к моменту в будущем",
     "Future forms: Future Continuous/Future Perfect в системе будущих форм"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp5-question-tags",
@@ -144,7 +154,8 @@
     "Question tags: с be и модальными глаголами (isn't she, can't she)",
     "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный",
     "Question tags: there is → is there?"
-   ]
+   ],
+   "proof": "09.12"
   },
   {
    "id": "sp10-conditionals-type-3",
@@ -157,7 +168,8 @@
     "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3",
     "Conditionals Type 3: значение — нереальная ситуация в прошлом",
     "Conditionals Type 3: значение — сожаление, критика"
-   ]
+   ],
+   "proof": "09.12"
   }
  ]
 }

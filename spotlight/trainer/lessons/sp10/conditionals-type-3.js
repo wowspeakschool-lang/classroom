@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Conditionals Type 3: If I had known…, I would have…",
  "video": "10+/10+/Health+Conditionals 2,3/Health+Conditionals 2, 3 27.11.mp4",
  "memo": {
-  "rule": "Условные предложения 3-го типа (*Conditional Type 3*) — о *прошлом, которое уже не изменить*. Мы представляем, что было бы, если бы тогда всё сложилось по-другому. На самом деле этого не случилось.\nФорма: в части с if — *Past Perfect* (*had* + V3), в части с результатом — *would / could / might + have* + V3.\nЗначения: *воображаемая ситуация в прошлом* (всё наоборот, чем было на деле); *сожаление* о своём поступке (If I had…, I would have…); *критика*, упрёк другому (If you had listened…, you wouldn't have…).\nЕсли часть с if стоит первой, после неё ставим запятую. *would* в часть с if не ставим.",
+  "rule": "Условные предложения 3-го типа (*Conditional Type 3*) — о *прошлом, которое уже не изменить*. Мы представляем, что было бы, если бы тогда всё сложилось по-другому. На самом деле этого не случилось.\nФорма: в части с if — *Past Perfect* (*had* + V3), в части с результатом — *would / could / might + have* + V3.\nЗначения: *воображаемая ситуация в прошлом* (не так, как было на деле); *сожаление* о своём поступке (If I had…, I would have…); *критика*, упрёк другому (If you had listened…, you wouldn't have…).\nЕсли часть с if стоит первой, после неё ставим запятую. *would* в часть с if не ставим.",
   "table": {
    "head": [
     "Часть",
@@ -39,7 +39,7 @@ window.LESSON = {
     ]
    ]
   },
-  "note": "Сравни. Факт: I *didn't take* my medicine, so I *felt* ill. Мечта о прошлом: If I *had taken* my medicine, I *wouldn't have felt* ill. В 3-м типе всё «переворачивается»: было «не» — становится «да», было «да» — становится «не».",
+  "note": "Сравни. Факт: I *didn't take* my medicine, so I *felt* ill. Воображаемое прошлое: If I *had taken* my medicine, I *wouldn't have felt* ill. В 3-м типе всё «переворачивается»: было «не» — становится «да», было «да» — становится «не».",
   "examples": [
    {
     "en": "If I had studied harder, I would have passed the exams.",
@@ -138,7 +138,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Ann didn't go to the doctor. If she had gone earlier, the doctor ___ her quickly.",
+     "q": "Ann went to the doctor too late. If she had gone earlier, the doctor ___ her quickly.",
      "opts": [
       {
        "t": "could have helped",
@@ -179,7 +179,7 @@ window.LESSON = {
       {
        "t": "might not have caught",
        "ok": true,
-       "why": "*might have* + V3 — «возможно, не простудилась бы» — мы не уверены в результате."
+       "why": "*might not have* + V3 — «возможно, не простудилась бы» — мы не уверены в результате."
       },
       {
        "t": "might not catch",
@@ -196,7 +196,7 @@ window.LESSON = {
        {
         "t": "might not have got",
         "ok": true,
-        "why": "*might have* + V3 — «возможно, не заболел бы» — мы не уверены в результате."
+        "why": "*might not have* + V3 — «возможно, не заболел бы» — мы не уверены в результате."
        },
        {
         "t": "might not get",
@@ -232,7 +232,7 @@ window.LESSON = {
       {
        "l": "If we had cooked the chicken longer,",
        "r": "we wouldn't have got food poisoning.",
-       "why": "Пожарили бы курицу дольше — не отравились бы."
+       "why": "Готовили бы курицу дольше — не отравились бы."
       },
       {
        "l": "If Sue had followed a balanced diet,",
@@ -439,7 +439,7 @@ window.LESSON = {
         "hadn't bought",
         "had not bought"
        ],
-       "why": "Это часть с результатом, а не с if. Нужно *wouldn't have* + V3: wouldn't have bought."
+       "why": "*didn't buy* — Past Simple, *hadn't bought* — форма для части с if. А это часть с результатом: *wouldn't have* + V3 — wouldn't have bought."
       },
       {
        "a": [
@@ -473,7 +473,7 @@ window.LESSON = {
          "hadn't got",
          "had not got"
         ],
-        "why": "Это часть с результатом, а не с if. Нужно *wouldn't have* + V3: wouldn't have got."
+        "why": "*didn't get* — Past Simple, *hadn't got* — форма для части с if. А это часть с результатом: *wouldn't have* + V3 — wouldn't have got."
        },
        {
         "a": [
@@ -1105,7 +1105,7 @@ window.LESSON = {
        {
         "t": "If you had brushed your teeth, you wouldn't have needed a filling.",
         "c": 1,
-        "why": "Упрёк собеседнику (*you*): плохо чистил зубы — критика."
+        "why": "Упрёк собеседнику (*you*): не почистил зубы — критика."
        },
        {
         "t": "If I hadn't drunk so much cola, I would have slept better.",
