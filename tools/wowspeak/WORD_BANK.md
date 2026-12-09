@@ -109,3 +109,5 @@ icerink · plans · gifts · christmas · newyear · myths · rolemodel.
 - **Lucky and unlucky things** — black cat, ladder, mirror, clover, horseshoe, number 13, umbrella, lucky, unlucky, believe, bring luck, cross your fingers, touch wood, superstition, believe in, bring bad luck, pass on, make it up, sign
 - **Cats vs dogs** — cat, dog, food, lead, brush, toy, bowl, vet, collar, loyal, independent, train, take care of, prefer, gentle, low-maintenance, a dog person
 - **Online school vs real school** — laptop, webcam, desk at home, school desk, classmates, headphones, mute, focus, advantages, at home, miss out, on mute, break, drawbacks, self-discipline, screen time
+- **My favourite trainers** — trainers, logo, laces, shoebox, sole, insole, heel, brand, price, trend, worth it, comfortable, save up, limited edition, hype, resell, out of style
+- **At the doctor's** — doctor, sore throat, headache, temperature, medicine, cough, prescription, it hurts here, how long have you had it, take this twice a day, allergic, swallow, come back

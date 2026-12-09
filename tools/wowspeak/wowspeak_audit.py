@@ -25,7 +25,10 @@ VERB_US=[(r'\bto practice\b','to practise'),(r'\bpracticed\b','practised'),
          (r'\bpractices\b','practises'),(r'\bpracticing\b','practising')]
 HARD_FOR_A1=['rather than','in spite of','despite','nevertheless','whereas']
 # Грамматика выше A1: Present Perfect во всех видах, used to, перфектные модальные.
-HARD_RE=[(r"\b(have|has|'ve|'s)\s+(been|seen|done|had|got|made|gone|taken|given|"
+# Наречие между have и причастием: «I have ever done», «has never seen».
+# Неправильные причастия этого не допускали, и строка проходила мимо.
+ADV=r"(?:ever\s+|never\s+|just\s+|already\s+|also\s+|always\s+)?"
+HARD_RE=[(r"\b(have|has|'ve|'s)\s+"+ADV+r"(been|seen|done|had|got|made|gone|taken|given|"
           r"found|bought|eaten|written|read|met|told|heard|lost|won|kept|left|"
           r"brought|thought|spent|slept|driven|flown|broken|chosen|forgotten|"
           r"fallen|come|become|run|begun|swum|worn|ridden|grown|known|spoken|"

@@ -97,6 +97,10 @@ USEFUL_BY_FORMAT={
 # остаётся полным, чистим только имя файла.
 WIN_BAD = '?*:"<>|/\\'
 def safe_name(t):
+    # Двоеточие Windows в имени не пустит, а просто выбросить его нельзя:
+    # «Sneakers & fashion: worth the hype?» превращается в «fashion worth».
+    # Меняем на тире, и название остаётся читаемым.
+    t=t.replace(': ',' - ').replace(':',' - ')
     for ch in WIN_BAD: t=t.replace(ch,'')
     return ' '.join(t.split()).strip(' .')
 
