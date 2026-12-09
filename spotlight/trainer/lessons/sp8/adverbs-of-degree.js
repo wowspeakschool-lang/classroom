@@ -937,7 +937,7 @@ window.LESSON = {
        "a": [
         "quiet"
        ],
-       "why": "*quiet* — «тихий». «Довольно» пишется *quite* — t в конце."
+       "why": "*quiet* — «тихий». «Довольно» пишется *quite*: e в конце."
       }
      ],
      "other": "Нужно одно слово со значением «довольно».",
@@ -971,7 +971,7 @@ window.LESSON = {
         "a": [
          "quiet"
         ],
-        "why": "*quiet* — «тихий». «Довольно» пишется *quite* — t в конце."
+        "why": "*quiet* — «тихий». «Довольно» пишется *quite*: e в конце."
        }
       ],
       "other": "Нужно одно слово со значением «довольно»."
@@ -1291,7 +1291,7 @@ window.LESSON = {
       "pretty",
       "rather"
      ],
-     "why": "*quiet* — «тихий». «Довольно» — *quite* (t в конце).",
+     "why": "*quiet* — «тихий». «Довольно» — *quite* (e в конце).",
      "wrong": [
       {
        "a": [
@@ -1308,7 +1308,7 @@ window.LESSON = {
        "pretty",
        "rather"
       ],
-      "why": "*quiet* — «тихий». «Довольно» — *quite* (t в конце).",
+      "why": "*quiet* — «тихий». «Довольно» — *quite* (e в конце).",
       "wrong": [
        {
         "a": [
@@ -1344,22 +1344,22 @@ window.LESSON = {
      ],
      "other": "Перепиши предложение и поставь extremely перед tall.",
      "retry": {
-      "src": "Anna is polite. (really)",
+      "src": "Anna is polite. (very)",
       "task": "Вставь слово из скобок.",
       "answers": [
-       "Anna is really polite."
+       "Anna is very polite."
       ],
-      "why": "*really* — прямо перед прилагательным polite.",
+      "why": "*very* — прямо перед прилагательным polite.",
       "wrong": [
        {
         "a": [
-         "Anna is polite really.",
-         "Anna really is polite."
+         "Anna is polite very.",
+         "Anna very is polite."
         ],
-        "why": "Здесь really усиливает polite, поэтому стоит прямо перед ним: is *really polite*."
+        "why": "Наречие степени стоит *перед* прилагательным: is *very polite*."
        }
       ],
-      "other": "Перепиши предложение и поставь really перед polite."
+      "other": "Перепиши предложение и поставь very перед polite."
      }
     },
     {
