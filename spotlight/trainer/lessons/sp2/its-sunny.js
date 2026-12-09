@@ -60,7 +60,7 @@ window.LESSON = {
  "exercises": [
   {
    "type": "dialogue",
-   "title": "Звонок бабушке",
+   "title": "Какая сегодня погода?",
    "say": "Выбери слово для каждого пропуска.",
    "hint": "Про погоду начинаем с *It's*: It's hot! It's sunny! Без It нельзя, и *a* не ставим.",
    "items": [

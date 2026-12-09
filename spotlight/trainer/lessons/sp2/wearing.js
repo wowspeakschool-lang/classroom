@@ -149,7 +149,7 @@ window.LESSON = {
   },
   {
    "type": "dialogue",
-   "title": "Идём на пляж!",
+   "title": "Кто что надел?",
    "say": "Выбери слово для каждого пропуска.",
    "hint": "Перед *wearing* — *I'm*, *He's*, *She's* или имя + *is*. Пары: I'm — *my*, He's — *his*, She's — *her*.",
    "items": [
@@ -317,7 +317,7 @@ window.LESSON = {
   },
   {
    "type": "highlight",
-   "title": "Фото Ларри",
+   "title": "Найди ошибки в рассказе",
    "hint": "Проверь слово перед *wearing* и само *wearing*. С I — *am*, с именем (Lulu, Chuckles) — *is*.",
    "items": [
     {
@@ -473,7 +473,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Соедини пары",
-   "say": "Кто в шляпе? Соедини русское предложение с английским.",
+   "say": "Соедини русское предложение с английским.",
    "hint": "на мне — *I'm* wearing *my*, на нём — *He's* wearing *his*, на ней — *She's* wearing *her*.",
    "items": [
     {

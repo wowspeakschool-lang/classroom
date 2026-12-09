@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Larry's ball: 's",
  "video": "7+/video1810923529.mp4",
  "memo": {
-  "rule": "Чтобы сказать, *чей* предмет, к имени хозяина добавляем *'s* (апостроф и s): Larry*'s* ball — мяч Ларри.\nСначала *хозяин* (Larry's), потом *предмет* (ball). По-русски наоборот: «мяч Ларри».",
+  "rule": "Чтобы сказать, *чей* предмет, к хозяину добавляем *'s* (апостроф и s): Larry*'s* ball — мяч Ларри.\nСначала *хозяин* (Larry's), потом *предмет* (ball). По-русски наоборот: «мяч Ларри».",
   "table": {
    "head": [
     "Кто?",
@@ -84,7 +84,7 @@ window.LESSON = {
         },
         {
          "t": "Grandma",
-         "why": "Без *'s* непонятно, что подарок — бабушкин. Нужно *Grandma's* present."
+         "why": "Без *'s* непонятно, чей подарок. Нужно *Grandma's* present."
         },
         {
          "t": "Grandmas",
@@ -111,7 +111,7 @@ window.LESSON = {
         },
         {
          "t": "Mummy cake",
-         "why": "Без *'s* непонятно, что торт — мамин. Нужно *Mummy's* cake."
+         "why": "Без *'s* непонятно, чей торт. Нужно *Mummy's* cake."
         }
        ]
       },
@@ -158,7 +158,7 @@ window.LESSON = {
          },
          {
           "t": "Larry",
-          "why": "Без *'s* непонятно, что машинка — Ларри. Нужно *Larry's* car."
+          "why": "Без *'s* непонятно, чья машинка. Нужно *Larry's* car."
          },
          {
           "t": "Larrys",
@@ -181,7 +181,7 @@ window.LESSON = {
          },
          {
           "t": "Daddy book",
-          "why": "Без *'s* непонятно, что книга — папина. Нужно *Daddy's* book."
+          "why": "Без *'s* непонятно, чья книга. Нужно *Daddy's* book."
          }
         ]
        },
@@ -196,7 +196,7 @@ window.LESSON = {
          },
          {
           "t": "Grandma",
-          "why": "Без *'s* непонятно, что торт — бабушкин. Нужно *Grandma's* cake."
+          "why": "Без *'s* непонятно, чей торт. Нужно *Grandma's* cake."
          },
          {
           "t": "Grandmas",
@@ -218,7 +218,7 @@ window.LESSON = {
    "type": "match",
    "title": "Чьё это? Соедини",
    "say": "Соедини русские и английские фразы. Смотри и на хозяина, и на предмет!",
-   "hint": "По-английски сначала хозяин с *'s*, потом предмет: торт мамы — *Mummy's cake*.",
+   "hint": "По-английски сначала хозяин с *'s*, потом предмет: стул дедушки — *Grandpa's chair*.",
    "items": [
     {
      "pairs": [
@@ -277,7 +277,7 @@ window.LESSON = {
    "hint": "Спроси себя: это «чей?» или просто «много»? Для «чей?» нужен апостроф: *'s*.",
    "items": [
     {
-     "task": "Где потерялся апостроф? Нажми на слова, в которых нужно *'s*.",
+     "task": "Где потерялся апостроф? Нажми на слова, в которых его не хватает.",
      "text": "Today is Lulus birthday. Grandma's cake is big. Larrys present is a doll. Lulu has got six presents.",
      "ok": [
       2,
@@ -291,7 +291,7 @@ window.LESSON = {
      },
      "why": "*'s* (апостроф и s) показывает, *чей* предмет: Lulu's birthday. Если предметов просто много (presents, sandwiches), апостроф не нужен.",
      "retry": {
-      "task": "Где потерялся апостроф? Нажми на слова, в которых нужно *'s*.",
+      "task": "Где потерялся апостроф? Нажми на слова, в которых его не хватает.",
       "text": "Mummys cake is yummy. Daddy's present is a car. Lulu likes Nannys sandwiches. They are big.",
       "ok": [
        0,
@@ -489,6 +489,10 @@ window.LESSON = {
       {
        "a": "favourite food Nanny's is pizza",
        "why": "Сначала хозяйка, потом предмет: *Nanny's favourite food*."
+      },
+      {
+       "a": "is Nanny's favourite food pizza",
+       "why": "Так получился вопрос «Любимая еда Нэнни — пицца?». А нам нужно просто сказать: Nanny's favourite food is pizza."
       }
      ],
      "extraWhy": {
@@ -515,6 +519,10 @@ window.LESSON = {
        {
         "a": "favourite food Larry's is chocolate",
         "why": "Сначала хозяин, потом предмет: *Larry's favourite food*."
+       },
+       {
+        "a": "is Larry's favourite food chocolate",
+        "why": "Так получился вопрос «Любимая еда Ларри — шоколад?». А нам нужно просто сказать: Larry's favourite food is chocolate."
        }
       ],
       "extraWhy": {
