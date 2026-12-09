@@ -468,6 +468,7 @@ body{background:#0e1a3a}
   </div>
   <div class="screen" id="emo"><div class="big-title" style="margin-bottom:2vh">How are you?</div><div class="emo-big-row" id="emoRow"></div></div>
   <div class="screen" id="video1"><div class="vid-wrap" id="v1Wrap"></div></div>
+  <div class="screen" id="family"><div class="stage" id="famStage"></div></div>
   <div class="screen" id="look"><div class="stage" id="lookStage"></div></div>
   <div class="screen" id="tree"><div class="dec-tray" id="decTray"></div></div>
   <div class="screen" id="treeq"></div>
@@ -534,13 +535,13 @@ const SHOP_LIST=["bucket","feathers","rug","toy","net"];
 const LIST_TXT={bucket:"a bucket",feathers:"feathers",rug:"a rug",toy:"toys",net:"a net"};
 /* the traps and the places for them in the house (% of the picture) */
 const TRAPS=["t_feathers","w_bell","t_rug","t_balloons","t_garland","t_squeaky","t_snowballs"];
-const TRAP_SPOTS=[[18.6,54],[19.2,63],[21.5,84],[26,73],[33,64],[50,84],[34.3,33],[62.5,61]];
-const TRAP_DEF={t_feathers:0,w_bell:1,t_rug:2,t_balloons:3,t_garland:4,t_squeaky:5,t_snowballs:6};
+const TRAP_SPOTS=[[18.6,54],[19.2,63],[21.5,84],[23,75],[33,64],[55.5,79],[39.5,35],[80,79.5]];
+const TRAP_DEF={t_feathers:0,w_bell:1,t_rug:2,t_balloons:3,t_garland:4,t_squeaky:5,t_snowballs:6};   /* over the door, on the door, on the floor by the door, next to the door, on the stairs, under the tree, next to the window, under the table */
 const TRAP_W={t_feathers:5,w_bell:3.2,t_rug:6.5,t_balloons:4.6,t_garland:6,t_squeaky:5.2,t_snowballs:5.2};
 const TRAP_TXT={t_feathers:"bucket of feathers",w_bell:"bell",t_rug:"sticky rug",t_balloons:"balloons",t_garland:"net of lights",t_squeaky:"squeaky toys",t_snowballs:"snowballs"};
 const PREPS=["on","under","behind","next to","over"];
 /* for every place: the prepositions that fit and the thing it is near */
-const SPOT_TXT=[[["over"],"door"],[["on"],"door"],[["next to"],"door"],[["behind","next to"],"door"],[["on","next to","under"],"stairs"],[["on"],"floor"],[["next to","under"],"window"],[["next to","under"],"window"]];
+const SPOT_TXT=[[["over"],"door"],[["on"],"door"],[["on"],"floor"],[["next to"],"door"],[["on"],"stairs"],[["under"],"tree"],[["next to"],"window"],[["under"],"table"]];
 const LIGHT_WORDS=ADV?["bucket","feathers","rug","toy","net","stairs","police","burglar"]:["bell","balloon","snowball","phone","lamp","house","door"];
 const CATCH_WORDS=ADV?["bucket","feathers","rug","toy","net","police"]:["bell","balloon","snowball","phone","lamp","house"];
 const SHADOW_WORDS=WORDS.slice();
@@ -611,7 +612,7 @@ function sparks(stage,x,y,n){for(let i=0;i<(n||12);i++){const sp=el("div","spark
 /* ================= STEPS ================= */
 let steps=[],stepIdx=0,lightsOn=0;
 function buildSteps(){
-  steps=[{id:"emo"},{id:"video1"},{id:"look"},{id:"tree"},{id:"treeq"},{id:"msg"},{id:"dark",light:1},{id:"shop",light:2},{id:"traps",light:3},{id:"lights",light:4},{id:"catch",light:5},
+  steps=[{id:"emo"},{id:"video1"},{id:"family"},{id:"look"},{id:"tree"},{id:"treeq"},{id:"msg"},{id:"dark",light:1},{id:"shop",light:2},{id:"traps",light:3},{id:"lights",light:4},{id:"catch",light:5},
     {id:"arrive",light:6},{id:"comic"},{id:"police"},{id:"video2"}];
   if(ADV)steps.push({id:"report"});
   steps.push({id:"finale"},{id:"iftime"},{id:"finish"});
@@ -673,6 +674,18 @@ SETUP.video1=()=>{showScreen("video1");videoStep("v1Wrap",VIDEO[0],"s10_boy_alon
 SETUP.video2=()=>{showScreen("video2");videoStep("v2Wrap",VIDEO[1],"s11_police",ADV?'What happened to the burglars? <span class="gold">Where are they going?</span>':'Bye-bye, burglars! 👋 <span class="gold">Well done!</span>');};
 
 /* ===== BEFORE THE BURGLARS: the house is ready for New Year ===== */
+/* Р  THE FAMILY LEAVES — three comic frames: they rush out, the car drives away, the hero is left at home */
+const FAM=[{k:"r1_family_leave",t:"Quick! Quick! The plane is at ten o’clock!"},{k:"r2_car_leave",t:"Bye-bye, house! Happy New Year!"},{k:"s3_front_dark",t:"Hey! Wait! I’m here! …Home alone? 😮",hero:true}];
+SETUP.family=()=>{const s=stageBg($("famStage"),FAM[0].k,"cov");showScreen("family");let i=0;setDots(FAM.length,1);
+  const cap=el("div","plate room-cap");s.parentNode.appendChild(cap);stopper.push(()=>cap.remove());
+  const show=()=>{const f=FAM[i];stageBg(s,f.k,f.hero?undefined:"cov");cap.innerHTML="<span class='gold'>"+f.t+"</span>";setDots(FAM.length,i+1);
+    s.querySelector(".room-bg").animate([{opacity:0,transform:"scale(1.04)"},{opacity:1,transform:"scale(1)"}],{duration:600});
+    if(i===0){[0,1,2,3].forEach(k=>later(sStep,k*180));}
+    if(i===1){tone(110,.6,"sawtooth",.04,70);later(()=>tone(98,.9,"sawtooth",.03,60),300);}
+    if(f.hero){const hs=putHeroes(s,"wave",50,86,6.5,{cls:"hero-r",z:5});hs.forEach(h=>h.animate([{transform:"translate(-50%,-100%)"},{transform:"translate(-50%,-106%)"},{transform:"translate(-50%,-100%)"}],{duration:600,iterations:3}));sPop();markStepDone();}};
+  show();s.onclick=()=>{if(i<FAM.length-1){i++;show();}};
+  roundNext=()=>{if(i<FAM.length-1){i++;show();}};};
+
 /* М  WHAT CAN YOU SEE? — the camera goes from room to room of the lit house; the child names what they see */
 const TOUR=[["the living room",[35,49.5,67,87]],["the kitchen",[67,49.5,89.5,87]],["the hall",[10.5,49.5,35,87]],["the bedroom",[11.5,16.5,33.5,49.5]],["the playroom",[62,16.5,88.5,49.5]],["the bathroom",[43,16.5,62,49.5]]];
 SETUP.look=()=>{const s=stageBg($("lookStage"),"s2_house_lit");showScreen("look");let i=-1;setDots(TOUR.length,0);
@@ -833,7 +846,7 @@ SETUP.traps=()=>{const s=stageBg($("trapStage"),"s2_house_lit");showScreen("trap
   const spotEls=()=>[...s.querySelectorAll(".trap-spot")];
   let pl=null;
   const sentence=(k,spot)=>{if(!pl)return;const sp=SPOT_TXT[spot];pl.innerHTML='I’m going to put the <span class="what">'+TRAP_TXT[k]+'</span> <span class="chips">'+PREPS.map(x=>"<span>"+x+"</span>").join("")+'</span> the <span class="what">'+sp[1]+'</span>.';
-    pl.querySelectorAll(".chips span").forEach(c=>c.onclick=()=>{if(sp[0].includes(c.textContent)){pl.querySelectorAll(".chips span").forEach(x=>x.style.display=x===c?"":"none");c.classList.add("on");sRight();}else{c.classList.remove("no");void c.offsetWidth;c.classList.add("no");sWrong();}});};
+    pl.querySelectorAll(".chips span").forEach(c=>c.onclick=()=>{if(c.textContent===sp[0][0]){pl.querySelectorAll(".chips span").forEach(x=>x.style.display=x===c?"":"none");c.classList.add("on");sRight();}else{c.classList.remove("no");void c.offsetWidth;c.classList.add("no");sWrong();}});};
   if(ADV){pl=el("div","plate gt-plate");pl.innerHTML='I’m going to put the … <span class="chips">'+PREPS.map(x=>"<span>"+x+"</span>").join("")+'</span> the …';s.parentNode.appendChild(pl);stopper.push(()=>pl.remove());}
   const place=(k,slot,spot)=>{const sp=TRAP_SPOTS[spot];const e=pic(k,"trap-it");e.style.width=TRAP_W[k]+"%";e.style.left=sp[0]+"%";e.style.top=sp[1]+"%";e.dataset.spot=spot;s.appendChild(e);
     spotEls()[spot].classList.add("used");slot.classList.add("used");placed++;sPop();
