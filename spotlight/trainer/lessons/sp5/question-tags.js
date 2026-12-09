@@ -571,26 +571,26 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Yes, she does. But she can't keep a pet in her flat, ___?",
+        "t": "Yes, she does. But we can't buy one today, ___?",
         "opts": [
          {
-          "t": "can she",
+          "t": "can we",
           "ok": true,
-          "why": "*can't* — минус, значит хвостик плюс: *can she?*"
+          "why": "*can't* — минус, значит хвостик плюс: *can we?*"
          },
          {
-          "t": "can't she",
-          "why": "Предложение уже отрицательное (can't keep), поэтому хвостик утвердительный: *can she?*"
+          "t": "can't we",
+          "why": "Предложение уже отрицательное (can't buy), поэтому хвостик утвердительный: *can we?*"
          },
          {
-          "t": "does she",
-          "why": "В предложении *can't* — в хвостике повторяем can: *can she?*"
+          "t": "do we",
+          "why": "В предложении *can't* — в хвостике повторяем can: *can we?*"
          }
         ]
        },
        {
         "who": 1,
-        "t": "No, she can't. That's sad!"
+        "t": "No, we can't. That's sad!"
        }
       ],
       "why": "Хвостик повторяет is / can из предложения, а с обычным глаголом берёт do / does. Плюс → минус, минус → плюс."
@@ -648,7 +648,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Впиши хвостик",
-   "say": "Напиши два слова: глагол и местоимение, например: isn't it.",
+   "say": "Напиши два слова: глагол и местоимение, например: aren't they.",
    "hint": "Возьми глагол из предложения (is, can) или do / does. Подлежащее замени местоимением. Плюс → минус, минус → плюс.",
    "items": [
     {

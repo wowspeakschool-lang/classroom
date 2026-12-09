@@ -557,7 +557,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Then it's Aunt Mary's. Yes, it's ___. Her name is on it.",
+        "t": "Then it's Aunt Mary's. Look, her name is on it. It's ___.",
         "opts": [
          {
           "t": "hers",
@@ -914,7 +914,7 @@ window.LESSON = {
      "cards": [
       {
        "t": "The red bike is mine.",
-       "why": "Верно: в конце, без существительного, — *mine*."
+       "why": "Верно: в конце без существительного — *mine*."
       },
       {
        "t": "Is this pen yours?",
@@ -1069,7 +1069,7 @@ window.LESSON = {
         "That car is their's.",
         "That car is there's."
        ],
-       "why": "Пишется *theirs* — без апострофа."
+       "why": "Пишется *theirs* — без апострофа. there's = there is («есть, имеется»)."
       }
      ],
      "other": "Начни так: That car is … — и закончи абсолютной формой.",
@@ -1242,9 +1242,6 @@ window.LESSON = {
       "big"
      ],
      "answer": "Their flat is small, but ours is big.",
-     "alt": [
-      "Ours is big, but their flat is small."
-     ],
      "why": "*Their* — перед существительным flat, *ours* (= our flat) — без существительного.",
      "wrong": [
       {
@@ -1266,9 +1263,6 @@ window.LESSON = {
        "small"
       ],
       "answer": "My room is big, but his is small.",
-      "alt": [
-       "His is small, but my room is big."
-      ],
       "why": "*My* — перед существительным room, *his* (= his room) — без существительного.",
       "wrong": [
        {
