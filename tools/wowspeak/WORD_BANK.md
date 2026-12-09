@@ -106,3 +106,6 @@ icerink · plans · gifts · christmas · newyear · myths · rolemodel.
 `christmas/1012/snowman.png` заменён 16.11.2026: на первой генерации у
 снеговика был один глаз. Нашла Анна, не вычитка — лиц и анатомии скрипт не
 проверяет, это смотрят глазами.
+- **Lucky and unlucky things** — black cat, ladder, mirror, clover, horseshoe, number 13, umbrella, lucky, unlucky, believe, bring luck, cross your fingers, touch wood, superstition, believe in, bring bad luck, pass on, make it up, sign
+- **Cats vs dogs** — cat, dog, food, lead, brush, toy, bowl, vet, collar, loyal, independent, train, take care of, prefer, gentle, low-maintenance, a dog person
+- **Online school vs real school** — laptop, webcam, desk at home, school desk, classmates, headphones, mute, focus, advantages, at home, miss out, on mute, break, drawbacks, self-discipline, screen time

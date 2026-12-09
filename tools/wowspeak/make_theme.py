@@ -421,5 +421,6 @@ def run(s,outdir):
             if s.get(k): cfg[k]=s[k]
         cfg['notes']=notes(s.get('video'),s5,s6,s9,red,games,pl['mood'],pl['lead'],pl['video'],
                            s.get('prop_note') if cfg.get('prop') else None)
-        build(cfg,f"{outdir}/{safe_name(f'Speaking Clubs {grp} ' + s['theme'])}.pptx")
+        # имя файла — по названию ЭТОЙ группы: у Beginners своё, у Advanced своё
+        build(cfg,f"{outdir}/{safe_name(f'Speaking Clubs {grp} ' + cfg['theme'])}.pptx")
     print('ALL DONE ->',outdir)
