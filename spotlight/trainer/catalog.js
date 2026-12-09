@@ -18,6 +18,28 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "a/an",
+       "lessons": [
+        {
+         "id": "sp2-a-an-countable",
+         "title": "a — один предмет",
+         "href": "lessons/sp2/a-an-countable.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adjectives (before nouns)",
+       "lessons": [
+        {
+         "id": "sp2-adjectives-position",
+         "title": "a red chair · It's red",
+         "href": "lessons/sp2/adjectives-position.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -91,6 +113,17 @@ window.TRAINER_CATALOG = {
          "id": "sp2-is-there-are-there",
          "title": "Is there…? Are there…?",
          "href": "lessons/sp2/is-there-are-there.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp2-prepositions-near",
+         "title": "near — рядом",
+         "href": "lessons/sp2/prepositions-near.html",
          "video": false
         }
        ]

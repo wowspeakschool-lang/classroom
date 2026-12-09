@@ -252,6 +252,39 @@
     "can (permission/request): просьба — Can you…? / Can I have…?",
     "can (permission/request): спросить разрешения — Can I…?"
    ]
+  },
+  {
+   "id": "sp2-prepositions-near",
+   "grade": 2,
+   "title": "near — рядом",
+   "file": "lessons/sp2/prepositions-near.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Prepositions of place: near, beside"
+   ]
+  },
+  {
+   "id": "sp2-a-an-countable",
+   "grade": 2,
+   "title": "a — один предмет",
+   "file": "lessons/sp2/a-an-countable.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "a/an: неопределённый артикль — только с исчисляемыми в ед. ч."
+   ]
+  },
+  {
+   "id": "sp2-adjectives-position",
+   "grade": 2,
+   "title": "a red chair · It's red",
+   "file": "lessons/sp2/adjectives-position.html",
+   "status": "вычитать",
+   "since": "2026-12-09",
+   "subtopics": [
+    "Adjectives: место — перед существительным, после be / look, smell, sound, feel, taste"
+   ]
   }
  ]
 }
