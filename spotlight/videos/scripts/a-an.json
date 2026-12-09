@@ -1,0 +1,379 @@
+{
+ "file": "a, an — один предмет.mp4",
+ "corner": "Spotlight · a / an",
+ "slides": [
+  {
+   "html": "<h1 style='margin-top:120px;font-size:96px'>a и an</h1><p data-step='1'>Маленькие слова перед одним предметом</p><div class='row' data-step='1'><div class='card a'><span class='art'>a</span> cat</div><div class='card an'><span class='art'>an</span> apple</div></div>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "Привет! Сегодня мы узнаем про два маленьких слова:"
+      ],
+      [
+       "en",
+       "a."
+      ],
+      [
+       "en",
+       "an."
+      ]
+     ]
+    },
+    {
+     "show": 1,
+     "say": [
+      [
+       "ru",
+       "Их ставят перед словом, когда говорят про один предмет. Послушай:"
+      ],
+      [
+       "en",
+       "a cat."
+      ],
+      [
+       "en",
+       "an apple."
+      ],
+      [
+       "ru",
+       "По-русски эти слова не переводятся. Но в английском без них никак."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<h2>a — если слово начинается с согласной</h2><div class='row' data-step='1'><div class='card a'><span class='art'>a</span> dog</div><div class='card a'><span class='art'>a</span> ball</div><div class='card a'><span class='art'>a</span> doll</div><div class='card a'><span class='art'>a</span> banana</div></div><h2 data-step='2'>an — если с гласной: a, e, i, o, u</h2><div class='row' data-step='2'><div class='card an'><span class='art'>an</span> apple</div><div class='card an'><span class='art'>an</span> egg</div><div class='card an'><span class='art'>an</span> elephant</div><div class='card an'><span class='art'>an</span> ice cream</div></div><div class='note' data-step='3'>Скажи вслух: «a apple» — трудно. «an apple» — легко!</div>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "Как выбрать, какое из них поставить? Посмотри на первую букву слова."
+      ]
+     ]
+    },
+    {
+     "show": 1,
+     "say": [
+      [
+       "ru",
+       "Если слово начинается с согласной буквы, ставим"
+      ],
+      [
+       "en",
+       "a."
+      ],
+      [
+       "en",
+       "a dog."
+      ],
+      [
+       "en",
+       "a ball."
+      ],
+      [
+       "en",
+       "a doll."
+      ],
+      [
+       "en",
+       "a banana."
+      ]
+     ]
+    },
+    {
+     "show": 2,
+     "say": [
+      [
+       "ru",
+       "А если слово начинается с гласной буквы,"
+      ],
+      [
+       "en",
+       "a, e, i, o, u,"
+      ],
+      [
+       "ru",
+       "ставим"
+      ],
+      [
+       "en",
+       "an."
+      ],
+      [
+       "en",
+       "an apple."
+      ],
+      [
+       "en",
+       "an egg."
+      ],
+      [
+       "en",
+       "an elephant."
+      ],
+      [
+       "en",
+       "an ice cream."
+      ]
+     ]
+    },
+    {
+     "show": 3,
+     "say": [
+      [
+       "ru",
+       "Попробуй сказать:"
+      ],
+      [
+       "en",
+       "a apple."
+      ],
+      [
+       "ru",
+       "Трудно, правда? А вот так говорить легко:"
+      ],
+      [
+       "en",
+       "an apple."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<h2>a и an — только когда предмет <span class='art'>один</span></h2><div class='row' data-step='1'><div class='card ok'><span class='art'>a</span> cat</div><p>один кот</p></div><div class='row' data-step='2'><div class='card ok'>cats</div><div class='card ok'>three cats</div><p>много котов — без a</p></div><div class='row' data-step='3'><div class='card no'>a cats</div><p>так нельзя!</p></div>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "А теперь самое главное. Эти маленькие слова значат «один». Поэтому их ставят, только когда предмет один."
+      ]
+     ]
+    },
+    {
+     "show": 1,
+     "say": [
+      [
+       "ru",
+       "Один кот:"
+      ],
+      [
+       "en",
+       "a cat."
+      ]
+     ]
+    },
+    {
+     "show": 2,
+     "say": [
+      [
+       "ru",
+       "А если котов много, маленькое слово не нужно. Просто:"
+      ],
+      [
+       "en",
+       "cats."
+      ],
+      [
+       "en",
+       "three cats."
+      ]
+     ]
+    },
+    {
+     "show": 3,
+     "say": [
+      [
+       "ru",
+       "А вот так сказать нельзя:"
+      ],
+      [
+       "en",
+       "a cats."
+      ],
+      [
+       "ru",
+       "Котов много, значит, маленькое слово не ставим."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<h2>Только то, что можно посчитать</h2><div class='row' data-step='1'><div class='card ok'><span class='art'>a</span> ball</div><div class='card ok'>two balls</div><p>мячи можно посчитать</p></div><div class='row' data-step='2'><div class='card ok'>milk</div><div class='card ok'>juice</div><div class='card ok'>cheese</div><p>без a</p></div><div class='row' data-step='3'><div class='card no'>a milk</div><div class='card no'>a juice</div><p>так нельзя!</p></div>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "И ещё одно правило. Их ставят только с тем, что можно посчитать: один, два, три."
+      ]
+     ]
+    },
+    {
+     "show": 1,
+     "say": [
+      [
+       "ru",
+       "Мячи можно посчитать:"
+      ],
+      [
+       "en",
+       "a ball."
+      ],
+      [
+       "en",
+       "two balls."
+      ]
+     ]
+    },
+    {
+     "show": 2,
+     "say": [
+      [
+       "ru",
+       "А молоко, сок и сыр штуками не посчитаешь. Поэтому говорим просто:"
+      ],
+      [
+       "en",
+       "milk."
+      ],
+      [
+       "en",
+       "juice."
+      ],
+      [
+       "en",
+       "cheese."
+      ]
+     ]
+    },
+    {
+     "show": 3,
+     "say": [
+      [
+       "ru",
+       "А вот так говорить нельзя:"
+      ],
+      [
+       "en",
+       "a milk."
+      ],
+      [
+       "en",
+       "a juice."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<h2>Проверь себя!</h2><div class='row'><div class='card'><span class='art' data-step='2'>an</span> apple</div><div class='card'><span class='art' data-step='2'>a</span> dog</div><div class='card'>cats</div><div class='card'>milk</div></div><p data-step='0'>Что поставить: <b>a</b>, <b>an</b> или ничего?</p><p data-step='3'>cats — много, milk — не посчитать: <b>ничего не ставим</b>.</p>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "А теперь проверь себя. Что поставить перед каждым словом? Маленькое слово или ничего? Подумай."
+      ],
+      [
+       "pause",
+       4
+      ]
+     ]
+    },
+    {
+     "show": 2,
+     "say": [
+      [
+       "en",
+       "an apple."
+      ],
+      [
+       "ru",
+       "Это слово начинается с гласной."
+      ],
+      [
+       "en",
+       "a dog."
+      ],
+      [
+       "ru",
+       "А это — с согласной."
+      ]
+     ]
+    },
+    {
+     "show": 3,
+     "say": [
+      [
+       "ru",
+       "А перед этими словами ничего не ставим:"
+      ],
+      [
+       "en",
+       "cats."
+      ],
+      [
+       "en",
+       "milk."
+      ],
+      [
+       "ru",
+       "Котов много, а молоко не посчитать."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<h2>Запомни</h2><p data-step='0'><b class='art'>a</b> — перед согласной: a dog</p><p data-step='0'><b class='art'>an</b> — перед гласной a, e, i, o, u: an apple</p><p data-step='0'>Только <b>один</b> предмет, который можно <b>посчитать</b>.</p><p data-step='0'>Много или не посчитать — <b>без a</b>: cats, milk.</p><div class='note' data-step='1'>Молодец! Теперь — задания в тренажёре.</div>",
+   "steps": [
+    {
+     "show": 0,
+     "say": [
+      [
+       "ru",
+       "Давай запомним. Перед согласной ставим"
+      ],
+      [
+       "en",
+       "a."
+      ],
+      [
+       "ru",
+       "Перед гласной —"
+      ],
+      [
+       "en",
+       "an."
+      ],
+      [
+       "ru",
+       "И только когда предмет один и его можно посчитать. Если предметов много или их не посчитать, ничего не ставим."
+      ]
+     ]
+    },
+    {
+     "show": 1,
+     "say": [
+      [
+       "ru",
+       "Молодец! А теперь потренируйся в заданиях."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
