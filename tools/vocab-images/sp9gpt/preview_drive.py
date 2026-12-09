@@ -1,0 +1,43 @@
+"""Превью нарезки с Диска: ряд = один лист (msg.k[vN]), под картинкой номер, слово, перевод."""
+import json, os, glob
+from PIL import Image, ImageDraw, ImageFont
+import sys; sys.path.insert(0, '..')
+from lib import fname
+AL = {f"{s['msg']}_{s['k']}": s for s in json.load(open('all_sheets.json'))}
+RU = {}
+for m in range(2, 9):
+    for x in json.load(open(f'todo_{m}.json')): RU.setdefault(x['term'], x['ru'])
+tags = json.load(open('drive_tags.json'))
+order = sorted(set(tags.values()), key=lambda t: [int(p) if p.isdigit() else p for p in t.replace('_v', '_v_').split('_')])
+f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
+fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 18)
+T = 190; rows = []; num = 0; index = []
+for tag in order:
+    base = '_'.join(tag.split('_')[:2]); terms = AL[base]['terms']
+    cells = []
+    for t in terms:
+        p = f'out512/{tag}/{fname(t)}'
+        num += 1; index.append((num, tag, t))
+        cells.append((num, t, p if os.path.exists(p) else None))
+    rows.append((tag, cells))
+per = 6
+for pg in range(0, len(rows), per):
+    part = rows[pg:pg + per]
+    sh = Image.new('RGB', (9 * (T + 10) + 150, len(part) * (T + 62) + 10), 'white'); d = ImageDraw.Draw(sh)
+    for i, (tag, cells) in enumerate(part):
+        y = 10 + i * (T + 62)
+        msg, k = tag.split('_')[:2]; v = tag.split('_v')[1] if '_v' in tag else ''
+        d.text((8, y + 60), f'сообщ. {msg}\nлист {k}' + (f'\nвариант {v}' if v else ''), fill='black', font=fb)
+        for j, (n, t, p) in enumerate(cells):
+            x = 150 + j * (T + 10)
+            bg = Image.new('RGB', (T, T), (240, 240, 240))
+            if p:
+                im = Image.open(p).convert('RGBA').resize((T, T)); bg.paste(im, (0, 0), im)
+            else:
+                d.text((x + 20, y + 80), 'нет', fill='red', font=fb)
+            sh.paste(bg, (x, y))
+            d.text((x, y + T + 2), f'{n}. {t}'[:26], fill='black', font=f)
+            d.text((x, y + T + 20), RU.get(t, '')[:26], fill=(90, 90, 90), font=f)
+    sh.save(f'drive_preview_{pg // per + 1}.jpg', quality=85)
+json.dump(index, open('drive_index.json', 'w'), ensure_ascii=False)
+print(num, (len(rows) + per - 1) // per)
