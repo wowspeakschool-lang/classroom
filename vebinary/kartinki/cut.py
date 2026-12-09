@@ -5,7 +5,10 @@ import numpy as np
 from scipy import ndimage
 
 def cut(src, names, rows, cols, outdir, pad=0.08):
-    im = Image.open(src).convert('RGB'); a = np.asarray(im).astype(int); H, W = a.shape[:2]
+    im0 = Image.open(src)
+    if im0.mode in ('RGBA', 'LA', 'P'):   # прозрачный фон → белый (иначе convert даст чёрный)
+        im0 = im0.convert('RGBA'); bg = Image.new('RGBA', im0.size, 'white'); bg.alpha_composite(im0); im0 = bg
+    im = im0.convert('RGB'); a = np.asarray(im).astype(int); H, W = a.shape[:2]
     mask = ndimage.binary_dilation(a.min(axis=2) < 232, iterations=6)
     lab, n = ndimage.label(mask); objs = ndimage.find_objects(lab); sizes = ndimage.sum(mask, lab, range(1, n + 1))
     cells = {}
