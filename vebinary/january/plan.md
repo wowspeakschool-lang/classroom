@@ -45,3 +45,25 @@
 - Картинки: лист на тему (Анна раскладывает по подпапкам тем), фон прозрачный.
   Повторно берём декабрьские: skiing, grandparents (05.01, 10+); skater, sledge, throw_snowball,
   swims (21.01 и 25.01, 7–9); jogging из 01.01 — в 22.01.
+
+## Журнал форматов (сборка 09.12.2026)
+
+| группа | дата | warm-up | lead-in | игра | дриллинг (по порядку в источнике) |
+|---|---|---|---|---|---|
+| 7–9 | 04.01 | scramble | guess | peek | Choose · Look and choose · True or false? · Look and write · Match the halves · Choose · True or false? · Correct the sentence |
+| 7–9 | 07.01 | quiz | question | missing | Choose · Write the verb · Choose · Look and choose · Find the mistake · Put the words in order · Choose · Correct the question |
+| 7–9 | 11.01 | emoji | poll | letters | Choose · Choose · Match · Write the word · Find the mistake · Choose the right answer · Choose · Correct the sentence |
+| 7–9 | 14.01 | odd | guess | peek | Choose · Choose the right answer · Make it negative · Choose · Match the questions and answers · Find the mistake · Choose · Correct the question |
+| 7–9 | 18.01 | scramble | question | missing | Put the words in order · Look and choose · Find the mistake · Look and choose · Match the halves · Choose the right sentence · Choose · Correct the sentence |
+| 7–9 | 21.01 | quiz | poll | letters | Write the -ing form · Choose · Look and choose · Find the mistake · Look and choose · Choose the right answer · Write the -ing form · Correct the sentence |
+| 7–9 | 25.01 | emoji | guess | peek | Choose · Choose · Find the mistake · Match the question and the answer · Choose · Choose the right answer · Make a question · Correct the question |
+| 7–9 | 28.01 | odd | question | missing | Choose · Choose · Match · Find the mistake · Choose · Choose the right answer · Write it another way · Correct the sentence |
+| 10+ | 01.01 | quiz | question | missing | Choose · Match the halves · Choose · Hope, offer or fact? · Choose the right sentence · Find the mistake · Make an offer · Correct the sentence |
+| 10+ | 05.01 | emoji | guess | peek | Choose · Choose · Make it negative · Match the question and the answer · Choose · Choose the right question · Choose the short answer · Correct the sentence |
+| 10+ | 08.01 | odd | poll | letters | Choose · Habit or one time? · Habit or one time? · Write the past form · Match the halves · Choose · Choose the right sentence · Correct the sentence |
+| 10+ | 12.01 | scramble | question | missing | Look and choose · Look and choose · Instruction, offer or request? · Match the halves · Make it negative · Make it polite · Look and choose · Correct the sentence |
+| 10+ | 15.01 | quiz | guess | peek | Choose · Choose · Choose · Match the halves · Offer, request or question? · Choose the right answer · Make an offer · Correct the sentence |
+| 10+ | 19.01 | emoji | poll | letters | Choose · Choose · Match the halves · Choose · Choose · Choose the right sentence · Say it another way · Correct the sentence |
+| 10+ | 22.01 | odd | question | missing | Where does never go? · Find the mistake · Choose · Match the halves · Choose the right sentence · Rewrite with seldom · Choose · Correct the sentence |
+| 10+ | 26.01 | scramble | guess | peek | Advice or deduction? · Advice or deduction? · Choose · Choose · Match the halves · Find the mistake · Make a deduction · Correct the sentence |
+| 10+ | 29.01 | quiz | poll | letters | Choose · Choose · Choose · Match the halves · Find the mistake · Say it with the · Choose the right sentence · Correct the sentence |
