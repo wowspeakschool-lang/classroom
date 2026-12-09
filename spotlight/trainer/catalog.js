@@ -52,7 +52,7 @@ window.TRAINER_CATALOG = {
          "id": "sp3-a-an",
          "title": "a / an",
          "href": "lessons/sp3/a-an.html",
-         "video": true
+         "video": false
         }
        ]
       }

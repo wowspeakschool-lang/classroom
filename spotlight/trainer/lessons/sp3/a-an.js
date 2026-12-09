@@ -7,7 +7,6 @@ window.LESSON = {
  "module": "Module 4 · Come in and play!",
  "topic": "a/an",
  "title": "a / an",
- "video": "7+/a, an.mp4",
  "memo": {
   "rule": "Перед *одним* предметом ставим маленькое слово *a* или *an*. По-русски его не переводим.\n*a* — если слово начинается с согласной: a ball, a doll.\n*an* — если слово начинается с гласной *a, e, i, o, u*: an apple, an egg.\na / an — только для *одного* предмета, который можно посчитать.",
   "table": {

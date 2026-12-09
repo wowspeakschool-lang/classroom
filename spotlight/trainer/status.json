@@ -6,57 +6,61 @@
    "grade": 2,
    "title": "a / an",
    "file": "lessons/sp2/a-an.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-02",
    "subtopics": [
     "a/an: a перед согласной, an перед гласной"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp3-a-an",
    "grade": 3,
    "title": "a / an",
    "file": "lessons/sp3/a-an.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-11-30",
    "subtopics": [
     "a/an: a перед согласной, an перед гласной",
     "a/an: неопределённый артикль — только с исчисляемыми в ед. ч."
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp3-to-be-negatives-questions",
    "grade": 3,
    "title": "To be: отрицание и вопросы",
    "file": "lessons/sp3/to-be-negatives-questions.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-11-30",
    "subtopics": [
     "to be (Present): отрицание — am not / isn't / aren't",
     "to be (Present): вопросы и краткие ответы"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp7-pp-already-just-yet",
    "grade": 7,
    "title": "Present Perfect: already / just / yet",
    "file": "lessons/sp7/present-perfect-already-just-yet.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-11-30",
    "subtopics": [
     "Present Perfect: слова-маркеры already / yet / just / ever / never"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp7-relative-clauses",
    "grade": 7,
    "title": "Relative clauses: who, which, that, whose, when, where, why",
    "file": "lessons/sp7/relative-clauses.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-11-30",
    "subtopics": [
     "Relative clauses: who(m) / which / that — люди и предметы",
@@ -64,14 +68,15 @@
     "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
     "Relative clauses: относительные наречия when / where / why"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp4-much-many-a-lot-of",
    "grade": 4,
    "title": "Much, many, a lot of",
    "file": "lessons/sp4/much-many-a-lot-of.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
@@ -80,14 +85,15 @@
     "much/many/a lot of: How much? / How many?",
     "much/many/a lot of: краткие ответы и a lot / lots без существительного"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp11-both-either-neither-all-none",
    "grade": 11,
    "title": "Both, either, neither, all, none, whole",
    "file": "lessons/sp11/both-either-neither-all-none.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Determiners: both — о двух, глагол во мн. ч.",
@@ -97,41 +103,44 @@
     "Determiners: whole vs all (the whole morning = all morning)",
     "Determiners: both/neither vs all/none — о двух vs о многих"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp6-possessive-pronouns",
    "grade": 6,
    "title": "Possessive pronouns: my или mine?",
    "file": "lessons/sp6/possessive-pronouns.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Possessive pronouns: формы mine, yours, his, hers, its, ours, theirs — без существительного",
     "Possessive pronouns: my vs mine — сопоставление основной и абсолютной формы"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp8-adverbs-of-degree",
    "grade": 8,
    "title": "Adverbs of degree: really, very, extremely, pretty, quite, rather, a little, a bit",
    "file": "lessons/sp8/adverbs-of-degree.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Adverbs of degree: сильная степень — really, very, extremely",
     "Adverbs of degree: средняя степень — pretty, quite, rather",
     "Adverbs of degree: слабая степень — a little, a bit"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp9-future-continuous-future-perfect",
    "grade": 9,
    "title": "Future Continuous и Future Perfect",
    "file": "lessons/sp9/future-continuous-future-perfect.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Future Continuous: образование (will be + V-ing)",
@@ -140,14 +149,15 @@
     "Future Perfect: значение — завершится к моменту в будущем",
     "Future forms: Future Continuous/Future Perfect в системе будущих форм"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp5-question-tags",
    "grade": 5,
    "title": "Question tags: разделительные вопросы",
    "file": "lessons/sp5/question-tags.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Question tags: образование — вспомогательный глагол + местоимение (do/does)",
@@ -155,21 +165,23 @@
     "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный",
     "Question tags: there is → is there?"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   },
   {
    "id": "sp10-conditionals-type-3",
    "grade": 10,
    "title": "Conditionals Type 3: If I had known…, I would have…",
    "file": "lessons/sp10/conditionals-type-3.html",
-   "status": "вычитать",
+   "status": "готово",
    "since": "2026-12-03",
    "subtopics": [
     "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3",
     "Conditionals Type 3: значение — нереальная ситуация в прошлом",
     "Conditionals Type 3: значение — сожаление, критика"
    ],
-   "proof": "09.12"
+   "proof": "09.12",
+   "approved": "09.12"
   }
  ]
 }
