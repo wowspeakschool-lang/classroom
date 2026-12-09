@@ -7,7 +7,6 @@ window.LESSON = {
  "module": "Module 3 · Tasty treats",
  "topic": "much/many/a lot of",
  "title": "Much, many, a lot of",
- "video": "7+/Food+much, many, a lot of.mp4",
  "memo": {
   "rule": "*a lot of* (или *lots of*) — «много». Говорим так, когда *утверждаем* («да, есть много»). Подходит ко всему: a lot of apples, a lot of milk.\n*much* и *many* — тоже «много», но их ставим в *отрицаниях* (−) и *вопросах* (?).\n*many* — с тем, что можно посчитать: one egg, two eggs → many eggs.\n*much* — с тем, что не посчитать штуками: milk, cheese, sugar, juice → much milk.\n*How many …?* / *How much …?* — «Сколько …?».\n*Короткий ответ:* A lot. / Lots. — «Много». Not many. / Not much. — «Немного».",
   "table": {

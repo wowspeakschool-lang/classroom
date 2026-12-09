@@ -73,7 +73,7 @@ window.TRAINER_CATALOG = {
          "id": "sp4-much-many-a-lot-of",
          "title": "Much, many, a lot of",
          "href": "lessons/sp4/much-many-a-lot-of.html",
-         "video": true
+         "video": false
         }
        ]
       }
@@ -94,7 +94,7 @@ window.TRAINER_CATALOG = {
          "id": "sp5-question-tags",
          "title": "Question tags: разделительные вопросы",
          "href": "lessons/sp5/question-tags.html",
-         "video": true
+         "video": false
         }
        ]
       }
@@ -236,7 +236,7 @@ window.TRAINER_CATALOG = {
          "id": "sp11-both-either-neither-all-none",
          "title": "Both, either, neither, all, none, whole",
          "href": "lessons/sp11/both-either-neither-all-none.html",
-         "video": true
+         "video": false
         }
        ]
       }

@@ -7,7 +7,6 @@ window.LESSON = {
  "module": "Module 5 · World animals",
  "topic": "Question tags",
  "title": "Question tags: разделительные вопросы",
- "video": "10+/10+/Animals body parts. Tag questions/Tag questions + animal body parts.mp4",
  "memo": {
   "rule": "Разделительный вопрос (*question tag*) — короткий «хвостик» в конце предложения. По-русски это «…, правда?», «…, да?», «…, не так ли?». Так мы просим собеседника согласиться.\n*Хвостик = глагол-помощник + местоимение.* Подлежащее заменяем местоимением: Jane → *she*, Tom → *he*, a giraffe → *it*, lions → *they*.\n*Плюс → минус, минус → плюс.* Предложение утвердительное — хвостик отрицательный (с n't). Предложение отрицательное — хвостик утвердительный.\n*Какой глагол взять.* Есть *is / are* или *can* — повторяем их в хвостике. Обычный глагол (live, like, eat) — берём *do / does*: I, you, we, they → *do*; he, she, it → *does*. *There is* → хвостик *isn't there?*",
   "table": {

@@ -7,7 +7,6 @@ window.LESSON = {
  "module": "Module 8 · Travel",
  "topic": "Determiners (both/either/neither/all/none)",
  "title": "Both, either, neither, all, none, whole",
- "video": "10+/10+/13+/Quantifiers extended + travel/27.07 Quantifiers extended + travel.mp4",
  "memo": {
   "rule": "Эти слова показывают, *сколько* людей или предметов имеется в виду. Главное — сначала посчитать: речь о *двух* или о *трёх и более*?\nО двух: *both* — «оба» (глагол во мн. ч.); *either* — «любой из двух»; *neither* — «ни тот, ни другой». После either / neither без of — существительное в ед. ч.: neither flight, either side. После either of / neither of глагол может быть и в ед., и во мн. ч.\nО трёх и более: *all* — «все» (глагол во мн. ч.: All of us are…, We all…, All four of us…); *none* — «ни один». None можно сказать и без существительного: «No, none.» После none of — существительное с the/my или местоимение us, you, them; глагол в ед. или мн. ч.\n*Neither* и *none* уже значат «нет» — второе отрицание (not, don't) не нужно.\n*All* + придаточное = «единственное, что»: All (that) I want *is* a holiday — глагол в ед. ч.\n*Whole* — «весь, целый», всегда после a / the / this / my: the whole morning = all morning.",
   "table": {
