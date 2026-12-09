@@ -9,6 +9,7 @@
 | `kartochki.py` | карточки ДЗ (буквы `hw_letter_*_v2`, слова `hw_word_*`): `python3 kartochki.py hbflj` |
 | `kartochki_magic.py` | карточки ДЗ 7 «волшебная e» `hw_magic_{a,i,o,u}`: `python3 kartochki_magic.py` |
 | `kartochki_dg.py` | карточки ДЗ 8–9 «двойной код» `hw_dg_*` (sh ch th ee oo ar): `python3 kartochki_dg.py` |
+| `final_test.py` | итоговый тест (`kind='test'`, «Final Test») → `sql/final_test.sql`; аудирование — `../test/audirovanie.md` |
 | `../propisi/risuem.py` | прописи `media/reading10/write2/<буква>.svg` |
 
 Урок 3 — образец, собран вручную (`lessons/reading10/u3.html`, `../urok3/`), его не пересобираем.
@@ -20,6 +21,10 @@ New code нет, их место занимают свои экраны трен
 которые надо заменить у `dannye.py`, лежат в `META[n]['over']`. Строки плана для таких экранов —
 `ROW67` в `plan_dz.py`. Двойные коды (8–9): `dg_all` в `META[n]` включает склейку пар в шифре
 (`dgGlue`), экраны — `Double code`, ветка ДЗ — `homework89`.
+
+Урок 10: `META[10]` в `sobrat.py`, свои экраны — блок `if (D.n === 10)` в `JS_TRAIN` (Code review, Blending «штамп»,
+Word ladder, Read); экраны «Agent X» и «Certificate» вставляются в сюжет только в странице урока 10 (`REVEAL10`, `CERT10`
+в `js(n)`). Картинки `agx_*` разрешены только там — сборка проверяет остальные уроки. ДЗ — `homework10` в `plan_dz.py`.
 
 
 1. Тексты — `../teksty/dannye.py` (`L[n]`), проверка букв — `cd ../teksty && python3 proverka.py`.
