@@ -97,29 +97,29 @@ window.LESSON = {
    "hint": "Ищи подсказку: названо время (in 2015, ago, last…) или всё закончилось — Past Simple. Время не названо, so far, длится до сих пор — Present Perfect.",
    "items": [
     {
-     "q": "The singer Ella Ray ___ her first album in 2015.",
+     "q": "The singer Ella Ray ___ her first album in 2017.",
      "opts": [
       {
        "t": "released",
        "ok": true,
-       "why": "Время названо — *in 2015*. Значит, Past Simple: *released*."
+       "why": "Время названо — *in 2017*. Значит, Past Simple: *released*."
       },
       {
        "t": "has released",
-       "why": "С точным временем в прошлом (in 2015) Present Perfect не ставят. Нужно *released*."
+       "why": "С точным временем в прошлом (in 2017) Present Perfect не ставят. Нужно *released*."
       },
       {
        "t": "has release",
-       "why": "После has нужна третья форма, но и она здесь не подходит: in 2015 — Past Simple, *released*."
+       "why": "После has нужна третья форма, но и она здесь не подходит: in 2017 — Past Simple, *released*."
       }
      ],
      "retry": {
-      "q": "The actor Tom Hart ___ in his first film ten years ago.",
+      "q": "The actor Tom Hart ___ in his first film fourteen years ago.",
       "opts": [
        {
         "t": "starred",
         "ok": true,
-        "why": "*ten years ago* — точное время в прошлом. Past Simple: *starred*."
+        "why": "*fourteen years ago* — точное время в прошлом. Past Simple: *starred*."
        },
        {
         "t": "has starred",
@@ -150,7 +150,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Tom ___ in more than twenty films, and he's only thirty!",
+      "q": "Tom ___ in twenty films, and he's only twenty-six!",
       "opts": [
        {
         "t": "has acted",
@@ -341,7 +341,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Four. And last year I ___ on a world tour.",
+       "t": "Five. And last year I ___ on a world tour.",
        "opts": [
         {
          "t": "went",
@@ -510,18 +510,18 @@ window.LESSON = {
    "hint": "Ищи подсказку: last…, ago, in 2015, закончилось — Past Simple (V2). Время не названо, since, for и до сих пор — have / has + V3.",
    "items": [
     {
-     "q": "I ___ (see) this film three times. I love it!",
+     "q": "I ___ (see) this film three times so far. I love it!",
      "answers": [
       "have seen",
       "'ve seen"
      ],
-     "why": "Время не названо, важен итог на сегодня (три раза) — *have seen*.",
+     "why": "Время не названо, важен итог на сегодня (три раза *so far*) — *have seen*.",
      "wrong": [
       {
        "a": [
         "saw"
        ],
-       "why": "Время не названо — Past Simple здесь не подходит. Итог на сегодня: *have seen*."
+       "why": "Есть *so far* — итог на сегодня, Past Simple здесь не подходит: *have seen*."
       },
       {
        "a": [
@@ -766,7 +766,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все глаголы в Past Simple.",
-     "text": "Ella Ray started singing in 2012. She wrote her first song when she was ten. Since then she has written fifty songs. She lived in New York for two years, but now she lives in London. She has had the same guitar since 2015!",
+     "text": "Ella Ray started singing in 2016. She wrote her first song when she was fifteen. Since then she has written fifty songs. She lived in New York for two years, but now she lives in London. She has had the same guitar since 2015!",
      "ok": [
       2,
       7,
@@ -781,7 +781,7 @@ window.LESSON = {
      "why": "Past Simple: *started, wrote, was, lived* — то, что было в названное время или уже закончилось.",
      "retry": {
       "task": "Нажми на все глаголы в Past Simple.",
-      "text": "Tom Hart moved to Hollywood in 2010. He made his first film a year later. He has acted in twenty films so far. He was in a band for three years, but now he only acts. He has known his best friend since school.",
+      "text": "Tom Hart moved to Hollywood in 2011. He made his first film a year later. He has acted in twenty films so far. He was in a band for three years, but now he only acts. He has known his best friend since school.",
       "ok": [
        2,
        8,
@@ -804,8 +804,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:Past Simple}",
-      "{o:Present Perfect}"
+      "Past Simple",
+      "Present Perfect"
      ],
      "why": "Точное время в прошлом (yesterday, in 2015, ago, when I was…) — Past Simple. ever, never, just, already, so far, since — Present Perfect.",
      "cards": [
@@ -852,8 +852,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:Past Simple}",
-       "{o:Present Perfect}"
+       "Past Simple",
+       "Present Perfect"
       ],
       "why": "Точное время в прошлом — Past Simple. ever, never, just, already, yet, since — Present Perfect.",
       "cards": [
