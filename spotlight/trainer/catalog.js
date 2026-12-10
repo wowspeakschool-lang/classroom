@@ -2187,6 +2187,51 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 2 · Tale time",
+     "topics": [
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp7-past-simple-ed",
+         "title": "Past Simple: окончание -ed и слова yesterday, ago",
+         "href": "lessons/sp7/past-simple-ed.html",
+         "video": false
+        },
+        {
+         "id": "sp7-past-simple-negatives",
+         "title": "Past Simple: отрицание (didn't play, didn't go)",
+         "href": "lessons/sp7/past-simple-negatives.html",
+         "video": false
+        },
+        {
+         "id": "sp7-past-simple-questions",
+         "title": "Past Simple: вопросы и краткие ответы (Did you…? Yes, I did.)",
+         "href": "lessons/sp7/past-simple-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "used to",
+       "lessons": [
+        {
+         "id": "sp7-used-to",
+         "title": "used to: что было раньше, а теперь нет",
+         "href": "lessons/sp7/used-to.html",
+         "video": true
+        },
+        {
+         "id": "sp7-used-to-vs-past-simple",
+         "title": "used to или Past Simple? (один раз или много)",
+         "href": "lessons/sp7/used-to-vs-past-simple.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 3 · Profiles",
      "topics": [
       {

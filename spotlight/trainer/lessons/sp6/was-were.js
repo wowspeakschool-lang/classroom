@@ -222,7 +222,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Fifty years ago there ___ no computers in my mum's school.",
+      "q": "Fifty years ago there ___ no computers in my granny's school.",
       "opts": [
        {
         "t": "were",

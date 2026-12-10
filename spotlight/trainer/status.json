@@ -3006,6 +3006,66 @@
    "subtopics": [
     "Question tags: never/hardly/seldom/rarely → утвердительный хвост"
    ]
+  },
+  {
+   "id": "sp7-past-simple-ed",
+   "grade": 7,
+   "title": "Past Simple: окончание -ed и слова yesterday, ago",
+   "file": "lessons/sp7/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed",
+    "Past Simple: значение — действие в прошлом (yesterday, ago)"
+   ]
+  },
+  {
+   "id": "sp7-past-simple-negatives",
+   "grade": 7,
+   "title": "Past Simple: отрицание (didn't play, didn't go)",
+   "file": "lessons/sp7/past-simple-negatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — отрицание (didn't + V)",
+    "Past Simple: неправильные глаголы — отрицание (didn't go)"
+   ]
+  },
+  {
+   "id": "sp7-past-simple-questions",
+   "grade": 7,
+   "title": "Past Simple: вопросы и краткие ответы (Did you…? Yes, I did.)",
+   "file": "lessons/sp7/past-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — вопросы (Did …?)",
+    "Past Simple: неправильные глаголы — вопросы (Did … go?)",
+    "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
+   ]
+  },
+  {
+   "id": "sp7-used-to",
+   "grade": 7,
+   "title": "used to: что было раньше, а теперь нет",
+   "file": "lessons/sp7/used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "used to: значение — прошлые привычки и регулярные действия",
+    "used to: значение — прошлые состояния, которых больше нет"
+   ]
+  },
+  {
+   "id": "sp7-used-to-vs-past-simple",
+   "grade": 7,
+   "title": "used to или Past Simple? (один раз или много)",
+   "file": "lessons/sp7/used-to-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "used to: однократное действие — только Past Simple"
+   ]
   }
  ]
 }
