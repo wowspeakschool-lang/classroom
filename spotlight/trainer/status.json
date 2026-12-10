@@ -849,6 +849,41 @@
     "Past Simple: правильные глаголы — вопросы (Did …?)",
     "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
    ]
+  },
+  {
+   "id": "sp3-present-simple",
+   "grade": 3,
+   "title": "I like / he likes",
+   "file": "lessons/sp3/present-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки"
+   ]
+  },
+  {
+   "id": "sp3-present-simple-negative",
+   "grade": 3,
+   "title": "I don't like / he doesn't like",
+   "file": "lessons/sp3/present-simple-negative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: отрицание (don't/doesn't)"
+   ]
+  },
+  {
+   "id": "sp3-present-simple-questions",
+   "grade": 3,
+   "title": "Do you like…? — Yes, I do",
+   "file": "lessons/sp3/present-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: общие вопросы (Do/Does …?)",
+    "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
+   ]
   }
  ]
 }

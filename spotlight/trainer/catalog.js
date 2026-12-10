@@ -446,6 +446,29 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp3-present-simple",
+         "title": "I like / he likes",
+         "href": "lessons/sp3/present-simple.html",
+         "video": false
+        },
+        {
+         "id": "sp3-present-simple-negative",
+         "title": "I don't like / he doesn't like",
+         "href": "lessons/sp3/present-simple-negative.html",
+         "video": true
+        },
+        {
+         "id": "sp3-present-simple-questions",
+         "title": "Do you like…? — Yes, I do",
+         "href": "lessons/sp3/present-simple-questions.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

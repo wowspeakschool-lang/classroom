@@ -28,7 +28,7 @@ window.LESSON = {
      "She like{o:s} jelly.\nОна любит желе."
     ],
     [
-     "{b:Lulu, Dad,}\n{b:my cat}",
+     "{b:Lulu, Dad,}\n{b:my cat}\nкто-то один",
      "Dad like{o:s} jelly.\nПапа любит желе."
     ]
    ]
