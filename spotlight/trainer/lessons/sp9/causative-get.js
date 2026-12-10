@@ -115,7 +115,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "This shirt is dirty. You should ___ .",
+      "q": "This shirt is dirty. You should ___.",
       "opts": [
        {
         "t": "get it cleaned",

@@ -94,7 +94,7 @@ window.LESSON = {
    },
    {
     "en": "Our neighbours often complain about the traffic.",
-    "ru": "Наши соседи часто жалуются на машины на улице."
+    "ru": "Наши соседи часто жалуются на пробки."
    },
    {
     "en": "My little brother can't dress himself yet.",

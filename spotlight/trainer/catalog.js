@@ -4064,6 +4064,67 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 5 · Art & Literature",
+     "topics": [
+      {
+       "topic": "Expressing preference (prefer / would rather)",
+       "lessons": [
+        {
+         "id": "sp9-prefer-would-rather",
+         "title": "prefer и would rather: что нравится больше",
+         "href": "lessons/sp9/prefer-would-rather.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 6 · Town & Community",
+     "topics": [
+      {
+       "topic": "Causative (have something done)",
+       "lessons": [
+        {
+         "id": "sp9-causative",
+         "title": "have something done: это сделали для меня",
+         "href": "lessons/sp9/causative.html",
+         "video": false
+        },
+        {
+         "id": "sp9-causative-tenses",
+         "title": "have something done во всех временах",
+         "href": "lessons/sp9/causative-tenses.html",
+         "video": false
+        },
+        {
+         "id": "sp9-causative-get",
+         "title": "get something done и had his bike stolen",
+         "href": "lessons/sp9/causative-get.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Passive Voice",
+       "lessons": [
+        {
+         "id": "sp9-passive",
+         "title": "Passive Voice: is made, was built (by / with)",
+         "href": "lessons/sp9/passive.html",
+         "video": false
+        },
+        {
+         "id": "sp9-passive-tenses",
+         "title": "Passive Voice: is being built, has been opened, will have been finished",
+         "href": "lessons/sp9/passive-tenses.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Challenges",
      "topics": [
       {

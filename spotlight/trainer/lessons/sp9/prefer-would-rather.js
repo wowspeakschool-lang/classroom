@@ -576,7 +576,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "I'd prefer ___ . It's not far.",
+        "t": "I'd prefer ___. It's not far.",
         "opts": [
          {
           "t": "to walk",

@@ -155,7 +155,7 @@ window.LESSON = {
    "hint": "Сейчас — is being; уже — has been; к сроку в будущем — will have been. Последнее слово — V3.",
    "items": [
     {
-     "q": "Sorry, you can't use the pool today. It ___ .",
+     "q": "Sorry, you can't use the pool today. It ___.",
      "opts": [
       {
        "t": "is being cleaned",
@@ -172,7 +172,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "We can't drive down Green Street. It ___ .",
+      "q": "We can't drive down Green Street. It ___.",
       "opts": [
        {
         "t": "is being repaired",
@@ -208,7 +208,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Look! The old fountain in the square ___ .",
+      "q": "Look! The old fountain in the square ___.",
       "opts": [
        {
         "t": "has been restored",
@@ -227,7 +227,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "By the end of next year, the new metro line ___ .",
+     "q": "By the end of next year, the new metro line ___.",
      "opts": [
       {
        "t": "will have been finished",
@@ -611,7 +611,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Our town has changed so much! Look, the old cinema ___ .",
+       "t": "Our town has changed so much! Look, the old cinema ___.",
        "opts": [
         {
          "t": "has been knocked down",
@@ -704,7 +704,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Because our classroom ___ .",
+        "t": "Because our classroom ___.",
         "opts": [
          {
           "t": "is being painted",

@@ -185,7 +185,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "My phone screen is broken. I need ___ .",
+     "q": "My phone screen is broken. I need ___.",
      "opts": [
       {
        "t": "to have it fixed",
@@ -202,7 +202,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "The car is making a strange noise. You should ___ .",
+      "q": "The car is making a strange noise. You should ___.",
       "opts": [
        {
         "t": "have it checked",

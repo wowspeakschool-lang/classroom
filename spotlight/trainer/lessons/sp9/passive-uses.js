@@ -223,20 +223,20 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Учитель рассказывает о телефоне. Главное — кто его изобрёл. Как сказать?",
+      "q": "Учитель рассказывает о книге. Главное — кто её написал. Как сказать?",
       "opts": [
        {
-        "t": "The telephone was invented by Alexander Graham Bell.",
+        "t": "Alice in Wonderland was written by Lewis Carroll.",
         "ok": true,
-        "why": "Важно, кто: *by Alexander Graham Bell* в конце — самое главное."
+        "why": "Важно, кто: *by Lewis Carroll* в конце — самое главное."
        },
        {
-        "t": "The telephone was invented.",
-        "why": "Самое важное — кто изобрёл — не сказано. Нужно *by Alexander Graham Bell*."
+        "t": "Alice in Wonderland was written.",
+        "why": "Самое важное — кто написал — не сказано. Нужно *by Lewis Carroll*."
        },
        {
-        "t": "The telephone invented Alexander Graham Bell.",
-        "why": "Так получается «телефон изобрёл Белла». Нужен пассив: *was invented by*."
+        "t": "Alice in Wonderland wrote Lewis Carroll.",
+        "why": "Так получается «Алиса написала Кэрролла». Нужен пассив: *was written by*."
        }
       ]
      }
