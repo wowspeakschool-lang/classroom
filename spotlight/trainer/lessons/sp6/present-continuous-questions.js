@@ -1175,7 +1175,7 @@ window.LESSON = {
        "Верно",
        "Неверно"
       ],
-      "why": "Yes, she is (без сокращения); No, she isn't / she's not; I'm not; Is she…?; amn't не бывает.",
+      "why": "Yes, she is (без сокращения); No, it isn't; I'm not; Is your dad…?; amn't не бывает.",
       "rows": [
        {
         "s": "Is Mum dancing? — Yes, she's.",

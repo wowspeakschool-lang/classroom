@@ -22,14 +22,14 @@ window.LESSON = {
      "*Did* we {b:go}?\nМы ходили?"
     ],
     [
-     "She {p:saw} it.\nОна видела.",
-     "She {r:didn't} {b:see} it.\nОна не видела.",
-     "*Did* she {b:see} it?\nОна видела?"
+     "She {p:saw} it.\nОна это видела.",
+     "She {r:didn't} {b:see} it.\nОна этого не видела.",
+     "*Did* she {b:see} it?\nОна это видела?"
     ],
     [
-     "He {p:bought} it.\nОн купил.",
-     "He {r:didn't} {b:buy} it.\nОн не купил.",
-     "*Did* he {b:buy} it?\nОн купил?"
+     "He {p:bought} it.\nОн это купил.",
+     "He {r:didn't} {b:buy} it.\nОн этого не купил.",
+     "*Did* he {b:buy} it?\nОн это купил?"
     ],
     [
      "They {p:ate}.\nОни поели.",
