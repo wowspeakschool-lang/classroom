@@ -3361,6 +3361,81 @@
     "Conditionals (Type 2): If + Past Continuous",
     "Conditionals (Type 3): If + Past Perfect Continuous"
    ]
+  },
+  {
+   "id": "sp8-must-have-to",
+   "grade": 8,
+   "title": "must и have to: «должен» и «приходится»; don't have to — «не нужно»",
+   "file": "lessons/sp8/must-have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: don't / doesn't have to — отсутствие необходимости"
+   ]
+  },
+  {
+   "id": "sp8-had-to-neednt",
+   "grade": 8,
+   "title": "had to, didn't have to, needn't: «пришлось» и «не нужно»",
+   "file": "lessons/sp8/had-to-neednt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: had to — прошедшее время",
+    "have to: didn't have to — не было необходимости в прошлом",
+    "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)"
+   ]
+  },
+  {
+   "id": "sp8-should",
+   "grade": 8,
+   "title": "should: даём совет",
+   "file": "lessons/sp8/should.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to"
+   ]
+  },
+  {
+   "id": "sp8-should-ought-to",
+   "grade": 8,
+   "title": "should и ought to: совет и долг",
+   "file": "lessons/sp8/should-ought-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: ought to (= should)",
+    "should/shouldn't: значение — обязательство, долг (слабая обязанность)"
+   ]
+  },
+  {
+   "id": "sp8-may-might",
+   "grade": 8,
+   "title": "can, may, might, could: «бывает» и «может быть»",
+   "file": "lessons/sp8/may-might.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "may/might: can — общая (теоретическая) возможность",
+    "may/might: could/may/might — возможность в конкретной ситуации",
+    "may/might: возможность в вопросах — can/could/might, но не may"
+   ]
+  },
+  {
+   "id": "sp8-modals-deduction",
+   "grade": 8,
+   "title": "must be, might be, can't be: делаем выводы",
+   "file": "lessons/sp8/modals-deduction.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): must — уверенность (о настоящем)",
+    "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
+    "Modal verbs (deduction): can't/couldn't — невозможность (о настоящем)"
+   ]
   }
  ]
 }

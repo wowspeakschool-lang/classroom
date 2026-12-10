@@ -533,7 +533,7 @@ window.LESSON = {
   {
    "type": "sort",
    "title": "Какая форма have нужна?",
-   "hint": "need, want → *to have*; like, enjoy → *having*; should, must, can → *have* без to.",
+   "hint": "need, want → *to have*; enjoy → *having*; should, must, can → *have* без to.",
    "items": [
     {
      "cols": [
@@ -541,7 +541,7 @@ window.LESSON = {
       "having",
       "have"
      ],
-     "why": "need/want + to have; like/enjoy + having; should/must/can + have.",
+     "why": "need/want + to have; enjoy + having; should/must/can + have.",
      "cards": [
       {
        "t": "I need ___ my bike repaired.",
@@ -559,9 +559,9 @@ window.LESSON = {
        "why": "После *enjoy* — *having*."
       },
       {
-       "t": "He likes ___ his car washed.",
+       "t": "He enjoys ___ his car washed.",
        "c": 1,
-       "why": "После *like* — *having*."
+       "why": "После *enjoy* — *having*."
       },
       {
        "t": "You must ___ your eyes tested.",
@@ -580,7 +580,7 @@ window.LESSON = {
        "having",
        "have"
       ],
-      "why": "need/want + to have; like/enjoy + having; should/must/can + have.",
+      "why": "need/want + to have; enjoy + having; should/must/can + have.",
       "cards": [
        {
         "t": "Mum wants ___ her dress shortened.",
@@ -593,9 +593,9 @@ window.LESSON = {
         "why": "После *need* — *to have*."
        },
        {
-        "t": "Kate loves ___ her hair done.",
+        "t": "Kate enjoys ___ her hair done.",
         "c": 1,
-        "why": "После *love* — *having*."
+        "why": "После *enjoy* — *having*."
        },
        {
         "t": "Dad enjoys ___ his shoes polished.",

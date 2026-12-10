@@ -1080,7 +1080,8 @@ window.LESSON = {
      },
      "answer": "I was doing my homework when Dad came home.",
      "alt": [
-      "When Dad came home, I was doing my homework."
+      "When Dad came home, I was doing my homework.",
+      "Dad came home when I was doing my homework."
      ],
      "why": "Уроки шли (was doing), их прервал приход папы (came home).",
      "wrong": [
@@ -1109,7 +1110,8 @@ window.LESSON = {
       },
       "answer": "We were having lunch when Kate phoned.",
       "alt": [
-       "When Kate phoned, we were having lunch."
+       "When Kate phoned, we were having lunch.",
+       "Kate phoned when we were having lunch."
       ],
       "why": "Обед шёл (were having), его прервал звонок Кейт (phoned).",
       "wrong": [

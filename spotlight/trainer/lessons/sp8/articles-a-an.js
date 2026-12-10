@@ -967,27 +967,28 @@ window.LESSON = {
      ],
      "other": "Нужно: Cherries are £5 + a/an + kilo.",
      "retry": {
-      "src": "Eggs are 30p per egg.",
+      "src": "Tickets are £8 per person.",
       "task": "Замени per на a/an.",
       "answers": [
-       "Eggs are 30p an egg."
+       "Tickets are £8 a person."
       ],
-      "why": "per egg = *an egg* (гласный звук).",
+      "why": "per person = *a person*.",
       "wrong": [
        {
         "a": [
-         "Eggs are 30p a egg."
+         "Tickets are £8 an person."
         ],
-        "why": "egg начинается с гласного звука → *an egg*."
+        "why": "person начинается с согласного звука → *a person*."
        },
        {
         "a": [
-         "Eggs are 30p the egg."
+         "Tickets are £8 the person.",
+         "Tickets are £8 for person."
         ],
-        "why": "Цена «за штуку» — *an egg*, не the."
+        "why": "«За человека» — *a person*."
        }
       ],
-      "other": "Нужно: Eggs are 30p + a/an + egg."
+      "other": "Нужно: Tickets are £8 + a + person."
      }
     },
     {

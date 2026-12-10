@@ -2720,6 +2720,72 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 7 · Education",
+     "topics": [
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp8-must-have-to",
+         "title": "must и have to: «должен» и «приходится»; don't have to — «не нужно»",
+         "href": "lessons/sp8/must-have-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp8-had-to-neednt",
+         "title": "had to, didn't have to, needn't: «пришлось» и «не нужно»",
+         "href": "lessons/sp8/had-to-neednt.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "should/shouldn't",
+       "lessons": [
+        {
+         "id": "sp8-should",
+         "title": "should: даём совет",
+         "href": "lessons/sp8/should.html",
+         "video": true
+        },
+        {
+         "id": "sp8-should-ought-to",
+         "title": "should и ought to: совет и долг",
+         "href": "lessons/sp8/should-ought-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "may/might",
+       "lessons": [
+        {
+         "id": "sp8-may-might",
+         "title": "can, may, might, could: «бывает» и «может быть»",
+         "href": "lessons/sp8/may-might.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (deduction)",
+       "lessons": [
+        {
+         "id": "sp8-modals-deduction",
+         "title": "must be, might be, can't be: делаем выводы",
+         "href": "lessons/sp8/modals-deduction.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Pastimes",
      "topics": [
       {

@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "-ing form: I enjoy helping, look forward to seeing, it's no use crying",
  "video": "10+/10+/13+/Gerunds and infinitives, experiences/06.04 Webinar_13+_Gerunds and infinitives, experiences.mp4",
  "memo": {
-  "rule": "После некоторых глаголов, после выражений вроде *it's no use* и *после любого предлога* второй глагол стоит в форме *-ing*: enjoy {o:swimming}, look forward to {o:seeing}.",
+  "rule": "После некоторых глаголов, после выражений вроде *it's no use* и *после любого предлога* второй глагол стоит в форме *‑ing*: enjoy {o:swimming}, look forward to {o:seeing}.",
   "table": {
    "head": [
     "",
@@ -43,21 +43,21 @@ window.LESSON = {
    {
     "bad": "I look forward to see you.",
     "good": "I look forward to seeing you.",
-    "why": "Здесь *to* — предлог, а после предлога — -ing."
+    "why": "Здесь *to* — предлог, а после предлога — ‑ing."
    },
    {
     "bad": "She suggested to go to the park.",
     "good": "She suggested going to the park.",
-    "why": "После *suggest* — только -ing."
+    "why": "После *suggest* — только ‑ing."
    },
    {
     "bad": "It's no use to worry.",
     "good": "It's no use worrying.",
-    "why": "После *it's no use* — -ing."
+    "why": "После *it's no use* — ‑ing."
    }
   ],
-  "remember": "После *любого предлога* — глагол с {o:-ing}. Даже после {p:to} в look forward to, be used to, object to!",
-  "note": "*go* + -ing — про занятия: go swimming, go shopping, go camping. *can't help* — «не могу не…»: I can't help laughing — не могу не смеяться.",
+  "remember": "После *любого предлога* — глагол с {o:‑ing}. Даже после {p:to} в look forward to, be used to, object to!",
+  "note": "*go* + ‑ing — про занятия: go swimming, go shopping, go camping. *can't help* — «не могу не…»: I can't help laughing — не могу не смеяться.",
   "examples": [
    {
     "en": "Have you considered volunteering at the animal shelter?",

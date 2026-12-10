@@ -616,7 +616,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "It's ___ to take a bus. Our tickets cost a lot!",
+        "t": "It's ___ to take a bus. The tickets cost twenty pounds each!",
         "opts": [
          {
           "t": "too expensive",
@@ -1006,7 +1006,8 @@ window.LESSON = {
      "task": "Соедини в одно предложение со словом *enough*.",
      "answers": [
       "We haven't got enough time to see the museum.",
-      "We have not got enough time to see the museum."
+      "We have not got enough time to see the museum.",
+      "We don't have enough time to see the museum."
      ],
      "why": "*enough time to see* — enough перед существительным, потом to + глагол.",
      "wrong": [
@@ -1030,7 +1031,8 @@ window.LESSON = {
       "task": "Соедини в одно предложение со словом *enough*.",
       "answers": [
        "I haven't got enough money to buy these boots.",
-       "I have not got enough money to buy these boots."
+       "I have not got enough money to buy these boots.",
+       "I don't have enough money to buy these boots."
       ],
       "why": "*enough money to buy* — enough перед существительным, потом to + глагол.",
       "wrong": [

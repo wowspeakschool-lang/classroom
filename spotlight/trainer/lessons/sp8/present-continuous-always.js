@@ -230,6 +230,122 @@ window.LESSON = {
       ],
       "other": "Нужно два слова: are + rise с -ing."
      }
+    },
+    {
+     "q": "Hurry up! Your ice cream ___ (melt)!",
+     "answers": [
+      "is melting",
+      "'s melting"
+     ],
+     "why": "Мороженое тает прямо сейчас — меняется: *is melting*.",
+     "wrong": [
+      {
+       "a": [
+        "melts"
+       ],
+       "why": "melts — так говорят об обычном (Ice cream melts in the sun). А здесь тает прямо сейчас: *is melting*."
+      },
+      {
+       "a": [
+        "are melting"
+       ],
+       "why": "ice cream — одно (it), поэтому *is melting*."
+      },
+      {
+       "a": [
+        "is melt"
+       ],
+       "why": "После is — глагол с -ing: *is melting*."
+      }
+     ],
+     "other": "Нужно два слова: is + melt с -ing.",
+     "retry": {
+      "q": "Your little sister ___ (grow) so fast!",
+      "answers": [
+       "is growing",
+       "'s growing"
+      ],
+      "why": "Сестра растёт — меняется: *is growing*.",
+      "wrong": [
+       {
+        "a": [
+         "grows"
+        ],
+        "why": "Здесь удивляются перемене, которая идёт сейчас: *is growing*."
+       },
+       {
+        "a": [
+         "are growing"
+        ],
+        "why": "your little sister — одна (she), поэтому *is growing*."
+       },
+       {
+        "a": [
+         "is grow"
+        ],
+        "why": "После is — глагол с -ing: *is growing*."
+       }
+      ],
+      "other": "Нужно два слова: is + grow с -ing."
+     }
+    },
+    {
+     "q": "You ___ (always / lose) your keys!",
+     "answers": [
+      "are always losing",
+      "'re always losing"
+     ],
+     "why": "Раздражение: You *are always losing* your keys! always — между are и -ing.",
+     "wrong": [
+      {
+       "a": [
+        "always lose"
+       ],
+       "why": "always lose — спокойный факт. Раздражение — *are always losing*."
+      },
+      {
+       "a": [
+        "always are losing"
+       ],
+       "why": "always ставим после are: *are always losing*."
+      },
+      {
+       "a": [
+        "are always loseing"
+       ],
+       "why": "У lose перед -ing e выпадает: *losing*."
+      }
+     ],
+     "other": "Нужно: are + always + lose с -ing.",
+     "retry": {
+      "q": "My brother ___ (constantly / play) loud music!",
+      "answers": [
+       "is constantly playing",
+       "'s constantly playing"
+      ],
+      "why": "Раздражение: My brother *is constantly playing* loud music! constantly — между is и -ing.",
+      "wrong": [
+       {
+        "a": [
+         "constantly plays"
+        ],
+        "why": "constantly plays — звучит спокойно. Раздражение — *is constantly playing*."
+       },
+       {
+        "a": [
+         "constantly is playing"
+        ],
+        "why": "constantly ставим после is: *is constantly playing*."
+       },
+       {
+        "a": [
+         "is constantly play"
+        ],
+        "why": "После constantly — глагол с -ing: *playing*."
+       }
+      ],
+      "other": "Нужно: is + constantly + play с -ing."
+     }
     }
    ]
   },
@@ -422,6 +538,78 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "q": "В каком предложении говорящий *раздражён*?",
+     "opts": [
+      {
+       "t": "You're always leaving the door open!",
+       "ok": true,
+       "why": "*are always leaving* — вечно оставляешь дверь открытой! Это раздражение."
+      },
+      {
+       "t": "You always close the door quietly.",
+       "why": "always + close — спокойный факт (даже похвала), без раздражения."
+      },
+      {
+       "t": "You're closing the door now.",
+       "why": "*now* — просто что происходит сейчас, раздражения нет."
+      }
+     ],
+     "retry": {
+      "q": "В каком предложении говорящий *раздражён*?",
+      "opts": [
+       {
+        "t": "Our neighbours are constantly arguing!",
+        "ok": true,
+        "why": "*are constantly arguing* — постоянно ругаются! Это раздражение."
+       },
+       {
+        "t": "Our neighbours often have barbecues.",
+        "why": "often have — спокойный факт о том, как бывает обычно."
+       },
+       {
+        "t": "Our neighbours are having a barbecue now.",
+        "why": "*now* — просто что происходит сейчас, раздражения нет."
+       }
+      ]
+     }
+    },
+    {
+     "q": "Какое предложение говорит, что что-то *меняется*?",
+     "opts": [
+      {
+       "t": "Life in our town is getting better.",
+       "ok": true,
+       "why": "*is getting better* — жизнь становится лучше: перемена."
+      },
+      {
+       "t": "Life in our town is quiet.",
+       "why": "Это просто описание, как есть, а не перемена."
+      },
+      {
+       "t": "My brother is always complaining about our town!",
+       "why": "*is always complaining* — раздражение («вечно он жалуется!»), а не перемена."
+      }
+     ],
+     "retry": {
+      "q": "Какое предложение говорит, что что-то *меняется*?",
+      "opts": [
+       {
+        "t": "More and more teenagers are learning Chinese.",
+        "ok": true,
+        "why": "*more and more … are learning* — таких подростков всё больше: перемена."
+       },
+       {
+        "t": "Many teenagers learn English at school.",
+        "why": "Это обычное положение дел, а не перемена."
+       },
+       {
+        "t": "My sister is always talking about Chinese films!",
+        "why": "*is always talking* — раздражение, а не перемена."
+       }
+      ]
+     }
     }
    ]
   },
@@ -482,6 +670,59 @@ window.LESSON = {
        }
       ],
       "other": "Начни с It's getting …"
+     }
+    },
+    {
+     "ru": "Её испанский становится лучше.",
+     "words": [
+      "Her",
+      "Spanish",
+      "is",
+      "getting",
+      "better."
+     ],
+     "extra": [
+      "gets"
+     ],
+     "answer": "Her Spanish is getting better.",
+     "why": "Перемена: Her Spanish *is getting* better.",
+     "extraWhy": {
+      "gets": "Перемена идёт в эти дни: *is getting*, а не gets."
+     },
+     "wrong": [
+      {
+       "a": "Her Spanish is better getting.",
+       "why": "Сначала is getting, потом better."
+      }
+     ],
+     "other": "Начни с Her Spanish is …",
+     "retry": {
+      "ru": "Мой брат вечно оставляет свет включённым!",
+      "words": [
+       "My",
+       "brother",
+       "is",
+       "always",
+       "leaving",
+       "the",
+       "lights",
+       "on!"
+      ],
+      "extra": [
+       "leaves"
+      ],
+      "answer": "My brother is always leaving the lights on!",
+      "why": "Раздражение: My brother *is always leaving* the lights on!",
+      "extraWhy": {
+       "leaves": "Раздражение — is always + -ing: *leaving*, а не leaves."
+      },
+      "wrong": [
+       {
+        "a": "My brother always is leaving the lights on!",
+        "why": "always ставим после is: *is always leaving*."
+       }
+      ],
+      "other": "Начни с My brother is always …"
      }
     }
    ]
@@ -669,6 +910,70 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "s": "My parents is always telling me to tidy my room!",
+     "bad": 2,
+     "fix": [
+      "are"
+     ],
+     "why": "my parents — они (they), поэтому *are* always telling.",
+     "wrong": [
+      {
+       "a": [
+        "am"
+       ],
+       "why": "am — только с I. С my parents (they) — *are*."
+      }
+     ],
+     "retry": {
+      "s": "Tom are always making jokes in class!",
+      "bad": 1,
+      "fix": [
+       "is"
+      ],
+      "why": "Tom — он один, поэтому *is* always making.",
+      "wrong": [
+       {
+        "a": [
+         "am"
+        ],
+        "why": "am — только с I. С Tom (he) — *is*."
+       }
+      ]
+     }
+    },
+    {
+     "s": "The weather is get worse.",
+     "bad": 3,
+     "fix": [
+      "getting"
+     ],
+     "why": "После is нужен глагол с -ing: The weather is *getting* worse. У get t удваивается.",
+     "wrong": [
+      {
+       "a": [
+        "geting"
+       ],
+       "why": "У get перед -ing t удваивается: *getting*."
+      }
+     ],
+     "retry": {
+      "s": "My English is improve.",
+      "bad": 3,
+      "fix": [
+       "improving"
+      ],
+      "why": "После is нужен глагол с -ing: My English is *improving*.",
+      "wrong": [
+       {
+        "a": [
+         "improveing"
+        ],
+        "why": "У improve перед -ing e выпадает: *improving*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -734,6 +1039,64 @@ window.LESSON = {
        }
       ],
       "other": "Поставь are constantly перед глаголом и добавь -ing."
+     }
+    },
+    {
+     "src": "Our neighbours make noise. (always)",
+     "task": "Перепиши так, чтобы было слышно раздражение: «вечно они шумят!»",
+     "answers": [
+      "Our neighbours are always making noise!"
+     ],
+     "why": "Раздражение: Our neighbours *are always making* noise!",
+     "wrong": [
+      {
+       "a": [
+        "Our neighbours always make noise!",
+        "Our neighbours always make noise."
+       ],
+       "why": "always make — звучит спокойно. Раздражение — *are always making*."
+      },
+      {
+       "a": [
+        "Our neighbours always are making noise!",
+        "Our neighbours always are making noise."
+       ],
+       "why": "always ставим после are: *are always making*."
+      },
+      {
+       "a": [
+        "Our neighbours are always makeing noise!",
+        "Our neighbours are always makeing noise."
+       ],
+       "why": "У make перед -ing e выпадает: *making*."
+      }
+     ],
+     "other": "Поставь are always перед глаголом и добавь -ing.",
+     "retry": {
+      "src": "My little sister asks silly questions. (constantly)",
+      "task": "Перепиши так, чтобы было слышно раздражение: «она постоянно задаёт глупые вопросы!»",
+      "answers": [
+       "My little sister is constantly asking silly questions!",
+       "My little sister's constantly asking silly questions!"
+      ],
+      "why": "Раздражение: My little sister *is constantly asking* silly questions!",
+      "wrong": [
+       {
+        "a": [
+         "My little sister constantly asks silly questions!",
+         "My little sister constantly asks silly questions."
+        ],
+        "why": "constantly asks — звучит спокойно. Раздражение — *is constantly asking*."
+       },
+       {
+        "a": [
+         "My little sister constantly is asking silly questions!",
+         "My little sister constantly is asking silly questions."
+        ],
+        "why": "constantly ставим после is: *is constantly asking*."
+       }
+      ],
+      "other": "Поставь is constantly перед глаголом и добавь -ing."
      }
     }
    ]

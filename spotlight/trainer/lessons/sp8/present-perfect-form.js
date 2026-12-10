@@ -533,22 +533,22 @@ window.LESSON = {
         "t": "Yes, and he ___ to give it to the children's hospital.",
         "opts": [
          {
-          "t": "has planned",
+          "t": "has decided",
           "ok": true,
-          "why": "he → *has*; plan — короткий глагол → *planned*."
+          "why": "he → *has*; decide кончается на -e → *decided*."
          },
          {
-          "t": "has planed",
-          "why": "plan — короткий глагол, n удваивается: *planned*."
+          "t": "has decideed",
+          "why": "decide кончается на -e → просто +d: *decided*."
          },
          {
-          "t": "have planned",
+          "t": "have decided",
           "why": "С he — *has*."
          }
         ]
        }
       ],
-      "why": "We have earned, Mr Hill has counted, he has planned: has — he/she/it, have — остальные."
+      "why": "We have earned, Mr Hill has counted, he has decided: has — he/she/it, have — остальные."
      }
     }
    ]
@@ -619,19 +619,19 @@ window.LESSON = {
       "3": "*ordered* — верно: order + ed."
      },
      "retry": {
-      "s": "The supermarket have opened a new bakery.",
+      "s": "My aunt have opened a new bakery.",
       "bad": 2,
       "fix": [
        "has"
       ],
-      "why": "The supermarket = it → *has*.",
+      "why": "My aunt = she → *has*.",
       "wrong": [
        {
         "a": [
          "is",
          "are"
         ],
-        "why": "В Present Perfect нужен *have/has*; supermarket = it → *has*."
+        "why": "В Present Perfect нужен *have/has*; aunt = she → *has*."
        }
       ],
       "pick": {

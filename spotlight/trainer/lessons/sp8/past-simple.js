@@ -352,7 +352,7 @@ window.LESSON = {
      ],
      "other": "Вспомни форму глагола meet из таблицы неправильных глаголов.",
      "retry": {
-      "q": "Two years ago my parents ___ (meet) at a friend's wedding.",
+      "q": "Two years ago my cousins ___ (meet) at a friend's wedding.",
       "answers": [
        "met"
       ],

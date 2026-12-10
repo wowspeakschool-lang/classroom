@@ -1068,27 +1068,27 @@ window.LESSON = {
      }
     },
     {
-     "s": "All the tickets have being sold.",
+     "s": "The old bridge has being closed for two weeks.",
      "bad": 4,
      "fix": [
       "been"
      ],
-     "why": "После have — *been*: have been sold.",
+     "why": "После has — *been*: has been closed.",
      "wrong": [
       {
        "a": [
         "be"
        ],
-       "why": "После have нужно *been*."
+       "why": "После has нужно *been*."
       }
      ],
      "pick": {
-      "5": "*sold* стоит правильно — это V3.",
-      "3": "*have* стоит правильно. Ошибка в слове после него."
+      "5": "*closed* стоит правильно — это V3.",
+      "3": "*has* стоит правильно. Ошибка в слове после него."
      },
      "retry": {
-      "s": "The bridge had being closed before the storm.",
-      "bad": 3,
+      "s": "By 2020 the old factory had being closed.",
+      "bad": 6,
       "fix": [
        "been"
       ],
@@ -1102,8 +1102,8 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "4": "*closed* стоит правильно — это V3.",
-       "2": "*had* стоит правильно. Ошибка в слове после него."
+       "7": "*closed* стоит правильно — это V3.",
+       "5": "*had* стоит правильно. Ошибка в слове после него."
       }
      }
     },

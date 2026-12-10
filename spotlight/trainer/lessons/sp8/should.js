@@ -626,32 +626,32 @@ window.LESSON = {
    "hint": "Кому совет → should → глагол → остальное.",
    "items": [
     {
-     "ru": "Тебе стоит попросить учителя о помощи.",
+     "ru": "Тебе стоит записаться в школьную футбольную команду.",
      "words": [
       "you",
       "should",
-      "ask",
-      "your",
-      "teacher",
-      "for",
-      "help"
+      "join",
+      "the",
+      "school",
+      "football",
+      "team"
      ],
      "extra": [
       "to"
      ],
-     "answer": "You should ask your teacher for help.",
+     "answer": "You should join the school football team.",
      "alt": [],
-     "why": "*should* + глагол без to: should ask.",
+     "why": "*should* + глагол без to: should join.",
      "extraWhy": {
       "to": "После should to не ставят."
      },
      "wrong": [
       {
-       "a": "You should ask for help your teacher",
-       "why": "Кого просим (your teacher) — сразу после ask, а for help — в конце."
+       "a": "You should the school football team join",
+       "why": "Глагол стоит сразу после should: should *join* the school football team."
       }
      ],
-     "other": "Начни с You should ask …",
+     "other": "Начни с You should join …",
      "retry": {
       "ru": "Ему стоит меньше времени проводить в интернете.",
       "words": [

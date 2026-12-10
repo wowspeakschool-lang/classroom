@@ -975,19 +975,19 @@ window.LESSON = {
      "why": "После did / didn't: answer, drop, want, annoy — все в начальной форме, без -ed.",
      "retry": {
       "task": "Нажми на все глаголы, которые стоят после did или didn't.",
-      "text": "Did you watch the match on Saturday? I didn't watch it. My brother switched off the TV! Did your team win? I didn't check the score.",
+      "text": "Did you watch the match on Saturday? I didn't watch it. My brother switched off the TV! Did your team play well? I didn't check the score.",
       "ok": [
        2,
        9,
        20,
-       23
+       24
       ],
       "notes": {
        "13": "*switched* — глагол с -ed, перед ним нет did: обычное утверждение.",
        "0": "*Did* — сам помощник. Отметить нужно глагол после него.",
-       "25": "*score* — «счёт», здесь это существительное."
+       "26": "*score* — «счёт», здесь это существительное."
       },
-      "why": "После did / didn't: watch, watch, win, check — все в начальной форме, без -ed."
+      "why": "После did / didn't: watch, watch, play, check — все в начальной форме, без -ed."
      }
     }
    ]

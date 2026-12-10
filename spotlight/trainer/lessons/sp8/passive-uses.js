@@ -883,7 +883,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "Our sweaters is made from organic wool.",
+     "s": "These sweaters is made from organic wool.",
      "bad": 2,
      "fix": [
       "are"

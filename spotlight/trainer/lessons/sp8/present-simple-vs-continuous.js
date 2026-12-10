@@ -197,6 +197,78 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "q": "According to the timetable, the bus ___ at 8.15.",
+     "opts": [
+      {
+       "t": "leaves",
+       "ok": true,
+       "why": "Время по расписанию — Present Simple: *leaves*."
+      },
+      {
+       "t": "is leaving",
+       "why": "Это расписание (timetable) — для него Present Simple: *leaves*."
+      },
+      {
+       "t": "leave",
+       "why": "the bus — он один (it), нужно -s: *leaves*."
+      }
+     ],
+     "retry": {
+      "q": "Look at the programme: the concert ___ at seven.",
+      "opts": [
+       {
+        "t": "starts",
+        "ok": true,
+        "why": "Время по программе — Present Simple: *starts*."
+       },
+       {
+        "t": "is starting",
+        "why": "Это программа концерта — для неё Present Simple: *starts*."
+       },
+       {
+        "t": "start",
+        "why": "the concert — он один (it), нужно -s: *starts*."
+       }
+      ]
+     }
+    },
+    {
+     "q": "I ___ my cousin at the station tomorrow at ten — we've arranged it.",
+     "opts": [
+      {
+       "t": "am meeting",
+       "ok": true,
+       "why": "*we've arranged it* — договорились: *am meeting*."
+      },
+      {
+       "t": "meet",
+       "why": "I meet — «я (обычно) встречаю». А это договорённость на завтра: *am meeting*."
+      },
+      {
+       "t": "meets",
+       "why": "С I окончание -s не ставят, и это договорённость: *am meeting*."
+      }
+     ],
+     "retry": {
+      "q": "We ___ to Kazan on Friday — Dad has already bought the tickets.",
+      "opts": [
+       {
+        "t": "are flying",
+        "ok": true,
+        "why": "Билеты куплены — договорённость: *are flying*."
+       },
+       {
+        "t": "fly",
+        "why": "We fly — «мы (обычно) летаем». А это план на пятницу: *are flying*."
+       },
+       {
+        "t": "flies",
+        "why": "С we окончание -s не ставят, и это план: *are flying*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -428,6 +500,98 @@ window.LESSON = {
       ],
       "other": "Нужно одно слово: cook с окончанием -s."
      }
+    },
+    {
+     "q": "Olga ___ (live) in Kazan, but this month she's staying with us.",
+     "answers": [
+      "lives"
+     ],
+     "why": "Ольга живёт в Казани постоянно: *lives*. А у нас она только в этом месяце.",
+     "wrong": [
+      {
+       "a": [
+        "is living",
+        "'s living"
+       ],
+       "why": "Казань — её постоянный дом, поэтому Present Simple: *lives*."
+      },
+      {
+       "a": [
+        "live"
+       ],
+       "why": "Olga — она, в Present Simple нужно -s: *lives*."
+      }
+     ],
+     "other": "Нужно одно слово: live с окончанием -s.",
+     "retry": {
+      "q": "My uncle ___ (work) as a doctor, but this summer he's working at a children's camp.",
+      "answers": [
+       "works"
+      ],
+      "why": "Врач — его постоянная работа: *works*. А в лагере — только этим летом.",
+      "wrong": [
+       {
+        "a": [
+         "is working",
+         "'s working"
+        ],
+        "why": "Это его постоянная работа, поэтому Present Simple: *works*."
+       },
+       {
+        "a": [
+         "work"
+        ],
+        "why": "my uncle — он, в Present Simple нужно -s: *works*."
+       }
+      ],
+      "other": "Нужно одно слово: work с окончанием -s."
+     }
+    },
+    {
+     "q": "Look at the timetable: the next train to Tver ___ (leave) at 10.25.",
+     "answers": [
+      "leaves"
+     ],
+     "why": "Время по расписанию — Present Simple: *leaves*.",
+     "wrong": [
+      {
+       "a": [
+        "is leaving",
+        "'s leaving"
+       ],
+       "why": "Это расписание (timetable) — для него Present Simple: *leaves*."
+      },
+      {
+       "a": [
+        "leave"
+       ],
+       "why": "the train — он один (it), нужно -s: *leaves*."
+      }
+     ],
+     "other": "Нужно одно слово: leave с окончанием -s.",
+     "retry": {
+      "q": "Tomorrow we ___ (visit) my grandma — Mum has already phoned her.",
+      "answers": [
+       "are visiting",
+       "'re visiting"
+      ],
+      "why": "Мама уже договорилась с бабушкой — договорённость: *are visiting*.",
+      "wrong": [
+       {
+        "a": [
+         "visit"
+        ],
+        "why": "We visit — «мы (обычно) навещаем». А это договорённость на завтра: *are visiting*."
+       },
+       {
+        "a": [
+         "is visiting"
+        ],
+        "why": "С we нужно are: *are visiting*."
+       }
+      ],
+      "other": "Нужно два слова: are + visit с -ing."
+     }
     }
    ]
   },
@@ -585,6 +749,58 @@ window.LESSON = {
       ],
       "other": "Начни с These days Olga is …"
      }
+    },
+    {
+     "ru": "Фильм начинается в восемь.",
+     "words": [
+      "The",
+      "film",
+      "starts",
+      "at",
+      "eight."
+     ],
+     "extra": [
+      "starting"
+     ],
+     "answer": "The film starts at eight.",
+     "why": "Время сеанса — расписание: *starts*.",
+     "extraWhy": {
+      "starting": "Расписание — Present Simple: *starts*."
+     },
+     "wrong": [
+      {
+       "a": "The film at eight starts.",
+       "why": "Глагол стоит сразу после the film: *The film starts at eight*."
+      }
+     ],
+     "other": "Начни с The film …",
+     "retry": {
+      "ru": "Мы уезжаем в понедельник.",
+      "words": [
+       "We're",
+       "leaving",
+       "on",
+       "Monday."
+      ],
+      "extra": [
+       "leave"
+      ],
+      "answer": "We're leaving on Monday.",
+      "alt": [
+       "On Monday we're leaving."
+      ],
+      "why": "Решили, договорились: *We're leaving*.",
+      "extraWhy": {
+       "leave": "После we're нужен глагол с -ing: *leaving*."
+      },
+      "wrong": [
+       {
+        "a": "We're on Monday leaving.",
+        "why": "Глагол с -ing стоит сразу после we're: *We're leaving on Monday*."
+       }
+      ],
+      "other": "Начни с We're …"
+     }
     }
    ]
   },
@@ -737,6 +953,84 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "s": "The film start at 7, so don't be late.",
+     "bad": 2,
+     "fix": [
+      "starts"
+     ],
+     "why": "Время сеанса — расписание, Present Simple; the film — он один: *starts*.",
+     "wrong": [
+      {
+       "a": [
+        "is starting"
+       ],
+       "why": "Время сеанса — по расписанию, нужен Present Simple: *starts*."
+      }
+     ],
+     "retry": {
+      "s": "The train to Moscow leave at 9.15.",
+      "bad": 4,
+      "fix": [
+       "leaves"
+      ],
+      "why": "Время поезда — расписание, Present Simple; the train — он один: *leaves*.",
+      "wrong": [
+       {
+        "a": [
+         "is leaving"
+        ],
+        "why": "Время поезда — по расписанию, нужен Present Simple: *leaves*."
+       }
+      ]
+     }
+    },
+    {
+     "s": "We meeting Grandma at the station tomorrow.",
+     "bad": 1,
+     "fix": [
+      "are meeting",
+      "'re meeting"
+     ],
+     "why": "Договорились — Present Continuous, и без are нельзя: We *are meeting* Grandma.",
+     "wrong": [
+      {
+       "a": [
+        "meet"
+       ],
+       "why": "Договорились встретить завтра — нужен Present Continuous: *are meeting*."
+      },
+      {
+       "a": [
+        "is meeting"
+       ],
+       "why": "С we нужно are: *are meeting*."
+      }
+     ],
+     "retry": {
+      "s": "I having a party on Saturday.",
+      "bad": 1,
+      "fix": [
+       "am having",
+       "'m having"
+      ],
+      "why": "Договорились — Present Continuous, и без am нельзя: I *am having* a party.",
+      "wrong": [
+       {
+        "a": [
+         "have"
+        ],
+        "why": "Вечеринка уже решена — нужен Present Continuous: *am having*."
+       },
+       {
+        "a": [
+         "is having"
+        ],
+        "why": "С I нужно am: *am having*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -793,6 +1087,54 @@ window.LESSON = {
        }
       ],
       "other": "Нужно: My uncle lives in Kazan."
+     }
+    },
+    {
+     "src": "Mia usually goes to school by bus. (these days / walk)",
+     "task": "Скажи, что в эти дни Мия ходит в школу пешком. Начни: These days Mia …",
+     "answers": [
+      "These days Mia is walking to school.",
+      "These days Mia's walking to school."
+     ],
+     "why": "*These days* — временно: Mia *is walking* to school.",
+     "wrong": [
+      {
+       "a": [
+        "These days Mia walks to school."
+       ],
+       "why": "*These days* — временно, нужно *is walking*."
+      },
+      {
+       "a": [
+        "These days Mia is walk to school."
+       ],
+       "why": "После is — глагол с -ing: *walking*."
+      }
+     ],
+     "other": "Нужно: These days Mia is walking to school.",
+     "retry": {
+      "src": "My brother is staying with a friend this week. (usually / live with us)",
+      "task": "Скажи, где брат живёт обычно. Начни: My brother usually …",
+      "answers": [
+       "My brother usually lives with us."
+      ],
+      "why": "*usually* — обычно, Present Simple: My brother usually *lives* with us.",
+      "wrong": [
+       {
+        "a": [
+         "My brother usually is living with us.",
+         "My brother is usually living with us."
+        ],
+        "why": "*usually* — обычно, нужен Present Simple: *lives*."
+       },
+       {
+        "a": [
+         "My brother usually live with us."
+        ],
+        "why": "my brother — он, нужно -s: *lives*."
+       }
+      ],
+      "other": "Нужно: My brother usually lives with us."
      }
     }
    ]

@@ -1134,9 +1134,10 @@ window.LESSON = {
      "s": "My new phone get broken yesterday.",
      "bad": 3,
      "fix": [
-      "got"
+      "got",
+      "was"
      ],
-     "why": "Это было вчера — нужно прошедшее: *got broken*.",
+     "why": "Это было вчера — нужно прошедшее: *got broken* (можно и was broken, но о неприятной неожиданности чаще говорят got).",
      "wrong": [
       {
        "a": [
@@ -1154,9 +1155,10 @@ window.LESSON = {
       "s": "Our dog get lost in the forest last week.",
       "bad": 2,
       "fix": [
-       "got"
+       "got",
+       "was"
       ],
-      "why": "Это было на прошлой неделе — нужно прошедшее: *got lost*.",
+      "why": "Это было на прошлой неделе — нужно прошедшее: *got lost* (можно и was lost, но о неприятной неожиданности чаще говорят got).",
       "wrong": [
        {
         "a": [

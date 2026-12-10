@@ -1233,7 +1233,7 @@ window.LESSON = {
       "1": "*shoes* стоит правильно."
      },
      "retry": {
-      "s": "The photos was taken in Paris.",
+      "s": "These photos was taken in Paris.",
       "bad": 2,
       "fix": [
        "were"

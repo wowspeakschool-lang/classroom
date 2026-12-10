@@ -208,6 +208,78 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "q": "I ___ a new phone for my birthday.",
+     "opts": [
+      {
+       "t": "want",
+       "ok": true,
+       "why": "*want* — «хотеть», чувство, состояние: без -ing."
+      },
+      {
+       "t": "am wanting",
+       "why": "want — глагол состояния, его не ставят в Continuous: *I want*."
+      },
+      {
+       "t": "wanting",
+       "why": "Без -ing: *I want*."
+      }
+     ],
+     "retry": {
+      "q": "This dictionary ___ over 50,000 words.",
+      "opts": [
+       {
+        "t": "contains",
+        "ok": true,
+        "why": "*contain* — «содержать», состояние: *contains*."
+       },
+       {
+        "t": "is containing",
+        "why": "contain — глагол состояния, без -ing: *contains*."
+       },
+       {
+        "t": "contain",
+        "why": "this dictionary — он один (it), нужно -s: *contains*."
+       }
+      ]
+     }
+    },
+    {
+     "q": "Mmm! Something ___ nice in the kitchen.",
+     "opts": [
+      {
+       "t": "smells",
+       "ok": true,
+       "why": "*smell* = «пахнуть» — восприятие, состояние: *smells*."
+      },
+      {
+       "t": "is smelling",
+       "why": "smell = «пахнуть» — состояние, без -ing: *smells*."
+      },
+      {
+       "t": "smell",
+       "why": "something — «что-то», как it: нужно -s — *smells*."
+      }
+     ],
+     "retry": {
+      "q": "Your idea ___ great!",
+      "opts": [
+       {
+        "t": "sounds",
+        "ok": true,
+        "why": "*sound* = «звучать» — восприятие, состояние: *sounds*."
+       },
+       {
+        "t": "is sounding",
+        "why": "sound = «звучать» — состояние, без -ing: *sounds*."
+       },
+       {
+        "t": "sound",
+        "why": "your idea — одна (it), нужно -s: *sounds*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -349,6 +421,98 @@ window.LESSON = {
        }
       ],
       "other": "Нужно: don't + know."
+     }
+    },
+    {
+     "q": "This bag ___ (belong) to my sister.",
+     "answers": [
+      "belongs"
+     ],
+     "why": "*belong* — «принадлежать», состояние: *belongs*.",
+     "wrong": [
+      {
+       "a": [
+        "is belonging",
+        "'s belonging"
+       ],
+       "why": "belong — глагол состояния, без -ing: *belongs*."
+      },
+      {
+       "a": [
+        "belong"
+       ],
+       "why": "this bag — она одна (it), нужно -s: *belongs*."
+      }
+     ],
+     "other": "Нужно одно слово: belong с окончанием -s.",
+     "retry": {
+      "q": "I ___ (owe) Sam 200 roubles.",
+      "answers": [
+       "owe"
+      ],
+      "why": "*owe* — «быть должным», состояние: *I owe*.",
+      "wrong": [
+       {
+        "a": [
+         "am owing",
+         "'m owing"
+        ],
+        "why": "owe — глагол состояния, без -ing: *I owe*."
+       },
+       {
+        "a": [
+         "owes"
+        ],
+        "why": "С I окончание -s не нужно: *I owe*."
+       }
+      ],
+      "other": "Нужно одно слово: owe."
+     }
+    },
+    {
+     "q": "We ___ (have) a great time at the party!",
+     "answers": [
+      "are having",
+      "'re having"
+     ],
+     "why": "have a great time = «отлично проводить время» — действие, поэтому можно -ing: *are having*.",
+     "wrong": [
+      {
+       "a": [
+        "have"
+       ],
+       "why": "Здесь have — не «иметь», а «проводить время» — действие, идёт сейчас: *are having*."
+      },
+      {
+       "a": [
+        "is having"
+       ],
+       "why": "С we нужно are: *are having*."
+      }
+     ],
+     "other": "Нужно два слова: are + have с -ing.",
+     "retry": {
+      "q": "Dad ___ (taste) the soup to see if it needs more salt.",
+      "answers": [
+       "is tasting",
+       "'s tasting"
+      ],
+      "why": "Здесь taste = «пробовать» — действие, идёт сейчас: *is tasting*.",
+      "wrong": [
+       {
+        "a": [
+         "tastes"
+        ],
+        "why": "tastes — «на вкус» (The soup tastes good). А папа пробует суп — действие: *is tasting*."
+       },
+       {
+        "a": [
+         "are tasting"
+        ],
+        "why": "Dad — он один, поэтому *is tasting*."
+       }
+      ],
+      "other": "Нужно два слова: is + taste с -ing."
      }
     }
    ]
@@ -638,6 +802,56 @@ window.LESSON = {
       ],
       "other": "Начни с I owe you …"
      }
+    },
+    {
+     "ru": "Я не помню его имя.",
+     "words": [
+      "I",
+      "don't",
+      "remember",
+      "his",
+      "name."
+     ],
+     "extra": [
+      "remembering"
+     ],
+     "answer": "I don't remember his name.",
+     "why": "remember — состояние: *I don't remember*.",
+     "extraWhy": {
+      "remembering": "remember — состояние, без -ing: *remember*."
+     },
+     "wrong": [
+      {
+       "a": "I remember don't his name.",
+       "why": "don't стоит перед глаголом: *I don't remember*."
+      }
+     ],
+     "other": "Начни с I don't …",
+     "retry": {
+      "ru": "Ты знаешь ответ?",
+      "words": [
+       "Do",
+       "you",
+       "know",
+       "the",
+       "answer?"
+      ],
+      "extra": [
+       "knowing"
+      ],
+      "answer": "Do you know the answer?",
+      "why": "know — состояние, вопрос с do: *Do you know* …?",
+      "extraWhy": {
+       "knowing": "know — состояние, без -ing: *know*."
+      },
+      "wrong": [
+       {
+        "a": "You do know the answer?",
+        "why": "В вопросе do стоит в начале: *Do you know* …?"
+       }
+      ],
+      "other": "Начни с Do you …"
+     }
     }
    ]
   },
@@ -791,6 +1005,72 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "s": "Do you understanding me?",
+     "bad": 2,
+     "fix": [
+      "understand"
+     ],
+     "why": "understand — состояние, без -ing: Do you *understand* me?",
+     "wrong": [
+      {
+       "a": [
+        "understands"
+       ],
+       "why": "После do — глагол без окончаний: *understand*."
+      }
+     ],
+     "retry": {
+      "s": "Does this bag belonging to you?",
+      "bad": 3,
+      "fix": [
+       "belong"
+      ],
+      "why": "belong — состояние, без -ing: Does this bag *belong* to you?",
+      "wrong": [
+       {
+        "a": [
+         "belongs"
+        ],
+        "why": "После does — глагол без -s: *belong*."
+       }
+      ]
+     }
+    },
+    {
+     "s": "Look! Mum tastes the cake.",
+     "bad": 2,
+     "fix": [
+      "is tasting",
+      "'s tasting"
+     ],
+     "why": "Здесь taste = «пробовать» — действие, идёт сейчас (Look!): Mum *is tasting* the cake.",
+     "wrong": [
+      {
+       "a": [
+        "tasting"
+       ],
+       "why": "Одного -ing мало, нужен ещё is: *is tasting*."
+      }
+     ],
+     "retry": {
+      "s": "Shh! Grandpa has a rest.",
+      "bad": 2,
+      "fix": [
+       "is having",
+       "'s having"
+      ],
+      "why": "have a rest = «отдыхать» — действие, идёт сейчас (Shh!): Grandpa *is having* a rest.",
+      "wrong": [
+       {
+        "a": [
+         "having"
+        ],
+        "why": "Одного -ing мало, нужен ещё is: *is having*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -845,6 +1125,54 @@ window.LESSON = {
        }
       ],
       "other": "Нужно: This laptop belongs to my brother."
+     }
+    },
+    {
+     "src": "Are you wanting some juice?",
+     "task": "В вопросе ошибка. Перепиши его правильно.",
+     "answers": [
+      "Do you want some juice?"
+     ],
+     "why": "want — состояние, без -ing. Вопрос: *Do you want* some juice?",
+     "wrong": [
+      {
+       "a": [
+        "Are you want some juice?"
+       ],
+       "why": "Вопрос в Present Simple — с do: *Do you want*?"
+      },
+      {
+       "a": [
+        "Does you want some juice?"
+       ],
+       "why": "С you — do, не does: *Do you want*?"
+      }
+     ],
+     "other": "Нужно: Do you want some juice?",
+     "retry": {
+      "src": "She's not liking her new school.",
+      "task": "В предложении ошибка. Перепиши его правильно.",
+      "answers": [
+       "She doesn't like her new school.",
+       "She does not like her new school."
+      ],
+      "why": "like — состояние, без -ing. Отрицание: She *doesn't like* her new school.",
+      "wrong": [
+       {
+        "a": [
+         "She's not like her new school.",
+         "She isn't like her new school."
+        ],
+        "why": "Отрицание в Present Simple — через doesn't: *She doesn't like*."
+       },
+       {
+        "a": [
+         "She don't like her new school."
+        ],
+        "why": "С she — doesn't, не don't."
+       }
+      ],
+      "other": "Нужно: She doesn't like her new school."
      }
     }
    ]

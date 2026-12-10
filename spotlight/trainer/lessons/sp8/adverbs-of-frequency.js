@@ -999,8 +999,8 @@ window.LESSON = {
          "why": "Do you *often* meet…? — наречие перед глаголом meet."
         },
         {
-         "t": "often do",
-         "why": "Do уже есть в начале вопроса, второй не нужен: Do you *often* meet…?"
+         "t": "always",
+         "why": "*always* — каждый раз, 100%. А Лео отвечает «около трёх раз в неделю» — это *often*."
         }
        ]
       },
@@ -1079,8 +1079,8 @@ window.LESSON = {
           "why": "Does she *often* help…? — наречие перед глаголом help."
          },
          {
-          "t": "often does",
-          "why": "Does уже есть в начале вопроса, второй не нужен: Does she *often* help…?"
+          "t": "never",
+          "why": "*never* — «никогда». Но Бен отвечает «Yes, she does» — она помогает. Нужно *often*."
          }
         ]
        },
