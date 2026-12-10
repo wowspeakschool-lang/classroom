@@ -2174,6 +2174,51 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 7 · In the spotlight",
+     "topics": [
+      {
+       "topic": "Comparative structures",
+       "lessons": [
+        {
+         "id": "sp7-comparative-structures",
+         "title": "as … as, not as … as, less … than, much bigger",
+         "href": "lessons/sp7/comparative-structures.html",
+         "video": true
+        },
+        {
+         "id": "sp7-comparative-structures-more",
+         "title": "the more …, the better; bigger and bigger; by far the best",
+         "href": "lessons/sp7/comparative-structures-more.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp7-comparatives-superlatives",
+         "title": "taller, more famous, the tallest, the most famous",
+         "href": "lessons/sp7/comparatives-superlatives.html",
+         "video": true
+        },
+        {
+         "id": "sp7-comparatives-spelling",
+         "title": "bigger, happier, narrower; cleverer или more clever",
+         "href": "lessons/sp7/comparatives-spelling.html",
+         "video": false
+        },
+        {
+         "id": "sp7-comparatives-irregular",
+         "title": "better, worse, less, further, elder",
+         "href": "lessons/sp7/comparatives-irregular.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Green issues",
      "topics": [
       {

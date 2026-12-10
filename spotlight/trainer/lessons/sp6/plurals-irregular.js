@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Исключения: men, women, children, feet, teeth, mice",
  "video": "10+/10+/13+/Farm animals+irregular plurals/video1498149066.mp4",
  "memo": {
-  "rule": "Обычно «много» = слово + *-s*: cousin → cousin{o:s}. Но шесть слов меняются *целиком*, без -s. Их нужно просто запомнить.",
+  "rule": "Обычно «много» = слово + *-s*: cousin → cousin{o:s}. Но шесть слов меняются *по-особому*, без -s. Их нужно просто запомнить.",
   "table": {
    "head": [
     "{b:Один}",
@@ -893,7 +893,7 @@ window.LESSON = {
    "type": "transform",
    "title": "Один → много",
    "say": "Перепиши предложение во множественном числе.",
-   "hint": "this → these, that → those, is → are. Слово-исключение меняем целиком, без -s. a перед «много» не ставим.",
+   "hint": "this → these, that → those, is → are. Слово-исключение меняем по-особому (как в таблице), без -s. a перед «много» не ставим.",
    "items": [
     {
      "src": "This child is my cousin.",

@@ -2703,6 +2703,71 @@
     "a/an/some/any: a/an vs some/any — исчисляемые ед. ч. во всех типах предложений",
     "a/an/some/any: some в вопросах — просьба и предложение"
    ]
+  },
+  {
+   "id": "sp7-comparative-structures",
+   "grade": 7,
+   "title": "as … as, not as … as, less … than, much bigger",
+   "file": "lessons/sp7/comparative-structures.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: as … as / not as (so) … as",
+    "Comparative structures: less … than / the least … of/in",
+    "Comparative structures: much/a lot/far/a bit/slightly + comparative"
+   ]
+  },
+  {
+   "id": "sp7-comparative-structures-more",
+   "grade": 7,
+   "title": "the more …, the better; bigger and bigger; by far the best",
+   "file": "lessons/sp7/comparative-structures-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: the + comparative …, the + comparative",
+    "Comparative structures: comparative and comparative (shorter and shorter)",
+    "Comparative structures: by far + the superlative"
+   ]
+  },
+  {
+   "id": "sp7-comparatives-superlatives",
+   "grade": 7,
+   "title": "taller, more famous, the tallest, the most famous",
+   "file": "lessons/sp7/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp7-comparatives-spelling",
+   "grade": 7,
+   "title": "bigger, happier, narrower; cleverer или more clever",
+   "file": "lessons/sp7/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est",
+    "Comparatives & Superlatives: прилагательные с двумя способами (clever, quiet, friendly…)"
+   ]
+  },
+  {
+   "id": "sp7-comparatives-irregular",
+   "grade": 7,
+   "title": "better, worse, less, further, elder",
+   "file": "lessons/sp7/comparatives-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)",
+    "Comparatives & Superlatives: far — farther/further, old — elder/eldest"
+   ]
   }
  ]
 }

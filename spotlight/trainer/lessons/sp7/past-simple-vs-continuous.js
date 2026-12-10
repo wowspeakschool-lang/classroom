@@ -87,7 +87,7 @@ window.LESSON = {
       {
        "t": "was walking",
        "ok": true,
-       "why": "Я шёл домой (долго) — и это прервало событие (saw). Долгое — *was walking*."
+       "why": "Я шёл домой (долго), и тут случилось событие (saw). Долгое действие — *was walking*."
       },
       {
        "t": "walked",
@@ -104,7 +104,7 @@ window.LESSON = {
        {
         "t": "was riding",
         "ok": true,
-        "why": "Сара ехала на велосипеде (долго) — и упала. Долгое — *was riding*."
+        "why": "Сара ехала на велосипеде (долго), и тут упала. Долгое действие — *was riding*."
        },
        {
         "t": "rode",
@@ -213,7 +213,7 @@ window.LESSON = {
        {
         "t": "Amy was eating while her dad was washing up.",
         "c": 1,
-        "why": "Действия шли одновременно — Past Continuous: ела и мыл посуду в одно время."
+        "why": "Действия шли одновременно — Past Continuous: Эми ела, а папа в это время мыл посуду."
        },
        {
         "t": "The police stopped the car and checked the driver's papers.",
