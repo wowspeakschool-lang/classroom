@@ -23,3 +23,5 @@
 | At noon Sam, Dan and Pat meet … | at the shop · in a tree · in the park | in the park | shop и tree звучат раньше |
 
 Слова — только пройденные буквы курса и слова-исключения (проверяется сборкой `uroki/final_test.py`).
+
+**Озвучено 10.12.2026** («57 ок»): SpeechKit, голос john, скорость 0.9; распознаватель сверил слово в слово. Файл — `classroom-media/reading10/reading10_final_b9.mp3` (357 933 байта), вписан в `audio` блока 9 итогового теста. Копия блока — `classroom_backup_reading10_final_audio_20261210`.
