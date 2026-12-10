@@ -439,7 +439,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Yes! That day we ___ a big picnic.",
+        "t": "Yes! One day we ___ a big picnic.",
         "opts": [
          {
           "t": "planned",
