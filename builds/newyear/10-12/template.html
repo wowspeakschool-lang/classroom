@@ -408,6 +408,8 @@ body{background:#0e1a3a}
 .diff-pic{position:relative;height:min(calc(100vh - max(9vh,76px) - max(11vh,86px)),calc((96vw - 2vw)/2*4/3));aspect-ratio:3/4;border-radius:12px;overflow:hidden;border:3px solid #fff;cursor:crosshair}
 .diff-pic>img.bg{width:100%;height:100%;display:block}
 .diff-pic img.add{position:absolute;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+.diff-hint{position:absolute;left:20px;bottom:84px;z-index:30;font-size:20px;padding:10px 26px;pointer-events:auto}
+.diff-ring.hint{border-color:#ffd84d;box-shadow:0 0 18px #ffd84d}
 .diff-ring{position:absolute;transform:translate(-50%,-50%);width:17%;aspect-ratio:1;border-radius:50%;border:4px solid #7dff8a;box-shadow:0 0 14px #7dff8a;pointer-events:none}
 /* bonus: shadow behind the curtain */
 .shadow-win{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:10;width:min(56vh,46vw);aspect-ratio:1;border-radius:20px 20px 10px 10px;overflow:hidden;
@@ -1049,7 +1051,11 @@ function startDiff(){$("bonusStage").style.display="none";const body=$("bonusBod
   const tap=(ev,p)=>{const r=p.getBoundingClientRect();const x=(ev.clientX-r.left)/r.width*100,y=(ev.clientY-r.top)/r.height*100;
     const d=D.find(q=>!q.found&&Math.hypot(q.x-x,(q.y-y)*1.33)<9);if(!d){tone(240,.1,"triangle",.06);return;}
     d.found=true;[A,B].forEach(pp=>{const rg=el("div","diff-ring");rg.style.left=d.x+"%";rg.style.top=d.y+"%";pp.appendChild(rg);});sRight();n++;setDots(D.length,n);if(n>=D.length)bonusFinished();};
-  A.onclick=e=>tap(e,A);B.onclick=e=>tap(e,B);}
+  A.onclick=e=>tap(e,A);B.onclick=e=>tap(e,B);
+  /* 💡 a hint: the next difference not yet found blinks on both pictures for a moment */
+  const hb=el("button","btn purple diff-hint");hb.textContent="💡 Hint";body.appendChild(hb);
+  hb.onclick=()=>{const d=D.find(q=>!q.found);if(!d)return;sReveal();[A,B].forEach(pp=>{const rg=el("div","diff-ring hint");rg.style.left=d.x+"%";rg.style.top=d.y+"%";pp.appendChild(rg);
+    rg.animate([{opacity:0,transform:"translate(-50%,-50%) scale(1.6)"},{opacity:1,transform:"translate(-50%,-50%) scale(1)",offset:.25},{opacity:.2,offset:.5},{opacity:1,offset:.75},{opacity:0}],{duration:2600}).onfinish=()=>rg.remove();});};}
 
 /* bonus: SHADOW BEHIND THE CURTAIN — what is it? name it → the curtain opens */
 function startShadow(){$("bonusStage").style.display="none";const body=$("bonusBody");body.style.pointerEvents="auto";bgScreen("bonus-screen","s2_house_lit",.65);
