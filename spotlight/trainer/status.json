@@ -2030,6 +2030,67 @@
    "subtopics": [
     "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)"
    ]
+  },
+  {
+   "id": "sp6-present-simple-questions",
+   "grade": 6,
+   "title": "Present Simple: don't / doesn't, Do / Does …? и краткие ответы",
+   "file": "lessons/sp6/present-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: отрицание (don't/doesn't)",
+    "Present Simple: общие вопросы (Do/Does …?)",
+    "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
+   ]
+  },
+  {
+   "id": "sp6-linkers",
+   "grade": 6,
+   "title": "Linkers: then, after that, later, before, when",
+   "file": "lessons/sp6/linkers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Linkers: слова-связки времени (and, then, after that, when, before, later)"
+   ]
+  },
+  {
+   "id": "sp6-present-continuous",
+   "grade": 6,
+   "title": "Present Continuous: I'm cooking, she's making",
+   "file": "lessons/sp6/present-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
+  },
+  {
+   "id": "sp6-present-continuous-uses",
+   "grade": 6,
+   "title": "Present Continuous: now или these days?",
+   "file": "lessons/sp6/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)"
+   ]
+  },
+  {
+   "id": "sp6-present-continuous-questions",
+   "grade": 6,
+   "title": "Present Continuous: isn't dancing, Are you…? Yes, I am",
+   "file": "lessons/sp6/present-continuous-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: отрицание (I'm not / isn't / aren't)",
+    "Present Continuous: общие вопросы (Am/Is/Are …?)",
+    "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
+   ]
   }
  ]
 }

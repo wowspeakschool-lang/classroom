@@ -1646,6 +1646,61 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 4 · Day after day",
+     "topics": [
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp6-present-simple-questions",
+         "title": "Present Simple: don't / doesn't, Do / Does …? и краткие ответы",
+         "href": "lessons/sp6/present-simple-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Linkers",
+       "lessons": [
+        {
+         "id": "sp6-linkers",
+         "title": "Linkers: then, after that, later, before, when",
+         "href": "lessons/sp6/linkers.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · Feasts",
+     "topics": [
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp6-present-continuous",
+         "title": "Present Continuous: I'm cooking, she's making",
+         "href": "lessons/sp6/present-continuous.html",
+         "video": false
+        },
+        {
+         "id": "sp6-present-continuous-uses",
+         "title": "Present Continuous: now или these days?",
+         "href": "lessons/sp6/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp6-present-continuous-questions",
+         "title": "Present Continuous: isn't dancing, Are you…? Yes, I am",
+         "href": "lessons/sp6/present-continuous-questions.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },
