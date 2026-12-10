@@ -206,7 +206,7 @@ window.LESSON = {
    "type": "sort",
    "title": "There is или There are?",
    "say": "Разложи концовки: что идёт после There is, а что — после There are.",
-   "hint": "Смотри на слово сразу после пропуска: *a / an* — один предмет; число, *a lot of* или слово на -s — много.",
+   "hint": "Смотри на слово сразу после «…»: *a / an* — один предмет; число, *a lot of* или слово на -s — много.",
    "items": [
     {
      "cols": [
@@ -943,7 +943,7 @@ window.LESSON = {
   },
   {
    "type": "truefalse",
-   "title": "Верно или с ошибкой?",
+   "title": "Правильно или нет?",
    "hint": "Посмотри, сколько предметов, и проверь, есть ли в начале *There*.",
    "items": [
     {
@@ -1002,7 +1002,7 @@ window.LESSON = {
        {
         "s": "There are two bathrooms in the house.",
         "ok": true,
-        "why": "Здесь всё верно: ванных две — *There are*.",
+        "why": "Здесь всё верно: ванных комнат две — *There are*.",
         "brief": "Две ванные — are."
        },
        {
