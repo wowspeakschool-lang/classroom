@@ -40,3 +40,4 @@
 - reported-speech · Past Simple → Past Perfect подаётся как обязательный сдвиг (так в каталоге)
 - 8 класс · примеры про курение (stopped smoking, used to smoke) — оставить?
 - conditionals-continuous · простые hadn't played/had waited — ошибка (задание требует Continuous)
+- reported-questions(-more) · без сдвига времён и с несдвинутыми this/here — ошибка (строгое правило учебника)

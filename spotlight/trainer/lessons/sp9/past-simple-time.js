@@ -428,10 +428,10 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "Прошлое → Past Simple",
-      "Не прошлое"
+      "Сигнал прошлого → Past Simple",
+      "Не сигнал прошлого"
      ],
-     "why": "yesterday, ago, last…, in + прошедший год — сигналы Past Simple. now, every day, tomorrow, next… — не про прошлое.",
+     "why": "yesterday, ago, last…, in + прошедший год — сигналы Past Simple. now, every day, tomorrow, next…, in two days — не про прошлое.",
      "cards": [
       {
        "t": "yesterday evening",
@@ -456,7 +456,7 @@ window.LESSON = {
       {
        "t": "every day",
        "c": 1,
-       "why": "Каждый день — привычка в настоящем (Present Simple)."
+       "why": "Каждый день — сигнал привычки в настоящем (Present Simple), а не прошлого."
       },
       {
        "t": "tomorrow",
@@ -476,10 +476,10 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "Прошлое → Past Simple",
-       "Не прошлое"
+       "Сигнал прошлого → Past Simple",
+       "Не сигнал прошлого"
       ],
-      "why": "yesterday, ago, last…, in + прошедший год — сигналы Past Simple. now, every day, tomorrow, next… — не про прошлое.",
+      "why": "yesterday, ago, last…, in + прошедший год — сигналы Past Simple. now, every day, tomorrow, next…, in two days — не про прошлое.",
       "cards": [
        {
         "t": "last night",
@@ -512,9 +512,9 @@ window.LESSON = {
         "why": "В следующем году — будущее."
        },
        {
-        "t": "usually",
+        "t": "in two days",
         "c": 1,
-        "why": "Обычно — привычка в настоящем (Present Simple)."
+        "why": "*in two days* — «через два дня», это будущее. «Два дня назад» — two days ago."
        },
        {
         "t": "tomorrow morning",
