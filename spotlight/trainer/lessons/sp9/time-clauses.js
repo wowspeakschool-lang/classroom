@@ -366,7 +366,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "If you're tired, I ___ (finish) the project while you rest.",
+     "q": "Go and lie down. I ___ (finish) the project while you rest.",
      "answers": [
       "will finish",
       "'ll finish"
@@ -688,15 +688,7 @@ window.LESSON = {
        "When I get home, I'll call you.",
        "I'll call you when I get home.",
        "When I get home, I will call you.",
-       "I will call you when I get home.",
-       "When I have got home, I'll call you.",
-       "I'll call you when I have got home.",
-       "When I have got home, I will call you.",
-       "I will call you when I have got home.",
-       "When I've got home, I'll call you.",
-       "I'll call you when I've got home.",
-       "When I've got home, I will call you.",
-       "I will call you when I've got home."
+       "I will call you when I get home."
       ],
       "why": "После *when* — настоящее время: *When I get home, I'll call you*.",
       "wrong": [
