@@ -1,0 +1,1098 @@
+[
+{
+"row": 734,
+"term": "acrobatic",
+"ru": "акробатический",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 738,
+"term": "co-educational school",
+"ru": "школа совместного обучения",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 740,
+"term": "dread",
+"ru": "бояться, страшиться",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 741,
+"term": "extra-curricular",
+"ru": "внеклассный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 742,
+"term": "facility",
+"ru": "условие",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 743,
+"term": "home schooling",
+"ru": "домашнее обучение",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 748,
+"term": "private school",
+"ru": "частная школа",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 750,
+"term": "science lab",
+"ru": "научная лаборатория",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 751,
+"term": "single sex school",
+"ru": "школа раздельного обучения",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 752,
+"term": "specialist school",
+"ru": "профильная школа",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 753,
+"term": "state school",
+"ru": "государственная школа",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 758,
+"term": "catch up with",
+"ru": "догонять",
+"pos": "phr v",
+"section": "3a Phrasal verbs",
+"db": [
+"нагнать (упущенное), догнать"
+]
+},
+{
+"row": 760,
+"term": "earn a living",
+"ru": "зарабатывать на жизнь",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 761,
+"term": "sit an exam",
+"ru": "сдавать экзамен",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 762,
+"term": "alternative",
+"ru": "альтернативный",
+"pos": "adj",
+"section": "3b",
+"db": []
+},
+{
+"row": 763,
+"term": "applicant",
+"ru": "кандидат, претендент",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 767,
+"term": "bank clerk",
+"ru": "банковский служащий",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 768,
+"term": "beautician",
+"ru": "косметолог",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 769,
+"term": "celebrity",
+"ru": "звезда, известная личность",
+"pos": "n",
+"section": "3b",
+"db": [
+"знаменитость",
+"знаменитость"
+]
+},
+{
+"row": 771,
+"term": "communication skill",
+"ru": "навык общения",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 772,
+"term": "current",
+"ru": "текущий, нынешний",
+"pos": "adj",
+"section": "3b",
+"db": []
+},
+{
+"row": 773,
+"term": "emergency service",
+"ru": "служба экстренной помощи",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 775,
+"term": "flight attendant",
+"ru": "стюардесса, стюард",
+"pos": "n",
+"section": "3b",
+"db": [
+"бортпроводник"
+]
+},
+{
+"row": 776,
+"term": "florist",
+"ru": "торговец цветами",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 777,
+"term": "freelancer",
+"ru": "внештатный сотрудник",
+"pos": "n",
+"section": "3b",
+"db": [
+"свободный художник; человек, работающий на себя"
+]
+},
+{
+"row": 779,
+"term": "hardworking",
+"ru": "трудолюбивый",
+"pos": "adj",
+"section": "3b",
+"db": [
+"работающий не покладая рук",
+"работающий не покладая рук"
+]
+},
+{
+"row": 781,
+"term": "managing director",
+"ru": "управляющий",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 784,
+"term": "requirement",
+"ru": "требование",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 785,
+"term": "risky",
+"ru": "рискованный, опасный",
+"pos": "adj",
+"section": "3b",
+"db": []
+},
+{
+"row": 786,
+"term": "salary",
+"ru": "заработная плата",
+"pos": "n",
+"section": "3b",
+"db": [
+"зарплата"
+]
+},
+{
+"row": 788,
+"term": "shift work",
+"ru": "сменная работа",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 790,
+"term": "translator",
+"ru": "переводчик",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 793,
+"term": "bring home the bacon",
+"ru": "зарабатывать деньги для семьи",
+"pos": "idm",
+"section": "3b Idioms",
+"db": []
+},
+{
+"row": 794,
+"term": "follow in one's footsteps",
+"ru": "идти по стопам",
+"pos": "idm",
+"section": "3b Idioms",
+"db": []
+},
+{
+"row": 795,
+"term": "in the same boat",
+"ru": "в одинаковом положении",
+"pos": "idm",
+"section": "3b Idioms",
+"db": []
+},
+{
+"row": 796,
+"term": "jack-of-all-trades",
+"ru": "мастер на все руки",
+"pos": "idm",
+"section": "3b Idioms",
+"db": []
+},
+{
+"row": 798,
+"term": "building site",
+"ru": "строительная площадка",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 803,
+"term": "social worker",
+"ru": "социальный работник",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 804,
+"term": "stuntman",
+"ru": "каскадер",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 805,
+"term": "it's no wonder",
+"ru": "неудивительно",
+"pos": "phr",
+"section": "3c Phrases",
+"db": []
+},
+{
+"row": 806,
+"term": "pick at",
+"ru": "ковыряться (о еде)",
+"pos": "phr v",
+"section": "3c Phrasal verbs",
+"db": []
+},
+{
+"row": 808,
+"term": "pick out",
+"ru": "выбирать",
+"pos": "phr v",
+"section": "3c Phrasal verbs",
+"db": []
+},
+{
+"row": 810,
+"term": "job/work",
+"ru": "профессия/работа",
+"pos": "",
+"section": "3c Words often confused",
+"db": []
+},
+{
+"row": 811,
+"term": "staff/employee",
+"ru": "персонал/работник",
+"pos": "",
+"section": "3c Words often confused",
+"db": []
+},
+{
+"row": 812,
+"term": "grade/mark",
+"ru": "степень, отметка/отметка",
+"pos": "",
+"section": "3c Words often confused",
+"db": []
+},
+{
+"row": 813,
+"term": "salary/wage",
+"ru": "заработная плата за год или месяц (оклад)/заработная плата почасовая, понедельная (сдельная)",
+"pos": "",
+"section": "3c Words often confused",
+"db": []
+},
+{
+"row": 816,
+"term": "ashamed",
+"ru": "пристыженный",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 817,
+"term": "beam",
+"ru": "сиять, лучезарно улыбаться",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 819,
+"term": "commercial",
+"ru": "коммерческий",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 821,
+"term": "dedication",
+"ru": "преданность",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 822,
+"term": "depart",
+"ru": "уезжать, уходить",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 823,
+"term": "dimple",
+"ru": "ямочка (на щеке)",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 826,
+"term": "fable",
+"ru": "басня",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 827,
+"term": "fellow",
+"ru": "парень",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 833,
+"term": "maternal instinct",
+"ru": "материнский инстинкт",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 834,
+"term": "misty",
+"ru": "туманный, смутный, неясный",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 835,
+"term": "mutter",
+"ru": "бормотать, говорить невнятно",
+"pos": "v",
+"section": "3d",
+"db": [
+"бубнить"
+]
+},
+{
+"row": 836,
+"term": "noiselessly",
+"ru": "бесшумно",
+"pos": "adv",
+"section": "3d",
+"db": []
+},
+{
+"row": 837,
+"term": "overflowing",
+"ru": "переполненный",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 838,
+"term": "purr",
+"ru": "мурлыкать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 839,
+"term": "short story",
+"ru": "короткий рассказ",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 840,
+"term": "shove",
+"ru": "сунуть, засовывать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 841,
+"term": "sorrow",
+"ru": "горе, печаль",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 842,
+"term": "sorrowfully",
+"ru": "печально, грустно",
+"pos": "adv",
+"section": "3d",
+"db": []
+},
+{
+"row": 844,
+"term": "superfluous",
+"ru": "чрезмерный",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 845,
+"term": "sympathy",
+"ru": "симпатия",
+"pos": "n",
+"section": "3d",
+"db": [
+"сочувствие; сожаление"
+]
+},
+{
+"row": 846,
+"term": "tie",
+"ru": "привязанность, узы",
+"pos": "n",
+"section": "3d",
+"db": [
+"галстук",
+"галстук",
+"завязывать"
+]
+},
+{
+"row": 847,
+"term": "tucked",
+"ru": "засунутый",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 848,
+"term": "fix up",
+"ru": "оборудовать, приготовить",
+"pos": "phr v",
+"section": "3d Phrasal verbs",
+"db": []
+},
+{
+"row": 849,
+"term": "learn something by heart",
+"ru": "учить что-либо наизусть",
+"pos": "phr",
+"section": "3d Phrases",
+"db": []
+},
+{
+"row": 850,
+"term": "sound asleep",
+"ru": "крепко спящий",
+"pos": "phr",
+"section": "3d Phrases",
+"db": []
+},
+{
+"row": 852,
+"term": "application",
+"ru": "заявление (о приеме на работу)",
+"pos": "n",
+"section": "3e",
+"db": [
+"применение"
+]
+},
+{
+"row": 861,
+"term": "identify",
+"ru": "определять",
+"pos": "v",
+"section": "3e",
+"db": []
+},
+{
+"row": 863,
+"term": "industry",
+"ru": "отрасль экономики",
+"pos": "n",
+"section": "3e",
+"db": [
+"промышленность",
+"промышленность"
+]
+},
+{
+"row": 867,
+"term": "previous",
+"ru": "предыдущий",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 869,
+"term": "specific",
+"ru": "особый, особенный",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 871,
+"term": "trustworthy",
+"ru": "надежный, заслуживающий доверия",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 872,
+"term": "unnecessary",
+"ru": "ненужный, излишний",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 874,
+"term": "business studies",
+"ru": "экономическая наука, бизнес",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 875,
+"term": "cheerleading",
+"ru": "поддержка любимой команды",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 878,
+"term": "driver's licence",
+"ru": "водительское удостоверение (права)",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 879,
+"term": "driving lesson",
+"ru": "урок вождения",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 880,
+"term": "elementary school",
+"ru": "начальная школа",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 882,
+"term": "freshman",
+"ru": "учащийся 9-го класса (в США)",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 883,
+"term": "high school",
+"ru": "старшая школа",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 884,
+"term": "independently",
+"ru": "самостоятельно, независимо",
+"pos": "adv",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 885,
+"term": "journalism",
+"ru": "журналистика",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 886,
+"term": "junior",
+"ru": "учащийся 11-го класса (в США)",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 887,
+"term": "informal",
+"ru": "без формальностей, простой",
+"pos": "adj",
+"section": "Culture Corner 3",
+"db": [
+"неофициальный"
+]
+},
+{
+"row": 888,
+"term": "kindergarten",
+"ru": "детский сад",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 889,
+"term": "range",
+"ru": "спектр",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": [
+"зд. варьироваться"
+]
+},
+{
+"row": 891,
+"term": "senior",
+"ru": "учащийся 12-го класса",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 892,
+"term": "sophomore",
+"ru": "учащийся 10-го класса (в США)",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 894,
+"term": "put away",
+"ru": "оставлять, откладывать",
+"pos": "phr v",
+"section": "Culture Corner 3 Phrasal verbs",
+"db": []
+},
+{
+"row": 895,
+"term": "get the chance",
+"ru": "получать шанс",
+"pos": "phr",
+"section": "Culture Corner 3 Phrases",
+"db": []
+},
+{
+"row": 896,
+"term": "get the most out of",
+"ru": "взять как можно больше от",
+"pos": "phr",
+"section": "Culture Corner 3 Phrases",
+"db": []
+},
+{
+"row": 897,
+"term": "benefit",
+"ru": "преимущество",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 898,
+"term": "brief",
+"ru": "краткий, короткий",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 900,
+"term": "conditions",
+"ru": "условия",
+"pos": "n pl",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 901,
+"term": "event",
+"ru": "мероприятие, событие",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 904,
+"term": "sponsored",
+"ru": "организованный, финансированный спонсорами",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 907,
+"term": "well-paid",
+"ru": "хорошо оплачиваемый",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": [
+"высокооплачиваемый"
+]
+},
+{
+"row": 908,
+"term": "lack of",
+"ru": "недостаток чего-либо, кого-либо",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 909,
+"term": "put into action",
+"ru": "приводить в действие",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 912,
+"term": "damage",
+"ru": "урон, вред",
+"pos": "n",
+"section": "Going Green 3",
+"db": [
+"повреждать, портить, наносить ущерб",
+"повреждать, портить",
+"повреждение"
+]
+},
+{
+"row": 914,
+"term": "human activity",
+"ru": "деятельность человека",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 915,
+"term": "increasingly",
+"ru": "все больше и больше",
+"pos": "adv",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 917,
+"term": "newly-born",
+"ru": "новорожденный",
+"pos": "adj",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 922,
+"term": "sunbather",
+"ru": "загорающий",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 923,
+"term": "territory",
+"ru": "территория",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 925,
+"term": "die out",
+"ru": "вымирать, постепенно исчезать",
+"pos": "phr v",
+"section": "Going Green 3 Phrasal verbs",
+"db": []
+},
+{
+"row": 926,
+"term": "do my best",
+"ru": "делать все возможное",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+},
+{
+"row": 927,
+"term": "lay eggs",
+"ru": "откладывать яйца",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+},
+{
+"row": 928,
+"term": "make a difference",
+"ru": "делать мир лучше (здесь)",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+},
+{
+"row": 929,
+"term": "under threat",
+"ru": "под угрозой",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+},
+{
+"row": 930,
+"term": "basic",
+"ru": "основной",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 931,
+"term": "bodybuilding",
+"ru": "бодибилдинг",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 932,
+"term": "competitive",
+"ru": "основанный на конкуренции, соревновании",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 934,
+"term": "customer",
+"ru": "потребитель",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"покупатель, клиент",
+"покупатель, клиент",
+"покупатель"
+]
+},
+{
+"row": 935,
+"term": "desirable",
+"ru": "желательный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 936,
+"term": "efficiently",
+"ru": "разумно, рационально",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 938,
+"term": "extensive",
+"ru": "большой, значительный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 939,
+"term": "fitness",
+"ru": "фитнес",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"физическая форма",
+"физическая форма"
+]
+},
+{
+"row": 940,
+"term": "graduate",
+"ru": "выпускник учебного заведения",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"окончить университет",
+"оканчивать",
+"оканчивать"
+]
+},
+{
+"row": 941,
+"term": "issue",
+"ru": "проблема, вопрос",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 943,
+"term": "occasionally",
+"ru": "иногда, время от времени",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 949,
+"term": "technical",
+"ru": "технический",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 950,
+"term": "vacancy",
+"ru": "вакансия",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 951,
+"term": "well-mannered",
+"ru": "воспитанный, с хорошими манерами",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 952,
+"term": "willingness",
+"ru": "готовность, желание, охота",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 953,
+"term": "under pressure",
+"ru": "под давлением",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+}
+]

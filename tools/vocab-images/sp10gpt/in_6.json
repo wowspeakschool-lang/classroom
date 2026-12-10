@@ -1,0 +1,1632 @@
+[
+{
+"row": 1584,
+"term": "additive",
+"ru": "пищевая добавка",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1586,
+"term": "aubergine",
+"ru": "баклажан",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1592,
+"term": "boost",
+"ru": "стимул, энергия",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1606,
+"term": "cinnamon",
+"ru": "корица",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1608,
+"term": "concentration",
+"ru": "сосредоточенность",
+"pos": "n",
+"section": "6a",
+"db": [
+"концентрация",
+"концентрация"
+]
+},
+{
+"row": 1614,
+"term": "emotionally",
+"ru": "эмоционально",
+"pos": "adv",
+"section": "6a",
+"db": []
+},
+{
+"row": 1617,
+"term": "fig",
+"ru": "инжир",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1619,
+"term": "fizzy",
+"ru": "газированный",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1620,
+"term": "flop",
+"ru": "плюхнуться",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1624,
+"term": "grape",
+"ru": "виноград",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1625,
+"term": "greedy",
+"ru": "прожорливый, жадный",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1627,
+"term": "grin",
+"ru": "широко улыбаться",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1628,
+"term": "handful",
+"ru": "горсть",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1634,
+"term": "lime",
+"ru": "лайм",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1640,
+"term": "minerals",
+"ru": "минеральные вещества",
+"pos": "n pl",
+"section": "6a",
+"db": []
+},
+{
+"row": 1642,
+"term": "oily",
+"ru": "жирный, маслянистый",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1646,
+"term": "peach",
+"ru": "персик",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1647,
+"term": "pear",
+"ru": "груша",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1649,
+"term": "physically",
+"ru": "физически",
+"pos": "adv",
+"section": "6a",
+"db": []
+},
+{
+"row": 1651,
+"term": "plum",
+"ru": "слива",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1655,
+"term": "raspberry",
+"ru": "малина",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1658,
+"term": "roasted",
+"ru": "жареный",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1659,
+"term": "rumble",
+"ru": "урчать",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1661,
+"term": "soothing",
+"ru": "успокаивающий",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1664,
+"term": "still",
+"ru": "негазированный (о воде)",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1666,
+"term": "sweet",
+"ru": "конфета",
+"pos": "n",
+"section": "6a",
+"db": [
+"сладкий",
+"сладкий",
+"сладкий, милый"
+]
+},
+{
+"row": 1667,
+"term": "toasted",
+"ru": "зажаренный",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1670,
+"term": "tummy",
+"ru": "живот",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1673,
+"term": "watermelon",
+"ru": "арбуз",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1674,
+"term": "wrinkle",
+"ru": "морщина",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1677,
+"term": "feel down in the dumps",
+"ru": "находиться в унынии",
+"pos": "phr",
+"section": "6a Phrases",
+"db": []
+},
+{
+"row": 1678,
+"term": "doughnut",
+"ru": "пончик",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1679,
+"term": "indigestion",
+"ru": "расстройство желудка",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1680,
+"term": "itchy",
+"ru": "зудящий",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1682,
+"term": "nut",
+"ru": "орех",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1683,
+"term": "overweight",
+"ru": "полный (о человеке)",
+"pos": "adj",
+"section": "6b",
+"db": [
+"страдающий избыточным весом"
+]
+},
+{
+"row": 1685,
+"term": "seed",
+"ru": "семечко",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1688,
+"term": "sore",
+"ru": "болезненный, причиняющий боль",
+"pos": "adj",
+"section": "6b",
+"db": [
+"воспалённый"
+]
+},
+{
+"row": 1691,
+"term": "sugary",
+"ru": "сладкий",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1692,
+"term": "teaspoon",
+"ru": "чайная ложка",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1694,
+"term": "tooth decay",
+"ru": "разрушение, гниение зубов",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1696,
+"term": "underweight",
+"ru": "неполновесный, с недостаточным весом",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1697,
+"term": "waistline",
+"ru": "талия",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1698,
+"term": "well-balanced",
+"ru": "сбалансированный",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1699,
+"term": "call over",
+"ru": "позвать, вызывать",
+"pos": "phr v",
+"section": "6b Phrasal verbs",
+"db": []
+},
+{
+"row": 1700,
+"term": "cut down",
+"ru": "сокращать",
+"pos": "phr v",
+"section": "6b Phrasal verbs",
+"db": [
+"вырубать"
+]
+},
+{
+"row": 1701,
+"term": "cut out",
+"ru": "исключать",
+"pos": "phr v",
+"section": "6b Phrasal verbs",
+"db": []
+},
+{
+"row": 1702,
+"term": "catch a cold",
+"ru": "простудиться",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1703,
+"term": "off colour",
+"ru": "нездоровый",
+"pos": "idm",
+"section": "6b Idioms",
+"db": []
+},
+{
+"row": 1704,
+"term": "on one's feet",
+"ru": "выздороветь, оправиться после болезни",
+"pos": "idm",
+"section": "6b Idioms",
+"db": []
+},
+{
+"row": 1705,
+"term": "get oneself back into shape",
+"ru": "привести себя в порядок",
+"pos": "idm",
+"section": "6b Idioms",
+"db": []
+},
+{
+"row": 1706,
+"term": "take a turn for the worse",
+"ru": "измениться к худшему",
+"pos": "idm",
+"section": "6b Idioms",
+"db": []
+},
+{
+"row": 1707,
+"term": "dietician",
+"ru": "диетолог",
+"pos": "n",
+"section": "6c",
+"db": []
+},
+{
+"row": 1709,
+"term": "grain",
+"ru": "зерно",
+"pos": "n",
+"section": "6c",
+"db": [
+"зд. песчинка"
+]
+},
+{
+"row": 1717,
+"term": "skimmed",
+"ru": "обезжиренное (о молоке)",
+"pos": "adj",
+"section": "6c",
+"db": []
+},
+{
+"row": 1721,
+"term": "give off",
+"ru": "выделять, излучать",
+"pos": "phr v",
+"section": "6c Phrasal verbs",
+"db": []
+},
+{
+"row": 1723,
+"term": "put on",
+"ru": "набирать (вес)",
+"pos": "phr v",
+"section": "6c Phrasal verbs",
+"db": [
+"надевать",
+"прибавлять"
+]
+},
+{
+"row": 1724,
+"term": "ache/pain",
+"ru": "тупая, ноющая боль/страдание, боль",
+"pos": "n",
+"section": "6c Words often confused",
+"db": []
+},
+{
+"row": 1725,
+"term": "prescription/recipe",
+"ru": "рецепт (медицинский)/рецепт (кулинарный)",
+"pos": "n",
+"section": "6c Words often confused",
+"db": []
+},
+{
+"row": 1726,
+"term": "rotten/sour",
+"ru": "тухлый/кислый",
+"pos": "adj",
+"section": "6c Words often confused",
+"db": []
+},
+{
+"row": 1727,
+"term": "treat/cure",
+"ru": "лечить/излечивать, вылечить",
+"pos": "v",
+"section": "6c Words often confused",
+"db": []
+},
+{
+"row": 1728,
+"term": "cure/heal",
+"ru": "излечивать/исцелять",
+"pos": "v",
+"section": "6c Words often confused",
+"db": []
+},
+{
+"row": 1731,
+"term": "apron",
+"ru": "передник",
+"pos": "n",
+"section": "6d",
+"db": [
+"фартук"
+]
+},
+{
+"row": 1736,
+"term": "copper",
+"ru": "медь",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1739,
+"term": "debt",
+"ru": "долг",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1740,
+"term": "dishonesty",
+"ru": "нечестность",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1741,
+"term": "drawn",
+"ru": "нерешенный",
+"pos": "adj",
+"section": "6d",
+"db": []
+},
+{
+"row": 1742,
+"term": "eager",
+"ru": "страстно желающий, жаждущий",
+"pos": "adj",
+"section": "6d",
+"db": []
+},
+{
+"row": 1743,
+"term": "eventual",
+"ru": "окончательный",
+"pos": "adj",
+"section": "6d",
+"db": []
+},
+{
+"row": 1747,
+"term": "gaze",
+"ru": "уставиться, пристально глядеть",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1750,
+"term": "grace",
+"ru": "молитва",
+"pos": "n",
+"section": "6d",
+"db": [
+"грация, изящество"
+]
+},
+{
+"row": 1751,
+"term": "gruel",
+"ru": "каша",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1752,
+"term": "hunger",
+"ru": "голод",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1753,
+"term": "improvement",
+"ru": "улучшение",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1755,
+"term": "ladle",
+"ru": "половник",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1756,
+"term": "ladleful",
+"ru": "полный половник",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1757,
+"term": "lick",
+"ru": "лизать, облизывать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1758,
+"term": "matter",
+"ru": "значение",
+"pos": "n",
+"section": "6d",
+"db": [
+"дело"
+]
+},
+{
+"row": 1759,
+"term": "nudge",
+"ru": "подталкивать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1761,
+"term": "paralyse",
+"ru": "парализовать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1763,
+"term": "peer",
+"ru": "вглядываться",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1764,
+"term": "polish",
+"ru": "полировать",
+"pos": "v",
+"section": "6d",
+"db": [
+"польский/поляк",
+"красить"
+]
+},
+{
+"row": 1765,
+"term": "prayer",
+"ru": "молитва",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1766,
+"term": "selfishness",
+"ru": "эгоизм",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1767,
+"term": "shriek",
+"ru": "орать, выкрикивать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1768,
+"term": "splash",
+"ru": "капелька",
+"pos": "n",
+"section": "6d",
+"db": [
+"брызгать, плескать",
+"всплеск",
+"брызгаться, плескаться"
+]
+},
+{
+"row": 1770,
+"term": "starvation",
+"ru": "голодная смерть",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1771,
+"term": "stray",
+"ru": "случайный",
+"pos": "adj",
+"section": "6d",
+"db": [
+"бродячий",
+"бездомный"
+]
+},
+{
+"row": 1772,
+"term": "task",
+"ru": "задание, дело",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1776,
+"term": "wink",
+"ru": "подмигивать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1777,
+"term": "workhouse",
+"ru": "мастерская, работный дом",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1779,
+"term": "catch sight of",
+"ru": "заметить, увидеть",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1780,
+"term": "take advantage of",
+"ru": "воспользоваться чем-либо",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1782,
+"term": "as cool as a cucumber",
+"ru": "абсолютно спокойный",
+"pos": "idm",
+"section": "6d Idioms",
+"db": []
+},
+{
+"row": 1783,
+"term": "cry over spilt milk",
+"ru": "что сделано, то сделано",
+"pos": "idm",
+"section": "6d Idioms",
+"db": []
+},
+{
+"row": 1784,
+"term": "in hot water",
+"ru": "в заботах, в хлопотах",
+"pos": "idm",
+"section": "6d Idioms",
+"db": []
+},
+{
+"row": 1785,
+"term": "it's not my cup of tea",
+"ru": "это не по мне",
+"pos": "idm",
+"section": "6d Idioms",
+"db": []
+},
+{
+"row": 1786,
+"term": "adequate",
+"ru": "соответствующий",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1787,
+"term": "assess",
+"ru": "оценивать, давать оценку",
+"pos": "v",
+"section": "6e",
+"db": []
+},
+{
+"row": 1790,
+"term": "booking",
+"ru": "резервирование, бронирование билетов",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1791,
+"term": "choice",
+"ru": "выбор",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1793,
+"term": "decor",
+"ru": "оформление, декор",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1795,
+"term": "consequently",
+"ru": "следовательно, в результате",
+"pos": "adv",
+"section": "6e",
+"db": []
+},
+{
+"row": 1800,
+"term": "funky",
+"ru": "в стиле «фанк» (о музыке)",
+"pos": "adj",
+"section": "6e",
+"db": [
+"классный"
+]
+},
+{
+"row": 1801,
+"term": "furthermore",
+"ru": "кроме того",
+"pos": "adv",
+"section": "6e",
+"db": []
+},
+{
+"row": 1803,
+"term": "inexperienced",
+"ru": "неопытный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1804,
+"term": "international",
+"ru": "международный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1805,
+"term": "limited",
+"ru": "ограниченный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1807,
+"term": "point",
+"ru": "особенность",
+"pos": "n",
+"section": "6e",
+"db": [
+"указывать",
+"пункт",
+"указывать, направлять в нужную сторону"
+]
+},
+{
+"row": 1809,
+"term": "popularity",
+"ru": "популярность",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1813,
+"term": "purpose",
+"ru": "цель",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1818,
+"term": "representative",
+"ru": "член, представитель",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1820,
+"term": "school canteen",
+"ru": "школьная столовая",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1822,
+"term": "standard",
+"ru": "норма, стандарт",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1823,
+"term": "superior",
+"ru": "превосходный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1824,
+"term": "tasteless",
+"ru": "безвкусный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1828,
+"term": "unavoidable",
+"ru": "неизбежный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1830,
+"term": "upbeat",
+"ru": "жизнерадостный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1831,
+"term": "value",
+"ru": "цена",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1832,
+"term": "varied",
+"ru": "различный, меняющийся",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1833,
+"term": "variety",
+"ru": "разнообразие",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1834,
+"term": "various",
+"ru": "разнообразный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1839,
+"term": "cost a fortune",
+"ru": "влететь в копеечку",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1840,
+"term": "I would strongly recommend",
+"ru": "я бы настойчиво рекомендовал",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1842,
+"term": "it takes ages",
+"ru": "на это уйдут годы",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1843,
+"term": "on offer",
+"ru": "в наличии, в меню",
+"pos": "phr",
+"section": "6e Phrases",
+"db": [
+"на распродаже"
+]
+},
+{
+"row": 1844,
+"term": "on the whole",
+"ru": "в общем, в целом",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1845,
+"term": "well worth the money",
+"ru": "стоящий этих денег",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1847,
+"term": "bagpiper",
+"ru": "волынщик",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1851,
+"term": "haggis",
+"ru": "шотландское блюдо, бараний рубец, начиненный потрохами со специями",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1855,
+"term": "liver",
+"ru": "печень",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1856,
+"term": "lung",
+"ru": "легкое",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1858,
+"term": "oatcake",
+"ru": "овсяное печенье",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1859,
+"term": "pipe",
+"ru": "играть (на волынке)",
+"pos": "v",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1861,
+"term": "recite",
+"ru": "читать вслух и наизусть",
+"pos": "v",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1864,
+"term": "sherry trifle",
+"ru": "бисквит, пропитанный вином",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1869,
+"term": "turnip",
+"ru": "репа",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1871,
+"term": "be in for a treat",
+"ru": "быть угощенным",
+"pos": "phr",
+"section": "Culture Corner 6 Phrases",
+"db": []
+},
+{
+"row": 1876,
+"term": "blood vessel",
+"ru": "кровеносный сосуд",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1877,
+"term": "calcium",
+"ru": "кальций",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1878,
+"term": "canine",
+"ru": "клык",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1879,
+"term": "cell",
+"ru": "клетка",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1880,
+"term": "cementum",
+"ru": "цемент",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1882,
+"term": "crown",
+"ru": "коронка",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1883,
+"term": "dentin",
+"ru": "дентин",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1884,
+"term": "enamel",
+"ru": "эмаль",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1885,
+"term": "fasten",
+"ru": "прикреплять",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": [
+"пристегиваться"
+]
+},
+{
+"row": 1886,
+"term": "fluoride",
+"ru": "фтор",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1887,
+"term": "grasp",
+"ru": "хватать, зажимать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1888,
+"term": "grind",
+"ru": "перемалывать, толочь",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": [
+"стирать в порошок"
+]
+},
+{
+"row": 1889,
+"term": "gum",
+"ru": "десна",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1891,
+"term": "incisor",
+"ru": "резец",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1892,
+"term": "jaw bone",
+"ru": "челюстная кость",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1895,
+"term": "milk teeth",
+"ru": "молочные зубы",
+"pos": "n pl",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1896,
+"term": "molar",
+"ru": "коренной зуб",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1897,
+"term": "nerve",
+"ru": "нерв",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1898,
+"term": "outer",
+"ru": "внешний, наружный",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1899,
+"term": "part",
+"ru": "часть",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"разделять, отделять"
+]
+},
+{
+"row": 1900,
+"term": "permanent teeth",
+"ru": "постоянные зубы",
+"pos": "n pl",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1901,
+"term": "pulp",
+"ru": "пульпа, мякоть зуба",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"бесформенная масса"
+]
+},
+{
+"row": 1903,
+"term": "securely",
+"ru": "надежно",
+"pos": "adv",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1904,
+"term": "tear",
+"ru": "рвать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1905,
+"term": "toothpaste",
+"ru": "зубная паста",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1906,
+"term": "unseen",
+"ru": "невидимый",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1907,
+"term": "in good condition",
+"ru": "в хорошем состоянии",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 1908,
+"term": "in the middle",
+"ru": "посередине",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 1910,
+"term": "combat",
+"ru": "бороться",
+"pos": "v",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1912,
+"term": "ecosystem",
+"ru": "экосистема",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1915,
+"term": "fertiliser",
+"ru": "удобрение",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1918,
+"term": "greenfly",
+"ru": "тля",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1920,
+"term": "insecticide",
+"ru": "препарат для уничтожения насекомых, инсектицид",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1921,
+"term": "intensive",
+"ru": "интенсивный",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1923,
+"term": "machinery",
+"ru": "техника, машины",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1924,
+"term": "maintain",
+"ru": "поддерживать",
+"pos": "v",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1925,
+"term": "man-made",
+"ru": "сделанный человеком",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1926,
+"term": "manure",
+"ru": "навоз",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1927,
+"term": "method",
+"ru": "метод",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1929,
+"term": "nutrient",
+"ru": "питательное вещество",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1930,
+"term": "organic farming",
+"ru": "органическое земледелие",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1931,
+"term": "peelings",
+"ru": "кожура, очистки",
+"pos": "n pl",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1932,
+"term": "pest control",
+"ru": "борьба с вредителями",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1937,
+"term": "richness",
+"ru": "плодородие, богатство",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1938,
+"term": "rotating",
+"ru": "сменяющий одну сельскохозяйственную культуру за другой",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1941,
+"term": "tractor",
+"ru": "трактор",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1944,
+"term": "beetroot",
+"ru": "свекла",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1947,
+"term": "diced",
+"ru": "нарезанный кубиками",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1949,
+"term": "fatty",
+"ru": "жирный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1953,
+"term": "lemon juice",
+"ru": "лимонный сок",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1954,
+"term": "minced",
+"ru": "рубленый",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1955,
+"term": "pastry",
+"ru": "кондитерские изделия",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1956,
+"term": "peeled",
+"ru": "очищенный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1958,
+"term": "reputation",
+"ru": "репутация",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1962,
+"term": "shredded",
+"ru": "резаный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1964,
+"term": "suit",
+"ru": "годиться",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"костюм",
+"костюм",
+"подходить, быть к лицу"
+]
+},
+{
+"row": 1965,
+"term": "takeaway food",
+"ru": "еда на вынос (с собой)",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1966,
+"term": "wedding cake",
+"ru": "свадебный торт",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1967,
+"term": "wholesome",
+"ru": "полезный, здоровый",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+}
+]

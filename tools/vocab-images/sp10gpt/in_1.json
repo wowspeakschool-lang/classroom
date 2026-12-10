@@ -1,0 +1,1475 @@
+[
+{
+"row": 11,
+"term": "email",
+"ru": "электронная почта, электронное письмо",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 14,
+"term": "fanatic",
+"ru": "фанат, поклонник",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 15,
+"term": "fascinated",
+"ru": "очарованный",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 16,
+"term": "fight",
+"ru": "драться",
+"pos": "v",
+"section": "1a",
+"db": [
+"бороться",
+"бороться, сражаться"
+]
+},
+{
+"row": 18,
+"term": "gig",
+"ru": "выступление «не в записи, вживую»",
+"pos": "n",
+"section": "1a",
+"db": [
+"концерт (неформальный)"
+]
+},
+{
+"row": 19,
+"term": "horse riding",
+"ru": "катание на лошади",
+"pos": "n",
+"section": "1a",
+"db": [
+"верховая езда",
+"верховая езда"
+]
+},
+{
+"row": 21,
+"term": "national",
+"ru": "народный, общенародный",
+"pos": "adj",
+"section": "1a",
+"db": [
+"национальный"
+]
+},
+{
+"row": 28,
+"term": "send",
+"ru": "отправлять",
+"pos": "v",
+"section": "1a",
+"db": []
+},
+{
+"row": 33,
+"term": "check out",
+"ru": "осматривать",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": [
+"проверить",
+"выезжать (из отеля)"
+]
+},
+{
+"row": 36,
+"term": "all-time favourite",
+"ru": "на все времена, пользующийся неизменным успехом",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 37,
+"term": "be crazy about",
+"ru": "быть без ума от чего-либо, кого-либо",
+"pos": "phr",
+"section": "1a Phrases",
+"db": [
+"быть помешанным на чем-либо"
+]
+},
+{
+"row": 38,
+"term": "be into fashion",
+"ru": "увлекаться, следить за модой",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 40,
+"term": "catch a film",
+"ru": "попасть на фильм, в кино",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 42,
+"term": "do extreme sports",
+"ru": "заниматься экстремальными видами спорта",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 43,
+"term": "do voluntary work",
+"ru": "выполнять добровольную работу",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 44,
+"term": "get angry",
+"ru": "рассердиться, вспылить",
+"pos": "phr",
+"section": "1a Phrases",
+"db": [
+"злиться"
+]
+},
+{
+"row": 45,
+"term": "go clubbing",
+"ru": "ходить в развлекательный клуб",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 46,
+"term": "go for a sporty look",
+"ru": "стремиться иметь спортивный вид",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 47,
+"term": "go on trips to the countryside",
+"ru": "отправляться за город",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 48,
+"term": "go window shopping",
+"ru": "разглядывать витрины",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 49,
+"term": "grab a bite",
+"ru": "перекусить",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 53,
+"term": "take a look",
+"ru": "взглянуть",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 54,
+"term": "the great outdoors",
+"ru": "великолепная природа",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 55,
+"term": "waste of time",
+"ru": "пустая трата времени",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 62,
+"term": "dedicated",
+"ru": "преданный",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 64,
+"term": "express",
+"ru": "выражать",
+"pos": "v",
+"section": "1b",
+"db": []
+},
+{
+"row": 72,
+"term": "mean",
+"ru": "недоброжелательный",
+"pos": "adj",
+"section": "1b",
+"db": [
+"жадный",
+"иметь в виду, обозначать",
+"значить, означать"
+]
+},
+{
+"row": 73,
+"term": "moody",
+"ru": "неуравновешенный, капризный",
+"pos": "adj",
+"section": "1b",
+"db": [
+"легко поддающийся сменам настроения; угрюмый; унылый"
+]
+},
+{
+"row": 76,
+"term": "respected",
+"ru": "уважаемый",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 78,
+"term": "supportive",
+"ru": "поддерживающий кого-либо, лояльный",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 80,
+"term": "trusting",
+"ru": "доверчивый",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 81,
+"term": "well-meaning",
+"ru": "действующий из лучших побуждений",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 82,
+"term": "let down",
+"ru": "разочаровывать, подводить",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 83,
+"term": "a pain in the neck",
+"ru": "зануда, невыносимый человек",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 84,
+"term": "get off one's back",
+"ru": "отстать, оставить в покое",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 85,
+"term": "get on one's nerves",
+"ru": "действовать кому-либо на нервы",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 86,
+"term": "give someone the cold shoulder",
+"ru": "оказывать холодный прием",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 87,
+"term": "like a bear with a sore head",
+"ru": "разъяренный, разозленный",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 88,
+"term": "see eye to eye",
+"ru": "сходиться во взглядах с кем-либо",
+"pos": "idm",
+"section": "1b Idioms",
+"db": []
+},
+{
+"row": 89,
+"term": "careful/caring",
+"ru": "осторожный/заботливый",
+"pos": "",
+"section": "1b Words often confused",
+"db": []
+},
+{
+"row": 90,
+"term": "mean/well-meaning",
+"ru": "недоброжелательный/действующий из лучших побуждений",
+"pos": "",
+"section": "1b Words often confused",
+"db": []
+},
+{
+"row": 91,
+"term": "respected/respectful",
+"ru": "уважаемый/почтительный, вежливый",
+"pos": "",
+"section": "1b Words often confused",
+"db": []
+},
+{
+"row": 92,
+"term": "supporting/supportive",
+"ru": "поддерживающий что-либо/поддерживающий кого-либо",
+"pos": "",
+"section": "1b Words often confused",
+"db": []
+},
+{
+"row": 96,
+"term": "dare",
+"ru": "рисковать",
+"pos": "v",
+"section": "1c",
+"db": []
+},
+{
+"row": 97,
+"term": "excite",
+"ru": "волновать",
+"pos": "v",
+"section": "1c",
+"db": []
+},
+{
+"row": 98,
+"term": "fear",
+"ru": "страх",
+"pos": "n",
+"section": "1c",
+"db": []
+},
+{
+"row": 101,
+"term": "honour",
+"ru": "честь, благородство",
+"pos": "n",
+"section": "1c",
+"db": []
+},
+{
+"row": 103,
+"term": "mystery",
+"ru": "тайна",
+"pos": "n",
+"section": "1c",
+"db": [
+"детективный роман, рассказ",
+"загадка"
+]
+},
+{
+"row": 110,
+"term": "look down on",
+"ru": "смотреть свысока",
+"pos": "phr v",
+"section": "1c Phrasal verbs",
+"db": []
+},
+{
+"row": 112,
+"term": "look out for",
+"ru": "думать о, быть осторожным с",
+"pos": "phr v",
+"section": "1c Phrasal verbs",
+"db": [
+"остерегаться"
+]
+},
+{
+"row": 114,
+"term": "be in a hurry",
+"ru": "торопиться",
+"pos": "phr",
+"section": "1c Phrases",
+"db": []
+},
+{
+"row": 121,
+"term": "awkward",
+"ru": "неуклюжий, неловкий",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 122,
+"term": "baby face",
+"ru": "детское лицо",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 123,
+"term": "best known",
+"ru": "хорошо известный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 124,
+"term": "bloom",
+"ru": "цвести",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 125,
+"term": "brighten",
+"ru": "радовать, наполнять радостью",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 127,
+"term": "cheerfully",
+"ru": "бодро, весело",
+"pos": "adv",
+"section": "1d",
+"db": []
+},
+{
+"row": 128,
+"term": "colt",
+"ru": "жеребенок",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 130,
+"term": "comical",
+"ru": "смешной, комичный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 131,
+"term": "content",
+"ru": "довольный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 132,
+"term": "crackle",
+"ru": "трещать, потрескивать",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 135,
+"term": "delicate-looking",
+"ru": "изящный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 136,
+"term": "disturb",
+"ru": "тревожить, беспокоить",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 137,
+"term": "effect",
+"ru": "эффект",
+"pos": "n",
+"section": "1d",
+"db": [
+"достигать"
+]
+},
+{
+"row": 138,
+"term": "excellently",
+"ru": "превосходно, отлично",
+"pos": "adv",
+"section": "1d",
+"db": []
+},
+{
+"row": 140,
+"term": "expressive",
+"ru": "выразительный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 141,
+"term": "fade",
+"ru": "обесцвечивать, выгорать",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 142,
+"term": "fierce",
+"ru": "жестокий, лютый",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 150,
+"term": "light",
+"ru": "зажигать",
+"pos": "v",
+"section": "1d",
+"db": [
+"лёгкий",
+"светлый (про комнату)",
+"лёгкий, светлый"
+]
+},
+{
+"row": 151,
+"term": "limb",
+"ru": "конечность",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 153,
+"term": "mindful",
+"ru": "заботливый, внимательный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 155,
+"term": "obvious",
+"ru": "явный, открытый, прямой",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 159,
+"term": "pleasant",
+"ru": "приятный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 163,
+"term": "quietly",
+"ru": "тихо",
+"pos": "adv",
+"section": "1d",
+"db": []
+},
+{
+"row": 164,
+"term": "rapidly",
+"ru": "быстро",
+"pos": "adv",
+"section": "1d",
+"db": []
+},
+{
+"row": 166,
+"term": "reflect",
+"ru": "отражать",
+"pos": "v",
+"section": "1d",
+"db": [
+"размышлять, раздумывать",
+"зд. показывать"
+]
+},
+{
+"row": 175,
+"term": "slender",
+"ru": "стройный, тонкий",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 178,
+"term": "stiff",
+"ru": "упругий",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 180,
+"term": "thoughtful",
+"ru": "задумчивый",
+"pos": "adj",
+"section": "1d",
+"db": [
+"заботливый",
+"заботливый",
+"заботливый"
+]
+},
+{
+"row": 181,
+"term": "timid",
+"ru": "робкий, неуверенный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 184,
+"term": "twilight",
+"ru": "сумерки, полумрак",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 185,
+"term": "vain",
+"ru": "тщеславный, самодовольный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 186,
+"term": "venture",
+"ru": "отважиться, решиться",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 189,
+"term": "worn out",
+"ru": "изношенный, потертый",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 190,
+"term": "cut in",
+"ru": "вмешиваться",
+"pos": "phr v",
+"section": "1d Phrasal verbs",
+"db": []
+},
+{
+"row": 192,
+"term": "shoot up",
+"ru": "быстро расти",
+"pos": "phr v",
+"section": "1d Phrasal verbs",
+"db": []
+},
+{
+"row": 193,
+"term": "sweep up",
+"ru": "выметать",
+"pos": "phr v",
+"section": "1d Phrasal verbs",
+"db": []
+},
+{
+"row": 194,
+"term": "in my opinion",
+"ru": "по-моему, на мой взгляд",
+"pos": "phr",
+"section": "1d Phrases",
+"db": []
+},
+{
+"row": 196,
+"term": "think highly of",
+"ru": "быть высокого мнения о",
+"pos": "phr",
+"section": "1d Phrases",
+"db": []
+},
+{
+"row": 197,
+"term": "absolutely",
+"ru": "абсолютно",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 198,
+"term": "advice/advise",
+"ru": "совет, советовать",
+"pos": "n/v",
+"section": "1e",
+"db": []
+},
+{
+"row": 204,
+"term": "especially",
+"ru": "особенно",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 213,
+"term": "private",
+"ru": "частный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 217,
+"term": "sports facilities",
+"ru": "спортивные сооружения",
+"pos": "n pl",
+"section": "1e",
+"db": []
+},
+{
+"row": 221,
+"term": "get on (well) with",
+"ru": "ладить с кем-либо",
+"pos": "phr v",
+"section": "1e Phrasal verbs",
+"db": []
+},
+{
+"row": 222,
+"term": "show around",
+"ru": "сопровождать кого-либо куда-либо",
+"pos": "phr v",
+"section": "1e Phrasal verbs",
+"db": []
+},
+{
+"row": 223,
+"term": "be broke",
+"ru": "остаться без денег",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 224,
+"term": "be up to sth",
+"ru": "заниматься чем-либо",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 226,
+"term": "I haven't heard from you for ages",
+"ru": "не слышал ничего от тебя уже сто лет",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 231,
+"term": "brand name",
+"ru": "фирменная марка, бренд",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 234,
+"term": "designer outfit",
+"ru": "одежда от дизайнеров",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 237,
+"term": "fashionable",
+"ru": "модный",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 238,
+"term": "hood",
+"ru": "капюшон",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": [
+"складной верх"
+]
+},
+{
+"row": 239,
+"term": "individuality",
+"ru": "индивидуальность",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 245,
+"term": "multi-cultural",
+"ru": "многонациональный",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 246,
+"term": "reasonably",
+"ru": "довольно",
+"pos": "adv",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 247,
+"term": "rip",
+"ru": "рвать(ся)",
+"pos": "v",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 249,
+"term": "stick",
+"ru": "придерживаться",
+"pos": "v",
+"section": "Culture Corner 1",
+"db": [
+"клюшка",
+"приклеивать",
+"палка, палочка"
+]
+},
+{
+"row": 251,
+"term": "sweatshirt",
+"ru": "спортивная кофта",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 252,
+"term": "tend",
+"ru": "стремиться",
+"pos": "v",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 253,
+"term": "top designer",
+"ru": "ведущий дизайнер",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 256,
+"term": "trendy",
+"ru": "ультрамодный",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": [
+"модный",
+"модный",
+"модный"
+]
+},
+{
+"row": 257,
+"term": "view",
+"ru": "взгляд",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": [
+"вид",
+"вид",
+"вид"
+]
+},
+{
+"row": 259,
+"term": "well-dressed",
+"ru": "нарядный, элегантный",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": [
+"стильно одетый"
+]
+},
+{
+"row": 261,
+"term": "fall off",
+"ru": "падать, сваливаться",
+"pos": "phr v",
+"section": "Culture Corner 1 Phrasal verbs",
+"db": [
+"отвалиться от чего-либо, отпасть"
+]
+},
+{
+"row": 263,
+"term": "hit the shops",
+"ru": "опустошать магазины",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 264,
+"term": "pick up bargains",
+"ru": "дешево купить",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 265,
+"term": "stand out in a crowd",
+"ru": "выделяться из толпы",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 266,
+"term": "the other way round",
+"ru": "иначе",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 271,
+"term": "counselling service",
+"ru": "консультационная служба",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 272,
+"term": "discrimination",
+"ru": "дискриминация",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 275,
+"term": "employment",
+"ru": "работа, служба",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 277,
+"term": "guest speaker",
+"ru": "приглашенный лектор",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 278,
+"term": "helpline",
+"ru": "телефон доверия",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 279,
+"term": "housing",
+"ru": "дом",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 283,
+"term": "placement agency",
+"ru": "агентство по трудоустройству",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 286,
+"term": "race",
+"ru": "раса",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"гонка"
+]
+},
+{
+"row": 287,
+"term": "reluctant",
+"ru": "неохотный",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 288,
+"term": "responsibility",
+"ru": "обязанность",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"ответственность",
+"ответственность"
+]
+},
+{
+"row": 292,
+"term": "suspect",
+"ru": "подозревать, предполагать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 294,
+"term": "tomboy",
+"ru": "баловница, девочка-сорванец",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 297,
+"term": "youth",
+"ru": "юность, молодость",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 301,
+"term": "a problem shared is a problem halved",
+"ru": "одна голова хорошо, а две лучше",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 302,
+"term": "be made redundant",
+"ru": "быть сокращенным (о работе)",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 303,
+"term": "highly qualified",
+"ru": "высококвалифицированный",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 304,
+"term": "accessories",
+"ru": "аксессуары",
+"pos": "n pl",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 305,
+"term": "chasing arrows",
+"ru": "стрелки, расположенные по кругу (логотип использования вторсырья)",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 309,
+"term": "consume",
+"ru": "потреблять",
+"pos": "v",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 311,
+"term": "eliminate",
+"ru": "ликвидировать, устранять",
+"pos": "v",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 313,
+"term": "fleece jacket",
+"ru": "куртка из флиса",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 318,
+"term": "loop",
+"ru": "круг, кольцо",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 319,
+"term": "manufacture",
+"ru": "производить",
+"pos": "v",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 320,
+"term": "material",
+"ru": "материал",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 326,
+"term": "process",
+"ru": "процесс",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 329,
+"term": "recycle bin",
+"ru": "мусорное ведро",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 330,
+"term": "recycling truck",
+"ru": "мусоровоз",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 331,
+"term": "represent",
+"ru": "представлять",
+"pos": "v",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 332,
+"term": "resources",
+"ru": "ресурсы",
+"pos": "n pl",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 336,
+"term": "wonder",
+"ru": "задаваться вопросом",
+"pos": "v",
+"section": "Going Green 1",
+"db": [
+"интересоваться",
+"чудо",
+"удивляться, интересоваться"
+]
+},
+{
+"row": 345,
+"term": "bead",
+"ru": "бусина",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 346,
+"term": "beauty tips",
+"ru": "рубрика «Как стать красивой»",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 347,
+"term": "beautifully",
+"ru": "красиво",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 348,
+"term": "book review",
+"ru": "обзор книги",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 349,
+"term": "bravely",
+"ru": "смело",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 352,
+"term": "chatroom",
+"ru": "чат",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 353,
+"term": "conquer",
+"ru": "завоевывать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 354,
+"term": "contribution",
+"ru": "вклад",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 358,
+"term": "disadvantage",
+"ru": "неудобство",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 362,
+"term": "excerpt",
+"ru": "отрывок, выдержка",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 365,
+"term": "high-heeled",
+"ru": "на высоких каблуках",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 366,
+"term": "honesty",
+"ru": "честность",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 368,
+"term": "kingdom",
+"ru": "царство",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"королевство"
+]
+},
+{
+"row": 371,
+"term": "memorable",
+"ru": "незабываемый",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 372,
+"term": "movie star",
+"ru": "кинозвезда",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 373,
+"term": "news report",
+"ru": "выпуск новостей",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 378,
+"term": "radio programme",
+"ru": "радиопрограмма",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 381,
+"term": "rejection",
+"ru": "отказ",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 393,
+"term": "trustworthiness",
+"ru": "надежность, добросовестность",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 394,
+"term": "unsure",
+"ru": "неуверенный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 398,
+"term": "bring up",
+"ru": "воспитывать",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+},
+{
+"row": 399,
+"term": "end up",
+"ru": "оканчиваться",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": [
+"оказаться в итоге",
+"оказаться"
+]
+},
+{
+"row": 402,
+"term": "meet up",
+"ru": "встретиться",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+},
+{
+"row": 403,
+"term": "have a fight",
+"ru": "драться",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+},
+{
+"row": 405,
+"term": "sense of humour",
+"ru": "чувство юмора",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+},
+{
+"row": 406,
+"term": "tell the truth",
+"ru": "говорить правду",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+}
+]

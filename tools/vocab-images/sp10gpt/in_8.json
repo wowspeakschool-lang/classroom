@@ -1,0 +1,1372 @@
+[
+{
+"row": 2256,
+"term": "businesswoman",
+"ru": "деловая женщина",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2257,
+"term": "camcorder",
+"ru": "видеокамера",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2263,
+"term": "dictaphone",
+"ru": "диктофон",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2269,
+"term": "gadget",
+"ru": "техническая новинка",
+"pos": "n",
+"section": "8a",
+"db": [
+"электронное устройство, прибор",
+"прибор",
+"прибор"
+]
+},
+{
+"row": 2271,
+"term": "handy",
+"ru": "удобный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 2274,
+"term": "MP3 player",
+"ru": "MP3-плейер",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2277,
+"term": "PDA (personal digital assistant)",
+"ru": "КПК (карманный персональный компьютер)",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2279,
+"term": "radio cassette player",
+"ru": "кассетный магнитофон с радио",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2281,
+"term": "social life",
+"ru": "социальная жизнь",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2284,
+"term": "techno freak",
+"ru": "фанат техники",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2287,
+"term": "university lecture",
+"ru": "лекция в университете",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2288,
+"term": "video mobile phone",
+"ru": "мобильный телефон с камерой",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2289,
+"term": "voice recorder",
+"ru": "диктофон",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2290,
+"term": "Walkman®",
+"ru": "кассетный плейер",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 2291,
+"term": "be hooked on",
+"ru": "быть очень увлеченным",
+"pos": "phr v",
+"section": "8a Phrasal verbs",
+"db": []
+},
+{
+"row": 2293,
+"term": "be (really) into sth",
+"ru": "быть увлеченным чем-либо",
+"pos": "phr",
+"section": "8a Phrases",
+"db": []
+},
+{
+"row": 2294,
+"term": "be on the move",
+"ru": "быть в движении, на ходу",
+"pos": "phr",
+"section": "8a Phrases",
+"db": []
+},
+{
+"row": 2295,
+"term": "it goes without saying",
+"ru": "само собой разумеется",
+"pos": "phr",
+"section": "8a Phrases",
+"db": []
+},
+{
+"row": 2296,
+"term": "keep a record",
+"ru": "вести записи, дневник",
+"pos": "phr",
+"section": "8a Phrases",
+"db": []
+},
+{
+"row": 2298,
+"term": "charged",
+"ru": "заряженный",
+"pos": "adj",
+"section": "8b",
+"db": []
+},
+{
+"row": 2299,
+"term": "charger",
+"ru": "зарядное устройство",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2302,
+"term": "guarantee certificate",
+"ru": "гарантийный талон",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2303,
+"term": "hard drive",
+"ru": "жесткий диск, винчестер",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2304,
+"term": "jam",
+"ru": "сжимать, зажимать, забиваться",
+"pos": "v",
+"section": "8b",
+"db": [
+"варенье",
+"джем, варенье"
+]
+},
+{
+"row": 2305,
+"term": "lens",
+"ru": "линза",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2307,
+"term": "memory card",
+"ru": "карта памяти",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2312,
+"term": "viewfinder",
+"ru": "видоискатель",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 2314,
+"term": "free of charge",
+"ru": "бесплатно",
+"pos": "phr",
+"section": "8b Phrases",
+"db": []
+},
+{
+"row": 2315,
+"term": "in stock",
+"ru": "в наличии, на складе",
+"pos": "phr",
+"section": "8b Phrases",
+"db": []
+},
+{
+"row": 2316,
+"term": "just in case",
+"ru": "на всякий случай",
+"pos": "phr",
+"section": "8b Phrases",
+"db": []
+},
+{
+"row": 2317,
+"term": "under guarantee",
+"ru": "на гарантии",
+"pos": "phr",
+"section": "8b Phrases",
+"db": []
+},
+{
+"row": 2318,
+"term": "back to the drawing board",
+"ru": "начинать заново",
+"pos": "idm",
+"section": "8b Idioms",
+"db": []
+},
+{
+"row": 2319,
+"term": "in the works",
+"ru": "в разработке",
+"pos": "idm",
+"section": "8b Idioms",
+"db": []
+},
+{
+"row": 2320,
+"term": "it's not rocket science",
+"ru": "не требует незаурядных способностей",
+"pos": "idm",
+"section": "8b Idioms",
+"db": []
+},
+{
+"row": 2321,
+"term": "put sth under the microscope",
+"ru": "подвергнуть тщательному исследованию, анализу",
+"pos": "idm",
+"section": "8b Idioms",
+"db": []
+},
+{
+"row": 2322,
+"term": "the price is right",
+"ru": "разумная цена",
+"pos": "idm",
+"section": "8b Idioms",
+"db": []
+},
+{
+"row": 2323,
+"term": "changeover",
+"ru": "преобразование, переход",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 2326,
+"term": "faulty",
+"ru": "бракованный, поврежденный",
+"pos": "adj",
+"section": "8c",
+"db": [
+"неисправный"
+]
+},
+{
+"row": 2327,
+"term": "graphic designer",
+"ru": "графический дизайнер",
+"pos": "n",
+"section": "8c",
+"db": [
+"художник-оформитель"
+]
+},
+{
+"row": 2329,
+"term": "petition",
+"ru": "прошение, жалоба",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 2330,
+"term": "safety",
+"ru": "сохранность, надежность",
+"pos": "n",
+"section": "8c",
+"db": [
+"безопасность"
+]
+},
+{
+"row": 2332,
+"term": "software designer",
+"ru": "разработчик программного обеспечения",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 2333,
+"term": "technician",
+"ru": "техник",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 2334,
+"term": "tight",
+"ru": "непроницаемый, надежный",
+"pos": "adj",
+"section": "8c",
+"db": [
+"облегающий",
+"тесный (об одежде), обтягивающий"
+]
+},
+{
+"row": 2335,
+"term": "up-to-date",
+"ru": "самый последний, современный",
+"pos": "adj",
+"section": "8c",
+"db": []
+},
+{
+"row": 2337,
+"term": "break into",
+"ru": "вламываться",
+"pos": "phr v",
+"section": "8c Phrasal verbs",
+"db": []
+},
+{
+"row": 2338,
+"term": "bring about",
+"ru": "вызывать, осуществлять",
+"pos": "phr v",
+"section": "8c Phrasal verbs",
+"db": []
+},
+{
+"row": 2339,
+"term": "bring back",
+"ru": "возвращать",
+"pos": "phr v",
+"section": "8c Phrasal verbs",
+"db": [
+"приносить обратно"
+]
+},
+{
+"row": 2340,
+"term": "bring on",
+"ru": "вызывать, влиять",
+"pos": "phr v",
+"section": "8c Phrasal verbs",
+"db": []
+},
+{
+"row": 2342,
+"term": "hand in",
+"ru": "сдавать, подавать",
+"pos": "phr v",
+"section": "8c Phrasal verbs",
+"db": []
+},
+{
+"row": 2345,
+"term": "keep one's promise",
+"ru": "сдержать обещание",
+"pos": "phr",
+"section": "8c Phrases",
+"db": []
+},
+{
+"row": 2346,
+"term": "learn/teach",
+"ru": "изучать/обучать",
+"pos": "v",
+"section": "8c Words often confused",
+"db": []
+},
+{
+"row": 2347,
+"term": "reason/cause",
+"ru": "причина/основание",
+"pos": "n",
+"section": "8c Words often confused",
+"db": []
+},
+{
+"row": 2348,
+"term": "problem/trouble",
+"ru": "проблема/беда, горе",
+"pos": "n",
+"section": "8c Words often confused",
+"db": []
+},
+{
+"row": 2349,
+"term": "discover/invent",
+"ru": "обнаруживать/изобретать",
+"pos": "v",
+"section": "8c Words often confused",
+"db": []
+},
+{
+"row": 2350,
+"term": "actual",
+"ru": "действительный, реальный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2351,
+"term": "anticipation",
+"ru": "предчувствие",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2352,
+"term": "apparently",
+"ru": "вероятно, видимо",
+"pos": "adv",
+"section": "8d",
+"db": []
+},
+{
+"row": 2354,
+"term": "aware",
+"ru": "осознающий, осведомленный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2355,
+"term": "bar",
+"ru": "рукоятка",
+"pos": "n",
+"section": "8d",
+"db": [
+"плитка (шоколада)",
+"плитка",
+"плитка"
+]
+},
+{
+"row": 2356,
+"term": "brass rail",
+"ru": "латунный поручень",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2357,
+"term": "confusedness",
+"ru": "замешательство, помутнение",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2359,
+"term": "continuous",
+"ru": "сплошной, непрекращающийся",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2360,
+"term": "convey",
+"ru": "передавать (чувства, ощущения)",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 2362,
+"term": "deepness",
+"ru": "глубина",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2366,
+"term": "excessively",
+"ru": "чрезвычайно",
+"pos": "adv",
+"section": "8d",
+"db": []
+},
+{
+"row": 2367,
+"term": "faint",
+"ru": "бледный, слабый",
+"pos": "adj",
+"section": "8d",
+"db": [
+"падать в обморок",
+"падать в обморок"
+]
+},
+{
+"row": 2368,
+"term": "flicker",
+"ru": "мерцать, вспыхивать, моргать",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 2369,
+"term": "greyness",
+"ru": "серость, мрачность",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2370,
+"term": "hazy",
+"ru": "туманный, неясный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2371,
+"term": "headlong",
+"ru": "безудержный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2372,
+"term": "historian",
+"ru": "историк",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2374,
+"term": "imminent",
+"ru": "неизбежный, надвигающийся",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2375,
+"term": "intellect",
+"ru": "интеллект, ум",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2376,
+"term": "ivory",
+"ru": "сделанный из слоновой кости",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2380,
+"term": "luminous",
+"ru": "светящийся",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2381,
+"term": "merge",
+"ru": "сливаться, соединяться",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 2382,
+"term": "motion",
+"ru": "движение",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2383,
+"term": "murmur",
+"ru": "шепот, приглушенный голос",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2384,
+"term": "narrator",
+"ru": "рассказчик, повествователь",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2386,
+"term": "outline",
+"ru": "очертание",
+"pos": "n",
+"section": "8d",
+"db": [
+"набросок, эскиз"
+]
+},
+{
+"row": 2388,
+"term": "quartz rod",
+"ru": "кварцевый рычаг",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2389,
+"term": "saddle",
+"ru": "сиденье, седло",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2390,
+"term": "scaffolding",
+"ru": "строительные леса",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2391,
+"term": "screw",
+"ru": "шуруп, винт",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2392,
+"term": "sensation",
+"ru": "ощущение, чувство",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2393,
+"term": "smash",
+"ru": "гибель, столкновение",
+"pos": "n",
+"section": "8d",
+"db": [
+"разбивать вдребезги",
+"разбивать вдребезги, ломать"
+]
+},
+{
+"row": 2394,
+"term": "sound",
+"ru": "исправный, прочный",
+"pos": "adj",
+"section": "8d",
+"db": [
+"звук",
+"звук",
+"звук"
+]
+},
+{
+"row": 2396,
+"term": "splendid",
+"ru": "прекрасный, великолепный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2397,
+"term": "starting lever",
+"ru": "пусковой рычаг",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2398,
+"term": "streak",
+"ru": "полоса",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2399,
+"term": "succession",
+"ru": "смена",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2401,
+"term": "swiftly",
+"ru": "быстро",
+"pos": "adv",
+"section": "8d",
+"db": []
+},
+{
+"row": 2404,
+"term": "time machine",
+"ru": "машина времени",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 2408,
+"term": "twinkling",
+"ru": "мелькающий, мерцающий",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2409,
+"term": "unsteady",
+"ru": "неустойчивый",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2410,
+"term": "whirling",
+"ru": "кружащийся, вертящийся",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 2412,
+"term": "constant",
+"ru": "постоянный",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 2415,
+"term": "debate",
+"ru": "обсуждать",
+"pos": "v",
+"section": "8e",
+"db": []
+},
+{
+"row": 2416,
+"term": "distraction",
+"ru": "отвлечение внимания",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2417,
+"term": "disturbance",
+"ru": "нарушение нормальной работы, беспокойство",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2418,
+"term": "educational system",
+"ru": "образовательная система",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2419,
+"term": "emphasis",
+"ru": "акцент, упор, внимание",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2421,
+"term": "interruption",
+"ru": "перерыв, помеха",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2422,
+"term": "personally",
+"ru": "лично",
+"pos": "adv",
+"section": "8e",
+"db": []
+},
+{
+"row": 2426,
+"term": "ringtone",
+"ru": "мелодия телефона",
+"pos": "n",
+"section": "8e",
+"db": [
+"рингтон"
+]
+},
+{
+"row": 2431,
+"term": "technological achievement",
+"ru": "техническое достижение",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2432,
+"term": "welfare",
+"ru": "благосостояние",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2433,
+"term": "show off",
+"ru": "демонстрировать, хвастаться",
+"pos": "phr v",
+"section": "8e Phrasal verbs",
+"db": []
+},
+{
+"row": 2435,
+"term": "in case of emergency",
+"ru": "при крайней необходимости",
+"pos": "phr",
+"section": "8e Phrases",
+"db": []
+},
+{
+"row": 2436,
+"term": "to a certain extent",
+"ru": "в известной мере",
+"pos": "phr",
+"section": "8e Phrases",
+"db": []
+},
+{
+"row": 2437,
+"term": "to my mind",
+"ru": "по моему мнению, по-моему",
+"pos": "phr",
+"section": "8e Phrases",
+"db": []
+},
+{
+"row": 2438,
+"term": "accurately",
+"ru": "точно, тщательно",
+"pos": "adv",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2439,
+"term": "apparatus",
+"ru": "аппарат, устройство",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2441,
+"term": "computing",
+"ru": "компьютеризация",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2443,
+"term": "detailed",
+"ru": "подробный",
+"pos": "adj",
+"section": "Culture Corner 8",
+"db": [
+"детальный, тщательный",
+"детальный"
+]
+},
+{
+"row": 2445,
+"term": "electric motor",
+"ru": "электромотор",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2448,
+"term": "locomotive",
+"ru": "локомотив",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2449,
+"term": "marvel",
+"ru": "чудо, диво, нечто необычное",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2454,
+"term": "string",
+"ru": "нитка, шнурок",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": [
+"веревка"
+]
+},
+{
+"row": 2456,
+"term": "transmit",
+"ru": "передавать",
+"pos": "v",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2457,
+"term": "transmitter",
+"ru": "передатчик",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2459,
+"term": "wireless",
+"ru": "беспроводной",
+"pos": "adj",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2460,
+"term": "take for granted",
+"ru": "принимать как должное",
+"pos": "phr",
+"section": "Culture Corner 8 Phrases",
+"db": []
+},
+{
+"row": 2462,
+"term": "boiling point",
+"ru": "точка кипения",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2464,
+"term": "column",
+"ru": "столбик",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": [
+"колонна"
+]
+},
+{
+"row": 2465,
+"term": "constantly",
+"ru": "постоянно, непрерывно",
+"pos": "adv",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2467,
+"term": "contract",
+"ru": "сужаться",
+"pos": "v",
+"section": "Across the Curriculum 8",
+"db": [
+"договор, контракт"
+]
+},
+{
+"row": 2470,
+"term": "determine",
+"ru": "определять",
+"pos": "v",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2474,
+"term": "freezing point",
+"ru": "температура замерзания",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2475,
+"term": "friction",
+"ru": "трение",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2478,
+"term": "joule",
+"ru": "джоуль (мера измерения энергии)",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2480,
+"term": "measurement",
+"ru": "показатель",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": [
+"система измерения"
+]
+},
+{
+"row": 2481,
+"term": "molecule",
+"ru": "молекула",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2482,
+"term": "nuclear reaction",
+"ru": "ядерная реакция",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2485,
+"term": "thermometer",
+"ru": "термометр",
+"pos": "n",
+"section": "Across the Curriculum 8",
+"db": []
+},
+{
+"row": 2487,
+"term": "warm",
+"ru": "нагревать, согревать",
+"pos": "v",
+"section": "Across the Curriculum 8",
+"db": [
+"тёплый",
+"тёплый",
+"теплый"
+]
+},
+{
+"row": 2488,
+"term": "alternative energy",
+"ru": "альтернативный источник энергии",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2490,
+"term": "dam",
+"ru": "дамба, плотина",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2491,
+"term": "flow",
+"ru": "поток, течение",
+"pos": "n",
+"section": "Going Green 8",
+"db": [
+"течь",
+"течь"
+]
+},
+{
+"row": 2492,
+"term": "fossil fuels",
+"ru": "ископаемые виды топлива",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2494,
+"term": "gas",
+"ru": "газ",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2495,
+"term": "generator",
+"ru": "генератор",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2498,
+"term": "pie chart",
+"ru": "круговая диаграмма",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2501,
+"term": "reservoir",
+"ru": "водохранилище",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2503,
+"term": "solar cell",
+"ru": "элемент солнечной батареи",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2504,
+"term": "solar power station",
+"ru": "солнечная электростанция",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2506,
+"term": "trap",
+"ru": "запирать, улавливать",
+"pos": "v",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2508,
+"term": "wind turbine",
+"ru": "ветряная турбина",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2510,
+"term": "automatically",
+"ru": "автоматически",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2511,
+"term": "biodegradable",
+"ru": "биоразлагаемый",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2513,
+"term": "biomobile",
+"ru": "мобильный телефон с чехлом из экологически чистого материала",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2514,
+"term": "casing",
+"ru": "футляр, чехол",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2515,
+"term": "computer whizz",
+"ru": "компьютерный гений",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2516,
+"term": "cover",
+"ru": "футляр, чехол",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"обложка",
+"накрывать",
+"накрывать"
+]
+},
+{
+"row": 2517,
+"term": "definitely",
+"ru": "точно",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2519,
+"term": "environmental pollution",
+"ru": "загрязнение окружающей среды",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2523,
+"term": "instruction booklet",
+"ru": "инструкция по эксплуатации",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2527,
+"term": "rival",
+"ru": "конкурент, соперник",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2528,
+"term": "school notice",
+"ru": "школьное объявление",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2530,
+"term": "slope",
+"ru": "склон",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2531,
+"term": "submarine",
+"ru": "подводная лодка",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2533,
+"term": "timer",
+"ru": "счетчик, таймер",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2537,
+"term": "test out",
+"ru": "тестировать, проверять",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+}
+]

@@ -1,0 +1,1395 @@
+[
+{
+"row": 1264,
+"term": "barber",
+"ru": "парикмахер",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1267,
+"term": "beggar",
+"ru": "нищий, попрошайка",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1271,
+"term": "candlelit",
+"ru": "освещенный свечой",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1273,
+"term": "coast",
+"ru": "побережье",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1274,
+"term": "comfort",
+"ru": "удобство, комфорт",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1276,
+"term": "countless",
+"ru": "бесчисленный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1278,
+"term": "craftsman",
+"ru": "ремесленник",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1284,
+"term": "extend",
+"ru": "длиться определенный период времени",
+"pos": "v",
+"section": "5a",
+"db": []
+},
+{
+"row": 1289,
+"term": "leaflet",
+"ru": "проспект, брошюра",
+"pos": "n",
+"section": "5a",
+"db": [
+"листовка",
+"листовка, буклет",
+"листовка"
+]
+},
+{
+"row": 1292,
+"term": "package holidays",
+"ru": "отдых с полным комплексом услуг",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1295,
+"term": "peak",
+"ru": "вершина",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1297,
+"term": "procession",
+"ru": "процессия, шествие",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1298,
+"term": "prolong",
+"ru": "продлевать",
+"pos": "v",
+"section": "5a",
+"db": []
+},
+{
+"row": 1299,
+"term": "rocky",
+"ru": "скалистый",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1300,
+"term": "scenery",
+"ru": "пейзаж, вид",
+"pos": "n",
+"section": "5a",
+"db": [
+"декорации",
+"декорации"
+]
+},
+{
+"row": 1301,
+"term": "shade",
+"ru": "тень (область, куда не попадает солнце)",
+"pos": "n",
+"section": "5a",
+"db": [
+"оттенок"
+]
+},
+{
+"row": 1307,
+"term": "sunrise",
+"ru": "восход солнца, заря",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1308,
+"term": "teahouse",
+"ru": "чайный домик",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1310,
+"term": "trail",
+"ru": "тропа, дорога",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1311,
+"term": "traveller",
+"ru": "путешественник",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1313,
+"term": "vendor",
+"ru": "торговец",
+"pos": "n",
+"section": "5a",
+"db": [
+"продавец"
+]
+},
+{
+"row": 1315,
+"term": "kick off",
+"ru": "начинать, давать старт",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1316,
+"term": "put up",
+"ru": "устанавливать (палатку)",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1318,
+"term": "in the distance",
+"ru": "вдалеке, на расстоянии",
+"pos": "phr",
+"section": "5a Phrases",
+"db": []
+},
+{
+"row": 1319,
+"term": "airline",
+"ru": "авиакомпания",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1320,
+"term": "appalling",
+"ru": "ужасный",
+"pos": "adj",
+"section": "5b",
+"db": []
+},
+{
+"row": 1330,
+"term": "satisfied",
+"ru": "удовлетворенный",
+"pos": "adj",
+"section": "5b",
+"db": []
+},
+{
+"row": 1333,
+"term": "suntan",
+"ru": "загар",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1335,
+"term": "for a start",
+"ru": "для начала",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1336,
+"term": "go on a cruise",
+"ru": "отправиться в путешествие, круиз",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1337,
+"term": "go wrong",
+"ru": "не получаться, сорваться",
+"pos": "phr",
+"section": "5b Phrases",
+"db": [
+"идти не так",
+"не удаваться, пойти не так"
+]
+},
+{
+"row": 1338,
+"term": "have a nice time",
+"ru": "хорошо провести время",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1339,
+"term": "look on the bright side",
+"ru": "быть оптимистом",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1340,
+"term": "to make matters worse",
+"ru": "ухудшить положение дел",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1341,
+"term": "What an absolute nightmare!",
+"ru": "Какой кошмар!",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1342,
+"term": "heavy heart",
+"ru": "камень на сердце, с тяжелым сердцем",
+"pos": "idm",
+"section": "5b Idioms",
+"db": []
+},
+{
+"row": 1343,
+"term": "hit the road",
+"ru": "отправиться в путь",
+"pos": "idm",
+"section": "5b Idioms",
+"db": []
+},
+{
+"row": 1344,
+"term": "off the beaten track",
+"ru": "в стороне от большой дороги, в глубинке",
+"pos": "idm",
+"section": "5b Idioms",
+"db": []
+},
+{
+"row": 1345,
+"term": "port of call",
+"ru": "порт захода (куда заходит круизный лайнер)",
+"pos": "idm",
+"section": "5b Idioms",
+"db": []
+},
+{
+"row": 1346,
+"term": "border",
+"ru": "граница",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1347,
+"term": "cover",
+"ru": "занимать, покрывать",
+"pos": "v",
+"section": "5c",
+"db": [
+"обложка",
+"накрывать",
+"накрывать"
+]
+},
+{
+"row": 1350,
+"term": "disqualified",
+"ru": "дисквалифицированный",
+"pos": "adj",
+"section": "5c",
+"db": []
+},
+{
+"row": 1351,
+"term": "guide book",
+"ru": "путеводитель",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1352,
+"term": "hair dryer",
+"ru": "фен",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1354,
+"term": "northern",
+"ru": "северный",
+"pos": "adj",
+"section": "5c",
+"db": []
+},
+{
+"row": 1357,
+"term": "sickness pill",
+"ru": "таблетка от укачивания",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1358,
+"term": "sun glasses",
+"ru": "солнцезащитные очки",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1362,
+"term": "traveller's cheque",
+"ru": "дорожный чек",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1363,
+"term": "uninhabited",
+"ru": "незаселенный",
+"pos": "adj",
+"section": "5c",
+"db": []
+},
+{
+"row": 1364,
+"term": "vast",
+"ru": "огромный, громадный",
+"pos": "adj",
+"section": "5c",
+"db": []
+},
+{
+"row": 1367,
+"term": "get by",
+"ru": "сводить концы с концами",
+"pos": "phr v",
+"section": "5c Phrasal verbs",
+"db": []
+},
+{
+"row": 1368,
+"term": "get in",
+"ru": "прибывать",
+"pos": "phr v",
+"section": "5c Phrasal verbs",
+"db": [
+"садиться (в машину)",
+"поступать (в учебное заведение)"
+]
+},
+{
+"row": 1369,
+"term": "get off",
+"ru": "уходить, уезжать",
+"pos": "phr v",
+"section": "5c Phrasal verbs",
+"db": [
+"выходить (из транспорта)",
+"выходить (из транспорта)",
+"сходить"
+]
+},
+{
+"row": 1370,
+"term": "get on (with)",
+"ru": "ладить (с кем-либо)",
+"pos": "phr v",
+"section": "5c Phrasal verbs",
+"db": []
+},
+{
+"row": 1372,
+"term": "pick up",
+"ru": "заехать за, забрать",
+"pos": "phr v",
+"section": "5c Phrasal verbs",
+"db": [
+"поднимать",
+"подбирать",
+"забирать"
+]
+},
+{
+"row": 1373,
+"term": "miss/lose",
+"ru": "пропускать/терять",
+"pos": "v",
+"section": "5c Words often confused",
+"db": []
+},
+{
+"row": 1374,
+"term": "transfer/crossing",
+"ru": "передвижение/пересечение",
+"pos": "n",
+"section": "5c Words often confused",
+"db": []
+},
+{
+"row": 1375,
+"term": "transport/travel",
+"ru": "транспорт/путешествие",
+"pos": "n",
+"section": "5c Words often confused",
+"db": []
+},
+{
+"row": 1376,
+"term": "bring/fetch",
+"ru": "принести/сходить за",
+"pos": "v",
+"section": "5c Words often confused",
+"db": []
+},
+{
+"row": 1378,
+"term": "astonishment",
+"ru": "удивление, изумление",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1379,
+"term": "bare",
+"ru": "голый",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1380,
+"term": "bet",
+"ru": "пари",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1381,
+"term": "carpet bag",
+"ru": "саквояж",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1383,
+"term": "clearly",
+"ru": "отчетливо, ясно",
+"pos": "adv",
+"section": "5d",
+"db": []
+},
+{
+"row": 1385,
+"term": "collapse",
+"ru": "рухнуть",
+"pos": "v",
+"section": "5d",
+"db": [
+"обрушиваться"
+]
+},
+{
+"row": 1386,
+"term": "departure",
+"ru": "отъезд",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1387,
+"term": "descend",
+"ru": "спускаться",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1389,
+"term": "due",
+"ru": "обязанный, должный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1390,
+"term": "enquire",
+"ru": "спрашивать, узнавать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1392,
+"term": "grin",
+"ru": "усмешка",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1393,
+"term": "mackintosh",
+"ru": "плащ, макинтош",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1396,
+"term": "native",
+"ru": "родной",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1397,
+"term": "pioneer",
+"ru": "первопроходец, пионер",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1398,
+"term": "plead",
+"ru": "просить",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1399,
+"term": "purchase",
+"ru": "покупать, приобретать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1401,
+"term": "shut",
+"ru": "закрывать, запирать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1402,
+"term": "slip",
+"ru": "засовывать",
+"pos": "v",
+"section": "5d",
+"db": [
+"поскользнуться",
+"скользить, поскользнуться",
+"поскользнуться, скользить"
+]
+},
+{
+"row": 1404,
+"term": "spread",
+"ru": "расплываться (о лице)",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1405,
+"term": "steamer",
+"ru": "пароход",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1406,
+"term": "stockings",
+"ru": "чулки",
+"pos": "n pl",
+"section": "5d",
+"db": []
+},
+{
+"row": 1407,
+"term": "stout",
+"ru": "прочный, крепкий",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1410,
+"term": "valet",
+"ru": "слуга",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1411,
+"term": "weigh",
+"ru": "отягощать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1412,
+"term": "hold up",
+"ru": "выставлять, поднимать",
+"pos": "phr v",
+"section": "5d Phrasal verbs",
+"db": []
+},
+{
+"row": 1413,
+"term": "well up",
+"ru": "навернуться (о слезах)",
+"pos": "phr v",
+"section": "5d Phrasal verbs",
+"db": []
+},
+{
+"row": 1414,
+"term": "have in mind",
+"ru": "держать в голове",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1415,
+"term": "set foot",
+"ru": "ступать ногой",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1417,
+"term": "airport terminal",
+"ru": "здание (терминал) аэропорта",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1418,
+"term": "altitude",
+"ru": "высота",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1419,
+"term": "amused",
+"ru": "позабавленный, развеселившийся",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1422,
+"term": "anxiously",
+"ru": "тревожно, с волнением",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1426,
+"term": "certain",
+"ru": "уверенный, точный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1430,
+"term": "deafening",
+"ru": "оглушающий, очень громкий",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1432,
+"term": "delighted",
+"ru": "довольный, счастливый",
+"pos": "adj",
+"section": "5e",
+"db": [
+"восхищённый",
+"восхищённый, восторженный"
+]
+},
+{
+"row": 1439,
+"term": "frightened",
+"ru": "напуганный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1440,
+"term": "gasp",
+"ru": "ахнуть, вздыхать",
+"pos": "v",
+"section": "5e",
+"db": [
+"тяжелое дыхание/открывать рот (от удивления)",
+"затруднённое дыхание",
+"задыхаться"
+]
+},
+{
+"row": 1442,
+"term": "glad",
+"ru": "радостный",
+"pos": "adj",
+"section": "5e",
+"db": [
+"довольный"
+]
+},
+{
+"row": 1444,
+"term": "hungrily",
+"ru": "жадно, как голодный",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1447,
+"term": "patiently",
+"ru": "терпеливо",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1450,
+"term": "refreshed",
+"ru": "отдохнувший",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1452,
+"term": "reunite",
+"ru": "воссоединяться, собираться вновь",
+"pos": "v",
+"section": "5e",
+"db": []
+},
+{
+"row": 1453,
+"term": "scan",
+"ru": "осматривать",
+"pos": "v",
+"section": "5e",
+"db": [
+"зд. проверять компьютер на наличие вирусов"
+]
+},
+{
+"row": 1457,
+"term": "shiver",
+"ru": "дрожать, трястись",
+"pos": "v",
+"section": "5e",
+"db": []
+},
+{
+"row": 1459,
+"term": "slowly",
+"ru": "медленно",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1462,
+"term": "suddenly",
+"ru": "внезапно, неожиданно",
+"pos": "adv",
+"section": "5e",
+"db": [
+"вдруг"
+]
+},
+{
+"row": 1463,
+"term": "sunlounger",
+"ru": "шезлонг",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1464,
+"term": "sure",
+"ru": "уверенный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1468,
+"term": "unafraid",
+"ru": "бесстрашный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1469,
+"term": "uncertain",
+"ru": "неуверенный, неточный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1470,
+"term": "uncontrollably",
+"ru": "неудержимо",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1471,
+"term": "uneasy",
+"ru": "беспокойный, встревоженный",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1475,
+"term": "wildly",
+"ru": "дико",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1476,
+"term": "a clap of thunder",
+"ru": "удар грома",
+"pos": "phr",
+"section": "5e Phrases",
+"db": []
+},
+{
+"row": 1477,
+"term": "catch a flight",
+"ru": "успеть на самолет",
+"pos": "phr",
+"section": "5e Phrases",
+"db": []
+},
+{
+"row": 1479,
+"term": "go for a walk",
+"ru": "гулять",
+"pos": "phr",
+"section": "5e Phrases",
+"db": []
+},
+{
+"row": 1480,
+"term": "pour with rain",
+"ru": "идет дождь",
+"pos": "phr",
+"section": "5e Phrases",
+"db": []
+},
+{
+"row": 1482,
+"term": "take a sip",
+"ru": "отхлебнуть",
+"pos": "phr",
+"section": "5e Phrases",
+"db": []
+},
+{
+"row": 1483,
+"term": "arsenal",
+"ru": "склад оружия, арсенал",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1485,
+"term": "boat trip",
+"ru": "прогулка на лодке",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1487,
+"term": "faint-hearted",
+"ru": "трусливый, нерешительный",
+"pos": "adj",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1489,
+"term": "labyrinth",
+"ru": "лабиринт",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1492,
+"term": "millennium",
+"ru": "тысячелетие",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1499,
+"term": "workshop",
+"ru": "мастерская",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1500,
+"term": "get a bird's eye view",
+"ru": "посмотреть с высоты птичьего полета",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1501,
+"term": "great value for money",
+"ru": "разумное использование средств",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1502,
+"term": "have the experience of a lifetime",
+"ru": "испытать нечто незабываемое",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1503,
+"term": "hop on and off",
+"ru": "садиться и сходить",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1504,
+"term": "scared out of your wits",
+"ru": "испуганный до потери сознания",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1505,
+"term": "serve a purpose",
+"ru": "подойти, сгодиться",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1506,
+"term": "take a ride",
+"ru": "прокатиться",
+"pos": "phr",
+"section": "Culture Corner 5 Phrases",
+"db": []
+},
+{
+"row": 1507,
+"term": "arcade",
+"ru": "галерея игровых автоматов",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1512,
+"term": "stuff",
+"ru": "оборудование, оснастка",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"набивать"
+]
+},
+{
+"row": 1515,
+"term": "do some sightseeing",
+"ru": "осматривать достопримечательности",
+"pos": "phr",
+"section": "Across the Curriculum Phrases",
+"db": []
+},
+{
+"row": 1517,
+"term": "beach ball",
+"ru": "большой надувной мяч",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1518,
+"term": "block",
+"ru": "блокировать",
+"pos": "v",
+"section": "Going Green 5",
+"db": [
+"заблокировать",
+"загораживать"
+]
+},
+{
+"row": 1519,
+"term": "bucket",
+"ru": "ведерко",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1520,
+"term": "cigarette end",
+"ru": "окурок",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1521,
+"term": "confuse",
+"ru": "смущать, приводить в замешательство",
+"pos": "v",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1523,
+"term": "digestive system",
+"ru": "пищеварительная система",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1525,
+"term": "drain",
+"ru": "канализация",
+"pos": "n",
+"section": "Going Green 5",
+"db": [
+"осушать, откачивать воду"
+]
+},
+{
+"row": 1526,
+"term": "drink can",
+"ru": "алюминиевая банка",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1528,
+"term": "enemy",
+"ru": "враг",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1530,
+"term": "fisherman",
+"ru": "рыбак",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1531,
+"term": "food wrapper",
+"ru": "оберточная бумага для пищевых продуктов",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1533,
+"term": "injury",
+"ru": "повреждение, вред",
+"pos": "n",
+"section": "Going Green 5",
+"db": [
+"рана"
+]
+},
+{
+"row": 1534,
+"term": "jellyfish",
+"ru": "медуза",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1535,
+"term": "likely",
+"ru": "возможный, вероятный",
+"pos": "adj",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1537,
+"term": "marine litter",
+"ru": "морской мусор",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1539,
+"term": "propeller",
+"ru": "винт",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1541,
+"term": "sea lion",
+"ru": "морской лев",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1542,
+"term": "sea turtle",
+"ru": "морская черепаха",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1546,
+"term": "starve",
+"ru": "голодать, страдать от голода",
+"pos": "v",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1550,
+"term": "fill up",
+"ru": "заполнять",
+"pos": "phr v",
+"section": "Going Green 5 Phrasal verbs",
+"db": []
+},
+{
+"row": 1552,
+"term": "coffin",
+"ru": "гроб",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1554,
+"term": "direction",
+"ru": "направление",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1555,
+"term": "dirt",
+"ru": "грязь",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1558,
+"term": "farmer",
+"ru": "земледелец",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"фермер",
+"фермер",
+"фермер"
+]
+},
+{
+"row": 1560,
+"term": "granite",
+"ru": "гранит",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1562,
+"term": "jewels",
+"ru": "драгоценности",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1564,
+"term": "limestone",
+"ru": "известняк",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1568,
+"term": "mummy",
+"ru": "мумия",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1569,
+"term": "pyramid",
+"ru": "пирамида",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1570,
+"term": "ramp",
+"ru": "уклон, скат",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1571,
+"term": "ruler",
+"ru": "правитель",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"линейка",
+"линейка",
+"линейка"
+]
+},
+{
+"row": 1577,
+"term": "tourist destination",
+"ru": "место, привлекательное для туристов",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1583,
+"term": "roll up",
+"ru": "катить, скатывать",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+}
+]

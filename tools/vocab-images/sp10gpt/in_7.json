@@ -1,0 +1,1288 @@
+[
+{
+"row": 1968,
+"term": "addict",
+"ru": "раб привычки, фанатик",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1971,
+"term": "anti-social",
+"ru": "антиобщественный",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1973,
+"term": "blare",
+"ru": "громко играть",
+"pos": "v",
+"section": "7a",
+"db": []
+},
+{
+"row": 1979,
+"term": "direct",
+"ru": "режиссировать, руководить съемками",
+"pos": "v",
+"section": "7a",
+"db": [
+"снимать (фильм)",
+"направлять, нацеливать"
+]
+},
+{
+"row": 1980,
+"term": "educational",
+"ru": "образовательный",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1982,
+"term": "gripping",
+"ru": "захватывающий",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1986,
+"term": "mall",
+"ru": "торговый центр",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1987,
+"term": "moving",
+"ru": "волнующий, трогательный",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1989,
+"term": "pointless",
+"ru": "бессмысленный",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1993,
+"term": "repetitive",
+"ru": "повторяющийся",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1994,
+"term": "reserve",
+"ru": "резервировать, бронировать",
+"pos": "v",
+"section": "7a",
+"db": [
+"заповедник",
+"заповедник"
+]
+},
+{
+"row": 1997,
+"term": "square-eyed",
+"ru": "с квадратными глазами",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 2001,
+"term": "subtitle",
+"ru": "субтитр",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 2005,
+"term": "unwind",
+"ru": "расслабиться, развеяться",
+"pos": "v",
+"section": "7a",
+"db": []
+},
+{
+"row": 2006,
+"term": "sing along",
+"ru": "петь вместе",
+"pos": "phr v",
+"section": "7a Phrasal verbs",
+"db": []
+},
+{
+"row": 2007,
+"term": "couch potato",
+"ru": "лентяй, домосед",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 2008,
+"term": "(it's such) a good laugh",
+"ru": "это так весело",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 2009,
+"term": "take it or leave it",
+"ru": "все равно, безразлично",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 2010,
+"term": "you can't beat the atmosphere",
+"ru": "ничто не может сравниться",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 2011,
+"term": "aisle",
+"ru": "проход между рядами",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 2014,
+"term": "booked",
+"ru": "зарезервированный, забронированный",
+"pos": "adj",
+"section": "7b",
+"db": []
+},
+{
+"row": 2015,
+"term": "curtain",
+"ru": "занавес",
+"pos": "n",
+"section": "7b",
+"db": [
+"штора",
+"штора",
+"штора"
+]
+},
+{
+"row": 2017,
+"term": "fully",
+"ru": "полностью",
+"pos": "adv",
+"section": "7b",
+"db": []
+},
+{
+"row": 2018,
+"term": "further",
+"ru": "дальше",
+"pos": "adv",
+"section": "7b",
+"db": []
+},
+{
+"row": 2019,
+"term": "music concert",
+"ru": "музыкальный концерт",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 2026,
+"term": "stalls",
+"ru": "партер",
+"pos": "n pl",
+"section": "7b",
+"db": []
+},
+{
+"row": 2027,
+"term": "surroundings",
+"ru": "обстановка, место",
+"pos": "n pl",
+"section": "7b",
+"db": []
+},
+{
+"row": 2028,
+"term": "usher",
+"ru": "билетер",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 2029,
+"term": "be about to",
+"ru": "собираться, намереваться",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 2030,
+"term": "oh my goodness",
+"ru": "боже мой",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 2031,
+"term": "a one hit wonder",
+"ru": "певец-однодневка",
+"pos": "idm",
+"section": "7b Idioms",
+"db": []
+},
+{
+"row": 2032,
+"term": "be hard of hearing",
+"ru": "плохо слышать",
+"pos": "idm",
+"section": "7b Idioms",
+"db": []
+},
+{
+"row": 2033,
+"term": "it's daylight robbery",
+"ru": "грабеж средь бела дня",
+"pos": "idm",
+"section": "7b Idioms",
+"db": []
+},
+{
+"row": 2034,
+"term": "sell like hot cakes",
+"ru": "быть нарасхват",
+"pos": "idm",
+"section": "7b Idioms",
+"db": []
+},
+{
+"row": 2035,
+"term": "air-conditioned",
+"ru": "оборудованный кондиционером",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2036,
+"term": "applaud",
+"ru": "аплодировать",
+"pos": "v",
+"section": "7c",
+"db": []
+},
+{
+"row": 2038,
+"term": "choreographer",
+"ru": "хореограф",
+"pos": "n",
+"section": "7c",
+"db": []
+},
+{
+"row": 2040,
+"term": "far-fetched",
+"ru": "неестественный, неправдоподобный, невероятный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2042,
+"term": "lifelike",
+"ru": "словно живой",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2045,
+"term": "mouth-watering",
+"ru": "аппетитный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2046,
+"term": "multi-storey",
+"ru": "многоэтажный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2049,
+"term": "record-breaking",
+"ru": "бьющий рекорды",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2050,
+"term": "red-blooded",
+"ru": "сильный, энергичный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2052,
+"term": "self-centred",
+"ru": "эгоистичный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2055,
+"term": "time-consuming",
+"ru": "требующий времени",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2056,
+"term": "ultimate",
+"ru": "последний",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 2057,
+"term": "turn down",
+"ru": "убавлять (громкость), отказывать(ся)",
+"pos": "phr v",
+"section": "7c Phrasal verbs",
+"db": [
+"делать тише",
+"делать тише",
+"уменьшать звук"
+]
+},
+{
+"row": 2060,
+"term": "turn over",
+"ru": "переключать (каналы), переворачивать",
+"pos": "phr v",
+"section": "7c Phrasal verbs",
+"db": []
+},
+{
+"row": 2063,
+"term": "audience/group",
+"ru": "аудитория/группа",
+"pos": "n",
+"section": "7c Words often confused",
+"db": []
+},
+{
+"row": 2064,
+"term": "viewer/spectator",
+"ru": "телезритель/зритель",
+"pos": "n",
+"section": "7c Words often confused",
+"db": []
+},
+{
+"row": 2065,
+"term": "act/play",
+"ru": "играть (в театре)/играть",
+"pos": "v",
+"section": "7c Words often confused",
+"db": []
+},
+{
+"row": 2066,
+"term": "set/setting",
+"ru": "съемочная площадка",
+"pos": "n",
+"section": "7c Words often confused",
+"db": []
+},
+{
+"row": 2067,
+"term": "absence",
+"ru": "отсутствие",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2069,
+"term": "brat",
+"ru": "ребенок, дитя",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2071,
+"term": "chorus",
+"ru": "хор",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2073,
+"term": "complexion",
+"ru": "цвет лица",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2074,
+"term": "court reporter",
+"ru": "судебный секретарь",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2076,
+"term": "dressing-table",
+"ru": "туалетный столик",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2077,
+"term": "elegantly",
+"ru": "элегантно, изящно",
+"pos": "adv",
+"section": "7d",
+"db": []
+},
+{
+"row": 2078,
+"term": "engraving",
+"ru": "гравюра",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2079,
+"term": "extraordinarily",
+"ru": "необычайно, удивительно",
+"pos": "adv",
+"section": "7d",
+"db": []
+},
+{
+"row": 2080,
+"term": "flee",
+"ru": "убегать, исчезать",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2083,
+"term": "gala",
+"ru": "гала-представление",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2084,
+"term": "genius",
+"ru": "гений",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2086,
+"term": "glory",
+"ru": "слава, триумф",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2091,
+"term": "invade",
+"ru": "занимать, захватывать",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2095,
+"term": "lock",
+"ru": "локон, пучок волос",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2099,
+"term": "peculiar",
+"ru": "особый, отличный от других",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 2100,
+"term": "plainly",
+"ru": "отчетливо, ясно",
+"pos": "adv",
+"section": "7d",
+"db": []
+},
+{
+"row": 2102,
+"term": "proportion",
+"ru": "пропорция",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2103,
+"term": "pupil",
+"ru": "зрачок",
+"pos": "n",
+"section": "7d",
+"db": [
+"ученик"
+]
+},
+{
+"row": 2104,
+"term": "quarrel",
+"ru": "ссориться",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2105,
+"term": "resign",
+"ru": "отказываться от должности, уходить в отставку",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2106,
+"term": "retirement",
+"ru": "отъезд, отставка",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2107,
+"term": "ruined",
+"ru": "загубленный",
+"pos": "adj",
+"section": "7d",
+"db": [
+"разрушенный",
+"разрушенный",
+"разрушенный"
+]
+},
+{
+"row": 2108,
+"term": "rush",
+"ru": "вбегать, врываться",
+"pos": "v",
+"section": "7d",
+"db": [
+"мчаться",
+"мчаться, устремляться",
+"мчаться, кидаться, бросаться"
+]
+},
+{
+"row": 2113,
+"term": "skull",
+"ru": "череп",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2114,
+"term": "smack",
+"ru": "смаковать, наслаждаться",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2115,
+"term": "spectre",
+"ru": "призрак, видение",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2116,
+"term": "speech",
+"ru": "речь",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2117,
+"term": "stage designer",
+"ru": "театральный декоратор",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2118,
+"term": "staircase",
+"ru": "лестница",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2119,
+"term": "stalk",
+"ru": "скрытно передвигаться",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2120,
+"term": "superstitious",
+"ru": "суеверный",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 2121,
+"term": "terrorise",
+"ru": "устрашать, вселять страх",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 2122,
+"term": "theatre critic",
+"ru": "театральный критик",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2124,
+"term": "trembling",
+"ru": "дрожащий, прерывающийся",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 2125,
+"term": "undertaker",
+"ru": "сотрудник похоронного бюро",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 2126,
+"term": "unnaturally",
+"ru": "неестественно",
+"pos": "adv",
+"section": "7d",
+"db": []
+},
+{
+"row": 2127,
+"term": "upturned",
+"ru": "вздернутый",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 2129,
+"term": "at ease",
+"ru": "непринужденный",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 2130,
+"term": "drop with a moan",
+"ru": "плюхнуться кряхтя",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 2131,
+"term": "in terror",
+"ru": "с ужасом",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 2134,
+"term": "believable",
+"ru": "вероятный, правдоподобный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2135,
+"term": "book blurb",
+"ru": "аннотация книги",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 2138,
+"term": "convincing",
+"ru": "убедительный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2143,
+"term": "laughable",
+"ru": "смешной, забавный, смехотворный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2147,
+"term": "message board",
+"ru": "форум (о сайте)",
+"pos": "n",
+"section": "7e",
+"db": [
+"доска объявлений"
+]
+},
+{
+"row": 2149,
+"term": "outstanding",
+"ru": "знаменитый, выдающийся",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2150,
+"term": "princess",
+"ru": "принцесса",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 2152,
+"term": "remake",
+"ru": "новая версия, римейк",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 2155,
+"term": "suspense",
+"ru": "неизвестность, беспокойство, напряжение",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 2156,
+"term": "terrifying",
+"ru": "ужасающий, устрашающий",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2157,
+"term": "track",
+"ru": "композиция, трек",
+"pos": "n",
+"section": "7e",
+"db": [
+"тропа"
+]
+},
+{
+"row": 2158,
+"term": "tragic",
+"ru": "трагичный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2159,
+"term": "unconvincing",
+"ru": "неубедительный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2161,
+"term": "unimpressive",
+"ru": "невпечатляющий",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2162,
+"term": "unlikable",
+"ru": "непривлекательный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2163,
+"term": "unoriginal",
+"ru": "неоригинальный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 2170,
+"term": "housekeeper",
+"ru": "экономка",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 2172,
+"term": "life-sized",
+"ru": "в натуральную величину",
+"pos": "adj",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 2174,
+"term": "state-of-the-art",
+"ru": "новейший, современный",
+"pos": "adj",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 2176,
+"term": "wax",
+"ru": "воск",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 2177,
+"term": "wax modelling",
+"ru": "создание восковых фигур",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 2178,
+"term": "bump into",
+"ru": "наткнуться на",
+"pos": "phr v",
+"section": "Culture Corner 7 Phrasal verbs",
+"db": [
+"неожиданно встретить кого-либо",
+"натолкнуться на кого-либо неожиданно"
+]
+},
+{
+"row": 2179,
+"term": "settle in",
+"ru": "переехать, устроиться",
+"pos": "phr v",
+"section": "Culture Corner 7 Phrasal verbs",
+"db": []
+},
+{
+"row": 2180,
+"term": "amateur",
+"ru": "любитель, непрофессионал",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2181,
+"term": "armed",
+"ru": "вооруженный",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2182,
+"term": "artificially",
+"ru": "искусственно",
+"pos": "adv",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2187,
+"term": "distortion",
+"ru": "искажение",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2191,
+"term": "empower",
+"ru": "давать возможность",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2192,
+"term": "enthusiasm",
+"ru": "энтузиазм, воодушевление",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2193,
+"term": "generated",
+"ru": "полученный в результате, сгенерированный",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2194,
+"term": "heavy metal music",
+"ru": "музыка в стиле хеви-метал",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2199,
+"term": "revolution",
+"ru": "революция",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2202,
+"term": "triumph",
+"ru": "триумф, торжество",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 2203,
+"term": "blank",
+"ru": "чистый, неисписанный",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2204,
+"term": "cardboard box",
+"ru": "картонная коробка",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2205,
+"term": "carton",
+"ru": "упаковка для яиц (здесь)",
+"pos": "n",
+"section": "Going Green 7",
+"db": [
+"пакет",
+"пакет",
+"пакет"
+]
+},
+{
+"row": 2211,
+"term": "harvest",
+"ru": "заготавливать (древесину)",
+"pos": "v",
+"section": "Going Green 7",
+"db": [
+"урожай; собирать урожай"
+]
+},
+{
+"row": 2212,
+"term": "hole punch",
+"ru": "дырокол",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2214,
+"term": "line",
+"ru": "застилать",
+"pos": "v",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2216,
+"term": "matt",
+"ru": "матовый",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2218,
+"term": "newsprint",
+"ru": "газетная бумага",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2219,
+"term": "paperboard",
+"ru": "картон",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2222,
+"term": "pulping",
+"ru": "превращение в волокнистую массу",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2223,
+"term": "recycled",
+"ru": "сделанный из вторичного сырья",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2224,
+"term": "save",
+"ru": "экономить, беречь",
+"pos": "v",
+"section": "Going Green 7",
+"db": [
+"спасать",
+"сохранять",
+"сохранять"
+]
+},
+{
+"row": 2225,
+"term": "scribble",
+"ru": "быстро и небрежно писать",
+"pos": "v",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2226,
+"term": "shoe cabinet",
+"ru": "обувной шкаф",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 2228,
+"term": "thick",
+"ru": "плотный",
+"pos": "adj",
+"section": "Going Green 7",
+"db": [
+"толстый",
+"толстый",
+"густой, частый"
+]
+},
+{
+"row": 2229,
+"term": "tear out",
+"ru": "вырывать",
+"pos": "phr v",
+"section": "Going Green 7 Phrasal verbs",
+"db": []
+},
+{
+"row": 2230,
+"term": "agent",
+"ru": "агент",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"представитель"
+]
+},
+{
+"row": 2232,
+"term": "bomb",
+"ru": "бомба",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2235,
+"term": "debut",
+"ru": "дебют",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2237,
+"term": "episode",
+"ru": "серия",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2238,
+"term": "escape",
+"ru": "сбежать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"вырваться, убежать",
+"зд. избегать"
+]
+},
+{
+"row": 2239,
+"term": "fearless",
+"ru": "бесстрашный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2242,
+"term": "prominence",
+"ru": "известность",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2244,
+"term": "recital",
+"ru": "сольный концерт",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 2248,
+"term": "surprising",
+"ru": "удивительный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": [
+"неожиданный"
+]
+},
+{
+"row": 2252,
+"term": "blow up",
+"ru": "взрывать, поднять на воздух",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": [
+"надувать"
+]
+},
+{
+"row": 2254,
+"term": "have an argument with sb",
+"ru": "спорить, ссориться с кем-либо",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+},
+{
+"row": 2255,
+"term": "the highs and the lows",
+"ru": "достоинства и недостатки",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+}
+]

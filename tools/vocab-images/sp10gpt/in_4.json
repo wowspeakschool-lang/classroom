@@ -1,0 +1,1283 @@
+[
+{
+"row": 954,
+"term": "aluminium",
+"ru": "алюминий",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 955,
+"term": "cage",
+"ru": "клетка",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 958,
+"term": "chemicals",
+"ru": "химикаты",
+"pos": "n pl",
+"section": "4a",
+"db": []
+},
+{
+"row": 960,
+"term": "compost",
+"ru": "компост, удобрение",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 961,
+"term": "consumption",
+"ru": "потребление",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 968,
+"term": "excessive",
+"ru": "чрезмерный, избыточный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 969,
+"term": "fertilizer",
+"ru": "удобрение",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 972,
+"term": "light bulb",
+"ru": "электрическая лампочка",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 974,
+"term": "newsletter",
+"ru": "информационный бюллетень",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 976,
+"term": "packed",
+"ru": "упакованный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 981,
+"term": "replacement",
+"ru": "замена",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 983,
+"term": "rinse",
+"ru": "ополаскивать, промыть",
+"pos": "v",
+"section": "4a",
+"db": []
+},
+{
+"row": 984,
+"term": "sheet",
+"ru": "простыня",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 985,
+"term": "simply",
+"ru": "просто, несложно",
+"pos": "adv",
+"section": "4a",
+"db": []
+},
+{
+"row": 986,
+"term": "substance",
+"ru": "вещество",
+"pos": "n",
+"section": "4a",
+"db": [
+"субстанция"
+]
+},
+{
+"row": 989,
+"term": "towel",
+"ru": "полотенце",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 994,
+"term": "cut down on",
+"ru": "сокращать",
+"pos": "phr v",
+"section": "4a Phrasal verbs",
+"db": []
+},
+{
+"row": 998,
+"term": "adoption",
+"ru": "принятие под опеку",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 999,
+"term": "actually",
+"ru": "действительно",
+"pos": "adv",
+"section": "4b",
+"db": []
+},
+{
+"row": 1003,
+"term": "congest",
+"ru": "перегружать, переполнять",
+"pos": "v",
+"section": "4b",
+"db": []
+},
+{
+"row": 1005,
+"term": "crop",
+"ru": "сельскохозяйственная культура",
+"pos": "n",
+"section": "4b",
+"db": [
+"посевы",
+"урожай"
+]
+},
+{
+"row": 1008,
+"term": "effort",
+"ru": "усилие",
+"pos": "n",
+"section": "4b",
+"db": [
+"попытка"
+]
+},
+{
+"row": 1010,
+"term": "emission",
+"ru": "выброс",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 1011,
+"term": "enclosure",
+"ru": "загон, огороженное место",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 1013,
+"term": "genetically modified",
+"ru": "генетически модифицированный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 1018,
+"term": "lifestyle",
+"ru": "образ жизни",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 1021,
+"term": "negative",
+"ru": "негативный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 1025,
+"term": "quality",
+"ru": "качество",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 1031,
+"term": "avid",
+"ru": "ярый",
+"pos": "adj",
+"section": "4c",
+"db": []
+},
+{
+"row": 1032,
+"term": "captivity",
+"ru": "неволя",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 1033,
+"term": "cycle",
+"ru": "ехать на велосипеде",
+"pos": "v",
+"section": "4c",
+"db": []
+},
+{
+"row": 1035,
+"term": "drop",
+"ru": "бросать",
+"pos": "v",
+"section": "4c",
+"db": [
+"капля",
+"капля",
+"ронять"
+]
+},
+{
+"row": 1039,
+"term": "marine life",
+"ru": "живые ресурсы моря",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 1041,
+"term": "obligatory",
+"ru": "обязательный",
+"pos": "adj",
+"section": "4c",
+"db": []
+},
+{
+"row": 1045,
+"term": "phone call",
+"ru": "телефонный звонок",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 1048,
+"term": "run away from",
+"ru": "убегать от",
+"pos": "phr v",
+"section": "4c Phrasal verbs",
+"db": []
+},
+{
+"row": 1049,
+"term": "run into",
+"ru": "натолкнуться",
+"pos": "phr v",
+"section": "4c Phrasal verbs",
+"db": [
+"сталкиваться, наталкиваться",
+"неожиданно встретить; столкнуться; наткнуться"
+]
+},
+{
+"row": 1051,
+"term": "run over",
+"ru": "переехать, задавить",
+"pos": "phr v",
+"section": "4c Phrasal verbs",
+"db": []
+},
+{
+"row": 1052,
+"term": "weather/whether",
+"ru": "погода/ли",
+"pos": "n/conj",
+"section": "4c Words often confused",
+"db": []
+},
+{
+"row": 1053,
+"term": "affect/effect",
+"ru": "влиять/результат, эффект",
+"pos": "v/n",
+"section": "4c Words often confused",
+"db": []
+},
+{
+"row": 1054,
+"term": "dessert/desert",
+"ru": "десерт/пустыня",
+"pos": "n/n",
+"section": "4c Words often confused",
+"db": []
+},
+{
+"row": 1055,
+"term": "loose/lose",
+"ru": "свободный, просторный/терять",
+"pos": "adj/v",
+"section": "4c Words often confused",
+"db": []
+},
+{
+"row": 1057,
+"term": "amazement",
+"ru": "удивление, изумление",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1058,
+"term": "branch",
+"ru": "ветвь",
+"pos": "n",
+"section": "4d",
+"db": [
+"ветка"
+]
+},
+{
+"row": 1060,
+"term": "bunch",
+"ru": "связка, охапка",
+"pos": "n",
+"section": "4d",
+"db": [
+"букет"
+]
+},
+{
+"row": 1062,
+"term": "clearing",
+"ru": "очистка",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1063,
+"term": "clumsy",
+"ru": "неуклюжий",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1064,
+"term": "comrade",
+"ru": "товарищ, компаньон",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1065,
+"term": "crash",
+"ru": "рушиться, падать",
+"pos": "v",
+"section": "4d",
+"db": [
+"разбиваться",
+"потерпеть аварию, разбить(ся)",
+"разбивать(ся)"
+]
+},
+{
+"row": 1067,
+"term": "describe",
+"ru": "описывать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1073,
+"term": "ecstasy",
+"ru": "экстаз, бурный восторг",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1074,
+"term": "encounter",
+"ru": "встретиться, наталкиваться",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1075,
+"term": "endure",
+"ru": "вынести, вытерпеть",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1079,
+"term": "extraordinary",
+"ru": "необычный",
+"pos": "adj",
+"section": "4d",
+"db": [
+"исключительный, чрезвычайный"
+]
+},
+{
+"row": 1080,
+"term": "fake",
+"ru": "мошенник, обманщик",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1081,
+"term": "fascinating",
+"ru": "очаровательный, обворожительный",
+"pos": "adj",
+"section": "4d",
+"db": [
+"восхитительный",
+"зд. интересный"
+]
+},
+{
+"row": 1082,
+"term": "glitter",
+"ru": "блестеть, сверкать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1085,
+"term": "hop",
+"ru": "прыгать, подпрыгивать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1088,
+"term": "include",
+"ru": "содержать, включать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1089,
+"term": "intently",
+"ru": "пристально, внимательно",
+"pos": "adv",
+"section": "4d",
+"db": []
+},
+{
+"row": 1090,
+"term": "ironic",
+"ru": "ироничный",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1091,
+"term": "liar",
+"ru": "лжец",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1092,
+"term": "limitless",
+"ru": "безграничный",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1094,
+"term": "loudly",
+"ru": "громко",
+"pos": "adv",
+"section": "4d",
+"db": []
+},
+{
+"row": 1095,
+"term": "monstrous",
+"ru": "чудовищный",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1098,
+"term": "overjoyed",
+"ru": "счастливый",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1099,
+"term": "passionate",
+"ru": "страстный",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1103,
+"term": "praise",
+"ru": "хвалить, прославлять",
+"pos": "v",
+"section": "4d",
+"db": [
+"восхвалять"
+]
+},
+{
+"row": 1104,
+"term": "prehistoric",
+"ru": "доисторический",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1105,
+"term": "reptile",
+"ru": "рептилия",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1106,
+"term": "sapling",
+"ru": "побег",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1107,
+"term": "scale",
+"ru": "чешуя",
+"pos": "n",
+"section": "4d",
+"db": [
+"шкала",
+"весы"
+]
+},
+{
+"row": 1109,
+"term": "shimmer",
+"ru": "мерцать, переливаться",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1112,
+"term": "slate-coloured",
+"ru": "синевато-серый",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1113,
+"term": "soften",
+"ru": "смягчаться, успокаиваться",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 1114,
+"term": "specimen",
+"ru": "образец",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1120,
+"term": "thud",
+"ru": "глухой стук",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 1121,
+"term": "track",
+"ru": "след",
+"pos": "n",
+"section": "4d",
+"db": [
+"тропа"
+]
+},
+{
+"row": 1122,
+"term": "triumphantly",
+"ru": "с триумфом",
+"pos": "adv",
+"section": "4d",
+"db": []
+},
+{
+"row": 1123,
+"term": "trunk",
+"ru": "ствол",
+"pos": "n",
+"section": "4d",
+"db": [
+"хобот",
+"хобот"
+]
+},
+{
+"row": 1124,
+"term": "unintelligent",
+"ru": "глупый, неумный",
+"pos": "adj",
+"section": "4d",
+"db": []
+},
+{
+"row": 1128,
+"term": "put up with",
+"ru": "мириться с",
+"pos": "phr v",
+"section": "4d Phrasal verbs",
+"db": []
+},
+{
+"row": 1131,
+"term": "aspect",
+"ru": "сторона, аспект",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1133,
+"term": "car exhaust",
+"ru": "выхлопные газы",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1135,
+"term": "drastically",
+"ru": "решительно, резко",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1137,
+"term": "excuse",
+"ru": "оправдание",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1138,
+"term": "generally",
+"ru": "обычно, как правило",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1139,
+"term": "inconvenient",
+"ru": "затруднительный, неудобный",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1141,
+"term": "strongly",
+"ru": "резко, решительно",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1143,
+"term": "system",
+"ru": "система",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1144,
+"term": "total",
+"ru": "абсолютный, полный",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1145,
+"term": "totally",
+"ru": "полностью, абсолютно",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1146,
+"term": "undoubtedly",
+"ru": "несомненно, безусловно",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1147,
+"term": "authorities",
+"ru": "администрация",
+"pos": "n pl",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1148,
+"term": "bleach",
+"ru": "отбеливатель",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1152,
+"term": "crystal clear",
+"ru": "кристально чистый",
+"pos": "adj",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1154,
+"term": "fatal",
+"ru": "губительный, смертельный",
+"pos": "adj",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1156,
+"term": "form",
+"ru": "образовываться, формироваться",
+"pos": "v",
+"section": "Culture Corner 4",
+"db": [
+"вид"
+]
+},
+{
+"row": 1159,
+"term": "organism",
+"ru": "организм",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1160,
+"term": "reverse",
+"ru": "изменить (ситуацию)",
+"pos": "v",
+"section": "Culture Corner 4",
+"db": [
+"давать задний ход"
+]
+},
+{
+"row": 1161,
+"term": "shellfish",
+"ru": "моллюск",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1164,
+"term": "absorb",
+"ru": "поглощать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1165,
+"term": "carbohydrate",
+"ru": "углевод",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1166,
+"term": "carbon dioxide",
+"ru": "углекислый газ",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1167,
+"term": "chemical reaction",
+"ru": "химическая реакция",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1168,
+"term": "chlorophyll",
+"ru": "хлорофилл",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1169,
+"term": "convert",
+"ru": "преобразовывать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1170,
+"term": "equation",
+"ru": "уравнение",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1173,
+"term": "hydrogen",
+"ru": "водород",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1175,
+"term": "obtain",
+"ru": "добывать, получать",
+"pos": "v",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1176,
+"term": "photosynthesis",
+"ru": "фотосинтез",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1178,
+"term": "reaction",
+"ru": "реакция",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1179,
+"term": "root",
+"ru": "корень",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 1181,
+"term": "stage",
+"ru": "стадия",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": [
+"сцена",
+"место действия",
+"инсценировать"
+]
+},
+{
+"row": 1185,
+"term": "suck up",
+"ru": "всасывать, поглощать",
+"pos": "phr v",
+"section": "Across the Curriculum Phrasal verbs",
+"db": []
+},
+{
+"row": 1188,
+"term": "canopy",
+"ru": "полог леса, верхний ярус крон",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1191,
+"term": "divide",
+"ru": "разделять",
+"pos": "v",
+"section": "Going Green 4",
+"db": [
+"делить, разъединять"
+]
+},
+{
+"row": 1192,
+"term": "emergent",
+"ru": "верхушки деревьев",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1193,
+"term": "equator",
+"ru": "экватор",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1195,
+"term": "grow",
+"ru": "расти",
+"pos": "v",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1198,
+"term": "humid",
+"ru": "влажный",
+"pos": "adj",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1200,
+"term": "layer",
+"ru": "ярус",
+"pos": "n",
+"section": "Going Green 4",
+"db": [
+"слой"
+]
+},
+{
+"row": 1201,
+"term": "medicine",
+"ru": "лекарство",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1202,
+"term": "mixture",
+"ru": "микстура",
+"pos": "n",
+"section": "Going Green 4",
+"db": [
+"смесь",
+"смесь"
+]
+},
+{
+"row": 1206,
+"term": "renew",
+"ru": "обновлять",
+"pos": "v",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1207,
+"term": "resin",
+"ru": "смола",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1208,
+"term": "tree bark",
+"ru": "древесная кора",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1209,
+"term": "tropical",
+"ru": "тропический",
+"pos": "adj",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1210,
+"term": "understorey",
+"ru": "подлесок",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1211,
+"term": "stick out",
+"ru": "торчать, высовываться",
+"pos": "phr v",
+"section": "Going Green 4 Phrasal verbs",
+"db": []
+},
+{
+"row": 1215,
+"term": "befriend",
+"ru": "подружиться, относиться дружески",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1217,
+"term": "boar",
+"ru": "кабан",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1218,
+"term": "breed",
+"ru": "разводить, выводить",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"порода"
+]
+},
+{
+"row": 1220,
+"term": "camouflage",
+"ru": "маскировать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1221,
+"term": "collar",
+"ru": "ошейник",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"воротник"
+]
+},
+{
+"row": 1222,
+"term": "conservationist",
+"ru": "борец за охрану природы",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1225,
+"term": "double",
+"ru": "удваивать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1232,
+"term": "indigenous",
+"ru": "местный, локальный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1233,
+"term": "length",
+"ru": "длина",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1238,
+"term": "male",
+"ru": "мужской",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1244,
+"term": "primarily",
+"ru": "главным образом",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1245,
+"term": "roar",
+"ru": "рев",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": [
+"рычать",
+"реветь, громыхать, шуметь"
+]
+},
+{
+"row": 1247,
+"term": "shrink",
+"ru": "сокращать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"уменьшаться, сжиматься"
+]
+},
+{
+"row": 1248,
+"term": "Siberian tiger",
+"ru": "амурский тигр",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1249,
+"term": "stealthily",
+"ru": "украдкой, крадучись",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1253,
+"term": "vision",
+"ru": "зрение",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1255,
+"term": "truly",
+"ru": "действительно",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1256,
+"term": "unfortunately",
+"ru": "к сожалению",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 1257,
+"term": "come together",
+"ru": "объединиться",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+},
+{
+"row": 1258,
+"term": "set up",
+"ru": "создавать",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": [
+"основывать, открывать",
+"основывать",
+"запускать"
+]
+},
+{
+"row": 1259,
+"term": "sneak up",
+"ru": "подкрасться незаметно",
+"pos": "phr v",
+"section": "Spotlight on Exams Phrasal verbs",
+"db": []
+},
+{
+"row": 1260,
+"term": "set free",
+"ru": "отпускать на волю",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+}
+]

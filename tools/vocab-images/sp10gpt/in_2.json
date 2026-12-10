@@ -1,0 +1,1272 @@
+[
+{
+"row": 408,
+"term": "amount",
+"ru": "количество",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 412,
+"term": "console",
+"ru": "игровая приставка",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 417,
+"term": "extreme sport",
+"ru": "экстремальный вид спорта",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 418,
+"term": "fare",
+"ru": "плата за проезд",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 420,
+"term": "gliding",
+"ru": "планеризм",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 421,
+"term": "grades",
+"ru": "оценки",
+"pos": "n pl",
+"section": "2a",
+"db": []
+},
+{
+"row": 424,
+"term": "household chores",
+"ru": "домашние обязанности",
+"pos": "n pl",
+"section": "2a",
+"db": []
+},
+{
+"row": 425,
+"term": "involve",
+"ru": "включать",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 430,
+"term": "odd",
+"ru": "нерегулярный, разовый",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 431,
+"term": "overtake",
+"ru": "перегонять",
+"pos": "v",
+"section": "2a",
+"db": [
+"обгонять",
+"обогнать"
+]
+},
+{
+"row": 432,
+"term": "parachuting",
+"ru": "парашютный спорт",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 436,
+"term": "retailer",
+"ru": "розничный торговец",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 438,
+"term": "saver",
+"ru": "бережливый человек",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 439,
+"term": "shopping spree",
+"ru": "поход по магазинам",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 440,
+"term": "spender",
+"ru": "расточитель, транжир",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 441,
+"term": "student loan",
+"ru": "кредит на обучение",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 446,
+"term": "catch up",
+"ru": "догонять, наверстывать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 447,
+"term": "cut up",
+"ru": "испортить, разрезать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"нарезать"
+]
+},
+{
+"row": 448,
+"term": "hand out",
+"ru": "выдавать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 450,
+"term": "splash out",
+"ru": "выплескивать, разбрасывать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"тратить деньги на что-либо"
+]
+},
+{
+"row": 451,
+"term": "by cheque",
+"ru": "оплата чеком",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 452,
+"term": "by credit card",
+"ru": "оплата кредитной картой",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 453,
+"term": "dig deep in one's pocket",
+"ru": "тратить больше",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 454,
+"term": "in cash",
+"ru": "наличными",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 455,
+"term": "make ends meet",
+"ru": "сводить концы с концами",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 456,
+"term": "action shot",
+"ru": "фотография движущегося объекта",
+"pos": "n",
+"section": "2b",
+"db": []
+},
+{
+"row": 457,
+"term": "adventurous",
+"ru": "авантюрный, любящий приключения",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 459,
+"term": "ambitious",
+"ru": "честолюбивый, активный",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 460,
+"term": "archery",
+"ru": "стрельба из лука",
+"pos": "n",
+"section": "2b",
+"db": []
+},
+{
+"row": 463,
+"term": "cautious",
+"ru": "осторожный, осмотрительный",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 466,
+"term": "fishing",
+"ru": "рыбная ловля",
+"pos": "n",
+"section": "2b",
+"db": [
+"рыбалка",
+"рыбалка"
+]
+},
+{
+"row": 469,
+"term": "gardening",
+"ru": "садоводство",
+"pos": "n",
+"section": "2b",
+"db": []
+},
+{
+"row": 471,
+"term": "martial arts",
+"ru": "боевые искусства",
+"pos": "n pl",
+"section": "2b",
+"db": []
+},
+{
+"row": 472,
+"term": "outgoing",
+"ru": "общительный, дружелюбный",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 482,
+"term": "white-water rafting",
+"ru": "сплав на плотах",
+"pos": "n",
+"section": "2b",
+"db": []
+},
+{
+"row": 483,
+"term": "come along",
+"ru": "идти вместе",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": [
+"прибывать"
+]
+},
+{
+"row": 484,
+"term": "slide down",
+"ru": "скользить вниз",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 485,
+"term": "be off to",
+"ru": "отправляться, уходить",
+"pos": "phr",
+"section": "2b Phrases",
+"db": []
+},
+{
+"row": 489,
+"term": "play it cool",
+"ru": "не терять самообладания",
+"pos": "idm",
+"section": "2b Idioms",
+"db": []
+},
+{
+"row": 490,
+"term": "play it straight",
+"ru": "говорить прямо",
+"pos": "idm",
+"section": "2b Idioms",
+"db": []
+},
+{
+"row": 491,
+"term": "accommodate",
+"ru": "размещать, устраивать",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 493,
+"term": "act",
+"ru": "действовать",
+"pos": "v",
+"section": "2c",
+"db": [
+"играть (в спектакле)",
+"акт"
+]
+},
+{
+"row": 495,
+"term": "amaze",
+"ru": "удивлять",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 499,
+"term": "depend",
+"ru": "зависеть",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 504,
+"term": "select",
+"ru": "выбирать",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 507,
+"term": "be on time",
+"ru": "успевать",
+"pos": "phr",
+"section": "2c Phrases",
+"db": []
+},
+{
+"row": 509,
+"term": "work overtime",
+"ru": "работать сверхурочно",
+"pos": "phr",
+"section": "2c Phrases",
+"db": []
+},
+{
+"row": 510,
+"term": "get on",
+"ru": "преуспевать, продвигаться",
+"pos": "phr v",
+"section": "2c Phrasal verbs",
+"db": [
+"садиться (в транспорт)",
+"ладить",
+"садиться (в транспорт)"
+]
+},
+{
+"row": 511,
+"term": "take after",
+"ru": "быть похожим",
+"pos": "phr v",
+"section": "2c Phrasal verbs",
+"db": []
+},
+{
+"row": 512,
+"term": "take in",
+"ru": "ушивать",
+"pos": "phr v",
+"section": "2c Phrasal verbs",
+"db": [
+"принимать, пропускать"
+]
+},
+{
+"row": 515,
+"term": "take over",
+"ru": "принимать должность от другого",
+"pos": "phr v",
+"section": "2c Phrasal verbs",
+"db": [
+"брать под контроль, контролировать"
+]
+},
+{
+"row": 516,
+"term": "take up",
+"ru": "приступить, взяться",
+"pos": "phr v",
+"section": "2c Phrasal verbs",
+"db": [
+"зд. занимать",
+"занимать"
+]
+},
+{
+"row": 517,
+"term": "win/earn",
+"ru": "выиграть/заработать",
+"pos": "v",
+"section": "2c Words often confused",
+"db": []
+},
+{
+"row": 518,
+"term": "lend/borrow",
+"ru": "давать в долг/брать в долг",
+"pos": "v",
+"section": "2c Words often confused",
+"db": []
+},
+{
+"row": 519,
+"term": "spend/save",
+"ru": "тратить/копить",
+"pos": "v",
+"section": "2c Words often confused",
+"db": []
+},
+{
+"row": 520,
+"term": "wages/salaries",
+"ru": "заработная плата (за день, за неделю)/заработная плата (в месяц)",
+"pos": "n",
+"section": "2c Words often confused",
+"db": []
+},
+{
+"row": 521,
+"term": "aloud",
+"ru": "вслух",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 522,
+"term": "bang",
+"ru": "треск, грохот",
+"pos": "n",
+"section": "2d",
+"db": [
+"очень громкий звук"
+]
+},
+{
+"row": 524,
+"term": "bell",
+"ru": "звонок",
+"pos": "n",
+"section": "2d",
+"db": [
+"колокольчик",
+"колокольчик"
+]
+},
+{
+"row": 525,
+"term": "bit",
+"ru": "кусочек, частица",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 526,
+"term": "charm",
+"ru": "обаяние, привлекательность",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 527,
+"term": "convenience",
+"ru": "удобство",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 528,
+"term": "cross",
+"ru": "сердитый, раздраженный",
+"pos": "adj",
+"section": "2d",
+"db": [
+"пересекать",
+"пересекать",
+"скрещивать"
+]
+},
+{
+"row": 529,
+"term": "darken",
+"ru": "омрачать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 532,
+"term": "estate agent",
+"ru": "агент по недвижимости",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 535,
+"term": "extremely",
+"ru": "чрезвычайно",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 537,
+"term": "French window",
+"ru": "двустворчатое окно до пола, дверь в сад",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 538,
+"term": "funnily",
+"ru": "смешно, забавно",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 539,
+"term": "heap",
+"ru": "куча, уйма",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 540,
+"term": "inexperience",
+"ru": "неопытность",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 541,
+"term": "intention",
+"ru": "намерение",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 542,
+"term": "interestingly",
+"ru": "интересно, занимательно",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 549,
+"term": "merry",
+"ru": "веселый",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 550,
+"term": "model engine",
+"ru": "модель двигателя",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 551,
+"term": "mumps",
+"ru": "свинка (мед.)",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 553,
+"term": "nursemaid",
+"ru": "няня",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 554,
+"term": "nursery",
+"ru": "детская комната",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 555,
+"term": "occasion",
+"ru": "случай, повод",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 557,
+"term": "pantomime",
+"ru": "пантомима",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 559,
+"term": "perfect",
+"ru": "совершенный, безупречный",
+"pos": "adj",
+"section": "2d",
+"db": [
+"идеальный",
+"идеальный, отличный",
+"превосходный"
+]
+},
+{
+"row": 560,
+"term": "perfection",
+"ru": "совершенство",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 568,
+"term": "railway",
+"ru": "железная дорога",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 569,
+"term": "refurnish",
+"ru": "переоборудовать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 571,
+"term": "suburban",
+"ru": "пригородный",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 574,
+"term": "suppose",
+"ru": "полагать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 575,
+"term": "tender",
+"ru": "вагонетка с углем",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 576,
+"term": "tiled",
+"ru": "выложенный плиткой",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 577,
+"term": "unjust",
+"ru": "несправедливый",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 578,
+"term": "well-loved",
+"ru": "всеми любимый",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 579,
+"term": "get over",
+"ru": "перенести, преодолеть",
+"pos": "phr v",
+"section": "2d Phrasal verbs",
+"db": []
+},
+{
+"row": 580,
+"term": "go off",
+"ru": "взорваться",
+"pos": "phr v",
+"section": "2d Phrasal verbs",
+"db": [
+"испортиться (о еде)",
+"1. портиться 2. издавать громкий звук"
+]
+},
+{
+"row": 581,
+"term": "grow up",
+"ru": "повзрослеть",
+"pos": "phr v",
+"section": "2d Phrasal verbs",
+"db": [
+"вырасти"
+]
+},
+{
+"row": 584,
+"term": "over and done with",
+"ru": "полностью законченный",
+"pos": "phr",
+"section": "2d Phrases",
+"db": []
+},
+{
+"row": 585,
+"term": "pay calls",
+"ru": "наносить визиты",
+"pos": "phr",
+"section": "2d Phrases",
+"db": []
+},
+{
+"row": 587,
+"term": "diary entry",
+"ru": "запись в дневнике",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 588,
+"term": "drama club",
+"ru": "драматический кружок",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 597,
+"term": "reminder",
+"ru": "напоминание",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 601,
+"term": "tennis racquet",
+"ru": "теннисная ракетка",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 604,
+"term": "championship",
+"ru": "чемпионат",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 608,
+"term": "director",
+"ru": "руководитель",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": [
+"режиссёр",
+"режиссёр",
+"режиссёр"
+]
+},
+{
+"row": 609,
+"term": "event",
+"ru": "соревнование",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 618,
+"term": "race course",
+"ru": "ипподром",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 619,
+"term": "rower",
+"ru": "гребец",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 627,
+"term": "get out of breath",
+"ru": "выдохнуться, выбиться из сил",
+"pos": "phr",
+"section": "Culture Corner 2 Phrases",
+"db": []
+},
+{
+"row": 635,
+"term": "pay phone",
+"ru": "телефон-автомат",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 636,
+"term": "popcorn",
+"ru": "попкорн",
+"pos": "n",
+"section": "Across the Curriculum",
+"db": []
+},
+{
+"row": 642,
+"term": "spare",
+"ru": "свободный, лишний",
+"pos": "adj",
+"section": "Across the Curriculum",
+"db": [
+"запасной",
+"запасной"
+]
+},
+{
+"row": 644,
+"term": "pay back",
+"ru": "возвращать деньги",
+"pos": "phr v",
+"section": "Across the Curriculum Phrasal verbs",
+"db": [
+"отдавать долг"
+]
+},
+{
+"row": 651,
+"term": "cigarette",
+"ru": "сигарета",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 652,
+"term": "dust",
+"ru": "пыль",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 654,
+"term": "filter",
+"ru": "фильтр",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 656,
+"term": "indoors",
+"ru": "внутри, в помещении",
+"pos": "adv",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 661,
+"term": "pollutant",
+"ru": "загрязнитель",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 664,
+"term": "regularly",
+"ru": "регулярно",
+"pos": "adv",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 665,
+"term": "require",
+"ru": "требовать",
+"pos": "v",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 667,
+"term": "spray",
+"ru": "спрей",
+"pos": "n",
+"section": "Going Green 2",
+"db": [
+"распылять"
+]
+},
+{
+"row": 670,
+"term": "trap",
+"ru": "заманивать в ловушку",
+"pos": "v",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 672,
+"term": "accent",
+"ru": "акцент",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 674,
+"term": "alien",
+"ru": "пришелец",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 677,
+"term": "battle",
+"ru": "битва",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 680,
+"term": "certainly",
+"ru": "конечно",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": [
+"безусловно"
+]
+},
+{
+"row": 682,
+"term": "claim",
+"ru": "заявлять",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"утверждать",
+"утверждать"
+]
+},
+{
+"row": 683,
+"term": "commander",
+"ru": "командир",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 685,
+"term": "creation",
+"ru": "создание",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 687,
+"term": "detail",
+"ru": "подробность, деталь",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 689,
+"term": "disappointment",
+"ru": "разочарование",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 690,
+"term": "eel",
+"ru": "угорь",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 691,
+"term": "enthusiastic",
+"ru": "полный энергии",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": [
+"зд. восторженный"
+]
+},
+{
+"row": 692,
+"term": "exploration",
+"ru": "исследование",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 693,
+"term": "fairytale",
+"ru": "сказка",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 698,
+"term": "illness",
+"ru": "болезнь",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 699,
+"term": "immensely",
+"ru": "весьма, чрезвычайно",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 702,
+"term": "lieutenant",
+"ru": "лейтенант",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 703,
+"term": "mission",
+"ru": "миссия, задача",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 704,
+"term": "multinational",
+"ru": "многонациональный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 706,
+"term": "navigator",
+"ru": "штурман, навигатор",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 707,
+"term": "officer",
+"ru": "офицер",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 710,
+"term": "principle",
+"ru": "принцип",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 711,
+"term": "qualities",
+"ru": "качества",
+"pos": "n pl",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 712,
+"term": "resemble",
+"ru": "походить, иметь сходство",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 713,
+"term": "rigid",
+"ru": "суровый, жесткий",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 719,
+"term": "severely",
+"ru": "сурово, строго",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 723,
+"term": "successfully",
+"ru": "успешно",
+"pos": "adv",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 725,
+"term": "symbolic",
+"ru": "символичный",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 726,
+"term": "thick",
+"ru": "сильный (об акценте)",
+"pos": "adj",
+"section": "Spotlight on Exams",
+"db": [
+"толстый",
+"толстый",
+"густой, частый"
+]
+},
+{
+"row": 727,
+"term": "trait",
+"ru": "особенность, черта характера",
+"pos": "n",
+"section": "Spotlight on Exams",
+"db": []
+},
+{
+"row": 728,
+"term": "view",
+"ru": "рассматривать, оценивать",
+"pos": "v",
+"section": "Spotlight on Exams",
+"db": [
+"вид",
+"вид",
+"вид"
+]
+},
+{
+"row": 730,
+"term": "as a result",
+"ru": "как результат",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+},
+{
+"row": 731,
+"term": "have a good sense of humour",
+"ru": "иметь хорошее чувство юмора",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+},
+{
+"row": 733,
+"term": "pay (close) attention to",
+"ru": "уделять (пристальное) внимание чему-либо, кому-либо",
+"pos": "phr",
+"section": "Spotlight on Exams Phrases",
+"db": []
+}
+]
