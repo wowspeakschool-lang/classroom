@@ -19,16 +19,16 @@ window.LESSON = {
    "rows": [
     [
      "*I*\nя",
-     "I'{p:m} {r:not} at home.\nЯ не дома.",
-     "{p:Am} I …?"
+     "I{p:'m} {r:not} at home.\nЯ не дома.",
+     "{p:Am} I …?\nЯ …?"
     ],
     [
-     "*he, she, it*\nLulu, my bag",
+     "*he, she, it*\n(Lulu)",
      "She {b:is}{r:n't} at school.\nОна не в школе.",
      "{b:Is} Lulu at school?\nЛулу в школе?"
     ],
     [
-     "*we, you, they*\nLarry and Lulu",
+     "*we, you, they*\n(Larry and Lulu)",
      "We {o:are}{r:n't} sad.\nМы не грустные.",
      "{o:Are} you a pupil?\nТы ученик?"
     ]
@@ -44,17 +44,17 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{o:Are} you …?\nТы …?",
+      "{o:Are} you …?\nТы …?",
       "Yes, I {p:am}.",
-      "No, I'{p:m} {r:not}."
+      "No, I{p:'m} {r:not}."
      ],
      [
-      "{b:Is} he …?\nОн …?",
+      "{b:Is} he …?\nОн …?",
       "Yes, he {b:is}.",
       "No, he {b:is}{r:n't}."
      ],
      [
-      "{o:Are} they …?\nОни …?",
+      "{o:Are} they …?\nОни …?",
       "Yes, they {o:are}.",
       "No, they {o:are}{r:n't}."
      ]
@@ -78,8 +78,8 @@ window.LESSON = {
     "why": "В ответе «да» не сокращаем."
    }
   ],
-  "remember": "С *I* — только {p:am}: I'{p:m} {r:not}. «I isn't» и «I aren't» не бывает!",
-  "note": "Спрашивают тебя (*Are you …?*) — отвечаешь про себя: Yes, I am. / No, I'm not.",
+  "remember": "С *I* — только {p:am}: I{p:'m} {r:not}. «I isn't» и «I aren't» не бывает!",
+  "note": "Спрашивают тебя (*Are you …?*) — отвечаешь про себя: Yes, I am. / No, I'm not.",
   "examples": [
    {
     "en": "I'm not at home. I'm at school.",

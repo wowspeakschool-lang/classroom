@@ -9,36 +9,142 @@ window.LESSON = {
  "title": "Present Perfect: already / just / yet",
  "video": "10+/Present Perfect already, just, yet+summer camp.mp4",
  "memo": {
-  "rule": "Present Perfect: *have/has + V3* (3-я форма глагола): I have packed, she has gone.\n*already* — «уже»: в утвердительных предложениях, между have/has и V3. В вопросе already звучит как удивление: Have you already finished?!\n*just* — «только что»: тоже между have/has и V3.\n*yet* — в вопросах («уже?») и в отрицаниях («ещё не»), в *конце* предложения.",
+  "rule": "Present Perfect: *have / has + V3* (3-я форма глагола). Маленькие слова *already*, *just*, *yet* говорят, *когда* это случилось, — и у каждого своё место.",
   "table": {
    "head": [
     "Слово",
-    "Где",
-    "Место",
+    "Где стоит",
     "Пример"
    ],
    "rows": [
     [
-     "*already* — уже",
-     "утверждение; вопрос-удивление",
-     "have/has + already + V3",
-     "I've already packed my bag."
+     "{p:already}\n«уже»",
+     "в утверждении:\nмежду have/has и V3",
+     "We have {p:already} put up the tent.\nМы уже поставили палатку."
     ],
     [
-     "*just* — только что",
-     "утверждение",
-     "have/has + just + V3",
-     "The bus has just arrived."
+     "{p:just}\n«только что»",
+     "в утверждении:\nмежду have/has и V3",
+     "The bus has {p:just} arrived.\nАвтобус только что пришёл."
     ],
     [
-     "*yet* — уже? / ещё не",
-     "вопрос, отрицание",
-     "в конце",
-     "Have you unpacked yet? I haven't unpacked yet."
+     "{p:yet}\n«уже?»",
+     "в вопросе:\nв самом *конце*",
+     "Have you unpacked {p:yet}?\nТы уже распаковал вещи?"
+    ],
+    [
+     "{p:yet}\n«ещё не»",
+     "в отрицании:\nв самом *конце*",
+     "I {r:haven't} unpacked {p:yet}.\nЯ ещё не распаковал вещи."
+    ],
+    [
+     "{p:ever}\n«когда-нибудь»",
+     "в вопросе:\nперед V3",
+     "Have you {p:ever} ridden a horse?\nТы когда-нибудь катался на лошади?"
     ]
    ]
   },
-  "note": "Неправильные глаголы — по таблице: go — went — *gone*, see — saw — *seen*, swim — swam — *swum*, write — wrote — *written*.",
+  "tables": [
+   {
+    "title": "have или has?",
+    "head": [
+     "",
+     "I / you / we / they",
+     "he / she / it"
+    ],
+    "rows": [
+     [
+      "{g:+}",
+      "We *have* just won.\nМы только что выиграли.",
+      "Kate {b:has} just won.\nКейт только что выиграла."
+     ],
+     [
+      "{r:−}",
+      "We *haven't* seen it yet.\nМы ещё этого не видели.",
+      "Dan {b:hasn't} seen it yet.\nДэн ещё этого не видел."
+     ],
+     [
+      "{p:?}",
+      "*Have* you written yet?\nТы уже написал?",
+      "{b:Has} Lucy written yet?\nЛюси уже написала?"
+     ]
+    ]
+   },
+   {
+    "title": "После have / has — только V3",
+    "head": [
+     "Глагол",
+     "{r:V2 — не сюда}",
+     "{g:V3 — после have}"
+    ],
+    "rows": [
+     [
+      "finish\nзакончить",
+      "finished",
+      "{g:finished}"
+     ],
+     [
+      "go\nидти",
+      "{r:went}",
+      "{g:gone}"
+     ],
+     [
+      "see\nвидеть",
+      "{r:saw}",
+      "{g:seen}"
+     ],
+     [
+      "swim\nплавать",
+      "{r:swam}",
+      "{g:swum}"
+     ],
+     [
+      "write\nписать",
+      "{r:wrote}",
+      "{g:written}"
+     ],
+     [
+      "break\nломать",
+      "{r:broke}",
+      "{g:broken}"
+     ],
+     [
+      "do\nделать",
+      "{r:did}",
+      "{g:done}"
+     ],
+     [
+      "win\nвыигрывать",
+      "won",
+      "{g:won}"
+     ],
+     [
+      "buy\nпокупать",
+      "bought",
+      "{g:bought}"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "I haven't packed my bag already.",
+    "good": "I haven't packed my bag yet.",
+    "why": "В отрицании — *yet*, а не already."
+   },
+   {
+    "bad": "Tom has yet left the camp.",
+    "good": "Tom has just left the camp.",
+    "why": "*yet* не бывает в утверждении."
+   },
+   {
+    "bad": "We have just swam in the lake.",
+    "good": "We have just swum in the lake.",
+    "why": "После have — V3: swim — swam — *swum*."
+   }
+  ],
+  "remember": "*already* и *just* — в середине: have {p:just} V3. *yet* — только в вопросе или в отрицании, и всегда в *конце*. «Ещё нет» — *Not yet.*",
+  "note": "*already* в вопросе — это удивление: Have you already finished?! — Ты что, уже закончил?! Обычный вопрос «уже?» — с *yet*.",
   "examples": [
    {
     "en": "We've already put up the tent.",

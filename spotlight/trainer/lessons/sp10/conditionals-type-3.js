@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Conditionals Type 3: If I had known…, I would have…",
  "video": "10+/10+/Health+Conditionals 2,3/Health+Conditionals 2, 3 27.11.mp4",
  "memo": {
-  "rule": "Условные предложения 3-го типа (*Conditional Type 3*) — о *прошлом, которое уже не изменить*. Мы представляем, что было бы, если бы тогда всё сложилось по-другому. На самом деле этого не случилось.\nФорма: в части с if — *Past Perfect* (*had* + V3), в части с результатом — *would / could / might + have* + V3.\nЗначения: *воображаемая ситуация в прошлом* (не так, как было на деле); *сожаление* о своём поступке (If I had…, I would have…); *критика*, упрёк другому (If you had listened…, you wouldn't have…).\nЕсли часть с if стоит первой, после неё ставим запятую. *would* в часть с if не ставим.",
+  "rule": "*Если бы тогда…* — 3-й тип условных предложений. Это о прошлом, которое уже не изменить. На самом деле всё было *наоборот*.",
   "table": {
    "head": [
     "Часть",
@@ -18,28 +18,85 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "условие (if)",
-     "*had* + V3 / *hadn't* + V3",
-     "If I *had eaten* breakfast, …"
+     "*if* — условие\n«если бы»",
+     "{b:had} + V3\n{b:hadn't} + V3",
+     "If I {b:had eaten} breakfast,\nЕсли бы я позавтракал,"
     ],
     [
-     "результат",
-     "*would have* + V3 — «было бы»",
-     "… I *would have felt* better."
+     "результат\n«было бы»",
+     "{p:would have} + V3",
+     "I {p:would have felt} better.\nя бы чувствовал себя лучше."
     ],
     [
-     "результат",
-     "*could have* + V3 — «мог бы»",
-     "… you *could have won* the race."
+     "«мог бы»",
+     "{p:could have} + V3",
+     "you {p:could have won}.\nты мог бы выиграть."
     ],
     [
-     "результат",
-     "*might have* + V3 — «возможно, …бы»",
-     "… she *might not have caught* a cold."
+     "«возможно,\n…бы»",
+     "{p:might have} + V3",
+     "she {p:might not have caught} a cold.\nона, возможно, не простудилась бы."
     ]
    ]
   },
-  "note": "Сравни. Факт: I *didn't take* my medicine, so I *felt* ill. Воображаемое прошлое: If I *had taken* my medicine, I *wouldn't have felt* ill. В 3-м типе всё «переворачивается»: было «не» — становится «да», было «да» — становится «не».",
+  "tables": [
+   {
+    "title": "Что было на самом деле — всё наоборот",
+    "head": [
+     "Факт",
+     "Если бы…"
+    ],
+    "rows": [
+     [
+      "I {r:didn't take} my medicine.\nЯ не выпил лекарство.",
+      "If I {g:had taken} it,\nЕсли бы я его выпил,"
+     ],
+     [
+      "I {g:felt} ill.\nМне было плохо.",
+      "I {r:wouldn't have felt} ill.\nмне не было бы плохо."
+     ]
+    ]
+   },
+   {
+    "title": "Сожаление или упрёк?",
+    "head": [
+     "",
+     "Чей поступок",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Сожаление",
+      "свой:\n*I, we*",
+      "If *I* had gone to bed earlier, I wouldn't have overslept.\nЕсли бы я лёг раньше, я бы не проспал."
+     ],
+     [
+      "Упрёк",
+      "чужой:\n*you, he, Tom…*",
+      "If *you* had washed your hands, you wouldn't have got ill.\nЕсли бы ты помыл руки, ты бы не заболел."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "If Ben ate breakfast, he wouldn't have felt dizzy.",
+    "good": "If Ben had eaten breakfast, he wouldn't have felt dizzy.",
+    "why": "*ate* — это 2-й тип, о настоящем. О прошлом — *had* + V3."
+   },
+   {
+    "bad": "If Dad would have gone to the doctor, …",
+    "good": "If Dad had gone to the doctor, …",
+    "why": "В части с *if* would не бывает."
+   },
+   {
+    "bad": "If I had taken it, I could win the race.",
+    "good": "If I had taken it, I could have won the race.",
+    "why": "О прошлом — *could have* + V3."
+   }
+  ],
+  "remember": "В обеих частях — V3: {b:had} + V3, потом {p:would / could / might have} + V3. Если часть с *if* стоит первой — после неё запятая.",
+  "note": "V3 неправильных глаголов из урока: eat — ate — *eaten*, go — went — *gone*, drink — drank — *drunk*, wear — wore — *worn*, forget — forgot — *forgotten*, buy — bought — *bought*, win — won — *won*, have — had — *had* (If I *had had* breakfast…).",
   "examples": [
    {
     "en": "If I had studied harder, I would have passed the exams.",

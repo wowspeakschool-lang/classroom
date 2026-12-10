@@ -8,54 +8,107 @@ window.LESSON = {
  "topic": "Determiners (both/either/neither/all/none)",
  "title": "Both, either, neither, all, none, whole",
  "memo": {
-  "rule": "Эти слова показывают, *сколько* людей или предметов имеется в виду. Главное — сначала посчитать: речь о *двух* или о *трёх и более*?\nО двух: *both* — «оба» (глагол во мн. ч.); *either* — «любой из двух»; *neither* — «ни тот, ни другой». После either / neither без of — существительное в ед. ч.: neither flight, either side. После either of / neither of глагол может быть и в ед., и во мн. ч.\nО трёх и более: *all* — «все» (глагол во мн. ч.: All of us are…, We all…, All four of us…); *none* — «ни один». None можно сказать и без существительного: «No, none.» После none of — существительное с the/my или местоимение us, you, them; глагол в ед. или мн. ч.\n*Neither* и *none* уже значат «нет» — второе отрицание (not, don't) не нужно.\n*All* + придаточное = «единственное, что»: All (that) I want *is* a holiday — глагол в ед. ч.\n*Whole* — «весь, целый», всегда после a / the / this / my: the whole morning = all morning.",
+  "rule": "Сначала посчитай: речь о {b:двух} или о {o:трёх и больше}? Потом реши: «все — да», «никто — нет» или «любой»?",
   "table": {
    "head": [
-    "Слово",
-    "О скольких",
-    "Значение",
-    "Пример"
+    "",
+    "О {b:двух}",
+    "О {o:трёх и больше}"
    ],
    "rows": [
     [
-     "*both*",
-     "о двух",
-     "оба (+)",
-     "Both hotels *are* near the beach."
+     "{g:Все — да}",
+     "{b:both} — оба\nBoth hotels are near the beach.\nОбе гостиницы у пляжа.",
+     "{o:all} — все\nAll four of us love camping.\nМы все четверо любим походы."
     ],
     [
-     "*either*",
-     "о двух",
-     "любой из двух",
-     "You can take either bus."
+     "{r:Никто — нет}",
+     "{b:neither} — ни один из двух\nNeither flight was late.\nНи один из двух рейсов не опоздал.",
+     "{o:none} — ни один\nNone of us has a map.\nНи у кого из нас нет карты."
     ],
     [
-     "*neither*",
-     "о двух",
-     "ни тот, ни другой (−)",
-     "Neither of the flights *was / were* late."
-    ],
-    [
-     "*all*",
-     "о трёх и более",
-     "все (+)",
-     "All four of us *love* camping."
-    ],
-    [
-     "*none*",
-     "о трёх и более",
-     "ни один (−)",
-     "None of us *has / have* a map."
-    ],
-    [
-     "*whole*",
-     "целиком",
-     "весь, целый",
-     "the whole day = all day"
+     "Любой",
+     "{b:either} — любой из двух\nYou can take either bus.\nМожно сесть на любой из двух автобусов.",
+     "—"
     ]
    ]
   },
-  "note": "Neither of them *has* a passport — без not: neither уже отрицание. None of *us* (не none of we). Перед whole обязательно a / the / my…: the whole day, my whole life.",
+  "tables": [
+   {
+    "title": "Что идёт после",
+    "head": [
+     "Слово",
+     "После него",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "*both*",
+      "много: ticket{o:s}\nглагол без -s",
+      "Both of them {o:are} from Canada.\nОни оба из Канады."
+     ],
+     [
+      "*either*\n*neither*",
+      "один: ticket",
+      "Neither country {b:was} cheap.\nНи одна из двух стран не была дешёвой."
+     ],
+     [
+      "*neither of*\n*none of*",
+      "глагол можно и так, и так",
+      "None of us {b:has} / {o:have} been to Japan.\nНикто из нас не был в Японии."
+     ],
+     [
+      "*none of*",
+      "{g:us, you, them}\nне we",
+      "None of {g:us} had a guidebook.\nНи у кого из нас не было путеводителя."
+     ]
+    ]
+   },
+   {
+    "title": "Особые случаи",
+    "head": [
+     "Слово",
+     "Пример",
+     "Важно"
+    ],
+    "rows": [
+     [
+      "{p:whole}",
+      "the whole day = all day\nвесь день",
+      "перед whole — *the / a / my*"
+     ],
+     [
+      "{p:All I want}",
+      "All I want *is* a holiday.\nВсё, чего я хочу, — отдых.",
+      "«единственное, что»; глагол *is*; не all what"
+     ],
+     [
+      "{p:None.}",
+      "— Any souvenirs? — No, *none*.\n— Сувениры купил? — Нет, ни одного.",
+      "можно одним словом"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Neither of my friends didn't come.",
+    "good": "Neither of my friends came.",
+    "why": "*neither* и *none* уже значат «нет» — второе not не нужно."
+   },
+   {
+    "bad": "None of we had a map.",
+    "good": "None of us had a map.",
+    "why": "После *none of* — us, you, them."
+   },
+   {
+    "bad": "We spent whole day in the museum.",
+    "good": "We spent the whole day in the museum.",
+    "why": "Перед *whole* — the (или скажи all day)."
+   }
+  ],
+  "remember": "{b:both, either, neither} — только о *двух*. {o:all, none} — о *трёх и больше*.",
+  "note": "*both* можно поставить после we / they: We *both* want to go. = Both of us want to go.",
   "examples": [
    {
     "en": "Both of my parents love travelling.",

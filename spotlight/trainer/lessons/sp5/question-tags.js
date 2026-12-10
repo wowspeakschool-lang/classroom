@@ -27,12 +27,12 @@ window.LESSON = {
      "A snake {b:can}{r:'t} walk, {b:can} {p:it}?\nЗмея не умеет ходить, да?"
     ],
     [
-     "like, live…\n*I, you, we, they*",
+     "like, live\n*I, you, we, they*",
      "Monkeys like bananas, {b:do}{r:n't} {p:they}?\nОбезьяны любят бананы, да?",
      "Elephants {b:do}{r:n't} eat meat, {b:do} {p:they}?\nСлоны не едят мясо, да?"
     ],
     [
-     "like{o:s}, live{o:s}…\n*he, she, it*",
+     "like{o:s}, live{o:s}\n*he, she, it*",
      "Your cat sleep{o:s} a lot, {b:does}{r:n't} {p:it}?\nТвоя кошка много спит, да?",
      "A koala {b:does}{r:n't} eat meat, {b:does} {p:it}?\nКоала не ест мясо, да?"
     ],
@@ -92,7 +92,7 @@ window.LESSON = {
    }
   ],
   "remember": "Плюс → минус, минус → плюс. Есть *is, are, can* — повторяем их. Нет — берём {b:do} / {b:does}.",
-  "note": "*This is …* → хвостик *isn't it?* Перед хвостиком — запятая, в конце — знак вопроса.",
+  "note": "*This is …* → хвостик *isn't it?* Перед хвостиком — запятая, в конце — знак вопроса.",
   "examples": [
    {
     "en": "Crocodiles swim in rivers, don't they?",

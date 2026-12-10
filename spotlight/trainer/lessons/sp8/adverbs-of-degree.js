@@ -9,32 +9,77 @@ window.LESSON = {
  "title": "Adverbs of degree: really, very, extremely, pretty, quite, rather, a little, a bit",
  "video": "10+/10+/13+/Adverbs of degree + physical appearance and relationships/Adverbs of degree + physical appearance and relationships.mp4",
  "memo": {
-  "rule": "Наречия степени показывают, *насколько* сильно проявляется качество: очень, довольно или немного. Они отвечают на вопрос «насколько?» (How tall? How quickly?).\nСтоят прямо *перед* прилагательным или другим наречием: extremely *tall*, really *quickly*.\n*Сильная степень* — really, very, extremely; *средняя* — pretty, quite, rather; *слабая* — a little, a bit.",
+  "rule": "Хотим сказать, *насколько*: очень, довольно или немного? Ставим маленькое слово прямо *перед* прилагательным или наречием: {b:extremely} tall, {b:really} quickly.",
   "table": {
    "head": [
-    "Степень",
-    "Наречия",
+    "",
+    "Слова",
     "Пример"
    ],
    "rows": [
     [
-     "сильная: очень, чрезвычайно",
-     "*really, very, extremely*",
-     "She's extremely sociable."
+     "*очень*\nсильно",
+     "{b:very}\n{b:really}\n{b:extremely} — чрезвычайно",
+     "She's {b:extremely} sociable.\nОна чрезвычайно общительная."
     ],
     [
-     "средняя: довольно",
-     "*pretty, quite, rather*",
-     "He's quite tall."
+     "*довольно*\nсредне",
+     "{b:pretty}\n{b:quite}\n{b:rather}",
+     "He's {b:quite} tall.\nОн довольно высокий."
     ],
     [
-     "слабая: немного",
-     "*a little, a bit*",
-     "I'm a bit nervous."
+     "*немного*\nчуть-чуть",
+     "{b:a little}\n{b:a bit}",
+     "I'm {b:a bit} nervous.\nЯ немного волнуюсь."
     ]
    ]
   },
-  "note": "*a bit* и *a little* — из двух слов, без *a* нельзя: не bit tired, а *a bit* tired. «Очень» перед прилагательным — *very*, а не much. И не путай *quite* (довольно) с *quiet* (тихий).",
+  "tables": [
+   {
+    "title": "Где стоит",
+    "head": [
+     "",
+     "Пример",
+     "Почему"
+    ],
+    "rows": [
+     [
+      "{g:Так}",
+      "Tom is {b:extremely} *tall*.\nТом чрезвычайно высокий.",
+      "перед прилагательным (какой?)"
+     ],
+     [
+      "{g:Так}",
+      "She speaks English {b:pretty} *well*.\nОна довольно хорошо говорит по-английски.",
+      "перед наречием (как?)"
+     ],
+     [
+      "{r:Не так}",
+      "Tom is tall extremely.\nTom extremely is tall.",
+      "не после слова и не перед is"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Our teacher is real friendly.",
+    "good": "Our teacher is really friendly.",
+    "why": "*real* — «настоящий». «Очень» — *really*, с -ly."
+   },
+   {
+    "bad": "I'm a few nervous.",
+    "good": "I'm a bit nervous.",
+    "why": "*a few* — «несколько» (a few friends)."
+   },
+   {
+    "bad": "Lucy is quiet shy.",
+    "good": "Lucy is quite shy.",
+    "why": "*quiet* — «тихий», *quite* — «довольно»."
+   }
+  ],
+  "remember": "«Немного» — всегда с *a*: {b:a bit}, {b:a little}. «Очень» — {b:very} или {b:really}, а *не much*.",
+  "note": "*pretty* перед прилагательным — не «красивый», а «довольно»: a pretty good film — довольно хороший фильм.",
   "examples": [
    {
     "en": "Our new neighbour is extremely friendly.",

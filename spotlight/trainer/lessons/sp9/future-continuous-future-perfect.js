@@ -9,42 +9,92 @@ window.LESSON = {
  "title": "Future Continuous и Future Perfect",
  "video": "10+/10+/Future tenses + school and jobs/11.09 Future tenses + school and jobs.mp4",
  "memo": {
-  "rule": "*Future Continuous* (будущее длительное): *will be + V-ing*. Действие будет *идти, в процессе* в определённый момент будущего: «завтра в 5 я буду (как раз) играть». Сигналы: *this time tomorrow / next week*, *at 5 o'clock tomorrow*.\n*Future Perfect* (будущее совершённое): *will have + V3* (3-я форма глагола). Действие *закончится к* определённому моменту будущего: «к пятнице я уже доделаю». Сигналы: *by* (к), *by then* (к тому времени), *by the time* (к тому времени, как), *before*; *until/till* — только с отрицанием.\nОтрицание: *won't be + V-ing*, *won't have + V3*. Вопрос: *Will you be + V-ing…?*, *Will you have + V3…?*",
+  "rule": "Два будущих времени. *Future Continuous* — в какой-то момент действие будет *идти*. *Future Perfect* — к какому-то моменту оно будет *уже сделано*.",
   "table": {
    "head": [
-    "Время",
-    "Форма",
-    "Когда",
-    "Пример"
+    "",
+    "{b:Future Continuous}\nв процессе",
+    "{p:Future Perfect}\nуже сделано"
    ],
    "rows": [
     [
-     "*Future Simple*",
-     "will + V",
-     "прогноз, обещание, решение в момент речи",
-     "I'll buy a new tablet."
+     "Форма",
+     "will {b:be} + V{b:-ing}",
+     "will {p:have} + V3"
     ],
     [
-     "*be going to*",
-     "am/is/are going to + V",
-     "план; прогноз по признакам",
-     "I'm going to buy a tablet."
+     "Сигнал",
+     "*at 5 pm tomorrow*\n*this time tomorrow*\nв 5 вечера, завтра в это время",
+     "*by* Friday, *by then*,\n*by the time*, *before*\nк пятнице, к тому времени"
     ],
     [
-     "*Future Continuous*",
-     "will be + V-ing",
-     "будет в процессе в момент будущего",
-     "At 6 pm I'll be playing online."
+     "{g:+}",
+     "At 6 pm I'll {b:be playing} online.\nВ 6 вечера я буду играть онлайн.",
+     "By 6 pm I'll {p:have finished}.\nК 6 вечера я уже закончу."
     ],
     [
-     "*Future Perfect*",
-     "will have + V3",
-     "будет уже сделано к моменту будущего",
-     "By 6 pm I'll have finished my project."
+     "{r:−}",
+     "I {r:won't} {b:be using} it.\nЯ не буду им пользоваться.",
+     "They {r:won't} {p:have repaired} it.\nОни ещё не успеют его починить."
+    ],
+    [
+     "?",
+     "*Will* you {b:be using} it?\nТебе он будет нужен?",
+     "*Will* you {p:have finished}?\nТы уже закончишь?"
     ]
    ]
   },
-  "note": "*Will you be using…?* — вежливый вопрос о чужих планах: Will you be using your laptop tonight? (Тебе вечером нужен будет ноутбук? Можно взять?) После *by the time, before, when* в придаточной части — настоящее время: By the time you *get* home, I'll have fixed it.",
+  "tables": [
+   {
+    "title": "Все способы сказать о будущем",
+    "head": [
+     "Форма",
+     "Когда",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "will + V",
+      "решаю прямо сейчас",
+      "Great! I'll buy it.\nКласс! Куплю его."
+     ],
+     [
+      "be going to + V",
+      "вижу, что сейчас случится",
+      "Look! It's going to fall!\nСмотри! Сейчас упадёт!"
+     ],
+     [
+      "will {b:be} + V{b:-ing}",
+      "буду в процессе в момент",
+      "This time tomorrow I'll {b:be sitting} my exam.\nЗавтра в это время я буду сдавать экзамен."
+     ],
+     [
+      "will {p:have} + V3",
+      "уже сделаю к моменту",
+      "By the time you get back, I'll {p:have charged} your phone.\nК твоему возвращению я уже заряжу твой телефон."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "This time tomorrow I will be install it.",
+    "good": "This time tomorrow I will be installing it.",
+    "why": "После *will be* — глагол с *-ing*."
+   },
+   {
+    "bad": "By Monday Tom will has repaired it.",
+    "good": "By Monday Tom will have repaired it.",
+    "why": "После *will* — всегда *have*, даже с he / she / it."
+   },
+   {
+    "bad": "By Friday I'll be fixing it.",
+    "good": "By Friday I'll have fixed it.",
+    "why": "*by* — «к»: уже сделано — *will have* + V3."
+   }
+  ],
+  "remember": "Видишь *by* («к») — это {p:will have + V3}. Видишь точный момент (*at 5 pm*, *this time tomorrow*) — это {b:will be + V-ing}.",
+  "note": "*Will you be using…?* — вежливо спросить о чужих планах: «Тебе не понадобится…? Можно взять?» После *by the time* и *before* — настоящее время: By the time you *get* home… -ing: chat → cha*tting*, use → u*sing*.",
   "examples": [
    {
     "en": "This time tomorrow we'll be testing our new robot.",
