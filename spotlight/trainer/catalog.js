@@ -396,6 +396,34 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "to be (Past: was/were)",
+       "lessons": [
+        {
+         "id": "sp3-was-were",
+         "title": "was / were: был, были",
+         "href": "lessons/sp3/was-were.html",
+         "video": true
+        },
+        {
+         "id": "sp3-was-were-questions",
+         "title": "Was / were: отрицание и вопросы",
+         "href": "lessons/sp3/was-were-questions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (regular)",
+       "lessons": [
+        {
+         "id": "sp3-plurals-s",
+         "title": "Много: + -s",
+         "href": "lessons/sp3/plurals-s.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -453,6 +481,29 @@ window.TRAINER_CATALOG = {
          "id": "sp3-possessive-s-whose",
          "title": "Whose is it? — It's Lulu's",
          "href": "lessons/sp3/possessive-s-whose.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp3-past-simple-regular",
+         "title": "Past Simple: played, worked",
+         "href": "lessons/sp3/past-simple-regular.html",
+         "video": true
+        },
+        {
+         "id": "sp3-past-simple-ed",
+         "title": "-ed: как писать и как произносить",
+         "href": "lessons/sp3/past-simple-ed.html",
+         "video": false
+        },
+        {
+         "id": "sp3-past-simple-regular-questions",
+         "title": "Past Simple: didn't play, Did you play?",
+         "href": "lessons/sp3/past-simple-regular-questions.html",
          "video": true
         }
        ]
@@ -515,6 +566,18 @@ window.TRAINER_CATALOG = {
          "title": "It's got или It's?",
          "href": "lessons/sp3/its-got-its.html",
          "video": true
+        },
+        {
+         "id": "sp3-have-got-has-got",
+         "title": "have got / has got / haven't got",
+         "href": "lessons/sp3/have-got-has-got.html",
+         "video": false
+        },
+        {
+         "id": "sp3-have-got-questions",
+         "title": "Have you got …? Has it got …?",
+         "href": "lessons/sp3/have-got-questions.html",
+         "video": true
         }
        ]
       }
@@ -536,6 +599,17 @@ window.TRAINER_CATALOG = {
          "id": "sp3-prepositions-next-to",
          "title": "next to, in front of, behind",
          "href": "lessons/sp3/prepositions-next-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (regular)",
+       "lessons": [
+        {
+         "id": "sp3-plurals-es-ies-ves",
+         "title": "Много: buses, babies, shelves",
+         "href": "lessons/sp3/plurals-es-ies-ves.html",
          "video": true
         }
        ]

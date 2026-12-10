@@ -739,6 +739,116 @@
     "Prepositions of time: on — дни недели и праздничные дни",
     "Prepositions of time: in — части суток (in the morning/afternoon/evening)"
    ]
+  },
+  {
+   "id": "sp3-was-were",
+   "grade": 3,
+   "title": "was / were: был, были",
+   "file": "lessons/sp3/was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Past: was/were): утверждение — was / were",
+    "to be (Past: was/were): слова-указатели прошедшего времени"
+   ]
+  },
+  {
+   "id": "sp3-was-were-questions",
+   "grade": 3,
+   "title": "Was / were: отрицание и вопросы",
+   "file": "lessons/sp3/was-were-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Past: was/were): отрицание — wasn't / weren't",
+    "to be (Past: was/were): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp3-plurals-s",
+   "grade": 3,
+   "title": "Много: + -s",
+   "file": "lessons/sp3/plurals-s.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (regular): основное правило — + -s"
+   ]
+  },
+  {
+   "id": "sp3-have-got-has-got",
+   "grade": 3,
+   "title": "have got / has got / haven't got",
+   "file": "lessons/sp3/have-got-has-got.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: утверждение — have got / has got (полные и краткие формы)",
+    "have got: отрицание — haven't got / hasn't got",
+    "have got: значение — принадлежность (иметь)",
+    "have got: значение — описание внешности людей, животных, предметов"
+   ]
+  },
+  {
+   "id": "sp3-have-got-questions",
+   "grade": 3,
+   "title": "Have you got …? Has it got …?",
+   "file": "lessons/sp3/have-got-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp3-plurals-es-ies-ves",
+   "grade": 3,
+   "title": "Много: buses, babies, shelves",
+   "file": "lessons/sp3/plurals-es-ies-ves.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o",
+    "Plurals (regular): орфография — -y → -ies (но гласная + y → -s)",
+    "Plurals (regular): орфография — -f/-fe → -ves"
+   ]
+  },
+  {
+   "id": "sp3-past-simple-regular",
+   "grade": 3,
+   "title": "Past Simple: played, worked",
+   "file": "lessons/sp3/past-simple-regular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: значение — действие в прошлом (yesterday, ago)"
+   ]
+  },
+  {
+   "id": "sp3-past-simple-ed",
+   "grade": 3,
+   "title": "-ed: как писать и как произносить",
+   "file": "lessons/sp3/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed",
+    "Past Simple: произношение -ed (/t/, /d/, /ɪd/)"
+   ]
+  },
+  {
+   "id": "sp3-past-simple-regular-questions",
+   "grade": 3,
+   "title": "Past Simple: didn't play, Did you play?",
+   "file": "lessons/sp3/past-simple-regular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — отрицание (didn't + V)",
+    "Past Simple: правильные глаголы — вопросы (Did …?)",
+    "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
+   ]
   }
  ]
 }
