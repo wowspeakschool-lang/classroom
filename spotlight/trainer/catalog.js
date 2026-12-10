@@ -752,6 +752,23 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp4-have-to",
+         "title": "I have to… / He has to…",
+         "href": "lessons/sp4/have-to.html",
+         "video": true
+        },
+        {
+         "id": "sp4-have-to-negative-questions",
+         "title": "don't have to / Do you have to…?",
+         "href": "lessons/sp4/have-to-negative-questions.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -766,6 +783,22 @@ window.TRAINER_CATALOG = {
          "title": "Much, many, a lot of",
          "href": "lessons/sp4/much-many-a-lot-of.html",
          "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 4 · At the zoo!",
+     "topics": [
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp4-must-mustnt",
+         "title": "must / must not",
+         "href": "lessons/sp4/must-mustnt.html",
+         "video": true
         }
        ]
       }

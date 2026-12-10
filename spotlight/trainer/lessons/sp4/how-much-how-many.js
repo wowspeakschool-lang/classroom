@@ -50,7 +50,7 @@ window.LESSON = {
     "why": "После *How many* — слово с {o:-s}."
    }
   ],
-  "remember": "Можешь сказать «one, two, three…»? — *How {o:many}* + слово на {o:-s} + {o:are}. Не можешь — *How {b:much}* + слово без -s + {b:is}.",
+  "remember": "Можешь сказать «one, two, three…»? — *How {o:many}* + слово на {o:-s}: How many egg{o:s} {o:are} there? Не можешь — *How {b:much}* + слово без -s: How much milk {b:is} there?",
   "note": "Хлеб, мясо, муку по-английски штуками не считают: How much bread? How much meat? How much flour?",
   "examples": [
    {

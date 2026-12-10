@@ -17,7 +17,7 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "*Просим ?*",
+     "*Просим*",
      "{p:May I} + действие?\n{p:May I} have some juice, please?\nМожно мне сока, пожалуйста?"
     ],
     [

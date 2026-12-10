@@ -12,23 +12,19 @@ window.LESSON = {
   "rule": "Что бывает *всегда, каждый день* — {b:eats}. Что происходит *прямо сейчас* — {o:is eating}.",
   "table": {
    "head": [
-    "",
     "{b:Каждый день}",
     "{o:Сейчас}"
    ],
    "rows": [
     [
-     "Слова-подсказки",
      "{p:every day}\n{p:every morning}\n{p:on Sundays}",
      "{p:now}\n{p:at the moment}\n{p:Look!}"
     ],
     [
-     "He / She / It",
      "The monkey {b:eats} bananas every day.\nОбезьяна ест бананы каждый день.",
      "Look! The monkey {o:is eating} a banana.\nСмотри! Обезьяна ест банан."
     ],
     [
-     "I / We / They",
      "We {b:visit} the zoo on Sundays.\nМы ходим в зоопарк по воскресеньям.",
      "We {o:are watching} the lions now.\nМы сейчас смотрим на львов."
     ]

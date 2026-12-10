@@ -1039,6 +1039,41 @@
    "subtopics": [
     "Question words: who / what / where / when / why / how"
    ]
+  },
+  {
+   "id": "sp4-have-to",
+   "grade": 4,
+   "title": "I have to… / He has to…",
+   "file": "lessons/sp4/have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: значение — необходимость из-за обстоятельств (утверждение)"
+   ]
+  },
+  {
+   "id": "sp4-have-to-negative-questions",
+   "grade": 4,
+   "title": "don't have to / Do you have to…?",
+   "file": "lessons/sp4/have-to-negative-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: don't / doesn't have to — отсутствие необходимости",
+    "have to: вопросы и краткие ответы — Do you have to…?"
+   ]
+  },
+  {
+   "id": "sp4-must-mustnt",
+   "grade": 4,
+   "title": "must / must not",
+   "file": "lessons/sp4/must-mustnt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет"
+   ]
   }
  ]
 }

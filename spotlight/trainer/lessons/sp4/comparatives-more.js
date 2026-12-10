@@ -13,24 +13,19 @@ window.LESSON = {
   "table": {
    "head": [
     "",
-    "Короткое слово",
-    "Длинное слово"
+    "Слово",
+    "Сравниваем"
    ],
    "rows": [
     [
-     "Слово",
+     "Короткое\n*+ er*",
      "big, funny\nбольшой, смешной",
-     "beautiful, dangerous\nкрасивый, опасный"
+     "bigg{o:er}, funn{o:ier}\nбольше, смешнее"
     ],
     [
-     "Сравниваем",
-     "bigg{o:er}, funn{o:ier}\nбольше, смешнее",
+     "Длинное\n*more +*",
+     "beautiful,\ndangerous\nкрасивый, опасный",
      "{p:more} beautiful,\n{p:more} dangerous\nкрасивее, опаснее"
-    ],
-    [
-     "Пример",
-     "A hippo is bigg{o:er} {b:than} a monkey.\nБегемот больше, чем обезьяна.",
-     "A parrot is {p:more} beautiful {b:than} a hippo.\nПопугай красивее, чем бегемот."
     ]
    ]
   },

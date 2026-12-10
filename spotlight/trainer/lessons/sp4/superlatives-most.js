@@ -290,7 +290,7 @@ window.LESSON = {
         },
         {
          "t": "most wonderful",
-         "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. *the most* wonderful."
+         "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. Нужно: *the most* wonderful."
         },
         {
          "t": "the most wonderfulest",
@@ -322,7 +322,7 @@ window.LESSON = {
          },
          {
           "t": "most interesting",
-          "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. *the most* interesting."
+          "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. Нужно: *the most* interesting."
          }
         ]
        },

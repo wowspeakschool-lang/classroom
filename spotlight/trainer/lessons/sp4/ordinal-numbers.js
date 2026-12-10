@@ -292,13 +292,13 @@ window.LESSON = {
     {
      "names": [
       "Larry",
-      "Lulu"
+      "Ann"
      ],
-     "scene": "Ларри и Лулу говорят о дне рождения Лулу.",
+     "scene": "Ларри спрашивает подругу Энн о её дне рождения.",
      "lines": [
       {
        "who": 0,
-       "t": "Lulu, when's your birthday?"
+       "t": "Ann, when's your birthday?"
       },
       {
        "who": 1,
@@ -372,14 +372,14 @@ window.LESSON = {
      "why": "«Сколько?» — fifteen, ten. «Какой по счёту?» — the fifteenth, the tenth. Дата: on *the* fifteenth *of* June.",
      "retry": {
       "names": [
-       "Lulu",
-       "Larry"
+       "Ann",
+       "Tom"
       ],
-      "scene": "Лулу и Ларри говорят о дне рождения Ларри.",
+      "scene": "Энн спрашивает друга Тома о его дне рождения.",
       "lines": [
        {
         "who": 0,
-        "t": "Larry, when's your birthday?"
+        "t": "Tom, when's your birthday?"
        },
        {
         "who": 1,
@@ -436,7 +436,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Great! And Mum's birthday is on ___ eighth of March.",
+        "t": "Great! And my mum's birthday is on ___ eighth of March.",
         "opts": [
          {
           "t": "the",

@@ -565,7 +565,9 @@ window.LESSON = {
      ],
      "answer": "Larry and Lulu weren't at school yesterday.",
      "alt": [
-      "Yesterday Larry and Lulu weren't at school."
+      "Yesterday Larry and Lulu weren't at school.",
+      "Lulu and Larry weren't at school yesterday.",
+      "Yesterday Lulu and Larry weren't at school."
      ],
      "why": "Ларри и Лулу — их двое, значит *weren't*. Оно стоит сразу после них.",
      "wrong": [
@@ -592,6 +594,9 @@ window.LESSON = {
        "wasn't"
       ],
       "answer": "Granny and Grandpa weren't in the garden.",
+      "alt": [
+       "Grandpa and Granny weren't in the garden."
+      ],
       "why": "Бабушка и дедушка — их двое, значит *weren't*. Оно стоит сразу после них.",
       "wrong": [
        {

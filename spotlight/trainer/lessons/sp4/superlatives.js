@@ -192,7 +192,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Фото класса",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Самый = *the* … *est*. «Из всех» — *of* all. Проверь, как пишется слово: big — bi*gg*est, funny — funn*i*est, nice — nic*est*.",
+   "hint": "Самый = *the* … *est*. «Из всех» — *of* all. На *-y*: y → *i*; на *-e*: добавляем только *-st*; короткое big, fat — буква удваивается.",
    "items": [
     {
      "names": [
@@ -216,7 +216,7 @@ window.LESSON = {
         },
         {
          "t": "tallest",
-         "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. *the tallest* boy."
+         "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. Нужно: *the tallest* boy."
         },
         {
          "t": "the taller",
@@ -272,7 +272,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Miss Smith is ___ teacher in the school!",
+       "t": "Miss Smith is ___ teacher in our school!",
        "opts": [
         {
          "t": "the nicest",
@@ -305,7 +305,7 @@ window.LESSON = {
          },
          {
           "t": "tallest",
-          "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. *the tallest* animal."
+          "why": "Без *the* нельзя: перед «самым» всегда стоит *the*. Нужно: *the tallest* animal."
          },
          {
           "t": "the taller",
@@ -448,16 +448,16 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Kate is the nicest girl ___ the school.",
+      "q": "Kate is the nicest girl ___ our school.",
       "opts": [
        {
         "t": "in",
         "ok": true,
-        "why": "«В школе» — *in* the school."
+        "why": "«В нашей школе» — *in* our school."
        },
        {
         "t": "on",
-        "why": "*on* — «на». «В школе» — *in* the school."
+        "why": "*on* — «на». «В нашей школе» — *in* our school."
        }
       ]
      }

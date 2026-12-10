@@ -321,7 +321,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "OK! See you in the park!"
+       "t": "OK! See you later!"
       }
      ],
      "why": "С I, you — *Do…? — Yes, I do / No, I don't*. Про одного — *Does…? — Yes, he does / No, he doesn't*.",
@@ -358,7 +358,7 @@ window.LESSON = {
          },
          {
           "t": "are",
-          "why": "*are* — это «есть, являешься». Спросили с *do* — отвечаем *Yes, you do*."
+          "why": "*are* — это ответ на вопрос с Am / Are: Am I late? — Yes, you are. Спросили с *do* — отвечаем *Yes, you do*."
          }
         ]
        },
@@ -507,7 +507,7 @@ window.LESSON = {
    "type": "match",
    "title": "Вопрос и ответ",
    "say": "Найди ответ на каждый вопрос.",
-   "hint": "Смотри, про кого вопрос: you → I, Larry → he, Lulu → she, Mum and Dad → they. *Do* → do / don't, *Does* → does / doesn't.",
+   "hint": "Смотри, про кого вопрос: you → I, один человек → he / she, двое → they. *Do* → do / don't, *Does* → does / doesn't.",
    "items": [
     {
      "pairs": [
@@ -581,7 +581,7 @@ window.LESSON = {
        "a": [
         "isn't"
        ],
-       "why": "*isn't* — это «не есть»: Lulu isn't sad. А «не надо» — *doesn't have to*."
+       "why": "*isn't* — это «не» от is: Lulu isn't sad — «Лулу не грустная». А «не надо» — *doesn't have to*."
       }
      ],
      "retry": {
@@ -600,7 +600,7 @@ window.LESSON = {
         "a": [
          "isn't"
         ],
-        "why": "*isn't* — это «не есть»: Dad isn't sad. А «не надо» — *doesn't have to*."
+        "why": "*isn't* — это «не» от is: Dad isn't sad — «Папа не грустный». А «не надо» — *doesn't have to*."
        }
       ]
      }
@@ -621,7 +621,7 @@ window.LESSON = {
        "a": [
         "am"
        ],
-       "why": "*am* — это «я есть»: I am ten. Спросили с *Do* — отвечаем *Yes, I do*."
+       "why": "*am* — это ответ на вопрос с Are: Are you ten? — Yes, I am. Спросили с *Do* — отвечаем *Yes, I do*."
       }
      ],
      "retry": {
@@ -640,7 +640,7 @@ window.LESSON = {
         "a": [
          "isn't"
         ],
-        "why": "*isn't* — это «не есть»: She isn't sad. Спросили с *Does* — отвечаем *No, she doesn't*."
+        "why": "*isn't* — это ответ на вопрос с Is: Is she sad? — No, she isn't. Спросили с *Does* — отвечаем *No, she doesn't*."
        }
       ]
      }
