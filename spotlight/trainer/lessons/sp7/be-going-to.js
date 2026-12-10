@@ -313,7 +313,6 @@ window.LESSON = {
       },
       {
        "a": [
-        "is going to buying",
         "is going to buying"
        ],
        "why": "После *going to* — глагол без -ing."
@@ -342,8 +341,7 @@ window.LESSON = {
        },
        {
         "a": [
-         "is going to being",
-         "is going to bing"
+         "is going to being"
         ],
         "why": "После *going to* — глагол без -ing."
        },
@@ -373,7 +371,6 @@ window.LESSON = {
       },
       {
        "a": [
-        "is going to raining",
         "is going to raining"
        ],
        "why": "После *going to* — глагол без -ing."
@@ -409,7 +406,6 @@ window.LESSON = {
        },
        {
         "a": [
-         "is going to jumping",
          "is going to jumping"
         ],
         "why": "После *going to* — глагол без -ing."
@@ -447,7 +443,6 @@ window.LESSON = {
       },
       {
        "a": [
-        "am going to reading",
         "am going to reading"
        ],
        "why": "После *going to* — глагол без -ing."
@@ -483,7 +478,6 @@ window.LESSON = {
        },
        {
         "a": [
-         "are going to geting",
          "are going to geting"
         ],
         "why": "После *going to* — глагол без -ing."

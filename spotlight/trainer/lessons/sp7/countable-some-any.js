@@ -13,20 +13,17 @@ window.LESSON = {
   "table": {
    "title": "Что можно посчитать",
    "head": [
-    "",
     "Исчисляемые",
     "Неисчисляемые"
    ],
    "rows": [
     [
-     "Примеры",
      "egg, banana, apple\nяйцо, банан, яблоко",
      "milk, bread, cheese, sugar\nмолоко, хлеб, сыр, сахар"
     ],
     [
-     "Много",
-     "two egg{o:s}, banana{o:s}\nдва яйца, бананы",
-     "{r:без -s}: some bread\n(не breads)"
+     "мн. ч.: two egg{o:s}, banana{o:s}\nдва яйца, бананы",
+     "мн. ч. {r:нет}: some bread\n(не breads)"
     ]
    ]
   },
