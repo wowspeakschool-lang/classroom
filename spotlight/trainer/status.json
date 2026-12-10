@@ -4417,6 +4417,82 @@
     "Countable / Uncountable: различие исчисляемых и неисчисляемых",
     "Countable / Uncountable: неисчисляемые — еда и жидкости"
    ]
+  },
+  {
+   "id": "sp8-past-simple-habits",
+   "grade": 8,
+   "title": "Past Simple: привычки в прошлом и цепочка действий",
+   "file": "lessons/sp8/past-simple-habits.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — повторяющиеся действия и привычки в прошлом",
+    "Past Simple: значение — последовательные действия"
+   ]
+  },
+  {
+   "id": "sp8-past-continuous",
+   "grade": 8,
+   "title": "Past Continuous: I was reading when…, while…",
+   "file": "lessons/sp8/past-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: утверждение (was/were + V-ing)",
+    "Past Continuous: значение — действие в процессе в момент прошлого",
+    "Past Continuous: значение — длительное действие, прерванное другим (when)",
+    "Past Continuous: значение — одновременные действия (while)"
+   ]
+  },
+  {
+   "id": "sp8-past-simple-vs-continuous",
+   "grade": 8,
+   "title": "Past Simple или Past Continuous: walked или was walking?",
+   "file": "lessons/sp8/past-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple vs Past Continuous: прерванное (PC) и прерывающее (PS) действие",
+    "Past Simple vs Past Continuous: последовательные vs одновременные действия",
+    "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
+   ]
+  },
+  {
+   "id": "sp8-will",
+   "grade": 8,
+   "title": "Future Simple (will): I'll help, I promise. Shall I…? Shall we…?",
+   "file": "lessons/sp8/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): Shall I/we? — предложение, просьба о совете"
+   ]
+  },
+  {
+   "id": "sp8-will-predictions",
+   "grade": 8,
+   "title": "will: I think it will rain. OK, I'll take it!",
+   "file": "lessons/sp8/will-predictions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp8-be-going-to",
+   "grade": 8,
+   "title": "be going to: I'm going to buy it — я уже решил",
+   "file": "lessons/sp8/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)",
+    "be going to: значение — уже принятое решение на ближайшее будущее"
+   ]
   }
  ]
 }

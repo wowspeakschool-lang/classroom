@@ -2760,6 +2760,12 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: yesterday, last week, two days ago, in 2020",
          "href": "lessons/sp8/past-simple-uses.html",
          "video": true
+        },
+        {
+         "id": "sp8-past-simple-habits",
+         "title": "Past Simple: привычки в прошлом и цепочка действий",
+         "href": "lessons/sp8/past-simple-habits.html",
+         "video": false
         }
        ]
       },
@@ -2835,6 +2841,12 @@ window.TRAINER_CATALOG = {
          "title": "be going to: планы и «сейчас случится»",
          "href": "lessons/sp8/be-going-to-uses.html",
          "video": true
+        },
+        {
+         "id": "sp8-be-going-to",
+         "title": "be going to: I'm going to buy it — я уже решил",
+         "href": "lessons/sp8/be-going-to.html",
+         "video": false
         }
        ]
       },
@@ -2903,6 +2915,45 @@ window.TRAINER_CATALOG = {
          "title": "Глаголы состояния: исключения (look, feel, hurt, ache, enjoy)",
          "href": "lessons/sp8/stative-verbs-exceptions.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Continuous",
+       "lessons": [
+        {
+         "id": "sp8-past-continuous",
+         "title": "Past Continuous: I was reading when…, while…",
+         "href": "lessons/sp8/past-continuous.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple vs Past Continuous",
+       "lessons": [
+        {
+         "id": "sp8-past-simple-vs-continuous",
+         "title": "Past Simple или Past Continuous: walked или was walking?",
+         "href": "lessons/sp8/past-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp8-will",
+         "title": "Future Simple (will): I'll help, I promise. Shall I…? Shall we…?",
+         "href": "lessons/sp8/will.html",
+         "video": true
+        },
+        {
+         "id": "sp8-will-predictions",
+         "title": "will: I think it will rain. OK, I'll take it!",
+         "href": "lessons/sp8/will-predictions.html",
+         "video": true
         }
        ]
       }
