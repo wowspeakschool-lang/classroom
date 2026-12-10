@@ -2981,6 +2981,34 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Modal verbs (overview)",
+       "lessons": [
+        {
+         "id": "sp8-modals-infinitive",
+         "title": "Модальные + инфинитив: must be, must be doing, must have done",
+         "href": "lessons/sp8/modals-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp8-modals-overview",
+         "title": "Модальные глаголы: что что значит — can, must, should, may…",
+         "href": "lessons/sp8/modals-overview.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (criticism, offers, probability)",
+       "lessons": [
+        {
+         "id": "sp8-modals-past-criticism",
+         "title": "Упрёк и «могло быть»: You should have called! I could have helped.",
+         "href": "lessons/sp8/modals-past-criticism.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -3001,6 +3029,12 @@ window.TRAINER_CATALOG = {
          "title": "Conditionals с Continuous: If it wasn't raining…, If I hadn't been running…",
          "href": "lessons/sp8/conditionals-continuous.html",
          "video": false
+        },
+        {
+         "id": "sp8-conditionals-2",
+         "title": "Conditionals Type 2: If I had a million, I would travel.",
+         "href": "lessons/sp8/conditionals-2.html",
+         "video": true
         }
        ]
       },
@@ -3012,6 +3046,28 @@ window.TRAINER_CATALOG = {
          "title": "Conditionals Type 3: If I had known…, I would have…",
          "href": "lessons/sp8/conditionals-3.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 0)",
+       "lessons": [
+        {
+         "id": "sp8-conditionals-0-1",
+         "title": "Conditionals 0 и 1: If you mix yellow and blue, you get green. If it rains, we'll stay.",
+         "href": "lessons/sp8/conditionals-0-1.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 1)",
+       "lessons": [
+        {
+         "id": "sp8-conditionals-more",
+         "title": "Conditionals: when, unless, запятая, If you get lost, call me!",
+         "href": "lessons/sp8/conditionals-more.html",
+         "video": false
         }
        ]
       }

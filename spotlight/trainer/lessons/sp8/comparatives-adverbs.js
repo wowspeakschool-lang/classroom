@@ -800,7 +800,8 @@ window.LESSON = {
      "src": "Ben runs 100 metres in 14 seconds. Jack runs it in 16 seconds. (Ben / run / fast / Jack)",
      "task": "Напиши одно предложение со сравнением.",
      "answers": [
-      "Ben runs faster than Jack."
+      "Ben runs faster than Jack.",
+      "Ben runs faster than Jack does."
      ],
      "why": "fast — с -er: Ben runs *faster than* Jack.",
      "wrong": [
@@ -849,7 +850,8 @@ window.LESSON = {
      "src": "Ann checks her work twice. Kate never checks it. (Ann / work / carefully / Kate)",
      "task": "Напиши одно предложение со сравнением.",
      "answers": [
-      "Ann works more carefully than Kate."
+      "Ann works more carefully than Kate.",
+      "Ann works more carefully than Kate does."
      ],
      "why": "carefully — на -ly: Ann works *more carefully than* Kate.",
      "wrong": [
@@ -872,7 +874,8 @@ window.LESSON = {
       "src": "Lucy always answers politely. Her brother is often rude. (Lucy / answer / politely / her brother)",
       "task": "Напиши одно предложение со сравнением.",
       "answers": [
-       "Lucy answers more politely than her brother."
+       "Lucy answers more politely than her brother.",
+       "Lucy answers more politely than her brother does."
       ],
       "why": "politely — на -ly: Lucy answers *more politely than* her brother.",
       "wrong": [
@@ -1024,7 +1027,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "Please drive carefullier near the school.",
+     "s": "Mum drives carefullier than Dad.",
      "bad": 2,
      "fix": [
       "more carefully"
@@ -1036,7 +1039,7 @@ window.LESSON = {
         "carefuller",
         "carefully"
        ],
-       "why": "Нужна форма «аккуратнее»: *more carefully*."
+       "why": "Есть than — нужна форма «аккуратнее»: *more carefully*."
       }
      ],
      "retry": {
@@ -1049,9 +1052,10 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "easily"
+         "easily",
+         "easilier"
         ],
-        "why": "Нужна форма «легче, чем»: *more easily*."
+        "why": "Есть than — нужна форма «легче»: *more easily*."
        }
       ]
      }

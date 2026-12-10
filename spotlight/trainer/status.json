@@ -3736,6 +3736,82 @@
     "Infinitive / -ing form: в роли подлежащего",
     "Infinitive / -ing form: после spend/waste/lose + время/деньги"
    ]
+  },
+  {
+   "id": "sp8-modals-infinitive",
+   "grade": 8,
+   "title": "Модальные + инфинитив: must be, must be doing, must have done",
+   "file": "lessons/sp8/modals-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (functions): формы инфинитива — simple / continuous / perfect / perfect continuous",
+    "Modal verbs (functions): + простой инфинитив (наст./буд.) vs + перфектный инфинитив (прошлое)",
+    "Modal verbs (deduction): выводы о прошлом — must/may/might/could/can't + have V3"
+   ]
+  },
+  {
+   "id": "sp8-modals-past-criticism",
+   "grade": 8,
+   "title": "Упрёк и «могло быть»: You should have called! I could have helped.",
+   "file": "lessons/sp8/modals-past-criticism.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (functions): значение — критика (could / should / ought to)",
+    "may/might: could/might/would + have V3 — было возможно, но не случилось"
+   ]
+  },
+  {
+   "id": "sp8-modals-overview",
+   "grade": 8,
+   "title": "Модальные глаголы: что что значит — can, must, should, may…",
+   "file": "lessons/sp8/modals-overview.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (functions): обзор значений модальных (систематизация)"
+   ]
+  },
+  {
+   "id": "sp8-conditionals-0-1",
+   "grade": 8,
+   "title": "Conditionals 0 и 1: If you mix yellow and blue, you get green. If it rains, we'll stay.",
+   "file": "lessons/sp8/conditionals-0-1.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 0): форма If/When + Present Simple — Present Simple",
+    "Conditionals (Type 0): значение — общие истины, научные факты",
+    "Conditionals (Type 1): форма If + Present Simple — will + V",
+    "Conditionals (Type 1): значение — реальная/вероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp8-conditionals-more",
+   "grade": 8,
+   "title": "Conditionals: when, unless, запятая, If you get lost, call me!",
+   "file": "lessons/sp8/conditionals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 0): when вместо if",
+    "Conditionals (Type 1): unless = if not",
+    "Conditionals (Type 1): главная часть с Imperative / can, must, may",
+    "Conditionals (Type 1): запятая, если if-часть впереди"
+   ]
+  },
+  {
+   "id": "sp8-conditionals-2",
+   "grade": 8,
+   "title": "Conditionals Type 2: If I had a million, I would travel.",
+   "file": "lessons/sp8/conditionals-2.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 2): форма If + Past Simple — would/could/might + V",
+    "Conditionals (Type 2): значение — воображаемая/маловероятная ситуация в настоящем/будущем"
+   ]
   }
  ]
 }
