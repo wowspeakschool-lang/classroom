@@ -2348,6 +2348,17 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Time clauses",
+       "lessons": [
+        {
+         "id": "sp7-time-clauses",
+         "title": "Time clauses: when I get home, as soon as I've finished",
+         "href": "lessons/sp7/time-clauses.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -2358,8 +2369,26 @@ window.TRAINER_CATALOG = {
        "topic": "Present Perfect",
        "lessons": [
         {
+         "id": "sp7-present-perfect",
+         "title": "Present Perfect: have / has + V3",
+         "href": "lessons/sp7/present-perfect.html",
+         "video": false
+        },
+        {
+         "id": "sp7-present-perfect-questions",
+         "title": "Present Perfect: haven't, Have you…? Yes, I have.",
+         "href": "lessons/sp7/present-perfect-questions.html",
+         "video": true
+        },
+        {
+         "id": "sp7-present-perfect-for-since",
+         "title": "Present Perfect: ever, never, for, since",
+         "href": "lessons/sp7/present-perfect-for-since.html",
+         "video": true
+        },
+        {
          "id": "sp7-pp-already-just-yet",
-         "title": "Present Perfect: already / just / yet",
+         "title": "Present Perfect: already, just, yet, ever, never",
          "href": "lessons/sp7/present-perfect-already-just-yet.html",
          "video": true
         }

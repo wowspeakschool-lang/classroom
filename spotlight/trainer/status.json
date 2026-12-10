@@ -29,19 +29,6 @@
    "approved": "09.12"
   },
   {
-   "id": "sp7-pp-already-just-yet",
-   "grade": 7,
-   "title": "Present Perfect: already / just / yet",
-   "file": "lessons/sp7/present-perfect-already-just-yet.html",
-   "status": "готово",
-   "since": "2026-11-30",
-   "subtopics": [
-    "Present Perfect: слова-маркеры already / yet / just / ever / never"
-   ],
-   "proof": "09.12",
-   "approved": "09.12"
-  },
-  {
    "id": "sp4-much-many-a-lot-of",
    "grade": 4,
    "title": "Much, many, a lot of",
@@ -3065,6 +3052,66 @@
    "since": "2026-12-10",
    "subtopics": [
     "used to: однократное действие — только Past Simple"
+   ]
+  },
+  {
+   "id": "sp7-time-clauses",
+   "grade": 7,
+   "title": "Time clauses: when I get home, as soon as I've finished",
+   "file": "lessons/sp7/time-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Time clauses: Present Simple вместо будущего после when/before/after/until/as soon as…",
+    "Time clauses: Present Perfect в придаточном времени"
+   ]
+  },
+  {
+   "id": "sp7-present-perfect",
+   "grade": 7,
+   "title": "Present Perfect: have / has + V3",
+   "file": "lessons/sp7/present-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: значение — результат в настоящем",
+    "Present Perfect: значение — неуказанное время в прошлом"
+   ]
+  },
+  {
+   "id": "sp7-present-perfect-questions",
+   "grade": 7,
+   "title": "Present Perfect: haven't, Have you…? Yes, I have.",
+   "file": "lessons/sp7/present-perfect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: отрицание (haven't/hasn't)",
+    "Present Perfect: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp7-present-perfect-for-since",
+   "grade": 7,
+   "title": "Present Perfect: ever, never, for, since",
+   "file": "lessons/sp7/present-perfect-for-since.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)"
+   ]
+  },
+  {
+   "id": "sp7-pp-already-just-yet",
+   "grade": 7,
+   "title": "Present Perfect: already, just, yet, ever, never",
+   "file": "lessons/sp7/present-perfect-already-just-yet.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: слова-маркеры already / yet / just / ever / never"
    ]
   }
  ]
