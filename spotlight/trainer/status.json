@@ -5736,6 +5736,80 @@
     "Modal verbs: общие правила формы — без -s/-ing/-ed, + инфинитив без to",
     "Modal verbs: вопрос и отрицание (инверсия, not)"
    ]
+  },
+  {
+   "id": "sp9-didnt-have-to-neednt",
+   "grade": 9,
+   "title": "didn't have to и needn't: «не пришлось» и «не нужно»",
+   "file": "lessons/sp9/didnt-have-to-neednt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: didn't have to — не было необходимости в прошлом",
+    "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)"
+   ]
+  },
+  {
+   "id": "sp9-should",
+   "grade": 9,
+   "title": "should и shouldn't: даём совет",
+   "file": "lessons/sp9/should.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to"
+   ]
+  },
+  {
+   "id": "sp9-should-ought-to",
+   "grade": 9,
+   "title": "ought to и Shall I…?: совет и долг",
+   "file": "lessons/sp9/should-ought-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: ought to (= should)",
+    "should/shouldn't: значение — обязательство, долг (слабая обязанность)",
+    "should/shouldn't: Shall I…? — просьба о совете"
+   ]
+  },
+  {
+   "id": "sp9-reported-speech",
+   "grade": 9,
+   "title": "Reported Speech: шаг назад во времени, местоимения, слова времени",
+   "file": "lessons/sp9/reported-speech.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: сдвиг времён (Present → Past, Past → Past Perfect, will → would)",
+    "Reported Speech: смена местоимений",
+    "Reported Speech: слова времени и места (now → then, yesterday → the day before…)"
+   ]
+  },
+  {
+   "id": "sp9-reported-speech-no-backshift",
+   "grade": 9,
+   "title": "Reported Speech: когда время не меняется",
+   "file": "lessons/sp9/reported-speech-no-backshift.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: без сдвига времён — вводящий глагол в настоящем (up-to-date reporting)",
+    "Reported Speech: без сдвига времён — общие истины, условные 2/3 типа, wish, сразу после сказанного"
+   ]
+  },
+  {
+   "id": "sp9-say-tell",
+   "grade": 9,
+   "title": "say, tell, talk, ask: said to me, told me, tell the truth",
+   "file": "lessons/sp9/say-tell.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: say vs tell (say to sb, tell sb)",
+    "Reported Speech: say + to-inf; speak/talk about (не say about)",
+    "Reported Speech: устойчивые сочетания с say/tell/ask"
+   ]
   }
  ]
 }

@@ -4284,6 +4284,34 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp9-didnt-have-to-neednt",
+         "title": "didn't have to и needn't: «не пришлось» и «не нужно»",
+         "href": "lessons/sp9/didnt-have-to-neednt.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "should/shouldn't",
+       "lessons": [
+        {
+         "id": "sp9-should",
+         "title": "should и shouldn't: даём совет",
+         "href": "lessons/sp9/should.html",
+         "video": true
+        },
+        {
+         "id": "sp9-should-ought-to",
+         "title": "ought to и Shall I…?: совет и долг",
+         "href": "lessons/sp9/should-ought-to.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -4355,6 +4383,24 @@ window.TRAINER_CATALOG = {
          "id": "sp9-reported-questions",
          "title": "Reported questions: He asked where I lived. She asked if I was OK.",
          "href": "lessons/sp9/reported-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reported-speech",
+         "title": "Reported Speech: шаг назад во времени, местоимения, слова времени",
+         "href": "lessons/sp9/reported-speech.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reported-speech-no-backshift",
+         "title": "Reported Speech: когда время не меняется",
+         "href": "lessons/sp9/reported-speech-no-backshift.html",
+         "video": false
+        },
+        {
+         "id": "sp9-say-tell",
+         "title": "say, tell, talk, ask: said to me, told me, tell the truth",
+         "href": "lessons/sp9/say-tell.html",
          "video": false
         }
        ]
