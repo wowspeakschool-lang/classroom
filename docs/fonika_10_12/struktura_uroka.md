@@ -357,3 +357,12 @@ Speed run в уроке 5 — сюжетный экран начала урок�
 в уроке 5 бледная паутина заменена на jet; в уроке 8 неверные варианты Spot the mistake — не слова
 (thips, fich, bakh вместо ships, bash), в Listen & choose mush → mum, цепочка без chap и chat:
 chop → shop → ship → chip → chin → thin → then → them.
+
+## После урока 10 домашки нет (решение Анны 10.12.2026)
+
+«56 ок. После урока 10 дз не нужно». Урок 10 — финал курса: после сертификата (экран Certificate) сразу Feedback,
+экрана «Your homework» нет (`sobrat.py`). В плане урока 10 этап «Assign HW» снят, блок «Домашнее задание»
+заменён на «Финал курса» (итоговый тест — материал «Final Test» того же юнита). `plan_dz.py` ДЗ 10 больше
+не собирает. Урок «Homework 10 · Agent X» (12 блоков) удалён из базы файлом `uroki/sql/u10_udalit_dz.sql`;
+назначений и ответов у него не было. Копия — `classroom_backup_reading10_hw10_20261210_lesson` / `_blocks`.
+«Homework check» в начале урока 10 остаётся: он проверяет ДЗ 9.
