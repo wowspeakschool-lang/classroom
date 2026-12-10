@@ -1749,6 +1749,51 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Prepositions of time",
+       "lessons": [
+        {
+         "id": "sp6-prepositions-of-time",
+         "title": "Prepositions of time: at noon, on Sunday, in winter",
+         "href": "lessons/sp6/prepositions-of-time.html",
+         "video": false
+        },
+        {
+         "id": "sp6-prepositions-of-time-more",
+         "title": "Prepositions of time: on 6th May, on Monday morning, in an hour",
+         "href": "lessons/sp6/prepositions-of-time-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp6-prepositions-of-place",
+         "title": "Prepositions of place: next to, behind, opposite, between",
+         "href": "lessons/sp6/prepositions-of-place.html",
+         "video": false
+        },
+        {
+         "id": "sp6-prepositions-at-in-on",
+         "title": "Prepositions of place: at home, in London, in bed, on the left",
+         "href": "lessons/sp6/prepositions-at-in-on.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "a/an/some/any",
+       "lessons": [
+        {
+         "id": "sp6-some-any",
+         "title": "some / any: some milk, any eggs?",
+         "href": "lessons/sp6/some-any.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

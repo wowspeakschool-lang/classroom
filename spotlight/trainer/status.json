@@ -2510,6 +2510,73 @@
     "Plurals (regular): орфография — -y → -ies (но гласная + y → -s)",
     "Plurals (regular): орфография — -f/-fe → -ves"
    ]
+  },
+  {
+   "id": "sp6-prepositions-of-time",
+   "grade": 6,
+   "title": "Prepositions of time: at noon, on Sunday, in winter",
+   "file": "lessons/sp6/prepositions-of-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of time: at — время, праздники, at night/at noon/at the weekend",
+    "Prepositions of time: on — дни недели и праздничные дни",
+    "Prepositions of time: in — части суток (in the morning/afternoon/evening)",
+    "Prepositions of time: in — месяцы, времена года, годы, века"
+   ]
+  },
+  {
+   "id": "sp6-prepositions-of-time-more",
+   "grade": 6,
+   "title": "Prepositions of time: on 6th May, on Monday morning, in an hour",
+   "file": "lessons/sp6/prepositions-of-time-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of time: on — даты, день недели + часть дня, on a hot day",
+    "Prepositions of time: in = «через» (in an hour, in a week)"
+   ]
+  },
+  {
+   "id": "sp6-prepositions-of-place",
+   "grade": 6,
+   "title": "Prepositions of place: next to, behind, opposite, between",
+   "file": "lessons/sp6/prepositions-of-place.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: in, on, under",
+    "Prepositions of place: next to, in front of, behind",
+    "Prepositions of place: near, beside",
+    "Prepositions of place: opposite, between"
+   ]
+  },
+  {
+   "id": "sp6-prepositions-at-in-on",
+   "grade": 6,
+   "title": "Prepositions of place: at home, in London, in bed, on the left",
+   "file": "lessons/sp6/prepositions-at-in-on.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: at — at school/work/home, в адресах",
+    "Prepositions of place: in — города, страны, континенты",
+    "Prepositions of place: in — устойчивые выражения (in bed, in hospital, in the sky, in a picture)",
+    "Prepositions of place: on — on the left/right, on the first floor"
+   ]
+  },
+  {
+   "id": "sp6-some-any",
+   "grade": 6,
+   "title": "some / any: some milk, any eggs?",
+   "file": "lessons/sp6/some-any.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+    "a/an/some/any: any — в отрицаниях",
+    "a/an/some/any: any — в вопросах"
+   ]
   }
  ]
 }
