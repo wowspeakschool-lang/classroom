@@ -101,6 +101,7 @@ C[10] = dict(hello=('geroi/agx_wave', 'Агент, ты справился!', '�
    readw=['tree', 'SHIP', 'cake', 'BOX', 'moon', 'CHIP', 'bike', 'VAN', 'park', 'FISH', 'home', 'BOOK'])
 
 def homework10(n, d, c, HW, STORY):
+    raise SystemExit('после урока 10 ДЗ нет (Анна 10.12.2026) — homework10 не собирается')
     HW.append(('flashcards', {'title': 'Повторяем двойные коды: две буквы — один звук. Нажми на карточку — услышишь звук.',
       'cards': [{'text': '', 'image': img('hw/hw_dg_' + f), 'audio': Z + f + '.mp3', 'translation': t} for f, _, t in c['cards']]}))
     HW.append(('sort', {'title': 'Прочитай слова вслух и разложи их: короткая гласная, волшебная e или двойной код.',
@@ -492,7 +493,7 @@ def plan(n):
     if n == 10:
         s('Certificate', '1', 'Сертификат дешифровщика.', '"Write your name. You are a decoder!"', '(пишет имя)',
           'Ученик вписывает имя прямо в сертификат на экране и нажимает «⬇ Save the certificate» — сохранится картинка (PNG) с его именем, Агентом X и печатью DECODED. Если кнопка не сработала, на экране появится «Take a screenshot» — сделайте снимок экрана и отправьте родителям.')
-    s('Assign HW', '1', 'Выдать ДЗ.', '"Your homework: read aloud!"', '—', f'«Материалы» → «Задать ДЗ» → «Homework {n} · {T}». Скажите: в ДЗ много чтения вслух.')
+    if n != 10: s('Assign HW', '1', 'Выдать ДЗ.', '"Your homework: read aloud!"', '—', f'«Материалы» → «Задать ДЗ» → «Homework {n} · {T}». Скажите: в ДЗ много чтения вслух.')
     s('Finishing', '2', 'Обратная связь в обе стороны, оценка урока.', '"Well done, agent! How was the mission?"', '"Easy!" / "OK" / "Hard"',
       'Монетки — за что. Что получилось хорошо + над чем поработать. Звёзды. Зацепка: ' + {4: '«Что в сумке человека в шляпе?» — Mission 5.', 5: '«В коробке весь алфавит. Зачем?» — Mission 6.', 6: '«Гласные умеют говорить имена — кто их заставит?» — Mission 7.', 7: '«Кто придёт за кодом у сосны?» — Mission 8.', 8: '«Человек в шляпе убежал. Кто зовёт на встречу в парк?» — Mission 9.', 9: '«Кто девушка в машине и почему на её книге X?» — Mission 10.', 10: 'курс пройден: поздравьте ученика, сертификат он сохранил на экране «Certificate». Дальше — итоговый тест (Final Test в этом же юните).'}[n])
     td = 'style="border:1px solid #CFE6F4;padding:6px 8px;vertical-align:top"'
@@ -533,7 +534,10 @@ def plan(n):
        f'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th {th}>Этап</th><th {th}>Что делаем</th><th {th}>Teacher\'s language</th><th {th}>Student\'s language</th><th {th}>Примечания</th></tr>{rows}</table>'
        f'<p style="margin-top:10px"><b>If time (⭐ Extra):</b> {xs}</p>'}),
      ('text', {'html': f'<h3>Домашнее задание</h3><p>Материал <b>«Homework {n} · {T}»</b> в этом же юните. От простого к сложному: {hwdesc}'
-       ' Набор заданий у каждой домашки свой — домашки не повторяют друг друга. В ДЗ много чтения вслух. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>'}),
+       ' Набор заданий у каждой домашки свой — домашки не повторяют друг друга. В ДЗ много чтения вслух. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>'}
+      if n != 10 else  # после урока 10 ДЗ нет (Анна 10.12.2026) — вместо блока ДЗ финал курса
+      {'html': '<h3>Финал курса</h3><p>Урок 10 — последний: <b>домашнего задания после него нет</b>. Ученик забирает сертификат дешифровщика (экран «Certificate»). '
+       'Итоговый тест курса — материал <b>«Final Test»</b> в этом же юните: «Материалы» → «Задать ДЗ» → «Final Test», если школа проводит тест.</p>'}),
     ]
     return PLAN, ST
 
@@ -548,24 +552,25 @@ if __name__ == '__main__':
     NS = [int(x) for x in sys.argv[1:]] or [4, 5]
     parts = []; used = set()
     for n in NS:
-        HW = homework(n); PLAN, ST = plan(n); T = S.META[n]['title']
-        assert len(HW) - 2 == S.HW_TASKS[n], (n, len(HW) - 2)  # число заданий на экране «Your homework»
-        used |= set(re.findall(r'site/media/reading10/([a-z0-9_/]+\.(?:webp|svg))', json.dumps([HW, PLAN])))
-        print(f'урок {n}: заданий ДЗ {len(HW) - 2}, этапов плана {len(ST)}')
+        HW = homework(n) if n != 10 else None; PLAN, ST = plan(n); T = S.META[n]['title']  # урок 10 — без ДЗ (Анна 10.12.2026)
+        if HW is not None: assert len(HW) - 2 == S.HW_TASKS[n], (n, len(HW) - 2)  # число заданий на экране «Your homework»
+        used |= set(re.findall(r'site/media/reading10/([a-z0-9_/]+\.(?:webp|svg))', json.dumps([HW or [], PLAN])))
+        print(f'урок {n}: заданий ДЗ {len(HW) - 2 if HW else 0}, этапов плана {len(ST)}')
+        hwsel = (f"""  select id into v_hw from classroom_lessons where unit_id = v_unit and sort_order = {10 + n - 1} and kind = 'homework';
+  if v_hw is null then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published) values (v_unit, 'Homework {n} · {T}', 'homework', {10 + n - 1}, false) returning id into v_hw;
+  end if;
+""" if HW is not None else '')
         parts.append(f"""  select id into v_plan from classroom_lessons where unit_id = v_unit and sort_order = {n - 1} and kind = 'lesson';
   if v_plan is null then
     insert into classroom_lessons (unit_id, title, kind, sort_order, is_published) values (v_unit, 'Lesson {n} · {T}', 'lesson', {n - 1}, false) returning id into v_plan;
   end if;
-  select id into v_hw from classroom_lessons where unit_id = v_unit and sort_order = {10 + n - 1} and kind = 'homework';
-  if v_hw is null then
-    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published) values (v_unit, 'Homework {n} · {T}', 'homework', {10 + n - 1}, false) returning id into v_hw;
-  end if;
-  insert into classroom_blocks (lesson_id, type, payload, sort_order) values
+{hwsel}  insert into classroom_blocks (lesson_id, type, payload, sort_order) values
 {blk('v_plan', PLAN)}
-  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;
+  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;""" + (f"""
   insert into classroom_blocks (lesson_id, type, payload, sort_order) values
 {blk('v_hw', HW)}
-  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;""")
+  on conflict (lesson_id, sort_order) do update set type = excluded.type, payload = excluded.payload;""" if HW is not None else ''))
     name = 'u' + '_u'.join(map(str, NS))
     sql = (f"-- Reading Club 10+ · уроки {', '.join(map(str, NS))}: план (kind=lesson) и ДЗ (kind=homework). Черновики (is_published=false), без порога.\n"
            "-- Повторный запуск идемпотентен: уроки находятся по (юнит, sort_order, kind), блоки — on conflict (lesson_id, sort_order).\n"
