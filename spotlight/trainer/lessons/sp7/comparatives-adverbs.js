@@ -827,7 +827,7 @@ window.LESSON = {
         "more well",
         "more good"
        ],
-       "why": "С well слово more не ставят: *better*."
+       "why": "С well и good слово more не ставят: *better*."
       }
      ],
      "pick": {

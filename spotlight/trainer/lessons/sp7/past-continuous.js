@@ -211,8 +211,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{p:when}",
-      "{p:while}"
+      "*when*",
+      "*while*"
      ],
      "why": "Короткое действие прервало длинное → when. Два длинных одновременно → while.",
      "cards": [
@@ -249,8 +249,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{p:when}",
-       "{p:while}"
+       "*when*",
+       "*while*"
       ],
       "why": "Короткое действие прервало длинное → when. Два длинных одновременно → while.",
       "cards": [
