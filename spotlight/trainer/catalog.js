@@ -2762,6 +2762,52 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp8-present-simple-form",
+         "title": "Present Simple: I live — he lives, watches, studies, says",
+         "href": "lessons/sp8/present-simple-form.html",
+         "video": false
+        },
+        {
+         "id": "sp8-present-simple-questions",
+         "title": "Present Simple: don't / doesn't, Do you…? — Yes, I do.",
+         "href": "lessons/sp8/present-simple-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp8-present-simple-uses",
+         "title": "Present Simple: every day, I live in…, I get up and go",
+         "href": "lessons/sp8/present-simple-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp8-present-simple-schedules",
+         "title": "Present Simple: The train leaves at 9 — расписание",
+         "href": "lessons/sp8/present-simple-schedules.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp8-present-continuous-form",
+         "title": "Present Continuous: I'm reading, she's swimming, they're making",
+         "href": "lessons/sp8/present-continuous-form.html",
+         "video": false
+        },
+        {
+         "id": "sp8-present-continuous-questions",
+         "title": "Present Continuous: I'm not working, Are you…? — Yes, I am.",
+         "href": "lessons/sp8/present-continuous-questions.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

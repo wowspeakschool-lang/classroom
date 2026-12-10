@@ -4044,6 +4044,81 @@
     "Past Perfect: значение — завершённое действие с результатом в прошлом",
     "Past Perfect Continuous: значение — длительное действие с видимым результатом в прошлом"
    ]
+  },
+  {
+   "id": "sp8-present-simple-form",
+   "grade": 8,
+   "title": "Present Simple: I live — he lives, watches, studies, says",
+   "file": "lessons/sp8/present-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp8-present-simple-questions",
+   "grade": 8,
+   "title": "Present Simple: don't / doesn't, Do you…? — Yes, I do.",
+   "file": "lessons/sp8/present-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: отрицание (don't/doesn't)",
+    "Present Simple: общие вопросы (Do/Does …?)",
+    "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
+   ]
+  },
+  {
+   "id": "sp8-present-simple-uses",
+   "grade": 8,
+   "title": "Present Simple: every day, I live in…, I get up and go",
+   "file": "lessons/sp8/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия",
+    "Present Simple: значение — последовательные действия в настоящем"
+   ]
+  },
+  {
+   "id": "sp8-present-simple-schedules",
+   "grade": 8,
+   "title": "Present Simple: The train leaves at 9 — расписание",
+   "file": "lessons/sp8/present-simple-schedules.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — расписания и программы (будущее по расписанию)",
+    "Future forms: Present Simple — расписания и программы"
+   ]
+  },
+  {
+   "id": "sp8-present-continuous-form",
+   "grade": 8,
+   "title": "Present Continuous: I'm reading, she's swimming, they're making",
+   "file": "lessons/sp8/present-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
+  },
+  {
+   "id": "sp8-present-continuous-questions",
+   "grade": 8,
+   "title": "Present Continuous: I'm not working, Are you…? — Yes, I am.",
+   "file": "lessons/sp8/present-continuous-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: отрицание (I'm not / isn't / aren't)",
+    "Present Continuous: общие вопросы (Am/Is/Are …?)",
+    "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
+   ]
   }
  ]
 }
