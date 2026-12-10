@@ -265,6 +265,7 @@ body{background:#0e1a3a}
 /* М: the house tour */
 .room-cap{position:absolute;left:50%;top:max(16%,142px);transform:translateX(-50%);z-index:20;padding:10px 26px;font-size:clamp(22px,3.8vh,38px);white-space:nowrap}
 #lookStage{transition:transform 1.3s cubic-bezier(.45,0,.25,1);transform-origin:0 0}
+.room-hl{position:absolute;z-index:3;pointer-events:none;border:4px solid #ffd84d;border-radius:12px;box-shadow:0 0 0 9999px rgba(5,8,30,.62),0 0 30px #ffd84d;opacity:0;transition:all .9s cubic-bezier(.45,0,.25,1)}
 /* Н, О: the tree in the living room */
 #tree .dec-tree,#treeq .dec-tree{position:absolute;left:38%;top:13%;height:70vh;transform:translateX(-50%);z-index:3}
 #tree .dec-tray{right:4vw;top:60%}
@@ -688,16 +689,18 @@ SETUP.family=()=>{const s=stageBg($("famStage"),FAM[0].k,"cov");showScreen("fami
 
 /* М  WHAT CAN YOU SEE? — the camera goes from room to room of the lit house; the child names what they see */
 const TOUR=[["the living room",[35,49.5,67,87]],["the kitchen",[67,49.5,89.5,87]],["the hall",[10.5,49.5,35,87]],["the bedroom",[11.5,16.5,33.5,49.5]],["the playroom",[62,16.5,88.5,49.5]],["the bathroom",[43,16.5,62,49.5]]];
+/* the whole house stays sharp: the room is lit by a golden frame, the rest is dimmed; a light zoom only (the picture is 1916 px wide) */
 SETUP.look=()=>{const s=stageBg($("lookStage"),"s2_house_lit");showScreen("look");let i=-1;setDots(TOUR.length,0);
+  const hl=el("div","room-hl");s.appendChild(hl);
   const cap=el("div","plate room-cap");cap.innerHTML="🏠 <span class='gold'>What can you see?</span>";s.parentNode.appendChild(cap);stopper.push(()=>{cap.remove();s.style.transform="";});
-  const zoom=r=>{s.style.transform="";const b=s.getBoundingClientRect();const rw=b.width*(r[2]-r[0])/100,rh=b.height*(r[3]-r[1])/100;
-    const k=Math.min(window.innerWidth*.92/rw,(window.innerHeight-210)/rh);const cx=b.width*(r[0]+r[2])/200,cy=b.height*(r[1]+r[3])/200;
-    const tx=window.innerWidth/2-b.left-k*cx,ty=(window.innerHeight/2+30)-b.top-k*cy;requestAnimationFrame(()=>{s.style.transform="translate("+tx+"px,"+ty+"px) scale("+k+")";});};
-  const go=()=>{if(i>=TOUR.length-1){s.style.transform="";cap.innerHTML="🏠 <span class='gold'>What a beautiful house!</span>";setDots(TOUR.length,TOUR.length);markStepDone();return;}
-    i++;const [nm,r]=TOUR[i];s.style.transition="none";zoom(r);setDots(TOUR.length,i);sWhoosh(.5);
+  const zoom=r=>{const b=s.getBoundingClientRect();const k=Math.min(1.3,1916*1.15/b.width*1);   /* never more than ~1.15 screen px per picture px */
+    const cx=b.width*(r[0]+r[2])/200,cy=b.height*(r[1]+r[3])/200;const tx=window.innerWidth/2-b.left-k*cx,ty=(window.innerHeight/2+30)-b.top-k*cy;
+    const mx=Math.max(Math.min(tx,-b.left),window.innerWidth-b.left-k*b.width),my=Math.max(Math.min(ty,-b.top+0),window.innerHeight-b.top-k*b.height);
+    s.style.transform=k>1.01?"translate("+mx+"px,"+my+"px) scale("+k+")":"";};
+  const go=()=>{if(i>=TOUR.length-1){s.style.transform="";hl.style.opacity=0;cap.innerHTML="🏠 <span class='gold'>What a beautiful house!</span>";setDots(TOUR.length,TOUR.length);markStepDone();return;}
+    i++;const [nm,r]=TOUR[i];hl.style.opacity=1;hl.style.left=r[0]+"%";hl.style.top=r[1]+"%";hl.style.width=(r[2]-r[0])+"%";hl.style.height=(r[3]-r[1])+"%";s.style.transform="";requestAnimationFrame(()=>zoom(r));setDots(TOUR.length,i);sWhoosh(.4);
     cap.innerHTML=(READ?"<span class='gold'>"+nm+"</span> — ":"🔍 ")+(ADV?"What can you see? <span class='gold'>There is… / There are…</span>":"What can you see?");};
-  s.style.transition="none";s.style.transform="";requestAnimationFrame(()=>{s.style.transition="";});
-  later(go,900);s.onclick=()=>{if(!stepComplete)go();};
+  later(go,700);s.onclick=()=>{if(!stepComplete)go();};
   roundNext=()=>{clearGameTimers();go();};};
 
 /* Н  DECORATE THE TREE (the tree and the toys of the 7–9 lesson) */
