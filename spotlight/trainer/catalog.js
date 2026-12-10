@@ -521,6 +521,28 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 6 · Home, sweet home!",
+     "topics": [
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp3-prepositions-in-on-under",
+         "title": "in, on, under — где?",
+         "href": "lessons/sp3/prepositions-in-on-under.html",
+         "video": true
+        },
+        {
+         "id": "sp3-prepositions-next-to",
+         "title": "next to, in front of, behind",
+         "href": "lessons/sp3/prepositions-next-to.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Day by day",
      "topics": [
       {
@@ -531,6 +553,17 @@ window.TRAINER_CATALOG = {
          "title": "he plays, she watches, he studies",
          "href": "lessons/sp3/present-simple-s.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Prepositions of time",
+       "lessons": [
+        {
+         "id": "sp3-prepositions-of-time",
+         "title": "at, on, in — когда?",
+         "href": "lessons/sp3/prepositions-of-time.html",
+         "video": true
         }
        ]
       }

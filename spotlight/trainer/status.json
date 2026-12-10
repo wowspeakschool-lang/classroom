@@ -704,6 +704,41 @@
     "Possessive case ('s): вопрос Whose?",
     "Question words: Whose? — чья вещь"
    ]
+  },
+  {
+   "id": "sp3-prepositions-in-on-under",
+   "grade": 3,
+   "title": "in, on, under — где?",
+   "file": "lessons/sp3/prepositions-in-on-under.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: in, on, under"
+   ]
+  },
+  {
+   "id": "sp3-prepositions-next-to",
+   "grade": 3,
+   "title": "next to, in front of, behind",
+   "file": "lessons/sp3/prepositions-next-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: next to, in front of, behind"
+   ]
+  },
+  {
+   "id": "sp3-prepositions-of-time",
+   "grade": 3,
+   "title": "at, on, in — когда?",
+   "file": "lessons/sp3/prepositions-of-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of time: at — время, праздники, at night/at noon/at the weekend",
+    "Prepositions of time: on — дни недели и праздничные дни",
+    "Prepositions of time: in — части суток (in the morning/afternoon/evening)"
+   ]
   }
  ]
 }
