@@ -1186,6 +1186,61 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 4 · Family ties",
+     "topics": [
+      {
+       "topic": "Object pronouns",
+       "lessons": [
+        {
+         "id": "sp5-pronouns-compare",
+         "title": "I, me или my: какое местоимение?",
+         "href": "lessons/sp5/pronouns-compare.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (ability)",
+       "lessons": [
+        {
+         "id": "sp5-can-ability",
+         "title": "can: I can swim, I can't ski, Can you…?",
+         "href": "lessons/sp5/can-ability.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Imperative",
+       "lessons": [
+        {
+         "id": "sp5-imperative-uses",
+         "title": "Imperative: приказ, инструкция, угощение, просьба",
+         "href": "lessons/sp5/imperative-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Possessive case ('s)",
+       "lessons": [
+        {
+         "id": "sp5-possessive-s",
+         "title": "Possessive 's: Tom's, the boys', the door of the house",
+         "href": "lessons/sp5/possessive-s.html",
+         "video": true
+        },
+        {
+         "id": "sp5-possessive-s-whose",
+         "title": "Possessive 's: Linda's sister, at the baker's, Whose…?",
+         "href": "lessons/sp5/possessive-s-whose.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 5 · World animals",
      "topics": [
       {

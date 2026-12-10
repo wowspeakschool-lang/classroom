@@ -1714,6 +1714,71 @@
     "Future Simple (will): значение — решение в момент речи",
     "be going to: значение — планы и намерения"
    ]
+  },
+  {
+   "id": "sp5-pronouns-compare",
+   "grade": 5,
+   "title": "I, me или my: какое местоимение?",
+   "file": "lessons/sp5/pronouns-compare.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Object pronouns: личные vs объектные vs притяжательные — сопоставление"
+   ]
+  },
+  {
+   "id": "sp5-can-ability",
+   "grade": 5,
+   "title": "can: I can swim, I can't ski, Can you…?",
+   "file": "lessons/sp5/can-ability.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (ability): значение — умение; утверждение can + глагол без to",
+    "can (ability): отрицание — cannot / can't",
+    "can (ability): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp5-imperative-uses",
+   "grade": 5,
+   "title": "Imperative: приказ, инструкция, угощение, просьба",
+   "file": "lessons/sp5/imperative-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Imperative: значение — приказание",
+    "Imperative: значение — инструкция, указание",
+    "Imperative: значение — предложение (Have some cake)",
+    "Imperative: значение — просьба, вежливость с please"
+   ]
+  },
+  {
+   "id": "sp5-possessive-s",
+   "grade": 5,
+   "title": "Possessive 's: Tom's, the boys', the door of the house",
+   "file": "lessons/sp5/possessive-s.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive case ('s): 's в ед. ч. — принадлежность",
+    "Possessive case ('s): мн. ч. — s' (the boys') и исключения 's (the children's)",
+    "Possessive case ('s): of для неодушевлённых (the windows of the house)"
+   ]
+  },
+  {
+   "id": "sp5-possessive-s-whose",
+   "grade": 5,
+   "title": "Possessive 's: Linda's sister, at the baker's, Whose…?",
+   "file": "lessons/sp5/possessive-s-whose.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive case ('s): имена на -s — 's или только апостроф",
+    "Possessive case ('s): значение — отношения между людьми",
+    "Possessive case ('s): магазины, учреждения, чей-то дом (at the baker's)",
+    "Possessive case ('s): вопрос Whose?"
+   ]
   }
  ]
 }
