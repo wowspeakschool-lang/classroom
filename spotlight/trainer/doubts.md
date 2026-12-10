@@ -47,3 +47,8 @@
 
 ## Spotlight 9
 - present-simple-vs-continuous и др. · «The train is leaving at 6.15» — ошибка (расписание — Present Simple)
+- sp9 clauses-of-purpose: в справочнике «with the view to», в живом английском «with a view to» — в памятке дано «with a view to» с примечанием.
+- sp9 future-continuous-uses: «I'll see Tom tomorrow anyway» засчитывается ошибкой (в задании прямо просят Future Continuous).
+- sp9 so-such-that: урок отнесён к теме Clauses of result (можно перенести в so / such).
+- sp9 past-perfect-results: «It had rained all night» для следов долгого действия засчитывается ошибкой (нужно had been raining), хотя так сказать можно.
+- sp9 used-to: только утвердительные предложения — didn't use to в справочнике 9 класса нет.
