@@ -1003,10 +1003,10 @@ window.LESSON = {
        "brief": "enough — после наречия."
       },
       {
-       "s": "The village is quiet too.",
+       "s": "Our street is too much noisy.",
        "ok": false,
-       "why": "Если «слишком тихая» — too ставится *перед* словом: *too quiet*.",
-       "brief": "too — перед словом: too quiet."
+       "why": "Перед прилагательным — просто *too*, без much: *too noisy*.",
+       "brief": "Без much: too noisy."
       }
      ],
      "why": "*too* — перед словом, когда мешает; *enough* — после слова; *very* — очень, не мешает.",

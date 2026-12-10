@@ -1074,7 +1074,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Правила парка",
-   "hint": "После *be* всегда 3-я форма (V3). Вспомни неправильные: keep – kept, put – put, leave – left, pick – picked.",
+   "hint": "После *be* всегда 3-я форма (V3) — не 1-я и не 2-я. У неправильных глаголов 3-я форма своя: write – wrote – *written*.",
    "items": [
     {
      "task": "Нажми на все глаголы с неправильной формой.",

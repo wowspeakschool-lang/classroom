@@ -43,7 +43,7 @@ window.LESSON = {
    {
     "bad": "I look forward to move into our new flat.",
     "good": "I look forward to moving into our new flat.",
-    "why": "Здесь *to* — предлог, а после предлога — ‑ing."
+    "why": "Здесь *to* — предлог, а после предлога — ‑ing."
    },
    {
     "bad": "Mum suggested to hire a cleaner.",

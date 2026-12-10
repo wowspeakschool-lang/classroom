@@ -601,8 +601,8 @@ window.LESSON = {
           "why": "laugh — правильный: + *-ed* — *laughed*."
          },
          {
-          "t": "laught",
-          "why": "laugh — правильный глагол: *laughed*. Формы «laught» нет."
+          "t": "laugh",
+          "why": "Речь о том, что уже было, — нужно прошедшее время: *laughed*."
          }
         ]
        }

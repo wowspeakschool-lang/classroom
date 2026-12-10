@@ -3599,6 +3599,72 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 2 · Life & Living",
+     "topics": [
+      {
+       "topic": "Infinitive / -ing form (difference in meaning)",
+       "lessons": [
+        {
+         "id": "sp9-inf-ing-stop-try",
+         "title": "to или -ing: stop, try, go on, mean",
+         "href": "lessons/sp9/inf-ing-stop-try.html",
+         "video": false
+        },
+        {
+         "id": "sp9-need-ing",
+         "title": "need + -ing: The windows need cleaning",
+         "href": "lessons/sp9/need-ing.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "too / enough",
+       "lessons": [
+        {
+         "id": "sp9-too-enough",
+         "title": "too / enough: too small, not big enough",
+         "href": "lessons/sp9/too-enough.html",
+         "video": true
+        },
+        {
+         "id": "sp9-too-enough-more",
+         "title": "too / enough: enough money, too young to drive",
+         "href": "lessons/sp9/too-enough-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Indirect questions",
+       "lessons": [
+        {
+         "id": "sp9-indirect-questions",
+         "title": "Indirect questions: Could you tell me…? Do you know if…?",
+         "href": "lessons/sp9/indirect-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 3 · See it to believe it",
+     "topics": [
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp9-past-simple-form",
+         "title": "Past Simple: правильные и неправильные глаголы",
+         "href": "lessons/sp9/past-simple-form.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 4 · Technology",
      "topics": [
       {

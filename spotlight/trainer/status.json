@@ -4566,6 +4566,82 @@
     "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)",
     "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)"
    ]
+  },
+  {
+   "id": "sp9-inf-ing-stop-try",
+   "grade": 9,
+   "title": "to или -ing: stop, try, go on, mean",
+   "file": "lessons/sp9/inf-ing-stop-try.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: stop",
+    "Infinitive vs -ing: try",
+    "Infinitive vs -ing: go on",
+    "Infinitive vs -ing: mean"
+   ]
+  },
+  {
+   "id": "sp9-need-ing",
+   "grade": 9,
+   "title": "need + -ing: The windows need cleaning",
+   "file": "lessons/sp9/need-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing: need/require/want + -ing / to be done (пассивное значение)",
+    "Infinitive vs -ing: want (My car wants cleaning)"
+   ]
+  },
+  {
+   "id": "sp9-too-enough",
+   "grade": 9,
+   "title": "too / enough: too small, not big enough",
+   "file": "lessons/sp9/too-enough.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "too / enough: too + прил./нареч. — чрезмерность",
+    "too / enough: прил./нареч. + enough — достаточность"
+   ]
+  },
+  {
+   "id": "sp9-too-enough-more",
+   "grade": 9,
+   "title": "too / enough: enough money, too young to drive",
+   "file": "lessons/sp9/too-enough-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "too / enough: enough / not enough + существительное",
+    "too / enough: too … / … enough + to-infinitive",
+    "to-infinitive: после too/enough"
+   ]
+  },
+  {
+   "id": "sp9-indirect-questions",
+   "grade": 9,
+   "title": "Indirect questions: Could you tell me…? Do you know if…?",
+   "file": "lessons/sp9/indirect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indirect questions: Could you tell me…? / Do you know…? — прямой порядок слов",
+    "Indirect questions: I wonder / I want to know / I doubt — без вопросительного знака",
+    "Indirect questions: общий вопрос → if/whether"
+   ]
+  },
+  {
+   "id": "sp9-past-simple-form",
+   "grade": 9,
+   "title": "Past Simple: правильные и неправильные глаголы",
+   "file": "lessons/sp9/past-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
   }
  ]
 }
