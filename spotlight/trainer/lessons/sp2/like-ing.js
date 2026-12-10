@@ -48,7 +48,7 @@ window.LESSON = {
       "swim{o:ming}\nrun{o:ning}"
      ],
      [
-      "Убери e",
+      "Убери e",
       "dance — танцевать",
       "danc{o:ing}"
      ]

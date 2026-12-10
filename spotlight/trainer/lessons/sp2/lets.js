@@ -17,18 +17,14 @@ window.LESSON = {
    "rows": [
     [
      "Давай…",
-     "Let{p:'s} {b:play}!\nДавай играть!"
-    ],
-    [
-     "Давай…",
-     "Let{p:'s} {b:sing} a song!\nДавай споём песенку!"
+     "Let{p:'s} {b:play}!\nДавай играть!\nLet{p:'s} {b:sing} a song!\nДавай споём песенку!"
     ],
     [
      "Пойдём…",
      "Let{p:'s} {b:go} to the park!\nПойдём в парк!"
     ],
     [
-     "Что\nбудем там\nделать",
+     "Зачем",
      "Let{p:'s} {b:go} to the zoo.\nWe can {b:see} the monkeys there.\nПойдём в зоопарк. Там мы можем посмотреть на обезьян."
     ]
    ]
@@ -42,7 +38,7 @@ window.LESSON = {
    {
     "bad": "Let's dancing!",
     "good": "Let's dance!",
-    "why": "Без *-ing* и без *-s*."
+    "why": "Без *-ing* — как в словаре."
    },
    {
     "bad": "Lets go!",

@@ -8,18 +8,18 @@ window.LESSON = {
  "topic": "Present Simple",
  "title": "I like / he likes, Do you like…?",
  "memo": {
-  "rule": "*like* — «люблю, нравится». Про *него* или *неё* говорим like{o:s} — с буквой {o:-s}.",
+  "rule": "*like* — «люблю, нравится». Про *него* или *неё* говорим like{o:s}.",
   "table": {
    "head": [
     "",
     "I, you",
-    "{b:he, she}\nLulu, Mum"
+    "{b:he, she},\nLulu, Mum"
    ],
    "rows": [
     [
      "{g:Люблю}",
-     "I like chips.\nЯ люблю чипсы.",
-     "She like{o:s} chips.\nОна любит чипсы."
+     "I like pizza.\nЯ люблю пиццу.",
+     "She like{o:s} pizza.\nОна любит пиццу."
     ],
     [
      "{r:Не люблю}",
@@ -47,7 +47,7 @@ window.LESSON = {
    {
     "bad": "Lulu doesn't likes eggs.",
     "good": "Lulu doesn't like eggs.",
-    "why": "После *doesn't* и *Does* -s не нужна."
+    "why": "После *doesn't* и *Does* буква -s не нужна."
    },
    {
     "bad": "Do you like pizza? — Yes, I like.",
