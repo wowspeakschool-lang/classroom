@@ -3512,6 +3512,78 @@
     "Present Perfect: значение — недавно завершённое действие (just)",
     "Present Perfect: значение — незаконченный период (today, this week, so far)"
    ]
+  },
+  {
+   "id": "sp8-adverbs-of-frequency",
+   "grade": 8,
+   "title": "Adverbs of frequency: always 100% … never 0% — и где их ставить",
+   "file": "lessons/sp8/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: шкала частотности в % (always 100% … never 0%)",
+    "Adverbs of frequency: место — перед смысловым глаголом, после be",
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов"
+   ]
+  },
+  {
+   "id": "sp8-past-simple",
+   "grade": 8,
+   "title": "Past Simple: invited, met, went — правильные и неправильные глаголы",
+   "file": "lessons/sp8/past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp8-past-simple-ed",
+   "grade": 8,
+   "title": "Past Simple: как пишется -ed (stopped, tried, stayed, travelled)",
+   "file": "lessons/sp8/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed"
+   ]
+  },
+  {
+   "id": "sp8-past-simple-was-were",
+   "grade": 8,
+   "title": "Past Simple: одна форма для всех — кроме was / were",
+   "file": "lessons/sp8/past-simple-was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: одна форма для всех лиц, исключение was/were"
+   ]
+  },
+  {
+   "id": "sp8-past-simple-questions",
+   "grade": 8,
+   "title": "Past Simple: didn't invite, Did you call? Yes, I did.",
+   "file": "lessons/sp8/past-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — отрицание (didn't + V)",
+    "Past Simple: правильные глаголы — вопросы (Did …?)",
+    "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
+   ]
+  },
+  {
+   "id": "sp8-past-simple-uses",
+   "grade": 8,
+   "title": "Past Simple: yesterday, last week, two days ago, in 2020",
+   "file": "lessons/sp8/past-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — действие в прошлом (yesterday, ago)",
+    "Past Simple: значение — действие в указанное время в прошлом"
+   ]
   }
  ]
 }

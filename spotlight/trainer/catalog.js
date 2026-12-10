@@ -2716,6 +2716,52 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp8-adverbs-of-frequency",
+         "title": "Adverbs of frequency: always 100% … never 0% — и где их ставить",
+         "href": "lessons/sp8/adverbs-of-frequency.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp8-past-simple",
+         "title": "Past Simple: invited, met, went — правильные и неправильные глаголы",
+         "href": "lessons/sp8/past-simple.html",
+         "video": true
+        },
+        {
+         "id": "sp8-past-simple-ed",
+         "title": "Past Simple: как пишется -ed (stopped, tried, stayed, travelled)",
+         "href": "lessons/sp8/past-simple-ed.html",
+         "video": true
+        },
+        {
+         "id": "sp8-past-simple-was-were",
+         "title": "Past Simple: одна форма для всех — кроме was / were",
+         "href": "lessons/sp8/past-simple-was-were.html",
+         "video": true
+        },
+        {
+         "id": "sp8-past-simple-questions",
+         "title": "Past Simple: didn't invite, Did you call? Yes, I did.",
+         "href": "lessons/sp8/past-simple-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp8-past-simple-uses",
+         "title": "Past Simple: yesterday, last week, two days ago, in 2020",
+         "href": "lessons/sp8/past-simple-uses.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
