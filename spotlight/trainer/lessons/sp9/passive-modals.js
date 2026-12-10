@@ -60,19 +60,19 @@ window.LESSON = {
     ]
    },
    {
-    "title": "see, hear, watch — можно и с -ing",
+    "title": "see, hear, watch в пассиве: to + V или -ing",
     "head": [
      "",
      "Пример"
     ],
     "rows": [
      [
-      "{o:-ing}\nв процессе",
-      "He was seen {o:climbing} the fence.\nВидели, как он лез через забор."
+      "{g:to} + V\nвсё действие",
+      "He was seen {g:to climb} the fence.\nВидели, как он перелез через забор."
      ],
      [
-      "{o:-ing}\nв процессе",
-      "They were heard {o:shouting}.\nСлышали, как они кричали."
+      "V{o:-ing}\nв процессе",
+      "He was seen {o:climbing} the fence.\nВидели, как он лез через забор."
      ]
     ]
    }
@@ -322,29 +322,29 @@ window.LESSON = {
      }
     },
     {
-     "q": "Visitors can't ___ (allow) into the old tower — it's not safe.",
+     "q": "The old tower can't ___ (visit) at the moment — it isn't safe.",
      "answers": [
-      "be allowed"
+      "be visited"
      ],
-     "why": "*can't* + *be* + V3: can't *be allowed*.",
+     "why": "*can't* + *be* + V3: can't *be visited*.",
      "wrong": [
       {
        "a": [
-        "allowed"
+        "visited"
        ],
-       "why": "После *can't* не хватает *be*: can't *be allowed*."
+       "why": "После *can't* не хватает *be*: can't *be visited*."
       },
       {
        "a": [
-        "be allow"
+        "be visit"
        ],
-       "why": "После *be* нужна 3-я форма: *allowed*."
+       "why": "После *be* нужна 3-я форма: *visited*."
       },
       {
        "a": [
-        "is allowed"
+        "is visited"
        ],
-       "why": "После *can't* — *be*, а не is: can't *be allowed*."
+       "why": "После *can't* — *be*, а не is: can't *be visited*."
       }
      ],
      "other": "Нужно *be* + 3-я форма глагола.",
