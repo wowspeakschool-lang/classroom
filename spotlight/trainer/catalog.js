@@ -1742,6 +1742,66 @@ window.TRAINER_CATALOG = {
          "title": "Present Continuous: isn't dancing, Are you…? Yes, I am",
          "href": "lessons/sp6/present-continuous-questions.html",
          "video": false
+        },
+        {
+         "id": "sp6-present-continuous-future",
+         "title": "Present Continuous: планы на будущее",
+         "href": "lessons/sp6/present-continuous-future.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 6 · Leisure activities",
+     "topics": [
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp6-present-simple-vs-continuous",
+         "title": "Present Simple или Present Continuous: обычно или сейчас?",
+         "href": "lessons/sp6/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp6-stative-verbs",
+         "title": "Глаголы состояния: I like, а не I'm liking",
+         "href": "lessons/sp6/stative-verbs.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 7 · Now and then",
+     "topics": [
+      {
+       "topic": "to be (Past: was/were)",
+       "lessons": [
+        {
+         "id": "sp6-was-were",
+         "title": "was / were: был, была, были",
+         "href": "lessons/sp6/was-were.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp6-past-simple-regular",
+         "title": "Past Simple: правильные глаголы (-ed)",
+         "href": "lessons/sp6/past-simple-regular.html",
+         "video": false
         }
        ]
       }

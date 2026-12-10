@@ -261,116 +261,331 @@ window.LESSON = {
    ]
   },
   {
-   "type": "choice",
-   "title": "when, where или why?",
-   "hint": "*when* — время, *where* — место, *why* — причина (после the reason).",
+   "type": "sort",
+   "title": "Можно ли убрать выделенное слово?",
+   "hint": "Посмотри, что идёт сразу после who/which/that. Новое подлежащее (I, we, you, Mum…) — слово можно убрать. Сразу глагол — нельзя.",
    "items": [
     {
-     "q": "This is the house ___ I was born.",
-     "opts": [
+     "cols": [
+      "Можно убрать",
+      "Нельзя убрать"
+     ],
+     "why": "who/which/that можно убрать, только если после них идёт новое подлежащее. whose не убирается никогда.",
+     "cards": [
       {
-       "t": "where",
-       "ok": true,
-       "why": "Дом — место, где я родился, — *where*."
+       "t": "The film *that* we watched was funny.",
+       "c": 0,
+       "why": "После that идёт *we* — новое подлежащее. Можно сказать: The film we watched…"
       },
       {
-       "t": "when",
-       "why": "*when* — о времени. А дом — это место."
+       "t": "The girl *who* lives next door is very kind.",
+       "c": 1,
+       "why": "После who сразу глагол (lives): who — подлежащее (кто живёт?), убирать нельзя."
       },
       {
-       "t": "why",
-       "why": "*why* — о причине (обычно после the reason). А дом — это место."
+       "t": "The book *which* you gave me is great.",
+       "c": 0,
+       "why": "После which идёт *you* — новое подлежащее. Можно: The book you gave me…"
+      },
+      {
+       "t": "The man *who* helped us was a doctor.",
+       "c": 1,
+       "why": "После who сразу глагол (helped): who — подлежащее, убирать нельзя."
+      },
+      {
+       "t": "That's the boy *whose* dog won the prize.",
+       "c": 1,
+       "why": "*whose* не опускается никогда."
+      },
+      {
+       "t": "The people *who* we met on holiday were friendly.",
+       "c": 0,
+       "why": "После who идёт *we* — новое подлежащее. Можно: The people we met…"
       }
      ],
      "retry": {
-      "q": "Let's go back to the café ___ we had pizza last week.",
-      "opts": [
+      "cols": [
+       "Можно убрать",
+       "Нельзя убрать"
+      ],
+      "why": "who/which/that можно убрать, только если после них идёт новое подлежащее. whose не убирается никогда.",
+      "cards": [
        {
-        "t": "where",
-        "ok": true,
-        "why": "Кафе — место, где мы ели пиццу, — *where*."
+        "t": "The cake *that* Mum made was delicious.",
+        "c": 0,
+        "why": "После that идёт *Mum* — новое подлежащее. Можно: The cake Mum made…"
        },
        {
-        "t": "when",
-        "why": "*when* — о времени. А кафе — это место."
+        "t": "The boy *who* sits next to me is from Spain.",
+        "c": 1,
+        "why": "После who сразу глагол (sits): who — подлежащее, убирать нельзя."
        },
        {
-        "t": "why",
-        "why": "*why* — о причине (обычно после the reason). А кафе — это место."
+        "t": "The museum *which* we visited was huge.",
+        "c": 0,
+        "why": "После which идёт *we* — новое подлежащее. Можно: The museum we visited…"
+       },
+       {
+        "t": "The dog *that* barks all night lives next door.",
+        "c": 1,
+        "why": "После that сразу глагол (barks): that — подлежащее, убирать нельзя."
+       },
+       {
+        "t": "She's the singer *whose* songs I love.",
+        "c": 1,
+        "why": "*whose* не опускается никогда."
+       },
+       {
+        "t": "The teacher *who* I like most is Mr Brown.",
+        "c": 0,
+        "why": "После who идёт *I* — новое подлежащее. Можно: The teacher I like most…"
        }
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title": "Фотографии с каникул",
+   "hint": "*when* — время, *where* — место, *why* — причина (после the reason); *who* — люди, *whose* — «чей».",
+   "items": [
     {
-     "q": "Summer is the season ___ we go to the seaside.",
-     "opts": [
+     "names": [
+      "Mark",
+      "Lisa"
+     ],
+     "scene": "Лиза показывает Марку фотографии с летних каникул у бабушки.",
+     "lines": [
       {
-       "t": "when",
-       "ok": true,
-       "why": "Лето — время, когда мы ездим на море, — *when*."
+       "who": 0,
+       "t": "Is that your grandma's house?"
       },
       {
-       "t": "where",
-       "why": "*where* — о месте. А лето — это время."
+       "who": 1,
+       "t": "Yes, it's the house ___ my mum was born.",
+       "opts": [
+        {
+         "t": "where",
+         "ok": true,
+         "why": "Дом — место, *где* родилась мама: *where*."
+        },
+        {
+         "t": "which",
+         "why": "*which* — «который». «Дом, *где* родилась» — о месте, нужно *where*."
+        },
+        {
+         "t": "when",
+         "why": "*when* — о времени. А дом — это место: *where*."
+        }
+       ]
       },
       {
-       "t": "which",
-       "why": "*which* — «который». Но «сезон, *когда* мы ездим» — о времени, нужно *when*."
+       "who": 0,
+       "t": "Who's the man in the red hat?"
+      },
+      {
+       "who": 1,
+       "t": "That's Uncle Bob. He's the person ___ taught me to swim.",
+       "opts": [
+        {
+         "t": "who",
+         "ok": true,
+         "why": "Дядя Боб — человек, поэтому *who* (можно и that)."
+        },
+        {
+         "t": "which",
+         "why": "*which* — о предметах и животных. О человеке — *who*."
+        },
+        {
+         "t": "whose",
+         "why": "*whose* — «чей». А здесь «человек, *который* научил»: *who*."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "And this is Rex, the dog ___ ball fell into the river!",
+       "opts": [
+        {
+         "t": "whose",
+         "ok": true,
+         "why": "«Собака, *чей* мяч» — принадлежность: *whose*."
+        },
+        {
+         "t": "which",
+         "why": "*which* — «который». А здесь «*чей* мяч» — это *whose*."
+        },
+        {
+         "t": "who",
+         "why": "*who* — «который», а нужно «*чей* мяч»: *whose*."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "Ha-ha! When was that?"
+      },
+      {
+       "who": 1,
+       "t": "Last August. It was the week ___ it rained every day.",
+       "opts": [
+        {
+         "t": "when",
+         "ok": true,
+         "why": "Неделя — время, *когда* шёл дождь: *when* (можно и that)."
+        },
+        {
+         "t": "where",
+         "why": "*where* — о месте. А неделя — это время: *when*."
+        },
+        {
+         "t": "why",
+         "why": "*why* — о причине, после the reason. А неделя — это время: *when*."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "So that's the reason ___ you look so wet in all the photos!",
+       "opts": [
+        {
+         "t": "why",
+         "ok": true,
+         "why": "После *the reason* — *why*: «причина, *почему*»."
+        },
+        {
+         "t": "which",
+         "why": "После the reason «почему» — это *why*, а не which."
+        },
+        {
+         "t": "where",
+         "why": "*where* — о месте. После the reason — *why*."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "Exactly!"
       }
      ],
+     "why": "the house where (место), the person who (человек), the dog whose ball (чей), the week when (время), the reason why (причина).",
      "retry": {
-      "q": "I remember the day ___ I first rode a bike.",
-      "opts": [
+      "names": [
+       "Ann",
+       "Mike"
+      ],
+      "scene": "Майк показывает Анне свою новую школу.",
+      "lines": [
        {
-        "t": "when",
-        "ok": true,
-        "why": "День — время, когда я впервые поехал на велосипеде, — *when*."
+        "who": 1,
+        "t": "This is the classroom ___ we have English.",
+        "opts": [
+         {
+          "t": "where",
+          "ok": true,
+          "why": "Класс — место, *где* у нас английский: *where*."
+         },
+         {
+          "t": "which",
+          "why": "*which* — «который». «Класс, *где* у нас урок» — о месте, нужно *where*."
+         },
+         {
+          "t": "when",
+          "why": "*when* — о времени. А класс — это место: *where*."
+         }
+        ]
        },
        {
-        "t": "where",
-        "why": "*where* — о месте. А день — это время."
+        "who": 0,
+        "t": "Who's that woman?"
        },
        {
-        "t": "which",
-        "why": "*which* — «который». Но «день, *когда* я поехал» — о времени, нужно *when*."
+        "who": 1,
+        "t": "That's Mrs Lee. She's the teacher ___ helps us with our projects.",
+        "opts": [
+         {
+          "t": "who",
+          "ok": true,
+          "why": "Учительница — человек, поэтому *who* (можно и that)."
+         },
+         {
+          "t": "which",
+          "why": "*which* — о предметах и животных. О человеке — *who*."
+         },
+         {
+          "t": "whose",
+          "why": "*whose* — «чей». А здесь «учительница, *которая* помогает»: *who*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "And that's Jake, the boy ___ sister is in your class.",
+        "opts": [
+         {
+          "t": "whose",
+          "ok": true,
+          "why": "«Мальчик, *чья* сестра» — принадлежность: *whose*."
+         },
+         {
+          "t": "who",
+          "why": "*who* — «который», а нужно «*чья* сестра»: *whose*."
+         },
+         {
+          "t": "which",
+          "why": "*which* — о предметах. А здесь «*чья* сестра» — это *whose*."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "When is your school concert?"
+       },
+       {
+        "who": 1,
+        "t": "In May. That's the month ___ we have lots of school events.",
+        "opts": [
+         {
+          "t": "when",
+          "ok": true,
+          "why": "Май — время, *когда* много событий: *when* (можно и that)."
+         },
+         {
+          "t": "where",
+          "why": "*where* — о месте. А месяц — это время: *when*."
+         },
+         {
+          "t": "why",
+          "why": "*why* — о причине, после the reason. А месяц — это время: *when*."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Is that the reason ___ you're always so busy?",
+        "opts": [
+         {
+          "t": "why",
+          "ok": true,
+          "why": "После *the reason* — *why*: «причина, *почему*»."
+         },
+         {
+          "t": "which",
+          "why": "После the reason «почему» — это *why*, а не which."
+         },
+         {
+          "t": "where",
+          "why": "*where* — о месте. После the reason — *why*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Yes, it is!"
        }
-      ]
-     }
-    },
-    {
-     "q": "Nobody knows the reason ___ the shop closed.",
-     "opts": [
-      {
-       "t": "why",
-       "ok": true,
-       "why": "После *the reason* — *why*: причина, почему."
-      },
-      {
-       "t": "when",
-       "why": "*when* — о времени. А здесь причина (the reason) — *why*."
-      },
-      {
-       "t": "where",
-       "why": "*where* — о месте. А здесь причина (the reason) — *why*."
-      }
-     ],
-     "retry": {
-      "q": "Tell me the reason ___ you're upset.",
-      "opts": [
-       {
-        "t": "why",
-        "ok": true,
-        "why": "После *the reason* — *why*: причина, почему."
-       },
-       {
-        "t": "when",
-        "why": "*when* — о времени. А здесь причина (the reason) — *why*."
-       },
-       {
-        "t": "where",
-        "why": "*where* — о месте. А здесь причина (the reason) — *why*."
-       }
-      ]
+      ],
+      "why": "the classroom where (место), the teacher who (человек), the boy whose sister (чей), the month when (время), the reason why (причина)."
      }
     }
    ]
@@ -566,86 +781,109 @@ window.LESSON = {
    ]
   },
   {
-   "type": "sort",
-   "title": "Можно ли убрать выделенное слово?",
-   "hint": "Посмотри, что идёт сразу после who/which/that. Новое подлежащее (I, we, you, Mum…) — слово можно убрать. Сразу глагол — нельзя.",
+   "type": "match",
+   "title": "Соедини начало и конец",
+   "hint": "Смотри на начало: человек → who, предмет → which, место → where, время → when, the reason → why, «чей» → whose.",
    "items": [
     {
-     "cols": [
-      "Можно убрать",
-      "Нельзя убрать"
-     ],
-     "why": "who/which/that можно убрать, только если после них идёт новое подлежащее. whose не убирается никогда.",
-     "cards": [
+     "pairs": [
       {
-       "t": "The film *that* we watched was funny.",
-       "c": 0,
-       "why": "После that идёт *we* — новое подлежащее. Можно сказать: The film we watched…"
+       "l": "A vet is a person",
+       "r": "who looks after sick animals.",
+       "why": "О человеке — *who*."
       },
       {
-       "t": "The girl *who* lives next door is very kind.",
-       "c": 1,
-       "why": "После who сразу глагол (lives): who — подлежащее (кто живёт?), убирать нельзя."
+       "l": "A camera is a thing",
+       "r": "which takes photos.",
+       "why": "О предмете — *which*."
       },
       {
-       "t": "The book *which* you gave me is great.",
-       "c": 0,
-       "why": "После which идёт *you* — новое подлежащее. Можно: The book you gave me…"
+       "l": "A library is a place",
+       "r": "where you can borrow books.",
+       "why": "О месте — *where*."
       },
       {
-       "t": "The man *who* helped us was a doctor.",
-       "c": 1,
-       "why": "После who сразу глагол (helped): who — подлежащее, убирать нельзя."
+       "l": "Summer is the season",
+       "r": "when we go to the seaside.",
+       "why": "О времени — *when*."
       },
       {
-       "t": "That's the boy *whose* dog won the prize.",
-       "c": 1,
-       "why": "*whose* не опускается никогда."
+       "l": "Nobody knows the reason",
+       "r": "why the shop closed.",
+       "why": "После the reason — *why*."
       },
       {
-       "t": "The people *who* we met on holiday were friendly.",
-       "c": 0,
-       "why": "После who идёт *we* — новое подлежащее. Можно: The people we met…"
+       "l": "I've got a cat",
+       "r": "whose tail is very long.",
+       "why": "«Кошка, *чей* хвост» — *whose*."
       }
      ],
      "retry": {
-      "cols": [
-       "Можно убрать",
-       "Нельзя убрать"
-      ],
-      "why": "who/which/that можно убрать, только если после них идёт новое подлежащее. whose не убирается никогда.",
-      "cards": [
+      "pairs": [
        {
-        "t": "The cake *that* Mum made was delicious.",
-        "c": 0,
-        "why": "После that идёт *Mum* — новое подлежащее. Можно: The cake Mum made…"
+        "l": "A pilot is a person",
+        "r": "who flies planes.",
+        "why": "О человеке — *who*."
        },
        {
-        "t": "The boy *who* sits next to me is from Spain.",
-        "c": 1,
-        "why": "После who сразу глагол (sits): who — подлежащее, убирать нельзя."
+        "l": "A fridge is a thing",
+        "r": "which keeps food cold.",
+        "why": "О предмете — *which*."
        },
        {
-        "t": "The museum *which* we visited was huge.",
-        "c": 0,
-        "why": "После which идёт *we* — новое подлежащее. Можно: The museum we visited…"
+        "l": "A museum is a place",
+        "r": "where you can see old things.",
+        "why": "О месте — *where*."
        },
        {
-        "t": "The dog *that* barks all night lives next door.",
-        "c": 1,
-        "why": "После that сразу глагол (barks): that — подлежащее, убирать нельзя."
+        "l": "Monday is the day",
+        "r": "when I have swimming lessons.",
+        "why": "О времени — *when*."
        },
        {
-        "t": "She's the singer *whose* songs I love.",
-        "c": 1,
-        "why": "*whose* не опускается никогда."
+        "l": "Tell me the reason",
+        "r": "why you're upset.",
+        "why": "После the reason — *why*."
        },
        {
-        "t": "The teacher *who* I like most is Mr Brown.",
-        "c": 0,
-        "why": "После who идёт *I* — новое подлежащее. Можно: The teacher I like most…"
+        "l": "Tom has got a dog",
+        "r": "whose ears are very long.",
+        "why": "«Собака, *чьи* уши» — *whose*."
        }
       ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "highlight",
+   "title": "Какую связку можно убрать?",
+   "hint": "Смотри, что идёт сразу после связки. Новое «кто» (we, I, Dad, he) — связку можно убрать. Сразу глагол — нельзя.",
+   "items": [
+    {
+     "task": "Нажми на все связки (who, which, that), которые можно *убрать*.",
+     "text": "The film that we watched on Saturday was great. The girl who sat next to me laughed all the time. The popcorn which Dad bought was delicious, and the friends who we met there were nice.",
+     "ok": [
+      2,
+      22,
+      30
+     ],
+     "notes": {
+      "11": "После *who* сразу глагол *sat* (кто сидел?) — убрать нельзя."
+     },
+     "why": "Можно убрать: that (we watched), which (Dad bought), who (we met). Нельзя: who sat — после него сразу глагол.",
+     "retry": {
+      "task": "Нажми на все связки (who, which, that), которые можно *убрать*.",
+      "text": "The book that I'm reading is about a famous explorer. The man who wrote it lives in our town. The photos which he took are amazing, and the places that he visited are beautiful.",
+      "ok": [
+       2,
+       21,
+       29
+      ],
+      "notes": {
+       "12": "После *who* сразу глагол *wrote* (кто написал?) — убрать нельзя."
+      },
+      "why": "Можно убрать: that (I'm reading), which (he took), that (he visited). Нельзя: who wrote — после него сразу глагол."
      }
     }
    ]
@@ -796,6 +1034,97 @@ window.LESSON = {
    ]
   },
   {
+   "type": "truefalse",
+   "title": "Правильно или нет?",
+   "hint": "who — люди, which — предметы, whose — «чей» (без his / her), where — место, when — время, why — после the reason. Связку перед глаголом не убираем.",
+   "items": [
+    {
+     "q": "Правильно ли составлено предложение?",
+     "rows": [
+      {
+       "s": "That's the woman whose her daughter is a singer.",
+       "ok": false,
+       "why": "*whose* уже значит «её» — her лишнее: *whose daughter*.",
+       "brief": "her лишнее."
+      },
+      {
+       "s": "The present you gave me is lovely.",
+       "ok": true,
+       "why": "Верно: после места связки идёт *you*, поэтому which/that можно не ставить.",
+       "brief": "связку можно убрать."
+      },
+      {
+       "s": "The boy lives next door is my friend.",
+       "ok": false,
+       "why": "После связки сразу глагол *lives* — убирать нельзя: *The boy who lives next door…*",
+       "brief": "нужен who."
+      },
+      {
+       "s": "This is the town where I was born.",
+       "ok": true,
+       "why": "Верно: город — место, *where*.",
+       "brief": "место → where."
+      },
+      {
+       "s": "The camera who I bought is new.",
+       "ok": false,
+       "why": "*who* — только о людях. О камере — *which / that*.",
+       "brief": "нужно which."
+      },
+      {
+       "s": "I remember the day when we met.",
+       "ok": true,
+       "why": "Верно: день — время, *when*.",
+       "brief": "время → when."
+      }
+     ],
+     "why": "who — люди, which — предметы, whose — «чей» (без his / her), where — место, when — время, why — после the reason. Связку перед глаголом не убираем.",
+     "retry": {
+      "q": "Правильно ли составлено предложение?",
+      "rows": [
+       {
+        "s": "He's the writer whose books are popular.",
+        "ok": true,
+        "why": "Верно: «писатель, *чьи* книги» — *whose*.",
+        "brief": "чей → whose."
+       },
+       {
+        "s": "The woman works in the library is my aunt.",
+        "ok": false,
+        "why": "После связки сразу глагол *works* — убирать нельзя: *The woman who works…*",
+        "brief": "нужен who."
+       },
+       {
+        "s": "The photos we took in Paris are amazing.",
+        "ok": true,
+        "why": "Верно: после места связки идёт *we*, поэтому which/that можно не ставить.",
+        "brief": "связку можно убрать."
+       },
+       {
+        "s": "That's the reason which I'm late.",
+        "ok": false,
+        "why": "После *the reason* — *why*: That's the reason why I'm late.",
+        "brief": "нужно why."
+       },
+       {
+        "s": "She's the girl who drawing won the prize.",
+        "ok": false,
+        "why": "«Девочка, *чей* рисунок» — *whose drawing*.",
+        "brief": "нужно whose."
+       },
+       {
+        "s": "The park where we play is near my house.",
+        "ok": true,
+        "why": "Верно: парк — место, *where*.",
+        "brief": "место → where."
+       }
+      ],
+      "why": "who — люди, which — предметы, whose — «чей» (без his / her), where — место, when — время, why — после the reason. Связку перед глаголом не убираем."
+     }
+    }
+   ]
+  },
+  {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "hint": "who — люди, which — предметы, whose — чей, where — место, when — время, why — после the reason.",
@@ -939,168 +1268,171 @@ window.LESSON = {
    ]
   },
   {
-   "type": "choice",
-   "title": "Какое предложение верное?",
-   "hint": "Подлежащее придаточного (who lives, which barks) убирать нельзя. *what* не связывает предложения так, как which/that.",
+   "type": "order",
+   "title": "Собери предложение",
+   "hint": "Одно слово лишнее. Место → where, «чей» → whose. Если после связки идёт новое «кто» (we, Mum), связку можно не ставить.",
    "items": [
     {
-     "opts": [
+     "ru": "Это город, где живут мои бабушка и дедушка.",
+     "words": [
+      "this",
+      "is",
+      "the",
+      "town",
+      "where",
+      "my",
+      "grandparents",
+      "live"
+     ],
+     "extra": [
+      "which"
+     ],
+     "answer": "This is the town where my grandparents live.",
+     "why": "Город — место, «*где* живут» — *where*.",
+     "wrong": [
       {
-       "t": "The boy who lives next door is my friend.",
-       "ok": true,
-       "why": "*who* — подлежащее придаточного (кто живёт?), поэтому его нельзя убрать."
-      },
-      {
-       "t": "The boy lives next door is my friend.",
-       "why": "Здесь убрали *who*, а оно — подлежащее (кто живёт по соседству?). Без него предложение разваливается."
-      },
-      {
-       "t": "The boy which lives next door is my friend.",
-       "why": "*which* — о предметах. О мальчике — *who* (или that)."
+       "a": "this is the town my grandparents live where",
+       "why": "*where* стоит сразу после слова town: *the town where my grandparents live*."
       }
      ],
+     "extraWhy": {
+      "which": "*which* — «который». «Город, *где* живут» — *where*."
+     },
+     "other": "This is the town + where + кто живёт.",
      "retry": {
-      "opts": [
+      "ru": "Это мальчик, чей папа — известный писатель.",
+      "words": [
+       "that's",
+       "the",
+       "boy",
+       "whose",
+       "father",
+       "is",
+       "a",
+       "famous",
+       "writer"
+      ],
+      "extra": [
+       "who"
+      ],
+      "answer": "That's the boy whose father is a famous writer.",
+      "why": "«Мальчик, *чей* папа» — *whose father*.",
+      "wrong": [
        {
-        "t": "The woman who works in the library is my aunt.",
-        "ok": true,
-        "why": "*who* — подлежащее придаточного (кто работает?), поэтому его нельзя убрать."
-       },
-       {
-        "t": "The woman works in the library is my aunt.",
-        "why": "Здесь убрали *who*, а оно — подлежащее (кто работает в библиотеке?). Без него предложение разваливается."
-       },
-       {
-        "t": "The woman which works in the library is my aunt.",
-        "why": "*which* — о предметах. О женщине — *who* (или that)."
+        "a": "that's the boy father whose is a famous writer",
+        "why": "*whose* стоит перед тем, чьё: *whose father*."
        }
-      ]
+      ],
+      "extraWhy": {
+       "who": "*who* — «который». «*Чей* папа» — *whose*."
+      },
+      "other": "That's the boy + whose father + is a famous writer."
      }
     },
     {
-     "opts": [
+     "ru": "Фильм, который мы вчера смотрели, был смешной. (Собери без связки.)",
+     "words": [
+      "the",
+      "film",
+      "we",
+      "watched",
+      "yesterday",
+      "was",
+      "funny"
+     ],
+     "extra": [
+      "what"
+     ],
+     "answer": "The film we watched yesterday was funny.",
+     "why": "После места связки идёт *we*, поэтому which/that можно не ставить.",
+     "wrong": [
       {
-       "t": "The present you gave me is lovely.",
-       "ok": true,
-       "why": "Здесь опущено *which/that*: оно дополнение (после него шло бы новое подлежащее you), поэтому его можно не ставить."
-      },
-      {
-       "t": "The present what you gave me is lovely.",
-       "why": "*what* не связывает части предложения так. Нужно *which/that* — или ничего."
-      },
-      {
-       "t": "The present who you gave me is lovely.",
-       "why": "*who* — о людях, а подарок — предмет."
+       "a": "the film was funny we watched yesterday",
+       "why": "Уточнение «который мы смотрели» стоит сразу после слова film."
       }
      ],
+     "extraWhy": {
+      "what": "*what* так предложения не связывает. Можно which / that — или ничего."
+     },
+     "other": "The film + we watched yesterday + was funny.",
      "retry": {
-      "opts": [
+      "ru": "Торт, который испекла мама, был очень вкусный. (Собери без связки.)",
+      "words": [
+       "the",
+       "cake",
+       "Mum",
+       "made",
+       "was",
+       "delicious"
+      ],
+      "extra": [
+       "what"
+      ],
+      "answer": "The cake Mum made was delicious.",
+      "why": "После места связки идёт *Mum*, поэтому which/that можно не ставить.",
+      "wrong": [
        {
-        "t": "The photos we took in Paris are amazing.",
-        "ok": true,
-        "why": "Здесь опущено *which/that*: оно дополнение (после него шло бы новое подлежащее we), поэтому его можно не ставить."
-       },
-       {
-        "t": "The photos what we took in Paris are amazing.",
-        "why": "*what* не связывает части предложения так. Нужно *which/that* — или ничего."
-       },
-       {
-        "t": "The photos who we took in Paris are amazing.",
-        "why": "*who* — о людях, а фотографии — предметы."
+        "a": "the cake was delicious Mum made",
+        "why": "Уточнение «который испекла мама» стоит сразу после слова cake."
        }
-      ]
-     }
-    },
-    {
-     "opts": [
-      {
-       "t": "That's the woman whose daughter is a famous singer.",
-       "ok": true,
-       "why": "«Женщина, *чья* дочь» — *whose*."
+      ],
+      "extraWhy": {
+       "what": "*what* так предложения не связывает. Можно which / that — или ничего."
       },
-      {
-       "t": "That's the woman who daughter is a famous singer.",
-       "why": "«Чья дочь» — это *whose*, а не who."
-      },
-      {
-       "t": "That's the woman whose her daughter is a famous singer.",
-       "why": "*whose* уже заменяет her («её») — второй раз her не нужно."
-      }
-     ],
-     "retry": {
-      "opts": [
-       {
-        "t": "He's the writer whose books are popular all over the world.",
-        "ok": true,
-        "why": "«Писатель, *чьи* книги» — *whose*."
-       },
-       {
-        "t": "He's the writer who books are popular all over the world.",
-        "why": "«Чьи книги» — это *whose*, а не who."
-       },
-       {
-        "t": "He's the writer whose his books are popular all over the world.",
-        "why": "*whose* уже заменяет his («его») — второй раз his не нужно."
-       }
-      ]
+      "other": "The cake + Mum made + was delicious."
      }
     }
    ]
   },
   {
-   "type": "transform",
-   "title": "Убери who / which / that",
-   "say": "Во всех этих предложениях связующее слово можно опустить. Перепиши без него.",
-   "hint": "Убираем только связующее слово — остальное не меняется.",
+   "type": "odd",
+   "title": "Найди лишнее",
+   "hint": "Связку можно убрать, если после неё идёт новое «кто» (Mum, we, I, you). Если сразу глагол — нельзя.",
    "items": [
     {
-     "src": "The book which I'm reading is very exciting.",
-     "answers": [
-      "The book I'm reading is very exciting.",
-      "The book I am reading is very exciting."
+     "q": "В трёх фразах связку можно убрать. В какой — нельзя?",
+     "cards": [
+      {
+       "t": "the cake *that* Mum made",
+       "why": "После that идёт *Mum* — можно убрать. Подходит."
+      },
+      {
+       "t": "the song *which* we heard",
+       "why": "После which идёт *we* — можно убрать. Подходит."
+      },
+      {
+       "t": "the boy *who* lives next door",
+       "ok": true,
+       "why": "После who сразу глагол *lives* (кто живёт?) — убрать нельзя."
+      },
+      {
+       "t": "the people *who* we met",
+       "why": "После who идёт *we* — можно убрать. Подходит."
+      }
      ],
-     "why": "После which идёт *I* — новое подлежащее, поэтому which можно убрать.",
-     "other": "Убери только *which* — остальные слова оставь как есть.",
+     "why": "the cake Mum made, the song we heard, the people we met — но the boy *who* lives next door.",
      "retry": {
-      "src": "The jeans that I bought yesterday are too long.",
-      "answers": [
-       "The jeans I bought yesterday are too long."
+      "q": "В трёх фразах связку можно убрать. В какой — нельзя?",
+      "cards": [
+       {
+        "t": "the book *which* I'm reading",
+        "why": "После which идёт *I* — можно убрать. Подходит."
+       },
+       {
+        "t": "the man *who* helped us",
+        "ok": true,
+        "why": "После who сразу глагол *helped* (кто помог?) — убрать нельзя."
+       },
+       {
+        "t": "the photo *that* you took",
+        "why": "После that идёт *you* — можно убрать. Подходит."
+       },
+       {
+        "t": "the friend *who* I called",
+        "why": "После who идёт *I* — можно убрать. Подходит."
+       }
       ],
-      "why": "После that идёт *I* — новое подлежащее, поэтому that можно убрать.",
-      "other": "Убери только *that* — остальные слова оставь как есть."
-     }
-    },
-    {
-     "src": "The girl who we met at the party is Kate's cousin.",
-     "answers": [
-      "The girl we met at the party is Kate's cousin."
-     ],
-     "why": "После who идёт *we* — новое подлежащее, поэтому who можно убрать.",
-     "other": "Убери только *who* — остальные слова оставь как есть.",
-     "retry": {
-      "src": "The teacher who we like most is Mrs Brown.",
-      "answers": [
-       "The teacher we like most is Mrs Brown."
-      ],
-      "why": "После who идёт *we* — новое подлежащее, поэтому who можно убрать.",
-      "other": "Убери только *who* — остальные слова оставь как есть."
-     }
-    },
-    {
-     "src": "Is this the song that you told me about?",
-     "answers": [
-      "Is this the song you told me about?"
-     ],
-     "why": "После that идёт *you* — новое подлежащее, поэтому that можно убрать.",
-     "other": "Убери только *that* — остальные слова оставь как есть.",
-     "retry": {
-      "src": "Where's the map that Dad gave us?",
-      "answers": [
-       "Where's the map Dad gave us?",
-       "Where is the map Dad gave us?"
-      ],
-      "why": "После that идёт *Dad* — новое подлежащее, поэтому that можно убрать.",
-      "other": "Убери только *that* — остальные слова оставь как есть."
+      "why": "the book I'm reading, the photo you took, the friend I called — но the man *who* helped us."
      }
     }
    ]

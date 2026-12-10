@@ -2151,6 +2151,66 @@
     "Present Simple: значение — постоянные состояния и действия",
     "Present Simple: значение — непреложные истины и законы природы"
    ]
+  },
+  {
+   "id": "sp6-present-continuous-future",
+   "grade": 6,
+   "title": "Present Continuous: планы на будущее",
+   "file": "lessons/sp6/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp6-present-simple-vs-continuous",
+   "grade": 6,
+   "title": "Present Simple или Present Continuous: обычно или сейчас?",
+   "file": "lessons/sp6/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: привычка vs сейчас",
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация"
+   ]
+  },
+  {
+   "id": "sp6-stative-verbs",
+   "grade": 6,
+   "title": "Глаголы состояния: I like, а не I'm liking",
+   "file": "lessons/sp6/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: глаголы состояния не употребляются в Continuous"
+   ]
+  },
+  {
+   "id": "sp6-was-were",
+   "grade": 6,
+   "title": "was / were: был, была, были",
+   "file": "lessons/sp6/was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Past: was/were): утверждение — was / were",
+    "to be (Past: was/were): отрицание — wasn't / weren't",
+    "to be (Past: was/were): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp6-past-simple-regular",
+   "grade": 6,
+   "title": "Past Simple: правильные глаголы (-ed)",
+   "file": "lessons/sp6/past-simple-regular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: значение — действие в прошлом (yesterday, ago)",
+    "Past Simple: орфография -ed"
+   ]
   }
  ]
 }

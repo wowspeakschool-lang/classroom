@@ -64,7 +64,7 @@ window.LESSON = {
    {
     "bad": "My sister she is twelve.",
     "good": "My sister is twelve.",
-    "why": "Либо имя, либо местоимение — не оба сразу."
+    "why": "Либо имя, либо she — не оба сразу."
    },
    {
     "bad": "This is my bag. She is new.",

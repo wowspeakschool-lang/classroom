@@ -442,8 +442,7 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
-        "I not",
-        "I'm not not"
+        "I not"
        ],
        "why": "Нужно am: *I'm not* going to…"
       },
@@ -474,8 +473,7 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "I not",
-         "I'm not not"
+         "I not"
         ],
         "why": "Нужно am: *I'm not* going to…"
        },
