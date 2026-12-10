@@ -933,6 +933,42 @@
     "Present Continuous: общие вопросы (Am/Is/Are …?)",
     "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
    ]
+  },
+  {
+   "id": "sp4-past-simple-regular-questions",
+   "grade": 4,
+   "title": "Past Simple: didn't play, Did you play?",
+   "file": "lessons/sp4/past-simple-regular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — отрицание (didn't + V)",
+    "Past Simple: правильные глаголы — вопросы (Did …?)",
+    "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
+   ]
+  },
+  {
+   "id": "sp4-past-simple-irregular",
+   "grade": 4,
+   "title": "Past Simple: went, saw, made, had",
+   "file": "lessons/sp4/past-simple-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp4-past-simple-irregular-questions",
+   "grade": 4,
+   "title": "Past Simple: didn't go, Did you see?",
+   "file": "lessons/sp4/past-simple-irregular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — отрицание (didn't go)",
+    "Past Simple: неправильные глаголы — вопросы (Did … go?)"
+   ]
   }
  ]
 }

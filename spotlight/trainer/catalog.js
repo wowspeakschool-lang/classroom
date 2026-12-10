@@ -725,6 +725,44 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 6 · Tell the tale!",
+     "topics": [
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp4-past-simple-regular-questions",
+         "title": "Past Simple: didn't play, Did you play?",
+         "href": "lessons/sp4/past-simple-regular-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 7 · Days to remember",
+     "topics": [
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp4-past-simple-irregular",
+         "title": "Past Simple: went, saw, made, had",
+         "href": "lessons/sp4/past-simple-irregular.html",
+         "video": true
+        },
+        {
+         "id": "sp4-past-simple-irregular-questions",
+         "title": "Past Simple: didn't go, Did you see?",
+         "href": "lessons/sp4/past-simple-irregular-questions.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },
