@@ -273,7 +273,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Hurry up! The bus has ___ left!",
+     "q": "Oh no! The bus has ___ left!",
      "opts": [
       {
        "t": "just",

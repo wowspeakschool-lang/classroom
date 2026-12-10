@@ -310,7 +310,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Dad loves music. I think he ___ these headphones.",
+       "t": "Dad loves music. I'm sure he ___ these headphones when he opens the box.",
        "opts": [
         {
          "t": "will like",
