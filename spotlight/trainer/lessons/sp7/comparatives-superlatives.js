@@ -619,7 +619,8 @@ window.LESSON = {
      "src": "Tom is 12. Ben is 14.",
      "task": "Сравни, кто старше. Начни с *Ben* (old).",
      "answers": [
-      "Ben is older than Tom."
+      "Ben is older than Tom.",
+      "Ben's older than Tom."
      ],
      "why": "Бен старше: old — короткое слово, *older than*.",
      "wrong": [
@@ -675,7 +676,9 @@ window.LESSON = {
      "task": "Скажи короче: Kate is … (tall) … in her class.",
      "answers": [
       "Kate is the tallest girl in her class.",
-      "Kate is the tallest in her class."
+      "Kate is the tallest in her class.",
+      "Kate's the tallest girl in her class.",
+      "Kate's the tallest in her class."
      ],
      "why": "Выше всех — *the tallest … in her class*.",
      "wrong": [
@@ -984,7 +987,7 @@ window.LESSON = {
      },
      "other": "Схема: This is + the most interesting + film + of the year.",
      "retry": {
-      "ru": "Это самая известная певица в мире.",
+      "ru": "Она самая известная певица в мире.",
       "words": [
        "she",
        "is",

@@ -472,7 +472,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "No, he lives in Scotland now. Of all of us, he lives the ___ from our parents.",
+       "t": "No, he lives in Scotland now. Of all of us, he lives the ___ from home.",
        "opts": [
         {
          "t": "furthest",

@@ -2172,6 +2172,61 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 8 · Green issues",
+     "topics": [
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp7-must-mustnt",
+         "title": "must / mustn't: правила и запреты",
+         "href": "lessons/sp7/must-mustnt.html",
+         "video": true
+        },
+        {
+         "id": "sp7-must-or-have-to",
+         "title": "must или have to? had to и «You must see it!»",
+         "href": "lessons/sp7/must-or-have-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp7-have-to",
+         "title": "have to / don't have to: приходится и не нужно",
+         "href": "lessons/sp7/have-to.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 9 · Shopping time",
+     "topics": [
+      {
+       "topic": "a/an/some/any",
+       "lessons": [
+        {
+         "id": "sp7-countable-some-any",
+         "title": "Исчисляемые и неисчисляемые: some и any",
+         "href": "lessons/sp7/countable-some-any.html",
+         "video": true
+        },
+        {
+         "id": "sp7-some-any-more",
+         "title": "a/an или some/any? Would you like some…?",
+         "href": "lessons/sp7/some-any-more.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },

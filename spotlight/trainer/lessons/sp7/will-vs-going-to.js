@@ -49,7 +49,7 @@ window.LESSON = {
       "We{o:'re going to} move.\nМы собираемся переехать."
      ],
      [
-      "{g:am / is / are + -ing}",
+      "{g:am / is / are}\n{g:+ глагол-ing}",
       "договорились, время назначено",
       "I{g:'m meeting} Tom at 5.\nВ 5 я встречаюсь с Томом."
      ],

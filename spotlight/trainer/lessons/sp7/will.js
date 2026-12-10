@@ -240,8 +240,8 @@ window.LESSON = {
     {
      "q": "Be careful on the ice! You ___ (fall)!",
      "answers": [
-      "'ll fall",
-      "will fall"
+      "will fall",
+      "'ll fall"
      ],
      "why": "Предупреждение: *you'll fall* — упадёшь.",
      "wrong": [
@@ -269,8 +269,8 @@ window.LESSON = {
      "retry": {
       "q": "Don't run on the stairs! You ___ (hurt) yourself!",
       "answers": [
-       "'ll hurt",
-       "will hurt"
+       "will hurt",
+       "'ll hurt"
       ],
       "why": "Предупреждение: *you'll hurt* yourself — ушибёшься.",
       "wrong": [
@@ -300,8 +300,8 @@ window.LESSON = {
     {
      "q": "I promise I ___ (tidy) my room tomorrow.",
      "answers": [
-      "'ll tidy",
-      "will tidy"
+      "will tidy",
+      "'ll tidy"
      ],
      "why": "Обещание: *I'll tidy*.",
      "wrong": [
@@ -329,8 +329,8 @@ window.LESSON = {
      "retry": {
       "q": "I promise I ___ (give) you your book back on Monday.",
       "answers": [
-       "'ll give",
-       "will give"
+       "will give",
+       "'ll give"
       ],
       "why": "Обещание: *I'll give*.",
       "wrong": [
@@ -360,8 +360,8 @@ window.LESSON = {
     {
      "q": "Stop playing that game, or I ___ (switch) off the computer!",
      "answers": [
-      "'ll switch",
-      "will switch"
+      "will switch",
+      "'ll switch"
      ],
      "why": "Угроза: …or *I'll switch* off — а то выключу.",
      "wrong": [
@@ -389,8 +389,8 @@ window.LESSON = {
      "retry": {
       "q": "Be quiet, or I ___ (send) you out of the classroom!",
       "answers": [
-       "'ll send",
-       "will send"
+       "will send",
+       "'ll send"
       ],
       "why": "Угроза: …or *I'll send* you out — а то выставлю.",
       "wrong": [

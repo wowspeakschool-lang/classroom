@@ -273,7 +273,7 @@ window.LESSON = {
        },
        {
         "l": "The book is the least exciting of the three.",
-        "r": "Из трёх книга — самая скучная.",
+        "r": "Из трёх книга — наименее захватывающая.",
         "why": "*the least exciting of the three* — «наименее захватывающая из трёх»."
        }
       ]

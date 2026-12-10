@@ -347,7 +347,7 @@ window.LESSON = {
        "why": "*excited* — что чувствует человек. А матч — *exciting*."
       }
      ],
-     "other": "Добавь -ed или -ing к excite (e в конце уходит).",
+     "other": "Добавь -ed или -ing к excite (перед -ing буква e уходит).",
      "retry": {
       "q": "The trip to London was so ___! (excite)",
       "answers": [
@@ -362,7 +362,7 @@ window.LESSON = {
         "why": "*excited* — что чувствует человек. А поездка — *exciting*."
        }
       ],
-      "other": "Добавь -ed или -ing к excite (e в конце уходит)."
+      "other": "Добавь -ed или -ing к excite (перед -ing буква e уходит)."
      }
     },
     {
@@ -379,7 +379,7 @@ window.LESSON = {
        "why": "*tiring* — «утомительный» (о прогулке). А мы сами устали: *tired*."
       }
      ],
-     "other": "Добавь -ed или -ing к tire (e в конце уходит).",
+     "other": "Добавь -ed или -ing к tire (перед -ing буква e уходит).",
      "retry": {
       "q": "Mum was ___ after a long day at work. (tire)",
       "answers": [
@@ -394,7 +394,7 @@ window.LESSON = {
         "why": "*tiring* — «утомительный» (о дне). А мама сама устала: *tired*."
        }
       ],
-      "other": "Добавь -ed или -ing к tire (e в конце уходит)."
+      "other": "Добавь -ed или -ing к tire (перед -ing буква e уходит)."
      }
     },
     {
@@ -411,7 +411,7 @@ window.LESSON = {
        "why": "*surprised* — что чувствует человек. А конец фильма — *surprising*."
       }
      ],
-     "other": "Добавь -ed или -ing к surprise (e в конце уходит).",
+     "other": "Добавь -ed или -ing к surprise (перед -ing буква e уходит).",
      "retry": {
       "q": "The view from the top of the tower was ___! (amaze)",
       "answers": [
@@ -426,7 +426,7 @@ window.LESSON = {
         "why": "*amazed* — что чувствует человек. А вид — *amazing*."
        }
       ],
-      "other": "Добавь -ed или -ing к amaze (e в конце уходит)."
+      "other": "Добавь -ed или -ing к amaze (перед -ing буква e уходит)."
      }
     }
    ]

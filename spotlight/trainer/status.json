@@ -2640,6 +2640,69 @@
     "can (permission/request): спросить разрешения — Can I…?",
     "can (permission/request): can't — запрет"
    ]
+  },
+  {
+   "id": "sp7-must-mustnt",
+   "grade": 7,
+   "title": "must / mustn't: правила и запреты",
+   "file": "lessons/sp7/must-mustnt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет"
+   ]
+  },
+  {
+   "id": "sp7-have-to",
+   "grade": 7,
+   "title": "have to / don't have to: приходится и не нужно",
+   "file": "lessons/sp7/have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: don't / doesn't have to — отсутствие необходимости"
+   ]
+  },
+  {
+   "id": "sp7-must-or-have-to",
+   "grade": 7,
+   "title": "must или have to? had to и «You must see it!»",
+   "file": "lessons/sp7/must-or-have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/have to (obligation): Сравнение: must и have to",
+    "have to: had to — прошедшее время",
+    "must/mustn't: must — настойчивый совет"
+   ]
+  },
+  {
+   "id": "sp7-countable-some-any",
+   "grade": 7,
+   "title": "Исчисляемые и неисчисляемые: some и any",
+   "file": "lessons/sp7/countable-some-any.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых",
+    "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+    "a/an/some/any: any — в отрицаниях",
+    "a/an/some/any: any — в вопросах"
+   ]
+  },
+  {
+   "id": "sp7-some-any-more",
+   "grade": 7,
+   "title": "a/an или some/any? Would you like some…?",
+   "file": "lessons/sp7/some-any-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: a/an vs some/any — исчисляемые ед. ч. во всех типах предложений",
+    "a/an/some/any: some в вопросах — просьба и предложение"
+   ]
   }
  ]
 }
