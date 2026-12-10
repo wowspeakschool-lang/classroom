@@ -41,21 +41,18 @@ window.LESSON = {
   },
   "tables": [
    {
-    "title": "Вопрос с вопросительным словом",
+    "title": "Вопрос со словом: слово + have / has + кто + V3",
     "head": [
      "Слово",
-     "Порядок",
      "Пример"
     ],
     "rows": [
      [
-      "{p:What}\n{p:Where}\n{p:Who}",
-      "слово + have / has + кто + V3",
+      "{p:Where}\n{p:What}\n{p:Who}",
       "{p:Where} *have* you put my camera?\nКуда ты положил мой фотоаппарат?"
      ],
      [
       "{p:How many}",
-      "слово + have / has + кто + V3",
       "{p:How many} photos *has* Tom taken?\nСколько фотографий сделал Том?"
      ]
     ]

@@ -822,7 +822,7 @@ window.LESSON = {
      "task": "Нажми на все глаголы, перед которыми стоит *did* или *didn't*.",
      "why": "После did / didn't глагол без -ed (didn't watch, Did she enjoy), а в утверждении — с -ed (stayed, helped).",
      "retry": {
-      "text": "On Saturday Ben's class visited the History Museum. They didn't walk there, they travelled by bus. Did Ben like the old toys? No, he didn't like them, but he loved the old trains!",
+      "text": "On Saturday Ben's class visited the History Museum. They didn't walk there. They travelled by bus. Did Ben like the old toys? No, he didn't like them, but he loved the old trains!",
       "ok": [
        10,
        18,

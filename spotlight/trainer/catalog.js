@@ -1861,6 +1861,55 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 9 · Food & refreshments",
+     "topics": [
+      {
+       "topic": "much/many/a lot of",
+       "lessons": [
+        {
+         "id": "sp6-much-many",
+         "title": "much, many, a lot of: How much? How many?",
+         "href": "lessons/sp6/much-many.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp6-a-few-a-little",
+         "title": "a few, a little: a few eggs, a little sugar",
+         "href": "lessons/sp6/a-few-a-little.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 10 · Holiday time",
+     "topics": [
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp6-be-going-to",
+         "title": "be going to: I'm going to…, isn't going to, Are you going to…?",
+         "href": "lessons/sp6/be-going-to.html",
+         "video": false
+        },
+        {
+         "id": "sp6-be-going-to-uses",
+         "title": "be going to: планы и предсказания",
+         "href": "lessons/sp6/be-going-to-uses.html",
+         "video": true
+        }
+       ]
+      }
+     ]
     }
    ]
   },

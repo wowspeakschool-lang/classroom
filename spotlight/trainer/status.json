@@ -2274,6 +2274,57 @@
     "Ordinal numbers: образование с -th и орфография (fifth, ninth, twelfth, twentieth)",
     "Ordinal numbers: с артиклем the и даты"
    ]
+  },
+  {
+   "id": "sp6-much-many",
+   "grade": 6,
+   "title": "much, many, a lot of: How much? How many?",
+   "file": "lessons/sp6/much-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+    "much/many/a lot of: much/many — отрицание",
+    "much/many/a lot of: much/many — вопросы",
+    "much/many/a lot of: How much? / How many?"
+   ]
+  },
+  {
+   "id": "sp6-a-few-a-little",
+   "grade": 6,
+   "title": "a few, a little: a few eggs, a little sugar",
+   "file": "lessons/sp6/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)"
+   ]
+  },
+  {
+   "id": "sp6-be-going-to",
+   "grade": 6,
+   "title": "be going to: I'm going to…, isn't going to, Are you going to…?",
+   "file": "lessons/sp6/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)",
+    "be going to: отрицание",
+    "be going to: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp6-be-going-to-uses",
+   "grade": 6,
+   "title": "be going to: планы и предсказания",
+   "file": "lessons/sp6/be-going-to-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
   }
  ]
 }
