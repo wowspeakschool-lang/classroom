@@ -20,7 +20,7 @@ window.LESSON = {
     [
      "{p:Можно?}",
      "{p:Can} I / we + глагол?",
-     "{p:Can} we {b:play} on the computer?\nМожно нам поиграть на компьютере?"
+     "{p:Can} I {b:go} out?\nМожно мне погулять?"
     ],
     [
      "{g:Да}",
