@@ -1048,8 +1048,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "Look, Tom having a party on Saturday!",
-     "bad": 2,
+     "s": "Guess what? Tom having a party on Saturday!",
+     "bad": 3,
      "fix": [
       "is having",
       "'s having"
