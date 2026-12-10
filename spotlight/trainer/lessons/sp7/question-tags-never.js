@@ -730,7 +730,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова, из-за которых хвостик будет без not.",
-     "text": "My friend Alex never drops litter. He rarely uses plastic bags, and he often rides his bike to school. His brother always forgets to switch off the lights, but Alex hardly ever forgets.",
+     "text": "My friend Alex never drops litter. He rarely uses plastic bags, and he often rides his bike to school. His brother always forgets to switch off the lights, but Alex seldom forgets.",
      "ok": [
       3,
       7,
@@ -740,7 +740,7 @@ window.LESSON = {
       "13": "*often* — «часто», это обычное «+»: хвостик с not (doesn't he?).",
       "21": "*always* — «всегда», это обычное «+»: хвостик с not (doesn't he?)."
      },
-     "why": "*never, rarely, hardly* делают предложение отрицательным — хвостик к ним будет без not.",
+     "why": "*never, rarely, seldom* делают предложение отрицательным — хвостик к ним будет без not.",
      "retry": {
       "task": "Нажми на все слова, из-за которых хвостик будет без not.",
       "text": "Our town is very green. People usually walk or cycle, and there are seldom traffic jams. Cars rarely park on the grass. We sometimes find litter in the park, but we never leave it there.",

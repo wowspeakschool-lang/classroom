@@ -102,8 +102,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "Can {b:you} …?\n(сделай)",
-      "Can {o:I have} …?\n(дай мне)"
+      "Can *you* …?\n(сделай)",
+      "Can *I have* …?\n(дай мне)"
      ],
      "why": "Человек должен что-то сделать — *Can you…?* Тебе должны что-то дать — *Can I have…?*",
      "cards": [
@@ -140,8 +140,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "Can {b:you} …?\n(сделай)",
-       "Can {o:I have} …?\n(дай мне)"
+       "Can *you* …?\n(сделай)",
+       "Can *I have* …?\n(дай мне)"
       ],
       "why": "Человек должен что-то сделать — *Can you…?* Тебе должны что-то дать — *Can I have…?*",
       "cards": [
@@ -376,7 +376,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Single, please. And ___ tell me the number of the platform?",
+        "t": "Single, please. And ___ tell me the platform number?",
         "opts": [
          {
           "t": "can you",
@@ -412,7 +412,7 @@ window.LESSON = {
          },
          {
           "t": "Sorry, I can't.",
-          "why": "Так отказывают. А кассир тут же объясняет дорогу, — значит, согласился: *Of course.*"
+          "why": "Так отказывают. А кассир тут же объясняет дорогу — значит, согласился: *Of course.*"
          },
          {
           "t": "Yes, I have.",
@@ -455,7 +455,7 @@ window.LESSON = {
      ],
      "other": "Подумай, кто будет действовать: собеседник (*you*) или тебе дают вещь (*I have*).",
      "retry": {
-      "q": "Can ___ open the window, please? It's very hot on the bus.",
+      "q": "Can ___ open the window for me, please? It's very hot on the bus.",
       "answers": [
        "you"
       ],
@@ -465,7 +465,7 @@ window.LESSON = {
         "a": [
          "I"
         ],
-        "why": "Так ты спрашиваешь разрешения открыть самому. А просишь другого — *Can you open…?*"
+        "why": "«Can I open the window for me» — так не говорят. Открыть должен собеседник: *Can you open…?*"
        },
        {
         "a": [
@@ -503,7 +503,7 @@ window.LESSON = {
         "I to have",
         "I has"
        ],
-       "why": "После can — глагол как в словаре, без to: *Can I have…?*"
+       "why": "После can — глагол как в словаре: без to и без -s — *Can I have…?*"
       }
      ],
      "other": "Подумай, кто будет действовать: собеседник (*you*) или тебе дают вещь (*I have*).",
@@ -532,7 +532,7 @@ window.LESSON = {
          "I to have",
          "I has"
         ],
-        "why": "После can — глагол как в словаре, без to: *Can I have…?*"
+        "why": "После can — глагол как в словаре: без to и без -s — *Can I have…?*"
        }
       ],
       "other": "Подумай, кто будет действовать: собеседник (*you*) или тебе дают вещь (*I have*)."

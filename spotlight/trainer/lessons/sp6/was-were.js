@@ -222,7 +222,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Forty years ago there ___ no computers in my mum's school.",
+      "q": "Fifty years ago there ___ no computers in my mum's school.",
       "opts": [
        {
         "t": "were",
@@ -235,7 +235,7 @@ window.LESSON = {
        },
        {
         "t": "are",
-        "why": "*Forty years ago* — прошлое → *were*."
+        "why": "*Fifty years ago* — прошлое → *were*."
        }
       ]
      }
@@ -376,7 +376,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "When she was little, this doll ___ my granny's favourite toy.",
+     "q": "When my granny was little, this doll ___ her favourite toy.",
      "answers": [
       "was"
      ],
@@ -392,7 +392,7 @@ window.LESSON = {
        "a": [
         "is"
        ],
-       "why": "*When she was little* — в детстве, прошлое → *was*."
+       "why": "*When my granny was little* — в детстве, прошлое → *was*."
       }
      ],
      "other": "Один предмет → was.",
@@ -708,7 +708,7 @@ window.LESSON = {
         "a": [
          "The shops didn't open on Sunday."
         ],
-        "why": "Нужно было просто поставить *not* после were: weren't open."
+        "why": "didn't open — это «не открылись», другой смысл. Здесь просто ставим *not* после were: *weren't open*."
        },
        {
         "a": [
@@ -999,7 +999,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "5": "*town* — на месте: но речь не о городе, а об улицах (streets)."
+       "5": "*town* — на месте. Но was / were зависит не от town, а от streets: улиц много → were."
       }
      }
     },

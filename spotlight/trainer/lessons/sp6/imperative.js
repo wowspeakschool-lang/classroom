@@ -594,7 +594,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "OK, Dad. I've got it."
+        "t": "OK, Dad. It's on."
        },
        {
         "who": 0,

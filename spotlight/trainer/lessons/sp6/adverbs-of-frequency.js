@@ -349,14 +349,14 @@ window.LESSON = {
         "why": "Обычный глагол *have*: I *usually have*…"
        },
        {
-        "t": "My friends … at the park. *(often)*",
+        "t": "My friends … in the park. *(often)*",
         "c": 1,
-        "why": "Есть *are*: My friends *are often* at the park."
+        "why": "Есть *are*: My friends *are often* in the park."
        },
        {
-        "t": "Dad … cooks pizza. *(sometimes)*",
+        "t": "Dad … makes pizza. *(sometimes)*",
         "c": 0,
-        "why": "Обычный глагол *cooks*: Dad *sometimes cooks*…"
+        "why": "Обычный глагол *makes*: Dad *sometimes makes*…"
        },
        {
         "t": "I … hungry after school. *(always)*",
@@ -556,7 +556,7 @@ window.LESSON = {
         {
          "t": "never",
          "ok": true,
-         "why": "Он встаёт в десять и сразу ест обед — завтрака нет: *never*."
+         "why": "Он встаёт в десять, а в двенадцать уже обедает — завтрака нет: *never*."
         },
         {
          "t": "always",
@@ -650,7 +650,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "Обычный глагол — наречие перед ним (*always take*). С am / is / are — после (*I'm always*). Слово выбираем по смыслу."
+      "why": "Обычный глагол — наречие перед ним (*sometimes walk*). С am / is / are — после (*I'm often*). Слово выбираем по смыслу."
      }
     }
    ]
@@ -725,7 +725,8 @@ window.LESSON = {
      "src": "I walk to school. *(usually)*",
      "task": "Вставь слово из скобок на правильное место.",
      "answers": [
-      "I usually walk to school."
+      "I usually walk to school.",
+      "Usually I walk to school."
      ],
      "why": "Обычный глагол *walk* — наречие перед ним.",
      "wrong": [

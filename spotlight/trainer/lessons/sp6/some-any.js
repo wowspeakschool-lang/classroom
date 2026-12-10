@@ -719,7 +719,8 @@ window.LESSON = {
      "retry": {
       "src": "Kate has got some cousins. (?)",
       "answers": [
-       "Has Kate got any cousins?"
+       "Has Kate got any cousins?",
+       "Does Kate have any cousins?"
       ],
       "why": "В вопросе *some* меняется на *any*, а has встаёт вперёд.",
       "wrong": [

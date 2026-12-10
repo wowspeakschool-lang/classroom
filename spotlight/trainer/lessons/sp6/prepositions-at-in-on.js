@@ -603,7 +603,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "The river Nile is ___ Africa.",
+      "q": "The River Nile is ___ Africa.",
       "answers": [
        "in"
       ],

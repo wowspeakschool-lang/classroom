@@ -21,7 +21,7 @@ window.LESSON = {
     ],
     [
      "*Объяснить, что делать*",
-     "{b:Cut} the paper in two pieces.\nРазрежь бумагу на две части."
+     "{b:Cut} the paper into two pieces.\nРазрежь бумагу на две части."
     ],
     [
      "*Угостить*",
@@ -66,7 +66,7 @@ window.LESSON = {
     "ru": "Тише, пожалуйста!"
    },
    {
-    "en": "Cut the paper in two pieces.",
+    "en": "Cut the paper into two pieces.",
     "ru": "Разрежь бумагу на две части."
    }
   ]
@@ -92,7 +92,7 @@ window.LESSON = {
        "why": "Объясняют дорогу: «Поверни направо у банка»."
       },
       {
-       "t": "Cut the paper in two pieces.",
+       "t": "Cut the paper into two pieces.",
        "c": 0,
        "why": "Объясняют, что делать: «Разрежь бумагу на две части»."
       },
@@ -603,7 +603,7 @@ window.LESSON = {
    "hint": "Фраза начинается с глагола в начальной форме — без to и без -s.",
    "items": [
     {
-     "q": "First, ___ (cut) the paper in two pieces.",
+     "q": "First, ___ (cut) the paper into two pieces.",
      "answers": [
       "cut"
      ],
@@ -1200,7 +1200,7 @@ window.LESSON = {
        "a": [
         "to go"
        ],
-       "why": "Глагол идёт без *to*: фраза начинается сразу с глагола."
+       "why": "Команда без *to*: *go*."
       }
      ],
      "pick": {
@@ -1229,7 +1229,7 @@ window.LESSON = {
         "a": [
          "to fold"
         ],
-        "why": "Глагол идёт без *to*: фраза начинается сразу с глагола."
+        "why": "Команда без *to*: *fold*."
        }
       ],
       "pick": {

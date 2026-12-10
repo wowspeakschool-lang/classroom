@@ -204,7 +204,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "This street is only for people. Cars ___ go here.",
+      "q": "This street is only for people on foot. Cars ___ go here.",
       "opts": [
        {
         "t": "can't",
@@ -217,7 +217,7 @@ window.LESSON = {
        },
        {
         "t": "can",
-        "why": "Улица только для людей — значит машинам сюда нельзя. Нужно *can't*."
+        "why": "Улица только для пешеходов — значит машинам сюда нельзя. Нужно *can't*."
        }
       ]
      }
@@ -249,7 +249,7 @@ window.LESSON = {
        },
        {
         "t": "we can't",
-        "why": "Спросили «можно нам?» — отвечаем про них: «вам нельзя» — *you can't*."
+        "why": "Спросили «можно нам?» — отвечаем про тех, кто спросил: «вам нельзя» — *you can't*."
        },
        {
         "t": "you don't",
@@ -372,7 +372,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "No, you ___. The pavement is for people. Use the cycle lane.",
+       "t": "No, you ___. The pavement is for people on foot. Use the cycle lane.",
        "opts": [
         {
          "t": "can't",
@@ -528,7 +528,7 @@ window.LESSON = {
   },
   {
    "type": "gap",
-   "title": "Can, can или can't?",
+   "title": "Can или can't?",
    "say": "Впиши одно слово.",
    "hint": "Разрешено — *can*, запрещено — *can't*. Спрашиваем разрешения — *Can I / Can we…?*",
    "items": [
@@ -583,7 +583,9 @@ window.LESSON = {
     {
      "q": "— ___ I use your phone, please? — Yes, of course.",
      "answers": [
-      "Can"
+      "Can",
+      "Could",
+      "May"
      ],
      "why": "Спрашиваем разрешения: *Can I use…?* — «Можно мне…?»",
      "wrong": [
@@ -604,7 +606,9 @@ window.LESSON = {
      "retry": {
       "q": "— ___ we watch a film tonight? — Yes, you can.",
       "answers": [
-       "Can"
+       "Can",
+       "Could",
+       "May"
       ],
       "why": "Спрашиваем разрешения: *Can we watch…?* — «Можно нам…?»",
       "wrong": [

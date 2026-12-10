@@ -977,6 +977,9 @@ window.LESSON = {
       "opposite"
      ],
      "answer": "There is a big tree in front of our house.",
+     "alt": [
+      "In front of our house there is a big tree."
+     ],
      "why": "«Перед» — *in front of*.",
      "extraWhy": {
       "opposite": "*opposite* — напротив, через дорогу. «Перед» — *in front of*."
@@ -998,6 +1001,9 @@ window.LESSON = {
        "opposite"
       ],
       "answer": "There is a sports ground behind the school.",
+      "alt": [
+       "Behind the school there is a sports ground."
+      ],
       "why": "«За, позади» — *behind*.",
       "extraWhy": {
        "opposite": "*opposite* — напротив. «За» — *behind*."

@@ -959,17 +959,17 @@ window.LESSON = {
      }
     },
     {
-     "q": "___ Tom found his phone? (have)",
+     "q": "___ your dad cooked dinner? (have)",
      "answers": [
       "Has"
      ],
-     "why": "Tom — он (he), поэтому *Has*.",
+     "why": "Your dad — он (he), поэтому *Has*.",
      "wrong": [
       {
        "a": [
         "Have"
        ],
-       "why": "*Have* — для I / you / we / they. С Tom — *Has*."
+       "why": "*Have* — для I / you / we / they. С your dad — *Has*."
       },
       {
        "a": [
@@ -980,7 +980,7 @@ window.LESSON = {
        "why": "Перед V3 found в вопросе Present Perfect — *Has*."
       }
      ],
-     "other": "Has или Have? Tom — он.",
+     "other": "Has или Have? Your dad — он.",
      "retry": {
       "q": "___ the children gone to bed? (have)",
       "answers": [
@@ -1372,10 +1372,10 @@ window.LESSON = {
        "brief": "Нужно: hasn't."
       },
       {
-       "s": "Have they left? — No, they haven't left.",
+       "s": "Has she called? — Yes, she have.",
        "ok": false,
-       "why": "В кратком ответе V3 не повторяем: No, they *haven't*.",
-       "brief": "Коротко: No, they haven't."
+       "why": "she — *has*: Yes, she has.",
+       "brief": "Нужно: Yes, she has."
       }
      ],
      "retry": {

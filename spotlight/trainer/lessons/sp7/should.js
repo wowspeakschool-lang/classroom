@@ -537,7 +537,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Somebody can steal it. You should ___ it in your bag.",
+       "t": "Someone could steal it. You should ___ it in your bag.",
        "opts": [
         {
          "t": "put",
