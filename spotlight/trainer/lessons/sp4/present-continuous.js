@@ -474,7 +474,8 @@ window.LESSON = {
      ],
      "answer": "My uncle is reading a book now.",
      "alt": [
-      "Now my uncle is reading a book."
+      "Now my uncle is reading a book.",
+      "My uncle is now reading a book."
      ],
      "why": "Дядя один — *is*, и глагол с *-ing*: is reading.",
      "extraWhy": {
@@ -502,7 +503,8 @@ window.LESSON = {
       ],
       "answer": "Mum and Dad are drinking tea now.",
       "alt": [
-       "Now Mum and Dad are drinking tea."
+       "Now Mum and Dad are drinking tea.",
+       "Mum and Dad are now drinking tea."
       ],
       "why": "Мама и папа — двое (they) — *are*, и глагол с *-ing*: are drinking.",
       "extraWhy": {

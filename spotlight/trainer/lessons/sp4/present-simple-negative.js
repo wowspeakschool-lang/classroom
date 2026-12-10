@@ -76,8 +76,8 @@ window.LESSON = {
     "ru": "Мы не встаём рано в воскресенье."
    },
    {
-    "en": "The vet doesn't work at a hospital.",
-    "ru": "Ветеринар не работает в больнице."
+    "en": "The vet doesn't work at a school.",
+    "ru": "Ветеринар не работает в школе."
    },
    {
     "en": "My parents don't cook in the morning.",

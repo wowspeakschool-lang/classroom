@@ -81,9 +81,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:am} going to",
-      "{b:is} going to",
-      "{o:are} going to"
+      "*am* going to",
+      "*is* going to",
+      "*are* going to"
      ],
      "why": "I — *am*; один (he, she, it) — *is*; много, а ещё we, you, they — *are*.",
      "cards": [
@@ -130,9 +130,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:am} going to",
-       "{b:is} going to",
-       "{o:are} going to"
+       "*am* going to",
+       "*is* going to",
+       "*are* going to"
       ],
       "why": "I — *am*; один (he, she, it) — *is*; много, а ещё we, you, they — *are*.",
       "cards": [
@@ -188,7 +188,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова с ошибкой.",
-     "text": "This summer Larry and Lulu are going to go to the sea. Lulu is going to swims every day. Larry are going to play beach volleyball. Mum is going to take photos.",
+     "text": "This summer Larry and Lulu are going to go to the sea. Lulu is going to swims every day. Larry are going to build a sandcastle. Mum is going to take photos.",
      "ok": [
       16,
       20
@@ -197,7 +197,7 @@ window.LESSON = {
       "5": "Ларри и Лулу — их двое: *are* стоит правильно.",
       "13": "Лулу одна: *is* стоит правильно.",
       "16": "После going to — без -s: going to *swim*.",
-      "20": "Ларри один (*he*) — нужно *is*: Larry is going to play.",
+      "20": "Ларри один (*he*) — нужно *is*: Larry is going to build a sandcastle.",
       "30": "*going to take* — верно."
      },
      "why": "Один (he, she) — *is*, много — *are*. После *going to* — глагол как в словаре: swim, play.",

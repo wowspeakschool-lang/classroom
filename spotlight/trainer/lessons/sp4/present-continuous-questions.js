@@ -78,7 +78,7 @@ window.LESSON = {
    }
   ],
   "remember": "Отвечаем тем же словом, что в начале вопроса: {b:Is} he …? → he {b:is} / he {b:isn't}. {b:Are} you …? → I {b:am} / I{b:'m} not.",
-  "note": "Полностью: is not = isn't, are not = aren't. А am not сокращаем только так: I'm not.",
+  "note": "Коротко: is not → isn't, are not → aren't. А am not сокращаем только так: I'm not.",
   "examples": [
    {
     "en": "I'm not sleeping. I'm reading.",

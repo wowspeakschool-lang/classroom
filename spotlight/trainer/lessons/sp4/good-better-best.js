@@ -633,7 +633,7 @@ window.LESSON = {
        "a": [
         "worse"
        ],
-       "why": "*worse* — «хуже». А gooder хотели сказать «лучше» — *better*."
+       "why": "*worse* — «хуже». А словом gooder хотели сказать «лучше» — *better*."
       }
      ],
      "pick": {
@@ -662,7 +662,7 @@ window.LESSON = {
         "a": [
          "best"
         ],
-        "why": "*best* — «самый лучший». А baddest хотели сказать «самый плохой» — *worst*."
+        "why": "*best* — «самый лучший». А словом baddest хотели сказать «самый плохой» — *worst*."
        }
       ],
       "pick": {

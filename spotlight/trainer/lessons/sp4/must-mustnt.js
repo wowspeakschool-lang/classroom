@@ -244,8 +244,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{g:You must …}",
-      "{r:You must not …}"
+      "*You must …*",
+      "*You must not …*"
      ],
      "why": "Что *надо* — *must*: put your rubbish in the bin, stay with your teacher. Что *нельзя* — *must not*: feed the animals, run.",
      "cards": [
@@ -282,8 +282,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{g:You must …}",
-       "{r:You must not …}"
+       "*You must …*",
+       "*You must not …*"
       ],
       "why": "Что *надо* — *must*: listen to your teacher, do your homework. Что *нельзя* — *must not*: eat in class, run in the classroom.",
       "cards": [

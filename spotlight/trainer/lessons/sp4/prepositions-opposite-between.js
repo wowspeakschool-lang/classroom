@@ -32,7 +32,7 @@ window.LESSON = {
    {
     "bad": "The shop is opposite of the school.",
     "good": "The shop is opposite the school.",
-    "why": "После *opposite* ничего не нужно."
+    "why": "После *opposite* хвостик *of* не нужен."
    },
    {
     "bad": "Larry is between Mum or Dad.",
@@ -429,7 +429,7 @@ window.LESSON = {
      "answer": "The café is opposite the school.",
      "why": "«напротив» — *opposite*, без хвостика: opposite the school.",
      "extraWhy": {
-      "of": "После *opposite* ничего не нужно: opposite the school."
+      "of": "После *opposite* хвостик *of* не нужен: opposite the school."
      },
      "retry": {
       "ru": "Дедушка сидит напротив бабушки.",
@@ -446,7 +446,7 @@ window.LESSON = {
       "answer": "Grandpa is sitting opposite Grandma.",
       "why": "«напротив» — *opposite*, без хвостика: opposite Grandma.",
       "extraWhy": {
-       "of": "После *opposite* ничего не нужно: opposite Grandma."
+       "of": "После *opposite* хвостик *of* не нужен: opposite Grandma."
       }
      }
     },

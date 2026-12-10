@@ -23,7 +23,7 @@ window.LESSON = {
      "{b:Was} Chuckles hungry?\nЧаклз был голоден?"
     ],
     [
-     "*you, we, they*\nты, мы, они",
+     "*you, we, they*\nмного и you",
      "They {o:were}{r:n't} at school.\nИх не было в школе.",
      "{o:Were} you at the party?\nТы был на празднике?"
     ]
@@ -212,7 +212,7 @@ window.LESSON = {
       "Lulu",
       "Larry"
      ],
-     "scene": "Вчера у Чаклза был праздник. Лулу звонит Ларри — его там не было.",
+     "scene": "Вчера у Чаклза был праздник. Лулу звонит Ларри — она не видела его на празднике.",
      "lines": [
       {
        "who": 0,

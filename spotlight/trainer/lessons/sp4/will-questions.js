@@ -231,8 +231,8 @@ window.LESSON = {
          "why": "*Is Chuckles come* так не говорят. Про будущее — *Will* Chuckles come?"
         },
         {
-         "t": "Do",
-         "why": "*Do* — про то, что бывает обычно. Про завтра — *Will* Chuckles come?"
+         "t": "Does",
+         "why": "*Does* — про то, что бывает обычно. Про завтра — *Will* Chuckles come?"
         }
        ]
       },

@@ -24,7 +24,7 @@ window.LESSON = {
     [
      "На -e:\n+ st",
      "nice\nмилый",
-     "{b:the} nic{o:est}\nсамый милый"
+     "{b:the} nice{o:st}\nсамый милый"
     ],
     [
      "Удвой\nбукву",
@@ -90,8 +90,8 @@ window.LESSON = {
     "ru": "Кейт — самая милая девочка в классе."
    },
    {
-    "en": "The hippo is the biggest of all.",
-    "ru": "Бегемот самый большой из всех."
+    "en": "The hippo is the fattest of all.",
+    "ru": "Бегемот самый толстый из всех."
    },
    {
     "en": "Monkeys are the funniest animals in the zoo.",
@@ -262,7 +262,7 @@ window.LESSON = {
         },
         {
          "t": "the funnyest",
-         "why": "Ошибка в написании: на конце *-y* она меняется на *i*: the funniest."
+         "why": "Ошибка в написании: *y* на конце меняется на *i*: the funniest."
         }
        ]
       },
@@ -339,7 +339,7 @@ window.LESSON = {
          },
          {
           "t": "the funnyest",
-          "why": "Ошибка в написании: на конце *-y* она меняется на *i*: the funniest."
+          "why": "Ошибка в написании: *y* на конце меняется на *i*: the funniest."
          }
         ]
        },
@@ -491,7 +491,7 @@ window.LESSON = {
        16
       ],
       "notes": {
-       "7": "На *-y* она меняется на *i*: the happ*i*est.",
+       "7": "*y* на конце меняется на *i*: the happ*i*est.",
        "12": "nice кончается на *-e*, добавляем *-st*: the nicest. Всё верно.",
        "16": "thin — короткое слово, *n* удваивается: the thi*nn*est.",
        "21": "fast → the fastest: просто + est. Всё верно."
@@ -661,7 +661,7 @@ window.LESSON = {
        {
         "s": "The monkey is the funnyest animal in the zoo.",
         "ok": false,
-        "why": "На *-y* она меняется на *i*: the *funniest*.",
+        "why": "*y* на конце меняется на *i*: the *funniest*.",
         "brief": "Надо funniest."
        },
        {

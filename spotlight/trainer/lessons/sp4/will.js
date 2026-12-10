@@ -485,7 +485,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова с ошибкой.",
-     "text": "Tomorrow it will be hot. Lulu will swims in the sea. Larry will plays beach volleyball. Chuckles will eat ice cream.",
+     "text": "Tomorrow it will be hot. Lulu will swims in the sea. Larry will plays football. Chuckles will eat ice cream.",
      "ok": [
       7,
       13
@@ -494,7 +494,7 @@ window.LESSON = {
       "3": "*will be* — верно.",
       "7": "После will — без -s: Lulu will *swim*.",
       "13": "После will — без -s: Larry will *play*.",
-      "18": "*will eat* — верно."
+      "17": "*will eat* — верно."
      },
      "why": "После *will* глагол не меняется: will swim, will play — без -s.",
      "retry": {

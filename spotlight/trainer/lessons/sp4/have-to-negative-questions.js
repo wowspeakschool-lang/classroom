@@ -62,8 +62,8 @@ window.LESSON = {
     "ru": "Лулу, тебе не надо мыть посуду."
    },
    {
-    "en": "Do you have to wear a uniform at school? — Yes, I do.",
-    "ru": "Тебе надо носить форму в школе? — Да."
+    "en": "Do you have to go to school on Monday? — Yes, I do.",
+    "ru": "Тебе надо идти в школу в понедельник? — Да."
    },
    {
     "en": "Does Larry have to get up early? — No, he doesn't.",
@@ -349,7 +349,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Yes, you ___. It's Monday!",
+        "t": "Yes, you ___. It's Monday tomorrow!",
         "opts": [
          {
           "t": "do",

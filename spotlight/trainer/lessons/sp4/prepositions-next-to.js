@@ -48,7 +48,7 @@ window.LESSON = {
    {
     "bad": "The dog is behind of the tree.",
     "good": "The dog is behind the tree.",
-    "why": "После *behind* ничего не нужно."
+    "why": "После *behind* хвостик *of* не нужен."
    }
   ],
   "remember": "{b:next} {o:to} и {b:in front} {o:of} — с «хвостиком». {b:behind} — без хвостика!",
@@ -520,7 +520,7 @@ window.LESSON = {
       {
        "s": "Dad is behind Larry.",
        "ok": true,
-       "why": "После *behind* ничего не нужно. Всё верно.",
+       "why": "После *behind* хвостик не нужен. Всё верно.",
        "brief": "behind — верно."
       },
       {

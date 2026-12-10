@@ -35,8 +35,8 @@ window.LESSON = {
      ],
      [
       "*21, 22, 23*",
-      "twenty-one\ntwenty-two",
-      "twenty-{p:first} (21{p:st})\ntwenty-{p:second} (22{p:nd})"
+      "twenty-one\ntwenty-two\ntwenty-three",
+      "twenty-{p:first} (21{p:st})\ntwenty-{p:second} (22{p:nd})\ntwenty-{p:third} (23{p:rd})"
      ]
     ]
    },
@@ -87,8 +87,8 @@ window.LESSON = {
     "ru": "Мой день рождения — пятого мая."
    },
    {
-    "en": "There are fifteen children at Ann's party on the fifteenth of June.",
-    "ru": "Пятнадцатого июня на празднике у Энн пятнадцать детей."
+    "en": "There were fifteen children at Ann's party on the fifteenth of June.",
+    "ru": "Пятнадцатого июня на празднике у Энн было пятнадцать детей."
    },
    {
     "en": "The first lesson is English.",
@@ -351,7 +351,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Yes, it is! I'm ten. And when's your birthday, Larry?"
+       "t": "Yes, it is! And when's your birthday, Larry?"
       },
       {
        "who": 0,
@@ -369,7 +369,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "«Сколько?» — fifteen, ten. «Какой по счёту?» — the fifteenth, the tenth. Дата: on *the* fifteenth *of* June.",
+     "why": "«Сколько?» — fifteen. «Какой по счёту?» — the fifteenth, the tenth. Дата: on *the* fifteenth *of* June.",
      "retry": {
       "names": [
        "Ann",
@@ -413,7 +413,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "No, it's my tenth! I'm ten."
+        "t": "No, it's my tenth!"
        },
        {
         "who": 0,
@@ -450,7 +450,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "«Сколько?» — twelve, ten. «Какой по счёту?» — the ninth, the twenty-second. Дата: on *the* eighth *of* March."
+      "why": "«Сколько?» — twelve. «Какой по счёту?» — the twenty-second, the ninth, the tenth. Дата: on *the* eighth *of* March."
      }
     }
    ]

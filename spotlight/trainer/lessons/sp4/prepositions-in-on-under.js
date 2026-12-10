@@ -166,7 +166,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Mum, where's my schoolbag?"
+       "t": "Mum, where's my schoolbag? It isn't on the chair."
       },
       {
        "who": 1,
@@ -179,7 +179,7 @@ window.LESSON = {
         },
         {
          "t": "on",
-         "why": "*on* — на стуле, сверху. Но мама говорит *Look down!* — «посмотри вниз». Значит, портфель под стулом: *under*."
+         "why": "*on* — на стуле, сверху. Но Ларри уже сказал: *It isn't on the chair* — на стуле его нет. А мама говорит *Look down!* — «посмотри вниз». Значит, портфель под стулом: *under*."
         }
        ]
       },

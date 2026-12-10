@@ -47,7 +47,7 @@ window.LESSON = {
       "play{o:s} «плэйз»\nread{o:s} «ридз»\ngo{o:es} «гоуз»"
      ],
      [
-      "{p:«из»} /ɪz/\nпосле *sh, ch, ss, x*",
+      "{p:«из»} /ɪz/\nпосле *sh, ch, ss, x*\n(и *ce, se, ge*)",
       "wash{o:es} «уошиз»\nwatch{o:es} «уотчиз»"
      ]
     ]
@@ -70,7 +70,7 @@ window.LESSON = {
     "why": "Перед *y* гласная *a* — просто *s*."
    }
   ],
-  "remember": "Лишний слог «{p:из}» слышим *только после sh, ch, ss, x*: wash{o:es}, watch{o:es}. В остальных словах окончание — просто «с» или «з».",
+  "remember": "Лишний слог «{p:из}» слышим *после sh, ch, ss, x* (и ещё после *ce, se, ge*): wash{o:es}, watch{o:es}. В остальных словах окончание — просто «с» или «з».",
   "note": "go{o:es} пишем с *es*, но звучит оно коротко: «гоуз», без «из».",
   "examples": [
    {
@@ -402,7 +402,7 @@ window.LESSON = {
    "type": "odd",
    "title": "Найди лишнее",
    "say": "Три слова звучат одинаково, одно — нет.",
-   "hint": "Лишний слог «из» слышим только после *sh, ch, ss, x*. Посмотри в «Запомни!».",
+   "hint": "Лишний слог «из» слышим после *sh, ch, ss, x*. Посмотри в «Запомни!».",
    "items": [
     {
      "q": "В каком слове окончание звучит не так, как в остальных?",
@@ -534,7 +534,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Слушай «из»",
-   "hint": "Лишний слог «из» слышим только после *sh, ch, ss, x*. Посмотри, чем кончается каждый глагол.",
+   "hint": "Лишний слог «из» слышим после *sh, ch, ss, x*. Посмотри, чем кончается каждый глагол.",
    "items": [
     {
      "task": "Нажми на все глаголы, в которых окончание звучит как «из».",
@@ -550,7 +550,7 @@ window.LESSON = {
       "12": "watch + es — после *ch*: «уотчиз».",
       "15": "finish + es — после *sh*: «финишиз»."
      },
-     "why": "«из» — только после *sh, ch, ss, x*: washes, watches, finishes. А reads — «ридз».",
+     "why": "«из» — после *sh, ch, ss, x*: washes, watches, finishes. А reads — «ридз».",
      "retry": {
       "task": "Нажми на все глаголы, в которых окончание звучит как «из».",
       "text": "Every day Granny teaches Lulu English. Larry helps Mum and Chuckles plays. Then Dad washes the car and Mum watches TV.",
@@ -566,7 +566,7 @@ window.LESSON = {
        "14": "wash + es — после *sh*: «уошиз».",
        "19": "watch + es — после *ch*: «уотчиз»."
       },
-      "why": "«из» — только после *sh, ch, ss, x*: teaches, washes, watches. А helps и plays — без «из»."
+      "why": "«из» — после *sh, ch, ss, x*: teaches, washes, watches. А helps и plays — без «из»."
      }
     }
    ]
