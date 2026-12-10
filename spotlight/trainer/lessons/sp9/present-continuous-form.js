@@ -65,7 +65,7 @@ window.LESSON = {
      [
       "ударение *не* на последнем слоге",
       "{r:не} удваиваем",
-      "disCOver → discover{o:ing}\nOpen → open{o:ing}"
+      "disCOVer → discover{o:ing}\nOPen → open{o:ing}"
      ]
     ]
    }
@@ -202,7 +202,7 @@ window.LESSON = {
       {
        "t": "open",
        "c": 0,
-       "why": "Ударение на первом слоге (Open) — не удваиваем: open*ing*."
+       "why": "Ударение на первом слоге (OPen) — не удваиваем: open*ing*."
       },
       {
        "t": "occur",
@@ -212,7 +212,7 @@ window.LESSON = {
       {
        "t": "discover",
        "c": 0,
-       "why": "Ударение не на последнем слоге (disCOver) — не удваиваем: discover*ing*."
+       "why": "Ударение не на последнем слоге (disCOVer) — не удваиваем: discover*ing*."
       }
      ],
      "retry": {
@@ -251,7 +251,7 @@ window.LESSON = {
        {
         "t": "visit",
         "c": 0,
-        "why": "Ударение на первом слоге (VIsit) — не удваиваем: visit*ing*."
+        "why": "Ударение на первом слоге (VISit) — не удваиваем: visit*ing*."
        },
        {
         "t": "stop",
@@ -340,7 +340,7 @@ window.LESSON = {
        "a": [
         "is decorating"
        ],
-       "why": "*is* — для одного. Двоюродных братьев много — *are decorating*."
+       "why": "*is* — для одного. *My cousins* — их много: *are decorating*."
       },
       {
        "a": [
@@ -399,7 +399,7 @@ window.LESSON = {
       {
        "t": "discovering",
        "ok": true,
-       "why": "Ударение не на последнем слоге (disCOver), поэтому r не удваиваем: discover*ing*. Это слово лишнее."
+       "why": "Ударение не на последнем слоге (disCOVer), поэтому r не удваиваем: discover*ing*. Это слово лишнее."
       },
       {
        "t": "beginning",
@@ -593,7 +593,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Perfect! Lucy is going to love it."
+       "t": "Perfect! Lucy will love it."
       }
      ],
      "why": "I — am, he / she / it — is, we / you / they — are. Немое -e убираем (making), гласная + согласная в одном слоге — удваиваем (wrapping, putting).",
@@ -727,7 +727,7 @@ window.LESSON = {
   {
    "type": "truefalse",
    "title": "Правильно ли написано?",
-   "hint": "Немое -e убираем. Удваиваем согласную, если в конце гласная + согласная и ударение на этом слоге. Ударение не в конце (Open, VIsit) — не удваиваем.",
+   "hint": "Немое -e убираем. Удваиваем согласную, если в конце гласная + согласная и ударение на этом слоге. Ударение не в конце (OPen, VISit) — не удваиваем.",
    "items": [
     {
      "q": "Правильно ли написан глагол с -ing?",
@@ -757,7 +757,7 @@ window.LESSON = {
       {
        "s": "Dad is openning the door for the guests.",
        "ok": false,
-       "why": "Open — ударение на первом слоге, n не удваиваем: *opening*.",
+       "why": "OPen — ударение на первом слоге, n не удваиваем: *opening*.",
        "brief": "Нужно opening."
       },
       {
@@ -790,7 +790,7 @@ window.LESSON = {
        {
         "s": "My cousins are visiting us for the holidays.",
         "ok": true,
-        "why": "Всё верно: VIsit — ударение на первом слоге, t не удваиваем.",
+        "why": "Всё верно: VISit — ударение на первом слоге, t не удваиваем.",
         "brief": "visit → visiting."
        },
        {

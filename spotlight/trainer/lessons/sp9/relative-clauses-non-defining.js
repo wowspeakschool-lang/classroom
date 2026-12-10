@@ -957,7 +957,8 @@ window.LESSON = {
      "src": "My aunt Lucy lives in Spain. She sends us a card every Christmas.",
      "task": "Соедини в одно предложение. Начни с *My aunt Lucy, who…*",
      "answers": [
-      "My aunt Lucy, who lives in Spain, sends us a card every Christmas."
+      "My aunt Lucy, who lives in Spain, sends us a card every Christmas.",
+      "My aunt Lucy, who sends us a card every Christmas, lives in Spain."
      ],
      "why": "Тётя Люси и так понятна — уточнение в запятых: My aunt Lucy, *who lives in Spain*, sends…",
      "wrong": [
@@ -979,7 +980,8 @@ window.LESSON = {
       "src": "The Notting Hill Carnival takes place in August. It attracts thousands of visitors.",
       "task": "Соедини в одно предложение. Начни с *The Notting Hill Carnival, which…*",
       "answers": [
-       "The Notting Hill Carnival, which takes place in August, attracts thousands of visitors."
+       "The Notting Hill Carnival, which takes place in August, attracts thousands of visitors.",
+       "The Notting Hill Carnival, which attracts thousands of visitors, takes place in August."
       ],
       "why": "Карнавал один — уточнение в запятых: The Notting Hill Carnival, *which takes place in August*, attracts…",
       "wrong": [

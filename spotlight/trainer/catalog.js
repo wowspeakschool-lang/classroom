@@ -3543,6 +3543,62 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 1 · Celebrations",
+     "topics": [
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp9-present-continuous-form",
+         "title": "Present Continuous: I'm wrapping, she's baking, they're dancing",
+         "href": "lessons/sp9/present-continuous-form.html",
+         "video": false
+        },
+        {
+         "id": "sp9-present-continuous-uses",
+         "title": "Present Continuous: сейчас, в эти дни, временно",
+         "href": "lessons/sp9/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-continuous-future",
+         "title": "Present Continuous о будущем: We're having a party on Saturday",
+         "href": "lessons/sp9/present-continuous-future.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-continuous-always",
+         "title": "Present Continuous: Prices are rising. He's always borrowing my things!",
+         "href": "lessons/sp9/present-continuous-always.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp9-present-simple-vs-continuous",
+         "title": "Present Simple или Present Continuous: lives / is staying, leaves / is meeting",
+         "href": "lessons/sp9/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp9-stative-verbs",
+         "title": "Глаголы состояния: I know (не I'm knowing), I think / I'm thinking",
+         "href": "lessons/sp9/stative-verbs.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 4 · Technology",
      "topics": [
       {

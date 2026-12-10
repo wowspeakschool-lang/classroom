@@ -44,3 +44,6 @@
 - future-forms · «We fly to Rome on Friday» — ошибка (для рейса по расписанию Present Simple допустим)
 - articles-a-an · «£5 the kilo» — ошибка (британский устаревающий вариант)
 - present-perfect-uses · «We've ordered just pizza» в графе «не так» (грамматично в значении «только пиццу»)
+
+## Spotlight 9
+- present-simple-vs-continuous и др. · «The train is leaving at 6.15» — ошибка (расписание — Present Simple)

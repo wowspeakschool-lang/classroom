@@ -659,7 +659,7 @@ window.LESSON = {
      "other": "Нужно: Tom has just finished his cake.",
      "retry": {
       "src": "The taxi arrived two minutes ago.",
-      "task": "С just: The taxi … .",
+      "task": "С just: The taxi …",
       "answers": [
        "The taxi has just arrived.",
        "The taxi's just arrived."

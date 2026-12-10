@@ -4493,6 +4493,79 @@
     "be going to: утверждение (am/is/are going to + V)",
     "be going to: значение — уже принятое решение на ближайшее будущее"
    ]
+  },
+  {
+   "id": "sp9-present-continuous-form",
+   "grade": 9,
+   "title": "Present Continuous: I'm wrapping, she's baking, they're dancing",
+   "file": "lessons/sp9/present-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
+  },
+  {
+   "id": "sp9-present-continuous-uses",
+   "grade": 9,
+   "title": "Present Continuous: сейчас, в эти дни, временно",
+   "file": "lessons/sp9/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)",
+    "Present Continuous: значение — временные ситуации"
+   ]
+  },
+  {
+   "id": "sp9-present-continuous-future",
+   "grade": 9,
+   "title": "Present Continuous о будущем: We're having a party on Saturday",
+   "file": "lessons/sp9/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp9-present-continuous-always",
+   "grade": 9,
+   "title": "Present Continuous: Prices are rising. He's always borrowing my things!",
+   "file": "lessons/sp9/present-continuous-always.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
+    "Present Continuous: значение — always + раздражение"
+   ]
+  },
+  {
+   "id": "sp9-present-simple-vs-continuous",
+   "grade": 9,
+   "title": "Present Simple или Present Continuous: lives / is staying, leaves / is meeting",
+   "file": "lessons/sp9/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация",
+    "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)",
+    "Present Simple vs Present Continuous: будущее — расписание vs договорённость"
+   ]
+  },
+  {
+   "id": "sp9-stative-verbs",
+   "grade": 9,
+   "title": "Глаголы состояния: I know (не I'm knowing), I think / I'm thinking",
+   "file": "lessons/sp9/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)",
+    "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)"
+   ]
   }
  ]
 }

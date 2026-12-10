@@ -925,7 +925,9 @@ window.LESSON = {
      "src": "Mum said, \"Let's paint the kitchen.\"",
      "task": "Передай её предложение. Начни с *Mum suggested…*",
      "answers": [
-      "Mum suggested painting the kitchen."
+      "Mum suggested painting the kitchen.",
+      "Mum suggested that we paint the kitchen.",
+      "Mum suggested that we should paint the kitchen."
      ],
      "why": "После *suggest* — -ing: Mum suggested *painting* the kitchen.",
      "wrong": [
@@ -947,7 +949,9 @@ window.LESSON = {
       "src": "Dad said, \"Let's move to the country.\"",
       "task": "Передай его предложение. Начни с *Dad suggested…*",
       "answers": [
-       "Dad suggested moving to the country."
+       "Dad suggested moving to the country.",
+       "Dad suggested that we move to the country.",
+       "Dad suggested that we should move to the country."
       ],
       "why": "После *suggest* — -ing: Dad suggested *moving* to the country.",
       "wrong": [

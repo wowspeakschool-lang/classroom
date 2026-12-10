@@ -766,6 +766,10 @@ window.LESSON = {
       "wear"
      ],
      "answer": "Tom usually wears jeans, but today he is wearing a suit.",
+     "alt": [
+      "Usually Tom wears jeans, but today he is wearing a suit.",
+      "Tom usually wears jeans, but he is wearing a suit today."
+     ],
      "why": "*usually* — Present Simple (*wears*), *today* — Present Continuous (*is wearing*).",
      "extraWhy": {
       "wear": "*Tom* — он: в Present Simple нужно *wears*."
@@ -801,6 +805,10 @@ window.LESSON = {
        "celebrates"
       ],
       "answer": "We usually celebrate New Year at home, but this year we are celebrating in the mountains.",
+      "alt": [
+       "Usually we celebrate New Year at home, but this year we are celebrating in the mountains.",
+       "We usually celebrate New Year at home, but we are celebrating in the mountains this year."
+      ],
       "why": "*usually* — Present Simple (*celebrate*), *this year* — временно, Present Continuous (*are celebrating*).",
       "extraWhy": {
        "celebrates": "*We* — без -s: *celebrate*."
