@@ -1182,6 +1182,40 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "There is / There are",
+       "lessons": [
+        {
+         "id": "sp5-there-is-there-are",
+         "title": "There is / There are / there isn't",
+         "href": "lessons/sp5/there-is-there-are.html",
+         "video": false
+        },
+        {
+         "id": "sp5-is-there-are-there",
+         "title": "Is there…? Are there any…?",
+         "href": "lessons/sp5/is-there-are-there.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp5-prepositions-of-place",
+         "title": "in, on, under, next to, in front of, behind",
+         "href": "lessons/sp5/prepositions-of-place.html",
+         "video": false
+        },
+        {
+         "id": "sp5-prepositions-at-in-on",
+         "title": "at home, in London, on the left",
+         "href": "lessons/sp5/prepositions-at-in-on.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -1196,6 +1230,12 @@ window.TRAINER_CATALOG = {
          "title": "I, me или my: какое местоимение?",
          "href": "lessons/sp5/pronouns-compare.html",
          "video": false
+        },
+        {
+         "id": "sp5-object-pronouns",
+         "title": "me, him, her, us, them",
+         "href": "lessons/sp5/object-pronouns.html",
+         "video": true
         }
        ]
       },

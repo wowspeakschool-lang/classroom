@@ -1907,6 +1907,69 @@
     "a few/a little: few / little — «мало»",
     "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"
    ]
+  },
+  {
+   "id": "sp5-there-is-there-are",
+   "grade": 5,
+   "title": "There is / There are / there isn't",
+   "file": "lessons/sp5/there-is-there-are.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "There is / There are: there is — утверждение (ед. ч.)",
+    "There is / There are: there are — утверждение (мн. ч.)",
+    "There is / There are: отрицание — there isn't / there aren't"
+   ]
+  },
+  {
+   "id": "sp5-is-there-are-there",
+   "grade": 5,
+   "title": "Is there…? Are there any…?",
+   "file": "lessons/sp5/is-there-are-there.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "There is / There are: вопросы — Is there…? / Are there…?",
+    "There is / There are: some / any в конструкции"
+   ]
+  },
+  {
+   "id": "sp5-prepositions-of-place",
+   "grade": 5,
+   "title": "in, on, under, next to, in front of, behind",
+   "file": "lessons/sp5/prepositions-of-place.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: in, on, under",
+    "Prepositions of place: next to, in front of, behind"
+   ]
+  },
+  {
+   "id": "sp5-prepositions-at-in-on",
+   "grade": 5,
+   "title": "at home, in London, on the left",
+   "file": "lessons/sp5/prepositions-at-in-on.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: at — at school/work/home, в адресах",
+    "Prepositions of place: in — города, страны, континенты",
+    "Prepositions of place: in — устойчивые выражения (in bed, in hospital, in the sky, in a picture)",
+    "Prepositions of place: on — on the left/right, on the first floor"
+   ]
+  },
+  {
+   "id": "sp5-object-pronouns",
+   "grade": 5,
+   "title": "me, him, her, us, them",
+   "file": "lessons/sp5/object-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Object pronouns: формы me, you, him, her, it, us, them",
+    "Object pronouns: употребление — дополнение, после предлогов"
+   ]
   }
  ]
 }
