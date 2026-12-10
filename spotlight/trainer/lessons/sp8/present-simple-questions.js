@@ -737,7 +737,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Mine too. See you at school!"
+        "t": "Same here. See you at school!"
        }
       ],
       "why": "you, I, parents → do / don't; he → does / doesn't. Краткий ответ повторяет помощника."

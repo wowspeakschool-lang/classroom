@@ -560,7 +560,7 @@ window.LESSON = {
      },
      "retry": {
       "task": "Нажми на все глаголы в 3-й форме (V3), которые стоят в пассиве.",
-      "text": "This jacket is made from old jeans. The jeans are washed and cut into pieces. Then the pieces are sewn together by hand. The idea was invented by a young designer. Now she teaches other people.",
+      "text": "This jacket is made from old jeans. The jeans are washed and cut into pieces. Then the pieces are sewn together by hand. The jacket was designed by a young designer. Now she teaches other people.",
       "ok": [
        3,
        10,
@@ -568,7 +568,7 @@ window.LESSON = {
        19,
        26
       ],
-      "why": "Пассив: is *made*, are *washed* and *cut*, are *sewn*, was *invented*. teaches — обычное действие: she teaches.",
+      "why": "Пассив: is *made*, are *washed* and *cut*, are *sewn*, was *designed*. teaches — обычное действие: she teaches.",
       "notes": {
        "33": "*teaches* — обычное (активное) действие: она учит. Перед ним нет be.",
        "12": "*cut* — тоже пассив: are washed and *cut* (be одно на два глагола; cut – cut – cut)."
@@ -1213,7 +1213,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "These shoes was made in Italy.",
+     "s": "These shoes was made in Italy last year.",
      "bad": 2,
      "fix": [
       "were"
@@ -1225,7 +1225,7 @@ window.LESSON = {
         "is",
         "are"
        ],
-       "why": "Это прошлое (их уже сделали): нужно *were*."
+       "why": "last year — прошлое: нужно *were*."
       }
      ],
      "pick": {

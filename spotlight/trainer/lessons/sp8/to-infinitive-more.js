@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Infinitive / -ing form",
  "title": "to-infinitive: I'd like to come, the first to arrive, to be honest",
  "memo": {
-  "rule": "{b:to} + глагол ставим после *would like / prefer / love*, после *the first / next / last* и в готовых фразах вроде {b:to be honest}. Если два глагола соединены *and* или *or*, второй раз *to* не повторяем.",
+  "rule": "{b:to} + глагол ставим после *would like / prefer / love*, после *the first / next / last* и в готовых фразах вроде {b:to be honest}. Если два глагола соединены *and* или *or*, второй раз *to* обычно не повторяем.",
   "table": {
    "head": [
     "",
@@ -154,7 +154,7 @@ window.LESSON = {
        },
        {
         "l": "To sum up, the trip was great.",
-        "r": "Подводя итог, поездка была отличной.",
+        "r": "Подводя итог, скажу: поездка была отличной.",
         "why": "*To sum up* — «подводя итог»."
        },
        {
@@ -544,7 +544,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "No way! To ___ you the truth, I'm bored of films.",
+       "t": "No way! To ___ you the truth, I'm bored with films.",
        "opts": [
         {
          "t": "tell",

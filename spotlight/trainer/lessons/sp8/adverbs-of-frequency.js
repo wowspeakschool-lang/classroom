@@ -88,7 +88,7 @@ window.LESSON = {
     "why": "*never* уже значит «никогда не» — второе *not* не нужно."
    }
   ],
-  "remember": "Обычный глагол — наречие *перед* ним. am / is / are, can, don't, do / does — наречие *после* них.",
+  "remember": "Обычный глагол — наречие *перед* ним. am / is / are, can, don't / doesn't — наречие *после* них. В вопросе — перед глаголом: Do you *often* go out?",
   "note": "Проценты — примерные, как в учебнике: always — каждый раз, never — ни разу.",
   "examples": [
    {
@@ -178,7 +178,7 @@ window.LESSON = {
   {
    "type": "order",
    "title": "Собери предложение",
-   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't, do / does — наречие *после* них (is never, can never).",
+   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't — наречие *после* них (is never, can never); в вопросе — перед глаголом (Do you often…?).",
    "items": [
     {
      "ru": "Моя сестра всегда опаздывает на вечеринки.",
@@ -321,7 +321,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери верный вариант",
-   "hint": "always — 100%, usually — 75%, often — 50%, sometimes — 25%, never — 0%. Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't, do / does — наречие *после* них (is never, can never).",
+   "hint": "always — 100%, usually — 75%, often — 50%, sometimes — 25%, never — 0%. Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't — наречие *после* них (is never, can never); в вопросе — перед глаголом (Do you often…?).",
    "items": [
     {
      "q": "Lucy loves meeting people. She goes to parties *most* weekends — she ___ goes out on Saturdays.",
@@ -715,7 +715,7 @@ window.LESSON = {
   {
    "type": "truefalse",
    "title": "Правильно или нет?",
-   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't, do / does — наречие *после* них (is never, can never).",
+   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't — наречие *после* них (is never, can never); в вопросе — перед глаголом (Do you often…?).",
    "items": [
     {
      "q": "Правильно ли стоит наречие частоты?",
@@ -809,7 +809,7 @@ window.LESSON = {
    "type": "transform",
    "title": "Поставь наречие на место",
    "say": "Перепиши предложение со словом из скобок.",
-   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't, do / does — наречие *после* них (is never, can never).",
+   "hint": "Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't — наречие *после* них (is never, can never); в вопросе — перед глаголом (Do you often…?).",
    "items": [
     {
      "src": "Emma is late for school. (never)",
@@ -961,7 +961,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Новый друг",
-   "hint": "always — 100%, usually — 75%, often — 50%, sometimes — 25%, never — 0%. Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't, do / does — наречие *после* них (is never, can never).",
+   "hint": "always — 100%, usually — 75%, often — 50%, sometimes — 25%, never — 0%. Обычный глагол — наречие *перед* ним (always goes). am / is / are, can, don't / doesn't — наречие *после* них (is never, can never); в вопросе — перед глаголом (Do you often…?).",
    "items": [
     {
      "names": [

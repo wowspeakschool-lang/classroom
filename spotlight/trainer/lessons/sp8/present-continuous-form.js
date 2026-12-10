@@ -579,8 +579,7 @@ window.LESSON = {
      "retry": {
       "q": "Hurry up! The others ___ (get) on the bus.",
       "answers": [
-       "are getting",
-       "'re getting"
+       "are getting"
       ],
       "why": "the others — «другие», много → *are*; get: одна гласная + t → удваиваем: *getting*.",
       "wrong": [
@@ -907,24 +906,24 @@ window.LESSON = {
      }
     },
     {
-     "src": "They are writing a test. (I)",
+     "src": "They are writing a story. (I)",
      "task": "Перепиши предложение про того, кто в скобках.",
      "answers": [
-      "I am writing a test.",
-      "I'm writing a test."
+      "I am writing a story.",
+      "I'm writing a story."
      ],
      "why": "I → *am* writing.",
      "wrong": [
       {
        "a": [
-        "I is writing a test.",
-        "I are writing a test."
+        "I is writing a story.",
+        "I are writing a story."
        ],
        "why": "С I — только *am*."
       },
       {
        "a": [
-        "I writing a test."
+        "I writing a story."
        ],
        "why": "Без помощника нельзя: I *am* writing."
       }

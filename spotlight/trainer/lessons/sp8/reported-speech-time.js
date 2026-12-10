@@ -37,11 +37,11 @@ window.LESSON = {
     ],
     [
      "{b:last week}\nна прошлой неделе",
-     "{o:the week before} / {o:the previous week}\nза неделю до того"
+     "{o:the week before} / {o:the previous week}\nна предыдущей неделе"
     ],
     [
      "{b:next week}\nна следующей неделе",
-     "{o:the week after} / {o:the following week}\nчерез неделю после того"
+     "{o:the week after} / {o:the following week}\nна следующей неделе (после той)"
     ],
     [
      "two days {b:ago}\nдва дня назад",
@@ -503,7 +503,7 @@ window.LESSON = {
          "the following week",
          "next week"
         ],
-        "why": "Это «через неделю после того» — замена для next week. Для last week — *the week before*."
+        "why": "Это про следующую неделю — замена для next week (а next week — слово из прямой речи). Для last week — *the week before*."
        }
       ],
       "other": "Три слова: замена для last week."
@@ -583,16 +583,16 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "She says she ___ at the station.",
+       "t": "She says she ___ on the train.",
        "opts": [
         {
          "t": "is",
-         "why": "Анна говорит сейчас: \"I'm at the station.\" С says время не меняем: *is*.",
+         "why": "Анна говорит сейчас: \"I'm on the train.\" С says время не меняем: *is*.",
          "ok": true
         },
         {
          "t": "was",
-         "why": "says — говорит сейчас, шаг назад не нужен: she *is* at the station."
+         "why": "says — говорит сейчас, шаг назад не нужен: she *is* on the train."
         }
        ]
       },

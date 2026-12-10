@@ -102,7 +102,7 @@ window.LESSON = {
       25
      ],
      "notes": {
-      "3": "*now* — сижу в поезде прямо сейчас. Это не будущее."
+      "3": "*sitting* — сижу в поезде прямо сейчас (now). Это не будущее."
      },
      "why": "Планы: I'm visiting my grandma *this weekend*, we're having lunch *on Sunday*, I'm coming back *on Monday*. Сейчас: I'm sitting on the train *now*.",
      "retry": {
@@ -114,7 +114,7 @@ window.LESSON = {
        27
       ],
       "notes": {
-       "3": "*at the moment* — делаю уроки прямо сейчас. Это не будущее."
+       "3": "*doing* — делаю уроки прямо сейчас (at the moment). Это не будущее."
       },
       "why": "Планы на завтра: I'm playing in a tournament *tomorrow*, my parents are coming, we're going out for pizza *after that*. Сейчас: I'm doing my homework *at the moment*."
      }

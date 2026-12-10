@@ -363,7 +363,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "My teacher ___ me to learn a few words in the language before my trip. It really helps!",
+       "t": "My teacher ___ me to learn a few words of the local language before my trip. It really helps!",
        "opts": [
         {
          "t": "advised",
@@ -372,7 +372,7 @@ window.LESSON = {
         },
         {
          "t": "suggested",
-         "why": "После *suggest* не бывает «кому + to …». Говорят suggested *going* или suggested *that we (should) go*."
+         "why": "После *suggest* не бывает «кому + to …». Можно было бы только suggested *learning*, а здесь дальше me to learn — это совет, *advised*."
         },
         {
          "t": "said",
@@ -408,7 +408,7 @@ window.LESSON = {
          },
          {
           "t": "suggested",
-          "why": "После *suggest* не бывает «кому + to …». Говорят suggested *going* или suggested *that we (should) go*."
+          "why": "После *suggest* не бывает «кому + to …», а здесь дальше us not to leave. Указание учителя — *told*."
          }
         ]
        },
@@ -473,7 +473,7 @@ window.LESSON = {
          },
          {
           "t": "suggests",
-          "why": "После *suggest* не бывает «кому + to …». Говорят suggested *going* или suggested *that we (should) go*."
+          "why": "После *suggest* не бывает «кому + to …», а здесь дальше me not to tell. Сестра умоляет — *begs*."
          }
         ]
        }
@@ -627,7 +627,7 @@ window.LESSON = {
         "us to take",
         "us taking"
        ],
-       "why": "После *suggest* не бывает «кому + to …». Говорят suggested *going* или suggested *that we (should) go*."
+       "why": "После *suggest* не бывает «кому + to …». Говорят suggested *taking* или suggested *that we (should) take*."
       },
       {
        "a": [
@@ -660,7 +660,7 @@ window.LESSON = {
          "us to have",
          "us having"
         ],
-        "why": "После *suggest* не бывает «кому + to …». Говорят suggested *going* или suggested *that we (should) go*."
+        "why": "После *suggest* не бывает «кому + to …». Говорят suggested *having* или suggested *that we (should) have*."
        },
        {
         "a": [

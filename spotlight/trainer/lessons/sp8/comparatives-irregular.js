@@ -70,7 +70,7 @@ window.LESSON = {
     "rows": [
      [
       "{p:elder}\n{p:eldest}",
-      "*только о семье* и только перед словом:\nmy {p:elder} sister\nмоя старшая сестра"
+      "*только о семье*; elder — только перед словом:\nmy {p:elder} sister, the {p:eldest} of the three\nмоя старшая сестра, самая старшая из трёх"
      ],
      [
       "{p:older}\n{p:oldest}",
@@ -100,7 +100,7 @@ window.LESSON = {
   "note": "more — «больше»: more friends, more time. less — «меньше» о том, что не считается: less time, less money.",
   "examples": [
    {
-    "en": "My English is better than last year.",
+    "en": "My English is better than it was last year.",
     "ru": "Мой английский лучше, чем в прошлом году."
    },
    {
@@ -627,7 +627,7 @@ window.LESSON = {
   {
    "type": "sort",
    "title": "«-ее» или «самый»?",
-   "hint": "better, worse, more, less, older, further — «лучше, хуже, больше…». С the — best, worst, most, least, eldest — «самый».",
+   "hint": "«Лучше, хуже, меньше, дальше» — сравниваем двоих. «Самый» — формы, перед которыми стоит the.",
    "items": [
     {
      "cols": [

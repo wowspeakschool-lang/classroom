@@ -23,7 +23,7 @@ window.LESSON = {
      ],
      [
       "*he / she / it*",
-      "She {b:has} bak{o:ed} a cake. = She{b:'s} baked…\nОна испекла торт."
+      "She {b:has} bake{o:d} a cake. = She{b:'s} baked…\nОна испекла торт."
      ]
     ]
    },
@@ -262,7 +262,7 @@ window.LESSON = {
         "a": [
          "has griled"
         ],
-        "why": "Последняя буква не удваивается — в grill уже две l: *grilled*."
+        "why": "В grill две l, ни одну не теряем: grill + ed = *grilled*."
        }
       ],
       "other": "Нужно: has/have + третья форма grill."

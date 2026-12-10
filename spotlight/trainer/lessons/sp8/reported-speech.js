@@ -117,7 +117,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Что сказала — как пересказали",
-   "say": "Соедини слова Кейт с пересказом. Смотри на время глагола.",
+   "say": "Соедини слова героя с пересказом. Смотри на время глагола.",
    "hint": "После said время делает шаг назад: am/is → was, 'm travelling → was travelling, 've travelled → had travelled, will → would.",
    "items": [
     {

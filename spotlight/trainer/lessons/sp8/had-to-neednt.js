@@ -724,7 +724,7 @@ window.LESSON = {
    "items": [
     {
      "task": "В рассказе Джека 4 ошибки. Нажми на каждое неправильное слово.",
-     "text": "Last week was crazy. On Monday I must stay after school for an extra Maths lesson. On Tuesday my bike broke, so I had to walked to school. Luckily, on Friday we didn't had to go to school at all. Mum says I needn't to worry about the test next week.",
+     "text": "Last week was crazy. On Monday I must stay after school for an extra maths lesson. On Tuesday my bike broke, so I had to walked to school. Luckily, on Friday we didn't had to go to school at all. Mum says I needn't to worry about the test next week.",
      "ok": [
       7,
       25,

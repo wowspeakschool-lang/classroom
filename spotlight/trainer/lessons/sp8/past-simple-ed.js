@@ -67,7 +67,7 @@ window.LESSON = {
    }
   ],
   "remember": "Смотри на букву перед *y*: согласная → {o:ied} (study → studied), гласная → {o:ed} (enjoy → enjoyed).",
-  "note": "Удваиваем, только если ударение на последнем слоге: plan → planned, prefer → preferred, но visit → visited, open → opened.",
+  "note": "Удваиваем, только если ударение на последнем слоге: plan → planned, prefer → preferred, но visit → visited, open → opened. Исключение — *-l*: travel → travelled.",
   "examples": [
    {
     "en": "We planned a surprise party for Tom.",
@@ -135,7 +135,7 @@ window.LESSON = {
       {
        "t": "plan",
        "c": 3,
-       "why": "Согласная-гласная-согласная (p-l-a-n) — удваиваем n: *planned*."
+       "why": "Согласная-гласная-согласная (l-a-n) — удваиваем n: *planned*."
       },
       {
        "t": "chat",
@@ -1009,7 +1009,7 @@ window.LESSON = {
      ],
      "pick": {
       "3": "*party* — верно.",
-      "5": "*a lot* — верно: «очень»."
+      "5": "*lot* — верно: a lot — «очень»."
      },
      "retry": {
       "s": "We plaied tennis with our neighbours.",

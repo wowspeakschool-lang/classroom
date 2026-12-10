@@ -30,7 +30,7 @@ window.LESSON = {
     ],
     [
      "{b:inquired}\nосведомился (официально)",
-     "The officer {b:inquired} how long I would stay.\nОфицер осведомился, сколько я пробуду."
+     "The officer {b:inquired} how long I would stay.\nСотрудник осведомился, сколько я пробуду."
     ]
    ]
   },
@@ -114,8 +114,8 @@ window.LESSON = {
   "note": "Местоимения — по смыслу: \"Is this your bag?\" → He asked if that was *my* bag.",
   "examples": [
    {
-    "en": "The officer inquired how long I would stay in the country.",
-    "ru": "Офицер осведомился, сколько я пробуду в стране."
+    "en": "The passport officer inquired how long I would stay in the country.",
+    "ru": "Сотрудник паспортного контроля осведомился, сколько я пробуду в стране."
    },
    {
     "en": "My friend wanted to know if I had ever been to Scotland.",
@@ -529,7 +529,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Впиши слово времени или местоимение",
    "say": "Впиши недостающие слова.",
-   "hint": "today → that day, now → then, yesterday → the day before, tomorrow → the next day. your → my / our — по смыслу.",
+   "hint": "Слова времени в пересказе переходят в прошлое: «сегодня» → «в тот день», «вчера» → «накануне». Местоимение — по смыслу: кого спрашивали.",
    "items": [
     {
      "q": "\"Are you free today?\" → She asked if I was free ___.",
@@ -622,19 +622,19 @@ window.LESSON = {
      "answers": [
       "my"
      ],
-     "why": "Офицер спрашивал *меня* про *мой* паспорт: your → *my*.",
+     "why": "Сотрудник спрашивал *меня* про *мой* паспорт: your → *my*.",
      "wrong": [
       {
        "a": [
         "your"
        ],
-       "why": "Местоимение меняем по смыслу: офицер спросил меня — значит, *my* passport."
+       "why": "Местоимение меняем по смыслу: сотрудник спросил меня — значит, *my* passport."
       },
       {
        "a": [
         "his"
        ],
-       "why": "Офицер спрашивал про паспорт того, кому задал вопрос, — про мой: *my*."
+       "why": "Сотрудник спрашивал про паспорт того, кому задал вопрос, — про мой: *my*."
       }
      ],
      "other": "Подумай, чей паспорт.",
@@ -752,13 +752,14 @@ window.LESSON = {
    "type": "transform",
    "title": "Перескажи или спроси вежливо",
    "say": "Напиши предложение целиком.",
-   "hint": "Пересказ: время на шаг назад, here → there, tomorrow → the next day, местоимения по смыслу. Вежливый вопрос: порядок прямой, время не сдвигается.",
+   "hint": "Пересказ: время на шаг назад, слова времени и места тоже меняются, местоимения по смыслу. Вежливый вопрос: порядок прямой, время не сдвигается.",
    "items": [
     {
      "src": "\"How long have you lived here?\"",
      "task": "Перескажи, начни с My new neighbour asked …",
      "answers": [
-      "My new neighbour asked how long I had lived there."
+      "My new neighbour asked how long I had lived there.",
+      "My new neighbour asked me how long I had lived there."
      ],
      "why": "have lived → *had lived*, you → I, here → *there*; порядок прямой.",
      "wrong": [
@@ -788,7 +789,8 @@ window.LESSON = {
       "src": "\"What have you bought here?\"",
       "task": "Перескажи, начни с My sister asked …",
       "answers": [
-       "My sister asked what I had bought there."
+       "My sister asked what I had bought there.",
+       "My sister asked me what I had bought there."
       ],
       "why": "have bought → *had bought*, you → I, here → *there*; порядок прямой.",
       "wrong": [
@@ -1220,7 +1222,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "say": "Нажми на слово с ошибкой и впиши правильное.",
-   "hint": "Вежливый вопрос — время как есть. Пересказ — will → would, this → that, here → there.",
+   "hint": "Вежливый вопрос — время как есть. Пересказ — сдвигаются время, слова места и this / these.",
    "items": [
     {
      "s": "Excuse me, could you tell me where the bus stop was? I'm lost.",

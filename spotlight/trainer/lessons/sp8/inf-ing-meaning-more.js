@@ -45,7 +45,7 @@ window.LESSON = {
      [
       "{p:mean}",
       "I meant {b:to call} you.\nЯ собирался тебе позвонить.",
-      "This job means {o:getting} up early.\nЭта работа — это ранние подъёмы."
+      "This job means {o:getting} up early.\nЭта работа означает, что придётся рано вставать."
      ],
      [
       "{p:go on}",

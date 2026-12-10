@@ -136,7 +136,7 @@ window.LESSON = {
         "why": "Просишь разрешения у брата — *Can I…?*"
        },
        {
-        "l": "Предлагаешь бабушке открыть окно",
+        "l": "Предлагаешь бабушке открыть для неё окно",
         "r": "Shall I open the window?",
         "why": "Предлагаешь сделать что-то для другого — *Shall I…?*"
        },
@@ -939,6 +939,9 @@ window.LESSON = {
      ],
      "answer": "Would you like to come to the museum with us?",
      "why": "Приглашаем: *Would you like to* + глагол.",
+     "alt": [
+      "Would you like to come with us to the museum?"
+     ],
      "extra": [
       "do"
      ],

@@ -1186,7 +1186,7 @@ window.LESSON = {
      ],
      "retry": {
       "q": "В трёх предложениях всё верно, а в одном — ошибка. Найди её.",
-      "why": "После «что» — третья форма: had my car *washed*.",
+      "why": "После «что» — третья форма: had his car *washed*.",
       "cards": [
        {
         "t": "Dad had his car wash.",

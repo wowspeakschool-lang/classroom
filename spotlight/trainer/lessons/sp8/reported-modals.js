@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Reported Speech (modals)",
  "title": "Reported Speech: will → would, can → could, may → might; should не меняется",
  "memo": {
-  "rule": "Пересказываем с *said*? Модальные слова тоже делают шаг назад, но меняются *только* {b:will}, {b:shall}, {b:can}, {b:may}. Все остальные остаются как были.",
+  "rule": "Пересказываем с *said*? Модальные слова тоже делают шаг назад: меняются {b:will}, {b:shall}, {b:can}, {b:may}, а {p:should, ought to, had better, mustn't, would, could, might, used to} остаются как были.",
   "table": {
    "head": [
     "",
@@ -82,7 +82,7 @@ window.LESSON = {
     "why": "had better не меняется."
    }
   ],
-  "remember": "Меняются только четыре: {b:will}, {b:shall} → {o:would}, {b:can} → {o:could}, {b:may} → {o:might}. Остальные — {p:как были}.",
+  "remember": "Меняются четыре: {b:will}, {b:shall} → {o:would}, {b:can} → {o:could}, {b:may} → {o:might}. Слова из таблицы «Не меняются» — {p:как были}.",
   "note": "*can* о будущем («смогу») при пересказе — *would be able to*, но можно сказать и *could*.",
   "examples": [
    {
@@ -438,6 +438,10 @@ window.LESSON = {
           "why": "После said may меняется на *might*."
          }
         ]
+       },
+       {
+        "who": 0,
+        "t": "Anything else?"
        },
        {
         "who": 1,
@@ -1178,7 +1182,7 @@ window.LESSON = {
   {
    "type": "odd",
    "title": "Найди лишнее",
-   "hint": "Меняются только will, shall, can, may. Все остальные модальные слова при пересказе остаются.",
+   "hint": "Меняются will, shall, can, may. А should, ought to, had better, mustn't, would, could, might, used to при пересказе остаются.",
    "items": [
     {
      "q": "Три слова при пересказе с said меняются, а одно — нет. Какое лишнее?",

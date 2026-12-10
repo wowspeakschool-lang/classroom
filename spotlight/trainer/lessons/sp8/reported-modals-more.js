@@ -601,7 +601,7 @@ window.LESSON = {
        "why": "После said — шаг назад: *wouldn't have to*."
       }
      ],
-     "other": "Четыре слова: wouldn't have to.",
+     "other": "Три слова: wouldn't have to.",
      "retry": {
       "q": "\"You needn't wear a uniform at your new school,\" Dad said to me. → Dad said I ___ wear a uniform at my new school.",
       "answers": [
@@ -627,7 +627,7 @@ window.LESSON = {
         "why": "После said — шаг назад: *wouldn't have to*."
        }
       ],
-      "other": "Четыре слова: wouldn't have to."
+      "other": "Три слова: wouldn't have to."
      }
     }
    ]

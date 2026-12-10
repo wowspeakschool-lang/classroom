@@ -267,7 +267,7 @@ window.LESSON = {
       },
       {
        "t": "are go",
-       "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без is. Правильно: Kate and her brother *go*."
+       "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без are. Правильно: Kate and her brother *go*."
       }
      ],
      "retry": {
@@ -284,7 +284,7 @@ window.LESSON = {
        },
        {
         "t": "are visit",
-        "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без is. Правильно: My grandparents *visit* us."
+        "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без are. Правильно: My grandparents *visit* us."
        }
       ]
      }
@@ -303,7 +303,7 @@ window.LESSON = {
       },
       {
        "t": "am chat",
-       "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без is. Правильно: I *chat*."
+       "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без am. Правильно: I *chat*."
       }
      ],
      "retry": {
@@ -320,7 +320,7 @@ window.LESSON = {
        },
        {
         "t": "are meet",
-        "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без is. Правильно: We *meet*."
+        "why": "*am / is / are* здесь не нужны: в Present Simple глагол стоит сам, без are. Правильно: We *meet*."
        }
       ]
      }
@@ -1256,6 +1256,9 @@ window.LESSON = {
       "volleyball"
      ],
      "answer": "My friends often play volleyball.",
+     "alt": [
+      "My friends play volleyball often."
+     ],
      "why": "My friends — «они»: *play* без окончания. often стоит перед глаголом.",
      "extra": [
       "plays"

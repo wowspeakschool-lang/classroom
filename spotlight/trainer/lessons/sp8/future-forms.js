@@ -317,9 +317,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:will}",
-      "{o:be going to}",
-      "{g:am / is / are + -ing}"
+      "*will*",
+      "*be going to*",
+      "*am / is / are + -ing*"
      ],
      "why": "Решаешь сейчас или думаешь — will; давно решил или видишь признаки — going to; договорились — am / is / are + -ing.",
      "cards": [
@@ -356,9 +356,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:will}",
-       "{o:be going to}",
-       "{g:am / is / are + -ing}"
+       "*will*",
+       "*be going to*",
+       "*am / is / are + -ing*"
       ],
       "why": "Решаешь сейчас или думаешь — will; давно решил или видишь признаки — going to; договорились — am / is / are + -ing.",
       "cards": [

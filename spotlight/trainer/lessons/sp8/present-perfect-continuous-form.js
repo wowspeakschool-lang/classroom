@@ -221,7 +221,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери недостающую часть",
-   "hint": "Формула: have/has + been + V-ing. he / she / it и одно лицо (Mum, the dog) → has; I / you / we / they и много лиц → have.",
+   "hint": "Формула: have/has + been + V-ing. he / she / it и любой один человек или животное (Mum, the dog) → has; I / you / we / they и много людей (my friends) → have.",
    "items": [
     {
      "q": "Mum ___ been cooking since nine.",

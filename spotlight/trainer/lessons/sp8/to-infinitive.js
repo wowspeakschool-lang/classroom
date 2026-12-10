@@ -79,7 +79,7 @@ window.LESSON = {
    }
   ],
   "remember": "После {b:to} глагол всегда в начальной форме: to help, to go, to see — без -s, -ed, -ing.",
-  "note": "По-русски «хочу, *чтобы*…», «пришёл, *чтобы*…», а по-английски — только *to*, без that и for: I want {b:to go}. I came {b:to help}.",
+  "note": "По-русски «пришёл, *чтобы* помочь», а по-английски — только *to*, без that и for: I came {b:to help}.",
   "examples": [
    {
     "en": "The volunteers agreed to clean the beach on Saturday.",

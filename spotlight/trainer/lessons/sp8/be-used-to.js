@@ -93,7 +93,7 @@ window.LESSON = {
     "why": "Всегда *used*, с -d на конце."
    }
   ],
-  "remember": "Перед used to есть *am / is / are / was* или *get* → дальше {o:-ing}. Нет → дальше {b:глагол} без -ing.",
+  "remember": "Перед used to есть *am / is / are / was / were* или *get* → дальше {o:-ing}. Нет → дальше {b:глагол} без -ing.",
   "note": "После *be / get used to* может стоять и предмет: I'm used to {o:the cold}. — Я привык к холоду.",
   "examples": [
    {

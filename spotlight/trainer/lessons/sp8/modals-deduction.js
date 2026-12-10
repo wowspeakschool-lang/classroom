@@ -824,9 +824,9 @@ window.LESSON = {
         "why": "Не уверен — может быть, ручка Сэма."
        },
        {
-        "l": "The phone is ringing and Mum is at work.",
+        "l": "The phone is ringing. Dad sometimes calls at this time.",
         "r": "It might be Dad.",
-        "why": "Мама на работе — может быть, звонит папа (но не точно)."
+        "why": "Папа иногда звонит в это время — может быть, это он (но не точно)."
        }
       ]
      }

@@ -40,7 +40,7 @@ window.LESSON = {
      [
       "*Правильный*\nглагол",
       "+ {o:-ed}",
-      "play → play{o:ed}\nstop → stop{o:ped}\nchange → chang{o:ed}"
+      "play → play{o:ed}\nstop → stop{o:ped}\nchange → change{o:d}"
      ],
      [
       "*Неправильный*\nглагол",
@@ -718,7 +718,7 @@ window.LESSON = {
        },
        {
         "t": "We played football every afternoon.",
-        "why": "*every afternoon* — каждый день: привычка."
+        "why": "*every afternoon* — каждый день после обеда: привычка."
        },
        {
         "t": "Mum always sang in the kitchen.",
@@ -847,11 +847,11 @@ window.LESSON = {
         "a": [
          "visitted"
         ],
-        "why": "В visit ударение на первый слог — t не удваиваем: *visited*."
+        "why": "В visit ударение на первом слоге — t не удваиваем: *visited*."
        }
       ],
       "pick": {
-       "6": "*every weekend* — верно: так было каждые выходные."
+       "6": "*every* — верно: every weekend — так было каждые выходные."
       }
      }
     },

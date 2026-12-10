@@ -526,7 +526,7 @@ window.LESSON = {
         "why": "Лео сейчас у зубного → *has gone to*."
        },
        {
-        "t": "Dad knows Japan well. He visited it three times.",
+        "t": "Dad knows Japan well. He has visited it three times.",
         "c": 1,
         "why": "Бывал там и вернулся → *has been to*."
        }

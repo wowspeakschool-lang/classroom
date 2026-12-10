@@ -907,7 +907,7 @@ window.LESSON = {
         "He is too young for driving.",
         "He's too young for drive."
        ],
-       "why": "«Чтобы» — *to* + глагол: *to drive*."
+       "why": "После too + прилагательное — *to* + глагол: *to drive*. (for drive — ошибка, а for driving так почти не говорят.)"
       },
       {
        "a": [
@@ -939,7 +939,7 @@ window.LESSON = {
          "The soup is too hot for eat.",
          "The soup is too hot for eating."
         ],
-        "why": "«Чтобы» — *to* + глагол: *to eat*."
+        "why": "После too + прилагательное — *to* + глагол: *to eat*. (for eat — ошибка, а for eating так почти не говорят.)"
        },
        {
         "a": [
@@ -1007,7 +1007,8 @@ window.LESSON = {
      "answers": [
       "We haven't got enough time to see the museum.",
       "We have not got enough time to see the museum.",
-      "We don't have enough time to see the museum."
+      "We don't have enough time to see the museum.",
+      "We do not have enough time to see the museum."
      ],
      "why": "*enough time to see* — enough перед существительным, потом to + глагол.",
      "wrong": [
@@ -1032,7 +1033,8 @@ window.LESSON = {
       "answers": [
        "I haven't got enough money to buy these boots.",
        "I have not got enough money to buy these boots.",
-       "I don't have enough money to buy these boots."
+       "I don't have enough money to buy these boots.",
+       "I do not have enough money to buy these boots."
       ],
       "why": "*enough money to buy* — enough перед существительным, потом to + глагол.",
       "wrong": [

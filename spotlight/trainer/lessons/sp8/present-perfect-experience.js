@@ -83,7 +83,7 @@ window.LESSON = {
     "why": "«Ещё не» — *yet* в конце."
    }
   ],
-  "remember": "{p:ever} — только в вопросах. {p:never} уже значит «не»: I{g:'ve} {p:never} tried it, а *не* I haven't never.",
+  "remember": "{p:ever} — в вопросах, в утверждении его не ставят. {p:never} уже значит «не»: I{g:'ve} {p:never} tried it, а *не* I haven't never.",
   "note": "Глаголы-состояния (know, have, be, like) с for/since — в Present Perfect: «знаю его 5 лет» → I've known him for 5 years.",
   "examples": [
    {
@@ -391,7 +391,8 @@ window.LESSON = {
       "notes": {
        "28": "*usually* — «обычно», это подсказка Present Simple.",
        "11": "*ten years* — срок, а подсказка — слово *for* перед ним.",
-       "32": "*on Fridays* — «по пятницам», так говорят о регулярных делах в Present Simple."
+       "32": "*on Fridays* — «по пятницам», так говорят о регулярных делах в Present Simple.",
+       "19": "*for everyone* — «для всех»: здесь for не про срок, это не подсказка."
       },
       "why": "Подсказки Present Perfect здесь: for, already, ever, never, since. usually — подсказка Present Simple."
      }
@@ -1121,7 +1122,7 @@ window.LESSON = {
   {
    "type": "truefalse",
    "title": "Правильно или нет?",
-   "hint": "for — срок, since — начало. ever — только в вопросах, never — без not. yet — в конце, с not или в вопросе. После have/has — третья форма.",
+   "hint": "for — срок, since — начало. ever — в вопросах (не в утверждении), never — без not. yet — в конце, с not или в вопросе. После have/has — третья форма.",
    "items": [
     {
      "q": "Правильно ли составлено предложение?",
@@ -1174,7 +1175,7 @@ window.LESSON = {
        "Правильно",
        "Ошибка"
       ],
-      "why": "Длится до сих пор → Present Perfect; ever — только в вопросах; never — без not.",
+      "why": "Длится до сих пор → Present Perfect; ever — в вопросах, не в утверждении; never — без not.",
       "rows": [
        {
         "s": "My uncle has had his restaurant for twenty years.",
@@ -1197,8 +1198,8 @@ window.LESSON = {
        {
         "s": "They have ever eaten Chinese food.",
         "ok": false,
-        "why": "*ever* бывает только в вопросах. Можно: They have *never* eaten… или Have they ever eaten…?",
-        "brief": "ever — только в вопросе."
+        "why": "В утверждении *ever* не ставят. Можно: They have *never* eaten… или Have they ever eaten…?",
+        "brief": "ever — не в утверждении."
        },
        {
         "s": "I have already cooked the rice.",

@@ -521,7 +521,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Our History teacher ___ (бывает) be very strict.",
+     "q": "Our history teacher ___ (бывает) be very strict.",
      "answers": [
       "can"
      ],

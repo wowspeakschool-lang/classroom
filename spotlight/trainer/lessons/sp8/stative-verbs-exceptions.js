@@ -476,8 +476,7 @@ window.LESSON = {
       "q": "My legs ___ (ache) after the long walk.",
       "answers": [
        "ache",
-       "are aching",
-       "'re aching"
+       "are aching"
       ],
       "why": "Можно и *ache*, и *are aching* — смысл одинаковый.",
       "wrong": [
@@ -562,7 +561,7 @@ window.LESSON = {
       "Anna",
       "Mike"
      ],
-     "scene": "Майк заболел, Анна звонит ему.",
+     "scene": "Майк заболел, Анна пришла его навестить.",
      "lines": [
       {
        "who": 0,

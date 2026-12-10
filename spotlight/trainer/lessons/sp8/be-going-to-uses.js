@@ -101,7 +101,7 @@ window.LESSON = {
       "План (решили заранее)",
       "Признаки (сейчас случится)"
      ],
-     "why": "План — то, что решили заранее. Признаки — то, что видим сейчас: тучи, бег слишком быстро, тарелки в руках.",
+     "why": "План — то, что решили заранее. Признаки — то, что видим сейчас: тучи, слишком быстрый бег, тарелки в руках.",
      "cards": [
       {
        "t": "I'm going to invite Sam to my party.",
@@ -218,7 +218,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Look at Max! He's on the very top of that tree. He ___!",
+     "q": "Look at Max! He's at the very top of that tree. He ___!",
      "opts": [
       {
        "t": "is going to fall",
@@ -292,7 +292,8 @@ window.LESSON = {
     {
      "q": "We ___ (have) a barbecue for our new neighbours on Saturday.",
      "answers": [
-      "are going to have"
+      "are going to have",
+      "'re going to have"
      ],
      "why": "we → *are*: We *are going to have* a barbecue. Это план на субботу.",
      "wrong": [
@@ -320,7 +321,8 @@ window.LESSON = {
      "retry": {
       "q": "My parents ___ (visit) our new neighbours tomorrow.",
       "answers": [
-       "are going to visit"
+       "are going to visit",
+       "'re going to visit"
       ],
       "why": "parents = they → *are*: My parents *are going to visit*. Это план на завтра.",
       "wrong": [
@@ -350,7 +352,8 @@ window.LESSON = {
     {
      "q": "It's 8:58, and the lesson starts at 9:00! Hurry up, Dan! You ___ (be) late!",
      "answers": [
-      "are going to be"
+      "are going to be",
+      "'re going to be"
      ],
      "why": "До урока две минуты — признак: You *are going to be* late.",
      "wrong": [
@@ -377,7 +380,8 @@ window.LESSON = {
      "retry": {
       "q": "Look at Sophie! She's very pale. She ___ (be) sick!",
       "answers": [
-       "is going to be"
+       "is going to be",
+       "'s going to be"
       ],
       "why": "Софи очень бледная — признак: She *is going to be* sick.",
       "wrong": [
@@ -435,7 +439,8 @@ window.LESSON = {
      "retry": {
       "q": "Jack feels bad about the argument. He ___ (say) sorry to his sister after school.",
       "answers": [
-       "is going to say"
+       "is going to say",
+       "'s going to say"
       ],
       "why": "Джек решил извиниться — это план: He *is going to say* sorry.",
       "wrong": [
@@ -541,7 +546,7 @@ window.LESSON = {
         {
          "t": "are going to",
          "ok": true,
-         "why": "Тучи над головой — промокнем: we *are going to* get wet."
+         "why": "Тучи над головой — промокнём: we *are going to* get wet."
         },
         {
          "t": "are going",
@@ -655,7 +660,7 @@ window.LESSON = {
         "It going to rain.",
         "It rain."
        ],
-       "why": "Пропущено *is*: It*'s* (It is) going to rain."
+       "why": "Не хватает *is* (а в It rain — и going to): It*'s* (It is) going to rain."
       },
       {
        "a": [
@@ -667,13 +672,13 @@ window.LESSON = {
      ],
      "other": "Схема: It + is + going to + rain.",
      "retry": {
-      "src": "The bus is leaving, and we're still at home. (we / miss / the bus)",
+      "src": "The bus leaves in two minutes, and we're still at home. (we / miss / the bus)",
       "task": "Напиши, что сейчас случится.",
       "answers": [
        "We're going to miss the bus.",
        "We are going to miss the bus."
       ],
-      "why": "Автобус уходит, а мы дома — признак: *We're going to miss the bus*.",
+      "why": "Автобус уходит через две минуты, а мы ещё дома — признак: *We're going to miss the bus*.",
       "wrong": [
        {
         "a": [

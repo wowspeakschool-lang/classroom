@@ -61,7 +61,7 @@ window.LESSON = {
       "If it {g:wasn't raining}, …\nЕсли бы не шёл дождь, …"
      ],
      [
-      "Tom {r:was texting}.\nТом переписывался в телефоне.",
+      "Tom {r:was texting}.\nТом переписывался по телефону.",
       "If Tom {g:hadn't been texting}, …\nЕсли бы Том не переписывался, …"
      ]
     ]
@@ -1496,13 +1496,13 @@ window.LESSON = {
      }
     },
     {
-     "s": "If Mum isn't cooking, she would come to the match with us.",
-     "bad": 2,
+     "s": "Mum is cooking dinner now. If she isn't cooking, she would come to the match with us.",
+     "bad": 7,
      "fix": [
       "wasn't",
       "weren't"
      ],
-     "why": "Воображаемое «сейчас» — прошедшая форма: If Mum *wasn't* (weren't) cooking.",
+     "why": "Мама сейчас готовит — это воображаемое «сейчас», прошедшая форма: If she *wasn't* (weren't) cooking.",
      "wrong": [
       {
        "a": [
@@ -1514,16 +1514,16 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "5": "would + глагол во второй части — верно."
+      "10": "would + глагол во второй части — верно: мама готовит, это воображаемое."
      },
      "retry": {
-      "s": "If Dad isn't working today, he would take us fishing.",
-      "bad": 2,
+      "s": "Dad is working today. If he isn't working, he would take us fishing.",
+      "bad": 6,
       "fix": [
        "wasn't",
        "weren't"
       ],
-      "why": "Воображаемое «сейчас» — прошедшая форма: If Dad *wasn't* (weren't) working.",
+      "why": "Папа сегодня работает — это воображаемое «сейчас», прошедшая форма: If he *wasn't* (weren't) working.",
       "wrong": [
        {
         "a": [
@@ -1535,7 +1535,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "6": "would + глагол во второй части — верно."
+       "9": "would + глагол во второй части — верно: папа работает, это воображаемое."
       }
      }
     }

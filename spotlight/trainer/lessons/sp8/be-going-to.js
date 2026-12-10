@@ -539,7 +539,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Nice! My sister and I ___ going to bake cookies for Granny.",
+       "t": "Nice! My sister and I ___ going to bake biscuits for Granny.",
        "opts": [
         {
          "t": "are",
@@ -636,7 +636,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Great idea! I think I'm going ___ you!",
+        "t": "Great idea! I've decided — I'm going ___ you!",
         "opts": [
          {
           "t": "to join",

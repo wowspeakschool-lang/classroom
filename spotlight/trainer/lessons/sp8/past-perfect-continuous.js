@@ -538,7 +538,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "I'm so sorry. Our bus ___ in traffic since six o'clock!",
+       "t": "I'm so sorry. When I finally got off, our bus ___ in traffic since six o'clock!",
        "opts": [
         {
          "t": "had been standing",

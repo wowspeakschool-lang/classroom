@@ -521,7 +521,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "___ I take my big jacket, then?",
+        "t": "___ I take my warm jacket, then?",
         "opts": [
          {
           "t": "Shall",

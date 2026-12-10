@@ -1141,7 +1141,8 @@ window.LESSON = {
      "task": "Начни так: If …",
      "answers": [
       "If Mark had brought his skis, he could have gone skiing.",
-      "If Mark had brought his skis, he would have gone skiing."
+      "If Mark had brought his skis, he would have gone skiing.",
+      "If Mark had brought his skis, he'd have gone skiing."
      ],
      "why": "Не взял → *had brought*; не смог покататься → *could have gone*.",
      "wrong": [
@@ -1179,7 +1180,8 @@ window.LESSON = {
       "task": "Начни так: If …",
       "answers": [
        "If Lisa had had a ticket, she could have watched the concert.",
-       "If Lisa had had a ticket, she would have watched the concert."
+       "If Lisa had had a ticket, she would have watched the concert.",
+       "If Lisa had had a ticket, she'd have watched the concert."
       ],
       "why": "Не было билета → *had had* a ticket; не смогла посмотреть → *could have watched*.",
       "wrong": [

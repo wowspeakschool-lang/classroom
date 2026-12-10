@@ -55,7 +55,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "As Alex was dancing, he slipped and fell down.",
-    "ru": "Алекс танцевал, поскользнулся и упал."
+    "ru": "Когда Алекс танцевал, он поскользнулся и упал."
    },
    {
     "en": "I was walking home when it started to rain.",
@@ -733,7 +733,7 @@ window.LESSON = {
       "I was riding my bike when I fell off.",
       "When I was riding my bike, I fell off."
      ],
-     "why": "Длинное was riding прервало короткое fell off: … *when* I fell off.",
+     "why": "Короткое fell off прервало длинное was riding: … *when* I fell off.",
      "wrong": [
       {
        "a": [
@@ -756,7 +756,7 @@ window.LESSON = {
        "We were walking home when we saw a rainbow.",
        "When we were walking home, we saw a rainbow."
       ],
-      "why": "Длинное were walking прервало короткое saw: … *when* we saw a rainbow.",
+      "why": "Короткое saw прервало длинное were walking: … *when* we saw a rainbow.",
       "wrong": [
        {
         "a": [
@@ -1018,7 +1018,7 @@ window.LESSON = {
       "When I was walking to school, I met Tom.",
       "I met Tom when I was walking to school."
      ],
-     "why": "Длинное (was walking) прервало короткое (met).",
+     "why": "Короткое (met) прервало длинное (was walking).",
      "other": "Начни с I was walking to school …",
      "retry": {
       "ru": "Мы играли в футбол, когда начался дождь.",
@@ -1044,7 +1044,7 @@ window.LESSON = {
        "When we were playing football, it started to rain.",
        "It started to rain when we were playing football."
       ],
-      "why": "Длинное (were playing) прервало короткое (started).",
+      "why": "Короткое (started) прервало длинное (were playing).",
       "other": "Начни с We were playing football …"
      }
     },

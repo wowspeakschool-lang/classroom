@@ -359,7 +359,7 @@ window.LESSON = {
        "a": [
         "opened"
        ],
-       "why": "«Музей открыл президента»? Музей ничего не делал — его открыли: *was opened*."
+       "why": "Без *was* это не пассив. Музей открыли (сам президент) — *was opened*."
       },
       {
        "a": [
@@ -766,7 +766,8 @@ window.LESSON = {
      "task": "Скажи так, чтобы не называть себя. Начни с *The window…*",
      "answers": [
       "The window was broken.",
-      "The window has been broken."
+      "The window has been broken.",
+      "The window got broken."
      ],
      "why": "Пассив без *by* — виновный не назван.",
      "wrong": [
@@ -789,7 +790,8 @@ window.LESSON = {
       "task": "Скажи так, чтобы не называть себя. Начни с *Your keys…*",
       "answers": [
        "Your keys were lost.",
-       "Your keys have been lost."
+       "Your keys have been lost.",
+       "Your keys got lost."
       ],
       "why": "Пассив без *by* — виновный не назван. Keys — много: *were*.",
       "wrong": [
@@ -886,7 +888,8 @@ window.LESSON = {
      "s": "These sweaters is made from organic wool.",
      "bad": 2,
      "fix": [
-      "are"
+      "are",
+      "were"
      ],
      "why": "Sweaters — их много, поэтому *are made*.",
      "wrong": [
@@ -902,7 +905,8 @@ window.LESSON = {
       "s": "These shoes is made in Italy.",
       "bad": 2,
       "fix": [
-       "are"
+       "are",
+       "were"
       ],
       "why": "Shoes — много, поэтому *are made*.",
       "wrong": [

@@ -174,7 +174,7 @@ window.LESSON = {
        },
        {
         "t": "the",
-        "why": "Речь о том, чтобы лечь спать, а не о какой-то кровати → *go to bed*."
+        "why": "*the bed* — конкретная кровать как предмет. А лечь спать — по назначению → *go to bed*."
        },
        {
         "t": "a",
@@ -349,7 +349,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Great! Do you want to play ___ with me tomorrow?",
+        "t": "Great! Do you want to play ___ with me on Sunday morning?",
         "opts": [
          {
           "t": "chess",

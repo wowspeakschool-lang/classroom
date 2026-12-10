@@ -341,7 +341,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "I ___ all the way from the station — I didn't want to miss the fresh bread!",
+       "t": "I ___ — I didn't want to miss the fresh bread!",
        "opts": [
         {
          "t": "have been running",
@@ -716,7 +716,7 @@ window.LESSON = {
    "type": "sort",
    "title": "Как долго или следы?",
    "say": "Разложи предложения по столбикам.",
-   "hint": "Есть for, since или how long → важно, как долго. Сначала описано то, что видно сейчас (мокрый, грязный, устал), → это следы.",
+   "hint": "Есть for, since или how long → важно, как долго. Сначала описано то, что видно сейчас (мокрый, грязный, устал), — это следы.",
    "items": [
     {
      "cols": [

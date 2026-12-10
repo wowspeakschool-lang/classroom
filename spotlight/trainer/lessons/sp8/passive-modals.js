@@ -555,8 +555,8 @@ window.LESSON = {
          "why": "После got нужна 3-я форма: break – broke – *broken*."
         },
         {
-         "t": "broke",
-         "why": "*broke* — «сломал(а)». Очки сами ничего не ломали — их сломали: *got broken*."
+         "t": "get broken",
+         "why": "*get* — настоящее время. А это уже случилось: *got broken*."
         }
        ]
       },

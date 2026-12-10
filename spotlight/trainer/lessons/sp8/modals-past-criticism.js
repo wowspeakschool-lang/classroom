@@ -29,7 +29,7 @@ window.LESSON = {
     ],
     [
      "{b:ought to}\n= should",
-     "You {b:ought to} *stop* wasting time.\nТебе пора перестать тратить время зря.",
+     "You {b:ought to} *stop* wasting time.\nТебе следует перестать тратить время зря.",
      "She {b:ought to} {p:have apologised}.\nЕй следовало извиниться."
     ],
     [
@@ -157,20 +157,20 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Then you ___ a message from the coach's phone!",
+       "t": "Then you ___ the coach to call me!",
        "opts": [
         {
-         "t": "could have sent",
+         "t": "could have asked",
          "ok": true,
-         "why": "Упрёк «мог бы и…» о прошлом — *could have sent*."
+         "why": "Упрёк «мог бы и…» о прошлом — *could have asked*."
         },
         {
-         "t": "could sent",
-         "why": "Пропущено *have*: could *have* sent."
+         "t": "could asked",
+         "why": "Пропущено *have*: could *have* asked."
         },
         {
-         "t": "could have send",
-         "why": "После have — V3: send – sent – *sent*."
+         "t": "could have ask",
+         "why": "После have — V3: ask → *asked*."
         }
        ]
       },
@@ -198,7 +198,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "О прошлом: should have called, would have called, could have sent. На будущее: ought to know.",
+     "why": "О прошлом: should have called, would have called, could have asked. На будущее: ought to know.",
      "retry": {
       "names": [
        "Ann",
@@ -726,7 +726,7 @@ window.LESSON = {
      }
     },
     {
-     "src": "I was able to give you a lift, but you didn't ask.",
+     "src": "It was possible for me to give you a lift, but you didn't ask.",
      "task": "Начни так: I could…",
      "answers": [
       "I could have given you a lift.",
@@ -751,7 +751,7 @@ window.LESSON = {
      ],
      "other": "Схема: I could have + V3 …",
      "retry": {
-      "src": "We were able to win, but we didn't.",
+      "src": "It was possible for us to win, but we didn't.",
       "task": "Начни так: We could…",
       "answers": [
        "We could have won.",
@@ -961,7 +961,7 @@ window.LESSON = {
      "fix": [
       "have"
      ],
-     "why": "После модального — всегда *have*, даже с he, she, it.",
+     "why": "После модального — всегда *have*, не has.",
      "wrong": [
       {
        "a": [

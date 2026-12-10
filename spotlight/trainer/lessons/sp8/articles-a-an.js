@@ -175,8 +175,8 @@ window.LESSON = {
        "why": "«За килограмм» — *a kilo*: £5 a kilo."
       },
       {
-       "t": "the",
-       "why": "Цена «за килограмм» — *a kilo*, не the."
+       "t": "an",
+       "why": "kilo начинается с согласного звука → *a kilo*, не an."
       },
       {
        "t": "for",
@@ -192,8 +192,8 @@ window.LESSON = {
         "why": "«За буханку» — *a loaf*: £1.20 a loaf."
        },
        {
-        "t": "the",
-        "why": "Цена «за буханку» — *a loaf*, не the."
+        "t": "an",
+        "why": "loaf начинается с согласного звука → *a loaf*, не an."
        },
        {
         "t": "for",
@@ -302,8 +302,8 @@ window.LESSON = {
          "why": "«За килограмм» — *a kilo*."
         },
         {
-         "t": "the",
-         "why": "Цена «за килограмм» — *a kilo*, не the."
+         "t": "an",
+         "why": "kilo начинается с согласного звука → *a kilo*, не an."
         },
         {
          "t": "for",
@@ -436,8 +436,8 @@ window.LESSON = {
           "why": "«За килограмм» — *a kilo*."
          },
          {
-          "t": "the",
-          "why": "Цена «за килограмм» — *a kilo*, не the."
+          "t": "an",
+          "why": "kilo начинается с согласного звука → *a kilo*, не an."
          }
         ]
        }
@@ -728,18 +728,18 @@ window.LESSON = {
    "hint": "«За килограмм, в неделю» — *a*; перед hour — *an*; a cold, a fever, a headache — с a.",
    "items": [
     {
-     "s": "Bananas cost £1 the kilo at the market.",
+     "s": "Bananas cost £1 an kilo at the market.",
      "bad": 3,
      "fix": [
       "a"
      ],
-     "why": "«За килограмм» — *a kilo*.",
+     "why": "«За килограмм» — *a kilo*: kilo начинается с согласного звука.",
      "wrong": [
       {
        "a": [
-        "an"
+        "the"
        ],
-       "why": "kilo начинается с согласного звука → *a kilo*."
+       "why": "Цена «за килограмм» — *a kilo*."
       }
      ],
      "pick": {

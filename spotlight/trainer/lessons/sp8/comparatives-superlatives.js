@@ -749,7 +749,8 @@ window.LESSON = {
      "src": "Tom is 160 cm. Jack is 170 cm. (Jack / tall / Tom)",
      "task": "Напиши одно предложение со сравнением.",
      "answers": [
-      "Jack is taller than Tom."
+      "Jack is taller than Tom.",
+      "Jack's taller than Tom."
      ],
      "why": "tall — короткое слово: Jack is *taller than* Tom.",
      "wrong": [
@@ -797,7 +798,8 @@ window.LESSON = {
      "src": "Lisa talks to everyone. Her brother doesn't talk much. (Lisa / sociable / her brother)",
      "task": "Напиши одно предложение со сравнением.",
      "answers": [
-      "Lisa is more sociable than her brother."
+      "Lisa is more sociable than her brother.",
+      "Lisa's more sociable than her brother."
      ],
      "why": "sociable — длинное слово: Lisa is *more sociable than* her brother.",
      "wrong": [
@@ -819,7 +821,8 @@ window.LESSON = {
       "src": "Kate has got 200 friends online. Ann has got 50. (Kate / popular / Ann)",
       "task": "Напиши одно предложение со сравнением.",
       "answers": [
-       "Kate is more popular than Ann."
+       "Kate is more popular than Ann.",
+       "Kate's more popular than Ann."
       ],
       "why": "popular — длинное слово: Kate is *more popular than* Ann.",
       "wrong": [
@@ -866,7 +869,8 @@ window.LESSON = {
       "src": "Lucy always helps everyone in our class. (Lucy / helpful / person / in our class)",
       "task": "Напиши, кто самый.",
       "answers": [
-       "Lucy is the most helpful person in our class."
+       "Lucy is the most helpful person in our class.",
+       "Lucy's the most helpful person in our class."
       ],
       "why": "helpful — длинное слово: Lucy is *the most helpful* person *in* our class.",
       "wrong": [

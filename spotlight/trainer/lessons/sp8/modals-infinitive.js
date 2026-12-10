@@ -595,7 +595,7 @@ window.LESSON = {
       {
        "t": "He can't be serious.",
        "c": 0,
-       "why": "can't + *be* — «не может быть, что он (сейчас) серьёзно»."
+       "why": "can't + *be* — «не может быть, что он (сейчас) говорит серьёзно»."
       },
       {
        "t": "He can't have meant it.",
@@ -720,7 +720,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Look! There's a note on her door. It says: Kate, your phone is in my office."
+       "t": "Look! There's a note on her door. It says, \"Kate, your phone is in my office.\""
       },
       {
        "who": 1,

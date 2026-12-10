@@ -55,7 +55,7 @@ window.LESSON = {
       "{b:sugar, salt, flour, rice}"
      ],
      [
-      "другие вещества",
+      "вещества, газ, тепло",
       "{b:blood, oxygen, air, heat}"
      ]
     ]
@@ -692,7 +692,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Как будет «много»?",
-   "hint": "Исчисляемые: + -s, после ch, x и часто после o — + -es; child → children. Неисчисляемые — без -s.",
+   "hint": "Исчисляемые: + -s, после ch, x и часто после o — + -es, согласная + y → -ies; child → children. Неисчисляемые — без -s.",
    "items": [
     {
      "pairs": [

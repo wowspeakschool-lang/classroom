@@ -105,7 +105,7 @@ window.LESSON = {
       "Прямо сейчас",
       "Временно, в эти дни"
      ],
-     "why": "Look!, Listen!, Shh!, Hurry up! — действие идёт прямо сейчас. this week, this month, at present — временная ситуация.",
+     "why": "Look!, Listen!, Shh! — действие идёт прямо сейчас. this week, this month, at present — временная ситуация.",
      "cards": [
       {
        "t": "Listen! Someone is knocking at the door.",
@@ -188,8 +188,7 @@ window.LESSON = {
     {
      "q": "Look! Our new neighbours ___ (move) in next door.",
      "answers": [
-      "are moving",
-      "'re moving"
+      "are moving"
      ],
      "why": "*Look!* — прямо сейчас; neighbours — много людей (they), поэтому *are moving*.",
      "wrong": [
@@ -265,7 +264,7 @@ window.LESSON = {
        "a": [
         "are crying"
        ],
-       "why": "the baby — один (he / she), поэтому *is crying*."
+       "why": "the baby — один (it), поэтому *is crying*."
       },
       {
        "a": [
@@ -279,8 +278,7 @@ window.LESSON = {
      "retry": {
       "q": "Look! Those boys ___ (swim) in the river.",
       "answers": [
-       "are swimming",
-       "'re swimming"
+       "are swimming"
       ],
       "why": "*Look!* — мальчики плавают прямо сейчас: *are swimming*. У swim m удваивается.",
       "wrong": [
@@ -498,7 +496,7 @@ window.LESSON = {
      ],
      "notes": {
       "3": "*writing* — письмо пишут прямо сейчас, в эту минуту. Это «сейчас», а не «временно».",
-      "28": "*Right now* — дедушка печёт блины прямо сейчас. Это «сейчас», а не «временно»."
+      "28": "*making* — дедушка печёт блины прямо сейчас (right now). Это «сейчас», а не «временно»."
      },
      "why": "Временно: I'm staying here *this week*, my parents are working in Kazan *this month*. Прямо сейчас: I'm writing, Grandpa is making pancakes *right now*.",
      "retry": {
@@ -509,7 +507,7 @@ window.LESSON = {
        27
       ],
       "notes": {
-       "3": "*at the moment* — я сижу в библиотеке прямо сейчас. Это «сейчас», а не «временно»."
+       "3": "*sitting* — я сижу в библиотеке прямо сейчас (at the moment). Это «сейчас», а не «временно»."
       },
       "why": "Временно: we're having lessons in the hall *this week*, my sister is studying in London *this year*. Прямо сейчас: I'm sitting in the library *at the moment*."
      }
@@ -631,7 +629,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "OK. And where's your mum? Is she at work?"
+        "t": "OK. And where's your mum? Is she at home?"
        },
        {
         "who": 1,
@@ -908,7 +906,8 @@ window.LESSON = {
      "s": "Hurry up! Everybody waits for you outside.",
      "bad": 3,
      "fix": [
-      "is waiting"
+      "is waiting",
+      "'s waiting"
      ],
      "why": "*Hurry up!* — тебя ждут прямо сейчас: Everybody *is waiting*. Everybody — как he / she, поэтому is.",
      "wrong": [

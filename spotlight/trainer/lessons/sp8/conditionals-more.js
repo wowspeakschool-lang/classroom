@@ -765,8 +765,8 @@ window.LESSON = {
         "why": "Так бывает всегда — можно When you mix… Подходит."
        },
        {
-        "t": "If people don't drink, they get thirsty.",
-        "why": "Так бывает всегда — можно When people don't drink… Подходит."
+        "t": "If you don't drink enough water, you get thirsty.",
+        "why": "Так бывает всегда — можно When you don't drink enough water… Подходит."
        },
        {
         "t": "If our team wins tomorrow, we'll have a party.",

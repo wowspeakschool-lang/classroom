@@ -19,7 +19,7 @@ window.LESSON = {
    "rows": [
     [
      "{b:must}",
-     "I {b:must} revise for the test.\nЯ должен повторить к контрольной.",
+     "I {b:must} revise for the test.\nЯ должен повторить материал к контрольной.",
      "я сам так решил; долг; строгое правило"
     ],
     [
@@ -162,7 +162,7 @@ window.LESSON = {
    "hint": "После must — глагол без to, и must не меняется. С he, she, it — has to / doesn't have to.",
    "items": [
     {
-     "q": "Ben ___ revise for his History exam — it's on Monday.",
+     "q": "Ben ___ revise for his history exam — it's on Monday.",
      "opts": [
       {
        "t": "has to",
@@ -985,7 +985,8 @@ window.LESSON = {
      "answer": "We must hand in our project on Friday.",
      "alt": [
       "On Friday we must hand in our project.",
-      "We must hand our project in on Friday."
+      "We must hand our project in on Friday.",
+      "On Friday we must hand our project in."
      ],
      "why": "*must* + глагол без to: must hand in.",
      "extraWhy": {

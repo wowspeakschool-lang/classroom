@@ -108,7 +108,7 @@ window.LESSON = {
    },
    {
     "en": "If you tried snowboarding, you might love it.",
-    "ru": "Если бы ты попробовал сноуборд, он, возможно, тебе бы очень понравился."
+    "ru": "Если бы ты попробовал сноуборд, возможно, он бы тебе очень понравился."
    },
    {
     "en": "If they built a skate park here, I would go there every day.",
@@ -968,7 +968,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Past Simple — не всегда прошлое",
-   "hint": "После if в типе 2 Past Simple значит «если бы» — это о настоящем или будущем. Настоящее прошлое — со словами last year, yesterday, ago.",
+   "hint": "После if в типе 2 Past Simple значит «если бы» — это о настоящем или будущем. Реальное прошлое — со словами last year, yesterday, ago.",
    "items": [
     {
      "task": "Нажми на глаголы в Past Simple, которые значат «если бы», а не прошлое.",
@@ -978,7 +978,7 @@ window.LESSON = {
       17
      ],
      "notes": {
-      "30": "*played* — настоящее прошлое (last year): я правда играл. Это не «если бы»."
+      "30": "*played* — реальное прошлое (last year): я правда играл. Это не «если бы»."
      },
      "why": "«Если бы»: had, bought — после if в типе 2. А played (last year) — обычное прошлое.",
      "retry": {
@@ -989,7 +989,7 @@ window.LESSON = {
        19
       ],
       "notes": {
-       "31": "*went* — настоящее прошлое (last summer): мы правда ездили. Это не «если бы»."
+       "31": "*went* — реальное прошлое (last summer): мы правда ездили. Это не «если бы»."
       },
       "why": "«Если бы»: had, lived — после if в типе 2. А went (last summer) — обычное прошлое."
      }
@@ -1115,12 +1115,12 @@ window.LESSON = {
    "hint": "Тип 2: в части с if — Past Simple, в результате — would / could / might, а не will.",
    "items": [
     {
-     "s": "If I have a dog, I would call it Rex.",
-     "bad": 2,
+     "s": "We can't have pets in our flat. If I have a dog, I would call it Rex.",
+     "bad": 9,
      "fix": [
       "had"
      ],
-     "why": "В результате would — значит, тип 2, в части с if Past Simple: *had*.",
+     "why": "Питомцев держать нельзя — это «если бы», тип 2: в части с if Past Simple: *had*.",
      "wrong": [
       {
        "a": [
@@ -1130,15 +1130,15 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "6": "*would* — верно: результат в типе 2."
+      "13": "*would* — верно: собаки нет и не будет, это «если бы» — тип 2."
      },
      "retry": {
-      "s": "If we live in a big house, we would have a games room.",
-      "bad": 2,
+      "s": "Our flat is very small. If we live in a big house, we would have a games room.",
+      "bad": 7,
       "fix": [
        "lived"
       ],
-      "why": "В результате would — значит, тип 2, в части с if Past Simple: *lived*.",
+      "why": "Квартира маленькая, большого дома нет — это «если бы», тип 2: в части с if Past Simple: *lived*.",
       "wrong": [
        {
         "a": [
@@ -1148,19 +1148,19 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "8": "*would* — верно: результат в типе 2."
+       "13": "*would* — верно: большого дома нет, это «если бы» — тип 2."
       }
      }
     },
     {
-     "s": "If my friends came round, we will play board games all night.",
-     "bad": 6,
+     "s": "My friends live in another city. If they came round, we will play board games all night.",
+     "bad": 11,
      "fix": [
       "would",
       "could",
       "might"
      ],
-     "why": "В части с if Past Simple (came) — тип 2: в результате *would* (could, might).",
+     "why": "Друзья живут в другом городе — это «если бы», тип 2: в части с if Past Simple (came), в результате *would* (could, might).",
      "wrong": [
       {
        "a": [
@@ -1170,17 +1170,17 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "3": "*came* — верно: Past Simple в части с if."
+      "8": "*came* — верно: друзья далеко, это «если бы» — Past Simple в части с if."
      },
      "retry": {
-      "s": "If it snowed tomorrow, we will build a snowman.",
-      "bad": 5,
+      "s": "It's the middle of July. If it snowed tomorrow, we will build a snowman.",
+      "bad": 10,
       "fix": [
        "would",
        "could",
        "might"
       ],
-      "why": "В части с if Past Simple (snowed) — тип 2: в результате *would* (could, might).",
+      "why": "Снег в июле почти невозможен — это «если бы», тип 2: в части с if Past Simple (snowed), в результате *would* (could, might).",
       "wrong": [
        {
         "a": [
@@ -1190,7 +1190,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "2": "*snowed* — верно: Past Simple в части с if."
+       "7": "*snowed* — верно: снег в июле почти невозможен, это «если бы» — Past Simple в части с if."
       }
      }
     }

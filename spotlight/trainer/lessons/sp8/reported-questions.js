@@ -77,8 +77,8 @@ window.LESSON = {
   "note": "*please, well, oh* в пересказе пропадают. После asked время сдвигается на шаг назад: live → {b:lived}, is → {b:was}, can → {b:could}; you → I, your → my.",
   "examples": [
    {
-    "en": "The officer asked me where I was from.",
-    "ru": "Офицер спросил меня, откуда я."
+    "en": "The passport officer asked me where I was from.",
+    "ru": "Сотрудник паспортного контроля спросил меня, откуда я."
    },
    {
     "en": "My host mum asked if I liked British food.",
@@ -967,7 +967,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Впиши слово",
    "say": "Впиши одно слово.",
-   "hint": "«Да / нет» → if / whether. do/does пропадают, глагол — на шаг назад: is → was, are → were, start → started.",
+   "hint": "«Да / нет» → if / whether. do/does пропадают, глагол — на шаг назад: can → could, like → liked.",
    "items": [
     {
      "q": "\"Is the museum open on Sundays?\" → She asked ___ the museum was open on Sundays.",

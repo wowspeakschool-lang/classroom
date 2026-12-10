@@ -63,7 +63,7 @@ window.LESSON = {
     "ru": "Не могли бы вы говорить медленнее?"
    },
    {
-    "en": "Emma sings better than everyone in our class.",
+    "en": "Emma sings better than anyone else in our class.",
     "ru": "Эмма поёт лучше всех в нашем классе."
    },
    {
@@ -208,7 +208,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Mia works ___ than anyone in our class.",
+      "q": "Mia works ___ than anyone else in our class.",
       "opts": [
        {
         "t": "harder",
@@ -340,7 +340,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Впиши нужную форму",
    "say": "Наречие дано в скобках. Пиши только пропущенное.",
-   "hint": "Есть than — «-ее, чем»; есть the — «лучше всех». early → earlier; на -ly → more …; well → better / best; badly → worse / worst.",
+   "hint": "Есть than — «-ее, чем»; есть the — «лучше всех». Короткие — -er (y → i, после e — только -r); на -ly → more …; well → better / best; badly → worse / worst.",
    "items": [
     {
      "q": "Tom always arrives ___ (late) than me.",
@@ -608,7 +608,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Спортивный праздник",
-   "hint": "fast → faster, early → earlier, high → the highest, well → better, на -ly → more …",
+   "hint": "Короткие наречия — -er / -est (y → i), на -ly — more …, у well и badly особые формы.",
    "items": [
     {
      "names": [
@@ -619,7 +619,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Did you see the 100 metres? Sam ran ___ than everyone!",
+       "t": "Did you see the 100 metres? Sam ran ___ than everyone else!",
        "opts": [
         {
          "t": "faster",
@@ -953,17 +953,17 @@ window.LESSON = {
    "hint": "Ищи, *как* кто-то что-то делает лучше / быстрее / раньше: формы на -er, better, worse и more + наречие на -ly.",
    "items": [
     {
-     "text": "In our family, Dad gets up earlier than everyone. Mum drives more carefully than Dad. My sister swims faster than me, but I play chess better than her.",
+     "text": "In our family, Dad gets up earlier than everyone else. Mum drives more carefully than Dad. My sister swims faster than me, but I play chess better than her.",
      "ok": [
       6,
-      11,
       12,
-      18,
-      25
+      13,
+      19,
+      26
      ],
      "notes": {
       "8": "*everyone* — «все», это не сравнение.",
-      "24": "*chess* — «шахматы», это не сравнение."
+      "25": "*chess* — «шахматы», это не сравнение."
      },
      "task": "Нажми на все сравнительные формы наречий (раньше, быстрее, лучше…). Если форма из двух слов — отметь оба.",
      "why": "earlier, more carefully, faster, better — так сравнивают, как кто-то что-то делает.",
@@ -990,7 +990,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "say": "Нажми на слово с ошибкой и впиши правильное.",
-   "hint": "С than — better / worse, а не best / worst. Наречия на -ly — с more. early → earlier, late → later.",
+   "hint": "С than — better / worse, а не best / worst. Наречия на -ly — с more. Короткие — с -er: y → i, после e — только -r.",
    "items": [
     {
      "s": "Kate sings best than her sister.",

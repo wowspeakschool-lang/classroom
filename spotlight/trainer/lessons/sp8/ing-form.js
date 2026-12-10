@@ -799,7 +799,7 @@ window.LESSON = {
       "Верно",
       "Неверно"
      ],
-     "why": "Глаголы avoid, mind, suggest, выражения there's no point, предлоги (at, to в be used to) — дальше -ing.",
+     "why": "Глаголы love, mind, выражение there's no point (in), предлоги (at, to в be used to) — дальше -ing.",
      "rows": [
       {
        "s": "I love reading about wild animals.",
@@ -838,7 +838,7 @@ window.LESSON = {
        "Верно",
        "Неверно"
       ],
-      "why": "Глаголы avoid, imagine, suggest, выражения it's not worth, предлоги (in, to в look forward to) — дальше -ing.",
+      "why": "Глаголы hate, imagine, выражение it's not worth, предлоги (in, to в look forward to) — дальше -ing.",
       "rows": [
        {
         "s": "My brother hates getting up early.",

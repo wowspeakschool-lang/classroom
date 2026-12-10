@@ -406,8 +406,7 @@ window.LESSON = {
       "q": "My parents ___ (not / watch) TV.",
       "answers": [
        "aren't watching",
-       "are not watching",
-       "'re not watching"
+       "are not watching"
       ],
       "why": "parents — «они» → *aren't* + watching.",
       "wrong": [

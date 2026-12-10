@@ -234,7 +234,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери, как правильно",
-   "hint": "big → bigger (удвоение), nice → nicer (только -r), lazy → lazier (y → i). Короткие слова — без more.",
+   "hint": "thin → thinner (удвоение), safe → safer (только -r), easy → easier (y → i). Короткие слова — без more.",
    "items": [
     {
      "q": "This summer is ___ than last summer.",
@@ -635,7 +635,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Семейные фото",
-   "hint": "big → bigger, curly → curliest, funny → funniest, hot → hotter. friendly — двумя способами.",
+   "hint": "Одна гласная + одна согласная — удвой; на -e — только -r / -st; согласная + y — y → i. friendly и quiet можно сравнивать двумя способами.",
    "items": [
     {
      "names": [
@@ -973,7 +973,7 @@ window.LESSON = {
    "hint": "Проверь каждое слово на -er / -est: нужно ли удвоение, нет ли лишнего e, поменяли ли y на i.",
    "items": [
     {
-     "text": "My best friend Jess is funnyer than me. She's got the curlyest hair in our class, and she's nicer than everyone. Her brother is biger and lazyer than her!",
+     "text": "My best friend Jess is funnyer than me. She's got the curlyest hair in our class, and she's nicer than anyone. Her brother is biger and lazyer than her!",
      "ok": [
       5,
       11,
@@ -1004,7 +1004,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Найди пару",
-   "hint": "Удвоение (big → bigger), только -r (nice → nicer), y → i (happy → happier).",
+   "hint": "Удвоение (wet → wetter), только -r (safe → safer), y → i (lazy → lazier).",
    "items": [
     {
      "pairs": [

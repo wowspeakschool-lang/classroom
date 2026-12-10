@@ -328,7 +328,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "OK. My dad ___ us to the station — he's got the car today.",
+       "t": "OK. My dad ___ us to the station — he isn't working tomorrow.",
        "opts": [
         {
          "t": "is driving",
@@ -1045,7 +1045,8 @@ window.LESSON = {
      "answers": [
       "This week Anna is taking the bus to school.",
       "This week Anna's taking the bus to school.",
-      "This week Anna is taking the bus."
+      "This week Anna is taking the bus.",
+      "This week Anna's taking the bus."
      ],
      "why": "*This week* — временно: Anna *is taking* the bus.",
      "wrong": [

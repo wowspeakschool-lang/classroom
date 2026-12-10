@@ -379,7 +379,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "The news ___ really good: we've won the competition!",
+     "q": "Listen, everyone! The news ___ really good: we've won the competition!",
      "answers": [
       "is"
      ],
@@ -395,7 +395,7 @@ window.LESSON = {
        "a": [
         "was"
        ],
-       "why": "Новость узнали только что (we've won) — говорим о сейчас: The news *is*…"
+       "why": "Новость сообщают прямо сейчас (Listen, everyone!) — нужно настоящее время: The news *is*…"
       }
      ],
      "other": "Нужен глагол be: is или are.",
@@ -910,8 +910,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "The news are very exciting today.",
-     "bad": 2,
+     "s": "Listen! The news are very exciting.",
+     "bad": 3,
      "fix": [
       "is"
      ],
@@ -921,11 +921,11 @@ window.LESSON = {
        "a": [
         "was"
        ],
-       "why": "Сказано today — речь о сегодня, нужно настоящее время: *is*."
+       "why": "Listen! — новость звучит прямо сейчас, нужно настоящее время: *is*."
       }
      ],
      "pick": {
-      "1": "*news* — верно: это слово всегда с -s, но глагол при нём — is."
+      "2": "*news* — верно: это слово всегда с -s, но глагол при нём — is."
      },
      "retry": {
       "s": "Your money are in your coat pocket.",

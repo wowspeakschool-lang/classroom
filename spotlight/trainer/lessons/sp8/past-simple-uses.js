@@ -1126,7 +1126,7 @@ window.LESSON = {
      ],
      "pick": {
       "1": "*moved* — верно: прошлое.",
-      "3": "*two years* — верно: срок."
+      "3": "*two* — верно: two years — срок."
      },
      "retry": {
       "s": "Tom left the party ten minutes before.",
@@ -1146,7 +1146,7 @@ window.LESSON = {
       ],
       "pick": {
        "1": "*left* — верно: прошлое от leave.",
-       "5": "*ten minutes* — верно: срок."
+       "5": "*minutes* — верно: ten minutes — срок."
       }
      }
     },
@@ -1167,7 +1167,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "3": "*last weekend* — верно: «в прошлые выходные».",
+      "3": "*last* — верно: last weekend — «в прошлые выходные».",
       "2": "*us* — верно: «нас»."
      },
      "retry": {
@@ -1187,7 +1187,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "0": "*Yesterday morning* — верно: «вчера утром».",
+       "0": "*Yesterday* — верно: yesterday morning — «вчера утром».",
        "5": "*bus* — верно."
       }
      }

@@ -46,7 +46,7 @@ window.LESSON = {
      [
       "*Тип 1*",
       "один *конкретный* случай в будущем",
-      "есть tomorrow, on Saturday, next week…: If we win *on Saturday*, we'll {o:celebrate}."
+      "есть tomorrow, on Saturday, next week…: If we win *on Saturday*, we{o:'ll} celebrate."
      ]
     ]
    }
@@ -553,9 +553,9 @@ window.LESSON = {
        "why": "Ниже нуля вода замерзает: water *freezes*."
       },
       {
-       "l": "If you run fast,",
-       "r": "your heart beats faster.",
-       "why": "Бежишь — сердце бьётся чаще: your heart *beats* faster."
+       "l": "If you heat water to 100 degrees,",
+       "r": "it boils.",
+       "why": "Нагрели воду до 100 градусов — она кипит: it *boils*."
       }
      ],
      "retry": {

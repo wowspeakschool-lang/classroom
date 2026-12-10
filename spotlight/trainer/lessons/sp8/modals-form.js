@@ -28,12 +28,12 @@ window.LESSON = {
     ],
     [
      "*вопрос*",
-     "{b:Can} she swim?\n{b:May} I come in?\nМожно войти?",
+     "{b:Can} she swim?\nОна умеет плавать?\n{b:May} I come in?\nМожно войти?",
      "Does she can swim?"
     ],
     [
      "*отрицание*",
-     "You {b:must}{r:n't} cheat.\nНельзя списывать.\nYou {b:should} {r:not} worry.",
+     "You {b:must}{r:n't} cheat.\nНельзя списывать.\nYou {b:should} {r:not} worry.\nНе стоит волноваться.",
      "You don't must cheat."
     ]
    ]

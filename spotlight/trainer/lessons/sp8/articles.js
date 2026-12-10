@@ -98,9 +98,9 @@ window.LESSON = {
      "why": "a/an — один, какой-то; the — единственный на свете, инструмент, историческое событие; без артикля — много или вещество вообще.",
      "cards": [
       {
-       "t": "I'd like … ice cream, please.",
+       "t": "I'd like … sandwich, please.",
        "c": 0,
-       "why": "Одно мороженое, какое-нибудь → *an ice cream* (ice начинается с гласного звука)."
+       "why": "Один сэндвич, какой-нибудь → *a sandwich*."
       },
       {
        "t": "We need … loaf of bread.",
@@ -773,9 +773,9 @@ window.LESSON = {
         "brief": "Перед согласным звуком → a."
        },
        {
-        "s": "The lemons are sour.",
+        "s": "The lemons are usually sour.",
         "ok": false,
-        "why": "Лимоны вообще, любые → без артикля: *Lemons are sour.*",
+        "why": "Лимоны вообще, любые → без артикля: *Lemons are usually sour.*",
         "brief": "Вообще → без артикля."
        }
       ]
@@ -828,7 +828,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "Can I have the apple and a carrot, please?",
+     "s": "Can I have a apple and a carrot, please?",
      "bad": 3,
      "fix": [
       "an"
@@ -837,16 +837,16 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
-        "a"
+        "the"
        ],
-       "why": "apple начинается с гласного звука → *an*."
+       "why": "Яблоко любое, какое-нибудь, о нём говорим впервые → *an apple*."
       }
      ],
      "pick": {
       "6": "*a* перед carrot — верно: одна морковка, согласный звук."
      },
      "retry": {
-      "s": "I'd like the egg and a slice of toast.",
+      "s": "I'd like a egg and a slice of toast.",
       "bad": 2,
       "fix": [
        "an"
@@ -855,9 +855,9 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "a"
+         "the"
         ],
-        "why": "egg начинается с гласного звука → *an*."
+        "why": "Яйцо любое, какое-нибудь, о нём говорим впервые → *an egg*."
        }
       ],
       "pick": {

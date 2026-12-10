@@ -760,11 +760,11 @@ window.LESSON = {
      }
     },
     {
-     "q": "The prize ___ (give) to the youngest girl in our class.",
+     "q": "The prize ___ (give) to the youngest girl in our class yesterday.",
      "answers": [
       "was given"
      ],
-     "why": "С предмета: *The prize was given* + to кому.",
+     "why": "С предмета: *The prize was given* + to кому. Yesterday — прошлое.",
      "wrong": [
       {
        "a": [
@@ -787,11 +787,11 @@ window.LESSON = {
      ],
      "other": "was + третья форма give.",
      "retry": {
-      "q": "These photos ___ (show) to the police.",
+      "q": "These photos ___ (show) to the police last night.",
       "answers": [
        "were shown"
       ],
-      "why": "С предмета: *These photos were shown* + to кому. Photos — много.",
+      "why": "С предмета: *These photos were shown* + to кому. Photos — много, last night — прошлое.",
       "wrong": [
        {
         "a": [
@@ -937,7 +937,7 @@ window.LESSON = {
       "Верно",
       "Неверно"
      ],
-     "why": "give/offer/send — два способа пассива; explain — только с предмета + to; resemble, happen — без пассива.",
+     "why": "give — два способа пассива; explain — только с предмета + to; resemble, arrive — без пассива.",
      "rows": [
       {
        "s": "Kate was given a new phone.",
@@ -976,7 +976,7 @@ window.LESSON = {
        "Верно",
        "Неверно"
       ],
-      "why": "show/tell/lend — два способа пассива; announce — только с предмета + to; suit, happen — без пассива.",
+      "why": "lend — два способа пассива; announce — только с предмета + to; suit, happen — без пассива.",
       "rows": [
        {
         "s": "Tom was lent some money.",

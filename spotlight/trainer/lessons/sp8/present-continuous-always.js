@@ -204,8 +204,7 @@ window.LESSON = {
      "retry": {
       "q": "Food prices ___ (rise) these days.",
       "answers": [
-       "are rising",
-       "'re rising"
+       "are rising"
       ],
       "why": "Цены растут, меняются в этот период: *are rising*. У rise e выпадает.",
       "wrong": [

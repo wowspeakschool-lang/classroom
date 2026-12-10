@@ -1289,7 +1289,7 @@ window.LESSON = {
       "why": "*tell the truth* + кому: Please tell me the truth.",
       "other": "Начни с Please tell me…",
       "alt": [
-       "Tell me the truth please."
+       "Tell me the truth, please."
       ]
      }
     }

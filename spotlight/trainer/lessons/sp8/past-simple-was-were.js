@@ -384,7 +384,7 @@ window.LESSON = {
      ],
      "other": "Нужно was или were.",
      "retry": {
-      "q": "You ___ right about the new boy — he's really nice!",
+      "q": "You ___ late for the party yesterday, Jack!",
       "answers": [
        "were"
       ],
@@ -401,14 +401,14 @@ window.LESSON = {
          "are",
          "is"
         ],
-        "why": "Ты был прав раньше — нужно прошедшее время: *were*."
+        "why": "Это было вчера — нужно прошедшее время: *were*."
        }
       ],
       "other": "Нужно was или were."
      }
     },
     {
-     "q": "The music at the disco ___ really loud.",
+     "q": "The music at the disco last night ___ really loud.",
      "answers": [
       "was"
      ],
@@ -430,7 +430,7 @@ window.LESSON = {
      ],
      "other": "Нужно was или were.",
      "retry": {
-      "q": "My grandma ___ very happy to see us.",
+      "q": "Last Sunday my grandma ___ very happy to see us.",
       "answers": [
        "was"
       ],
@@ -447,7 +447,7 @@ window.LESSON = {
          "is",
          "are"
         ],
-        "why": "Это было в прошлом — нужно *was*."
+        "why": "Это было в прошлое воскресенье — нужно прошедшее время: *was*."
        }
       ],
       "other": "Нужно was или were."
@@ -476,7 +476,7 @@ window.LESSON = {
      ],
      "other": "Нужно was или were.",
      "retry": {
-      "q": "All the people at the meeting ___ very friendly.",
+      "q": "All the people at the meeting yesterday ___ very friendly.",
       "answers": [
        "were"
       ],
@@ -500,7 +500,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "I ___ really tired after the long trip.",
+     "q": "Yesterday I ___ really tired after the long trip.",
      "answers": [
       "was"
      ],
@@ -516,12 +516,12 @@ window.LESSON = {
        "a": [
         "am"
        ],
-       "why": "Это было после поездки, в прошлом: *was*."
+       "why": "Это было вчера, после поездки: *was*."
       }
      ],
      "other": "Нужно was или were.",
      "retry": {
-      "q": "It ___ a lovely evening.",
+      "q": "Thanks for the party last night — it ___ a lovely evening!",
       "answers": [
        "was"
       ],
@@ -1070,7 +1070,7 @@ window.LESSON = {
       ],
       "pick": {
        "5": "*letter* — верно.",
-       "9": "*pen friend* — верно: «друг по переписке»."
+       "9": "*friend* — верно: pen friend — «друг по переписке»."
       }
      }
     },
@@ -1090,7 +1090,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "3": "*nervous* — верно: «волновался».",
+      "3": "*nervous* — верно: «волновался (волновалась)».",
       "6": "*first* — верно."
      },
      "retry": {

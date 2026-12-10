@@ -462,7 +462,7 @@ window.LESSON = {
          "will opened",
          "will open"
         ],
-        "why": "Парк сам ничего не откроет — пассив: *will be opened*."
+        "why": "Нужен пассив — will + *be* + V3: *will be opened*. (*will open* — «откроется», это не пассив.)"
        },
        {
         "a": [

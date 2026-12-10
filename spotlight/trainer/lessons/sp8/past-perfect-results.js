@@ -273,7 +273,7 @@ window.LESSON = {
        },
        {
         "t": "had been leaving",
-        "why": "Тетрадь оставляют один раз — это итог, а не долгое занятие: *had left*."
+        "why": "Домашку оставили один раз — это итог, а не долгое занятие: *had left*."
        },
        {
         "t": "had leaved",
@@ -596,7 +596,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Because I ___ all the way to the café!",
+       "t": "Because I ___ for twenty minutes!",
        "opts": [
         {
          "t": "had been running",

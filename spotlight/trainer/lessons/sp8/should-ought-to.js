@@ -312,8 +312,8 @@ window.LESSON = {
       },
       {
        "l": "There's too much rubbish in the park.",
-       "r": "People ought to recycle more.",
-       "why": "Много мусора — людям следует больше сдавать на переработку."
+       "r": "People ought to take their rubbish home.",
+       "why": "Много мусора — людям следует уносить мусор с собой."
       },
       {
        "l": "A new boy has joined our class.",
@@ -363,7 +363,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "We have to write ideas for the school council. Any thoughts?"
+       "t": "We have to give the school council some ideas. Any thoughts?"
       },
       {
        "who": 1,

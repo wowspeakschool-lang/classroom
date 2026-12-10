@@ -831,8 +831,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "Можно {b:were} и {o:was}",
-      "Только {b:were}"
+      "Можно *were* и *was*",
+      "Только *were*"
      ],
      "why": "*was* бывает только с I, he, she, it. С you, we, they и в совете *If I were you* — только were.",
      "cards": [
@@ -869,8 +869,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "Можно {b:were} и {o:was}",
-       "Только {b:were}"
+       "Можно *were* и *was*",
+       "Только *were*"
       ],
       "why": "*was* бывает только с I, he, she, it. С you, we, they и в совете *If I were you* — только were.",
       "cards": [
@@ -926,7 +926,19 @@ window.LESSON = {
       "If I was taller, I could play in the basketball team.",
       "If I was taller, I would be able to play in the basketball team.",
       "If I was tall enough, I could play in the basketball team.",
-      "If I was tall enough, I would be able to play in the basketball team."
+      "If I was tall enough, I would be able to play in the basketball team.",
+      "If I were taller, I would play in the basketball team.",
+      "If I were taller, I'd play in the basketball team.",
+      "If I were taller, I'd be able to play in the basketball team.",
+      "If I were tall enough, I would play in the basketball team.",
+      "If I were tall enough, I'd play in the basketball team.",
+      "If I were tall enough, I'd be able to play in the basketball team.",
+      "If I was taller, I would play in the basketball team.",
+      "If I was taller, I'd play in the basketball team.",
+      "If I was taller, I'd be able to play in the basketball team.",
+      "If I was tall enough, I would play in the basketball team.",
+      "If I was tall enough, I'd play in the basketball team.",
+      "If I was tall enough, I'd be able to play in the basketball team."
      ],
      "why": "Факт «переворачиваем»: невысокий → *If I were taller*; не могу играть → *I could play*. С I можно и was.",
      "wrong": [
@@ -990,7 +1002,19 @@ window.LESSON = {
        "If my brother was not very busy, he could come to the match.",
        "If my brother was not very busy, he would come to the match.",
        "If my brother was not busy, he could come to the match.",
-       "If my brother was not busy, he would come to the match."
+       "If my brother was not busy, he would come to the match.",
+       "If my brother weren't so busy, he'd come to the match.",
+       "If my brother weren't very busy, he'd come to the match.",
+       "If my brother weren't busy, he'd come to the match.",
+       "If my brother wasn't so busy, he'd come to the match.",
+       "If my brother wasn't very busy, he'd come to the match.",
+       "If my brother wasn't busy, he'd come to the match.",
+       "If my brother were not so busy, he'd come to the match.",
+       "If my brother were not very busy, he'd come to the match.",
+       "If my brother were not busy, he'd come to the match.",
+       "If my brother was not so busy, he'd come to the match.",
+       "If my brother was not very busy, he'd come to the match.",
+       "If my brother was not busy, he'd come to the match."
       ],
       "why": "Занят → *weren't (wasn't) busy*; не может прийти → *could come*. С he можно и were, и was.",
       "wrong": [
@@ -1070,7 +1094,16 @@ window.LESSON = {
       "If the tickets were not expensive, we would go to the concert.",
       "If the tickets were not expensive, we'd go to the concert.",
       "If the tickets were cheaper, we would go to the concert.",
-      "If the tickets were cheaper, we'd go to the concert."
+      "If the tickets were cheaper, we'd go to the concert.",
+      "If the tickets weren't so expensive, we could go to the concert.",
+      "If the tickets weren't too expensive, we could go to the concert.",
+      "If the tickets weren't very expensive, we could go to the concert.",
+      "If the tickets weren't expensive, we could go to the concert.",
+      "If the tickets were not so expensive, we could go to the concert.",
+      "If the tickets were not too expensive, we could go to the concert.",
+      "If the tickets were not very expensive, we could go to the concert.",
+      "If the tickets were not expensive, we could go to the concert.",
+      "If the tickets were cheaper, we could go to the concert."
      ],
      "why": "Дорогие → *weren't so expensive*; не пойдём → *would go*. *tickets* — много, только were.",
      "wrong": [
@@ -1174,7 +1207,23 @@ window.LESSON = {
        "If it was not too windy, we could go sailing.",
        "If it was not too windy, we would go sailing.",
        "If it was not windy, we could go sailing.",
-       "If it was not windy, we would go sailing."
+       "If it was not windy, we would go sailing.",
+       "If it weren't so windy, we'd go sailing.",
+       "If it weren't very windy, we'd go sailing.",
+       "If it weren't too windy, we'd go sailing.",
+       "If it weren't windy, we'd go sailing.",
+       "If it wasn't so windy, we'd go sailing.",
+       "If it wasn't very windy, we'd go sailing.",
+       "If it wasn't too windy, we'd go sailing.",
+       "If it wasn't windy, we'd go sailing.",
+       "If it were not so windy, we'd go sailing.",
+       "If it were not very windy, we'd go sailing.",
+       "If it were not too windy, we'd go sailing.",
+       "If it were not windy, we'd go sailing.",
+       "If it was not so windy, we'd go sailing.",
+       "If it was not very windy, we'd go sailing.",
+       "If it was not too windy, we'd go sailing.",
+       "If it was not windy, we'd go sailing."
       ],
       "why": "Ветрено → *weren't (wasn't) so windy*; не можем → *could go*. С it можно и were, и was.",
       "wrong": [
@@ -1568,13 +1617,13 @@ window.LESSON = {
      }
     },
     {
-     "s": "If my sister were here, she will help us with the tent.",
-     "bad": 6,
+     "s": "My sister is at work now. If she were here, she will help us with the tent.",
+     "bad": 11,
      "fix": [
       "would",
       "could"
      ],
-     "why": "Во второй части 2-го типа — *would*: she would help.",
+     "why": "Сестра на работе — это воображаемое, 2-й тип: во второй части *would*: she would help.",
      "wrong": [
       {
        "a": [
@@ -1585,16 +1634,16 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "3": "were с she — верно (можно и was)."
+      "8": "were с she — верно (можно и was): сестры здесь нет, это воображаемое."
      },
      "retry": {
-      "s": "If it were warmer, we will go swimming in the lake.",
-      "bad": 5,
+      "s": "It's only ten degrees today. If it were warmer, we will go swimming in the lake.",
+      "bad": 10,
       "fix": [
        "would",
        "could"
       ],
-      "why": "Во второй части 2-го типа — *would*: we would go.",
+      "why": "На самом деле холодно — это воображаемое, 2-й тип: во второй части *would*: we would go.",
       "wrong": [
        {
         "a": [
@@ -1605,7 +1654,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "2": "were с it — верно (можно и was)."
+       "7": "were с it — верно (можно и was): теплее не стало, это воображаемое."
       }
      }
     },
