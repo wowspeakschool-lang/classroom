@@ -535,7 +535,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Jack! And ___ Lucy sleeping?",
+       "t": "Oh, Jack! And ___ Lucy sleeping?",
        "opts": [
         {
          "t": "is",
@@ -573,7 +573,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Good girl! Turn off the TV, please."
+       "t": "Good for her! And you, turn off the TV, please."
       }
      ],
      "why": "Are you…? — No, I'm not. Is Lucy…? — No, she isn't.",

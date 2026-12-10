@@ -1133,6 +1133,56 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp5-present-simple",
+         "title": "Present Simple: утверждение, окончание -s / -es",
+         "href": "lessons/sp5/present-simple.html",
+         "video": false
+        },
+        {
+         "id": "sp5-present-simple-uses",
+         "title": "Present Simple: привычки, постоянное, законы природы",
+         "href": "lessons/sp5/present-simple-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp5-present-simple-questions",
+         "title": "Present Simple: don't / doesn't, вопросы и краткие ответы",
+         "href": "lessons/sp5/present-simple-questions.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 6 · Round the clock",
+     "topics": [
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp5-adverbs-of-frequency",
+         "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+         "href": "lessons/sp5/adverbs-of-frequency.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Prepositions of time",
+       "lessons": [
+        {
+         "id": "sp5-prepositions-of-time",
+         "title": "Prepositions of time: at 5 o'clock, on Monday, in May",
+         "href": "lessons/sp5/prepositions-of-time.html",
+         "video": false
+        }
+       ]
       }
      ]
     }

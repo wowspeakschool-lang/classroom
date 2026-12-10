@@ -1396,6 +1396,71 @@
     "to be (Present): отрицание — am not / isn't / aren't",
     "to be (Present): вопросы и краткие ответы"
    ]
+  },
+  {
+   "id": "sp5-present-simple",
+   "grade": 5,
+   "title": "Present Simple: утверждение, окончание -s / -es",
+   "file": "lessons/sp5/present-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp5-present-simple-uses",
+   "grade": 5,
+   "title": "Present Simple: привычки, постоянное, законы природы",
+   "file": "lessons/sp5/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия",
+    "Present Simple: значение — непреложные истины и законы природы"
+   ]
+  },
+  {
+   "id": "sp5-present-simple-questions",
+   "grade": 5,
+   "title": "Present Simple: don't / doesn't, вопросы и краткие ответы",
+   "file": "lessons/sp5/present-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: отрицание (don't/doesn't)",
+    "Present Simple: общие вопросы (Do/Does …?)",
+    "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
+   ]
+  },
+  {
+   "id": "sp5-adverbs-of-frequency",
+   "grade": 5,
+   "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+   "file": "lessons/sp5/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: значение — never, sometimes, usually, often, always",
+    "Adverbs of frequency: место — перед смысловым глаголом, после be",
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов"
+   ]
+  },
+  {
+   "id": "sp5-prepositions-of-time",
+   "grade": 5,
+   "title": "Prepositions of time: at 5 o'clock, on Monday, in May",
+   "file": "lessons/sp5/prepositions-of-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of time: at — время, праздники, at night/at noon/at the weekend",
+    "Prepositions of time: on — дни недели и праздничные дни",
+    "Prepositions of time: in — части суток (in the morning/afternoon/evening)",
+    "Prepositions of time: in — месяцы, времена года, годы, века"
+   ]
   }
  ]
 }
