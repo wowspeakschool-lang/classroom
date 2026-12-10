@@ -244,8 +244,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:since}",
-      "{b:for}"
+      "since",
+      "for"
      ],
      "why": "since + момент (час, день, год, событие); for + отрезок времени (сколько).",
      "cards": [
@@ -292,8 +292,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:since}",
-       "{b:for}"
+       "since",
+       "for"
       ],
       "why": "since + момент (час, день, год, событие); for + отрезок времени (сколько).",
       "cards": [
@@ -670,7 +670,7 @@ window.LESSON = {
      "answers": [
       "Have you been running"
      ],
-     "why": "Видны следы (грязные кроссовки) — *Have you been running*?",
+     "why": "Видны следы (грязная обувь) — *Have you been running*?",
      "wrong": [
       {
        "a": [
@@ -767,7 +767,7 @@ window.LESSON = {
          "have been working",
          "have worked"
         ],
-        "why": "have — для I, you, we, they. Двоюродный брат — один: *has been working*."
+        "why": "have — для I, you, we, they. My cousin — один человек (he или she): *has been working*."
        }
       ],
       "other": "Нужно: has been + work-ing (с work можно и has worked)."
@@ -890,7 +890,9 @@ window.LESSON = {
       "Kate has been cleaning her room since ten o'clock.",
       "Kate's been cleaning her room since ten o'clock.",
       "Kate has been cleaning her room since 10.",
-      "Kate has been cleaning it since 10 o'clock."
+      "Kate has been cleaning it since 10 o'clock.",
+      "Kate's been cleaning it since 10 o'clock.",
+      "Kate's been cleaning her room since 10."
      ],
      "why": "Начала в 10 и убирает до сих пор — *has been cleaning since 10 o'clock*.",
      "wrong": [
@@ -916,7 +918,8 @@ window.LESSON = {
        "Ann's been playing the guitar since 4 o'clock.",
        "Ann has been playing the guitar since four o'clock.",
        "Ann's been playing the guitar since four o'clock.",
-       "Ann has been playing the guitar since 4."
+       "Ann has been playing the guitar since 4.",
+       "Ann's been playing the guitar since 4."
       ],
       "why": "Начала в 4 и играет до сих пор — *has been playing since 4 o'clock*.",
       "wrong": [
@@ -992,7 +995,8 @@ window.LESSON = {
      "answers": [
       "How long has Tom been waiting for the bus?",
       "How long has he been waiting for the bus?",
-      "How long has Tom been waiting?"
+      "How long has Tom been waiting?",
+      "How long has he been waiting?"
      ],
      "why": "«Сколько уже» — How long + *has Tom been waiting*?",
      "wrong": [
@@ -1022,7 +1026,8 @@ window.LESSON = {
       "answers": [
        "How long have the children been planting trees?",
        "How long have they been planting trees?",
-       "How long have the children been planting?"
+       "How long have the children been planting?",
+       "How long have they been planting?"
       ],
       "why": "«Сколько уже» — How long + *have the children been planting*?",
       "wrong": [
