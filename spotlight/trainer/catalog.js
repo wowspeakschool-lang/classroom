@@ -1343,6 +1343,46 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp5-can-permission",
+         "title": "Can I go? You can't swim here.",
+         "href": "lessons/sp5/can-permission.html",
+         "video": true
+        },
+        {
+         "id": "sp5-can-requests",
+         "title": "Can you help me? Can I help you?",
+         "href": "lessons/sp5/can-requests.html",
+         "video": false
+        },
+        {
+         "id": "sp5-mustnt-cant",
+         "title": "mustn't или can't?",
+         "href": "lessons/sp5/mustnt-cant.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp5-will",
+         "title": "I'll, won't, Will you…?",
+         "href": "lessons/sp5/will.html",
+         "video": true
+        },
+        {
+         "id": "sp5-will-or-going-to",
+         "title": "will или going to?",
+         "href": "lessons/sp5/will-or-going-to.html",
+         "video": true
+        }
+       ]
       }
      ]
     }

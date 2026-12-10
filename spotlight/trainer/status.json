@@ -1652,6 +1652,68 @@
     "Possessive adjectives: значение — принадлежность и отношения между людьми",
     "Possessive adjectives: обязательны с частями тела, одеждой, родственниками (vs русский)"
    ]
+  },
+  {
+   "id": "sp5-can-permission",
+   "grade": 5,
+   "title": "Can I go? You can't swim here.",
+   "file": "lessons/sp5/can-permission.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): спросить разрешения — Can I…?",
+    "can (permission/request): can't — запрет"
+   ]
+  },
+  {
+   "id": "sp5-can-requests",
+   "grade": 5,
+   "title": "Can you help me? Can I help you?",
+   "file": "lessons/sp5/can-requests.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): просьба — Can you…? / Can I have…?",
+    "can (permission/request): предложение помощи — Can I…?"
+   ]
+  },
+  {
+   "id": "sp5-mustnt-cant",
+   "grade": 5,
+   "title": "mustn't или can't?",
+   "file": "lessons/sp5/mustnt-cant.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: Сравнение: mustn't и can't (запрет)"
+   ]
+  },
+  {
+   "id": "sp5-will",
+   "grade": 5,
+   "title": "I'll, won't, Will you…?",
+   "file": "lessons/sp5/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): отрицание (will not/won't)",
+    "Future Simple (will): вопросы и краткие ответы",
+    "Future Simple (will): значение — просьбы (Will you…?)"
+   ]
+  },
+  {
+   "id": "sp5-will-or-going-to",
+   "grade": 5,
+   "title": "will или going to?",
+   "file": "lessons/sp5/will-or-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи",
+    "be going to: значение — планы и намерения"
+   ]
   }
  ]
 }

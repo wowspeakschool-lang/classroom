@@ -5,7 +5,7 @@ window.LESSON = {
  "grade": 5,
  "group": "10+",
  "module": "Module 10 · Holidays",
- "topic": "must/mustn't",
+ "topic": "can (permission/request)",
  "title": "mustn't или can't?",
  "memo": {
   "rule": "*mustn't* и *can't* оба могут значить «нельзя». Но у *can't* есть ещё значение «не умею», а у *mustn't* его нет.",
