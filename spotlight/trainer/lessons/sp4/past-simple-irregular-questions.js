@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Past Simple",
  "title": "Past Simple: didn't go, Did you see?",
  "memo": {
-  "rule": "Чтобы сказать «*не* было» или спросить «было?», берём {p:did}. После него глагол {b:обычный}, как в словаре: {b:go}, {b:see}, {b:make}, {b:have}.",
+  "rule": "Чтобы сказать «*не* было» или спросить «было?», берём {p:did}. После него глагол — {b:как в словаре}: {b:go}, {b:see}, {b:make}, {b:have}.",
   "table": {
    "head": [
     "",
@@ -54,7 +54,7 @@ window.LESSON = {
       "{p:Did} … {b:make}?"
      ],
      [
-      "had\nбыло, съел",
+      "had\nимел, ел",
       "{r:didn't} {b:have}",
       "{p:Did} … {b:have}?"
      ]
@@ -65,12 +65,12 @@ window.LESSON = {
    {
     "bad": "I didn't went to the park.",
     "good": "I didn't go to the park.",
-    "why": "После *didn't* — обычное *go*."
+    "why": "После *didn't* — *go*, как в словаре."
    },
    {
     "bad": "Did you saw the clown?",
     "good": "Did you see the clown?",
-    "why": "После *Did* — обычное *see*."
+    "why": "После *Did* — *see*, как в словаре."
    },
    {
     "bad": "You had fun?",
@@ -78,7 +78,7 @@ window.LESSON = {
     "why": "Вопрос начинаем с *Did*."
    }
   ],
-  "remember": "{p:did} уже значит «было». Поэтому после {r:didn't} и {p:Did} глагол {b:обычный}: {r:didn't} {b:go}, {p:Did} you {b:see}?",
+  "remember": "{p:did} уже значит «было». Поэтому после {r:didn't} и {p:Did} глагол {b:как в словаре}: {r:didn't} {b:go}, {p:Did} you {b:see}?",
   "note": "didn't = did not. Коротко ответить: Yes, I did. — Да. / No, I didn't. — Нет.",
   "examples": [
    {
@@ -160,7 +160,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Как прошёл праздник?",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Вопрос о прошлом начинается с *Did*. После *Did* и *didn't* — обычный глагол. Ответ — *did* или *didn't*.",
+   "hint": "Вопрос о прошлом начинается с *Did*. После *Did* и *didn't* — глагол как в словаре. Ответ — *did* или *didn't*.",
    "items": [
     {
      "names": [
@@ -205,12 +205,12 @@ window.LESSON = {
        "opts": [
         {
          "t": "see",
-         "why": "После *Did you* — обычный глагол: Did you *see*?",
+         "why": "После *Did you* — глагол как в словаре: Did you *see*?",
          "ok": true
         },
         {
          "t": "saw",
-         "why": "*saw* уже значит «было», а «было» уже показывает *Did*. Нужно обычное *see*."
+         "why": "*saw* уже значит «было», а «было» уже показывает *Did*. Нужно *see*, как в словаре."
         }
        ]
       },
@@ -239,17 +239,17 @@ window.LESSON = {
        "opts": [
         {
          "t": "have",
-         "why": "После *didn't* — обычный глагол: didn't *have*.",
+         "why": "После *didn't* — глагол как в словаре: didn't *have*.",
          "ok": true
         },
         {
          "t": "had",
-         "why": "*had* уже значит «было», а «было» уже показывает *didn't*. Нужно обычное *have*."
+         "why": "*had* уже значит «было», а «было» уже показывает *didn't*. Нужно *have*, как в словаре."
         }
        ]
       }
      ],
-     "why": "Вопрос — *Did* you *go* / *see*? Ответ — Yes, I did / No, I didn't. После *didn't* — обычное *have*.",
+     "why": "Вопрос — *Did* you *go* / *see*? Ответ — Yes, I did / No, I didn't. После *didn't* — *have*, как в словаре.",
      "retry": {
       "names": [
        "Dad",
@@ -293,12 +293,12 @@ window.LESSON = {
         "opts": [
          {
           "t": "see",
-          "why": "После *Did you* — обычный глагол: Did you *see*?",
+          "why": "После *Did you* — глагол как в словаре: Did you *see*?",
           "ok": true
          },
          {
           "t": "saw",
-          "why": "*saw* уже значит «было», а «было» уже показывает *Did*. Нужно обычное *see*."
+          "why": "*saw* уже значит «было», а «было» уже показывает *Did*. Нужно *see*, как в словаре."
          }
         ]
        },
@@ -327,17 +327,17 @@ window.LESSON = {
         "opts": [
          {
           "t": "have",
-          "why": "После *didn't* — обычный глагол: didn't *have*.",
+          "why": "После *didn't* — глагол как в словаре: didn't *have*.",
           "ok": true
          },
          {
           "t": "had",
-          "why": "*had* уже значит «было», а «было» уже показывает *didn't*. Нужно обычное *have*."
+          "why": "*had* уже значит «было», а «было» уже показывает *didn't*. Нужно *have*, как в словаре."
          }
         ]
        }
       ],
-      "why": "Вопрос — *Did* you *go* / *see*? Ответ — Yes, I did / No, we didn't. После *didn't* — обычное *have*."
+      "why": "Вопрос — *Did* you *go* / *see*? Ответ — Yes, I did / No, we didn't. После *didn't* — *have*, как в словаре."
      }
     }
    ]
@@ -346,22 +346,22 @@ window.LESSON = {
    "type": "odd",
    "title": "Найди лишнее",
    "say": "Три слова подходят, одно — нет.",
-   "hint": "После *didn't* и *Did* глагол стоит в обычной форме, как в словаре.",
+   "hint": "После *didn't* и *Did* глагол стоит в той же форме, что и в словаре.",
    "items": [
     {
      "q": "Какое слово НЕ подходит после *didn't* …?",
      "cards": [
       {
        "t": "go",
-       "why": "*go* — обычный глагол: didn't go. Подходит."
+       "why": "*go* — глагол как в словаре: didn't go. Подходит."
       },
       {
        "t": "see",
-       "why": "*see* — обычный глагол: didn't see. Подходит."
+       "why": "*see* — глагол как в словаре: didn't see. Подходит."
       },
       {
        "t": "make",
-       "why": "*make* — обычный глагол: didn't make. Подходит."
+       "why": "*make* — глагол как в словаре: didn't make. Подходит."
       },
       {
        "t": "had",
@@ -369,17 +369,17 @@ window.LESSON = {
        "ok": true
       }
      ],
-     "why": "После *didn't* — обычный глагол: didn't go, didn't see, didn't make, didn't have.",
+     "why": "После *didn't* — глагол как в словаре: didn't go, didn't see, didn't make, didn't have.",
      "retry": {
       "q": "Какое слово НЕ подходит после *Did you* …?",
       "cards": [
        {
         "t": "have",
-        "why": "*have* — обычный глагол: Did you have…? Подходит."
+        "why": "*have* — глагол как в словаре: Did you have…? Подходит."
        },
        {
         "t": "go",
-        "why": "*go* — обычный глагол: Did you go…? Подходит."
+        "why": "*go* — глагол как в словаре: Did you go…? Подходит."
        },
        {
         "t": "saw",
@@ -388,10 +388,10 @@ window.LESSON = {
        },
        {
         "t": "make",
-        "why": "*make* — обычный глагол: Did you make…? Подходит."
+        "why": "*make* — глагол как в словаре: Did you make…? Подходит."
        }
       ],
-      "why": "После *Did you* — обычный глагол: Did you have, go, see, make?"
+      "why": "После *Did you* — глагол как в словаре: Did you have, go, see, make?"
      }
     }
    ]
@@ -400,7 +400,7 @@ window.LESSON = {
    "type": "order",
    "title": "Собери вопрос",
    "say": "Нажимай на слова по порядку. Одно слово лишнее.",
-   "hint": "Вопрос о прошлом начинается с *Did*. А глагол после него — обычный.",
+   "hint": "Вопрос о прошлом начинается с *Did*. А глагол после него — как в словаре.",
    "items": [
     {
      "ru": "Ты видел слона?",
@@ -415,9 +415,9 @@ window.LESSON = {
       "saw"
      ],
      "answer": "Did you see the elephant?",
-     "why": "Вопрос о прошлом: *Did* + you + обычное *see*.",
+     "why": "Вопрос о прошлом: *Did* + you + *see*, как в словаре.",
      "extraWhy": {
-      "saw": "*saw* уже значит «было». После *Did you* нужно обычное *see*."
+      "saw": "*saw* уже значит «было». После *Did you* нужно *see*, как в словаре."
      },
      "wrong": [
       {
@@ -438,9 +438,9 @@ window.LESSON = {
        "made"
       ],
       "answer": "Did Mum make a cake?",
-      "why": "Вопрос о прошлом: *Did* + Mum + обычное *make*.",
+      "why": "Вопрос о прошлом: *Did* + Mum + *make*, как в словаре.",
       "extraWhy": {
-       "made": "*made* уже значит «было». После *Did Mum* нужно обычное *make*."
+       "made": "*made* уже значит «было». После *Did Mum* нужно *make*, как в словаре."
       },
       "wrong": [
        {
@@ -456,7 +456,7 @@ window.LESSON = {
    "type": "truefalse",
    "title": "Правильно или нет?",
    "say": "Нажми «Верно» или «Неверно» у каждого предложения.",
-   "hint": "Посмотри на глагол после *didn't* и *Did*: он обычный или уже «было»?",
+   "hint": "Посмотри на глагол после *didn't* и *Did*: он как в словаре или уже «было»?",
    "items": [
     {
      "q": "Правильно ли составлено предложение?",
@@ -464,70 +464,70 @@ window.LESSON = {
       {
        "s": "We didn't go to the park.",
        "ok": true,
-       "why": "*didn't* + обычное *go*. Всё верно.",
+       "why": "*didn't* + *go*, как в словаре. Всё верно.",
        "brief": "didn't go — верно."
       },
       {
        "s": "Did you saw the film?",
        "ok": false,
-       "why": "После *Did* — обычный глагол: Did you *see* the film?",
+       "why": "После *Did* — глагол как в словаре: Did you *see* the film?",
        "brief": "Нужно see."
       },
       {
        "s": "Larry didn't had breakfast.",
        "ok": false,
-       "why": "После *didn't* — обычный глагол: Larry didn't *have* breakfast.",
+       "why": "После *didn't* — глагол как в словаре: Larry didn't *have* breakfast.",
        "brief": "Нужно have."
       },
       {
        "s": "Did Granny make pancakes?",
        "ok": true,
-       "why": "*Did* + Granny + обычное *make*. Всё верно.",
+       "why": "*Did* + Granny + *make*, как в словаре. Всё верно.",
        "brief": "Did … make — верно."
       },
       {
        "s": "Lulu didn't went to school.",
        "ok": false,
-       "why": "После *didn't* — обычный глагол: Lulu didn't *go* to school.",
+       "why": "После *didn't* — глагол как в словаре: Lulu didn't *go* to school.",
        "brief": "Нужно go."
       }
      ],
-     "why": "«Было» уже показывает *did*. Поэтому после *didn't* и *Did* — обычный глагол: go, see, make, have.",
+     "why": "«Было» уже показывает *did*. Поэтому после *didn't* и *Did* — глагол как в словаре: go, see, make, have.",
      "retry": {
       "q": "Правильно ли составлено предложение?",
       "rows": [
        {
         "s": "I didn't see the clown.",
         "ok": true,
-        "why": "*didn't* + обычное *see*. Всё верно.",
+        "why": "*didn't* + *see*, как в словаре. Всё верно.",
         "brief": "didn't see — верно."
        },
        {
         "s": "Did they went to the zoo?",
         "ok": false,
-        "why": "После *Did* — обычный глагол: Did they *go* to the zoo?",
+        "why": "После *Did* — глагол как в словаре: Did they *go* to the zoo?",
         "brief": "Нужно go."
        },
        {
         "s": "Mum didn't make a cake.",
         "ok": true,
-        "why": "*didn't* + обычное *make*. Всё верно.",
+        "why": "*didn't* + *make*, как в словаре. Всё верно.",
         "brief": "didn't make — верно."
        },
        {
         "s": "Did you had fun?",
         "ok": false,
-        "why": "После *Did* — обычный глагол: Did you *have* fun?",
+        "why": "После *Did* — глагол как в словаре: Did you *have* fun?",
         "brief": "Нужно have."
        },
        {
         "s": "Larry didn't saw the film.",
         "ok": false,
-        "why": "После *didn't* — обычный глагол: Larry didn't *see* the film.",
+        "why": "После *didn't* — глагол как в словаре: Larry didn't *see* the film.",
         "brief": "Нужно see."
        }
       ],
-      "why": "«Было» уже показывает *did*. Поэтому после *didn't* и *Did* — обычный глагол: go, see, make, have."
+      "why": "«Было» уже показывает *did*. Поэтому после *didn't* и *Did* — глагол как в словаре: go, see, make, have."
      }
     }
    ]
@@ -548,7 +548,7 @@ window.LESSON = {
       "make",
       "makes"
      ],
-     "why": "После *didn't* — обычный глагол: Lulu didn't *make* a card.",
+     "why": "После *didn't* — глагол как в словаре: Lulu didn't *make* a card.",
      "wrong": [
       {
        "a": [
@@ -573,7 +573,7 @@ window.LESSON = {
        "go",
        "goes"
       ],
-      "why": "После *Did* — обычный глагол: Did Larry *go* to the park?",
+      "why": "После *Did* — глагол как в словаре: Did Larry *go* to the park?",
       "wrong": [
        {
         "a": [

@@ -203,8 +203,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:Обычно}",
-      "{o:Уже было}"
+      "Обычно",
+      "Уже было"
      ],
      "why": "Глагол с *-ed* — это уже было. Глагол без -ed (или с -s) — так бывает обычно.",
      "cards": [
@@ -251,8 +251,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:Обычно}",
-       "{o:Уже было}"
+       "Обычно",
+       "Уже было"
       ],
       "why": "Глагол с *-ed* — это уже было. Глагол без -ed (или с -s) — так бывает обычно.",
       "cards": [
@@ -466,7 +466,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Larry ___ a cake for Chuckles!",
+        "t": "Larry ___ pancakes for Chuckles!",
         "opts": [
          {
           "t": "cooked",
@@ -485,11 +485,11 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "A cake for a monkey? That's funny!"
+        "t": "Pancakes for a monkey? That's funny!"
        },
        {
         "who": 1,
-        "t": "Chuckles ___ on the table with the cake!",
+        "t": "Chuckles ___ on the table with the pancakes!",
         "opts": [
          {
           "t": "jumped",
@@ -634,7 +634,7 @@ window.LESSON = {
      "why": "Рассказываем про вчера — у каждого глагола *-ed*: played, helped, watched, laughed.",
      "retry": {
       "task": "Всё это было на прошлой неделе. Нажми на глаголы, которые *забыли* поставить в прошлое.",
-      "text": "Last week the tortoise visited the hare. The hare cook a cake. They talk and played all day. Then the tortoise walked home.",
+      "text": "Last week the tortoise visited the hare. The hare cook tasty pancakes. They talk and played all day. Then the tortoise walked home.",
       "ok": [
        9,
        13

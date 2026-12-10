@@ -184,9 +184,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:«т»}",
-      "{g:«д»}",
-      "{p:«ид»}"
+      "«т»",
+      "«д»",
+      "«ид»"
      ],
      "why": "«ид» — после t и d (wanted). «т» — после p, k, s, sh, ch (jumped). «д» — после остальных звуков (played).",
      "cards": [
@@ -238,9 +238,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:«т»}",
-       "{g:«д»}",
-       "{p:«ид»}"
+       "«т»",
+       "«д»",
+       "«ид»"
       ],
       "why": "«ид» — после t и d (painted). «т» — после p, k, s, sh, ch (cooked). «д» — после остальных звуков (stayed).",
       "cards": [
@@ -424,7 +424,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "You ___ a lot in the photo!",
+        "t": "You ___ a lot when you were little!",
         "opts": [
          {
           "t": "smiled",
