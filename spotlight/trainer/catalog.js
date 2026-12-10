@@ -1381,6 +1381,56 @@ window.TRAINER_CATALOG = {
          "title": "Comparatives & Superlatives: наречия — faster, more slowly, better",
          "href": "lessons/sp5/comparatives-adverbs.html",
          "video": true
+        },
+        {
+         "id": "sp5-good-better-best",
+         "title": "good — better — best: особые формы",
+         "href": "lessons/sp5/good-better-best.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 7 · In all weathers",
+     "topics": [
+      {
+       "topic": "It-sentences (impersonal it)",
+       "lessons": [
+        {
+         "id": "sp5-impersonal-it",
+         "title": "It's cold. It's five o'clock: безличное it",
+         "href": "lessons/sp5/impersonal-it.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp5-present-simple-vs-continuous",
+         "title": "Present Simple или Present Continuous: обычно или сейчас?",
+         "href": "lessons/sp5/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp5-comparatives-superlatives",
+         "title": "Comparatives & Superlatives: taller, more beautiful, the tallest, the most",
+         "href": "lessons/sp5/comparatives-superlatives.html",
+         "video": true
+        },
+        {
+         "id": "sp5-comparatives-spelling",
+         "title": "Comparatives & Superlatives: bigger, nicer, sunnier — как пишется",
+         "href": "lessons/sp5/comparatives-spelling.html",
+         "video": false
         }
        ]
       }

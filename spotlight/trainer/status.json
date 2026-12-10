@@ -1970,6 +1970,66 @@
     "Object pronouns: формы me, you, him, her, it, us, them",
     "Object pronouns: употребление — дополнение, после предлогов"
    ]
+  },
+  {
+   "id": "sp5-good-better-best",
+   "grade": 5,
+   "title": "good — better — best: особые формы",
+   "file": "lessons/sp5/good-better-best.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)"
+   ]
+  },
+  {
+   "id": "sp5-impersonal-it",
+   "grade": 5,
+   "title": "It's cold. It's five o'clock: безличное it",
+   "file": "lessons/sp5/impersonal-it.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Impersonal it: погода и явления природы",
+    "Impersonal it: время и расстояние"
+   ]
+  },
+  {
+   "id": "sp5-present-simple-vs-continuous",
+   "grade": 5,
+   "title": "Present Simple или Present Continuous: обычно или сейчас?",
+   "file": "lessons/sp5/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: привычка vs сейчас",
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация"
+   ]
+  },
+  {
+   "id": "sp5-comparatives-superlatives",
+   "grade": 5,
+   "title": "Comparatives & Superlatives: taller, more beautiful, the tallest, the most",
+   "file": "lessons/sp5/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp5-comparatives-spelling",
+   "grade": 5,
+   "title": "Comparatives & Superlatives: bigger, nicer, sunnier — как пишется",
+   "file": "lessons/sp5/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)"
+   ]
   }
  ]
 }
