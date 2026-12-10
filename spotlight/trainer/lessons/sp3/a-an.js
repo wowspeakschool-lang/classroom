@@ -57,7 +57,7 @@ window.LESSON = {
       "{r:не ставим}"
      ],
      [
-      "*Молоко, хлеб*",
+      "*Молоко, вода*",
       "{p:some} milk\nмолоко",
       "{r:не ставим},\nговорим {p:some}"
      ]
@@ -209,237 +209,301 @@ window.LESSON = {
       ]
      }
     }
-   ]
+   ],
+   "say": "Разложи слова по столбикам."
   },
   {
-   "type": "choice",
-   "title": "Выбери a или an",
-   "hint": "Перед гласной (*a, e, i, o, u*) — *an*. Перед согласной — *a*.",
+   "type": "dialogue",
+   "title": "Ящик с игрушками",
+   "say": "Выбери слово для каждого пропуска.",
+   "hint": "Посмотри на первую букву следующего слова: *a, e, i, o, u* → *an*, другая буква → *a*. Много предметов — без a/an.",
    "items": [
     {
-     "q": "It's ___ aeroplane.",
-     "opts": [
+     "names": [
+      "Lulu",
+      "Larry"
+     ],
+     "scene": "Лулу показывает Ларри свой ящик с игрушками.",
+     "lines": [
       {
-       "t": "an",
-       "ok": true,
-       "why": "*aeroplane* начинается с гласной *a* → *an* aeroplane."
+       "who": 0,
+       "t": "Larry, look at my toy box!"
       },
       {
-       "t": "a",
-       "why": "Перед гласной *a* говорим не a, а *an*: an aeroplane. Скажи «a aeroplane» — язык спотыкается!"
-      }
-     ],
-     "retry": {
-      "q": "It's ___ octopus.",
-      "opts": [
-       {
-        "t": "an",
-        "ok": true,
-        "why": "*octopus* начинается с гласной *o* → *an* octopus."
-       },
-       {
-        "t": "a",
-        "why": "Перед гласной *o* говорим не a, а *an*: an octopus. Скажи «a octopus» — язык спотыкается!"
-       }
-      ]
-     }
-    },
-    {
-     "q": "I've got ___ teddy bear.",
-     "opts": [
-      {
-       "t": "a",
-       "ok": true,
-       "why": "*teddy bear* начинается с согласной *t* → *a* teddy bear."
+       "who": 1,
+       "t": "Wow! What's this?"
       },
       {
-       "t": "an",
-       "why": "*an* — только перед гласной (a, e, i, o, u). *t* — согласная, поэтому *a* teddy bear."
-      }
-     ],
-     "retry": {
-      "q": "I've got ___ kite.",
-      "opts": [
-       {
-        "t": "a",
-        "ok": true,
-        "why": "*kite* начинается с согласной *k* → *a* kite."
-       },
-       {
-        "t": "an",
-        "why": "*an* — только перед гласной (a, e, i, o, u). *k* — согласная, поэтому *a* kite."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Look! It's ___ elephant.",
-     "opts": [
-      {
-       "t": "an",
-       "ok": true,
-       "why": "*elephant* начинается с гласной *e* → *an* elephant."
+       "who": 0,
+       "t": "It's ___ aeroplane.",
+       "opts": [
+        {
+         "t": "an",
+         "ok": true,
+         "why": "*aeroplane* начинается с гласной *a* → *an* aeroplane."
+        },
+        {
+         "t": "a",
+         "why": "Перед гласной *a* говорим не a, а *an*: an aeroplane. Скажи «a aeroplane» — язык спотыкается!"
+        }
+       ]
       },
       {
-       "t": "a",
-       "why": "Перед гласной *e* говорим не a, а *an*: an elephant. Скажи «a elephant» — язык спотыкается!"
-      }
-     ],
-     "retry": {
-      "q": "Look! It's ___ umbrella.",
-      "opts": [
-       {
-        "t": "an",
-        "ok": true,
-        "why": "*umbrella* начинается с гласной *u* → *an* umbrella."
-       },
-       {
-        "t": "a",
-        "why": "Перед гласной *u* говорим не a, а *an*: an umbrella. Скажи «a umbrella» — язык спотыкается!"
-       }
-      ]
-     }
-    },
-    {
-     "q": "This is ___ robot.",
-     "opts": [
-      {
-       "t": "a",
-       "ok": true,
-       "why": "*robot* начинается с согласной *r* → *a* robot."
+       "who": 1,
+       "t": "And this is ___ rocking horse!",
+       "opts": [
+        {
+         "t": "a",
+         "ok": true,
+         "why": "*rocking horse* начинается с согласной *r* → *a* rocking horse."
+        },
+        {
+         "t": "an",
+         "why": "*an* — только перед гласной (a, e, i, o, u). *r* — согласная, поэтому *a* rocking horse."
+        }
+       ]
       },
       {
-       "t": "an",
-       "why": "*an* — только перед гласной (a, e, i, o, u). *r* — согласная, поэтому *a* robot."
+       "who": 0,
+       "t": "Yes! And I've got ___ dolls.",
+       "opts": [
+        {
+         "t": "three",
+         "ok": true,
+         "why": "Кукол много (doll*s*) — без a: three dolls."
+        },
+        {
+         "t": "a",
+         "why": "*a* — только для одного предмета. А *dolls* — много кукол, поэтому three dolls."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "Look, Lulu! It's ___ elephant!",
+       "opts": [
+        {
+         "t": "an",
+         "ok": true,
+         "why": "*elephant* начинается с гласной *e* → *an* elephant."
+        },
+        {
+         "t": "a",
+         "why": "Перед гласной *e* говорим не a, а *an*: an elephant. Скажи «a elephant» — язык спотыкается!"
+        }
+       ]
       }
      ],
+     "why": "*a* — перед согласной: a rocking horse, a ball. *an* — перед гласной: an aeroplane, an elephant. Много предметов — без a/an: three dolls.",
      "retry": {
-      "q": "This is ___ doll.",
-      "opts": [
+      "names": [
+       "Nanny Shine",
+       "Larry"
+      ],
+      "scene": "Нэнни Шайн спрашивает Ларри, что у него в сумке.",
+      "lines": [
        {
-        "t": "a",
-        "ok": true,
-        "why": "*doll* начинается с согласной *d* → *a* doll."
+        "who": 0,
+        "t": "Larry, what's in your bag?"
        },
        {
-        "t": "an",
-        "why": "*an* — только перед гласной (a, e, i, o, u). *d* — согласная, поэтому *a* doll."
+        "who": 1,
+        "t": "It's ___ ball.",
+        "opts": [
+         {
+          "t": "a",
+          "ok": true,
+          "why": "*ball* начинается с согласной *b* → *a* ball."
+         },
+         {
+          "t": "an",
+          "why": "*an* — только перед гласной (a, e, i, o, u). *b* — согласная, поэтому *a* ball."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "And what's this?"
+       },
+       {
+        "who": 1,
+        "t": "It's ___ orange. It's for Chuckles!",
+        "opts": [
+         {
+          "t": "an",
+          "ok": true,
+          "why": "*orange* начинается с гласной *o* → *an* orange."
+         },
+         {
+          "t": "a",
+          "why": "Перед гласной *o* говорим не a, а *an*: an orange. Скажи «a orange» — язык спотыкается!"
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Oh, and you've got ___ cars!",
+        "opts": [
+         {
+          "t": "two",
+          "ok": true,
+          "why": "Машинок много (car*s*) — без a: two cars."
+         },
+         {
+          "t": "a",
+          "why": "*a* — только для одного предмета. А *cars* — много машинок, поэтому two cars."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Yes! And this is ___ umbrella.",
+        "opts": [
+         {
+          "t": "an",
+          "ok": true,
+          "why": "*umbrella* начинается с гласной *u* → *an* umbrella."
+         },
+         {
+          "t": "a",
+          "why": "Перед гласной *u* говорим не a, а *an*: an umbrella. Скажи «a umbrella» — язык спотыкается!"
+         }
+        ]
        }
-      ]
+      ],
+      "why": "*a* — перед согласной: a ball. *an* — перед гласной: an orange, an umbrella. Много предметов — без a/an: two cars."
      }
     }
    ]
   },
   {
-   "type": "choice",
-   "title": "Один или много? Выбери",
-   "say": "a / an — только для одного предмета, который можно посчитать.",
-   "hint": "Один предмет — *a/an*. Много — без a/an, с *-s*: two balls. Молоко, вода, хлеб — *some*.",
+   "type": "odd",
+   "title": "Найди лишнее",
+   "say": "Три карточки подходят, одна — нет.",
+   "hint": "Смотри на первую букву: *a, e, i, o, u* → *an*, другая буква → *a*.",
    "items": [
     {
-     "q": "I've got three ___.",
-     "opts": [
+     "q": "Перед каким словом НЕ нужно *an*?",
+     "cards": [
       {
-       "t": "balls",
+       "t": "elephant",
+       "why": "*elephant* начинается с гласной *e* → *an* elephant."
+      },
+      {
+       "t": "aeroplane",
+       "why": "*aeroplane* начинается с гласной *a* → *an* aeroplane."
+      },
+      {
+       "t": "kite",
        "ok": true,
-       "why": "Мячей три — значит без a, и на конце *-s*: three balls."
+       "why": "*kite* начинается с согласной *k* — нужно не an, а *a*: a kite."
       },
       {
-       "t": "a balls",
-       "why": "*a* — только для одного предмета. Мячей много — a не нужно."
-      },
-      {
-       "t": "a ball",
-       "why": "a ball — это один мяч, а их три: three *balls*."
+       "t": "egg",
+       "why": "*egg* начинается с гласной *e* → *an* egg."
       }
      ],
+     "why": "*an* — перед гласной: an elephant, an aeroplane, an egg. *kite* — на согласную *k*, поэтому *a* kite.",
      "retry": {
-      "q": "I can see two ___.",
-      "opts": [
+      "q": "Перед каким словом НЕ нужно *a*?",
+      "cards": [
        {
-        "t": "elephants",
+        "t": "doll",
+        "why": "*doll* начинается с согласной *d* → *a* doll."
+       },
+       {
+        "t": "robot",
+        "why": "*robot* начинается с согласной *r* → *a* robot."
+       },
+       {
+        "t": "apple",
         "ok": true,
-        "why": "Слонов два — без an, и на конце *-s*: two elephants."
+        "why": "*apple* начинается с гласной *a* — нужно не a, а *an*: an apple."
        },
        {
-        "t": "an elephants",
-        "why": "*an* — только для одного. Слонов два — an не нужно."
-       },
-       {
-        "t": "an elephant",
-        "why": "an elephant — это один слон, а их два: two *elephants*."
+        "t": "teddy bear",
+        "why": "*teddy bear* начинается с согласной *t* → *a* teddy bear."
        }
-      ]
+      ],
+      "why": "*a* — перед согласной: a doll, a robot, a teddy bear. *apple* — на гласную *a*, поэтому *an* apple."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Правильно или нет?",
+   "say": "Нажми «Верно» или «Неверно» у каждого предложения.",
+   "hint": "Проверь: первая буква слова — гласная или согласная? Предмет один? Его можно посчитать?",
+   "items": [
     {
-     "q": "Can I have ___ milk, please?",
-     "opts": [
+     "q": "Правильно ли сказано?",
+     "why": "*a* — перед согласной, *an* — перед гласной (*a, e, i, o, u*). a/an — только с одним предметом. Много — без a/an; молоко, воду — *some*.",
+     "rows": [
       {
-       "t": "some",
+       "s": "It's an elephant.",
        "ok": true,
-       "why": "Молоко не считают поштучно, поэтому не a, а *some*: some milk."
+       "why": "Всё верно: *elephant* — на гласную *e*, значит *an*.",
+       "brief": "*e* — гласная → *an* elephant."
       },
       {
-       "t": "a",
-       "why": "«Одно молоко» не бывает — его не считают. Нужно *some* milk."
+       "s": "I've got a balls.",
+       "ok": false,
+       "why": "*a* — только для одного предмета. Мячей много (*-s*) — без a: I've got balls / I've got two balls.",
+       "brief": "Много — без a: I've got two balls."
       },
       {
-       "t": "an",
-       "why": "*an* — только для одного предмета, а молоко не считают. Нужно *some* milk."
+       "s": "It's a umbrella.",
+       "ok": false,
+       "why": "*umbrella* — на гласную *u*, нужно *an*: It's an umbrella.",
+       "brief": "*u* — гласная → *an* umbrella."
+      },
+      {
+       "s": "It's a teddy bear.",
+       "ok": true,
+       "why": "Всё верно: *teddy bear* — на согласную *t*, значит *a*.",
+       "brief": "*t* — согласная → *a* teddy bear."
+      },
+      {
+       "s": "Can I have a milk, please?",
+       "ok": false,
+       "why": "Молоко не считают поштучно — a не ставим. Говорим *some*: Can I have some milk, please?",
+       "brief": "Молоко не считают — *some* milk."
       }
      ],
      "retry": {
-      "q": "Can I have ___ bread, please?",
-      "opts": [
+      "q": "Правильно ли сказано?",
+      "why": "*a* — перед согласной, *an* — перед гласной (*a, e, i, o, u*). a/an — только с одним предметом. Много — без a/an; молоко, воду — *some*.",
+      "rows": [
        {
-        "t": "some",
+        "s": "It's a rocking horse.",
         "ok": true,
-        "why": "Хлеб не считают поштучно, поэтому не a, а *some*: some bread."
+        "why": "Всё верно: *rocking horse* — на согласную *r*, значит *a*.",
+        "brief": "*r* — согласная → *a* rocking horse."
        },
        {
-        "t": "a",
-        "why": "«Один хлеб» по-английски не говорят. Нужно *some* bread."
+        "s": "It's an doll.",
+        "ok": false,
+        "why": "*doll* — на согласную *d*, нужно *a*: It's a doll.",
+        "brief": "*d* — согласная → *a* doll."
        },
        {
-        "t": "an",
-        "why": "*an* — только для одного предмета, а хлеб не считают. Нужно *some* bread."
-       }
-      ]
-     }
-    },
-    {
-     "q": "I've got ___ apple.",
-     "opts": [
-      {
-       "t": "an",
-       "ok": true,
-       "why": "Яблоко одно, и *apple* начинается с гласной *a* → *an* apple."
-      },
-      {
-       "t": "a",
-       "why": "*apple* начинается с гласной *a* — нужно *an*."
-      },
-      {
-       "t": "some",
-       "why": "*some* — для того, что не считают (some milk). Яблоко одно — *an* apple."
-      }
-     ],
-     "retry": {
-      "q": "I've got ___ egg.",
-      "opts": [
+        "s": "I've got a cars.",
+        "ok": false,
+        "why": "*a* — только для одного предмета. Машинок много (*-s*) — без a: I've got cars / I've got two cars.",
+        "brief": "Много — без a: I've got two cars."
+       },
        {
-        "t": "an",
+        "s": "It's an apple.",
         "ok": true,
-        "why": "Яйцо одно, и *egg* начинается с гласной *e* → *an* egg."
+        "why": "Всё верно: *apple* — на гласную *a*, значит *an*.",
+        "brief": "*a* — гласная → *an* apple."
        },
        {
-        "t": "a",
-        "why": "*egg* начинается с гласной *e* — нужно *an*."
-       },
-       {
-        "t": "some",
-        "why": "*some* — для того, что не считают (some milk). Яйцо одно — *an* egg."
+        "s": "Can I have a water, please?",
+        "ok": false,
+        "why": "Воду не считают поштучно — a не ставим. Говорим *some*: Can I have some water, please?",
+        "brief": "Воду не считают — *some* water."
        }
       ]
      }
@@ -449,35 +513,37 @@ window.LESSON = {
   {
    "type": "order",
    "title": "Собери предложение",
-   "say": "Одно слово лишнее!",
+   "say": "Нажимай на слова по порядку. Одно слово лишнее!",
    "hint": "*a* — перед согласной, *an* — перед гласной. Много предметов — без a/an.",
    "items": [
     {
-     "ru": "Это слон.",
+     "ru": "У меня есть самолёт.",
      "words": [
-      "it's",
+      "I've",
+      "got",
       "an",
-      "elephant"
+      "aeroplane"
      ],
      "extra": [
       "a"
      ],
-     "answer": "It's an elephant.",
-     "why": "*elephant* начинается с гласной *e* → *an* elephant.",
+     "answer": "I've got an aeroplane.",
+     "why": "*aeroplane* начинается с гласной *a* → *an* aeroplane.",
      "extraWhy": {
-      "a": "*elephant* начинается с гласной *e* — нужно *an*, а не a."
+      "a": "*aeroplane* начинается с гласной *a* — нужно *an*, а не a."
      },
      "retry": {
-      "ru": "Это апельсин.",
+      "ru": "У меня есть апельсин.",
       "words": [
-       "it's",
+       "I've",
+       "got",
        "an",
        "orange"
       ],
       "extra": [
        "a"
       ],
-      "answer": "It's an orange.",
+      "answer": "I've got an orange.",
       "why": "*orange* начинается с гласной *o* → *an* orange.",
       "extraWhy": {
        "a": "*orange* начинается с гласной *o* — нужно *an*, а не a."
@@ -485,20 +551,20 @@ window.LESSON = {
      }
     },
     {
-     "ru": "У меня есть воздушный змей.",
+     "ru": "У меня есть плюшевый мишка.",
      "words": [
       "I've",
       "got",
       "a",
-      "kite"
+      "teddy bear"
      ],
      "extra": [
       "an"
      ],
-     "answer": "I've got a kite.",
-     "why": "*kite* начинается с согласной *k* → *a* kite.",
+     "answer": "I've got a teddy bear.",
+     "why": "*teddy bear* начинается с согласной *t* → *a* teddy bear.",
      "extraWhy": {
-      "an": "*kite* начинается с согласной *k* — нужно *a*, а не an."
+      "an": "*teddy bear* начинается с согласной *t* — нужно *a*, а не an."
      },
      "retry": {
       "ru": "У меня есть кукла.",
@@ -519,204 +585,74 @@ window.LESSON = {
      }
     },
     {
-     "ru": "У меня два мяча.",
+     "ru": "У меня три мяча.",
      "words": [
       "I've",
       "got",
-      "two",
+      "three",
       "balls"
      ],
      "extra": [
       "a"
      ],
-     "answer": "I've got two balls.",
-     "why": "Мячей два — без a: two balls.",
+     "answer": "I've got three balls.",
+     "why": "Мячей три — без a: three balls.",
      "extraWhy": {
-      "a": "Мячей два — *a* не нужно. a — только для одного предмета."
+      "a": "Мячей три — *a* не нужно. a — только для одного предмета."
      },
      "retry": {
-      "ru": "У меня три робота.",
+      "ru": "У меня два робота.",
       "words": [
        "I've",
        "got",
-       "three",
+       "two",
        "robots"
       ],
       "extra": [
        "a"
       ],
-      "answer": "I've got three robots.",
-      "why": "Роботов три — без a: three robots.",
+      "answer": "I've got two robots.",
+      "why": "Роботов два — без a: two robots.",
       "extraWhy": {
-       "a": "Роботов три — *a* не нужно. a — только для одного предмета."
+       "a": "Роботов два — *a* не нужно. a — только для одного предмета."
       }
      }
     }
    ]
   },
   {
-   "type": "fix",
-   "title": "Найди ошибку и исправь",
-   "hint": "Перед гласной — *an*, перед согласной — *a*. Молоко, хлеб — *some*.",
+   "type": "highlight",
+   "title": "Найди ошибки",
+   "hint": "Смотри на первую букву слова после *a* / *an*: *a, e, i, o, u* → *an*, другая буква → *a*.",
    "items": [
     {
-     "s": "It's a umbrella.",
-     "bad": 1,
-     "fix": [
-      "an"
+     "task": "Нажми на все *a* и *an*, которые стоят неправильно.",
+     "text": "Look at Lulu's toy box! It's a aeroplane. It's a teddy bear. It's an doll and it's an elephant.",
+     "ok": [
+      6,
+      13
      ],
-     "opts": [
-      "an",
-      "some"
-     ],
-     "why": "*umbrella* начинается с гласной *u* → *an* umbrella.",
-     "wrong": [
-      {
-       "a": [
-        "some"
-       ],
-       "why": "Зонтик — один предмет, его можно посчитать. *some* тут не нужно."
-      }
-     ],
+     "notes": {
+      "6": "*aeroplane* — на гласную *a*, нужно *an*: an aeroplane.",
+      "9": "*teddy bear* — на согласную *t*, *a* стоит правильно.",
+      "13": "*doll* — на согласную *d*, нужно *a*: a doll.",
+      "17": "*elephant* — на гласную *e*, *an* стоит правильно."
+     },
+     "why": "*a* — перед согласной: a teddy bear, a doll. *an* — перед гласной: an aeroplane, an elephant.",
      "retry": {
-      "s": "It's a apple.",
-      "bad": 1,
-      "fix": [
-       "an"
+      "task": "Нажми на все *a* и *an*, которые стоят неправильно.",
+      "text": "Look at Larry's things! It's an robot. It's an umbrella. It's a ball and it's a orange.",
+      "ok": [
+       5,
+       15
       ],
-      "opts": [
-       "an",
-       "some"
-      ],
-      "why": "*apple* начинается с гласной *a* → *an* apple.",
-      "wrong": [
-       {
-        "a": [
-         "some"
-        ],
-        "why": "Яблоко одно, его можно посчитать. *some* тут не нужно."
-       }
-      ]
-     }
-    },
-    {
-     "s": "This is an kite.",
-     "bad": 2,
-     "fix": [
-      "a"
-     ],
-     "opts": [
-      "a",
-      "some"
-     ],
-     "why": "*kite* начинается с согласной *k* → *a* kite.",
-     "wrong": [
-      {
-       "a": [
-        "some"
-       ],
-       "why": "Змей один, его можно посчитать. *some* тут не нужно."
-      }
-     ],
-     "retry": {
-      "s": "This is an ball.",
-      "bad": 2,
-      "fix": [
-       "a"
-      ],
-      "opts": [
-       "a",
-       "some"
-      ],
-      "why": "*ball* начинается с согласной *b* → *a* ball.",
-      "wrong": [
-       {
-        "a": [
-         "some"
-        ],
-        "why": "Мяч один, его можно посчитать. *some* тут не нужно."
-       }
-      ]
-     }
-    },
-    {
-     "s": "Can I have a milk, please?",
-     "bad": 3,
-     "fix": [
-      "some"
-     ],
-     "opts": [
-      "some",
-      "an"
-     ],
-     "why": "Молоко не считают поштучно — *some* milk.",
-     "wrong": [
-      {
-       "a": [
-        "an"
-       ],
-       "why": "*an* — тоже только для одного предмета, а молоко не считают."
-      }
-     ],
-     "retry": {
-      "s": "I've got a bread.",
-      "bad": 2,
-      "fix": [
-       "some"
-      ],
-      "opts": [
-       "some",
-       "an"
-      ],
-      "why": "Хлеб не считают поштучно — *some* bread.",
-      "wrong": [
-       {
-        "a": [
-         "an"
-        ],
-        "why": "*an* — тоже только для одного предмета, а хлеб не считают."
-       }
-      ]
-     }
-    },
-    {
-     "s": "Look! It's a octopus.",
-     "bad": 2,
-     "fix": [
-      "an"
-     ],
-     "opts": [
-      "an",
-      "some"
-     ],
-     "why": "*octopus* начинается с гласной *o* → *an* octopus.",
-     "wrong": [
-      {
-       "a": [
-        "some"
-       ],
-       "why": "Осьминог один, его можно посчитать. *some* тут не нужно."
-      }
-     ],
-     "retry": {
-      "s": "Look! It's a egg.",
-      "bad": 2,
-      "fix": [
-       "an"
-      ],
-      "opts": [
-       "an",
-       "some"
-      ],
-      "why": "*egg* начинается с гласной *e* → *an* egg.",
-      "wrong": [
-       {
-        "a": [
-         "some"
-        ],
-        "why": "Яйцо одно, его можно посчитать. *some* тут не нужно."
-       }
-      ]
+      "notes": {
+       "5": "*robot* — на согласную *r*, нужно *a*: a robot.",
+       "8": "*umbrella* — на гласную *u*, *an* стоит правильно.",
+       "11": "*ball* — на согласную *b*, *a* стоит правильно.",
+       "15": "*orange* — на гласную *o*, нужно *an*: an orange."
+      },
+      "why": "*a* — перед согласной: a robot, a ball. *an* — перед гласной: an umbrella, an orange."
      }
     }
    ]

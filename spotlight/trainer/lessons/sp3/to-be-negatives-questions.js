@@ -20,7 +20,7 @@ window.LESSON = {
     [
      "*I*\nя",
      "I{p:'m} {r:not} at home.\nЯ не дома.",
-     "{p:Am} I …?\nЯ …?"
+     "{p:Am} I right?\nЯ прав?"
     ],
     [
      "*he, she, it*\n(Lulu)",
@@ -44,17 +44,17 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{o:Are} you …?\nТы …?",
+      "{o:Are} you …?\nТы …?",
       "Yes, I {p:am}.",
       "No, I{p:'m} {r:not}."
      ],
      [
-      "{b:Is} he …?\nОн …?",
+      "{b:Is} he …?\nОн …?",
       "Yes, he {b:is}.",
       "No, he {b:is}{r:n't}."
      ],
      [
-      "{o:Are} they …?\nОни …?",
+      "{o:Are} they …?\nОни …?",
       "Yes, they {o:are}.",
       "No, they {o:are}{r:n't}."
      ]
@@ -79,7 +79,7 @@ window.LESSON = {
    }
   ],
   "remember": "С *I* — только {p:am}: I{p:'m} {r:not}. «I isn't» и «I aren't» не бывает!",
-  "note": "Спрашивают тебя (*Are you …?*) — отвечаешь про себя: Yes, I am. / No, I'm not.",
+  "note": "Полностью и коротко: is not = {b:is}{r:n't}, are not = {o:are}{r:n't}, I am not = I{p:'m} {r:not}. Спрашивают тебя (*Are you …?*) — отвечаешь про себя: Yes, I am.",
   "examples": [
    {
     "en": "I'm not at home. I'm at school.",
@@ -100,157 +100,6 @@ window.LESSON = {
   ]
  },
  "exercises": [
-  {
-   "type": "choice",
-   "title": "Выбери: am not, isn't или aren't",
-   "hint": "I → *am not*. He, she, it → *isn't*. We, you, they → *aren't*.",
-   "items": [
-    {
-     "q": "I ___ at home. I'm at school.",
-     "opts": [
-      {
-       "t": "am not",
-       "ok": true,
-       "why": "С *I* всегда *am*: I am not (I'm not)."
-      },
-      {
-       "t": "isn't",
-       "why": "*isn't* = is not. Оно для he, she, it, а здесь *I*."
-      },
-      {
-       "t": "aren't",
-       "why": "*aren't* = are not. Оно для we, you, they. С *I* говорим *am not*."
-      }
-     ],
-     "retry": {
-      "q": "I ___ ten. I'm nine.",
-      "opts": [
-       {
-        "t": "am not",
-        "ok": true,
-        "why": "С *I* всегда *am*: I am not (I'm not)."
-       },
-       {
-        "t": "isn't",
-        "why": "*isn't* — для he, she, it, а здесь *I*."
-       },
-       {
-        "t": "aren't",
-        "why": "*aren't* — для we, you, they. С *I* говорим *am not*."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Chuckles ___ a cat. He's a monkey.",
-     "opts": [
-      {
-       "t": "isn't",
-       "ok": true,
-       "why": "Chuckles — он один (*he*), поэтому *isn't*."
-      },
-      {
-       "t": "aren't",
-       "why": "*aren't* — для we, you, they. А Chuckles один — это *he*."
-      },
-      {
-       "t": "am not",
-       "why": "*am* — только для *I*: I am not. А здесь не I."
-      }
-     ],
-     "retry": {
-      "q": "Lulu ___ at home. She's at school.",
-      "opts": [
-       {
-        "t": "isn't",
-        "ok": true,
-        "why": "Lulu — она одна (*she*), поэтому *isn't*."
-       },
-       {
-        "t": "aren't",
-        "why": "*aren't* — для we, you, they. А Lulu одна — это *she*."
-       },
-       {
-        "t": "am not",
-        "why": "*am* — только для *I*: I am not. А здесь не I."
-       }
-      ]
-     }
-    },
-    {
-     "q": "We ___ sad. We're happy!",
-     "opts": [
-      {
-       "t": "aren't",
-       "ok": true,
-       "why": "*We* — значит *are*: we are not = we aren't."
-      },
-      {
-       "t": "isn't",
-       "why": "*isn't* — для одного: he, she, it. А *we* — это нас много."
-      },
-      {
-       "t": "am not",
-       "why": "*am* — только для *I*: I am not. А здесь не I."
-      }
-     ],
-     "retry": {
-      "q": "They ___ pencils. They're pens.",
-      "opts": [
-       {
-        "t": "aren't",
-        "ok": true,
-        "why": "*They* — значит *are*: they are not = they aren't."
-       },
-       {
-        "t": "isn't",
-        "why": "*isn't* — для одного предмета. А *they* — их много."
-       },
-       {
-        "t": "am not",
-        "why": "*am* — только для *I*: I am not. А здесь не I."
-       }
-      ]
-     }
-    },
-    {
-     "q": "It ___ a pen. It's a pencil.",
-     "opts": [
-      {
-       "t": "isn't",
-       "ok": true,
-       "why": "*It* — значит *is*: it is not = it isn't."
-      },
-      {
-       "t": "aren't",
-       "why": "*aren't* — для we, you, they. А *it* — один предмет."
-      },
-      {
-       "t": "am not",
-       "why": "*am* — только для *I*: I am not. А здесь не I."
-      }
-     ],
-     "retry": {
-      "q": "It ___ a rubber. It's a ruler.",
-      "opts": [
-       {
-        "t": "isn't",
-        "ok": true,
-        "why": "*It* — значит *is*: it is not = it isn't."
-       },
-       {
-        "t": "aren't",
-        "why": "*aren't* — для we, you, they. А *it* — один предмет."
-       },
-       {
-        "t": "am not",
-        "why": "*am* — только для *I*: I am not. А здесь не I."
-       }
-      ]
-     }
-    }
-   ]
-  },
   {
    "type": "sort",
    "title": "Am, Is или Are? Разложи слова",
@@ -335,14 +184,14 @@ window.LESSON = {
         "why": "*we* — нас много: Are we …?"
        },
        {
-        "t": "the books",
-        "c": 2,
-        "why": "Книг много — это *they*: Are the books …?"
-       },
-       {
         "t": "you",
         "c": 2,
         "why": "С *you* всегда *are*: Are you …?"
+       },
+       {
+        "t": "my pencils",
+        "c": 2,
+        "why": "Карандашей много — это *they*: Are my pencils …?"
        }
       ]
      }
@@ -350,111 +199,231 @@ window.LESSON = {
    ]
   },
   {
-   "type": "order",
-   "title": "Собери вопрос",
-   "hint": "В вопросе am, is, are стоят *первыми*: *Is* she …? *Are* you …?",
+   "type": "dialogue",
+   "title": "Что в портфеле?",
+   "say": "Выбери слово для каждого пропуска.",
+   "hint": "Вопрос начинается с *Is* или *Are*. Ответ «да» — без not: Yes, it *is*. Ответ «нет» — с not: No, it *isn't*.",
    "items": [
     {
-     "ru": "Лулу в школе?",
-     "words": [
-      "is",
-      "Lulu",
-      "at",
-      "school"
+     "names": [
+      "Larry",
+      "Lulu"
      ],
-     "answer": "Is Lulu at school?",
-     "why": "В вопросе *is* стоит первым, перед Lulu.",
-     "wrong": [
+     "scene": "Ларри и Лулу играют в угадайку: что лежит в портфеле у Лулу?",
+     "lines": [
       {
-       "a": "Lulu is at school",
-       "why": "Так получилось «Лулу в школе» — это не вопрос. В вопросе *is* встаёт перед Lulu."
+       "who": 1,
+       "t": "Guess what's in my schoolbag, Larry!"
+      },
+      {
+       "who": 0,
+       "t": "___ it a book?",
+       "opts": [
+        {
+         "t": "Is",
+         "ok": true,
+         "why": "Спрашиваем про один предмет (*it*) — *Is it …?*"
+        },
+        {
+         "t": "Are",
+         "why": "*Are* — для you, we, they. С *it* — *Is*."
+        },
+        {
+         "t": "Am",
+         "why": "*Am* — только с *I*. С *it* — *Is*."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "No, it ___.",
+       "opts": [
+        {
+         "t": "isn't",
+         "ok": true,
+         "why": "*No* — «нет», нужно *not*. *it* — значит *isn't*: No, it isn't."
+        },
+        {
+         "t": "aren't",
+         "why": "*aren't* — для we, you, they. С *it* — *isn't*."
+        },
+        {
+         "t": "is",
+         "why": "*No* — это «нет», значит нужно *not*: No, it isn't."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "Is it a ruler?"
+      },
+      {
+       "who": 1,
+       "t": "Yes, ___! Well done!",
+       "opts": [
+        {
+         "t": "it is",
+         "ok": true,
+         "why": "В ответе «да» пишем полностью: Yes, it is."
+        },
+        {
+         "t": "it's",
+         "why": "В кратком ответе «да» сокращать нельзя: не Yes, it's, а *Yes, it is*."
+        },
+        {
+         "t": "it isn't",
+         "why": "*Yes* — это «да», а *isn't* — «нет». Вместе так не бывает."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "___ your pens in the schoolbag too?",
+       "opts": [
+        {
+         "t": "Are",
+         "ok": true,
+         "why": "Ручек много — это *they*, поэтому *Are*: Are your pens …?"
+        },
+        {
+         "t": "Is",
+         "why": "*Is* — для одного предмета. Ручек много — нужно *Are*."
+        },
+        {
+         "t": "Am",
+         "why": "*Am* — только с *I*. Про ручки — *Are*."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "No, they ___. They're on my desk.",
+       "opts": [
+        {
+         "t": "aren't",
+         "ok": true,
+         "why": "*they* — значит *are*, а «нет» — *aren't*: No, they aren't."
+        },
+        {
+         "t": "isn't",
+         "why": "*isn't* — для одного: he, she, it. Ручек много — *aren't*."
+        },
+        {
+         "t": "are",
+         "why": "*No* — это «нет», значит нужно *not*: No, they aren't."
+        }
+       ]
       }
      ],
+     "why": "Вопрос: *Is it …?* / *Are they …?* Ответ: Yes, it *is*. / No, it *isn't*. / No, they *aren't*.",
      "retry": {
-      "ru": "Ларри в саду?",
-      "words": [
-       "is",
-       "Larry",
-       "in",
-       "the",
-       "garden"
+      "names": [
+       "Nanny Shine",
+       "Larry"
       ],
-      "answer": "Is Larry in the garden?",
-      "why": "В вопросе *is* стоит первым, перед Larry.",
-      "wrong": [
+      "scene": "Нэнни Шайн встречает Ларри после школы.",
+      "lines": [
        {
-        "a": "Larry is in the garden",
-        "why": "Так получилось «Ларри в саду» — это не вопрос. В вопросе *is* встаёт перед Larry."
+        "who": 0,
+        "t": "___ you hungry, Larry?",
+        "opts": [
+         {
+          "t": "Are",
+          "ok": true,
+          "why": "С *you* всегда *are*: Are you hungry?"
+         },
+         {
+          "t": "Is",
+          "why": "*Is* — для he, she, it. С *you* — *Are*."
+         },
+         {
+          "t": "Am",
+          "why": "*Am* — только с *I*. С *you* — *Are*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "No, ___. I'm OK, thank you.",
+        "opts": [
+         {
+          "t": "I'm not",
+          "ok": true,
+          "why": "Спрашивают тебя — отвечаешь про себя: No, I'm not."
+         },
+         {
+          "t": "I aren't",
+          "why": "С *I* не бывает aren't. Только *I'm not*."
+         },
+         {
+          "t": "I am",
+          "why": "*No* — это «нет», значит нужно *not*: No, I'm not."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "___ Lulu in her room?",
+        "opts": [
+         {
+          "t": "Is",
+          "ok": true,
+          "why": "Лулу одна — это *she*, поэтому *Is Lulu …?*"
+         },
+         {
+          "t": "Are",
+          "why": "*Are* — когда их много. Лулу одна — *Is*."
+         },
+         {
+          "t": "Am",
+          "why": "*Am* — только с *I*. Про Лулу — *Is*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Yes, ___. She's with Chuckles.",
+        "opts": [
+         {
+          "t": "she is",
+          "ok": true,
+          "why": "Лулу — девочка, *she*. В ответе «да» пишем полностью: Yes, she is."
+         },
+         {
+          "t": "she's",
+          "why": "В кратком ответе «да» сокращать нельзя: не Yes, she's, а *Yes, she is*."
+         },
+         {
+          "t": "he is",
+          "why": "Лулу — девочка, поэтому *she*, а не he."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Are Tom and Ben in the garden?"
+       },
+       {
+        "who": 1,
+        "t": "No, they ___. They're at home.",
+        "opts": [
+         {
+          "t": "aren't",
+          "ok": true,
+          "why": "Том и Бен — это *they*: No, they aren't."
+         },
+         {
+          "t": "isn't",
+          "why": "*isn't* — для одного. Тома и Бена двое — *aren't*."
+         },
+         {
+          "t": "are",
+          "why": "*No* — это «нет», значит нужно *not*: No, they aren't."
+         }
+        ]
        }
-      ]
-     }
-    },
-    {
-     "ru": "Ты ученик?",
-     "words": [
-      "are",
-      "you",
-      "a",
-      "pupil"
-     ],
-     "answer": "Are you a pupil?",
-     "why": "С *you* — *are*, и в вопросе оно стоит первым.",
-     "wrong": [
-      {
-       "a": "you are a pupil",
-       "why": "Так получилось «Ты ученик» — это не вопрос. В вопросе *are* встаёт перед you."
-      }
-     ],
-     "retry": {
-      "ru": "Это твои книги?",
-      "words": [
-       "are",
-       "they",
-       "your",
-       "books"
       ],
-      "answer": "Are they your books?",
-      "why": "С *they* — *are*, и в вопросе оно стоит первым.",
-      "wrong": [
-       {
-        "a": "they are your books",
-        "why": "Так получилось «Это твои книги» — это не вопрос. В вопросе *are* встаёт перед they."
-       }
-      ]
-     }
-    },
-    {
-     "ru": "Это твой пенал?",
-     "words": [
-      "is",
-      "it",
-      "your",
-      "pencil case"
-     ],
-     "answer": "Is it your pencil case?",
-     "why": "Спрашиваем про предмет (*it*) — значит *Is it …?*",
-     "wrong": [
-      {
-       "a": "it is your pencil case",
-       "why": "Так получилось «Это твой пенал» — это не вопрос. В вопросе *is* встаёт перед it."
-      }
-     ],
-     "retry": {
-      "ru": "Это ластик?",
-      "words": [
-       "is",
-       "it",
-       "a",
-       "rubber"
-      ],
-      "answer": "Is it a rubber?",
-      "why": "Спрашиваем про предмет (*it*) — значит *Is it …?*",
-      "wrong": [
-       {
-        "a": "it is a rubber",
-        "why": "Так получилось «Это ластик» — это не вопрос. В вопросе *is* встаёт перед it."
-       }
-      ]
+      "why": "Вопрос: *Are you …?* / *Is Lulu …?* Ответ: No, *I'm not*. / Yes, she *is*. / No, they *aren't*."
      }
     }
    ]
@@ -462,6 +431,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Соедини пары",
+   "say": "Найди каждому слева пару справа.",
    "hint": "Обычно отвечаем тем же словом, что в вопросе: *Is …?* → Yes, he/she/it *is*. Но на *Are you …?* отвечаем про себя: Yes, I *am*.",
    "items": [
     {
@@ -563,319 +533,194 @@ window.LESSON = {
    ]
   },
   {
-   "type": "choice",
-   "title": "Выбери краткий ответ",
-   "hint": "*Yes* — без not: Yes, I am. *No* — с not: No, I'm not. В ответе «да» не сокращаем: Yes, it is.",
+   "type": "highlight",
+   "title": "Найди ошибки",
+   "say": "Ларри пишет, кого и чего сегодня нет. Но он ошибся.",
+   "hint": "Нет одного (he, she, it) — *isn't*. Нет многих (we, you, they) — *aren't*.",
    "items": [
     {
-     "q": "Is your bag green? — Yes, ___",
-     "opts": [
-      {
-       "t": "it is.",
-       "ok": true,
-       "why": "Спрашивают про сумку — это *it*. В ответе «да» пишем полностью: Yes, it is."
-      },
-      {
-       "t": "it's.",
-       "why": "В кратком ответе «да» сокращать нельзя: не Yes, it's, а *Yes, it is*."
-      },
-      {
-       "t": "it isn't.",
-       "why": "*Yes* — это «да», а *isn't* — «нет». Вместе так не бывает."
-      }
+     "task": "Нажми на все *isn't* и *aren't*, которые стоят неправильно.",
+     "text": "Chuckles isn't a cat. Lulu and I isn't at home. We're at school. My pencils aren't red. Nanny Shine aren't sad.",
+     "ok": [
+      7,
+      19
      ],
+     "notes": {
+      "1": "Чаклз один — *isn't* стоит правильно.",
+      "7": "Лулу и я — это *we*, нас двое. Нужно *aren't*: Lulu and I aren't at home.",
+      "15": "Карандашей много — *aren't* стоит правильно.",
+      "19": "Нэнни Шайн одна — это *she*. Нужно *isn't*: Nanny Shine isn't sad."
+     },
+     "why": "Один (Chuckles, Nanny Shine) — *isn't*. Много (Lulu and I, my pencils) — *aren't*.",
      "retry": {
-      "q": "Is Chuckles funny? — Yes, ___",
-      "opts": [
-       {
-        "t": "he is.",
-        "ok": true,
-        "why": "Chuckles — это *he*. В ответе «да» пишем полностью: Yes, he is."
-       },
-       {
-        "t": "he's.",
-        "why": "В кратком ответе «да» сокращать нельзя: не Yes, he's, а *Yes, he is*."
-       },
-       {
-        "t": "he isn't.",
-        "why": "*Yes* — это «да», а *isn't* — «нет». Вместе так не бывает."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Are you eight? — No, ___",
-     "opts": [
-      {
-       "t": "I'm not.",
-       "ok": true,
-       "why": "Спрашивают тебя — отвечаешь про себя: No, I'm not."
+      "task": "Нажми на все *isn't* и *aren't*, которые стоят неправильно.",
+      "text": "My pens isn't in my schoolbag. Lulu isn't in the garden. Tom and Ben aren't in class. My rubber aren't green. It's blue.",
+      "ok": [
+       2,
+       19
+      ],
+      "notes": {
+       "2": "Ручек много — это *they*. Нужно *aren't*: My pens aren't in my schoolbag.",
+       "7": "Лулу одна — *isn't* стоит правильно.",
+       "14": "Том и Бен — их двое, *aren't* стоит правильно.",
+       "19": "Ластик один — это *it*. Нужно *isn't*: My rubber isn't green."
       },
-      {
-       "t": "I aren't.",
-       "why": "С *I* не бывает aren't. Только *I'm not*."
-      },
-      {
-       "t": "I am.",
-       "why": "*No* — это «нет», значит нужно *not*: No, I'm not."
-      }
-     ],
-     "retry": {
-      "q": "Are you at school? — No, ___",
-      "opts": [
-       {
-        "t": "I'm not.",
-        "ok": true,
-        "why": "Спрашивают тебя — отвечаешь про себя: No, I'm not."
-       },
-       {
-        "t": "I aren't.",
-        "why": "С *I* не бывает aren't. Только *I'm not*."
-       },
-       {
-        "t": "I am.",
-        "why": "*No* — это «нет», значит нужно *not*: No, I'm not."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Is Larry at school? — No, ___",
-     "opts": [
-      {
-       "t": "he isn't.",
-       "ok": true,
-       "why": "Larry — мальчик, это *he*: No, he isn't."
-      },
-      {
-       "t": "she isn't.",
-       "why": "Larry — мальчик, поэтому *he*, а не she."
-      },
-      {
-       "t": "he aren't.",
-       "why": "С *he* — только *is*: he isn't."
-      }
-     ],
-     "retry": {
-      "q": "Is Lulu in the garden? — No, ___",
-      "opts": [
-       {
-        "t": "she isn't.",
-        "ok": true,
-        "why": "Lulu — девочка, это *she*: No, she isn't."
-       },
-       {
-        "t": "he isn't.",
-        "why": "Lulu — девочка, поэтому *she*, а не he."
-       },
-       {
-        "t": "she aren't.",
-        "why": "С *she* — только *is*: she isn't."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Are Larry and Lulu friends? — Yes, ___",
-     "opts": [
-      {
-       "t": "they are.",
-       "ok": true,
-       "why": "Larry and Lulu — они, *they*: Yes, they are."
-      },
-      {
-       "t": "they're.",
-       "why": "В ответе «да» не сокращаем: *Yes, they are*."
-      },
-      {
-       "t": "he is.",
-       "why": "Их двое — значит *they*, а не he."
-      }
-     ],
-     "retry": {
-      "q": "Are the pencils red? — Yes, ___",
-      "opts": [
-       {
-        "t": "they are.",
-        "ok": true,
-        "why": "Карандашей много — это *they*: Yes, they are."
-       },
-       {
-        "t": "they're.",
-        "why": "В ответе «да» не сокращаем: *Yes, they are*."
-       },
-       {
-        "t": "it is.",
-        "why": "Карандашей много — значит *they*, а не it."
-       }
-      ]
+      "why": "Один (Lulu, my rubber) — *isn't*. Много (my pens, Tom and Ben) — *aren't*."
      }
     }
    ]
   },
   {
-   "type": "fix",
-   "title": "Найди ошибку и исправь",
-   "hint": "I — *am*, he/she/it — *is*, we/you/they — *are*. В вопросе am, is, are стоят первыми.",
+   "type": "odd",
+   "title": "Найди лишнее",
+   "say": "Три ответа правильные, один — нет.",
+   "hint": "«Да» — без not и без сокращения: Yes, it *is*. «Нет» — с not: No, *I'm not*. С I — только *am*.",
    "items": [
     {
-     "s": "She aren't at school.",
-     "bad": 1,
-     "fix": [
-      "isn't"
-     ],
-     "opts": [
-      "isn't",
-      "am not"
-     ],
-     "why": "*She* — одна, поэтому *isn't*.",
-     "wrong": [
+     "q": "Какой краткий ответ неправильный?",
+     "cards": [
       {
-       "a": [
-        "am not"
-       ],
-       "why": "*am* — только для I."
+       "t": "Yes, I am.",
+       "why": "Да, с *I* — *am*. Всё верно."
+      },
+      {
+       "t": "No, she isn't.",
+       "why": "Нет, с *she* — *isn't*. Всё верно."
+      },
+      {
+       "t": "Yes, they are.",
+       "why": "Да, с *they* — *are*. Всё верно."
+      },
+      {
+       "t": "Yes, it's.",
+       "ok": true,
+       "why": "В ответе «да» не сокращаем: не Yes, it's, а *Yes, it is*."
       }
      ],
+     "why": "«Да» — полностью: Yes, it is. «Нет» — с not: No, she isn't.",
      "retry": {
-      "s": "Chuckles aren't a cat.",
-      "bad": 1,
-      "fix": [
-       "isn't"
-      ],
-      "opts": [
-       "isn't",
-       "am not"
-      ],
-      "why": "Chuckles — один (*he*), поэтому *isn't*.",
-      "wrong": [
+      "q": "Какой краткий ответ неправильный?",
+      "cards": [
        {
-        "a": [
-         "am not"
-        ],
-        "why": "*am* — только для I."
+        "t": "No, I'm not.",
+        "why": "Нет, с *I* — *'m not*. Всё верно."
+       },
+       {
+        "t": "Yes, he is.",
+        "why": "Да, с *he* — *is*. Всё верно."
+       },
+       {
+        "t": "No, they aren't.",
+        "why": "Нет, с *they* — *aren't*. Всё верно."
+       },
+       {
+        "t": "No, I aren't.",
+        "ok": true,
+        "why": "С *I* не бывает aren't. Правильно: *No, I'm not*."
        }
-      ]
+      ],
+      "why": "С *I* — только *am*: No, I'm not. С *they* — *aren't*, с *he* — *is*."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Собери предложение",
+   "say": "Нажимай на слова по порядку. Одно слово лишнее!",
+   "hint": "В вопросе am, is, are стоят *первыми*: *Are* you …? В «не» — *not* после am, is, are: I am *not* …",
+   "items": [
     {
-     "s": "Is you a pupil?",
-     "bad": 0,
-     "fix": [
-      "Are"
-     ],
-     "opts": [
+     "ru": "Ты ученик?",
+     "words": [
       "Are",
-      "Am"
+      "you",
+      "a",
+      "pupil"
      ],
-     "why": "С *you* всегда *are*.",
-     "wrong": [
-      {
-       "a": [
-        "Am"
-       ],
-       "why": "*Am* — только с I."
-      }
-     ],
-     "retry": {
-      "s": "Is they your books?",
-      "bad": 0,
-      "fix": [
-       "Are"
-      ],
-      "opts": [
-       "Are",
-       "Am"
-      ],
-      "why": "С *they* всегда *are*.",
-      "wrong": [
-       {
-        "a": [
-         "Am"
-        ],
-        "why": "*Am* — только с I."
-       }
-      ]
-     }
-    },
-    {
-     "s": "I isn't eight.",
-     "bad": 1,
-     "fix": [
-      "am not",
-      "'m not"
-     ],
-     "opts": [
-      "am not",
-      "aren't"
-     ],
-     "why": "С *I* — только *am*: I am not (I'm not).",
-     "wrong": [
-      {
-       "a": [
-        "aren't"
-       ],
-       "why": "С *I* не бывает aren't."
-      }
-     ],
-     "retry": {
-      "s": "I aren't nine.",
-      "bad": 1,
-      "fix": [
-       "am not",
-       "'m not"
-      ],
-      "opts": [
-       "am not",
-       "isn't"
-      ],
-      "why": "С *I* — только *am*: I am not (I'm not).",
-      "wrong": [
-       {
-        "a": [
-         "isn't"
-        ],
-        "why": "*isn't* — для he, she, it, а не для I."
-       }
-      ]
-     }
-    },
-    {
-     "s": "Are Lulu at home?",
-     "bad": 0,
-     "fix": [
+     "extra": [
       "Is"
      ],
-     "opts": [
-      "Is",
-      "Am"
-     ],
-     "why": "Lulu — одна (*she*), поэтому *Is*.",
+     "answer": "Are you a pupil?",
+     "why": "С *you* — *are*, и в вопросе оно стоит первым.",
+     "extraWhy": {
+      "Is": "*Is* — для he, she, it. С *you* — *Are*."
+     },
      "wrong": [
       {
-       "a": [
-        "Am"
-       ],
-       "why": "*Am* — только с I."
+       "a": "you are a pupil",
+       "why": "Так получилось «Ты ученик» — это не вопрос. В вопросе *are* встаёт перед you."
       }
      ],
      "retry": {
-      "s": "Are Larry in the classroom?",
-      "bad": 0,
-      "fix": [
-       "Is"
-      ],
-      "opts": [
+      "ru": "Лулу в школе?",
+      "words": [
        "Is",
-       "Am"
+       "Lulu",
+       "at",
+       "school"
       ],
-      "why": "Larry — один (*he*), поэтому *Is*.",
+      "extra": [
+       "Are"
+      ],
+      "answer": "Is Lulu at school?",
+      "why": "Лулу одна — *is*, и в вопросе оно стоит первым.",
+      "extraWhy": {
+       "Are": "*Are* — когда их много. Лулу одна — *Is*."
+      },
       "wrong": [
        {
-        "a": [
-         "Am"
-        ],
-        "why": "*Am* — только с I."
+        "a": "lulu is at school",
+        "why": "Так получилось «Лулу в школе» — это не вопрос. В вопросе *is* встаёт перед Lulu."
+       }
+      ]
+     }
+    },
+    {
+     "ru": "Я не дома.",
+     "words": [
+      "I",
+      "am",
+      "not",
+      "at",
+      "home"
+     ],
+     "extra": [
+      "is"
+     ],
+     "answer": "I am not at home.",
+     "why": "С *I* — *am*, а *not* стоит после него: I am not.",
+     "extraWhy": {
+      "is": "*is* — для he, she, it. С *I* — только *am*."
+     },
+     "wrong": [
+      {
+       "a": "i not am at home",
+       "why": "*not* стоит после am: I am not at home."
+      }
+     ],
+     "retry": {
+      "ru": "Они не в саду.",
+      "words": [
+       "They",
+       "are",
+       "not",
+       "in",
+       "the",
+       "garden"
+      ],
+      "extra": [
+       "is"
+      ],
+      "answer": "They are not in the garden.",
+      "why": "*They* — *are*, а *not* стоит после него: they are not.",
+      "extraWhy": {
+       "is": "*is* — для одного. С *they* — *are*."
+      },
+      "wrong": [
+       {
+        "a": "they not are in the garden",
+        "why": "*not* стоит после are: They are not in the garden."
        }
       ]
      }

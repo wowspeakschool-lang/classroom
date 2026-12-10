@@ -378,6 +378,28 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 3 · All the things I like!",
+     "topics": [
+      {
+       "topic": "a/an/some/any",
+       "lessons": [
+        {
+         "id": "sp3-some-any",
+         "title": "some и any: There is some… / There isn't any…",
+         "href": "lessons/sp3/some-any.html",
+         "video": false
+        },
+        {
+         "id": "sp3-some-any-questions",
+         "title": "Are there any…? Can I have some…?",
+         "href": "lessons/sp3/some-any-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 4 · Come in and play!",
      "topics": [
       {

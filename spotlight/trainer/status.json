@@ -551,6 +551,31 @@
     "Possessive case ('s): 's в ед. ч. — принадлежность"
    ],
    "proof": "09.12"
+  },
+  {
+   "id": "sp3-some-any",
+   "grade": 3,
+   "title": "some и any: There is some… / There isn't any…",
+   "file": "lessons/sp3/some-any.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+    "a/an/some/any: any — в отрицаниях",
+    "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых"
+   ]
+  },
+  {
+   "id": "sp3-some-any-questions",
+   "grade": 3,
+   "title": "Are there any…? Can I have some…?",
+   "file": "lessons/sp3/some-any-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: any — в вопросах",
+    "a/an/some/any: some в вопросах — просьба и предложение"
+   ]
   }
  ]
 }
