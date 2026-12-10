@@ -53,3 +53,4 @@
 - sp9 past-perfect-results: «It had rained all night» для следов долгого действия засчитывается ошибкой (нужно had been raining), хотя так сказать можно.
 - sp9 used-to: только утвердительные предложения — didn't use to в справочнике 9 класса нет.
 - sp9 present-simple-narrative: в памятке есть «Here she comes!» (порядок с местоимением), в учебнике только «Here comes Elaine!».
+- sp9 question-tags-more: «You have a compass, don't you?» засчитывается ошибкой по правилу учебника (have = владеть → haven't), хотя в британском так говорят; в «найди ошибку» только бесспорные случаи с have got.
