@@ -125,7 +125,7 @@ window.LESSON = {
       {
        "t": "is",
        "ok": true,
-       "why": "Tom — один человек или предмет (he, she, it) → *is*."
+       "why": "Tom — это он, она или оно (he, she, it) → *is*."
       },
       {
        "t": "am",
@@ -146,7 +146,7 @@ window.LESSON = {
        {
         "t": "is",
         "ok": true,
-        "why": "The baby — один человек или предмет (he, she, it) → *is*."
+        "why": "The baby — это он, она или оно (he, she, it) → *is*."
        },
        {
         "t": "am",
@@ -165,7 +165,7 @@ window.LESSON = {
       {
        "t": "are",
        "ok": true,
-       "why": "My parents — это много (they) или you, we → *are*."
+       "why": "My parents — это они (they) → *are*."
       },
       {
        "t": "am",
@@ -186,7 +186,7 @@ window.LESSON = {
        {
         "t": "are",
         "ok": true,
-        "why": "The boys — это много (they) или you, we → *are*."
+        "why": "The boys — это они (they) → *are*."
        }
       ]
      }

@@ -40,7 +40,7 @@ window.LESSON = {
     [
      "{p:it}",
      "{b:it}\nего, её (о предмете, животном)",
-     "I love my bike. I ride {b:it} every day.\nЯ катаюсь на нём каждый день."
+     "My bike? I love {b:it}!\nМой велосипед? Я его обожаю!"
     ],
     [
      "{p:we}",
@@ -68,7 +68,7 @@ window.LESSON = {
      ],
      [
       "{g:после предлога}",
-      "This present is for {b:her}.\nЭтот подарок для неё.\nWrite to {b:me}! Tell me about {b:them}!"
+      "This present is for {b:her}.\nЭтот подарок для неё."
      ]
     ]
    }
