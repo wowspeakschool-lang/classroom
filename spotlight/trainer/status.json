@@ -2577,6 +2577,69 @@
     "a/an/some/any: any — в отрицаниях",
     "a/an/some/any: any — в вопросах"
    ]
+  },
+  {
+   "id": "sp6-some-any-more",
+   "grade": 6,
+   "title": "Would you like some…? Как перевести some",
+   "file": "lessons/sp6/some-any-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: some в вопросах — просьба и предложение",
+    "a/an/some/any: перевод some — «несколько» / «немного» / не переводится"
+   ]
+  },
+  {
+   "id": "sp6-imperative",
+   "grade": 6,
+   "title": "Imperative: Stop! Don't cross!",
+   "file": "lessons/sp6/imperative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Imperative: утверждение — инфинитив без to",
+    "Imperative: отрицание — Don't + инфинитив",
+    "Imperative: значение — приказание"
+   ]
+  },
+  {
+   "id": "sp6-imperative-uses",
+   "grade": 6,
+   "title": "Imperative: дорога, угощение, просьба",
+   "file": "lessons/sp6/imperative-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Imperative: значение — инструкция, указание",
+    "Imperative: значение — предложение (Have some cake)",
+    "Imperative: значение — просьба, вежливость с please"
+   ]
+  },
+  {
+   "id": "sp6-can-ability",
+   "grade": 6,
+   "title": "can: I can ride a bike. Can you drive?",
+   "file": "lessons/sp6/can-ability.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (ability): значение — умение; утверждение can + глагол без to",
+    "can (ability): отрицание — cannot / can't",
+    "can (ability): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp6-can-permission",
+   "grade": 6,
+   "title": "can: Can I go out? You can't turn left here!",
+   "file": "lessons/sp6/can-permission.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): спросить разрешения — Can I…?",
+    "can (permission/request): can't — запрет"
+   ]
   }
  ]
 }

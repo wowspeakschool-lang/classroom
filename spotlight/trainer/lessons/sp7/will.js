@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Will: I'll help, I promise. Will you…? Stop, or I'll…",
  "video": "10+/Will (Future Simple) forms and meanings.mp4",
  "memo": {
-  "rule": "*will* + глагол — это будущее. Коротко: *'ll* (I'll, you'll, we'll). С will мы *обещаем*, *просим* и *предупреждаем*.",
+  "rule": "*will* + глагол — это будущее. Коротко: *'ll* (I'll, you'll, we'll). С will мы *обещаем*, *просим*, *предупреждаем* и даже *угрожаем*.",
   "table": {
    "head": [
     "",
@@ -563,7 +563,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "And don't swim in the river alone — ___ you home!",
+        "t": "And don't swim in the river alone, or ___ you home!",
         "opts": [
          {
           "t": "I'll take",

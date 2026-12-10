@@ -472,7 +472,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "No, he lives in Scotland now. He lives the ___ from our parents.",
+       "t": "No, he lives in Scotland now. Of all of us, he lives the ___ from our parents.",
        "opts": [
         {
          "t": "furthest",
@@ -495,16 +495,16 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "That's my sister. She plays ___ than me, but I sing better!",
+       "t": "That's my sister. Her songs are ___ than mine — she's really talented!",
        "opts": [
         {
          "t": "better",
          "ok": true,
-         "why": "Наречие well сравнивается как good: *better* — «лучше»."
+         "why": "good — *better* — «лучше»."
         },
         {
          "t": "gooder",
-         "why": "good / well сравниваются не по правилам: *better*."
+         "why": "good сравнивается не по правилам: *better*."
         },
         {
          "t": "best",
@@ -514,7 +514,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Ha! My singing is the ___ in my family. Nobody can listen to it!",
+       "t": "Ha! My songs are the ___ in my family. Nobody can listen to them!",
        "opts": [
         {
          "t": "worst",
@@ -523,7 +523,7 @@ window.LESSON = {
         },
         {
          "t": "worse",
-         "why": "*worse* — «хуже», для двоих с than. После the — «самое плохое»: *worst*."
+         "why": "*worse* — «хуже», для двоих с than. После the — «самые плохие»: *worst*."
         },
         {
          "t": "baddest",
@@ -532,7 +532,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "*eldest* — самый старший (о родных), far — *the furthest*, good/well — *better*, bad — *the worst*.",
+     "why": "*eldest* — самый старший (о родных), far — *the furthest*, good — *better*, bad — *the worst*.",
      "retry": {
       "names": [
        "Jess",

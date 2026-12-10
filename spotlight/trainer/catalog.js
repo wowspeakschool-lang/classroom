@@ -1792,6 +1792,12 @@ window.TRAINER_CATALOG = {
          "title": "some / any: some milk, any eggs?",
          "href": "lessons/sp6/some-any.html",
          "video": true
+        },
+        {
+         "id": "sp6-some-any-more",
+         "title": "Would you like some…? Как перевести some",
+         "href": "lessons/sp6/some-any-more.html",
+         "video": false
         }
        ]
       }
@@ -1807,6 +1813,40 @@ window.TRAINER_CATALOG = {
          "id": "sp6-can-requests",
          "title": "Can you help me? Can I have…? — просьбы",
          "href": "lessons/sp6/can-requests.html",
+         "video": false
+        },
+        {
+         "id": "sp6-can-permission",
+         "title": "can: Can I go out? You can't turn left here!",
+         "href": "lessons/sp6/can-permission.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Imperative",
+       "lessons": [
+        {
+         "id": "sp6-imperative",
+         "title": "Imperative: Stop! Don't cross!",
+         "href": "lessons/sp6/imperative.html",
+         "video": true
+        },
+        {
+         "id": "sp6-imperative-uses",
+         "title": "Imperative: дорога, угощение, просьба",
+         "href": "lessons/sp6/imperative-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (ability)",
+       "lessons": [
+        {
+         "id": "sp6-can-ability",
+         "title": "can: I can ride a bike. Can you drive?",
+         "href": "lessons/sp6/can-ability.html",
          "video": false
         }
        ]

@@ -73,8 +73,8 @@ window.LESSON = {
     "why": "*never* уже значит «не» — второе not не нужно."
    }
   ],
-  "remember": "*for* + сколько длится (for two years), *since* + с какого момента (since 2020, since Monday). «Я знаю его 5 лет» — I {b:'ve known} him for five years, а не I know.",
-  "note": "*been to* — «побывал» (и вернулся): She has been to the USA twice. *never* уже значит «не», второе not не нужно: I've never tried it.",
+  "remember": "*for* + сколько длится (for two years), *since* + с какого момента (since 2020, since Monday). «Я знаю его 5 лет» — I{b:'ve known} him for five years, а не I know.",
+  "note": "*been to* — «побывал» (и вернулся): She has been to the USA twice.",
   "examples": [
    {
     "en": "Have you ever been to a theme park? — Yes, I've been to Legoland twice.",

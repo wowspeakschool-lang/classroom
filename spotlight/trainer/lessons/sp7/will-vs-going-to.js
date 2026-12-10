@@ -192,7 +192,7 @@ window.LESSON = {
    "hint": "Узнали только что и сразу решили — will. Решили заранее — going to. Видим, что сейчас случится, — going to.",
    "items": [
     {
-     "q": "— We haven't got any bread.\n— Oh, ___ some.",
+     "q": "A: We haven't got any bread. B: Oh, ___ some.",
      "opts": [
       {
        "t": "I'll buy",
@@ -209,7 +209,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "— This box is too heavy for me!\n— Wait, ___ you.",
+      "q": "A: This box is too heavy for me! B: Wait, ___ you.",
       "opts": [
        {
         "t": "I'll help",
@@ -542,7 +542,7 @@ window.LESSON = {
    "hint": "Решение прямо сейчас — will. Решено заранее (уже купил, накопил) или видим признаки — am / is / are going to.",
    "items": [
     {
-     "q": "— I can't do this sum.\n— Don't worry, I ___ (help) you.",
+     "q": "A: I can't do this sum. B: Don't worry, I ___ (help) you.",
      "answers": [
       "will help",
       "'ll help"
@@ -565,7 +565,7 @@ window.LESSON = {
      ],
      "other": "Впиши will или am / is / are going to и глагол из скобок.",
      "retry": {
-      "q": "— Someone's at the door!\n— I ___ (open) it.",
+      "q": "A: Someone's at the door! B: I ___ (open) it.",
       "answers": [
        "will open",
        "'ll open"
