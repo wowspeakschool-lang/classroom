@@ -37,3 +37,6 @@
 - be-going-to · прогноз по признакам вынесен в be-going-to-uses
 - too-enough-more · «too young for driving» — ошибка (задание на too … to)
 - В 8 классе нет уроков для ссылок: Quantifiers (a few/few, a lot of, much/many), модальная вероятность, «can't как запрет», «must только в настоящем» — цели ссылок в 8 классе нет
+- reported-speech · Past Simple → Past Perfect подаётся как обязательный сдвиг (так в каталоге)
+- 8 класс · примеры про курение (stopped smoking, used to smoke) — оставить?
+- conditionals-continuous · простые hadn't played/had waited — ошибка (задание требует Continuous)
