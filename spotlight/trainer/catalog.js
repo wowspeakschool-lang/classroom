@@ -1121,6 +1121,71 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 2 · That's me!",
+     "topics": [
+      {
+       "topic": "have got",
+       "lessons": [
+        {
+         "id": "sp5-have-got",
+         "title": "have got: «у меня есть»",
+         "href": "lessons/sp5/have-got.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Demonstratives (this/that/these/those)",
+       "lessons": [
+        {
+         "id": "sp5-demonstratives",
+         "title": "this / these, that / those: этот, эти, тот, те",
+         "href": "lessons/sp5/demonstratives.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (regular)",
+       "lessons": [
+        {
+         "id": "sp5-plurals",
+         "title": "Множественное число: -s, -es, -ies, -ves",
+         "href": "lessons/sp5/plurals.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (irregular)",
+       "lessons": [
+        {
+         "id": "sp5-plurals-irregular",
+         "title": "Множественное число: men, children, teeth, mice",
+         "href": "lessons/sp5/plurals-irregular.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 3 · My home, my castle",
+     "topics": [
+      {
+       "topic": "Possessive adjectives",
+       "lessons": [
+        {
+         "id": "sp5-possessive-adjectives",
+         "title": "Possessive adjectives: my, your, his, her, its, our, their",
+         "href": "lessons/sp5/possessive-adjectives.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 5 · World animals",
      "topics": [
       {
@@ -1230,6 +1295,51 @@ window.TRAINER_CATALOG = {
          "id": "sp5-past-simple-irregular",
          "title": "Past Simple: неправильные глаголы",
          "href": "lessons/sp5/past-simple-irregular.html",
+         "video": true
+        },
+        {
+         "id": "sp5-past-simple-irregular-questions",
+         "title": "Past Simple: didn't go, Did you see?",
+         "href": "lessons/sp5/past-simple-irregular-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp5-must-mustnt",
+         "title": "must / mustn't: надо и нельзя",
+         "href": "lessons/sp5/must-mustnt.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 10 · Holidays",
+     "topics": [
+      {
+       "topic": "Present Perfect",
+       "lessons": [
+        {
+         "id": "sp5-present-perfect",
+         "title": "Present Perfect: I have visited, she has seen",
+         "href": "lessons/sp5/present-perfect.html",
+         "video": false
+        },
+        {
+         "id": "sp5-present-perfect-ever",
+         "title": "Present Perfect: ever, never, already, just, yet",
+         "href": "lessons/sp5/present-perfect-ever.html",
+         "video": true
+        },
+        {
+         "id": "sp5-present-perfect-questions",
+         "title": "Present Perfect: haven't seen, Have you ever…?",
+         "href": "lessons/sp5/present-perfect-questions.html",
          "video": true
         }
        ]

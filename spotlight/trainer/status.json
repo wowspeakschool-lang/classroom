@@ -1525,6 +1525,133 @@
    "subtopics": [
     "Past Simple: неправильные глаголы — утверждение"
    ]
+  },
+  {
+   "id": "sp5-past-simple-irregular-questions",
+   "grade": 5,
+   "title": "Past Simple: didn't go, Did you see?",
+   "file": "lessons/sp5/past-simple-irregular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — отрицание (didn't go)",
+    "Past Simple: неправильные глаголы — вопросы (Did … go?)"
+   ]
+  },
+  {
+   "id": "sp5-must-mustnt",
+   "grade": 5,
+   "title": "must / mustn't: надо и нельзя",
+   "file": "lessons/sp5/must-mustnt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет"
+   ]
+  },
+  {
+   "id": "sp5-present-perfect",
+   "grade": 5,
+   "title": "Present Perfect: I have visited, she has seen",
+   "file": "lessons/sp5/present-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: V3 правильных глаголов (-ed, орфография)",
+    "Present Perfect: V3 неправильных глаголов",
+    "Present Perfect: значение — результат в настоящем"
+   ]
+  },
+  {
+   "id": "sp5-present-perfect-ever",
+   "grade": 5,
+   "title": "Present Perfect: ever, never, already, just, yet",
+   "file": "lessons/sp5/present-perfect-ever.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: слова-маркеры already / yet / just / ever / never"
+   ]
+  },
+  {
+   "id": "sp5-present-perfect-questions",
+   "grade": 5,
+   "title": "Present Perfect: haven't seen, Have you ever…?",
+   "file": "lessons/sp5/present-perfect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: отрицание (haven't/hasn't)",
+    "Present Perfect: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp5-have-got",
+   "grade": 5,
+   "title": "have got: «у меня есть»",
+   "file": "lessons/sp5/have-got.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: утверждение — have got / has got (полные и краткие формы)",
+    "have got: значение — принадлежность (иметь)",
+    "have got: отрицание — haven't got / hasn't got",
+    "have got: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp5-demonstratives",
+   "grade": 5,
+   "title": "this / these, that / those: этот, эти, тот, те",
+   "file": "lessons/sp5/demonstratives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Demonstratives (this/that/these/those): this — these (ед. и мн. ч.)",
+    "Demonstratives (this/that/these/those): that — those (ед. и мн. ч.)"
+   ]
+  },
+  {
+   "id": "sp5-plurals",
+   "grade": 5,
+   "title": "Множественное число: -s, -es, -ies, -ves",
+   "file": "lessons/sp5/plurals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (regular): основное правило — + -s",
+    "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o",
+    "Plurals (regular): орфография — -y → -ies (но гласная + y → -s)",
+    "Plurals (regular): орфография — -f/-fe → -ves",
+    "Plurals (regular): произношение окончания -(e)s"
+   ]
+  },
+  {
+   "id": "sp5-plurals-irregular",
+   "grade": 5,
+   "title": "Множественное число: men, children, teeth, mice",
+   "file": "lessons/sp5/plurals-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"
+   ]
+  },
+  {
+   "id": "sp5-possessive-adjectives",
+   "grade": 5,
+   "title": "Possessive adjectives: my, your, his, her, its, our, their",
+   "file": "lessons/sp5/possessive-adjectives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive adjectives: формы my, your, his, her, its, our, their",
+    "Possessive adjectives: значение — принадлежность и отношения между людьми",
+    "Possessive adjectives: обязательны с частями тела, одеждой, родственниками (vs русский)"
+   ]
   }
  ]
 }

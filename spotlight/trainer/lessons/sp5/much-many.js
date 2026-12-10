@@ -546,9 +546,11 @@ window.LESSON = {
     {
      "q": "There isn't ___ cheese on the pizza.",
      "answers": [
-      "much"
+      "much",
+      "a lot of",
+      "lots of"
      ],
-     "why": "*cheese* — неисчисляемое, отрицание — *isn't much*.",
+     "why": "*cheese* — неисчисляемое, отрицание — *isn't much* (можно и isn't a lot of).",
      "wrong": [
       {
        "a": [
@@ -561,9 +563,11 @@ window.LESSON = {
      "retry": {
       "q": "We haven't got ___ butter.",
       "answers": [
-       "much"
+       "much",
+       "a lot of",
+       "lots of"
       ],
-      "why": "*butter* — неисчисляемое, отрицание — *haven't got much*.",
+      "why": "*butter* — неисчисляемое, отрицание — *haven't got much* (можно и haven't got a lot of).",
       "wrong": [
        {
         "a": [
