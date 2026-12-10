@@ -2391,6 +2391,18 @@ window.TRAINER_CATALOG = {
          "title": "Will: I'll help, I promise. Will you…? Stop, or I'll…",
          "href": "lessons/sp7/will.html",
          "video": true
+        },
+        {
+         "id": "sp7-will-predictions",
+         "title": "will: предсказания и решения в момент речи",
+         "href": "lessons/sp7/will-predictions.html",
+         "video": true
+        },
+        {
+         "id": "sp7-will-hopes",
+         "title": "will: надежды, страхи, помощь и то, что случится само",
+         "href": "lessons/sp7/will-hopes.html",
+         "video": false
         }
        ]
       },
@@ -2402,6 +2414,34 @@ window.TRAINER_CATALOG = {
          "title": "Time clauses: when I get home, as soon as I've finished",
          "href": "lessons/sp7/time-clauses.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp7-be-going-to",
+         "title": "be going to: планы и «вот-вот случится»",
+         "href": "lessons/sp7/be-going-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future forms (comparison)",
+       "lessons": [
+        {
+         "id": "sp7-will-vs-going-to",
+         "title": "will или going to? Все способы сказать о будущем",
+         "href": "lessons/sp7/will-vs-going-to.html",
+         "video": true
+        },
+        {
+         "id": "sp7-future-present-tenses",
+         "title": "Будущее в настоящем: договорились или расписание",
+         "href": "lessons/sp7/future-present-tenses.html",
+         "video": false
         }
        ]
       }
@@ -2580,6 +2620,78 @@ window.TRAINER_CATALOG = {
          "id": "sp7-some-any-more",
          "title": "a/an или some/any? Would you like some…?",
          "href": "lessons/sp7/some-any-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "much/many/a lot of",
+       "lessons": [
+        {
+         "id": "sp7-much-many",
+         "title": "much, many, a lot of: How much? How many?",
+         "href": "lessons/sp7/much-many.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp7-a-few-a-little",
+         "title": "a few, a little, few, little",
+         "href": "lessons/sp7/a-few-a-little.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Partitives (a bottle of…)",
+       "lessons": [
+        {
+         "id": "sp7-partitives",
+         "title": "a bottle of, a loaf of: сколько чего купить",
+         "href": "lessons/sp7/partitives.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect vs Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp7-pp-vs-ppc",
+         "title": "I've bought или I've been shopping? Результат и процесс",
+         "href": "lessons/sp7/pp-vs-ppc.html",
+         "video": true
+        },
+        {
+         "id": "sp7-pp-vs-ppc-more",
+         "title": "I've known, а не been knowing; Who's been using my phone?!",
+         "href": "lessons/sp7/pp-vs-ppc-more.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 10 · Healthy body, healthy mind",
+     "topics": [
+      {
+       "topic": "Reflexive pronouns",
+       "lessons": [
+        {
+         "id": "sp7-reflexive-pronouns",
+         "title": "myself, himself, by myself: сам себя и сам один",
+         "href": "lessons/sp7/reflexive-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp7-reflexive-pronouns-more",
+         "title": "I did it myself; wash, dress, meet — без -self",
+         "href": "lessons/sp7/reflexive-pronouns-more.html",
          "video": false
         }
        ]

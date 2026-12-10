@@ -3174,6 +3174,156 @@
     "Past Simple: правильные глаголы — утверждение (-ed)",
     "Past Simple: неправильные глаголы — утверждение"
    ]
+  },
+  {
+   "id": "sp7-will-predictions",
+   "grade": 7,
+   "title": "will: предсказания и решения в момент речи",
+   "file": "lessons/sp7/will-predictions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp7-will-hopes",
+   "grade": 7,
+   "title": "will: надежды, страхи, помощь и то, что случится само",
+   "file": "lessons/sp7/will-hopes.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — надежды, страхи, предложения, комментарии",
+    "Future Simple (will): значение — неизбежные события (не зависят от нас)"
+   ]
+  },
+  {
+   "id": "sp7-be-going-to",
+   "grade": 7,
+   "title": "be going to: планы и «вот-вот случится»",
+   "file": "lessons/sp7/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
+  },
+  {
+   "id": "sp7-will-vs-going-to",
+   "grade": 7,
+   "title": "will или going to? Все способы сказать о будущем",
+   "file": "lessons/sp7/will-vs-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms (comparison): will vs be going to — решение в момент речи vs план",
+    "Future forms (comparison): will vs be going to — прогноз-мнение vs прогноз по признакам",
+    "Future forms (comparison): обзор всех способов выражения будущего"
+   ]
+  },
+  {
+   "id": "sp7-future-present-tenses",
+   "grade": 7,
+   "title": "Будущее в настоящем: договорились или расписание",
+   "file": "lessons/sp7/future-present-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms (comparison): Present Continuous — договорённости на ближайшее будущее",
+    "Future forms (comparison): Present Simple — расписания и программы"
+   ]
+  },
+  {
+   "id": "sp7-much-many",
+   "grade": 7,
+   "title": "much, many, a lot of: How much? How many?",
+   "file": "lessons/sp7/much-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+    "much/many/a lot of: much/many — отрицание",
+    "much/many/a lot of: much/many — вопросы",
+    "much/many/a lot of: краткие ответы и a lot / lots без существительного"
+   ]
+  },
+  {
+   "id": "sp7-a-few-a-little",
+   "grade": 7,
+   "title": "a few, a little, few, little",
+   "file": "lessons/sp7/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)",
+    "a few/a little: few / little — «мало»",
+    "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"
+   ]
+  },
+  {
+   "id": "sp7-partitives",
+   "grade": 7,
+   "title": "a bottle of, a loaf of: сколько чего купить",
+   "file": "lessons/sp7/partitives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Partitives (a bottle of…): a bottle/glass/carton/cup/bowl/packet/slice/loaf/kilo/bar of",
+    "Partitives (a bottle of…): мн. ч. — two bottles of, two loaves of"
+   ]
+  },
+  {
+   "id": "sp7-pp-vs-ppc",
+   "grade": 7,
+   "title": "I've bought или I've been shopping? Результат и процесс",
+   "file": "lessons/sp7/pp-vs-ppc.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Present Perfect Continuous: результат vs длительность",
+    "Present Perfect vs Present Perfect Continuous: результат завершённого действия vs следы процесса"
+   ]
+  },
+  {
+   "id": "sp7-pp-vs-ppc-more",
+   "grade": 7,
+   "title": "I've known, а не been knowing; Who's been using my phone?!",
+   "file": "lessons/sp7/pp-vs-ppc-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Present Perfect Continuous: stative verbs — только Present Perfect",
+    "Present Perfect vs Present Perfect Continuous: эмоциональная окраска Continuous (раздражение)"
+   ]
+  },
+  {
+   "id": "sp7-reflexive-pronouns",
+   "grade": 7,
+   "title": "myself, himself, by myself: сам себя и сам один",
+   "file": "lessons/sp7/reflexive-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: формы myself … themselves",
+    "Reflexive pronouns: подлежащее = дополнение (cut himself)",
+    "Reflexive pronouns: by myself — «сам, в одиночку»"
+   ]
+  },
+  {
+   "id": "sp7-reflexive-pronouns-more",
+   "grade": 7,
+   "title": "I did it myself; wash, dress, meet — без -self",
+   "file": "lessons/sp7/reflexive-pronouns-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: эмфатическое — «сам» (She will cut the cake herself)",
+    "Reflexive pronouns: глаголы без возвратного местоимения (wash, dress, meet)"
+   ]
   }
  ]
 }
