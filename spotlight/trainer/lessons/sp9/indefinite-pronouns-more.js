@@ -32,7 +32,7 @@ window.LESSON = {
      "We looked {b:everywhere}.\nМы искали везде."
     ],
     [
-     "{b:every} + ед. ч.",
+     "{b:every} + сущ.\n(ед. ч.)",
      "каждый, все",
      "{b:Every} day *is* a challenge.\nКаждый день — испытание."
     ]
@@ -781,7 +781,7 @@ window.LESSON = {
        "a": [
         "were"
        ],
-       "why": "*every day* — один день: *is*."
+       "why": "*were* — для многих и в прошлом. А *every day* — один день, и речь о настоящем: *is*."
       }
      ],
      "pick": {
