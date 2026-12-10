@@ -65,7 +65,7 @@ window.LESSON = {
    {
     "bad": "Our teacher is real friendly.",
     "good": "Our teacher is really friendly.",
-    "why": "*real* — «настоящий». «Очень» — *really*, с -ly."
+    "why": "*real* — «настоящий». «Очень» — *really* (real + ly)."
    },
    {
     "bad": "I'm a few nervous.",

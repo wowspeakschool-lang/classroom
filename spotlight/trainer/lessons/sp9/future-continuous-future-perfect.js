@@ -60,18 +60,18 @@ window.LESSON = {
      ],
      [
       "be going to + V",
-      "вижу, что сейчас случится",
+      "вижу, что вот-вот случится",
       "Look! It's going to fall!\nСмотри! Сейчас упадёт!"
      ],
      [
       "will {b:be} + V{b:-ing}",
       "буду в процессе в момент",
-      "This time tomorrow I'll {b:be sitting} my exam.\nЗавтра в это время я буду сдавать экзамен."
+      "At 10 I'll {b:be sitting} an exam.\nВ 10 я буду сдавать экзамен."
      ],
      [
       "will {p:have} + V3",
       "уже сделаю к моменту",
-      "By the time you get back, I'll {p:have charged} your phone.\nК твоему возвращению я уже заряжу твой телефон."
+      "By 9 I'll {p:have charged} it.\nК девяти я его уже заряжу."
      ]
     ]
    }

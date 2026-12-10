@@ -55,7 +55,7 @@ window.LESSON = {
     "why": "В коротком ответе — *do*, а не like."
    }
   ],
-  "remember": "Буква {o:-s} — только в she like{o:s}. После *doesn't* и *Does* — просто *like*: Does she like…?",
+  "remember": "Про него и про неё — like{o:s}. Но после *doesn't* и *Does* — просто *like*: Does she like…?",
   "examples": [
    {
     "en": "I like chocolate! Yummy!",
