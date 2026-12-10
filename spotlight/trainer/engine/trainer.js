@@ -956,12 +956,12 @@
     if (!G) { root.appendChild(h('p', null, 'Уроков пока нет.')); return; }
     G.modules.forEach(function (mod) {
       var sec = h('section', { class: 'module' }, h('h2', null, mod.module));
-      mod.topics.forEach(function (tp) {
-        sec.appendChild(h('h3', null, tp.topic));
-        sec.appendChild(h('ul', { class: 'lesson-list' }, tp.lessons.map(function (ls) {
-          return h('li', null, h('a', { href: ls.href }, ls.title), ls.video ? h('span', { class: 'tag' }, 'видео') : null, lessonStatus(ls.id));
-        })));
-      });
+      // заголовки тем (Imperative, have got…) не показываем: их принимали за уроки и пытались нажать
+      var items = [];
+      mod.topics.forEach(function (tp) { tp.lessons.forEach(function (ls) {
+        items.push(h('li', null, h('a', { href: ls.href }, ls.title), ls.video ? h('span', { class: 'tag' }, 'видео') : null, lessonStatus(ls.id)));
+      }); });
+      sec.appendChild(h('ul', { class: 'lesson-list' }, items));
       root.appendChild(sec);
     });
   }
