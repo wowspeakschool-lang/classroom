@@ -4865,6 +4865,304 @@
     "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
     "Relative clauses: относительные наречия when / where / why"
    ]
+  },
+  {
+   "id": "sp9-stative-verbs-exceptions",
+   "grade": 9,
+   "title": "Исключения: look, feel, hurt, ache и enjoy в Continuous",
+   "file": "lessons/sp9/stative-verbs-exceptions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
+    "Stative verbs: enjoy в Continuous — конкретное удовольствие"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-form",
+   "grade": 9,
+   "title": "Present Perfect: have / has + третья форма",
+   "file": "lessons/sp9/present-perfect-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: V3 правильных глаголов (-ed, орфография)",
+    "Present Perfect: V3 неправильных глаголов"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-result",
+   "grade": 9,
+   "title": "Present Perfect: результат сейчас (I've lost my ticket!)",
+   "file": "lessons/sp9/present-perfect-result.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — результат в настоящем",
+    "Present Perfect: значение — неуказанное время в прошлом"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-just",
+   "grade": 9,
+   "title": "Present Perfect с just: They've just arrived!",
+   "file": "lessons/sp9/present-perfect-just.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — недавно завершённое действие (just)"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-experience",
+   "grade": 9,
+   "title": "Present Perfect: опыт, for / since и слова-маркеры",
+   "file": "lessons/sp9/present-perfect-experience.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)",
+    "Present Perfect: слова-маркеры already / yet / just / ever / never"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-period",
+   "grade": 9,
+   "title": "Present Perfect: today, this week, so far — и сколько раз",
+   "file": "lessons/sp9/present-perfect-period.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — незаконченный период (today, this week, so far)",
+    "Present Perfect: значение — акцент на количестве (seven times this week)"
+   ]
+  },
+  {
+   "id": "sp9-to-infinitive-more",
+   "grade": 9,
+   "title": "Инфинитив с to: would like, the first, a way to…",
+   "file": "lessons/sp9/to-infinitive-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после would like/prefer/love — конкретное предпочтение",
+    "to-infinitive: после be the first/next/last",
+    "to-infinitive: после существительных; so + adj + as to; only + to-inf; for + sb + to-inf"
+   ]
+  },
+  {
+   "id": "sp9-to-infinitive-phrases",
+   "grade": 9,
+   "title": "Вопросительное слово + to: what to do, how to get",
+   "file": "lessons/sp9/to-infinitive-phrases.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: вопросительное слово + to-inf (when to go)",
+    "to-infinitive: устойчивые выражения (to tell you the truth, to be honest, to sum up…)"
+   ]
+  },
+  {
+   "id": "sp9-bare-infinitive",
+   "grade": 9,
+   "title": "Инфинитив без to: had better, would rather, help, dare",
+   "file": "lessons/sp9/bare-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: после модальных, had better, would rather",
+    "Bare infinitive: help + (to) V",
+    "to-infinitive: dare — с to и без",
+    "to-infinitive: второй инфинитив после and/or без to"
+   ]
+  },
+  {
+   "id": "sp9-let-make-see",
+   "grade": 9,
+   "title": "let, make, see + кто + V: made me cry, was made to cry",
+   "file": "lessons/sp9/let-make-see.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: let/make/see/hear/feel + object + V; в пассиве + to (was made to)",
+    "-ing vs bare infinitive после see, hear, watch, feel — незавершённое vs завершённое"
+   ]
+  },
+  {
+   "id": "sp9-inf-ing-same-meaning",
+   "grade": 9,
+   "title": "start to / start -ing, allow us to / allow -ing, hate",
+   "file": "lessons/sp9/inf-ing-same-meaning.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing без смены значения: begin, start, continue, intend",
+    "Infinitive vs -ing: hate",
+    "Infinitive / -ing: advise, allow, encourage, permit, require + object + to-inf / + -ing; в пассиве только to-inf"
+   ]
+  },
+  {
+   "id": "sp9-inf-ing-remember-regret",
+   "grade": 9,
+   "title": "remember to / remember -ing, regret, sorry, afraid",
+   "file": "lessons/sp9/inf-ing-remember-regret.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: forget/remember",
+    "Infinitive vs -ing: regret",
+    "Infinitive vs -ing: be sorry to / for -ing; be afraid to / of -ing"
+   ]
+  },
+  {
+   "id": "sp9-past-perfect",
+   "grade": 9,
+   "title": "Past Perfect: had + V3 — что случилось раньше",
+   "file": "lessons/sp9/past-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect: образование (had + V3)",
+    "Past Perfect: значение — действие до другого действия/момента в прошлом"
+   ]
+  },
+  {
+   "id": "sp9-past-perfect-continuous",
+   "grade": 9,
+   "title": "Past Perfect Continuous: had been + V-ing — как долго длилось",
+   "file": "lessons/sp9/past-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect Continuous: образование (had been + V-ing)",
+    "Past Perfect Continuous: значение — длительность до другого прошлого действия"
+   ]
+  },
+  {
+   "id": "sp9-past-perfect-results",
+   "grade": 9,
+   "title": "Итог и следы в прошлом: had lost / had been raining",
+   "file": "lessons/sp9/past-perfect-results.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect: значение — завершённое действие с результатом в прошлом",
+    "Past Perfect Continuous: значение — длительное действие с видимым результатом в прошлом"
+   ]
+  },
+  {
+   "id": "sp9-used-to",
+   "grade": 9,
+   "title": "used to: как было раньше, а теперь не так",
+   "file": "lessons/sp9/used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "used to: значение — прошлые привычки и регулярные действия",
+    "used to: значение — прошлые состояния, которых больше нет"
+   ]
+  },
+  {
+   "id": "sp9-would-past-habits",
+   "grade": 9,
+   "title": "would, used to или Past Simple: как бывало раньше",
+   "file": "lessons/sp9/would-past-habits.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "would: значение — повторяющиеся действия в прошлом (would + V)",
+    "Сравнение: used to и would",
+    "used to vs Past Simple: однократное действие — только Past Simple"
+   ]
+  },
+  {
+   "id": "sp9-modals-deduction",
+   "grade": 9,
+   "title": "It must be a fake! — must, might, can't: выводы о настоящем",
+   "file": "lessons/sp9/modals-deduction.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): must — уверенность (о настоящем)",
+    "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
+    "Modal verbs (deduction): can't/couldn't — невозможность (о настоящем)"
+   ]
+  },
+  {
+   "id": "sp9-modals-deduction-past",
+   "grade": 9,
+   "title": "must have, might have, can't have: выводы о прошлом",
+   "file": "lessons/sp9/modals-deduction-past.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): выводы о прошлом — must/may/might/could/can't + have V3"
+   ]
+  },
+  {
+   "id": "sp9-clauses-of-purpose",
+   "grade": 9,
+   "title": "to, in order to, so that: говорим о цели",
+   "file": "lessons/sp9/clauses-of-purpose.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of purpose: to / in order to / so as to + infinitive",
+    "Clauses of purpose: so that + can/will, could/would",
+    "Clauses of purpose: with the view to / with the aim of + -ing"
+   ]
+  },
+  {
+   "id": "sp9-so-such",
+   "grade": 9,
+   "title": "so и such: такой, так",
+   "file": "lessons/sp9/so-such.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "so / such: so + прил./нареч.; so + many/much/few/little + сущ.",
+    "so / such: such (a/an) + (прил.) + сущ.; such a lot of",
+    "so / such: so + прил. + a(n) + сущ."
+   ]
+  },
+  {
+   "id": "sp9-so-such-that",
+   "grade": 9,
+   "title": "so … that, such … that, as a result: говорим о результате",
+   "file": "lessons/sp9/so-such-that.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "so / such: so … that / such … that (результат)",
+    "Clauses of result: as a result / as a consequence / consequently / therefore / so"
+   ]
+  },
+  {
+   "id": "sp9-future-continuous-uses",
+   "grade": 9,
+   "title": "Will you be using…? Вежливые вопросы и планы",
+   "file": "lessons/sp9/future-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Continuous: значение — вежливый вопрос о планах",
+    "Future Continuous: значение — по распорядку/договорённости"
+   ]
+  },
+  {
+   "id": "sp9-will",
+   "grade": 9,
+   "title": "will и shall: обещания и предложения",
+   "file": "lessons/sp9/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): Shall I/we? — предложение, просьба о совете"
+   ]
   }
  ]
 }

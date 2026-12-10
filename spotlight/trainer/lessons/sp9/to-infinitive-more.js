@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Infinitive / -ing form",
  "title": "Инфинитив с to: would like, the first, a way to…",
  "memo": {
-  "rule": "Инфинитив с {b:to} (to + глагол) нужен после *would like / love / prefer* (хочу сейчас, в конкретный раз), после *the first / next / last* и после многих существительных: *a way to…, time to…, an honour to…*.",
+  "rule": "Инфинитив с {b:to} (to + глагол) нужен после *would like / love / prefer* (хочу сейчас, в конкретный раз), после *the first / next / last* и после многих существительных: *a way to…, time to…, an honour to…*",
   "table": {
    "head": [
     "",

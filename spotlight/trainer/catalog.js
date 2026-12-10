@@ -3593,6 +3593,12 @@ window.TRAINER_CATALOG = {
          "title": "Глаголы состояния: I know (не I'm knowing), I think / I'm thinking",
          "href": "lessons/sp9/stative-verbs.html",
          "video": true
+        },
+        {
+         "id": "sp9-stative-verbs-exceptions",
+         "title": "Исключения: look, feel, hurt, ache и enjoy в Continuous",
+         "href": "lessons/sp9/stative-verbs-exceptions.html",
+         "video": false
         }
        ]
       },
@@ -3658,6 +3664,41 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Perfect",
+       "lessons": [
+        {
+         "id": "sp9-present-perfect-form",
+         "title": "Present Perfect: have / has + третья форма",
+         "href": "lessons/sp9/present-perfect-form.html",
+         "video": false
+        },
+        {
+         "id": "sp9-present-perfect-result",
+         "title": "Present Perfect: результат сейчас (I've lost my ticket!)",
+         "href": "lessons/sp9/present-perfect-result.html",
+         "video": false
+        },
+        {
+         "id": "sp9-present-perfect-just",
+         "title": "Present Perfect с just: They've just arrived!",
+         "href": "lessons/sp9/present-perfect-just.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-perfect-experience",
+         "title": "Present Perfect: опыт, for / since и слова-маркеры",
+         "href": "lessons/sp9/present-perfect-experience.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-perfect-period",
+         "title": "Present Perfect: today, this week, so far — и сколько раз",
+         "href": "lessons/sp9/present-perfect-period.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -3677,6 +3718,18 @@ window.TRAINER_CATALOG = {
          "id": "sp9-need-ing",
          "title": "need + -ing: The windows need cleaning",
          "href": "lessons/sp9/need-ing.html",
+         "video": false
+        },
+        {
+         "id": "sp9-inf-ing-same-meaning",
+         "title": "start to / start -ing, allow us to / allow -ing, hate",
+         "href": "lessons/sp9/inf-ing-same-meaning.html",
+         "video": false
+        },
+        {
+         "id": "sp9-inf-ing-remember-regret",
+         "title": "remember to / remember -ing, regret, sorry, afraid",
+         "href": "lessons/sp9/inf-ing-remember-regret.html",
          "video": false
         }
        ]
@@ -3735,6 +3788,30 @@ window.TRAINER_CATALOG = {
          "title": "to-infinitive: decided to move, happy to help, went out to buy",
          "href": "lessons/sp9/to-infinitive.html",
          "video": true
+        },
+        {
+         "id": "sp9-to-infinitive-more",
+         "title": "Инфинитив с to: would like, the first, a way to…",
+         "href": "lessons/sp9/to-infinitive-more.html",
+         "video": false
+        },
+        {
+         "id": "sp9-to-infinitive-phrases",
+         "title": "Вопросительное слово + to: what to do, how to get",
+         "href": "lessons/sp9/to-infinitive-phrases.html",
+         "video": false
+        },
+        {
+         "id": "sp9-bare-infinitive",
+         "title": "Инфинитив без to: had better, would rather, help, dare",
+         "href": "lessons/sp9/bare-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp9-let-make-see",
+         "title": "let, make, see + кто + V: made me cry, was made to cry",
+         "href": "lessons/sp9/let-make-see.html",
+         "video": false
         }
        ]
       }
@@ -3799,6 +3876,73 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Past Perfect",
+       "lessons": [
+        {
+         "id": "sp9-past-perfect",
+         "title": "Past Perfect: had + V3 — что случилось раньше",
+         "href": "lessons/sp9/past-perfect.html",
+         "video": true
+        },
+        {
+         "id": "sp9-past-perfect-results",
+         "title": "Итог и следы в прошлом: had lost / had been raining",
+         "href": "lessons/sp9/past-perfect-results.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp9-past-perfect-continuous",
+         "title": "Past Perfect Continuous: had been + V-ing — как долго длилось",
+         "href": "lessons/sp9/past-perfect-continuous.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "used to",
+       "lessons": [
+        {
+         "id": "sp9-used-to",
+         "title": "used to: как было раньше, а теперь не так",
+         "href": "lessons/sp9/used-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "would (past habits)",
+       "lessons": [
+        {
+         "id": "sp9-would-past-habits",
+         "title": "would, used to или Past Simple: как бывало раньше",
+         "href": "lessons/sp9/would-past-habits.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (deduction)",
+       "lessons": [
+        {
+         "id": "sp9-modals-deduction",
+         "title": "It must be a fake! — must, might, can't: выводы о настоящем",
+         "href": "lessons/sp9/modals-deduction.html",
+         "video": false
+        },
+        {
+         "id": "sp9-modals-deduction-past",
+         "title": "must have, might have, can't have: выводы о прошлом",
+         "href": "lessons/sp9/modals-deduction-past.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -3812,6 +3956,56 @@ window.TRAINER_CATALOG = {
          "id": "sp9-future-continuous-future-perfect",
          "title": "Future Continuous и Future Perfect",
          "href": "lessons/sp9/future-continuous-future-perfect.html",
+         "video": true
+        },
+        {
+         "id": "sp9-future-continuous-uses",
+         "title": "Will you be using…? Вежливые вопросы и планы",
+         "href": "lessons/sp9/future-continuous-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Clauses of purpose",
+       "lessons": [
+        {
+         "id": "sp9-clauses-of-purpose",
+         "title": "to, in order to, so that: говорим о цели",
+         "href": "lessons/sp9/clauses-of-purpose.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "so / such",
+       "lessons": [
+        {
+         "id": "sp9-so-such",
+         "title": "so и such: такой, так",
+         "href": "lessons/sp9/so-such.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Clauses of result",
+       "lessons": [
+        {
+         "id": "sp9-so-such-that",
+         "title": "so … that, such … that, as a result: говорим о результате",
+         "href": "lessons/sp9/so-such-that.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp9-will",
+         "title": "will и shall: обещания и предложения",
+         "href": "lessons/sp9/will.html",
          "video": true
         }
        ]
