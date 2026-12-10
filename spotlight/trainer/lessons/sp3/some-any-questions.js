@@ -414,6 +414,9 @@ window.LESSON = {
       "any"
      ],
      "answer": "Can I have some cheese, please?",
+     "alt": [
+      "Please, can I have some cheese?"
+     ],
      "why": "Просим дать сыра — *Can I have some* cheese, please?",
      "extraWhy": {
       "any": "*any* — когда спрашиваем, есть ли. А здесь просим — *some*."
@@ -432,6 +435,9 @@ window.LESSON = {
        "any"
       ],
       "answer": "Can I have some bananas, please?",
+      "alt": [
+       "Please, can I have some bananas?"
+      ],
       "why": "Просим дать бананов — *Can I have some* bananas, please?",
       "extraWhy": {
        "any": "*any* — когда спрашиваем, есть ли. А здесь просим — *some*."

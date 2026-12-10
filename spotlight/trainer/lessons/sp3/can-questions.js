@@ -138,7 +138,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Yes, I ___. I'm a very good climber!",
+       "t": "Yes, I ___. I climb trees every day!",
        "opts": [
         {
          "t": "can",

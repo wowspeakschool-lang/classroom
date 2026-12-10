@@ -446,6 +446,12 @@ window.LESSON = {
      "extraWhy": {
       "to": "*to* — хвостик у next *to* (рядом с). А «перед» — in front *of*."
      },
+     "wrong": [
+      {
+       "a": "the TV is in front of the cat",
+       "why": "Так получилось «Телевизор перед кошкой». А в задании — про кошку: The cat is in front of the TV."
+      }
+     ],
      "retry": {
       "ru": "Лампа рядом с кроватью.",
       "words": [
@@ -464,7 +470,13 @@ window.LESSON = {
       "why": "«рядом с» — *next to*: next to the bed.",
       "extraWhy": {
        "of": "*of* — хвостик у in front *of* (перед). А «рядом с» — next *to*."
-      }
+      },
+      "wrong": [
+       {
+        "a": "the bed is next to the lamp",
+        "why": "Так получилось «Кровать рядом с лампой». А в задании — про лампу: The lamp is next to the bed."
+       }
+      ]
      }
     }
    ]

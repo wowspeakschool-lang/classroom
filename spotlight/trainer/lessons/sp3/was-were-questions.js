@@ -74,7 +74,7 @@ window.LESSON = {
    }
   ],
   "remember": "Спрашивают тебя (*{o:Were} you …?*) — отвечаешь про себя: Yes, I {b:was}. / No, I {b:was}{r:n't}.",
-  "note": "Полностью: was {r:not} = was{r:n't}, were {r:not} = were{r:n't}.",
+  "note": "Полностью и коротко: was {r:not} = was{r:n't}, were {r:not} = were{r:n't}.",
   "examples": [
    {
     "en": "I wasn't at school yesterday.",
@@ -185,7 +185,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Где ты был?",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Вопрос начинается с *Was / Were*. Короткий ответ — тем же словом: Yes, I *was*. / No, I *wasn't*.",
+   "hint": "Вопрос начинается с *Was / Were*. Про Лулу — тем же словом: Yes, she *was*. Но на *Were you …?* отвечаешь про себя: No, I *wasn't*.",
    "items": [
     {
      "names": [
@@ -255,7 +255,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "Вопрос: *Was* he/she/it …? *Were* you/they …? Ответ — тем же словом: Yes, she was. No, I wasn't.",
+     "why": "Вопрос: *Was* he/she/it …? *Were* you/they …? Ответ: про Лулу — Yes, she was. Про себя (*Were you …?*) — No, I wasn't.",
      "retry": {
       "names": [
        "Nanny Shine",
@@ -324,7 +324,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "Вопрос: *Was* he/she/it …? *Were* you/they …? Ответ — тем же словом: Yes, I was. No, they weren't."
+      "why": "Вопрос: *Was* he/she/it …? *Were* you/they …? Ответ: про обезьянок — No, they weren't. Про себя (*Were you …?*) — Yes, I was."
      }
     }
    ]

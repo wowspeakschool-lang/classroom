@@ -160,7 +160,7 @@ window.LESSON = {
        "+ *es*",
        "*y* → *ies*"
       ],
-      "why": "Почти все слова — просто *+s* (eats, plays). После *ss, sh, ch, x, o* — *+es* (washes, brushes). Согласная + *y* → *ies* (cries, tidies). Гласная + *y* — просто *+s* (plays).",
+      "why": "Почти все слова — просто *+s* (eats, plays). После *ss, sh, ch, x, o* — *+es* (washes, brushes). Согласная + *y* → *ies* (flies, studies). Гласная + *y* — просто *+s* (plays).",
       "cards": [
        {
         "t": "eat",
@@ -183,14 +183,14 @@ window.LESSON = {
         "why": "*brush* кончается на *sh* — пишем +es: *brushes*."
        },
        {
-        "t": "cry",
+        "t": "fly",
         "c": 2,
-        "why": "Перед *y* стоит согласная *r* — y меняется: *cries*."
+        "why": "Перед *y* стоит согласная *l* — y меняется: *flies*."
        },
        {
-        "t": "tidy",
+        "t": "study",
         "c": 2,
-        "why": "Перед *y* стоит согласная *d* — y меняется: *tidies*."
+        "why": "Перед *y* стоит согласная *d* — y меняется: *studies*."
        }
       ]
      }
@@ -482,9 +482,9 @@ window.LESSON = {
        "brief": "goes — верно."
       },
       {
-       "s": "Granny washs the dishes.",
+       "s": "Grandma washs her face.",
        "ok": false,
-       "why": "*wash* кончается на *sh* — +es: Granny *washes* the dishes.",
+       "why": "*wash* кончается на *sh* — +es: Grandma *washes* her face.",
        "brief": "Нужно: washes."
       }
      ],
@@ -625,7 +625,7 @@ window.LESSON = {
    "type": "highlight",
    "title": "Послушай окончание",
    "say": "Прочитай рассказ вслух.",
-   "hint": "*[из]* звучит после ш, ч, с, з (wash, watch). После [т], [к], [п] — [с], после остальных — [з].",
+   "hint": "*[из]* звучит после ш, ч, с, з (wash, watch). После [к], [п], [т], [ф] — [с], после остальных — [з].",
    "items": [
     {
      "text": "Every day Lulu gets up at seven o'clock. She washes her face. Then she eats an apple and watches TV.",

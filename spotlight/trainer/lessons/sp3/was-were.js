@@ -321,16 +321,16 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "I ___ at that park with your daddy in 1975!",
+        "t": "I ___ at that park with your daddy in 1995!",
         "opts": [
          {
           "t": "was",
           "ok": true,
-          "why": "*in 1975* — давно, это уже было. С *I* — *was*."
+          "why": "*in 1995* — давно, это уже было. С *I* — *was*."
          },
          {
           "t": "am",
-          "why": "*am* — это сейчас. А *in 1975* — давно, значит *was*."
+          "why": "*am* — это сейчас. А *in 1995* — давно, значит *was*."
          }
         ]
        },
@@ -412,7 +412,7 @@ window.LESSON = {
        {
         "t": "tomorrow",
         "ok": true,
-        "why": "*tomorrow* — завтра, это ещё не было. *was / were* — только про то, что уже было."
+        "why": "*tomorrow* — завтра, этого ещё не было. *was / were* — только про то, что уже было."
        },
        {
         "t": "last month",
@@ -562,7 +562,7 @@ window.LESSON = {
       ],
       "notes": {
        "3": "Лулу одна (*she*) — *was* стоит правильно.",
-       "10": "Ларри и Чаклз — их двое: нужно *were*: Larry and Chuckles were with her.",
+       "10": "Ларри и Чаклз — их двое, нужно *were*: Larry and Chuckles were with her.",
        "14": "*They* — их много: *were* стоит правильно.",
        "19": "Нэнни Шайн одна (*she*) — нужно *was*: Nanny Shine was there too."
       },

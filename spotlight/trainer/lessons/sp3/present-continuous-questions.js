@@ -465,7 +465,7 @@ window.LESSON = {
    "type": "choice",
    "title": "Ответь на вопрос",
    "say": "В скобках сказано, как на самом деле. Выбери короткий ответ.",
-   "hint": "Ответ: Yes / No + он, она, они, я + тем же словом, что в начале вопроса. Глагол на *-ing* не повторяем.",
+   "hint": "Ответ: Yes / No + он, она, они, я + тем же словом, что в начале вопроса (на *Are you* …? — *I am* / *I'm not*). Глагол на *-ing* не повторяем.",
    "items": [
     {
      "q": "Is Grandma drinking tea? (Да.)",
@@ -559,7 +559,7 @@ window.LESSON = {
       "are"
      ],
      "answer": "Is Lulu sleeping now?",
-     "why": "Лулу одна — *Is*, и он стоит первым: Is Lulu sleeping now?",
+     "why": "Лулу одна — *Is*, и *Is* стоит первым: Is Lulu sleeping now?",
      "extraWhy": {
       "are": "*Are* — для you, we, they. Лулу одна — *Is*."
      },
@@ -582,7 +582,7 @@ window.LESSON = {
        "is"
       ],
       "answer": "Are the children playing football?",
-      "why": "Детей много — *Are*, и он стоит первым.",
+      "why": "Детей много — *Are*, и *Are* стоит первым.",
       "extraWhy": {
        "is": "*Is* — когда один. *children* — дети, их много: *Are*."
       },
@@ -635,7 +635,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Исправь ошибку",
    "say": "В каждом ответе одна ошибка.",
-   "hint": "Ответ — тем же словом, что в начале вопроса. *Is* …? → is / isn't. *Are* …? → are / aren't.",
+   "hint": "Ответ — тем же словом, что в начале вопроса: *Is* …? → is / isn't, *Are* they …? → are / aren't. А на *Are you* …? — *I am* / *I'm not*.",
    "items": [
     {
      "s": "Are you playing football? — Yes, I playing.",

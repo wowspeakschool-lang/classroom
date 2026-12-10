@@ -355,7 +355,7 @@ window.LESSON = {
          {
           "t": "has",
           "ok": true,
-          "why": "Лошадь одна (*it*) — *has got*: This horse has got a long tail."
+          "why": "Лошадь одна (*it*) — *has got*: This horse has got a long white tail."
          },
          {
           "t": "have",

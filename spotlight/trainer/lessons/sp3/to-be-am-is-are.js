@@ -603,6 +603,9 @@ window.LESSON = {
       "are"
      ],
      "answer": "My favourite subject is English.",
+     "alt": [
+      "English is my favourite subject."
+     ],
      "why": "Предмет один — *is*: My favourite subject is English.",
      "extraWhy": {
       "are": "*are* — когда их много. Любимый предмет один — нужно *is*."

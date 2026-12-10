@@ -187,7 +187,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Let's take food for the picnic!"
+       "t": "Let's take some food for the picnic!"
       },
       {
        "who": 1,
@@ -271,7 +271,7 @@ window.LESSON = {
        "Mum",
        "Lulu"
       ],
-      "scene": "Мама идёт в магазин и спрашивает Лулу, что купить к празднику.",
+      "scene": "Мама собирается в магазин и спрашивает Лулу, что купить.",
       "lines": [
        {
         "who": 0,
@@ -353,7 +353,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "Про одного — he, she, it, Lulu, Chuckles — *likes*. С I, you, we, they и когда их двое (Mum and Dad) — просто *like*."
+      "why": "Про одного — he, she, it, Larry, Chuckles, my cat — *likes*. С I, you, we, they и когда их двое (Grandma and Grandpa) — просто *like*."
      }
     }
    ]
@@ -422,7 +422,7 @@ window.LESSON = {
   },
   {
    "type": "highlight",
-   "title": "Найди ошибки в письме Лулу",
+   "title": "Найди ошибки в письме",
    "hint": "Проверь каждое like и likes: про кого это сказано? Про одного — likes, с I и про двоих — like.",
    "items": [
     {
