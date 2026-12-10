@@ -1074,6 +1074,42 @@
     "must/mustn't: must — обязанность, необходимость",
     "must/mustn't: mustn't — запрет"
    ]
+  },
+  {
+   "id": "sp4-present-continuous",
+   "grade": 4,
+   "title": "Present Continuous: I'm reading now",
+   "file": "lessons/sp4/present-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: значение — действие сейчас (now)"
+   ]
+  },
+  {
+   "id": "sp4-present-continuous-questions",
+   "grade": 4,
+   "title": "Present Continuous: isn't reading, Are you reading?",
+   "file": "lessons/sp4/present-continuous-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: отрицание (I'm not / isn't / aren't)",
+    "Present Continuous: общие вопросы (Am/Is/Are …?)",
+    "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
+   ]
+  },
+  {
+   "id": "sp4-present-simple-vs-continuous",
+   "grade": 4,
+   "title": "Every day или now? he eats / he is eating",
+   "file": "lessons/sp4/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: привычка vs сейчас"
+   ]
   }
  ]
 }

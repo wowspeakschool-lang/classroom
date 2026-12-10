@@ -711,6 +711,28 @@ window.TRAINER_CATALOG = {
    "group": "7-9",
    "modules": [
     {
+     "module": "Module 1 · Family and friends",
+     "topics": [
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp4-present-continuous",
+         "title": "Present Continuous: I'm reading now",
+         "href": "lessons/sp4/present-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp4-present-continuous-questions",
+         "title": "Present Continuous: isn't reading, Are you reading?",
+         "href": "lessons/sp4/present-continuous-questions.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 2 · A working day",
      "topics": [
       {
@@ -798,6 +820,17 @@ window.TRAINER_CATALOG = {
          "id": "sp4-must-mustnt",
          "title": "must / must not",
          "href": "lessons/sp4/must-mustnt.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp4-present-simple-vs-continuous",
+         "title": "Every day или now? he eats / he is eating",
+         "href": "lessons/sp4/present-simple-vs-continuous.html",
          "video": true
         }
        ]
