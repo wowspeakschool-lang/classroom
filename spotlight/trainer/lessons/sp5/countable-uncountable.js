@@ -163,7 +163,7 @@ window.LESSON = {
       {
        "t": "lemonade",
        "c": 1,
-       "why": "Лимонад — жидкость, её не считают штуками: неисчисляемое."
+       "why": "Лимонад — жидкость, его не считают штуками: неисчисляемое."
       }
      ],
      "retry": {
@@ -259,7 +259,7 @@ window.LESSON = {
        },
        {
         "t": "egg",
-        "why": "*egg* — исчисляемое: one egg, two eggs, как и остальные."
+        "why": "*egg* — исчисляемое: one egg, two eggs, как banana, sandwich, tomato."
        },
        {
         "t": "banana",
