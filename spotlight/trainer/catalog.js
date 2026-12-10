@@ -4062,6 +4062,39 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 8 · Challenges",
+     "topics": [
+      {
+       "topic": "Question tags",
+       "lessons": [
+        {
+         "id": "sp9-question-tags-more",
+         "title": "Question tags: That's…, isn't it? и have",
+         "href": "lessons/sp9/question-tags-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp9-a-few-a-little",
+         "title": "a few и a little: несколько, немного",
+         "href": "lessons/sp9/a-few-a-little.html",
+         "video": true
+        },
+        {
+         "id": "sp9-few-little",
+         "title": "few и little: мало или немного?",
+         "href": "lessons/sp9/few-little.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },

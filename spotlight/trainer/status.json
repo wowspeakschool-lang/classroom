@@ -5238,6 +5238,43 @@
     "Present Simple: значение — обзоры, спортивные комментарии, повествование",
     "Present Simple: значение — восклицания (Here comes …!)"
    ]
+  },
+  {
+   "id": "sp9-question-tags-more",
+   "grade": 9,
+   "title": "Question tags: That's…, isn't it? и have",
+   "file": "lessons/sp9/question-tags-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question tags: This/That is → isn't it?",
+    "Question tags: have (владеть) → haven't I? vs have в идиоме → don't I?"
+   ]
+  },
+  {
+   "id": "sp9-a-few-a-little",
+   "grade": 9,
+   "title": "a few и a little: несколько, немного",
+   "file": "lessons/sp9/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)"
+   ]
+  },
+  {
+   "id": "sp9-few-little",
+   "grade": 9,
+   "title": "few и little: мало или немного?",
+   "file": "lessons/sp9/few-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: few / little — «мало»",
+    "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»",
+    "a few/a little: very few / very little"
+   ]
   }
  ]
 }
