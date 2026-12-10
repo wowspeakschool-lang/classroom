@@ -161,7 +161,7 @@ button{font-family:inherit;cursor:pointer}
   <div id="screens"></div>
   <div id="keys"></div>
   <div id="topbar"><button class="tb" id="checkBtn" title="Чек-лист (для преподавателя)">✅</button><button class="tb" id="planBtn" title="План урока (для преподавателя)">📋</button></div>
-  <button class="btn ghost" id="mapBtn">🗺 Map</button><button class="btn ghost" id="skipBtn" title="Пропустить задание и получить подсказку">⏭ Skip</button>
+  <button class="btn ghost" id="mapBtn">🗺 Map</button><button class="btn ghost" id="skipBtn" title="Пропустить этот экран (в чек-лист не идёт)">⏭ Skip</button>
   <div id="nav"><button class="btn ghost" id="restartBtn" title="Начать урок заново">↻</button><button class="btn ghost" id="backBtn">←</button><button class="btn" id="nextBtn">Next ➜</button></div>
   <canvas id="fx"></canvas>
 </div></div>
@@ -214,7 +214,7 @@ function show(i, push = true) {
   s.render(node);
   $('#nextBtn').style.display = (s.next || s.step) ? '' : 'none';
   $('#mapBtn').style.display = s.mapBtn ? '' : 'none';
-  $('#skipBtn').style.display = s.skip ? '' : 'none';
+  $('#skipBtn').style.display = (s.id === 'hello' || s.id === 'bye') ? 'none' : 'inline-block';
   $('#topbar').style.display = s.id === 'hello' ? '' : 'none';   // кнопки преподавателя — только на первом экране (решение Анны 02.12)
   renderKeys(); MW.refresh();
 }
@@ -223,7 +223,8 @@ function next() { const s = SCREENS[cur]; if (s.step && s.step()) return; if (s.
 $('#nextBtn').onclick = () => next();
 $('#backBtn').onclick = () => { if (hist.length) show(hist.pop(), false); };
 $('#mapBtn').onclick = () => show('map');
-$('#skipBtn').onclick = () => { const s = SCREENS[cur]; if (s.skip) show(s.skip); };
+// Skip (решение Анны 10.12): пропускает текущий экран целиком, чек-лист не трогает; награда экрана выдаётся
+$('#skipBtn').onclick = () => { const s = SCREENS[cur]; if (s.onSkip) s.onSkip(); const t = s.skip || (typeof s.next === 'function' ? s.next() : s.next); if (t) show(t); else if (s.step) s.step(); };
 $('#restartBtn').onclick = () => { if (confirm('Начать урок заново? Пройденные места и баллы чек-листа будут сброшены. Окно чек-листа закроется — откройте его снова кнопкой ✅.')) hardReset(); };
 document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') $('#backBtn').click(); if (/^[cCсС]$/.test(e.key)) MW.open(); if (/^[pPзЗ]$/.test(e.key)) $('#planBtn').click(); });
 
@@ -264,7 +265,6 @@ function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width 
 // шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
 function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
 const title = (node, t, st = '') => node.append(el('div', { cls: 'title', style: st }, t));
-
 /* ───────── сцены ВУ 7–9 ───────── */
 // бутылка с запиской: светится → пробка вылетает → записка разворачивается в свиток с заданием → закрыли → after()
 function bottle(n, x, y, h, text, after) {
@@ -515,6 +515,7 @@ function build() {
     confetti();
   } });
 }
+
 
 /* ───────── окно преподавателя ───────── */
 const MW = {
