@@ -29,8 +29,8 @@ window.LESSON = {
     ],
     [
      "*we, you, they*\n(my friends)",
-     "We {p:are} at the park.\nМы в парке.",
-     "We {o:were} at the park.\nМы были в парке."
+     "We {p:are} in the park.\nМы в парке.",
+     "We {o:were} in the park.\nМы были в парке."
     ]
    ]
   },
@@ -141,7 +141,7 @@ window.LESSON = {
       {
        "t": "we",
        "c": 1,
-       "why": "*we* — нас много: we were at the park."
+       "why": "*we* — нас много: we were in the park."
       }
      ],
      "retry": {
@@ -369,7 +369,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все *am, is, are, was, were*, которые стоят неправильно.",
-     "text": "Yesterday Lulu is at the zoo. The monkeys were very funny. Last week we are at the park. Now Lulu is at home.",
+     "text": "Yesterday Lulu is at the zoo. The monkeys were very funny. Last week we are in the park. Now Lulu is at home.",
      "ok": [
       2,
       14
@@ -377,7 +377,7 @@ window.LESSON = {
      "notes": {
       "2": "*Yesterday* — уже было, Лулу одна: Yesterday Lulu *was* at the zoo.",
       "8": "Обезьянок много, и это было вчера — *were* стоит правильно.",
-      "14": "*Last week* — уже было, нас много: Last week we *were* at the park.",
+      "14": "*Last week* — уже было, нас много: Last week we *were* in the park.",
       "20": "*Now* — сейчас: Now Lulu *is* at home. Всё верно."
      },
      "why": "Уже было (yesterday, last week): Lulu *was*, we *were*. Сейчас (now): Lulu *is*.",
@@ -408,22 +408,22 @@ window.LESSON = {
     {
      "pairs": [
       {
-       "l": "Lulu was at the park yesterday.",
+       "l": "Lulu was in the park yesterday.",
        "r": "Вчера Лулу была в парке.",
        "why": "*yesterday* — вчера."
       },
       {
-       "l": "Lulu was at the park last week.",
+       "l": "Lulu was in the park last week.",
        "r": "На прошлой неделе Лулу была в парке.",
        "why": "*last week* — на прошлой неделе."
       },
       {
-       "l": "Lulu was at the park two days ago.",
+       "l": "Lulu was in the park two days ago.",
        "r": "Два дня назад Лулу была в парке.",
        "why": "*two days ago* — два дня назад."
       },
       {
-       "l": "Lulu is at the park now.",
+       "l": "Lulu is in the park now.",
        "r": "Сейчас Лулу в парке.",
        "why": "*now* — сейчас, поэтому *is*."
       }

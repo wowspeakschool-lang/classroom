@@ -77,7 +77,7 @@ window.LESSON = {
     "why": "В коротком ответе глагол с *-ing* не нужен."
    }
   ],
-  "remember": "Отвечаем тем же словом, что в начале вопроса: {b:Is} he …? → he {b:is} / he {b:isn't}. {b:Are} you …? → I {b:am} / I{b:'m} not.",
+  "remember": "Отвечаем тем же словом, что в начале вопроса: {b:Is} he …? → he {b:is} / he {b:isn't}. Но {b:Are} you …? → I {b:am} / I{b:'m} not.",
   "note": "Коротко: is not → isn't, are not → aren't. А am not сокращаем только так: I'm not.",
   "examples": [
    {
@@ -383,7 +383,7 @@ window.LESSON = {
    "type": "choice",
    "title": "Ответь коротко",
    "say": "Выбери правильный короткий ответ.",
-   "hint": "Отвечаем тем же словом, что в начале вопроса: *Is…?* → is / isn't; *Are you…?* → I am / I'm not. Глагол с *-ing* не повторяем.",
+   "hint": "Отвечаем тем же словом, что в начале вопроса: *Is…?* → is / isn't; но *Are you…?* → I am / I'm not. Глагол с *-ing* не повторяем.",
    "items": [
     {
      "q": "Is your aunt cooking? (Да.)",
