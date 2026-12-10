@@ -913,14 +913,14 @@ window.LESSON = {
      "why": "Ошибки: *my sister don't* → my sister *doesn't* have to (она одна — she); *doesn't has* → doesn't *have* to.",
      "retry": {
       "task": "Мия рассказывает о своей семье. В тексте две ошибки — нажми на два неверных слова.",
-      "text": "We live far from the town, so we have to drive to the shops. My mum have to work in town. My grandad doesn't has to work, because he's retired. My cousins don't have to go to school today.",
+      "text": "We live far from the town, so we have to drive to the shops. My mum have to work in town. My grandad doesn't has to work, because he's on holiday. My cousins don't have to go to school today.",
       "ok": [
        16,
        24
       ],
       "notes": {
        "8": "*we have to* — верно: с we — have to.",
-       "32": "*My cousins don't have to* — верно: их несколько (they) — don't."
+       "33": "*My cousins don't have to* — верно: их несколько (they) — don't."
       },
       "why": "Ошибки: *my mum have* → my mum *has* to (она одна — she); *doesn't has* → doesn't *have* to."
      }

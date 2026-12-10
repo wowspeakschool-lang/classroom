@@ -213,7 +213,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Water is precious. We ___ turn off the tap when we brush our teeth.",
+      "q": "Don't waste water! We ___ turn off the tap when we brush our teeth.",
       "opts": [
        {
         "t": "must",
