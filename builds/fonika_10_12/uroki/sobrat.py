@@ -672,6 +672,9 @@ def js(n=0):
     if n == 10:  # Агент X лицом и сертификат — только в уроке 10
         a = "add({ t: 'Story'"; assert plot.count(a) == 1; plot = plot.replace(a, REVEAL10 + a)
         a = "add({ t: 'Homework'"; assert plot.count(a) == 1; plot = plot.replace(a, CERT10 + a)
+        # после урока 10 домашки нет (Анна 10.12.2026: «после урока 10 ДЗ не нужно») — экран Homework убираем
+        import re as _re
+        plot, k = _re.subn(r"add\(\{ t: 'Homework', html: \(\) => `.*?` \}\);\n", '', plot, count=1, flags=_re.S); assert k == 1, 'hw10'
     # урок 10: в повторе все 21 слово-исключение — плитки мельче (иначе экран ужимается до 55 %)
     a = '<button class="tile word" data-step style="min-width:170px;padding:26px" onclick="say'; assert head.count(a) == 1, 'tricky old'
     a2 = '<div class="row" style="gap:20px">${D.trickyOld.map('; assert head.count(a2) == 1, 'tricky row'
@@ -744,7 +747,7 @@ def build(n):
     open(os.path.join(ROOT, f'lessons/reading10/u{n}.html'), 'w', encoding='utf-8').write(s)
     print(f'u{n}.html', len(s))
 
-HW_TASKS = {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10, 10: 10}  # сверяется с plan_dz.py
+HW_TASKS = {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}  # у урока 10 ДЗ нет (Анна 10.12.2026)  # сверяется с plan_dz.py
 
 if __name__ == '__main__':
     for n in (int(x) for x in sys.argv[1:] or ['4', '5']): build(n)
