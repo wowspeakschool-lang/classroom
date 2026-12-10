@@ -266,7 +266,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Was the lunch ___ than yesterday?",
+        "t": "Was lunch ___ than yesterday?",
         "opts": [
          {
           "t": "better",

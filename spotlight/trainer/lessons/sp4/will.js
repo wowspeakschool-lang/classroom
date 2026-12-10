@@ -104,9 +104,9 @@ window.LESSON = {
     {
      "pairs": [
       {
-       "l": "It's cold.",
-       "r": "I'll take my jacket.",
-       "why": "Холодно — решаем сейчас: *I'll take* my jacket — «Возьму куртку»."
+       "l": "It's my friend's birthday.",
+       "r": "I'll make him a card.",
+       "why": "У друга день рождения — решаем сейчас: *I'll make* him a card — «Сделаю ему открытку»."
       },
       {
        "l": "It's raining.",

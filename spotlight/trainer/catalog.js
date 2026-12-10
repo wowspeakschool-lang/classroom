@@ -729,6 +729,29 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Prepositions of place",
+       "lessons": [
+        {
+         "id": "sp4-prepositions-in-on-under",
+         "title": "in, on, under — в, на, под",
+         "href": "lessons/sp4/prepositions-in-on-under.html",
+         "video": true
+        },
+        {
+         "id": "sp4-prepositions-next-to",
+         "title": "next to, in front of, behind",
+         "href": "lessons/sp4/prepositions-next-to.html",
+         "video": true
+        },
+        {
+         "id": "sp4-prepositions-opposite-between",
+         "title": "opposite, between — напротив, между",
+         "href": "lessons/sp4/prepositions-opposite-between.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -856,6 +879,23 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp4-comparatives",
+         "title": "Bigger, nicer, funnier",
+         "href": "lessons/sp4/comparatives.html",
+         "video": false
+        },
+        {
+         "id": "sp4-comparatives-more",
+         "title": "More beautiful",
+         "href": "lessons/sp4/comparatives-more.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -880,6 +920,12 @@ window.TRAINER_CATALOG = {
          "id": "sp4-was-were-questions",
          "title": "Was / were: отрицание и вопросы",
          "href": "lessons/sp4/was-were-questions.html",
+         "video": true
+        },
+        {
+         "id": "sp4-was-were",
+         "title": "was / were: где ты был вчера?",
+         "href": "lessons/sp4/was-were.html",
          "video": true
         }
        ]
@@ -933,6 +979,29 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp4-good-better-best",
+         "title": "Good — better — best",
+         "href": "lessons/sp4/good-better-best.html",
+         "video": true
+        },
+        {
+         "id": "sp4-superlatives",
+         "title": "the tallest, the biggest: самый-самый",
+         "href": "lessons/sp4/superlatives.html",
+         "video": false
+        },
+        {
+         "id": "sp4-superlatives-most",
+         "title": "the most beautiful: самый (длинные слова)",
+         "href": "lessons/sp4/superlatives-most.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -947,6 +1016,40 @@ window.TRAINER_CATALOG = {
          "title": "Who? What? Where? When? Why? How?",
          "href": "lessons/sp4/question-words.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp4-will",
+         "title": "Will: I'll help you!",
+         "href": "lessons/sp4/will.html",
+         "video": false
+        },
+        {
+         "id": "sp4-will-questions",
+         "title": "Won't, Will you…?",
+         "href": "lessons/sp4/will-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp4-going-to",
+         "title": "I'm going to…",
+         "href": "lessons/sp4/going-to.html",
+         "video": true
+        },
+        {
+         "id": "sp4-going-to-questions",
+         "title": "I'm not going to, Are you going to…?",
+         "href": "lessons/sp4/going-to-questions.html",
+         "video": false
         }
        ]
       }

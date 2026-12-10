@@ -19,7 +19,7 @@ window.LESSON = {
     [
      "I",
      "I{b:'m} {r:not} going to swim.\nЯ не собираюсь плавать.",
-     "{b:Am} I going to swim?\nЯ буду плавать?"
+     "{b:Am} I going to swim?\nЯ собираюсь плавать?"
     ],
     [
      "he / she / it",

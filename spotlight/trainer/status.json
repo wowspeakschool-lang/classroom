@@ -1182,6 +1182,158 @@
     "Past Simple: орфография -ed",
     "Past Simple: произношение -ed (/t/, /d/, /ɪd/)"
    ]
+  },
+  {
+   "id": "sp4-comparatives",
+   "grade": 4,
+   "title": "Bigger, nicer, funnier",
+   "file": "lessons/sp4/comparatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est"
+   ]
+  },
+  {
+   "id": "sp4-comparatives-more",
+   "grade": 4,
+   "title": "More beautiful",
+   "file": "lessons/sp4/comparatives-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)"
+   ]
+  },
+  {
+   "id": "sp4-good-better-best",
+   "grade": 4,
+   "title": "Good — better — best",
+   "file": "lessons/sp4/good-better-best.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)"
+   ]
+  },
+  {
+   "id": "sp4-prepositions-in-on-under",
+   "grade": 4,
+   "title": "in, on, under — в, на, под",
+   "file": "lessons/sp4/prepositions-in-on-under.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: in, on, under"
+   ]
+  },
+  {
+   "id": "sp4-prepositions-next-to",
+   "grade": 4,
+   "title": "next to, in front of, behind",
+   "file": "lessons/sp4/prepositions-next-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: next to, in front of, behind"
+   ]
+  },
+  {
+   "id": "sp4-prepositions-opposite-between",
+   "grade": 4,
+   "title": "opposite, between — напротив, между",
+   "file": "lessons/sp4/prepositions-opposite-between.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of place: opposite, between"
+   ]
+  },
+  {
+   "id": "sp4-superlatives",
+   "grade": 4,
+   "title": "the tallest, the biggest: самый-самый",
+   "file": "lessons/sp4/superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in"
+   ]
+  },
+  {
+   "id": "sp4-superlatives-most",
+   "grade": 4,
+   "title": "the most beautiful: самый (длинные слова)",
+   "file": "lessons/sp4/superlatives-most.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp4-will",
+   "grade": 4,
+   "title": "Will: I'll help you!",
+   "file": "lessons/sp4/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp4-will-questions",
+   "grade": 4,
+   "title": "Won't, Will you…?",
+   "file": "lessons/sp4/will-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): отрицание (will not/won't)",
+    "Future Simple (will): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp4-going-to",
+   "grade": 4,
+   "title": "I'm going to…",
+   "file": "lessons/sp4/going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)",
+    "be going to: значение — планы и намерения"
+   ]
+  },
+  {
+   "id": "sp4-going-to-questions",
+   "grade": 4,
+   "title": "I'm not going to, Are you going to…?",
+   "file": "lessons/sp4/going-to-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: отрицание",
+    "be going to: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp4-was-were",
+   "grade": 4,
+   "title": "was / were: где ты был вчера?",
+   "file": "lessons/sp4/was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Past: was/were): утверждение — was / were",
+    "to be (Past: was/were): слова-указатели прошедшего времени"
+   ]
   }
  ]
 }
