@@ -536,7 +536,7 @@ window.LESSON = {
    "hint": "didn't + начальная форма: didn't play, didn't go. Можно писать и did not.",
    "items": [
     {
-     "q": "Jack climbed the beanstalk, but he ___ (not / see) the giant.",
+     "q": "Jack climbed the beanstalk, but at first he ___ (not / see) the giant.",
      "answers": [
       "didn't see",
       "did not see"

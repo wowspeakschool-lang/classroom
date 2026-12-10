@@ -121,7 +121,7 @@ window.LESSON = {
       {
        "l": "Did the film start on time?",
        "r": "No, it didn't.",
-       "why": "The film — оно: *it*."
+       "why": "The film — предмет: *it*."
       },
       {
        "l": "Did Mum make the cake?",

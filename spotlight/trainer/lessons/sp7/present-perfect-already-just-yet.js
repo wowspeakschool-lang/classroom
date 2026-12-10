@@ -6,10 +6,10 @@ window.LESSON = {
  "group": "10+",
  "module": "Module 6 · Having fun",
  "topic": "Present Perfect",
- "title": "Present Perfect: already / just / yet",
- "video": "10+/Present Perfect already, just, yet+summer camp.mp4",
+ "title": "Present Perfect: already, just, yet, ever, never",
+ "video": "10+/10+/Tense overview (Present Simple, Past Simple, Present Perfect)/video1078674295.mp4",
  "memo": {
-  "rule": "Present Perfect: *have / has + V3* (3-я форма глагола). Маленькие слова *already*, *just*, *yet* говорят, *когда* это случилось, — и у каждого своё место.",
+  "rule": "Present Perfect часто узнаётся по маленьким словам-маркерам: *already, just, yet, ever, never* и другим. У каждого — своё значение и *своё место* в предложении.",
   "table": {
    "head": [
     "Слово",
@@ -19,109 +19,60 @@ window.LESSON = {
    "rows": [
     [
      "{p:already}\n«уже»",
-     "в утверждении,\nпосле have / has",
-     "We have {p:already} put up the tent.\nМы уже поставили палатку."
+     "между have и V3",
+     "We've {p:already} put up the tent.\nМы уже поставили палатку."
     ],
     [
      "{p:just}\n«только что»",
-     "в утверждении,\nпосле have / has",
-     "The bus has {p:just} arrived.\nАвтобус только что пришёл."
+     "между have и V3",
+     "The bus has {p:just} left.\nАвтобус только что ушёл."
     ],
     [
      "{p:yet}\n«уже?»",
-     "в конце вопроса",
-     "Have you unpacked {p:yet}?\nТы уже распаковал вещи?"
+     "в конце *вопроса*",
+     "Have you packed {p:yet}?\nТы уже собрался?"
     ],
     [
      "{p:yet}\n«ещё не»",
-     "в конце\nотрицания",
-     "I {r:haven't} unpacked {p:yet}.\nЯ ещё не распаковал вещи."
+     "в конце *отрицания*",
+     "I {r:haven't} packed {p:yet}.\nЯ ещё не собрался."
     ],
     [
      "{p:ever}\n«когда-нибудь»",
-     "в вопросе,\nперед V3",
-     "Have you {p:ever} ridden a horse?\nТы когда-нибудь катался на лошади?"
+     "между have и V3,\nв вопросе",
+     "Have you {p:ever} tried kayaking?\nТы когда-нибудь пробовал каякинг?"
+    ],
+    [
+     "{p:never}\n«никогда»",
+     "между have и V3",
+     "I've {p:never} ridden a horse.\nЯ никогда не ездил верхом."
+    ],
+    [
+     "{p:always}\n«всегда»",
+     "между have и V3",
+     "I've {p:always} loved camping.\nЯ всегда любил походы."
     ]
    ]
   },
   "tables": [
    {
-    "title": "have или has?",
+    "title": "Эти слова — обычно в конце",
     "head": [
-     "",
-     "I / you / we / they",
-     "he / she / it"
+     "Слово",
+     "Пример"
     ],
     "rows": [
      [
-      "{g:+}",
-      "We *have* just won.\nМы только что выиграли.",
-      "Kate {b:has} just won.\nКейт только что выиграла."
+      "{p:so far}\n«пока что»",
+      "I've taken fifty photos {p:so far}.\nПока что я сделал пятьдесят фотографий."
      ],
      [
-      "{r:−}",
-      "We *haven't* seen it yet.\nМы ещё этого не видели.",
-      "Dan {b:hasn't} seen it yet.\nДэн ещё этого не видел."
+      "{p:lately}\n{p:recently}\n«в последнее время»",
+      "Have you seen Tom {p:lately}?\nТы видел Тома в последнее время?"
      ],
      [
-      "{p:?}",
-      "*Have* you written yet?\nТы уже написал?",
-      "{b:Has} Lucy written yet?\nЛюси уже написала?"
-     ]
-    ]
-   },
-   {
-    "title": "После have / has — только V3",
-    "head": [
-     "Глагол",
-     "{r:V2 — не сюда}",
-     "{g:V3 — после have}"
-    ],
-    "rows": [
-     [
-      "finish\nзакончить",
-      "finished",
-      "{g:finished}"
-     ],
-     [
-      "go\nидти",
-      "{r:went}",
-      "{g:gone}"
-     ],
-     [
-      "see\nвидеть",
-      "{r:saw}",
-      "{g:seen}"
-     ],
-     [
-      "swim\nплавать",
-      "{r:swam}",
-      "{g:swum}"
-     ],
-     [
-      "write\nписать",
-      "{r:wrote}",
-      "{g:written}"
-     ],
-     [
-      "break\nломать",
-      "{r:broke}",
-      "{g:broken}"
-     ],
-     [
-      "do\nделать",
-      "{r:did}",
-      "{g:done}"
-     ],
-     [
-      "win\nвыигрывать",
-      "won",
-      "{g:won}"
-     ],
-     [
-      "buy\nпокупать",
-      "bought",
-      "{g:bought}"
+      "{p:today}\n{p:this week}",
+      "I've had three tests {p:this week}.\nНа этой неделе у меня было три контрольные."
      ]
     ]
    }
@@ -138,13 +89,13 @@ window.LESSON = {
     "why": "*yet* не бывает в утверждении."
    },
    {
-    "bad": "We have just swam in the lake.",
-    "good": "We have just swum in the lake.",
-    "why": "После have — V3: swim — swam — *swum*."
+    "bad": "I've seen already this film.",
+    "good": "I've already seen this film.",
+    "why": "*already* — между have и V3, не после глагола."
    }
   ],
-  "remember": "*already* и *just* — в середине: have {p:just} V3. *yet* — только в вопросе или в отрицании, и всегда в *конце*. «Ещё нет» — *Not yet.*",
-  "note": "*already* в вопросе — это удивление: Have you already finished?! — Ты что, уже закончил?! Обычный вопрос «уже?» — с *yet*.",
+  "remember": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
+  "note": "*already* в вопросе — это удивление: Have you already finished?! — Ты что, уже закончил?! Обычный вопрос «уже?» — с *yet*. *today, this week* — с Present Perfect, пока день или неделя ещё не кончились.",
   "examples": [
    {
     "en": "We've already put up the tent.",
@@ -163,121 +114,81 @@ window.LESSON = {
     "ru": "Я ещё не пробовал скалолазание."
    },
    {
-    "en": "Have you already finished? You only started five minutes ago!",
-    "ru": "Ты что, уже закончил? Ты же начал всего пять минут назад!"
+    "en": "So far, we've had a great time at the camp.",
+    "ru": "Пока что нам в лагере очень нравится."
    }
   ]
  },
  "exercises": [
   {
-   "type": "choice",
-   "title": "Что значит? Выбери перевод",
-   "hint": "*already* — «уже», *just* — «только что», *yet* в вопросе — «уже?», в отрицании — «ещё не».",
+   "type": "match",
+   "title": "Соедини слово и перевод",
+   "hint": "already — уже, just — только что, yet — уже? / ещё не, ever — когда-нибудь, never — никогда.",
    "items": [
     {
-     "q": "We've just finished the project.",
-     "opts": [
+     "pairs": [
       {
-       "t": "Мы только что закончили проект.",
-       "ok": true,
-       "why": "*just* — «только что»."
+       "l": "already",
+       "r": "уже (в утверждении)",
+       "why": "*already* — «уже»: We've already eaten."
       },
       {
-       "t": "Мы уже закончили проект.",
-       "why": "«Уже» — это *already*. А *just* — «только что»."
+       "l": "just",
+       "r": "только что",
+       "why": "*just* — «только что»: The bus has just left."
       },
       {
-       "t": "Мы ещё не закончили проект.",
-       "why": "Здесь нет отрицания (haven't), так что «ещё не» не подходит."
+       "l": "yet (в вопросе)",
+       "r": "уже? (в вопросе)",
+       "why": "*yet* в вопросе — «уже?»: Have you finished yet?"
+      },
+      {
+       "l": "never",
+       "r": "никогда",
+       "why": "*never* — «никогда»: I've never been there."
+      },
+      {
+       "l": "so far",
+       "r": "пока что, до сих пор",
+       "why": "*so far* — «пока что»: So far, so good."
+      },
+      {
+       "l": "lately",
+       "r": "в последнее время",
+       "why": "*lately* — «в последнее время»: Have you seen him lately?"
       }
      ],
      "retry": {
-      "q": "We've just packed our bags.",
-      "opts": [
+      "pairs": [
        {
-        "t": "Мы только что собрали сумки.",
-        "ok": true,
+        "l": "ever",
+        "r": "когда-нибудь",
+        "why": "*ever* — «когда-нибудь»: Have you ever been to Spain?"
+       },
+       {
+        "l": "always",
+        "r": "всегда",
+        "why": "*always* — «всегда»: I've always liked music."
+       },
+       {
+        "l": "recently",
+        "r": "недавно, в последнее время",
+        "why": "*recently* — «недавно»: I've recently joined a club."
+       },
+       {
+        "l": "yet (в отрицании)",
+        "r": "ещё не",
+        "why": "*yet* в отрицании — «ещё не»: I haven't finished yet."
+       },
+       {
+        "l": "this week",
+        "r": "на этой неделе",
+        "why": "*this week* — «на этой неделе» (она ещё не кончилась)."
+       },
+       {
+        "l": "just",
+        "r": "только что",
         "why": "*just* — «только что»."
-       },
-       {
-        "t": "Мы уже собрали сумки.",
-        "why": "«Уже» — это *already*. А *just* — «только что»."
-       },
-       {
-        "t": "Мы ещё не собрали сумки.",
-        "why": "Здесь нет отрицания (haven't), так что «ещё не» не подходит."
-       }
-      ]
-     }
-    },
-    {
-     "q": "Have you finished the project yet?",
-     "opts": [
-      {
-       "t": "Вы уже закончили проект?",
-       "ok": true,
-       "why": "*yet* в вопросе — «уже?»."
-      },
-      {
-       "t": "Вы только что закончили проект?",
-       "why": "«Только что» — это *just*. А *yet* в вопросе — «уже?»."
-      },
-      {
-       "t": "Вы ещё не закончили проект?",
-       "why": "В английском вопросе нет not, значит это просто «уже?», а не «ещё не»."
-      }
-     ],
-     "retry": {
-      "q": "Have you packed your bags yet?",
-      "opts": [
-       {
-        "t": "Вы уже собрали сумки?",
-        "ok": true,
-        "why": "*yet* в вопросе — «уже?»."
-       },
-       {
-        "t": "Вы только что собрали сумки?",
-        "why": "«Только что» — это *just*. А *yet* в вопросе — «уже?»."
-       },
-       {
-        "t": "Вы ещё не собрали сумки?",
-        "why": "В английском вопросе нет not, значит это просто «уже?», а не «ещё не»."
-       }
-      ]
-     }
-    },
-    {
-     "q": "We haven't finished the project yet.",
-     "opts": [
-      {
-       "t": "Мы ещё не закончили проект.",
-       "ok": true,
-       "why": "*haven't … yet* — «ещё не»."
-      },
-      {
-       "t": "Мы уже закончили проект.",
-       "why": "*haven't* — это отрицание, так что не «уже», а «ещё не»."
-      },
-      {
-       "t": "Мы только что закончили проект.",
-       "why": "*haven't* — это отрицание, а «только что» — это *just* в утверждении."
-      }
-     ],
-     "retry": {
-      "q": "We haven't packed our bags yet.",
-      "opts": [
-       {
-        "t": "Мы ещё не собрали сумки.",
-        "ok": true,
-        "why": "*haven't … yet* — «ещё не»."
-       },
-       {
-        "t": "Мы уже собрали сумки.",
-        "why": "*haven't* — это отрицание, так что не «уже», а «ещё не»."
-       },
-       {
-        "t": "Мы только что собрали сумки.",
-        "why": "*haven't* — это отрицание, а «только что» — это *just* в утверждении."
        }
       ]
      }
@@ -286,117 +197,149 @@ window.LESSON = {
   },
   {
    "type": "choice",
-   "title": "already или yet?",
-   "hint": "*yet* — в вопросах и отрицаниях, в конце. *already* — в утверждениях (и в вопросе-удивлении), между have/has и V3.",
+   "title": "already, just или yet?",
+   "hint": "*already* и *just* — в утверждении, между have и V3. *yet* — в конце вопроса или отрицания.",
    "items": [
     {
-     "q": "I haven't sent a postcard to my grandparents ___.",
+     "q": "I haven't unpacked my rucksack ___.",
      "opts": [
       {
        "t": "yet",
        "ok": true,
-       "why": "Отрицание (*haven't*) — значит *yet*, в конце: «ещё не отправил»."
+       "why": "Отрицание (haven't) + «ещё не» — *yet* в конце."
       },
       {
        "t": "already",
-       "why": "*already* — для утверждений. В отрицании (haven't) говорим *yet*."
+       "why": "*already* — для утверждения. В отрицании «ещё не» — *yet*."
+      },
+      {
+       "t": "just",
+       "why": "*just* стоит между have и V3 и бывает в утверждении. Здесь отрицание — *yet*."
       }
      ],
      "retry": {
-      "q": "We haven't seen the dolphins ___.",
+      "q": "Tom hasn't phoned his parents ___.",
       "opts": [
        {
         "t": "yet",
         "ok": true,
-        "why": "Отрицание (*haven't*) — значит *yet*, в конце: «ещё не видели»."
+        "why": "Отрицание (hasn't) + «ещё не» — *yet* в конце."
        },
        {
         "t": "already",
-        "why": "*already* — для утверждений. В отрицании (haven't) говорим *yet*."
+        "why": "*already* — для утверждения. В отрицании — *yet*."
+       },
+       {
+        "t": "never",
+        "why": "*never* ставится между has и V3 и уже значит «не»: hasn't never — двойное отрицание. Здесь — *yet*."
        }
       ]
      }
     },
     {
-     "q": "It's only nine o'clock, but the children have ___ put up their tents.",
+     "q": "Have you finished your project ___?",
      "opts": [
       {
-       "t": "already",
+       "t": "yet",
        "ok": true,
-       "why": "Утверждение, и всё случилось раньше, чем ждали, — *already*, между have и V3."
+       "why": "Обычный вопрос «уже?» — *yet* в конце."
       },
       {
-       "t": "yet",
-       "why": "*yet* не бывает в утвердительных предложениях и не ставится между have и V3."
+       "t": "just",
+       "why": "*just* в конце вопроса не ставится. Вопрос «уже?» — *yet*."
+      },
+      {
+       "t": "never",
+       "why": "*never* — «никогда» и стоит не в конце. Вопрос «уже?» — *yet*."
       }
      ],
      "retry": {
-      "q": "It's only Monday, but Tom has ___ spent all his pocket money.",
+      "q": "Has the film started ___?",
       "opts": [
        {
-        "t": "already",
+        "t": "yet",
         "ok": true,
-        "why": "Утверждение, и всё случилось раньше, чем ждали, — *already*, между has и V3."
+        "why": "Обычный вопрос «уже?» — *yet* в конце."
        },
        {
-        "t": "yet",
-        "why": "*yet* не бывает в утвердительных предложениях и не ставится между has и V3."
+        "t": "just",
+        "why": "*just* в конце вопроса не ставится. Вопрос «уже?» — *yet*."
+       },
+       {
+        "t": "ever",
+        "why": "*ever* — «когда-нибудь» и стоит не в конце. Вопрос «уже?» — *yet*."
        }
       ]
      }
     },
     {
-     "q": "Has Nick ___ packed his rucksack? He got up two minutes ago!",
+     "q": "Hurry up! The bus has ___ left!",
      "opts": [
       {
-       "t": "already",
+       "t": "just",
        "ok": true,
-       "why": "Мы удивляемся, что так быстро, — в вопросе это *already*, между has и V3."
+       "why": "«Только что ушёл» — *just* между has и V3."
       },
       {
        "t": "yet",
-       "why": "*yet* ставится в конце вопроса, а не перед V3. И здесь удивление — это *already*."
+       "why": "*yet* не бывает в утверждении и не стоит между has и V3."
+      },
+      {
+       "t": "ever",
+       "why": "*ever* — «когда-нибудь», для вопроса. Здесь «только что» — *just*."
       }
      ],
      "retry": {
-      "q": "Have you ___ read the whole book? You only got it this morning!",
+      "q": "Shh! The baby has ___ fallen asleep.",
       "opts": [
        {
-        "t": "already",
+        "t": "just",
         "ok": true,
-        "why": "Мы удивляемся, что так быстро, — в вопросе это *already*, между have и V3."
+        "why": "«Только что уснул» — *just* между has и V3."
        },
        {
         "t": "yet",
-        "why": "*yet* ставится в конце вопроса, а не перед V3. И здесь удивление — это *already*."
+        "why": "*yet* не бывает в утверждении. «Только что» — *just*."
+       },
+       {
+        "t": "ever",
+        "why": "*ever* — «когда-нибудь», для вопроса. Здесь «только что» — *just*."
        }
       ]
      }
     },
     {
-     "q": "— Can we go swimming now? — Not ___. The instructor hasn't arrived yet.",
+     "q": "You don't need to buy the tickets. I've ___ bought them.",
      "opts": [
       {
-       "t": "yet",
+       "t": "already",
        "ok": true,
-       "why": "*Not yet* — «ещё нет»: действие ещё не случилось."
+       "why": "«Я уже купил» — *already* между have и V3."
       },
       {
-       "t": "already",
-       "why": "«Not already» не говорят. «Ещё нет» — *not yet*."
+       "t": "yet",
+       "why": "*yet* не бывает в утверждении. «Уже» в утверждении — *already*."
+      },
+      {
+       "t": "ever",
+       "why": "*ever* — «когда-нибудь», для вопроса. «Уже» — *already*."
       }
      ],
      "retry": {
-      "q": "— Have you finished your project? — Not ___. I need one more day.",
+      "q": "No, thanks. I'm not hungry. I've ___ had lunch.",
       "opts": [
        {
-        "t": "yet",
+        "t": "already",
         "ok": true,
-        "why": "*Not yet* — «ещё нет»: действие ещё не случилось."
+        "why": "«Я уже пообедал» — *already* между have и V3."
        },
        {
-        "t": "already",
-        "why": "«Not already» не говорят. «Ещё нет» — *not yet*."
+        "t": "yet",
+        "why": "*yet* не бывает в утверждении. «Уже» — *already*."
+       },
+       {
+        "t": "never",
+        "why": "*never* — «никогда». «Никогда не обедал» — не по смыслу. «Уже» — *already*."
        }
       ]
      }
@@ -404,272 +347,739 @@ window.LESSON = {
    ]
   },
   {
-   "type": "choice",
-   "title": "just, yet или ever?",
-   "hint": "*just* — «только что», между have/has и V3. *yet* — в вопросах и отрицаниях, в конце. *ever* — «когда-нибудь», в вопросах: Have you ever…?",
+   "type": "highlight",
+   "title": "Найди слова-маркеры",
+   "hint": "Ищи already, just, yet, ever, never, always, lately — маленькие слова, которые подсказывают Present Perfect.",
    "items": [
     {
-     "q": "— Your hair is wet! — Yes, I've ___ come out of the lake.",
-     "opts": [
+     "task": "Нажми на все слова-маркеры Present Perfect.",
+     "text": "Dear Mum, I've just arrived at the camp. I haven't unpacked yet, but I've already made two friends. Have you ever tried kayaking? I've never done it, but I'm going to try tomorrow!",
+     "ok": [
+      3,
+      11,
+      14,
+      20,
+      24
+     ],
+     "notes": {
+      "3": "*just* — «только что»: I've just arrived.",
+      "11": "*yet* — «ещё не» в конце отрицания.",
+      "14": "*already* — «уже»: I've already made.",
+      "20": "*ever* — «когда-нибудь» в вопросе.",
+      "24": "*never* — «никогда»: I've never done it."
+     },
+     "why": "Маркеры already, just, ever, never стоят между have и V3, yet — в конце вопроса или отрицания.",
+     "retry": {
+      "task": "Нажми на все слова-маркеры Present Perfect.",
+      "text": "Hi Sam! Have you seen Max lately? He's just bought a new skateboard. He's always wanted one. I haven't tried it yet, but he has already learnt three tricks!",
+      "ok": [
+       6,
+       8,
+       14,
+       21,
+       25
+      ],
+      "notes": {
+       "6": "*lately* — «в последнее время», в конце.",
+       "8": "*just* — «только что»: He's just bought.",
+       "14": "*always* — «всегда»: He's always wanted.",
+       "21": "*yet* — «ещё не» в конце отрицания.",
+       "25": "*already* — «уже»: he has already learnt."
+      },
+      "why": "Маркеры just, always, already стоят между have и V3, yet и lately — в конце."
+     }
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскрой скобки",
+   "say": "Поставь глагол в Present Perfect вместе со словом-маркером на правильном месте. Можно коротко ('ve, 's, haven't).",
+   "hint": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
+   "items": [
+    {
+     "q": "I ___ (just / finish) my project.",
+     "answers": [
+      "have just finished",
+      "'ve just finished"
+     ],
+     "why": "*just* — между have и V3: I have just finished.",
+     "wrong": [
       {
-       "t": "just",
-       "ok": true,
-       "why": "Действие закончилось только что, и результат виден (мокрые волосы), — *just*."
+       "a": [
+        "have finished just",
+        "just have finished",
+        "'ve finished just"
+       ],
+       "why": "*just* стоит между have и V3: have *just* finished."
       },
       {
-       "t": "yet",
-       "why": "*yet* не бывает в утвердительных предложениях — только в вопросах и отрицаниях."
-      },
-      {
-       "t": "ever",
-       "why": "*ever* — «когда-либо»: Have you ever…? В утвердительном предложении так не говорят."
+       "a": [
+        "have just finish",
+        "'ve just finish",
+        "just finished"
+       ],
+       "why": "Нужно have + just + V3: have just *finished*."
       }
      ],
+     "other": "have + just + V3: have just finished.",
      "retry": {
-      "q": "The cake is still warm. Mum has ___ taken it out of the oven.",
-      "opts": [
+      "q": "Kate ___ (just / come) back from the lake.",
+      "answers": [
+       "has just come",
+       "'s just come"
+      ],
+      "why": "Kate — she: *has* + just + V3 come (come — came — come).",
+      "wrong": [
        {
-        "t": "just",
-        "ok": true,
-        "why": "Действие закончилось только что, и результат виден (пирог ещё тёплый), — *just*."
+        "a": [
+         "has just came",
+         "'s just came"
+        ],
+        "why": "*came* — V2. V3 от come — *come*."
        },
        {
-        "t": "yet",
-        "why": "*yet* не бывает в утвердительных предложениях — только в вопросах и отрицаниях."
+        "a": [
+         "have just come",
+         "'ve just come"
+        ],
+        "why": "Kate — она (she), поэтому *has*."
        },
        {
-        "t": "ever",
-        "why": "*ever* — «когда-либо»: Have you ever…? В утвердительном предложении так не говорят."
+        "a": [
+         "has come just",
+         "just has come"
+        ],
+        "why": "*just* стоит между has и V3: has *just* come."
        }
-      ]
+      ],
+      "other": "has + just + V3: has just come."
      }
     },
     {
-     "q": "Hurry up! The bus has ___ arrived, and everyone is getting on.",
-     "opts": [
+     "q": "We ___ (already / see) this film.",
+     "answers": [
+      "have already seen",
+      "'ve already seen"
+     ],
+     "why": "*already* — между have и V3: we have already seen.",
+     "wrong": [
       {
-       "t": "just",
-       "ok": true,
-       "why": "Автобус подошёл только что — *just*."
+       "a": [
+        "have seen already",
+        "'ve seen already"
+       ],
+       "why": "Так тоже говорят, но в этом уроке ставим *already* между have и V3: have already seen."
       },
       {
-       "t": "yet",
-       "why": "*yet* не бывает в утвердительных предложениях — только в вопросах и отрицаниях."
+       "a": [
+        "have already saw",
+        "'ve already saw"
+       ],
+       "why": "*saw* — V2. После have нужна V3: *seen*."
       },
       {
-       "t": "ever",
-       "why": "*ever* — «когда-либо»: Have you ever…? В утвердительном предложении так не говорят."
+       "a": [
+        "already have seen",
+        "already seen"
+       ],
+       "why": "*already* стоит между have и V3: have *already* seen."
       }
      ],
+     "other": "have + already + V3: have already seen.",
      "retry": {
-      "q": "Shh! The concert has ___ started.",
-      "opts": [
+      "q": "Dad ___ (already / book) our holiday.",
+      "answers": [
+       "has already booked",
+       "'s already booked"
+      ],
+      "why": "Dad — he: *has* + already + V3 booked.",
+      "wrong": [
        {
-        "t": "just",
-        "ok": true,
-        "why": "Концерт начался только что — *just*."
+        "a": [
+         "has booked already",
+         "'s booked already"
+        ],
+        "why": "Так тоже говорят, но в этом уроке ставим *already* между has и V3: has already booked."
        },
        {
-        "t": "yet",
-        "why": "*yet* не бывает в утвердительных предложениях — только в вопросах и отрицаниях."
+        "a": [
+         "have already booked",
+         "'ve already booked"
+        ],
+        "why": "Dad — он (he), поэтому *has*."
        },
        {
-        "t": "ever",
-        "why": "*ever* — «когда-либо»: Have you ever…? В утвердительном предложении так не говорят."
+        "a": [
+         "already has booked",
+         "already booked"
+        ],
+        "why": "*already* стоит между has и V3: has *already* booked."
        }
-      ]
+      ],
+      "other": "has + already + V3: has already booked."
      }
     },
     {
-     "q": "Have you made any new friends at the camp ___?",
-     "opts": [
+     "q": "I ___ (not / pack) my bag yet.",
+     "answers": [
+      "haven't packed",
+      "have not packed"
+     ],
+     "why": "Отрицание + yet в конце: I *haven't packed* my bag yet.",
+     "wrong": [
       {
-       "t": "yet",
-       "ok": true,
-       "why": "Вопрос «уже?» — *yet* в конце."
+       "a": [
+        "haven't pack",
+        "have not pack",
+        "didn't pack",
+        "don't pack"
+       ],
+       "why": "Нужно haven't + V3: haven't *packed*."
       },
       {
-       "t": "just",
-       "why": "*just* — «только что», и стоит оно между have и V3, а не в конце."
-      },
-      {
-       "t": "ever",
-       "why": "*ever* ставится перед V3 (Have you ever…?) и значит «когда-нибудь в жизни». Здесь спрашивают «уже?» — это *yet*."
+       "a": [
+        "hasn't packed",
+        "has not packed"
+       ],
+       "why": "С I — *haven't*."
       }
      ],
+     "other": "haven't + V3: haven't packed.",
      "retry": {
-      "q": "Has Anna written to her parents ___?",
-      "opts": [
+      "q": "Ben ___ (not / write) to his grandma yet.",
+      "answers": [
+       "hasn't written",
+       "has not written"
+      ],
+      "why": "Отрицание + yet в конце: Ben *hasn't written* yet.",
+      "wrong": [
        {
-        "t": "yet",
-        "ok": true,
-        "why": "Вопрос «уже?» — *yet* в конце."
+        "a": [
+         "hasn't wrote",
+         "has not wrote"
+        ],
+        "why": "*wrote* — V2. После hasn't нужна V3: *written*."
        },
        {
-        "t": "just",
-        "why": "*just* — «только что», и стоит оно между has и V3, а не в конце."
+        "a": [
+         "haven't written",
+         "have not written"
+        ],
+        "why": "Ben — он (he), поэтому *hasn't*."
        },
        {
-        "t": "ever",
-        "why": "*ever* ставится перед V3 (Has she ever…?) и значит «когда-нибудь в жизни». Здесь спрашивают «уже?» — это *yet*."
+        "a": [
+         "didn't write",
+         "doesn't write"
+        ],
+        "why": "С yet — Present Perfect: Ben hasn't written."
        }
-      ]
+      ],
+      "other": "hasn't + V3: hasn't written."
+     }
+    },
+    {
+     "q": "My brother ___ (always / love) animals.",
+     "answers": [
+      "has always loved",
+      "'s always loved"
+     ],
+     "why": "*always* — между has и V3: has always loved.",
+     "wrong": [
+      {
+       "a": [
+        "has loved always",
+        "always has loved",
+        "always loved"
+       ],
+       "why": "*always* стоит между has и V3: has *always* loved."
+      },
+      {
+       "a": [
+        "have always loved",
+        "'ve always loved"
+       ],
+       "why": "My brother — он (he), поэтому *has*."
+      }
+     ],
+     "other": "has + always + V3: has always loved.",
+     "retry": {
+      "q": "I ___ (never / be) to a water park.",
+      "answers": [
+       "have never been",
+       "'ve never been"
+      ],
+      "why": "*never* — между have и V3: I have never been.",
+      "wrong": [
+       {
+        "a": [
+         "haven't never been",
+         "have not never been"
+        ],
+        "why": "never уже значит «не» — второе not не нужно."
+       },
+       {
+        "a": [
+         "have been never",
+         "never have been",
+         "never been"
+        ],
+        "why": "*never* стоит между have и V3: have *never* been."
+       },
+       {
+        "a": [
+         "have never was",
+         "have never be"
+        ],
+        "why": "После have — V3: be — was — *been*."
+       }
+      ],
+      "other": "have + never + V3: have never been."
+     }
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title": "Сборы в лагерь",
+   "hint": "already / just — в утверждении, yet — в вопросе и отрицании, ever — в вопросе, never — «никогда».",
+   "items": [
+    {
+     "names": [
+      "Mum",
+      "Leo"
+     ],
+     "scene": "Завтра Лео уезжает в летний лагерь. Мама проверяет, всё ли готово.",
+     "lines": [
+      {
+       "who": 0,
+       "t": "Leo, have you packed your bag ___?",
+       "opts": [
+        {
+         "t": "yet",
+         "ok": true,
+         "why": "Обычный вопрос «уже?» — *yet* в конце."
+        },
+        {
+         "t": "already",
+         "why": "*already* в вопросе — удивление («Ты что, уже?!»). Мама просто спрашивает — *yet*."
+        },
+        {
+         "t": "just",
+         "why": "*just* в конце вопроса не ставится. Вопрос «уже?» — *yet*."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "Yes, Mum. I've ___ packed it. Look!",
+       "opts": [
+        {
+         "t": "just",
+         "ok": true,
+         "why": "«Только что собрал» — *just* между have и V3."
+        },
+        {
+         "t": "yet",
+         "why": "*yet* не бывает в утверждении."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "Good boy. And have you found your torch?"
+      },
+      {
+       "who": 1,
+       "t": "No, not ___. I think it's in the garage.",
+       "opts": [
+        {
+         "t": "yet",
+         "ok": true,
+         "why": "«Ещё нет» — *Not yet*."
+        },
+        {
+         "t": "already",
+         "why": "«Ещё нет» — *Not yet*. already — «уже», для утверждения."
+        }
+       ]
+      },
+      {
+       "who": 0,
+       "t": "Have you ___ slept in a tent?",
+       "opts": [
+        {
+         "t": "ever",
+         "ok": true,
+         "why": "Вопрос об опыте «когда-нибудь» — *ever*."
+        },
+        {
+         "t": "yet",
+         "why": "*yet* ставится в конце вопроса. «Когда-нибудь» — *ever*, между have и V3."
+        }
+       ]
+      },
+      {
+       "who": 1,
+       "t": "No, I've ___ done it. I'm so excited!",
+       "opts": [
+        {
+         "t": "never",
+         "ok": true,
+         "why": "«Никогда не делал» — *never* между have и V3."
+        },
+        {
+         "t": "ever",
+         "why": "*ever* — для вопроса. В утверждении «никогда» — *never*."
+        }
+       ]
+      }
+     ],
+     "why": "already / just — в утверждении, yet — в конце вопроса и отрицания, ever / never — между have и V3.",
+     "retry": {
+      "names": [
+       "Amy",
+       "Rob"
+      ],
+      "scene": "Эми и Роб в лагере, второй день.",
+      "lines": [
+       {
+        "who": 0,
+        "t": "Rob, have you been to the lake ___?",
+        "opts": [
+         {
+          "t": "yet",
+          "ok": true,
+          "why": "Обычный вопрос «уже?» — *yet* в конце."
+         },
+         {
+          "t": "just",
+          "why": "*just* в конце вопроса не ставится. Вопрос «уже?» — *yet*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Yes, I've ___ been there twice!",
+        "opts": [
+         {
+          "t": "already",
+          "ok": true,
+          "why": "«Уже два раза был» — *already* между have и V3."
+         },
+         {
+          "t": "yet",
+          "why": "*yet* не бывает в утверждении. «Уже» — *already*."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Lucky you! I haven't been there ___.",
+        "opts": [
+         {
+          "t": "yet",
+          "ok": true,
+          "why": "Отрицание + «ещё не» — *yet* в конце."
+         },
+         {
+          "t": "already",
+          "why": "*already* — для утверждения. В отрицании — *yet*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Let's go now! The canoeing teacher has ___ arrived.",
+        "opts": [
+         {
+          "t": "just",
+          "ok": true,
+          "why": "«Только что приехал» — *just* между has и V3."
+         },
+         {
+          "t": "ever",
+          "why": "*ever* — «когда-нибудь», для вопроса. Здесь «только что» — *just*."
+         }
+        ]
+       },
+       {
+        "who": 0,
+        "t": "Great! Let's go!"
+       }
+      ],
+      "why": "already / just — в утверждении, yet — в конце вопроса и отрицания."
      }
     }
    ]
   },
   {
    "type": "transform",
-   "title": "Поставь слово в скобках на место",
-   "say": "Перепиши предложение целиком.",
-   "hint": "*already* и *just* — между have/has и V3. *yet* — в конце.",
+   "title": "Поставь слово на место",
+   "say": "Перепиши предложение, добавив слово из скобок.",
+   "hint": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
    "items": [
     {
-     "src": "We have finished breakfast. (just)",
+     "src": "I've finished my homework. (already)",
      "answers": [
-      "We have just finished breakfast.",
-      "We've just finished breakfast."
+      "I've already finished my homework.",
+      "I've finished my homework already.",
+      "I have already finished my homework.",
+      "I have finished my homework already."
      ],
-     "why": "*just* — между have и V3.",
+     "why": "*already* — между have и V3: I've already finished.",
      "wrong": [
       {
        "a": [
-        "We just have finished breakfast.",
-        "We have finished breakfast just."
+        "I already have finished my homework.",
+        "Already I've finished my homework.",
+        "Already I have finished my homework."
        ],
-       "why": "*just* стоит не там: его место — между have и V3."
+       "why": "*already* ставим между have и V3: I've *already* finished."
       }
      ],
-     "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце.",
+     "other": "Поставь already между I've и finished.",
      "retry": {
-      "src": "Max has scored a goal. (just)",
+      "src": "We've had lunch. (already)",
       "answers": [
-       "Max has just scored a goal.",
-       "Max's just scored a goal."
+       "We've already had lunch.",
+       "We've had lunch already.",
+       "We have already had lunch.",
+       "We have had lunch already."
       ],
-      "why": "*just* — между has и V3.",
+      "why": "*already* — между have и V3: We've already had lunch.",
       "wrong": [
        {
         "a": [
-         "Max just has scored a goal.",
-         "Max has scored a goal just."
+         "We already have had lunch.",
+         "Already we've had lunch.",
+         "Already we have had lunch."
         ],
-        "why": "*just* стоит не там: его место — между has и V3."
+        "why": "*already* ставим между have и V3: We've *already* had."
        }
       ],
-      "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце."
+      "other": "Поставь already между We've и had."
      }
     },
     {
-     "src": "Have you unpacked your suitcase? (yet)",
+     "src": "Have you tidied your room? (yet)",
      "answers": [
-      "Have you unpacked your suitcase yet?"
+      "Have you tidied your room yet?"
      ],
-     "why": "*yet* в вопросе — в самом конце.",
+     "why": "*yet* — в конце вопроса: Have you tidied your room yet?",
      "wrong": [
       {
        "a": [
-        "Have you yet unpacked your suitcase?",
-        "Have yet you unpacked your suitcase?"
+        "Have you yet tidied your room?",
+        "Have yet you tidied your room?"
        ],
-       "why": "*yet* не ставится в середину — только в конец."
+       "why": "*yet* ставим в самом конце: …your room *yet*?"
       }
      ],
-     "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце.",
+     "other": "Поставь yet в самый конец вопроса.",
      "retry": {
-      "src": "Has the bus left? (yet)",
+      "src": "She hasn't called me. (yet)",
       "answers": [
-       "Has the bus left yet?"
+       "She hasn't called me yet.",
+       "She has not called me yet."
       ],
-      "why": "*yet* в вопросе — в самом конце.",
+      "why": "*yet* — в конце отрицания: She hasn't called me yet.",
       "wrong": [
        {
         "a": [
-         "Has the bus yet left?",
-         "Has yet the bus left?"
+         "She hasn't yet called me.",
+         "She yet hasn't called me.",
+         "She has not yet called me.",
+         "She yet has not called me."
         ],
-        "why": "*yet* не ставится в середину — только в конец."
+        "why": "В этом уроке *yet* ставим в самый конец: …called me *yet*."
        }
       ],
-      "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце."
+      "other": "Поставь yet в самый конец предложения."
      }
     },
     {
-     "src": "I have booked the tickets. (already)",
+     "src": "Tom has left. (just)",
      "answers": [
-      "I have already booked the tickets.",
-      "I've already booked the tickets.",
-      "I have booked the tickets already.",
-      "I've booked the tickets already."
+      "Tom has just left.",
+      "Tom's just left."
      ],
-     "why": "*already* обычно ставим между have и V3 (можно и в конце).",
+     "why": "*just* — между has и V3: Tom has just left.",
      "wrong": [
       {
        "a": [
-        "I have booked already the tickets."
+        "Tom has left just.",
+        "Tom just has left.",
+        "Just Tom has left."
        ],
-       "why": "*already* не встаёт между глаголом и тем, что после него. Место — между have и V3."
+       "why": "*just* ставим только между has и V3: has *just* left."
       }
      ],
-     "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце.",
+     "other": "Поставь just между has и left.",
      "retry": {
-      "src": "She has seen this film. (already)",
+      "src": "Have you been to a theme park? (ever)",
       "answers": [
-       "She has already seen this film.",
-       "She's already seen this film.",
-       "She has seen this film already.",
-       "She's seen this film already."
+       "Have you ever been to a theme park?"
       ],
-      "why": "*already* обычно ставим между has и V3 (можно и в конце).",
+      "why": "*ever* — между you и V3: Have you ever been…?",
       "wrong": [
        {
         "a": [
-         "She has seen already this film."
+         "Have you been ever to a theme park?",
+         "Have you been to a theme park ever?",
+         "Have ever you been to a theme park?"
         ],
-        "why": "*already* не встаёт между глаголом и тем, что после него. Место — между has и V3."
+        "why": "*ever* ставим перед V3: Have you *ever* been…?"
        }
       ],
-      "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце."
+      "other": "Поставь ever перед been."
      }
     },
     {
-     "src": "They haven't put up the tent. (yet)",
+     "src": "I've taken twenty photos. (so far)",
      "answers": [
-      "They haven't put up the tent yet.",
-      "They have not put up the tent yet.",
-      "They haven't put the tent up yet.",
-      "They have not put the tent up yet.",
-      "They haven't yet put up the tent.",
-      "They have not yet put up the tent."
+      "I've taken twenty photos so far.",
+      "So far, I've taken twenty photos.",
+      "So far I've taken twenty photos.",
+      "I have taken twenty photos so far.",
+      "So far, I have taken twenty photos.",
+      "So far I have taken twenty photos."
      ],
-     "why": "Отрицание + *yet* в конце: «ещё не поставили». (Вариант haven't yet put up тоже верный, но книжный — обычно yet ставят в конец.)",
+     "why": "*so far* — обычно в конце: I've taken twenty photos so far. Можно и в начале: So far, …",
      "wrong": [
       {
        "a": [
-        "They haven't put yet up the tent."
+        "I've so far taken twenty photos.",
+        "I have so far taken twenty photos."
        ],
-       "why": "*yet* не разрывает put up — его место в самом конце предложения."
+       "why": "*so far* ставим в конец (или в начало), не между have и V3."
       }
      ],
-     "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце.",
+     "other": "Поставь so far в конец предложения.",
      "retry": {
-      "src": "We haven't visited the castle. (yet)",
+      "src": "Have you seen Kate? (lately)",
       "answers": [
-       "We haven't visited the castle yet.",
-       "We have not visited the castle yet.",
-       "We haven't yet visited the castle.",
-       "We have not yet visited the castle."
+       "Have you seen Kate lately?"
       ],
-      "why": "Отрицание + *yet* в конце: «ещё не были». (Вариант haven't yet visited тоже верный, но книжный — обычно yet ставят в конец.)",
+      "why": "*lately* — в конце: Have you seen Kate lately?",
       "wrong": [
        {
         "a": [
-         "We haven't visited yet the castle."
+         "Have you lately seen Kate?",
+         "Have lately you seen Kate?"
         ],
-        "why": "*yet* не встаёт между глаголом и тем, что после него, — его место в самом конце предложения."
+        "why": "*lately* ставим в конец: …seen Kate *lately*?"
        }
       ],
-      "other": "Слово стоит не на своём месте: *already* и *just* — между have/has и V3, *yet* — в конце."
+      "other": "Поставь lately в конец вопроса."
+     }
+    }
+   ]
+  },
+  {
+   "type": "odd",
+   "title": "Найди лишнее",
+   "hint": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
+   "items": [
+    {
+     "q": "Какое слово обычно НЕ ставят в конце предложения?",
+     "cards": [
+      {
+       "t": "yet",
+       "why": "*yet* — в конце: I haven't finished yet."
+      },
+      {
+       "t": "lately",
+       "why": "*lately* — в конце: Have you seen him lately?"
+      },
+      {
+       "t": "so far",
+       "why": "*so far* — в конце: I've read two books so far."
+      },
+      {
+       "t": "just",
+       "ok": true,
+       "why": "Лишнее: *just* стоит только между have и V3: I've just arrived."
+      },
+      {
+       "t": "this week",
+       "why": "*this week* — в конце: I've had two tests this week."
+      }
+     ],
+     "why": "yet, lately, so far, this week — в конце, а just — между have и V3.",
+     "retry": {
+      "q": "Какое слово НЕ ставят между have и V3?",
+      "cards": [
+       {
+        "t": "already",
+        "why": "*already* — между have и V3: I've already seen it."
+       },
+       {
+        "t": "never",
+        "why": "*never* — между have и V3: I've never seen it."
+       },
+       {
+        "t": "always",
+        "why": "*always* — между have и V3: I've always liked it."
+       },
+       {
+        "t": "yet",
+        "ok": true,
+        "why": "Лишнее: *yet* стоит в конце: I haven't seen it yet."
+       },
+       {
+        "t": "ever",
+        "why": "*ever* — между have и V3: Have you ever seen it?"
+       }
+      ],
+      "why": "already, never, always, ever — между have и V3, а yet — в конце."
+     }
+    },
+    {
+     "q": "В каком предложении ошибка?",
+     "cards": [
+      {
+       "t": "I've just had breakfast.",
+       "why": "Верно: just между have и V3."
+      },
+      {
+       "t": "Have you done your homework yet?",
+       "why": "Верно: yet в конце вопроса."
+      },
+      {
+       "t": "She has yet finished her project.",
+       "ok": true,
+       "why": "Ошибка: *yet* не бывает в утверждении. Нужно: She has *already* (или just) finished."
+      },
+      {
+       "t": "We haven't decided yet.",
+       "why": "Верно: yet в конце отрицания."
+      }
+     ],
+     "why": "yet — только в вопросе и отрицании, в конце.",
+     "retry": {
+      "q": "В каком предложении ошибка?",
+      "cards": [
+       {
+        "t": "They've already left.",
+        "why": "Верно: already между have и V3."
+       },
+       {
+        "t": "Has the film started yet?",
+        "why": "Верно: yet в конце вопроса."
+       },
+       {
+        "t": "I haven't seen him already.",
+        "ok": true,
+        "why": "Ошибка: в отрицании «ещё не» — *yet*: I haven't seen him yet."
+       },
+       {
+        "t": "He's never been to London.",
+        "why": "Верно: never между has и V3."
+       }
+      ],
+      "why": "В отрицании — yet, а не already."
      }
     }
    ]
@@ -677,382 +1087,152 @@ window.LESSON = {
   {
    "type": "order",
    "title": "Собери предложение",
-   "hint": "Вопрос: *Have/Has* + кто + V3 … *yet*? Утверждение: кто + have/has + *already/just* + V3.",
+   "hint": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
    "items": [
     {
-     "ru": "Вы уже купили билеты?",
+     "ru": "Я ещё не пробовал скалолазание.",
+     "words": [
+      "I",
+      "haven't",
+      "tried",
+      "rock",
+      "climbing",
+      "yet"
+     ],
+     "extra": [
+      "already"
+     ],
+     "answer": "I haven't tried rock climbing yet.",
+     "why": "Отрицание + *yet* в конце.",
+     "extraWhy": {
+      "already": "Лишнее слово *already*: в отрицании «ещё не» — yet."
+     },
+     "wrong": [
+      {
+       "a": "I haven't yet tried rock climbing",
+       "why": "В этом уроке *yet* ставим в самый конец: …rock climbing yet."
+      }
+     ],
+     "other": "Начни с I haven't tried … и поставь yet в конец.",
+     "retry": {
+      "ru": "Мы ещё не поставили палатку.",
+      "words": [
+       "we",
+       "haven't",
+       "put",
+       "up",
+       "the",
+       "tent",
+       "yet"
+      ],
+      "extra": [
+       "already"
+      ],
+      "answer": "We haven't put up the tent yet.",
+      "alt": [
+       "We haven't put the tent up yet."
+      ],
+      "why": "Отрицание + *yet* в конце.",
+      "extraWhy": {
+       "already": "Лишнее слово *already*: в отрицании «ещё не» — yet."
+      },
+      "other": "Начни с We haven't put up … и поставь yet в конец."
+     }
+    },
+    {
+     "ru": "Кейт только что вернулась с озера.",
+     "words": [
+      "Kate",
+      "has",
+      "just",
+      "come",
+      "back",
+      "from",
+      "the",
+      "lake"
+     ],
+     "extra": [
+      "yet"
+     ],
+     "answer": "Kate has just come back from the lake.",
+     "why": "*just* — между has и V3: has just come.",
+     "extraWhy": {
+      "yet": "Лишнее слово *yet*: оно не бывает в утверждении."
+     },
+     "wrong": [
+      {
+       "a": "Kate just has come back from the lake",
+       "why": "*just* стоит после has: Kate has *just* come back."
+      }
+     ],
+     "other": "Начни с Kate has just …",
+     "retry": {
+      "ru": "Автобус только что пришёл.",
+      "words": [
+       "the",
+       "bus",
+       "has",
+       "just",
+       "arrived"
+      ],
+      "extra": [
+       "yet"
+      ],
+      "answer": "The bus has just arrived.",
+      "why": "*just* — между has и V3: has just arrived.",
+      "extraWhy": {
+       "yet": "Лишнее слово *yet*: оно не бывает в утверждении."
+      },
+      "wrong": [
+       {
+        "a": "the bus just has arrived",
+        "why": "*just* стоит после has: The bus has *just* arrived."
+       }
+      ],
+      "other": "Начни с The bus has just …"
+     }
+    },
+    {
+     "ru": "Ты когда-нибудь катался на американских горках?",
      "words": [
       "have",
       "you",
-      "bought",
-      "the",
-      "tickets",
-      "yet"
+      "ever",
+      "been",
+      "on",
+      "a",
+      "roller",
+      "coaster"
      ],
-     "answer": "Have you bought the tickets yet?",
-     "why": "Вопрос: Have + you + V3 …, *yet* — в конце.",
-     "wrong": [
-      {
-       "a": "you have bought the tickets yet",
-       "why": "В вопросе *have* стоит перед you."
-      },
-      {
-       "a": "have you yet bought the tickets",
-       "why": "*yet* ставится в конец, а не перед V3."
-      }
+     "extra": [
+      "never"
      ],
+     "answer": "Have you ever been on a roller coaster?",
+     "why": "В вопросе «когда-нибудь» — *ever*, между you и V3.",
+     "extraWhy": {
+      "never": "Лишнее слово *never*: в вопросе «когда-нибудь» — ever."
+     },
+     "other": "Начни с Have you ever …",
      "retry": {
-      "ru": "Сэм уже позвонил родителям?",
+      "ru": "Твоя сестра когда-нибудь ездила верхом?",
       "words": [
        "has",
-       "Sam",
-       "called",
-       "his",
-       "parents",
-       "yet"
+       "your",
+       "sister",
+       "ever",
+       "ridden",
+       "a",
+       "horse"
       ],
-      "answer": "Has Sam called his parents yet?",
-      "why": "Вопрос: Has + Sam + V3 …, *yet* — в конце.",
-      "wrong": [
-       {
-        "a": "Sam has called his parents yet",
-        "why": "В вопросе *has* стоит перед Sam."
-       },
-       {
-        "a": "has Sam yet called his parents",
-        "why": "*yet* ставится в конец, а не перед V3."
-       }
-      ]
-     }
-    },
-    {
-     "ru": "Она уже каталась на лошади.",
-     "words": [
-      "she",
-      "has",
-      "already",
-      "ridden",
-      "a",
-      "horse"
-     ],
-     "answer": "She has already ridden a horse.",
-     "alt": [
-      "She has ridden a horse already."
-     ],
-     "why": "*already* — между has и V3 (ridden).",
-     "wrong": [
-      {
-       "a": "she already has ridden a horse",
-       "why": "*already* ставится после has, перед V3."
-      }
-     ],
-     "retry": {
-      "ru": "Мы уже попробовали скалолазание.",
-      "words": [
-       "we",
-       "have",
-       "already",
-       "tried",
-       "rock",
-       "climbing"
+      "extra": [
+       "never"
       ],
-      "answer": "We have already tried rock climbing.",
-      "alt": [
-       "We have tried rock climbing already."
-      ],
-      "why": "*already* — между have и V3 (tried).",
-      "wrong": [
-       {
-        "a": "we already have tried rock climbing",
-        "why": "*already* ставится после have, перед V3."
-       }
-      ]
-     }
-    },
-    {
-     "ru": "Фильм только что начался.",
-     "words": [
-      "the",
-      "film",
-      "has",
-      "just",
-      "started"
-     ],
-     "answer": "The film has just started.",
-     "why": "*just* — между has и V3.",
-     "wrong": [
-      {
-       "a": "the film just has started",
-       "why": "*just* ставится после has, перед V3."
+      "answer": "Has your sister ever ridden a horse?",
+      "why": "В вопросе «когда-нибудь» — *ever*, перед V3.",
+      "extraWhy": {
+       "never": "Лишнее слово *never*: в вопросе «когда-нибудь» — ever."
       },
-      {
-       "a": "the film has started just",
-       "why": "*just* не ставится в конец — его место между has и V3."
-      }
-     ],
-     "retry": {
-      "ru": "Мальчики только что вернулись.",
-      "words": [
-       "the",
-       "boys",
-       "have",
-       "just",
-       "come",
-       "back"
-      ],
-      "answer": "The boys have just come back.",
-      "why": "*just* — между have и V3.",
-      "wrong": [
-       {
-        "a": "the boys just have come back",
-        "why": "*just* ставится после have, перед V3."
-       },
-       {
-        "a": "the boys have come back just",
-        "why": "*just* не ставится в конец — его место между have и V3."
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "type": "gap",
-   "title": "Поставь глагол в Present Perfect",
-   "say": "Впиши have/has, слово из скобок и V3.",
-   "hint": "have/has + already/just + V3. Отрицание: haven't/hasn't + V3. Вопрос: Have/Has + кто + V3?",
-   "items": [
-    {
-     "q": "Kate ___ (just / win) the race! Let's go and say well done.",
-     "answers": [
-      "has just won",
-      "'s just won"
-     ],
-     "why": "Kate — она, значит *has*; win — won — *won*.",
-     "wrong": [
-      {
-       "a": [
-        "has just win",
-        "has just winned"
-       ],
-       "why": "Нужна 3-я форма: win — won — *won*."
-      },
-      {
-       "a": [
-        "have just won"
-       ],
-       "why": "Kate — она (she), поэтому *has*, а не have."
-      },
-      {
-       "a": [
-        "just has won",
-        "has won just"
-       ],
-       "why": "*just* стоит между has и V3."
-      }
-     ],
-     "retry": {
-      "q": "Oh no! Dan ___ (just / break) his glasses.",
-      "answers": [
-       "has just broken",
-       "'s just broken"
-      ],
-      "why": "Dan — он, значит *has*; break — broke — *broken*.",
-      "wrong": [
-       {
-        "a": [
-         "has just broke",
-         "has just breaked"
-        ],
-        "why": "Нужна 3-я форма: break — broke — *broken*."
-       },
-       {
-        "a": [
-         "have just broken"
-        ],
-        "why": "Dan — он (he), поэтому *has*, а не have."
-       },
-       {
-        "a": [
-         "just has broken",
-         "has broken just"
-        ],
-        "why": "*just* стоит между has и V3."
-       }
-      ]
-     }
-    },
-    {
-     "q": "I ___ (not / swim) in the lake yet. The water is too cold.",
-     "answers": [
-      "haven't swum",
-      "have not swum"
-     ],
-     "why": "Отрицание: haven't + V3. swim — swam — *swum*.",
-     "wrong": [
-      {
-       "a": [
-        "haven't swam",
-        "have not swam"
-       ],
-       "why": "*swam* — 2-я форма (Past Simple). После have нужна 3-я: *swum*."
-      },
-      {
-       "a": [
-        "haven't swimmed",
-        "have not swimmed"
-       ],
-       "why": "swim — неправильный глагол: swim — swam — *swum*."
-      },
-      {
-       "a": [
-        "hasn't swum",
-        "has not swum"
-       ],
-       "why": "С *I* — have: I haven't."
-      }
-     ],
-     "retry": {
-      "q": "We ___ (not / see) the waterfall yet.",
-      "answers": [
-       "haven't seen",
-       "have not seen"
-      ],
-      "why": "Отрицание: haven't + V3. see — saw — *seen*.",
-      "wrong": [
-       {
-        "a": [
-         "haven't saw",
-         "have not saw"
-        ],
-        "why": "*saw* — 2-я форма (Past Simple). После have нужна 3-я: *seen*."
-       },
-       {
-        "a": [
-         "haven't seed",
-         "have not seed"
-        ],
-        "why": "see — неправильный глагол: see — saw — *seen*."
-       },
-       {
-        "a": [
-         "hasn't seen",
-         "has not seen"
-        ],
-        "why": "С *we* — have: we haven't."
-       }
-      ]
-     }
-    },
-    {
-     "q": "— ___ (you / write) to your grandma yet? — No, I'll do it tonight.",
-     "answers": [
-      "Have you written"
-     ],
-     "why": "Вопрос: *Have* + you + V3. write — wrote — *written*.",
-     "wrong": [
-      {
-       "a": [
-        "Have you wrote"
-       ],
-       "why": "*wrote* — 2-я форма. После have нужна 3-я: *written*."
-      },
-      {
-       "a": [
-        "Has you written"
-       ],
-       "why": "С *you* — have."
-      },
-      {
-       "a": [
-        "You have written"
-       ],
-       "why": "В вопросе *have* стоит перед you."
-      }
-     ],
-     "retry": {
-      "q": "— ___ (Lucy / buy) any souvenirs yet? — Yes, she has. She's bought a T-shirt.",
-      "answers": [
-       "Has Lucy bought"
-      ],
-      "why": "Вопрос: *Has* + Lucy + V3. buy — bought — *bought*.",
-      "wrong": [
-       {
-        "a": [
-         "Has Lucy buyed",
-         "Has Lucy buy"
-        ],
-        "why": "buy — неправильный глагол: buy — bought — *bought*."
-       },
-       {
-        "a": [
-         "Have Lucy bought"
-        ],
-        "why": "Lucy — она (she), поэтому *has*."
-       },
-       {
-        "a": [
-         "Lucy has bought"
-        ],
-        "why": "В вопросе *has* стоит перед Lucy."
-       }
-      ]
-     }
-    },
-    {
-     "q": "We ___ (already / visit) the museum, so let's go to the beach today.",
-     "answers": [
-      "have already visited",
-      "'ve already visited"
-     ],
-     "why": "We — значит *have*; *already* — между have и V3.",
-     "wrong": [
-      {
-       "a": [
-        "have visited already"
-       ],
-       "why": "*already* не встаёт между глаголом и тем, что после него (the museum). Место — между have и V3."
-      },
-      {
-       "a": [
-        "has already visited"
-       ],
-       "why": "С *we* — have."
-      },
-      {
-       "a": [
-        "already have visited"
-       ],
-       "why": "*already* ставится после have, перед V3."
-      }
-     ],
-     "retry": {
-      "q": "My brother ___ (already / do) his homework, so he can play now.",
-      "answers": [
-       "has already done",
-       "'s already done"
-      ],
-      "why": "Brother — он, значит *has*; do — did — *done*.",
-      "wrong": [
-       {
-        "a": [
-         "has already did"
-        ],
-        "why": "*did* — 2-я форма. После has нужна 3-я: *done*."
-       },
-       {
-        "a": [
-         "have already done"
-        ],
-        "why": "My brother — он (he), поэтому *has*."
-       },
-       {
-        "a": [
-         "has done already"
-        ],
-        "why": "*already* не встаёт между глаголом и тем, что после него. Место — между has и V3."
-       }
-      ]
+      "other": "Начни с Has your sister ever …"
      }
     }
    ]
@@ -1060,297 +1240,204 @@ window.LESSON = {
   {
    "type": "fix",
    "title": "Найди ошибку и исправь",
-   "hint": "already/just — между have/has и V3; yet — в вопросах и отрицаниях, в конце; после have/has — 3-я форма глагола.",
+   "hint": "already / just — в утверждении, yet — в вопросе и отрицании, ever — в вопросе, never — «никогда» без второго not.",
    "items": [
     {
-     "s": "I haven't packed my bag already.",
-     "bad": 5,
+     "s": "I haven't seen the new film already.",
+     "bad": 6,
      "fix": [
       "yet"
      ],
-     "why": "В отрицании — *yet*: «ещё не собрал».",
+     "why": "В отрицании «ещё не» — *yet*: I haven't seen the new film yet.",
      "wrong": [
       {
        "a": [
         "just"
        ],
-       "why": "*just* — для утверждений, и в конце оно не стоит."
+       "why": "*just* в конце не ставится. В отрицании — *yet*."
       }
      ],
+     "pick": {
+      "1": "*haven't* — верно: отрицание с yet в конце. Ошибка в последнем слове."
+     },
      "retry": {
       "s": "We haven't had dinner already.",
       "bad": 4,
       "fix": [
        "yet"
       ],
-      "why": "В отрицании — *yet*: «ещё не ужинали».",
+      "why": "В отрицании «ещё не» — *yet*: We haven't had dinner yet.",
       "wrong": [
        {
         "a": [
          "just"
         ],
-        "why": "*just* — для утверждений, и в конце оно не стоит."
+        "why": "*just* в конце не ставится. В отрицании — *yet*."
        }
-      ]
+      ],
+      "pick": {
+       "1": "*haven't* — верно: отрицание с yet в конце. Ошибка в последнем слове."
+      }
      }
     },
     {
-     "s": "We have just swam in the lake.",
+     "s": "Look! Kate has yet arrived.",
      "bad": 3,
      "fix": [
-      "swum"
+      "just",
+      "already"
      ],
-     "why": "После have — 3-я форма: swim — swam — *swum*.",
+     "why": "*yet* не бывает в утверждении. «Только что приехала» — *just* (или already — «уже»).",
      "wrong": [
       {
        "a": [
-        "swim",
-        "swimmed"
+        "ever",
+        "never"
        ],
-       "why": "Нужна 3-я форма: swim — swam — *swum*."
+       "why": "Здесь «только что» — *just*: Kate has just arrived."
       }
      ],
+     "pick": {
+      "2": "*has* стоит верно. Ошибка в слове-маркере."
+     },
      "retry": {
-      "s": "She has just went to the shop.",
-      "bad": 3,
-      "fix": [
-       "gone"
-      ],
-      "why": "После has — 3-я форма: go — went — *gone*.",
-      "wrong": [
-       {
-        "a": [
-         "go",
-         "goed"
-        ],
-        "why": "Нужна 3-я форма: go — went — *gone*."
-       }
-      ]
-     }
-    },
-    {
-     "s": "Has he finish his lunch yet?",
-     "bad": 2,
-     "fix": [
-      "finished"
-     ],
-     "why": "После has — V3: finish → *finished*.",
-     "wrong": [
-      {
-       "a": [
-        "finishes"
-       ],
-       "why": "После has нужна 3-я форма: *finished*."
-      }
-     ],
-     "retry": {
-      "s": "Have they visit the castle yet?",
+      "s": "Mum has yet made dinner. Come and eat!",
       "bad": 2,
       "fix": [
-       "visited"
+       "just",
+       "already"
       ],
-      "why": "После have — V3: visit → *visited*.",
+      "why": "*yet* не бывает в утверждении. «Только что / уже приготовила» — *just* или *already*.",
       "wrong": [
        {
         "a": [
-         "visits"
+         "ever",
+         "never"
         ],
-        "why": "После have нужна 3-я форма: *visited*."
+        "why": "Здесь «только что» — *just*: Mum has just made dinner."
        }
-      ]
+      ],
+      "pick": {
+       "1": "*has* стоит верно. Ошибка в слове-маркере."
+      }
      }
     },
     {
-     "s": "Tom has yet left the camp.",
+     "s": "Have you never been to a summer camp? — Yes, I went last year.",
      "bad": 2,
      "fix": [
-      "just",
-      "already",
-      "never"
+      "ever"
      ],
-     "why": "*yet* не бывает в утверждениях. Подойдёт *just* («только что») или *already* («уже»); по смыслу возможно и never («никогда»).",
+     "why": "Обычный вопрос «когда-нибудь» — *ever*: Have you ever been…?",
      "wrong": [
       {
        "a": [
-        "ever"
+        "yet"
        ],
-       "why": "*ever* — для вопросов (Have you ever…?), в утверждении так не говорят."
+       "why": "*yet* ставится в конце вопроса. «Когда-нибудь» — *ever*."
       }
      ],
      "retry": {
-      "s": "My sister has yet learnt to dive.",
-      "bad": 3,
+      "s": "I haven't never tried kayaking.",
+      "bad": 2,
       "fix": [
-       "already",
-       "just",
-       "never"
+       "ever"
       ],
-      "why": "*yet* не бывает в утверждениях. Подойдёт *already* («уже») или *just* («только что»); по смыслу возможно и never («никогда»).",
+      "why": "never уже значит «не», второе отрицание не нужно: I haven't *ever* tried (или I've never tried).",
       "wrong": [
        {
         "a": [
-         "ever"
+         "yet"
         ],
-        "why": "*ever* — для вопросов (Has she ever…?), в утверждении так не говорят."
+        "why": "*yet* ставится в конце. Здесь проще: I haven't *ever* tried."
        }
-      ]
+      ],
+      "pick": {
+       "1": "*haven't* можно оставить, если never заменить на ever: I haven't ever tried."
+      }
      }
     }
    ]
   },
   {
-   "type": "transform",
-   "title": "Сделай отрицание или вопрос с yet",
-   "hint": "Отрицание: haven't/hasn't + V3 … *yet*. Вопрос: *Have/Has* + кто + V3 … *yet*?",
+   "type": "truefalse",
+   "title": "Правильно или с ошибкой?",
+   "hint": "*already, just, ever, never, always* — между have / has и V3. *yet, so far, lately, this week* — в конце. *yet* — только в вопросе и отрицании.",
    "items": [
     {
-     "src": "The children have had lunch.",
-     "answers": [
-      "The children haven't had lunch yet.",
-      "The children have not had lunch yet."
+     "q": "Правильно ли составлено предложение?",
+     "labels": [
+      "Правильно",
+      "Ошибка"
      ],
-     "why": "haven't + V3, *yet* — в конце.",
-     "task": "Отрицание с *yet*",
-     "wrong": [
+     "rows": [
       {
-       "a": [
-        "The children haven't had lunch already."
-       ],
-       "why": "В отрицании — *yet*, а не already."
+       "s": "I've just finished my book.",
+       "ok": true,
+       "why": "Всё верно: just между have и V3.",
+       "brief": "just — между have и V3."
       },
       {
-       "a": [
-        "The children haven't have lunch yet."
-       ],
-       "why": "После haven't — 3-я форма: *had*."
+       "s": "Have you packed your bag yet?",
+       "ok": true,
+       "why": "Всё верно: yet в конце вопроса.",
+       "brief": "yet — в конце вопроса."
       },
       {
-       "a": [
-        "The children hasn't had lunch yet."
-       ],
-       "why": "The children — они, поэтому *haven't*."
+       "s": "We've yet seen the dolphins.",
+       "ok": false,
+       "why": "*yet* не бывает в утверждении: We've *already* seen the dolphins.",
+       "brief": "Нужно: already."
+      },
+      {
+       "s": "I've seen already this film.",
+       "ok": false,
+       "why": "*already* — между have и V3: I've *already seen* this film.",
+       "brief": "Нужно: I've already seen."
+      },
+      {
+       "s": "I've had two tests this week.",
+       "ok": true,
+       "why": "Всё верно: this week ещё не кончилась — Present Perfect, маркер в конце.",
+       "brief": "this week — в конце."
       }
      ],
      "retry": {
-      "src": "Mike has found his torch.",
-      "answers": [
-       "Mike hasn't found his torch yet.",
-       "Mike has not found his torch yet."
+      "q": "Правильно ли составлено предложение?",
+      "labels": [
+       "Правильно",
+       "Ошибка"
       ],
-      "why": "hasn't + V3, *yet* — в конце.",
-      "task": "Отрицание с *yet*",
-      "wrong": [
+      "rows": [
        {
-        "a": [
-         "Mike hasn't found his torch already."
-        ],
-        "why": "В отрицании — *yet*, а не already."
+        "s": "She hasn't called me yet.",
+        "ok": true,
+        "why": "Всё верно: yet в конце отрицания.",
+        "brief": "yet — в конце отрицания."
        },
        {
-        "a": [
-         "Mike hasn't find his torch yet."
-        ],
-        "why": "После hasn't — 3-я форма: *found*."
+        "s": "Have you ever been to Spain?",
+        "ok": true,
+        "why": "Всё верно: ever в вопросе между you и V3.",
+        "brief": "ever — в вопросе."
        },
        {
-        "a": [
-         "Mike haven't found his torch yet."
-        ],
-        "why": "Mike — он, поэтому *hasn't*."
-       }
-      ]
-     }
-    },
-    {
-     "src": "Anna has sent the photos.",
-     "answers": [
-      "Has Anna sent the photos yet?"
-     ],
-     "why": "*Has* — перед Anna, *yet* — в конце.",
-     "task": "Вопрос с *yet*",
-     "wrong": [
-      {
-       "a": [
-        "Anna has sent the photos yet?"
-       ],
-       "why": "В вопросе *has* стоит на первом месте."
-      },
-      {
-       "a": [
-        "Have Anna sent the photos yet?"
-       ],
-       "why": "Anna — она, поэтому *Has*."
-      },
-      {
-       "a": [
-        "Has Anna sent the photos already?"
-       ],
-       "why": "Так спрашивают с удивлением. Обычный вопрос «уже?» — с *yet*."
-      }
-     ],
-     "retry": {
-      "src": "Your friends have arrived.",
-      "answers": [
-       "Have your friends arrived yet?"
-      ],
-      "why": "*Have* — перед your friends, *yet* — в конце.",
-      "task": "Вопрос с *yet*",
-      "wrong": [
-       {
-        "a": [
-         "Your friends have arrived yet?"
-        ],
-        "why": "В вопросе *have* стоит на первом месте."
+        "s": "Tom has just went home.",
+        "ok": false,
+        "why": "*went* — V2. После has нужна V3: Tom has just *gone* home.",
+        "brief": "Нужно: has just gone."
        },
        {
-        "a": [
-         "Has your friends arrived yet?"
-        ],
-        "why": "Friends — их много, поэтому *Have*."
-       }
-      ]
-     }
-    },
-    {
-     "src": "You have tidied your room.",
-     "answers": [
-      "Have you tidied your room yet?"
-     ],
-     "why": "*Have* — перед you, *yet* — в конце.",
-     "task": "Вопрос с *yet*",
-     "wrong": [
-      {
-       "a": [
-        "You have tidied your room yet?"
-       ],
-       "why": "В вопросе *have* стоит на первом месте."
-      },
-      {
-       "a": [
-        "Have you tidy your room yet?"
-       ],
-       "why": "После have — 3-я форма: *tidied*."
-      }
-     ],
-     "retry": {
-      "src": "The guide has told you the plan.",
-      "answers": [
-       "Has the guide told you the plan yet?"
-      ],
-      "why": "*Has* — перед the guide, *yet* — в конце.",
-      "task": "Вопрос с *yet*",
-      "wrong": [
-       {
-        "a": [
-         "The guide has told you the plan yet?"
-        ],
-        "why": "В вопросе *has* стоит на первом месте."
+        "s": "I haven't finished my project already.",
+        "ok": false,
+        "why": "В отрицании — *yet*: I haven't finished my project yet.",
+        "brief": "Нужно: yet."
        },
        {
-        "a": [
-         "Has the guide tell you the plan yet?"
-        ],
-        "why": "После has — 3-я форма: *told*."
+        "s": "We've taken lots of photos so far.",
+        "ok": true,
+        "why": "Всё верно: so far — в конце.",
+        "brief": "so far — в конце."
        }
       ]
      }
