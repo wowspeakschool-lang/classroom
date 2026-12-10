@@ -823,7 +823,9 @@ window.LESSON = {
      "src": "The guitar is Peter's.",
      "task": "Задай вопрос со словом Whose.",
      "answers": [
-      "Whose is the guitar?"
+      "Whose is the guitar?",
+      "Whose guitar is it?",
+      "Whose guitar is this?"
      ],
      "why": "*Whose is the guitar?* — Чья это гитара?",
      "wrong": [
@@ -846,7 +848,9 @@ window.LESSON = {
       "src": "The books are Kate's.",
       "task": "Задай вопрос со словом Whose.",
       "answers": [
-       "Whose are the books?"
+       "Whose are the books?",
+       "Whose books are they?",
+       "Whose books are these?"
       ],
       "why": "*Whose are the books?* — Чьи это книги?",
       "wrong": [
@@ -901,13 +905,13 @@ window.LESSON = {
       "text": "After school I often go to Max's. His sister's room is very big. Then we go to the newsagent's and the butcher's.",
       "ok": [
        6,
-       17,
-       20
+       18,
+       21
       ],
       "notes": {
        "6": "*go to Max's* — к Максу домой.",
-       "17": "*the newsagent's* — газетный киоск.",
-       "20": "*the butcher's* — мясной магазин.",
+       "18": "*the newsagent's* — газетный киоск.",
+       "21": "*the butcher's* — мясной магазин.",
        "8": "*sister's room* — комната сестры. Это «чья?», а не место."
       },
       "why": "Места: Max's (дом Макса), newsagent's (газетный киоск), butcher's (мясной магазин). sister's room — чья комната."

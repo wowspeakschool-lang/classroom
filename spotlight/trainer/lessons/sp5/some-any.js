@@ -689,7 +689,8 @@ window.LESSON = {
      "answers": [
       "There isn't any milk in the jug.",
       "There is not any milk in the jug.",
-      "There is no milk in the jug."
+      "There is no milk in the jug.",
+      "There's no milk in the jug."
      ],
      "why": "В отрицании *some* меняется на *any*: There isn't *any* milk.",
      "wrong": [
@@ -919,6 +920,7 @@ window.LESSON = {
       "some"
      ],
      "answer": "There isn't any butter in the fridge.",
+     "alt": ["In the fridge there isn't any butter."],
      "why": "Отрицание: *There isn't any* + неисчисляемое.",
      "extraWhy": {
       "some": "В отрицании (isn't) — *any*, а не some."
@@ -939,6 +941,7 @@ window.LESSON = {
        "some"
       ],
       "answer": "There aren't any sandwiches on the table.",
+      "alt": ["On the table there aren't any sandwiches."],
       "why": "Отрицание: *There aren't any* + мн. ч.",
       "extraWhy": {
        "some": "В отрицании (aren't) — *any*, а не some."

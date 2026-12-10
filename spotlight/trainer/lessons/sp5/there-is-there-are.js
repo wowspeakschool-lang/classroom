@@ -37,7 +37,7 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{p:В кухне} есть холодильник.",
+      "{p:На кухне} есть холодильник.",
       "There is a fridge {p:in the kitchen}."
      ],
      [
@@ -77,7 +77,7 @@ window.LESSON = {
    },
    {
     "en": "There isn't a dishwasher in our kitchen.",
-    "ru": "В нашей кухне нет посудомоечной машины."
+    "ru": "На нашей кухне нет посудомоечной машины."
    },
    {
     "en": "There aren't any chairs in the hall.",
@@ -324,7 +324,7 @@ window.LESSON = {
      ],
      "other": "Предмет один — возьми *is* и сделай из него отрицание.",
      "retry": {
-      "q": "There ___ a dishwasher in our kitchen. (В нашей кухне нет посудомоечной машины.)",
+      "q": "There ___ a dishwasher in our kitchen. (На нашей кухне нет посудомоечной машины.)",
       "answers": [
        "isn't",
        "is not"
@@ -384,7 +384,7 @@ window.LESSON = {
      ],
      "other": "Предметов много — возьми *are* и сделай из него отрицание.",
      "retry": {
-      "q": "There ___ any curtains in the kitchen. (В кухне нет занавесок.)",
+      "q": "There ___ any curtains in the kitchen. (На кухне нет занавесок.)",
       "answers": [
        "aren't",
        "are not"
@@ -546,11 +546,11 @@ window.LESSON = {
         {
          "t": "aren't",
          "ok": true,
-         "why": "Полок и картин нет, их много (shelve*s*, picture*s*) — *aren't*."
+         "why": "Полок и картин нет, их много (*shelves*, *pictures*) — *aren't*."
         },
         {
          "t": "isn't",
-         "why": "Полок и картин много (shelve*s*, picture*s*), а *isn't* — для одного предмета. Нужно *aren't*."
+         "why": "Полок и картин много (*shelves*, *pictures*), а *isn't* — для одного предмета. Нужно *aren't*."
         },
         {
          "t": "not",
@@ -590,7 +590,7 @@ window.LESSON = {
          },
          {
           "t": "It's",
-          "why": "*It's* — «это». Чтобы сказать «у дома есть сад, там находится сад», нужно *There's*."
+          "why": "*It's* — «это». Чтобы сказать «там есть большой сад», нужно *There's*."
          }
         ]
        },
@@ -669,7 +669,7 @@ window.LESSON = {
       "15": "Ламп две (two lamp*s*) — нужно *There are*.",
       "22": "Шкаф один (*a* big wardrobe) — нужно *There is*.",
       "30": "Постеров три — *There are* верно.",
-      "38": "Полок много (shelve*s*) — нужно *there aren't*."
+      "38": "Полок много (*shelves*) — нужно *there aren't*."
      },
      "why": "Ошибки: There *are* two lamps; There *is* a big wardrobe; there *aren't* any shelves.",
      "retry": {
@@ -705,7 +705,8 @@ window.LESSON = {
      "answers": [
       "There isn't a computer in my room.",
       "There is not a computer in my room.",
-      "There is no computer in my room."
+      "There is no computer in my room.",
+      "There's no computer in my room."
      ],
      "why": "Компьютер один — *There isn't a* computer.",
      "wrong": [
@@ -730,7 +731,8 @@ window.LESSON = {
       "answers": [
        "There isn't a mirror in the bathroom.",
        "There is not a mirror in the bathroom.",
-       "There is no mirror in the bathroom."
+       "There is no mirror in the bathroom.",
+       "There's no mirror in the bathroom."
       ],
       "why": "Зеркало одно — *There isn't a* mirror.",
       "wrong": [
@@ -880,7 +882,7 @@ window.LESSON = {
      }
     },
     {
-     "ru": "В кухне нет стульев.",
+     "ru": "На кухне нет стульев.",
      "words": [
       "there",
       "aren't",
@@ -1048,22 +1050,22 @@ window.LESSON = {
     {
      "pairs": [
       {
-       "l": "В кухне есть холодильник.",
+       "l": "На кухне есть холодильник.",
        "r": "There is a fridge in the kitchen.",
        "why": "Есть, один — *There is*."
       },
       {
-       "l": "В кухне нет холодильника.",
+       "l": "На кухне нет холодильника.",
        "r": "There isn't a fridge in the kitchen.",
        "why": "Нет, один — *There isn't*."
       },
       {
-       "l": "В кухне есть шкафы.",
+       "l": "На кухне есть шкафы.",
        "r": "There are cupboards in the kitchen.",
        "why": "Есть, много — *There are*."
       },
       {
-       "l": "В кухне нет шкафов.",
+       "l": "На кухне нет шкафов.",
        "r": "There aren't any cupboards in the kitchen.",
        "why": "Нет, много — *There aren't*."
       }
@@ -1174,7 +1176,7 @@ window.LESSON = {
       "is",
       "not"
      ],
-     "why": "Полок много (shelve*s*) — *There aren't*.",
+     "why": "Полок много (*shelves*) — *There aren't*.",
      "wrong": [
       {
        "a": [

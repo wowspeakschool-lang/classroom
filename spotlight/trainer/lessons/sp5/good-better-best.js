@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Comparatives & Superlatives",
  "title": "good — better — best: особые формы",
  "memo": {
-  "rule": "У нескольких слов «лучше / самый лучший» и т. п. строятся *не по правилу* (не через -er и more). Эти формы надо просто запомнить.",
+  "rule": "У нескольких слов формы «лучше / самый лучший» и т. п. строятся *не по правилу* (не через -er и more). Эти формы надо просто запомнить.",
   "table": {
    "head": [
     "Слово",
@@ -83,7 +83,7 @@ window.LESSON = {
     "why": "Перед «самым» всегда *the*."
    }
   ],
-  "remember": "После *better, worse, more, less* — *than*. Перед *best, worst, most, least* — *the*.",
+  "remember": "С *better, worse, more, less* сравниваем через *than*. Перед *best, worst, most, least* — *the*.",
   "note": "*little* в значении «мало» (little time) → less → the least. А если *little* значит «маленький» (my little brother), так не сравнивают.",
   "examples": [
    {
@@ -412,11 +412,11 @@ window.LESSON = {
      ],
      "other": "От bad «хуже» — особая форма. Вспомни таблицу.",
      "retry": {
-      "q": "My handwriting is ___ than my brother's. (bad)",
+      "q": "My picture is ___ than my brother's. (bad)",
       "answers": [
        "worse"
       ],
-      "why": "Сравниваем два почерка (than): bad → *worse*.",
+      "why": "Сравниваем две картинки (than): bad → *worse*.",
       "wrong": [
        {
         "a": [
@@ -1403,7 +1403,10 @@ window.LESSON = {
       "extraWhy": {
        "best": "*best* — «самый лучший», с the. Когда сравниваем двух — *better than*."
       }
-     }
+     },
+     "alt": [
+      "The best day of the week is Sunday."
+     ]
     }
    ]
   }

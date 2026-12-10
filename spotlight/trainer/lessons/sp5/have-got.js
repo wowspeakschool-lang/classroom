@@ -168,7 +168,7 @@ window.LESSON = {
        {
         "t": "have got",
         "ok": true,
-        "why": "Бабушка и дедушка — их двое, это *they* → *have got*."
+        "why": "Бабушка и дедушка — это они, *they* → *have got*."
        },
        {
         "t": "has got",
@@ -536,7 +536,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Чего у них нет?",
-   "say": "Впиши отрицание — два слова (или три в полной форме).",
+   "say": "Впиши отрицание с got — два слова (или три в полной форме).",
    "hint": "I, you, we, they → *haven't got*; he, she, it → *hasn't got*. got не забывай.",
    "items": [
     {
@@ -566,6 +566,13 @@ window.LESSON = {
         "hasn't"
        ],
        "why": "Не забудь *got*: *hasn't got*."
+      },
+      {
+       "a": [
+        "doesn't have",
+        "does not have"
+       ],
+       "why": "Так тоже говорят, но здесь нужно отрицание с got: *hasn't got*."
       }
      ],
      "other": "Брат — he. Нужно *hasn't got*.",
@@ -596,6 +603,13 @@ window.LESSON = {
          "hasn't"
         ],
         "why": "Не забудь *got*: *hasn't got*."
+       },
+       {
+        "a": [
+         "doesn't have",
+         "does not have"
+        ],
+        "why": "Так тоже говорят, но здесь нужно отрицание с got: *hasn't got*."
        }
       ],
       "other": "Люси — she. Нужно *hasn't got*."
@@ -628,6 +642,13 @@ window.LESSON = {
         "haven't"
        ],
        "why": "Не забудь *got*: *haven't got*."
+      },
+      {
+       "a": [
+        "don't have",
+        "do not have"
+       ],
+       "why": "Так тоже говорят, но здесь нужно отрицание с got: *haven't got*."
       }
      ],
      "other": "We — мы. Нужно *haven't got*.",
@@ -658,6 +679,13 @@ window.LESSON = {
          "haven't"
         ],
         "why": "Не забудь *got*: *haven't got*."
+       },
+       {
+        "a": [
+         "don't have",
+         "do not have"
+        ],
+        "why": "Так тоже говорят, но здесь нужно отрицание с got: *haven't got*."
        }
       ],
       "other": "Друзья — they. Нужно *haven't got*."
@@ -689,6 +717,13 @@ window.LESSON = {
         "haven't"
        ],
        "why": "Не забудь *got*: *haven't got*."
+      },
+      {
+       "a": [
+        "don't have",
+        "do not have"
+       ],
+       "why": "Так тоже говорят, но здесь нужно отрицание с got: *haven't got*."
       }
      ],
      "other": "I — я. Нужно *haven't got*.",
@@ -718,6 +753,13 @@ window.LESSON = {
          "haven't"
         ],
         "why": "Не забудь *got*: *haven't got*."
+       },
+       {
+        "a": [
+         "don't have",
+         "do not have"
+        ],
+        "why": "Так тоже говорят, но здесь нужно отрицание с got: *haven't got*."
        }
       ],
       "other": "I — я. Нужно *haven't got*."
@@ -849,7 +891,7 @@ window.LESSON = {
    "items": [
     {
      "src": "Sam has got a new bike.",
-     "task": "Задай вопрос",
+     "task": "Задай вопрос с got",
      "answers": [
       "Has Sam got a new bike?"
      ],
@@ -879,12 +921,18 @@ window.LESSON = {
         "Sam has got a new bike?"
        ],
        "why": "В вопросе *Has* встаёт в начало: *Has Sam got …?*"
+      },
+      {
+       "a": [
+        "Does Sam have a new bike?"
+       ],
+       "why": "Так тоже спрашивают, но в задании нужен вопрос с *got*: *Has Sam got …?*"
       }
      ],
      "other": "*Has* или *Have* — в начало, потом тот, у кого есть, потом *got*: Has Sam got …?",
      "retry": {
       "src": "Your sister has got a guitar.",
-      "task": "Задай вопрос",
+      "task": "Задай вопрос с got",
       "answers": [
        "Has your sister got a guitar?"
       ],
@@ -914,6 +962,12 @@ window.LESSON = {
          "Your sister has got a guitar?"
         ],
         "why": "В вопросе *Has* встаёт в начало: *Has your sister got …?*"
+       },
+       {
+        "a": [
+         "Does your sister have a guitar?"
+        ],
+        "why": "Так тоже спрашивают, но в задании нужен вопрос с *got*: *Has your sister got …?*"
        }
       ],
       "other": "*Has* или *Have* — в начало, потом тот, у кого есть, потом *got*: Has Sam got …?"
@@ -921,7 +975,7 @@ window.LESSON = {
     },
     {
      "src": "They've got a big garden.",
-     "task": "Сделай отрицание",
+     "task": "Сделай отрицание с got",
      "answers": [
       "They haven't got a big garden.",
       "They have not got a big garden."
@@ -936,10 +990,15 @@ window.LESSON = {
       },
       {
        "a": [
-        "They don't have got a big garden.",
-        "They don't have a big garden."
+        "They don't have got a big garden."
        ],
        "why": "Отрицание к предложению с *have got* строим тоже с got: *They haven't got …* (don't have got — так нельзя)."
+      },
+      {
+       "a": [
+        "They don't have a big garden."
+       ],
+       "why": "Так тоже говорят, но в задании нужно отрицание с *got*: *They haven't got …*"
       },
       {
        "a": [
@@ -951,7 +1010,7 @@ window.LESSON = {
      "other": "Отрицание: They *haven't got* a big garden.",
      "retry": {
       "src": "We've got a new computer.",
-      "task": "Сделай отрицание",
+      "task": "Сделай отрицание с got",
       "answers": [
        "We haven't got a new computer.",
        "We have not got a new computer."
@@ -966,10 +1025,15 @@ window.LESSON = {
        },
        {
         "a": [
-         "We don't have got a new computer.",
-         "We don't have a new computer."
+         "We don't have got a new computer."
         ],
         "why": "Отрицание к предложению с *have got* строим тоже с got: *We haven't got …* (don't have got — так нельзя)."
+       },
+       {
+        "a": [
+         "We don't have a new computer."
+        ],
+        "why": "Так тоже говорят, но в задании нужно отрицание с *got*: *We haven't got …*"
        },
        {
         "a": [
@@ -983,7 +1047,7 @@ window.LESSON = {
     },
     {
      "src": "My dad has got a camera.",
-     "task": "Сделай отрицание",
+     "task": "Сделай отрицание с got",
      "answers": [
       "My dad hasn't got a camera.",
       "My dad has not got a camera."
@@ -998,10 +1062,15 @@ window.LESSON = {
       },
       {
        "a": [
-        "My dad doesn't have got a camera.",
-        "My dad doesn't have a camera."
+        "My dad doesn't have got a camera."
        ],
        "why": "Отрицание к предложению с *has got* строим тоже с got: *My dad hasn't got …* (doesn't have got — так нельзя)."
+      },
+      {
+       "a": [
+        "My dad doesn't have a camera."
+       ],
+       "why": "Так тоже говорят, но в задании нужно отрицание с *got*: *My dad hasn't got …*"
       },
       {
        "a": [
@@ -1013,7 +1082,7 @@ window.LESSON = {
      "other": "Отрицание: My dad *hasn't got* a camera.",
      "retry": {
       "src": "Lucy has got a skateboard.",
-      "task": "Сделай отрицание",
+      "task": "Сделай отрицание с got",
       "answers": [
        "Lucy hasn't got a skateboard.",
        "Lucy has not got a skateboard."
@@ -1028,10 +1097,15 @@ window.LESSON = {
        },
        {
         "a": [
-         "Lucy doesn't have got a skateboard.",
-         "Lucy doesn't have a skateboard."
+         "Lucy doesn't have got a skateboard."
         ],
         "why": "Отрицание к предложению с *has got* строим тоже с got: *Lucy hasn't got …* (doesn't have got — так нельзя)."
+       },
+       {
+        "a": [
+         "Lucy doesn't have a skateboard."
+        ],
+        "why": "Так тоже говорят, но в задании нужно отрицание с *got*: *Lucy hasn't got …*"
        },
        {
         "a": [

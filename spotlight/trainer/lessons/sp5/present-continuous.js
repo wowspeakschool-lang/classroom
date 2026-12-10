@@ -87,7 +87,7 @@ window.LESSON = {
     "why": "Короткое *run*: n удваиваем."
    }
   ],
-  "remember": "Две части всегда вместе: *am / is / are* + глагол*-ing*. Одной части мало!",
+  "remember": "Две части всегда вместе: *am / is / are* + глагол с *-ing*. Одной части мало!",
   "note": "Подсказки, что действие идёт сейчас: *now* (сейчас), *Look!* (Смотри!), *Listen!* (Слушай!). Буквы w, x, y не удваиваем: play → playing.",
   "examples": [
    {
@@ -356,7 +356,8 @@ window.LESSON = {
     {
      "q": "Mum ___ a cake for my birthday. (make)",
      "answers": [
-      "is making"
+      "is making",
+      "'s making"
      ],
      "why": "Mum (она) → *is*; make: e убираем → *making*.",
      "wrong": [
@@ -383,7 +384,8 @@ window.LESSON = {
      "retry": {
       "q": "Grandma ___ a letter to her friend. (write)",
       "answers": [
-       "is writing"
+       "is writing",
+       "'s writing"
       ],
       "why": "Grandma (она) → *is*; write: e убираем → *writing*.",
       "wrong": [
@@ -468,7 +470,8 @@ window.LESSON = {
     {
      "q": "Shh! Grandpa ___ on the sofa. (lie)",
      "answers": [
-      "is lying"
+      "is lying",
+      "'s lying"
      ],
      "why": "Grandpa (он) → *is*; lie: ie → y → *lying*.",
      "wrong": [
@@ -496,7 +499,8 @@ window.LESSON = {
      "retry": {
       "q": "My uncle ___ around Italy at the moment. (travel)",
       "answers": [
-       "is travelling"
+       "is travelling",
+       "'s travelling"
       ],
       "why": "My uncle (он) → *is*; travel: l удваиваем → *travelling*.",
       "wrong": [

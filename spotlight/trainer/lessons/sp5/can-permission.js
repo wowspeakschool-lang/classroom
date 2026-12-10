@@ -62,7 +62,7 @@ window.LESSON = {
    }
   ],
   "remember": "Спрашиваем разрешения — {p:Can} I …? Запрещаем — You {r:can't} … После can / can't глагол всегда в начальной форме: без *to* и без *-s*.",
-  "note": "Вежливо добавить *please*: Can I use your phone, please? Ответить «да» можно и коротко: *Sure.* / *Of course.*",
+  "note": "Чтобы было вежливее, добавь *please*: Can I use your phone, please? Ответить «да» можно и коротко: *Sure.* / *Of course.*",
   "examples": [
    {
     "en": "Mum, can I go to the beach with Kate?",
@@ -918,6 +918,9 @@ window.LESSON = {
       "to"
      ],
      "answer": "You can't fish in this lake.",
+     "alt": [
+      "In this lake you can't fish."
+     ],
      "why": "Запрет: *You can't + глагол.*",
      "wrong": [
       {
@@ -944,6 +947,9 @@ window.LESSON = {
        "to"
       ],
       "answer": "You can't ride a bike in the park.",
+      "alt": [
+       "In the park you can't ride a bike."
+      ],
       "why": "Запрет: *You can't + глагол.*",
       "wrong": [
        {

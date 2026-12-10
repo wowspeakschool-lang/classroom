@@ -237,7 +237,7 @@ window.LESSON = {
        {
         "t": "My cousins live in Canada.",
         "c": 1,
-        "why": "Где живут двоюродные братья — постоянное."
+        "why": "Где живут двоюродные братья и сёстры — постоянное."
        },
        {
         "t": "Mr Smith teaches English at our school.",
@@ -340,7 +340,7 @@ window.LESSON = {
       "answers": [
        "live"
       ],
-      "why": "Постоянное — Present Simple. Двоюродных братьев много — *they*: *live*.",
+      "why": "Постоянное — Present Simple. Двоюродных братьев и сестёр несколько — *they*: *live*.",
       "wrong": [
        {
         "a": [
@@ -886,7 +886,7 @@ window.LESSON = {
      "fix": [
       "live"
      ],
-     "why": "Бабушки и дедушки — их двое, *they*: *live*.",
+     "why": "Бабушка и дедушка — это *they*: *live*.",
      "wrong": [
       {
        "a": [
@@ -906,7 +906,7 @@ window.LESSON = {
       "fix": [
        "work"
       ],
-      "why": "Двоюродных братьев много — *they*: *work*.",
+      "why": "Двоюродных братьев и сестёр несколько — *they*: *work*.",
       "wrong": [
        {
         "a": [

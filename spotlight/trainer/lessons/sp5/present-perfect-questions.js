@@ -39,7 +39,7 @@ window.LESSON = {
     "title": "Порядок слов в вопросе",
     "head": [
      "Have / Has + кто",
-     "(ever) + V3 …"
+     "(ever) + 3-я форма …"
     ],
     "rows": [
      [

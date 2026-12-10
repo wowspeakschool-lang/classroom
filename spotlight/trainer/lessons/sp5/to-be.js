@@ -581,7 +581,7 @@ window.LESSON = {
          {
           "t": "Are",
           "ok": true,
-          "why": "you — *Are*: Are you friends?"
+          "why": "С you — *Are*: Are you friends?"
          },
          {
           "t": "Is",
@@ -627,7 +627,7 @@ window.LESSON = {
          },
          {
           "t": "Does",
-          "why": "Здесь нет обычного глагола — «он хорош в» говорим с be: *Is he…?*"
+          "why": "Здесь нет обычного глагола — «он силён в математике» говорим с be: *Is he…?*"
          }
         ]
        },

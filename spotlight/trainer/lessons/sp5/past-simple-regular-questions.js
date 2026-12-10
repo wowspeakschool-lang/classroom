@@ -17,7 +17,7 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "{r:Нет}",
+     "{r:Не делал}",
      "{r:didn't} + глагол",
      "I {r:didn't} {b:watch} TV.\nЯ не смотрел телевизор."
     ],
@@ -407,7 +407,7 @@ window.LESSON = {
       {
        "l": "Did you and Ben walk home?",
        "r": "No, we didn't.",
-       "why": "Ты и Бен — это *we*: No, we *didn't*."
+       "why": "Спрашивают про тебя и Бена — отвечаешь «мы»: No, we *didn't*."
       }
      ],
      "retry": {
@@ -440,7 +440,7 @@ window.LESSON = {
        {
         "l": "Did you and your sister help Mum?",
         "r": "Yes, we did.",
-        "why": "Ты и сестра — это *we*: Yes, we *did*."
+        "why": "Спрашивают про тебя и сестру — отвечаешь «мы»: Yes, we *did*."
        }
       ]
      }
@@ -1228,7 +1228,8 @@ window.LESSON = {
       "s": "Did they help you? — No, they don't.",
       "bad": 7,
       "fix": [
-       "didn't"
+       "didn't",
+       "did not"
       ],
       "why": "Вопрос о прошлом (Did) — ответ *didn't*.",
       "wrong": [

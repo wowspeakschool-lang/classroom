@@ -338,16 +338,16 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Hmm, there are ___ bananas — only one! We need more.",
+       "t": "Hmm, there are ___ bananas — only two! We need more.",
        "opts": [
         {
          "t": "few",
          "ok": true,
-         "why": "Банан всего один, нужно ещё — бананов мало: *few*."
+         "why": "Бананов всего два, нужно ещё — бананов мало: *few*."
         },
         {
          "t": "a few",
-         "why": "*a few* — «несколько, хватит». А банан один и нужно ещё — мало: *few*."
+         "why": "*a few* — «несколько, хватит». А бананов всего два и нужно ещё — мало: *few*."
         }
        ]
       },
@@ -1074,7 +1074,10 @@ window.LESSON = {
        "little": "*tomatoes* — мн. ч.: *few*, а не little."
       },
       "other": "Начни с We have got."
-     }
+     },
+     "alt": [
+      "In the fridge there are a few eggs."
+     ]
     }
    ]
   },

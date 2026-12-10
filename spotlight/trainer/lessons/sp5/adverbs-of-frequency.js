@@ -209,7 +209,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Ben walks his dog every morning, in rain and in snow. He ___ walks his dog in the morning.",
+      "q": "Ben walks his dog every morning, even when it rains. He ___ walks his dog in the morning.",
       "opts": [
        {
         "t": "always",
@@ -233,7 +233,7 @@ window.LESSON = {
       {
        "t": "never",
        "ok": true,
-       "why": "Том терпеть не может рыбу — он её *never* ест, никогда."
+       "why": "Том терпеть не может рыбу — он её никогда не ест: *never*."
       },
       {
        "t": "often",
@@ -250,7 +250,7 @@ window.LESSON = {
        {
         "t": "never",
         "ok": true,
-        "why": "Энн не любит телевизор — она его *never* смотрит, никогда."
+        "why": "Энн не любит телевизор — она его никогда не смотрит: *never*."
        },
        {
         "t": "usually",
@@ -448,7 +448,8 @@ window.LESSON = {
      "src": "I walk to school. (usually)",
      "task": "Перепиши предложение со словом *usually*.",
      "answers": [
-      "I usually walk to school."
+      "I usually walk to school.",
+      "Usually I walk to school."
      ],
      "why": "*walk* — обычный глагол, наречие перед ним.",
      "wrong": [

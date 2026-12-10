@@ -38,7 +38,7 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "почти все глаголы",
+      "другие буквы\n(почти все глаголы)",
       "+ {o:s}",
       "eat → eat{o:s}\nест"
      ],
@@ -77,7 +77,7 @@ window.LESSON = {
     "why": "Согласная + y → *ies*."
    }
   ],
-  "remember": "{o:-s} бывает только после *he, she, it* — одного человека или животного. После *I, you, we, they* — глагол как в словаре.",
+  "remember": "{o:-s} бывает только после *he, she, it* — одного человека, животного или предмета. После *I, you, we, they* — глагол как в словаре.",
   "note": "Ещё примеры на {o:-es}: kiss → kiss{o:es}, wash → wash{o:es}, catch → catch{o:es}, fix → fix{o:es}, do → do{o:es}.",
   "examples": [
    {

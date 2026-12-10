@@ -46,7 +46,7 @@ window.LESSON = {
       "study → stud{o:ied}\nно: play → play{o:ed}"
      ],
      [
-      "короткий глагол на\nгласная + согласная →\nудваиваем",
+      "короткий глагол на\nгласную + согласную →\nудваиваем",
       "plan → pla{o:nned}\nstop → sto{o:pped}"
      ]
     ]
@@ -145,7 +145,7 @@ window.LESSON = {
    "type": "choice",
    "title": "have или has?",
    "say": "Выбери, что нужно в пропуске.",
-   "hint": "I, you, we, they — *have*; he, she, it (и одно имя: Tom, my mum) — *has*.",
+   "hint": "I, you, we, they — *have*; he, she, it (и один человек: Tom, my mum) — *has*.",
    "items": [
     {
      "q": "My parents ___ booked a hotel by the sea.",
@@ -431,12 +431,13 @@ window.LESSON = {
    "type": "gap",
    "title": "Что уже готово?",
    "say": "Впиши have или has и 3-ю форму глагола из скобок.",
-   "hint": "I, you, we, they — *have*, he, she, it — *has*. Потом V3: правильные + -ed, неправильные — по таблице.",
+   "hint": "I, you, we, they — *have*; he, she, it — *has*. Потом V3: правильные + -ed, неправильные — по таблице.",
    "items": [
     {
      "q": "We ___ (pack) our suitcases. We're ready!",
      "answers": [
-      "have packed"
+      "have packed",
+      "'ve packed"
      ],
      "why": "we → *have*, pack → *packed*.",
      "wrong": [
@@ -458,7 +459,8 @@ window.LESSON = {
      "retry": {
       "q": "I ___ (clean) my room. It looks great!",
       "answers": [
-       "have cleaned"
+       "have cleaned",
+       "'ve cleaned"
       ],
       "why": "I → *have*, clean → *cleaned*.",
       "wrong": [
@@ -482,7 +484,8 @@ window.LESSON = {
     {
      "q": "Dad ___ (buy) the train tickets. Here they are!",
      "answers": [
-      "has bought"
+      "has bought",
+      "'s bought"
      ],
      "why": "Dad → he → *has*, buy → *bought*.",
      "wrong": [
@@ -504,7 +507,8 @@ window.LESSON = {
      "retry": {
       "q": "Mum ___ (make) sandwiches for the trip.",
       "answers": [
-       "has made"
+       "has made",
+       "'s made"
       ],
       "why": "Mum → she → *has*, make → *made*.",
       "wrong": [
@@ -528,7 +532,8 @@ window.LESSON = {
     {
      "q": "Oh no! Sam ___ (lose) his cap.",
      "answers": [
-      "has lost"
+      "has lost",
+      "'s lost"
      ],
      "why": "Sam → he → *has*, lose → *lost*.",
      "wrong": [
@@ -550,7 +555,8 @@ window.LESSON = {
      "retry": {
       "q": "Oh no! Lucy ___ (break) her camera.",
       "answers": [
-       "has broken"
+       "has broken",
+       "'s broken"
       ],
       "why": "Lucy → she → *has*, break → *broken*.",
       "wrong": [
@@ -581,7 +587,8 @@ window.LESSON = {
     {
      "q": "My friends ___ (arrive) at the campsite.",
      "answers": [
-      "have arrived"
+      "have arrived",
+      "'ve arrived"
      ],
      "why": "My friends → they → *have*, arrive → *arrived* (на -e — только d).",
      "wrong": [
@@ -603,7 +610,8 @@ window.LESSON = {
      "retry": {
       "q": "The children ___ (tidy) the tent.",
       "answers": [
-       "have tidied"
+       "have tidied",
+       "'ve tidied"
       ],
       "why": "The children → they → *have*, tidy → *tidied* (y → ied).",
       "wrong": [
@@ -939,7 +947,7 @@ window.LESSON = {
     },
     {
      "src": "Dad has bought the tickets. (My parents)",
-     "task": "Перепиши про человека в скобках.",
+     "task": "Перепиши про тех, кто в скобках.",
      "answers": [
       "My parents have bought the tickets."
      ],
@@ -962,7 +970,7 @@ window.LESSON = {
      "other": "Нужно: My parents + *have* + bought + the tickets.",
      "retry": {
       "src": "Mum has made a cake. (We)",
-      "task": "Перепиши про человека в скобках.",
+      "task": "Перепиши про тех, кто в скобках.",
       "answers": [
        "We have made a cake.",
        "We've made a cake."
@@ -1153,7 +1161,7 @@ window.LESSON = {
      "opts": [
       "has",
       "is",
-      "had"
+      "are"
      ],
      "why": "My sister — she, поэтому *has lost*.",
      "wrong": [
@@ -1165,9 +1173,9 @@ window.LESSON = {
       },
       {
        "a": [
-        "had"
+        "are"
        ],
-       "why": "had — прошедшее время. Нужно *has lost*."
+       "why": "*are* — для you, we, they, и это не Present Perfect. My sister — she: *has lost*."
       }
      ],
      "pick": {
@@ -1182,7 +1190,7 @@ window.LESSON = {
       "opts": [
        "has",
        "is",
-       "had"
+       "are"
       ],
       "why": "Our teacher — he или she, поэтому *has booked*.",
       "wrong": [
@@ -1194,9 +1202,9 @@ window.LESSON = {
        },
        {
         "a": [
-         "had"
+         "are"
         ],
-        "why": "had — прошедшее время. Нужно *has booked*."
+        "why": "*are* — для you, we, they, и это не Present Perfect. Our teacher — he или she: *has booked*."
        }
       ],
       "pick": {

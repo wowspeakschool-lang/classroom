@@ -549,11 +549,11 @@ window.LESSON = {
          {
           "t": "Is there",
           "ok": true,
-          "why": "Машина одна, и это вопрос — *Is there* a washing machine…?"
+          "why": "Стиральная машина одна, и это вопрос — *Is there* a washing machine…?"
          },
          {
           "t": "Are there",
-          "why": "Машина одна (*a* washing machine), а *Are there* — для многих. Нужно *Is there*."
+          "why": "Стиральная машина одна (*a* washing machine), а *Are there* — для многих. Нужно *Is there*."
          },
          {
           "t": "Is it",
@@ -831,7 +831,7 @@ window.LESSON = {
      }
     },
     {
-     "ru": "В кухне есть стиральная машина?",
+     "ru": "На кухне есть стиральная машина?",
      "words": [
       "is",
       "there",

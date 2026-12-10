@@ -206,7 +206,7 @@ window.LESSON = {
        "why": "Просят тишины — громко говорить *нельзя*."
       },
       {
-       "l": "NO FOOD OR DRINKS",
+       "l": "NO FOOD OR DRINK",
        "r": "You mustn't eat or drink here.",
        "why": "No food — есть и пить здесь *нельзя*."
       },
@@ -875,7 +875,7 @@ window.LESSON = {
        15
       ],
       "notes": {
-       "4": "*must show* — билет надо показать.",
+       "4": "*must show* — читательский билет надо показать.",
        "15": "*must return* — книги надо вернуть вовремя.",
        "9": "*mustn't eat* — есть здесь нельзя, это запрет.",
        "11": "*drink* — тоже после mustn't: пить нельзя.",

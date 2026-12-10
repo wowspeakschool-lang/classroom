@@ -1005,7 +1005,8 @@ window.LESSON = {
      "src": "Tom runs fast. Jack runs very fast.",
      "task": "Сравни Джека с Томом: Jack runs …",
      "answers": [
-      "Jack runs faster than Tom."
+      "Jack runs faster than Tom.",
+      "Jack runs faster than Tom does."
      ],
      "why": "fast → *faster than*.",
      "wrong": [
@@ -1033,7 +1034,8 @@ window.LESSON = {
       "src": "Lucy works hard. Emma works very hard.",
       "task": "Сравни Эмму с Люси: Emma works …",
       "answers": [
-       "Emma works harder than Lucy."
+       "Emma works harder than Lucy.",
+       "Emma works harder than Lucy does."
       ],
       "why": "hard → *harder than*.",
       "wrong": [
@@ -1063,7 +1065,8 @@ window.LESSON = {
      "src": "Ann sings well. Kate sings very well.",
      "task": "Сравни Кейт с Энн: Kate sings …",
      "answers": [
-      "Kate sings better than Ann."
+      "Kate sings better than Ann.",
+      "Kate sings better than Ann does."
      ],
      "why": "well → *better than*.",
      "wrong": [
@@ -1091,7 +1094,8 @@ window.LESSON = {
       "src": "Tom plays chess badly. Jack plays chess very badly.",
       "task": "Сравни Джека с Томом: Jack plays chess …",
       "answers": [
-       "Jack plays chess worse than Tom."
+       "Jack plays chess worse than Tom.",
+       "Jack plays chess worse than Tom does."
       ],
       "why": "badly → *worse than*.",
       "wrong": [
@@ -1121,7 +1125,8 @@ window.LESSON = {
      "src": "My dad speaks slowly. My grandpa speaks very slowly.",
      "task": "Сравни дедушку с папой: My grandpa speaks …",
      "answers": [
-      "My grandpa speaks more slowly than my dad."
+      "My grandpa speaks more slowly than my dad.",
+      "My grandpa speaks more slowly than my dad does."
      ],
      "why": "slowly → *more slowly than*.",
      "wrong": [
@@ -1149,7 +1154,8 @@ window.LESSON = {
       "src": "Mum speaks quietly. Grandma speaks very quietly.",
       "task": "Сравни бабушку с мамой: Grandma speaks …",
       "answers": [
-       "Grandma speaks more quietly than Mum."
+       "Grandma speaks more quietly than Mum.",
+       "Grandma speaks more quietly than Mum does."
       ],
       "why": "quietly → *more quietly than*.",
       "wrong": [

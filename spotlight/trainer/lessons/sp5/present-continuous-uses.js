@@ -60,7 +60,7 @@ window.LESSON = {
     "why": "*Listen!* — значит, прямо сейчас: *is* + *-ing*."
    }
   ],
-  "remember": "Прямо сейчас или в эти дни — форма одна: *am / is / are* + глагол*-ing*.",
+  "remember": "Прямо сейчас или в эти дни — форма одна: *am / is / are* + глагол с *-ing*.",
   "note": "По-русски в обоих случаях — настоящее время: «Папа работает», «Энн танцует».",
   "examples": [
    {
@@ -554,7 +554,8 @@ window.LESSON = {
     {
      "q": "This week my dad ___ from home. (work)",
      "answers": [
-      "is working"
+      "is working",
+      "'s working"
      ],
      "why": "*This week* — в этот период. Dad (он) → *is working*.",
      "wrong": [
@@ -575,7 +576,8 @@ window.LESSON = {
      "retry": {
       "q": "This month my sister ___ in a café. (work)",
       "answers": [
-       "is working"
+       "is working",
+       "'s working"
       ],
       "why": "*This month* — в этот период. Sister (она) → *is working*.",
       "wrong": [
@@ -1007,7 +1009,7 @@ window.LESSON = {
        "why": "Не хватает *are*: the cats *are playing*."
       }
      ],
-     "other": "Нужны две части: am / is / are + глагол с -ing. Подсказку времени поставь в конец.",
+     "other": "Нужны две части: am / is / are + глагол с -ing. Look! оставь в начале.",
      "retry": {
       "src": "Listen! / the girls / sing / a song",
       "task": "Составь предложение в Present Continuous.",
@@ -1029,7 +1031,7 @@ window.LESSON = {
         "why": "Не хватает *are*: the girls *are singing*."
        }
       ],
-      "other": "Нужны две части: am / is / are + глагол с -ing. Подсказку времени поставь в конец."
+      "other": "Нужны две части: am / is / are + глагол с -ing. Listen! оставь в начале."
      }
     }
    ]

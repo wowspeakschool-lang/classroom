@@ -38,7 +38,7 @@ window.LESSON = {
     ],
     [
      "f, fe",
-     "f → {o:ves}",
+     "f / fe → {o:ves}",
      "life → li{o:ves}\nscarf → scar{o:ves}"
     ]
    ]
@@ -64,7 +64,7 @@ window.LESSON = {
      ],
      [
       "{p:[ɪz]}\n«из»",
-      "после s, ss, sh, ch, x (там, где пишем es)",
+      "после s, ss, sh, ch, x",
       "bus{o:es}, box{o:es}, watch{o:es}"
      ]
     ]
@@ -88,7 +88,7 @@ window.LESSON = {
    }
   ],
   "remember": "y → {o:ies} только после *согласной*: lady → lad{o:ies}. После гласной — просто {o:s}: toy{o:s}, boy{o:s}, day{o:s}.",
-  "note": "На -o: tomato → tomato{o:es}, potato → potato{o:es}, hero → hero{o:es}. Окончание -oes звучит [z].",
+  "note": "На -o: tomato → tomato{o:es}, potato → potato{o:es}, hero → hero{o:es}. Окончание -oes звучит [z]. Но не все слова на -o: zoo → zoo{o:s}, photo → photo{o:s}.",
   "examples": [
    {
     "en": "I've got two dolls and three toy cars.",
@@ -197,7 +197,7 @@ window.LESSON = {
       {
        "t": "knives",
        "ok": true,
-       "why": "*knife* кончается на fe → f меняем на v + *es*: knives."
+       "why": "*knife* кончается на fe → fe меняем на *ves*: knives."
       },
       {
        "t": "knifes",

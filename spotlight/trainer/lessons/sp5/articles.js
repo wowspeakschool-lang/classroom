@@ -1018,7 +1018,7 @@ window.LESSON = {
      "answer": "There's a bookshop in our street.",
      "why": "Магазин упоминаем впервые → *a bookshop*; перед street уже есть *our*.",
      "extraWhy": {
-      "the": "Магазин упоминается впервые → *a bookshop*. А перед street уже есть *our* — второй артикль не нужен."
+      "the": "Магазин упоминается впервые → *a bookshop*. А перед street уже есть *our* — артикль не нужен."
      },
      "retry": {
       "ru": "Рядом с нашей школой есть аптека.",
@@ -1037,8 +1037,14 @@ window.LESSON = {
       "why": "Аптеку упоминаем впервые → *a chemist's*; перед school уже есть *our*.",
       "extraWhy": {
        "the": "Аптека упоминается впервые → *a chemist's*. А перед school уже есть *our* — артикль не нужен."
-      }
-     }
+      },
+      "alt": [
+       "Near our school there's a chemist's."
+      ]
+     },
+     "alt": [
+      "In our street there's a bookshop."
+     ]
     },
     {
      "ru": "В этом магазине продают игрушки и игры.",
@@ -1076,8 +1082,14 @@ window.LESSON = {
       "why": "Перед school shop есть *our*; ручки и карандаши — вообще, их много: без артикля.",
       "extraWhy": {
        "a": "Ручки и карандаши — их много, а *a* ставят только перед одним предметом. Перед shop уже есть *our*."
-      }
-     }
+      },
+      "alt": [
+       "Our school shop sells pencils and pens."
+      ]
+     },
+     "alt": [
+      "This shop sells games and toys."
+     ]
     }
    ]
   },

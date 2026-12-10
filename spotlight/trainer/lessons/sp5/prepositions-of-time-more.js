@@ -283,7 +283,7 @@ window.LESSON = {
        {
         "t": "… Monday afternoon",
         "c": 0,
-        "why": "День недели + день → *on Monday afternoon*."
+        "why": "День недели + часть суток → *on Monday afternoon*."
        },
        {
         "t": "… 8th March",
@@ -658,7 +658,7 @@ window.LESSON = {
      "why": "*in two days* — через два дня; *in a week* — через неделю. *In the summer* — летом.",
      "retry": {
       "task": "Нажми на все *in*, которые значат «через».",
-      "text": "It's 5 o'clock. Dad comes home in an hour. In the evening we play board games. On Saturday morning we go to the zoo, and in a month we go on holiday!",
+      "text": "It's 5 o'clock. The shop closes in an hour. In the evening we play board games. On Saturday morning we go to the zoo, and in a month we go on holiday!",
       "ok": [
        6,
        25

@@ -373,9 +373,9 @@ window.LESSON = {
         "why": "bus → bus*es*."
        },
        {
-        "t": "lady",
+        "t": "toothbrush",
         "c": 0,
-        "why": "lady → lad*ies* — по правилу, не исключение."
+        "why": "toothbrush → toothbrush*es* — по правилу, не исключение."
        },
        {
         "t": "man",

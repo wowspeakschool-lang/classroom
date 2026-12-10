@@ -691,7 +691,7 @@ window.LESSON = {
         "t": "It's great! I love kangaroos!"
        }
       ],
-      "why": "Город и страна — *in*; этаж и сторона — *on*; дома, на работе, адрес — *at*; in bed, in the sky."
+      "why": "Город — *in*; этаж и сторона — *on*; дома, на работе — *at*; на картинке — *in* the picture."
      }
     }
    ]

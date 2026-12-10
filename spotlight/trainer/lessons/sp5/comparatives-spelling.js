@@ -579,7 +579,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Прогноз погоды",
    "say": "Выбери правильно написанную форму.",
-   "hint": "hot → hotter, wet → wetter (удвоение); windy → windier (y → i); cold → colder (без изменений).",
+   "hint": "Одна гласная + одна согласная — удвой (sad → sadder). На -e — только -r / -st (wise → wiser). Согласная + y — y → i (happy → happier). Две согласные в конце — ничего не меняем (long → longer).",
    "items": [
     {
      "names": [
@@ -679,7 +679,7 @@ window.LESSON = {
        "Kate",
        "Leo"
       ],
-      "scene": "Кейт и Лео сравнивают свои города.",
+      "scene": "Кейт и Лео сравнивают места, где они живут.",
       "lines": [
        {
         "who": 0,
@@ -774,7 +774,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Где изменилось написание?",
-   "hint": "Сравни форму со словом: big — bigger (появилась вторая g), sunny — sunnier (y стала i), nice — nicest (добавили только -st). А в cold — colder всё как было.",
+   "hint": "Сравни форму со словом: wet — wetter (появилась вторая t), funny — funnier (y стала i), safe — safest (добавили только -st). А в cool — cooler всё как было.",
    "items": [
     {
      "task": "Нажми на формы, в которых при -er / -est *изменилось написание* слова (удвоение, y → i, только -r / -st).",
@@ -1000,7 +1000,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*the* — на месте: перед «самым» всегда the."
+      "2": "*the* — на месте: перед «самым» здесь нужен the. Ошибка в другом слове."
      },
      "retry": {
       "s": "This is the bigest room in our flat.",
@@ -1029,7 +1029,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "2": "*the* — на месте: перед «самым» всегда the."
+       "2": "*the* — на месте: перед «самым» здесь нужен the. Ошибка в другом слове."
       }
      }
     },

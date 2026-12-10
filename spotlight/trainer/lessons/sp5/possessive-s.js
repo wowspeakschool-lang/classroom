@@ -557,7 +557,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Oh no! I can close them."
+       "t": "Oh no! Let's close them."
       }
      ],
      "why": "Одна сестра — sister's; родители, братья — parents', brothers'; предмет — the windows of the house.",

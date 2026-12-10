@@ -238,8 +238,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{g:+} Yesterday I …",
-      "{r:−} I didn't … / {p:?} Did you …?"
+      "+ Yesterday I …",
+      "− I didn't … / ? Did you …?"
      ],
      "why": "2-я форма — в утверждении; после didn't и Did — начальная форма.",
      "cards": [
@@ -286,8 +286,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{g:+} Yesterday I …",
-       "{r:−} I didn't … / {p:?} Did you …?"
+       "+ Yesterday I …",
+       "− I didn't … / ? Did you …?"
       ],
       "why": "2-я форма — в утверждении; после didn't и Did — начальная форма.",
       "cards": [

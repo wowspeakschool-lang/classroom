@@ -420,16 +420,16 @@ window.LESSON = {
      }
     },
     {
-     "q": "Monkeys ___ eat meat.",
+     "q": "Elephants ___ eat meat.",
      "opts": [
       {
        "t": "don't",
        "ok": true,
-       "why": "Обезьян много — *they*: *don't*."
+       "why": "Слонов много — *they*: *don't*."
       },
       {
        "t": "doesn't",
-       "why": "doesn't — для he, she, it. Обезьян много: *don't*."
+       "why": "doesn't — для he, she, it. Слонов много: *don't*."
       },
       {
        "t": "aren't",
@@ -614,11 +614,11 @@ window.LESSON = {
          {
           "t": "doesn't",
           "ok": true,
-          "why": "Попугай один — *she*: *doesn't talk*."
+          "why": "Полли — *she*: *doesn't talk*."
          },
          {
           "t": "don't",
-          "why": "Попугай один — нужно *doesn't*."
+          "why": "Полли — *she*, нужно *doesn't*."
          },
          {
           "t": "isn't",
@@ -783,7 +783,7 @@ window.LESSON = {
          "doesn't",
          "does not"
         ],
-        "why": "Двоюродные братья — *they*, поэтому *don't*."
+        "why": "Двоюродных братьев и сестёр несколько — *they*, поэтому *don't*."
        },
        {
         "a": [
@@ -865,7 +865,7 @@ window.LESSON = {
        "s": "Do your cat sleep on your bed?",
        "ok": false,
        "why": "Кошка одна — *Does*: *Does* your cat sleep on your bed?",
-       "brief": "one cat → Does."
+       "brief": "кошка одна → Does."
       },
       {
        "s": "He don't eat meat.",

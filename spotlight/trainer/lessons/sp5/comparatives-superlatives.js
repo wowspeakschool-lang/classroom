@@ -67,7 +67,7 @@ window.LESSON = {
    {
     "bad": "January is coldest month of the year.",
     "good": "January is the coldest month of the year.",
-    "why": "Перед «самым» всегда *the*."
+    "why": "Перед «самым» нужен *the*."
    }
   ],
   "remember": "Двое — *than*. Самый — *the*. Короткое слово — *-er / -est*, длинное — *more / the most*.",
@@ -235,7 +235,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Snakes are ___ animals in the zoo.",
+      "q": "I think snakes are ___ animals in the zoo.",
       "opts": [
        {
         "t": "the most dangerous",
@@ -685,7 +685,7 @@ window.LESSON = {
          },
          {
           "t": "the most exciting",
-          "why": "*the most exciting* — «самое интересное». Здесь than: *more exciting*."
+          "why": "*the most exciting* — «самое захватывающее». Здесь than: *more exciting*."
          }
         ]
        },
@@ -1093,7 +1093,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*the* — на месте: перед «самым» всегда the."
+      "2": "*the* — на месте: перед «самым» нужен the. Ошибка в другом слове."
      },
      "retry": {
       "s": "This is the more beautiful park in the city.",
@@ -1122,7 +1122,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "2": "*the* — на месте: перед «самым» всегда the."
+       "2": "*the* — на месте: перед «самым» нужен the. Ошибка в другом слове."
       }
      }
     }

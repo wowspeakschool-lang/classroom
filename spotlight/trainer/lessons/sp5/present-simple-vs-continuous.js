@@ -628,7 +628,7 @@ window.LESSON = {
        "Ann",
        "Max"
       ],
-      "scene": "Анна звонит Максу вечером.",
+      "scene": "Энн звонит Максу вечером.",
       "lines": [
        {
         "who": 0,
@@ -636,12 +636,12 @@ window.LESSON = {
         "opts": [
          {
           "t": "are you doing",
-          "why": "Анна спрашивает, что Макс делает *сейчас* → *are you doing*.",
+          "why": "Энн спрашивает, что Макс делает *сейчас* → *are you doing*.",
           "ok": true
          },
          {
           "t": "do you do",
-          "why": "*What do you do?* — «Чем ты занимаешься (обычно)?». А Анна спрашивает про сейчас: *are you doing*."
+          "why": "*What do you do?* — «Чем ты занимаешься (обычно)?». А Энн спрашивает про сейчас: *are you doing*."
          },
          {
           "t": "you are doing",

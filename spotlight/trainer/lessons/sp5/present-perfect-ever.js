@@ -952,7 +952,7 @@ window.LESSON = {
         "brief": "haven't … yet — верно."
        },
        {
-        "s": "Dad has already booked a table.",
+        "s": "Dad has already booked the hotel.",
         "ok": true,
         "why": "Всё верно: *already* между has и V3.",
         "brief": "has already booked — верно."
@@ -1083,7 +1083,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*never* стоит верно. Лишнее отрицание — в слове перед ним."
+      "2": "*never* оставляем — оно уже значит «не». Лишнее отрицание — в слове перед ним."
      },
      "retry": {
       "s": "My dad hasn't never eaten sushi.",
@@ -1112,7 +1112,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "3": "*never* стоит верно. Лишнее отрицание — в слове перед ним."
+       "3": "*never* оставляем — оно уже значит «не». Лишнее отрицание — в слове перед ним."
       }
      }
     },

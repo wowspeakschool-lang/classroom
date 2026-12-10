@@ -839,7 +839,10 @@ window.LESSON = {
       ],
       "extraWhy": {
        "a": "*Art* начинается с гласной *A* — нужно *an*, а не a."
-      }
+      },
+      "alt": [
+       "An Art lesson is our first lesson."
+      ]
      }
     },
     {

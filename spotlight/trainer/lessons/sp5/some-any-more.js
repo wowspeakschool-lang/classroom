@@ -169,7 +169,7 @@ window.LESSON = {
       "why": "Одна штука (исчисляемое ед. ч.) — *a / an* в любом предложении. Мн. ч. и неисчисляемые — *some / any*.",
       "cards": [
        {
-        "t": "There's … onion in the soup.",
+        "t": "There's … onion in the bag.",
         "c": 0,
         "why": "Луковица одна — *an onion*."
        },
@@ -582,23 +582,23 @@ window.LESSON = {
      ],
      "other": "Впиши a, an, some или any. Одна штука — a / an; просьба — some.",
      "retry": {
-      "q": "There isn't ___ onion in the salad.",
+      "q": "There isn't ___ apple in my bag.",
       "answers": [
        "an"
       ],
-      "why": "Луковица одна — *an onion* (перед гласной an). В отрицании тоже *an*.",
+      "why": "Яблоко одно — *an apple* (перед гласной an). В отрицании тоже *an*.",
       "wrong": [
        {
         "a": [
          "any"
         ],
-        "why": "*any* — с мн. ч. и неисчисляемыми. Onion — одна штука: *an onion*."
+        "why": "*any* — с мн. ч. и неисчисляемыми. Apple — одна штука: *an apple*."
        },
        {
         "a": [
          "a"
         ],
-        "why": "Перед гласным звуком — *an*: an onion."
+        "why": "Перед гласным звуком — *an*: an apple."
        }
       ],
       "other": "Впиши a, an, some или any. Одна штука — a / an; просьба — some."
@@ -848,10 +848,10 @@ window.LESSON = {
         "brief": "Отрицание — any."
        },
        {
-        "s": "We haven't got any onion.",
+        "s": "I haven't got any ruler.",
         "ok": false,
-        "why": "Луковица одна — *an onion*: We haven't got an onion.",
-        "brief": "Одна штука — an."
+        "why": "Линейка одна — *a ruler*: I haven't got a ruler.",
+        "brief": "Одна штука — a."
        }
       ],
       "why": "Одна штука — *a / an* в любом предложении. Просьба — *some*. Мн. ч. в отрицании — *any*."
@@ -985,8 +985,8 @@ window.LESSON = {
         "why": "*crisps* — мн. ч., предложение — *some crisps*. В остальных — одна штука, там a / an."
        },
        {
-        "t": "There is … onion.",
-        "why": "Луковица одна — *an onion*."
+        "t": "There is … orange.",
+        "why": "Апельсин один — *an orange*."
        },
        {
         "t": "Is there … pencil?",

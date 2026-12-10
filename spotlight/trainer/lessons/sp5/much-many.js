@@ -1113,7 +1113,9 @@ window.LESSON = {
      "s": "There isn't many butter in the fridge.",
      "bad": 2,
      "fix": [
-      "much"
+      "much",
+      "a lot of",
+      "lots of"
      ],
      "why": "*butter* — неисчисляемое: *much*. There isn't much butter.",
      "wrong": [
@@ -1131,7 +1133,9 @@ window.LESSON = {
       "s": "We haven't got many rice.",
       "bad": 3,
       "fix": [
-       "much"
+       "much",
+       "a lot of",
+       "lots of"
       ],
       "why": "*rice* — неисчисляемое: *much*. We haven't got much rice.",
       "wrong": [
@@ -1151,7 +1155,9 @@ window.LESSON = {
      "s": "Are there much people at the party?",
      "bad": 2,
      "fix": [
-      "many"
+      "many",
+      "a lot of",
+      "lots of"
      ],
      "why": "*people* — люди, их можно посчитать: Are there *many* people?",
      "wrong": [
@@ -1169,7 +1175,9 @@ window.LESSON = {
       "s": "Is there many cheese on the pizza?",
       "bad": 2,
       "fix": [
-       "much"
+       "much",
+       "a lot of",
+       "lots of"
       ],
       "why": "*cheese* — неисчисляемое: *much*. Is there much cheese?",
       "wrong": [

@@ -612,7 +612,7 @@ window.LESSON = {
         "why": "Сами предлагаем помочь — *Can I carry…?*"
        },
        {
-        "l": "Видишь, что сосед ищет дорогу.",
+        "l": "Видишь, что турист ищет дорогу.",
         "r": "Can I show you the way?",
         "why": "Сами предлагаем помочь — *Can I show…?*"
        },
@@ -918,8 +918,16 @@ window.LESSON = {
       ],
       "extraWhy": {
        "I": "Окно закрывает собеседник — *you*: *Can you close…?*"
-      }
-     }
+      },
+      "alt": [
+       "Can you please close the window?",
+       "Please can you close the window?"
+      ]
+     },
+     "alt": [
+      "Can you please pass me the salt?",
+      "Please can you pass me the salt?"
+     ]
     },
     {
      "ru": "Давай я покажу тебе дорогу?",
@@ -990,22 +998,22 @@ window.LESSON = {
      ],
      "opts": [
       "I",
-      "we",
-      "they"
+      "me",
+      "my"
      ],
      "why": "Вода нужна тебе — просим так: *Can I have…?*",
      "wrong": [
       {
        "a": [
-        "we"
+        "me"
        ],
-       "why": "Просит один человек для себя — *I*: *Can I have…?*"
+       "why": "*me* — «мне, меня», вопрос так не начинают. Нужно *I*: *Can I have…?*"
       },
       {
        "a": [
-        "they"
+        "my"
        ],
-       "why": "Воду просишь ты для себя — *I*: *Can I have…?*"
+       "why": "*my* — «мой», после него нужна вещь. Нужно *I*: *Can I have…?*"
       }
      ],
      "pick": {
@@ -1019,22 +1027,22 @@ window.LESSON = {
       ],
       "opts": [
        "I",
-       "we",
-       "they"
+       "me",
+       "my"
       ],
       "why": "Мороженое нужно тебе — просим так: *Can I have…?*",
       "wrong": [
        {
         "a": [
-         "we"
+         "me"
         ],
-        "why": "Просит один человек для себя — *I*: *Can I have…?*"
+        "why": "*me* — «мне, меня», вопрос так не начинают. Нужно *I*: *Can I have…?*"
        },
        {
         "a": [
-         "they"
+         "my"
         ],
-        "why": "Мороженое просишь ты для себя — *I*: *Can I have…?*"
+        "why": "*my* — «мой», после него нужна вещь. Нужно *I*: *Can I have…?*"
        }
       ],
       "pick": {

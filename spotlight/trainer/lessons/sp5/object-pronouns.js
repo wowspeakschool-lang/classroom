@@ -729,7 +729,8 @@ window.LESSON = {
      "src": "Dad reads stories to *my sister and me*.",
      "task": "Замени my sister and me.",
      "answers": [
-      "Dad reads stories to us."
+      "Dad reads stories to us.",
+      "Dad reads us stories."
      ],
      "why": "Сестра и я — мы; после *to* — *us*.",
      "wrong": [
@@ -922,7 +923,7 @@ window.LESSON = {
      "retry": {
       "ru": "Я хочу пойти с ними.",
       "words": [
-       "i",
+       "I",
        "want",
        "to",
        "go",

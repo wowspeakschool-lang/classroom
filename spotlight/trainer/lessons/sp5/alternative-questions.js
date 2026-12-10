@@ -53,11 +53,11 @@ window.LESSON = {
    {
     "bad": "Yes, I am.",
     "good": "I'm from Bristol.",
-    "why": "Это ответ на *Are you from Bristol or London?* На вопрос с or не отвечают Yes / No."
+    "why": "Вопрос был *Are you from Bristol or London?* На вопрос с or не отвечают Yes / No."
    }
   ],
   "remember": "Сначала {b:глагол} (Are, Is, Have, Has, Do, Does), потом *кто*, потом выбор с {p:or}. В ответе — выбранный вариант.",
-  "note": "Со *Does* после or можно повторить начало: Does he work {p:or} *does he* go to school? А можно короче: Does he work or go to school?",
+  "note": "В вопросе с *Does* после or можно повторить начало: Does he work {p:or} *does he* go to school? А можно короче: Does he work or go to school?",
   "examples": [
    {
     "en": "Are you in Class 5 or Class 6?",
@@ -315,8 +315,14 @@ window.LESSON = {
       ],
       "extraWhy": {
        "does": "Здесь нет обычного глагола — «какая школа» говорим с be: *Is your school…?*"
-      }
-     }
+      },
+      "alt": [
+       "Is your school small or big?"
+      ]
+     },
+     "alt": [
+      "Are you twelve or eleven?"
+     ]
     },
     {
      "ru": "Люси ездит в школу на автобусе или ходит пешком?",
@@ -372,8 +378,14 @@ window.LESSON = {
       ],
       "extraWhy": {
        "has": "После *Does* — *have*, а не has: *Does Sam have lunch…?*"
-      }
-     }
+      },
+      "alt": [
+       "Does Sam have lunch at home or at school?"
+      ]
+     },
+     "alt": [
+      "Does Lucy go to school on foot or by bus?"
+     ]
     }
    ]
   },

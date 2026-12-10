@@ -1232,16 +1232,11 @@ window.LESSON = {
      "s": "This shells are from the Black Sea.",
      "bad": 0,
      "fix": [
-      "These"
+      "These",
+      "Those"
      ],
-     "why": "Ракушек много → *These* shells.",
+     "why": "Ракушек много → *These* shells (если они далеко — *Those* shells, тоже верно).",
      "wrong": [
-      {
-       "a": [
-        "Those"
-       ],
-       "why": "«Эти» ракушки рядом — *These*; those — «те, вон те»."
-      },
       {
        "a": [
         "That"
@@ -1257,16 +1252,11 @@ window.LESSON = {
       "s": "This coins are from Spain.",
       "bad": 0,
       "fix": [
-       "These"
+       "These",
+       "Those"
       ],
-      "why": "Монет много → *These* coins.",
+      "why": "Монет много → *These* coins (если они далеко — *Those* coins, тоже верно).",
       "wrong": [
-       {
-        "a": [
-         "Those"
-        ],
-        "why": "«Эти» монеты рядом — *These*; those — «те, вон те»."
-       },
        {
         "a": [
          "That"
