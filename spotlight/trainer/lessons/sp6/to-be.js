@@ -1247,12 +1247,12 @@ window.LESSON = {
       "1": "*parents* — верно. Их двое — значит, меняем глагол."
      },
      "retry": {
-      "s": "The children is in the garden.",
-      "bad": 2,
+      "s": "Tom and Kate is in the garden.",
+      "bad": 3,
       "fix": [
        "are"
       ],
-      "why": "Дети — they: *are*.",
+      "why": "Том и Кейт — they: *are*.",
       "wrong": [
        {
         "a": [
@@ -1268,17 +1268,17 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "1": "*children* — верно. Их много — значит, меняем глагол."
+       "2": "*Kate* — верно. Их двое — значит, меняем глагол."
       }
      }
     },
     {
-     "s": "Are your sister at school?",
+     "s": "Are Kate at school today?",
      "bad": 0,
      "fix": [
       "Is"
      ],
-     "why": "Сестра — she: *Is your sister…?*",
+     "why": "Кейт — she: *Is Kate…?*",
      "wrong": [
       {
        "a": [
@@ -1294,7 +1294,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*sister* — верно. Она одна — значит, меняем начало вопроса."
+      "1": "*Kate* — верно. Она одна — значит, меняем начало вопроса."
      },
      "retry": {
       "s": "Are he your cousin?",

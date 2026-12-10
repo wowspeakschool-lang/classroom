@@ -39,7 +39,7 @@ window.LESSON = {
     [
      "{p:on}",
      "сторона, этаж",
-     "{p:on} the left / {p:on} the right\nслева / справа\n{p:on} the first floor\nна этаже"
+     "{p:on} the left / {p:on} the right\nслева / справа\n{p:on} the first floor\nна втором этаже (в Британии)"
     ]
    ]
   },

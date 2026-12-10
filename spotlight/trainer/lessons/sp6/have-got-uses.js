@@ -1139,8 +1139,8 @@ window.LESSON = {
    "hint": "Какой? (tall, short, slim, old) — *is / are*. Что у него есть? (eyes, hair, a beard, a tail, a brother) — *has got / have got*.",
    "items": [
     {
-     "s": "My best friend is blue eyes and fair hair.",
-     "bad": 3,
+     "s": "My best friend Kate is got blue eyes and fair hair.",
+     "bad": 4,
      "fix": [
       "has"
      ],
@@ -1155,7 +1155,7 @@ window.LESSON = {
        "a": [
         "have"
        ],
-       "why": "*have* — для I, you, we, they. Друг один — *has*."
+       "why": "*have* — для I, you, we, they. Кейт — she: *has*."
       },
       {
        "a": [
@@ -1165,7 +1165,8 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*friend* — верно."
+      "5": "*got* — верно. Ошибка перед ним.",
+      "3": "*Kate* — верно."
      },
      "retry": {
       "s": "My grandma is got grey hair.",
@@ -1288,12 +1289,12 @@ window.LESSON = {
       "2": "*got* — верно. Ошибка перед ним."
      },
      "retry": {
-      "s": "My cousins has got a big dog.",
-      "bad": 2,
+      "s": "My cousins Ann and Kate has got a big dog.",
+      "bad": 5,
       "fix": [
        "have"
       ],
-      "why": "Двоюродных братьев несколько — *have* got.",
+      "why": "Энн и Кейт — they: *have* got.",
       "opts": [
        "have",
        "are",
@@ -1314,7 +1315,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "3": "*got* — верно. Ошибка перед ним."
+       "6": "*got* — верно. Ошибка перед ним."
       }
      }
     }
@@ -1326,7 +1327,7 @@ window.LESSON = {
    "hint": "С has got — то, что у человека есть (глаза, волосы, родственники). Слова «какой» (tall, slim, old) — с is.",
    "items": [
     {
-     "q": "Четыре слова подходят к предложению My uncle's got ___. Какое — нет?",
+     "q": "Четыре варианта подходят к предложению My uncle's got ___. Какое — нет?",
      "cards": [
       {
        "t": "a beard",
@@ -1352,7 +1353,7 @@ window.LESSON = {
      ],
      "why": "a beard, two sons, brown eyes, a moustache — то, что у него есть. tall — «какой», с is.",
      "retry": {
-      "q": "Четыре слова подходят к предложению My aunt's got ___. Какое — нет?",
+      "q": "Четыре варианта подходят к предложению My aunt's got ___. Какое — нет?",
       "cards": [
        {
         "t": "curly hair",
