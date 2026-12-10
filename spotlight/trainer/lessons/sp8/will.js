@@ -820,17 +820,16 @@ window.LESSON = {
      "why": "После will / 'll и shall — глагол без to и без -s: wear, visit, bring, show.",
      "retry": {
       "task": "Нажми на глаголы, которые стоят после will / 'll или Shall I — что будет сделано.",
-      "text": "Hi Tom! Thanks for the invitation. I'll come to your party on Saturday, I promise. My sister will make a cake for you. Shall I buy some balloons? See you soon!",
+      "text": "Hi Tom! I'll come to your party on Saturday, I promise. My sister will make a cake for you. Shall I buy some balloons? See you soon!",
       "ok": [
-       7,
-       18,
-       25
+       3,
+       14,
+       21
       ],
       "notes": {
-       "6": "*I'll* = I will. Отмечай глагол после него: come.",
-       "14": "*promise* — «обещаю» — это говорится сейчас. А обещанное действие — come.",
-       "28": "*See you soon!* — «До встречи!», здесь нет will.",
-       "2": "*Thanks* — «спасибо», это не глагол после will."
+       "2": "*I'll* = I will. Отмечай глагол после него: come.",
+       "10": "*promise* — «обещаю» — это говорится сейчас. А обещанное действие — come.",
+       "24": "*See you soon!* — «До встречи!», здесь нет will."
       },
       "why": "После will / 'll и shall — глагол без to и без -s: come, make, buy."
      }
@@ -1038,7 +1037,7 @@ window.LESSON = {
       {
        "s": "Shall he open the window?",
        "ok": false,
-       "why": "Shall здесь — только с I и we: *Shall I* open the window?",
+       "why": "Shall в таких вопросах — только с I и we: *Shall I* open the window?",
        "brief": "Shall — с I и we."
       },
       {
@@ -1083,7 +1082,7 @@ window.LESSON = {
        {
         "s": "Shall they come with us?",
         "ok": false,
-        "why": "Shall здесь — только с I и we: *Shall we* go with them?",
+        "why": "Shall в таких вопросах — только с I и we. Можно спросить: *Shall we* invite them?",
         "brief": "Shall — с I и we."
        },
        {

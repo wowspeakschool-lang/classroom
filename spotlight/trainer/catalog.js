@@ -2720,6 +2720,57 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 2 · Food & Shopping",
+     "topics": [
+      {
+       "topic": "Articles (a/an/the/zero)",
+       "lessons": [
+        {
+         "id": "sp8-articles",
+         "title": "Articles: a cake, the moon, play the piano, cats like milk",
+         "href": "lessons/sp8/articles.html",
+         "video": true
+        },
+        {
+         "id": "sp8-articles-zero",
+         "title": "Articles: the cake I bought, go to school, play tennis on Monday",
+         "href": "lessons/sp8/articles-zero.html",
+         "video": true
+        },
+        {
+         "id": "sp8-articles-names",
+         "title": "Articles: the Thames, Africa, the Ritz, Victoria Station, the Smiths",
+         "href": "lessons/sp8/articles-names.html",
+         "video": false
+        },
+        {
+         "id": "sp8-articles-a-an",
+         "title": "Articles: twice a week, £2 a kilo, a cold — but flu",
+         "href": "lessons/sp8/articles-a-an.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect",
+       "lessons": [
+        {
+         "id": "sp8-present-perfect-form",
+         "title": "Present Perfect: I have cooked, she has tried, they've stopped",
+         "href": "lessons/sp8/present-perfect-form.html",
+         "video": false
+        },
+        {
+         "id": "sp8-present-perfect-uses",
+         "title": "Present Perfect: I've lost my key, I've just eaten, three apples today",
+         "href": "lessons/sp8/present-perfect-uses.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 7 · Education",
      "topics": [
       {

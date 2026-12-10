@@ -3436,6 +3436,82 @@
     "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
     "Modal verbs (deduction): can't/couldn't — невозможность (о настоящем)"
    ]
+  },
+  {
+   "id": "sp8-articles",
+   "grade": 8,
+   "title": "Articles: a cake, the moon, play the piano, cats like milk",
+   "file": "lessons/sp8/articles.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles (a/an/the/zero): a/an — первое упоминание, значение «один»",
+    "Articles (a/an/the/zero): the — уникальные объекты, музыкальные инструменты, исторические события",
+    "Articles (a/an/the/zero): нулевой артикль — мн. ч. и неисчисляемые в общем значении"
+   ]
+  },
+  {
+   "id": "sp8-articles-zero",
+   "grade": 8,
+   "title": "Articles: the cake I bought, go to school, play tennis on Monday",
+   "file": "lessons/sp8/articles-zero.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles (a/an/the/zero): the — известный, упомянутый ранее предмет",
+    "Articles (a/an/the/zero): нулевой артикль — school, hospital, church, bed по назначению",
+    "Articles (a/an/the/zero): нулевой артикль — имена, спорт, дни, месяцы, праздники, цвета, напитки, еда, языки"
+   ]
+  },
+  {
+   "id": "sp8-articles-names",
+   "grade": 8,
+   "title": "Articles: the Thames, Africa, the Ritz, Victoria Station, the Smiths",
+   "file": "lessons/sp8/articles-names.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles (a/an/the/zero): the и нулевой — географические названия",
+    "Articles (a/an/the/zero): the и нулевой — театры, отели, музеи, газеты; названия с именем (Victoria Station, Harrods)",
+    "Articles (a/an/the/zero): the — люди: фамилии, титулы, the + прилагательное (the rich)"
+   ]
+  },
+  {
+   "id": "sp8-articles-a-an",
+   "grade": 8,
+   "title": "Articles: twice a week, £2 a kilo, a cold — but flu",
+   "file": "lessons/sp8/articles-a-an.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles (a/an/the/zero): a/an = per; деньги, дроби, меры, частота, скорость",
+    "Articles (a/an/the/zero): a/an с болезнями (a cold, но flu)"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-form",
+   "grade": 8,
+   "title": "Present Perfect: I have cooked, she has tried, they've stopped",
+   "file": "lessons/sp8/present-perfect-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: V3 правильных глаголов (-ed, орфография)"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-uses",
+   "grade": 8,
+   "title": "Present Perfect: I've lost my key, I've just eaten, three apples today",
+   "file": "lessons/sp8/present-perfect-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — результат в настоящем",
+    "Present Perfect: значение — недавно завершённое действие (just)",
+    "Present Perfect: значение — незаконченный период (today, this week, so far)"
+   ]
   }
  ]
 }

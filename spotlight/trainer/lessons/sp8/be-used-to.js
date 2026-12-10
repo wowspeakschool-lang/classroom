@@ -43,13 +43,13 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{p:used to} {b:V}",
-      "She used to {b:walk} to school.\nРаньше она ходила в школу пешком.",
+      "{b:раньше}",
+      "She {p:used to} {b:walk} to school.\nРаньше она ходила в школу пешком.",
       "to — как в want to go: дальше глагол"
      ],
      [
-      "{p:is used to} {o:V-ing}",
-      "She is used to {o:walking} to school.\nОна привыкла ходить в школу пешком.",
+      "{o:привыкла}",
+      "She {p:is used to} {o:walking} to school.\nОна привыкла ходить в школу пешком.",
       "to — это «к»: привыкла *к чему?* — к ходьбе"
      ]
     ]
@@ -67,7 +67,7 @@ window.LESSON = {
      ],
      [
       "{o:в прошлом}",
-      "I was used to it. / I got used to it.\nЯ был привычен. / Я привык (со временем)."
+      "I was used to it. / I got used to it.\nЯ тогда уже привык. / Я привык (со временем)."
      ],
      [
       "{b:в будущем}",
