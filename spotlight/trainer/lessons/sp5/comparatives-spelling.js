@@ -27,7 +27,7 @@ window.LESSON = {
      "large, wise, safe, late"
     ],
     [
-     "Согласная + *-y*\n(sunn{o:y}, happ{o:y})",
+     "Согласная + *y*\n(sunn{o:y}, happ{o:y})",
      "{o:y} меняем на {o:i}:\nsunn{o:i}er, the sunn{o:i}est\nсолнечнее, самый солнечный",
      "happy, easy, funny, windy, cloudy"
     ],
