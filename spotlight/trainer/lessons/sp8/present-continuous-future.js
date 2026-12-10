@@ -443,7 +443,7 @@ window.LESSON = {
         },
         {
          "t": "do you do",
-         "why": "What do you do? — «Чем ты занимаешься / кем работаешь?». О планах на субботу — *are you doing*."
+         "why": "What do you do on Saturday? — «Что ты обычно делаешь по субботам?». О планах на эту субботу — *are you doing*."
         },
         {
          "t": "you are doing",
@@ -936,7 +936,7 @@ window.LESSON = {
        {
         "s": "I'm seeing the doctor on Monday.",
         "ok": true,
-        "why": "Записан к врачу на понедельник: I'm seeing (= встречаюсь). Всё верно.",
+        "why": "Записан к врачу на понедельник: I'm seeing the doctor (= у меня приём). Всё верно.",
         "brief": "Договорённость — I'm seeing."
        },
        {

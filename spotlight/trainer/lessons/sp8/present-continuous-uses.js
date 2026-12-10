@@ -183,7 +183,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Впиши глагол в Present Continuous",
-   "hint": "am / is / are + глагол с -ing. Смотри, кто делает: one person — is, many — are, I — am.",
+   "hint": "am / is / are + глагол с -ing. Смотри, кто делает: один — is, несколько — are, I — am.",
    "items": [
     {
      "q": "Look! Our new neighbours ___ (move) in next door.",
@@ -1080,31 +1080,38 @@ window.LESSON = {
      }
     },
     {
-     "src": "I read a lot of books. (these days)",
-     "task": "Перепиши так, чтобы было понятно: это в эти дни, временно.",
+     "src": "We have lessons in the hall. (this week)",
+     "task": "Перепиши так, чтобы было понятно: это только на этой неделе.",
      "answers": [
-      "I'm reading a lot of books these days.",
-      "I am reading a lot of books these days.",
-      "These days I'm reading a lot of books.",
-      "These days I am reading a lot of books."
+      "We're having lessons in the hall this week.",
+      "We are having lessons in the hall this week.",
+      "This week we're having lessons in the hall.",
+      "This week we are having lessons in the hall."
      ],
-     "why": "*these days* — временно: *I'm reading* a lot of books these days.",
+     "why": "*this week* — временно: *We're having* lessons in the hall this week.",
      "wrong": [
       {
        "a": [
-        "I read a lot of books these days."
+        "We have lessons in the hall this week."
        ],
-       "why": "read — так говорят о постоянном. Временно — *I'm reading*."
+       "why": "have — так говорят о постоянном. Временно — *We're having*."
       },
       {
        "a": [
-        "I'm read a lot of books these days.",
-        "I am read a lot of books these days."
+        "We're haveing lessons in the hall this week.",
+        "We are haveing lessons in the hall this week."
        ],
-       "why": "После am — глагол с -ing: *reading*."
+       "why": "У have перед -ing e выпадает: *having*."
+      },
+      {
+       "a": [
+        "We're have lessons in the hall this week.",
+        "We are have lessons in the hall this week."
+       ],
+       "why": "После are — глагол с -ing: *having*."
       }
      ],
-     "other": "Поставь am перед глаголом, добавь -ing и в конце — these days.",
+     "other": "Поставь are перед глаголом, добавь -ing и в конце — this week.",
      "retry": {
       "src": "My sister helps in the shop. (this summer)",
       "task": "Перепиши так, чтобы было понятно: это только этим летом.",
