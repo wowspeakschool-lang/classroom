@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Present Simple",
  "title": "he plays, she watches, he studies",
  "memo": {
-  "rule": "Говорим про *одного* (he, she, it, Lulu) — к действию добавляем {o:-s} или {o:-es}. Смотри на *конец* слова!",
+  "rule": "Говорим про *одного* (he, she, it, Lulu) — к действию добавляем на конце {o:s} или {o:es}. Смотри на *конец* слова!",
   "tables": [
    {
     "title": "Как написать",

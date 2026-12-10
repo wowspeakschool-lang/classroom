@@ -537,6 +537,9 @@ window.LESSON = {
       "in"
      ],
      "answer": "I get up at seven o'clock.",
+     "alt": [
+      "At seven o'clock I get up."
+     ],
      "why": "Время по часам — *at* seven o'clock.",
      "extraWhy": {
       "in": "*in* — для частей дня (in the morning). Время по часам — *at*."
@@ -556,6 +559,9 @@ window.LESSON = {
        "on"
       ],
       "answer": "I go to bed at nine o'clock.",
+      "alt": [
+       "At nine o'clock I go to bed."
+      ],
       "why": "Время по часам — *at* nine o'clock.",
       "extraWhy": {
        "on": "*on* — для дней недели (on Monday). Время по часам — *at*."

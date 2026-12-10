@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Past Simple: played, worked",
  "video": "7+/Past Simple regular+a funny story.mp4",
  "memo": {
-  "rule": "Рассказываем, что было *в прошлом* (вчера, давно), — прибавляем к глаголу {o:-ed}. Для всех — I, he, they — одинаково.",
+  "rule": "Рассказываем, что было *в прошлом* (вчера, давно)? Прибавляем к глаголу {o:-ed}. Для всех — I, he, they — одинаково.",
   "table": {
    "head": [
     "",
