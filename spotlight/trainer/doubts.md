@@ -1,0 +1,39 @@
+# Спорные места для файла «Что проверить» (пункт 60)
+
+Формат: класс · урок — что спорно (как сейчас сделано).
+
+## Spotlight 3–7 (собрано по ходу вычитки)
+- лексика вне учебника, заменённая или оставленная: waiter, sunglasses, cookies, freckles/moustache
+- some/any; место often; have got: «don't have», «Yes, it has»
+- 6–7 · traveling считается ошибкой (по учебнику travelling)
+- 7 · «never can sleep»; «smells wonderfully» — ошибка
+- 7 · «Would you like any…?» — ошибка
+- 7 · «more clever» — ошибка
+- 7 · «If it snows we'll…» без запятой — ошибка
+- 7 · at dawn; «Penguins live in Antarctica»
+- 7 · возвратные: dress/hide yourself
+- 7 · at present
+- 7 · will-hopes: «Kate 14 tomorrow / party tonight» (не меняли из-за индексов)
+- 7 · повелительное «Fasten your seat belt»
+- 7 · needn't: «Dad needn't get up early»
+
+## Spotlight 8
+- conditionals-2-were · «If I was you» — ошибка (по учебнику только were в совете)
+- conditionals-continuous · «hadn't played» вместо «hadn't been playing» — ошибка (в задании требуется Continuous)
+- should · урок только про утвердительный совет; в видео есть shouldn't и вопросы
+- should-ought-to · «didn't need to» засчитывается
+- articles-names, articles-a-an · Lake Baikal / the Baikal, the High Street, болезни с a — только по списку учебника
+- past-simple-uses · «yesterday night» — ошибка (last night)
+- past-simple-ed · американское traveled — ошибка
+- reported-commands · «told me to not…», «Would you want…?», this → that в пересказе — ошибка
+- could-was-able-to · для общей способности принимается и was able to
+- nouns-singular-plural · police всегда с are (в каталоге «ед. или мн. ч.»)
+- future-forms · will при видимых признаках («Look at those clouds! It will rain») — ошибка
+- to-infinitive-more · «and to help» засчитывается
+- indirect-questions · if/whether не взяты (это 9 класс)
+- present-simple-form · пометка «have → has» в памятке
+- past-simple-questions · «Yes, he helped» — ошибка (учим краткий ответ)
+- will · «Shall they come with us?» — ошибка
+- be-going-to · прогноз по признакам вынесен в be-going-to-uses
+- too-enough-more · «too young for driving» — ошибка (задание на too … to)
+- В 8 классе нет уроков для ссылок: Quantifiers (a few/few, a lot of, much/many), модальная вероятность, «can't как запрет», «must только в настоящем» — цели ссылок в 8 классе нет

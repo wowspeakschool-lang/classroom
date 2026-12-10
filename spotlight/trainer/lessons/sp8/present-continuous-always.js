@@ -351,7 +351,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Брат и сестра спорят",
-   "hint": "Раздражает: am / is / are + always / constantly + -ing. Меняется: is getting …er.",
+   "hint": "Раздражает: am / is / are + always / constantly + -ing. Меняется (становится больше, лучше, грязнее…): am / is / are + -ing.",
    "items": [
     {
      "names": [

@@ -882,7 +882,11 @@ window.LESSON = {
       "If it were not raining, we could go cycling.",
       "If it were not raining, we would go cycling.",
       "If it was not raining, we could go cycling.",
-      "If it was not raining, we would go cycling."
+      "If it was not raining, we would go cycling.",
+      "If it weren't raining, we'd go cycling.",
+      "If it wasn't raining, we'd go cycling.",
+      "If it were not raining, we'd go cycling.",
+      "If it was not raining, we'd go cycling."
      ],
      "why": "Дождь идёт сейчас → *If it wasn't (weren't) raining*; не можем → *could go*.",
      "wrong": [
@@ -926,7 +930,11 @@ window.LESSON = {
        "If my sister were not using the laptop, I could do my project.",
        "If my sister were not using the laptop, I would do my project.",
        "If my sister was not using the laptop, I could do my project.",
-       "If my sister was not using the laptop, I would do my project."
+       "If my sister was not using the laptop, I would do my project.",
+       "If my sister weren't using the laptop, I'd do my project.",
+       "If my sister wasn't using the laptop, I'd do my project.",
+       "If my sister were not using the laptop, I'd do my project.",
+       "If my sister was not using the laptop, I'd do my project."
       ],
       "why": "Сестра сейчас за ноутбуком → *wasn't (weren't) using*; не могу → *could do*.",
       "wrong": [

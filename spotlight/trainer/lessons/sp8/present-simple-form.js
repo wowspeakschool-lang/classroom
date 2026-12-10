@@ -555,7 +555,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Новый сосед",
-   "hint": "*-s* — только когда речь об одном: he, she, it, Tom, my mum. После I, you, we, they (и «много»: my friends) — глагол без -s. Не забудь про написание: says, studies, plays.",
+   "hint": "*-s* — только когда речь об одном: he, she, it, Tom, my mum. После I, you, we, they (и «много»: my friends) — глагол без -s. Не забудь про написание: согласная + y → -ies, гласная + y → просто -s.",
    "items": [
     {
      "names": [
