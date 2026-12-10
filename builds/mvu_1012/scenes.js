@@ -165,7 +165,7 @@ function build() {
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
   add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
-    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:9%' }, '🔊 Listen'); n.append(hear);
+    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:15%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
     const play = () => { heard = true; say('criminal'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
     hear.onclick = play;
@@ -193,8 +193,8 @@ function build() {
     put(n, 'obj/safe_open_v2', 50, 96, 66, '');
     let stage = 0, sbox = null;
     const set = v => { stage = v; S.fstage = Math.max(S.fstage || 0, v); save(); };
-    const give = quick => { set(1); [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => { if (quick) { put(n, evImg(k), [12, 24, 33][i], 62, h, 'gift'); return; } setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [12, 24, 33][i] + '%'; })); SND.whoosh(); }, i * 350); }); };
-    const formula = quick => { set(2); $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 45.5, 72, 26, quick ? 'glow' : 'popin glow'); if (!quick) { SND.key(); confetti(); } };
+    const give = quick => { set(1); [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => { if (quick) { put(n, evImg(k), [7, 15.5, 23.5][i], 62, h, 'gift'); return; } setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [7, 15.5, 23.5][i] + '%'; })); SND.whoosh(); }, i * 350); }); };
+    const formula = quick => { set(2); $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 48.6, 62.4, 15, quick ? 'glow' : 'popin glow'); if (!quick) { SND.key(); confetti(); } };
     const stars = () => { set(3); sbox = starsBox(n); if (S.rating) sbox.querySelectorAll('button').forEach((x, j) => x.classList.toggle('on', j < S.rating)); };
     // бонус для сильных: папка открывает вопросы «за преступника», Next с них возвращает сюда
     const sf = el('button', { cls: 'sfile' }, el('span', {}, '🔒'), 'SECRET FILE'); sf.onclick = () => { SND.pop(); show('portrait'); }; n.append(sf);
