@@ -774,7 +774,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Где изменилось написание?",
-   "hint": "Сравни форму со словом: big — bigger (появилась вторая g), sunny — sunnier (y стала i), nice — nicest (e не удвоилась). А в cold — colder всё как было.",
+   "hint": "Сравни форму со словом: big — bigger (появилась вторая g), sunny — sunnier (y стала i), nice — nicest (добавили только -st). А в cold — colder всё как было.",
    "items": [
     {
      "task": "Нажми на формы, в которых при -er / -est *изменилось написание* слова (удвоение, y → i, только -r / -st).",
