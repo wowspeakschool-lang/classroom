@@ -432,7 +432,7 @@ window.LESSON = {
      ],
      "other": "Слово кончается на f. Что с ним происходит?",
      "retry": {
-      "q": "My uncle and his brother came with their ___. (wife)",
+      "q": "My two uncles are at the party with their ___. (wife)",
       "answers": [
        "wives"
       ],
@@ -682,11 +682,11 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "I can see two ___ under the table too.",
+        "t": "OK! And look, I've got lots of party ___ on my phone!",
         "opts": [
          {
           "t": "videos",
-          "why": "Ну, конечно, это видеокассеты? Нет — тут речь о дисках с видео: video — только s: *videos*.",
+          "why": "video — исключение, только s: *videos*.",
           "ok": true
          },
          {
@@ -694,8 +694,8 @@ window.LESSON = {
           "why": "video — исключение: *videos*, без e."
          },
          {
-          "t": "vidoes",
-          "why": "Так слово не пишется: *videos*."
+          "t": "video",
+          "why": "Видео много — нужно окончание s: *videos*."
          }
         ]
        }
@@ -1197,8 +1197,8 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "My uncles came with their wifes.",
-      "bad": 5,
+      "s": "My uncles and their wifes are here.",
+      "bad": 4,
       "fix": [
        "wives"
       ],

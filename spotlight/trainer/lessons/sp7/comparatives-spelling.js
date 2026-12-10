@@ -17,29 +17,29 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "обычное",
+     "обычное:\n*tall*",
      "+ {o:er} / {o:est}",
-     "tall → tall{o:er} → tall{o:est}"
+     "tall{o:er}\ntall{o:est}"
     ],
     [
-     "на {p:-e}",
+     "на {p:-e}:\n*wide*",
      "+ {o:r} / {o:st}",
-     "wide → wide{o:r} → wide{o:st}"
+     "wide{o:r}\nwide{o:st}"
     ],
     [
-     "одна гласная + одна согласная",
+     "одна гласная + одна согласная:\n*big, hot*",
      "согласную *удваиваем*",
-     "big → bi{o:gg}er → bi{o:gg}est\nhot → ho{o:tt}er"
+     "bi{o:gg}er, bi{o:gg}est\nho{o:tt}er, ho{o:tt}est"
     ],
     [
-     "согласная + {p:y}",
+     "согласная + {p:y}:\n*ugly, funny*",
      "y → {o:i}",
-     "ugly → ugl{o:i}er → ugl{o:i}est\nfunny → funn{o:i}er"
+     "ugl{o:i}er, ugl{o:i}est\nfunn{o:i}er, funn{o:i}est"
     ],
     [
-     "два слога на {p:-ow}, {p:-er}",
+     "два слога на {p:-ow}, {p:-er}:\n*narrow, clever*",
      "+ {o:er} / {o:est}",
-     "narrow → narrow{o:er}\nclever → clever{o:er}"
+     "narrow{o:er}\nclever{o:er}"
     ]
    ]
   },

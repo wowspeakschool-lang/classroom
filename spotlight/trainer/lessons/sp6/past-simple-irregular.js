@@ -403,7 +403,7 @@ window.LESSON = {
    "hint": "Все глаголы здесь неправильные: -ed не добавляем, берём особую форму из таблицы.",
    "items": [
     {
-     "q": "We ___ (see) a lot of old castles in Scotland.",
+     "q": "Last summer we ___ (see) a lot of old castles in Scotland.",
      "answers": [
       "saw"
      ],
@@ -425,7 +425,7 @@ window.LESSON = {
      ],
      "other": "Вспомни: see → ?",
      "retry": {
-      "q": "My cousin ___ (take) lots of photos on holiday.",
+      "q": "Yesterday my cousin ___ (take) lots of photos at the zoo.",
       "answers": [
        "took"
       ],
@@ -450,7 +450,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Ann ___ (swim) in the sea every morning.",
+     "q": "On holiday last year Ann ___ (swim) in the sea every morning.",
      "answers": [
       "swam"
      ],
@@ -472,7 +472,7 @@ window.LESSON = {
      ],
      "other": "Вспомни: swim → ?",
      "retry": {
-      "q": "Ben ___ (ride) a camel in Egypt.",
+      "q": "Two years ago Ben ___ (ride) a camel in Egypt.",
       "answers": [
        "rode"
       ],
