@@ -38,29 +38,24 @@ window.LESSON = {
     "title": "Что идёт после",
     "head": [
      "Слово",
-     "После него",
+     "Что дальше",
      "Пример"
     ],
     "rows": [
      [
       "*both*",
-      "много: ticket{o:s}\nглагол без -s",
+      "ticket{o:s}\nглагол без -s",
       "Both of them {o:are} from Canada.\nОни оба из Канады."
      ],
      [
       "*either*\n*neither*",
-      "один: ticket",
+      "ticket — один",
       "Neither country {b:was} cheap.\nНи одна из двух стран не была дешёвой."
      ],
      [
       "*neither of*\n*none of*",
-      "глагол можно и так, и так",
-      "None of us {b:has} / {o:have} been to Japan.\nНикто из нас не был в Японии."
-     ],
-     [
-      "*none of*",
-      "{g:us, you, them}\nне we",
-      "None of {g:us} had a guidebook.\nНи у кого из нас не было путеводителя."
+      "{g:us, you, them}\n{b:has} или {o:have} — оба верно",
+      "None of {g:us} {b:has} / {o:have} been to Japan.\nНикто из нас не был в Японии."
      ]
     ]
    },

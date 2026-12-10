@@ -19,12 +19,12 @@ window.LESSON = {
    "rows": [
     [
      "{p:already}\n«уже»",
-     "«да»: сразу\nпосле have / has",
+     "в утверждении,\nпосле have / has",
      "We have {p:already} put up the tent.\nМы уже поставили палатку."
     ],
     [
      "{p:just}\n«только что»",
-     "«да»: сразу\nпосле have / has",
+     "в утверждении,\nпосле have / has",
      "The bus has {p:just} arrived.\nАвтобус только что пришёл."
     ],
     [

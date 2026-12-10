@@ -24,8 +24,8 @@ window.LESSON = {
     ],
     [
      "Сигнал",
-     "*at 5 pm tomorrow*\n*this time tomorrow*\nв 5 вечера, завтра в это время",
-     "*by* Friday, *by then*,\n*by the time*, *before*\nк пятнице, к тому времени"
+     "*at 5 pm tomorrow*\n*this time tomorrow*\nзавтра в 5 вечера, завтра в это время",
+     "*by* Friday, *by then*,\n*by the time*, *before*\nк пятнице, к тому времени (как), до"
     ],
     [
      "{g:+}",
