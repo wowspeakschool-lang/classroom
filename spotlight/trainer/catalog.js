@@ -1061,6 +1061,66 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 1 · School days",
+     "topics": [
+      {
+       "topic": "Imperative",
+       "lessons": [
+        {
+         "id": "sp5-imperative",
+         "title": "Stand up! Don't run!",
+         "href": "lessons/sp5/imperative.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "a/an",
+       "lessons": [
+        {
+         "id": "sp5-a-an",
+         "title": "a book, an apple",
+         "href": "lessons/sp5/a-an.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Alternative questions",
+       "lessons": [
+        {
+         "id": "sp5-alternative-questions",
+         "title": "Are you 11 or 12? Does he work or study?",
+         "href": "lessons/sp5/alternative-questions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Personal pronouns (subject)",
+       "lessons": [
+        {
+         "id": "sp5-personal-pronouns",
+         "title": "I, you, he, she, it, we, they",
+         "href": "lessons/sp5/personal-pronouns.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "to be (Present)",
+       "lessons": [
+        {
+         "id": "sp5-to-be",
+         "title": "am / is / are, isn't, Are you…?",
+         "href": "lessons/sp5/to-be.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 5 · World animals",
      "topics": [
       {

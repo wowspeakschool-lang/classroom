@@ -1334,6 +1334,68 @@
     "to be (Past: was/were): утверждение — was / were",
     "to be (Past: was/were): слова-указатели прошедшего времени"
    ]
+  },
+  {
+   "id": "sp5-imperative",
+   "grade": 5,
+   "title": "Stand up! Don't run!",
+   "file": "lessons/sp5/imperative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Imperative: утверждение — инфинитив без to",
+    "Imperative: отрицание — Don't + инфинитив"
+   ]
+  },
+  {
+   "id": "sp5-a-an",
+   "grade": 5,
+   "title": "a book, an apple",
+   "file": "lessons/sp5/a-an.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an: a перед согласной, an перед гласной",
+    "a/an: неопределённый артикль — только с исчисляемыми в ед. ч."
+   ]
+  },
+  {
+   "id": "sp5-alternative-questions",
+   "grade": 5,
+   "title": "Are you 11 or 12? Does he work or study?",
+   "file": "lessons/sp5/alternative-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Alternative questions: образование (общий вопрос + or) — be, have got",
+    "Alternative questions: в Present Simple (do/does … or …)"
+   ]
+  },
+  {
+   "id": "sp5-personal-pronouns",
+   "grade": 5,
+   "title": "I, you, he, she, it, we, they",
+   "file": "lessons/sp5/personal-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Personal pronouns (subject): формы I, you, he, she, it, we, you, they",
+    "Personal pronouns (subject): употребление — подлежащее вместо существительного",
+    "Personal pronouns (subject): he/she vs it vs they — выбор местоимения"
+   ]
+  },
+  {
+   "id": "sp5-to-be",
+   "grade": 5,
+   "title": "am / is / are, isn't, Are you…?",
+   "file": "lessons/sp5/to-be.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Present): утверждение — am/is/are, полные и краткие формы",
+    "to be (Present): отрицание — am not / isn't / aren't",
+    "to be (Present): вопросы и краткие ответы"
+   ]
   }
  ]
 }
