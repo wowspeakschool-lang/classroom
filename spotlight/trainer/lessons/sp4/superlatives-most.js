@@ -546,7 +546,7 @@ window.LESSON = {
      ],
      "why": "Самая красивая — *the most* beautiful, в зоопарке — *in* the zoo.",
      "extraWhy": {
-      "of": "*of* — только в «из всех» (of all). «В зоопарке» — *in* the zoo."
+      "of": "*of* — это «из»: the biggest of all — самый большой из всех. А «в зоопарке» — *in* the zoo."
      },
      "retry": {
       "ru": "Крокодил — самое опасное животное в зоопарке.",
@@ -571,7 +571,7 @@ window.LESSON = {
       ],
       "why": "Самое опасное — *the most* dangerous, в зоопарке — *in* the zoo.",
       "extraWhy": {
-       "of": "*of* — только в «из всех» (of all). «В зоопарке» — *in* the zoo."
+       "of": "*of* — это «из»: the biggest of all — самый большой из всех. А «в зоопарке» — *in* the zoo."
       }
      }
     }
