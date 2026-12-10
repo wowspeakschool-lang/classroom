@@ -977,7 +977,7 @@ window.LESSON = {
         "Does",
         "Is"
        ],
-       "why": "Перед V3 found в вопросе Present Perfect — *Has*."
+       "why": "Перед V3 cooked в вопросе Present Perfect — *Has*."
       }
      ],
      "other": "Has или Have? Your dad — он.",

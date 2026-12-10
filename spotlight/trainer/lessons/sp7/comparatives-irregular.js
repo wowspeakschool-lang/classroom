@@ -107,7 +107,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Подбери пару",
-   "say": "Соедини слово с его формой «больше, чем».",
+   "say": "Соедини слово с его особой формой.",
    "hint": "good — better, bad — worse, many — more, little — less, far — farther/further.",
    "items": [
     {
@@ -288,7 +288,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Поставь слово в нужную форму",
-   "hint": "Есть than — форма «больше, чем»; есть the — «самый». good — better — best, bad — worse — worst, much/many — more — most, little — less — least.",
+   "hint": "Есть than — сравниваем двоих; есть the — «самый». good — better — best, bad — worse — worst, much/many — more — most, little — less — least.",
    "items": [
     {
      "q": "I've got ___ (little) free time than my brother.",

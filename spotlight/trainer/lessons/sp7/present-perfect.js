@@ -18,7 +18,7 @@ window.LESSON = {
    "rows": [
     [
      "{g:+}",
-     "I *have* lost my ticket.\nЯ потерял билет.",
+     "I {o:have} lost my ticket.\nЯ потерял билет.",
      "Kate {b:has} lost her ticket.\nКейт потеряла билет."
     ],
     [
@@ -574,7 +574,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "День в парке развлечений",
-   "hint": "have / has + V3. Ищи результат «сейчас»: билета нет, рука болит, торт готов.",
+   "hint": "have / has + V3. Ищи результат «сейчас»: чего-то уже нет или что-то уже готово.",
    "items": [
     {
      "names": [
@@ -839,30 +839,30 @@ window.LESSON = {
      }
     },
     {
-     "src": "The children are wet. (swim in the lake)",
+     "src": "The children are tired. (swim across the lake)",
      "task": "Начни с *They*.",
      "answers": [
-      "They have swum in the lake.",
-      "They've swum in the lake."
+      "They have swum across the lake.",
+      "They've swum across the lake."
      ],
      "why": "They — *have* + V3 swum: swim — swam — *swum*.",
      "wrong": [
       {
        "a": [
-        "They have swam in the lake.",
-        "They've swam in the lake."
+        "They have swam across the lake.",
+        "They've swam across the lake."
        ],
        "why": "*swam* — V2. После have нужна V3: *swum*."
       },
       {
        "a": [
-        "They has swum in the lake.",
-        "They swam in the lake."
+        "They has swum across the lake.",
+        "They swam across the lake."
        ],
        "why": "Нужен Present Perfect с *have*: They have swum."
       }
      ],
-     "other": "They + have + V3 (swim — swam — swum) + in the lake.",
+     "other": "They + have + V3 (swim — swam — swum) + across the lake.",
      "retry": {
       "src": "We aren't hungry. (eat a big lunch)",
       "task": "Начни с *We*.",

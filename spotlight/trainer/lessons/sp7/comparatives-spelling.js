@@ -97,7 +97,7 @@ window.LESSON = {
     "why": "На -e — только -r."
    }
   ],
-  "remember": "Удваиваем только после *одной* гласной: big → bigger, но cheap → cheaper, fast → faster. w не удваиваем: slow → slower.",
+  "remember": "Удваиваем, только если в конце *одна гласная + одна согласная*: big → bigger, но cheap → cheaper (две гласные), fast → faster (две согласные). w не удваиваем: slow → slower.",
   "note": "Двумя способами сравнивают и common, cruel, gentle, pleasant, stupid.",
   "examples": [
    {
@@ -110,7 +110,7 @@ window.LESSON = {
    },
    {
     "en": "The river is narrower here.",
-    "ru": "Здесь река уже."
+    "ru": "Здесь река более узкая."
    },
    {
     "en": "My cat is cleverer than my dog. / My cat is more clever than my dog.",
