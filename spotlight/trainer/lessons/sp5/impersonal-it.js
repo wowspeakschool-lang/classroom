@@ -756,19 +756,19 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на каждое it, которое на русский *не переводится* (погода, время, расстояние).",
-     "text": "Look, it's snowing! Where's my hat? Oh, it's on the chair. It's nine o'clock, so let's go to the park. It isn't far.",
+     "text": "Look, it's snowing! Where's my hat? Oh, it's on the chair. It's nine o'clock, so let's go. It isn't far to the park.",
      "ok": [
       1,
       11,
-      20
+      17
      ],
      "notes": {
       "1": "Погода: «Идёт снег» — it не переводится.",
       "7": "Здесь it = шапка: «Она на стуле». Такое it переводится — не отмечаем.",
       "11": "Время: «Девять часов» — it не переводится.",
-      "20": "Расстояние: «Недалеко» — it не переводится."
+      "17": "Расстояние: «До парка недалеко» — it не переводится."
      },
-     "why": "it's snowing, it's nine o'clock, it isn't far — не переводятся; it's on the chair — это шапка.",
+     "why": "it's snowing, it's nine o'clock, it isn't far to the park — не переводятся; it's on the chair — это шапка.",
      "retry": {
       "task": "Нажми на каждое it, которое на русский *не переводится* (погода, время, расстояние).",
       "text": "Brr, it's freezing! Where's my scarf? Oh, it's in my bag. It's eight o'clock, so let's go. It's only a kilometre to school.",
