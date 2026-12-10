@@ -41,3 +41,6 @@
 - 8 класс · примеры про курение (stopped smoking, used to smoke) — оставить?
 - conditionals-continuous · простые hadn't played/had waited — ошибка (задание требует Continuous)
 - reported-questions(-more) · без сдвига времён и с несдвинутыми this/here — ошибка (строгое правило учебника)
+- future-forms · «We fly to Rome on Friday» — ошибка (для рейса по расписанию Present Simple допустим)
+- articles-a-an · «£5 the kilo» — ошибка (британский устаревающий вариант)
+- present-perfect-uses · «We've ordered just pizza» в графе «не так» (грамматично в значении «только пиццу»)
