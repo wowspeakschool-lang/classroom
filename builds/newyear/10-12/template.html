@@ -271,7 +271,7 @@ body{background:#0e1a3a}
 #tree .dec-tree>img.base,#treeq .dec-tree>img.base{filter:drop-shadow(0 16px 14px rgba(40,10,0,.45))}
 #tree .dec-tree.lit>img.base,#treeq .dec-tree.lit>img.base{filter:drop-shadow(0 0 26px rgba(255,214,120,.6)) drop-shadow(0 16px 14px rgba(40,10,0,.4))}
 #tree .dec-tray{right:4vw;top:60%}
-#tree .room-cap{left:auto;right:3vw;transform:none;top:max(13%,110px);white-space:normal;max-width:44vw;text-align:center}
+#tree .room-cap{left:auto;right:3vw;transform:none;top:max(13%,110px);white-space:normal;max-width:min(52vw,640px);text-align:center}
 .tq{position:absolute;right:4vw;top:50%;transform:translateY(-50%);z-index:20;width:min(40vw,520px);padding:18px 22px;font-size:clamp(20px,3.2vh,32px);line-height:1.35;display:flex;flex-direction:column;gap:14px}
 .tq .btns{display:flex;gap:14px}.tq .btns button{flex:1;font:800 clamp(20px,3vh,30px)/1 var(--disp),sans-serif;border:0;border-radius:16px;padding:12px;cursor:pointer;color:#fff}
 .tq .btns .t{background:#4fc04f}.tq .btns .f{background:#e8403b}.tq .btns button.no{animation:shake .4s}
@@ -410,6 +410,9 @@ body{background:#0e1a3a}
 .diff-pic{position:relative;height:min(calc(100vh - max(9vh,76px) - max(11vh,86px)),calc((96vw - 2vw)/2*4/3));aspect-ratio:3/4;border-radius:12px;overflow:hidden;border:3px solid #fff;cursor:crosshair}
 .diff-pic>img.bg{width:100%;height:100%;display:block}
 .diff-pic img.add{position:absolute;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+#roundDots.top{top:16px}
+.fam-cap{left:2vw;right:auto;top:auto;bottom:max(12vh,92px);transform:none;font-size:clamp(16px,2.6vh,26px);padding:8px 18px;max-width:38vw;white-space:normal;text-align:left;line-height:1.25}
+.diff-loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;font-size:24px}
 .diff-hint{position:absolute;left:20px;bottom:84px;z-index:30;font-size:20px;padding:10px 26px;pointer-events:auto}
 .diff-ring.hint{border-color:#ffd84d;box-shadow:0 0 18px #ffd84d}
 .diff-ring{position:absolute;transform:translate(-50%,-50%);width:17%;aspect-ratio:1;border-radius:50%;border:4px solid #7dff8a;box-shadow:0 0 14px #7dff8a;pointer-events:none}
@@ -598,6 +601,8 @@ function later(fn,ms){const t=setTimeout(fn,ms);gameTimers.push(t);return t;}
 function clearGameTimers(){gameTimers.forEach(clearTimeout);gameTimers=[];rafs.forEach(cancelAnimationFrame);rafs=[];}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function el(tag,cls,css){const e=document.createElement(tag);if(cls)e.className=cls;if(css)e.style.cssText=css;return e;}
+function warmImages(){const ks=Object.keys(ASSETS).filter(k=>/\.(webp|png|jpe?g)$/i.test(ASSETS[k]||""));let i=0;
+  const next=()=>{if(i>=ks.length)return;const im=new Image();im.onload=im.onerror=next;im.src=img(ks[i++]);};for(let j=0;j<4;j++)next();}
 function pic(key,cls,css){const e=el("img",cls,css);e.src=img(key);e.alt="";e.draggable=false;return e;}
 function cap(w){const c=el("div","cap");c.textContent=w;return c;}
 function put(stage,key,x,y,w,opt){opt=opt||{};const e=pic(key,opt.cls||"st-abs");
@@ -682,7 +687,7 @@ SETUP.video2=()=>{showScreen("video2");videoStep("v2Wrap",VIDEO[1],"s11_police",
 /* Р  THE FAMILY LEAVES — three comic frames: they rush out, the car drives away, the hero is left at home */
 const FAM=[{k:"r1_family_leave",t:"Quick! Quick! The plane is at ten o’clock!"},{k:"r2_car_leave",t:"Bye-bye, house! Happy New Year!"},{k:"s3_front_dark",t:"Hey! Wait! I’m here! …Home alone? 😮",hero:true}];
 SETUP.family=()=>{const s=stageBg($("famStage"),FAM[0].k,"cov");showScreen("family");let i=0;setDots(FAM.length,1);
-  const cap=el("div","plate room-cap");s.parentNode.appendChild(cap);stopper.push(()=>cap.remove());
+  const cap=el("div","plate room-cap fam-cap");s.parentNode.appendChild(cap);$("roundDots").classList.add("top");stopper.push(()=>{cap.remove();$("roundDots").classList.remove("top");});
   const show=()=>{const f=FAM[i];stageBg(s,f.k,f.hero?undefined:"cov");cap.innerHTML="<span class='gold'>"+f.t+"</span>";setDots(FAM.length,i+1);
     s.querySelector(".room-bg").animate([{opacity:0,transform:"scale(1.04)"},{opacity:1,transform:"scale(1)"}],{duration:600});
     if(i===0){[0,1,2,3].forEach(k=>later(sStep,k*180));}
@@ -749,7 +754,7 @@ SETUP.tree=()=>{showScreen("tree");livingRoom("tree");const sc=$("tree");sc.quer
         let [fx,fy]=toPct(x,y);if(!moved){fy=20+Math.random()*55;fx=50+(Math.random()*2-1)*half(fy)*0.8;}
         if(k==="n79_w_star"||inTree(fx,fy)||(k==="n79_w_lights"&&lightsOk(fx,fy)))place(k,fx,fy);else sWrong();};
       document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);});});
-  const pl=el("div","plate room-cap");pl.innerHTML=ADV?"🎄 A tree in the living room! <span class='gold'>Put two red bells on it!</span>":"🎄 <span class='gold'>Decorate the tree!</span>";sc.appendChild(pl);stopper.push(()=>pl.remove());
+  const pl=el("div","plate room-cap");pl.innerHTML=ADV?"🎄 There is a tree in the living room.<br><span class='gold'>Put two red bells on it!</span>":"🎄 <span class='gold'>Decorate the tree!</span>";sc.appendChild(pl);stopper.push(()=>pl.remove());
   /* Next hangs one more toy for the child */
   const auto=["n79_w_star","n79_bell_red","n79_bell_gold","n79_w_lights","n79_bell_blue","n79_bell_red","n79_bell_silver"];let ai=0;
   roundNext=()=>{const k=auto[ai++%auto.length];if(k==="n79_w_star"&&star)return roundNext();const fy=k==="n79_w_lights"?52:22+Math.random()*55,fx=50+(Math.random()*2-1)*half(fy)*0.75;place(k,fx,fy);};};
@@ -1018,7 +1023,7 @@ function renderBonusMenu(){const menu=$("iftimeMenu");menu.innerHTML="";
 function openBonus(id){clearGameTimers();stopAll();setDots(0);showSay(false);curBonus=id;$("bonusBody").innerHTML="";$("bonusBody").style.pointerEvents="none";$("bonusStage").style.display="";$("bonusStage").innerHTML="";showScreen("bonus");
   ({snow:startSnow,diff:startDiff,shadow:startShadow,bucket:startBucket})[id]();}
 function bonusFinished(){bonusDone[curBonus]=true;sCheer();confetti();later(backToBonusMenu,2600);}
-function backToBonusMenu(){clearGameTimers();stopAll();setDots(0);showSay(false);$("bonusStage").style.display="none";$("bonusBody").innerHTML="";showScreen("iftime");renderBonusMenu();}
+function backToBonusMenu(){$("roundDots").classList.remove("top");clearGameTimers();stopAll();setDots(0);showSay(false);$("bonusStage").style.display="none";$("bonusBody").innerHTML="";showScreen("iftime");renderBonusMenu();}
 $("bonusBack").onclick=backToBonusMenu;
 
 /* bonus: SNOWBALLS — things in the windows; name one, throw a snowball, the window lights up */
@@ -1049,7 +1054,9 @@ function startSnow(){const s=stageBg($("bonusStage"),"s4_front_party");const NEE
 const DIFF_SPOTS=[[25,54],[89.5,6.5],[52,10],[26.5,83.5],[46,34.4],[69,53.7],[60,75.3]];
 function startDiff(){$("bonusStage").style.display="none";const body=$("bonusBody");body.style.pointerEvents="auto";bgScreen("bonus-screen","s1_house_dark",.6);
   const w=el("div","diff-wrap");body.appendChild(w);const A=el("div","diff-pic"),B=el("div","diff-pic");A.appendChild(pic("diff_a","bg"));B.appendChild(pic("diff_b","bg"));w.appendChild(A);w.appendChild(B);
-  const D=DIFF_SPOTS.map(p=>({x:p[0],y:p[1],found:false}));let n=0;setDots(D.length,0);
+  const D=DIFF_SPOTS.map(p=>({x:p[0],y:p[1],found:false}));let n=0;setDots(D.length,0);$("roundDots").classList.add("top");
+  w.style.visibility="hidden";const ld=el("div","plate diff-loading");ld.textContent="⏳ Loading…";body.appendChild(ld);
+  Promise.all([A,B].map(p=>{const im=p.querySelector("img");return im.complete&&im.naturalWidth?1:new Promise(r=>{im.onload=im.onerror=r;});})).then(()=>{ld.remove();w.style.visibility="visible";});
   const tap=(ev,p)=>{const r=p.getBoundingClientRect();const x=(ev.clientX-r.left)/r.width*100,y=(ev.clientY-r.top)/r.height*100;
     const d=D.find(q=>!q.found&&Math.hypot(q.x-x,(q.y-y)*1.33)<9);if(!d){tone(240,.1,"triangle",.06);return;}
     d.found=true;[A,B].forEach(pp=>{const rg=el("div","diff-ring");rg.style.left=d.x+"%";rg.style.top=d.y+"%";pp.appendChild(rg);});sRight();n++;setDots(D.length,n);if(n>=D.length)bonusFinished();};
@@ -1124,7 +1131,7 @@ drawStartHeroes();
 $("heroPick").querySelectorAll("button").forEach(b=>b.onclick=()=>{HERO=b.dataset.h;$("heroPick").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));drawStartHeroes();sPick();});
 if(ADV)$("readPick").style.display="none";
 $("readPick").querySelectorAll("button").forEach(b=>b.onclick=()=>{READ=b.dataset.r==="1";$("readPick").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));sPick();});
-$("startBtn").onclick=()=>{audio();if(!$("bgMusic").src)$("bgMusic").src=window.B(MUSIC);musicOn=true;playMusic();buildSteps();lightsOn=0;goStep(0);};
+$("startBtn").onclick=()=>{audio();if(!$("bgMusic").src)$("bgMusic").src=window.B(MUSIC);musicOn=true;playMusic();buildSteps();lightsOn=0;goStep(0);setTimeout(warmImages,1500);};
 </script>
 </body>
 </html>
