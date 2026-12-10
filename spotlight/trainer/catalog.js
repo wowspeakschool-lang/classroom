@@ -1301,6 +1301,46 @@ window.TRAINER_CATALOG = {
          "title": "Prepositions of time: at 5 o'clock, on Monday, in May",
          "href": "lessons/sp5/prepositions-of-time.html",
          "video": false
+        },
+        {
+         "id": "sp5-prepositions-of-time-more",
+         "title": "Prepositions of time: on Tuesday evening, on 6th May, in an hour",
+         "href": "lessons/sp5/prepositions-of-time-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp5-present-continuous",
+         "title": "Present Continuous: I'm writing, she's swimming",
+         "href": "lessons/sp5/present-continuous.html",
+         "video": false
+        },
+        {
+         "id": "sp5-present-continuous-uses",
+         "title": "Present Continuous: сейчас и в эти дни",
+         "href": "lessons/sp5/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp5-present-continuous-questions",
+         "title": "Present Continuous: isn't working, Are you…? Yes, I am",
+         "href": "lessons/sp5/present-continuous-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp5-comparatives-adverbs",
+         "title": "Comparatives & Superlatives: наречия — faster, more slowly, better",
+         "href": "lessons/sp5/comparatives-adverbs.html",
+         "video": true
         }
        ]
       }

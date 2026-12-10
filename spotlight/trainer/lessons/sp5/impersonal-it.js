@@ -900,6 +900,9 @@ window.LESSON = {
       "There"
      ],
      "answer": "It's five kilometres from here to the sea.",
+     "alt": [
+      "It's five kilometres to the sea from here."
+     ],
      "why": "Расстояние → *It's* five kilometres.",
      "wrong": [
       {

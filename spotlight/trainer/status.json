@@ -1779,6 +1779,68 @@
     "Possessive case ('s): магазины, учреждения, чей-то дом (at the baker's)",
     "Possessive case ('s): вопрос Whose?"
    ]
+  },
+  {
+   "id": "sp5-prepositions-of-time-more",
+   "grade": 5,
+   "title": "Prepositions of time: on Tuesday evening, on 6th May, in an hour",
+   "file": "lessons/sp5/prepositions-of-time-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions of time: on — даты, день недели + часть дня, on a hot day",
+    "Prepositions of time: in = «через» (in an hour, in a week)"
+   ]
+  },
+  {
+   "id": "sp5-present-continuous",
+   "grade": 5,
+   "title": "Present Continuous: I'm writing, she's swimming",
+   "file": "lessons/sp5/present-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
+  },
+  {
+   "id": "sp5-present-continuous-uses",
+   "grade": 5,
+   "title": "Present Continuous: сейчас и в эти дни",
+   "file": "lessons/sp5/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)"
+   ]
+  },
+  {
+   "id": "sp5-present-continuous-questions",
+   "grade": 5,
+   "title": "Present Continuous: isn't working, Are you…? Yes, I am",
+   "file": "lessons/sp5/present-continuous-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: отрицание (I'm not / isn't / aren't)",
+    "Present Continuous: общие вопросы (Am/Is/Are …?)",
+    "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
+   ]
+  },
+  {
+   "id": "sp5-comparatives-adverbs",
+   "grade": 5,
+   "title": "Comparatives & Superlatives: наречия — faster, more slowly, better",
+   "file": "lessons/sp5/comparatives-adverbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)",
+    "Comparatives & Superlatives: наречия — more/most (slowly)",
+    "Comparatives & Superlatives: неправильные наречия (well, badly)"
+   ]
   }
  ]
 }
