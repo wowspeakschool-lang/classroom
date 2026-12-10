@@ -11,6 +11,10 @@ T = open(H + '/template.html').read()
 M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
 A = {os.path.basename(p)[:-5]: M + 'newyear/10-12/' + os.path.basename(p) for p in sorted(glob.glob(R + '/media/newyear/10-12/*.webp'))}
+# scenes in full size (…_hd.webp) where there is one: the 1400 px copies were soft on big screens
+for k in list(A):
+    if k.endswith('_hd'):
+        A[k[:-3]] = A.pop(k)
 for k in ['tree_big', 'w_star', 'bell_gold', 'bell_red', 'bell_blue', 'bell_silver', 'w_lights']:
     A['n79_' + k] = M + 'newyear/7-9/' + k + '.webp'
 for k in A:
@@ -49,14 +53,14 @@ def plan(adv):
     r.append(row(p, '<b>Поймай!</b> Внизу мальчик с корзиной — водите мышкой (пальцем) влево-вправо. Сверху падают вещи. ' + ('Сверху написано, что ловить.' if adv else 'Не читает — голос говорит, что ловить (🔊 Listen повторяет); читает — слово написано.') + ' Ловим только названное: шесть поймали — готово. Поймал не то два раза подряд — минус одно очко. Next ловит за ученика по одной.' + C, '"Catch the ' + ('net' if adv else 'balloon') + '!" "Left! Right!" "Got it!"')); p += 1
     r.append(row(p, '<b>Без пяти девять.</b> Музыка стихает. По дорожке к дому идут две тени, слышны шаги, скрипит ручка, стук в дверь — и на весь экран «9:00!». Учитель шёпотом: <i>«Shh! Listen! Who is it?»</i> (Next — пропустить ожидание.)', '"Shh! Listen!" "Who is it?" "The burglars!"')); p += 1
     r.append(row(p, '<b>Ловушки сработали — комикс.</b> Четыре кадра, тёмные и размытые, текущий в жёлтой рамке. Ученик всматривается и называет ловушку (' + ('bucket and feathers, sticky rug, balloons, net' if adv else 'перья, коврик, шары, сеть — как может') + '), потом выбирает её внизу из четырёх картинок — кадр открывается со звуком: вор в перьях, прилип к коврику, шары лопаются, запутались в гирлянде. Неверная картинка качается.' + D, '"Look! What\'s the trap?" "Feathers!" "Pop! Pop!"')); p += 1
-    r.append(row(p, '<b>Звони в полицию.</b> Телефон: наберите 9-9-9 (цифры подсвечены) и нажмите «📞 Call». Ученик говорит: <i>' + ('Help! Police! Two burglars are in my house!' if adv else 'Help! Police!') + '</i> Гудки, сирена, подъезжает полицейская машина.', '"Call the police!" "Nine, nine, nine!" "Help! Police!"')); p += 1
+    r.append(row(p, '<b>Звони в полицию.</b> Телефон: наберите 1-0-2 (цифры подсвечены) и нажмите «📞 Call». Ученик говорит: <i>' + ('Help! Police! Two burglars are in my house!' if adv else 'Help! Police!') + '</i> Гудки, сирена, подъезжает полицейская машина.', '"Call the police!" "One, oh, two!" "Help! Police!"')); p += 1
     r.append(row(p, '<b>Видео — финал.</b> Полиция увозит воров. Вопрос на экране: ' + ('<i>What happened to the burglars? Where are they going?</i>' if adv else '<i>Bye-bye, burglars!</i>') + ' Если видео не грузится — картинка: полицейский сажает воров в машину.', '"Bye-bye, burglars!" "Well done!"')); p += 1
     if adv:
         r.append(row(p, '<b>Отчёт для полиции.</b> Слева два кадра (перья, сеть), справа текст с пропусками. Ученик читает вслух, выбирает слово внизу — учитель нажимает на слово, потом на пропуск (любое слово в любой пропуск, нажатие на пропуск убирает слово). Заполнили — «✓ Check»: верные зеленеют, неверные возвращаются.', '"Read the report." "What\'s the missing word?" "Feathers!"')); p += 1
     r.append(row(p, '<b>Финал.</b> Дом сияет, гости танцуют, салют, мальчик прыгает: <i>Happy New Year!</i>', '"We did it!" "Happy New Year!"')); p += 1
     r.append(row(p, '<b>Бонусные игры (если есть время).</b> Любые, в любом порядке, или сразу <b>Finish 🏁</b>. «🎮 ←» — к списку.<br>'
              '• <b>Снежки</b> — воры выглядывают из окон и из двери, у каждого над головой картинка. ' + ('Слово написано' if adv else 'Голос говорит слово (читающим — написано)') + ', ученик ищет вора с этой вещью, учитель нажимает — снежок летит, вор пугается и прячется. Не успели — воры прячутся и выглядывают в других окнах. Шесть попаданий.<br>'
-             '• <b>Найди отличия</b> — два одинаковых дома в разрезе, в нижнем пять лишних вещей. Ученик находит и называет: <i>' + ('There is a bell on the door.' if adv else 'A bell!') + '</i> Нажатие на вещь (в любой из картинок) обводит её на обеих.<br>'
+             '• <b>Найди отличия</b> — два одинаковых дома в разрезе, в нижнем пять лишних вещей. Ученик находит и называет: <i>' + ('There is a bell on the door.' if adv else 'A bell!') + '</i> Нажатие на вещь (в любой из картинок) обводит её на обеих. Не могут найти — кнопка «💡 Hint» внизу слева: одно ещё не найденное отличие мигает жёлтым кружком на обеих картинках.<br>'
              '• <b>Тень за шторой</b> — в окне за шторой силуэт. Ученик угадывает: <i>Is it a ' + ('bucket' if adv else 'phone') + '?</i> Нажатие — шторы раздвигаются, предмет в цвете' + ('' if adv else ', урок произносит слово (читающим — слово написано)') + '. Ещё нажатие — следующий.<br>'
              '• <b>New Year bucket list</b> — 12 карточек-дел (нарядить ёлку, кататься на коньках, салют, загадать желание, санки, какао…). Ученик выбирает, что хочет сделать в Новый год, — пункт появляется в списке справа; своё можно вписать. Вопросы: <i>What do you want to do this New Year? Why?</i>', '"Throw a snowball!" "What\'s different?" "What is it?" "What do you want to do?"')); p += 1
     r.append(row(p, '<b>Сертификат «Home Alone Hero».</b> Впишите имя — сертификат с мальчиком, полицейским и ворами. «Save» — скачать и отправить.', '"You are a hero!" "Happy New Year!" "Goodbye!"'))

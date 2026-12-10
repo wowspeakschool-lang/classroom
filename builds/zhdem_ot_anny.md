@@ -75,9 +75,57 @@
    · ДЗ 6 — https://app.wowteach.ru/?run=15eee8e9-acc7-4bae-86de-53ec91ec7856&preview=1
    · ДЗ 7 — https://app.wowteach.ru/?run=4ea64841-1621-4e57-800a-a451fbccf75d&preview=1
 
-🔴 **259.** Посмотреть превью курса «Reading 7–9 (SM0)» (файл в чате): 31 домашка,
-   по 7 заданий, 94 из них добраны заново. Сказать «залить» — залью черновиками,
-   курс встанет последним в списке; SM0 при этом не меняется.
+🔴 **264.** Вычитать курс «Reading 7–9 (SM0)» — залит 10.12 черновиками, 31 домашка
+   по 9–10 заданий (289 блоков), курс стоит последним в списке. Публикую после вашего
+   слова. И нажать «Озвучить пачкой» по курсу: 79 пометок у новых заданий ждут синтеза
+   (в скопированных из SM0 звук уже стоит). Домашки SM0 не тронуты — проверено до и
+   после: те же 38 уроков и 418 блоков.
+   **Unit 0 · Буквы s a t p i n d e r k**
+   · ДЗ 1 — https://app.wowteach.ru/?run=2ddee6b6-ff83-4a74-b4ff-4c5a61af0fab&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=fb11ea57-ea4b-4b0b-b4b1-9fb53630d37a&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=565bb2f2-133b-4629-9a24-e101a4a05653&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=970e6de8-24d4-4761-bce7-e80e1ae9520b&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=5a0bd430-ef0a-4142-9930-24c8ccfda2b4&preview=1
+   **Unit 1 · Буквы m h l o g b f u c w v x**
+   · ДЗ 1 — https://app.wowteach.ru/?run=58c331f3-f777-4b07-833f-397b6d14a498&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=51f874cf-5525-4318-bbfa-3043fdecca69&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=b47303b7-328d-4790-b671-9c139ae3a502&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=bf98aeab-2b68-47a7-9b77-e5ec49639f31&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=5a9e0126-e548-43c1-ae3a-1bf22167a6cd&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=3a2f30a5-938f-4c2f-9f50-884924113d02&preview=1
+   **Unit 2 · Буквы y z j qu, алфавит и волшебная e**
+   · ДЗ 1 — https://app.wowteach.ru/?run=e8b8a82f-0965-417e-bdc2-77a4190fe8a0&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=a66a3a55-e9ee-44b6-a57b-03768fbb3456&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=2e75bfee-4852-407a-8468-e7d985abf582&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=9d6d1ea1-485b-4e0f-8c63-161cf337ad14&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=79fdc6fd-37fc-408a-8f28-cd4ec6da6219&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=c248b018-8c74-41b8-9e93-9d478465e877&preview=1
+   **Unit 3 · Волшебная e, ee, th, sh, ch**
+   · ДЗ 1 — https://app.wowteach.ru/?run=e42ba98f-28c7-4f93-9fd3-cb6c7bd6556a&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=a0b72ccf-e1be-4fba-863a-d56902ef3cd7&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=5d208d18-776b-4106-96a4-f4190236225f&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=5f2ecee9-eb64-4ff3-bb7e-8747cb69decd&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=ff611b58-c66e-4531-8224-f7ede79827cc&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=7b8d627e-7bad-4625-baa8-6eca21be211d&preview=1
+   **Unit 4 · Звуки ar, ck, ng, ai, ay, ea**
+   · ДЗ 1 — https://app.wowteach.ru/?run=32e52add-63da-47b4-8848-89c463d5ae5d&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=a8dc9388-f604-491e-8d7b-b8c931d9f8bc&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=c31d98b9-68f2-46f0-9904-8d485522a473&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=65dad5fc-ead1-4fc4-a8f0-9bacee56ff35&preview=1
+   · ДЗ 5 — https://app.wowteach.ru/?run=876f9b1a-498c-4ab4-b69d-653d7f795604&preview=1
+   · ДЗ 6 — https://app.wowteach.ru/?run=f79c6792-5e23-46ba-aa8d-a5dc20a478bd&preview=1
+   **Final Revision · Повторяем чтение**
+   · ДЗ 1 — https://app.wowteach.ru/?run=d2a4369f-997d-4a3d-a1fb-29c84510ec05&preview=1
+   · ДЗ 2 — https://app.wowteach.ru/?run=db1556a0-6b9b-4119-bc35-5695a3ed795e&preview=1
+
+🔴 **263.** Нажать «Озвучить пачкой» по четырём урокам SM0 юнита 2 — ДЗ 2, ДЗ 3, ДЗ 4
+   и Тест: семь вопросов там размечены на синтез (было father/mother, стало mum/dad)
+   и до нажатия молчат. И сказать, переносить ли новый звук в замороженные копии
+   учеников (12–17 на урок) — там пока звучит прежняя запись со словом father.
+   · ДЗ 2 — https://app.wowteach.ru/?run=21579d2d-1d72-4319-9b66-31ef2b224538&preview=1
+   · ДЗ 3 — https://app.wowteach.ru/?run=15377a2c-1186-4edc-a355-83b357ef050d&preview=1
+   · ДЗ 4 — https://app.wowteach.ru/?run=55e6e838-0eeb-440c-913c-053979124011&preview=1
+   · Тест — https://app.wowteach.ru/?run=51af7a25-2e91-4ad2-9809-ebbefceb4483&preview=1
 
 **Что за мной**
 
