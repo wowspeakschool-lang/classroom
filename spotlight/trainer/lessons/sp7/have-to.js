@@ -1031,8 +1031,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "The shop is near, so we doesn't have to drive.",
-     "bad": 6,
+     "s": "The shop is very close, so we doesn't have to drive.",
+     "bad": 7,
      "fix": [
       "don't",
       "do not"

@@ -1239,27 +1239,27 @@ window.LESSON = {
      ],
      "other": "Нужно: Your brother doesn't eat meat, + does he?",
      "retry": {
-      "src": "The lion wasn't hungry.",
+      "src": "The water in the lake wasn't clean.",
       "task": "Добавь хвостик.",
       "answers": [
-       "The lion wasn't hungry, was it?"
+       "The water in the lake wasn't clean, was it?"
       ],
-      "why": "*wasn't* (−) → *was it*? (+); лев — *it*.",
+      "why": "*wasn't* (−) → *was it*? (+); вода — *it*.",
       "wrong": [
        {
         "a": [
-         "The lion wasn't hungry, wasn't it?"
+         "The water in the lake wasn't clean, wasn't it?"
         ],
         "why": "Предложение уже отрицательное. Хвостик — наоборот: *was it*?"
        },
        {
         "a": [
-         "The lion wasn't hungry, was he?"
+         "The water in the lake wasn't clean, did it?"
         ],
-        "why": "Про животное обычно говорим *it*: *was it*?"
+        "why": "В предложении есть was (wasn't) — его и берём: *was it*?"
        }
       ],
-      "other": "Нужно: The lion wasn't hungry, + was it?"
+      "other": "Нужно: The water in the lake wasn't clean, + was it?"
      }
     },
     {
