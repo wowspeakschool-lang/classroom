@@ -2944,6 +2944,68 @@
     "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
     "Present Continuous: значение — always + раздражение"
    ]
+  },
+  {
+   "id": "sp7-comparatives-adverbs",
+   "grade": 7,
+   "title": "Comparatives & Superlatives: наречия — earlier, more slowly, better",
+   "file": "lessons/sp7/comparatives-adverbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)",
+    "Comparatives & Superlatives: наречия — more/most (slowly)",
+    "Comparatives & Superlatives: неправильные наречия (well, badly)"
+   ]
+  },
+  {
+   "id": "sp7-present-perfect-vs-past-simple",
+   "grade": 7,
+   "title": "Present Perfect vs Past Simple: I've been / I went last year",
+   "file": "lessons/sp7/present-perfect-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: указанное время vs неуказанное время",
+    "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
+   ]
+  },
+  {
+   "id": "sp7-present-perfect-continuous",
+   "grade": 7,
+   "title": "Present Perfect Continuous: I've been waiting for an hour",
+   "file": "lessons/sp7/present-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)",
+    "Present Perfect Continuous: значение — видимый результат длительного действия",
+    "Present Perfect Continuous: live/work/teach/feel — без разницы с Present Perfect"
+   ]
+  },
+  {
+   "id": "sp7-question-tags",
+   "grade": 7,
+   "title": "Question tags: isn't it? can't she? do they?",
+   "file": "lessons/sp7/question-tags.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question tags: образование — вспомогательный глагол + местоимение (do/does)",
+    "Question tags: с be и модальными глаголами (isn't she, can't she)",
+    "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный"
+   ]
+  },
+  {
+   "id": "sp7-question-tags-never",
+   "grade": 7,
+   "title": "Question tags: He never calls, does he?",
+   "file": "lessons/sp7/question-tags-never.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question tags: never/hardly/seldom/rarely → утвердительный хвост"
+   ]
   }
  ]
 }

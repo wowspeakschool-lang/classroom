@@ -2362,6 +2362,23 @@ window.TRAINER_CATALOG = {
          "title": "better, worse, less, further, elder",
          "href": "lessons/sp7/comparatives-irregular.html",
          "video": false
+        },
+        {
+         "id": "sp7-comparatives-adverbs",
+         "title": "Comparatives & Superlatives: наречия — earlier, more slowly, better",
+         "href": "lessons/sp7/comparatives-adverbs.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect vs Past Simple",
+       "lessons": [
+        {
+         "id": "sp7-present-perfect-vs-past-simple",
+         "title": "Present Perfect vs Past Simple: I've been / I went last year",
+         "href": "lessons/sp7/present-perfect-vs-past-simple.html",
+         "video": false
         }
        ]
       }
@@ -2394,6 +2411,34 @@ window.TRAINER_CATALOG = {
          "id": "sp7-have-to",
          "title": "have to / don't have to: приходится и не нужно",
          "href": "lessons/sp7/have-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp7-present-perfect-continuous",
+         "title": "Present Perfect Continuous: I've been waiting for an hour",
+         "href": "lessons/sp7/present-perfect-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Question tags",
+       "lessons": [
+        {
+         "id": "sp7-question-tags",
+         "title": "Question tags: isn't it? can't she? do they?",
+         "href": "lessons/sp7/question-tags.html",
+         "video": true
+        },
+        {
+         "id": "sp7-question-tags-never",
+         "title": "Question tags: He never calls, does he?",
+         "href": "lessons/sp7/question-tags-never.html",
          "video": true
         }
        ]
