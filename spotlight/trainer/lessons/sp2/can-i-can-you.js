@@ -6,20 +6,28 @@ window.LESSON = {
  "group": "7-9",
  "module": "Module 2 · My Birthday!",
  "topic": "can (permission/request)",
- "title": "Can I have…, please?",
+ "title": "Can I have…? Can I…?",
  "memo": {
-  "rule": "Просим что-то для себя: {p:Can I have} …, {g:please}? — «Можно мне …, пожалуйста?»",
+  "rule": "Просим или спрашиваем разрешения — {p:Can} ставим *первым*: «Можно мне …?»",
   "tables": [
    {
-    "title": "Как попросить",
+    "title": "Как спросить",
     "head": [
      "",
      "Как сказать"
     ],
     "rows": [
      [
-      "Просим",
+      "Просим вещь",
       "{p:Can I have} a burger, {g:please}?\nМожно мне бургер, пожалуйста?"
+     ],
+     [
+      "Хочу сделать",
+      "{p:Can I} wear my jeans?\nМожно мне надеть джинсы?"
+     ],
+     [
+      "Хотим вместе",
+      "{p:Can we} go in the boat?\nМожно нам покататься на лодке?"
      ],
      [
       "Отвечают",
@@ -56,9 +64,9 @@ window.LESSON = {
     "why": "В просьбе *Can* — первым."
    },
    {
-    "bad": "Can I has a banana, please?",
-    "good": "Can I have a banana, please?",
-    "why": "После *Can I* — всегда *have*."
+    "bad": "Can I to wear my jeans?",
+    "good": "Can I wear my jeans?",
+    "why": "После *can* не ставим to."
    },
    {
     "bad": "Can I have a apple, please?",
@@ -66,7 +74,7 @@ window.LESSON = {
     "why": "apple начинается с *a* — нужно *an*."
    }
   ],
-  "remember": "*Can* — первым, потом *I have*. Без to! И не забудь {g:please}.",
+  "remember": "*Can* — первым. После can — действие без to и без -s: Can I *play*? Просим вещь — *have*, и не забудь {g:please}.",
   "note": "Слово начинается с *a, e, i, o, u* — ставим {o:an}: an apple, an egg, an ice cream.",
   "examples": [
    {
@@ -78,96 +86,96 @@ window.LESSON = {
     "ru": "Можно мне бутерброд, пожалуйста? — Конечно!"
    },
    {
-    "en": "Can I have an apple, please?",
-    "ru": "Можно мне яблоко, пожалуйста?"
+    "en": "It's hot today. Can I take off my jacket?",
+    "ru": "Сегодня жарко. Можно мне снять куртку?"
    },
    {
-    "en": "Can I have a burger, please?",
-    "ru": "Можно мне бургер, пожалуйста?"
+    "en": "Can we go in the boat?",
+    "ru": "Можно нам покататься на лодке?"
    }
   ]
  },
  "exercises": [
   {
    "type": "sort",
-   "title": "a или an?",
-   "say": "Ты просишь: Can I have …? Разложи слова: с *a* или с *an*?",
-   "hint": "Посмотри на первую букву слова: *a, e, i, o, u* → *an*. Другие буквы → *a*.",
+   "title": "Вещь или действие?",
+   "say": "Разложи просьбы: просим вещь или хотим что-то сделать?",
+   "hint": "Просим вещь (банан, мороженое) — *Can I have*. Хотим что-то сделать (поиграть, надеть) — *Can I* + действие.",
    "items": [
     {
      "cols": [
-      "Can I have *a* …?",
-      "Can I have *an* …?"
+      "Просим вещь: *Can I have …?*",
+      "Хотим сделать: *Can I …? / Can we …?*"
      ],
-     "why": "Слово начинается с *a, e, i, o, u* — *an*: an apple, an egg, an ice cream. Остальные — *a*: a banana, a burger.",
+     "why": "Просим вещь — *Can I have* …? Хотим сами что-то сделать — *Can I* + действие? Вместе с кем-то — *Can we* + действие?",
      "cards": [
       {
-       "t": "apple",
+       "t": "Можно мне банан?",
+       "c": 0,
+       "why": "Просим вещь — *Can I have* a banana?"
+      },
+      {
+       "t": "Можно мне поиграть дома?",
        "c": 1,
-       "why": "*apple* (яблоко) начинается с *a* — ставим *an*: an apple."
+       "why": "Хотим что-то сделать сами — *Can I* play at home?"
       },
       {
-       "t": "banana",
+       "t": "Можно мне мороженое?",
        "c": 0,
-       "why": "*banana* (банан) начинается не с a, e, i, o, u — ставим *a*: a banana."
+       "why": "Просим вещь — *Can I have* an ice cream?"
       },
       {
-       "t": "ice cream",
+       "t": "Можно мне надеть джинсы?",
        "c": 1,
-       "why": "*ice cream* (мороженое) начинается с *i* — ставим *an*: an ice cream."
+       "why": "Хотим что-то сделать сами — *Can I* wear my jeans?"
       },
       {
-       "t": "burger",
+       "t": "Можно мне бургер?",
        "c": 0,
-       "why": "*burger* (бургер) начинается не с a, e, i, o, u — ставим *a*: a burger."
+       "why": "Просим вещь — *Can I have* a burger?"
       },
       {
-       "t": "pizza",
-       "c": 0,
-       "why": "*pizza* (пицца) начинается не с a, e, i, o, u — ставим *a*: a pizza."
-      },
-      {
-       "t": "sandwich",
-       "c": 0,
-       "why": "*sandwich* (бутерброд) начинается не с a, e, i, o, u — ставим *a*: a sandwich."
+       "t": "Можно нам покататься на лодке?",
+       "c": 1,
+       "why": "Хотим что-то сделать вместе — *Can we* go in the boat?"
       }
      ],
      "retry": {
       "cols": [
-       "Can I have *a* …?",
-       "Can I have *an* …?"
+       "Просим вещь: *Can I have …?*",
+       "Хотим сделать: *Can I …? / Can we …?*"
       ],
-      "why": "Слово начинается с *a, e, i, o, u* — *an*: an apple, an egg, an ice cream. Остальные — *a*: a banana, a burger.",
+      "why": "Просим вещь — *Can I have* …? Хотим сами что-то сделать — *Can I* + действие? Вместе с кем-то — *Can we* + действие?",
       "cards": [
        {
-        "t": "ball",
-        "c": 0,
-        "why": "*ball* (мяч) начинается не с a, e, i, o, u — ставим *a*: a ball."
-       },
-       {
-        "t": "egg",
+        "t": "Можно мне снять куртку?",
         "c": 1,
-        "why": "*egg* (яйцо) начинается с *e* — ставим *an*: an egg."
+        "why": "Хотим что-то сделать сами — *Can I* take off my jacket?"
        },
        {
-        "t": "doll",
+        "t": "Можно мне яблоко?",
         "c": 0,
-        "why": "*doll* (кукла) начинается не с a, e, i, o, u — ставим *a*: a doll."
+        "why": "Просим вещь — *Can I have* an apple?"
        },
        {
-        "t": "apple",
+        "t": "Можно мне поиграть в саду?",
         "c": 1,
-        "why": "*apple* (яблоко) начинается с *a* — ставим *an*: an apple."
+        "why": "Хотим что-то сделать сами — *Can I* play in the garden?"
        },
        {
-        "t": "teddy bear",
+        "t": "Можно мне бутерброд?",
         "c": 0,
-        "why": "*teddy bear* (плюшевый мишка) начинается не с a, e, i, o, u — ставим *a*: a teddy bear."
+        "why": "Просим вещь — *Can I have* a sandwich?"
        },
        {
-        "t": "car",
+        "t": "Можно мне яйцо?",
         "c": 0,
-        "why": "*car* (машинка) начинается не с a, e, i, o, u — ставим *a*: a car."
+        "why": "Просим вещь — *Can I have* an egg?"
+       },
+       {
+        "t": "Можно нам поиграть дома?",
+        "c": 1,
+        "why": "Хотим что-то сделать вместе — *Can we* play at home?"
        }
       ]
      }
@@ -176,16 +184,16 @@ window.LESSON = {
   },
   {
    "type": "dialogue",
-   "title": "Хочу есть!",
+   "title": "Мама, можно?",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Просьба: *Can I have* a / an …, *please*? Can — первым, после Can I — have, без to.",
+   "hint": "*Can* — первым. После can — действие без -s и без to. Перед a, e, i, o, u — *an*.",
    "items": [
     {
      "names": [
       "Larry",
       "Mummy"
      ],
-     "scene": "Ларри проголодался и просит у мамы еду.",
+     "scene": "Жаркий день. Ларри о многом просит маму.",
      "lines": [
       {
        "who": 0,
@@ -208,20 +216,20 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Thank you! Can I ___ an apple, please?",
+       "t": "It's hot today. Can I ___ off my jacket?",
        "opts": [
         {
-         "t": "have",
+         "t": "take",
          "ok": true,
-         "why": "После *Can I* — *have*: Can I have …?"
+         "why": "После *can* — действие без -s и без to: Can I *take* …?"
         },
         {
-         "t": "has",
-         "why": "После *Can I* всегда *have*, а не has: Can I have …?"
+         "t": "takes",
+         "why": "После *can* действие без -s: Can I *take* …?"
         },
         {
-         "t": "to have",
-         "why": "После *can* не ставим to: Can I have …?"
+         "t": "to take",
+         "why": "После *can* не ставим to: Can I *take* …?"
         }
        ]
       },
@@ -231,7 +239,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "And can I have ___ ice cream, please?",
+       "t": "Can I have ___ ice cream, please?",
        "opts": [
         {
          "t": "an",
@@ -250,7 +258,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Can I have a burger, ___?",
+       "t": "Can I play in the garden, ___?",
        "opts": [
         {
          "t": "please",
@@ -259,7 +267,7 @@ window.LESSON = {
         },
         {
          "t": "thank you",
-         "why": "*thank you* — «спасибо», его говорят, когда уже дали. В просьбе — *please*."
+         "why": "*thank you* — «спасибо», его говорят, когда уже разрешили или дали. В просьбе — *please*."
         }
        ]
       },
@@ -268,13 +276,13 @@ window.LESSON = {
        "t": "Oh, Larry! Of course!"
       }
      ],
-     "why": "Просим так: *Can I have* a / an …, *please*? Без to и без has.",
+     "why": "*Can* — первым. Просим вещь — *Can I have* a / an …, please? Хотим что-то сделать — *Can I* + действие без -s и без to.",
      "retry": {
       "names": [
        "Lulu",
        "Grandma"
       ],
-      "scene": "Лулу в гостях у бабушки и просит у неё еду.",
+      "scene": "Холодный день. Лулу в гостях у бабушки и о многом её просит.",
       "lines": [
        {
         "who": 0,
@@ -297,20 +305,20 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Thank you! Can I ___ an egg, please?",
+        "t": "It's cold today. Can I ___ my jeans?",
         "opts": [
          {
-          "t": "have",
+          "t": "wear",
           "ok": true,
-          "why": "После *Can I* — *have*: Can I have …?"
+          "why": "После *can* — действие без -s и без to: Can I *wear* …?"
          },
          {
-          "t": "has",
-          "why": "После *Can I* всегда *have*, а не has: Can I have …?"
+          "t": "wears",
+          "why": "После *can* действие без -s: Can I *wear* …?"
          },
          {
-          "t": "to have",
-          "why": "После *can* не ставим to: Can I have …?"
+          "t": "to wear",
+          "why": "После *can* не ставим to: Can I *wear* …?"
          }
         ]
        },
@@ -320,16 +328,16 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "And can I have ___ burger, please?",
+        "t": "Can I have ___ egg, please?",
         "opts": [
          {
-          "t": "a",
+          "t": "an",
           "ok": true,
-          "why": "*burger* начинается не с a, e, i, o, u — ставим *a*."
+          "why": "*egg* начинается с e — ставим *an*."
          },
          {
-          "t": "an",
-          "why": "*an* — только перед a, e, i, o, u. *burger* начинается с b — нужно *a*."
+          "t": "a",
+          "why": "*egg* начинается с e — нужно *an*: an egg."
          }
         ]
        },
@@ -339,7 +347,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Can I have a sandwich, ___?",
+        "t": "Can I play at home, ___?",
         "opts": [
          {
           "t": "please",
@@ -348,7 +356,7 @@ window.LESSON = {
          },
          {
           "t": "thank you",
-          "why": "*thank you* — «спасибо», его говорят, когда уже дали. В просьбе — *please*."
+          "why": "*thank you* — «спасибо», его говорят, когда уже разрешили или дали. В просьбе — *please*."
          }
         ]
        },
@@ -357,7 +365,7 @@ window.LESSON = {
         "t": "Oh, Lulu! Of course!"
        }
       ],
-      "why": "Просим так: *Can I have* a / an …, *please*? Без to и без has."
+      "why": "*Can* — первым. Просим вещь — *Can I have* a / an …, please? Хотим что-то сделать — *Can I* + действие без -s и без to."
      }
     }
    ]
@@ -366,7 +374,7 @@ window.LESSON = {
    "type": "order",
    "title": "Собери просьбу",
    "say": "Одно слово лишнее!",
-   "hint": "*Can* — первым, потом *I have*, потом a / an и что просим, в конце *please*.",
+   "hint": "*Can* — первым (можно после имени: Mum, can I …?). Потом *I*, потом действие без to и без -s.",
    "items": [
     {
      "ru": "Можно мне мороженое, пожалуйста?",
@@ -428,60 +436,61 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Можно мне банан, пожалуйста?",
+     "ru": "Мама, можно мне надеть джинсы?",
      "words": [
-      "Can",
+      "Mum",
+      "can",
       "I",
-      "have",
-      "a",
-      "banana",
-      "please"
+      "wear",
+      "my",
+      "jeans"
      ],
      "extra": [
-      "an"
+      "wears"
      ],
-     "answer": "Can I have a banana, please?",
+     "answer": "Mum, can I wear my jeans?",
      "alt": [
-      "Please can I have a banana?",
-      "Can I please have a banana?"
+      "Can I wear my jeans, Mum?"
      ],
-     "why": "*Can* → *I* → *have* → a banana → *please*.",
+     "why": "Спрашиваем разрешения: *can I* + действие (*wear*)?",
      "wrong": [
       {
-       "a": "I can have a banana please",
-       "why": "Так получилось «Я могу взять …». В просьбе *Can* стоит первым: Can I have …?"
+       "a": "Mum I can wear my jeans",
+       "why": "Так получилось «Мама, я могу надеть джинсы». В просьбе *can* стоит перед I: can I wear …?"
       }
      ],
      "extraWhy": {
-      "an": "*banana* начинается с b — нужно *a*, а не an."
+      "wears": "После *can* действие без -s: can I *wear* …?"
      },
      "retry": {
-      "ru": "Можно мне яйцо, пожалуйста?",
+      "ru": "Мама, можно мне снять куртку?",
       "words": [
-       "Can",
+       "Mum",
+       "can",
        "I",
-       "have",
-       "an",
-       "egg",
-       "please"
+       "take",
+       "off",
+       "my",
+       "jacket"
       ],
       "extra": [
-       "a"
+       "takes"
       ],
-      "answer": "Can I have an egg, please?",
+      "answer": "Mum, can I take off my jacket?",
       "alt": [
-       "Please can I have an egg?",
-       "Can I please have an egg?"
+       "Can I take off my jacket, Mum?",
+       "Mum, can I take my jacket off?",
+       "Can I take my jacket off, Mum?"
       ],
-      "why": "*Can* → *I* → *have* → an egg → *please*.",
+      "why": "Спрашиваем разрешения: *can I* + действие (*take off*)?",
       "wrong": [
        {
-        "a": "I can have an egg please",
-        "why": "Так получилось «Я могу взять …». В просьбе *Can* стоит первым: Can I have …?"
+        "a": "Mum I can take off my jacket",
+        "why": "Так получилось «Мама, я могу снять куртку». В просьбе *can* стоит перед I: can I take off …?"
        }
       ],
       "extraWhy": {
-       "a": "*egg* начинается с e — нужно *an*, а не a."
+       "takes": "После *can* действие без -s: can I *take* off …?"
       }
      }
     }
@@ -491,52 +500,52 @@ window.LESSON = {
    "type": "match",
    "title": "Что ты скажешь?",
    "say": "Соедини, что ты хочешь, с просьбой.",
-   "hint": "Посмотри, что ты хочешь, и найди это слово в просьбе. Не забудь про *a / an*.",
+   "hint": "Хочешь вещь — *Can I have …?* Хочешь что-то сделать сам — *Can I …?* Вместе с другом — *Can we …?*",
    "items": [
     {
      "pairs": [
       {
        "l": "Ты хочешь мороженое.",
        "r": "Can I have an ice cream, please?",
-       "why": "Просим мороженое — *Can I have an ice cream*, please?"
+       "why": "Просим вещь — *Can I have* an ice cream, please?"
       },
       {
-       "l": "Ты хочешь банан.",
-       "r": "Can I have a banana, please?",
-       "why": "Просим банан — *Can I have a banana*, please?"
+       "l": "Тебе жарко в куртке.",
+       "r": "Can I take off my jacket?",
+       "why": "Хотим снять куртку — спрашиваем разрешения: *Can I* take off …?"
       },
       {
-       "l": "Ты хочешь яблоко.",
-       "r": "Can I have an apple, please?",
-       "why": "Просим яблоко — *Can I have an apple*, please?"
+       "l": "Ты хочешь поиграть в саду.",
+       "r": "Can I play in the garden?",
+       "why": "Хотим поиграть — спрашиваем разрешения: *Can I* play …?"
       },
       {
-       "l": "Ты хочешь бутерброд.",
-       "r": "Can I have a sandwich, please?",
-       "why": "Просим бутерброд — *Can I have a sandwich*, please?"
+       "l": "Вы с Лулу хотите покататься на лодке.",
+       "r": "Can we go in the boat?",
+       "why": "Спрашиваем разрешения для нас обоих — *Can we* go …?"
       }
      ],
      "retry": {
       "pairs": [
        {
-        "l": "Ты хочешь яйцо.",
-        "r": "Can I have an egg, please?",
-        "why": "Просим яйцо — *Can I have an egg*, please?"
+        "l": "Ты хочешь банан.",
+        "r": "Can I have a banana, please?",
+        "why": "Просим вещь — *Can I have* a banana, please?"
        },
        {
-        "l": "Ты хочешь бургер.",
-        "r": "Can I have a burger, please?",
-        "why": "Просим бургер — *Can I have a burger*, please?"
+        "l": "Ты хочешь надеть джинсы.",
+        "r": "Can I wear my jeans?",
+        "why": "Хотим надеть джинсы — спрашиваем разрешения: *Can I* wear …?"
        },
        {
-        "l": "Ты хочешь пиццу.",
-        "r": "Can I have a pizza, please?",
-        "why": "Просим пиццу — *Can I have a pizza*, please?"
+        "l": "Ты хочешь поиграть дома.",
+        "r": "Can I play at home?",
+        "why": "Хотим поиграть дома — спрашиваем разрешения: *Can I* play …?"
        },
        {
-        "l": "Ты хочешь мяч.",
-        "r": "Can I have a ball, please?",
-        "why": "Просим мяч — *Can I have a ball*, please?"
+        "l": "Ты хочешь яблоко.",
+        "r": "Can I have an apple, please?",
+        "why": "Просим вещь — *Can I have* an apple, please?"
        }
       ]
      }
@@ -546,7 +555,7 @@ window.LESSON = {
   {
    "type": "truefalse",
    "title": "Верно или неверно?",
-   "hint": "*Can* — первым. После Can I — *have*, без to. Перед a, e, i, o, u — *an*.",
+   "hint": "*Can* — первым. После can — действие без to и без -s. Просим вещь — *have*, перед a, e, i, o, u — *an*.",
    "items": [
     {
      "q": "Правильно ли составлена просьба?",
@@ -558,15 +567,15 @@ window.LESSON = {
        "brief": "Верно."
       },
       {
-       "s": "Can I to have a banana, please?",
+       "s": "Can I to wear my jeans?",
        "ok": false,
-       "why": "После *can* не ставим to: Can I *have* a banana, please?",
-       "brief": "Без to: Can I have …"
+       "why": "После *can* не ставим to: Can I *wear* my jeans?",
+       "brief": "Без to: Can I wear …"
       },
       {
-       "s": "Can I has a sandwich, please?",
+       "s": "Can I has a banana, please?",
        "ok": false,
-       "why": "После *Can I* — *have*, а не has: Can I *have* a sandwich, please?",
+       "why": "После *Can I* — *have*, а не has: Can I *have* a banana, please?",
        "brief": "После Can I — *have*."
       },
       {
@@ -576,9 +585,9 @@ window.LESSON = {
        "brief": "*Can* — первым."
       },
       {
-       "s": "Can I have a pizza, please?",
+       "s": "Can we go in the boat?",
        "ok": true,
-       "why": "Всё верно: *Can I have* + a / an + что просим + *please*.",
+       "why": "Всё верно: *Can* первым, потом действие без to и без -s.",
        "brief": "Верно."
       },
       {
@@ -588,10 +597,28 @@ window.LESSON = {
        "brief": "*an* ice cream."
       }
      ],
-     "why": "Просьба: *Can I have* a / an …, *please*? Can — первым, после Can I — have, без to.",
+     "why": "*Can* — первым. После can — действие без to и без -s. Просим вещь — *have*, перед a, e, i, o, u — *an*.",
      "retry": {
       "q": "Правильно ли составлена просьба?",
       "rows": [
+       {
+        "s": "Can I play at home?",
+        "ok": true,
+        "why": "Всё верно: *Can* первым, потом действие без to и без -s.",
+        "brief": "Верно."
+       },
+       {
+        "s": "Can I takes off my jacket?",
+        "ok": false,
+        "why": "После *can* действие без -s: Can I *take* off my jacket?",
+        "brief": "Без -s: Can I take …"
+       },
+       {
+        "s": "I can have an egg, please?",
+        "ok": false,
+        "why": "В просьбе *Can* стоит первым: *Can I* have an egg, please?",
+        "brief": "*Can* — первым."
+       },
        {
         "s": "Can I have a sandwich, please?",
         "ok": true,
@@ -599,28 +626,10 @@ window.LESSON = {
         "brief": "Верно."
        },
        {
-        "s": "Can I to have an egg, please?",
+        "s": "Can I to have an apple, please?",
         "ok": false,
-        "why": "После *can* не ставим to: Can I *have* an egg, please?",
+        "why": "После *can* не ставим to: Can I *have* an apple, please?",
         "brief": "Без to: Can I have …"
-       },
-       {
-        "s": "I can have an ice cream, please?",
-        "ok": false,
-        "why": "В просьбе *Can* стоит первым: *Can I* have an ice cream, please?",
-        "brief": "*Can* — первым."
-       },
-       {
-        "s": "Can I have an egg, please?",
-        "ok": true,
-        "why": "Всё верно: *Can I have* + a / an + что просим + *please*.",
-        "brief": "Верно."
-       },
-       {
-        "s": "Can I has a burger, please?",
-        "ok": false,
-        "why": "После *Can I* — *have*, а не has: Can I *have* a burger, please?",
-        "brief": "После Can I — *have*."
        },
        {
         "s": "Can I have an banana, please?",
@@ -629,7 +638,7 @@ window.LESSON = {
         "brief": "*a* banana."
        }
       ],
-      "why": "Просьба: *Can I have* a / an …, *please*? Can — первым, после Can I — have, без to."
+      "why": "*Can* — первым. После can — действие без to и без -s. Просим вещь — *have*, перед a, e, i, o, u — *an*."
      }
     }
    ]
@@ -638,7 +647,7 @@ window.LESSON = {
    "type": "odd",
    "title": "Найди ошибку",
    "say": "Три просьбы составлены правильно, одна — нет.",
-   "hint": "Проверь: Can первым? После Can I — have? Перед a, e, i, o, u — an?",
+   "hint": "Проверь, где стоит *can* и что идёт после него.",
    "items": [
     {
      "q": "Какая просьба составлена *неправильно*?",
@@ -648,26 +657,30 @@ window.LESSON = {
        "why": "Правильно: *Can I have* + a / an + что просим + *please*."
       },
       {
-       "t": "Can I have an egg, please?",
-       "why": "Правильно: *Can I have* + a / an + что просим + *please*."
+       "t": "Can I wear my jeans?",
+       "why": "Правильно: *Can* первым, потом действие без -s и без to."
       },
       {
-       "t": "Can I have a pizza, please?",
-       "why": "Правильно: *Can I have* + a / an + что просим + *please*."
+       "t": "Can we go in the boat?",
+       "why": "Правильно: *Can* первым, потом действие без -s и без to."
       },
       {
-       "t": "Can I have an banana, please?",
+       "t": "Can I plays at home?",
        "ok": true,
-       "why": "*banana* начинается с b — нужно *a*: Can I have *a* banana, please?"
+       "why": "После *can* действие без -s: Can I *play* at home?"
       }
      ],
-     "why": "Перед a, e, i, o, u — *an*, перед другими буквами — *a*: a banana.",
+     "why": "После can — действие без -s и без to: Can I play at home?",
      "retry": {
       "q": "Какая просьба составлена *неправильно*?",
       "cards": [
        {
-        "t": "Can I have an apple, please?",
+        "t": "Can I have an egg, please?",
         "why": "Правильно: *Can I have* + a / an + что просим + *please*."
+       },
+       {
+        "t": "Can I take off my jacket?",
+        "why": "Правильно: *Can* первым, потом действие без -s и без to."
        },
        {
         "t": "Can I has a banana, please?",
@@ -675,12 +688,8 @@ window.LESSON = {
         "why": "После *Can I* — *have*, а не has: Can I *have* a banana, please?"
        },
        {
-        "t": "Can I have a burger, please?",
-        "why": "Правильно: *Can I have* + a / an + что просим + *please*."
-       },
-       {
-        "t": "Can I have an ice cream, please?",
-        "why": "Правильно: *Can I have* + a / an + что просим + *please*."
+        "t": "Can I play in the garden?",
+        "why": "Правильно: *Can* первым, потом действие без -s и без to."
        }
       ],
       "why": "После *Can I* всегда *have*: Can I have a banana, please?"

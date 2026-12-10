@@ -167,7 +167,7 @@ window.TRAINER_CATALOG = {
        "lessons": [
         {
          "id": "sp2-can-i-can-you",
-         "title": "Can I have…, please?",
+         "title": "Can I have…? Can I…?",
          "href": "lessons/sp2/can-i-can-you.html",
          "video": false
         }
