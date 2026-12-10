@@ -706,25 +706,25 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Good idea! If my friends ___ so busy, it would be easy.",
+        "t": "Good idea! And if you ___ so busy, I'd ask you!",
         "opts": [
          {
           "t": "weren't",
           "ok": true,
-          "why": "they (my friends) — только *were*: *weren't*."
+          "why": "you — только *were*: «если бы ты не был так занят» → *weren't*."
          },
          {
           "t": "wasn't",
-          "why": "was бывает только с I, he, she, it. С my friends (they) — *weren't*."
+          "why": "was бывает только с I, he, she, it. С you — *weren't*."
          },
          {
           "t": "aren't",
-          "why": "*aren't* — настоящее. Это воображаемое: *weren't*."
+          "why": "*aren't* — настоящее. Дэн занят, Кейт представляет: *weren't*."
          }
         ]
        }
       ],
-      "why": "Совет — If I were you, I'd… С they — только were; с he — were (или was)."
+      "why": "Совет — If I were you, I'd… С you — только were; с he — were (или was)."
      }
     }
    ]

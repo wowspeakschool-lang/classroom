@@ -446,7 +446,8 @@ window.LESSON = {
     {
      "q": "If I spoke English well, I ___ (can/get) a job in London.",
      "answers": [
-      "could get"
+      "could get",
+      "would be able to get"
      ],
      "why": "can во 2-м типе → *could* + V: «мог бы получить».",
      "wrong": [
@@ -475,7 +476,8 @@ window.LESSON = {
      "retry": {
       "q": "If we had a boat, we ___ (can/sail) to the island.",
       "answers": [
-       "could sail"
+       "could sail",
+       "would be able to sail"
       ],
       "why": "can во 2-м типе → *could* + V: «могли бы доплыть».",
       "wrong": [

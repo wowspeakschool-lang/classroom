@@ -5810,6 +5810,84 @@
     "Reported Speech: say + to-inf; speak/talk about (не say about)",
     "Reported Speech: устойчивые сочетания с say/tell/ask"
    ]
+  },
+  {
+   "id": "sp9-comparative-structures",
+   "grade": 9,
+   "title": "as … as, less … than, much better: сравниваем точнее",
+   "file": "lessons/sp9/comparative-structures.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: as … as / not as (so) … as",
+    "Comparative structures: less … than / the least … of/in",
+    "Comparative structures: much/a lot/far/a bit/slightly + comparative"
+   ]
+  },
+  {
+   "id": "sp9-comparative-structures-more",
+   "grade": 9,
+   "title": "The more, the better; better and better; by far the best",
+   "file": "lessons/sp9/comparative-structures-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: the + comparative …, the + comparative",
+    "Comparative structures: comparative and comparative (shorter and shorter)",
+    "Comparative structures: by far + the superlative"
+   ]
+  },
+  {
+   "id": "sp9-comparatives-superlatives",
+   "grade": 9,
+   "title": "older than, more talented, the greatest, the most famous",
+   "file": "lessons/sp9/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp9-comparatives-spelling",
+   "grade": 9,
+   "title": "bigger, happier, cleverer: как пишутся -er и -est",
+   "file": "lessons/sp9/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est",
+    "Comparatives & Superlatives: прилагательные с двумя способами (clever, quiet, friendly…)"
+   ]
+  },
+  {
+   "id": "sp9-comparatives-irregular",
+   "grade": 9,
+   "title": "better, worse, further, eldest: неправильные формы",
+   "file": "lessons/sp9/comparatives-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)",
+    "Comparatives & Superlatives: far — farther/further, old — elder/eldest"
+   ]
+  },
+  {
+   "id": "sp9-comparatives-adverbs",
+   "grade": 9,
+   "title": "faster, more beautifully, better: сравниваем наречия",
+   "file": "lessons/sp9/comparatives-adverbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)",
+    "Comparatives & Superlatives: наречия — more/most (slowly)",
+    "Comparatives & Superlatives: неправильные наречия (well, badly)"
+   ]
   }
  ]
 }

@@ -4076,6 +4076,47 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp9-comparative-structures",
+         "title": "as … as, less … than, much better: сравниваем точнее",
+         "href": "lessons/sp9/comparative-structures.html",
+         "video": true
+        },
+        {
+         "id": "sp9-comparative-structures-more",
+         "title": "The more, the better; better and better; by far the best",
+         "href": "lessons/sp9/comparative-structures-more.html",
+         "video": true
+        },
+        {
+         "id": "sp9-comparatives-superlatives",
+         "title": "older than, more talented, the greatest, the most famous",
+         "href": "lessons/sp9/comparatives-superlatives.html",
+         "video": true
+        },
+        {
+         "id": "sp9-comparatives-spelling",
+         "title": "bigger, happier, cleverer: как пишутся -er и -est",
+         "href": "lessons/sp9/comparatives-spelling.html",
+         "video": false
+        },
+        {
+         "id": "sp9-comparatives-irregular",
+         "title": "better, worse, further, eldest: неправильные формы",
+         "href": "lessons/sp9/comparatives-irregular.html",
+         "video": false
+        },
+        {
+         "id": "sp9-comparatives-adverbs",
+         "title": "faster, more beautifully, better: сравниваем наречия",
+         "href": "lessons/sp9/comparatives-adverbs.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

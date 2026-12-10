@@ -768,15 +768,14 @@ window.LESSON = {
      },
      "other": "Схема: If + кто + Present Simple, кто + will + V.",
      "retry": {
-      "ru": "Если Ник перейдёт дорогу на красный, полицейский его остановит.",
+      "ru": "Если Ник перейдёт дорогу в неположенном месте, полицейский его остановит.",
       "words": [
        "if",
        "Nick",
        "crosses",
        "the",
        "road",
-       "on",
-       "red",
+       "here",
        "the",
        "police",
        "officer",
@@ -787,9 +786,9 @@ window.LESSON = {
       "extra": [
        "cross"
       ],
-      "answer": "If Nick crosses the road on red, the police officer will stop him.",
+      "answer": "If Nick crosses the road here, the police officer will stop him.",
       "alt": [
-       "The police officer will stop him if Nick crosses the road on red."
+       "The police officer will stop him if Nick crosses the road here."
       ],
       "why": "Условие: *if Nick crosses* (Present Simple, -es), результат: *will stop*.",
       "extraWhy": {

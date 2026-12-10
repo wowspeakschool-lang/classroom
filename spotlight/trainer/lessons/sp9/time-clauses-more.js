@@ -35,7 +35,7 @@ window.LESSON = {
     "rows": [
      [
       "I don't know\nDo you know",
-      "I don't know {b:when} my brother{b:'ll} be back.\nНе знаю, когда брат вернётся."
+      "I don't know {b:when} my brother {b:will} be back.\nНе знаю, когда брат вернётся."
      ],
      [
       "I wonder\nI'm not sure\nI doubt",
@@ -132,14 +132,14 @@ window.LESSON = {
        "why": "*if* = «если» — без will: *If it is sunny*."
       },
       {
-       "t": "I don't know when Dad ___ (be) back.",
+       "t": "I don't know when Dad ___ (fix) my bike.",
        "c": 0,
-       "why": "*when* = «когда?»: «не знаю, когда вернётся» — *will be*."
+       "why": "*when* = «когда?»: «не знаю, когда папа починит» — *will fix*."
       },
       {
-       "t": "I'll tell you when Dad ___ (be) back.",
+       "t": "I'll ride to school when Dad ___ (fix) my bike.",
        "c": 1,
-       "why": "*when* = «когда (вернётся)» — без will: *when Dad is back*."
+       "why": "*when* = «когда (починит)» — без will: *when Dad fixes my bike*."
       },
       {
        "t": "Take a jacket in case it ___ (get) cold.",
@@ -160,9 +160,9 @@ window.LESSON = {
       "why": "«ли» (I wonder if, I'm not sure whether) и «когда?» (I don't know when) — will можно. «если», «если не», «на случай, если», «когда» — без will, настоящее время.",
       "cards": [
        {
-        "t": "I doubt if the new game ___ (be) cheap.",
+        "t": "I doubt if the new game ___ (be) cheap when it comes out.",
         "c": 0,
-        "why": "*if* = «ли»: «сомневаюсь, что будет дешёвой» — *will be*."
+        "why": "*if* = «ли»: «сомневаюсь, что будет дешёвой» — *will be*. (А после *when it comes out* — без will.)"
        },
        {
         "t": "If the new game ___ (be) cheap, I'll buy it.",
@@ -462,46 +462,46 @@ window.LESSON = {
      }
     },
     {
-     "q": "I'm not sure whether this old laptop ___ (run) the new program.",
+     "q": "I'm not sure whether my old laptop ___ (survive) another year.",
      "answers": [
-      "will run",
-      "'ll run"
+      "will survive",
+      "'ll survive"
      ],
-     "why": "*whether* = «ли»: «не уверен, потянет ли» — *will run*.",
+     "why": "*whether* = «ли»: «не уверен, протянет ли мой старый ноутбук ещё год» — *will survive*.",
      "wrong": [
       {
        "a": [
-        "runs"
+        "survives"
        ],
-       "why": "Здесь *whether* = «ли», а не «если». О будущем — *will run*."
+       "why": "Здесь *whether* = «ли», а не «если». О будущем — *will survive*."
       },
       {
        "a": [
-        "will runs"
+        "will survives"
        ],
-       "why": "После *will* глагол без *-s*: *will run*."
+       "why": "После *will* глагол без *-s*: *will survive*."
       }
      ],
      "other": "После I'm not sure whether — will + глагол.",
      "retry": {
-      "q": "I doubt if the shop ___ (have) the new headphones.",
+      "q": "I doubt if the new phone ___ (be) cheaper next year.",
       "answers": [
-       "will have",
-       "'ll have"
+       "will be",
+       "'ll be"
       ],
-      "why": "*if* = «ли»: «сомневаюсь, что будут» — *will have*.",
+      "why": "*if* после *I doubt* = «ли»: «сомневаюсь, что в следующем году он будет дешевле» — *will be*.",
       "wrong": [
        {
         "a": [
-         "has"
+         "is"
         ],
-        "why": "Здесь *if* после *I doubt* — это «ли», а не «если». О будущем — *will have*."
+        "why": "Здесь *if* после *I doubt* — это «ли», а не «если». О будущем — *will be*."
        },
        {
         "a": [
-         "will has"
+         "will is"
         ],
-        "why": "После *will* — начальная форма: *have*."
+        "why": "После *will* — начальная форма: *be*."
        }
       ],
       "other": "После I doubt if — will + глагол."
