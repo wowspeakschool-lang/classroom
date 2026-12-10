@@ -899,7 +899,7 @@ window.LESSON = {
     },
     {
      "s": "My sister is going to learning to drive next year.",
-     "bad": 4,
+     "bad": 5,
      "fix": [
       "learn"
      ],
@@ -967,7 +967,7 @@ window.LESSON = {
      "retry": {
       "pairs": [
        {
-        "l": "Sam hasn't studied for the test at all.",
+        "l": "Sam didn't study for the test at all.",
         "r": "He's going to fail it",
         "why": "Мы знаем, что Сэм не готовился, — он провалит тест."
        },

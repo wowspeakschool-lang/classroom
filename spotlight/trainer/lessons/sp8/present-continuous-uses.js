@@ -372,7 +372,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери нужную форму",
-   "hint": "Что-то происходит временно (this week, this month, because …)? Тогда am / is / are + -ing.",
+   "hint": "Происходит прямо сейчас или временно (this week, this month, at present)? Тогда am / is / are + -ing.",
    "items": [
     {
      "q": "Lena's bike is broken, so this week she ___ to school by bus.",

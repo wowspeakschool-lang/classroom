@@ -159,8 +159,8 @@ window.LESSON = {
   },
   {
    "type": "choice",
-   "title": "Всегда или временно?",
-   "hint": "Постоянно и обычно — Present Simple. Временно (this summer, this week) — Present Continuous.",
+   "title": "Simple или Continuous?",
+   "hint": "Постоянно, обычно и по расписанию — Present Simple. Временно (this summer, this week) и договорились — Present Continuous.",
    "items": [
     {
      "q": "Maria ___ in Milan, but this summer she's working in London.",
@@ -447,7 +447,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Впиши глагол в нужной форме",
-   "hint": "Сначала найди подсказку: usually, every day — Present Simple; these days, this week — Present Continuous.",
+   "hint": "Сначала найди подсказку: всегда, обычно, по расписанию — Present Simple; these days, this month, уже договорились — Present Continuous.",
    "items": [
     {
      "q": "These days my brother ___ (get) up at six because he's training for a race.",
@@ -906,7 +906,7 @@ window.LESSON = {
   {
    "type": "fix",
    "title": "Найди ошибку и исправь",
-   "hint": "Найди подсказку: this week, these days — временно, нужен Present Continuous.",
+   "hint": "Найди подсказку: this week, these days, договорились — Present Continuous (не забудь am / is / are). Расписание — Present Simple (не забудь -s).",
    "items": [
     {
      "s": "This week Mum works from home because our car is broken.",

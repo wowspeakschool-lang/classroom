@@ -171,7 +171,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Впиши глагол",
-   "hint": "Что-то меняется прямо в эти дни — am / is / are + глагол с -ing. Проверь, не надо ли удвоить букву или убрать e.",
+   "hint": "Меняется — am / is / are + глагол с -ing. Раздражает — am / is / are + always / constantly + глагол с -ing. Проверь, не надо ли удвоить букву или убрать e.",
    "items": [
     {
      "q": "Look outside! It ___ (get) dark.",
@@ -501,7 +501,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Какое предложение подходит?",
-   "hint": "always + Present Simple — спокойный факт. am / is / are + always + -ing — «вечно, всё время!», говорящего это раздражает.",
+   "hint": "always + Present Simple — спокойный факт. am / is / are + always + -ing — «вечно, всё время!», это раздражает. Перемена — is getting …er, is improving, more and more.",
    "items": [
     {
      "q": "В каком предложении говорящий *раздражён*?",
@@ -864,7 +864,7 @@ window.LESSON = {
   {
    "type": "fix",
    "title": "Найди ошибку и исправь",
-   "hint": "После always / constantly — глагол с -ing. Не забудь: у глаголов на -e буква e перед -ing выпадает.",
+   "hint": "I — am, he / she / it — is, we / you / they — are. После am / is / are (и после always / constantly) — глагол с -ing; у глаголов на -e буква e перед -ing выпадает, у get t удваивается.",
    "items": [
     {
      "s": "My sister is always borrow my clothes!",

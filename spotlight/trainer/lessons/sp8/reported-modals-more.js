@@ -1027,9 +1027,9 @@ window.LESSON = {
        "brief": "Нужно should."
       },
       {
-       "s": "Dad: \"You needn't wear a tie at the party next week.\" → Dad said I wouldn't have to wear a tie at the party.",
+       "s": "Dad: \"You needn't wear a tie at the wedding on Saturday.\" → Dad said I wouldn't have to wear a tie at the wedding on Saturday.",
        "ok": true,
-       "why": "Праздник впереди — needn't → wouldn't have to. Всё верно.",
+       "why": "Свадьба впереди — needn't о будущем → wouldn't have to. Всё верно.",
        "brief": "Всё верно."
       }
      ],

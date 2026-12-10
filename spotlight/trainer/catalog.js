@@ -2813,6 +2813,72 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Plurals (only plural / collective nouns)",
+       "lessons": [
+        {
+         "id": "sp8-nouns-singular-plural",
+         "title": "Singular or plural? The news is…, my jeans are…, the team is / are…",
+         "href": "lessons/sp8/nouns-singular-plural.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Countable / Uncountable nouns",
+       "lessons": [
+        {
+         "id": "sp8-uncountable-traps",
+         "title": "Uncountable traps: advice, information, news, furniture; maths, flu, fog",
+         "href": "lessons/sp8/uncountable-traps.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adjectives (order)",
+       "lessons": [
+        {
+         "id": "sp8-adjectives-order",
+         "title": "Order of adjectives: a lovely small old round red striped Italian cotton bag",
+         "href": "lessons/sp8/adjectives-order.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 3 · Great Minds",
+     "topics": [
+      {
+       "topic": "Past Perfect",
+       "lessons": [
+        {
+         "id": "sp8-past-perfect",
+         "title": "Past Perfect: had + V3 — what had happened before",
+         "href": "lessons/sp8/past-perfect.html",
+         "video": true
+        },
+        {
+         "id": "sp8-past-perfect-results",
+         "title": "Past Perfect results: He had lost his key. The road was wet — it had been raining.",
+         "href": "lessons/sp8/past-perfect-results.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp8-past-perfect-continuous",
+         "title": "Past Perfect Continuous: had been waiting for two hours before…",
+         "href": "lessons/sp8/past-perfect-continuous.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -2913,6 +2979,80 @@ window.TRAINER_CATALOG = {
          "title": "-ing form: Swimming is fun. I spent two hours doing it.",
          "href": "lessons/sp8/ing-form-more.html",
          "video": false
+        },
+        {
+         "id": "sp8-to-infinitive",
+         "title": "to-infinitive: decided to help, came to help, glad to help",
+         "href": "lessons/sp8/to-infinitive.html",
+         "video": true
+        },
+        {
+         "id": "sp8-to-infinitive-more",
+         "title": "to-infinitive: I'd like to come, the first to arrive, to be honest",
+         "href": "lessons/sp8/to-infinitive-more.html",
+         "video": false
+        },
+        {
+         "id": "sp8-bare-infinitive",
+         "title": "Bare infinitive: you must go, made me laugh, saw him cross / crossing",
+         "href": "lessons/sp8/bare-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp8-inf-ing-meaning",
+         "title": "to или -ing: remember, forget, stop, try, regret",
+         "href": "lessons/sp8/inf-ing-meaning.html",
+         "video": false
+        },
+        {
+         "id": "sp8-inf-ing-meaning-more",
+         "title": "to или -ing: mean, go on, hate",
+         "href": "lessons/sp8/inf-ing-meaning-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "used to / be used to / get used to",
+       "lessons": [
+        {
+         "id": "sp8-be-used-to",
+         "title": "be / get used to: I'm used to getting up early",
+         "href": "lessons/sp8/be-used-to.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 6 · Culture Exchanges",
+     "topics": [
+      {
+       "topic": "Reported Speech (commands, requests, suggestions)",
+       "lessons": [
+        {
+         "id": "sp8-reported-commands",
+         "title": "Reported commands and requests: told me to…, asked me not to…, advised, suggested",
+         "href": "lessons/sp8/reported-commands.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech (questions)",
+       "lessons": [
+        {
+         "id": "sp8-reported-questions",
+         "title": "Reported questions: He asked where I lived. She asked if I was ready.",
+         "href": "lessons/sp8/reported-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp8-reported-questions-more",
+         "title": "Reported questions: asked, wanted to know, wondered; Could you tell me…? or He asked…?",
+         "href": "lessons/sp8/reported-questions-more.html",
+         "video": false
         }
        ]
       }
@@ -2996,6 +3136,12 @@ window.TRAINER_CATALOG = {
          "title": "Модальные глаголы: что что значит — can, must, should, may…",
          "href": "lessons/sp8/modals-overview.html",
          "video": false
+        },
+        {
+         "id": "sp8-modals-form",
+         "title": "Modal verbs: form, questions and negatives — She can swim. Can she…? She can't.",
+         "href": "lessons/sp8/modals-form.html",
+         "video": false
         }
        ]
       },
@@ -3006,6 +3152,28 @@ window.TRAINER_CATALOG = {
          "id": "sp8-modals-past-criticism",
          "title": "Упрёк и «могло быть»: You should have called! I could have helped.",
          "href": "lessons/sp8/modals-past-criticism.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can/could (ability past)",
+       "lessons": [
+        {
+         "id": "sp8-could-was-able-to",
+         "title": "could, couldn't, was / were able to: I could swim at five. I was able to finish the test.",
+         "href": "lessons/sp8/could-was-able-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp8-can-may-permission",
+         "title": "Can I…? May I…? Shall I…? Would you like…? — permission and offers",
+         "href": "lessons/sp8/can-may-permission.html",
          "video": false
         }
        ]
