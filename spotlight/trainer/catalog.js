@@ -4176,6 +4176,12 @@ window.TRAINER_CATALOG = {
          "title": "must be, must be doing, must have done: модальный глагол + инфинитив",
          "href": "lessons/sp9/modals-infinitive.html",
          "video": false
+        },
+        {
+         "id": "sp9-modals-form",
+         "title": "He can swim, Must I…?, You needn't: форма модальных глаголов",
+         "href": "lessons/sp9/modals-form.html",
+         "video": false
         }
        ]
       },
@@ -4231,6 +4237,51 @@ window.TRAINER_CATALOG = {
          "title": "must, mustn't, have to, don't have to: «надо», «нельзя», «не нужно»",
          "href": "lessons/sp9/must-have-to.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 2)",
+       "lessons": [
+        {
+         "id": "sp9-conditionals-continuous",
+         "title": "If it weren't raining…, If he hadn't been texting…: условные с Continuous",
+         "href": "lessons/sp9/conditionals-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals: linking words & inversion",
+       "lessons": [
+        {
+         "id": "sp9-conditional-linkers",
+         "title": "unless, as long as, even if, otherwise: условные связки",
+         "href": "lessons/sp9/conditional-linkers.html",
+         "video": false
+        },
+        {
+         "id": "sp9-conditional-inversion",
+         "title": "Should you need help…, Had I known…, Only if…: условные без if",
+         "href": "lessons/sp9/conditional-inversion.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Wishes (I wish / If only)",
+       "lessons": [
+        {
+         "id": "sp9-wishes-present",
+         "title": "I wish I knew, If only I were taller: желания о настоящем",
+         "href": "lessons/sp9/wishes-present.html",
+         "video": false
+        },
+        {
+         "id": "sp9-wishes-past-would",
+         "title": "I wish I had listened, I wish you would stop: сожаление и просьба",
+         "href": "lessons/sp9/wishes-past-would.html",
+         "video": false
         }
        ]
       }

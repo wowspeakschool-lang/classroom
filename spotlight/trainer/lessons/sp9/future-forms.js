@@ -79,36 +79,36 @@ window.LESSON = {
    "hint": "Решил сейчас или мнение — *will*. План или признаки — *going to*. Договорился (время, место, люди) — Present Continuous.",
    "items": [
     {
-     "q": "— We've run out of printer paper. — Oh, really? I ___ some on my way home.",
+     "q": "— We've run out of printer paper. — Oh, really? ___ some on my way home.",
      "opts": [
       {
-       "t": "'ll buy",
+       "t": "I'll buy",
        "why": "*Oh, really?* — человек только что узнал и тут же решает: *I'll buy*.",
        "ok": true
       },
       {
-       "t": "'m going to buy",
+       "t": "I'm going to buy",
        "why": "*going to* — для плана, решённого заранее. А здесь человек узнал о проблеме только сейчас (*Oh, really?*): *I'll buy*."
       },
       {
-       "t": "buy",
+       "t": "I buy",
        "why": "*I buy* — о привычке. Решение в момент разговора — *I'll buy*."
       }
      ],
      "retry": {
-      "q": "— I can't find my charger anywhere! — Don't worry, I ___ you mine.",
+      "q": "— I can't find my charger anywhere! — Don't worry, ___ you mine.",
       "opts": [
        {
-        "t": "'ll lend",
+        "t": "I'll lend",
         "why": "Человек узнал о проблеме и тут же решает: *I'll lend you mine*.",
         "ok": true
        },
        {
-        "t": "'m going to lend",
+        "t": "I'm going to lend",
         "why": "*going to* — для плана, решённого заранее. А тут решение принято только что: *I'll lend*."
        },
        {
-        "t": "lend",
+        "t": "I lend",
         "why": "*I lend* — о привычке. Решение в момент разговора — *I'll lend*."
        }
       ]
@@ -132,19 +132,19 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "I've got an appointment with the dentist. I ___ him tomorrow at 10.",
+      "q": "I've got an appointment with the dentist. ___ him tomorrow at 10.",
       "opts": [
        {
-        "t": "'m seeing",
+        "t": "I'm seeing",
         "why": "Есть запись к врачу на точное время — договорённость: Present Continuous, *I'm seeing*.",
         "ok": true
        },
        {
-        "t": "'ll see",
+        "t": "I'll see",
         "why": "*will* — для решения прямо сейчас или мнения. А тут всё уже договорено (есть запись): *I'm seeing*."
        },
        {
-        "t": "see",
+        "t": "I see",
         "why": "*I see* — о том, что бывает обычно. Тут договорённость на завтра: *I'm seeing*."
        }
       ]
@@ -489,19 +489,19 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Sorry, I can't. I ___ my cousins in the morning. We arranged it last week.",
+       "t": "Sorry, I can't. ___ my cousins in the morning. We arranged it last week.",
        "opts": [
         {
-         "t": "'m meeting",
+         "t": "I'm meeting",
          "why": "Договорились на прошлой неделе — договорённость: *I'm meeting*.",
          "ok": true
         },
         {
-         "t": "'ll meet",
+         "t": "I'll meet",
          "why": "*will* — для решения прямо сейчас или мнения. А встречу договорили ещё на прошлой неделе: *I'm meeting*."
         },
         {
-         "t": "meet",
+         "t": "I meet",
          "why": "*I meet* — о том, что бывает обычно. Тут договорённость на субботу: *I'm meeting*."
         }
        ]
@@ -512,38 +512,38 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "I've decided to tidy my room. I ___ all my old cables and gadgets.",
+       "t": "I've decided to tidy my room. ___ all my old cables and gadgets.",
        "opts": [
         {
-         "t": "'m going to sort out",
+         "t": "I'm going to sort out",
          "why": "*I've decided* — план, решённый заранее: *I'm going to sort out*.",
          "ok": true
         },
         {
-         "t": "'ll sort out",
+         "t": "I'll sort out",
          "why": "*will* — для решения прямо сейчас. А Сэм уже решил (*I've decided*): *I'm going to sort out*."
         },
         {
-         "t": "sort out",
+         "t": "I sort out",
          "why": "*I sort out* — о привычке. Тут план на субботу: *I'm going to sort out*."
         }
        ]
       },
       {
        "who": 0,
-       "t": "Boring! Come with me instead. I'm sure you ___ the robots.",
+       "t": "Boring! Come with me instead. I'm sure ___ the robots.",
        "opts": [
         {
-         "t": "'ll love",
+         "t": "you'll love",
          "why": "*I'm sure* — мнение о будущем: *you'll love*.",
          "ok": true
         },
         {
-         "t": "'re loving",
+         "t": "you're loving",
          "why": "Present Continuous — для договорённостей, а *love* так обычно не употребляют. Это мнение: *you'll love*."
         },
         {
-         "t": "love",
+         "t": "you love",
          "why": "*you love* — о том, что есть сейчас. Сэм робота ещё не видел — мнение о будущем: *you'll love*."
         }
        ]
@@ -605,19 +605,19 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Yes, I've already chosen it. I ___ him a new phone case.",
+        "t": "Yes, I've already chosen it. ___ him a new phone case.",
         "opts": [
          {
-          "t": "'m going to give",
+          "t": "I'm going to give",
           "why": "Подарок уже выбран — план, решённый заранее: *I'm going to give*.",
           "ok": true
          },
          {
-          "t": "'ll give",
+          "t": "I'll give",
           "why": "*will* — для решения прямо сейчас. А подарок уже выбран: *I'm going to give*."
          },
          {
-          "t": "give",
+          "t": "I give",
           "why": "*I give* — о привычке. Тут план на вечер: *I'm going to give*."
          }
         ]

@@ -5661,6 +5661,81 @@
     "have to: значение — необходимость из-за обстоятельств (утверждение)",
     "have to: don't / doesn't have to — отсутствие необходимости"
    ]
+  },
+  {
+   "id": "sp9-conditionals-continuous",
+   "grade": 9,
+   "title": "If it weren't raining…, If he hadn't been texting…: условные с Continuous",
+   "file": "lessons/sp9/conditionals-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: If + Past Continuous",
+    "Conditionals Type 3: If + Past Perfect Continuous"
+   ]
+  },
+  {
+   "id": "sp9-conditional-linkers",
+   "grade": 9,
+   "title": "unless, as long as, even if, otherwise: условные связки",
+   "file": "lessons/sp9/conditional-linkers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditional linkers: unless, provided/providing (that), as long as, on condition (that)",
+    "Conditional linkers: what if, supposing, even if",
+    "Conditional linkers: but for, otherwise, or else",
+    "Conditional linkers: will/would/should в if-части (просьба, раздражение, сомнение)"
+   ]
+  },
+  {
+   "id": "sp9-conditional-inversion",
+   "grade": 9,
+   "title": "Should you need help…, Had I known…, Only if…: условные без if",
+   "file": "lessons/sp9/conditional-inversion.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Inversion: условные без if — Should/Were/Had + подлежащее",
+    "Conditional linkers: only if (+ инверсия в главном предложении)"
+   ]
+  },
+  {
+   "id": "sp9-wishes-present",
+   "grade": 9,
+   "title": "I wish I knew, If only I were taller: желания о настоящем",
+   "file": "lessons/sp9/wishes-present.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + Past Simple/Continuous — желание изменить настоящее",
+    "Wishes: were вместо was"
+   ]
+  },
+  {
+   "id": "sp9-wishes-past-would",
+   "grade": 9,
+   "title": "I wish I had listened, I wish you would stop: сожаление и просьба",
+   "file": "lessons/sp9/wishes-past-would.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + Past Perfect — сожаление о прошлом",
+    "Wishes: I wish / If only + would + V — раздражение, просьба изменить поведение",
+    "Wishes: If only vs I wish — эмоциональность"
+   ]
+  },
+  {
+   "id": "sp9-modals-form",
+   "grade": 9,
+   "title": "He can swim, Must I…?, You needn't: форма модальных глаголов",
+   "file": "lessons/sp9/modals-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: общие правила формы — без -s/-ing/-ed, + инфинитив без to",
+    "Modal verbs: вопрос и отрицание (инверсия, not)"
+   ]
   }
  ]
 }

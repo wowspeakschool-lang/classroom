@@ -545,19 +545,19 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Yes! I've got tickets for the tech show. I ___ the new robots.",
+       "t": "Yes! I've got tickets for the tech show. ___ the new robots.",
        "opts": [
         {
-         "t": "'m going to see",
+         "t": "I'm going to see",
          "why": "Билеты уже есть — план: *I'm going to see*.",
          "ok": true
         },
         {
-         "t": "see",
+         "t": "I see",
          "why": "*I see* — о том, что бывает обычно. Здесь план на субботу: *I'm going to see*."
         },
         {
-         "t": "'m going to saw",
+         "t": "I'm going to saw",
          "why": "После *to* — начальная форма: *see*, а не saw."
         }
        ]
@@ -583,19 +583,19 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Great! Oh no, look at your cup — it ___ off the desk!",
+       "t": "Great! Oh no, look at your cup — ___ off the desk!",
        "opts": [
         {
-         "t": "'s going to fall",
+         "t": "it's going to fall",
          "why": "Чашка на краю — видно, что вот-вот упадёт: *it's going to fall*.",
          "ok": true
         },
         {
-         "t": "falls",
+         "t": "it falls",
          "why": "*it falls* — о том, что бывает обычно. Тут видно, что сейчас упадёт: *it's going to fall*."
         },
         {
-         "t": "'s going to falling",
+         "t": "it's going to falling",
          "why": "После *to* — начальная форма без *-ing*: *fall*."
         }
        ]
@@ -619,19 +619,19 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "My parents have found a great camp. I ___ how to make apps!",
+        "t": "My parents have found a great camp. ___ how to make apps!",
         "opts": [
          {
-          "t": "'m going to learn",
+          "t": "I'm going to learn",
           "why": "Лагерь уже нашли — план: *I'm going to learn*.",
           "ok": true
          },
          {
-          "t": "learn",
+          "t": "I learn",
           "why": "*I learn* — о привычке. Здесь план на лето: *I'm going to learn*."
          },
          {
-          "t": "'m going to learning",
+          "t": "I'm going to learning",
           "why": "После *to* — начальная форма без *-ing*: *learn*."
          }
         ]
@@ -657,19 +657,19 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Look out of the window! Those clouds are so dark. There ___ a storm.",
+        "t": "Look out of the window! Those clouds are so dark. ___ a storm.",
         "opts": [
          {
-          "t": "'s going to be",
+          "t": "There's going to be",
           "why": "Тёмные тучи — признак: *There's going to be a storm*.",
           "ok": true
          },
          {
-          "t": "is going to is",
+          "t": "There is going to is",
           "why": "После *to* — начальная форма: *be*."
          },
          {
-          "t": "are going to be",
+          "t": "There are going to be",
           "why": "*a storm* — одна гроза: *There's going to be*."
          }
         ]
