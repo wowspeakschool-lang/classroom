@@ -25,7 +25,7 @@ TYPING = {'gap', 'transform'}
 # Правило «Разнообразие» (ENGINE_SPEC.md) действует для уроков, сделанных после него.
 # Уроки, написанные раньше, по нему только предупреждаются — их содержание не трогаем.
 LEGACY_VARIETY = { 
-                  'sp7-pp-already-just-yet', 'sp7-relative-clauses'}
+                  'sp7-pp-already-just-yet', }
 
 errors, warnings = [], []
 

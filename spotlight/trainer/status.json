@@ -42,22 +42,6 @@
    "approved": "09.12"
   },
   {
-   "id": "sp7-relative-clauses",
-   "grade": 7,
-   "title": "Relative clauses: who, which, that, whose, when, where, why",
-   "file": "lessons/sp7/relative-clauses.html",
-   "status": "готово",
-   "since": "2026-11-30",
-   "subtopics": [
-    "Relative clauses: who(m) / which / that — люди и предметы",
-    "Relative clauses: whose — принадлежность",
-    "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
-    "Relative clauses: относительные наречия when / where / why"
-   ],
-   "proof": "09.12",
-   "approved": "09.12"
-  },
-  {
    "id": "sp4-much-many-a-lot-of",
    "grade": 4,
    "title": "Much, many, a lot of",
@@ -2767,6 +2751,70 @@
    "subtopics": [
     "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)",
     "Comparatives & Superlatives: far — farther/further, old — elder/eldest"
+   ]
+  },
+  {
+   "id": "sp7-adjectives",
+   "grade": 7,
+   "title": "Adjectives: a tall boy, Mary is young, You look tired",
+   "file": "lessons/sp7/adjectives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adjectives (general): место — перед существительным, после be / look, smell, sound, feel, taste",
+    "Adjectives (general): мнение vs объективные характеристики",
+    "Adjectives (general): не изменяются по числам"
+   ]
+  },
+  {
+   "id": "sp7-adjectives-order",
+   "grade": 7,
+   "title": "Порядок прилагательных: a lovely old wooden table",
+   "file": "lessons/sp7/adjectives-order.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adjectives (order): мнение перед объективными характеристиками",
+    "Adjectives (order): размер – возраст – форма – цвет – происхождение – материал"
+   ]
+  },
+  {
+   "id": "sp7-adjectives-ed-ing",
+   "grade": 7,
+   "title": "-ed или -ing: bored или boring?",
+   "file": "lessons/sp7/adjectives-ed-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adjectives -ed/-ing: -ed — что чувствует человек (amazed)",
+    "Adjectives -ed/-ing: -ing — каков предмет/явление (amazing)"
+   ]
+  },
+  {
+   "id": "sp7-relative-clauses",
+   "grade": 7,
+   "title": "Relative clauses: who, which, that, whose, when, where, why",
+   "file": "lessons/sp7/relative-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: who(m) / which / that — люди и предметы",
+    "Relative clauses: whose — принадлежность",
+    "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
+    "Relative clauses: относительные наречия when / where / why"
+   ]
+  },
+  {
+   "id": "sp7-past-continuous",
+   "grade": 7,
+   "title": "Past Continuous: I was reading when…, while…",
+   "file": "lessons/sp7/past-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: значение — действие в процессе в момент прошлого",
+    "Past Continuous: значение — длительное действие, прерванное другим (when)",
+    "Past Continuous: значение — одновременные действия (while)"
    ]
   }
  ]

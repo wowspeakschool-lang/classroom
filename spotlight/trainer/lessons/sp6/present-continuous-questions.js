@@ -236,32 +236,32 @@ window.LESSON = {
      ],
      "other": "Поставь not после is: isn't making.",
      "retry": {
-      "src": "My uncle is playing the accordion.",
-      "task": "Напиши: мой дядя *не* играет на аккордеоне.",
+      "src": "My uncle is playing the guitar.",
+      "task": "Напиши: мой дядя *не* играет на гитаре.",
       "answers": [
-       "My uncle isn't playing the accordion.",
-       "My uncle is not playing the accordion.",
-       "My uncle's not playing the accordion."
+       "My uncle isn't playing the guitar.",
+       "My uncle is not playing the guitar.",
+       "My uncle's not playing the guitar."
       ],
       "why": "Дядя — *he*: *isn't playing*.",
       "wrong": [
        {
         "a": [
-         "My uncle doesn't playing the accordion.",
-         "My uncle doesn't play the accordion."
+         "My uncle doesn't playing the guitar.",
+         "My uncle doesn't play the guitar."
         ],
         "why": "Это Present Continuous — отрицание с is: *isn't playing*."
        },
        {
         "a": [
-         "My uncle aren't playing the accordion.",
-         "My uncle are not playing the accordion."
+         "My uncle aren't playing the guitar.",
+         "My uncle are not playing the guitar."
         ],
         "why": "Дядя один — *isn't*."
        },
        {
         "a": [
-         "My uncle not playing the accordion."
+         "My uncle not playing the guitar."
         ],
         "why": "Без is нельзя: *isn't playing*."
        }
@@ -276,7 +276,7 @@ window.LESSON = {
       "I'm not wearing a mask.",
       "I am not wearing a mask."
      ],
-     "why": "С *I* — только *I'm not*.",
+     "why": "С *I* — *I'm not* (полностью *I am not*); amn't не бывает.",
      "wrong": [
       {
        "a": [
@@ -307,7 +307,7 @@ window.LESSON = {
        "I'm not eating a pancake.",
        "I am not eating a pancake."
       ],
-      "why": "С *I* — только *I'm not*.",
+      "why": "С *I* — *I'm not* (полностью *I am not*); amn't не бывает.",
       "wrong": [
        {
         "a": [
@@ -475,7 +475,7 @@ window.LESSON = {
       "Mark"
      ],
      "scene": "Лиз звонит Марку. У Марка дома в разгаре праздник.",
-     "why": "Are you having; we are; isn't dancing; Is she singing; she isn't.",
+     "why": "Are you having; we are; he isn't; she isn't.",
      "lines": [
       {
        "who": 0,
@@ -568,7 +568,7 @@ window.LESSON = {
        "Olga"
       ],
       "scene": "Тим звонит Ольге. У Ольги дома празднуют Масленицу.",
-      "why": "Are you eating; I am; aren't cooking; Is he making; he is.",
+      "why": "Are you eating; I am; they aren't; Is he making.",
       "lines": [
        {
         "who": 0,
@@ -811,7 +811,7 @@ window.LESSON = {
      ],
      "other": "No, I'm not.",
      "retry": {
-      "q": "Am I singing out of tune? — No, you ___.",
+      "q": "Am I talking too loudly? — No, you ___.",
       "answers": [
        "aren't",
        "'re not",
@@ -852,7 +852,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на глаголы с -ing, которые говорят, чего люди *не* делают.",
-     "text": "It's Christmas Eve. Mum isn't cooking — she is reading a story. Dad and Tom aren't watching TV, they are playing chess. I'm not sleeping, I'm waiting for Father Christmas!",
+     "text": "It's Christmas Eve. Mum isn't cooking — she is reading a story. Dad and Tom aren't watching TV. They are playing chess. I'm not sleeping. I'm waiting for Father Christmas!",
      "ok": [
       5,
       16,
@@ -867,7 +867,7 @@ window.LESSON = {
      "why": "isn't cooking, aren't watching, I'm not sleeping — «не делают». is reading, are playing, I'm waiting — делают.",
      "retry": {
       "task": "Нажми на глаголы с -ing, которые говорят, чего люди *не* делают.",
-      "text": "It's Saturday morning. Granny isn't knitting — she is baking a pie. The twins aren't fighting, they are building a snowman. I'm not helping, I'm drawing a card!",
+      "text": "It's Saturday morning. Granny isn't knitting — she is baking a pie. The twins aren't fighting. They are building a snowman. I'm not helping. I'm drawing a card!",
       "ok": [
        5,
        15,

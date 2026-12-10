@@ -2154,6 +2154,55 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Adjectives (general)",
+       "lessons": [
+        {
+         "id": "sp7-adjectives",
+         "title": "Adjectives: a tall boy, Mary is young, You look tired",
+         "href": "lessons/sp7/adjectives.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adjectives (order)",
+       "lessons": [
+        {
+         "id": "sp7-adjectives-order",
+         "title": "Порядок прилагательных: a lovely old wooden table",
+         "href": "lessons/sp7/adjectives-order.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Adjectives -ed/-ing",
+       "lessons": [
+        {
+         "id": "sp7-adjectives-ed-ing",
+         "title": "-ed или -ing: bored или boring?",
+         "href": "lessons/sp7/adjectives-ed-ing.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 4 · In the news",
+     "topics": [
+      {
+       "topic": "Past Continuous",
+       "lessons": [
+        {
+         "id": "sp7-past-continuous",
+         "title": "Past Continuous: I was reading when…, while…",
+         "href": "lessons/sp7/past-continuous.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

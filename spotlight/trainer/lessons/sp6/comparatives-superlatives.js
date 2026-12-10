@@ -683,11 +683,11 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Yes, but the burger bar is ___ with my friends.",
+        "t": "Yes, but my friends say the burger bar is ___ than the café.",
         "opts": [
          {
           "t": "more popular",
-          "why": "popular — длинное слово: *more popular*.",
+          "why": "Сравниваем два кафе, popular — длинное слово: *more popular* than.",
           "ok": true
          },
          {
@@ -696,7 +696,7 @@ window.LESSON = {
          },
          {
           "t": "the most popular",
-          "why": "Сравниваем два кафе — нужна сравнительная степень: *more popular*."
+          "why": "Есть than — сравниваем два кафе: *more popular*."
          }
         ]
        },

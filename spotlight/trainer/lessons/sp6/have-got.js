@@ -947,7 +947,8 @@ window.LESSON = {
      "task": "Сделай отрицание",
      "answers": [
       "I haven't got a sister.",
-      "I have not got a sister."
+      "I have not got a sister.",
+      "I've not got a sister."
      ],
      "why": "С I — *haven't got*.",
      "wrong": [
@@ -977,7 +978,8 @@ window.LESSON = {
       "task": "Сделай отрицание",
       "answers": [
        "My dad hasn't got a beard.",
-       "My dad has not got a beard."
+       "My dad has not got a beard.",
+       "My dad's not got a beard."
       ],
       "why": "dad's got = dad has got. Отрицание с he — *hasn't got*.",
       "wrong": [
@@ -989,8 +991,7 @@ window.LESSON = {
        },
        {
         "a": [
-         "My dad isn't got a beard.",
-         "My dad's not got a beard."
+         "My dad isn't got a beard."
         ],
         "why": "Здесь 's = has, а не is: *hasn't got*."
        },
