@@ -629,7 +629,7 @@ window.LESSON = {
      "notes": {
       "15": "*made his breakfast himself* — «сам, лично»: здесь himself нужен."
      },
-     "why": "Лишние: *washes himself* (просто washes) и *met himself* (просто met his friends). А made it himself — «сам», это верно.",
+     "why": "Лишние: *washes himself* (просто washes) и *met himself* (просто met with his friends). А made it himself — «сам», это верно.",
      "retry": {
       "task": "Нажми на все лишние слова на -self (там, где по-английски так не говорят).",
       "text": "On Saturday Kate and I met ourselves at the café. We bought ourselves some juice. In the evening I washed myself and went to bed.",

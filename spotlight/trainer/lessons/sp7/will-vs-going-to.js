@@ -169,7 +169,7 @@ window.LESSON = {
        {
         "t": "Watch out! That glass … fall!",
         "c": 1,
-        "why": "Видим, что стакан падает, — признаки: it's going to fall."
+        "why": "Видим, что стакан вот-вот упадёт, — признаки: it's going to fall."
        },
        {
         "t": "I expect our team … win the cup.",

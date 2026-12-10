@@ -1305,7 +1305,10 @@ window.LESSON = {
         "why": "Сначала *will*, потом глагол: will be."
        }
       ],
-      "other": "Начни с Perhaps it will…"
+      "other": "Начни с Perhaps it will…",
+      "alt": [
+       "Perhaps tomorrow it will be sunny."
+      ]
      }
     }
    ]

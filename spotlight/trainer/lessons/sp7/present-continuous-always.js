@@ -360,7 +360,7 @@ window.LESSON = {
        "a": [
         "gets"
        ],
-       "why": "Уже поздно становится прямо сейчас — меняется: *is getting*."
+       "why": "Поздно становится прямо сейчас, на глазах — меняется: *is getting*."
       }
      ],
      "other": "Нужно is + глагол с -ing.",
@@ -1183,8 +1183,8 @@ window.LESSON = {
        "why": "Английский всё лучше: перемена к лучшему."
       },
       {
-       "l": "Dad is always",
-       "r": "telling the same jokes!",
+       "l": "Dad, you're always telling",
+       "r": "the same jokes!",
        "why": "Жалоба (по-доброму): папа вечно рассказывает одни и те же шутки."
       }
      ],
@@ -1196,8 +1196,8 @@ window.LESSON = {
         "why": "Весна — дни становятся длиннее и теплее: перемена."
        },
        {
-        "l": "Ugh! My little brother is always",
-        "r": "reading my diary!",
+        "l": "Ugh! My little brother is always reading",
+        "r": "my diary!",
         "why": "Жалоба: брат вечно читает мой дневник."
        },
        {

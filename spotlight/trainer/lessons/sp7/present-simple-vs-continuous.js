@@ -280,7 +280,7 @@ window.LESSON = {
        {
         "t": "right now",
         "c": 1,
-        "why": "*right now* — о том, что происходит сейчас или в эти дни: Present Continuous."
+        "why": "*right now* — о том, что происходит прямо сейчас: Present Continuous."
        },
        {
         "t": "every year",
@@ -290,7 +290,7 @@ window.LESSON = {
        {
         "t": "Listen!",
         "c": 1,
-        "why": "*Listen!* — о том, что происходит сейчас или в эти дни: Present Continuous."
+        "why": "*Listen!* — о том, что происходит прямо сейчас: Present Continuous."
        },
        {
         "t": "once a week",
@@ -310,7 +310,7 @@ window.LESSON = {
        {
         "t": "Look!",
         "c": 1,
-        "why": "*Look!* — о том, что происходит сейчас или в эти дни: Present Continuous."
+        "why": "*Look!* — о том, что происходит прямо сейчас: Present Continuous."
        }
       ]
      }
@@ -370,7 +370,8 @@ window.LESSON = {
     {
      "q": "Listen! Somebody ___ (play) the piano next door.",
      "answers": [
-      "is playing"
+      "is playing",
+      "'s playing"
      ],
      "why": "*Listen!* — это звучит прямо сейчас: *is playing*.",
      "wrong": [
@@ -395,7 +396,7 @@ window.LESSON = {
      ],
      "other": "Прямо сейчас — Present Continuous: *am / is / are* + глагол с *-ing*.",
      "retry": {
-      "q": "Look! The children ___ (build) a snowman in the yard.",
+      "q": "Look! The children ___ (build) a snowman in the garden.",
       "answers": [
        "are building"
       ],
@@ -1139,7 +1140,7 @@ window.LESSON = {
       "cards": [
        {
         "t": "right now",
-        "why": "*right now* — сейчас или в эти дни: Present Continuous."
+        "why": "*right now* — прямо сейчас: Present Continuous."
        },
        {
         "t": "these days",
@@ -1156,7 +1157,7 @@ window.LESSON = {
        },
        {
         "t": "Look!",
-        "why": "*Look!* — сейчас или в эти дни: Present Continuous."
+        "why": "*Look!* — прямо сейчас: Present Continuous."
        }
       ],
       "why": "right now, these days, at present, Look! — Continuous; on Saturdays — Simple."

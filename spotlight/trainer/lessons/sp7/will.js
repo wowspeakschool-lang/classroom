@@ -1072,7 +1072,9 @@ window.LESSON = {
      "alt": [
       "Will you turn the light off, please?",
       "Will you please turn off the light?",
-      "Will you please turn the light off?"
+      "Will you please turn the light off?",
+      "Please will you turn off the light?",
+      "Please will you turn the light off?"
      ],
      "why": "Просьба — *Will you turn off the light, please?*",
      "extraWhy": {
@@ -1095,7 +1097,8 @@ window.LESSON = {
       ],
       "answer": "Will you show me your new phone, please?",
       "alt": [
-       "Will you please show me your new phone?"
+       "Will you please show me your new phone?",
+       "Please will you show me your new phone?"
       ],
       "why": "Просьба — *Will you show me your new phone, please?*",
       "extraWhy": {

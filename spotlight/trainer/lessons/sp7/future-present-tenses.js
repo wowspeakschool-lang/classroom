@@ -125,7 +125,7 @@ window.LESSON = {
       {
        "t": "We're flying to Spain on Friday.",
        "c": 0,
-       "why": "Поездка уже решена и билеты куплены — договорённость."
+       "why": "Поездка уже решена — договорённость."
       },
       {
        "t": "Our train leaves at 7:45.",
@@ -416,7 +416,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Yes, I ___ my cousin at the station.",
+        "t": "Yes, I ___ my cousin Kate at the station.",
         "opts": [
          {
           "t": "am meeting",
@@ -770,9 +770,15 @@ window.LESSON = {
        "On Sunday Tom is playing football with his friends.",
        "On Sunday Tom's playing football with his friends.",
        "On Sunday he is playing football with his friends.",
-       "On Sunday he's playing football with his friends."
+       "On Sunday he's playing football with his friends.",
+       "The film begins at 7:30 pm.",
+       "The film begins at 7:30.",
+       "Space Kids begins at 7:30 pm.",
+       "Space Kids begins at 7:30.",
+       "It begins at 7:30 pm.",
+       "It begins at 7:30."
       ],
-      "why": "Том договорился с друзьями — *is playing*.",
+      "why": "По программе кинотеатра — Present Simple: the film *starts* (или begins).",
       "wrong": [
        {
         "a": [
@@ -862,7 +868,10 @@ window.LESSON = {
       "We are flying to Spain next Friday.",
       "We're flying to Spain next Friday.",
       "Next Friday we are flying to Spain.",
-      "Next Friday we're flying to Spain."
+      "Next Friday we're flying to Spain.",
+      "Our family is flying to Spain next Friday.",
+      "Our family's flying to Spain next Friday.",
+      "Next Friday our family is flying to Spain."
      ],
      "why": "Билеты забронированы — договорённость: *We're flying*.",
      "wrong": [
@@ -957,7 +966,7 @@ window.LESSON = {
        },
        {
         "l": "When does the shop close today?",
-        "r": "At 8 pm, so we've got an hour.",
+        "r": "At 8 pm. It's open late today.",
         "why": "Время работы магазина — расписание: closes."
        },
        {

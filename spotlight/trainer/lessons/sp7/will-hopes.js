@@ -32,7 +32,7 @@ window.LESSON = {
      "Your bag looks heavy. I{b:'ll} carry it.\nСумка тяжёлая. Давай я понесу."
     ],
     [
-     "{p:Отзыв}",
+     "{p:Оценка}",
      "каким что-то будет",
      "It{b:'ll} be a great party!\nБудет классная вечеринка!"
     ]
@@ -175,7 +175,7 @@ window.LESSON = {
        {
         "t": "I'll be 13 next month.",
         "c": 2,
-        "why": "Возраст от нас не зависит — через месяц будет 13 в любом случае."
+        "why": "Возраст от нас не зависит — в следующем месяце будет 13 в любом случае."
        },
        {
         "t": "The sun will rise at six tomorrow.",
@@ -737,14 +737,14 @@ window.LESSON = {
      },
      "retry": {
       "task": "Нажми на все слова, которые показывают, что речь о будущем. В сочетании вроде next month нажимай на next.",
-      "text": "The summer holidays will start soon. My sister will be 12 next month. Yesterday we bought her a present, and I hope she'll like it! I'm afraid it will rain tomorrow, so the party will be at home. Mum says it will be a long party, and we'll go to bed late tonight!",
+      "text": "The summer holidays will start soon. My sister will be 12 next month. Yesterday we bought her a present, and I hope she'll like it! I'm afraid it will rain tomorrow, so the party will be at home. Mum says it will be a long party, and we'll go to bed late tomorrow!",
       "ok": [
        5,
        11,
        30,
        52
       ],
-      "why": "Сигналы будущего: *soon* (скоро), *next month* (в следующем месяце), *tomorrow* (завтра), *tonight* (сегодня вечером). А *yesterday* — «вчера», это прошлое.",
+      "why": "Сигналы будущего: *soon* (скоро), *next month* (в следующем месяце), *tomorrow* (завтра) — он встречается дважды. А *yesterday* — «вчера», это прошлое.",
       "notes": {
        "13": "*yesterday* — «вчера»: это прошлое, а не будущее."
       }
@@ -772,7 +772,27 @@ window.LESSON = {
       "He'll be twelve next year.",
       "Tom will be 12 years old next year.",
       "He'll be 12 years old next year.",
-      "He will be 12 years old next year."
+      "He will be 12 years old next year.",
+      "Next year Tom will be 12 years old.",
+      "Next year Tom will be twelve.",
+      "Tom will be twelve years old next year.",
+      "Next year Tom will be twelve years old.",
+      "Next year Tom'll be 12.",
+      "Tom'll be 12 years old next year.",
+      "Next year Tom'll be 12 years old.",
+      "Tom'll be twelve next year.",
+      "Next year Tom'll be twelve.",
+      "Tom'll be twelve years old next year.",
+      "Next year Tom'll be twelve years old.",
+      "Next year he will be 12 years old.",
+      "He will be twelve next year.",
+      "Next year he will be twelve.",
+      "He will be twelve years old next year.",
+      "Next year he will be twelve years old.",
+      "Next year he'll be 12 years old.",
+      "Next year he'll be twelve.",
+      "He'll be twelve years old next year.",
+      "Next year he'll be twelve years old."
      ],
      "why": "Возраст в будущем — *will be* 12.",
      "wrong": [
@@ -816,7 +836,21 @@ window.LESSON = {
        "She'll be seven next month.",
        "My sister will be 7 years old next month.",
        "She'll be 7 years old next month.",
-       "She will be 7 years old next month."
+       "She will be 7 years old next month.",
+       "Next month My sister will be 7.",
+       "Next month My sister will be 7 years old.",
+       "Next month My sister will be seven.",
+       "My sister will be seven years old next month.",
+       "Next month My sister will be seven years old.",
+       "Next month she will be 7 years old.",
+       "She will be seven next month.",
+       "Next month she will be seven.",
+       "She will be seven years old next month.",
+       "Next month she will be seven years old.",
+       "Next month she'll be 7 years old.",
+       "Next month she'll be seven.",
+       "She'll be seven years old next month.",
+       "Next month she'll be seven years old."
       ],
       "why": "Возраст в будущем — *will be* 7.",
       "wrong": [
@@ -1261,7 +1295,7 @@ window.LESSON = {
        {
         "t": "I'll be 12 next month.",
         "ok": true,
-        "why": "Это не помощь, а возраст: через месяц будет 12 — это случится само."
+        "why": "Это не помощь, а возраст: в следующем месяце будет 12 — это случится само."
        },
        {
         "t": "I'll open the door for you.",

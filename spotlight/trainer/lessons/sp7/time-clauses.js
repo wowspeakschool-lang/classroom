@@ -233,7 +233,7 @@ window.LESSON = {
        {
         "t": "comes",
         "ok": true,
-        "why": "После *when* — Present Simple; Dad — он, поэтому com{o:es}."
+        "why": "После *when* — Present Simple; Dad — он, поэтому come{o:s}."
        },
        {
         "t": "will come",
@@ -487,7 +487,8 @@ window.LESSON = {
       "q": "As soon as Mum ___ (get) home, we'll have dinner.",
       "answers": [
        "gets",
-       "has got"
+       "has got",
+       "'s got"
       ],
       "why": "После *As soon as* — Present Simple: Mum (she) get{o:s}. Можно и Present Perfect: has got.",
       "wrong": [
@@ -666,30 +667,30 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Sure. But first I ___ the instructions.",
+       "t": "Sure. But first ___ the instructions.",
        "opts": [
         {
-         "t": "'ll read",
+         "t": "I'll read",
          "ok": true,
-         "why": "Это главная часть о будущем — will: I'll read."
+         "why": "Это главная часть о будущем — will: *I'll read*."
         },
         {
-         "t": "read",
-         "why": "Без will это звучит как привычка («я читаю»). О будущем — *I'll read*."
+         "t": "I read",
+         "why": "*I read* без will звучит как привычка («я (обычно) читаю»). О будущем — *I'll read*."
         }
        ]
       },
       {
        "who": 0,
-       "t": "Oh, Max! By the time you ___ them, I'll be asleep!",
+       "t": "Oh, Max! By the time ___ them, I'll be asleep!",
        "opts": [
         {
-         "t": "'ve read",
+         "t": "you've read",
          "ok": true,
-         "why": "После *by the time* — Present Perfect: к тому времени, как ты их дочитаешь."
+         "why": "После *by the time* — Present Perfect: *you've read* — к тому времени, как ты их дочитаешь."
         },
         {
-         "t": "'ll read",
+         "t": "you'll read",
          "why": "После связки времени *will* не ставим, хотя по-русски тут будущее: by the time you've read them."
         }
        ]
@@ -743,16 +744,16 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Of course. I ___ you right after the lesson.",
+        "t": "Of course. ___ you right after the lesson.",
         "opts": [
          {
-          "t": "'ll call",
+          "t": "I'll call",
           "ok": true,
-          "why": "Это главная часть о будущем — will: I'll call."
+          "why": "Это главная часть о будущем — will: *I'll call*."
          },
          {
-          "t": "call",
-          "why": "Без will это звучит как привычка. Обещание о будущем — *I'll call*."
+          "t": "I call",
+          "why": "*I call* без will звучит как привычка. Обещание о будущем — *I'll call*."
          }
         ]
        },

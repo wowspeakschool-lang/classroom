@@ -409,7 +409,7 @@ window.LESSON = {
         },
         {
          "t": "have",
-         "why": "*have* — «бывает обычно». А вечеринка назначена на это воскресенье: *am having*."
+         "why": "*have* — «устраиваю обычно». А вечеринка назначена на это воскресенье: *am having*."
         },
         {
          "t": "are having",
@@ -533,7 +533,7 @@ window.LESSON = {
        "a": [
         "have"
        ],
-       "why": "*have* — «бывает обычно». А это план на субботу: *are having*."
+       "why": "*have* — «устраиваем обычно». А это план на субботу: *are having*."
       },
       {
        "a": [
@@ -560,7 +560,7 @@ window.LESSON = {
         "a": [
          "gets"
         ],
-        "why": "*gets* — «бывает обычно». А это план на следующий месяц: *is getting*."
+        "why": "*gets* — так говорят о том, что бывает регулярно. А свадьба — план на следующий месяц: *is getting*."
        },
        {
         "a": [
@@ -581,7 +581,8 @@ window.LESSON = {
     {
      "q": "I ___ (meet) Lucy at the station at 6 tonight.",
      "answers": [
-      "am meeting"
+      "am meeting",
+      "'m meeting"
      ],
      "why": "Встреча назначена на 6 вечера: *am meeting*.",
      "wrong": [
@@ -602,7 +603,8 @@ window.LESSON = {
      "retry": {
       "q": "I ___ (go) to the dentist tomorrow morning.",
       "answers": [
-       "am going"
+       "am going",
+       "'m going"
       ],
       "why": "Запись к стоматологу на завтра: *am going*.",
       "wrong": [
@@ -722,7 +724,7 @@ window.LESSON = {
    "type": "match",
    "title": "Вопрос и ответ",
    "say": "Подбери ответ к каждому вопросу о планах.",
-   "hint": "Смотри на вопросительное слово: What — что, Where — куда, When — когда, Who — с кем, Are you…? — да или нет.",
+   "hint": "Смотри на вопросительное слово: What — что, Where — куда, When — когда, Who — кто, кого, с кем, Are you…? — да или нет.",
    "items": [
     {
      "pairs": [
@@ -863,7 +865,7 @@ window.LESSON = {
        "a": [
         "We have a picnic on Sunday."
        ],
-       "why": "*have* — «бывает обычно». Это договорённость: *are having*."
+       "why": "*have* — «устраиваем обычно». Это договорённость: *are having*."
       },
       {
        "a": [
