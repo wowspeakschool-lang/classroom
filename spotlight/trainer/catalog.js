@@ -2808,6 +2808,57 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp8-be-going-to-uses",
+         "title": "be going to: планы и «сейчас случится»",
+         "href": "lessons/sp8/be-going-to-uses.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future forms (comparison)",
+       "lessons": [
+        {
+         "id": "sp8-future-forms",
+         "title": "Будущее: will, going to или Present Continuous?",
+         "href": "lessons/sp8/future-forms.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp8-comparatives-superlatives",
+         "title": "Comparatives & Superlatives: taller, more famous, the tallest, the most",
+         "href": "lessons/sp8/comparatives-superlatives.html",
+         "video": true
+        },
+        {
+         "id": "sp8-comparatives-spelling",
+         "title": "Comparatives & Superlatives: bigger, nicer, happier, cleverer / more clever",
+         "href": "lessons/sp8/comparatives-spelling.html",
+         "video": false
+        },
+        {
+         "id": "sp8-comparatives-irregular",
+         "title": "Comparatives & Superlatives: better, worse, less, further, elder",
+         "href": "lessons/sp8/comparatives-irregular.html",
+         "video": false
+        },
+        {
+         "id": "sp8-comparatives-adverbs",
+         "title": "Comparatives & Superlatives: faster, more carefully, better (наречия)",
+         "href": "lessons/sp8/comparatives-adverbs.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

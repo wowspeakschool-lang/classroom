@@ -1044,7 +1044,7 @@ window.LESSON = {
      ],
      "retry": {
       "s": "She answered the questions easilier than me.",
-      "bad": 3,
+      "bad": 4,
       "fix": [
        "more easily"
       ],

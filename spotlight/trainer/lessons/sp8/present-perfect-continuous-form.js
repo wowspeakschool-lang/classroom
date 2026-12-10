@@ -1303,11 +1303,14 @@ window.LESSON = {
       "are": "are + been не бывает. Нужно *have been* waiting."
      },
      "answer": "We have been waiting for the bus for twenty minutes.",
+     "alt": [
+      "We have been waiting for twenty minutes for the bus."
+     ],
      "why": "We + have been + waiting + for the bus + for twenty minutes.",
      "wrong": [
       {
-       "a": "We have been waiting for twenty minutes for the bus",
-       "why": "Сначала кого ждём (for the bus), потом сколько (for twenty minutes)."
+       "a": "We been have waiting for the bus for twenty minutes",
+       "why": "Порядок частей: *have* → *been* → waiting."
       }
      ],
      "other": "Начни с We have been waiting…",

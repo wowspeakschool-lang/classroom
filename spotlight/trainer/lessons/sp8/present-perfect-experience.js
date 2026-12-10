@@ -782,12 +782,12 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Yes! We ___ bought our vegetables there for years.",
+        "t": "Yes! We ___ known the farmers there for years.",
         "opts": [
          {
           "t": "have",
           "ok": true,
-          "why": "Покупаем там годами и до сих пор → *have bought*; we — значит have."
+          "why": "Знаем фермеров много лет и до сих пор → *have known*; we — значит have."
          },
          {
           "t": "has",
@@ -795,7 +795,7 @@ window.LESSON = {
          },
          {
           "t": "are",
-          "why": "are — форма be, с V3 Present Perfect не строится. Нужно *have bought*."
+          "why": "are — форма be, с V3 Present Perfect не строится. Нужно *have known*."
          }
         ]
        },
@@ -857,7 +857,7 @@ window.LESSON = {
         "t": "No, not yet. Let's try it now!"
        }
       ],
-      "why": "Have you ever…? — We've bought … for years; I've never…; Mum has just…; Have you … yet?"
+      "why": "Have you ever…? — We've known … for years; I've never…; Mum has just…; Have you … yet?"
      }
     }
    ]

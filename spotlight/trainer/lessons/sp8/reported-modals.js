@@ -872,9 +872,9 @@ window.LESSON = {
      "task": "Перескажи, начиная с данных слов. that можно ставить, можно пропустить.",
      "answers": [
       "Mr Hill said that we had better take a map.",
-      "Mr Hill said that we 'd better take a map.",
+      "Mr Hill said that we'd better take a map.",
       "Mr Hill said we had better take a map.",
-      "Mr Hill said we 'd better take a map."
+      "Mr Hill said we'd better take a map."
      ],
      "why": "*had better* не меняется; you (это нам) → *we*.",
      "wrong": [
@@ -888,9 +888,9 @@ window.LESSON = {
       {
        "a": [
         "Mr Hill said that you had better take a map.",
-        "Mr Hill said that you 'd better take a map.",
+        "Mr Hill said that you'd better take a map.",
         "Mr Hill said you had better take a map.",
-        "Mr Hill said you 'd better take a map."
+        "Mr Hill said you'd better take a map."
        ],
        "why": "Мистер Хилл говорил нам — значит, you → *we*."
       }

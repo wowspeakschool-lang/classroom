@@ -4119,6 +4119,83 @@
     "Present Continuous: общие вопросы (Am/Is/Are …?)",
     "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
    ]
+  },
+  {
+   "id": "sp8-be-going-to-uses",
+   "grade": 8,
+   "title": "be going to: планы и «сейчас случится»",
+   "file": "lessons/sp8/be-going-to-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
+  },
+  {
+   "id": "sp8-future-forms",
+   "grade": 8,
+   "title": "Будущее: will, going to или Present Continuous?",
+   "file": "lessons/sp8/future-forms.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: will vs be going to — решение в момент речи vs план",
+    "Future forms: will vs be going to — прогноз-мнение vs прогноз по признакам",
+    "Future forms: Present Continuous — договорённости на ближайшее будущее",
+    "Future forms: обзор всех способов выражения будущего"
+   ]
+  },
+  {
+   "id": "sp8-comparatives-superlatives",
+   "grade": 8,
+   "title": "Comparatives & Superlatives: taller, more famous, the tallest, the most",
+   "file": "lessons/sp8/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp8-comparatives-spelling",
+   "grade": 8,
+   "title": "Comparatives & Superlatives: bigger, nicer, happier, cleverer / more clever",
+   "file": "lessons/sp8/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: прилагательные с двумя способами (clever, quiet, friendly…)"
+   ]
+  },
+  {
+   "id": "sp8-comparatives-irregular",
+   "grade": 8,
+   "title": "Comparatives & Superlatives: better, worse, less, further, elder",
+   "file": "lessons/sp8/comparatives-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)",
+    "Comparatives & Superlatives: far — farther/further, old — elder/eldest"
+   ]
+  },
+  {
+   "id": "sp8-comparatives-adverbs",
+   "grade": 8,
+   "title": "Comparatives & Superlatives: faster, more carefully, better (наречия)",
+   "file": "lessons/sp8/comparatives-adverbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)",
+    "Comparatives & Superlatives: наречия — more/most (slowly)",
+    "Comparatives & Superlatives: неправильные наречия (well, badly)"
+   ]
   }
  ]
 }

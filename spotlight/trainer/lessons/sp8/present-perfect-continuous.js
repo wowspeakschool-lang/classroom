@@ -761,7 +761,7 @@ window.LESSON = {
        "Как долго",
        "Видны следы"
       ],
-      "why": "for / since / how long — «как долго»; мука на руках, усталость, мокрые волосы — «следы».",
+      "why": "for / since / how long — «как долго»; мука на руках, больные ноги, мокрые волосы — «следы».",
       "cards": [
        {
         "t": "She has been working here since 2022.",
@@ -779,9 +779,9 @@ window.LESSON = {
         "why": "*How long* — вопрос «как долго»."
        },
        {
-        "t": "I'm exhausted — I've been shopping all day.",
+        "t": "My feet hurt — I've been shopping.",
         "c": 1,
-        "why": "Очень устал — след того, что весь день ходил по магазинам."
+        "why": "Болят ноги — след того, что долго ходил по магазинам."
        },
        {
         "t": "They've been talking for two hours.",

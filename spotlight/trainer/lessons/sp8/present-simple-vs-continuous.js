@@ -450,18 +450,18 @@ window.LESSON = {
    "hint": "Сначала найди подсказку: всегда, обычно, по расписанию — Present Simple; these days, this month, уже договорились — Present Continuous.",
    "items": [
     {
-     "q": "These days my brother ___ (get) up at six because he's training for a race.",
+     "q": "This month my brother ___ (get) up at six because he's training for a race.",
      "answers": [
       "is getting",
       "'s getting"
      ],
-     "why": "*These days* — временно, пока он готовится к забегу: *is getting* up.",
+     "why": "*This month* — временно, пока он готовится к забегу: *is getting* up.",
      "wrong": [
       {
        "a": [
         "gets"
        ],
-       "why": "*These days* — это временно, а не всегда: *is getting*."
+       "why": "*This month* — это временно, а не всегда: *is getting*."
       },
       {
        "a": [
@@ -931,13 +931,13 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "These days my brother walks to school because his bike is broken.",
+      "s": "This week my brother walks to school because his bike is broken.",
       "bad": 4,
       "fix": [
        "is walking",
        "'s walking"
       ],
-      "why": "*These days* — временно, пока велосипед сломан: my brother *is walking*.",
+      "why": "*This week* — временно, пока велосипед сломан: my brother *is walking*.",
       "wrong": [
        {
         "a": [
@@ -1090,28 +1090,28 @@ window.LESSON = {
      }
     },
     {
-     "src": "Mia usually goes to school by bus. (these days / walk)",
-     "task": "Скажи, что в эти дни Мия ходит в школу пешком. Начни: These days Mia …",
+     "src": "Mia usually goes to school by bus. (this month / walk)",
+     "task": "Скажи, что в этом месяце Мия ходит в школу пешком. Начни: This month Mia …",
      "answers": [
-      "These days Mia is walking to school.",
-      "These days Mia's walking to school."
+      "This month Mia is walking to school.",
+      "This month Mia's walking to school."
      ],
-     "why": "*These days* — временно: Mia *is walking* to school.",
+     "why": "*This month* — временно: Mia *is walking* to school.",
      "wrong": [
       {
        "a": [
-        "These days Mia walks to school."
+        "This month Mia walks to school."
        ],
-       "why": "*These days* — временно, нужно *is walking*."
+       "why": "*This month* — временно, нужно *is walking*."
       },
       {
        "a": [
-        "These days Mia is walk to school."
+        "This month Mia is walk to school."
        ],
        "why": "После is — глагол с -ing: *walking*."
       }
      ],
-     "other": "Нужно: These days Mia is walking to school.",
+     "other": "Нужно: This month Mia is walking to school.",
      "retry": {
       "src": "My brother is staying with a friend this week. (usually / live with us)",
       "task": "Скажи, где брат живёт обычно. Начни: My brother usually …",
