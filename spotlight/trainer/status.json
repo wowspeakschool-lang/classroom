@@ -29,20 +29,6 @@
    "approved": "09.12"
   },
   {
-   "id": "sp3-to-be-negatives-questions",
-   "grade": 3,
-   "title": "To be: отрицание и вопросы",
-   "file": "lessons/sp3/to-be-negatives-questions.html",
-   "status": "готово",
-   "since": "2026-11-30",
-   "subtopics": [
-    "to be (Present): отрицание — am not / isn't / aren't",
-    "to be (Present): вопросы и краткие ответы"
-   ],
-   "proof": "09.12",
-   "approved": "09.12"
-  },
-  {
    "id": "sp7-pp-already-just-yet",
    "grade": 7,
    "title": "Present Perfect: already / just / yet",
@@ -610,6 +596,41 @@
    "subtopics": [
     "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice",
     "Plurals (irregular): одинаковая форма ед. и мн. ч. (fish, sheep)"
+   ]
+  },
+  {
+   "id": "sp3-to-be-am-is-are",
+   "grade": 3,
+   "title": "To be: am, is, are — все лица",
+   "file": "lessons/sp3/to-be-am-is-are.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Present): утверждение — am/is/are, полные и краткие формы"
+   ]
+  },
+  {
+   "id": "sp3-to-be-negatives-questions",
+   "grade": 3,
+   "title": "To be: отрицание и вопросы",
+   "file": "lessons/sp3/to-be-negatives-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Present): отрицание — am not / isn't / aren't",
+    "to be (Present): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp3-possessive-adjectives",
+   "grade": 3,
+   "title": "my, your, his, her, its, our, their",
+   "file": "lessons/sp3/possessive-adjectives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive adjectives: формы my, your, his, her, its, our, their",
+    "Possessive adjectives: значение — принадлежность и отношения между людьми"
    ]
   }
  ]

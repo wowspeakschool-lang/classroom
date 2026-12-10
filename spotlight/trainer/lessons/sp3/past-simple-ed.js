@@ -13,34 +13,28 @@ window.LESSON = {
    "title": "Как писать",
    "head": [
     "Слово кончается",
-    "Что делаем",
-    "Пример"
+    "Как пишем"
    ],
    "rows": [
     [
      "обычно",
-     "+ {o:ed}",
-     "work → work{o:ed}\nplay → play{o:ed}"
+     "+ {o:ed}\nwork → work{o:ed}\nplay → play{o:ed}"
     ],
     [
      "на {p:e}",
-     "+ только {o:d}",
-     "dance → danc{p:e}{o:d}\nsmile → smil{p:e}{o:d}"
+     "+ только {o:d}\ndance → dance{o:d}\nsmile → smile{o:d}"
     ],
     [
      "согласная + {p:y}",
-     "{p:y} → {o:ied}",
-     "study → stud{o:ied}\ncry → cr{o:ied}"
+     "{p:y} → {o:ied}\nstudy → stud{o:ied}\ncry → cr{o:ied}"
     ],
     [
      "на {p:l}",
-     "{p:l} → {o:ll} + ed",
-     "travel → travel{o:led}"
+     "{p:l} пишем два раза\ntravel → travel{o:led}"
     ],
     [
-     "коротко: согласная, гласная, согласная",
-     "последняя буква *два раза*",
-     "plan → plan{o:ned}\nclap → clap{o:ped}"
+     "короткое слово:\nсогласная, гласная, согласная",
+     "последнюю букву — два раза\nplan → plan{o:ned}\nclap → clap{o:ped}"
     ]
    ]
   },
@@ -49,24 +43,20 @@ window.LESSON = {
     "title": "Как произносить",
     "head": [
      "",
-     "После…",
      "Пример"
     ],
     "rows": [
      [
-      "{p:«ид»}\n/ɪd/",
-      "*t*, *d*",
-      "want{o:ed}, visit{o:ed}\n«вонтид», «визитид»"
+      "{p:«ид»} /ɪd/\nпосле *t, d*",
+      "want{o:ed} «вонтид»\nvisit{o:ed} «визитид»"
      ],
      [
-      "{b:«т»}\n/t/",
-      "*p, k, s, sh, ch* (глухие звуки)",
-      "jump{o:ed}, work{o:ed}, wash{o:ed}\n«джампт», «уошт»"
+      "{b:«т»} /t/\nпосле *p, k, s, sh, ch*",
+      "jump{o:ed} «джампт»\nwash{o:ed} «уошт»"
      ],
      [
-      "{g:«д»}\n/d/",
-      "всех остальных звуков",
-      "play{o:ed}, open{o:ed}, clean{o:ed}\n«плэйд», «оупэнд»"
+      "{g:«д»} /d/\nпосле всех остальных звуков",
+      "play{o:ed} «плэйд»\nopen{o:ed} «оупэнд»"
      ]
     ]
    }

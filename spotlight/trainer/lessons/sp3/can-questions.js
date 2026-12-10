@@ -147,7 +147,7 @@ window.LESSON = {
         },
         {
          "t": "am",
-         "why": "Спросили с *can* — и отвечаем с *can*: Yes, I can."
+         "why": "*am* сюда не подходит: спросили с *can* — и отвечаем с *can*: Yes, I can."
         },
         {
          "t": "can't",
@@ -236,7 +236,7 @@ window.LESSON = {
          },
          {
           "t": "am",
-          "why": "Спросили с *can* — и отвечаем с *can*: Yes, I can."
+          "why": "*am* сюда не подходит: спросили с *can* — и отвечаем с *can*: Yes, I can."
          },
          {
           "t": "can't",
@@ -286,7 +286,7 @@ window.LESSON = {
          },
          {
           "t": "isn't",
-          "why": "Спросили с *can* — и отвечаем с *can*: No, he can't."
+          "why": "*isn't* сюда не подходит: спросили с *can* — и отвечаем с *can't*: No, he can't."
          }
         ]
        }
@@ -326,7 +326,7 @@ window.LESSON = {
        "why": "Лулу — девочка, значит *she*: Yes, she can."
       },
       {
-       "t": "Can Nanny Shine climb?",
+       "t": "Can Nanny Shine climb trees?",
        "c": 1,
        "why": "Нэнни Шайн — женщина, значит *she*: Yes, she can."
       },

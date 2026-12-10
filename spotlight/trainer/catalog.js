@@ -368,9 +368,31 @@ window.TRAINER_CATALOG = {
        "topic": "to be (Present)",
        "lessons": [
         {
+         "id": "sp3-to-be-am-is-are",
+         "title": "To be: am, is, are — все лица",
+         "href": "lessons/sp3/to-be-am-is-are.html",
+         "video": true
+        },
+        {
          "id": "sp3-to-be-negatives-questions",
          "title": "To be: отрицание и вопросы",
          "href": "lessons/sp3/to-be-negatives-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 2 · Family moments",
+     "topics": [
+      {
+       "topic": "Possessive adjectives",
+       "lessons": [
+        {
+         "id": "sp3-possessive-adjectives",
+         "title": "my, your, his, her, its, our, their",
+         "href": "lessons/sp3/possessive-adjectives.html",
          "video": true
         }
        ]
