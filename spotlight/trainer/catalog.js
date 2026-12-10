@@ -4058,6 +4058,57 @@ window.TRAINER_CATALOG = {
          "title": "will и shall: обещания и предложения",
          "href": "lessons/sp9/will.html",
          "video": true
+        },
+        {
+         "id": "sp9-will-predictions",
+         "title": "Will: предсказания и решения на ходу",
+         "href": "lessons/sp9/will-predictions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp9-be-going-to-form",
+         "title": "be going to: am / is / are going to + глагол",
+         "href": "lessons/sp9/be-going-to-form.html",
+         "video": true
+        },
+        {
+         "id": "sp9-be-going-to",
+         "title": "be going to: планы и предсказания по признакам",
+         "href": "lessons/sp9/be-going-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future forms (comparison)",
+       "lessons": [
+        {
+         "id": "sp9-future-forms",
+         "title": "will, be going to или Present Continuous?",
+         "href": "lessons/sp9/future-forms.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Time clauses",
+       "lessons": [
+        {
+         "id": "sp9-time-clauses",
+         "title": "Time clauses: when I get home, after I've finished",
+         "href": "lessons/sp9/time-clauses.html",
+         "video": true
+        },
+        {
+         "id": "sp9-time-clauses-more",
+         "title": "I wonder if…, in case…: когда will можно, а когда нет",
+         "href": "lessons/sp9/time-clauses-more.html",
+         "video": false
         }
        ]
       }

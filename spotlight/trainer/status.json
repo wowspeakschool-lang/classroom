@@ -5888,6 +5888,78 @@
     "Comparatives & Superlatives: наречия — more/most (slowly)",
     "Comparatives & Superlatives: неправильные наречия (well, badly)"
    ]
+  },
+  {
+   "id": "sp9-will-predictions",
+   "grade": 9,
+   "title": "Will: предсказания и решения на ходу",
+   "file": "lessons/sp9/will-predictions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp9-be-going-to-form",
+   "grade": 9,
+   "title": "be going to: am / is / are going to + глагол",
+   "file": "lessons/sp9/be-going-to-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)"
+   ]
+  },
+  {
+   "id": "sp9-be-going-to",
+   "grade": 9,
+   "title": "be going to: планы и предсказания по признакам",
+   "file": "lessons/sp9/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
+  },
+  {
+   "id": "sp9-future-forms",
+   "grade": 9,
+   "title": "will, be going to или Present Continuous?",
+   "file": "lessons/sp9/future-forms.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: will vs be going to — решение в момент речи vs план",
+    "Future forms: will vs be going to — прогноз-мнение vs прогноз по признакам",
+    "Future forms: Present Continuous — договорённости на ближайшее будущее"
+   ]
+  },
+  {
+   "id": "sp9-time-clauses",
+   "grade": 9,
+   "title": "Time clauses: when I get home, after I've finished",
+   "file": "lessons/sp9/time-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Time clauses: Present Simple вместо будущего после when/before/after/until/as soon as…",
+    "Time clauses: Present Perfect в придаточном времени"
+   ]
+  },
+  {
+   "id": "sp9-time-clauses-more",
+   "grade": 9,
+   "title": "I wonder if…, in case…: когда will можно, а когда нет",
+   "file": "lessons/sp9/time-clauses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Time clauses: when/if как вопросительное слово или после I don't know/wonder — с will",
+    "Time clauses: то же после if, unless, in case, supposing"
+   ]
   }
  ]
 }
