@@ -11,15 +11,21 @@ tags = json.load(open('drive_tags.json'))
 order = sorted(set(tags.values()), key=lambda t: [int(p) if p.isdigit() else p for p in t.replace('_v', '_v_').split('_')])
 f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
 fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 18)
-T = 190; rows = []; num = 0; index = []
+T = 190; rows = []; index = []
+BASE = {(t, w): n for n, t, w in json.load(open('drive_index_base.json'))} if os.path.exists('drive_index_base.json') else {}
+num = max(BASE.values(), default=0)
+NEW = len(sys.argv) > 1 and sys.argv[1] == 'new'
+
 for tag in order:
     base = '_'.join(tag.split('_')[:2]); terms = AL[base]['terms']
-    cells = []
+    cells = []; isnew = (tag, terms[0]) not in BASE
     for t in terms:
         p = f'out512/{tag}/{fname(t)}'
-        num += 1; index.append((num, tag, t))
-        cells.append((num, t, p if os.path.exists(p) else None))
-    rows.append((tag, cells))
+        if (tag, t) in BASE: n = BASE[(tag, t)]
+        else: num += 1; n = num
+        index.append((n, tag, t))
+        cells.append((n, t, p if os.path.exists(p) else None))
+    if isnew == NEW: rows.append((tag, cells))
 per = 6
 for pg in range(0, len(rows), per):
     part = rows[pg:pg + per]
@@ -38,6 +44,6 @@ for pg in range(0, len(rows), per):
             sh.paste(bg, (x, y))
             d.text((x, y + T + 2), f'{n}. {t}'[:26], fill='black', font=f)
             d.text((x, y + T + 20), RU.get(t, '')[:26], fill=(90, 90, 90), font=f)
-    sh.save(f'drive_preview_{pg // per + 1}.jpg', quality=85)
+    sh.save(f'drive_preview_{"new_" if NEW else ""}{pg // per + 1}.jpg', quality=85)
 json.dump(index, open('drive_index.json', 'w'), ensure_ascii=False)
 print(num, (len(rows) + per - 1) // per)
