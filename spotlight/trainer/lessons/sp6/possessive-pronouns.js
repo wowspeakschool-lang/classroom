@@ -9,52 +9,88 @@ window.LESSON = {
  "title": "Possessive pronouns: my или mine?",
  "video": "10+/Possessive pronouns+forms of identification.mp4",
  "memo": {
-  "rule": "Притяжательные местоимения отвечают на вопрос «чей?». У них две формы.\n*Основная форма* (my, your, his, her, its, our, their) всегда стоит *перед существительным*: This is *my* bike.\n*Абсолютная форма* (mine, yours, his, hers, its, ours, theirs) стоит *без существительного* — она сама его заменяет, чтобы не повторять: This bike is *mine*. Is this pen *yours*?\nПоэтому нельзя сказать «mine bike» или «The bike is my»: либо *my bike*, либо *The bike is mine*.",
+  "rule": "«Чей?» по-английски — два набора слов. Один стоит *перед предметом*: {b:my} bike. Другой — *без предмета*, вместо него: The bike is {o:mine}. В заданиях это *основная* и *абсолютная* форма.",
   "table": {
    "head": [
-    "Кто",
-    "Основная (+ существительное)",
-    "Абсолютная (сама по себе)"
+    "",
+    "{b:Перед предметом}",
+    "{o:Без предмета}"
    ],
    "rows": [
     [
-     "I",
-     "*my* bike",
-     "The bike is *mine*."
+     "*I*\nя",
+     "{b:my} bike\nмой велосипед",
+     "It's {p:mine}.\nОн мой."
     ],
     [
-     "you",
-     "*your* bag",
-     "Is this bag *yours*?"
+     "*you*\nты, вы",
+     "{b:your} bag\nтвоя сумка",
+     "It's your{o:s}.\nОна твоя."
     ],
     [
-     "he",
-     "*his* cap",
-     "The cap is *his*."
+     "*he*\nон",
+     "{b:his} cap\nего кепка",
+     "It's {p:his}.\nОна его."
     ],
     [
-     "she",
-     "*her* phone",
-     "The phone is *hers*."
+     "*she*\nона",
+     "{b:her} phone\nеё телефон",
+     "It's her{o:s}.\nОн её."
     ],
     [
-     "it",
-     "*its* toy",
-     "*its* — почти не встречается"
+     "*we*\nмы",
+     "{b:our} house\nнаш дом",
+     "It's our{o:s}.\nОн наш."
     ],
     [
-     "we",
-     "*our* house",
-     "The house is *ours*."
-    ],
-    [
-     "they",
-     "*their* car",
-     "The car is *theirs*."
+     "*they*\nони",
+     "{b:their} car\nих машина",
+     "It's their{o:s}.\nОна их."
     ]
    ]
   },
-  "note": "Абсолютная форма чаще всего = основная + *s*, и апострофа в ней *нет*: yours, hers, ours, theirs (не your's, her's). Запомни отдельно: *my → mine*, а *his* не меняется. Вопрос «чей?» — *Whose …?*: Whose bike is this? — It's mine.",
+  "tables": [
+   {
+    "title": "Одно и то же — двумя способами",
+    "head": [
+     "{b:Перед предметом}",
+     "{o:Без предмета}"
+    ],
+    "rows": [
+     [
+      "This is {b:my} bag.\nЭто моя сумка.",
+      "This bag is {o:mine}.\nЭта сумка моя."
+     ],
+     [
+      "Is this {b:your} phone?\nЭто твой телефон?",
+      "Is this phone {o:yours}?\nЭтот телефон твой?"
+     ],
+     [
+      "{b:Their} flat is small,\nИх квартира маленькая,",
+      "but {o:ours} is big.\nа наша — большая."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "This is mine bike.",
+    "good": "This is my bike.",
+    "why": "Перед предметом — *my*."
+   },
+   {
+    "bad": "The cat is my.",
+    "good": "The cat is mine.",
+    "why": "Предмета после нет — *mine*."
+   },
+   {
+    "bad": "The bike is her's.",
+    "good": "The bike is hers.",
+    "why": "Апострофа здесь не бывает."
+   }
+  ],
+  "remember": "Без предмета обычно добавляем {o:s}: your{o:s}, her{o:s}, our{o:s}, their{o:s}. Запомни отдельно: my → {p:mine}, а {p:his} не меняется.",
+  "note": "Вопрос «Чей?» — *Whose …?*: Whose bike is this? — It's mine.",
   "examples": [
    {
     "en": "This isn't my jacket. Mine is blue.",

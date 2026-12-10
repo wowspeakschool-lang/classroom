@@ -8,62 +8,91 @@ window.LESSON = {
  "topic": "Question tags",
  "title": "Question tags: разделительные вопросы",
  "memo": {
-  "rule": "Разделительный вопрос (*question tag*) — короткий «хвостик» в конце предложения. По-русски это «…, правда?», «…, да?», «…, не так ли?». Так мы просим собеседника согласиться.\n*Хвостик = глагол-помощник + местоимение.* Подлежащее заменяем местоимением: Jane → *she*, Tom → *he*, a giraffe → *it*, lions → *they*.\n*Плюс → минус, минус → плюс.* Предложение утвердительное — хвостик отрицательный (с n't). Предложение отрицательное — хвостик утвердительный.\n*Какой глагол взять.* Есть *is / are* или *can* — повторяем их в хвостике. Обычный глагол (live, like, eat) — берём *do / does*: I, you, we, they → *do*; he, she, it → *does*. *There is* → хвостик *isn't there?*",
+  "rule": "*Question tag* — короткий «хвостик» в конце: «…, правда?», «…, да?». Так мы просим собеседника согласиться.",
   "table": {
    "head": [
-    "В предложении",
-    "Хвостик",
-    "Пример"
+    "Глагол",
+    "Предложение {g:+}\nхвостик {r:−}",
+    "Предложение {r:−}\nхвостик {g:+}"
    ],
    "rows": [
     [
      "*is / are*",
-     "*isn't / aren't* + местоимение",
-     "A giraffe is tall, *isn't it?*"
-    ],
-    [
-     "*isn't / aren't*",
-     "*is / are* + местоимение",
-     "Penguins aren't big, *are they?*"
+     "A giraffe {b:is} tall, {b:is}{r:n't} {p:it}?\nЖираф высокий, правда?",
+     "Penguins {b:are}{r:n't} big, {b:are} {p:they}?\nПингвины небольшие, да?"
     ],
     [
      "*can*",
-     "*can't* + местоимение",
-     "Parrots can talk, *can't they?*"
+     "Parrots {b:can} talk, {b:can}{r:'t} {p:they}?\nПопугаи умеют говорить, да?",
+     "A snake {b:can}{r:'t} walk, {b:can} {p:it}?\nЗмея не умеет ходить, да?"
     ],
     [
-     "*can't*",
-     "*can* + местоимение",
-     "A snake can't walk, *can it?*"
+     "like, live…\n*I, you, we, they*",
+     "Monkeys like bananas, {b:do}{r:n't} {p:they}?\nОбезьяны любят бананы, да?",
+     "Elephants {b:do}{r:n't} eat meat, {b:do} {p:they}?\nСлоны не едят мясо, да?"
     ],
     [
-     "live, like (I, you, we, they)",
-     "*don't* + местоимение",
-     "You like cats, *don't you?*"
+     "like{o:s}, live{o:s}…\n*he, she, it*",
+     "Your cat sleep{o:s} a lot, {b:does}{r:n't} {p:it}?\nТвоя кошка много спит, да?",
+     "A koala {b:does}{r:n't} eat meat, {b:does} {p:it}?\nКоала не ест мясо, да?"
     ],
     [
-     "lives, likes (he, she, it)",
-     "*doesn't* + местоимение",
-     "Ann loves dogs, *doesn't she?*"
-    ],
-    [
-     "*don't / doesn't*",
-     "*do / does* + местоимение",
-     "A koala doesn't eat meat, *does it?*"
-    ],
-    [
-     "*There is …*",
-     "*isn't there?*",
-     "There is a lion at the zoo, *isn't there?*"
-    ],
-    [
-     "*There is no …*",
-     "*is there?*",
-     "There is no TV in the room, *is there?*"
+     "*there is*",
+     "There {b:is} a lion, {b:is}{r:n't} {p:there}?\nТам есть лев, да?",
+     "There {b:is} {r:no} TV, {b:is} {p:there}?\nТелевизора нет, да?"
     ]
    ]
   },
-  "note": "Одно животное — *it*, много животных — *they*. *This is …* → хвостик *isn't it?* Перед хвостиком ставим запятую, в конце — знак вопроса.",
+  "tables": [
+   {
+    "title": "Кто в хвостике",
+    "head": [
+     "В предложении",
+     "В хвостике"
+    ],
+    "rows": [
+     [
+      "Jane, my sister",
+      "{p:she} — она"
+     ],
+     [
+      "Tom, your brother",
+      "{p:he} — он"
+     ],
+     [
+      "a giraffe, your cat, this",
+      "{p:it} — оно (одно животное, предмет)"
+     ],
+     [
+      "lions, monkeys",
+      "{p:they} — они"
+     ],
+     [
+      "you, we",
+      "{p:you}, {p:we} — так и остаются"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Owls sleep in the day, doesn't they?",
+    "good": "Owls sleep in the day, don't they?",
+    "why": "С *they* — *don't*."
+   },
+   {
+    "bad": "Elephants are big, don't they?",
+    "good": "Elephants are big, aren't they?",
+    "why": "В предложении *are* — его и повторяем."
+   },
+   {
+    "bad": "There is no water, isn't there?",
+    "good": "There is no water, is there?",
+    "why": "*no* — это уже минус, хвостик с плюсом."
+   }
+  ],
+  "remember": "Плюс → минус, минус → плюс. Есть *is, are, can* — повторяем их. Нет — берём {b:do} / {b:does}.",
+  "note": "*This is …* → хвостик *isn't it?* Перед хвостиком — запятая, в конце — знак вопроса.",
   "examples": [
    {
     "en": "Crocodiles swim in rivers, don't they?",

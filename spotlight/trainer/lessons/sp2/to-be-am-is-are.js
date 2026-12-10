@@ -9,42 +9,50 @@ window.LESSON = {
  "title": "To be: am, is, are",
  "video": "7+/To be am, is, are+school subjects.mp4",
  "memo": {
-  "rule": "По-русски мы говорим: «Я Ларри», «Она на кухне». А по-английски нужно добавить глагол *to be*: I *am* Larry. She *is* in the kitchen.\n*am* — только с *I*.\n*is* — с *he, she, it*: один человек, одно животное, один предмет.\n*are* — с *we, you, they*.\nВ разговоре слова сливаются: I am = *I'm*, she is = *she's*, they are = *they're*.",
+  "rule": "По-русски «Я Ларри», а по-английски нужно ещё слово: I *am* Larry. Какое — *am, is* или *are*, — смотри, *кто*.",
   "table": {
    "head": [
-    "Кто",
+    "",
     "Полностью",
     "Коротко"
    ],
    "rows": [
     [
-     "I",
-     "I am",
-     "*I'm*"
+     "*I*\nя",
+     "I {p:am} seven.\nМне семь лет.",
+     "I{p:'m}"
     ],
     [
-     "he",
-     "he is",
-     "*he's*"
+     "*he, she, it*\nодин: Lulu, Mum",
+     "She {b:is} happy.\nОна весёлая.",
+     "he{b:'s}\nshe{b:'s}\nit{b:'s}"
     ],
     [
-     "she",
-     "she is",
-     "*she's*"
-    ],
-    [
-     "it",
-     "it is",
-     "*it's*"
-    ],
-    [
-     "we, you, they",
-     "we are, you are, they are",
-     "*we're, you're, they're*"
+     "*we, you, they*\nмного: Mum and Dad",
+     "They {o:are} in the garden.\nОни в саду.",
+     "we{o:'re}\nyou{o:'re}\nthey{o:'re}"
     ]
    ]
   },
-  "note": "Про одного человека (Larry, Lulu, Mum) — *is*: Lulu *is* happy. Про двоих и больше — *are*: Larry and Lulu *are* in the garden.",
+  "mistakes": [
+   {
+    "bad": "He am sad.",
+    "good": "He is sad.",
+    "why": "*am* — только с *I*."
+   },
+   {
+    "bad": "Lulu are my sister.",
+    "good": "Lulu is my sister.",
+    "why": "Лулу одна — *is*."
+   },
+   {
+    "bad": "Mum and Dad is in the garden.",
+    "good": "Mum and Dad are in the garden.",
+    "why": "Их двое — *are*."
+   }
+  ],
+  "remember": "{p:am} — только с *I*. Один — {b:is}. Двое и больше — {o:are}. С *you* — тоже {o:are}.",
+  "note": "Коротко: от *am* остаётся *'m*, от *is* — *'s*, от *are* — *'re*.",
   "examples": [
    {
     "en": "I'm Larry. I'm seven.",

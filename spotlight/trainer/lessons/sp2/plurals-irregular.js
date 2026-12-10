@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "men, children, feet, mice",
  "video": "7+/Irregular plurals.mp4",
  "memo": {
-  "rule": "Обычно, когда предметов *много*, добавляем *-s*: cat — cats, doll — dolls.\nНо есть *слова-хитрецы*. Они не берут -s, а *меняются целиком*. Их надо просто запомнить.",
+  "rule": "Обычно «много» — это {o:-s}: cat → cat{o:s}. Но четыре *слова-хитреца* меняются целиком.",
   "table": {
    "head": [
     "Один",
@@ -17,24 +17,42 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "a man — мужчина",
-     "*men*"
+     "a m{p:a}n\nмужчина",
+     "two m{p:e}n\nдвое мужчин"
     ],
     [
-     "a child — ребёнок",
-     "*children*"
+     "a child\nребёнок",
+     "three child{p:ren}\nтрое детей"
     ],
     [
-     "a foot — ступня",
-     "*feet*"
+     "a f{p:oo}t\nступня",
+     "two f{p:ee}t\nдве ступни"
     ],
     [
-     "a mouse — мышка",
-     "*mice*"
+     "a {p:mouse}\nмышка",
+     "four {p:mice}\nчетыре мышки"
     ]
    ]
   },
-  "note": "К хитрецам -s не добавляем: не mans, а *men*; не mouses, а *mice*.",
+  "mistakes": [
+   {
+    "bad": "two mans",
+    "good": "two men",
+    "why": "*man* — хитрец, -s не нужно."
+   },
+   {
+    "bad": "I've got two foots.",
+    "good": "I've got two feet.",
+    "why": "*foot* — хитрец: много — *feet*."
+   },
+   {
+    "bad": "four mouses",
+    "good": "four mice",
+    "why": "*mouse* — хитрец: много — *mice*."
+   }
+  ],
+  "remember": "К хитрецам {r:-s} не добавляем! Их всего четыре: {p:men}, {p:children}, {p:feet}, {p:mice}.",
+  "note": "*feet* — это и ступни, и лапки: The mouse has got four feet. — У мышки четыре лапки.",
   "examples": [
    {
     "en": "I've got two feet.",

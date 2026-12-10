@@ -9,27 +9,77 @@ window.LESSON = {
  "title": "Has got, hasn't got: какой он?",
  "video": "7+/Have got+3rd person+toys and appearance.mp4",
  "memo": {
-  "rule": "Про *I, you, we, they* говорим *have got*: I've got, we've got.\nПро *одного* — *he* (он), *she* (она), Larry, Lulu, Chuckles, кукла — говорим *has got*: He's got, She's got.\nМожно сказать полностью или коротко: *She has got* = *She's got*, *I have got* = *I've got*.\nЕсли чего-то *нет*, добавляем *not*: *haven't got*, *hasn't got*.\nТак рассказываем, какие у кого глаза, волосы, нос: She's got blue eyes. — У неё голубые глаза.",
+  "rule": "*have got / has got* — «у меня есть», «у неё есть». Смотри, *кто* это.",
   "table": {
    "head": [
-    "Кто",
-    "Есть (+)",
-    "Нет (−)"
+    "",
+    "{g:Есть}",
+    "{r:Нет}"
    ],
    "rows": [
     [
-     "I, you, we, they",
-     "have got = *'ve got*",
-     "have not got = *haven't got*"
+     "I, you,\nwe, they",
+     "I{o:'ve got} a dog.\nУ меня есть собака.",
+     "I {o:haven't got} a dog.\nУ меня нет собаки."
     ],
     [
-     "he, she, Lulu, Chuckles",
-     "has got = *'s got*",
-     "has not got = *hasn't got*"
+     "he, she\n(один)",
+     "She{b:'s got} blue eyes.\nУ неё голубые глаза.",
+     "He {b:hasn't got} a nose.\nУ него нет носа."
     ]
    ]
   },
-  "note": "Волосы — *hair*, без a: He's got *dark hair*. Глаз два — *eyes*, тоже без a: She's got *blue eyes*.",
+  "tables": [
+   {
+    "title": "Полностью и коротко — одно и то же",
+    "head": [
+     "Полностью",
+     "Коротко",
+     "По-русски"
+    ],
+    "rows": [
+     [
+      "I {o:have} got",
+      "I{o:'ve} got",
+      "у меня есть"
+     ],
+     [
+      "she {b:has} got",
+      "she{b:'s} got",
+      "у неё есть"
+     ],
+     [
+      "I {o:have} {r:not} got",
+      "I {o:have}{r:n't} got",
+      "у меня нет"
+     ],
+     [
+      "he {b:has} {r:not} got",
+      "he {b:has}{r:n't} got",
+      "у него нет"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "She have got blue eyes.",
+    "good": "She has got blue eyes.",
+    "why": "Она одна — *has*."
+   },
+   {
+    "bad": "I hasn't got a ball.",
+    "good": "I haven't got a ball.",
+    "why": "С *I* — всегда *have*."
+   },
+   {
+    "bad": "She's got a dark hair.",
+    "good": "She's got dark hair.",
+    "why": "*hair* — без a."
+   }
+  ],
+  "remember": "*Один* (he, she, Lulu, мишка, кукла) — {b:has got}.\nI, you, we, they и *двое* (Larry and Lulu) — {o:have got}.",
+  "note": "*eyes* (глаза) — тоже без a, как hair: I've got blue eyes. — У меня голубые глаза.",
   "examples": [
    {
     "en": "My doll has got blue eyes.",

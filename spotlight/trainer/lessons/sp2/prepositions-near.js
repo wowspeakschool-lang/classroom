@@ -8,32 +8,69 @@ window.LESSON = {
  "topic": "Prepositions of place",
  "title": "near — рядом",
  "memo": {
-  "rule": "*near* значит «рядом с», «возле».\nThe ball is *near* the box. — Мяч рядом с коробкой: не в ней, не на ней и не под ней, а рядом.\nПо-русски говорим «рядом *с*», а по-английски — просто *near*: near the box. Без with!",
-  "table": {
-   "head": [
-    "Где?",
-    "По-английски"
-   ],
-   "rows": [
-    [
-     "в коробке",
-     "*in* the box"
+  "rule": "{p:near} — «рядом с». Говорим просто *near* и сразу предмет: near the box.",
+  "tables": [
+   {
+    "title": "Где игрушка?",
+    "head": [
+     "",
+     "Пример"
     ],
-    [
-     "на коробке",
-     "*on* the box"
-    ],
-    [
-     "под коробкой",
-     "*under* the box"
-    ],
-    [
-     "рядом с коробкой",
-     "*near* the box"
+    "rows": [
+     [
+      "в",
+      "The ball is *in* the box.\nМяч в коробке."
+     ],
+     [
+      "на",
+      "The ball is *on* the box.\nМяч на коробке."
+     ],
+     [
+      "под",
+      "The ball is *under* the box.\nМяч под коробкой."
+     ],
+     [
+      "{p:рядом с}",
+      "The ball is {p:near} the box.\nМяч рядом с коробкой."
+     ]
     ]
-   ]
-  },
-  "note": "Один предмет — *is*: The doll is near the bed. Много — *are*: The dolls are near the bed.",
+   },
+   {
+    "title": "Одна игрушка или много?",
+    "head": [
+     "",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "{b:Одна}",
+      "The doll {b:is} near the bed.\nКукла рядом с кроватью."
+     ],
+     [
+      "{o:Много}",
+      "The doll{o:s} {o:are} near the bed.\nКуклы рядом с кроватью."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "The car is near with the box.",
+    "good": "The car is near the box.",
+    "why": "После *near* слово with не нужно."
+   },
+   {
+    "bad": "The teddy bear is near of the table.",
+    "good": "The teddy bear is near the table.",
+    "why": "И слово of тоже не нужно."
+   },
+   {
+    "bad": "The toy soldiers is near the bed.",
+    "good": "The toy soldiers are near the bed.",
+    "why": "Солдатиков много — *are*."
+   }
+  ],
+  "remember": "По-русски «рядом *с*», а по-английски просто {p:near}: near the box. Без with и без of!",
   "examples": [
    {
     "en": "The teddy bear is near the bed.",

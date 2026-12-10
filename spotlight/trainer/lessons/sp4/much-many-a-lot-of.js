@@ -8,42 +8,59 @@ window.LESSON = {
  "topic": "much/many/a lot of",
  "title": "Much, many, a lot of",
  "memo": {
-  "rule": "*a lot of* (или *lots of*) — «много». Говорим так, когда *утверждаем* («да, есть много»). Подходит ко всему: a lot of apples, a lot of milk.\n*much* и *many* — тоже «много», но их ставим в *отрицаниях* (−) и *вопросах* (?).\n*many* — с тем, что можно посчитать: one egg, two eggs → many eggs.\n*much* — с тем, что не посчитать штуками: milk, cheese, sugar, juice → much milk.\n*How many …?* / *How much …?* — «Сколько …?».\n*Короткий ответ:* A lot. / Lots. — «Много». Not many. / Not much. — «Немного».",
+  "rule": "Всё это — «*много*». Какое слово взять, смотри по двум вещам: можно ли *посчитать* и какое предложение — {g:да}, {r:нет} или *вопрос*.",
   "table": {
    "head": [
     "",
-    "Можно посчитать: eggs",
-    "Не посчитать штуками: milk"
+    "egg{o:s}, apple{o:s}\nможно посчитать",
+    "milk, cheese\nштуками не посчитать"
    ],
    "rows": [
     [
-     "+",
-     "There are *a lot of* eggs.",
-     "There's *a lot of* milk."
+     "{g:Да +}",
+     "There are {g:a lot of} egg{o:s}.\nЯиц много.",
+     "There's {g:a lot of} milk.\nМолока много."
     ],
     [
-     "−",
-     "There aren't *many* eggs.",
-     "There isn't *much* milk."
+     "{r:Нет −}",
+     "There aren't {o:many} egg{o:s}.\nЯиц немного.",
+     "There isn't {b:much} milk.\nМолока немного."
     ],
     [
-     "?",
-     "Are there *many* eggs?",
-     "Is there *much* milk?"
+     "*Вопрос ?*",
+     "Are there {o:many} egg{o:s}?\nЯиц много?",
+     "Is there {b:much} milk?\nМолока много?"
     ],
     [
-     "Сколько?",
-     "*How many* eggs?",
-     "*How much* milk?"
+     "*Сколько?*",
+     "{o:How many} egg{o:s}?\nСколько яиц?",
+     "{b:How much} milk?\nСколько молока?"
     ],
     [
-     "Ответ",
-     "A lot. / Not many.",
-     "A lot. / Not much."
+     "*Ответ*",
+     "A lot. / Not {o:many}.\nМного. / Немного.",
+     "A lot. / Not {b:much}.\nМного. / Немного."
     ]
    ]
   },
-  "note": "*of* ставим, только если дальше идёт слово: a lot *of* cheese. Без слова — просто *A lot!*",
+  "mistakes": [
+   {
+    "bad": "There isn't many cheese.",
+    "good": "There isn't much cheese.",
+    "why": "Сыр штуками не посчитать — *much*."
+   },
+   {
+    "bad": "Are there much apples?",
+    "good": "Are there many apples?",
+    "why": "Яблоки можно посчитать — *many*."
+   },
+   {
+    "bad": "How much juice? — A lot of.",
+    "good": "How much juice? — A lot.",
+    "why": "В конце, без слова — просто *A lot*."
+   }
+  ],
+  "remember": "{g:a lot of} = {g:lots of}. Подходит и к eggs, и к milk. *of* ставим, только если дальше есть слово: a lot *of* cheese. Без слова — *A lot!* / *Lots!*",
   "examples": [
    {
     "en": "There are a lot of apples in the bag.",
@@ -51,7 +68,7 @@ window.LESSON = {
    },
    {
     "en": "There isn't much butter in the fridge.",
-    "ru": "В холодильнике мало масла."
+    "ru": "В холодильнике немного масла."
    },
    {
     "en": "Are there many eggs? — No, not many.",

@@ -9,48 +9,67 @@ window.LESSON = {
  "title": "What? Where? How old? — вопросы",
  "video": "7+/Travelling+question words.mp4",
  "memo": {
-  "rule": "Вопрос начинается с *вопросительного слова*. Оно стоит *первым*.\n*What?* — «Что? Какой?»: What's this? What colour is it?\n*Where?* — «Где?»: Where's Chuckles?\n*How old?* — «Сколько лет?»: How old are you?\n*How?* — «Как?»: How are you?\nОтвечаем на тот вопрос, который задали: спросили *Where?* — говорим, где.",
+  "rule": "Вопрос начинается со *слова-вопроса*. Отвечай на то, о чём спросили.",
   "table": {
    "head": [
-    "Вопрос",
-    "Что значит",
-    "Пример",
-    "Ответ"
+    "",
+    "Вопрос — ответ"
    ],
    "rows": [
     [
-     "*What* …?",
-     "Что?",
-     "What's this?",
-     "It's a radio."
+     "{p:What?}\nчто?",
+     "{p:What}'s this? — It's a radio.\nЧто это? — Это радио."
     ],
     [
-     "*What colour* …?",
-     "Какого цвета?",
-     "What colour is the snake?",
-     "It's green."
+     "{p:What colour?}\nкакого цвета?",
+     "{p:What colour} is the ball? — It's red.\nКакого цвета мяч? — Он красный."
     ],
     [
-     "*Where* …?",
-     "Где?",
-     "Where's Mummy?",
-     "She's in the kitchen."
+     "{p:Where?}\nгде?",
+     "{p:Where}'s Mummy? — She's in the kitchen.\nГде мама? — Она на кухне."
     ],
     [
-     "*How old* …?",
-     "Сколько лет?",
-     "How old are you?",
-     "I'm seven."
+     "{p:How old?}\nсколько лет?",
+     "{p:How old} are you? — I'm seven.\nСколько тебе лет? — Мне семь."
     ],
     [
-     "*How* …?",
-     "Как?",
-     "How are you?",
-     "Fine, thanks!"
+     "{p:How?}\nкак?",
+     "{p:How} are you? — Fine, thanks!\nКак дела? — Хорошо, спасибо!"
     ]
    ]
   },
-  "note": "*What's* = What is, *Where's* = Where is. Спрашиваем про двоих или больше — *Where are*: Where are Grandma and Grandpa?",
+  "tables": [
+   {
+    "title": "Is или are?",
+    "head": [
+     "",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "{b:is}\nодин",
+      "Where{b:'s} Mummy?\nГде мама?\nHow old {b:is} Anna?\nСколько лет Анне?"
+     ],
+     [
+      "{o:are}\nдвое и больше, и с you",
+      "Where {o:are} Grandma and Grandpa?\nГде бабушка и дедушка?\nHow old {o:are} you?\nСколько тебе лет?"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Where's Mummy? — She's seven.",
+    "good": "She's in the kitchen.",
+    "why": "*Where* — спросили, где."
+   },
+   {
+    "bad": "How old are you? — I'm in the garden.",
+    "good": "I'm eight.",
+    "why": "*How old* — спросили, сколько лет."
+   }
+  ],
+  "remember": "Слово-вопрос — *первым*: {p:Where} is the ball? Потом — {b:is} или {o:are}.",
   "examples": [
    {
     "en": "What's your name? — My name is Lulu.",
@@ -68,7 +87,8 @@ window.LESSON = {
     "en": "What colour is the snake? — It's green.",
     "ru": "Какого цвета змея? — Она зелёная."
    }
-  ]
+  ],
+  "note": "*What's* = What {b:is}, *Where's* = Where {b:is}."
  },
  "exercises": [
   {

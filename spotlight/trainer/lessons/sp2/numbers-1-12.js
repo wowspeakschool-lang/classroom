@@ -8,54 +8,103 @@ window.LESSON = {
  "topic": "Cardinal numbers",
  "title": "Числа 1–12: How old are you?",
  "memo": {
-  "rule": "Числа от 1 до 12 нужно знать наизусть и писать без ошибок.\nСпросить, сколько лет: *How old are you?* — «Сколько тебе лет?»\nОтветить: *I'm* + число: *I'm seven.* — «Мне семь». Можно коротко: *Seven.*\nПро другого: *He's* eight. *She's* six.\nНе говори «I have seven» — по-английски возраст говорят с *am, is*: I'm seven.",
+  "rule": "Числа от 1 до 12 — учим наизусть и пишем без ошибок. А возраст говорим через *I'm*: I'm seven.",
   "table": {
    "head": [
-    "Число",
-    "Слово",
-    "Число",
-    "Слово"
+    "1–4",
+    "5–8",
+    "9–12"
    ],
    "rows": [
     [
-     "1",
-     "one",
-     "7",
-     "seven"
+     "*1* one",
+     "*5* five",
+     "*9* nine"
     ],
     [
-     "2",
-     "two",
-     "8",
-     "eight"
+     "*2* two",
+     "*6* six",
+     "*10* ten"
     ],
     [
-     "3",
-     "three",
-     "9",
-     "nine"
+     "*3* three",
+     "*7* seven",
+     "*11* eleven"
     ],
     [
-     "4",
-     "four",
-     "10",
-     "ten"
-    ],
-    [
-     "5",
-     "five",
-     "11",
-     "eleven"
-    ],
-    [
-     "6",
-     "six",
-     "12",
-     "twelve"
+     "*4* four",
+     "*8* eight",
+     "*12* twelve"
     ]
    ]
   },
-  "note": "Не путай: *two* (2) и *to* («к, в»), *four* (4) и *for* («для»). Звучат похоже, а пишутся по-разному.",
+  "tables": [
+   {
+    "title": "Сколько лет?",
+    "head": [
+     "",
+     "Вопрос",
+     "Ответ"
+    ],
+    "rows": [
+     [
+      "я",
+      "How old are you?\nСколько тебе лет?",
+      "I{b:'m} seven.\nМне семь."
+     ],
+     [
+      "он",
+      "How old is Sam?\nСколько лет Сэму?",
+      "He{b:'s} nine.\nЕму девять."
+     ],
+     [
+      "она",
+      "How old is Anna?\nСколько лет Анне?",
+      "She{b:'s} six.\nЕй шесть."
+     ]
+    ]
+   },
+   {
+    "title": "Звучит похоже, но это не число",
+    "head": [
+     "Число",
+     "Не число"
+    ],
+    "rows": [
+     [
+      "{g:two}\n2",
+      "{r:to}\nк, в"
+     ],
+     [
+      "{g:four}\n4",
+      "{r:for}\nдля"
+     ],
+     [
+      "{g:three}\n3",
+      "{r:tree}\nдерево"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "I have seven.",
+    "good": "I'm seven.",
+    "why": "Возраст — с *'m* и *'s*, без have."
+   },
+   {
+    "bad": "He has six.",
+    "good": "He's six.",
+    "why": "Про другого — *He's* или *She's*."
+   },
+   {
+    "bad": "12 — twelf",
+    "good": "12 — twelve",
+    "why": "На конце *-ve*."
+   }
+  ],
+  "remember": "Сколько лет — *I{b:'m}* + число: I{b:'m} eight. Можно коротко: Eight.",
+  "note": "Про сестру или брата: My sister {b:is} six. My brother {b:is} eleven.",
   "examples": [
    {
     "en": "How old are you? — I'm seven.",

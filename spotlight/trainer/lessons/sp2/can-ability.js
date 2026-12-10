@@ -8,37 +8,45 @@ window.LESSON = {
  "topic": "can (ability)",
  "title": "can и can't: умею — не умею",
  "memo": {
-  "rule": "*can* — «умею, могу». *can't* — «не умею, не могу».\nПосле *can* и *can't* сразу говорим действие: I can *jump*. A fish can't *walk*.\n*can* одинаковое для всех: I can, Larry can, a frog can.",
+  "rule": "{g:can} — «умею», {r:can't} — «не умею». Это слово одно для всех: I can, Larry can, a frog can. После него сразу действие.",
   "table": {
    "head": [
-    "Кто",
-    "*can* — умеет",
-    "*can't* — не умеет"
+    "{g:can} — умеет",
+    "{r:can't} — не умеет"
    ],
    "rows": [
     [
-     "I",
-     "I *can* swim.",
-     "I *can't* fly."
+     "I {g:can} swim.\nЯ умею плавать.",
+     "I {r:can't} fly.\nЯ не умею летать."
     ],
     [
-     "Larry",
-     "Larry *can* dance.",
-     "Larry *can't* climb the tree."
+     "Larry {g:can} dance.\nЛарри умеет танцевать.",
+     "Larry {r:can't} sing.\nЛарри не умеет петь."
     ],
     [
-     "a frog",
-     "A frog *can* jump.",
-     "A frog *can't* fly."
-    ],
-    [
-     "it",
-     "It *can* run.",
-     "It *can't* fly."
+     "A frog {g:can} jump.\nЛягушка умеет прыгать.",
+     "A frog {r:can't} fly.\nЛягушка не умеет летать."
     ]
    ]
   },
-  "note": "Запомни: *can* + действие — и всё! Не говорим «can to swim», «Larry cans» или «can jumps».",
+  "mistakes": [
+   {
+    "bad": "Lulu cans sing.",
+    "good": "Lulu can sing.",
+    "why": "*can* одно для всех — без -s."
+   },
+   {
+    "bad": "A frog can jumps.",
+    "good": "A frog can jump.",
+    "why": "После *can* действие без -s."
+   },
+   {
+    "bad": "A fish can to swim.",
+    "good": "A fish can swim.",
+    "why": "После *can* не нужно to."
+   }
+  ],
+  "remember": "{g:can} / {r:can't} + действие — и всё! Без to и без -s.",
   "examples": [
    {
     "en": "I can jump like a frog.",

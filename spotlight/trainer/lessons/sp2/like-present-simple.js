@@ -8,37 +8,54 @@ window.LESSON = {
  "topic": "Present Simple",
  "title": "I like / he likes, Do you like…?",
  "memo": {
-  "rule": "*like* — «любить, нравиться»: I *like* pizza. — Я люблю пиццу.\nКогда говорим *про другого*: he (он), she (она), Lulu, Mum, Chuckles — говорим *likes*, с буквой *-s*: She *likes* pizza.\n*Не люблю:* I *don't like* … / She *doesn't like* … После don't и doesn't — просто *like*.\n*Вопрос:* *Do you like* …? — Yes, I do. / No, I don't.\n*Does she like* …? — Yes, she does. / No, she doesn't.",
+  "rule": "*like* — «люблю, нравится». Про *него* или *неё* говорим like{o:s} — с буквой {o:-s}.",
   "table": {
    "head": [
     "",
     "I, you",
-    "he, she, Lulu"
+    "{b:he, she}\nLulu, Mum"
    ],
    "rows": [
     [
-     "+",
-     "I *like* chips.",
-     "She *likes* chips."
+     "{g:Люблю}",
+     "I like chips.\nЯ люблю чипсы.",
+     "She like{o:s} chips.\nОна любит чипсы."
     ],
     [
-     "−",
-     "I *don't like* eggs.",
-     "She *doesn't like* eggs."
+     "{r:Не люблю}",
+     "I {r:don't} like eggs.\nЯ не люблю яйца.",
+     "She {r:doesn't} like eggs.\nОна не любит яйца."
     ],
     [
-     "?",
-     "*Do* you *like* cheese?",
-     "*Does* she *like* cheese?"
+     "{p:Вопрос}",
+     "{p:Do} you like cheese?\nТы любишь сыр?",
+     "{p:Does} she like cheese?\nОна любит сыр?"
     ],
     [
      "Ответ",
-     "Yes, I do. / No, I don't.",
-     "Yes, she does. / No, she doesn't."
+     "Yes, I {g:do}.\nNo, I {r:don't}.",
+     "Yes, she {g:does}.\nNo, she {r:doesn't}."
     ]
    ]
   },
-  "note": "После *doesn't* и *Does* буква -s не нужна: she doesn't *like*, Does she *like* …?",
+  "mistakes": [
+   {
+    "bad": "Grandma like cheese.",
+    "good": "Grandma likes cheese.",
+    "why": "Grandma — она (*she*), нужно *-s*."
+   },
+   {
+    "bad": "Lulu doesn't likes eggs.",
+    "good": "Lulu doesn't like eggs.",
+    "why": "После *doesn't* и *Does* -s не нужна."
+   },
+   {
+    "bad": "Do you like pizza? — Yes, I like.",
+    "good": "Do you like pizza? — Yes, I do.",
+    "why": "В коротком ответе — *do*, а не like."
+   }
+  ],
+  "remember": "Буква {o:-s} — только в she like{o:s}. После *doesn't* и *Does* — просто *like*: Does she like…?",
   "examples": [
    {
     "en": "I like chocolate! Yummy!",

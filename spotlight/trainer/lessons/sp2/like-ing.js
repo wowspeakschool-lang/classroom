@@ -8,40 +8,71 @@ window.LESSON = {
  "topic": "Infinitive / -ing form",
  "title": "I like swimming",
  "memo": {
-  "rule": "Хочешь сказать, что любишь что-то *делать*? После *like* поставь действие с окончанием *-ing*.\nswim (плавать) → I like *swimming*. — Я люблю плавать.\nНе говорим «I like swim» — нужно *-ing*!\nА после *can* (умею) -ing не нужно: I *can swim*. — Я умею плавать.",
+  "rule": "Люблю *делать* что-то: после *like* — действие с {o:-ing}. А после *can* — без -ing.",
   "table": {
    "head": [
-    "Действие",
-    "Я люблю это делать"
+    "",
+    "Как сказать",
+    "Пример"
    ],
    "rows": [
     [
-     "swim — плавать",
-     "I like *swimming*."
+     "like\nlikes",
+     "действие\nс {o:-ing}",
+     "I like swim{o:ming}.\nЯ люблю плавать."
     ],
     [
-     "dance — танцевать",
-     "I like *dancing*."
-    ],
-    [
-     "jump — прыгать",
-     "I like *jumping*."
-    ],
-    [
-     "sing — петь",
-     "I like *singing*."
-    ],
-    [
-     "run — бегать",
-     "I like *running*."
-    ],
-    [
-     "climb trees — лазить по деревьям",
-     "I like *climbing* trees."
+     "can",
+     "действие\nбез -ing",
+     "I can swim.\nЯ умею плавать."
     ]
    ]
   },
-  "note": "Сравни: *I can swim.* — Я умею плавать (без -ing). *I like swimming.* — Я люблю плавать (с -ing).",
+  "tables": [
+   {
+    "title": "Как приделать -ing",
+    "head": [
+     "",
+     "Было",
+     "Стало"
+    ],
+    "rows": [
+     [
+      "Просто\nдобавь",
+      "jump — прыгать\nsing — петь\nclimb — лазить",
+      "jump{o:ing}\nsing{o:ing}\nclimb{o:ing}"
+     ],
+     [
+      "Удвой\nбукву",
+      "swim — плавать\nrun — бегать",
+      "swim{o:ming}\nrun{o:ning}"
+     ],
+     [
+      "Убери e",
+      "dance — танцевать",
+      "danc{o:ing}"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "I like jump.",
+    "good": "I like jumping.",
+    "why": "После *like* — с *-ing*."
+   },
+   {
+    "bad": "I can jumping.",
+    "good": "I can jump.",
+    "why": "После *can* -ing не нужно."
+   },
+   {
+    "bad": "I like swiming.",
+    "good": "I like swimming.",
+    "why": "В swim буква *m* удваивается."
+   }
+  ],
+  "remember": "*Люблю* делать → like + {o:-ing}: I like danc{o:ing}.\n*Умею* делать → can без -ing: I can dance.",
   "examples": [
    {
     "en": "I like dancing!",

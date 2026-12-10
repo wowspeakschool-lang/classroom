@@ -9,37 +9,75 @@ window.LESSON = {
  "title": "Larry's ball: 's",
  "video": "7+/video1810923529.mp4",
  "memo": {
-  "rule": "Чтобы сказать, *чей* предмет, к хозяину добавляем *'s* (апостроф и s): Larry*'s* ball — мяч Ларри.\nСначала *хозяин* (Larry's), потом *предмет* (ball). По-русски наоборот: «мяч Ларри».",
+  "rule": "Хотим сказать, *чей* предмет? К хозяину добавляем {p:'s}: Larry{p:'s} ball — мяч Ларри.",
   "table": {
    "head": [
-    "Кто?",
-    "Чей? (+ 's)",
-    "По-русски"
+    "Хозяин",
+    "Чей предмет?"
    ],
    "rows": [
     [
-     "Larry",
-     "*Larry's* ball",
-     "мяч Ларри"
+     "Larry\nЛарри",
+     "*Larry{p:'s}* ball\nмяч Ларри"
     ],
     [
-     "Lulu",
-     "*Lulu's* doll",
-     "кукла Лулу"
+     "Lulu\nЛулу",
+     "*Lulu{p:'s}* doll\nкукла Лулу"
     ],
     [
-     "Nanny",
-     "*Nanny's* favourite food",
-     "любимая еда Нэнни"
+     "Nanny\nНэнни",
+     "*Nanny{p:'s}* favourite food\nлюбимая еда Нэнни"
     ],
     [
-     "Grandma",
-     "*Grandma's* cake",
-     "бабушкин торт"
+     "Mummy\nмама",
+     "*Mummy{p:'s}* cake\nмамин торт"
+    ],
+    [
+     "Grandpa\nдедушка",
+     "*Grandpa{p:'s}* chair\nдедушкин стул"
     ]
    ]
   },
-  "note": "Не забудь апостроф *'*: Larry's ball, а не Larrys ball. Если предметов просто много (cakes, dolls), апостроф не нужен.",
+  "tables": [
+   {
+    "title": "Чей? или просто много?",
+    "head": [
+     "",
+     "Пример",
+     "Апостроф {p:'}"
+    ],
+    "rows": [
+     [
+      "Чей?",
+      "Lulu{p:'s} cake\nторт Лулу",
+      "{g:нужен}"
+     ],
+     [
+      "Много",
+      "three cake{o:s}\nтри торта",
+      "{r:не нужен}"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Larrys ball",
+    "good": "Larry's ball",
+    "why": "Потерялся апостроф: *'s*."
+   },
+   {
+    "bad": "ball Larry's",
+    "good": "Larry's ball",
+    "why": "Сначала хозяин, потом предмет."
+   },
+   {
+    "bad": "Mummy cake",
+    "good": "Mummy's cake",
+    "why": "Без *'s* непонятно, чей торт."
+   }
+  ],
+  "remember": "Сначала *хозяин* с {p:'s}, потом *предмет*. По-русски наоборот: мяч Ларри → *Larry{p:'s} ball*.",
   "examples": [
    {
     "en": "This is Lulu's doll.",

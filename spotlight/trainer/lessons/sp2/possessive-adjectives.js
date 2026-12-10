@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "my, your, his, her, our, their",
  "video": "7+/Possessive adjectives+extended family 2.mp4",
  "memo": {
-  "rule": "Чтобы сказать, *чей* это мяч или *чья* это сестра, перед словом ставим маленькое слово: *my, your, his, her, our, their*.\nПро мальчика (он) — *his*, про девочку (она) — *her*.",
+  "rule": "Чтобы сказать, *чей* это, ставим перед словом: *my, your, his, her, our, their*.",
   "table": {
    "head": [
     "Кто?",
@@ -18,38 +18,56 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "I — я",
-     "*my* — мой, моя, мои",
-     "*my* sister"
+     "I\nя",
+     "{p:my}\nмой, моя",
+     "{p:my} sister\nмоя сестра"
     ],
     [
-     "you — ты, вы",
-     "*your* — твой, ваш",
-     "*your* books"
+     "you\nты, вы",
+     "{p:your}\nтвой, ваш",
+     "{p:your} books\nтвои книги"
     ],
     [
-     "he — он",
-     "*his* — его",
-     "*his* ball"
+     "he\nон",
+     "{p:his}\nего",
+     "{p:his} ball\nего мяч"
     ],
     [
-     "she — она",
-     "*her* — её",
-     "*her* doll"
+     "she\nона",
+     "{p:her}\nеё",
+     "{p:her} doll\nеё кукла"
     ],
     [
-     "we — мы",
-     "*our* — наш",
-     "*our* house"
+     "we\nмы",
+     "{p:our}\nнаш",
+     "{p:our} house\nнаш дом"
     ],
     [
-     "they — они",
-     "*their* — их",
-     "*their* garden"
+     "they\nони",
+     "{p:their}\nих",
+     "{p:their} garden\nих сад"
     ]
    ]
   },
-  "note": "Ларри — мальчик: *his* ball (его мяч). Лулу — девочка: *her* doll (её кукла).",
+  "mistakes": [
+   {
+    "bad": "Her name is Larry.",
+    "good": "His name is Larry.",
+    "why": "Ларри — мальчик, *his*."
+   },
+   {
+    "bad": "What's you name?",
+    "good": "What's your name?",
+    "why": "*you* — «ты», а «твоё» — *your*."
+   },
+   {
+    "bad": "They're in they garden.",
+    "good": "They're in their garden.",
+    "why": "*they* — «они», а «их» — *their*."
+   }
+  ],
+  "remember": "Мальчик — {p:his} (его). Девочка — {p:her} (её).",
+  "note": "Слово «чей?» стоит прямо перед предметом или человеком: *my* name, *her* doll.",
   "examples": [
    {
     "en": "This is my sister Lulu.",

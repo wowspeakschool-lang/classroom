@@ -8,32 +8,49 @@ window.LESSON = {
  "topic": "Let's",
  "title": "Let's play!",
  "memo": {
-  "rule": "*Let's* — «давай(те)». Так мы зовём друга сделать что-то *вместе*.\nПосле *Let's* сразу ставим действие — простое слово, как в словаре: *Let's play!* *Let's go!*\nНичего не добавляем: не «to play», не «plays», не «playing».\n*Let's* пишем со значком *'* (апостроф).",
+  "rule": "*Let's* — «давай(те)», «пойдём». Так зовём друга сделать что-то *вместе*.",
   "table": {
    "head": [
-    "*Let's* + действие",
-    "По-русски"
+    "",
+    "Пример"
    ],
    "rows": [
     [
-     "Let's *play*!",
-     "Давай играть!"
+     "Давай…",
+     "Let{p:'s} {b:play}!\nДавай играть!"
     ],
     [
-     "Let's *go* to the park!",
-     "Пойдём в парк!"
+     "Давай…",
+     "Let{p:'s} {b:sing} a song!\nДавай споём песенку!"
     ],
     [
-     "Let's *sing*!",
-     "Давай петь!"
+     "Пойдём…",
+     "Let{p:'s} {b:go} to the park!\nПойдём в парк!"
     ],
     [
-     "Let's *dance*!",
-     "Давай танцевать!"
+     "Что\nбудем там\nделать",
+     "Let{p:'s} {b:go} to the zoo.\nWe can {b:see} the monkeys there.\nПойдём в зоопарк. Там мы можем посмотреть на обезьян."
     ]
    ]
   },
-  "note": "Можно добавить, что мы будем там делать: *Let's go to the cinema. We can see a film there.* — «Пойдём в кино. Там мы можем посмотреть фильм».",
+  "mistakes": [
+   {
+    "bad": "Let's to sing!",
+    "good": "Let's sing!",
+    "why": "Без *to*."
+   },
+   {
+    "bad": "Let's dancing!",
+    "good": "Let's dance!",
+    "why": "Без *-ing* и без *-s*."
+   },
+   {
+    "bad": "Lets go!",
+    "good": "Let's go!",
+    "why": "Не забудь значок {p:'}."
+   }
+  ],
+  "remember": "После *Let's* — действие *как в словаре*: без to, без -s, без -ing.",
   "examples": [
    {
     "en": "Let's play with my teddy bear!",

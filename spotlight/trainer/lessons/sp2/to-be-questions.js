@@ -9,32 +9,55 @@ window.LESSON = {
  "title": "To be: вопросы Is it…? Is he…?",
  "video": "7+/To_be_Negatives_Questions.mp4",
  "memo": {
-  "rule": "По-русски вопрос мы задаём голосом: «Это стул?» А по-английски меняем порядок слов: *is* встаёт в начало.\nIt is a chair. → *Is it* a chair?\nHe is in the kitchen. → *Is he* in the kitchen?\nКороткий ответ: *Yes, it is.* — «Да». *No, it isn't.* — «Нет». isn't = is not.\nПро мальчика, папу, дедушку или Чаклза отвечаем *he*: Yes, he is. / No, he isn't.",
+  "rule": "Чтобы спросить, ставим *Is* в начало: It is a chair. → *Is it* a chair?",
   "table": {
    "head": [
-    "Говорим",
-    "Спрашиваем",
-    "Отвечаем"
+    "",
+    "Про предмет",
+    "Про него"
    ],
    "rows": [
     [
-     "It is a chair.",
-     "*Is it* a chair?",
-     "Yes, it is. / No, it isn't."
+     "Сказать",
+     "It is a chair.\nЭто стул.",
+     "He is in the bath.\nОн в ванне."
     ],
     [
-     "He is in the kitchen.",
-     "*Is he* in the kitchen?",
-     "Yes, he is. / No, he isn't."
+     "Спросить",
+     "{p:Is} it a chair?\nЭто стул?",
+     "{p:Is} he in the bath?\nОн в ванне?"
     ],
     [
-     "Chuckles is in the bath.",
-     "*Is Chuckles* in the bath?",
-     "Yes, he is. / No, he isn't."
+     "{g:Да}",
+     "{g:Yes}, *it* is.\nДа.",
+     "{g:Yes}, *he* is.\nДа."
+    ],
+    [
+     "{r:Нет}",
+     "{r:No}, *it* {r:isn't}.\nНет.",
+     "{r:No}, *he* {r:isn't}.\nНет."
     ]
    ]
   },
-  "note": "В ответе «да» не сокращаем: *Yes, it is.* (а не Yes, it's).",
+  "mistakes": [
+   {
+    "bad": "It is a table?",
+    "good": "Is it a table?",
+    "why": "В вопросе *Is* — первое слово."
+   },
+   {
+    "bad": "Yes, it's.",
+    "good": "Yes, it is.",
+    "why": "В ответе «да» не сокращаем."
+   },
+   {
+    "bad": "Is Larry in the garden? — Yes, it is.",
+    "good": "Is Larry in the garden? — Yes, he is.",
+    "why": "Ларри — он, *he*."
+   }
+  ],
+  "remember": "Спросили про предмет — в ответе *it*. Про Ларри, папу, дедушку, Чаклза — *he*.",
+  "note": "*isn't* = is not. В ответ можно добавить: No, it isn't. *It's a sofa.*",
   "examples": [
    {
     "en": "Is it a chair? — Yes, it is.",

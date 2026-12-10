@@ -9,37 +9,71 @@ window.LESSON = {
  "title": "I've got: у меня есть",
  "video": "7+/Have got, has got+pets.mp4",
  "memo": {
-  "rule": "Хочешь сказать «у меня есть» — говори *I've got*: I've got a cat. — У меня есть кот.\nПо-английски сначала называем, *у кого* есть: *I* — я, *you* — ты, *we* — мы, *they* — они. Потом *'ve got*, а потом — что есть.",
+  "rule": "«У меня есть» по-английски — *I've got*. Сначала говорим, *у кого* есть, потом {g:'ve got}, потом — *что*.",
   "table": {
    "head": [
-    "Кто",
-    "Как сказать",
-    "Что значит"
+    "",
+    "У кого что есть"
    ],
    "rows": [
     [
-     "I",
-     "*I've got* a cat.",
-     "У меня есть кот."
+     "I\nя",
+     "I{g:'ve got} a cat.\nУ меня есть кот."
     ],
     [
-     "you",
-     "*You've got* a ball.",
-     "У тебя есть мяч."
+     "you\nты",
+     "You{g:'ve got} a ball.\nУ тебя есть мяч."
     ],
     [
-     "we",
-     "*We've got* a garden.",
-     "У нас есть сад."
+     "we\nмы",
+     "We{g:'ve got} a garden.\nУ нас есть сад."
     ],
     [
-     "they",
-     "*They've got* a dog.",
-     "У них есть собака."
+     "they\nони",
+     "They{g:'ve got} a dog.\nУ них есть собака."
     ]
    ]
   },
-  "note": "Не путай! *I'm* a cat. — «Я кот». *I've got* a cat. — «У меня есть кот».",
+  "tables": [
+   {
+    "title": "I've got или I'm?",
+    "head": [
+     "",
+     "Когда",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "{g:I've got}",
+      "у меня есть",
+      "I{g:'ve got} a cat.\nУ меня есть кот."
+     ],
+     [
+      "{p:I'm}",
+      "я … / мне … лет",
+      "I{p:'m} Larry.\nЯ Ларри.\nI{p:'m} seven.\nМне семь лет."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "I'm a cat.",
+    "good": "I've got a cat.",
+    "why": "*I'm a cat* — это «Я кот»! А «у меня есть кот» — *I've got*."
+   },
+   {
+    "bad": "We're got a big garden.",
+    "good": "We've got a big garden.",
+    "why": "Перед *got* — всегда *'ve*."
+   },
+   {
+    "bad": "I've got red a ball.",
+    "good": "I've got a red ball.",
+    "why": "*a* — перед словом-цветом."
+   }
+  ],
+  "remember": "Есть что-то — {g:'ve got}: I{g:'ve got}, you{g:'ve got}, we{g:'ve got}, they{g:'ve got}.",
   "examples": [
    {
     "en": "I've got a sister.",

@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Impersonal it (weather)",
  "title": "It's sunny! It's hot!",
  "memo": {
-  "rule": "По-русски про погоду говорим коротко: «Жарко!», «Солнечно!».\nПо-английски так нельзя — в начале обязательно нужно *It's*: *It's hot!* *It's sunny!*\n*It's* = it is. Пишем со значком *'* (апостроф).\nМаленькое слово *a* про погоду не ставим: не «It's a hot», а *It's hot!*\n*It's raining!* — «Идёт дождь!» Запомни эту фразу целиком.",
+  "rule": "По-русски «Жарко!», а по-английски в начале обязательно {b:It's}: {b:It's} hot!",
   "table": {
    "head": [
     "По-русски",
@@ -16,28 +16,68 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "Солнечно!",
-     "*It's* sunny!"
+     "☀️ Солнечно!",
+     "{b:It's} sunny!"
     ],
     [
-     "Жарко!",
-     "*It's* hot!"
+     "🥵 Жарко!",
+     "{b:It's} hot!"
     ],
     [
-     "Холодно!",
-     "*It's* cold!"
+     "🥶 Холодно!",
+     "{b:It's} cold!"
     ],
     [
-     "Ветрено!",
-     "*It's* windy!"
+     "💨 Ветрено!",
+     "{b:It's} windy!"
     ],
     [
-     "Идёт дождь!",
-     "*It's* raining!"
+     "🌧️ Идёт дождь!",
+     "{b:It's} raining!"
     ]
    ]
   },
-  "note": "Спросить о погоде: *What's the weather like?* — «Какая погода?» Ответ: *It's cold!*",
+  "tables": [
+   {
+    "title": "Погода или предмет?",
+    "head": [
+     "",
+     "Как сказать",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Погода",
+      "It's + погода\n{r:без a}",
+      "It's cold!\nХолодно!"
+     ],
+     [
+      "Предмет",
+      "It's {p:a} + предмет",
+      "It's {p:a} ball.\nЭто мяч."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Is hot!",
+    "good": "It's hot!",
+    "why": "Нужно *It's*, а не просто is."
+   },
+   {
+    "bad": "It cold!",
+    "good": "It's cold!",
+    "why": "Не забудь *'s*."
+   },
+   {
+    "bad": "It's a hot!",
+    "good": "It's hot!",
+    "why": "Про погоду *a* не ставим."
+   }
+  ],
+  "remember": "Погода = {b:It's} + слово: It's sunny! It's raining!",
+  "note": "Спросить о погоде: *What's the weather like?* — Какая погода?",
   "examples": [
    {
     "en": "It's hot today!",

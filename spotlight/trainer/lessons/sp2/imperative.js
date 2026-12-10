@@ -8,32 +8,45 @@ window.LESSON = {
  "topic": "Imperative",
  "title": "Sit down! Stand up!",
  "memo": {
-  "rule": "Когда мы просим или командуем, предложение начинается *сразу с действия*: *Stand up!* — Встань! *Sit down!* — Сядь!\nДействие — в самом простом виде, как в словаре: *stand, sit, open, close*.\nВсё остальное — *после* действия: *Open* your books! А не «Your books open!»\nХочешь попросить вежливо — добавь *please*: Sit down, please!",
+  "rule": "Просим или командуем — начинаем *сразу с действия*: {b:Stand} up! — Встань!",
   "table": {
    "head": [
-    "Команда",
-    "И наоборот"
+    "Сделай",
+    "Сделай наоборот"
    ],
    "rows": [
     [
-     "*Stand up!* — Встань!",
-     "*Sit down!* — Сядь!"
+     "{b:Stand} up!\nВстань!",
+     "{b:Sit} down!\nСядь!"
     ],
     [
-     "*Open* your books! — Откройте книги!",
-     "*Close* your books! — Закройте книги!"
+     "{b:Open} your books!\nОткройте книги!",
+     "{b:Close} your books!\nЗакройте книги!"
     ],
     [
-     "*Open* your eyes! — Открой глаза!",
-     "*Close* your eyes! — Закрой глаза!"
+     "{b:Open} your eyes!\nОткрой глаза!",
+     "{b:Close} your eyes!\nЗакрой глаза!"
     ],
     [
-     "*Put on* your hat! — Надень шапку!",
-     "*Take off* your hat! — Сними шапку!"
+     "{b:Put on} your hat!\nНадень шапку!",
+     "{b:Take off} your hat!\nСними шапку!"
     ]
    ]
   },
-  "note": "Команда одному («Встань!») и всем сразу («Встаньте!») по-английски звучит одинаково: *Stand up!*",
+  "mistakes": [
+   {
+    "bad": "Your eyes close!",
+    "good": "Close your eyes!",
+    "why": "Действие — *первым*."
+   },
+   {
+    "bad": "Up stand!",
+    "good": "Stand up!",
+    "why": "Сначала действие, *up* — после."
+   }
+  ],
+  "remember": "Действие — *первое слово*. Хочешь вежливо — добавь {p:please}: Sit down, {p:please}!",
+  "note": "Одному и всем сразу — одинаково: *Stand up!* — и «Встань!», и «Встаньте!»",
   "examples": [
    {
     "en": "Stand up, sit down, keep moving!",

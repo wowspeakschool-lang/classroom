@@ -9,28 +9,46 @@ window.LESSON = {
  "title": "This is / These are",
  "video": "7+/These those + room items.mp4",
  "memo": {
-  "rule": "Когда показываем на то, что *рядом*, говорим «Это …».\n*This is* … — если предмет *один*: This is my doll.\n*These are* … — если предметов *много*: These are my dolls.\nЗапомни пары: *this — is*, *these — are*.",
+  "rule": "Показываем и говорим «Это …». Смотри, *сколько* предметов: один или много.",
   "table": {
    "head": [
-    "Один",
-    "Много"
+    "{b:Один} предмет",
+    "{o:Много} предметов"
    ],
    "rows": [
     [
-     "*This is* my doll.",
-     "*These are* my dolls."
+     "{b:This is} my doll.\nЭто моя кукла.",
+     "{o:These are} my doll{o:s}.\nЭто мои куклы."
     ],
     [
-     "*This is* my ball.",
-     "*These are* my balls."
+     "{b:This is} my teddy bear.\nЭто мой мишка.",
+     "{o:These are} my car{o:s}.\nЭто мои машинки."
     ],
     [
-     "*This is* my teddy bear.",
-     "*These are* my teddy bears."
+     "{b:This is} my sister.\nЭто моя сестра.",
+     "{o:These are} my toy soldier{o:s}.\nЭто мои солдатики."
     ]
    ]
   },
-  "note": "По-русски и там и там — «Это». А по-английски смотри: один — *this is*, много — *these are*. Когда предметов много, на конце слова обычно *-s*: doll — dolls.",
+  "mistakes": [
+   {
+    "bad": "This is my cars.",
+    "good": "These are my cars.",
+    "why": "Машинок много — *These are*."
+   },
+   {
+    "bad": "These is my books.",
+    "good": "These are my books.",
+    "why": "*These* — всегда с *are*."
+   },
+   {
+    "bad": "This are my chair.",
+    "good": "This is my chair.",
+    "why": "*This* — всегда с *is*."
+   }
+  ],
+  "remember": "Пары не разлучаем: {b:this — is}, {o:these — are}.",
+  "note": "По-русски и там и там «Это». А по-английски смотри на конец слова: много — обычно на {o:-s}: doll → doll{o:s}.",
   "examples": [
    {
     "en": "This is my sister Lulu.",

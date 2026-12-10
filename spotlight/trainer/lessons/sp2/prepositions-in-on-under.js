@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "in, on, under",
  "video": "7+/Homes, rooms+prepositions of place.mp4",
  "memo": {
-  "rule": "Чтобы сказать, *где* что-то находится, нужны маленькие слова:\n*in* — в, внутри: in the box, in the kitchen.\n*on* — на: on the table, on the floor.\n*under* — под: under the bed, under the chair.\nОни стоят *перед* словом: *on* the table — «на столе».",
+  "rule": "*Где* предмет? Маленькое слово ставим *перед* местом: {b:on} the table — на столе.",
   "table": {
    "head": [
     "Слово",
@@ -18,23 +18,63 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "*in*",
-     "в",
-     "in the bedroom"
+     "{b:in}",
+     "*в*, внутри",
+     "{b:in} the box\nв коробке"
     ],
     [
-     "*on*",
-     "на",
-     "on the chair"
+     "{b:on}",
+     "*на*",
+     "{b:on} the chair\nна стуле"
     ],
     [
-     "*under*",
-     "под",
-     "under the table"
+     "{b:under}",
+     "*под*",
+     "{b:under} the bed\nпод кроватью"
     ]
    ]
   },
-  "note": "Осторожно: по-русски «*на* кухне», а по-английски *in* the kitchen. Комната — как большая коробка: мы внутри.",
+  "tables": [
+   {
+    "title": "Комната и сад — всегда {b:in}",
+    "head": [
+     "По-русски",
+     "По-английски"
+    ],
+    "rows": [
+     [
+      "{p:на} кухне",
+      "{b:in} the kitchen"
+     ],
+     [
+      "в спальне",
+      "{b:in} the bedroom"
+     ],
+     [
+      "в ванной",
+      "{b:in} the bathroom"
+     ],
+     [
+      "в саду",
+      "{b:in} the garden"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Mum is on the kitchen.",
+    "good": "Mum is in the kitchen.",
+    "why": "Кухня — комната, мы внутри: *in*."
+   },
+   {
+    "bad": "The picture is in the wall.",
+    "good": "The picture is on the wall.",
+    "why": "Внутрь стены не залезешь — *on*."
+   }
+  ],
+  "remember": "{b:in} — в, {b:on} — на, {b:under} — под. А комната — всегда {b:in}, даже «{p:на} кухне».",
+  "note": "Комната — как большая коробка: мы в ней *внутри*.",
   "examples": [
    {
     "en": "Chuckles is in the bath.",

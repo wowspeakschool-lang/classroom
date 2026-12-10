@@ -8,32 +8,80 @@ window.LESSON = {
  "topic": "a/an",
  "title": "a / an",
  "memo": {
-  "rule": "Перед *одним* предметом ставим маленькое слово *a* или *an*. По-русски его не переводим.\n*a* — если слово начинается с согласной: a ball, a doll.\n*an* — если слово начинается с гласной *a, e, i, o, u*: an apple, an egg.\na / an — только для *одного* предмета, который можно посчитать.",
+  "rule": "Перед *одним* предметом ставим маленькое слово {b:a} или {o:an}. По-русски его не переводим. Смотри на *первую букву* слова!",
   "table": {
    "head": [
-    "*a* + согласная",
-    "*an* + гласная (a, e, i, o, u)"
+    "{b:a} — если слово на\nлюбую другую букву",
+    "{o:an} — если слово на\n*a, e, i, o, u*"
    ],
    "rows": [
     [
-     "a ball",
-     "an apple"
+     "{b:a} *b*all\nмяч",
+     "{o:an} *a*pple\nяблоко"
     ],
     [
-     "a doll",
-     "an elephant"
+     "{b:a} *d*oll\nкукла",
+     "{o:an} *e*lephant\nслон"
     ],
     [
-     "a kite",
-     "an egg"
+     "{b:a} *k*ite\nвоздушный змей",
+     "{o:an} *i*ce cream\nмороженое"
     ],
     [
-     "a teddy bear",
-     "an orange"
+     "{b:a} *r*obot\nробот",
+     "{o:an} *o*range\nапельсин"
+    ],
+    [
+     "{b:a} *t*eddy bear\nплюшевый мишка",
+     "{o:an} *u*mbrella\nзонтик"
     ]
    ]
   },
-  "note": "Много предметов — без a/an: a ball → three balls. Молоко, воду, хлеб не считают поштучно — a/an не ставим: *some* milk.",
+  "tables": [
+   {
+    "title": "Когда {b:a} / {o:an} *не* нужно",
+    "head": [
+     "",
+     "Пример",
+     "a / an?"
+    ],
+    "rows": [
+     [
+      "*Один*",
+      "{b:a} ball\nмяч",
+      "{g:ставим}"
+     ],
+     [
+      "*Много*",
+      "three ball{o:s}\nтри мяча",
+      "{r:не ставим}"
+     ],
+     [
+      "*Молоко, хлеб*",
+      "{p:some} milk\nмолоко",
+      "{r:не ставим},\nговорим {p:some}"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "It's a apple.",
+    "good": "It's an apple.",
+    "why": "*apple* — на букву *a*, значит *an*."
+   },
+   {
+    "bad": "This is an kite.",
+    "good": "This is a kite.",
+    "why": "*kite* — на букву *k*, значит *a*."
+   },
+   {
+    "bad": "Can I have a milk, please?",
+    "good": "Can I have some milk, please?",
+    "why": "Молоко не считают — говорим *some*."
+   }
+  ],
+  "remember": "Скажи вслух «a apple» — язык спотыкается! Поэтому перед *a, e, i, o, u* говорим {o:an}: {o:an} apple.",
   "examples": [
    {
     "en": "It's a doll.",

@@ -9,32 +9,50 @@ window.LESSON = {
  "title": "Много: + -s",
  "video": "7+/Plurals regular -s+What is it, What are they.mp4",
  "memo": {
-  "rule": "Когда предмет *один*, перед ним стоит *a* или *an*: a cat, an apple.\nКогда предметов *много* (два, три, пять…), a и an убираем, а в конце слова добавляем *-s*: cats, apples.",
+  "rule": "Предмет *один* — перед ним {b:a} или {b:an}. Предметов *много* — в конце {o:-s}.",
   "table": {
    "head": [
-    "Один",
-    "Много"
+    "{b:Один}",
+    "{o:Много}"
    ],
    "rows": [
     [
-     "a cat",
-     "two cat*s*"
+     "{b:a} cat\nкошка",
+     "two cat{o:s}\nдве кошки"
     ],
     [
-     "an apple",
-     "three apple*s*"
+     "{b:an} apple\nяблоко",
+     "three apple{o:s}\nтри яблока"
     ],
     [
-     "a doll",
-     "four doll*s*"
+     "{b:a} doll\nкукла",
+     "four doll{o:s}\nчетыре куклы"
     ],
     [
-     "a burger",
-     "five burger*s*"
+     "{b:a} burger\nбургер",
+     "five burger{o:s}\nпять бургеров"
     ]
    ]
   },
-  "note": "*a / an* — только когда предмет один. Не говорим a cats — говорим cats или two cats.",
+  "mistakes": [
+   {
+    "bad": "three doll",
+    "good": "three dolls",
+    "why": "Кукол три — это много, нужно *-s*."
+   },
+   {
+    "bad": "I've got a balloons.",
+    "good": "I've got a balloon.",
+    "why": "*a* — значит, один. Тогда без -s."
+   },
+   {
+    "bad": "Chuckles likes banana.",
+    "good": "Chuckles likes bananas.",
+    "why": "Любит бананы вообще — с *-s*."
+   }
+  ],
+  "remember": "{b:a} и {o:-s} вместе не бывают: {b:a} balloon или two balloon{o:s}.",
+  "note": "Говорим, что любим какую-то еду, — тоже с {o:-s}: I like burger{o:s}. — Я люблю бургеры.",
   "examples": [
    {
     "en": "I've got a ball. Larry has got two balls.",

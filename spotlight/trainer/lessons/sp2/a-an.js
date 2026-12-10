@@ -9,32 +9,40 @@ window.LESSON = {
  "title": "a / an",
  "video": "7+/a, an.mp4",
  "memo": {
-  "rule": "Когда говорим про *один* предмет, перед ним ставим маленькое слово *a* или *an*. По-русски его не переводим.\n*a* — если слово начинается не с гласной: a chair, a banana.\n*an* — если слово начинается с гласной *a, e, i, o, u*: an apple, an egg.",
+  "rule": "Перед *одним* предметом ставим {b:a} или {o:an}. По-русски не переводим. Смотри на *первую букву* слова.",
   "table": {
    "head": [
-    "*a*",
-    "*an* (a, e, i, o, u)"
+    "",
+    "Первая буква",
+    "Пример"
    ],
    "rows": [
     [
-     "a chair",
-     "an apple"
+     "{b:a}",
+     "любая другая:\nb, c, d, t…",
+     "{b:a} banana\nбанан\n{b:a} chair\nстул"
     ],
     [
-     "a radio",
-     "an egg"
-    ],
-    [
-     "a banana",
-     "an island"
-    ],
-    [
-     "a teddy bear",
-     "an ice cream"
+     "{o:an}",
+     "гласная:\n{o:a, e, i, o, u}",
+     "{o:an} {o:a}pple\nяблоко\n{o:an} {o:e}gg\nяйцо"
     ]
    ]
   },
-  "note": "Скажи вслух: «a apple» — язык спотыкается, а «an apple» — легко!",
+  "mistakes": [
+   {
+    "bad": "I've got a apple.",
+    "good": "I've got an apple.",
+    "why": "apple начинается с *a* — нужно *an*."
+   },
+   {
+    "bad": "It's an chair.",
+    "good": "It's a chair.",
+    "why": "chair начинается с *c* — нужно *a*."
+   }
+  ],
+  "remember": "Скажи вслух: «a apple» — язык спотыкается, а «{o:an} apple» — легко!",
+  "note": "Ещё с an: {o:an} {o:i}sland, {o:an} {o:i}ce cream, {o:an} {o:e}lephant.",
   "examples": [
    {
     "en": "It's a radio.",

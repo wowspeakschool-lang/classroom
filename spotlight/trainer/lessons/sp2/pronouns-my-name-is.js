@@ -8,52 +8,93 @@ window.LESSON = {
  "topic": "to be (Present)",
  "title": "I, you, he, she… и My name is …",
  "memo": {
-  "rule": "Чтобы не повторять имя, говорим короткое слово — *местоимение*: Larry is in the garden. → *He* is in the garden.\n*I* — я, *you* — ты, *he* — он, *she* — она, *it* — он, она, оно (про предмет), *we* — мы, *they* — они.\n*I* всегда пишем с большой буквы.\nЗнакомимся: *I'm Lulu.* или *My name is Lulu.* — «Я Лулу», «Меня зовут Лулу».",
+  "rule": "Чтобы не повторять имя, говорим короткое слово: *Larry* is in the garden. → *He* is in the garden.",
   "table": {
    "head": [
-    "По-русски",
-    "По-английски",
+    "",
+    "Слово",
     "Пример"
    ],
    "rows": [
     [
      "я",
-     "*I*",
-     "I'm Lulu."
+     "{p:I}",
+     "{p:I}'m Lulu.\nЯ Лулу."
     ],
     [
      "ты",
      "*you*",
-     "You're my friend."
+     "You're my friend.\nТы мой друг."
     ],
     [
      "он",
-     "*he*",
-     "He's in the garden."
+     "{b:he}",
+     "{b:He}'s in the garden.\nОн в саду."
     ],
     [
      "она",
-     "*she*",
-     "She's in the kitchen."
+     "{b:she}",
+     "{b:She}'s in the kitchen.\nОна на кухне."
     ],
     [
-     "он, она, оно (предмет)",
-     "*it*",
-     "It's a ball."
+     "это, оно\n(предмет)",
+     "{b:it}",
+     "{b:It}'s a ball.\nЭто мяч."
     ],
     [
      "мы",
-     "*we*",
-     "We're happy."
+     "{o:we}",
+     "{o:We}'re happy.\nМы весёлые."
     ],
     [
      "они",
-     "*they*",
-     "They're in the bedroom."
+     "{o:they}",
+     "{o:They}'re in the bedroom.\nОни в спальне."
     ]
    ]
   },
-  "note": "Спросить имя: *What's your name?* Ответить: *My name is …* или *I'm …*",
+  "tables": [
+   {
+    "title": "Знакомимся",
+    "head": [
+     "",
+     "Как сказать"
+    ],
+    "rows": [
+     [
+      "Спросить",
+      "What's your name?\nКак тебя зовут?"
+     ],
+     [
+      "Ответить",
+      "My name *is* Lulu.\nМеня зовут Лулу."
+     ],
+     [
+      "или",
+      "*I'm* Lulu.\nЯ Лулу."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "I Larry.",
+    "good": "I'm Larry.",
+    "why": "Нужно *I'm* — это I am."
+   },
+   {
+    "bad": "This is Larry. She's my brother.",
+    "good": "This is Larry. He's my brother.",
+    "why": "Ларри — мальчик, *he*."
+   },
+   {
+    "bad": "i'm Anna.",
+    "good": "I'm Anna.",
+    "why": "*I* пишем всегда с большой буквы."
+   }
+  ],
+  "remember": "Мальчик, папа, Чаклз — {b:he}. Девочка, мама, бабушка — {b:she}. Двое и больше — {o:they}.",
+  "note": "Не теряй *is*: My name *is* Anna (не My name Anna).",
   "examples": [
    {
     "en": "Hello, I'm Nanny Shine.",

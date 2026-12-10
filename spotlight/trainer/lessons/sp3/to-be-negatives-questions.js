@@ -9,35 +9,76 @@ window.LESSON = {
  "title": "To be: отрицание и вопросы",
  "video": "7+/To_be_Negatives_Questions.mp4",
  "memo": {
-  "rule": "*am, is, are* — это глагол *to be*: «быть, находиться».\n*Отрицание:* после am, is, are ставим *not*: I am not, she is not.\n*Вопрос:* am, is, are встают *в начало*, перед тем, о ком спрашиваем: Is she …?\n*Краткий ответ:* Yes или No + он, она, они… + am, is, are. В ответе «нет» добавляем *not*: No, it isn't. В ответе «да» не сокращаем: Yes, it is.",
+  "rule": "Хотим сказать «*не*» — ставим {r:not} после {p:am}, {b:is}, {o:are}. Хотим спросить — ставим {p:am}, {b:is}, {o:are} *в начало*.",
   "table": {
    "head": [
-    "Кто",
-    "Отрицание",
-    "Вопрос",
-    "Краткий ответ"
+    "",
+    "{r:Не …}",
+    "Вопрос?"
    ],
    "rows": [
     [
-     "I",
-     "I am not = *I'm not*",
-     "*Am* I …?",
-     "Yes, I am. / No, I'm not."
+     "*I*\nя",
+     "I'{p:m} {r:not} at home.\nЯ не дома.",
+     "{p:Am} I …?"
     ],
     [
-     "he, she, it",
-     "he is not = he *isn't*",
-     "*Is* he …?",
-     "Yes, he is. / No, he isn't."
+     "*he, she, it*\nLulu, my bag",
+     "She {b:is}{r:n't} at school.\nОна не в школе.",
+     "{b:Is} Lulu at school?\nЛулу в школе?"
     ],
     [
-     "we, you, they",
-     "we are not = we *aren't*",
-     "*Are* they …?",
-     "Yes, they are. / No, they aren't."
+     "*we, you, they*\nLarry and Lulu",
+     "We {o:are}{r:n't} sad.\nМы не грустные.",
+     "{o:Are} you a pupil?\nТы ученик?"
     ]
    ]
   },
+  "tables": [
+   {
+    "title": "Короткий ответ",
+    "head": [
+     "Вопрос",
+     "{g:Да}",
+     "{r:Нет}"
+    ],
+    "rows": [
+     [
+      "{o:Are} you …?\nТы …?",
+      "Yes, I {p:am}.",
+      "No, I'{p:m} {r:not}."
+     ],
+     [
+      "{b:Is} he …?\nОн …?",
+      "Yes, he {b:is}.",
+      "No, he {b:is}{r:n't}."
+     ],
+     [
+      "{o:Are} they …?\nОни …?",
+      "Yes, they {o:are}.",
+      "No, they {o:are}{r:n't}."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "She aren't at school.",
+    "good": "She isn't at school.",
+    "why": "Она одна — *is*."
+   },
+   {
+    "bad": "Is you a pupil?",
+    "good": "Are you a pupil?",
+    "why": "С *you* всегда *are*."
+   },
+   {
+    "bad": "Is it green? — Yes, it's.",
+    "good": "Is it green? — Yes, it is.",
+    "why": "В ответе «да» не сокращаем."
+   }
+  ],
+  "remember": "С *I* — только {p:am}: I'{p:m} {r:not}. «I isn't» и «I aren't» не бывает!",
   "note": "Спрашивают тебя (*Are you …?*) — отвечаешь про себя: Yes, I am. / No, I'm not.",
   "examples": [
    {

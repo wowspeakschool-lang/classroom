@@ -8,32 +8,54 @@ window.LESSON = {
  "topic": "Adjectives (before nouns)",
  "title": "a red chair · It's red",
  "memo": {
-  "rule": "Слова-признаки отвечают на вопрос «какой?»: цвет (red, white) и размер (big, small).\nУ них два места:\n1) *перед* предметом: a *red* chair — красный стул. Не a chair red!\n2) *после is* (или are): The chair *is red*. — Стул красный. По-русски «есть» не говорим, а по-английски *is* нужно.\nЕсли предмета после признака нет — a не ставим: It's red. (не It's a red.)",
+  "rule": "Слова «какой?» — цвет (red) и размер (big) — стоят *перед* предметом или *после* {b:is}.",
   "table": {
    "head": [
-    "Перед предметом",
-    "После is / are"
+    "",
+    "Пример"
    ],
    "rows": [
     [
-     "a *red* chair",
-     "The chair *is red*."
+     "Перед предметом",
+     "a *red* chair\nкрасный стул"
     ],
     [
-     "a *big* house",
-     "The house *is big*."
+     "После is",
+     "The chair {b:is} *red*.\nСтул красный."
     ],
     [
-     "a *white* bed",
-     "It's *white*."
+     "Предмета нет",
+     "It's *red*. — {r:без a}\nОн красный."
     ],
     [
-     "*big* eyes",
-     "His eyes *are big*."
+     "Размер и цвет",
+     "a *small* *black* nose\nмаленький чёрный нос"
+    ],
+    [
+     "Много предметов",
+     "*big* eye{o:s} — {r:не bigs}\nбольшие глаза"
     ]
    ]
   },
-  "note": "Слово-признак не меняется: a big ball — two big balls (не bigs!). Два признака: сначала размер, потом цвет — a *small black* nose.",
+  "mistakes": [
+   {
+    "bad": "It's a chair red.",
+    "good": "It's a red chair.",
+    "why": "Цвет — *перед* предметом."
+   },
+   {
+    "bad": "The table green.",
+    "good": "The table is green.",
+    "why": "Без *is* нельзя."
+   },
+   {
+    "bad": "It's a yellow.",
+    "good": "It's yellow.",
+    "why": "Предмета нет — a не нужно."
+   }
+  ],
+  "remember": "По-русски «Стул красный» — без «есть», а по-английски {b:is} нужно: The chair {b:is} red.",
+  "note": "Два слова «какой?»: сначала *размер*, потом *цвет* — a big red ball.",
   "examples": [
    {
     "en": "Look, Grandma! A yellow table!",

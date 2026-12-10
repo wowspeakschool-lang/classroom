@@ -9,27 +9,26 @@ window.LESSON = {
  "title": "Can you swim? Вопросы с can",
  "video": "7+/Can questions + actions.mp4",
  "memo": {
-  "rule": "Чтобы спросить «Ты умеешь…?», ставим *can* в начало: *Can you* swim?\nОтвечаем коротко: *Yes, I can.* — «Да». *No, I can't.* — «Нет».\nСпрашиваем про животное — в ответе говорим *it*: Can a horse run? — Yes, *it* can.",
-  "table": {
-   "head": [
-    "Вопрос",
-    "Да",
-    "Нет"
-   ],
-   "rows": [
-    [
-     "*Can you* jump?",
-     "Yes, *I* can.",
-     "No, *I* can't."
-    ],
-    [
-     "*Can a frog* swim?",
-     "Yes, *it* can.",
-     "No, *it* can't."
-    ]
-   ]
-  },
-  "note": "Спрашивают тебя (*Can you…?*) — отвечаешь про себя: *I*. Спрашивают про животное — *it*.",
+  "rule": "Спрашиваем «Ты умеешь…?» — ставим {p:Can} в начало: {p:Can} you swim?",
+  "mistakes": [
+   {
+    "bad": "You can swim?",
+    "good": "Can you swim?",
+    "why": "В вопросе *can* — в начале."
+   },
+   {
+    "bad": "Can you swim? — Yes, you can.",
+    "good": "Can you swim? — Yes, I can.",
+    "why": "Спросили тебя — отвечай про себя: *I*."
+   },
+   {
+    "bad": "Can a bird sings?",
+    "good": "Can a bird sing?",
+    "why": "После *can* действие без -s."
+   }
+  ],
+  "remember": "Спросили тебя (*you*) — отвечай *I*. Спросили про животное — отвечай *it*.",
+  "note": "*Yes* — всегда с {g:can}, *No* — всегда с {r:can't}.",
   "examples": [
    {
     "en": "Can you jump? — Yes, I can.",
@@ -46,6 +45,50 @@ window.LESSON = {
    {
     "en": "Can a frog fly? — No, it can't.",
     "ru": "Лягушка умеет летать? — Нет."
+   }
+  ],
+  "tables": [
+   {
+    "title": "Спрашивают тебя",
+    "head": [
+     "",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Вопрос",
+      "{p:Can} you jump?\nТы умеешь прыгать?"
+     ],
+     [
+      "{g:Да}",
+      "Yes, *I* {g:can}.\nДа, умею."
+     ],
+     [
+      "{r:Нет}",
+      "No, *I* {r:can't}.\nНет, не умею."
+     ]
+    ]
+   },
+   {
+    "title": "Спрашивают про животное",
+    "head": [
+     "",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Вопрос",
+      "{p:Can} a frog swim?\nЛягушка умеет плавать?"
+     ],
+     [
+      "{g:Да}",
+      "Yes, *it* {g:can}.\nДа, умеет."
+     ],
+     [
+      "{r:Нет}",
+      "No, *it* {r:can't}.\nНет, не умеет."
+     ]
+    ]
    }
   ]
  },

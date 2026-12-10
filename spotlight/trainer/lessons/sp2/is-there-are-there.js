@@ -8,32 +8,69 @@ window.LESSON = {
  "topic": "There is / There are",
  "title": "Is there…? Are there…?",
  "memo": {
-  "rule": "Чтобы спросить «Есть ли…?», ставим *is* или *are* *вперёд*: There is a ball. → *Is there* a ball?\n*Is there* …? — про один предмет. *Are there* …? — про много.\nКороткий ответ: *Yes, there is.* / *No, there isn't.* — *Yes, there are.* / *No, there aren't.*",
+  "rule": "Спрашиваем «Есть ли…?» — ставим {b:Is} или {o:Are} *первым*.",
   "table": {
    "head": [
     "",
-    "Один",
-    "Много"
+    "{b:Один} предмет",
+    "{o:Много} предметов"
    ],
    "rows": [
     [
      "Вопрос",
-     "*Is there* a ball?",
-     "*Are there* cars?"
+     "{b:Is} there a ball?\nЕсть мяч?",
+     "{o:Are} there car{o:s}?\nЕсть машинки?"
     ],
     [
-     "Да",
-     "Yes, there *is*.",
-     "Yes, there *are*."
+     "{g:Да}",
+     "Yes, there {b:is}.\nДа.",
+     "Yes, there {o:are}.\nДа."
     ],
     [
-     "Нет",
-     "No, there *isn't*.",
-     "No, there *aren't*."
+     "{r:Нет}",
+     "No, there {b:isn't}.\nНет.",
+     "No, there {o:aren't}.\nНет."
     ]
    ]
   },
-  "note": "В ответе «да» слова не сокращаем: Yes, there *is*. Yes, there *are*.",
+  "tables": [
+   {
+    "title": "Как сделать вопрос",
+    "head": [
+     "Рассказ",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "There {b:is} a doll.\nЕсть кукла.",
+      "{b:Is} there a doll?\nЕсть кукла?"
+     ],
+     [
+      "There {o:are} dolls.\nЕсть куклы.",
+      "{o:Are} there dolls?\nЕсть куклы?"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "Are there a ball?",
+    "good": "Is there a ball?",
+    "why": "Мяч один — *Is*."
+   },
+   {
+    "bad": "Is there dolls?",
+    "good": "Are there dolls?",
+    "why": "Кукол много — *Are*."
+   },
+   {
+    "bad": "Is there a doll? — No, there aren't.",
+    "good": "Is there a doll? — No, there isn't.",
+    "why": "Спросили *Is* — отвечаем *isn't*."
+   }
+  ],
+  "remember": "Отвечаем *тем же словом*, что в начале вопроса: {b:Is} …? → there {b:is} / {b:isn't}. {o:Are} …? → there {o:are} / {o:aren't}.",
+  "note": "В ответе «да» не сокращаем: Yes, there is. Yes, there are.",
   "examples": [
    {
     "en": "Is there a teddy bear in the toy box? — Yes, there is.",

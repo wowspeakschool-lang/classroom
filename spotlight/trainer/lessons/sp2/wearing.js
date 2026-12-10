@@ -8,36 +8,49 @@ window.LESSON = {
  "topic": "Present Continuous",
  "title": "I'm wearing…",
  "memo": {
-  "rule": "Когда рассказываем, что на ком надето *сейчас*, говорим *wearing*.\nПеред wearing обязательно стоит маленькое слово: *I'm*, *He's*, *She's*. Без него нельзя!\nЕсли называем имя — ставим *is*: *Lulu is wearing* …\nПодсказка-пара: I'm — *my*, He's — *his*, She's — *her*.",
+  "rule": "Что на ком надето *сейчас* — говорим wear{o:ing}, а перед ним {b:I'm}, {b:He's}, {b:She's}.",
   "table": {
    "head": [
-    "Кто",
-    "+ wearing",
-    "Что"
+    "",
+    "Пример"
    ],
    "rows": [
     [
-     "*I'm*",
-     "wearing",
-     "*my* hat."
+     "Я",
+     "{b:I'm} wear{o:ing} {p:my} hat.\nНа мне шляпа."
     ],
     [
-     "*He's*",
-     "wearing",
-     "*his* jacket."
+     "Он",
+     "{b:He's} wear{o:ing} {p:his} jacket.\nНа нём куртка."
     ],
     [
-     "*She's*",
-     "wearing",
-     "*her* coat."
+     "Она",
+     "{b:She's} wear{o:ing} {p:her} coat.\nНа ней пальто."
     ],
     [
-     "Chuckles *is*",
-     "wearing",
-     "a T-shirt."
+     "Имя",
+     "Chuckles {b:is} wear{o:ing} a T-shirt.\nНа Чаклзе футболка."
     ]
    ]
   },
+  "mistakes": [
+   {
+    "bad": "Lulu am wearing her dress.",
+    "good": "Lulu is wearing her dress.",
+    "why": "С именем — *is*."
+   },
+   {
+    "bad": "Chuckles is wear my shorts.",
+    "good": "Chuckles is wearing my shorts.",
+    "why": "Нужно *wearing*, с -ing."
+   },
+   {
+    "bad": "He wearing his hat.",
+    "good": "He's wearing his hat.",
+    "why": "Без *'s* нельзя."
+   }
+  ],
+  "remember": "Пары: {b:I'm} — {p:my} · {b:He's} — {p:his} · {b:She's} — {p:her}.",
   "note": "I'm = I am, He's = he is, She's = she is.",
   "examples": [
    {

@@ -9,40 +9,76 @@ window.LESSON = {
  "title": "How many? — Сколько?",
  "video": "7+/How much many a lot of not much not many.mp4",
  "memo": {
-  "rule": "*How many …?* — «Сколько?» Так спрашиваем, когда предметы можно посчитать: one, two, three…\nПосле *How many* — слово про *много* предметов, с *-s* на конце: How many *dolls*?\nПотом — *are there* и где: How many dolls *are there* in the toy box?\nОтвечаем числом: *Three.* или *There are three.*",
+  "rule": "*How many …?* — «Сколько?» Так спрашиваем, когда предметы можно *посчитать*: one, two, three…",
   "table": {
    "head": [
-    "Сколько?",
-    "Чего? (с -s)",
-    "",
-    "Где?"
+    "Вопрос",
+    "Ответ"
    ],
    "rows": [
     [
-     "*How many*",
-     "puppet*s*",
-     "*are there*",
-     "on the wall?"
+     "{p:How many} doll{o:s} {o:are there} in the toy box?\nСколько кукол в ящике для игрушек?",
+     "Three.\nТри."
     ],
     [
-     "*How many*",
-     "teddy bear*s*",
-     "*are there*",
-     "in the toy box?"
+     "{p:How many} puppet{o:s} {o:are there} on the wall?\nСколько марионеток на стене?",
+     "There {o:are} five.\nИх пять."
     ],
     [
-     "*How many*",
-     "ball*s*",
-     "*are there*",
-     "under the bed?"
+     "{p:How many} teddy bear{o:s} {o:are there} under the bed?\nСколько мишек под кроватью?",
+     "There {o:are} two.\nИх два."
     ]
    ]
   },
-  "note": "Не путай: *How many* — «сколько штук», а *How old* — «сколько лет»: How old are you? — I'm seven.",
+  "tables": [
+   {
+    "title": "Не перепутай вопросы",
+    "head": [
+     "",
+     "Вопрос",
+     "Ответ"
+    ],
+    "rows": [
+     [
+      "{p:How many}\nсколько штук",
+      "How many balls are there?\nСколько тут мячей?",
+      "There are three balls.\nТри мяча."
+     ],
+     [
+      "{p:How old}\nсколько лет",
+      "How old is Tom?\nСколько лет Тому?",
+      "He's seven.\nЕму семь."
+     ],
+     [
+      "{p:Where}\nгде",
+      "Where's the ball?\nГде мяч?",
+      "It's under the bed.\nОн под кроватью."
+     ],
+     [
+      "{p:What colour}\nкакого цвета",
+      "What colour is the ball?\nКакого цвета мяч?",
+      "It's red.\nОн красный."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "How many teddy bear are there?",
+    "good": "How many teddy bears are there?",
+    "why": "Мишек много — на конце *-s*."
+   },
+   {
+    "bad": "How many dolls is there?",
+    "good": "How many dolls are there?",
+    "why": "Кукол много — *are there*."
+   }
+  ],
+  "remember": "Порядок: {p:How many} → слово с {o:-s} → {o:are there} → где.",
   "examples": [
    {
     "en": "How many puppets are there on the wall? — Five.",
-    "ru": "Сколько кукол-марионеток на стене? — Пять."
+    "ru": "Сколько марионеток на стене? — Пять."
    },
    {
     "en": "How many teddy bears are there? — There are three.",
