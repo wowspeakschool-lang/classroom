@@ -562,31 +562,35 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Это пять карандашей.",
+     "ru": "Мои пять карандашей — красные.",
      "words": [
-      "they're",
+      "my",
       "five",
-      "pencils"
+      "pencils",
+      "are",
+      "red"
      ],
      "extra": [
       "pencil"
      ],
-     "answer": "They're five pencils.",
+     "answer": "My five pencils are red.",
      "why": "*five* — пять, это много: five pencil*s*.",
      "extraWhy": {
       "pencil": "*pencil* без -s — один карандаш. Карандашей пять — pencil*s*."
      },
      "retry": {
-      "ru": "Это три яблока.",
+      "ru": "Мои три яблока — зелёные.",
       "words": [
-       "they're",
+       "my",
        "three",
-       "apples"
+       "apples",
+       "are",
+       "green"
       ],
       "extra": [
        "apple"
       ],
-      "answer": "They're three apples.",
+      "answer": "My three apples are green.",
       "why": "*three* — три, это много: three apple*s*.",
       "extraWhy": {
        "apple": "*apple* без -s — одно яблоко. Яблок три — apple*s*."
