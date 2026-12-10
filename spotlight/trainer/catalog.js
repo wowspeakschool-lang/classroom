@@ -872,6 +872,17 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "to be (Past: was/were)",
+       "lessons": [
+        {
+         "id": "sp4-was-were-questions",
+         "title": "Was / were: отрицание и вопросы",
+         "href": "lessons/sp4/was-were-questions.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -886,6 +897,18 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: didn't play, Did you play?",
          "href": "lessons/sp4/past-simple-regular-questions.html",
          "video": true
+        },
+        {
+         "id": "sp4-past-simple-regular",
+         "title": "Past Simple: played, visited",
+         "href": "lessons/sp4/past-simple-regular.html",
+         "video": true
+        },
+        {
+         "id": "sp4-past-simple-ed",
+         "title": "-ed: как писать и как произносить",
+         "href": "lessons/sp4/past-simple-ed.html",
+         "video": false
         }
        ]
       }

@@ -1146,6 +1146,42 @@
     "Ordinal numbers: образование с -th и орфография (fifth, ninth, twelfth, twentieth)",
     "Ordinal numbers: с артиклем the и даты"
    ]
+  },
+  {
+   "id": "sp4-was-were-questions",
+   "grade": 4,
+   "title": "Was / were: отрицание и вопросы",
+   "file": "lessons/sp4/was-were-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Past: was/were): отрицание — wasn't / weren't",
+    "to be (Past: was/were): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp4-past-simple-regular",
+   "grade": 4,
+   "title": "Past Simple: played, visited",
+   "file": "lessons/sp4/past-simple-regular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: значение — действие в прошлом (yesterday, ago)"
+   ]
+  },
+  {
+   "id": "sp4-past-simple-ed",
+   "grade": 4,
+   "title": "-ed: как писать и как произносить",
+   "file": "lessons/sp4/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed",
+    "Past Simple: произношение -ed (/t/, /d/, /ɪd/)"
+   ]
   }
  ]
 }
