@@ -121,9 +121,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "удваиваем: big → bigger",
+      "удваиваем: fat → fatter",
       "-e: + r / + st",
-      "y → i: easy → easier"
+      "y → i: tidy → tidier"
      ],
      "why": "bigger, hotter, thinner — удвоение; nicer, ruder, larger — только -r; funnier, lazier, curlier — y → i.",
      "cards": [
@@ -175,9 +175,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "удваиваем: big → bigger",
+       "удваиваем: fat → fatter",
        "-e: + r / + st",
-       "y → i: easy → easier"
+       "y → i: tidy → tidier"
       ],
       "why": "sadder, wetter, fitter — удвоение; braver, wider, safer — только -r; easier, busier, noisier — y → i.",
       "cards": [

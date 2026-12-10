@@ -18,18 +18,18 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "*Прямо сейчас*, в момент речи",
-     "{p:now, right now, at the moment}\n{p:Look! Listen! Shh!}",
+     "*Прямо сейчас*",
+     "{p:now, right now,}\n{p:at the moment,}\n{p:Look! Listen! Shh!}",
      "Shh! The baby {b:is} sleep{o:ing}.\nТихо! Малыш спит."
     ],
     [
-     "*В эти дни*, в этот период (не обязательно в эту минуту)",
-     "{p:these days, nowadays, at present, today, this week}",
+     "*В эти дни*\nне обязательно в эту минуту",
+     "{p:these days, nowadays,}\n{p:at present, today}",
      "These days I{b:'m} learn{o:ing} to dance.\nСейчас я учусь танцевать."
     ],
     [
-     "*Временно*, ненадолго",
-     "{p:this month, for a few days, until…}",
+     "*Временно*\nненадолго",
+     "{p:this week, this month,}\n{p:until Sunday}",
      "My aunt {b:is} stay{o:ing} with us this month.\nТётя гостит у нас в этом месяце."
     ]
    ]

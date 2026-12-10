@@ -1246,8 +1246,14 @@ window.LESSON = {
       "extraWhy": {
        "will": "will здесь не нужно: встреча уже назначена — *am meeting*."
       },
-      "other": "Начни с I am meeting Sam …, потом где и когда."
-     }
+      "other": "Начни с I am meeting Sam …, потом где и когда.",
+      "alt": [
+       "I am meeting Sam at six outside the cinema."
+      ]
+     },
+     "alt": [
+      "On Saturday evening we are having a party."
+     ]
     },
     {
      "ru": "Думаю, тебе понравится мой новый друг.",

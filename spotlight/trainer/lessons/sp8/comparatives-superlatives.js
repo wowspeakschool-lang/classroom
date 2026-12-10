@@ -846,7 +846,8 @@ window.LESSON = {
      "src": "Ben is 12, Sam is 13 and Max is 14. (Max / old / of the three)",
      "task": "Напиши, кто самый.",
      "answers": [
-      "Max is the oldest of the three."
+      "Max is the oldest of the three.",
+      "Max's the oldest of the three."
      ],
      "why": "old — короткое слово, «самый» из трёх: Max is *the oldest of* the three.",
      "wrong": [

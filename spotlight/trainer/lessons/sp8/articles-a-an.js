@@ -52,7 +52,7 @@ window.LESSON = {
      ],
      [
       "*можно и так, и так*",
-      "(a) stomachache\nболь в животе"
+      "(a) stomach ache\nболь в животе"
      ]
     ]
    }
@@ -897,8 +897,14 @@ window.LESSON = {
       "why": "«Два раза в неделю» — *twice a week*.",
       "extraWhy": {
        "in": "«В неделю» — просто *a week*, без in."
-      }
-     }
+      },
+      "alt": [
+       "Twice a week we buy milk."
+      ]
+     },
+     "alt": [
+      "Three times a week I go swimming."
+     ]
     },
     {
      "ru": "Мандарины стоят два фунта за килограмм.",

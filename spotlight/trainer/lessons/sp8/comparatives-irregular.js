@@ -1424,7 +1424,10 @@ window.LESSON = {
       "extraWhy": {
        "little": "little — «мало». «Меньше, чем» — *less*."
       },
-      "other": "Начни с We have less homework today …, потом than yesterday."
+      "other": "Начни с We have less homework today …, потом than yesterday.",
+      "alt": [
+       "Today we have less homework than yesterday."
+      ]
      }
     }
    ]

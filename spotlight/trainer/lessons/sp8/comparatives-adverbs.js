@@ -1159,7 +1159,7 @@ window.LESSON = {
         "brief": "the hardest — верно."
        },
        {
-        "s": "She sings more beautifully than anyone.",
+        "s": "She sings more beautifully than anyone else.",
         "ok": true,
         "why": "beautifully — на -ly: *more beautifully*. Верно.",
         "brief": "more beautifully — верно."
@@ -1237,7 +1237,10 @@ window.LESSON = {
       "extraWhy": {
        "most": "fast — с -est: *the fastest*, most не нужно."
       },
-      "other": "Начни с Tom runs the fastest …, потом in our class."
+      "other": "Начни с Tom runs the fastest …, потом in our class.",
+      "alt": [
+       "In our class Tom runs the fastest."
+      ]
      }
     },
     {
@@ -1275,7 +1278,10 @@ window.LESSON = {
       "extraWhy": {
        "most": "most — «аккуратнее всех». Здесь просто «аккуратнее»: *more carefully*."
       },
-      "other": "Начни с Please drive …, потом more carefully."
+      "other": "Начни с Please drive …, потом more carefully.",
+      "alt": [
+       "Drive more carefully, please."
+      ]
      }
     }
    ]

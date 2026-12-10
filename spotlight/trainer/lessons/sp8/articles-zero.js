@@ -469,9 +469,9 @@ window.LESSON = {
         "why": "Цвета — без артикля: *green*."
        },
        {
-        "t": "Would you like … coffee?",
+        "t": "Grandma drinks … green tea every day.",
         "c": 1,
-        "why": "Напитки — без артикля: *coffee*."
+        "why": "Напитки — без артикля: *drinks green tea*."
        },
        {
         "t": "My sister is good at … tennis.",
@@ -922,7 +922,10 @@ window.LESSON = {
       "extraWhy": {
        "the": "Он идёт учиться — по назначению, без артикля: *to school*."
       }
-     }
+     },
+     "alt": [
+      "At ten my sister goes to bed."
+     ]
     }
    ]
   },
