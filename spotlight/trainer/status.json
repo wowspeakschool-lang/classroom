@@ -1110,6 +1110,42 @@
    "subtopics": [
     "Present Simple vs Present Continuous: привычка vs сейчас"
    ]
+  },
+  {
+   "id": "sp4-how-much-how-many",
+   "grade": 4,
+   "title": "How much? How many?",
+   "file": "lessons/sp4/how-much-how-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых",
+    "Question words: How much? / How many?"
+   ]
+  },
+  {
+   "id": "sp4-may-i",
+   "grade": 4,
+   "title": "May I…?",
+   "file": "lessons/sp4/may-i.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "may/might: may — спросить разрешения (May I…?) и ответы"
+   ]
+  },
+  {
+   "id": "sp4-ordinal-numbers",
+   "grade": 4,
+   "title": "First, second, third",
+   "file": "lessons/sp4/ordinal-numbers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Ordinal numbers: first, second, third и составные (21st, 22nd)",
+    "Ordinal numbers: образование с -th и орфография (fifth, ninth, twelfth, twentieth)",
+    "Ordinal numbers: с артиклем the и даты"
+   ]
   }
  ]
 }

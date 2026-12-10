@@ -807,6 +807,28 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Countable / Uncountable nouns",
+       "lessons": [
+        {
+         "id": "sp4-how-much-how-many",
+         "title": "How much? How many?",
+         "href": "lessons/sp4/how-much-how-many.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "may/might",
+       "lessons": [
+        {
+         "id": "sp4-may-i",
+         "title": "May I…?",
+         "href": "lessons/sp4/may-i.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -832,6 +854,22 @@ window.TRAINER_CATALOG = {
          "title": "Every day или now? he eats / he is eating",
          "href": "lessons/sp4/present-simple-vs-continuous.html",
          "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · Where were you yesterday?",
+     "topics": [
+      {
+       "topic": "Ordinal numbers",
+       "lessons": [
+        {
+         "id": "sp4-ordinal-numbers",
+         "title": "First, second, third",
+         "href": "lessons/sp4/ordinal-numbers.html",
+         "video": false
         }
        ]
       }
