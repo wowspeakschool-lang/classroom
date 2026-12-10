@@ -457,7 +457,7 @@ window.LESSON = {
   },
   {
    "type": "dialogue",
-   "title": "Субботний субботник",
+   "title": "Уборка пляжа",
    "hint": "После fancy, enjoy, suggest, can't help, it's not worth, there's no point — -ing. После предлогов (to в look forward to, at) — тоже -ing.",
    "items": [
     {
@@ -937,7 +937,7 @@ window.LESSON = {
        },
        {
         "l": "can't help doing sth",
-        "r": "не мочь не",
+        "r": "не могу не…",
         "why": "*can't help* — не могу не: I can't help laughing."
        },
        {
@@ -1170,7 +1170,8 @@ window.LESSON = {
      "src": "Don't worry — it doesn't help.",
      "task": "Скажи иначе. Начни с *It's no use…*",
      "answers": [
-      "It's no use worrying."
+      "It's no use worrying.",
+      "It's no use worrying about it."
      ],
      "why": "После *it's no use* — -ing: It's no use *worrying*.",
      "wrong": [
@@ -1187,7 +1188,8 @@ window.LESSON = {
       "src": "Don't cry — it doesn't help.",
       "task": "Скажи иначе. Начни с *It's no use…*",
       "answers": [
-       "It's no use crying."
+       "It's no use crying.",
+       "It's no use crying about it."
       ],
       "why": "После *it's no use* — -ing: It's no use *crying*.",
       "wrong": [

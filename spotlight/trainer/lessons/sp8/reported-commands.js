@@ -102,8 +102,8 @@ window.LESSON = {
  "exercises": [
   {
    "type": "match",
-   "title": "Кто что сказал? Соедини со пересказом",
-   "hint": "Приказ — told/ordered, просьба — asked, «умоляю» — begged, совет («ты должен бы») — advised, «давай…» — suggested.",
+   "title": "Кто что сказал? Соедини с пересказом",
+   "hint": "Приказ — told/ordered, просьба — asked, «умоляю» — begged, совет (you should) — advised, «давай…» — suggested.",
    "items": [
     {
      "pairs": [
@@ -682,7 +682,7 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "Приказ",
+      "Приказ, указание",
       "Просьба",
       "Совет или предложение"
      ],
@@ -721,7 +721,7 @@ window.LESSON = {
      "why": "ordered, told — приказ; asked, begged — просьба; advised, suggested — совет или предложение.",
      "retry": {
       "cols": [
-       "Приказ",
+       "Приказ, указание",
        "Просьба",
        "Совет или предложение"
       ],
@@ -994,7 +994,7 @@ window.LESSON = {
         "why": "*told* + кому (us) + to — обычная схема."
        },
        {
-        "t": "advised her to sleep",
+        "t": "advised her to see a doctor",
         "why": "*advised* + кому (her) + to — обычная схема."
        }
       ],

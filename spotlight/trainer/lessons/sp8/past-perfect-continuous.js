@@ -31,7 +31,7 @@ window.LESSON = {
   },
   "tables": [
    {
-    "title": "Сколько длилось — for или since?",
+    "title": "Слова-подсказки: for, since, before",
     "head": [
      "",
      "Пример"
