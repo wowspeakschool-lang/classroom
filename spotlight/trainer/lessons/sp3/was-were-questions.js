@@ -185,7 +185,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Где ты был?",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Вопрос начинается с *Was / Were*. Про Лулу — тем же словом: Yes, she *was*. Но на *Were you …?* отвечаешь про себя: No, I *wasn't*.",
+   "hint": "Вопрос начинается с *Was / Were*. В ответе — то же слово, что в вопросе: Was she …? — Yes, she *was*. Но на *Were you …?* отвечаешь про себя: I *was* / I *wasn't*.",
    "items": [
     {
      "names": [
