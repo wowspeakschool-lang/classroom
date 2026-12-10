@@ -969,6 +969,41 @@
     "Past Simple: неправильные глаголы — отрицание (didn't go)",
     "Past Simple: неправильные глаголы — вопросы (Did … go?)"
    ]
+  },
+  {
+   "id": "sp4-present-simple",
+   "grade": 4,
+   "title": "Every day: I work, he works",
+   "file": "lessons/sp4/present-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки"
+   ]
+  },
+  {
+   "id": "sp4-present-simple-negative",
+   "grade": 4,
+   "title": "I don't work, he doesn't work",
+   "file": "lessons/sp4/present-simple-negative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: отрицание (don't/doesn't)"
+   ]
+  },
+  {
+   "id": "sp4-present-simple-questions",
+   "grade": 4,
+   "title": "Do you work? — Yes, I do",
+   "file": "lessons/sp4/present-simple-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: общие вопросы (Do/Does …?)",
+    "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
+   ]
   }
  ]
 }

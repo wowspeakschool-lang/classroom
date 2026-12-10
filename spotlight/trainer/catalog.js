@@ -711,6 +711,34 @@ window.TRAINER_CATALOG = {
    "group": "7-9",
    "modules": [
     {
+     "module": "Module 2 · A working day",
+     "topics": [
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp4-present-simple",
+         "title": "Every day: I work, he works",
+         "href": "lessons/sp4/present-simple.html",
+         "video": false
+        },
+        {
+         "id": "sp4-present-simple-negative",
+         "title": "I don't work, he doesn't work",
+         "href": "lessons/sp4/present-simple-negative.html",
+         "video": true
+        },
+        {
+         "id": "sp4-present-simple-questions",
+         "title": "Do you work? — Yes, I do",
+         "href": "lessons/sp4/present-simple-questions.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 3 · Tasty treats",
      "topics": [
       {

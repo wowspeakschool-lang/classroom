@@ -22,7 +22,7 @@ window.LESSON = {
      "Peter {r:doesn't} have to go to school.\nПитеру не надо в школу."
     ],
     [
-     "*Вопрос ?*",
+     "*Вопрос*",
      "{p:Do} you have to help Mum?\nТебе надо помогать маме?",
      "{p:Does} Lulu have to help Mum?\nЛулу надо помогать маме?"
     ],
