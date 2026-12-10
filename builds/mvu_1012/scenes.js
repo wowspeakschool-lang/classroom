@@ -165,7 +165,7 @@ function build() {
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
   add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
-    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:9%' }, '🔊 Listen'); n.append(hear);
+    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:15%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
     const play = () => { heard = true; say('criminal'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
     hear.onclick = play;

@@ -56,8 +56,8 @@ button{font-family:inherit;cursor:pointer}
 .tb{background:linear-gradient(180deg,#ffe07a,var(--gold));border:0;border-radius:.8em;padding:.15em .6em;font-size:1.7em}
 #nav{position:absolute;right:1%;bottom:2%;z-index:60;display:flex;gap:.5em}
 #nav .btn{font-size:1.5em}
-#mapBtn{position:absolute;left:1%;bottom:2%;z-index:60;display:none}
-#skipBtn{position:absolute;left:11%;bottom:2.4%;z-index:60;display:none;font-size:1.05em;padding:.25em .8em;opacity:.8}
+#mapBtn{position:absolute;left:9.5%;bottom:2%;z-index:60;display:none}
+#skipBtn{position:absolute;left:1%;bottom:2.4%;z-index:60;display:none;font-size:1.05em;padding:.25em .8em;opacity:.8}
 #keys{position:absolute;left:1%;top:1.5%;z-index:60;display:flex;gap:.35em;background:rgba(255,255,255,.85);border-radius:1em;padding:.25em .5em}
 #keys span{width:4.4em;height:3em;display:flex;align-items:center;justify-content:center;border-radius:.6em;border:2px dashed #c9b6ea}
 #keys span img{width:100%;height:100%;object-fit:contain}
@@ -455,7 +455,7 @@ function build() {
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
   add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
-    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:9%' }, '🔊 Listen'); n.append(hear);
+    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:15%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
     const play = () => { heard = true; say('criminal'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
     hear.onclick = play;
