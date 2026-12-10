@@ -852,7 +852,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на глаголы с -ing, которые говорят, чего люди *не* делают.",
-     "text": "It's Christmas Eve. Mum isn't cooking — she is reading a story. Dad and Tom aren't watching TV. They are playing chess. I'm not sleeping. I'm waiting for Father Christmas!",
+     "text": "It's Christmas Eve. Mum isn't cooking — she is reading a story. Dad and Tom aren't watching TV; they are playing chess. I'm not sleeping, I'm waiting for Father Christmas!",
      "ok": [
       5,
       16,
@@ -867,7 +867,7 @@ window.LESSON = {
      "why": "isn't cooking, aren't watching, I'm not sleeping — «не делают». is reading, are playing, I'm waiting — делают.",
      "retry": {
       "task": "Нажми на глаголы с -ing, которые говорят, чего люди *не* делают.",
-      "text": "It's Saturday morning. Granny isn't knitting — she is baking a pie. The twins aren't fighting. They are building a snowman. I'm not helping. I'm drawing a card!",
+      "text": "It's Saturday morning. Granny isn't knitting — she is baking a pie. The twins aren't fighting; they are building a snowman. I'm not helping, I'm drawing a card!",
       "ok": [
        5,
        15,

@@ -237,7 +237,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "At the market Mum ___ a big straw hat.",
+     "q": "At the market Mum ___ a big straw hat for ten pounds.",
      "opts": [
       {
        "t": "bought",
@@ -681,8 +681,8 @@ window.LESSON = {
          "why": "bring — неправильный глагол, -ed не добавляем: *brought*."
         },
         {
-         "t": "bought",
-         "why": "*bought* — от buy (купил). «Here it is» — Марк *привёз* подарок: bring → *brought*."
+         "t": "brings",
+         "why": "-s — для настоящего времени. Речь о прошлом: *brought*."
         }
        ]
       }
@@ -934,7 +934,7 @@ window.LESSON = {
    "type": "transform",
    "title": "Это было вчера",
    "say": "Перепиши предложение в прошедшем времени. Начни с Yesterday.",
-   "hint": "Меняем только глагол — на форму прошлого. У неправильных глаголов она особая: get → got, leave → left.",
+   "hint": "Меняем только глагол — на форму прошлого. У неправильных глаголов она особая: go → went, see → saw.",
    "items": [
     {
      "src": "I get up at seven.",
@@ -1057,7 +1057,7 @@ window.LESSON = {
        "brief": "went — без -s."
       },
       {
-       "s": "Yesterday we find an old map in the attic.",
+       "s": "Yesterday we find an old map in a box.",
        "ok": false,
        "why": "*Yesterday* — прошлое: we *found* an old map.",
        "brief": "find → found."

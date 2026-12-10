@@ -602,7 +602,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Can we touch the old armour?"
+        "t": "Can we touch the old toys?"
        },
        {
         "who": 1,

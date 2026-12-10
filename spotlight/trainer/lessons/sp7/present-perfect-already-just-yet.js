@@ -1137,32 +1137,31 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Кейт только что вернулась с озера.",
+     "ru": "Папа только что вернулся с работы.",
      "words": [
-      "Kate",
+      "Dad",
       "has",
       "just",
       "come",
       "back",
       "from",
-      "the",
-      "lake"
+      "work"
      ],
      "extra": [
       "yet"
      ],
-     "answer": "Kate has just come back from the lake.",
+     "answer": "Dad has just come back from work.",
      "why": "*just* — между has и V3: has just come.",
      "extraWhy": {
       "yet": "Лишнее слово *yet*: оно не бывает в утверждении."
      },
      "wrong": [
       {
-       "a": "Kate just has come back from the lake",
-       "why": "*just* стоит после has: Kate has *just* come back."
+       "a": "Dad just has come back from work",
+       "why": "*just* стоит после has: Dad has *just* come back."
       }
      ],
-     "other": "Начни с Kate has just …",
+     "other": "Начни с Dad has just …",
      "retry": {
       "ru": "Автобус только что пришёл.",
       "words": [

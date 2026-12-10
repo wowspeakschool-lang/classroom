@@ -630,7 +630,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Lucky you! And who feeds your cat?"
+        "t": "Lucky you! And who's going to feed your cat?"
        },
        {
         "who": 0,

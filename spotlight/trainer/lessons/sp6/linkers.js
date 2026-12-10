@@ -220,7 +220,7 @@ window.LESSON = {
        },
        {
         "t": "After that",
-        "why": "After that — «после этого», после него не идёт «урок заканчивается». Нужно *When*."
+        "why": "After that — «после этого», оно начинает новый шаг, а не «когда…». Нужно *When*."
        },
        {
         "t": "Then",
@@ -259,8 +259,8 @@ window.LESSON = {
         "why": "later — «позже», оно не соединяет части. Сумку проверяют до выхода: *before*."
        },
        {
-        "t": "and",
-        "why": "«Проверяю сумку и я выхожу» — не по-английски. Нужно «перед тем как»: *before*."
+        "t": "after that",
+        "why": "after that не соединяет части одного предложения. Сумку проверяют до выхода: *before*."
        }
       ]
      }
@@ -588,7 +588,7 @@ window.LESSON = {
        "Lucy"
       ],
       "scene": "Бен и Люси рассказывают, как проходит их субботнее утро.",
-      "why": "and — между действиями; Then — новый шаг; When + the shop opens; before + we go home.",
+      "why": "and — между действиями; Then — новый шаг; When + the bookshop opens; before + we go home.",
       "lines": [
        {
         "who": 0,

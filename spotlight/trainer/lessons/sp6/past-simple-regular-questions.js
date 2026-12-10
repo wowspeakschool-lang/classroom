@@ -218,7 +218,7 @@ window.LESSON = {
    "type": "match",
    "title": "Вопрос и короткий ответ",
    "say": "Соедини вопрос с подходящим ответом.",
-   "hint": "В коротком ответе — *did* или *didn't*, сам глагол не повторяем. Смотри, о ком вопрос: you → I, Ann → she, the boys → they.",
+   "hint": "В коротком ответе — *did* или *didn't*, сам глагол не повторяем. Смотри, о ком вопрос: you → I, Ann → she, my parents → they.",
    "items": [
     {
      "pairs": [
@@ -268,7 +268,7 @@ window.LESSON = {
        {
         "l": "Did your cousins stay with you?",
         "r": "No, they didn't.",
-        "why": "Двоюродные братья — *they*: No, *they didn't*."
+        "why": "Двоюродные братья и сёстры — *they*: No, *they didn't*."
        },
        {
         "l": "Did Grandad work in a factory?",
@@ -320,25 +320,25 @@ window.LESSON = {
      ],
      "other": "Поставь *didn't* перед глаголом, а сам глагол напиши без -ed.",
      "retry": {
-      "src": "Children watched cartoons in 1920.",
+      "src": "Children played computer games in 1920.",
       "task": "Сделай отрицание.",
       "answers": [
-       "Children didn't watch cartoons in 1920.",
-       "Children did not watch cartoons in 1920."
+       "Children didn't play computer games in 1920.",
+       "Children did not play computer games in 1920."
       ],
-      "why": "*didn't* + watch — без -ed: прошлое уже показывает didn't.",
+      "why": "*didn't* + play — без -ed: прошлое уже показывает didn't.",
       "wrong": [
        {
         "a": [
-         "Children didn't watched cartoons in 1920."
+         "Children didn't played computer games in 1920."
         ],
-        "why": "*didn't* уже показывает прошлое — глагол после него без -ed: *watch*."
+        "why": "*didn't* уже показывает прошлое — глагол после него без -ed: *play*."
        },
        {
         "a": [
-         "Children don't watch cartoons in 1920."
+         "Children don't play computer games in 1920."
         ],
-        "why": "*don't* — для настоящего. В 1920 году — прошлое: *didn't watch*."
+        "why": "*don't* — для настоящего. В 1920 году — прошлое: *didn't play*."
        }
       ],
       "other": "Поставь *didn't* перед глаголом, а сам глагол напиши без -ed."
@@ -509,7 +509,7 @@ window.LESSON = {
        "Jack",
        "Grandad"
       ],
-      "scene": "Джек спрашивает дедушку, каким был его первый школьный год.",
+      "scene": "Джек расспрашивает дедушку о его школьных годах.",
       "lines": [
        {
         "who": 0,

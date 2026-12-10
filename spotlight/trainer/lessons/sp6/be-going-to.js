@@ -107,9 +107,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:am} going to",
-      "{b:is} going to",
-      "{b:are} going to"
+      "*am* going to",
+      "*is* going to",
+      "*are* going to"
      ],
      "why": "I — am; he, she, it (один человек или предмет) — is; we, you, they (и несколько людей) — are.",
      "cards": [
@@ -121,17 +121,17 @@ window.LESSON = {
       {
        "t": "my sister",
        "c": 1,
-       "why": "*my sister* — это он, она или оно, значит *is*: my sister is going to…"
+       "why": "*my sister* — «она», значит *is*: my sister is going to…"
       },
       {
        "t": "we",
        "c": 2,
-       "why": "*we* — это мы, вы, они (или ты), значит *are*: we are going to…"
+       "why": "*we* — «мы», значит *are*: we are going to…"
       },
       {
        "t": "Tom",
        "c": 1,
-       "why": "*Tom* — это он, она или оно, значит *is*: Tom is going to…"
+       "why": "*Tom* — «он», значит *is*: Tom is going to…"
       },
       {
        "t": "you",
@@ -141,14 +141,14 @@ window.LESSON = {
       {
        "t": "my friends",
        "c": 2,
-       "why": "*my friends* — это мы, вы, они (или ты), значит *are*: my friends are going to…"
+       "why": "*my friends* — «они» (несколько человек), значит *are*: my friends are going to…"
       }
      ],
      "retry": {
       "cols": [
-       "{b:am} going to",
-       "{b:is} going to",
-       "{b:are} going to"
+       "*am* going to",
+       "*is* going to",
+       "*are* going to"
       ],
       "why": "I — am; he, she, it (один человек или предмет) — is; we, you, they (и несколько людей) — are.",
       "cards": [
@@ -165,22 +165,22 @@ window.LESSON = {
        {
         "t": "they",
         "c": 2,
-        "why": "*they* — это мы, вы, они (или ты), значит *are*: they are going to…"
+        "why": "*they* — «они», значит *are*: they are going to…"
        },
        {
         "t": "Dad",
         "c": 1,
-        "why": "*Dad* — это он, она или оно, значит *is*: Dad is going to…"
+        "why": "*Dad* — «он», значит *is*: Dad is going to…"
        },
        {
         "t": "Ann and Kate",
         "c": 2,
-        "why": "*Ann and Kate* — это мы, вы, они (или ты), значит *are*: Ann and Kate are going to…"
+        "why": "*Ann and Kate* — «они» (двое), значит *are*: Ann and Kate are going to…"
        },
        {
         "t": "my brother",
         "c": 1,
-        "why": "*my brother* — это он, она или оно, значит *is*: my brother is going to…"
+        "why": "*my brother* — «он», значит *is*: my brother is going to…"
        }
       ]
      }
@@ -433,7 +433,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "___ going to swim today. The water is too cold!",
+     "q": "___ going to swim today. The water is too cold! (I)",
      "answers": [
       "I'm not",
       "I am not"
@@ -464,7 +464,7 @@ window.LESSON = {
      ],
      "other": "Начни с I и добавь am + not.",
      "retry": {
-      "q": "___ going to take my camera. My phone takes good photos.",
+      "q": "___ going to take my camera. My phone takes good photos. (I)",
       "answers": [
        "I'm not",
        "I am not"

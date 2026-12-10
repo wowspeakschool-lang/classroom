@@ -42,7 +42,7 @@ window.LESSON = {
      "The bus sto{p:pp}{o:ed}.\nАвтобус остановился."
     ],
     [
-     "На -l",
+     "Гласная + l",
      "удваиваем {p:l}\ntravel → trave{p:ll}{o:ed}",
      "We trave{p:ll}{o:ed} by train.\nМы ездили на поезде."
     ]
@@ -255,7 +255,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "The old train ___ (stop) at every little station.",
+     "q": "In 1960 the old train ___ (stop) at every little station.",
      "answers": [
       "stopped"
      ],
@@ -272,7 +272,7 @@ window.LESSON = {
         "stop",
         "stops"
        ],
-       "why": "Речь о прошлом (old train) → *stopped*."
+       "why": "*In 1960* — прошлое → *stopped*."
       }
      ],
      "other": "Прошлое, + -ed. Проверь, не нужно ли удвоить согласную.",

@@ -174,7 +174,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "___ Steve come to your birthday party?",
+     "q": "___ Steve come to your birthday party last Saturday?",
      "opts": [
       {
        "t": "Did",
@@ -301,7 +301,7 @@ window.LESSON = {
    "type": "transform",
    "title": "Всё было не так",
    "say": "Перепиши предложение в отрицательной форме.",
-   "hint": "Отрицание: *didn't* + начальная форма глагола. went → didn't go, took → didn't take.",
+   "hint": "Отрицание: *didn't* + начальная форма глагола. saw → didn't see, ate → didn't eat.",
    "items": [
     {
      "src": "We went to the museum on Saturday.",
@@ -924,7 +924,7 @@ window.LESSON = {
    "type": "transform",
    "title": "Задай вопрос",
    "say": "Перепиши предложение вопросом.",
-   "hint": "Вопрос: *Did* + кто + начальная форма + остальное. flew → Did … fly?",
+   "hint": "Вопрос: *Did* + кто + начальная форма + остальное. saw → Did … see?",
    "items": [
     {
      "src": "Your uncle flew to New York.",

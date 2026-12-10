@@ -34,7 +34,7 @@ window.LESSON = {
     [
      "{o:on}",
      "особый день",
-     "{o:on} my birthday\n{o:on} New Year's Day\nв мой день рождения\nв первый день Нового года"
+     "{o:on} my birthday\n{o:on} New Year's Day\nв мой день рождения\nв Новый год (1 января)"
     ],
     [
      "{p:in}",
@@ -106,7 +106,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "We open our presents on Christmas Day.",
-    "ru": "Мы открываем подарки в первый день Рождества."
+    "ru": "Мы открываем подарки в день Рождества, 25 декабря."
    },
    {
     "en": "My birthday is in June, so we have a picnic in the afternoon.",
@@ -436,7 +436,7 @@ window.LESSON = {
         },
         {
          "t": "at",
-         "why": "Вечером — *in the evening*. С at бывает только «ночью»: at night."
+         "why": "Вечером — *in the evening*. Из частей суток с at говорят только «ночью»: at night."
         },
         {
          "t": "on",
@@ -820,7 +820,7 @@ window.LESSON = {
        },
        {
         "l": "on Christmas Day",
-        "r": "в первый день Рождества",
+        "r": "в день Рождества (25 декабря)",
         "why": "*Christmas Day* — 25 декабря, один день."
        },
        {
@@ -1174,7 +1174,7 @@ window.LESSON = {
      ],
      "why": "Часть суток — *in the evening*.",
      "extraWhy": {
-      "at": "С at бывает только «ночью» (at night). «Вечером» — *in the evening*."
+      "at": "Из частей суток с at говорят только «ночью» (at night). «Вечером» — *in the evening*."
      },
      "other": "Начни с I usually do… — а время поставь в конец.",
      "retry": {

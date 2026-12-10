@@ -1011,7 +1011,7 @@ window.LESSON = {
      ],
      "other": "Начни так: I've been to Paris …",
      "retry": {
-      "src": "I have no experience of skiing.",
+      "src": "Skiing? No, not once in my life.",
       "task": "Скажи то же самое с *never*.",
       "answers": [
        "I've never been skiing.",
