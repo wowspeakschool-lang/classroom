@@ -3324,6 +3324,43 @@
     "Reflexive pronouns: эмфатическое — «сам» (She will cut the cake herself)",
     "Reflexive pronouns: глаголы без возвратного местоимения (wash, dress, meet)"
    ]
+  },
+  {
+   "id": "sp8-conditionals-2-were",
+   "grade": 8,
+   "title": "Conditionals Type 2: If I were…, If I were you, I'd…",
+   "file": "lessons/sp8/conditionals-2-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 2): were/was для I, he, she, it",
+    "Conditionals (Type 2): If I were you — совет"
+   ]
+  },
+  {
+   "id": "sp8-conditionals-3",
+   "grade": 8,
+   "title": "Conditionals Type 3: If I had known…, I would have…",
+   "file": "lessons/sp8/conditionals-3.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 3): форма If + Past Perfect — would/could/might have + V3",
+    "Conditionals (Type 3): значение — нереальная ситуация в прошлом",
+    "Conditionals (Type 3): значение — сожаление, критика"
+   ]
+  },
+  {
+   "id": "sp8-conditionals-continuous",
+   "grade": 8,
+   "title": "Conditionals с Continuous: If it wasn't raining…, If I hadn't been running…",
+   "file": "lessons/sp8/conditionals-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 2): If + Past Continuous",
+    "Conditionals (Type 3): If + Past Perfect Continuous"
+   ]
   }
  ]
 }

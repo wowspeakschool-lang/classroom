@@ -2718,6 +2718,39 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 8 · Pastimes",
+     "topics": [
+      {
+       "topic": "Conditionals (Type 2)",
+       "lessons": [
+        {
+         "id": "sp8-conditionals-2-were",
+         "title": "Conditionals Type 2: If I were…, If I were you, I'd…",
+         "href": "lessons/sp8/conditionals-2-were.html",
+         "video": false
+        },
+        {
+         "id": "sp8-conditionals-continuous",
+         "title": "Conditionals с Continuous: If it wasn't raining…, If I hadn't been running…",
+         "href": "lessons/sp8/conditionals-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 3)",
+       "lessons": [
+        {
+         "id": "sp8-conditionals-3",
+         "title": "Conditionals Type 3: If I had known…, I would have…",
+         "href": "lessons/sp8/conditionals-3.html",
+         "video": true
+        }
+       ]
+      }
+     ]
     }
    ]
   },
