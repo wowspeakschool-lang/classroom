@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Past Continuous: I was reading when…, while…",
  "video": "10+/10+/Past Tenses Review + travel and holidays/25.09 Webinar 10+ Past Tenses review + travel, holidays.mp4",
  "memo": {
-  "rule": "Past Continuous (*was / were* + глагол с *-ing*) — действие было *в процессе* в какой-то момент прошлого: «как раз делал, был занят этим».",
+  "rule": "Past Continuous (*was / were* + глагол на *…ing*) — действие было *в процессе* в какой-то момент прошлого: «как раз делал, был занят этим».",
   "table": {
    "title": "Когда нужно",
    "head": [

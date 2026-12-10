@@ -68,9 +68,9 @@ window.LESSON = {
     "why": "Сколько длится — *for*."
    },
    {
-    "bad": "Have you never been to Italy?",
-    "good": "Have you ever been to Italy?",
-    "why": "В вопросе — *ever*; never — «никогда» в утверждении."
+    "bad": "I haven't never tried it.",
+    "good": "I've never tried it.",
+    "why": "*never* уже значит «не» — второе not не нужно."
    }
   ],
   "remember": "*for* + сколько длится (for two years), *since* + с какого момента (since 2020, since Monday). «Я знаю его 5 лет» — I {b:'ve known} him for five years, а не I know.",
@@ -209,7 +209,7 @@ window.LESSON = {
       },
       {
        "t": "never",
-       "why": "*never* — «никогда», для утверждения. В вопросе «когда-нибудь» — *ever*."
+       "why": "*never* — «никогда». А вопрос «Ты когда-нибудь…?» — с *ever*."
       },
       {
        "t": "yet",
@@ -226,7 +226,7 @@ window.LESSON = {
        },
        {
         "t": "never",
-        "why": "*never* — «никогда», для утверждения. В вопросе — *ever*."
+        "why": "*never* — «никогда». А вопрос «Он когда-нибудь…?» — с *ever*."
        },
        {
         "t": "since",
@@ -248,8 +248,8 @@ window.LESSON = {
        "why": "*ever* — для вопроса. В утверждении «никогда» — *never*."
       },
       {
-       "t": "not",
-       "why": "Тут подходит *never*: «никогда не катался». А I've not been — «не катался» без «никогда»; так в учебнике не говорят."
+       "t": "yet",
+       "why": "*yet* в утверждении не ставится. «Никогда не катался» — *never*."
       }
      ],
      "retry": {
@@ -368,7 +368,7 @@ window.LESSON = {
         },
         {
          "t": "never",
-         "why": "*never* — для утверждения. В вопросе — *ever*."
+         "why": "*never* — «никогда». А вопрос «Ты когда-нибудь…?» — с *ever*."
         }
        ]
       },
@@ -392,13 +392,13 @@ window.LESSON = {
        "t": "Don't worry, it's fun. I ___ here every summer since I was eight.",
        "opts": [
         {
-         "t": "'ve come",
+         "t": "'ve been",
          "ok": true,
-         "why": "С since — Present Perfect: I've come here since I was eight («езжу с восьми лет»)."
+         "why": "С since — Present Perfect: I've been here every summer since I was eight («бываю здесь с восьми лет»)."
         },
         {
-         "t": "come",
-         "why": "Есть *since* («с восьми лет») — нужен Present Perfect: I've come."
+         "t": "am",
+         "why": "Есть *since* («с восьми лет») — нужен Present Perfect: I've been."
         }
        ]
       },
@@ -1194,7 +1194,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "4": "*since* стоит верно: 2021 — момент начала. Ошибка в глаголе."
+       "5": "*since* стоит верно: 2021 — момент начала. Ошибка в глаголе."
       }
      }
     },
@@ -1237,35 +1237,41 @@ window.LESSON = {
      }
     },
     {
-     "s": "Have you never been to Italy?",
-     "bad": 2,
+     "s": "I've ever tried kayaking. I'd love to try it!",
+     "bad": 1,
      "fix": [
-      "ever"
+      "never"
      ],
-     "why": "В вопросе об опыте — *ever*: Have you ever been to Italy?",
+     "why": "*ever* в утверждении не ставится. «Никогда не пробовал» — *never*: I've never tried kayaking.",
      "wrong": [
       {
        "a": [
         "not"
        ],
-       "why": "Вопрос об опыте «когда-нибудь» — *ever*."
+       "why": "I've not tried — просто «не пробовал». Об опыте «никогда» — *never*."
       }
      ],
+     "pick": {
+      "0": "*I've* — верно: опыт, Present Perfect. Ошибка в следующем слове."
+     },
      "retry": {
-      "s": "Has your dad never tried windsurfing?",
+      "s": "My grandma has ever flown on a plane. She's scared of flying.",
       "bad": 3,
       "fix": [
-       "ever"
+       "never"
       ],
-      "why": "В вопросе об опыте — *ever*: Has your dad ever tried windsurfing?",
+      "why": "*ever* в утверждении не ставится. «Никогда не летала» — *never*: has never flown.",
       "wrong": [
        {
         "a": [
          "not"
         ],
-        "why": "Вопрос об опыте «когда-нибудь» — *ever*."
+        "why": "has not flown — просто «не летала». Об опыте «никогда» — *never*."
        }
-      ]
+      ],
+      "pick": {
+       "4": "*flown* — верная V3: fly — flew — flown. Ошибка в слове перед ней."
+      }
      }
     }
    ]
