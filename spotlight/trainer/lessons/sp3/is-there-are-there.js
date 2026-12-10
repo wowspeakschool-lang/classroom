@@ -45,7 +45,7 @@ window.LESSON = {
     "why": "Диван один (*a* sofa) — *Is*."
    }
   ],
-  "remember": "Вопрос — это два слова наоборот: There {b:is} → {b:Is} there? There {o:are} → {o:Are} there?",
+  "remember": "Чтобы спросить, поменяй местами два слова: There {b:is} → {b:Is} there? There {o:are} → {o:Are} there?",
   "note": "Где предмет — говорим в конце: Is there a bath *in the bathroom*?",
   "examples": [
    {
