@@ -86,8 +86,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "How {o:many} …?\nсчитаем штуками",
-      "How {b:much} …?\nштуками не считаем"
+      "How *many* …?\nсчитаем штуками",
+      "How *much* …?\nштуками не считаем"
      ],
      "why": "Если можно сказать one egg, two eggs — спрашиваем *How many*. Если «два сахара» не скажешь — *How much*.",
      "cards": [
@@ -109,7 +109,7 @@ window.LESSON = {
       {
        "t": "flour",
        "c": 1,
-       "why": "*flour* штуками не посчитать (не скажешь «два муки») — How *much* flour?"
+       "why": "*flour* штуками не посчитать (не скажешь «две муки») — How *much* flour?"
       },
       {
        "t": "oranges",
@@ -129,13 +129,13 @@ window.LESSON = {
       {
        "t": "salt",
        "c": 1,
-       "why": "*salt* штуками не посчитать (не скажешь «два соли») — How *much* salt?"
+       "why": "*salt* штуками не посчитать (не скажешь «две соли») — How *much* salt?"
       }
      ],
      "retry": {
       "cols": [
-       "How {o:many} …?\nсчитаем штуками",
-       "How {b:much} …?\nштуками не считаем"
+       "How *many* …?\nсчитаем штуками",
+       "How *much* …?\nштуками не считаем"
       ],
       "why": "Если можно сказать one apple, two apples — спрашиваем *How many*. Если «два молока» не скажешь — *How much*.",
       "cards": [
@@ -177,7 +177,7 @@ window.LESSON = {
        {
         "t": "water",
         "c": 1,
-        "why": "*water* штуками не посчитать (не скажешь «два воды») — How *much* water?"
+        "why": "*water* штуками не посчитать (не скажешь «две воды») — How *much* water?"
        }
       ]
      }

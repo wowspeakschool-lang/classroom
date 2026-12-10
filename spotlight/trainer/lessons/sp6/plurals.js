@@ -712,7 +712,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова, к которым во множественном числе добавили *-es*.",
-     "text": "In our attic there are two big boxes with old toys. There are also three photos of my grandparents and some old dresses. My cousins love the old watches there.",
+     "text": "In our garage there are two big boxes with old toys. There are also three photos of my grandparents and some old dresses. My cousins love the old watches there.",
      "ok": [
       7,
       22,

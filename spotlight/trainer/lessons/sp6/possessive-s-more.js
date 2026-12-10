@@ -1098,8 +1098,14 @@ window.LESSON = {
         "why": "Хозяин с 's стоит *перед* словом родства: Doris's son."
        }
       ],
-      "other": "Начни с Tom is …"
-     }
+      "other": "Начни с Tom is …",
+      "alt": [
+       "Doris's son is Tom."
+      ]
+     },
+     "alt": [
+      "James's cousin is Lisa."
+     ]
     },
     {
      "ru": "Давай встретимся у Боба.",

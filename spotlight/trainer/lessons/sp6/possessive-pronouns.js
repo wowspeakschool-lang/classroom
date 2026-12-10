@@ -327,7 +327,7 @@ window.LESSON = {
    "hint": "Абсолютная форма стоит *без* существительного: mine, yours, his, hers, ours, theirs. Если сразу после слова идёт существительное — это основная форма, её не отмечай.",
    "items": [
     {
-     "task": "Нажми на все притяжательные местоимения, после которых *нет* существительного.",
+     "task": "Нажми на все слова «чей?», после которых *нет* существительного.",
      "text": "This is our family photo. The big house is my grandparents' house, and the small one is ours. The dog is theirs too. Is your family big? Mine is very big!",
      "ok": [
       17,
@@ -344,7 +344,7 @@ window.LESSON = {
      },
      "why": "Абсолютная форма заменяет «местоимение + существительное», поэтому после неё существительного нет.",
      "retry": {
-      "task": "Нажми на все притяжательные местоимения, после которых *нет* существительного.",
+      "task": "Нажми на все слова «чей?», после которых *нет* существительного.",
       "text": "Jim and I have got new bikes. My bike is blue and his is green. Our cousins have got bikes too, but theirs are old. Is that bike yours?",
       "ok": [
        12,
@@ -1306,8 +1306,14 @@ window.LESSON = {
         "why": "*my* без существительного не употребляется — было бы mine. Здесь my стоит перед room: My room is big, but his is small."
        }
       ],
-      "other": "Начни с My room is big, … — а вторую комнату не называй снова."
-     }
+      "other": "Начни с My room is big, … — а вторую комнату не называй снова.",
+      "alt": [
+       "His is small, but my room is big."
+      ]
+     },
+     "alt": [
+      "Ours is big, but their flat is small."
+     ]
     }
    ]
   },
@@ -1516,12 +1522,12 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "My dad is a doctor, and her is a teacher.",
-      "bad": 6,
+      "s": "My trainers are white, and her are black.",
+      "bad": 5,
       "fix": [
        "hers"
       ],
-      "why": "*her* без существительного не стоит. Здесь dad не повторяем — нужна абсолютная форма *hers* (= her dad).",
+      "why": "*her* без существительного не стоит. Здесь trainers не повторяем — нужна абсолютная форма *hers* (= her trainers).",
       "wrong": [
        {
         "a": [
@@ -1533,7 +1539,7 @@ window.LESSON = {
         "a": [
          "she"
         ],
-        "why": "*she* — «она». Нужно «её» (чей папа?) без существительного — *hers*."
+        "why": "*she* — «она». Нужно «её» (чьи кроссовки?) без существительного — *hers*."
        }
       ]
      }

@@ -999,7 +999,7 @@ window.LESSON = {
    "hint": "Один хозяин — *'s* (my sister's). Много хозяев, слово на -s — только *'* (my sisters'). children, men, women — *'s* (the children's).",
    "items": [
     {
-     "q": "Правильно ли поставлен апостроф?",
+     "q": "Правильно ли составлено предложение?",
      "labels": [
       "Правильно",
       "Ошибка"
@@ -1037,7 +1037,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Правильно ли поставлен апостроф?",
+      "q": "Правильно ли составлено предложение?",
       "labels": [
        "Правильно",
        "Ошибка"
@@ -1169,8 +1169,14 @@ window.LESSON = {
         "why": "Хозяин стоит *перед* тем, кто ему кем-то приходится: my mum's sister."
        }
       ],
-      "other": "Начни с Mary is my …"
-     }
+      "other": "Начни с Mary is my …",
+      "alt": [
+       "My mum's sister is Mary."
+      ]
+     },
+     "alt": [
+      "My friend's dad is Uncle Tony."
+     ]
     },
     {
      "ru": "Где книги детей?",

@@ -2883,6 +2883,67 @@
     "Future Simple (will): значение — просьбы (Will you…?)",
     "Future Simple (will): значение — угрозы и предупреждения"
    ]
+  },
+  {
+   "id": "sp7-present-simple-uses",
+   "grade": 7,
+   "title": "Present Simple: every day, I live in…, законы природы",
+   "file": "lessons/sp7/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия",
+    "Present Simple: значение — непреложные истины и законы природы"
+   ]
+  },
+  {
+   "id": "sp7-present-simple-more",
+   "grade": 7,
+   "title": "Present Simple: расписание, чувства, репортаж",
+   "file": "lessons/sp7/present-simple-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — расписания и программы (будущее по расписанию)",
+    "Present Simple: значение — обзоры, спортивные комментарии, повествование",
+    "Present Simple: значение — чувства и эмоции"
+   ]
+  },
+  {
+   "id": "sp7-present-continuous-uses",
+   "grade": 7,
+   "title": "Present Continuous: now, at the moment, these days",
+   "file": "lessons/sp7/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)"
+   ]
+  },
+  {
+   "id": "sp7-present-continuous-future",
+   "grade": 7,
+   "title": "Present Continuous: I'm meeting Tom tonight",
+   "file": "lessons/sp7/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp7-present-continuous-always",
+   "grade": 7,
+   "title": "Present Continuous: It's getting colder. You're always…!",
+   "file": "lessons/sp7/present-continuous-always.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
+    "Present Continuous: значение — always + раздражение"
+   ]
   }
  ]
 }

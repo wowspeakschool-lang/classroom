@@ -1324,7 +1324,7 @@ window.LESSON = {
      },
      "other": "Начни с My brother has …",
      "retry": {
-      "ru": "Они уже ушли на озеро.",
+      "ru": "Они ушли на озеро.",
       "words": [
        "they",
        "have",

@@ -317,8 +317,8 @@ window.LESSON = {
        "why": "*you* — «ты». «Твой» — *your*."
       },
       {
-       "t": "her",
-       "why": "*her* — «её», о ком-то третьем. Анна — собеседница, значит *your*."
+       "t": "yours",
+       "why": "*yours* стоит без существительного. Перед ID card — *your*."
       }
      ],
      "retry": {
@@ -334,8 +334,8 @@ window.LESSON = {
         "why": "*you* — «ты». «Твой» — *your*."
        },
        {
-        "t": "his",
-        "why": "*his* — «его», о ком-то третьем. Том — собеседник, значит *your*."
+        "t": "yours",
+        "why": "*yours* стоит без существительного. Перед schoolbag — *your*."
        }
       ]
      }
@@ -508,23 +508,24 @@ window.LESSON = {
      ],
      "other": "Кошка — животное. Какое слово значит «его, её» о животном или предмете?",
      "retry": {
-      "q": "Our town is small, but ___ streets are very clean.",
+      "q": "York is an old town. ___ streets are very narrow.",
       "answers": [
-       "its"
+       "Its"
       ],
-      "why": "Город — предмет: «его улицы» — *its* streets. Апострофа нет.",
+      "why": "Город — предмет: «его улицы» — *Its* streets. Апострофа нет.",
       "wrong": [
        {
         "a": [
-         "it's"
+         "It's"
         ],
-        "why": "*it's* = it is. «Его» о предмете — *its*, без апострофа."
+        "why": "*It's* = it is. «Его» о предмете — *Its*, без апострофа."
        },
        {
         "a": [
-         "our"
+         "His",
+         "Her"
         ],
-        "why": "Речь об улицах города: «его улицы» — *its* streets."
+        "why": "*His*, *Her* — о человеке. Город — предмет: *Its*."
        }
       ],
       "other": "Город — предмет. Какое слово значит «его» о предмете?"
@@ -1366,7 +1367,7 @@ window.LESSON = {
    "items": [
     {
      "s": "My aunt lives with his husband.",
-     "bad": 3,
+     "bad": 4,
      "fix": [
       "her"
      ],
@@ -1382,7 +1383,7 @@ window.LESSON = {
      ],
      "retry": {
       "s": "My uncle lives with her wife.",
-      "bad": 3,
+      "bad": 4,
       "fix": [
        "his"
       ],

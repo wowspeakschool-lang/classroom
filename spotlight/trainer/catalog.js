@@ -2142,6 +2142,51 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 1 · Lifestyles",
+     "topics": [
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp7-present-simple-uses",
+         "title": "Present Simple: every day, I live in…, законы природы",
+         "href": "lessons/sp7/present-simple-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp7-present-simple-more",
+         "title": "Present Simple: расписание, чувства, репортаж",
+         "href": "lessons/sp7/present-simple-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp7-present-continuous-uses",
+         "title": "Present Continuous: now, at the moment, these days",
+         "href": "lessons/sp7/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp7-present-continuous-future",
+         "title": "Present Continuous: I'm meeting Tom tonight",
+         "href": "lessons/sp7/present-continuous-future.html",
+         "video": true
+        },
+        {
+         "id": "sp7-present-continuous-always",
+         "title": "Present Continuous: It's getting colder. You're always…!",
+         "href": "lessons/sp7/present-continuous-always.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 3 · Profiles",
      "topics": [
       {
