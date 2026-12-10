@@ -375,7 +375,7 @@ body{background:#0e1a3a}
 .win-tag img{max-width:84%;max-height:84%;pointer-events:none}.win-tag.no{animation:wshake .4s}
 @keyframes wshake{0%,100%{transform:translate(-50%,-50%)}25%{transform:translate(calc(-50% - 8px),-50%)}75%{transform:translate(calc(-50% + 8px),-50%)}}.win-tag.done{opacity:0;pointer-events:none}
 /* catch */
-.fall-it{position:absolute;transform:translate(-50%,-50%);z-index:5;pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.4))}
+.fall-it{position:absolute;transform:translate(-50%,-50%);z-index:8;pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.4))}
 .catch-boy{position:absolute;bottom:0;transform:translateX(-50%);z-index:6;pointer-events:none;width:min(15vw,27vh);filter:drop-shadow(0 10px 10px rgba(0,0,0,.45))}
 .catch-score{position:absolute;right:2vw;top:max(16%,142px);z-index:20;padding:8px 18px;font-size:clamp(20px,3vh,30px)}
 .catch-ask{position:absolute;left:50%;top:max(16%,142px);transform:translateX(-50%);z-index:20;padding:8px 22px;font-size:clamp(22px,3.8vh,38px);display:flex;gap:12px;align-items:center}
@@ -909,7 +909,7 @@ SETUP.catch=()=>{const s=stageBg($("catchStage"),"s2_house_lit");showScreen("cat
   scr.onpointermove=e=>{bx=Math.max(6,Math.min(94,e.clientX/window.innerWidth*100));draw();};scr.onpointerdown=scr.onpointermove;
   const newAsk=()=>{cur=CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];askWord(ask,cur,"Catch: ");};
   const spawn=()=>{if(!on)return;const want=Math.random()<.5;const w=want?cur:CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];
-    const e=pic(PIC[w],"fall-it");const sz=Math.min(window.innerWidth*.09,window.innerHeight*.15);e.style.width=sz+"px";scr.appendChild(e);
+    const e=pic(PIC[w],"fall-it");const sz=boy.getBoundingClientRect().width*.34;e.style.width=sz+"px";scr.appendChild(e);
     falls.push({e,w,x:8+Math.random()*84,y:-8,v:17+Math.random()*5});};
   let prev=0;const tick=t=>{if(!on)return;const dt=prev?Math.min(.05,(t-prev)/1000):0;prev=t;if(t-last>1050){last=t;spawn();}
     const br=boy.getBoundingClientRect();
@@ -967,18 +967,18 @@ function sJingle(){[0,1,2,3,4].forEach(i=>later(()=>sBell(1+i*.12),i*90));}
 const COMIC=[{k:"s6_comic_feathers",trap:"t_feathers",bang:"WHOOSH!",fx:()=>sWhoosh(.9)},{k:"s7_comic_slime",trap:"t_rug",bang:"SPLAT!",fx:sSplat},
   {k:"s8_comic_balloons",trap:"t_balloons",bang:"POP! POP!",fx:sPops},{k:"s9_comic_net",trap:"t_garland",bang:"GOT YOU!",fx:sJingle}];
 
-/* 10 CALL THE POLICE — dial 9-9-9 and say «Help! Police!» */
+/* 10 CALL THE POLICE — dial 1-0-2 and say «Help! Police!» */
 SETUP.police=()=>{const s=stageBg($("policeStage"),"s3_front_dark");showScreen("police");putHeroes(s,"wave",22,99,6.5,{cls:"hero-r",z:3});
   const ph=el("div","phone");ph.innerHTML='<div class="scr" id="dial"></div><div class="keys"></div><button class="call">📞 Call</button>';s.parentNode.appendChild(ph);stopper.push(()=>ph.remove());
   const line=el("div","plate say-line");line.innerHTML=ADV?'Say: <span class="gold">“Help! Police! Two burglars are in my house!”</span>':'Say: <span class="gold">“Help! Police!”</span> 🚓';s.parentNode.appendChild(line);stopper.push(()=>line.remove());
-  let num="";const scr=ph.querySelector(".scr");scr.textContent="9 9 9";scr.style.color="#555";
-  "123456789*0#".split("").forEach(k=>{const b=el("button");b.textContent=k;if(k==="9")b.className="hint";b.onclick=()=>{if(num.length>=3)return;num+=k;scr.style.color="#fff";scr.textContent=num.split("").join(" ");tone(700+("123456789*0#".indexOf(k))*60,.12,"sine",.1);};ph.querySelector(".keys").appendChild(b);});
-  let calling=false;const call=()=>{if(calling)return;if(num!=="999"){num="";scr.textContent="9 9 9";scr.style.color="#555";sWrong();return;}calling=true;ph.querySelector(".call").disabled=true;markStepDone();
+  let num="";const scr=ph.querySelector(".scr");scr.textContent="1 0 2";scr.style.color="#555";
+  "123456789*0#".split("").forEach(k=>{const b=el("button");b.textContent=k;if("102".includes(k))b.className="hint";b.onclick=()=>{if(num.length>=3)return;num+=k;scr.style.color="#fff";scr.textContent=num.split("").join(" ");tone(700+("123456789*0#".indexOf(k))*60,.12,"sine",.1);};ph.querySelector(".keys").appendChild(b);});
+  let calling=false;const call=()=>{if(calling)return;if(num!=="102"){num="";scr.textContent="1 0 2";scr.style.color="#555";sWrong();return;}calling=true;ph.querySelector(".call").disabled=true;markStepDone();
     [0,1,2].forEach(i=>later(()=>tone(440,.6,"sine",.06),i*900));
     later(()=>{const sr=el("div","siren");document.body.appendChild(sr);sr.style.opacity=1;put(s,"police_car",70,100,22,{cls:"hero-r",z:3}).animate([{transform:"translate(40%,-100%)"},{transform:"translate(-50%,-100%)"}],{duration:1600,easing:"ease-out"});
       for(let i=0;i<6;i++)later(()=>{tone(960,.32,"sawtooth",.04,640);},i*380);later(()=>{sr.remove();},3400);},2700);};
   ph.querySelector(".call").onclick=call;
-  roundNext=()=>{num="999";scr.textContent="9 9 9";scr.style.color="#fff";call();};};
+  roundNext=()=>{num="102";scr.textContent="1 0 2";scr.style.color="#fff";call();};};
 
 /* 12 POLICE REPORT (advanced) — fill the gaps; any word in any gap, «Check» shows what is right */
 const PC_TEXT="Two {burglars} came to my house at nine o’clock. A {bucket} of {feathers} fell on the tall burglar. The other burglar stood on a sticky {rug}. There were a lot of squeaky {toys} on the floor. Then a {net} of lights fell on them near the {stairs}. I called the {police}, and they took the burglars away. Happy New Year!";
