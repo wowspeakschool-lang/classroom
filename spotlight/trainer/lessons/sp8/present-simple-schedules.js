@@ -569,7 +569,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Good idea! It ___ at five, so we're back at Grandma's for dinner.",
+       "t": "Good idea! It ___ at five, so we can be back at Grandma's for dinner.",
        "opts": [
         {
          "t": "finishes",
@@ -1030,7 +1030,8 @@ window.LESSON = {
      "s": "The shops doesn't open on Sundays.",
      "bad": 2,
      "fix": [
-      "don't"
+      "don't",
+      "do not"
      ],
      "why": "shops — «много» → *don't*.",
      "pick": {
@@ -1040,7 +1041,8 @@ window.LESSON = {
       "s": "The trains doesn't stop here.",
       "bad": 2,
       "fix": [
-       "don't"
+       "don't",
+       "do not"
       ],
       "why": "trains — «много» → *don't*.",
       "pick": {
@@ -1098,7 +1100,8 @@ window.LESSON = {
       "leave": "train — it, нужно окончание: *leaves*."
      },
      "alt": [
-      "Tomorrow morning our train leaves at six."
+      "Tomorrow morning our train leaves at six.",
+      "Our train leaves tomorrow morning at six."
      ],
      "retry": {
       "ru": "Концерт начинается в субботу в семь вечера.",
@@ -1121,7 +1124,8 @@ window.LESSON = {
        "start": "concert — it, нужно окончание: *starts*."
       },
       "alt": [
-       "On Saturday evening the concert starts at seven."
+       "On Saturday evening the concert starts at seven.",
+       "The concert starts on Saturday evening at seven."
       ]
      }
     },

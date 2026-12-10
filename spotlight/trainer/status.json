@@ -3584,6 +3584,82 @@
     "Past Simple: значение — действие в прошлом (yesterday, ago)",
     "Past Simple: значение — действие в указанное время в прошлом"
    ]
+  },
+  {
+   "id": "sp8-too-enough",
+   "grade": 8,
+   "title": "too / enough: too big, not big enough",
+   "file": "lessons/sp8/too-enough.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "too / enough: too + прил./нареч. — чрезмерность",
+    "too / enough: прил./нареч. + enough — достаточность"
+   ]
+  },
+  {
+   "id": "sp8-too-enough-more",
+   "grade": 8,
+   "title": "too / enough: enough money, too young to drive",
+   "file": "lessons/sp8/too-enough-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "too / enough: enough / not enough + существительное",
+    "too / enough: too … / … enough + to-infinitive",
+    "Infinitive / -ing form: после too/enough"
+   ]
+  },
+  {
+   "id": "sp8-passive-voice",
+   "grade": 8,
+   "title": "Passive Voice: is made, was built",
+   "file": "lessons/sp8/passive-voice.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: форма be + V3 — Present Simple и Past Simple",
+    "Passive Voice: преобразование active → passive",
+    "Passive Voice: значение — исполнитель неизвестен/неважен/очевиден"
+   ]
+  },
+  {
+   "id": "sp8-passive-tenses",
+   "grade": 8,
+   "title": "Passive Voice: is being made, has been made, will be made",
+   "file": "lessons/sp8/passive-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: Continuous (is/was being + V3)",
+    "Passive Voice: Present/Past Perfect (has/had been + V3)",
+    "Passive Voice: Future Simple (will be + V3)"
+   ]
+  },
+  {
+   "id": "sp8-passive-modals",
+   "grade": 8,
+   "title": "Passive Voice: can be done, has to be done; got lost",
+   "file": "lessons/sp8/passive-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: инфинитив и модальные (has to be / can be + V3)",
+    "Passive Voice: get вместо be"
+   ]
+  },
+  {
+   "id": "sp8-passive-by-with",
+   "grade": 8,
+   "title": "Passive Voice: by или with; Who was it written by?",
+   "file": "lessons/sp8/passive-by-with.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: by + исполнитель vs with + инструмент/материал",
+    "Passive Voice: by в вопросах с who/whom/which",
+    "Passive Voice: когда агент опускается (they, people, someone…)"
+   ]
   }
  ]
 }

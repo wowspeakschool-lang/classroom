@@ -582,13 +582,13 @@ window.LESSON = {
         "t": "Yes, they're fine. And your money — ___ it safe in your pocket?",
         "opts": [
          {
-          "t": "Is",
+          "t": "is",
           "ok": true,
-          "why": "*money* — как одно (it): *Is* it safe?"
+          "why": "*money* — как одно (it): *is* it safe?"
          },
          {
-          "t": "Are",
-          "why": "*money* — как одно (it): *Is* it…?"
+          "t": "are",
+          "why": "*money* — как одно (it): *is* it…?"
          }
         ]
        },

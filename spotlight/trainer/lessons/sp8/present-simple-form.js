@@ -1289,7 +1289,8 @@ window.LESSON = {
        "goes": "My parents — «они», окончание -es не нужно: *go*."
       },
       "alt": [
-       "Sometimes my parents go to the theatre."
+       "Sometimes my parents go to the theatre.",
+       "My parents go to the theatre sometimes."
       ],
       "wrong": [
        {

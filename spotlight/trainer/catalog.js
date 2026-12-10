@@ -2817,6 +2817,57 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 4 · Be Yourself",
+     "topics": [
+      {
+       "topic": "too / enough",
+       "lessons": [
+        {
+         "id": "sp8-too-enough",
+         "title": "too / enough: too big, not big enough",
+         "href": "lessons/sp8/too-enough.html",
+         "video": true
+        },
+        {
+         "id": "sp8-too-enough-more",
+         "title": "too / enough: enough money, too young to drive",
+         "href": "lessons/sp8/too-enough-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Passive Voice",
+       "lessons": [
+        {
+         "id": "sp8-passive-voice",
+         "title": "Passive Voice: is made, was built",
+         "href": "lessons/sp8/passive-voice.html",
+         "video": false
+        },
+        {
+         "id": "sp8-passive-tenses",
+         "title": "Passive Voice: is being made, has been made, will be made",
+         "href": "lessons/sp8/passive-tenses.html",
+         "video": false
+        },
+        {
+         "id": "sp8-passive-modals",
+         "title": "Passive Voice: can be done, has to be done; got lost",
+         "href": "lessons/sp8/passive-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp8-passive-by-with",
+         "title": "Passive Voice: by или with; Who was it written by?",
+         "href": "lessons/sp8/passive-by-with.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 7 · Education",
      "topics": [
       {

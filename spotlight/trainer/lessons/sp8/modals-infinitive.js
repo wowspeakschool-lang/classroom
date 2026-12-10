@@ -720,7 +720,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Look! There's a note on her door: «Kate, your phone is in my office»."
+       "t": "Look! There's a note on her door. It says: Kate, your phone is in my office."
       },
       {
        "who": 1,

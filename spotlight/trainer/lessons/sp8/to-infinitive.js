@@ -806,7 +806,8 @@ window.LESSON = {
      "src": "Tom went to the shop. He wanted to buy some milk.",
      "task": "Соедини в одно предложение: зачем Том пошёл в магазин?",
      "answers": [
-      "Tom went to the shop to buy some milk."
+      "Tom went to the shop to buy some milk.",
+      "Tom went to the shop to buy milk."
      ],
      "why": "Цель (зачем?) — *to* + глагол: Tom went to the shop *to buy* some milk.",
      "wrong": [
@@ -830,7 +831,8 @@ window.LESSON = {
       "src": "Sarah went to the post office. She wanted to send a parcel.",
       "task": "Соедини в одно предложение: зачем Сара пошла на почту?",
       "answers": [
-       "Sarah went to the post office to send a parcel."
+       "Sarah went to the post office to send a parcel.",
+       "Sarah went to the post office to send the parcel."
       ],
       "why": "Цель (зачем?) — *to* + глагол: Sarah went to the post office *to send* a parcel.",
       "wrong": [
@@ -904,7 +906,8 @@ window.LESSON = {
      "src": "You helped me. That was very kind.",
      "task": "Начни так: It was very kind …",
      "answers": [
-      "It was very kind of you to help me."
+      "It was very kind of you to help me.",
+      "It was very kind of you to help."
      ],
      "why": "О поступке человека: It was very kind *of you to help* me.",
      "wrong": [

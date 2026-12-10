@@ -1048,7 +1048,8 @@ window.LESSON = {
      "s": "My best friend don't like horror films.",
      "bad": 3,
      "fix": [
-      "doesn't"
+      "doesn't",
+      "does not"
      ],
      "why": "friend — один, «он/она» → *doesn't*.",
      "pick": {
@@ -1058,7 +1059,8 @@ window.LESSON = {
       "s": "Kate don't eat meat.",
       "bad": 1,
       "fix": [
-       "doesn't"
+       "doesn't",
+       "does not"
       ],
       "why": "Kate — «она» → *doesn't*.",
       "pick": {

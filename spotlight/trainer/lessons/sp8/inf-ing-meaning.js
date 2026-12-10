@@ -267,16 +267,16 @@ window.LESSON = {
      }
     },
     {
-     "q": "I tried ___ the box, but it was far too heavy.",
+     "q": "I tried ___ the bus, but I was too late.",
      "opts": [
       {
-       "t": "to lift",
+       "t": "to catch",
        "ok": true,
-       "why": "Старался изо всех сил, но не смог: *tried to lift*."
+       "why": "Старался успеть, но не смог: *tried to catch*."
       },
       {
-       "t": "lifting",
-       "why": "*try lifting* — «попробовать как способ». А здесь он старался, но не смог: *to lift*."
+       "t": "catching",
+       "why": "*try catching* — «попробовать способ». А здесь он старался успеть на автобус, но опоздал: *to catch*."
       }
      ],
      "retry": {

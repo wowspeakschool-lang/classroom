@@ -980,7 +980,8 @@ window.LESSON = {
      "s": "My parents isn't working today.",
      "bad": 2,
      "fix": [
-      "aren't"
+      "aren't",
+      "are not"
      ],
      "why": "parents — «они» → *aren't*.",
      "pick": {
@@ -990,7 +991,8 @@ window.LESSON = {
       "s": "Kate aren't coming to the party.",
       "bad": 1,
       "fix": [
-       "isn't"
+       "isn't",
+       "is not"
       ],
       "why": "Kate — «она» → *isn't*.",
       "pick": {

@@ -976,10 +976,10 @@ window.LESSON = {
        "brief": "Нужно the hotel was."
       },
       {
-       "s": "Do you know what time the shop closed?",
+       "s": "Do you know if the museum was open now?",
        "ok": false,
-       "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. Правильно: Do you know what time the shop *closes*?",
-       "brief": "Нужно closes."
+       "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. Правильно: Do you know if the museum *is* open now?",
+       "brief": "Нужно is."
       },
       {
        "s": "The officer inquired if I would stay long.",
@@ -1223,27 +1223,28 @@ window.LESSON = {
    "hint": "Вежливый вопрос — время как есть. Пересказ — will → would, this → that, here → there.",
    "items": [
     {
-     "s": "Could you tell me where the station was?",
-     "bad": 7,
+     "s": "Excuse me, could you tell me where the bus stop was? I'm lost.",
+     "bad": 10,
      "fix": [
       "is"
      ],
-     "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. where the station *is*?",
+     "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. where the bus stop *is*?",
      "wrong": [
       {
        "a": [
         "were"
        ],
-       "why": "Вокзал один, и время не сдвигается: *is*."
+       "why": "Остановка одна, и время не сдвигается: *is*."
       }
      ],
      "retry": {
-      "s": "Do you know what time the bank opened?",
+      "s": "Do you know what time the bank opened tomorrow?",
       "bad": 7,
       "fix": [
-       "opens"
+       "opens",
+       "will open"
       ],
-      "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. what time the bank *opens*?",
+      "why": "Вежливый вопрос (Could you tell me…? Do you know…?) мы задаём *сейчас* — время не сдвигается. what time the bank *opens* tomorrow?",
       "wrong": [
        {
         "a": [

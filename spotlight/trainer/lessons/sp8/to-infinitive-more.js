@@ -795,7 +795,8 @@ window.LESSON = {
      "src": "Kate arrived before everyone else.",
      "task": "Начни так: Kate was the first …",
      "answers": [
-      "Kate was the first to arrive."
+      "Kate was the first to arrive.",
+      "Kate was the first one to arrive."
      ],
      "why": "Пришла раньше всех = первой: Kate was the first *to arrive*.",
      "wrong": [
@@ -818,7 +819,8 @@ window.LESSON = {
       "src": "Everyone left before Tom.",
       "task": "Начни так: Tom was the last …",
       "answers": [
-       "Tom was the last to leave."
+       "Tom was the last to leave.",
+       "Tom was the last one to leave."
       ],
       "why": "Все ушли раньше Тома — он ушёл последним: Tom was the last *to leave*.",
       "wrong": [
