@@ -4119,6 +4119,47 @@ window.TRAINER_CATALOG = {
          "title": "Passive Voice: is being built, has been opened, will have been finished",
          "href": "lessons/sp9/passive-tenses.html",
          "video": false
+        },
+        {
+         "id": "sp9-passive-modals",
+         "title": "Пассив с модальными: must be recycled, was made to wait",
+         "href": "lessons/sp9/passive-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp9-passive-two-objects",
+         "title": "Пассив: I was given a prize; Who was it written by?",
+         "href": "lessons/sp9/passive-two-objects.html",
+         "video": false
+        },
+        {
+         "id": "sp9-passive-uses",
+         "title": "Зачем нужен пассив: My bike was stolen; designed by…",
+         "href": "lessons/sp9/passive-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp9-passive-style",
+         "title": "Пассив: Mistakes were made; Passengers are requested…; got hurt",
+         "href": "lessons/sp9/passive-style.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reflexive pronouns",
+       "lessons": [
+        {
+         "id": "sp9-reflexive-pronouns",
+         "title": "Reflexive pronouns: cut himself, by myself",
+         "href": "lessons/sp9/reflexive-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp9-reflexive-pronouns-emphatic",
+         "title": "Reflexive pronouns: I did it myself; we met (без -self)",
+         "href": "lessons/sp9/reflexive-pronouns-emphatic.html",
+         "video": false
         }
        ]
       }

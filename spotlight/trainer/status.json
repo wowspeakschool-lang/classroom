@@ -5508,6 +5508,83 @@
     "Passive Voice: Future Simple (will be + V3)",
     "Passive Voice: Future Perfect (will have been + V3)"
    ]
+  },
+  {
+   "id": "sp9-passive-modals",
+   "grade": 9,
+   "title": "Пассив с модальными: must be recycled, was made to wait",
+   "file": "lessons/sp9/passive-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: инфинитив и модальные (has to be / can be + V3)",
+    "Passive Voice: make/hear/see/help + to-inf в пассиве; see/hear/watch + -ing"
+   ]
+  },
+  {
+   "id": "sp9-passive-two-objects",
+   "grade": 9,
+   "title": "Пассив: I was given a prize; Who was it written by?",
+   "file": "lessons/sp9/passive-two-objects.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: глаголы с двумя дополнениями (give, offer, send…)",
+    "Passive Voice: by в вопросах с who/whom/which",
+    "Passive Voice: глаголы без пассива (непереходные; have, fit, suit, resemble…)"
+   ]
+  },
+  {
+   "id": "sp9-passive-uses",
+   "grade": 9,
+   "title": "Зачем нужен пассив: My bike was stolen; designed by…",
+   "file": "lessons/sp9/passive-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — исполнитель неизвестен/неважен/очевиден",
+    "Passive Voice: значение — действие важнее исполнителя (новости, инструкции, реклама)",
+    "Passive Voice: значение — акцент на исполнителе",
+    "Passive Voice: когда агент опускается (they, people, someone…)"
+   ]
+  },
+  {
+   "id": "sp9-passive-style",
+   "grade": 9,
+   "title": "Пассив: Mistakes were made; Passengers are requested…; got hurt",
+   "file": "lessons/sp9/passive-style.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — уход от ответственности",
+    "Passive Voice: значение — формальность, вежливость",
+    "Passive Voice: get вместо be"
+   ]
+  },
+  {
+   "id": "sp9-reflexive-pronouns",
+   "grade": 9,
+   "title": "Reflexive pronouns: cut himself, by myself",
+   "file": "lessons/sp9/reflexive-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: формы myself … themselves",
+    "Reflexive pronouns: подлежащее = дополнение (cut himself)",
+    "Reflexive pronouns: by myself — «сам, в одиночку»"
+   ]
+  },
+  {
+   "id": "sp9-reflexive-pronouns-emphatic",
+   "grade": 9,
+   "title": "Reflexive pronouns: I did it myself; we met (без -self)",
+   "file": "lessons/sp9/reflexive-pronouns-emphatic.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: эмфатическое — «сам» (She will cut the cake herself)",
+    "Reflexive pronouns: глаголы без возвратного местоимения (wash, dress, meet)"
+   ]
   }
  ]
 }
