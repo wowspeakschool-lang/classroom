@@ -152,9 +152,9 @@ window.LESSON = {
       "why": "Предметы, которые можно посчитать (мн. ч.), — *many*. Неисчисляемое (молоко, деньги, время) — *much*.",
       "cards": [
        {
-        "t": "jeans",
+        "t": "dresses",
         "c": 0,
-        "why": "*jeans* — всегда мн. ч.: How many jeans… — *many*."
+        "why": "Платья можно посчитать: one dress, two dresses — *many*."
        },
        {
         "t": "milk",
@@ -810,7 +810,7 @@ window.LESSON = {
        "a": [
         "How many T-shirts Kate bought?"
        ],
-       "why": "В вопросе нужен *did*, а глагол без -ed: How many T-shirts *did* Kate *buy*?"
+       "why": "В вопросе нужен *did*, а глагол — в начальной форме: How many T-shirts *did* Kate *buy*?"
       }
      ],
      "other": "How many T-shirts did Kate buy?",
@@ -1057,7 +1057,7 @@ window.LESSON = {
        "why": "Яблоки можно посчитать: how many. Верно."
       }
      ],
-     "why": "Лишнее — *how much eggs*: яйца можно посчитать, нужно how *many*.",
+     "why": "Ошибка — в карточке *how much eggs*: яйца можно посчитать, нужно how *many*.",
      "retry": {
       "q": "В какой карточке ошибка?",
       "cards": [
@@ -1083,7 +1083,7 @@ window.LESSON = {
         "why": "*lots of* — с любыми существительными. Верно."
        }
       ],
-      "why": "Лишнее — *not much bananas*: бананы можно посчитать, нужно not *many*."
+      "why": "Ошибка — в карточке *not much bananas*: бананы можно посчитать, нужно not *many*."
      }
     }
    ]

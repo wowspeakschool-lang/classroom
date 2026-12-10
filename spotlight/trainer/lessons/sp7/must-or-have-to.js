@@ -397,7 +397,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "I will! But now my dad's car is still at the garage, so I ___ walk home.",
+        "t": "I will! But my dad's car is still at the garage, so I ___ walk home.",
         "opts": [
          {
           "t": "have to",
@@ -517,7 +517,7 @@ window.LESSON = {
          "don't have to",
          "doesn't have to"
         ],
-        "why": "Это о настоящем. А папа отвёз их — это уже было: didn't have to."
+        "why": "Это о настоящем. А папа отвёз нас — это уже было: didn't have to."
        },
        {
         "a": [
@@ -659,7 +659,7 @@ window.LESSON = {
         "s": "*You must come to my party!* — это запрет.",
         "ok": false,
         "why": "Запрет — mustn't. А *You must come…!* — настойчивое приглашение: «Обязательно приходи!»",
-        "brief": "must — совет, а не запрет."
+        "brief": "must — приглашение, а не запрет."
        },
        {
         "s": "*The lift is broken, so I have to use the stairs.* — приходится из-за поломки.",

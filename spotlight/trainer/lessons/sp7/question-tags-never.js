@@ -228,8 +228,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "Хвостик с {r:not}",
-      "Хвостик {g:без not}"
+      "Хвостик с *not*",
+      "Хвостик *без not*"
      ],
      "why": "never, hardly, seldom, rarely делают предложение отрицательным → хвостик без not. always, often, usually, sometimes — нет.",
      "cards": [
@@ -276,8 +276,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "Хвостик с {r:not}",
-       "Хвостик {g:без not}"
+       "Хвостик с *not*",
+       "Хвостик *без not*"
       ],
       "why": "never, hardly, seldom, rarely делают предложение отрицательным → хвостик без not. always, often, usually, sometimes — нет.",
       "cards": [

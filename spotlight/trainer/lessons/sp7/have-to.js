@@ -97,7 +97,7 @@ window.LESSON = {
       "*have to*",
       "*has to*"
      ],
-     "why": "С I, you, we, they и с несколькими людьми — *have to*. С he, she, it и с одним человеком (my dad, Lucy) — *has to*.",
+     "why": "С I, you, we, they и с несколькими людьми — *have to*. С he, she, it и с одним человеком (my mum, our teacher) — *has to*.",
      "cards": [
       {
        "t": "We … walk to school.",
@@ -135,7 +135,7 @@ window.LESSON = {
        "*have to*",
        "*has to*"
       ],
-      "why": "С I, you, we, they и с несколькими людьми — *have to*. С he, she, it и с одним человеком (my dad, Lucy) — *has to*.",
+      "why": "С I, you, we, they и с несколькими людьми — *have to*. С he, she, it и с одним человеком (Jack, the farmer) — *has to*.",
       "cards": [
        {
         "t": "You … take the bus.",
@@ -188,7 +188,7 @@ window.LESSON = {
       },
       {
        "t": "have to",
-       "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+       "why": "Марк — один человек (he): *has to*."
       },
       {
        "t": "doesn't have to",
@@ -205,7 +205,7 @@ window.LESSON = {
        },
        {
         "t": "have to",
-        "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+        "why": "Бабушка — одна (she): *has to*."
        },
        {
         "t": "doesn't have to",
@@ -326,7 +326,7 @@ window.LESSON = {
         },
         {
          "t": "have to",
-         "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+         "why": "Брат Эллы — один человек (he): *has to*."
         },
         {
          "t": "doesn't have to",
@@ -395,12 +395,12 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "At nine. The trees are big, so we ___ start early.",
+        "t": "At nine. We've got fifty trees to plant, so we ___ start early.",
         "opts": [
          {
           "t": "have to",
           "ok": true,
-          "why": "Деревья большие — *приходится* начинать рано. *We* — have to."
+          "why": "Деревьев много — *приходится* начинать рано. *We* — have to."
          },
          {
           "t": "has to",
@@ -423,7 +423,7 @@ window.LESSON = {
          },
          {
           "t": "have to",
-          "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+          "why": "Сестра Тома — одна (she): *has to*."
          },
          {
           "t": "doesn't have to",
@@ -473,7 +473,7 @@ window.LESSON = {
        "a": [
         "have to"
        ],
-       "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+       "why": "Папа — один (he): *has to*."
       }
      ],
      "other": "Поставь have to в нужную форму: have to / has to / don't have to / doesn't have to.",
@@ -488,7 +488,7 @@ window.LESSON = {
         "a": [
          "have to"
         ],
-        "why": "С he, she, it и с одним человеком (my dad, Lucy) — *has to*."
+        "why": "Мама — одна (she): *has to*."
        }
       ],
       "other": "Поставь have to в нужную форму: have to / has to / don't have to / doesn't have to."

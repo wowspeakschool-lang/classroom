@@ -968,7 +968,7 @@ window.LESSON = {
        "s": "The more you laugh, the happier you are.",
        "ok": true,
        "why": "Всё верно: *The more …, the happier …* — «чем больше смеёшься, тем счастливее».",
-       "brief": "the … , the … — верно."
+       "brief": "the …, the … — верно."
       },
       {
        "s": "Our team is getting stronger and stronger.",
@@ -1013,7 +1013,7 @@ window.LESSON = {
         "s": "The sooner we leave, the earlier we arrive.",
         "ok": true,
         "why": "Всё верно: *The sooner …, the earlier …* — «чем раньше выедем, тем раньше приедем».",
-        "brief": "the … , the … — верно."
+        "brief": "the …, the … — верно."
        },
        {
         "s": "The queue is getting longer and longer.",

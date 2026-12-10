@@ -1047,12 +1047,12 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "Don't worry, there are few chairs — everyone can sit down.",
+      "s": "Don't worry, there are few chairs — you can sit down.",
       "bad": 4,
       "fix": [
        "a few"
       ],
-      "why": "Стульев хватает всем — *a few* chairs. Без a — «мало».",
+      "why": "Стулья есть, можно сесть — *a few* chairs. Без a — «мало».",
       "wrong": [
        {
         "a": [

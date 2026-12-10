@@ -87,8 +87,8 @@ window.LESSON = {
     "ru": "В холодильнике есть помидоры?"
    },
    {
-    "en": "I've got some bread for the ducks.",
-    "ru": "У меня есть хлеб для уток."
+    "en": "I've got some bread for sandwiches.",
+    "ru": "У меня есть хлеб для бутербродов."
    }
   ]
  },
