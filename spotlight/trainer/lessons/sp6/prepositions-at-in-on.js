@@ -1064,18 +1064,18 @@ window.LESSON = {
    "hint": "*at* school / work / home и адрес с номером; *in* + город, страна, континент, а ещё in bed, in hospital, in the sky, in a picture; *on* the left / right, on the … floor.",
    "items": [
     {
-     "s": "Is your mum in work today?",
+     "s": "Is your mum on work today?",
      "bad": 3,
      "fix": [
       "at"
      ],
-     "why": "«На работе» — *at work*.",
+     "why": "По-русски «на работе», а по-английски *at work*.",
      "wrong": [
       {
        "a": [
-        "on"
+        "in"
        ],
-       "why": "По-русски «на работе», а по-английски *at work*."
+       "why": "«На работе» — *at work*."
       }
      ],
      "retry": {

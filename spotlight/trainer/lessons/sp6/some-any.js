@@ -968,12 +968,12 @@ window.LESSON = {
      }
     },
     {
-     "s": "I've got a apples in my bag.",
+     "s": "I've got a sweets in my bag.",
      "bad": 2,
      "fix": [
       "some"
      ],
-     "why": "apples — много: *some* apples. *a* — только с одним (an apple).",
+     "why": "sweets — много: *some* sweets. *a* — только с одним (a sweet).",
      "wrong": [
       {
        "a": [

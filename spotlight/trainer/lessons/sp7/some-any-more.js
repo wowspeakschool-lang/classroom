@@ -43,14 +43,14 @@ window.LESSON = {
     "rows": [
      [
       "Просьба",
-      "Can I have {g:some} juice, please?\nМожно мне сока?"
+      "Can I have {g:some} juice, please?\nМожно мне сока, пожалуйста?"
      ],
      [
       "Предложение",
       "Would you like {g:some} tea?\nХочешь чаю?"
      ],
      [
-      "Просто вопрос «есть ли?»",
+      "Вопрос «есть ли?»",
       "Is there {p:any} tea?\nЧай есть?"
      ]
     ]
@@ -749,16 +749,16 @@ window.LESSON = {
      }
     },
     {
-     "src": "Ты угощаешь друга пиццей (pizza).",
+     "src": "Ты угощаешь друга супом (soup).",
      "task": "Предложи. Начни с Would you like …",
      "answers": [
-      "Would you like some pizza?"
+      "Would you like some soup?"
      ],
      "why": "Предложение — *some*, хотя это вопрос.",
      "wrong": [
       {
        "a": [
-        "Would you like any pizza?"
+        "Would you like any soup?"
        ],
        "why": "Это просьба или предложение (Can I have…? Would you like…?) — здесь *some*, хотя это вопрос."
       }

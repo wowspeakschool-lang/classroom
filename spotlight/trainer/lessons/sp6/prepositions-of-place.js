@@ -620,7 +620,8 @@ window.LESSON = {
     {
      "q": "We live ___ the river. It's a five-minute walk. (недалеко от реки)",
      "answers": [
-      "near"
+      "near",
+      "near to"
      ],
      "why": "«Недалеко» — *near*: пять минут пешком.",
      "wrong": [
@@ -630,19 +631,14 @@ window.LESSON = {
         "beside"
        ],
        "why": "*next to / beside* — вплотную. А до реки ещё пять минут идти — это *near*."
-      },
-      {
-       "a": [
-        "near to"
-       ],
-       "why": "Говорим просто *near* the river, без to."
       }
      ],
      "other": "«Недалеко от» — near.",
      "retry": {
       "q": "My granny lives ___ the park, so we often go for walks there. (недалеко от парка)",
       "answers": [
-       "near"
+       "near",
+       "near to"
       ],
       "why": "«Недалеко» — *near*.",
       "wrong": [
@@ -652,12 +648,6 @@ window.LESSON = {
          "beside"
         ],
         "why": "*next to / beside* — вплотную. «Недалеко» — *near*."
-       },
-       {
-        "a": [
-         "near to"
-        ],
-        "why": "Говорим просто *near* the park, без to."
        }
       ],
       "other": "«Недалеко от» — near."

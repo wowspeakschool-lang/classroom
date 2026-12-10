@@ -169,7 +169,7 @@ window.LESSON = {
       },
       {
        "t": "must",
-       "why": "*must* — «нужно». Но выходить к медведям никто не обязан — это запрет: *mustn't*."
+       "why": "*must* — «нужно, обязательно». А выходить из машины рядом с медведями опасно — это запрет: *mustn't*."
       },
       {
        "t": "don't must",
@@ -476,7 +476,7 @@ window.LESSON = {
      ],
      "other": "Впиши *must* (нужно) или *mustn't* (нельзя).",
      "retry": {
-      "q": "Paper is precious. We ___ recycle old newspapers.",
+      "q": "Paper comes from trees. We ___ recycle old newspapers.",
       "answers": [
        "must"
       ],
@@ -926,11 +926,11 @@ window.LESSON = {
        },
        {
         "t": "You must wear good boots.",
-        "why": "Разумно: удобные ботинки нужны."
+        "why": "Разумно: хорошие ботинки нужны."
        },
        {
-        "t": "You mustn't leave the campfire.",
-        "why": "Разумно: оставлять костёр без присмотра нельзя."
+        "t": "You mustn't make a noise at night.",
+        "why": "Разумно: шуметь ночью нельзя."
        },
        {
         "t": "You must take a map.",

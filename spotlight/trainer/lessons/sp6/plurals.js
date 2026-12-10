@@ -728,7 +728,7 @@ window.LESSON = {
      "why": "es — после s, ss, sh, ch, x, o (кроме photo, video). toys, photos — просто s.",
      "retry": {
       "task": "Нажми на все слова, к которым во множественном числе добавили *-es*.",
-      "text": "At the market Mum buys tomatoes and potatoes. I want some videos for the weekend. Dad needs new brushes for the garage, and Granny wants keys for her flat.",
+      "text": "At the market Mum buys tomatoes and potatoes. I want some videos for the weekend. Dad needs new brushes for the garage, and Granny buys toys for the babies.",
       "ok": [
        5,
        7,
@@ -739,9 +739,10 @@ window.LESSON = {
        "7": "*potatoes* — после o + es.",
        "11": "*videos* — исключение, только s.",
        "18": "*brushes* — после sh + es.",
-       "25": "*keys* — гласная + y, просто s."
+       "25": "*toys* — гласная + y, просто s.",
+       "28": "*babies* — тут не добавили -es, а заменили y на ies: baby → babies."
       },
-      "why": "es — после s, ss, sh, ch, x, o (кроме photo, video). videos, keys — просто s."
+      "why": "es — после s, ss, sh, ch, x, o (кроме photo, video). videos, toys — просто s, babies — y → ies."
      }
     }
    ]
@@ -1149,8 +1150,8 @@ window.LESSON = {
    "hint": "Обычно + *s*. После s, ss, sh, ch, x, o — + *es* (но photos, videos). Согласная + y → *ies*, гласная + y → + *s*. f, fe → *ves*.",
    "items": [
     {
-     "s": "My grandparents have got two dogs and three foxs.",
-     "bad": 8,
+     "s": "In the zoo there are two bears and three foxs.",
+     "bad": 9,
      "fix": [
       "foxes"
      ],

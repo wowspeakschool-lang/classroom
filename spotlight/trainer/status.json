@@ -2383,6 +2383,68 @@
     "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых",
     "Countable / Uncountable nouns: неисчисляемые — еда и жидкости"
    ]
+  },
+  {
+   "id": "sp6-past-simple-regular-questions",
+   "grade": 6,
+   "title": "Past Simple: didn't и Did…?",
+   "file": "lessons/sp6/past-simple-regular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — отрицание (didn't + V)",
+    "Past Simple: правильные глаголы — вопросы (Did …?)",
+    "Past Simple: краткие ответы (Yes, I did / No, I didn't)"
+   ]
+  },
+  {
+   "id": "sp6-past-simple-irregular",
+   "grade": 6,
+   "title": "Past Simple: неправильные глаголы",
+   "file": "lessons/sp6/past-simple-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp6-past-simple-irregular-questions",
+   "grade": 6,
+   "title": "Past Simple: didn't go и Did … go?",
+   "file": "lessons/sp6/past-simple-irregular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — отрицание (didn't go)",
+    "Past Simple: неправильные глаголы — вопросы (Did … go?)"
+   ]
+  },
+  {
+   "id": "sp6-must-mustnt",
+   "grade": 6,
+   "title": "must и mustn't: надо и нельзя",
+   "file": "lessons/sp6/must-mustnt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет"
+   ]
+  },
+  {
+   "id": "sp6-comparatives-superlatives",
+   "grade": 6,
+   "title": "Comparatives & Superlatives: taller than, the tallest",
+   "file": "lessons/sp6/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
   }
  ]
 }

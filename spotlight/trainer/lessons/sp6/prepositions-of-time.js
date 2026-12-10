@@ -1191,6 +1191,9 @@ window.LESSON = {
        "on"
       ],
       "answer": "My grandad was born in 1960.",
+      "alt": [
+       "In 1960 my grandad was born."
+      ],
       "why": "Год — *in*: in 1960.",
       "extraWhy": {
        "on": "*on* — с днями. Год — *in*."

@@ -72,7 +72,7 @@ window.LESSON = {
    }
   ],
   "remember": "Что готово, сколько — {b:have done}. Как долго, откуда следы — {o:have been doing}.",
-  "note": "Глаголы know, like, have (иметь) в Continuous не ставят — об этом в следующем уроке.",
+  "note": "Глаголы know, like, have («иметь») в Continuous не ставят — им посвящён отдельный урок.",
   "examples": [
    {
     "en": "She has just bought a new dress.",

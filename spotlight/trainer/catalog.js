@@ -1857,6 +1857,24 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: правильные глаголы (-ed)",
          "href": "lessons/sp6/past-simple-regular.html",
          "video": false
+        },
+        {
+         "id": "sp6-past-simple-regular-questions",
+         "title": "Past Simple: didn't и Did…?",
+         "href": "lessons/sp6/past-simple-regular-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp6-past-simple-irregular",
+         "title": "Past Simple: неправильные глаголы",
+         "href": "lessons/sp6/past-simple-irregular.html",
+         "video": true
+        },
+        {
+         "id": "sp6-past-simple-irregular-questions",
+         "title": "Past Simple: didn't go и Did … go?",
+         "href": "lessons/sp6/past-simple-irregular-questions.html",
+         "video": false
         }
        ]
       }
@@ -1879,6 +1897,12 @@ window.TRAINER_CATALOG = {
          "title": "Comparatives & Superlatives: good — better — the best",
          "href": "lessons/sp6/good-better-best.html",
          "video": false
+        },
+        {
+         "id": "sp6-comparatives-superlatives",
+         "title": "Comparatives & Superlatives: taller than, the tallest",
+         "href": "lessons/sp6/comparatives-superlatives.html",
+         "video": true
         }
        ]
       },
@@ -1901,6 +1925,17 @@ window.TRAINER_CATALOG = {
          "title": "needn't: «не нужно, можно не делать»",
          "href": "lessons/sp6/neednt.html",
          "video": false
+        }
+       ]
+      },
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp6-must-mustnt",
+         "title": "must и mustn't: надо и нельзя",
+         "href": "lessons/sp6/must-mustnt.html",
+         "video": true
         }
        ]
       }
