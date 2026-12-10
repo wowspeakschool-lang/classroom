@@ -3699,6 +3699,57 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp9-adverbs-of-frequency",
+         "title": "Always, usually, never: куда ставить",
+         "href": "lessons/sp9/adverbs-of-frequency.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Exclamations",
+       "lessons": [
+        {
+         "id": "sp9-exclamations",
+         "title": "How beautiful! What a day! — восклицания",
+         "href": "lessons/sp9/exclamations.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp9-present-simple-form",
+         "title": "He celebrates, she watches: -s, -es, -ies",
+         "href": "lessons/sp9/present-simple-form.html",
+         "video": false
+        },
+        {
+         "id": "sp9-present-simple-uses",
+         "title": "Present Simple: привычки и постоянные факты",
+         "href": "lessons/sp9/present-simple-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp9-present-simple-schedules",
+         "title": "The train leaves at 6: расписания и программы",
+         "href": "lessons/sp9/present-simple-schedules.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-simple-narrative",
+         "title": "He shoots, he scores! Here comes the bride!",
+         "href": "lessons/sp9/present-simple-narrative.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

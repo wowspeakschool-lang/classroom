@@ -5163,6 +5163,81 @@
     "Future Simple (will): значение — обещания",
     "Future Simple (will): Shall I/we? — предложение, просьба о совете"
    ]
+  },
+  {
+   "id": "sp9-adverbs-of-frequency",
+   "grade": 9,
+   "title": "Always, usually, never: куда ставить",
+   "file": "lessons/sp9/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: место — перед смысловым глаголом, после be",
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов",
+    "Adverbs of frequency: шкала частотности в % (always 100% … never 0%)"
+   ]
+  },
+  {
+   "id": "sp9-exclamations",
+   "grade": 9,
+   "title": "How beautiful! What a day! — восклицания",
+   "file": "lessons/sp9/exclamations.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Exclamations: How + прил./нареч.!",
+    "Exclamations: What (+ прил.) + неисчисл. / мн. ч.!",
+    "Exclamations: What a/an (+ прил.) + исчисл. сущ. ед. ч.!",
+    "Exclamations: отрицательный вопрос (Isn't it great…!)"
+   ]
+  },
+  {
+   "id": "sp9-present-simple-form",
+   "grade": 9,
+   "title": "He celebrates, she watches: -s, -es, -ies",
+   "file": "lessons/sp9/present-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp9-present-simple-uses",
+   "grade": 9,
+   "title": "Present Simple: привычки и постоянные факты",
+   "file": "lessons/sp9/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия"
+   ]
+  },
+  {
+   "id": "sp9-present-simple-schedules",
+   "grade": 9,
+   "title": "The train leaves at 6: расписания и программы",
+   "file": "lessons/sp9/present-simple-schedules.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — расписания и программы (будущее по расписанию)",
+    "Future forms: Present Simple — расписания и программы"
+   ]
+  },
+  {
+   "id": "sp9-present-simple-narrative",
+   "grade": 9,
+   "title": "He shoots, he scores! Here comes the bride!",
+   "file": "lessons/sp9/present-simple-narrative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — обзоры, спортивные комментарии, повествование",
+    "Present Simple: значение — восклицания (Here comes …!)"
+   ]
   }
  ]
 }

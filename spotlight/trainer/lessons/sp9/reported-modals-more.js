@@ -67,8 +67,8 @@ window.LESSON = {
   ],
   "mistakes": [
    {
-    "bad": "Mia said she will send me the photos the next day.",
-    "good": "Mia said she would send me the photos the next day.",
+    "bad": "Dad said he will be home at seven.",
+    "good": "Dad said he would be home at seven.",
     "why": "После said *will* → *would*."
    },
    {
@@ -82,7 +82,7 @@ window.LESSON = {
     "why": "После *had better* — глагол без *to*."
    }
   ],
-  "remember": "{p:will} → {o:would}; «{p:Shall I} помогу?» → {o:offered to}; «Что {p:shall} я…?» → {o:should}. Остальные модальные — {g:без изменений}.",
+  "remember": "{p:will} → {o:would}; «{p:Shall I} carry it?» → {o:offered to}; «What {p:shall} I do?» → {o:should}. Остальные модальные — {g:без изменений}.",
   "note": "Сдвиг касается только will и shall. Если в словах уже было would, could, might, should — оставляем как есть.",
   "examples": [
    {
