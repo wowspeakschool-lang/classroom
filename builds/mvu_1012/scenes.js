@@ -17,7 +17,7 @@ function build() {
   // 1. Кража формулы
   add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { title(n, 'The secret formula is gone!', 'left:50%;max-width:70%'); } });
   // 2. Детектив находит ключ — ключ улетает в строку улик
-  add({ id: 'key', bg: 'bg/key_street', keysBar: true, next: 'diff', render(n) {
+  add({ id: 'key', bg: 'bg/key_street', keysBar: true, onSkip: () => gotEv(['key']), next: 'diff', render(n) {
     title(n, 'A clue!', 'left:40%');
     const k = put(n, evImg('key'), 30, 91, 10, 'glow bounce', () => {
       if (S.ev.key) return; SND.key(); confetti();
@@ -33,7 +33,7 @@ function build() {
     ['gloves', 24, 89, 13], ['mask', 31, 48, 9], ['glasses', 63, 47.5, 7.5], ['cap', 79, 47.5, 10], ['candy', 58, 91, 6.5]];
   const PW = 49.2, PT = 15, PH = 64, VW = PW * 16 / (PH * 9) / (16 / 9) * 100, X0 = 52.5 - VW / 2; // окно картинки: X0…X0+VW % ширины
   const px = x => (x - X0) / VW * 100;
-  add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, next: 'interrogation', render(n) {
+  add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, onSkip: () => gotEv(['gloves', 'mask', 'glasses', 'cap', 'candy']), next: 'interrogation', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, 'What’s different?');
     const panel = (x, t, cls) => { const d = el('div', { cls: 'labpic', style: `left:${x}%;top:${PT}%;width:${PW}%;height:${PH}%` }, el('img', { src: img('bg/lab_day'), style: `position:absolute;top:0;height:100%;width:${10000 / VW}%;left:${-X0 / VW * 100}%;max-width:none` }), el('div', { cls: 'whentag ' + cls }, t)); n.append(d); return d; };
     const PB = panel(.5, 'BEFORE', 'bef'), PN = panel(100 - PW - .5, 'NOW', '');
@@ -89,7 +89,7 @@ function build() {
     SCREENS[cur].step = () => { if (k >= D.answers.length - 1) return false; k++; showK(); return true; };
   } });
   // 6. Сейф: код из цифр — верный ответ даёт цифру, цифра летит в ячейку
-  add({ id: 'safe', bg: 'bg/office', keysBar: true, skip: 'password', next: 'password', render(n) {
+  add({ id: 'safe', bg: 'bg/office', keysBar: true, onSkip: () => { S.code = D.quiz.map(q => q.digit); save(); }, skip: 'password', next: 'password', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, 'Crack the code!');
     const cells = el('div', { cls: 'code' }); n.append(cells);
     D.quiz.forEach(() => cells.append(el('span', {})));
@@ -132,7 +132,7 @@ function build() {
     }
     function finish() {
       done = true; card.style.display = 'none'; confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow');
-      const rv = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:12%' }, '‹ Questions'); n.append(rv);
+      const rv = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:24%' }, '‹ Questions'); n.append(rv);
       rv.onclick = () => { if (card.style.display === 'none') { card.style.display = ''; render(D.quiz.length - 1); } else card.style.display = 'none'; };
     }
     if (q < D.quiz.length) render(); else finish();
