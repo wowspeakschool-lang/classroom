@@ -173,7 +173,7 @@ window.LESSON = {
    "hint": "Фон — was / were + глагол с -ing. Событие — Past Simple (fell, ran, stopped…).",
    "items": [
     {
-     "task": "Это начало новости. Нажми на все глаголы с -ing, которые рисуют фон — что происходило.",
+     "task": "Это начало новости. Нажми на глаголы, которые рисуют фон — что *происходило* (а не что случилось).",
      "text": "It was a stormy night in Bristol. The wind was blowing and rain was falling. Mr Hill was driving home from work. Suddenly, a tree fell onto the road. He stopped just in time.",
      "ok": [
       10,
@@ -186,11 +186,11 @@ window.LESSON = {
       "9": "Нажимай на сам глагол с -ing: was *blowing*.",
       "13": "Нажимай на сам глагол с -ing: was *falling*.",
       "17": "Нажимай на сам глагол с -ing: was *driving*.",
-      "1": "It was a stormy night — «была ночь», здесь нет глагола с -ing."
+      "1": "It was a stormy night — «была ночь»: это просто описание, не Past Continuous. Фон в этом задании — was / were + -ing."
      },
      "why": "Фон: was blowing, was falling, was driving — что происходило. События: fell, stopped — что случилось.",
      "retry": {
-      "task": "Это начало рассказа. Нажми на все глаголы с -ing, которые рисуют фон — что происходило.",
+      "task": "Это начало рассказа. Нажми на глаголы, которые рисуют фон — что *происходило* (а не что случилось).",
       "text": "It was a quiet Sunday morning. The sun was shining and birds were singing in the park. Two boys were playing football. Then a big dog ran onto the field and took their ball.",
       "ok": [
        9,
@@ -203,7 +203,7 @@ window.LESSON = {
        "8": "Нажимай на сам глагол с -ing: was *shining*.",
        "12": "Нажимай на сам глагол с -ing: were *singing*.",
        "19": "Нажимай на сам глагол с -ing: were *playing*.",
-       "1": "It was a quiet Sunday morning — «было утро», здесь нет глагола с -ing."
+       "1": "It was a quiet Sunday morning — «было утро»: это просто описание, не Past Continuous. Фон в этом задании — was / were + -ing."
       },
       "why": "Фон: was shining, were singing, were playing — что происходило. События: ran, took — что случилось."
      }
@@ -574,7 +574,7 @@ window.LESSON = {
       {
        "t": "Sam was sitting on the bus and *was* reading a book.",
        "c": 0,
-       "why": "Оба дела делает Сэм — второе was можно опустить: …and reading a book."
+       "why": "Оба дела — у Сэма, поэтому второе was можно опустить: …and reading a book."
       },
       {
        "t": "Sam was reading and his friends *were* playing cards.",
@@ -584,7 +584,7 @@ window.LESSON = {
       {
        "t": "The girls were laughing and *were* talking loudly.",
        "c": 0,
-       "why": "Оба дела делает девочки — второе were можно опустить: …and talking loudly."
+       "why": "Оба дела — у девочек, поэтому второе were можно опустить: …and talking loudly."
       },
       {
        "t": "Mum was cooking and the twins *were* doing their homework.",
@@ -594,7 +594,7 @@ window.LESSON = {
       {
        "t": "The old man was walking along and *was* singing a song.",
        "c": 0,
-       "why": "Оба дела делает старик — второе was можно опустить: …and singing a song."
+       "why": "Оба дела — у старика, поэтому второе was можно опустить: …and singing a song."
       },
       {
        "t": "It was snowing and the children *were* making a snowman.",
@@ -612,7 +612,7 @@ window.LESSON = {
        {
         "t": "Emma was lying on the beach and *was* listening to music.",
         "c": 0,
-        "why": "Оба дела делает Эмма — второе was можно опустить: …and listening to music."
+        "why": "Оба дела — у Эммы, поэтому второе was можно опустить: …and listening to music."
        },
        {
         "t": "Emma was swimming and her parents *were* sitting in a café.",
@@ -622,7 +622,7 @@ window.LESSON = {
        {
         "t": "The boys were running and *were* shouting.",
         "c": 0,
-        "why": "Оба дела делает мальчики — второе were можно опустить: …and shouting."
+        "why": "Оба дела — у мальчиков, поэтому второе were можно опустить: …and shouting."
        },
        {
         "t": "Dad was driving and the kids *were* singing.",
@@ -632,7 +632,7 @@ window.LESSON = {
        {
         "t": "The reporter was standing in the rain and *was* talking to the camera.",
         "c": 0,
-        "why": "Оба дела делает репортёр — второе was можно опустить: …and talking to the camera."
+        "why": "Оба дела — у репортёра, поэтому второе was можно опустить: …and talking to the camera."
        },
        {
         "t": "The wind was blowing and people *were* running home.",
