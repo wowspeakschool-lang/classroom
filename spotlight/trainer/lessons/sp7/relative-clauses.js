@@ -9,46 +9,85 @@ window.LESSON = {
  "title": "Relative clauses: who, which, that, whose, when, where, why",
  "video": "10+/Relative pronouns and adverbs.mp4",
  "memo": {
-  "rule": "Придаточное определительное объясняет, *какой* человек, предмет, место или время имеется в виду. Оно начинается со слова-связки (относительного местоимения или наречия).\n*who* (whom), *that* — о людях; *which*, *that* — о предметах и животных; *whose* — «чей» (о людях, животных и предметах); *when* — о времени; *where* — о месте; *why* — о причине, обычно после *the reason*.\n*Who, which, that* можно опустить, если сразу после них идёт новое подлежащее: The book (that) *I* am reading is great. Нельзя опустить, если они сами — подлежащее: The girl *who lives* next door is kind. *Whose* не опускается никогда.",
+  "rule": "Придаточное определительное отвечает на вопрос *какой?* и начинается со слова-связки.",
   "table": {
    "head": [
-    "Слово",
-    "О чём",
+    "О ком / о чём",
+    "Связка",
     "Пример"
    ],
    "rows": [
     [
-     "*who* / *that*",
      "люди",
-     "a friend who lives in London"
+     "{b:who} / {b:that}",
+     "a friend {b:who} lives in London"
     ],
     [
-     "*which* / *that*",
      "предметы, животные",
-     "the camera which I bought"
+     "{g:which} / {g:that}",
+     "the camera {g:which} I bought"
     ],
     [
-     "*whose*",
-     "чей (принадлежность)",
-     "the boy whose father is a writer"
+     "чей?",
+     "{p:whose}",
+     "the boy {p:whose} father is a writer"
     ],
     [
-     "*when*",
      "время",
-     "the day when we met"
+     "{o:when}",
+     "the day {o:when} we met"
     ],
     [
-     "*where*",
      "место",
-     "the town where I was born"
+     "{o:where}",
+     "the town {o:where} I was born"
     ],
     [
-     "*why*",
      "причина",
-     "the reason why she left"
+     "{o:why}",
+     "the reason {o:why} she left"
     ]
    ]
   },
+  "tables": [
+   {
+    "title": "Можно ли убрать связку?",
+    "head": [
+     "",
+     "Пример",
+     "Почему"
+    ],
+    "rows": [
+     [
+      "{g:Можно}",
+      "The book ({g:that}) *I* am reading is great.",
+      "после связки идёт новое подлежащее (*I*)"
+     ],
+     [
+      "{r:Нельзя}",
+      "The girl {b:who} *lives* next door is kind.",
+      "связка сама подлежащее — после неё сразу глагол"
+     ],
+     [
+      "{r:Нельзя}",
+      "the boy {p:whose} father…",
+      "*whose* не убирается никогда"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "bad": "the camera who I bought",
+    "good": "the camera which I bought",
+    "why": "*who* — только о людях."
+   },
+   {
+    "bad": "the town which I was born",
+    "good": "the town where I was born",
+    "why": "О месте — *where* (или which … *in*)."
+   }
+  ],
   "note": "*whom* — книжный вариант who, когда это дополнение: the man whom we met. В разговоре чаще who или that.",
   "examples": [
    {

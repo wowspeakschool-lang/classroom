@@ -9,27 +9,39 @@ window.LESSON = {
  "title": "There is / There are / there isn't",
  "video": "7+/There is are furniture.mp4",
  "memo": {
-  "rule": "*There is* — «есть, находится». Говорим так, когда предмет *один*: There is a clown. Коротко — *There's*.\n*There are* — когда предметов *много*: There are dogs. There are three horses.\nЕсли чего-то *нет* — добавляем *n't*: *There isn't* a cat. *There aren't* dogs.",
+  "rule": "*There is / There are* — «есть», «находится». Смотри, *сколько* предметов.",
   "table": {
    "head": [
     "",
-    "Один",
-    "Много"
+    "{b:Один} предмет",
+    "{o:Много} предметов"
    ],
    "rows": [
     [
-     "Есть",
-     "There *is* a clown.",
-     "There *are* two dogs."
+     "{g:Есть}",
+     "There {b:is} {b:a} clown.\nКоротко: There{b:'s} a clown.",
+     "There {o:are} two dog{o:s}."
     ],
     [
-     "Нет",
-     "There *isn't* a cat.",
-     "There *aren't* horses."
+     "{r:Нет}",
+     "There {b:isn't} {b:a} cat.",
+     "There {o:aren't} horse{o:s}."
     ]
    ]
   },
-  "note": "Подсказка: после *There is* обычно стоит *a* или *an* — значит, предмет один. После *There are* — слово на *-s*: a rabbit → rabbits.",
+  "mistakes": [
+   {
+    "bad": "There are a clown.",
+    "good": "There is a clown.",
+    "why": "Клоун один — *is*."
+   },
+   {
+    "bad": "There is two horses.",
+    "good": "There are two horses.",
+    "why": "Лошадей две — *are*."
+   }
+  ],
+  "remember": "После *is* — {b:a / an} и один предмет. После *are* — слово на {o:-s}: a rabbit → rabbit{o:s}.",
   "examples": [
    {
     "en": "There is a clown at the circus.",

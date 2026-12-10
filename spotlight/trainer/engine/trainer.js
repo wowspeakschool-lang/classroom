@@ -8,7 +8,9 @@
  * window.LESSON = {
  *   id, grade, group: "7-9" | "10+", module, topic, title,
  *   video: "7+/файл.mp4"          — путь в бакете Webinars (необязательно; не загрузилось — блок скрыт),
- *   memo: { rule, table: {head:[], rows:[[]]}, note, examples: [{en, ru}] },
+ *   memo: { rule, table: {title?, head:[], rows:[[]]}, tables?: [таблица…], mistakes?: [{bad, good, why?}], remember?, note, examples: [{en, ru}] },
+ *     разметка в любом тексте: *жирный*, {g:…} зелёный, {b:…} синий, {o:…} оранжевый, {p:…} фиолетовый, {r:…} красный, {x:…} ошибка (красный, зачёркнуто).
+ *     Первая ячейка шапки пустая ('') — первый столбец становится шапкой строк.
  *   exercises: [{ type, title, say, hint, items: [ {...поля типа..., retry: {...то же без retry} } ] }]
  * }
  * В текстах *так* — жирным; ___ — место пропуска. Поля по типам:
@@ -74,7 +76,9 @@
   }
   // *жирный* → <b>; остальное экранируется
   function fmt(s) {
-    return esc(s == null ? '' : s).replace(/\*([^*]+)\*/g, '<b>$1</b>');
+    // *жирный*; цвета: {g:зелёный} {b:синий} {o:оранжевый} {p:фиолетовый} {r:красный} {x:ошибка — красный, зачёркнуто}
+    return esc(s == null ? '' : s).replace(/\*([^*]+)\*/g, '<b>$1</b>')
+      .replace(/\{([gbopxr]):([^{}]+)\}/g, '<span class="c-$1">$2</span>');
   }
   function apos(s) { return String(s).replace(/[‘’ʼ`´]/g, "'"); }
   // гибкая проверка: регистр, пробелы, знаки препинания, разные апострофы
@@ -816,14 +820,27 @@
     }
 
     var m = L.memo;
-    var memo = h('section', { class: 'memo' }, h('h2', null, 'Памятка'), h('div', { class: 'rule', html: fmt(m.rule).replace(/\n/g, '<br>') }));
-    if (m.table) {
-      var tb = h('table', { class: 'memo-table' },
-        h('thead', null, h('tr', null, m.table.head.map(function (c) { return h('th', { html: fmt(c) }); }))),
-        h('tbody', null, m.table.rows.map(function (r) { return h('tr', null, r.map(function (c) { return h('td', { html: fmt(c) }); })); })));
+    var memo = h('section', { class: 'memo' }, h('h2', null, 'Памятка'));
+    if (m.rule) memo.appendChild(h('div', { class: 'rule', html: fmt(m.rule).replace(/\n/g, '<br>') }));
+    var tables = (m.tables || []).slice();
+    if (m.table) tables.unshift(m.table);
+    tables.forEach(function (t) {
+      if (t.title) memo.appendChild(h('h3', { class: 'memo-t', html: fmt(t.title) }));
+      var tb = h('table', { class: 'memo-table' + (t.head && t.head[0] === '' ? ' side' : '') },
+        t.head ? h('thead', null, h('tr', null, t.head.map(function (c) { return h('th', { html: fmt(c) }); }))) : null,
+        h('tbody', null, t.rows.map(function (r) { return h('tr', null, r.map(function (c) { return h('td', { html: fmt(c).replace(/\n/g, '<br>') }); })); })));
       memo.appendChild(h('div', { class: 'table-wrap' }, tb));
+    });
+    if (m.mistakes && m.mistakes.length) {
+      memo.appendChild(h('h3', { class: 'memo-t' }, 'Так нельзя → так правильно'));
+      memo.appendChild(h('ul', { class: 'mistakes' }, m.mistakes.map(function (e) {
+        return h('li', null, h('span', { class: 'bad', html: fmt(e.bad) }), h('span', { class: 'arrow' }, '→'),
+          h('span', { class: 'good', html: fmt(e.good) }), e.why ? h('span', { class: 'why', html: fmt(e.why) }) : null);
+      })));
     }
+    if (m.remember) memo.appendChild(h('div', { class: 'remember', html: '<b>Запомни!</b> ' + fmt(m.remember).replace(/\n/g, '<br>') }));
     if (m.note) memo.appendChild(h('p', { class: 'memo-note', html: fmt(m.note) }));
+    memo.appendChild(h('h3', { class: 'memo-t' }, 'Примеры'));
     memo.appendChild(h('ul', { class: 'examples' }, m.examples.map(function (e) {
       return h('li', null, h('span', { class: 'en', html: fmt(e.en) }), h('span', { class: 'ru', html: fmt(e.ru) }));
     })));
