@@ -1174,12 +1174,12 @@ window.LESSON = {
    "hint": "I, you, we, they и несколько людей — *have got* ('ve got). he, she, it и один человек или животное — *has got* ('s got).",
    "items": [
     {
-     "s": "My uncle have got a big house.",
-     "bad": 2,
+     "s": "My uncle Bill have got a big house.",
+     "bad": 3,
      "fix": [
       "has"
      ],
-     "why": "Дядя — he: *has got*.",
+     "why": "Дядя Билл — he: *has got*.",
      "wrong": [
       {
        "a": [
@@ -1195,43 +1195,43 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "3": "*got* — верно. Ошибка перед ним.",
-      "1": "*uncle* — верно."
+      "4": "*got* — верно. Ошибка перед ним.",
+      "2": "*Bill* — верно."
      },
      "retry": {
-      "s": "Our neighbour have got three dogs.",
-      "bad": 2,
+      "s": "Our neighbour, Mrs Smith, have got three dogs.",
+      "bad": 4,
       "fix": [
        "has"
       ],
-      "why": "Сосед — he или she, один: *has got*.",
+      "why": "Миссис Смит — she: *has got*.",
       "wrong": [
        {
         "a": [
          "is"
         ],
-        "why": "«У него есть» — *has got*, а не is."
+        "why": "«У неё есть» — *has got*, а не is."
        },
        {
         "a": [
          "haves"
         ],
-        "why": "Формы haves нет. С he / she — *has*."
+        "why": "Формы haves нет. С she — *has*."
        }
       ],
       "pick": {
-       "3": "*got* — верно. Ошибка перед ним.",
+       "5": "*got* — верно. Ошибка перед ним.",
        "1": "*neighbour* — верно."
       }
      }
     },
     {
-     "s": "Has your cousins got a computer?",
+     "s": "Has Tom and Ann got a computer?",
      "bad": 0,
      "fix": [
       "Have"
      ],
-     "why": "cousins — они: *Have your cousins got…?*",
+     "why": "Том и Энн — они: *Have Tom and Ann got…?*",
      "wrong": [
       {
        "a": [
@@ -1247,8 +1247,8 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*cousins* — верно. Их несколько — значит, меняем начало вопроса.",
-      "3": "*got* — верно."
+      "3": "*Ann* — верно. Их двое — значит, меняем начало вопроса.",
+      "4": "*got* — верно."
      },
      "retry": {
       "s": "Has they got a garden?",

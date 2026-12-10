@@ -186,7 +186,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "My grandpa's first bike ___ red.",
+      "q": "My grandpa's first bike ___ red. That was in 1960.",
       "opts": [
        {
         "t": "was",
@@ -199,13 +199,13 @@ window.LESSON = {
        },
        {
         "t": "is",
-        "why": "Речь о прошлом (первый велосипед дедушки) → *was*."
+        "why": "*in 1960* — прошлое → *was*."
        }
       ]
      }
     },
     {
-     "q": "The toys in the museum ___ very old.",
+     "q": "Grandpa's toys ___ very simple. There were no computer games then.",
      "opts": [
       {
        "t": "were",
@@ -214,15 +214,15 @@ window.LESSON = {
       },
       {
        "t": "was",
-       "why": "toys — их много → *were*."
+       "why": "Игрушек много → *were*."
       },
       {
        "t": "wasn't",
-       "why": "toys — много → *were*, и по смыслу нужно «да»."
+       "why": "Игрушек много → *were*, и по смыслу нужно «да»: игрушки были простые."
       }
      ],
      "retry": {
-      "q": "There ___ no computers in my mum's school.",
+      "q": "Forty years ago there ___ no computers in my mum's school.",
       "opts": [
        {
         "t": "were",
@@ -235,7 +235,7 @@ window.LESSON = {
        },
        {
         "t": "are",
-        "why": "Речь о прошлом (мамина школа) → *were*."
+        "why": "*Forty years ago* — прошлое → *were*."
        }
       ]
      }
@@ -305,7 +305,7 @@ window.LESSON = {
      ],
      "other": "Они → were.",
      "retry": {
-      "q": "Mr and Mrs Brown ___ teachers at my dad's school.",
+      "q": "In 1995 Mr and Mrs Brown ___ teachers at my dad's school.",
       "answers": [
        "were"
       ],
@@ -321,7 +321,7 @@ window.LESSON = {
         "a": [
          "are"
         ],
-        "why": "Речь о прошлом (папина школа) → *were*."
+        "why": "*In 1995* — прошлое → *were*."
        }
       ],
       "other": "Они → were."
@@ -376,7 +376,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "This doll ___ my granny's favourite toy.",
+     "q": "When she was little, this doll ___ my granny's favourite toy.",
      "answers": [
       "was"
      ],
@@ -392,7 +392,7 @@ window.LESSON = {
        "a": [
         "is"
        ],
-       "why": "Это любимая игрушка бабушки в детстве — прошлое → *was*."
+       "why": "*When she was little* — в детстве, прошлое → *was*."
       }
      ],
      "other": "Один предмет → was.",

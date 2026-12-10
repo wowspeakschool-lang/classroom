@@ -2091,6 +2091,66 @@
     "Present Continuous: общие вопросы (Am/Is/Are …?)",
     "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
    ]
+  },
+  {
+   "id": "sp6-can-requests",
+   "grade": 6,
+   "title": "Can you help me? Can I have…? — просьбы",
+   "file": "lessons/sp6/can-requests.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): просьба — Can you…? / Can I have…?"
+   ]
+  },
+  {
+   "id": "sp6-adverbs-of-frequency",
+   "grade": 6,
+   "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+   "file": "lessons/sp6/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: значение — never, sometimes, usually, often, always",
+    "Adverbs of frequency: место — перед смысловым глаголом, после be"
+   ]
+  },
+  {
+   "id": "sp6-adverbs-of-frequency-more",
+   "grade": 6,
+   "title": "seldom, rarely; can never, doesn't always",
+   "file": "lessons/sp6/adverbs-of-frequency-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: seldom / rarely",
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов"
+   ]
+  },
+  {
+   "id": "sp6-present-simple",
+   "grade": 6,
+   "title": "Present Simple: I get up, he gets up",
+   "file": "lessons/sp6/present-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp6-present-simple-uses",
+   "grade": 6,
+   "title": "Present Simple: когда его употребляем",
+   "file": "lessons/sp6/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия",
+    "Present Simple: значение — непреложные истины и законы природы"
+   ]
   }
  ]
 }

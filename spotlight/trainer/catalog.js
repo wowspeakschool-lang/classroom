@@ -1648,6 +1648,22 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 3 · Getting around",
+     "topics": [
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp6-can-requests",
+         "title": "Can you help me? Can I have…? — просьбы",
+         "href": "lessons/sp6/can-requests.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 4 · Day after day",
      "topics": [
       {
@@ -1657,6 +1673,18 @@ window.TRAINER_CATALOG = {
          "id": "sp6-present-simple-questions",
          "title": "Present Simple: don't / doesn't, Do / Does …? и краткие ответы",
          "href": "lessons/sp6/present-simple-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp6-present-simple",
+         "title": "Present Simple: I get up, he gets up",
+         "href": "lessons/sp6/present-simple.html",
+         "video": false
+        },
+        {
+         "id": "sp6-present-simple-uses",
+         "title": "Present Simple: когда его употребляем",
+         "href": "lessons/sp6/present-simple-uses.html",
          "video": false
         }
        ]
@@ -1669,6 +1697,23 @@ window.TRAINER_CATALOG = {
          "title": "Linkers: then, after that, later, before, when",
          "href": "lessons/sp6/linkers.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp6-adverbs-of-frequency",
+         "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+         "href": "lessons/sp6/adverbs-of-frequency.html",
+         "video": true
+        },
+        {
+         "id": "sp6-adverbs-of-frequency-more",
+         "title": "seldom, rarely; can never, doesn't always",
+         "href": "lessons/sp6/adverbs-of-frequency-more.html",
+         "video": false
         }
        ]
       }

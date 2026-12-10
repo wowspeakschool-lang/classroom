@@ -38,7 +38,7 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{g:needn't}\n= {g:don't have to}\nне нужно",
+      "{g:needn't} =\n{g:don't have to}\nне нужно",
       "You {g:needn't} wash the dishes.\n= You {g:don't have to} wash the dishes.\nТебе не нужно мыть посуду."
      ],
      [

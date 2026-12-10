@@ -755,7 +755,7 @@ window.LESSON = {
          },
          {
           "t": "her",
-          "why": "*her* — «её». Перед словом your aunt в вопросе нужно «она»: *she*."
+          "why": "*her* — «её» (кого? чей?). В вопросе «Она твоя тётя?» нужно «она»: *she*."
          },
          {
           "t": "he",
@@ -784,20 +784,20 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Wow! Were you there with your parents?"
+        "t": "Wow! Do you often go there with your parents?"
        },
        {
         "who": 1,
-        "t": "Yes, ___ were all there together.",
+        "t": "Yes, ___ go there every summer.",
         "opts": [
          {
           "t": "we",
-          "why": "Дерек с родителями — это мы: *we*.",
+          "why": "Дерек и его родители — это мы: *we*.",
           "ok": true
          },
          {
           "t": "they",
-          "why": "*they* — без Дерека. А он был с ними: *we*."
+          "why": "*they* — без Дерека. А он ездит с ними: *we*."
          },
          {
           "t": "us",

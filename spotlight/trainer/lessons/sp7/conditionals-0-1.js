@@ -389,15 +389,15 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Great! If you come, I ___ you my new robot.",
+       "t": "Great! If you come, ___ you my new robot.",
        "opts": [
         {
-         "t": "'ll show",
+         "t": "I'll show",
          "ok": true,
          "why": "Результат в будущем (в субботу) — тип 1: *I'll show*."
         },
         {
-         "t": "showed",
+         "t": "I showed",
          "why": "*showed* — прошлое. А суббота впереди: *I'll show*."
         }
        ]
@@ -463,15 +463,15 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "If it rains, we ___ a film at my place.",
+        "t": "If it rains, ___ a film at my place.",
         "opts": [
          {
-          "t": "'ll watch",
+          "t": "we'll watch",
           "ok": true,
           "why": "Результат в будущем (в воскресенье) — тип 1: *we'll watch*."
          },
          {
-          "t": "watched",
+          "t": "we watched",
           "why": "*watched* — прошлое. А воскресенье впереди: *we'll watch*."
          }
         ]
@@ -627,13 +627,6 @@ window.LESSON = {
          "will miss"
         ],
         "why": "В части с if *will* не ставим — там Present Simple: *misses*."
-       },
-       {
-        "a": [
-         "miss's",
-         "misss"
-        ],
-        "why": "miss → *misses*: на -ss добавляем -es."
        }
       ],
       "pick": {
