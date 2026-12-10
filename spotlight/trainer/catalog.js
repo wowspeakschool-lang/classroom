@@ -636,6 +636,45 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "There is / There are",
+       "lessons": [
+        {
+         "id": "sp3-there-is-there-are",
+         "title": "There is / There are / there isn't",
+         "href": "lessons/sp3/there-is-there-are.html",
+         "video": true
+        },
+        {
+         "id": "sp3-is-there-are-there",
+         "title": "Is there…? Are there…?",
+         "href": "lessons/sp3/is-there-are-there.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 7 · A day off!",
+     "topics": [
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp3-present-continuous",
+         "title": "Present Continuous: I'm playing now",
+         "href": "lessons/sp3/present-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp3-present-continuous-questions",
+         "title": "I'm not playing. Are you playing?",
+         "href": "lessons/sp3/present-continuous-questions.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

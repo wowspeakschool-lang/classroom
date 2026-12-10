@@ -884,6 +884,55 @@
     "Present Simple: общие вопросы (Do/Does …?)",
     "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
    ]
+  },
+  {
+   "id": "sp3-there-is-there-are",
+   "grade": 3,
+   "title": "There is / There are / there isn't",
+   "file": "lessons/sp3/there-is-there-are.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "There is / There are: there is — утверждение (ед. ч.)",
+    "There is / There are: there are — утверждение (мн. ч.)",
+    "There is / There are: отрицание — there isn't / there aren't"
+   ]
+  },
+  {
+   "id": "sp3-is-there-are-there",
+   "grade": 3,
+   "title": "Is there…? Are there…?",
+   "file": "lessons/sp3/is-there-are-there.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "There is / There are: вопросы — Is there…? / Are there…?"
+   ]
+  },
+  {
+   "id": "sp3-present-continuous",
+   "grade": 3,
+   "title": "Present Continuous: I'm playing now",
+   "file": "lessons/sp3/present-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: значение — действие сейчас (now)"
+   ]
+  },
+  {
+   "id": "sp3-present-continuous-questions",
+   "grade": 3,
+   "title": "I'm not playing. Are you playing?",
+   "file": "lessons/sp3/present-continuous-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: отрицание (I'm not / isn't / aren't)",
+    "Present Continuous: общие вопросы (Am/Is/Are …?)",
+    "Present Continuous: краткие ответы (Yes, I am / No, he isn't)"
+   ]
   }
  ]
 }
