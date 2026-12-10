@@ -65,7 +65,7 @@ window.LESSON = {
    {
     "bad": "I meet Tom at 5 tomorrow.",
     "good": "I'm meeting Tom at 5 tomorrow.",
-    "why": "Договорились о встрече — *am / is / are + -ing*."
+    "why": "Договорились о встрече — *am / is / are + глагол-ing*."
    },
    {
     "bad": "The film start at 8.",
@@ -79,7 +79,7 @@ window.LESSON = {
    }
   ],
   "remember": "Договорились *мы* — {g:I'm meeting, we're flying}. Решило *расписание* — {p:it leaves, it starts}.",
-  "note": "С am / is / are + -ing о будущем почти всегда говорят, *когда* (tonight, on Saturday, next week) — иначе поймут как «прямо сейчас».",
+  "note": "С am / is / are + глагол-ing о будущем почти всегда говорят, *когда* (tonight, on Saturday, next week) — иначе поймут как «прямо сейчас».",
   "examples": [
    {
     "en": "We're going on holiday next week.",
