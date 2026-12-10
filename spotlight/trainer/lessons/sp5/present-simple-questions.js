@@ -80,8 +80,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{p:Do} …?",
-      "{p:Does} …?"
+      "*Do* …?",
+      "*Does* …?"
      ],
      "why": "Do — с I, you, we, they (и «много»); Does — с he, she, it (и «один»).",
      "cards": [
@@ -128,8 +128,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{p:Do} …?",
-       "{p:Does} …?"
+       "*Do* …?",
+       "*Does* …?"
       ],
       "why": "Do — с I, you, we, they (и «много»); Does — с he, she, it (и «один»).",
       "cards": [

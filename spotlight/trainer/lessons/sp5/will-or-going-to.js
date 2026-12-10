@@ -30,7 +30,7 @@ window.LESSON = {
     [
      "{o:going to}\nплан",
      "решили заранее, уже собираемся",
-     "We{o:'re going to} visit Rome in July.\nВ июле мы собираемся в Рим."
+     "We{o:'re going to} visit Rome in July.\nВ июле мы собираемся съездить в Рим."
     ]
    ]
   },
@@ -104,9 +104,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:will}: предполагаю",
-      "{b:will}: решаю сейчас",
-      "{o:going to}: план"
+      "*will*: предполагаю",
+      "*will*: решаю сейчас",
+      "*going to*: план"
      ],
      "why": "Предположение (I think, I'm sure) и решение в момент речи — *will*. План — *going to*.",
      "cards": [
@@ -143,9 +143,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:will}: предполагаю",
-       "{b:will}: решаю сейчас",
-       "{o:going to}: план"
+       "*will*: предполагаю",
+       "*will*: решаю сейчас",
+       "*going to*: план"
       ],
       "why": "Предположение (I think, I'm sure) и решение в момент речи — *will*. План — *going to*.",
       "cards": [
@@ -652,7 +652,9 @@ window.LESSON = {
      "task": "Напиши о плане Кейт с going to.",
      "answers": [
       "Kate is going to learn to swim this summer.",
-      "Kate's going to learn to swim this summer."
+      "Kate's going to learn to swim this summer.",
+      "This summer Kate is going to learn to swim.",
+      "This summer Kate's going to learn to swim."
      ],
      "why": "Это план — *going to*: *Kate is going to learn to swim this summer.*",
      "wrong": [
@@ -687,7 +689,9 @@ window.LESSON = {
       "task": "Напиши о вашем плане с going to. Начни с We.",
       "answers": [
        "We are going to stay at a campsite next week.",
-       "We're going to stay at a campsite next week."
+       "We're going to stay at a campsite next week.",
+       "Next week we are going to stay at a campsite.",
+       "Next week we're going to stay at a campsite."
       ],
       "why": "Это план — *going to*: *We are going to stay at a campsite next week.*",
       "wrong": [
@@ -1020,6 +1024,7 @@ window.LESSON = {
        "to"
       ],
       "answer": "I'm sure it will be sunny tomorrow.",
+      "alt": ["I'm sure tomorrow it will be sunny."],
       "why": "Предположение после I'm sure — *will be*.",
       "wrong": [
        {

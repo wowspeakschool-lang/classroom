@@ -111,9 +111,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "+ {o:s}",
-      "+ {o:es}",
-      "y → {o:ies}"
+      "+ *s*",
+      "+ *es*",
+      "y → *ies*"
      ],
      "why": "Почти все глаголы + s; после -ss, -sh, -ch, -x, -o + es; согласная + y → ies; гласная + y → просто + s.",
      "cards": [
@@ -160,9 +160,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "+ {o:s}",
-       "+ {o:es}",
-       "y → {o:ies}"
+       "+ *s*",
+       "+ *es*",
+       "y → *ies*"
       ],
       "why": "Почти все глаголы + s; после -ss, -sh, -ch, -x, -o + es; согласная + y → ies; гласная + y → просто + s.",
       "cards": [

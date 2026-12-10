@@ -282,7 +282,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери правильный вариант",
-   "hint": "С числом (two, five) — только исчисляемые с -s / -es. Неисчисляемые (butter, flour, salt…) — без a / an и без -s.",
+   "hint": "С числом (two, five) — только исчисляемые с -s / -es. Неисчисляемые (sugar, tea, coffee…) — без a / an и без -s.",
    "items": [
     {
      "q": "There are five ___ in the bag.",
@@ -397,7 +397,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Праздничный стол",
-   "hint": "Неисчисляемое — без a / an и без -s, с числом не бывает: еда вроде cheese, sugar, rice и жидкости вроде milk, coffee.",
+   "hint": "Неисчисляемое — без a / an и без -s, с числом не бывает: это продукты, которые не считают штуками, и жидкости.",
    "items": [
     {
      "task": "Нажми на все неисчисляемые существительные — то, что нельзя посчитать штуками.",
@@ -478,7 +478,8 @@ window.LESSON = {
     {
      "q": "Can you buy ___ (bread) on your way home?",
      "answers": [
-      "bread"
+      "bread",
+      "some bread"
      ],
      "why": "*bread* — неисчисляемое: слово не меняется.",
      "wrong": [
@@ -499,7 +500,8 @@ window.LESSON = {
      "retry": {
       "q": "Do you want ___ (rice) with your chicken?",
       "answers": [
-       "rice"
+       "rice",
+       "some rice"
       ],
       "why": "*rice* — неисчисляемое: слово не меняется.",
       "wrong": [
@@ -613,7 +615,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Список покупок",
    "say": "Выбери подходящее слово в каждой реплике.",
-   "hint": "Неисчисляемое (flour, sugar, cheese…) — без a и без -s. После числа — исчисляемое с -s / -es.",
+   "hint": "Неисчисляемое (butter, rice, tea…) — без a и без -s. После числа — исчисляемое с -s / -es.",
    "items": [
     {
      "names": [
@@ -934,7 +936,8 @@ window.LESSON = {
      "task": "Скажи, что у тебя два яблока (two).",
      "answers": [
       "I've got two apples.",
-      "I have got two apples."
+      "I have got two apples.",
+      "I have two apples."
      ],
      "why": "Яблок два — *an* убираем, ставим *two* и -s: *two apples*.",
      "wrong": [
@@ -959,7 +962,8 @@ window.LESSON = {
       "task": "Скажи, что у неё три апельсина (three).",
       "answers": [
        "She has got three oranges.",
-       "She's got three oranges."
+       "She's got three oranges.",
+       "She has three oranges."
       ],
       "why": "Апельсинов три — *an* убираем, ставим *three* и -s: *three oranges*.",
       "wrong": [
@@ -1064,7 +1068,17 @@ window.LESSON = {
      ],
      "answer": "We need water, sugar and three lemons for the lemonade.",
      "alt": [
-      "For the lemonade we need water, sugar and three lemons."
+      "For the lemonade we need water, sugar and three lemons.",
+      "For the lemonade we need sugar, three lemons and water.",
+      "For the lemonade we need sugar, water and three lemons.",
+      "For the lemonade we need three lemons, sugar and water.",
+      "For the lemonade we need three lemons, water and sugar.",
+      "For the lemonade we need water, three lemons and sugar.",
+      "We need sugar, three lemons and water for the lemonade.",
+      "We need sugar, water and three lemons for the lemonade.",
+      "We need three lemons, sugar and water for the lemonade.",
+      "We need three lemons, water and sugar for the lemonade.",
+      "We need water, three lemons and sugar for the lemonade."
      ],
      "why": "Вода и сахар — неисчисляемые (water, sugar), лимонов три — *three lemons*.",
      "extraWhy": {
@@ -1090,7 +1104,17 @@ window.LESSON = {
       ],
       "answer": "We need flour, milk and two eggs for the pancakes.",
       "alt": [
-       "For the pancakes we need flour, milk and two eggs."
+       "For the pancakes we need flour, milk and two eggs.",
+       "For the pancakes we need flour, two eggs and milk.",
+       "For the pancakes we need milk, flour and two eggs.",
+       "For the pancakes we need milk, two eggs and flour.",
+       "For the pancakes we need two eggs, flour and milk.",
+       "For the pancakes we need two eggs, milk and flour.",
+       "We need flour, two eggs and milk for the pancakes.",
+       "We need milk, flour and two eggs for the pancakes.",
+       "We need milk, two eggs and flour for the pancakes.",
+       "We need two eggs, flour and milk for the pancakes.",
+       "We need two eggs, milk and flour for the pancakes."
       ],
       "why": "Мука и молоко — неисчисляемые (flour, milk), яиц два — *two eggs*.",
       "extraWhy": {
@@ -1151,7 +1175,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "say": "Нажми на слово с ошибкой и напиши его правильно.",
-   "hint": "Неисчисляемые (milk, sugar, rice, bread…) — без -s и без a / an. Исчисляемые после two, three… — с -s / -es.",
+   "hint": "Неисчисляемые (milk, tea, butter…) — без -s и без a / an. Исчисляемые после two, three… — с -s / -es.",
    "items": [
     {
      "s": "Can you buy rices and four lemons?",
