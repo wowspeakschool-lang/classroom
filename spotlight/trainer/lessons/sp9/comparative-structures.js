@@ -1039,7 +1039,7 @@ window.LESSON = {
   {
    "type": "truefalse",
    "title": "Правильно или нет?",
-   "hint": "Проверь пары: *as … as*, *less … than*. «Намного» — much / far / a lot; *the least … in* — в месте или группе.",
+   "hint": "Проверь пары: *as … as*, *less … than*. «Намного» — much / far / a lot; «наименее из всех» — *the least*.",
    "items": [
     {
      "q": "Правильно ли составлено предложение?",
@@ -1067,10 +1067,10 @@ window.LESSON = {
        "brief": "a lot — «намного»."
       },
       {
-       "s": "It's the least famous painting of the gallery.",
+       "s": "It's the less famous painting in the gallery.",
        "ok": false,
-       "why": "В месте — *in*: the least famous painting *in* the gallery. *of* — из числа: of all, of the three.",
-       "brief": "В галерее — in."
+       "why": "«Наименее» из всех картин галереи — *the least*: the least famous. less — с than, когда сравниваем двоих.",
+       "brief": "Нужно the least."
       },
       {
        "s": "My cousin is slightly older than me.",
@@ -1112,10 +1112,10 @@ window.LESSON = {
         "brief": "far — «гораздо»."
        },
        {
-        "s": "He's the least talented singer of the band.",
+        "s": "He's the less talented singer in the band.",
         "ok": false,
-        "why": "В группе — *in*: the least talented singer *in* the band.",
-        "brief": "В группе — in."
+        "why": "«Наименее» из всех певцов группы — *the least*: the least talented. less — с than.",
+        "brief": "Нужно the least."
        },
        {
         "s": "This ticket is a bit cheaper than that one.",

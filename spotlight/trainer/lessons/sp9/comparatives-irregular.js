@@ -1256,7 +1256,7 @@ window.LESSON = {
         "brief": "Нужно older than."
        },
        {
-        "s": "The station is farther than the museum.",
+        "s": "The station is farther from here than the museum.",
         "ok": true,
         "why": "Всё верно: far → farther.",
         "brief": "farther — верно."

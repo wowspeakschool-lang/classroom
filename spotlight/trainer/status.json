@@ -5585,6 +5585,82 @@
     "Reflexive pronouns: эмфатическое — «сам» (She will cut the cake herself)",
     "Reflexive pronouns: глаголы без возвратного местоимения (wash, dress, meet)"
    ]
+  },
+  {
+   "id": "sp9-modals-infinitive",
+   "grade": 9,
+   "title": "must be, must be doing, must have done: модальный глагол + инфинитив",
+   "file": "lessons/sp9/modals-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: формы инфинитива — simple / continuous / perfect / perfect continuous",
+    "Modal verbs: + простой инфинитив (наст./буд.) vs + перфектный инфинитив (прошлое)"
+   ]
+  },
+  {
+   "id": "sp9-modals-criticism",
+   "grade": 9,
+   "title": "should have, could have: упрёк и «могло быть, но не случилось»",
+   "file": "lessons/sp9/modals-criticism.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: значение — критика (could / should / ought to)",
+    "may/might: could/might/would + have V3 — было возможно, но не случилось"
+   ]
+  },
+  {
+   "id": "sp9-can-may-permission",
+   "grade": 9,
+   "title": "Can I…? May I…? You can't…: разрешение и запрет",
+   "file": "lessons/sp9/can-may-permission.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): can vs may — разрешение (may формальнее)",
+    "can (permission/request): can't — запрет"
+   ]
+  },
+  {
+   "id": "sp9-could-was-able-to",
+   "grade": 9,
+   "title": "could, couldn't, was / were able to: умел, сумел, не смог",
+   "file": "lessons/sp9/could-was-able-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can/could (ability past): could — общая способность в прошлом",
+    "can/could (ability past): couldn't — неспособность в прошлом",
+    "can/could (ability past): was/were able to — способность в конкретной ситуации"
+   ]
+  },
+  {
+   "id": "sp9-may-might",
+   "grade": 9,
+   "title": "can, may, might, could: «так бывает» и «может быть»",
+   "file": "lessons/sp9/may-might.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "may/might: can — общая (теоретическая) возможность",
+    "may/might: could/may/might — возможность в конкретной ситуации",
+    "may/might: возможность в вопросах — can/could/might, но не may"
+   ]
+  },
+  {
+   "id": "sp9-must-have-to",
+   "grade": 9,
+   "title": "must, mustn't, have to, don't have to: «надо», «нельзя», «не нужно»",
+   "file": "lessons/sp9/must-have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет",
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: don't / doesn't have to — отсутствие необходимости"
+   ]
   }
  ]
 }

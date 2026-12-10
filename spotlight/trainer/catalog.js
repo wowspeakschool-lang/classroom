@@ -4166,6 +4166,77 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 7 · Staying safe",
+     "topics": [
+      {
+       "topic": "Modal verbs (overview)",
+       "lessons": [
+        {
+         "id": "sp9-modals-infinitive",
+         "title": "must be, must be doing, must have done: модальный глагол + инфинитив",
+         "href": "lessons/sp9/modals-infinitive.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (criticism, offers, probability)",
+       "lessons": [
+        {
+         "id": "sp9-modals-criticism",
+         "title": "should have, could have: упрёк и «могло быть, но не случилось»",
+         "href": "lessons/sp9/modals-criticism.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp9-can-may-permission",
+         "title": "Can I…? May I…? You can't…: разрешение и запрет",
+         "href": "lessons/sp9/can-may-permission.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can/could (ability past)",
+       "lessons": [
+        {
+         "id": "sp9-could-was-able-to",
+         "title": "could, couldn't, was / were able to: умел, сумел, не смог",
+         "href": "lessons/sp9/could-was-able-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "may/might",
+       "lessons": [
+        {
+         "id": "sp9-may-might",
+         "title": "can, may, might, could: «так бывает» и «может быть»",
+         "href": "lessons/sp9/may-might.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp9-must-have-to",
+         "title": "must, mustn't, have to, don't have to: «надо», «нельзя», «не нужно»",
+         "href": "lessons/sp9/must-have-to.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Challenges",
      "topics": [
       {

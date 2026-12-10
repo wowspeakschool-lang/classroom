@@ -123,7 +123,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Amy lost her passport because she left her bag on the bus. She ___ her bag on the bus.",
+      "q": "Amy left her bag on the bus and lost her passport. She ___ her bag there.",
       "opts": [
        {
         "t": "shouldn't have left",

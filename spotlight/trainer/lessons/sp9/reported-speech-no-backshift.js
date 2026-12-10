@@ -633,9 +633,9 @@ window.LESSON = {
        "why": "Истина на все времена: ice melts in the sun."
       },
       {
-       "t": "Tom said: \"I will help.\" (вчера)",
+       "t": "Tom said: \"I will help you tomorrow.\" (месяц назад)",
        "c": 0,
-       "why": "*said* вчера — шаг назад: he would help."
+       "why": "*said* месяц назад — шаг назад: he would help me the next day."
       },
       {
        "t": "Ann said: \"If I were you, I would wait.\"",
@@ -643,9 +643,9 @@ window.LESSON = {
        "why": "if-предложение 2-го типа: if she were me, she would wait."
       },
       {
-       "t": "Dad said: \"I have lost my keys.\" (утром)",
+       "t": "Dad said: \"I have lost my keys.\" (в понедельник)",
        "c": 0,
-       "why": "*said* утром — шаг назад: he had lost his keys."
+       "why": "*said* в понедельник — шаг назад: he had lost his keys."
       }
      ],
      "why": "said — шаг назад. says, истина, if-предложение 2–3 типа — время не меняем.",
@@ -671,9 +671,9 @@ window.LESSON = {
         "why": "Истина на все времена: the Moon goes round the Earth."
        },
        {
-        "t": "Max said: \"I will win.\" (вчера)",
+        "t": "Max said: \"I will win the race.\" (в прошлом году)",
         "c": 0,
-        "why": "*said* вчера — шаг назад: he would win."
+        "why": "*said* в прошлом году — шаг назад: he would win the race."
        },
        {
         "t": "Liz said: \"If I had wings, I would fly.\"",
@@ -836,9 +836,9 @@ window.LESSON = {
       "q": "В каком пересказе время должно было сделать шаг назад?",
       "cards": [
        {
-        "t": "Last week Ben said he will help me.",
+        "t": "Last month Ben said he is ill.",
         "ok": true,
-        "why": "Неделю назад, *said* — нужен шаг назад: Ben said he *would* help me."
+        "why": "Месяц назад, *said*, и это не истина — нужен шаг назад: Ben said he *was* ill."
        },
        {
         "t": "Dad says he is busy.",
@@ -857,7 +857,7 @@ window.LESSON = {
         "why": "После wish — не меняем. Верно."
        }
       ],
-      "why": "Лишнее — про Ben: said неделю назад, это обычные слова — will → would."
+      "why": "Лишнее — про Ben: said месяц назад, это обычные слова — is → was."
      }
     }
    ]

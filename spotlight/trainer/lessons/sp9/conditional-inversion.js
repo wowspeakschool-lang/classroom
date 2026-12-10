@@ -571,9 +571,10 @@ window.LESSON = {
     {
      "q": "Only if you wear a life jacket ___ (you / be) allowed on the boat.",
      "answers": [
-      "will you be"
+      "will you be",
+      "are you"
      ],
-     "why": "После *Only if …* — порядок как в вопросе: *will you be*.",
+     "why": "После *Only if …* — порядок как в вопросе: *will you be* (можно и are you — как правило «всегда»).",
      "wrong": [
       {
        "a": [
@@ -584,9 +585,9 @@ window.LESSON = {
       },
       {
        "a": [
-        "are you"
+        "you are"
        ],
-       "why": "Речь о будущем: will you be allowed."
+       "why": "После Only if … во второй части — вопросительный порядок: are you / will you be."
       }
      ],
      "other": "Нужно: will + you + be.",

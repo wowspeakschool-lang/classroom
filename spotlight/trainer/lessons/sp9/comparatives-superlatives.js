@@ -1074,14 +1074,14 @@ window.LESSON = {
       "5": "*the most famous* — верно. Ошибка дальше."
      },
      "retry": {
-      "s": "It's the most popular song of our school.",
+      "s": "This is the tallest building of the city.",
       "bad": 5,
       "fix": [
        "in"
       ],
-      "why": "Школа — это место: the most popular song *in* our school.",
+      "why": "Город — это место: the tallest building *in* the city.",
       "pick": {
-       "2": "*the most popular* — верно. Ошибка дальше."
+       "3": "*the tallest* — верно. Ошибка дальше."
       }
      }
     }
@@ -1175,10 +1175,10 @@ window.LESSON = {
         "brief": "the most + in — верно."
        },
        {
-        "s": "She's the most talented actress of the theatre.",
+        "s": "She's the most talented actress of the country.",
         "ok": false,
-        "why": "Театр — это место или коллектив: the most talented actress *in* the theatre.",
-        "brief": "Театр — in."
+        "why": "Страна — это место: the most talented actress *in* the country.",
+        "brief": "Страна — in."
        }
       ],
       "why": "Короткие — *-er / -est*; длинные — *more / most*; из всех — *the … in / of*."

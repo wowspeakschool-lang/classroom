@@ -953,8 +953,8 @@ window.LESSON = {
    "hint": "После *said* — шаг назад во времени. Если пересказываем позже — меняем и слова времени.",
    "items": [
     {
-     "s": "Yesterday Ben said that he will help me with my project.",
-     "bad": 5,
+     "s": "Last month Ben said that he will help me with my project, but he forgot.",
+     "bad": 6,
      "fix": [
       "would"
      ],
@@ -968,11 +968,11 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*said* — верно. Ошибка в слове, которое не сделало шаг назад.",
-      "6": "*help* — верно: после would глагол как в словаре. Ошибка в слове перед ним."
+      "3": "*said* — верно. Ошибка в слове, которое не сделало шаг назад.",
+      "7": "*help* — верно: после would глагол как в словаре. Ошибка в слове перед ним."
      },
      "retry": {
-      "s": "Last week Mia said that she will join our team.",
+      "s": "Last week Mia said that she will join our team, but she didn't come.",
       "bad": 6,
       "fix": [
        "would"

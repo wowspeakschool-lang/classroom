@@ -555,7 +555,7 @@ window.LESSON = {
         },
         {
          "t": "don't be",
-         "why": "*don't* с be не используют, а речь о будущем: *won't be*."
+         "why": "*I don't be* / *we don't be* — так не говорят. Речь о будущем: *won't be*."
         },
         {
          "t": "won't to be",
@@ -667,7 +667,7 @@ window.LESSON = {
          },
          {
           "t": "don't be",
-          "why": "*don't* с be не используют, а речь о будущем: *won't be*."
+          "why": "*I don't be* / *we don't be* — так не говорят. Речь о будущем: *won't be*."
          },
          {
           "t": "won't are",
