@@ -1004,6 +1004,41 @@
     "Present Simple: общие вопросы (Do/Does …?)",
     "Present Simple: краткие ответы (Yes, I do / No, he doesn't)"
    ]
+  },
+  {
+   "id": "sp4-present-simple-s",
+   "grade": 4,
+   "title": "he works, she watches: окончание -s / -es",
+   "file": "lessons/sp4/present-simple-s.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)",
+    "Present Simple: произношение окончания -s/-es (/s/, /z/, /ɪz/)"
+   ]
+  },
+  {
+   "id": "sp4-adverbs-of-frequency",
+   "grade": 4,
+   "title": "always, usually, often, sometimes, never",
+   "file": "lessons/sp4/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: значение — never, sometimes, usually, often, always",
+    "Adverbs of frequency: место — перед смысловым глаголом, после be"
+   ]
+  },
+  {
+   "id": "sp4-question-words",
+   "grade": 4,
+   "title": "Who? What? Where? When? Why? How?",
+   "file": "lessons/sp4/question-words.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question words: who / what / where / when / why / how"
+   ]
   }
  ]
 }

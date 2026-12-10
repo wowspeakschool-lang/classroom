@@ -733,6 +733,23 @@ window.TRAINER_CATALOG = {
          "title": "Do you work? — Yes, I do",
          "href": "lessons/sp4/present-simple-questions.html",
          "video": true
+        },
+        {
+         "id": "sp4-present-simple-s",
+         "title": "he works, she watches: окончание -s / -es",
+         "href": "lessons/sp4/present-simple-s.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp4-adverbs-of-frequency",
+         "title": "always, usually, often, sometimes, never",
+         "href": "lessons/sp4/adverbs-of-frequency.html",
+         "video": true
         }
        ]
       }
@@ -787,6 +804,22 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: didn't go, Did you see?",
          "href": "lessons/sp4/past-simple-irregular-questions.html",
          "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 8 · Places to go",
+     "topics": [
+      {
+       "topic": "Question words",
+       "lessons": [
+        {
+         "id": "sp4-question-words",
+         "title": "Who? What? Where? When? Why? How?",
+         "href": "lessons/sp4/question-words.html",
+         "video": true
         }
        ]
       }
