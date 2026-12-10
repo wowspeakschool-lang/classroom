@@ -521,20 +521,20 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Какое предложение говорит, что что-то *меняется*?",
+      "q": "В каком предложении говорящий *раздражён*?",
       "opts": [
        {
-        "t": "The weather is getting warmer.",
+        "t": "Dad is always singing in the shower!",
         "ok": true,
-        "why": "*is getting warmer* — погода меняется, становится теплее."
+        "why": "*is always singing* — вечно поёт в душе! Это раздражение."
        },
        {
-        "t": "The weather is often warm in May.",
-        "why": "Это обычное положение дел, а не перемена."
+        "t": "Dad always has a shower in the morning.",
+        "why": "always + has — спокойный факт о привычке, без раздражения."
        },
        {
-        "t": "My sister is always talking about the weather!",
-        "why": "*is always talking* — раздражение («вечно она про погоду!»), а не перемена."
+        "t": "Dad is singing in the shower now.",
+        "why": "*now* — просто что происходит сейчас, раздражения нет."
        }
       ]
      }
