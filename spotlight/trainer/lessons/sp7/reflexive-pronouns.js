@@ -287,7 +287,7 @@ window.LESSON = {
       },
       {
        "t": "them",
-       "why": "«Сами, без помощи» — *by themselves*. by them — «ими, их руками»."
+       "why": "«Сами, без помощи» — *by themselves*, а не by them."
       }
      ],
      "retry": {
@@ -684,7 +684,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "I cut ___ when I was cutting the bread.",
+        "t": "I cut ___ when I was making sandwiches.",
         "opts": [
          {
           "t": "myself",

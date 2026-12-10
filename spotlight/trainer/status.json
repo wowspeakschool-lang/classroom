@@ -3113,6 +3113,67 @@
    "subtopics": [
     "Present Perfect: слова-маркеры already / yet / just / ever / never"
    ]
+  },
+  {
+   "id": "sp7-present-simple-vs-continuous",
+   "grade": 7,
+   "title": "Present Simple или Present Continuous: обычно, сейчас, в эти дни",
+   "file": "lessons/sp7/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: привычка vs сейчас",
+    "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)"
+   ]
+  },
+  {
+   "id": "sp7-stative-verbs",
+   "grade": 7,
+   "title": "Глаголы состояния: I know, а не I'm knowing",
+   "file": "lessons/sp7/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: глаголы состояния не употребляются в Continuous",
+    "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)"
+   ]
+  },
+  {
+   "id": "sp7-stative-verbs-meaning",
+   "grade": 7,
+   "title": "Глаголы состояния: I think или I'm thinking?",
+   "file": "lessons/sp7/stative-verbs-meaning.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)",
+    "Stative verbs: look, feel, hurt, ache — Simple = Continuous"
+   ]
+  },
+  {
+   "id": "sp7-should",
+   "grade": 7,
+   "title": "should / shouldn't: советы",
+   "file": "lessons/sp7/should.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to",
+    "should/shouldn't: отрицание — shouldn't",
+    "should/shouldn't: вопросы — Should I…?"
+   ]
+  },
+  {
+   "id": "sp7-past-simple",
+   "grade": 7,
+   "title": "Past Simple: правильные и неправильные глаголы",
+   "file": "lessons/sp7/past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
   }
  ]
 }

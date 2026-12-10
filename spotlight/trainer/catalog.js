@@ -2183,6 +2183,45 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp7-present-simple-vs-continuous",
+         "title": "Present Simple или Present Continuous: обычно, сейчас, в эти дни",
+         "href": "lessons/sp7/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp7-stative-verbs",
+         "title": "Глаголы состояния: I know, а не I'm knowing",
+         "href": "lessons/sp7/stative-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp7-stative-verbs-meaning",
+         "title": "Глаголы состояния: I think или I'm thinking?",
+         "href": "lessons/sp7/stative-verbs-meaning.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "should/shouldn't",
+       "lessons": [
+        {
+         "id": "sp7-should",
+         "title": "should / shouldn't: советы",
+         "href": "lessons/sp7/should.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -2209,6 +2248,12 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: вопросы и краткие ответы (Did you…? Yes, I did.)",
          "href": "lessons/sp7/past-simple-questions.html",
          "video": false
+        },
+        {
+         "id": "sp7-past-simple",
+         "title": "Past Simple: правильные и неправильные глаголы",
+         "href": "lessons/sp7/past-simple.html",
+         "video": true
         }
        ]
       },
