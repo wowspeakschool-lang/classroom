@@ -241,7 +241,7 @@ Dictation оставлен во всех трёх: это единственно
 | 7 | Hear it · Sound sort · Odd one out · Sentence builder · Dictation | плитки | Code breaker · Memory · Word chain |
 | 8 | Listen & choose · Word chain · Spot the mistake · Bingo · Dictation | «лифт» | Real or fake? · Word search · Secret word |
 | 9 | Sound sort · Word building · Sentence builder · Speed run · Dictation | «слайдер» | Missing letter · Rhyme pairs · Memory |
-| 10 | повторение: по одному любимому заданию каждого типа + итоговый тест | «поезд» | Code breaker · Bingo · Spot the mistake |
+| 10 | повторение: по одному любимому заданию каждого типа + итоговый тест | «штамп» («поезд» уже был в уроке 6) | Code breaker · Bingo · Spot the mistake |
 
 ## Уроки 4–5 собраны (09.12.2026)
 
@@ -306,3 +306,63 @@ Speed run в уроке 5 — сюжетный экран начала урок�
   картинка, короткий звук или волшебная e, картинка → слово, напиши слово по картинке,
   слова вслух) → фразы и текст (выбери слово во фразу, закончи строку истории,
   история и скороговорка вслух).
+
+## Уроки 8–9 собраны (09.12.2026)
+
+Тот же генератор (`sobrat.py`, `plan_dz.py` → `sql/u8_u9.sql`); карточки двойных кодов
+для ДЗ 8–9 — `kartochki_dg.py` (`media/reading10/hw/hw_dg_{sh,ch,th_thin,th_this,ee,oo_moon,oo_book,ar}.webp`).
+Новых букв нет: двойной код — два уже известных значка, склеенные в одну рамку (`.dg`),
+звучат одним звуком (записи `sh ch th_thin th_this ee oo_moon oo_book ar`).
+
+| урок | вместо New code | тренировка | Blending | ⭐ Extra |
+|---|---|---|---|---|
+| 8 · The Chip Shop | «Double code» ×4: sh · ch · th /θ/ · th /ð/ — два значка склеиваются, звук и слово-опора | Write it (две прописи рядом) · Listen & choose · Word chain (chin → chip → ship → shop…) · Spot the mistake (5 картинок, ошибка в коде) · Bingo по картинкам · Dictation | «магнит»: двойной код притягивается одним куском | Real or fake? (все слова сразу) · Word search · Secret word (пара открывается целиком со звуком) |
+| 9 · The Green Car | «Double code» ×4: ee · oo /uː/ · oo /ʊ/ · ar | Write it · Sound sort (4 столбика с картинкой) · Word building из магнитов-сочетаний · Sentence builder шифром · Speed run 🚀 (ракета) · Dictation | «камни через реку»: 🕵️ прыгает по звукам к острову | Missing letter (ee / oo / ar) · Rhyme pairs · Memory |
+
+- **Скороговорки:** урок 8 открывается строками 3–4 урока 7, урок 9 — строками 3–4 урока 8
+  («Thin and thick, this and that — / a moth on a big red hat!»), урок 10 — строками 3–4 урока 9
+  («Sheep in the green, stars in the dark — / who is in the car at the park?»).
+- **Агент X:** в уроке 9 девушка в машине на картинке есть, но агентом её нигде не называем.
+- **ДЗ 8:** карточки sh/ch/th → разложи по картинке, какой код слышишь → впиши код (выбор),
+  диктант, слова вслух, составь фразу → верно / неверно, история и скороговорка вслух.
+  **ДЗ 9:** карточки ee/oo/ar → слово ↔ картинка, moon или book → впиши код по картинке,
+  слова вслух → вопросы по истории, порядок кадров, история и скороговорка вслух.
+- Послание урока 9 длинное: телефон в Mission шире (600 px), чтобы экран не ужимался ниже 75 %.
+
+## Урок 10 и итоговый тест собраны (09.12.2026)
+
+Тот же генератор: `sobrat.py 10`, `plan_dz.py 10` → `sql/u10.sql`, тест — `final_test.py` → `sql/final_test.sql`.
+
+| урок | тренировка | Blending | ⭐ Extra |
+|---|---|---|---|
+| 10 · Agent X | Code review (весь шифр по миссиям: 8 карточек — уроки 1–5, волшебная e, sh ch th, ee oo ar) · Real or fake? · Word ladder (cat → hat → hate → … → snake: меняется один значок, сочетание — один значок, hat → hate — «+e») · Word building по картинке · Tricky words (все 21 слово + три фразы) · Sentence builder шифром · Dictation | «штамп»: каждое нажатие — красная печать-звук; у слова с волшебной e буква e серая с начала, гласная звучит именем | Code breaker · Bingo на слух · Spot the mistake (cike, maon, fosh, cer, shep) |
+
+- **Агент X лицом — только в уроке 10** (картинки `geroi/agx_*`; в уроках 1–9 сборка это проверяет).
+  Экран «Who is Agent X?» после Decode: тёмный силуэт со «?», нажатие — силуэт оживает. История — сцена `sceny/u10_final`.
+- **Сертификат:** экран «Certificate» перед Homework — имя вписывается в сертификат на экране, «⬇ Save»
+  рисует PNG 1600×900 на canvas (как в Halloween, картинки с `crossOrigin='anonymous'`): Агент X, «is a DECODER»,
+  «can read 300+ words», дата, печать DECODED. Не сработало сохранение — подсказка сделать снимок экрана.
+- Слово `star` из Word building заменено на `chips`: картинки звезды в наборе нет.
+- **ДЗ 10:** карточки всех двойных кодов → разложи слова (короткая гласная / волшебная e / двойной код),
+  слово ↔ картинка → послушай — как пишется, выбери слово во фразе, диктант → фраза по картинке,
+  закончи строку по истории, история и скороговорка вслух.
+- **Final Test** (`kind='test'`, sort_order 20): приветствие → диктант (5 слов: картинка + русское слово) →
+  слово ↔ картинка → какой двойной код слышишь → как пишется слово на слух → волшебная e по картинке →
+  настоящее / выдуманное → текст «Code Club» верно / неверно → аудирование (блок 9, рассказ про Sam, Dan, Pat;
+  все варианты звучат в записи; текст — `builds/fonika_10_12/test/audirovanie.md`, файл `reading10_final_b9.mp3`) →
+  говорение (слова и две фразы вслух) → прощание. У каждого задания `skill`.
+
+**Правки уроков 4, 5, 8 (09.12.2026):** длинная история урока 4 — шрифт мельче, строки не переносятся
+(Story и True or false больше не ужимаются ниже 75 %); Extra «Spot the mistake» — плитками в ряд, как в уроке 8,
+в уроке 5 бледная паутина заменена на jet; в уроке 8 неверные варианты Spot the mistake — не слова
+(thips, fich, bakh вместо ships, bash), в Listen & choose mush → mum, цепочка без chap и chat:
+chop → shop → ship → chip → chin → thin → then → them.
+
+## После урока 10 домашки нет (решение Анны 10.12.2026)
+
+«56 ок. После урока 10 дз не нужно». Урок 10 — финал курса: после сертификата (экран Certificate) сразу Feedback,
+экрана «Your homework» нет (`sobrat.py`). В плане урока 10 этап «Assign HW» снят, блок «Домашнее задание»
+заменён на «Финал курса» (итоговый тест — материал «Final Test» того же юнита). `plan_dz.py` ДЗ 10 больше
+не собирает. Урок «Homework 10 · Agent X» (12 блоков) удалён из базы файлом `uroki/sql/u10_udalit_dz.sql`;
+назначений и ответов у него не было. Копия — `classroom_backup_reading10_hw10_20261210_lesson` / `_blocks`.
+«Homework check» в начале урока 10 остаётся: он проверяет ДЗ 9.

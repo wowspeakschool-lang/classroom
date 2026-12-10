@@ -142,7 +142,7 @@ L[8] = dict(
  phrases=['fish and chips', 'a big ship', 'Come to the shop!'],
  story=['Sam and Dan run to the chip shop. «Shh!»', 'A man in a big hat sits with fish and chips.', 'It is the man from the bus!', 'He chats with a man in a cap.', 'Then he gets up and runs!', 'Sam and Dan run, run, run!'],
  tf=[('The man has fish and chips.', 1), ('It is the man from the bus.', 1), ('Sam and Dan sit and chat.', 0)],
- chant='Shh, shh, shh — a fish in a dish! / Chip, chip, chop — at the chip shop!',
+ chant='Shh, shh, shh — a fish in a dish! / Chip, chip, chop — at the chip shop! / Thin and thick, this and that — / a moth on a big red hat!',
  note='Звуки sh, ch, th (два), ee, oo (два), ar — выбрать на слух: пробы четырьмя голосами уже собраны (страница «Звуки сочетаний»). Нужно решение Анны, когда дойдём до пары 8–9.',
 )
 L[9] = dict(
@@ -150,7 +150,7 @@ L[9] = dict(
  tricky=['your', 'who'], tricky_old=['do', 'some', 'come', 'have', 'one', 'said', 'you'],
  plot='Встреча в парке в полдень — ребята близко к разгадке. В зелёной машине — старшеклассница с книгой.',
  message='Meet at the park at noon. Look at the green car.',
- chant_old='Shh, shh, shh — a fish in a dish! / Chip, chip, chop — at the chip shop!',
+ chant_old='Thin and thick, this and that — / a moth on a big red hat!',
  speed=['ship', 'CHIP', 'fish', 'THIN', 'shop', 'MUCH', 'this', 'CHIN', 'dish', 'THEN', 'chop', 'WISH', 'that', 'RICH', 'shed', 'MOTH', 'chat', 'CASH'],
  hear=('/ɑː/', [('car', 1), ('cat', 0), ('park', 1), ('pack', 0), ('star', 1), ('stack', 0)]),
  copy=['tree', 'car'], copy_more=['moon', 'book', 'park'],
@@ -163,14 +163,14 @@ L[9] = dict(
  phrases=['a green tree', 'the moon and the stars', 'Who is in the car?'],
  story=['Sam and Dan get to the park at noon.', 'A green car is at the park.', 'Who is in the car?', 'Sam looks in. In the car is a teen with a book.', 'On the book — a mark: X!', 'The teen looks at Sam and Dan. «Good!» she said.'],
  tf=[('The car is green.', 1), ('Sam and Dan get to the park at nine.', 0), ('A teen sits in the car.', 1)],
- chant='Look, look, look at the moon! / Meet, meet, meet at the park at noon!',
+ chant='Look, look, look at the moon! / Meet, meet, meet at the park at noon! / Sheep in the green, stars in the dark — / who is in the car at the park?',
 )
 L[10] = dict(
  new='повторение всего курса', anchors=[],
  tricky=[], tricky_old=['I', 'the', 'a', 'said', 'are', 'you', 'is', 'he', 'she', 'to', 'was', 'my', 'go', 'no', 'have', 'one', 'do', 'some', 'come', 'your', 'who'],
  plot='Финал: «Агент X» — девушка из старших классов, которая ведёт тайный клуб дешифровщиков. Сертификат.',
  message='You did it! Come to the club!',
- chant_old='Look, look, look at the moon! / Meet, meet, meet at the park at noon!',
+ chant_old='Sheep in the green, stars in the dark — / who is in the car at the park?',
  speed=['tree', 'SHIP', 'cake', 'BOX', 'moon', 'CHIP', 'bike', 'VAN', 'park', 'FISH', 'home', 'JAM', 'book', 'THIN', 'cute', 'ZIP', 'car', 'SEE'],
  hear=None, copy=[], copy_more=[],
  blend=['sat', 'dog', 'cup', 'bus', 'fox', 'bike', 'ship', 'tree'],

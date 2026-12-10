@@ -13,7 +13,6 @@ core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4),
 core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const EVID = ['key', 'gloves', 'mask', 'glasses', 'cap', 'candy'];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
                "EVID.forEach(p => k.append(el('span', { cls: S.ev[p] ? 'got' : '' }, S.ev[p] ? el('img', { src: img(evImg(p)) }) : null)));")
-core = R(core, 'title="Пропустить задание и получить ключ"', 'title="Пропустить задание и получить подсказку"')
 core = R(core, "Ключи и баллы чек-листа будут сброшены", "Пройденные места и баллы чек-листа будут сброшены")
 CSS = """.screen{animation:scrin .4s ease}
 @keyframes scrin{from{opacity:0}to{opacity:1}}
