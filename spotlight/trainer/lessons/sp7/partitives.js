@@ -381,7 +381,7 @@ window.LESSON = {
      ],
      "other": "Поставь слово в скобках во мн. ч. (обычно + s; glass → glasses, loaf → loaves).",
      "retry": {
-      "q": "We always buy two ___ of bread on Saturday. (loaf)",
+      "q": "We always buy two ___ of bread on Saturdays. (loaf)",
       "answers": [
        "loaves"
       ],
