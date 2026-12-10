@@ -4252,6 +4252,12 @@ window.TRAINER_CATALOG = {
          "title": "Reflexive pronouns: I did it myself; we met (без -self)",
          "href": "lessons/sp9/reflexive-pronouns-emphatic.html",
          "video": false
+        },
+        {
+         "id": "sp9-reflexive-pronouns-more",
+         "title": "Reflexive pronouns: I'm not myself, proud of yourself, behind him, Help yourself!",
+         "href": "lessons/sp9/reflexive-pronouns-more.html",
+         "video": false
         }
        ]
       }
@@ -4340,6 +4346,18 @@ window.TRAINER_CATALOG = {
          "title": "If it weren't raining…, If he hadn't been texting…: условные с Continuous",
          "href": "lessons/sp9/conditionals-continuous.html",
          "video": false
+        },
+        {
+         "id": "sp9-conditionals-type-2",
+         "title": "Conditionals Type 2: If I saw a shark, I would swim away.",
+         "href": "lessons/sp9/conditionals-type-2.html",
+         "video": true
+        },
+        {
+         "id": "sp9-conditionals-type-2-were",
+         "title": "Conditionals Type 2: If I were…, If I were you, I'd…",
+         "href": "lessons/sp9/conditionals-type-2-were.html",
+         "video": false
         }
        ]
       },
@@ -4401,6 +4419,34 @@ window.TRAINER_CATALOG = {
          "id": "sp9-should-ought-to",
          "title": "ought to и Shall I…?: совет и долг",
          "href": "lessons/sp9/should-ought-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 1)",
+       "lessons": [
+        {
+         "id": "sp9-conditionals-type-1",
+         "title": "Conditionals Type 1: If you touch it, you'll get a shock.",
+         "href": "lessons/sp9/conditionals-type-1.html",
+         "video": true
+        },
+        {
+         "id": "sp9-conditionals-type-1-unless",
+         "title": "Conditionals Type 1: unless = if not; запятая после if-части",
+         "href": "lessons/sp9/conditionals-type-1-unless.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 3)",
+       "lessons": [
+        {
+         "id": "sp9-conditionals-type-3",
+         "title": "Conditionals Type 3: If he had worn a helmet, he wouldn't have been hurt.",
+         "href": "lessons/sp9/conditionals-type-3.html",
          "video": true
         }
        ]

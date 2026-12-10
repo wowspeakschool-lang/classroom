@@ -5960,6 +5960,80 @@
     "Time clauses: when/if как вопросительное слово или после I don't know/wonder — с will",
     "Time clauses: то же после if, unless, in case, supposing"
    ]
+  },
+  {
+   "id": "sp9-reflexive-pronouns-more",
+   "grade": 9,
+   "title": "Reflexive pronouns: I'm not myself, proud of yourself, behind him, Help yourself!",
+   "file": "lessons/sp9/reflexive-pronouns-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: после be, feel, look, seem",
+    "Reflexive pronouns: после предлогов (но не предлогов места)",
+    "Reflexive pronouns: устойчивые выражения (Enjoy yourself!, Help yourself, Make yourself at home)"
+   ]
+  },
+  {
+   "id": "sp9-conditionals-type-1",
+   "grade": 9,
+   "title": "Conditionals Type 1: If you touch it, you'll get a shock.",
+   "file": "lessons/sp9/conditionals-type-1.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 1: форма If + Present Simple — will + V",
+    "Conditionals Type 1: значение — реальная/вероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp9-conditionals-type-1-unless",
+   "grade": 9,
+   "title": "Conditionals Type 1: unless = if not; запятая после if-части",
+   "file": "lessons/sp9/conditionals-type-1-unless.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 1: unless = if not",
+    "Conditionals Type 1: запятая, если if-часть впереди"
+   ]
+  },
+  {
+   "id": "sp9-conditionals-type-2",
+   "grade": 9,
+   "title": "Conditionals Type 2: If I saw a shark, I would swim away.",
+   "file": "lessons/sp9/conditionals-type-2.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: форма If + Past Simple — would/could/might + V",
+    "Conditionals Type 2: значение — воображаемая/маловероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp9-conditionals-type-2-were",
+   "grade": 9,
+   "title": "Conditionals Type 2: If I were…, If I were you, I'd…",
+   "file": "lessons/sp9/conditionals-type-2-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: were/was для I, he, she, it",
+    "Conditionals Type 2: If I were you — совет"
+   ]
+  },
+  {
+   "id": "sp9-conditionals-type-3",
+   "grade": 9,
+   "title": "Conditionals Type 3: If he had worn a helmet, he wouldn't have been hurt.",
+   "file": "lessons/sp9/conditionals-type-3.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3",
+    "Conditionals Type 3: значение — нереальная ситуация в прошлом",
+    "Conditionals Type 3: значение — сожаление, критика"
+   ]
   }
  ]
 }
