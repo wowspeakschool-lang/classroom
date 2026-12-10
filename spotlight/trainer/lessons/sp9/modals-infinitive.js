@@ -375,7 +375,7 @@ window.LESSON = {
      ],
      "other": "Уже было: might have + V3.",
      "retry": {
-      "q": "Emma didn't come to the training. She ___ (could / forget) about it.",
+      "q": "Emma didn't come to football training. She ___ (could / forget) about it.",
       "answers": [
        "could have forgotten"
       ],
