@@ -41,7 +41,7 @@ window.LESSON = {
      ],
      [
       "Be careful! You{b:'re going to} fall!\nОсторожно! Ты сейчас упадёшь!",
-      "*вижу*, что падает"
+      "*вижу*, что вот-вот упадёт"
      ]
     ]
    }
@@ -539,8 +539,8 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{g:План}\nрешили заранее",
-      "{p:Предсказание}\nвижу признак"
+      "*План*\nрешили заранее",
+      "*Предсказание*\nвижу признак"
      ],
      "why": "План — человек решил (this summer, next week). Предсказание — есть признак прямо сейчас (Look! тучи, бежит по льду).",
      "cards": [
@@ -577,8 +577,8 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{g:План}\nрешили заранее",
-       "{p:Предсказание}\nвижу признак"
+       "*План*\nрешили заранее",
+       "*Предсказание*\nвижу признак"
       ],
       "why": "План — человек решил (tomorrow, in July). Предсказание — есть признак прямо сейчас.",
       "cards": [
@@ -677,7 +677,9 @@ window.LESSON = {
      "task": "Скажи, что сейчас случится, с *be going to*.",
      "answers": [
       "It's going to rain.",
-      "It is going to rain."
+      "It is going to rain.",
+      "Look at the clouds! It's going to rain.",
+      "Look at the clouds! It is going to rain."
      ],
      "why": "Есть признак — предсказание с going to: It's going to rain.",
      "wrong": [
@@ -700,7 +702,9 @@ window.LESSON = {
       "task": "Скажи, что сейчас случится, с *be going to*.",
       "answers": [
        "You're going to fall!",
-       "You are going to fall!"
+       "You are going to fall!",
+       "Be careful! You're going to fall!",
+       "Be careful! You are going to fall!"
       ],
       "why": "Есть признак — предсказание с going to: You're going to fall!",
       "wrong": [
@@ -887,7 +891,7 @@ window.LESSON = {
       },
       {
        "t": "Be careful! You're going to fall!",
-       "why": "Видно, что человек падает, — предсказание."
+       "why": "Видно, что человек вот-вот упадёт, — предсказание."
       },
       {
        "t": "I'm going to visit my aunt next week.",

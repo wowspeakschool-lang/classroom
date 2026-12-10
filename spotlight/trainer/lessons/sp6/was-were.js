@@ -424,7 +424,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Где ты был?",
-   "hint": "Was … ? — Yes, … was / No, … wasn't. Were … ? — Yes, … were / No, … weren't. С you — were.",
+   "hint": "Was …? — Yes, … was / No, … wasn't. Were …? — Yes, … were / No, … weren't. С you — were.",
    "items": [
     {
      "names": [

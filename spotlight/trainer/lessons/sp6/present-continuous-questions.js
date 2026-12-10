@@ -107,9 +107,9 @@ window.LESSON = {
    "items": [
     {
      "cols": [
-      "{b:Am} …?",
-      "{b:Is} …?",
-      "{b:Are} …?"
+      "*Am* …?",
+      "*Is* …?",
+      "*Are* …?"
      ],
      "why": "Am — только с I; Is — he, she, it и «один»; Are — we, you, they и «много».",
      "cards": [
@@ -151,9 +151,9 @@ window.LESSON = {
      ],
      "retry": {
       "cols": [
-       "{b:Am} …?",
-       "{b:Is} …?",
-       "{b:Are} …?"
+       "*Am* …?",
+       "*Is* …?",
+       "*Are* …?"
       ],
       "why": "Am — только с I; Is — he, she, it и «один»; Are — we, you, they и «много».",
       "cards": [
