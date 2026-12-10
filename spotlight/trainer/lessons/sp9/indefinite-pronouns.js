@@ -28,7 +28,7 @@ window.LESSON = {
      "something\nanything\nnothing"
     ],
     [
-     "{o:-where}",
+     "{o:‑where}",
      "*места*\nгде-то, нигде",
      "somewhere\nanywhere\nnowhere"
     ]
