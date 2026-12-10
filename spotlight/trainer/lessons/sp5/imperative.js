@@ -56,7 +56,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "Open your books, everyone.",
-    "ru": "Откройте учебники, все."
+    "ru": "Все откройте учебники."
    },
    {
     "en": "Look at the board.",

@@ -43,7 +43,7 @@ window.LESSON = {
       "No, he {b:was}{r:n't}."
      ],
      [
-      "{o:Were} you at the park?\nТы был в парке?",
+      "{o:Were} you in the park?\nТы был в парке?",
       "Yes, I {b:was}.",
       "No, I {b:was}{r:n't}."
      ],
@@ -587,7 +587,7 @@ window.LESSON = {
         },
         {
          "t": "are",
-         "why": "Ben рассказывает про субботу — нужно *were*."
+         "why": "Бен рассказывает про субботу — нужно *were*."
         }
        ]
       },
@@ -984,7 +984,7 @@ window.LESSON = {
        "why": "Папа — *he*: Yes, he *was*."
       },
       {
-       "l": "Were you and Sam at the park?",
+       "l": "Were you and Sam in the park?",
        "r": "No, we weren't.",
        "why": "Ты и Сэм — это *we*: No, we *weren't*."
       }
@@ -1249,7 +1249,7 @@ window.LESSON = {
       "fix": [
        "were"
       ],
-      "why": "Двоюродных братьев много (they) → *were*.",
+      "why": "Двоюродных братьев и сестёр несколько (they) → *were*.",
       "wrong": [
        {
         "a": [
