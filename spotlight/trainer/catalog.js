@@ -414,6 +414,39 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 5 · Furry friends!",
+     "topics": [
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp3-past-simple-irregular",
+         "title": "went, saw, came — особые глаголы",
+         "href": "lessons/sp3/past-simple-irregular.html",
+         "video": true
+        },
+        {
+         "id": "sp3-past-simple-irregular-questions",
+         "title": "didn't go, Did he see?",
+         "href": "lessons/sp3/past-simple-irregular-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (irregular)",
+       "lessons": [
+        {
+         "id": "sp3-plurals-irregular",
+         "title": "men, children, teeth, mice, sheep",
+         "href": "lessons/sp3/plurals-irregular.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },

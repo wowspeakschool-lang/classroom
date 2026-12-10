@@ -576,6 +576,41 @@
     "a/an/some/any: any — в вопросах",
     "a/an/some/any: some в вопросах — просьба и предложение"
    ]
+  },
+  {
+   "id": "sp3-past-simple-irregular",
+   "grade": 3,
+   "title": "went, saw, came — особые глаголы",
+   "file": "lessons/sp3/past-simple-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp3-past-simple-irregular-questions",
+   "grade": 3,
+   "title": "didn't go, Did he see?",
+   "file": "lessons/sp3/past-simple-irregular-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: неправильные глаголы — отрицание (didn't go)",
+    "Past Simple: неправильные глаголы — вопросы (Did … go?)"
+   ]
+  },
+  {
+   "id": "sp3-plurals-irregular",
+   "grade": 3,
+   "title": "men, children, teeth, mice, sheep",
+   "file": "lessons/sp3/plurals-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice",
+    "Plurals (irregular): одинаковая форма ед. и мн. ч. (fish, sheep)"
+   ]
   }
  ]
 }
