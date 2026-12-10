@@ -12,29 +12,24 @@ window.LESSON = {
   "rule": "Past Simple — когда действие *было и закончилось* в прошлом и понятно *когда*: вчера, неделю назад, в 1999 году. Названо время в прошлом — глагол в Past Simple: {g:saw}, {g:visited}, {g:was}.",
   "table": {
    "head": [
-    "По-русски",
-    "По-английски",
+    "Когда",
     "Пример"
    ],
    "rows": [
     [
-     "вчера\nвчера утром / вечером",
-     "{b:yesterday}\nyesterday morning / evening",
+     "вчера — {b:yesterday}\nвчера вечером — {b:yesterday} evening",
      "I {g:saw} a fox {b:yesterday}.\nЯ видел лису вчера."
     ],
     [
-     "прошлой ночью,\nна прошлой неделе",
-     "{b:last} night / week / year\n(без *the*)",
+     "прошлой ночью — {b:last} night\nна прошлой неделе — {b:last} week\n(без *the* и без предлога)",
      "We {g:visited} the castle {b:last} summer.\nМы ездили в замок прошлым летом."
     ],
     [
-     "два дня назад",
-     "два дня + {b:ago}\n(ago — после!)",
+     "два дня назад — two days {b:ago}\n(*ago* — после срока)",
      "It {g:happened} two days {b:ago}.\nЭто случилось два дня назад."
     ],
     [
-     "в 1999 году,\nв понедельник, в 5 часов",
-     "{b:in} 1999 · {b:on} Monday\n{b:at} 5 o'clock",
+     "в 1999 году — {b:in} 1999\nв понедельник — {b:on} Monday\nв 5 часов — {b:at} 5 o'clock",
      "They {g:found} it {b:in} 1999.\nОни нашли это в 1999 году."
     ]
    ]
@@ -48,7 +43,7 @@ window.LESSON = {
    {
     "bad": "We met a strange man yesterday night.",
     "good": "We met a strange man last night.",
-    "why": "«Вчера ночью / вечером накануне» — *last night*."
+    "why": "«Вчера вечером, прошлой ночью» — *last night*."
    },
    {
     "bad": "I have seen a ghost here two years ago.",

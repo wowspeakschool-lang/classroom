@@ -52,7 +52,7 @@ window.LESSON = {
    {
     "bad": "I have finished just my homework.",
     "good": "I have just finished my homework.",
-    "why": "just — между have и третьей формой."
+    "why": "«Только что» — just между have и третьей формой. А finished just my homework значит «доделал только домашку»."
    },
    {
     "bad": "She just has left.",

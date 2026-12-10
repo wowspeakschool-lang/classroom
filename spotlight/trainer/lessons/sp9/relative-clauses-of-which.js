@@ -70,7 +70,7 @@ window.LESSON = {
     "why": "После *whose* — без the."
    }
   ],
-  "remember": "Такие уточнения — всегда после {o:запятой}. После {p:of}: люди — {b:whom}, предметы — {b:which}. {r:Не who, не that, не them}.",
+  "remember": "*some of / most of / both of…* + связка — всегда после {o:запятой}. После {p:of}: люди — {b:whom}, предметы — {b:which}. {r:Не who, не that, не them}.",
   "note": "Перед of бывает: some, many, most, half, all, both, none, one, two… *none of whom* — никто из них. Часть предмета: whose roof = the roof of which.",
   "examples": [
    {
