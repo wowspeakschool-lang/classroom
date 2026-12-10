@@ -2445,6 +2445,71 @@
     "Comparatives & Superlatives: превосходная степень — the -est + of/in",
     "Comparatives & Superlatives: превосходная степень — the most"
    ]
+  },
+  {
+   "id": "sp6-possessive-adjectives",
+   "grade": 6,
+   "title": "Possessive adjectives: my, your, his, her, its, our, their",
+   "file": "lessons/sp6/possessive-adjectives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive adjectives: формы my, your, his, her, its, our, their",
+    "Possessive adjectives: значение — принадлежность и отношения между людьми"
+   ]
+  },
+  {
+   "id": "sp6-possessive-s",
+   "grade": 6,
+   "title": "Possessive 's: Mary's bag, the girls' room, the children's books",
+   "file": "lessons/sp6/possessive-s.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive case ('s): 's в ед. ч. — принадлежность",
+    "Possessive case ('s): мн. ч. — s' (the boys') и исключения 's (the children's)"
+   ]
+  },
+  {
+   "id": "sp6-possessive-s-more",
+   "grade": 6,
+   "title": "Possessive 's: James's sister, at the baker's",
+   "file": "lessons/sp6/possessive-s-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive case ('s): имена на -s — 's или только апостроф",
+    "Possessive case ('s): значение — отношения между людьми",
+    "Possessive case ('s): магазины, учреждения, чей-то дом (at the baker's)"
+   ]
+  },
+  {
+   "id": "sp6-personal-pronouns",
+   "grade": 6,
+   "title": "Personal pronouns: I, you, he, she, it, we, they",
+   "file": "lessons/sp6/personal-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Personal pronouns (subject): формы I, you, he, she, it, we, you, they",
+    "Personal pronouns (subject): употребление — подлежащее вместо существительного",
+    "Personal pronouns (subject): he/she vs it vs they — выбор местоимения"
+   ]
+  },
+  {
+   "id": "sp6-plurals",
+   "grade": 6,
+   "title": "Plurals: cars, buses, berries, knives, photos",
+   "file": "lessons/sp6/plurals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (regular): основное правило — + -s",
+    "Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o",
+    "Plurals (regular): исключения на -o — только -s (photos, videos)",
+    "Plurals (regular): орфография — -y → -ies (но гласная + y → -s)",
+    "Plurals (regular): орфография — -f/-fe → -ves"
+   ]
   }
  ]
 }

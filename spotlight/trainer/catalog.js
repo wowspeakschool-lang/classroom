@@ -1683,6 +1683,56 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Possessive adjectives",
+       "lessons": [
+        {
+         "id": "sp6-possessive-adjectives",
+         "title": "Possessive adjectives: my, your, his, her, its, our, their",
+         "href": "lessons/sp6/possessive-adjectives.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Possessive case ('s)",
+       "lessons": [
+        {
+         "id": "sp6-possessive-s",
+         "title": "Possessive 's: Mary's bag, the girls' room, the children's books",
+         "href": "lessons/sp6/possessive-s.html",
+         "video": true
+        },
+        {
+         "id": "sp6-possessive-s-more",
+         "title": "Possessive 's: James's sister, at the baker's",
+         "href": "lessons/sp6/possessive-s-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Personal pronouns (subject)",
+       "lessons": [
+        {
+         "id": "sp6-personal-pronouns",
+         "title": "Personal pronouns: I, you, he, she, it, we, they",
+         "href": "lessons/sp6/personal-pronouns.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Plurals (regular)",
+       "lessons": [
+        {
+         "id": "sp6-plurals",
+         "title": "Plurals: cars, buses, berries, knives, photos",
+         "href": "lessons/sp6/plurals.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
