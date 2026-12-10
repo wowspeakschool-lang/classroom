@@ -511,7 +511,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "I ___ my dog in the park.",
+       "t": "I ___ my dog.",
        "opts": [
         {
          "t": "was walking",
@@ -646,7 +646,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "We were watching the news ___ all the lights went out.",
+        "t": "They were watching the news ___ all the lights went out.",
         "opts": [
          {
           "t": "when",
@@ -788,7 +788,9 @@ window.LESSON = {
      "task": "Соедини через *while*.",
      "answers": [
       "Dad was reading the newspaper while Mum was making breakfast.",
-      "While Mum was making breakfast, Dad was reading the newspaper."
+      "While Mum was making breakfast, Dad was reading the newspaper.",
+      "Mum was making breakfast while Dad was reading the newspaper.",
+      "While Dad was reading the newspaper, Mum was making breakfast."
      ],
      "why": "Два длинных действия одновременно — *while*, оба в Past Continuous.",
      "wrong": [
@@ -811,7 +813,9 @@ window.LESSON = {
       "task": "Соедини через *while*.",
       "answers": [
        "I was doing my homework while my brother was playing the guitar.",
-       "While my brother was playing the guitar, I was doing my homework."
+       "While my brother was playing the guitar, I was doing my homework.",
+       "My brother was playing the guitar while I was doing my homework.",
+       "While I was doing my homework, my brother was playing the guitar."
       ],
       "why": "Два длинных действия одновременно — *while*, оба в Past Continuous.",
       "wrong": [

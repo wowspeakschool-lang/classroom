@@ -73,7 +73,7 @@ window.LESSON = {
     "why": "*never* уже значит «не» — второе not не нужно."
    }
   ],
-  "remember": "*for* + сколько длится (for two years), *since* + с какого момента (since 2020, since Monday). «Я знаю его 5 лет» — I{b:'ve known} him for five years, а не I know.",
+  "remember": "*for* + сколько длится (for two years), *since* + с какого момента (since 2020, since Monday). «Я знаю его 5 лет» — I*'ve known* him for five years, а не I know.",
   "note": "*been to* — «побывал» (и вернулся): She has been to the USA twice.",
   "examples": [
    {
@@ -661,7 +661,7 @@ window.LESSON = {
         "have been",
         "was"
        ],
-       "why": "Kate — she: *has* been."
+       "why": "Kate — она (she), и это опыт без точного времени: *has* been, а не have been и не was."
       }
      ],
      "other": "has + V3 глагола be: has been.",
@@ -863,7 +863,7 @@ window.LESSON = {
        "22": "like → *liked*: «люблю с детства».",
        "32": "be — was — *been*: «любимое место уже сто лет»."
       },
-      "why": "be, have, like, know с for / since — Present Perfect, хотя по-русски настоящее: есть, знает, люблю, является."
+      "why": "be, have, like, know с for / since — Present Perfect, хотя по-русски настоящее: у него есть, знает, люблю, остаётся любимым."
      }
     }
    ]
@@ -1240,15 +1240,16 @@ window.LESSON = {
      "s": "I've ever tried kayaking. I'd love to try it!",
      "bad": 1,
      "fix": [
-      "never"
+      "never",
+      "not"
      ],
-     "why": "*ever* в утверждении не ставится. «Никогда не пробовал» — *never*: I've never tried kayaking.",
+     "why": "*ever* в утверждении не ставится. «Никогда не пробовал» — *never*: I've never tried kayaking. (I've not tried — «не пробовал» — тоже верно.)",
      "wrong": [
       {
        "a": [
-        "not"
+        "no"
        ],
-       "why": "I've not tried — просто «не пробовал». Об опыте «никогда» — *never*."
+       "why": "*no* перед глаголом не ставится. «Никогда не пробовал» — *never*: I've never tried kayaking."
       }
      ],
      "pick": {
@@ -1258,15 +1259,16 @@ window.LESSON = {
       "s": "My grandma has ever flown on a plane. She's scared of flying.",
       "bad": 3,
       "fix": [
-       "never"
+       "never",
+       "not"
       ],
-      "why": "*ever* в утверждении не ставится. «Никогда не летала» — *never*: has never flown.",
+      "why": "*ever* в утверждении не ставится. «Никогда не летала» — *never*: has never flown. (has not flown — «не летала» — тоже верно.)",
       "wrong": [
        {
         "a": [
-         "not"
+         "no"
         ],
-        "why": "has not flown — просто «не летала». Об опыте «никогда» — *never*."
+        "why": "*no* перед глаголом не ставится. «Никогда не летала» — *never*: has never flown."
        }
       ],
       "pick": {

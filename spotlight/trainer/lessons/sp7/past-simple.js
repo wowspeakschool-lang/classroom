@@ -36,7 +36,7 @@ window.LESSON = {
   },
   "tables": [
    {
-    "title": "Неправильные глаголы из этого урока",
+    "title": "Частые неправильные глаголы",
     "head": [
      "Глагол → Past Simple",
      "Глагол → Past Simple"

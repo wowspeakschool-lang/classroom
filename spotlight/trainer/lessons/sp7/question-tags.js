@@ -89,7 +89,7 @@ window.LESSON = {
    }
   ],
   "remember": "Хвостик = *помощник + местоимение*. Знаки противоположные: {g:+} → {r:−}, {r:−} → {g:+}.",
-  "note": "В хвостике всегда сокращаем: isn't, don't, can't. Местоимение: Tom → he, Ann → she, a bird → it, pandas → they, you and I → we.",
+  "note": "В хвостике с not обычно сокращаем: isn't, don't, can't. Местоимение: Tom → he, Ann → she, a bird → it, pandas → they, you and I → we.",
   "examples": [
    {
     "en": "Pandas are in danger, aren't they?",

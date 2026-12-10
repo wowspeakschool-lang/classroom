@@ -115,7 +115,7 @@ window.LESSON = {
       },
       {
        "t": "usually",
-       "why": "usually — «обычно», это про настоящее. Нужно *used to*: раньше верил, а теперь нет."
+       "why": "usually — «обычно»; с ним глагол стоял бы в прошедшей форме (usually believed). А здесь «раньше, а теперь нет» — *used to*."
       }
      ],
      "retry": {
@@ -132,7 +132,7 @@ window.LESSON = {
        },
        {
         "t": "usually",
-        "why": "usually — «обычно», это про настоящее. Нужно *used to*."
+        "why": "usually — «обычно»; с ним глагол стоял бы в прошедшей форме (usually climbed). А здесь «раньше, а теперь нет» — *used to*."
        }
       ]
      }
@@ -1019,7 +1019,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "I ___ in a small school by the river.",
+        "t": "I ___ at a small school by the river.",
         "opts": [
          {
           "t": "used to study",
@@ -1038,7 +1038,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Is it still there?"
+        "t": "Is it still a school?"
        },
        {
         "who": 1,
@@ -1355,7 +1355,10 @@ window.LESSON = {
         "why": "Место (in our town) ставим в конце: There used to be a zoo in our town."
        }
       ],
-      "other": "Начни с There used to be …"
+      "other": "Начни с There used to be …",
+      "alt": [
+       "In our town there used to be a zoo."
+      ]
      }
     },
     {
@@ -1442,8 +1445,14 @@ window.LESSON = {
        "cycling": "После used to — начальная форма *cycle*, без -ing."
       },
       "why": "*used to cycle*: раньше ездил каждый день.",
-      "other": "Начни с Dad used to cycle …"
-     }
+      "other": "Начни с Dad used to cycle …",
+      "alt": [
+       "Every day Dad used to cycle to work."
+      ]
+     },
+     "alt": [
+      "Every summer we used to go to the village."
+     ]
     }
    ]
   }

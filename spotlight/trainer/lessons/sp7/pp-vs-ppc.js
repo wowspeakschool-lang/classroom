@@ -793,7 +793,9 @@ window.LESSON = {
      "task": "Скажи, что комната готова — уже покрашена (результат).",
      "answers": [
       "She's painted her room.",
-      "She has painted her room."
+      "She has painted her room.",
+      "She's already painted her room.",
+      "She has already painted her room."
      ],
      "why": "Результат — *have/has + V3*: She has painted her room.",
      "wrong": [
@@ -1115,7 +1117,7 @@ window.LESSON = {
        "a": [
         "talking"
        ],
-       "why": "Не хватает *been*: have *been* talking."
+       "why": "Не хватает *been*: has *been* talking."
       }
      ],
      "retry": {

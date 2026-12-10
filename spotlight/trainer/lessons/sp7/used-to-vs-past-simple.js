@@ -268,16 +268,16 @@ window.LESSON = {
      "retry": {
       "opts": [
        {
-        "t": "Last summer Mike fell off his bike.",
+        "t": "Last Saturday Mike fell off his bike.",
         "ok": true,
         "why": "Упал один раз: *fell*."
        },
        {
-        "t": "Last summer Mike used to fall off his bike.",
+        "t": "Last Saturday Mike used to fall off his bike.",
         "why": "Упал один раз — used to нельзя: *Mike fell off his bike*."
        },
        {
-        "t": "Last summer Mike used to fell off his bike.",
+        "t": "Last Saturday Mike used to fell off his bike.",
         "why": "Упал один раз — used to нельзя, нужен Past Simple: *Mike fell off his bike*."
        }
       ]
@@ -826,7 +826,8 @@ window.LESSON = {
      "src": "He used to walk to work yesterday.",
      "task": "Исправь ошибку.",
      "answers": [
-      "He walked to work yesterday."
+      "He walked to work yesterday.",
+      "Yesterday he walked to work."
      ],
      "why": "yesterday — один раз: *walked*.",
      "wrong": [
@@ -843,7 +844,8 @@ window.LESSON = {
       "src": "She used to call me last night.",
       "task": "Исправь ошибку.",
       "answers": [
-       "She called me last night."
+       "She called me last night.",
+       "Last night she called me."
       ],
       "why": "last night — один раз: *called*.",
       "wrong": [
@@ -862,7 +864,8 @@ window.LESSON = {
      "src": "Last summer I used to break my arm.",
      "task": "Исправь ошибку.",
      "answers": [
-      "Last summer I broke my arm."
+      "Last summer I broke my arm.",
+      "I broke my arm last summer."
      ],
      "why": "Сломал один раз: *broke*.",
      "wrong": [
@@ -879,7 +882,8 @@ window.LESSON = {
       "src": "Last week Tom used to lose his wallet.",
       "task": "Исправь ошибку.",
       "answers": [
-       "Last week Tom lost his wallet."
+       "Last week Tom lost his wallet.",
+       "Tom lost his wallet last week."
       ],
       "why": "Потерял один раз: *lost*.",
       "wrong": [
@@ -898,7 +902,8 @@ window.LESSON = {
      "src": "One day we used to find a kitten in the garden.",
      "task": "Исправь ошибку.",
      "answers": [
-      "One day we found a kitten in the garden."
+      "One day we found a kitten in the garden.",
+      "We found a kitten in the garden one day."
      ],
      "why": "one day — один раз: *found*.",
      "wrong": [
@@ -915,7 +920,8 @@ window.LESSON = {
       "src": "One morning Ben used to see a fox in the street.",
       "task": "Исправь ошибку.",
       "answers": [
-       "One morning Ben saw a fox in the street."
+       "One morning Ben saw a fox in the street.",
+       "Ben saw a fox in the street one morning."
       ],
       "why": "one morning — один раз: *saw*.",
       "wrong": [
@@ -1125,8 +1131,14 @@ window.LESSON = {
        "making": "После used to — начальная форма *make*, без -ing."
       },
       "why": "every morning — много раз: *used to make*.",
-      "other": "Начни с Granny used to make …"
-     }
+      "other": "Начни с Granny used to make …",
+      "alt": [
+       "Every morning Granny used to make pancakes."
+      ]
+     },
+     "alt": [
+      "Every winter we used to go skiing."
+     ]
     },
     {
      "ru": "Однажды наша кошка залезла на крышу.",
@@ -1168,8 +1180,14 @@ window.LESSON = {
        "used": "Однажды — один раз, used to нельзя."
       },
       "why": "one day — один раз: *found*.",
-      "other": "Начни с One day Dad …"
-     }
+      "other": "Начни с One day Dad …",
+      "alt": [
+       "Dad found an old map one day."
+      ]
+     },
+     "alt": [
+      "Our cat climbed onto the roof one day."
+     ]
     }
    ]
   }

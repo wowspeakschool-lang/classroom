@@ -610,7 +610,9 @@ window.LESSON = {
      "src": "If you don't water the plants, they'll die.",
      "answers": [
       "Unless you water the plants, they'll die.",
-      "Unless you water the plants, they will die."
+      "Unless you water the plants, they will die.",
+      "They'll die unless you water the plants.",
+      "They will die unless you water the plants."
      ],
      "why": "If you don't water = *Unless you water*.",
      "wrong": [
@@ -1013,6 +1015,9 @@ window.LESSON = {
       "will"
      ],
      "answer": "If you see Tom, tell him to call me.",
+     "alt": [
+      "Tell him to call me if you see Tom."
+     ],
      "why": "If you see Tom (Present Simple), tell him… (приказ).",
      "extraWhy": {
       "will": "В части с if will не ставим, а приказ строится без will: просто *tell*."
@@ -1034,7 +1039,7 @@ window.LESSON = {
       ],
       "answer": "You can borrow my bike if you want.",
       "alt": [
-       "If you want you can borrow my bike."
+       "If you want, you can borrow my bike."
       ],
       "why": "can + глагол без to: *can borrow*. If-часть в конце — без запятой.",
       "extraWhy": {

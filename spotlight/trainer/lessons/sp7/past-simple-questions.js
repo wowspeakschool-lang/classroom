@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Past Simple",
  "title": "Past Simple: вопросы и краткие ответы (Did you…? Yes, I did.)",
  "memo": {
-  "rule": "Вопрос о прошлом начинаем с {p:Did}. Глагол после него — *в начальной форме*. Коротко отвечаем: Yes, I {g:did}. / No, I {r:didn't}.",
+  "rule": "Вопрос о прошлом с обычным глаголом (не was/were) начинаем с {p:Did}. Глагол после него — *в начальной форме*. Коротко отвечаем: Yes, I {g:did}. / No, I {r:didn't}.",
   "table": {
    "head": [
     "",
@@ -99,7 +99,7 @@ window.LESSON = {
    "type": "match",
    "title": "Вопрос — краткий ответ",
    "say": "Соедини вопрос с ответом. Смотри, кто в вопросе.",
-   "hint": "Tom → he, Mum → she, the film → it, Ann and Kate → they, you → I.",
+   "hint": "Кто в вопросе? Мужчина или мальчик — he, женщина или девочка — she, предмет — it, несколько — they. На «you?» отвечаешь про себя: I.",
    "items": [
     {
      "pairs": [

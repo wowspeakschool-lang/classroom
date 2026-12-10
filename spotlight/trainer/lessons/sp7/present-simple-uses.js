@@ -1272,7 +1272,8 @@ window.LESSON = {
      ],
      "answer": "My dad often works at the weekend.",
      "alt": [
-      "At the weekend my dad often works."
+      "At the weekend my dad often works.",
+      "Often my dad works at the weekend."
      ],
      "why": "Привычка (often) — Present Simple: *works*. often — перед глаголом.",
      "extraWhy": {

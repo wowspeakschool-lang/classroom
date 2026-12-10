@@ -147,7 +147,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "My parents ___ our kitchen this month, so we eat in the living room.",
+     "q": "My parents ___ our kitchen this month, so we're eating in the living room.",
      "opts": [
       {
        "t": "are painting",
@@ -463,7 +463,8 @@ window.LESSON = {
     {
      "q": "I ___ (not / watch) TV at the moment — I'm reading.",
      "answers": [
-      "am not watching"
+      "am not watching",
+      "'m not watching"
      ],
      "why": "*at the moment* — прямо сейчас. С I: *am not watching*.",
      "wrong": [
@@ -818,7 +819,8 @@ window.LESSON = {
      "answers": [
       "Kate is walking to school now.",
       "Kate's walking to school now.",
-      "Now Kate is walking to school."
+      "Now Kate is walking to school.",
+      "Now Kate's walking to school."
      ],
      "why": "*now* — прямо сейчас: Kate *is walking*.",
      "wrong": [

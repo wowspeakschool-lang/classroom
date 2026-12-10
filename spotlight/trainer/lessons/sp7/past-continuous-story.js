@@ -887,7 +887,7 @@ window.LESSON = {
      },
      "retry": {
       "s": "Mrs Black was sitting in the café and drink coffee.",
-      "bad": 7,
+      "bad": 8,
       "fix": [
        "drinking"
       ],

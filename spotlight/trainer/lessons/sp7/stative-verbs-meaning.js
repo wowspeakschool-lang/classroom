@@ -744,8 +744,8 @@ window.LESSON = {
           "why": "*hurt* — «болеть». Можно и *is hurting* — смысл тот же."
          },
          {
-          "t": "hurt",
-          "why": "Палец — оно (it), нужно окончание -s: *hurts*. Или *is hurting* — смысл тот же."
+          "t": "are hurting",
+          "why": "Палец один (it), поэтому не *are*, а *is hurting*. Или просто *hurts* — смысл тот же."
          }
         ]
        }

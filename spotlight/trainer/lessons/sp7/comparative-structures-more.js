@@ -35,7 +35,7 @@ window.LESSON = {
     [
      "{p:by far} {b:the} + превосх.",
      "*безусловно самый*",
-     "She's {p:by far} {b:the} best singer in the band.\nОна безусловно лучшая певица в группе."
+     "She's {p:by far} {b:the} best singer in the band.\nОна, безусловно, лучшая певица в группе."
     ]
    ]
   },
@@ -73,7 +73,7 @@ window.LESSON = {
    },
    {
     "en": "This is by far the funniest sitcom on TV.",
-    "ru": "Это безусловно самый смешной ситком на телевидении."
+    "ru": "Это, безусловно, самый смешной ситком на телевидении."
    }
   ]
  },

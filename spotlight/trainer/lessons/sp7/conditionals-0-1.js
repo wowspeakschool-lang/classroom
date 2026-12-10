@@ -612,7 +612,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "5": "*we'll* — верно: результат в будущем."
+      "4": "*we'll* — верно: результат в будущем."
      },
      "retry": {
       "s": "If Tom miss the bus, he'll be late.",

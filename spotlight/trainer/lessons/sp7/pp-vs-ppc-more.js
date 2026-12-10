@@ -159,9 +159,9 @@ window.LESSON = {
         "why": "Копить — действие: I've been saving."
        },
        {
-        "t": "understand",
+        "t": "like",
         "c": 1,
-        "why": "Понимать — состояние: только I've understood."
+        "why": "Нравиться — состояние: только I've liked."
        },
        {
         "t": "walk",
@@ -225,7 +225,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Someone ___ my diary! The pages are all crumpled!",
+      "q": "Someone ___ my diary! It's open on my bed!",
       "opts": [
        {
         "t": "has been reading",
@@ -514,25 +514,25 @@ window.LESSON = {
      ],
      "other": "Состояние (know, like, love, have — «иметь») — have/has + V3. Сердимся, что кто-то что-то делал, — have/has been + -ing.",
      "retry": {
-      "q": "Someone ___ (read) my messages! My phone is unlocked!",
+      "q": "Someone ___ (sit) on my bed! It's all untidy!",
       "answers": [
-       "has been reading",
-       "'s been reading"
+       "has been sitting",
+       "'s been sitting"
       ],
-      "why": "Кто-то читал без спроса, мы сердимся — *has been reading*.",
+      "why": "Кто-то сидел на кровати без спроса, мы сердимся — *has been sitting*.",
       "wrong": [
        {
         "a": [
-         "has read",
-         "'s read"
+         "has sat",
+         "'s sat"
         ],
-        "why": "Мы не спокойно сообщаем факт, а сердимся: *has been reading*."
+        "why": "Мы видим следы и сердимся, кто это делал: *has been sitting*."
        },
        {
         "a": [
-         "reads"
+         "sits"
         ],
-        "why": "*reads* — «читает обычно». Мы сердимся на то, что уже случилось: *has been reading*."
+        "why": "*sits* — «сидит обычно». Мы сердимся на то, что уже случилось: *has been sitting*."
        }
       ],
       "other": "Состояние (know, like, love, have — «иметь») — have/has + V3. Сердимся, что кто-то что-то делал, — have/has been + -ing."
@@ -644,7 +644,7 @@ window.LESSON = {
    "hint": "Состояния: know, like, love, have («иметь»). Они стоят в форме have + V3.",
    "items": [
     {
-     "task": "Нажми на все глаголы-состояния (их не ставят в Continuous).",
+     "task": "Нажми на все глаголы-состояния в форме have + V3 (их не ставят в Continuous).",
      "text": "I have known Paul for three years. He has had a dog since he was eight. Today we have been walking it all morning, and now we are tired. Paul has loved animals all his life.",
      "ok": [
       2,
@@ -656,7 +656,7 @@ window.LESSON = {
      },
      "why": "Состояния: *known*, *had*, *loved* — только have + V3. А walk — действие: have been walking.",
      "retry": {
-      "task": "Нажми на все глаголы-состояния (их не ставят в Continuous).",
+      "task": "Нажми на все глаголы-состояния в форме have + V3 (их не ставят в Continuous).",
       "text": "My aunt has had her shop for ten years. I have liked it since I was little. Today I have been helping her all day. She has known all her customers for years!",
       "ok": [
        3,
@@ -969,7 +969,10 @@ window.LESSON = {
       "extraWhy": {
        "been": "*have* в значении «иметь» в Continuous не бывает — been не нужен."
       },
-      "other": "Начни с We have had."
+      "other": "Начни с We have had.",
+      "alt": [
+       "Since 2019 we have had this car."
+      ]
      }
     },
     {
@@ -1058,8 +1061,8 @@ window.LESSON = {
         "why": "*know* — состояние: только have known."
        },
        {
-        "t": "understand",
-        "why": "*understand* — состояние: только have understood."
+        "t": "like",
+        "why": "*like* — состояние: только have liked."
        },
        {
         "t": "have (иметь)",

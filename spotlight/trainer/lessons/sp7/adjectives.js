@@ -338,7 +338,7 @@ window.LESSON = {
    "hint": "Прилагательное отвечает на вопрос *какой?* Ищи слова перед существительными и после is.",
    "items": [
     {
-     "task": "Анна описывает подругу. Нажми на все прилагательные.",
+     "task": "Это описание подруги Анны. Нажми на все прилагательные.",
      "text": "My friend Anna is tall and slim. She has got long fair hair and big blue eyes. Anna is a kind and clever girl.",
      "ok": [
       4,

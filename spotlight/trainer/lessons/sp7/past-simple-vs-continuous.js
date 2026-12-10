@@ -333,7 +333,8 @@ window.LESSON = {
     {
      "q": "Our town's new library ___ (open) in 2015.",
      "answers": [
-      "opened"
+      "opened",
+      "was opened"
      ],
      "why": "Указан год, событие случилось целиком — Past Simple: *opened*.",
      "wrong": [
@@ -428,7 +429,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "And what were other people doing?"
+       "t": "And what were the other people doing?"
       },
       {
        "who": 1,
@@ -830,7 +831,9 @@ window.LESSON = {
      "src": "Mum / cook — while — Dad / read the newspaper",
      "answers": [
       "Mum was cooking while Dad was reading the newspaper.",
-      "While Dad was reading the newspaper, Mum was cooking."
+      "While Dad was reading the newspaper, Mum was cooking.",
+      "While Mum was cooking, Dad was reading the newspaper.",
+      "Dad was reading the newspaper while Mum was cooking."
      ],
      "why": "*while* — оба действия шли одновременно: was cooking, was reading.",
      "wrong": [
@@ -852,7 +855,9 @@ window.LESSON = {
       "src": "the boys / play football — while — the girls / swim",
       "answers": [
        "The boys were playing football while the girls were swimming.",
-       "While the girls were swimming, the boys were playing football."
+       "While the girls were swimming, the boys were playing football.",
+       "While the boys were playing football, the girls were swimming.",
+       "The girls were swimming while the boys were playing football."
       ],
       "why": "*while* — оба действия шли одновременно: were playing, were swimming.",
       "wrong": [
@@ -990,7 +995,7 @@ window.LESSON = {
      ],
      "answer": "We were driving home when we saw a fire.",
      "alt": [
-      "When we saw a fire we were driving home."
+      "When we saw a fire, we were driving home."
      ],
      "why": "Ехали — долгое (*were driving*), увидели — короткое событие (*saw*).",
      "extraWhy": {

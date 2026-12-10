@@ -806,7 +806,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Great! Let's go!"
+        "t": "Great! I'm ready!"
        }
       ],
       "why": "already / just — в утверждении, yet — в конце вопроса и отрицания."

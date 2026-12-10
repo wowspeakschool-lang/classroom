@@ -167,7 +167,7 @@ window.LESSON = {
       {
        "t": "stop",
        "c": 3,
-       "why": "stop — короткий ударный слог s-t-o-p: удваиваем p, *stopped*."
+       "why": "stop — короткий ударный слог, в конце t-o-p: удваиваем p, *stopped*."
       },
       {
        "t": "plan",
@@ -1308,10 +1308,15 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
-        "liveed",
-        "lives"
+        "liveed"
        ],
        "why": "live кончается на -e — добавляем только d: *lived*."
+      },
+      {
+       "a": [
+        "lives"
+       ],
+       "why": "lives — настоящее время. two years ago — прошлое: *lived*."
       }
      ],
      "retry": {
@@ -1324,10 +1329,15 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "finishd",
+         "finishd"
+        ],
+        "why": "Нужно окончание -ed целиком: *finished*."
+       },
+       {
+        "a": [
          "finishes"
         ],
-        "why": "Нужно окончание -ed: *finished*."
+        "why": "finishes — настоящее время. three days ago — прошлое: *finished*."
        }
       ]
      }
@@ -1423,7 +1433,7 @@ window.LESSON = {
        "before"
       ],
       "extraWhy": {
-       "before": "«Назад» по-английски — *ago*, и оно стоит после срока: three years ago."
+       "before": "«Назад» по-английски — *ago*, и оно стоит после срока: two months ago."
       },
       "why": "Past Simple *opened*, а «назад» — *ago* после срока.",
       "wrong": [

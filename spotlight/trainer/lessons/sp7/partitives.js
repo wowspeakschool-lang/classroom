@@ -165,9 +165,9 @@ window.LESSON = {
         "why": "*a bottle of lemonade* — бутылка лимонада."
        },
        {
-        "l": "a slice of",
-        "r": "cheese",
-        "why": "*a slice of cheese* — ломтик сыра."
+        "l": "a packet of",
+        "r": "crisps",
+        "why": "*a packet of crisps* — пачка чипсов."
        },
        {
         "l": "a kilo of",
@@ -846,6 +846,9 @@ window.LESSON = {
       "bar": "*a bar of* — плитка (шоколада). Чай — *a cup of*."
      },
      "other": "Начни с Can I have a cup.",
+     "alt": [
+      "Please can I have a cup of tea?"
+     ],
      "retry": {
       "ru": "Можно мне стакан молока, пожалуйста?",
       "words": [
@@ -866,7 +869,10 @@ window.LESSON = {
       "extraWhy": {
        "slice": "*a slice of* — ломтик (сыра, пиццы). Молоко — *a glass of*."
       },
-      "other": "Начни с Can I have a glass."
+      "other": "Начни с Can I have a glass.",
+      "alt": [
+       "Please can I have a glass of milk?"
+      ]
      }
     },
     {

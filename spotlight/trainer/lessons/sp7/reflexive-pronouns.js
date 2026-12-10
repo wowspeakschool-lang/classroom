@@ -591,7 +591,7 @@ window.LESSON = {
       "Nurse",
       "Jake"
      ],
-     "scene": "Джек пришёл в медпункт школы.",
+     "scene": "Джейк пришёл в школьный медпункт.",
      "lines": [
       {
        "who": 0,
@@ -604,7 +604,7 @@ window.LESSON = {
         {
          "t": "myself",
          "ok": true,
-         "why": "Джек ушибся сам: I → *myself*."
+         "why": "Джейк ушибся сам: I → *myself*."
         },
         {
          "t": "me",
@@ -619,11 +619,11 @@ window.LESSON = {
         {
          "t": "yourself",
          "ok": true,
-         "why": "Спрашиваем одного Джека — «сам, один»: *by yourself*."
+         "why": "Спрашиваем одного Джейка — «сам, один»: *by yourself*."
         },
         {
          "t": "yourselves",
-         "why": "*yourselves* — когда людей много. Джек один: *by yourself*."
+         "why": "*yourselves* — когда людей много. Джейк один: *by yourself*."
         }
        ]
       },
@@ -661,7 +661,7 @@ window.LESSON = {
         {
          "t": "yourself",
          "ok": true,
-         "why": "Обращаемся к одному Джеку: *yourself*."
+         "why": "Обращаемся к одному Джейку: *yourself*."
         },
         {
          "t": "you",
@@ -779,14 +779,14 @@ window.LESSON = {
      "why": "*hurt himself* — ушибся, *look after himself* — беречь себя, *by himself* — сам. А him — с ним что-то делают другие.",
      "retry": {
       "task": "Нажми на все слова со значением «сам себя» или «сам, один».",
-      "text": "Emma and Kate made a cake by themselves. Their dad helped them a little. Kate burnt herself on the oven, so Emma gave her a plaster. They enjoyed themselves a lot!",
+      "text": "Emma and Kate made a cake by themselves. Their dad watched them and smiled. Kate burnt herself on the oven, so Emma gave her a plaster. They enjoyed themselves a lot!",
       "ok": [
        7,
        16,
        28
       ],
       "notes": {
-       "11": "*them* — папа помогал им, это другой человек.",
+       "11": "*them* — папа смотрел на них, это другой человек.",
        "23": "*her* — Эмма дала пластырь ей, это другой человек."
       },
       "why": "*by themselves* — сами, *burnt herself* — обожглась, *enjoyed themselves* — повеселились. А them, her — с ними что-то делают другие."
