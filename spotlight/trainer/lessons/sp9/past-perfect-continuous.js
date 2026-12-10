@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "Past Perfect Continuous: had been + V-ing — как долго длилось",
  "video": "10+/10+/Past Tenses Review + travel and holidays/25.09 Webinar 10+ Past Tenses review + travel, holidays.mp4",
  "memo": {
-  "rule": "Действие *длилось какое-то время* до другого момента в прошлом? Это *Past Perfect Continuous*: {o:had been} + глагол с {b:-ing}. Часто с {p:for} (сколько времени) и {p:since} (с какого момента).",
+  "rule": "Действие *длилось какое-то время* до другого момента в прошлом? Это *Past Perfect Continuous*: {o:had been} + глагол с {b:‑ing}. Часто с {p:for} (сколько времени) и {p:since} (с какого момента).",
   "table": {
    "head": [
     "",
@@ -19,17 +19,17 @@ window.LESSON = {
    "rows": [
     [
      "{g:+}",
-     "{o:had been} + V{b:-ing}\n(I'd been, they'd been…)",
+     "{o:had been} + V{b:‑ing}\n(I'd been, they'd been…)",
      "We {o:had been} walk{b:ing} for hours when we saw the castle.\nМы шли уже несколько часов, когда увидели замок."
     ],
     [
      "{r:−}",
-     "{r:hadn't} {o:been} + V{b:-ing}",
+     "{r:hadn't} {o:been} + V{b:‑ing}",
      "I {r:hadn't} {o:been} sleep{b:ing} long when the noise started.\nЯ спал совсем недолго, когда начался шум."
     ],
     [
      "?",
-     "*How long had* + кто + {o:been} + V{b:-ing}?",
+     "*How long had* + кто + {o:been} + V{b:‑ing}?",
      "*How long had* you {o:been} wait{b:ing}?\nСколько ты уже ждал?"
     ]
    ]
