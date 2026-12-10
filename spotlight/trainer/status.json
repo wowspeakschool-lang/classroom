@@ -4642,6 +4642,81 @@
     "Past Simple: правильные глаголы — утверждение (-ed)",
     "Past Simple: неправильные глаголы — утверждение"
    ]
+  },
+  {
+   "id": "sp9-relative-clauses-non-defining",
+   "grade": 9,
+   "title": "Relative clauses с запятыми: My aunt, who…; …, which surprised us",
+   "file": "lessons/sp9/relative-clauses-non-defining.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: defining vs non-defining (запятые, без that)",
+    "Relative clauses: that не после запятой и не после предлога",
+    "Relative clauses: which, относящееся ко всему предложению"
+   ]
+  },
+  {
+   "id": "sp9-relative-clauses-of-which",
+   "grade": 9,
+   "title": "Relative clauses: most of whom, some of which, the roof of which",
+   "file": "lessons/sp9/relative-clauses-of-which.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: of which / whose для предметов",
+    "Relative clauses: some of / most of + whom/which/whose"
+   ]
+  },
+  {
+   "id": "sp9-ing-form",
+   "grade": 9,
+   "title": "-ing form: avoid doing, it's no use arguing, look forward to moving",
+   "file": "lessons/sp9/ing-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: после глаголов admit, avoid, consider, deny, fancy, go, imagine, mind, miss, practise, suggest…",
+    "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение",
+    "-ing form: после выражений it's no use, it's (not) worth, can't help, there's no point…",
+    "-ing form: после предлогов (look forward to, be used to, object to…)"
+   ]
+  },
+  {
+   "id": "sp9-ing-subject-spend",
+   "grade": 9,
+   "title": "-ing form: Living here is fun. I spend hours reading.",
+   "file": "lessons/sp9/ing-subject-spend.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: в роли подлежащего",
+    "-ing form: после spend/waste/lose + время/деньги"
+   ]
+  },
+  {
+   "id": "sp9-be-used-to",
+   "grade": 9,
+   "title": "be / get used to + -ing vs used to + V",
+   "file": "lessons/sp9/be-used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: be/get used to + -ing vs used to + V"
+   ]
+  },
+  {
+   "id": "sp9-to-infinitive",
+   "grade": 9,
+   "title": "to-infinitive: decided to move, happy to help, went out to buy",
+   "file": "lessons/sp9/to-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после agree, decide, expect, hope, plan, promise, refuse, want",
+    "to-infinitive: после прилагательных (happy, eager, kind, lucky…); It was kind of you to…",
+    "to-infinitive: цель"
+   ]
   }
  ]
 }

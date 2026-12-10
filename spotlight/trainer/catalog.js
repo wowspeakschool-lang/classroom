@@ -3595,6 +3595,23 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Relative pronouns / Relative clauses",
+       "lessons": [
+        {
+         "id": "sp9-relative-clauses-non-defining",
+         "title": "Relative clauses с запятыми: My aunt, who…; …, which surprised us",
+         "href": "lessons/sp9/relative-clauses-non-defining.html",
+         "video": false
+        },
+        {
+         "id": "sp9-relative-clauses-of-which",
+         "title": "Relative clauses: most of whom, some of which, the roof of which",
+         "href": "lessons/sp9/relative-clauses-of-which.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -3642,6 +3659,35 @@ window.TRAINER_CATALOG = {
          "id": "sp9-indirect-questions",
          "title": "Indirect questions: Could you tell me…? Do you know if…?",
          "href": "lessons/sp9/indirect-questions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Infinitive / -ing form",
+       "lessons": [
+        {
+         "id": "sp9-ing-form",
+         "title": "-ing form: avoid doing, it's no use arguing, look forward to moving",
+         "href": "lessons/sp9/ing-form.html",
+         "video": true
+        },
+        {
+         "id": "sp9-ing-subject-spend",
+         "title": "-ing form: Living here is fun. I spend hours reading.",
+         "href": "lessons/sp9/ing-subject-spend.html",
+         "video": false
+        },
+        {
+         "id": "sp9-be-used-to",
+         "title": "be / get used to + -ing vs used to + V",
+         "href": "lessons/sp9/be-used-to.html",
+         "video": false
+        },
+        {
+         "id": "sp9-to-infinitive",
+         "title": "to-infinitive: decided to move, happy to help, went out to buy",
+         "href": "lessons/sp9/to-infinitive.html",
          "video": true
         }
        ]
