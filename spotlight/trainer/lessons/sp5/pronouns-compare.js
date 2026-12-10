@@ -467,7 +467,7 @@ window.LESSON = {
      ],
      "other": "Рассказывает — кому? Нужна форма «кому?» от we.",
      "retry": {
-      "q": "Our teacher gives ___ a lot of homework. (they)",
+      "q": "Mr Smith gives ___ a lot of homework. (they)",
       "answers": [
        "them"
       ],
