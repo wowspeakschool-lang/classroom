@@ -1841,6 +1841,72 @@
     "Comparatives & Superlatives: наречия — more/most (slowly)",
     "Comparatives & Superlatives: неправильные наречия (well, badly)"
    ]
+  },
+  {
+   "id": "sp5-countable-uncountable",
+   "grade": 5,
+   "title": "Countable / Uncountable nouns: исчисляемые и неисчисляемые",
+   "file": "lessons/sp5/countable-uncountable.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых",
+    "Countable / Uncountable nouns: неисчисляемые — еда и жидкости"
+   ]
+  },
+  {
+   "id": "sp5-some-any",
+   "grade": 5,
+   "title": "some / any: в утверждении, отрицании и вопросе",
+   "file": "lessons/sp5/some-any.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)",
+    "a/an/some/any: any — в отрицаниях",
+    "a/an/some/any: any — в вопросах"
+   ]
+  },
+  {
+   "id": "sp5-some-any-more",
+   "grade": 5,
+   "title": "a/an или some/any? Просьбы и предложения с some",
+   "file": "lessons/sp5/some-any-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a/an/some/any: a/an vs some/any — исчисляемые ед. ч. во всех типах предложений",
+    "a/an/some/any: some в вопросах — просьба и предложение",
+    "a/an/some/any: перевод some — «несколько» / «немного» / не переводится"
+   ]
+  },
+  {
+   "id": "sp5-much-many",
+   "grade": 5,
+   "title": "much / many / a lot of: How much? How many?",
+   "file": "lessons/sp5/much-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+    "much/many/a lot of: much/many — отрицание",
+    "much/many/a lot of: much/many — вопросы",
+    "much/many/a lot of: How much? / How many?"
+   ]
+  },
+  {
+   "id": "sp5-a-few-a-little",
+   "grade": 5,
+   "title": "a few / a little, few / little: немного и мало",
+   "file": "lessons/sp5/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)",
+    "a few/a little: few / little — «мало»",
+    "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"
+   ]
   }
  ]
 }

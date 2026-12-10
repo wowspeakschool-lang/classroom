@@ -722,7 +722,7 @@ window.LESSON = {
    "hint": "Ищи глаголы в форме am / is / are + -ing. Глаголы про «обычно, часто» не отмечай.",
    "items": [
     {
-     "task": "Нажми на глаголы, которые говорят о том, что происходит *сейчас или сегодня*, а не обычно.",
+     "task": "Нажми на глаголы, которые говорят о том, что происходит *сейчас или сегодня*, а не обычно. Помощники am / is / are не отмечай — только сам глагол.",
      "text": "Tom usually wears jeans, but today he's wearing a suit. It's his sister's wedding! He often plays football on Saturdays, but at the moment he's dancing. Look, his granny is singing too!",
      "ok": [
       7,
@@ -731,14 +731,17 @@ window.LESSON = {
      ],
      "notes": {
       "2": "*wears* — обычно (usually) → Present Simple. Это не «сейчас».",
+      "6": "*he's* = he is — это помощник. Отмечай сам глагол: *wearing*.",
       "7": "*wearing* — сегодня, не как обычно → he's wearing.",
       "16": "*plays* — часто (often) → Present Simple. Это не «сейчас».",
+      "24": "*he's* = he is — это помощник. Отмечай сам глагол: *dancing*.",
       "25": "*dancing* — в данный момент → he's dancing.",
+      "29": "*is* — помощник. Отмечай сам глагол: *singing*.",
       "30": "*singing* — Look! — прямо сейчас → is singing."
      },
      "why": "Сейчас: he's wearing, he's dancing, is singing. Обычно: wears, plays.",
      "retry": {
-      "task": "Нажми на глаголы, которые говорят о том, что происходит *сейчас или временно*, а не обычно.",
+      "task": "Нажми на глаголы, которые говорят о том, что происходит *сейчас или временно*, а не обычно. Помощники am / is / are не отмечай — только сам глагол.",
       "text": "My mum usually drives to work, but this week she's walking. Her car is at the garage. Look, it's raining now! I hope she's wearing her raincoat. She always takes an umbrella.",
       "ok": [
        10,
@@ -747,6 +750,7 @@ window.LESSON = {
       ],
       "notes": {
        "3": "*drives* — обычно (usually) → Present Simple. Это не «сейчас».",
+       "9": "*she's* = she is — это помощник. Отмечай сам глагол: *walking*.",
        "10": "*walking* — только на этой неделе, временно → she's walking.",
        "19": "*raining* — Look! — прямо сейчас → it's raining.",
        "24": "*wearing* — надет ли плащ сейчас → she's wearing.",

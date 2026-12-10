@@ -1347,6 +1347,61 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 8 · Special days",
+     "topics": [
+      {
+       "topic": "Countable / Uncountable nouns",
+       "lessons": [
+        {
+         "id": "sp5-countable-uncountable",
+         "title": "Countable / Uncountable nouns: исчисляемые и неисчисляемые",
+         "href": "lessons/sp5/countable-uncountable.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "a/an/some/any",
+       "lessons": [
+        {
+         "id": "sp5-some-any",
+         "title": "some / any: в утверждении, отрицании и вопросе",
+         "href": "lessons/sp5/some-any.html",
+         "video": true
+        },
+        {
+         "id": "sp5-some-any-more",
+         "title": "a/an или some/any? Просьбы и предложения с some",
+         "href": "lessons/sp5/some-any-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "much/many/a lot of",
+       "lessons": [
+        {
+         "id": "sp5-much-many",
+         "title": "much / many / a lot of: How much? How many?",
+         "href": "lessons/sp5/much-many.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp5-a-few-a-little",
+         "title": "a few / a little, few / little: немного и мало",
+         "href": "lessons/sp5/a-few-a-little.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 9 · Modern living",
      "topics": [
       {
