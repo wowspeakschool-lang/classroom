@@ -4093,6 +4093,52 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Reported Speech",
+       "lessons": [
+        {
+         "id": "sp9-reported-modals",
+         "title": "Reported Speech: can → could, may → might, must → had to",
+         "href": "lessons/sp9/reported-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reported-modals-more",
+         "title": "Reported Speech: will → would, Shall I…? → offered; should не меняется",
+         "href": "lessons/sp9/reported-modals-more.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reported-commands",
+         "title": "Reported commands and requests: told me to…, asked me not to…, suggested going",
+         "href": "lessons/sp9/reported-commands.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reported-questions",
+         "title": "Reported questions: He asked where I lived. She asked if I was OK.",
+         "href": "lessons/sp9/reported-questions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reporting verbs",
+       "lessons": [
+        {
+         "id": "sp9-reporting-verbs",
+         "title": "Reporting verbs: He refused to help. She warned me not to go.",
+         "href": "lessons/sp9/reporting-verbs.html",
+         "video": false
+        },
+        {
+         "id": "sp9-reporting-verbs-more",
+         "title": "Reporting verbs: He denied taking it. She explained how to… I wondered where…",
+         "href": "lessons/sp9/reporting-verbs-more.html",
+         "video": false
+        }
+       ]
       }
      ]
     }

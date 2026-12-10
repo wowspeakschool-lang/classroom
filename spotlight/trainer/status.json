@@ -5275,6 +5275,85 @@
     "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»",
     "a few/a little: very few / very little"
    ]
+  },
+  {
+   "id": "sp9-reported-modals",
+   "grade": 9,
+   "title": "Reported Speech: can → could, may → might, must → had to",
+   "file": "lessons/sp9/reported-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: can → could / would be able to",
+    "Reported Speech: modal verbs: may → might/could",
+    "Reported Speech: modal verbs: must → had to (обязанность) / must (вывод)",
+    "Reported Speech: modal verbs: needn't → didn't need to / didn't have to / wouldn't have to"
+   ]
+  },
+  {
+   "id": "sp9-reported-modals-more",
+   "grade": 9,
+   "title": "Reported Speech: will → would, Shall I…? → offered; should не меняется",
+   "file": "lessons/sp9/reported-modals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: will/shall → would",
+    "Reported Speech: modal verbs: shall → should / would / offered",
+    "Reported Speech: modal verbs: не меняются (would, could, used to, mustn't, should, might, ought to, had better)"
+   ]
+  },
+  {
+   "id": "sp9-reported-commands",
+   "grade": 9,
+   "title": "Reported commands and requests: told me to…, asked me not to…, suggested going",
+   "file": "lessons/sp9/reported-commands.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported commands: приказы — order/tell + sb + (not) to-inf",
+    "Reported requests: ask/beg + sb + (not) to-inf",
+    "Reported advice: advise + sb + (not) to-inf",
+    "Reported suggestions: suggest + -ing / that sb (should) …"
+   ]
+  },
+  {
+   "id": "sp9-reported-questions",
+   "grade": 9,
+   "title": "Reported questions: He asked where I lived. She asked if I was OK.",
+   "file": "lessons/sp9/reported-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported questions: специальные вопросы — то же вопросительное слово",
+    "Reported questions: общие вопросы — if/whether",
+    "Reported questions: прямой порядок слов, без «?», без please/well/oh"
+   ]
+  },
+  {
+   "id": "sp9-reporting-verbs",
+   "grade": 9,
+   "title": "Reporting verbs: He refused to help. She warned me not to go.",
+   "file": "lessons/sp9/reporting-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + to-inf (agree, claim, offer, promise, refuse, threaten…)",
+    "Reporting verbs: + sb + to-inf (advise, allow, encourage, order, remind, warn…)"
+   ]
+  },
+  {
+   "id": "sp9-reporting-verbs-more",
+   "grade": 9,
+   "title": "Reporting verbs: He denied taking it. She explained how to… I wondered where…",
+   "file": "lessons/sp9/reporting-verbs-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + (предлог +) -ing (accuse sb of, apologise for, deny, insist on, suggest…)",
+    "Reporting verbs: + that-clause (agree, claim, explain, inform sb, promise…)",
+    "Reporting verbs: explain/wonder + вопросительное слово (+ to-inf / clause)"
+   ]
   }
  ]
 }

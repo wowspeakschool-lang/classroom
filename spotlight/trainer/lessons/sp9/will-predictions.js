@@ -1031,7 +1031,7 @@ window.LESSON = {
        "brief": "will — без -s."
       },
       {
-       "s": "«The bag looks heavy. I'll help you.» — это решение, принятое прямо сейчас.",
+       "s": "Фраза «The bag looks heavy. I'll help you.» — это решение, принятое прямо сейчас.",
        "ok": true,
        "why": "Да: человек увидел тяжёлую сумку и тут же решил помочь.",
        "brief": "Решение на ходу."
@@ -1064,7 +1064,7 @@ window.LESSON = {
         "brief": "Один will для всех."
        },
        {
-        "s": "«I'm sure you'll love it» — это решение прямо сейчас.",
+        "s": "Фраза «I'm sure you'll love it» — это решение прямо сейчас.",
         "ok": false,
         "why": "*I'm sure* — уверенность в будущем: это предсказание.",
         "brief": "Это предсказание."
@@ -1082,7 +1082,7 @@ window.LESSON = {
         "brief": "will probably."
        },
        {
-        "s": "«I'm cold. — I'll close the window.» — это предсказание.",
+        "s": "Фраза «I'm cold. — I'll close the window.» — это предсказание.",
         "ok": false,
         "why": "Человек узнал, что другу холодно, и тут же решил закрыть окно — это решение.",
         "brief": "Это решение."

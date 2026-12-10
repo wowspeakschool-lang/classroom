@@ -473,7 +473,7 @@ window.LESSON = {
       "Jenny",
       "Mark"
      ],
-     "scene": "Дженни и Марк поднялись на гору вместе с группой и звонят друг другу по рации.",
+     "scene": "Дженни с группой поднялась на гору. Марк ждёт их внизу, в лагере, и они говорят по рации.",
      "lines": [
       {
        "who": 0,
@@ -511,11 +511,11 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Did you take photos?"
+       "t": "Is everybody OK?"
       },
       {
        "who": 0,
-       "t": "Of course! ___ them has a phone.",
+       "t": "Yes! ___ them is taking photos.",
        "opts": [
         {
          "t": "Each of",
@@ -530,7 +530,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Be careful on the way down. Hold the rope with ___ hand!",
+       "t": "Be careful on the way down. Wear a glove on ___ hand — the rope is cold!",
        "opts": [
         {
          "t": "each",

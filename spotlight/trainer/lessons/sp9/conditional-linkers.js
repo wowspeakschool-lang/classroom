@@ -12,38 +12,31 @@ window.LESSON = {
   "table": {
    "head": [
     "Связка",
-    "По-русски",
     "Пример"
    ],
    "rows": [
     [
-     "{b:unless}",
-     "если *не*",
+     "{b:unless}\nесли *не*",
      "Don't swim {b:unless} there's a lifeguard.\nНе плавай, если нет спасателя."
     ],
     [
-     "{b:provided / providing (that)}\n{b:as long as}\n{b:on condition (that)}",
-     "только *при условии, что*",
+     "{b:provided / providing (that)}\n{b:as long as}\n{b:on condition (that)}\nтолько *при условии, что*",
      "You can go {b:as long as} you {g:call} us.\nМожешь пойти, только если позвонишь нам."
     ],
     [
-     "{b:even if}",
-     "*даже если*",
+     "{b:even if}\n*даже если*",
      "I'll go {b:even if} it rains.\nЯ пойду, даже если будет дождь."
     ],
     [
-     "{b:what if}\n{b:supposing}",
-     "*а что, если…?*\n*предположим*",
+     "{b:what if / supposing}\n*а что, если…? предположим*",
      "{b:What if} the lift stops?\nА что, если лифт застрянет?"
     ],
     [
-     "{b:but for} + сущ.",
-     "*если бы не*",
+     "{b:but for} + сущ.\n*если бы не*",
      "{b:But for} the map, we would have got lost.\nЕсли бы не карта, мы бы заблудились."
     ],
     [
-     "{b:otherwise}\n{b:or else}",
-     "*иначе, а то*",
+     "{b:otherwise / or else}\n*иначе, а то*",
      "Take a coat, {b:otherwise} you'll get cold.\nВозьми куртку, а то замёрзнешь."
     ]
    ]
@@ -52,24 +45,20 @@ window.LESSON = {
    {
     "title": "will / would / should после if",
     "head": [
-     "",
      "Зачем",
      "Пример"
     ],
     "rows": [
      [
-      "{p:will}\n{p:would}",
-      "вежливая *просьба*",
+      "{p:will / would}\nвежливая *просьба*",
       "If you {p:would} follow me, …\nПройдите, пожалуйста, за мной, …"
      ],
      [
-      "{p:will}",
-      "*раздражение*: кто-то упорно так делает",
+      "{p:will}\n*раздражение*: кто-то упорно так делает",
       "If you {p:will} leave the door open, the cat gets out!\nРаз ты всё время оставляешь дверь открытой, кошка убегает!"
      ],
      [
-      "{p:should}",
-      "*сомнение*: «если вдруг»",
+      "{p:should}\n*сомнение*: «если вдруг»",
       "If you {p:should} see a fire, call 999.\nЕсли вдруг увидишь пожар, звони 999."
      ]
     ]

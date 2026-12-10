@@ -326,6 +326,7 @@ window.LESSON = {
      "q": "Don't worry about the broken window. I ___ (have) it replaced tomorrow.",
      "answers": [
       "will have",
+      "'ll have",
       "am going to have"
      ],
      "why": "Будущее (tomorrow): *will have* it replaced.",
@@ -348,6 +349,7 @@ window.LESSON = {
       "q": "The car is dirty. We ___ (have) it washed next weekend.",
       "answers": [
        "will have",
+       "'ll have",
        "are going to have"
       ],
       "why": "Будущее (next weekend): *will have* it washed.",
