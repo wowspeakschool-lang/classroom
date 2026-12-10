@@ -478,7 +478,7 @@ window.LESSON = {
        },
        {
         "a": [
-         "are going to geting"
+         "are going to getting"
         ],
         "why": "После *going to* — глагол без -ing."
        },
