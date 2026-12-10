@@ -51,7 +51,7 @@ window.LESSON = {
       "want{o:ed} «вонтид»\nvisit{o:ed} «визитид»"
      ],
      [
-      "{b:«т»} /t/\nпосле *p, k, s, sh, ch*",
+      "{b:«т»} /t/\nпосле *p, k, f, s, x, sh, ch*",
       "jump{o:ed} «джампт»\nwash{o:ed} «уошт»"
      ],
      [

@@ -632,6 +632,78 @@
     "Possessive adjectives: формы my, your, his, her, its, our, their",
     "Possessive adjectives: значение — принадлежность и отношения между людьми"
    ]
+  },
+  {
+   "id": "sp3-can-ability",
+   "grade": 3,
+   "title": "can, can't, cannot: что умеют звери",
+   "file": "lessons/sp3/can-ability.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (ability): значение — умение; утверждение can + глагол без to",
+    "can (ability): отрицание — cannot / can't"
+   ]
+  },
+  {
+   "id": "sp3-can-questions",
+   "grade": 3,
+   "title": "Can it swim? Yes, it can",
+   "file": "lessons/sp3/can-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (ability): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp3-its-got-its",
+   "grade": 3,
+   "title": "It's got или It's?",
+   "file": "lessons/sp3/its-got-its.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: It's got (= It has got) vs It's (= It is)"
+   ]
+  },
+  {
+   "id": "sp3-present-simple-s",
+   "grade": 3,
+   "title": "he plays, she watches, he studies",
+   "file": "lessons/sp3/present-simple-s.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)",
+    "Present Simple: произношение окончания -s/-es (/s/, /z/, /ɪz/)"
+   ]
+  },
+  {
+   "id": "sp3-this-that-these-those",
+   "grade": 3,
+   "title": "this, that, these, those",
+   "file": "lessons/sp3/this-that-these-those.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Demonstratives (this/that/these/those): this — these (ед. и мн. ч.)",
+    "Demonstratives (this/that/these/those): that — those (ед. и мн. ч.)",
+    "Demonstratives (this/that/these/those): this/these vs that/those — близко vs далеко"
+   ]
+  },
+  {
+   "id": "sp3-possessive-s-whose",
+   "grade": 3,
+   "title": "Whose is it? — It's Lulu's",
+   "file": "lessons/sp3/possessive-s-whose.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Possessive case ('s): 's в ед. ч. — принадлежность",
+    "Possessive case ('s): вопрос Whose?",
+    "Question words: Whose? — чья вещь"
+   ]
   }
  ]
 }

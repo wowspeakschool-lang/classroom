@@ -383,8 +383,8 @@
         for (i = 0; i < n; i++) {
           var p = it.pairs[i];
           if (pairOf[i] === i) fb.push(line('ok', '<b>' + fmt(p.l) + '</b> — ' + fmt(p.r) + (/[.?!]$/.test(p.r) ? ' ' : '. ') + fmt(p.why)));
-          else fb.push(line('bad', '<b>' + fmt(p.l) + '</b> — не ' + q(it.pairs[pairOf[i]].r.replace(/\*/g, '')) +
-            ', а ' + q(p.r.replace(/\*/g, '')) + '. ' + fmt(p.why)));
+          else fb.push(line('bad', '<b>' + fmt(p.l) + '</b> — не ' + q(it.pairs[pairOf[i]].r.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) +
+            ', а ' + q(p.r.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + '. ' + fmt(p.why)));
         }
         return { frac: good / n, fb: fb };
       }
@@ -445,7 +445,7 @@
           if (ok) good++; else bad.push(cd);
         });
         var fb = bad.map(function (cd) {
-          return line('bad', q(cd.t.replace(/\*/g, '')) + ' — в столбик ' + q(it.cols[cd.c].replace(/\*/g, '')) + '. ' + fmt(cd.why));
+          return line('bad', q(cd.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + ' — в столбик ' + q(it.cols[cd.c].replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + '. ' + fmt(cd.why));
         });
         if (!bad.length) fb.push(line('ok', 'Все карточки на своих местах.'));
         if (it.why) fb.push(line('info', fmt(it.why)));
@@ -574,7 +574,7 @@
           if (!ok) picked.classList.add('wrong');
           R.row.classList.add(ok ? 'tf-ok' : 'tf-bad');
           var truth = r.ok ? labels[0] : labels[1];
-          var s = q(r.s.replace(/\*/g, ''));
+          var s = q(r.s.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' '));
           if (ok) { good++; fb.push(line('ok', s + ' — ' + esc(truth.toLowerCase()) + '. ' + fmt(r.brief || r.why))); }
           else fb.push(line('bad', s + ' — не ' + esc(labels[ans[i] ? 0 : 1].toLowerCase()) + ', а <b>' + esc(truth.toLowerCase()) + '</b>. ' + fmt(r.why)));
         });
@@ -686,9 +686,9 @@
           if (!ok) g.btns[g.sel].classList.add('wrong');
           g.node.classList.add(ok ? 'right' : 'wrong');
           var c = g.ln.opts[ci], s = g.ln.opts[g.sel];
-          var full = esc(g.name) + ': ' + fmt(g.ln.t.replace('___', '*' + c.t.replace(/\*/g, '') + '*'));
+          var full = esc(g.name) + ': ' + fmt(g.ln.t.replace('___', '*' + c.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ') + '*'));
           if (ok) { good++; fb.push(line('ok', full + ' — ' + fmt(c.why))); }
-          else fb.push(line('bad', esc(g.name) + ': твой ответ ' + qd(s.t.replace(/\*/g, '')) + fmt(s.why) +
+          else fb.push(line('bad', esc(g.name) + ': твой ответ ' + qd(s.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + fmt(s.why) +
             '<br>Правильно: ' + full + ' — ' + fmt(c.why)));
         });
         if (it.why) fb.push(line('info', fmt(it.why)));
@@ -723,9 +723,9 @@
         btns[ci].classList.add('right');
         if (!ok) btns[sel].classList.add('wrong');
         var c = it.cards[ci], s = it.cards[sel];
-        var fb = ok ? [line('ok', 'Лишнее — ' + qd(c.t.replace(/\*/g, '')) + fmt(c.why))]
-          : [line('bad', 'Ты выбрал(-а) ' + q(s.t.replace(/\*/g, '')) + ', но оно подходит к остальным. ' + fmt(s.why)),
-             line('ok', 'Лишнее — ' + qd(c.t.replace(/\*/g, '')) + fmt(c.why))];
+        var fb = ok ? [line('ok', 'Лишнее — ' + qd(c.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + fmt(c.why))]
+          : [line('bad', 'Ты выбрал(-а) ' + q(s.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + ', но оно подходит к остальным. ' + fmt(s.why)),
+             line('ok', 'Лишнее — ' + qd(c.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + fmt(c.why))];
         if (it.why) fb.push(line('info', fmt(it.why)));
         return { frac: ok ? 1 : 0, fb: fb };
       }

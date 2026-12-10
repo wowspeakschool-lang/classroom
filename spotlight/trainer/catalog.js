@@ -434,6 +434,28 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Demonstratives (this/that/these/those)",
+       "lessons": [
+        {
+         "id": "sp3-this-that-these-those",
+         "title": "this, that, these, those",
+         "href": "lessons/sp3/this-that-these-those.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Possessive case ('s)",
+       "lessons": [
+        {
+         "id": "sp3-possessive-s-whose",
+         "title": "Whose is it? — It's Lulu's",
+         "href": "lessons/sp3/possessive-s-whose.html",
+         "video": true
+        }
+       ]
       }
      ]
     },
@@ -464,6 +486,50 @@ window.TRAINER_CATALOG = {
          "id": "sp3-plurals-irregular",
          "title": "men, children, teeth, mice, sheep",
          "href": "lessons/sp3/plurals-irregular.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (ability)",
+       "lessons": [
+        {
+         "id": "sp3-can-ability",
+         "title": "can, can't, cannot: что умеют звери",
+         "href": "lessons/sp3/can-ability.html",
+         "video": false
+        },
+        {
+         "id": "sp3-can-questions",
+         "title": "Can it swim? Yes, it can",
+         "href": "lessons/sp3/can-questions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "have got",
+       "lessons": [
+        {
+         "id": "sp3-its-got-its",
+         "title": "It's got или It's?",
+         "href": "lessons/sp3/its-got-its.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 8 · Day by day",
+     "topics": [
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp3-present-simple-s",
+         "title": "he plays, she watches, he studies",
+         "href": "lessons/sp3/present-simple-s.html",
          "video": false
         }
        ]

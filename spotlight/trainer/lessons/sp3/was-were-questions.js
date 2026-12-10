@@ -152,9 +152,9 @@ window.LESSON = {
         "why": "*she* — она одна: Was she at the park?"
        },
        {
-        "t": "… we late?",
+        "t": "… we at the zoo?",
         "c": 1,
-        "why": "*we* — нас много: Were we late?"
+        "why": "*we* — нас много: Were we at the zoo?"
        },
        {
         "t": "… Chuckles in the garden?",

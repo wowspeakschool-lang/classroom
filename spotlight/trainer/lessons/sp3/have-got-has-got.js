@@ -270,14 +270,14 @@ window.LESSON = {
    "items": [
     {
      "names": [
-      "Larry",
-      "Lulu"
+      "Lulu",
+      "Larry"
      ],
-     "scene": "Ларри и Лулу рассказывают друг другу о своих питомцах.",
+     "scene": "Лулу и Ларри рассказывают друг другу о своих питомцах.",
      "lines": [
       {
        "who": 0,
-       "t": "Lulu, I ___ got a new pet! It's a rabbit.",
+       "t": "Larry, I ___ got a new pet! It's a rabbit.",
        "opts": [
         {
          "t": "have",
@@ -606,7 +606,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все *has, have, hasn't, haven't*, которые стоят неправильно.",
-     "text": "Larry has got a parrot. It have got a long red tail. Lulu and Larry haven't got a cat. Nanny Shine haven't got a pet.",
+     "text": "Larry has got a parrot. It have got a long red tail. Lulu and Larry haven't got a cat. Nanny Shine haven't got a horse.",
      "ok": [
       6,
       21
@@ -615,7 +615,7 @@ window.LESSON = {
       "1": "Ларри один — *has got* стоит правильно.",
       "6": "Попугай один (*it*) — нужно *has got*: It has got a long red tail.",
       "15": "Лулу и Ларри — их двое (*they*), *haven't got* стоит правильно.",
-      "21": "Нэнни Шайн одна (*she*) — нужно *hasn't got*: Nanny Shine hasn't got a pet."
+      "21": "Нэнни Шайн одна (*she*) — нужно *hasn't got*: Nanny Shine hasn't got a horse."
      },
      "why": "Один (he, she, it, Ларри, попугай) — *has* / *hasn't*. I, you, we, they и двое (Lulu and Larry) — *have* / *haven't*.",
      "retry": {
