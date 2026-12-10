@@ -4074,6 +4074,18 @@ window.TRAINER_CATALOG = {
          "title": "Question tags: That's…, isn't it? и have",
          "href": "lessons/sp9/question-tags-more.html",
          "video": false
+        },
+        {
+         "id": "sp9-question-tags",
+         "title": "Question tags: wasn't it? can't you? didn't they?",
+         "href": "lessons/sp9/question-tags.html",
+         "video": true
+        },
+        {
+         "id": "sp9-question-tags-special",
+         "title": "I'm right, aren't I? Let's go, shall we?",
+         "href": "lessons/sp9/question-tags-special.html",
+         "video": true
         }
        ]
       },
@@ -4136,6 +4148,40 @@ window.TRAINER_CATALOG = {
          "id": "sp9-reporting-verbs-more",
          "title": "Reporting verbs: He denied taking it. She explained how to… I wondered where…",
          "href": "lessons/sp9/reporting-verbs-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Determiners (every / each)",
+       "lessons": [
+        {
+         "id": "sp9-every-each",
+         "title": "every / each: every student has, each player gets",
+         "href": "lessons/sp9/every-each.html",
+         "video": true
+        },
+        {
+         "id": "sp9-every-each-more",
+         "title": "each of us, every one of them, each hand",
+         "href": "lessons/sp9/every-each-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Indefinite pronouns (some-/any-/no-/every-)",
+       "lessons": [
+        {
+         "id": "sp9-indefinite-pronouns",
+         "title": "somebody, anything, nowhere; hardly any",
+         "href": "lessons/sp9/indefinite-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp9-indefinite-pronouns-more",
+         "title": "Anyone can do it. Everybody is here.",
+         "href": "lessons/sp9/indefinite-pronouns-more.html",
          "video": false
         }
        ]

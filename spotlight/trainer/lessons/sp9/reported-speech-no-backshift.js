@@ -40,8 +40,8 @@ window.LESSON = {
   },
   "mistakes": [
    {
-    "bad": "\"I'm cold.\" → Tom says he was cold.",
-    "good": "Tom says he is cold.",
+    "bad": "Tom says he was cold now.",
+    "good": "Tom says he is cold now.",
     "why": "*says* — вводим в настоящем, время не меняем."
    },
    {
@@ -50,9 +50,9 @@ window.LESSON = {
     "why": "Это истина на все времена — время не меняем."
    },
    {
-    "bad": "\"If I had money, I would buy a car.\" → He said if he had had money, he would have bought a car.",
+    "bad": "He said if he had had money, he would have bought a car.",
     "good": "He said if he had money, he would buy a car.",
-    "why": "if-предложение 2-го типа в пересказе не меняется."
+    "why": "Он сказал «If I had money, I would buy a car» — 2-й тип в пересказе не меняется."
    }
   ],
   "remember": "Шаг назад нужен, только если вводим словом *said* и это {r:не} истина, {r:не} if-предложение 2–3 типа и {r:не} то, что после wish.",

@@ -5354,6 +5354,82 @@
     "Reporting verbs: + that-clause (agree, claim, explain, inform sb, promise…)",
     "Reporting verbs: explain/wonder + вопросительное слово (+ to-inf / clause)"
    ]
+  },
+  {
+   "id": "sp9-every-each",
+   "grade": 9,
+   "title": "every / each: every student has, each player gets",
+   "file": "lessons/sp9/every-each.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Determiners (every/each): every + ед. ч. — вся группа (= all)",
+    "Determiners (every/each): each + ед. ч. — каждый в отдельности"
+   ]
+  },
+  {
+   "id": "sp9-every-each-more",
+   "grade": 9,
+   "title": "each of us, every one of them, each hand",
+   "file": "lessons/sp9/every-each-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Determiners (every/each): each (one) of / every one of",
+    "Determiners (every/each): every vs each — о двух vs о трёх и более"
+   ]
+  },
+  {
+   "id": "sp9-indefinite-pronouns",
+   "grade": 9,
+   "title": "somebody, anything, nowhere; hardly any",
+   "file": "lessons/sp9/indefinite-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: производные — люди, вещи, места (somebody, anything, nowhere)",
+    "Indefinite pronouns: no- вместо not any (глагол утвердительный)",
+    "Indefinite pronouns: hardly any"
+   ]
+  },
+  {
+   "id": "sp9-indefinite-pronouns-more",
+   "grade": 9,
+   "title": "Anyone can do it. Everybody is here.",
+   "file": "lessons/sp9/indefinite-pronouns-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: any в утверждении = «любой, неважно кто/что»",
+    "Indefinite pronouns: every + ед. ч.; everybody, everything, everywhere",
+    "Indefinite pronouns: глагол после производных — в ед. ч."
+   ]
+  },
+  {
+   "id": "sp9-question-tags",
+   "grade": 9,
+   "title": "Question tags: wasn't it? can't you? didn't they?",
+   "file": "lessons/sp9/question-tags.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question tags: образование — вспомогательный глагол + местоимение (do/does)",
+    "Question tags: с be и модальными глаголами (isn't she, can't she)",
+    "Question tags: утверждение → отрицательный хвост, отрицание → утвердительный"
+   ]
+  },
+  {
+   "id": "sp9-question-tags-special",
+   "grade": 9,
+   "title": "I'm right, aren't I? Let's go, shall we?",
+   "file": "lessons/sp9/question-tags-special.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Question tags: I am → aren't I?",
+    "Question tags: Let's → shall we? / Let me → will you?",
+    "Question tags: повелительное наклонение → will you?"
+   ]
   }
  ]
 }
