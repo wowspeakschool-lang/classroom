@@ -1644,6 +1644,61 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Plurals (irregular)",
+       "lessons": [
+        {
+         "id": "sp6-plurals-irregular",
+         "title": "Исключения: men, women, children, feet, teeth, mice",
+         "href": "lessons/sp6/plurals-irregular.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "have got",
+       "lessons": [
+        {
+         "id": "sp6-have-got",
+         "title": "have got: I've got, she hasn't got, Have you got…?",
+         "href": "lessons/sp6/have-got.html",
+         "video": false
+        },
+        {
+         "id": "sp6-have-got-uses",
+         "title": "have got: She's got blue eyes. I've got two cousins.",
+         "href": "lessons/sp6/have-got-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "to be (Present)",
+       "lessons": [
+        {
+         "id": "sp6-to-be",
+         "title": "to be: am / is / are, isn't, Are you…?",
+         "href": "lessons/sp6/to-be.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 2 · Here we are!",
+     "topics": [
+      {
+       "topic": "Ordinal numbers",
+       "lessons": [
+        {
+         "id": "sp6-ordinal-numbers",
+         "title": "Порядковые числа: first, twelfth, the 21st of May",
+         "href": "lessons/sp6/ordinal-numbers.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

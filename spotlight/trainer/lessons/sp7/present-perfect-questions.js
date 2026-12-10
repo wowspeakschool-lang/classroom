@@ -1058,7 +1058,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова с ошибкой.",
-     "text": "Hi Mum! We haven't went canoeing yet because it's raining. Has you sent my trainers? Ben hasn't call his parents, he's lost his phone. Have you seen my blog? It's great!",
+     "text": "Hi Mum! We haven't went canoeing yet because it's raining. Has you sent my trainers? Ben hasn't call his parents because he's lost his phone. Have you seen my blog?",
      "ok": [
       4,
       10,
@@ -1070,8 +1070,8 @@ window.LESSON = {
       "10": "Ошибка: с you — *Have*: Have you sent…?",
       "16": "*hasn't* — верно: Ben (he) hasn't.",
       "17": "Ошибка: после hasn't нужна V3: hasn't *called*.",
-      "24": "*Have* — верно: Have you…?",
-      "26": "*seen* — верно: V3 от see."
+      "25": "*Have* — верно: Have you…?",
+      "27": "*seen* — верно: V3 от see."
      },
      "why": "Отрицание и вопрос: have / has (he / she / it — has) + V3.",
      "retry": {

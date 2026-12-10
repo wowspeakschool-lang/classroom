@@ -19,7 +19,7 @@ window.LESSON = {
     [
      "{p:think}",
      "I {b:think} it's great.\nЯ *считаю*, это здорово.",
-     "I {o:'m thinking} about the trip.\nЯ *обдумываю* поездку."
+     "{o:I'm thinking} about the trip.\nЯ *обдумываю* поездку."
     ],
     [
      "{p:have}",
@@ -29,7 +29,7 @@ window.LESSON = {
     [
      "{p:see}",
      "I {b:see} what you mean.\nЯ *понимаю*, о чём ты.",
-     "I {o:'m seeing} Kate later.\nЯ *встречаюсь* с Кейт позже."
+     "{o:I'm seeing} Kate later.\nЯ *встречаюсь* с Кейт позже."
     ],
     [
      "{p:taste}",
@@ -63,11 +63,11 @@ window.LESSON = {
     "rows": [
      [
       "{g:look}\n(внешность)",
-      "You {b:look} great! = You {o:'re looking} great!\nТы отлично выглядишь!"
+      "You {b:look} great! = {o:You're looking} great!\nТы отлично выглядишь!"
      ],
      [
       "{g:feel}\n(самочувствие)",
-      "I {b:feel} tired. = I {o:'m feeling} tired.\nЯ чувствую себя уставшим."
+      "I {b:feel} tired. = {o:I'm feeling} tired.\nЯ чувствую себя уставшим."
      ],
      [
       "{g:hurt, ache}\n(боль)",

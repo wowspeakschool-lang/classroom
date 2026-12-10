@@ -2211,6 +2211,69 @@
     "Past Simple: значение — действие в прошлом (yesterday, ago)",
     "Past Simple: орфография -ed"
    ]
+  },
+  {
+   "id": "sp6-plurals-irregular",
+   "grade": 6,
+   "title": "Исключения: men, women, children, feet, teeth, mice",
+   "file": "lessons/sp6/plurals-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"
+   ]
+  },
+  {
+   "id": "sp6-have-got",
+   "grade": 6,
+   "title": "have got: I've got, she hasn't got, Have you got…?",
+   "file": "lessons/sp6/have-got.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: утверждение — have got / has got (полные и краткие формы)",
+    "have got: значение — принадлежность (иметь)",
+    "have got: отрицание — haven't got / hasn't got",
+    "have got: вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp6-have-got-uses",
+   "grade": 6,
+   "title": "have got: She's got blue eyes. I've got two cousins.",
+   "file": "lessons/sp6/have-got-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have got: значение — описание внешности людей, животных, предметов",
+    "have got: значение — родственные отношения"
+   ]
+  },
+  {
+   "id": "sp6-to-be",
+   "grade": 6,
+   "title": "to be: am / is / are, isn't, Are you…?",
+   "file": "lessons/sp6/to-be.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to be (Present): утверждение — am/is/are, полные и краткие формы",
+    "to be (Present): отрицание — am not / isn't / aren't",
+    "to be (Present): вопросы и краткие ответы"
+   ]
+  },
+  {
+   "id": "sp6-ordinal-numbers",
+   "grade": 6,
+   "title": "Порядковые числа: first, twelfth, the 21st of May",
+   "file": "lessons/sp6/ordinal-numbers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Ordinal numbers: first, second, third и составные (21st, 22nd)",
+    "Ordinal numbers: образование с -th и орфография (fifth, ninth, twelfth, twentieth)",
+    "Ordinal numbers: с артиклем the и даты"
+   ]
   }
  ]
 }
