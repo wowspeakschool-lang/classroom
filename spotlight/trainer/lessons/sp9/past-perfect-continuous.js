@@ -656,20 +656,20 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Two hours! ___ in the cold all that time?",
+        "t": "Two hours! ___ around in the dark all that time?",
         "opts": [
          {
-          "t": "Had you been standing",
+          "t": "Had you been walking",
           "ok": true,
           "why": "Вопрос в Past Perfect Continuous: *Had* + you + *been* + V-ing?"
          },
          {
-          "t": "Have you been standing",
-          "why": "*Have you been* — о том, что длится до сих пор. А это было в прошлом: *Had you been standing*?"
+          "t": "Have you been walking",
+          "why": "*Have you been* — о том, что длится до сих пор. А это было в прошлом: *Had you been walking*?"
          },
          {
-          "t": "Had you standing",
-          "why": "Пропущено *been*: Had you *been* standing?"
+          "t": "Had you walking",
+          "why": "Пропущено *been*: Had you *been* walking?"
          }
         ]
        },
@@ -680,7 +680,7 @@ window.LESSON = {
          {
           "t": "since",
           "ok": true,
-          "why": "Десять часов — момент, с которого стояли: *since*."
+          "why": "Десять часов — момент, с которого ходили: *since*."
          },
          {
           "t": "for",
@@ -714,7 +714,9 @@ window.LESSON = {
       "The tourists had been waiting for the guide for an hour when he finally arrived.",
       "The tourists had been waiting for the guide for an hour before he finally arrived.",
       "The tourists had been waiting for an hour when the guide finally arrived.",
-      "The tourists had been waiting for an hour before the guide finally arrived."
+      "The tourists had been waiting for an hour before the guide finally arrived.",
+      "The tourists had been waiting for the guide for an hour when he arrived.",
+      "The tourists had been waiting for an hour when the guide arrived."
      ],
      "why": "Ждали час *до* того, как пришёл гид: *had been waiting* … for an hour. То, что случилось потом, — Past Simple: arrived.",
      "wrong": [
@@ -739,7 +741,8 @@ window.LESSON = {
        "Anna had been reading the book about UFOs for three hours when her mum called her for dinner.",
        "Anna had been reading the book about UFOs for three hours before her mum called her for dinner.",
        "Anna had been reading for three hours when her mum called her for dinner.",
-       "Anna had been reading for three hours before her mum called her for dinner."
+       "Anna had been reading for three hours before her mum called her for dinner.",
+       "Anna had been reading the book about UFOs for three hours when her mum called her."
       ],
       "why": "Читала три часа *до* того, как позвала мама: *had been reading* … for three hours. То, что случилось потом, — Past Simple: called.",
       "wrong": [

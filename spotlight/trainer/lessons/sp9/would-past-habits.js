@@ -932,10 +932,10 @@ window.LESSON = {
       "grandma"
      ],
      "extra": [
-      "to"
+      "visited"
      ],
      "extraWhy": {
-      "to": "После *would* не бывает to: would visit."
+      "visited": "После *would* — начальная форма: would *visit*."
      },
      "answer": "Every summer we would visit our grandma.",
      "why": "Каждое лето — повторялось: *would visit*.",
@@ -956,10 +956,10 @@ window.LESSON = {
        "story"
       ],
       "extra": [
-       "to"
+       "reading"
       ],
       "extraWhy": {
-       "to": "После *would* не бывает to: would read."
+       "reading": "После *would* не ставим -ing: would *read*."
       },
       "answer": "Every evening Dad would read us a story.",
       "why": "Каждый вечер — повторялось: *would read*.",

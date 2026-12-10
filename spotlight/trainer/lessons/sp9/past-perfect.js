@@ -816,7 +816,8 @@ window.LESSON = {
      "answer": "When we came back, somebody had already opened the window.",
      "why": "Окно открыли *раньше*, чем мы вернулись: *had already* + V3. *already* — между had и V3.",
      "alt": [
-      "Somebody had already opened the window when we came back."
+      "Somebody had already opened the window when we came back.",
+      "When we came back, somebody had opened the window already."
      ],
      "wrong": [
       {
@@ -849,7 +850,8 @@ window.LESSON = {
       "answer": "By the time the police arrived, the thief had already escaped.",
       "why": "Вор сбежал *раньше*, чем приехала полиция: *had already* + V3.",
       "alt": [
-       "The thief had already escaped by the time the police arrived."
+       "The thief had already escaped by the time the police arrived.",
+       "By the time the police arrived, the thief had escaped already."
       ],
       "wrong": [
        {

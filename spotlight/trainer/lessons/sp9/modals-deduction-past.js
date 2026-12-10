@@ -224,7 +224,8 @@ window.LESSON = {
     {
      "q": "Jack screamed and ran out of the old house. He ___ (must / see) something scary.",
      "answers": [
-      "must have seen"
+      "must have seen",
+      "must've seen"
      ],
      "why": "Вывод о прошлом с уверенностью: *must have* + V3 (see — saw — *seen*).",
      "wrong": [
@@ -251,7 +252,8 @@ window.LESSON = {
      "retry": {
       "q": "Emma looked terrified when she came out of the cave. She ___ (must / hear) a strange sound.",
       "answers": [
-       "must have heard"
+       "must have heard",
+       "must've heard"
       ],
       "why": "Вывод о прошлом с уверенностью: *must have* + V3 (hear — heard — *heard*).",
       "wrong": [
@@ -280,7 +282,8 @@ window.LESSON = {
     {
      "q": "I can't find my keys anywhere. I ___ (might / leave) them at school.",
      "answers": [
-      "might have left"
+      "might have left",
+      "might've left"
      ],
      "why": "Не уверен — предположение о прошлом: *might have* + V3 (leave — left — *left*).",
      "wrong": [
@@ -307,7 +310,8 @@ window.LESSON = {
      "retry": {
       "q": "Ben didn't come to the party. He ___ (might / forget) about it.",
       "answers": [
-       "might have forgotten"
+       "might have forgotten",
+       "might've forgotten"
       ],
       "why": "Не уверен — предположение о прошлом: *might have* + V3 (forget — forgot — *forgotten*).",
       "wrong": [
@@ -516,9 +520,9 @@ window.LESSON = {
         "why": "Следы на снегу — явная улика: Someone *must have walked* here."
        },
        {
-        "t": "Ann isn't here yet. She … (miss) the bus, I don't know.",
+        "t": "Ann isn't here yet. I'm not sure why — she … (miss) the bus.",
         "c": 1,
-        "why": "«Не знаю» — догадка: She *might have missed* the bus."
+        "why": "«Не уверен» — догадка: She *might have missed* the bus."
        },
        {
         "t": "Ted can't swim. He … (swim) across the lake.",
@@ -756,7 +760,8 @@ window.LESSON = {
      "src": "I'm sure the dog ate my sandwich.",
      "task": "Начни с The dog и используй *must have*.",
      "answers": [
-      "The dog must have eaten my sandwich."
+      "The dog must have eaten my sandwich.",
+      "The dog must've eaten my sandwich."
      ],
      "why": "I'm sure + прошлое = *must have* + V3: eat — ate — *eaten*.",
      "wrong": [
@@ -779,7 +784,8 @@ window.LESSON = {
       "src": "I'm sure Lisa saw the strange light.",
       "task": "Начни с Lisa и используй *must have*.",
       "answers": [
-       "Lisa must have seen the strange light."
+       "Lisa must have seen the strange light.",
+       "Lisa must've seen the strange light."
       ],
       "why": "I'm sure + прошлое = *must have* + V3: see — saw — *seen*.",
       "wrong": [
@@ -804,7 +810,8 @@ window.LESSON = {
      "src": "Perhaps they took the wrong road.",
      "task": "Начни с They и используй *might have*.",
      "answers": [
-      "They might have taken the wrong road."
+      "They might have taken the wrong road.",
+      "They might've taken the wrong road."
      ],
      "why": "Perhaps + прошлое = *might have* + V3: take — took — *taken*.",
      "wrong": [
@@ -833,7 +840,8 @@ window.LESSON = {
       "src": "Perhaps Olga lost her phone.",
       "task": "Начни с Olga и используй *might have*.",
       "answers": [
-       "Olga might have lost her phone."
+       "Olga might have lost her phone.",
+       "Olga might've lost her phone."
       ],
       "why": "Perhaps + прошлое = *might have* + V3: lose — lost — *lost*.",
       "wrong": [
@@ -951,9 +959,9 @@ window.LESSON = {
        "brief": "Улика «против» — can't have."
       },
       {
-       "s": "Kate has a sunburn. She can't have spent the day on the beach.",
+       "s": "Kate's nose is sunburnt. She can't have spent the day on the beach.",
        "ok": false,
-       "why": "Солнечный ожог — улика «за»: она, наверное, весь день была на пляже. Нужно *must have spent*.",
+       "why": "Обгоревший нос — улика «за»: она, наверное, весь день была на пляже. Нужно *must have spent*.",
        "brief": "Ожог — улика «за»: must have spent."
       },
       {

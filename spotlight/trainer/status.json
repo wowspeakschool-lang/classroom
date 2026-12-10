@@ -4792,6 +4792,79 @@
     "Past Simple vs Past Continuous: последовательные vs одновременные действия",
     "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
    ]
+  },
+  {
+   "id": "sp9-present-perfect-continuous-form",
+   "grade": 9,
+   "title": "Present Perfect Continuous: have / has been + V-ing",
+   "file": "lessons/sp9/present-perfect-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: образование (have/has been + V-ing)"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-continuous",
+   "grade": 9,
+   "title": "Present Perfect Continuous: how long? и следы действия",
+   "file": "lessons/sp9/present-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)",
+    "Present Perfect Continuous: значение — видимый результат длительного действия"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-continuous-more",
+   "grade": 9,
+   "title": "Present Perfect Continuous: снова и снова, раздражение",
+   "file": "lessons/sp9/present-perfect-continuous-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — повторяющиеся действия до настоящего",
+    "Present Perfect Continuous: значение — раздражение/критика"
+   ]
+  },
+  {
+   "id": "sp9-present-perfect-vs-past-simple",
+   "grade": 9,
+   "title": "Present Perfect vs Past Simple: когда это было и длится ли сейчас",
+   "file": "lessons/sp9/present-perfect-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: указанное время vs неуказанное время",
+    "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
+   ]
+  },
+  {
+   "id": "sp9-have-gone-been",
+   "grade": 9,
+   "title": "has gone to / has been to / has been in",
+   "file": "lessons/sp9/have-gone-been.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have gone to vs have been to: уехал и не вернулся vs побывал",
+    "have been in: находится там (в течение периода)"
+   ]
+  },
+  {
+   "id": "sp9-relative-clauses",
+   "grade": 9,
+   "title": "Relative clauses: who, which, that, whose, when, where, why",
+   "file": "lessons/sp9/relative-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: who(m) / which / that — люди и предметы",
+    "Relative clauses: whose — принадлежность",
+    "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
+    "Relative clauses: относительные наречия when / where / why"
+   ]
   }
  ]
 }

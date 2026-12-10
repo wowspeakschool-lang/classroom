@@ -3610,6 +3610,52 @@ window.TRAINER_CATALOG = {
          "title": "Relative clauses: most of whom, some of which, the roof of which",
          "href": "lessons/sp9/relative-clauses-of-which.html",
          "video": false
+        },
+        {
+         "id": "sp9-relative-clauses",
+         "title": "Relative clauses: who, which, that, whose, when, where, why",
+         "href": "lessons/sp9/relative-clauses.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp9-present-perfect-continuous-form",
+         "title": "Present Perfect Continuous: have / has been + V-ing",
+         "href": "lessons/sp9/present-perfect-continuous-form.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-perfect-continuous",
+         "title": "Present Perfect Continuous: how long? и следы действия",
+         "href": "lessons/sp9/present-perfect-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp9-present-perfect-continuous-more",
+         "title": "Present Perfect Continuous: снова и снова, раздражение",
+         "href": "lessons/sp9/present-perfect-continuous-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect vs Past Simple",
+       "lessons": [
+        {
+         "id": "sp9-present-perfect-vs-past-simple",
+         "title": "Present Perfect vs Past Simple: когда это было и длится ли сейчас",
+         "href": "lessons/sp9/present-perfect-vs-past-simple.html",
+         "video": false
+        },
+        {
+         "id": "sp9-have-gone-been",
+         "title": "has gone to / has been to / has been in",
+         "href": "lessons/sp9/have-gone-been.html",
+         "video": false
         }
        ]
       }

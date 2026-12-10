@@ -723,7 +723,8 @@ window.LESSON = {
      "src": "The road was wet. (it / rain / all night)",
      "task": "Объясни одним предложением: It …",
      "answers": [
-      "It had been raining all night."
+      "It had been raining all night.",
+      "It'd been raining all night."
      ],
      "why": "Мокрая дорога — следы долгого дождя: *had been raining*.",
      "wrong": [
@@ -757,7 +758,8 @@ window.LESSON = {
       "src": "Liz was very tired. (she / dance / for hours)",
       "task": "Объясни одним предложением: She …",
       "answers": [
-       "She had been dancing for hours."
+       "She had been dancing for hours.",
+       "She'd been dancing for hours."
       ],
       "why": "Усталость — следы долгого занятия: *had been dancing*.",
       "wrong": [

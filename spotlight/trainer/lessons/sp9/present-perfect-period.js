@@ -122,8 +122,8 @@ window.LESSON = {
         "why": "*gave* — вторая форма. После has нужна третья: *given*."
        },
        {
-        "t": "is giving",
-        "why": "«Даёт прямо сейчас» — не то. Важно, сколько концертов уже было в этом месяце: *has given*."
+        "t": "have given",
+        "why": "Lucy — она (she) → *has*, не have."
        }
       ]
      }
@@ -606,7 +606,7 @@ window.LESSON = {
         {
          "t": "has taken",
          "ok": true,
-         "why": "this afternoon — день ещё идёт: *has taken*. take → took → taken."
+         "why": "this afternoon — этот день ещё не закончился: *has taken*. take → took → taken."
         },
         {
          "t": "has took",

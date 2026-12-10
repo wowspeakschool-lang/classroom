@@ -489,7 +489,8 @@ window.LESSON = {
      "src": "When I was five, I believed in fairies. I don't believe in them now.",
      "task": "Начни так: I used to …",
      "answers": [
-      "I used to believe in fairies."
+      "I used to believe in fairies.",
+      "I used to believe in fairies when I was five."
      ],
      "why": "Раньше верил, теперь нет: *used to believe*.",
      "wrong": [
@@ -517,7 +518,8 @@ window.LESSON = {
       "src": "When Ben was little, he was afraid of spiders. He isn't afraid of them now.",
       "task": "Начни так: Ben used to …",
       "answers": [
-       "Ben used to be afraid of spiders."
+       "Ben used to be afraid of spiders.",
+       "Ben used to be afraid of spiders when he was little."
       ],
       "why": "Раньше боялся, теперь нет: *used to be* afraid.",
       "wrong": [
@@ -547,7 +549,8 @@ window.LESSON = {
      "src": "Many years ago there was a castle on this hill. There is no castle now.",
      "task": "Начни так: There used to …",
      "answers": [
-      "There used to be a castle on this hill."
+      "There used to be a castle on this hill.",
+      "There used to be a castle on this hill many years ago."
      ],
      "why": "Раньше был, теперь нет: *There used to be*.",
      "wrong": [
@@ -576,7 +579,8 @@ window.LESSON = {
       "task": "Начни так: There used to …",
       "answers": [
        "There used to be lots of bears in this forest.",
-       "There used to be a lot of bears in this forest."
+       "There used to be a lot of bears in this forest.",
+       "There used to be lots of bears in this forest long ago."
       ],
       "why": "Раньше были, теперь нет: *There used to be* — даже если речь о многих.",
       "wrong": [

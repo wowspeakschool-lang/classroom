@@ -669,19 +669,22 @@ window.LESSON = {
       "src": "You can find a free table at this café on Saturdays. (never)",
       "task": "Вставь never.",
       "answers": [
-       "You can never find a free table at this café on Saturdays."
+       "You can never find a free table at this café on Saturdays.",
+       "You can never find a free table at this cafe on Saturdays."
       ],
       "why": "Есть *can* — наречие после него, перед *find*: *can never find*.",
       "wrong": [
        {
         "a": [
-         "You can find never a free table at this café on Saturdays."
+         "You can find never a free table at this café on Saturdays.",
+         "You can find never a free table at this cafe on Saturdays."
         ],
         "why": "Наречие ставим сразу после *can*: *can never find*."
        },
        {
         "a": [
-         "You never can find a free table at this café on Saturdays."
+         "You never can find a free table at this café on Saturdays.",
+         "You never can find a free table at this cafe on Saturdays."
         ],
         "why": "*never* ставим после *can*: *can never find*."
        }
