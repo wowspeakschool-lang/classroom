@@ -33,6 +33,18 @@ def dostupno():
 DOST = dostupno()
 
 
+def _pometki(t, p):
+    """Тексты *_tts блока — их ребёнок слышит, буквы в них тоже должны быть пройдены."""
+    out = []
+    if t == 'quiz':
+        out += [q['audio_tts']['text'] for q in p.get('questions', []) if q.get('audio_tts')]
+    if t == 'order':
+        out += [i['audio_tts']['text'] for i in p.get('items', []) if i.get('audio_tts')]
+    if t == 'gaps':
+        out += [a['text'] for a in p.get('line_audio_tts', [])]
+    return [x.rstrip('.') for x in out]
+
+
 def slova_bloka(t, p):
     s = []
     if t == 'sort':
@@ -49,7 +61,13 @@ def slova_bloka(t, p):
     if t == 'match':
         s += [x['left'] for x in p['pairs']] + [x['right'] for x in p['pairs']]
     if t == 'speaking':
-        s += re.findall(r'[A-Za-z]+', re.sub(r'<[^>]+>', ' ', p['html']))
+        s += re.findall(r'[A-Za-z]+',
+                        re.sub(r'<[^>]+>', ' ', p['html']).replace('&nbsp;', ' '))
+    if t == 'gaps':
+        s += [re.sub(r'_+', '', x) for x in p['text'].split('\n')]
+    # слова, которые звучат в разметке озвучки
+    for a in _pometki(t, p):
+        s.append(a)
     return [w.strip().lower() for w in s if w.strip()]
 
 
@@ -74,6 +92,13 @@ for x in U:
             r = [y['right'] for y in p['pairs']]
             if len(set(r)) != len(r) or any(not y.strip() for y in r):
                 osh.append('%d %s: правые значения в парах не уникальны' % (x['u'], x['hw']))
+        if t == 'gaps':
+            n_prop = len(re.findall(r'__[^_]+__', p['text']))
+            if n_prop != len(p['text'].split('\n')):
+                osh.append('%d %s: в gaps пропусков %d, строк %d'
+                           % (x['u'], x['hw'], n_prop, len(p['text'].split('\n'))))
+            if len(p.get('line_audio_tts', [])) != len(p['text'].split('\n')):
+                osh.append('%d %s: звук не у каждой строки gaps' % (x['u'], x['hw']))
         if t == 'sort':
             for g, gr in enumerate(p['groups']):
                 if not [c for c in p['cards'] if c['group'] == g]:
@@ -82,8 +107,9 @@ for x in U:
             for i in p['items']:
                 if ' '.join(i['words']) != i['sentence']:
                     osh.append('%d %s: склейка не совпадает' % (x['u'], x['hw']))
-                if not i.get('prompt'):
-                    osh.append('%d %s: у пункта нет подсказки' % (x['u'], x['hw']))
+                if not i.get('prompt') and not i.get('audio_tts'):
+                    osh.append('%d %s: у пункта нет ни подсказки, ни звука'
+                               % (x['u'], x['hw']))
 
 print('добранных заданий:', sum(len(x['novye']) for x in U))
 print('\n'.join(osh) if osh else 'проверка чистая')

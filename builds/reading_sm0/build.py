@@ -4,7 +4,9 @@
     python3.13 build.py          # -> reading_sm0.sql, preview.html
 
 Копии блоков SM0 не трогают оригинал: SELECT из блоков SM0 и INSERT в новый
-урок. Добранные задания читаются глазами, звука им не нужно.
+урок. Добранные задания (версия 2 от 10.12.2026) построены на связке
+«звучит → написано»: послушай слово и выбери написание / собери из букв /
+впиши букву, послушай звук и разложи слова. Им нужна «Озвучить пачкой».
 """
 import io, json, sys
 sys.path.insert(0, '.')
@@ -39,8 +41,8 @@ def poka(x):
 def sql():
     out = ["""-- Курс «Reading 7–9 (SM0)» — чтение из домашек SM0 без лексики.
 -- SM0 не меняется: его блоки только читаются и копируются.
--- Всё черновиками, курс последним в списке. Озвучка не нужна: у копий звук
--- уже записан, добранные задания читаются глазами.
+-- Всё черновиками, курс последним в списке. После заливки нужна
+-- «Озвучить пачкой»: у добранных заданий звук размечен пометками *_tts.
 do {M}
 declare
   v_course uuid; v_unit uuid; v_les uuid; v_sm0 uuid; v_old uuid;
@@ -74,6 +76,11 @@ begin
      and l.title = {D}{hw}{D} and l.kind = 'homework';""".format(
             D=D, hw=x['hw'], ls=nomer, u=x['u']))
         poryadok = ['privet'] + x['poryadok'] + ['poka']
+        # пересобираем урок целиком: в версии 2 часть заданий заменена, и
+        # число блоков у трёх уроков изменилось. Копий учеников нет — курс
+        # черновик, никто его не начинал (проверено по classroom_lesson_snapshots).
+        out.append("""
+  delete from classroom_blocks where lesson_id = v_les;""")
         for i, tok in enumerate(poryadok):
             if tok.startswith('k'):
                 out.append("""
@@ -124,11 +131,19 @@ def telo(t, p):
     if t == 'sort':
         return ''.join(
             '<p style="margin:6px 0 2px;font-weight:600">%s</p><p style="margin:0">%s</p>'
-            % (g['name'], ' · '.join(c['text'] for c in p['cards'] if c['group'] == i))
+            % (g['name'] + (' (запись звука голосом Анны)' if g.get('audio') else ''), ' · '.join(c['text'] for c in p['cards'] if c['group'] == i))
             for i, g in enumerate(p['groups']))
+    if t == 'gaps':
+        zv = p.get('line_audio_tts', [])
+        return ''.join(
+            '<p style="margin:6px 0 0">🔊 <i>%s</i> → <b style="color:%s">%s</b></p>'
+            % (zv[i]['text'] if i < len(zv) else '', ZEL, stroka)
+            for i, stroka in enumerate(p['text'].split('\n')))
     if t == 'quiz':
         return ''.join(
-            '<p style="margin:6px 0 0">%s<br>%s</p>' % (q['q'], ' · '.join(
+            '<p style="margin:6px 0 0">%s<br>%s</p>'
+            % (q['q'] or ('🔊 <i>%s</i>' % q['audio_tts']['text']
+                          if q.get('audio_tts') else ''), ' · '.join(
                 ('<b style="color:%s">%s</b>' % (ZEL, o['text'])) if j in q['correct']
                 else o['text'] for j, o in enumerate(q['options'])))
             for q in p['questions'])
@@ -137,8 +152,10 @@ def telo(t, p):
                        % (s['text'], ZEL, 'верно' if s['correct'] else 'неверно')
                        for s in p['statements'])
     if t == 'order':
-        return ''.join('<p style="margin:6px 0 0">%s: %s → <b style="color:%s">%s</b></p>'
-                       % (i['prompt'], ' / '.join(i['words']), ZEL, ''.join(i['words']))
+        return ''.join('<p style="margin:6px 0 0">%s %s → <b style="color:%s">%s</b></p>'
+                       % (('🔊 <i>%s</i>' % i['audio_tts']['text'])
+                          if i.get('audio_tts') else (i.get('prompt', '') + ':'),
+                          ' / '.join(i['words']), ZEL, ''.join(i['words']))
                        for i in p['items'])
     if t == 'match':
         return ''.join('<p style="margin:6px 0 0">%s → <b style="color:%s">%s</b></p>'
@@ -171,8 +188,9 @@ def preview():
 <p style="font-size:14px;color:%s;margin:0 0 4px">%d домашек, по 7 заданий в каждой — всего %d:
 копии чтения из SM0 и <b>%d новых</b>. Новые показаны целиком, ключи зелёным;
 копии — строкой с номером блока в SM0.</p>
-<p style="font-size:14px;color:%s;margin:0 0 18px">Новые задания читаются глазами: ни звука,
-ни картинок им не нужно — «Озвучить пачкой» для курса не понадобится.</p>
+<p style="font-size:14px;color:%s;margin:0 0 18px">Версия 2 от 10.12.2026: заданий «найди буквы
+глазами» и «переведи слово» в курсе нет. Всё на связке «звучит → написано»: 🔊 — то, что ребёнок
+слышит. Нужна «Озвучить пачкой»; в заданиях «послушай звук» стоят записи голосом Анны из SM0.</p>
 %s
 </div></body></html>""" % (SER, len(U), vsego, nov, ORANZH, ''.join(H))
 
