@@ -238,7 +238,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "In the swimming pool you ___ run. The floor is wet.",
+     "q": "At the swimming pool you ___ run. The floor is wet.",
      "opts": [
       {
        "t": "mustn't",

@@ -1056,9 +1056,9 @@ window.LESSON = {
        "brief": "Кейт — она: *her*."
       },
       {
-       "s": "Tom loves her little sister.",
+       "s": "Tom and her sister are twins.",
        "ok": false,
-       "why": "Том — он, «свою сестру» — *his* sister: Tom loves *his* little sister.",
+       "why": "Близнецы — Том и его сестра. Том — он: Tom and *his* sister are twins.",
        "brief": "Том — он: *his*."
       },
       {
@@ -1094,10 +1094,10 @@ window.LESSON = {
         "brief": "Дерек — он: *his*."
        },
        {
-        "s": "Ann is talking to his mum.",
+        "s": "Mrs Brown and his husband are teachers.",
         "ok": false,
-        "why": "Анна — она, «со своей мамой» — *her* mum: Ann is talking to *her* mum.",
-        "brief": "Анна — она: *her*."
+        "why": "Муж миссис Браун, а она — женщина: Mrs Brown and *her* husband are teachers.",
+        "brief": "Миссис Браун — она: *her*."
        },
        {
         "s": "Moscow is famous for it's metro.",
@@ -1365,28 +1365,28 @@ window.LESSON = {
    "hint": "Смотри на *хозяина*: он — *his*, она — *her*, предмет или животное — *its*, они — *their*, мы — *our*, я — *my*, ты/вы — *your*. its, their — без апострофа.",
    "items": [
     {
-     "s": "My sister loves his cat.",
+     "s": "My aunt lives with his husband.",
      "bad": 3,
      "fix": [
       "her"
      ],
-     "why": "Сестра — она, «свою кошку» — *her* cat.",
+     "why": "Муж тёти, а тётя — она: «со своим мужем» — *her* husband.",
      "wrong": [
       {
        "a": [
         "hers",
         "she"
        ],
-       "why": "Перед существительным cat — *her*."
+       "why": "Перед существительным husband — *her*."
       }
      ],
      "retry": {
-      "s": "My brother is washing her bike.",
-      "bad": 4,
+      "s": "My uncle lives with her wife.",
+      "bad": 3,
       "fix": [
        "his"
       ],
-      "why": "Брат — он, «свой велосипед» — *his* bike.",
+      "why": "Жена дяди, а дядя — он: «со своей женой» — *his* wife.",
       "wrong": [
        {
         "a": [

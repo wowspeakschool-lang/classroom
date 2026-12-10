@@ -2325,6 +2325,64 @@
     "be going to: значение — планы и намерения",
     "be going to: значение — предсказание по очевидным признакам"
    ]
+  },
+  {
+   "id": "sp6-comparatives-spelling",
+   "grade": 6,
+   "title": "Comparatives & Superlatives: bigger, safer, earlier, narrower — как пишется",
+   "file": "lessons/sp6/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est"
+   ]
+  },
+  {
+   "id": "sp6-good-better-best",
+   "grade": 6,
+   "title": "Comparatives & Superlatives: good — better — the best",
+   "file": "lessons/sp6/good-better-best.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)"
+   ]
+  },
+  {
+   "id": "sp6-have-to",
+   "grade": 6,
+   "title": "have to: нужно или не нужно?",
+   "file": "lessons/sp6/have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: don't / doesn't have to — отсутствие необходимости"
+   ]
+  },
+  {
+   "id": "sp6-neednt",
+   "grade": 6,
+   "title": "needn't: «не нужно, можно не делать»",
+   "file": "lessons/sp6/neednt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)"
+   ]
+  },
+  {
+   "id": "sp6-countable-uncountable",
+   "grade": 6,
+   "title": "Countable / Uncountable nouns: an apple или cheese?",
+   "file": "lessons/sp6/countable-uncountable.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable nouns: различие исчисляемых и неисчисляемых",
+    "Countable / Uncountable nouns: неисчисляемые — еда и жидкости"
+   ]
   }
  ]
 }

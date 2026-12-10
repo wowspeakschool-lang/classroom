@@ -1863,6 +1863,50 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 8 · Rules & regulations",
+     "topics": [
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp6-comparatives-spelling",
+         "title": "Comparatives & Superlatives: bigger, safer, earlier, narrower — как пишется",
+         "href": "lessons/sp6/comparatives-spelling.html",
+         "video": false
+        },
+        {
+         "id": "sp6-good-better-best",
+         "title": "Comparatives & Superlatives: good — better — the best",
+         "href": "lessons/sp6/good-better-best.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp6-have-to",
+         "title": "have to: нужно или не нужно?",
+         "href": "lessons/sp6/have-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "need/needn't",
+       "lessons": [
+        {
+         "id": "sp6-neednt",
+         "title": "needn't: «не нужно, можно не делать»",
+         "href": "lessons/sp6/neednt.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 9 · Food & refreshments",
      "topics": [
       {
@@ -1883,6 +1927,17 @@ window.TRAINER_CATALOG = {
          "id": "sp6-a-few-a-little",
          "title": "a few, a little: a few eggs, a little sugar",
          "href": "lessons/sp6/a-few-a-little.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Countable / Uncountable nouns",
+       "lessons": [
+        {
+         "id": "sp6-countable-uncountable",
+         "title": "Countable / Uncountable nouns: an apple или cheese?",
+         "href": "lessons/sp6/countable-uncountable.html",
          "video": true
         }
        ]

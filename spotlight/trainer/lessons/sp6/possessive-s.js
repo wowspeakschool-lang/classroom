@@ -610,7 +610,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "And these little hats? They're the ___ hats, I think.",
+       "t": "And these little hats? They're the ___ hats — Polly and Jack wear them.",
        "opts": [
         {
          "t": "children's",
@@ -623,7 +623,7 @@ window.LESSON = {
         },
         {
          "t": "child's",
-         "why": "*child's* — «одного ребёнка», а шапок и детей несколько: *children's*."
+         "why": "*child's* — «одного ребёнка», а детей двое — Полли и Джек: *children's*."
         }
        ]
       }

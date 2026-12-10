@@ -288,7 +288,7 @@ window.LESSON = {
        "why": "Есть пицца — готовить *не нужно*."
       },
       {
-       "t": "You ___ run in the corridors.",
+       "t": "You ___ run in the corridors. It's a rule.",
        "c": 1,
        "why": "Бегать в коридорах школы *нельзя* — это правило."
       },

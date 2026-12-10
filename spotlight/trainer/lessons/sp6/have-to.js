@@ -162,12 +162,12 @@ window.LESSON = {
    "hint": "I, you, we, they — have to / don't have to. He, she, it — has to / doesn't have to. Подумай: это нужно делать или нет?",
    "items": [
     {
-     "q": "My dad ___ work on Saturdays. He's a doctor.",
+     "q": "My dad ___ work on Saturdays. His shop is open seven days a week.",
      "opts": [
       {
        "t": "has to",
        "ok": true,
-       "why": "Папа — он: *has to*. Он врач, ему приходится работать."
+       "why": "Папа — он: *has to*. Магазин работает каждый день — приходится работать и в субботу."
       },
       {
        "t": "have to",
@@ -175,7 +175,7 @@ window.LESSON = {
       },
       {
        "t": "doesn't have to",
-       "why": "Он врач — работать в субботу *приходится*. Значит, has to, а не «не нужно»."
+       "why": "Магазин открыт всю неделю — работать в субботу *приходится*. Значит, has to, а не «не нужно»."
       }
      ],
      "retry": {
