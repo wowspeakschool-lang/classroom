@@ -229,43 +229,43 @@ window.LESSON = {
      }
     },
     {
-     "q": "— Would you like tea or coffee? — I ___ tea, please.",
+     "q": "— Would you like tea or coffee? — ___ tea, please.",
      "opts": [
       {
-       "t": "'ll have",
+       "t": "I'll have",
        "ok": true,
        "why": "Решаешь прямо сейчас — *I'll have*."
       },
       {
-       "t": "have",
+       "t": "I have",
        "why": "*I have tea* — «я пью чай (обычно)». Решение в момент разговора — *I'll have*."
       },
       {
-       "t": "had",
+       "t": "I had",
        "why": "*had* — прошлое. Решаешь сейчас — *I'll have*."
       }
      ],
      "retry": {
-      "q": "This bag is too heavy for you. I ___ it.",
+      "q": "This bag is too heavy for you. ___ it.",
       "opts": [
        {
-        "t": "'ll carry",
+        "t": "I'll carry",
         "ok": true,
         "why": "Решаешь прямо сейчас помочь — *I'll carry*."
        },
        {
-        "t": "carry",
+        "t": "I carry",
         "why": "*I carry* — так говорят о том, что бывает обычно. Решение прямо сейчас — *I'll carry*."
        },
        {
-        "t": "carried",
+        "t": "I carried",
         "why": "*carried* — прошлое. Решаешь сейчас — *I'll carry*."
        }
       ]
      }
     },
     {
-     "q": "Look at those clouds! It will ___ rain later.",
+     "q": "I'm not sure about the weather, but it will ___ rain later.",
      "opts": [
       {
        "t": "probably",
@@ -316,49 +316,49 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "What about this bracelet? I'm sure she ___ it.",
+       "t": "What about this bracelet? I'm sure ___ it.",
        "opts": [
         {
-         "t": "'ll love",
+         "t": "she'll love",
          "ok": true,
          "why": "Продавец уверен, что будет: I'm sure + *she'll love*."
         },
         {
-         "t": "loves",
+         "t": "she loves",
          "why": "Подруга ещё не видела браслет — это прогноз: *she'll love*."
         },
         {
-         "t": "'ll loves",
+         "t": "she'll loves",
          "why": "После will — глагол без -s: *she'll love*."
         }
        ]
       },
       {
        "who": 0,
-       "t": "Hmm, it's really pretty… OK, I ___ it!",
+       "t": "Hmm, it's really pretty… OK, ___ it!",
        "opts": [
         {
-         "t": "'ll take",
+         "t": "I'll take",
          "ok": true,
          "why": "Люси решила прямо сейчас — *I'll take it*."
         },
         {
-         "t": "take",
+         "t": "I take",
          "why": "*I take* — так говорят о том, что бывает обычно. Решение в момент разговора — *I'll take it*."
         }
        ]
       },
       {
        "who": 1,
-       "t": "Great choice! I ___ it in pretty paper for you.",
+       "t": "Great choice! ___ it in pretty paper for you.",
        "opts": [
         {
-         "t": "'ll wrap",
+         "t": "I'll wrap",
          "ok": true,
          "why": "Продавец решает прямо сейчас помочь — *I'll wrap*."
         },
         {
-         "t": "'ll to wrap",
+         "t": "I'll to wrap",
          "why": "После will — глагол без to: *I'll wrap*."
         }
        ]
@@ -393,7 +393,7 @@ window.LESSON = {
       "lines": [
        {
         "who": 1,
-        "t": "Look at the sky. I think it ___ later.",
+        "t": "I'm not sure about the weather. I think it ___ later.",
         "opts": [
          {
           "t": "will rain",
@@ -408,15 +408,15 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Oh no! Then I ___ my raincoat.",
+        "t": "Oh no! Then ___ my raincoat.",
         "opts": [
          {
-          "t": "'ll take",
+          "t": "I'll take",
           "ok": true,
           "why": "Джек решил прямо сейчас — *I'll take*."
          },
          {
-          "t": "take",
+          "t": "I take",
           "why": "*I take* — так говорят о том, что бывает обычно. Решение в момент разговора — *I'll take*."
          }
         ]
@@ -438,30 +438,30 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "You're right. I ___ my warm jacket too.",
+        "t": "You're right. ___ my warm jacket too.",
         "opts": [
          {
-          "t": "'ll pack",
+          "t": "I'll pack",
           "ok": true,
           "why": "Джек решает прямо сейчас — *I'll pack*."
          },
          {
-          "t": "packed",
+          "t": "I packed",
           "why": "*packed* — прошлое. Решаешь сейчас — *I'll pack*."
          }
         ]
        },
        {
         "who": 1,
-        "t": "I'm sure we ___ a great time anyway!",
+        "t": "I'm sure ___ a great time anyway!",
         "opts": [
          {
-          "t": "'ll have",
+          "t": "we'll have",
           "ok": true,
           "why": "I'm sure — уверенность о будущем: *we'll have*."
          },
          {
-          "t": "have",
+          "t": "we have",
           "why": "Поход ещё впереди — это прогноз: *we'll have*."
          }
         ]

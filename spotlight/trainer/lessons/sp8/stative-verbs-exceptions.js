@@ -192,7 +192,7 @@ window.LESSON = {
   },
   {
    "type": "choice",
-   "title": "Выбери",
+   "title": "Где ошибка? Что сказать?",
    "hint": "look, feel, hurt, ache: Simple и Continuous значат одно и то же — ошибка только в неполной форме. enjoy + -ing — удовольствие прямо сейчас; enjoy без -ing — «люблю вообще».",
    "items": [
     {

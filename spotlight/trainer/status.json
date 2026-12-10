@@ -4196,6 +4196,79 @@
     "Comparatives & Superlatives: наречия — more/most (slowly)",
     "Comparatives & Superlatives: неправильные наречия (well, badly)"
    ]
+  },
+  {
+   "id": "sp8-present-continuous-uses",
+   "grade": 8,
+   "title": "Present Continuous: сейчас и временно (now, these days)",
+   "file": "lessons/sp8/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — временные ситуации"
+   ]
+  },
+  {
+   "id": "sp8-present-continuous-future",
+   "grade": 8,
+   "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+   "file": "lessons/sp8/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp8-present-continuous-always",
+   "grade": 8,
+   "title": "Present Continuous: перемены и раздражение (always, constantly)",
+   "file": "lessons/sp8/present-continuous-always.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
+    "Present Continuous: значение — always + раздражение"
+   ]
+  },
+  {
+   "id": "sp8-present-simple-vs-continuous",
+   "grade": 8,
+   "title": "Present Simple или Present Continuous: всегда или временно, расписание или план",
+   "file": "lessons/sp8/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация",
+    "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)",
+    "Present Simple vs Present Continuous: будущее — расписание vs договорённость"
+   ]
+  },
+  {
+   "id": "sp8-stative-verbs",
+   "grade": 8,
+   "title": "Глаголы состояния: I know, но I'm thinking about it",
+   "file": "lessons/sp8/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: глаголы состояния не употребляются в Continuous",
+    "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)",
+    "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)"
+   ]
+  },
+  {
+   "id": "sp8-stative-verbs-exceptions",
+   "grade": 8,
+   "title": "Глаголы состояния: исключения (look, feel, hurt, ache, enjoy)",
+   "file": "lessons/sp8/stative-verbs-exceptions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
+    "Stative verbs: enjoy в Continuous — конкретное удовольствие"
+   ]
   }
  ]
 }

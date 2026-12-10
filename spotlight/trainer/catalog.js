@@ -2806,6 +2806,24 @@ window.TRAINER_CATALOG = {
          "title": "Present Continuous: I'm not working, Are you…? — Yes, I am.",
          "href": "lessons/sp8/present-continuous-questions.html",
          "video": false
+        },
+        {
+         "id": "sp8-present-continuous-uses",
+         "title": "Present Continuous: сейчас и временно (now, these days)",
+         "href": "lessons/sp8/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp8-present-continuous-future",
+         "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+         "href": "lessons/sp8/present-continuous-future.html",
+         "video": true
+        },
+        {
+         "id": "sp8-present-continuous-always",
+         "title": "Present Continuous: перемены и раздражение (always, constantly)",
+         "href": "lessons/sp8/present-continuous-always.html",
+         "video": false
         }
        ]
       },
@@ -2857,6 +2875,34 @@ window.TRAINER_CATALOG = {
          "title": "Comparatives & Superlatives: faster, more carefully, better (наречия)",
          "href": "lessons/sp8/comparatives-adverbs.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp8-present-simple-vs-continuous",
+         "title": "Present Simple или Present Continuous: всегда или временно, расписание или план",
+         "href": "lessons/sp8/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp8-stative-verbs",
+         "title": "Глаголы состояния: I know, но I'm thinking about it",
+         "href": "lessons/sp8/stative-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp8-stative-verbs-exceptions",
+         "title": "Глаголы состояния: исключения (look, feel, hurt, ache, enjoy)",
+         "href": "lessons/sp8/stative-verbs-exceptions.html",
+         "video": false
         }
        ]
       }

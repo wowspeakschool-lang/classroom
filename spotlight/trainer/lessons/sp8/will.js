@@ -194,36 +194,36 @@ window.LESSON = {
      }
     },
     {
-     "q": "Don't worry, I ___ you with your project.",
+     "q": "Don't worry, ___ you with your project.",
      "opts": [
       {
-       "t": "'ll help",
+       "t": "I'll help",
        "ok": true,
        "why": "Обещаешь — I'll + глагол: *I'll help*."
       },
       {
-       "t": "'ll to help",
+       "t": "I'll to help",
        "why": "После will — глагол без to: *I'll help*."
       },
       {
-       "t": "helped",
+       "t": "I helped",
        "why": "*helped* — прошлое. Обещаешь на будущее — *I'll help*."
       }
      ],
      "retry": {
-      "q": "I promise I ___ you a postcard from London.",
+      "q": "I promise ___ you a postcard from London.",
       "opts": [
        {
-        "t": "'ll send",
+        "t": "I'll send",
         "ok": true,
         "why": "Обещание — I'll + глагол: *I'll send*."
        },
        {
-        "t": "'ll sends",
+        "t": "I'll sends",
         "why": "После will — глагол без -s: *I'll send*."
        },
        {
-        "t": "sent",
+        "t": "I sent",
         "why": "*sent* — прошлое. Обещаешь на будущее — *I'll send*."
        }
       ]
@@ -474,19 +474,19 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Don't worry. I ___ to Mr Brown about it, I promise!",
+       "t": "Don't worry. ___ to Mr Brown about it, I promise!",
        "opts": [
         {
-         "t": "'ll talk",
+         "t": "I'll talk",
          "ok": true,
          "why": "Обещание — I'll + глагол: *I'll talk*."
         },
         {
-         "t": "'ll to talk",
+         "t": "I'll to talk",
          "why": "После will — глагол без to: *I'll talk*."
         },
         {
-         "t": "'ll talks",
+         "t": "I'll talks",
          "why": "После will — глагол без -s: *I'll talk*."
         }
        ]
@@ -540,19 +540,19 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Great idea! I ___ the eggs and flour, I promise.",
+        "t": "Great idea! ___ the eggs and flour, I promise.",
         "opts": [
          {
-          "t": "'ll bring",
+          "t": "I'll bring",
           "ok": true,
           "why": "Обещание — I'll + глагол: *I'll bring*."
          },
          {
-          "t": "'ll brings",
+          "t": "I'll brings",
           "why": "После will — глагол без -s: *I'll bring*."
          },
          {
-          "t": "'ll to bring",
+          "t": "I'll to bring",
           "why": "После will — глагол без to: *I'll bring*."
          }
         ]
