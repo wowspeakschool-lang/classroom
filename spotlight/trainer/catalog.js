@@ -2862,6 +2862,57 @@ window.TRAINER_CATALOG = {
          "title": "Passive Voice: by или with; Who was it written by?",
          "href": "lessons/sp8/passive-by-with.html",
          "video": false
+        },
+        {
+         "id": "sp8-passive-uses",
+         "title": "Зачем пассив: новости, by … himself, Mistakes were made, Visitors are asked",
+         "href": "lessons/sp8/passive-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp8-passive-verbs",
+         "title": "I was given a book / A book was given to me; fit, suit, resemble — без пассива",
+         "href": "lessons/sp8/passive-verbs.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Causative (have something done)",
+       "lessons": [
+        {
+         "id": "sp8-causative",
+         "title": "have something done: I had my hair cut",
+         "href": "lessons/sp8/causative.html",
+         "video": false
+        },
+        {
+         "id": "sp8-causative-tenses",
+         "title": "have something done в разных временах: I've had my phone fixed; need to have it done",
+         "href": "lessons/sp8/causative-tenses.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · Global Issues",
+     "topics": [
+      {
+       "topic": "Infinitive / -ing form",
+       "lessons": [
+        {
+         "id": "sp8-ing-form",
+         "title": "-ing form: I enjoy helping, look forward to seeing, it's no use crying",
+         "href": "lessons/sp8/ing-form.html",
+         "video": true
+        },
+        {
+         "id": "sp8-ing-form-more",
+         "title": "-ing form: Swimming is fun. I spent two hours doing it.",
+         "href": "lessons/sp8/ing-form-more.html",
+         "video": false
         }
        ]
       }

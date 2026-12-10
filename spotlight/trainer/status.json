@@ -3660,6 +3660,82 @@
     "Passive Voice: by в вопросах с who/whom/which",
     "Passive Voice: когда агент опускается (they, people, someone…)"
    ]
+  },
+  {
+   "id": "sp8-passive-uses",
+   "grade": 8,
+   "title": "Зачем пассив: новости, by … himself, Mistakes were made, Visitors are asked",
+   "file": "lessons/sp8/passive-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — действие важнее исполнителя (новости, инструкции, реклама)",
+    "Passive Voice: значение — акцент на исполнителе",
+    "Passive Voice: значение — уход от ответственности",
+    "Passive Voice: значение — формальность, вежливость"
+   ]
+  },
+  {
+   "id": "sp8-passive-verbs",
+   "grade": 8,
+   "title": "I was given a book / A book was given to me; fit, suit, resemble — без пассива",
+   "file": "lessons/sp8/passive-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: глаголы с двумя дополнениями (give, offer, send…)",
+    "Passive Voice: глаголы без пассива (непереходные; have, fit, suit, resemble…)"
+   ]
+  },
+  {
+   "id": "sp8-causative",
+   "grade": 8,
+   "title": "have something done: I had my hair cut",
+   "file": "lessons/sp8/causative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Causative (have something done): форма have + object + V3",
+    "Causative (have something done): значение — действие выполняет кто-то другой для подлежащего"
+   ]
+  },
+  {
+   "id": "sp8-causative-tenses",
+   "grade": 8,
+   "title": "have something done в разных временах: I've had my phone fixed; need to have it done",
+   "file": "lessons/sp8/causative-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Causative (have something done): have sth done в разных временах (Continuous, Perfect, Future)",
+    "Causative (have something done): инфинитив, -ing и модальные (to have / having sth done)"
+   ]
+  },
+  {
+   "id": "sp8-ing-form",
+   "grade": 8,
+   "title": "-ing form: I enjoy helping, look forward to seeing, it's no use crying",
+   "file": "lessons/sp8/ing-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing form: после глаголов admit, avoid, consider, deny, fancy, go, imagine, mind, miss, practise, suggest…",
+    "Infinitive / -ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение",
+    "Infinitive / -ing form: после предлогов (look forward to, be used to, object to…)",
+    "Infinitive / -ing form: после выражений it's no use, it's (not) worth, can't help, there's no point…"
+   ]
+  },
+  {
+   "id": "sp8-ing-form-more",
+   "grade": 8,
+   "title": "-ing form: Swimming is fun. I spent two hours doing it.",
+   "file": "lessons/sp8/ing-form-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing form: в роли подлежащего",
+    "Infinitive / -ing form: после spend/waste/lose + время/деньги"
+   ]
   }
  ]
 }

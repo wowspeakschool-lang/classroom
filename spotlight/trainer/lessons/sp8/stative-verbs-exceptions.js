@@ -54,9 +54,9 @@ window.LESSON = {
   ],
   "mistakes": [
    {
-    "bad": "My tooth is hurt.",
-    "good": "My tooth hurts. / My tooth is hurting.",
-    "why": "После is — глагол с *-ing*; или просто *hurts*."
+    "bad": "My head is ache.",
+    "good": "My head aches. / My head is aching.",
+    "why": "После is — глагол с *-ing*; или просто *aches*."
    },
    {
     "bad": "I feeling ill today.",
@@ -412,9 +412,9 @@ window.LESSON = {
       },
       {
        "a": [
-        "is hurt"
+        "are hurting"
        ],
-       "why": "После is — глагол с -ing: *is hurting* (или просто *hurts*)."
+       "why": "my tooth — один зуб (it): *is hurting* (или просто *hurts*)."
       }
      ],
      "other": "Одно слово с -s или два: is + hurt с -ing.",
@@ -597,8 +597,8 @@ window.LESSON = {
          "why": "my throat — одно горло (it), нужно -s: *hurts*."
         },
         {
-         "t": "is hurt",
-         "why": "После is — глагол с -ing: is hurting. Или просто *hurts*."
+         "t": "are hurting",
+         "why": "my throat — одно горло (it): is hurting. Или просто *hurts*."
         }
        ]
       },
@@ -841,18 +841,24 @@ window.LESSON = {
    "hint": "В Continuous нужны и am / is / are, и -ing. Если сомневаешься — для look, feel, hurt, ache подойдёт и Simple.",
    "items": [
     {
-     "s": "My leg is hurt after the match.",
+     "s": "My knee is ache after the match.",
      "bad": 3,
      "fix": [
-      "hurting"
+      "aching"
      ],
-     "why": "После is нужен глагол с -ing: My leg is *hurting*.",
+     "why": "После is нужен глагол с -ing: My knee is *aching*.",
      "wrong": [
       {
        "a": [
-        "hurts"
+        "aches"
        ],
-       "why": "После is — только глагол с -ing: *hurting*. (Без is было бы My leg hurts.)"
+       "why": "После is — только глагол с -ing: *aching*. (Без is было бы My knee aches.)"
+      },
+      {
+       "a": [
+        "acheing"
+       ],
+       "why": "У ache перед -ing e выпадает: *aching*."
       }
      ],
      "retry": {
