@@ -775,12 +775,12 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Next time let's go to the gallery near my house. It isn't ___ than this one.",
+        "t": "Next time let's go to the gallery near my house. It's a bit ___ from the centre than this one, but it's quiet.",
         "opts": [
          {
           "t": "farther",
           "ok": true,
-          "why": "«Не дальше, чем» — *farther* (или further) than."
+          "why": "«Чуть дальше, чем» — a bit *farther* (или further) than."
          },
          {
           "t": "farer",
