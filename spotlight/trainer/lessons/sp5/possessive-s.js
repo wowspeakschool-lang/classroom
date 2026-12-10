@@ -813,7 +813,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Чьё это?",
-   "hint": "'s после хозяина перед вещью — «чей?» (Ben's room). А It's, She's, Ben's in… — это is.",
+   "hint": "'s между хозяином и вещью — «чей?» (Kate's bag). А it's, he's, Tom's at school — это is: «есть, находится».",
    "items": [
     {
      "task": "Нажми на все слова с 's или ', которые отвечают на вопрос «чей?».",

@@ -290,7 +290,7 @@ window.LESSON = {
       {
        "t": "potatoes",
        "ok": true,
-       "why": "Картошку считаем: five potatoes — исчисляемое во мн. ч."
+       "why": "Картофелины считаем: five potatoes — исчисляемое во мн. ч."
       },
       {
        "t": "rice",
@@ -901,7 +901,7 @@ window.LESSON = {
        "a": [
         "There is three tomatoes in the salad."
        ],
-       "why": "Помидоров много — нужно *there are*."
+       "why": "Помидоров несколько — нужно *there are*."
       }
      ],
      "other": "Начни так: There are three … — и не забудь окончание -es.",
@@ -986,7 +986,9 @@ window.LESSON = {
      "task": "Замени sandwiches на cheese. Сыр не считают — убери число.",
      "answers": [
       "There is cheese on the plate.",
-      "There's cheese on the plate."
+      "There's cheese on the plate.",
+      "There is some cheese on the plate.",
+      "There's some cheese on the plate."
      ],
      "why": "*cheese* — неисчисляемое: без числа и без -s, и с ним *there is*.",
      "wrong": [
@@ -1011,7 +1013,9 @@ window.LESSON = {
       "task": "Замени lemons на rice. Рис не считают — убери число.",
       "answers": [
        "There is rice in the bowl.",
-       "There's rice in the bowl."
+       "There's rice in the bowl.",
+       "There is some rice in the bowl.",
+       "There's some rice in the bowl."
       ],
       "why": "*rice* — неисчисляемое: без числа и без -s, и с ним *there is*.",
       "wrong": [

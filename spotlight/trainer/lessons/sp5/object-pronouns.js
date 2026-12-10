@@ -172,7 +172,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Dad, can you take ___ to the zoo? Me and my sister, please!",
+      "q": "Dad, can you take ___ to the zoo? My sister and I really want to go!",
       "opts": [
        {
         "t": "us",
@@ -414,12 +414,6 @@ window.LESSON = {
          "your"
         ],
         "why": "*your* — «твой», ставится перед предметом (your book). А здесь «для тебя» — *you*."
-       },
-       {
-        "a": [
-         "yours"
-        ],
-        "why": "*yours* — «твой» без предмета, мы его ещё не проходили. «Для тебя» — for *you*."
        }
       ],
       "other": "Вспомни: you после предлога не меняется."
@@ -669,6 +663,7 @@ window.LESSON = {
        "27": "После глагола *like* — *them*: like them.",
        "33": "После глагола *call* — *me*: call me.",
        "19": "После предлога *with* — *it*: кошка — it. Верно.",
+       "20": "*Her children* — «её дети» (чьи?). Это не ошибка.",
        "9": "*She* стоит перед глаголом (кто? — она). Верно.",
        "30": "*They* стоит перед глаголом (кто? — они). Верно."
       },

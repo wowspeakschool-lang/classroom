@@ -878,7 +878,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Магазин или чей-то дом",
-   "hint": "Место — то, куда можно пойти: at Granny's, to the baker's. А James's dog — просто «собака Джеймса».",
+   "hint": "Место — то, куда можно пойти: at Aunt Mary's, to the greengrocer's. А Kate's cat — просто «чья кошка», не место.",
    "items": [
     {
      "task": "Нажми на все слова с 's, которые обозначают место: магазин или чей-то дом.",
@@ -1092,7 +1092,7 @@ window.LESSON = {
       "1": "*is* — верно: Whose is…?"
      },
      "retry": {
-      "s": "Who's are these socks?",
+      "s": "Who's are these pencils?",
       "bad": 0,
       "fix": [
        "Whose"
@@ -1102,7 +1102,7 @@ window.LESSON = {
        "Who",
        "What"
       ],
-      "why": "«Чьи?» — *Whose are these socks?*",
+      "why": "«Чьи?» — *Whose are these pencils?*",
       "wrong": [
        {
         "a": [
@@ -1118,7 +1118,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "1": "*are* — верно: socks — их много."
+       "1": "*are* — верно: pencils — их много."
       }
      }
     },

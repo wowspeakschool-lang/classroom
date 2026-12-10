@@ -1185,6 +1185,56 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 9 · Modern living",
+     "topics": [
+      {
+       "topic": "Articles (a/an/the/zero)",
+       "lessons": [
+        {
+         "id": "sp5-articles",
+         "title": "Артикли: a, the или без артикля",
+         "href": "lessons/sp5/articles.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "to be (Past: was/were)",
+       "lessons": [
+        {
+         "id": "sp5-was-were",
+         "title": "was / were: был, была, были",
+         "href": "lessons/sp5/was-were.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp5-past-simple-regular",
+         "title": "Past Simple: правильные глаголы (-ed)",
+         "href": "lessons/sp5/past-simple-regular.html",
+         "video": false
+        },
+        {
+         "id": "sp5-past-simple-regular-questions",
+         "title": "Past Simple: didn't и вопросы с Did",
+         "href": "lessons/sp5/past-simple-regular-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp5-past-simple-irregular",
+         "title": "Past Simple: неправильные глаголы",
+         "href": "lessons/sp5/past-simple-irregular.html",
+         "video": true
+        }
+       ]
+      }
+     ]
     }
    ]
   },
