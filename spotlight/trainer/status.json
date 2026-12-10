@@ -4717,6 +4717,81 @@
     "to-infinitive: после прилагательных (happy, eager, kind, lucky…); It was kind of you to…",
     "to-infinitive: цель"
    ]
+  },
+  {
+   "id": "sp9-past-simple-spelling",
+   "grade": 9,
+   "title": "Past Simple: как пишется -ed и was / were",
+   "file": "lessons/sp9/past-simple-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed",
+    "Past Simple: одна форма для всех лиц, исключение was/were"
+   ]
+  },
+  {
+   "id": "sp9-past-simple-time",
+   "grade": 9,
+   "title": "Past Simple: yesterday, ago, in 1999 — когда это было",
+   "file": "lessons/sp9/past-simple-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — действие в прошлом (yesterday, ago)",
+    "Past Simple: значение — действие в указанное время в прошлом"
+   ]
+  },
+  {
+   "id": "sp9-past-simple-uses",
+   "grade": 9,
+   "title": "Past Simple: законченное действие, привычка, цепочка событий",
+   "file": "lessons/sp9/past-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — завершённые действия без связи с настоящим",
+    "Past Simple: значение — повторяющиеся действия и привычки в прошлом",
+    "Past Simple: значение — последовательные действия"
+   ]
+  },
+  {
+   "id": "sp9-past-continuous",
+   "grade": 9,
+   "title": "Past Continuous: что происходило в тот момент",
+   "file": "lessons/sp9/past-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: утверждение (was/were + V-ing)",
+    "Past Continuous: значение — действие в процессе в момент прошлого",
+    "Past Continuous: значение — длительное действие, прерванное другим (when)"
+   ]
+  },
+  {
+   "id": "sp9-past-continuous-story",
+   "grade": 9,
+   "title": "Past Continuous в рассказе: while и атмосфера",
+   "file": "lessons/sp9/past-continuous-story.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: значение — одновременные действия (while)",
+    "Past Continuous: значение — фон и атмосфера в рассказе"
+   ]
+  },
+  {
+   "id": "sp9-past-simple-vs-continuous",
+   "grade": 9,
+   "title": "Past Simple или Past Continuous: случилось или шло?",
+   "file": "lessons/sp9/past-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple vs Past Continuous: прерванное (PC) и прерывающее (PS) действие",
+    "Past Simple vs Past Continuous: последовательные vs одновременные действия",
+    "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
+   ]
   }
  ]
 }

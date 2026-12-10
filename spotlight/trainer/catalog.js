@@ -3705,6 +3705,52 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: правильные и неправильные глаголы",
          "href": "lessons/sp9/past-simple-form.html",
          "video": true
+        },
+        {
+         "id": "sp9-past-simple-spelling",
+         "title": "Past Simple: как пишется -ed и was / were",
+         "href": "lessons/sp9/past-simple-spelling.html",
+         "video": false
+        },
+        {
+         "id": "sp9-past-simple-time",
+         "title": "Past Simple: yesterday, ago, in 1999 — когда это было",
+         "href": "lessons/sp9/past-simple-time.html",
+         "video": true
+        },
+        {
+         "id": "sp9-past-simple-uses",
+         "title": "Past Simple: законченное действие, привычка, цепочка событий",
+         "href": "lessons/sp9/past-simple-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Continuous",
+       "lessons": [
+        {
+         "id": "sp9-past-continuous",
+         "title": "Past Continuous: что происходило в тот момент",
+         "href": "lessons/sp9/past-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp9-past-continuous-story",
+         "title": "Past Continuous в рассказе: while и атмосфера",
+         "href": "lessons/sp9/past-continuous-story.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple vs Past Continuous",
+       "lessons": [
+        {
+         "id": "sp9-past-simple-vs-continuous",
+         "title": "Past Simple или Past Continuous: случилось или шло?",
+         "href": "lessons/sp9/past-simple-vs-continuous.html",
+         "video": false
         }
        ]
       }
