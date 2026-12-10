@@ -2816,6 +2816,73 @@
     "Past Continuous: значение — длительное действие, прерванное другим (when)",
     "Past Continuous: значение — одновременные действия (while)"
    ]
+  },
+  {
+   "id": "sp7-past-continuous-story",
+   "grade": 7,
+   "title": "Past Continuous в рассказе: The sun was shining…",
+   "file": "lessons/sp7/past-continuous-story.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: значение — фон и атмосфера в рассказе",
+    "Past Continuous: опущение второго was/were при одном подлежащем"
+   ]
+  },
+  {
+   "id": "sp7-past-simple-vs-continuous",
+   "grade": 7,
+   "title": "Past Simple или Past Continuous: walked или was walking?",
+   "file": "lessons/sp7/past-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple vs Past Continuous: прерванное (PC) и прерывающее (PS) действие",
+    "Past Simple vs Past Continuous: последовательные vs одновременные действия",
+    "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
+   ]
+  },
+  {
+   "id": "sp7-conditionals-0-1",
+   "grade": 7,
+   "title": "Conditionals 0 и 1: If you heat ice, it melts. If it rains, we'll stay.",
+   "file": "lessons/sp7/conditionals-0-1.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 0): форма If/When + Present Simple — Present Simple",
+    "Conditionals (Type 0): значение — общие истины, научные факты",
+    "Conditionals (Type 1): форма If + Present Simple — will + V",
+    "Conditionals (Type 1): значение — реальная/вероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp7-conditionals-more",
+   "grade": 7,
+   "title": "Conditionals: when, unless, If…, call me!",
+   "file": "lessons/sp7/conditionals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals (Type 0): when вместо if",
+    "Conditionals (Type 1): unless = if not",
+    "Conditionals (Type 1): главная часть с Imperative / can, must, may",
+    "Conditionals (Type 1): запятая, если if-часть впереди"
+   ]
+  },
+  {
+   "id": "sp7-will",
+   "grade": 7,
+   "title": "Will: I'll help, I promise. Will you…? Stop, or I'll…",
+   "file": "lessons/sp7/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): значение — просьбы (Will you…?)",
+    "Future Simple (will): значение — угрозы и предупреждения"
+   ]
   }
  ]
 }

@@ -379,34 +379,34 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "How long ___ there?",
+       "t": "What ___ there?",
        "opts": [
         {
-         "t": "have you been working",
+         "t": "have you been doing",
          "ok": true,
-         "why": "«Сколько уже» — *How long have you been working*?"
+         "why": "Джек уже дома, а следы видны — *What have you been doing*?"
         },
         {
-         "t": "are you working",
-         "why": "Вопрос «сколько длится» — How long + *have you been* + -ing."
+         "t": "are you doing",
+         "why": "Сейчас Джек ничего там не делает, он дома. Видны следы — *have you been doing*."
         },
         {
-         "t": "you have been working",
-         "why": "В вопросе have стоит перед you: *have you been working*."
+         "t": "you have been doing",
+         "why": "В вопросе have стоит перед you: *have you been doing*."
         }
        ]
       },
       {
        "who": 1,
-       "t": "___ lunch. We've been planting potatoes.",
+       "t": "We've been planting potatoes ___ lunch.",
        "opts": [
         {
-         "t": "Since",
+         "t": "since",
          "ok": true,
          "why": "Обед — момент, с которого начали: *since* lunch."
         },
         {
-         "t": "For",
+         "t": "for",
          "why": "*for* — сколько времени (for two hours). Обед — это момент: *since*."
         }
        ]
@@ -483,34 +483,34 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "How long ___ there?",
+        "t": "Really? ___ there all day?",
         "opts": [
          {
-          "t": "have you been working",
+          "t": "Have you been working",
           "ok": true,
-          "why": "«Сколько уже» — *How long have you been working*?"
+          "why": "Работали весь день, следы видны — *Have you been working*?"
          },
          {
-          "t": "are you working",
-          "why": "Вопрос «сколько длится» — How long + *have you been* + -ing."
+          "t": "Are you working",
+          "why": "Лили уже дома, сейчас она не работает. Нужно *Have you been working*?"
          },
          {
-          "t": "has you been working",
-          "why": "you — с have: *have you been working*."
+          "t": "Has you been working",
+          "why": "you — с have: *Have you been working*?"
          }
         ]
        },
        {
         "who": 1,
-        "t": "___ eight o'clock this morning!",
+        "t": "Yes, ___ eight o'clock this morning!",
         "opts": [
          {
-          "t": "Since",
+          "t": "since",
           "ok": true,
           "why": "Восемь часов — момент: *since* eight o'clock."
          },
          {
-          "t": "For",
+          "t": "for",
           "why": "*for* — сколько времени (for three hours). 8 часов — это момент: *since*."
          }
         ]

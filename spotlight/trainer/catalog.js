@@ -2201,6 +2201,61 @@ window.TRAINER_CATALOG = {
          "title": "Past Continuous: I was reading when…, while…",
          "href": "lessons/sp7/past-continuous.html",
          "video": true
+        },
+        {
+         "id": "sp7-past-continuous-story",
+         "title": "Past Continuous в рассказе: The sun was shining…",
+         "href": "lessons/sp7/past-continuous-story.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple vs Past Continuous",
+       "lessons": [
+        {
+         "id": "sp7-past-simple-vs-continuous",
+         "title": "Past Simple или Past Continuous: walked или was walking?",
+         "href": "lessons/sp7/past-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · What the future holds",
+     "topics": [
+      {
+       "topic": "Conditionals (Type 0)",
+       "lessons": [
+        {
+         "id": "sp7-conditionals-0-1",
+         "title": "Conditionals 0 и 1: If you heat ice, it melts. If it rains, we'll stay.",
+         "href": "lessons/sp7/conditionals-0-1.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 1)",
+       "lessons": [
+        {
+         "id": "sp7-conditionals-more",
+         "title": "Conditionals: when, unless, If…, call me!",
+         "href": "lessons/sp7/conditionals-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp7-will",
+         "title": "Will: I'll help, I promise. Will you…? Stop, or I'll…",
+         "href": "lessons/sp7/will.html",
+         "video": true
         }
        ]
       }

@@ -776,7 +776,7 @@ window.LESSON = {
    "hint": "Сравнение действия стоит после глагола и отвечает на вопрос «как?»: danced better, arrived later. Слово после *was* описывает предмет — это прилагательное.",
    "items": [
     {
-     "task": "Нажми на все слова, которые сравнивают, *как* герои что-то делают. Если форма из двух слов (more …), нажми оба.",
+     "task": "Нажми на все слова, которые сравнивают, *как* герои что-то делают. Если форма из двух слов (more …), нажми оба; the отмечать не нужно.",
      "text": "This year's talent show was bigger than last year's. Mia sang more beautifully than before, and Leo danced better than everyone. The twins arrived later than the others. The drummer played well, but the judges liked Mia best of all.",
      "ok": [
       11,
@@ -791,7 +791,7 @@ window.LESSON = {
      },
      "why": "Сравнения наречий: *more beautifully*, *better*, *later*, *best*. Они говорят, *как* герои пели, танцевали, пришли.",
      "retry": {
-      "task": "Нажми на все слова, которые сравнивают, *как* герои что-то делают. Если форма из двух слов (more …), нажми оба.",
+      "task": "Нажми на все слова, которые сравнивают, *как* герои что-то делают. Если форма из двух слов (more …), нажми оба; the отмечать не нужно.",
       "text": "The new film was longer than the old one. In it, the hero ran faster than a car and jumped higher than a house! His friend spoke more quietly than him. But the villain acted the worst of all the actors.",
       "ok": [
        14,

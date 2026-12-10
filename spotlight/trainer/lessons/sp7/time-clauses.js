@@ -247,7 +247,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Don't worry! I ___ you as soon as the film starts.",
+     "q": "Don't worry! I ___ you as soon as I get to the station.",
      "opts": [
       {
        "t": "will call",
@@ -256,7 +256,7 @@ window.LESSON = {
       },
       {
        "t": "call",
-       "why": "В главной части будущее — с will: I *will call* you. Present Simple ставим только после as soon as (the film starts)."
+       "why": "В главной части будущее — с will: I *will call* you. Present Simple ставим только после as soon as (I get)."
       },
       {
        "t": "called",
@@ -932,7 +932,7 @@ window.LESSON = {
      }
     },
     {
-     "src": "I'll wait here. Then you'll come back.",
+     "src": "You'll come back. I'll wait here till then.",
      "task": "Соедини с помощью *until*: «Я подожду здесь, пока ты не вернёшься».",
      "answers": [
       "I'll wait here until you come back.",

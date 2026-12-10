@@ -154,8 +154,8 @@ window.LESSON = {
     "ru": "Мы живём на пятом этаже."
    },
    {
-    "en": "He took the first prize at the Olympic Games.",
-    "ru": "Он занял первое место на Олимпийских играх."
+    "en": "Our team took the first prize.",
+    "ru": "Наша команда получила первый приз."
    },
    {
     "en": "My birthday is on the twenty-second of May.",
@@ -246,7 +246,7 @@ window.LESSON = {
    "hint": "Почти всегда число + *th*: seven → seventh. Особые: 1 *first*, 2 *second*, 3 *third*. Пиши внимательно: fifth, ninth, twelfth, twentieth.",
    "items": [
     {
-     "q": "We live on the ___ floor. There are five floors in our building, and we are at the top!",
+     "q": "We live on the ___ floor. Press 5 in the lift!",
      "opts": [
       {
        "t": "fifth",
@@ -539,7 +539,7 @@ window.LESSON = {
      ],
      "other": "seventy: y → ie, потом th.",
      "retry": {
-      "q": "It's my parents' ___ (20) wedding anniversary.",
+      "q": "My brother is twenty today. It's his ___ (20) birthday!",
       "answers": [
        "twentieth"
       ],
@@ -556,7 +556,7 @@ window.LESSON = {
         "a": [
          "twenty"
         ],
-        "why": "twenty — «двадцать». «Двадцатая» — *twentieth*."
+        "why": "twenty — «двадцать». «Двадцатый» — *twentieth*."
        }
       ],
       "other": "twenty: y → ie, потом th."
@@ -828,7 +828,8 @@ window.LESSON = {
      "src": "October 3",
      "task": "Как читают эту дату?",
      "answers": [
-      "the third of October"
+      "the third of October",
+      "October the third"
      ],
      "why": "October 3 → *the third of October*.",
      "wrong": [
@@ -856,7 +857,8 @@ window.LESSON = {
       "src": "June 2",
       "task": "Как читают эту дату?",
       "answers": [
-       "the second of June"
+       "the second of June",
+       "June the second"
       ],
       "why": "June 2 → *the second of June*.",
       "wrong": [
@@ -887,7 +889,9 @@ window.LESSON = {
      "task": "Как читают эту дату?",
      "answers": [
       "the twenty-fifth of December",
-      "the twenty fifth of December"
+      "the twenty fifth of December",
+      "December the twenty-fifth",
+      "December the twenty fifth"
      ],
      "why": "December 25 → *the twenty-fifth of December*.",
      "wrong": [
@@ -910,7 +914,8 @@ window.LESSON = {
       "src": "February 9",
       "task": "Как читают эту дату?",
       "answers": [
-       "the ninth of February"
+       "the ninth of February",
+       "February the ninth"
       ],
       "why": "February 9 → *the ninth of February*.",
       "wrong": [

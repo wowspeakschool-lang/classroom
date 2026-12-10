@@ -328,6 +328,12 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
+        "worked"
+       ],
+       "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to work*."
+      },
+      {
+       "a": [
         "use to work"
        ],
        "why": "Пишется всегда с d: *used to work*."
@@ -350,6 +356,12 @@ window.LESSON = {
       ],
       "why": "Раньше продавал, а теперь нет — *used to sell*.",
       "wrong": [
+       {
+        "a": [
+         "sold"
+        ],
+        "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to sell*."
+       },
        {
         "a": [
          "use to sell"
@@ -378,6 +390,12 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
+        "had"
+       ],
+       "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to have*."
+      },
+      {
+       "a": [
         "use to have"
        ],
        "why": "Пишется всегда с d: *used to have*."
@@ -399,6 +417,12 @@ window.LESSON = {
       ],
       "why": "Раньше каждое лето ездили — *used to go*.",
       "wrong": [
+       {
+        "a": [
+         "went"
+        ],
+        "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to go*."
+       },
        {
         "a": [
          "use to go"
@@ -426,6 +450,12 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
+        "was"
+       ],
+       "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to be*."
+      },
+      {
+       "a": [
         "use to be"
        ],
        "why": "Пишется всегда с d: *used to be*."
@@ -448,6 +478,12 @@ window.LESSON = {
       ],
       "why": "Раньше была мельница, а теперь нет — There *used to be*.",
       "wrong": [
+       {
+        "a": [
+         "was"
+        ],
+        "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to be*."
+       },
        {
         "a": [
          "use to be"
@@ -476,6 +512,12 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
+        "watched"
+       ],
+       "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to watch*."
+      },
+      {
+       "a": [
         "use to watch"
        ],
        "why": "Пишется всегда с d: *used to watch*."
@@ -498,6 +540,12 @@ window.LESSON = {
       ],
       "why": "Раньше каждую субботу занималась балетом — *used to dance*.",
       "wrong": [
+       {
+        "a": [
+         "danced"
+        ],
+        "why": "Так тоже можно сказать (Past Simple), но в этом задании нужен used to: *used to dance*."
+       },
        {
         "a": [
          "use to dance"
@@ -870,7 +918,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "It's our street! There ___ a cinema there.",
+       "t": "It's our street! There ___ a sweet shop there.",
        "opts": [
         {
          "t": "used to be",
@@ -889,7 +937,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Really? Now it's a supermarket!"
+       "t": "Really? Now it's a phone shop!"
       },
       {
        "who": 1,
@@ -999,7 +1047,7 @@ window.LESSON = {
          {
           "t": "used to be",
           "ok": true,
-          "why": "used to + *be*: раньше был строгим."
+          "why": "used to + *be*: она была строгой."
          },
          {
           "t": "used to was",
@@ -1267,10 +1315,10 @@ window.LESSON = {
      ],
      "answer": "There used to be a library here.",
      "extra": [
-      "was"
+      "use"
      ],
      "extraWhy": {
-      "was": "После used to — начальная форма *be*, а не was."
+      "use": "Пишется всегда с d: *used* to."
      },
      "why": "There *used to be*: раньше была, а теперь нет.",
      "wrong": [
@@ -1295,10 +1343,10 @@ window.LESSON = {
       ],
       "answer": "There used to be a zoo in our town.",
       "extra": [
-       "was"
+       "use"
       ],
       "extraWhy": {
-       "was": "После used to — начальная форма *be*, а не was."
+       "use": "Пишется всегда с d: *used* to."
       },
       "why": "There *used to be*: раньше был, а теперь нет.",
       "wrong": [
@@ -1367,10 +1415,10 @@ window.LESSON = {
      ],
      "answer": "We used to go to the village every summer.",
      "extra": [
-      "went"
+      "going"
      ],
      "extraWhy": {
-      "went": "После used to — начальная форма *go*, а не went."
+      "going": "После used to — начальная форма *go*, без -ing."
      },
      "why": "*used to go*: раньше ездили каждое лето.",
      "other": "Начни с We used to go …",
@@ -1388,10 +1436,10 @@ window.LESSON = {
       ],
       "answer": "Dad used to cycle to work every day.",
       "extra": [
-       "cycled"
+       "cycling"
       ],
       "extraWhy": {
-       "cycled": "После used to — начальная форма *cycle*, а не cycled."
+       "cycling": "После used to — начальная форма *cycle*, без -ing."
       },
       "why": "*used to cycle*: раньше ездил каждый день.",
       "other": "Начни с Dad used to cycle …"

@@ -28,7 +28,7 @@ window.LESSON = {
     ],
     [
      "Привычка или сейчас",
-     "Sarah {b:start}{o:s} school at 8.\nСара начинает учёбу в 8.",
+     "Sarah {b:start}{o:s} school at 8.\nУ Сары уроки начинаются в 8.",
      "Peter{b:'s} watch{o:ing} TV {p:at the moment}.\nПитер сейчас смотрит телевизор."
     ],
     [

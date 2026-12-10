@@ -1119,10 +1119,10 @@ window.LESSON = {
       ],
       "answer": "Granny used to make pancakes every morning.",
       "extra": [
-       "made"
+       "making"
       ],
       "extraWhy": {
-       "made": "После used to — начальная форма *make*, а не made."
+       "making": "После used to — начальная форма *make*, без -ing."
       },
       "why": "every morning — много раз: *used to make*.",
       "other": "Начни с Granny used to make …"

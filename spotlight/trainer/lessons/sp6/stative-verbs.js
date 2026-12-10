@@ -577,7 +577,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "are you buying — действие сейчас; loves, does he know, doesn't — глаголы состояния, без -ing.",
+     "why": "are you buying — действие сейчас; loves, does he know, doesn't — с глаголами состояния без -ing.",
      "retry": {
       "names": [
        "Nick",
@@ -606,7 +606,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "A book about stars. I ___ astronomy!",
+        "t": "A book about stars. I ___ space!",
         "opts": [
          {
           "t": "love",
@@ -662,7 +662,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "are you reading — действие сейчас; love, do you know, I do — глагол состояния, без -ing."
+      "why": "are you reading — действие сейчас; love, do you know, I do — с глаголами состояния без -ing."
      }
     }
    ]
@@ -719,24 +719,24 @@ window.LESSON = {
      }
     },
     {
-     "src": "I like horror films.",
+     "src": "I like cartoons.",
      "task": "Сделай отрицание: *don't*.",
      "answers": [
-      "I don't like horror films.",
-      "I do not like horror films."
+      "I don't like cartoons.",
+      "I do not like cartoons."
      ],
      "why": "*like* — без -ing → I *don't like*.",
      "wrong": [
       {
        "a": [
-        "I'm not liking horror films.",
-        "I am not liking horror films."
+        "I'm not liking cartoons.",
+        "I am not liking cartoons."
        ],
        "why": "*like* не ставят с -ing → I don't like…"
       },
       {
        "a": [
-        "I doesn't like horror films."
+        "I doesn't like cartoons."
        ],
        "why": "С I — *don't*."
       }

@@ -309,10 +309,8 @@ window.LESSON = {
     {
      "text": "It's Friday evening. Mum is decorating the cake now. Tomorrow we're having a big party for Granny. Uncle Bob is flying in from Canada tonight. At the moment Dad is cleaning the house.",
      "ok": [
-      5,
       11,
-      20,
-      30
+      20
      ],
      "notes": {
       "5": "*now* — сейчас, а не план. Не отмечаем.",
@@ -325,9 +323,7 @@ window.LESSON = {
      "retry": {
       "text": "Today is Monday. Lucy is writing invitations at the moment. On Saturday she's having a fancy dress party. Her friends are making costumes now. Next week Lucy is visiting her cousin.",
       "ok": [
-       5,
        13,
-       21,
        28
       ],
       "notes": {

@@ -469,7 +469,7 @@ window.LESSON = {
         "have seen already",
         "'ve seen already"
        ],
-       "why": "Так тоже говорят, но в этом уроке ставим *already* между have и V3: have already seen."
+       "why": "*already* не ставим между глаголом и this film. Нужно: have *already* seen this film."
       },
       {
        "a": [
@@ -500,7 +500,7 @@ window.LESSON = {
          "has booked already",
          "'s booked already"
         ],
-        "why": "Так тоже говорят, но в этом уроке ставим *already* между has и V3: has already booked."
+        "why": "*already* не ставим между глаголом и our holiday. Нужно: has *already* booked our holiday."
        },
        {
         "a": [
@@ -882,18 +882,20 @@ window.LESSON = {
       "src": "She hasn't called me. (yet)",
       "answers": [
        "She hasn't called me yet.",
-       "She has not called me yet."
+       "She hasn't yet called me.",
+       "She has not called me yet.",
+       "She has not yet called me."
       ],
       "why": "*yet* — в конце отрицания: She hasn't called me yet.",
       "wrong": [
        {
         "a": [
-         "She hasn't yet called me.",
          "She yet hasn't called me.",
-         "She has not yet called me.",
-         "She yet has not called me."
+         "Yet she hasn't called me.",
+         "She yet has not called me.",
+         "Yet she has not called me."
         ],
-        "why": "В этом уроке *yet* ставим в самый конец: …called me *yet*."
+        "why": "*yet* ставим в самый конец: …called me *yet*."
        }
       ],
       "other": "Поставь yet в самый конец предложения."
@@ -941,10 +943,8 @@ window.LESSON = {
      "answers": [
       "I've taken twenty photos so far.",
       "So far, I've taken twenty photos.",
-      "So far I've taken twenty photos.",
       "I have taken twenty photos so far.",
-      "So far, I have taken twenty photos.",
-      "So far I have taken twenty photos."
+      "So far, I have taken twenty photos."
      ],
      "why": "*so far* — обычно в конце: I've taken twenty photos so far. Можно и в начале: So far, …",
      "wrong": [
@@ -1107,11 +1107,8 @@ window.LESSON = {
      "extraWhy": {
       "already": "Лишнее слово *already*: в отрицании «ещё не» — yet."
      },
-     "wrong": [
-      {
-       "a": "I haven't yet tried rock climbing",
-       "why": "В этом уроке *yet* ставим в самый конец: …rock climbing yet."
-      }
+     "alt": [
+      "I haven't yet tried rock climbing."
      ],
      "other": "Начни с I haven't tried … и поставь yet в конец.",
      "retry": {
@@ -1338,23 +1335,20 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "I haven't never tried kayaking.",
-      "bad": 2,
+      "s": "Has your brother never ridden a horse? — Yes, he rode one last summer.",
+      "bad": 3,
       "fix": [
        "ever"
       ],
-      "why": "never уже значит «не», второе отрицание не нужно: I haven't *ever* tried (или I've never tried).",
+      "why": "Обычный вопрос «когда-нибудь» — *ever*: Has your brother ever ridden a horse?",
       "wrong": [
        {
         "a": [
          "yet"
         ],
-        "why": "*yet* ставится в конце. Здесь проще: I haven't *ever* tried."
+        "why": "*yet* ставится в конце вопроса. «Когда-нибудь» — *ever*."
        }
-      ],
-      "pick": {
-       "1": "*haven't* можно оставить, если never заменить на ever: I haven't ever tried."
-      }
+      ]
      }
     }
    ]

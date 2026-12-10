@@ -106,7 +106,7 @@ window.LESSON = {
       "She is …",
       "She's got …"
      ],
-     "why": "Слово «какая» (tall, slim) — после is. Предмет, который у неё есть (eyes, hair, a sister), — после has got.",
+     "why": "Слово «какая» (tall, slim) — после is. То, что у неё есть (eyes, hair, a brother), — после has got.",
      "cards": [
       {
        "t": "tall",
@@ -796,6 +796,9 @@ window.LESSON = {
       "is"
      ],
      "answer": "My grandpa has got grey hair and a moustache.",
+     "alt": [
+      "My grandpa has got a moustache and grey hair."
+     ],
      "why": "Волосы и усы у него есть — *has got*. Какие волосы (grey) — перед hair.",
      "wrong": [
       {

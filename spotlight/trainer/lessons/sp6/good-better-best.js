@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Comparatives & Superlatives",
  "title": "Comparatives & Superlatives: good — better — the best",
  "memo": {
-  "rule": "У нескольких слов формы «лучше / самый лучший» — *особые*: их не строят через -er или more, а просто запоминают.",
+  "rule": "У нескольких слов формы сравнения («лучше», «самый лучший») — *особые*: их не строят через -er или more, а просто запоминают.",
   "table": {
    "head": [
     "Слово",
@@ -765,7 +765,7 @@ window.LESSON = {
      ],
      "rows": [
       {
-       "s": "For me summer is better than winter.",
+       "s": "For me, summer is better than winter.",
        "ok": true,
        "why": "Здесь всё верно: сравниваем двух (than) — *better*.",
        "brief": "than → better."

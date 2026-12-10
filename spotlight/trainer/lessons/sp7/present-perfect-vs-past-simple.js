@@ -1126,7 +1126,7 @@ window.LESSON = {
     },
     {
      "src": "Tom was a fan of this band for two years. (Он больше не фанат.)",
-     "task": "Теперь Том фанат до сих пор. Скажи: Tom … since 2020.",
+     "task": "А если Том фанат до сих пор? Скажи: Tom … since 2020.",
      "answers": [
       "Tom has been a fan of this band since 2020.",
       "Tom's been a fan of this band since 2020."
@@ -1148,28 +1148,28 @@ window.LESSON = {
      ],
      "other": "Нужно: Tom + has been + a fan of this band since 2020.",
      "retry": {
-      "src": "I knew Mike for a year. (Мы больше не общаемся.)",
-      "task": "Теперь вы снова дружите. Скажи: I … Mike since 2021.",
+      "src": "Lily had a rabbit for two years. (Кролика у неё больше нет.)",
+      "task": "А если кролик у Лили есть и сейчас? Скажи: Lily … a rabbit since 2022.",
       "answers": [
-       "I have known Mike since 2021.",
-       "I've known Mike since 2021."
+       "Lily has had a rabbit since 2022.",
+       "Lily's had a rabbit since 2022."
       ],
-      "why": "Знаю до сих пор, есть since — Present Perfect: *have known*.",
+      "why": "Кролик есть до сих пор, есть since — Present Perfect: *has had*.",
       "wrong": [
        {
         "a": [
-         "I knew Mike since 2021."
+         "Lily had a rabbit since 2022."
         ],
-        "why": "Past Simple значит «больше не знаю». А с since и до сих пор — *have known*."
+        "why": "Past Simple значит «кролика больше нет». А с since и до сих пор — *has had*."
        },
        {
         "a": [
-         "I know Mike since 2021."
+         "Lily has a rabbit since 2022."
         ],
-        "why": "По-русски «знаю с 2021», а по-английски с since — *have known*."
+        "why": "По-русски «у неё кролик с 2022 года», а по-английски с since — *has had*."
        }
       ],
-      "other": "Нужно: I + have known + Mike since 2021."
+      "other": "Нужно: Lily + has had + a rabbit since 2022."
      }
     }
    ]

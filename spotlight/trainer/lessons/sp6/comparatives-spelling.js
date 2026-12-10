@@ -233,7 +233,7 @@ window.LESSON = {
       },
       {
        "t": "more busy",
-       "why": "busy — короткое слово на -y, к нему добавляем -er: *busier*, а не more."
+       "why": "busy — слово из двух слогов на -y, к нему добавляем -er: *busier*, а не more."
       }
      ],
      "retry": {
@@ -401,7 +401,7 @@ window.LESSON = {
      ],
      "other": "pretty: y → i, потом -er.",
      "retry": {
-      "q": "For me Maths is ___ than English. (easy)",
+      "q": "For me, Maths is ___ than English. (easy)",
       "answers": [
        "easier"
       ],
