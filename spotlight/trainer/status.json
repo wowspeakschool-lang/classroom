@@ -4269,6 +4269,154 @@
     "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
     "Stative verbs: enjoy в Continuous — конкретное удовольствие"
    ]
+  },
+  {
+   "id": "sp8-indirect-questions",
+   "grade": 8,
+   "title": "Indirect questions: Could you tell me…? Do you know…? I wonder…",
+   "file": "lessons/sp8/indirect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indirect questions: Could you tell me…? / Do you know…? — прямой порядок слов",
+    "Indirect questions: I wonder / I want to know / I doubt — без вопросительного знака"
+   ]
+  },
+  {
+   "id": "sp8-reported-speech",
+   "grade": 8,
+   "title": "Reported Speech: said (that), сдвиг времён, местоимения",
+   "file": "lessons/sp8/reported-speech.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: прямая vs косвенная речь, that можно опустить",
+    "Reported Speech: сдвиг времён (Present → Past, Past → Past Perfect, will → would)",
+    "Reported Speech: смена местоимений"
+   ]
+  },
+  {
+   "id": "sp8-reported-speech-time",
+   "grade": 8,
+   "title": "Reported Speech: now → then, yesterday → the day before; he says…",
+   "file": "lessons/sp8/reported-speech-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: слова времени и места (now → then, yesterday → the day before…)",
+    "Reported Speech: без сдвига времён — вводящий глагол в настоящем (up-to-date reporting)"
+   ]
+  },
+  {
+   "id": "sp8-say-tell",
+   "grade": 8,
+   "title": "say или tell: said to me / told me; tell the truth, say goodbye, ask a favour",
+   "file": "lessons/sp8/say-tell.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: say vs tell (say to sb, tell sb)",
+    "Reported Speech: устойчивые сочетания с say/tell/ask"
+   ]
+  },
+  {
+   "id": "sp8-reported-modals",
+   "grade": 8,
+   "title": "Reported Speech: will → would, can → could, may → might; should не меняется",
+   "file": "lessons/sp8/reported-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: will/shall → would",
+    "Reported Speech: modal verbs: can → could / would be able to",
+    "Reported Speech: modal verbs: may → might/could",
+    "Reported Speech: modal verbs: не меняются (would, could, used to, mustn't, should, might, ought to, had better)"
+   ]
+  },
+  {
+   "id": "sp8-reported-modals-more",
+   "grade": 8,
+   "title": "Reported Speech: must → had to, needn't → didn't have to, Shall I…? → offered",
+   "file": "lessons/sp8/reported-modals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: must → had to (обязанность) / must (вывод)",
+    "Reported Speech: modal verbs: needn't → didn't need to / didn't have to / wouldn't have to",
+    "Reported Speech: modal verbs: shall → should / would / offered"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-experience",
+   "grade": 8,
+   "title": "Present Perfect: ever, never, already, yet, for, since",
+   "file": "lessons/sp8/present-perfect-experience.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: слова-маркеры already / yet / just / ever / never",
+    "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-continuous-form",
+   "grade": 8,
+   "title": "Present Perfect Continuous: have / has been + V-ing",
+   "file": "lessons/sp8/present-perfect-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: образование (have/has been + V-ing)"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-continuous",
+   "grade": 8,
+   "title": "Present Perfect Continuous: how long? и видимый результат",
+   "file": "lessons/sp8/present-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)",
+    "Present Perfect Continuous: значение — видимый результат длительного действия"
+   ]
+  },
+  {
+   "id": "sp8-present-perfect-vs-past-simple",
+   "grade": 8,
+   "title": "Present Perfect vs Past Simple: когда и до сих пор ли",
+   "file": "lessons/sp8/present-perfect-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: указанное время vs неуказанное время",
+    "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
+   ]
+  },
+  {
+   "id": "sp8-been-gone",
+   "grade": 8,
+   "title": "has gone to / has been to / has been in",
+   "file": "lessons/sp8/been-gone.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have gone to vs have been to: уехал и не вернулся vs побывал",
+    "have been in: находится там (в течение периода)"
+   ]
+  },
+  {
+   "id": "sp8-countable-uncountable",
+   "grade": 8,
+   "title": "Countable / Uncountable: eggs, apples — milk, bread, rice",
+   "file": "lessons/sp8/countable-uncountable.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable: различие исчисляемых и неисчисляемых",
+    "Countable / Uncountable: неисчисляемые — еда и жидкости"
+   ]
   }
  ]
 }

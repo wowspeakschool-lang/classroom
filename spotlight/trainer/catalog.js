@@ -2954,6 +2954,12 @@ window.TRAINER_CATALOG = {
          "title": "Present Perfect: I've lost my key, I've just eaten, three apples today",
          "href": "lessons/sp8/present-perfect-uses.html",
          "video": false
+        },
+        {
+         "id": "sp8-present-perfect-experience",
+         "title": "Present Perfect: ever, never, already, yet, for, since",
+         "href": "lessons/sp8/present-perfect-experience.html",
+         "video": true
         }
        ]
       },
@@ -2976,6 +2982,12 @@ window.TRAINER_CATALOG = {
          "title": "Uncountable traps: advice, information, news, furniture; maths, flu, fog",
          "href": "lessons/sp8/uncountable-traps.html",
          "video": false
+        },
+        {
+         "id": "sp8-countable-uncountable",
+         "title": "Countable / Uncountable: eggs, apples — milk, bread, rice",
+         "href": "lessons/sp8/countable-uncountable.html",
+         "video": true
         }
        ]
       },
@@ -2986,6 +2998,45 @@ window.TRAINER_CATALOG = {
          "id": "sp8-adjectives-order",
          "title": "Order of adjectives: a lovely small old round red striped Italian cotton bag",
          "href": "lessons/sp8/adjectives-order.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp8-present-perfect-continuous-form",
+         "title": "Present Perfect Continuous: have / has been + V-ing",
+         "href": "lessons/sp8/present-perfect-continuous-form.html",
+         "video": true
+        },
+        {
+         "id": "sp8-present-perfect-continuous",
+         "title": "Present Perfect Continuous: how long? и видимый результат",
+         "href": "lessons/sp8/present-perfect-continuous.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect vs Past Simple",
+       "lessons": [
+        {
+         "id": "sp8-present-perfect-vs-past-simple",
+         "title": "Present Perfect vs Past Simple: когда и до сих пор ли",
+         "href": "lessons/sp8/present-perfect-vs-past-simple.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "have gone to / have been to / have been in",
+       "lessons": [
+        {
+         "id": "sp8-been-gone",
+         "title": "has gone to / has been to / has been in",
+         "href": "lessons/sp8/been-gone.html",
          "video": false
         }
        ]
@@ -3195,6 +3246,57 @@ window.TRAINER_CATALOG = {
          "id": "sp8-reported-questions-more",
          "title": "Reported questions: asked, wanted to know, wondered; Could you tell me…? or He asked…?",
          "href": "lessons/sp8/reported-questions-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Indirect questions",
+       "lessons": [
+        {
+         "id": "sp8-indirect-questions",
+         "title": "Indirect questions: Could you tell me…? Do you know…? I wonder…",
+         "href": "lessons/sp8/indirect-questions.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech",
+       "lessons": [
+        {
+         "id": "sp8-reported-speech",
+         "title": "Reported Speech: said (that), сдвиг времён, местоимения",
+         "href": "lessons/sp8/reported-speech.html",
+         "video": false
+        },
+        {
+         "id": "sp8-reported-speech-time",
+         "title": "Reported Speech: now → then, yesterday → the day before; he says…",
+         "href": "lessons/sp8/reported-speech-time.html",
+         "video": false
+        },
+        {
+         "id": "sp8-say-tell",
+         "title": "say или tell: said to me / told me; tell the truth, say goodbye, ask a favour",
+         "href": "lessons/sp8/say-tell.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech (modals)",
+       "lessons": [
+        {
+         "id": "sp8-reported-modals",
+         "title": "Reported Speech: will → would, can → could, may → might; should не меняется",
+         "href": "lessons/sp8/reported-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp8-reported-modals-more",
+         "title": "Reported Speech: must → had to, needn't → didn't have to, Shall I…? → offered",
+         "href": "lessons/sp8/reported-modals-more.html",
          "video": false
         }
        ]
