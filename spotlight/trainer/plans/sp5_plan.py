@@ -1,0 +1,68 @@
+M1="Module 1 · School days"
+M2="Module 2 · That's me!"
+M3="Module 3 · My home, my castle"
+M4="Module 4 · Family ties"
+M5="Module 5 · World animals"
+M6="Module 6 · Round the clock"
+M7="Module 7 · In all weathers"
+M8="Module 8 · Special days"
+M9="Module 9 · Modern living"
+M10="Module 10 · Holidays"
+P=[
+("imperative",M1,"Stand up! Don't run!",["Imperative: утверждение — инфинитив без to","Imperative: отрицание — Don't + инфинитив"]),
+("a-an",M1,"a book, an apple",["a/an: a перед согласной, an перед гласной","a/an: неопределённый артикль — только с исчисляемыми в ед. ч."]),
+("alternative-questions",M1,"Tea or coffee? Does he work or study?",["Alternative questions: образование (общий вопрос + or) — be, have got","Alternative questions: в Present Simple (do/does … or …)"]),
+("personal-pronouns",M1,"I, you, he, she, it, we, they",["Personal pronouns (subject): формы I, you, he, she, it, we, you, they","Personal pronouns (subject): употребление — подлежащее вместо существительного","Personal pronouns (subject): he/she vs it vs they — выбор местоимения"]),
+("to-be",M1,"am / is / are, isn't, Are you…?",["to be (Present): утверждение — am/is/are, полные и краткие формы","to be (Present): отрицание — am not / isn't / aren't","to be (Present): вопросы и краткие ответы"]),
+("have-got",M2,"I've got, she hasn't got, Have you got…?",["have got: утверждение — have got / has got (полные и краткие формы)","have got: значение — принадлежность (иметь)","have got: отрицание — haven't got / hasn't got","have got: вопросы и краткие ответы"]),
+("demonstratives",M2,"this / these, that / those",["Demonstratives (this/that/these/those): this — these (ед. и мн. ч.)","Demonstratives (this/that/these/those): that — those (ед. и мн. ч.)"]),
+("plurals",M2,"books, buses, babies, knives",["Plurals (regular): основное правило — + -s","Plurals (regular): орфография — + -es после -s, -ss, -sh, -ch, -x, -o","Plurals (regular): орфография — -y → -ies (но гласная + y → -s)","Plurals (regular): орфография — -f/-fe → -ves","Plurals (regular): произношение окончания -(e)s"]),
+("plurals-irregular",M2,"men, children, teeth, mice",["Plurals (irregular): man — men, child — children, tooth — teeth, foot — feet, mouse — mice"]),
+("possessive-adjectives",M3,"my, your, his, her, its, our, their",["Possessive adjectives: формы my, your, his, her, its, our, their","Possessive adjectives: значение — принадлежность и отношения между людьми","Possessive adjectives: обязательны с частями тела, одеждой, родственниками (vs русский)"]),
+("there-is-there-are",M3,"There is / There are / there isn't",["There is / There are: there is — утверждение (ед. ч.)","There is / There are: there are — утверждение (мн. ч.)","There is / There are: отрицание — there isn't / there aren't"]),
+("is-there-are-there",M3,"Is there…? Are there any…?",["There is / There are: вопросы — Is there…? / Are there…?","There is / There are: some / any в конструкции"]),
+("prepositions-of-place",M3,"in, on, under, next to, behind",["Prepositions of place: in, on, under","Prepositions of place: next to, in front of, behind"]),
+("prepositions-at-in-on",M3,"at home, in London, on the left",["Prepositions of place: at — at school/work/home, в адресах","Prepositions of place: in — города, страны, континенты","Prepositions of place: in — устойчивые выражения (in bed, in hospital, in the sky, in a picture)","Prepositions of place: on — on the left/right, on the first floor"]),
+("object-pronouns",M4,"me, him, her, us, them",["Object pronouns: формы me, you, him, her, it, us, them","Object pronouns: употребление — дополнение, после предлогов"]),
+("pronouns-compare",M4,"I — me — my: какое местоимение?",["Object pronouns: личные vs объектные vs притяжательные — сопоставление"]),
+("can-ability",M4,"I can swim, can't, Can you…?",["can (ability): значение — умение; утверждение can + глагол без to","can (ability): отрицание — cannot / can't","can (ability): вопросы и краткие ответы"]),
+("imperative-uses",M4,"Sit down! Open the box. Have some cake. Please, …",["Imperative: значение — приказание","Imperative: значение — инструкция, указание","Imperative: значение — предложение (Have some cake)","Imperative: значение — просьба, вежливость с please"]),
+("possessive-s",M4,"Tom's, the boys', the door of the house",["Possessive case ('s): 's в ед. ч. — принадлежность","Possessive case ('s): мн. ч. — s' (the boys') и исключения 's (the children's)","Possessive case ('s): of для неодушевлённых (the windows of the house)"]),
+("possessive-s-whose",M4,"James's, at the baker's, Whose…?",["Possessive case ('s): имена на -s — 's или только апостроф","Possessive case ('s): значение — отношения между людьми","Possessive case ('s): магазины, учреждения, чей-то дом (at the baker's)","Possessive case ('s): вопрос Whose?"]),
+("present-simple",M5,"I live, he lives, she watches",["Present Simple: утверждение (I/you/we/they V, he/she/it V-s)","Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"]),
+("present-simple-uses",M5,"every day, always, The sun rises",["Present Simple: значение — регулярные действия, распорядок дня, привычки","Present Simple: значение — постоянные состояния и действия","Present Simple: значение — непреложные истины и законы природы"]),
+("present-simple-questions",M5,"doesn't eat, Do you…? Does it…?",["Present Simple: отрицание (don't/doesn't)","Present Simple: общие вопросы (Do/Does …?)","Present Simple: краткие ответы (Yes, I do / No, he doesn't)"]),
+("question-tags",M5,"(есть, не трогать)",[]),
+("adverbs-of-frequency",M6,"always, usually, often, sometimes, never",["Adverbs of frequency: значение — never, sometimes, usually, often, always","Adverbs of frequency: место — перед смысловым глаголом, после be","Adverbs of frequency: место — после вспомогательных и модальных глаголов"]),
+("prepositions-of-time",M6,"at 5 o'clock, on Monday, in May",["Prepositions of time: at — время, праздники, at night/at noon/at the weekend","Prepositions of time: on — дни недели и праздничные дни","Prepositions of time: in — части суток (in the morning/afternoon/evening)","Prepositions of time: in — месяцы, времена года, годы, века"]),
+("prepositions-of-time-more",M6,"on Monday morning, in an hour",["Prepositions of time: on — даты, день недели + часть дня, on a hot day","Prepositions of time: in = «через» (in an hour, in a week)"]),
+("present-continuous",M6,"I'm writing, she's swimming",["Present Continuous: утверждение (am/is/are + V-ing)","Present Continuous: орфография -ing"]),
+("present-continuous-uses",M6,"now или these days?",["Present Continuous: значение — действие сейчас (now)","Present Continuous: значение — действие в настоящий период (these days)"]),
+("present-continuous-questions",M6,"isn't working, Are you…?",["Present Continuous: отрицание (I'm not / isn't / aren't)","Present Continuous: общие вопросы (Am/Is/Are …?)","Present Continuous: краткие ответы (Yes, I am / No, he isn't)"]),
+("comparatives-adverbs",M6,"faster, more slowly, better",["Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)","Comparatives & Superlatives: наречия — more/most (slowly)","Comparatives & Superlatives: неправильные наречия (well, badly)"]),
+("good-better-best",M6,"good — better — best, bad — worse — worst",["Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)"]),
+("impersonal-it",M7,"It's cold. It's 5 o'clock.",["Impersonal it: погода и явления природы","Impersonal it: время и расстояние"]),
+("present-simple-vs-continuous",M7,"every day или now?",["Present Simple vs Present Continuous: привычка vs сейчас","Present Simple vs Present Continuous: постоянное состояние vs временная ситуация"]),
+("comparatives-superlatives",M7,"taller than, more beautiful, the tallest, the most",["Comparatives & Superlatives: сравнительная степень — -er + than","Comparatives & Superlatives: сравнительная степень — more (многосложные)","Comparatives & Superlatives: превосходная степень — the -est + of/in","Comparatives & Superlatives: превосходная степень — the most"]),
+("comparatives-spelling",M7,"bigger, nicer, happier",["Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)"]),
+("countable-uncountable",M8,"an apple, some bread",["Countable / Uncountable nouns: различие исчисляемых и неисчисляемых","Countable / Uncountable nouns: неисчисляемые — еда и жидкости"]),
+("some-any",M8,"some milk, any eggs?",["a/an/some/any: some — в утверждениях (неисчисляемые и мн. ч.)","a/an/some/any: any — в отрицаниях","a/an/some/any: any — в вопросах"]),
+("some-any-more",M8,"a banana или some bananas? Would you like some…?",["a/an/some/any: a/an vs some/any — исчисляемые ед. ч. во всех типах предложений","a/an/some/any: some в вопросах — просьба и предложение","a/an/some/any: перевод some — «несколько» / «немного» / не переводится"]),
+("much-many",M8,"How much? How many? a lot of",["much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)","much/many/a lot of: much/many — отрицание","much/many/a lot of: much/many — вопросы","much/many/a lot of: How much? / How many?"]),
+("a-few-a-little",M8,"a few / a little, few / little",["a few/a little: a few — с исчисляемыми мн. ч. («несколько»)","a few/a little: a little — с неисчисляемыми («немного»)","a few/a little: few / little — «мало»","a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"]),
+("articles",M9,"a, the или без артикля?",["Articles (a/an/the/zero): a/an — первое упоминание, значение «один»","Articles (a/an/the/zero): the — известный, упомянутый ранее предмет","Articles (a/an/the/zero): нулевой артикль — мн. ч. и неисчисляемые в общем значении","Articles (a/an/the/zero): нулевой артикль — при другом определителе (my, this, some, числительное, 's)"]),
+("was-were",M9,"was / were, wasn't, Were you…?",["to be (Past: was/were): утверждение — was / were","to be (Past: was/were): отрицание — wasn't / weren't","to be (Past: was/were): вопросы и краткие ответы"]),
+("past-simple-regular",M9,"played, stopped, tried",["Past Simple: правильные глаголы — утверждение (-ed)","Past Simple: значение — действие в прошлом (yesterday, ago)","Past Simple: орфография -ed"]),
+("past-simple-regular-questions",M9,"didn't play, Did you play?",["Past Simple: правильные глаголы — отрицание (didn't + V)","Past Simple: правильные глаголы — вопросы (Did …?)","Past Simple: краткие ответы (Yes, I did / No, I didn't)"]),
+("past-simple-irregular",M9,"went, saw, made, had",["Past Simple: неправильные глаголы — утверждение"]),
+("past-simple-irregular-questions",M9,"didn't go, Did you see?",["Past Simple: неправильные глаголы — отрицание (didn't go)","Past Simple: неправильные глаголы — вопросы (Did … go?)"]),
+("must-mustnt",M9,"must / mustn't",["must/mustn't: must — обязанность, необходимость","must/mustn't: mustn't — запрет"]),
+("present-perfect",M10,"I have visited, she has seen",["Present Perfect: утверждение (have/has + V3)","Present Perfect: V3 правильных глаголов (-ed, орфография)","Present Perfect: V3 неправильных глаголов","Present Perfect: значение — результат в настоящем"]),
+("present-perfect-ever",M10,"ever, never, already, yet, just",["Present Perfect: значение — жизненный опыт, перемены (ever/never)","Present Perfect: слова-маркеры already / yet / just / ever / never"]),
+("present-perfect-questions",M10,"haven't seen, Have you ever…?",["Present Perfect: отрицание (haven't/hasn't)","Present Perfect: вопросы и краткие ответы"]),
+("can-permission",M10,"Can I go? You can't swim here.",["can (permission/request): спросить разрешения — Can I…?","can (permission/request): can't — запрет"]),
+("can-requests",M10,"Can you help me? Can I help you?",["can (permission/request): просьба — Can you…? / Can I have…?","can (permission/request): предложение помощи — Can I…?"]),
+("mustnt-cant",M10,"mustn't или can't?",["must/mustn't: Сравнение: mustn't и can't (запрет)"]),
+("will",M10,"I'll, won't, Will you…?",["Future Simple (will): утверждение (will/'ll + V)","Future Simple (will): отрицание (will not/won't)","Future Simple (will): вопросы и краткие ответы","Future Simple (will): значение — просьбы (Will you…?)"]),
+("will-or-going-to",M10,"I think it will rain / I'm going to visit",["Future Simple (will): значение — предсказание/предположение","Future Simple (will): значение — решение в момент речи","be going to: значение — планы и намерения"]),
+]
