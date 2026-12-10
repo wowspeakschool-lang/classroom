@@ -651,7 +651,7 @@ window.LESSON = {
         "brief": "I'd love to."
        },
        {
-        "s": "Shall I like some tea?",
+        "s": "Shall I like some tea? — Yes, please.",
         "ok": false,
         "why": "*Shall I like…?* — так не говорят. Угощаем — *Would you like* some tea?",
         "brief": "Нужно Would you like."
