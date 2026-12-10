@@ -9,63 +9,60 @@ window.LESSON = {
  "title": "Много: + -es",
  "video": "7+/Plurals -es, -ies, -ves.mp4",
  "memo": {
-  "rule": "Когда предметов *много*, обычно добавляем *-s*: cats, dolls.\nНо если слово кончается на *s, ss, sh, ch* или *x*, добавляем *-es*: bus — buses, box — boxes. С -es такое слово легче сказать: «бас-из», «бокс-из».\nИ запомни два слова на *o*: tomato — tomatoes, potato — potatoes.",
+  "rule": "Когда предметов *много*, добавляем {o:-s}. А если слово кончается на {p:ch}, добавляем {o:-es}.",
   "table": {
    "head": [
-    "Конец слова",
-    "Один",
-    "Много"
+    "",
+    "{b:Один}",
+    "{o:Много}"
    ],
    "rows": [
     [
-     "s",
-     "a bus",
-     "bus*es*"
+     "Обычно",
+     "an apple\nяблоко",
+     "apple{o:s}\nяблоки"
     ],
     [
-     "ss",
-     "a dress",
-     "dress*es*"
+     "Обычно",
+     "an egg\nяйцо",
+     "egg{o:s}\nяйца"
     ],
     [
-     "sh",
-     "a brush",
-     "brush*es*"
-    ],
-    [
-     "ch",
-     "a sandwich",
-     "sandwich*es*"
-    ],
-    [
-     "x",
-     "a box",
-     "box*es*"
-    ],
-    [
-     "o (запомни)",
-     "a tomato",
-     "tomato*es*"
+     "Конец {p:ch}",
+     "a sandwi{p:ch}\nбутерброд",
+     "sandwich{o:es}\nбутерброды"
     ]
    ]
   },
-  "note": "Остальные слова — просто *-s*: cat — cats, doll — dolls.",
+  "mistakes": [
+   {
+    "bad": "sandwichs",
+    "good": "sandwiches",
+    "why": "Конец *ch* — добавляем *-es*."
+   },
+   {
+    "bad": "egges",
+    "good": "eggs",
+    "why": "egg кончается на g — просто *-s*."
+   }
+  ],
+  "remember": "Смотри на *конец* слова: sandwi{p:ch} → sandwich{o:es}. А {p:ch}air и {p:ch}ip начинаются с ch — им просто {o:-s}: chair{o:s}, chip{o:s}.",
   "examples": [
-   {
-    "en": "I've got two toy buses.",
-    "ru": "У меня два игрушечных автобуса."
-   },
-   {
-    "en": "Lulu has got three dresses.",
-    "ru": "У Лулу три платья."
-   },
    {
     "en": "I like sandwiches!",
     "ru": "Я люблю бутерброды!"
    },
    {
-    "en": "Mum has got five tomatoes.",
-    "ru": "У мамы пять помидоров."
+    "en": "I've got two sandwiches.",
+    "ru": "У меня два бутерброда."
+   },
+   {
+    "en": "I like apples and bananas.",
+    "ru": "Я люблю яблоки и бананы."
+   },
+   {
+    "en": "I don't like eggs.",
+    "ru": "Я не люблю яйца."
    }
   ]
  },
@@ -74,40 +71,8 @@ window.LESSON = {
    "type": "choice",
    "title": "-s или -es?",
    "say": "Выбери, что добавить к слову.",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
+   "hint": "Смотри на *конец* слова: *ch* → *-es* (sandwich*es*). Другие слова → просто *-s*.",
    "items": [
-    {
-     "q": "Look! Two bus___!",
-     "opts": [
-      {
-       "t": "-es",
-       "fill": "es",
-       "ok": true,
-       "why": "*bus* кончается на *s* → *-es*: buses."
-      },
-      {
-       "t": "-s",
-       "fill": "s",
-       "why": "*bus* кончается на *s*. Просто -s тут не годится — нужно *-es*: buses."
-      }
-     ],
-     "retry": {
-      "q": "Lulu has got two dress___.",
-      "opts": [
-       {
-        "t": "-es",
-        "fill": "es",
-        "ok": true,
-        "why": "*dress* кончается на *ss* → *-es*: dresses."
-       },
-       {
-        "t": "-s",
-        "fill": "s",
-        "why": "*dress* кончается на *ss*. Просто -s тут не годится — нужно *-es*: dresses."
-       }
-      ]
-     }
-    },
     {
      "q": "I like sandwich___!",
      "opts": [
@@ -124,82 +89,114 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Chuckles likes peach___!",
+      "q": "I've got two sandwich___.",
       "opts": [
        {
         "t": "-es",
         "fill": "es",
         "ok": true,
-        "why": "*peach* кончается на *ch* → *-es*: peaches."
+        "why": "*sandwich* кончается на *ch* → *-es*: sandwiches."
        },
        {
         "t": "-s",
         "fill": "s",
-        "why": "*peach* кончается на *ch*. Просто -s тут не годится — нужно *-es*: peaches."
+        "why": "*sandwich* кончается на *ch*. Просто -s тут не годится — нужно *-es*: sandwiches."
        }
       ]
      }
     },
     {
-     "q": "Mum has got four tomato___.",
+     "q": "I like burger___!",
      "opts": [
       {
        "t": "-es",
        "fill": "es",
-       "ok": true,
-       "why": "Запомни: tomato — *tomatoes*, с -es."
+       "why": "*-es* — только когда слово кончается на ch. *burger* кончается на *r* — просто -s: burgers."
       },
       {
        "t": "-s",
        "fill": "s",
-       "why": "Просто -s тут не годится. Запомни: tomato — *tomatoes*, с -es."
+       "ok": true,
+       "why": "*burger* кончается на *r* — просто *-s*: burgers."
       }
      ],
      "retry": {
-      "q": "Grandma has got six potato___.",
+      "q": "I like banana___!",
       "opts": [
        {
         "t": "-es",
         "fill": "es",
-        "ok": true,
-        "why": "Запомни: potato — *potatoes*, с -es."
+        "why": "*-es* — только когда слово кончается на ch. *banana* кончается на *a* — просто -s: bananas."
        },
        {
         "t": "-s",
         "fill": "s",
-        "why": "Просто -s тут не годится. Запомни: potato — *potatoes*, с -es."
+        "ok": true,
+        "why": "*banana* кончается на *a* — просто *-s*: bananas."
        }
       ]
      }
     },
     {
-     "q": "Larry has got three car___.",
+     "q": "Look! Two red chair___!",
      "opts": [
       {
        "t": "-es",
        "fill": "es",
-       "why": "*-es* — только после s, ss, sh, ch, x, o. *car* кончается на *r* — просто -s: cars."
+       "why": "*-es* — только когда слово кончается на ch. *chair* кончается на *r* — просто -s: chairs. *ch* тут в начале слова, а смотрим на конец."
       },
       {
        "t": "-s",
        "fill": "s",
        "ok": true,
-       "why": "*car* кончается на *r* — это обычное слово, просто *-s*: cars."
+       "why": "*chair* кончается на *r* — просто *-s*: chairs. *ch* тут в начале слова, а смотрим на конец."
       }
      ],
      "retry": {
-      "q": "I've got five doll___.",
+      "q": "I like chip___!",
       "opts": [
        {
         "t": "-es",
         "fill": "es",
-        "why": "*-es* — только после s, ss, sh, ch, x, o. *doll* кончается на *l* — просто -s: dolls."
+        "why": "*-es* — только когда слово кончается на ch. *chip* кончается на *p* — просто -s: chips. *ch* тут в начале слова, а смотрим на конец."
        },
        {
         "t": "-s",
         "fill": "s",
         "ok": true,
-        "why": "*doll* кончается на *l* — это обычное слово, просто *-s*: dolls."
+        "why": "*chip* кончается на *p* — просто *-s*: chips. *ch* тут в начале слова, а смотрим на конец."
+       }
+      ]
+     }
+    },
+    {
+     "q": "I don't like egg___.",
+     "opts": [
+      {
+       "t": "-es",
+       "fill": "es",
+       "why": "*-es* — только когда слово кончается на ch. *egg* кончается на *g* — просто -s: eggs."
+      },
+      {
+       "t": "-s",
+       "fill": "s",
+       "ok": true,
+       "why": "*egg* кончается на *g* — просто *-s*: eggs."
+      }
+     ],
+     "retry": {
+      "q": "I've got two apple___.",
+      "opts": [
+       {
+        "t": "-es",
+        "fill": "es",
+        "why": "*-es* — только когда слово кончается на ch. *apple* кончается на *e* — просто -s: apples."
+       },
+       {
+        "t": "-s",
+        "fill": "s",
+        "ok": true,
+        "why": "*apple* кончается на *e* — просто *-s*: apples."
        }
       ]
      }
@@ -210,7 +207,7 @@ window.LESSON = {
    "type": "dialogue",
    "title": "Пикник с Нэнни Шайн",
    "say": "Выбери слово для каждого пропуска.",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
+   "hint": "Смотри на *конец* слова: *ch* → *-es* (sandwich*es*). Другие слова → просто *-s*.",
    "items": [
     {
      "names": [
@@ -243,218 +240,213 @@ window.LESSON = {
        "t": "Yummy! And I've got two ___.",
        "opts": [
         {
-         "t": "peaches",
+         "t": "apples",
          "ok": true,
-         "why": "*peach* кончается на *ch* → *-es*: peaches."
+         "why": "Яблок два — это много. *apple* кончается на *e* — просто *-s*: apples."
         },
         {
-         "t": "peachs",
-         "why": "После *ch* добавляем не -s, а *-es*: peach*es*."
+         "t": "applees",
+         "why": "*-es* — только когда слово кончается на ch. *apple* — просто *-s*: apples."
         }
        ]
       },
       {
        "who": 1,
-       "t": "Look! Chuckles has got three ___!",
+       "t": "I've got ___ too!",
        "opts": [
         {
-         "t": "tomatoes",
+         "t": "bananas",
          "ok": true,
-         "why": "Запомни: tomato — *tomatoes*, с -es."
+         "why": "*banana* кончается на *a* — просто *-s*: bananas."
         },
         {
-         "t": "tomatos",
-         "why": "Запомни: tomato — *tomatoes*, с -es."
+         "t": "bananaes",
+         "why": "*-es* — только когда слово кончается на ch. *banana* — просто *-s*: bananas."
         }
        ]
       },
       {
        "who": 0,
-       "t": "Funny monkey! And where are the ___?",
+       "t": "Oh no! Where are the ___?",
        "opts": [
         {
-         "t": "glasses",
+         "t": "sandwiches",
          "ok": true,
-         "why": "*are* — значит, стаканов много. *glass* кончается на *ss* → *-es*: glasses."
+         "why": "Стоит *are* — значит, бутербродов много: sandwich*es*."
         },
         {
-         "t": "glass",
-         "why": "Стоит *are* — значит, стаканов много. Нужно glass*es*."
+         "t": "sandwich",
+         "why": "Стоит *are* — значит, бутербродов много. Нужно sandwich*es*."
         }
        ]
       },
       {
        "who": 1,
-       "t": "They're in the box!"
+       "t": "Chuckles! Funny Chuckles!"
       }
      ],
-     "why": "После *ch, ss* (и ещё *s, sh, x*) добавляем *-es*: sandwiches, peaches, glasses. И запомни: tomatoes.",
+     "why": "Слово кончается на *ch* → *-es*: sandwiches. Другие слова → просто *-s*: apples, bananas.",
      "retry": {
       "names": [
        "Grandpa",
        "Lulu"
       ],
-      "scene": "Лулу показывает дедушке свои игрушки.",
+      "scene": "Лулу и дедушка устраивают праздник для игрушек.",
       "lines": [
        {
         "who": 0,
-        "t": "Lulu, what's in the toy box?"
+        "t": "Lulu, what have you got?"
        },
        {
         "who": 1,
-        "t": "Look, Grandpa! I've got three toy ___.",
+        "t": "Look, Grandpa! I've got three ___.",
         "opts": [
          {
-          "t": "buses",
+          "t": "dolls",
           "ok": true,
-          "why": "*bus* кончается на *s* → *-es*: buses."
+          "why": "*doll* кончается на *l* — просто *-s*: dolls."
          },
          {
-          "t": "bus",
-          "why": "Автобусов три — это много. *bus* кончается на *s* → нужно bus*es*."
+          "t": "dolles",
+          "why": "*-es* — только когда слово кончается на ch. *doll* — просто *-s*: dolls."
          }
         ]
        },
        {
         "who": 0,
-        "t": "Very nice! And I've got two ___ for your dolls.",
+        "t": "Very nice! And I've got two ___ for them.",
         "opts": [
          {
-          "t": "dresses",
+          "t": "sandwiches",
           "ok": true,
-          "why": "*dress* кончается на *ss* → *-es*: dresses."
+          "why": "*sandwich* кончается на *ch* → *-es*: sandwiches."
          },
          {
-          "t": "dress",
-          "why": "Платьев два — это много. *dress* кончается на *ss* → нужно dress*es*."
+          "t": "sandwichs",
+          "why": "После *ch* добавляем не -s, а *-es*: sandwich*es*."
          }
         ]
        },
        {
         "who": 1,
-        "t": "Thank you! And Chuckles has got four ___!",
+        "t": "Yummy! And two red ___ for the table!",
         "opts": [
          {
-          "t": "watches",
+          "t": "chairs",
           "ok": true,
-          "why": "*watch* кончается на *ch* → *-es*: watches."
+          "why": "*chair* кончается на *r* — просто *-s*: chairs. ch тут в начале, а смотрим на конец."
          },
          {
-          "t": "watchs",
-          "why": "После *ch* добавляем не -s, а *-es*: watch*es*."
+          "t": "chaires",
+          "why": "Смотрим на *конец* слова: chair кончается на r — просто *-s*: chairs."
          }
         ]
        },
        {
         "who": 0,
-        "t": "Four watches? Funny monkey!"
+        "t": "Where are the ___?",
+        "opts": [
+         {
+          "t": "sandwiches",
+          "ok": true,
+          "why": "Стоит *are* — значит, бутербродов много: sandwich*es*."
+         },
+         {
+          "t": "sandwich",
+          "why": "Стоит *are* — значит, бутербродов много. Нужно sandwich*es*."
+         }
+        ]
+       },
+       {
+        "who": 1,
+        "t": "Oh no! Chuckles!"
        }
       ],
-      "why": "После *s, ss, ch* (и ещё *sh, x*) добавляем *-es*: buses, dresses, watches."
+      "why": "Слово кончается на *ch* → *-es*: sandwiches. Другие слова → просто *-s*: dolls, chairs."
      }
     }
    ]
   },
   {
    "type": "sort",
-   "title": "Разложи слова",
-   "say": "Что добавим, когда предметов много: -s или -es?",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
+   "title": "Один или много?",
+   "say": "Разложи слова: один предмет или много?",
+   "hint": "Посмотри на конец слова: есть *-s* или *-es* — предметов много. Нет — один.",
    "items": [
     {
      "cols": [
-      "+ *-s*",
-      "+ *-es*"
+      "Один",
+      "Много"
      ],
-     "why": "Слово кончается на *s, ss, sh, ch, x* → *-es*. И ещё tomato → *tomatoes*. Остальные слова → просто *-s*.",
+     "why": "Много — на конце *-s* или *-es*: apples, sandwiches. Один — без окончания: apple, sandwich.",
      "cards": [
       {
-       "t": "cat",
-       "c": 0,
-       "why": "*cat* кончается на *t* → cats."
-      },
-      {
-       "t": "box",
-       "c": 1,
-       "why": "*box* кончается на *x* → boxes."
-      },
-      {
-       "t": "doll",
-       "c": 0,
-       "why": "*doll* кончается на *l* → dolls."
-      },
-      {
-       "t": "bus",
-       "c": 1,
-       "why": "*bus* кончается на *s* → buses."
-      },
-      {
-       "t": "ball",
-       "c": 0,
-       "why": "*ball* кончается на *l* → balls."
-      },
-      {
        "t": "sandwich",
+       "c": 0,
+       "why": "*sandwich* — без окончания, это один предмет."
+      },
+      {
+       "t": "sandwiches",
        "c": 1,
-       "why": "*sandwich* кончается на *ch* → sandwiches."
+       "why": "*sandwiches* — на конце *-es*, значит, предметов много."
       },
       {
        "t": "apple",
        "c": 0,
-       "why": "*apple* кончается на *e* → apples."
+       "why": "*apple* — без окончания, это один предмет."
       },
       {
-       "t": "dress",
+       "t": "eggs",
        "c": 1,
-       "why": "*dress* кончается на *ss* → dresses."
+       "why": "*eggs* — на конце *-s*, значит, предметов много."
+      },
+      {
+       "t": "burger",
+       "c": 0,
+       "why": "*burger* — без окончания, это один предмет."
+      },
+      {
+       "t": "chips",
+       "c": 1,
+       "why": "*chips* — на конце *-s*, значит, предметов много."
       }
      ],
      "retry": {
       "cols": [
-       "+ *-s*",
-       "+ *-es*"
+       "Один",
+       "Много"
       ],
-      "why": "Слово кончается на *s, ss, sh, ch, x* → *-es*. И ещё tomato → *tomatoes*. Остальные слова → просто *-s*.",
+      "why": "Много — на конце *-s* или *-es*: apples, sandwiches. Один — без окончания: apple, sandwich.",
       "cards": [
        {
-        "t": "dog",
-        "c": 0,
-        "why": "*dog* кончается на *g* → dogs."
-       },
-       {
-        "t": "fox",
+        "t": "sandwiches",
         "c": 1,
-        "why": "*fox* кончается на *x* → foxes."
-       },
-       {
-        "t": "car",
-        "c": 0,
-        "why": "*car* кончается на *r* → cars."
-       },
-       {
-        "t": "brush",
-        "c": 1,
-        "why": "*brush* кончается на *sh* → brushes."
-       },
-       {
-        "t": "cake",
-        "c": 0,
-        "why": "*cake* кончается на *e* → cakes."
-       },
-       {
-        "t": "watch",
-        "c": 1,
-        "why": "*watch* кончается на *ch* → watches."
+        "why": "*sandwiches* — на конце *-es*, значит, предметов много."
        },
        {
         "t": "egg",
         "c": 0,
-        "why": "*egg* кончается на *g* → eggs."
+        "why": "*egg* — без окончания, это один предмет."
        },
        {
-        "t": "tomato",
+        "t": "bananas",
         "c": 1,
-        "why": "tomato — запоминаем: *tomatoes*, с -es."
+        "why": "*bananas* — на конце *-s*, значит, предметов много."
+       },
+       {
+        "t": "chip",
+        "c": 0,
+        "why": "*chip* — без окончания, это один предмет."
+       },
+       {
+        "t": "burgers",
+        "c": 1,
+        "why": "*burgers* — на конце *-s*, значит, предметов много."
+       },
+       {
+        "t": "banana",
+        "c": 0,
+        "why": "*banana* — без окончания, это один предмет."
        }
       ]
      }
@@ -463,42 +455,41 @@ window.LESSON = {
   },
   {
    "type": "highlight",
-   "title": "Найди -es",
-   "hint": "-es бывает после *s, ss, sh, ch, x* и ещё в двух словах на o — вспомни памятку. Проверь, на что кончалось слово до окончания.",
+   "title": "Найди «много»",
+   "hint": "Много — у слова на конце *-s* или *-es*. Но likes — это не предметы, а «любит».",
    "items": [
     {
-     "task": "Нажми на все слова-предметы, к которым добавили *-es*.",
-     "text": "Lulu has got two dresses and three dolls. Larry has got four boxes. Chuckles has got peaches and bananas!",
+     "task": "Нажми на все слова, где предметов *много*.",
+     "text": "I've got two sandwiches and an apple. Lulu likes bananas and chips!",
      "ok": [
-      4,
-      12,
-      16
+      3,
+      9,
+      11
      ],
      "notes": {
-      "4": "dress + *es* — после ss.",
-      "12": "box + *es* — после x.",
-      "16": "peach + *es* — после ch.",
-      "7": "doll + *s* — тут просто -s: doll кончается на l.",
-      "18": "banana + *s* — тут просто -s: banana кончается на a.",
-      "13": "Chuckles — это имя обезьянки, а не много предметов."
+      "3": "sandwich + *es* — после ch. Бутербродов два.",
+      "9": "banana + *s* — бананов много.",
+      "11": "chip + *s* — чипсов много.",
+      "6": "*an apple* — одно яблоко. Много было бы apples.",
+      "8": "*likes* — это не предметы, а «любит»."
      },
-     "why": "*-es* добавляем после *s, ss, sh, ch, x*: dresses, boxes, peaches. К другим словам — просто *-s*: dolls, bananas.",
+     "why": "Много: sandwich*es*, banana*s*, chip*s*. Одно: an apple. likes — не предмет, а «любит».",
      "retry": {
-      "task": "Нажми на все слова-предметы, к которым добавили *-es*.",
-      "text": "Mum has got six tomatoes and two cakes. Grandpa has got three watches. Larry likes sandwiches!",
+      "task": "Нажми на все слова, где предметов *много*.",
+      "text": "Larry likes burgers and eggs. I've got a banana and three sandwiches!",
       "ok": [
+       2,
        4,
-       12,
-       15
+       11
       ],
       "notes": {
-       "4": "tomato + *es* — это слово запоминаем: tomatoes.",
-       "12": "watch + *es* — после ch.",
-       "15": "sandwich + *es* — после ch.",
-       "7": "cake + *s* — тут просто -s: cake кончается на e.",
-       "14": "likes — это не предмет, а «любит». И -es тут нет: like + s."
+       "2": "burger + *s* — бургеров много.",
+       "4": "egg + *s* — яиц много.",
+       "11": "sandwich + *es* — после ch. Бутербродов три.",
+       "8": "*a banana* — один банан. Много было бы bananas.",
+       "1": "*likes* — это не предметы, а «любит»."
       },
-      "why": "*-es* добавляем после *s, ss, sh, ch, x*: watches, sandwiches. И запомни: tomatoes. К другим словам — просто *-s*: cakes."
+      "why": "Много: burger*s*, egg*s*, sandwich*es*. Один: a banana. likes — не предмет, а «любит»."
      }
     }
    ]
@@ -506,167 +497,32 @@ window.LESSON = {
   {
    "type": "fix",
    "title": "Найди ошибку и исправь",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
+   "hint": "Смотри на *конец* слова: *ch* → *-es* (sandwich*es*). Другие слова → просто *-s*.",
    "items": [
     {
-     "s": "I've got three boxs.",
+     "s": "I've got three sandwichs.",
      "bad": 3,
      "fix": [
-      "boxes"
+      "sandwiches"
      ],
      "opts": [
-      "boxes",
-      "box"
+      "sandwiches",
+      "sandwich"
      ],
-     "why": "*box* кончается на *x* → *-es*: boxes.",
+     "why": "*sandwich* кончается на *ch* → *-es*: sandwiches.",
      "wrong": [
       {
        "a": [
-        "box"
+        "sandwich"
        ],
-       "why": "Коробок три — это много. Нужно box*es*."
+       "why": "Бутербродов три — это много. Нужно sandwich*es*."
       }
      ],
      "pick": {
       "2": "Число стоит правильно. Ошибка в слове, которое называет предметы."
      },
      "retry": {
-      "s": "Look! Two foxs!",
-      "bad": 2,
-      "fix": [
-       "foxes"
-      ],
-      "opts": [
-       "foxes",
-       "fox"
-      ],
-      "why": "*fox* кончается на *x* → *-es*: foxes.",
-      "wrong": [
-       {
-        "a": [
-         "fox"
-        ],
-        "why": "Лис две — это много. Нужно fox*es*."
-       }
-      ],
-      "pick": {
-       "1": "Число стоит правильно. Ошибка в слове, которое называет предметы."
-      }
-     }
-    },
-    {
-     "s": "Mum has got five tomatos.",
-     "bad": 4,
-     "fix": [
-      "tomatoes"
-     ],
-     "opts": [
-      "tomatoes",
-      "tomato"
-     ],
-     "why": "Запомни: tomato — *tomatoes*, с -es.",
-     "wrong": [
-      {
-       "a": [
-        "tomato"
-       ],
-       "why": "Помидоров пять — это много. Нужно tomato*es*."
-      }
-     ],
-     "pick": {
-      "3": "Число стоит правильно. Ошибка в слове, которое называет предметы."
-     },
-     "retry": {
-      "s": "Grandma has got four potatos.",
-      "bad": 4,
-      "fix": [
-       "potatoes"
-      ],
-      "opts": [
-       "potatoes",
-       "potato"
-      ],
-      "why": "Запомни: potato — *potatoes*, с -es.",
-      "wrong": [
-       {
-        "a": [
-         "potato"
-        ],
-        "why": "Картофелин четыре — это много. Нужно potato*es*."
-       }
-      ],
-      "pick": {
-       "3": "Число стоит правильно. Ошибка в слове, которое называет предметы."
-      }
-     }
-    },
-    {
-     "s": "Nanny Shine has got two brushs.",
-     "bad": 5,
-     "fix": [
-      "brushes"
-     ],
-     "opts": [
-      "brushes",
-      "brush"
-     ],
-     "why": "*brush* кончается на *sh* → *-es*: brushes.",
-     "wrong": [
-      {
-       "a": [
-        "brush"
-       ],
-       "why": "Щёток две — это много. Нужно brush*es*."
-      }
-     ],
-     "pick": {
-      "4": "Число стоит правильно. Ошибка в слове, которое называет предметы."
-     },
-     "retry": {
-      "s": "Lulu has got two dresss.",
-      "bad": 4,
-      "fix": [
-       "dresses"
-      ],
-      "opts": [
-       "dresses",
-       "dress"
-      ],
-      "why": "*dress* кончается на *ss* → *-es*: dresses.",
-      "wrong": [
-       {
-        "a": [
-         "dress"
-        ],
-        "why": "Платьев два — это много. Нужно dress*es*."
-       }
-      ],
-      "pick": {
-       "3": "Число стоит правильно. Ошибка в слове, которое называет предметы."
-      }
-     }
-    },
-    {
-     "s": "Chuckles likes peachs.",
-     "bad": 2,
-     "fix": [
-      "peaches"
-     ],
-     "opts": [
-      "peaches",
-      "peach"
-     ],
-     "why": "*peach* кончается на *ch* → *-es*: peaches.",
-     "wrong": [
-      {
-       "a": [
-        "peach"
-       ],
-       "why": "Любит персики вообще — нужно слово «много»: peach*es*."
-      }
-     ],
-     "retry": {
-      "s": "I like sandwichs.",
+      "s": "Look! Two sandwichs!",
       "bad": 2,
       "fix": [
        "sandwiches"
@@ -681,9 +537,101 @@ window.LESSON = {
         "a": [
          "sandwich"
         ],
-        "why": "Любим бутерброды вообще — нужно слово «много»: sandwich*es*."
+        "why": "Бутербродов два — это много. Нужно sandwich*es*."
        }
-      ]
+      ],
+      "pick": {
+       "1": "Число стоит правильно. Ошибка в слове, которое называет предметы."
+      }
+     }
+    },
+    {
+     "s": "I like chipes!",
+     "bad": 2,
+     "fix": [
+      "chips"
+     ],
+     "opts": [
+      "chips",
+      "chip"
+     ],
+     "why": "*chip* кончается на *p* — просто *-s*: chips. ch тут в начале, а смотрим на конец.",
+     "wrong": [
+      {
+       "a": [
+        "chip"
+       ],
+       "why": "Любим чипсы вообще — нужно слово «много»: chip*s*."
+      }
+     ],
+     "retry": {
+      "s": "Look! Two red chaires!",
+      "bad": 3,
+      "fix": [
+       "chairs"
+      ],
+      "opts": [
+       "chairs",
+       "chair"
+      ],
+      "why": "*chair* кончается на *r* — просто *-s*: chairs. ch тут в начале, а смотрим на конец.",
+      "wrong": [
+       {
+        "a": [
+         "chair"
+        ],
+        "why": "Стульев два — это много. Нужно chair*s*."
+       }
+      ],
+      "pick": {
+       "1": "Число стоит правильно. Ошибка в слове, которое называет предметы."
+      }
+     }
+    },
+    {
+     "s": "I've got two apple.",
+     "bad": 3,
+     "fix": [
+      "apples"
+     ],
+     "opts": [
+      "apples",
+      "applees"
+     ],
+     "why": "Яблок два — это много: apple*s*. *apple* кончается на e — просто -s.",
+     "wrong": [
+      {
+       "a": [
+        "applees"
+       ],
+       "why": "*-es* — только когда слово кончается на ch. *apple* — просто *-s*: apples."
+      }
+     ],
+     "pick": {
+      "2": "Число стоит правильно. Ошибка в слове, которое называет предметы."
+     },
+     "retry": {
+      "s": "Look! Three egg!",
+      "bad": 2,
+      "fix": [
+       "eggs"
+      ],
+      "opts": [
+       "eggs",
+       "egges"
+      ],
+      "why": "Яиц три — это много: egg*s*. *egg* кончается на g — просто -s.",
+      "wrong": [
+       {
+        "a": [
+         "egges"
+        ],
+        "why": "*-es* — только когда слово кончается на ch. *egg* — просто *-s*: eggs."
+       }
+      ],
+      "pick": {
+       "1": "Число стоит правильно. Ошибка в слове, которое называет предметы."
+      }
      }
     }
    ]
@@ -691,98 +639,98 @@ window.LESSON = {
   {
    "type": "odd",
    "title": "Найди лишнее",
-   "hint": "Посмотри на конец слова: *s, ss, sh, ch, x* → *-es*. И запомни: tomato*es*, potato*es*. Другие слова → просто *-s*.",
+   "hint": "Смотри на *конец* слова: *ch* → *-es* (sandwich*es*). Другие слова → просто *-s*.",
    "items": [
     {
-     "q": "В трёх словах в конце *-es*, а в одном — просто *-s*. Найди его.",
+     "q": "В трёх словах на конце просто *-s*, а в одном — *-es*. Найди его.",
      "cards": [
       {
-       "t": "boxes",
-       "why": "box кончается на *x* → boxes, с -es."
+       "t": "apples",
+       "why": "apple кончается на *e* → apples, просто -s."
       },
       {
-       "t": "buses",
-       "why": "bus кончается на *s* → buses, с -es."
+       "t": "eggs",
+       "why": "egg кончается на *g* → eggs, просто -s."
       },
       {
-       "t": "dolls",
+       "t": "sandwiches",
        "ok": true,
-       "why": "doll кончается на *l* — тут просто *-s*: dolls. А в остальных словах -es."
+       "why": "sandwich кончается на *ch* → sandwich*es*. Только тут -es."
       },
       {
-       "t": "peaches",
-       "why": "peach кончается на *ch* → peaches, с -es."
+       "t": "burgers",
+       "why": "burger кончается на *r* → burgers, просто -s."
       }
      ],
-     "why": "*-es* — после s, ss, sh, ch, x: boxes, buses, peaches. doll кончается на l — dolls.",
+     "why": "*-es* — после ch: sandwiches. Остальные слова — просто *-s*: apples, eggs, burgers.",
      "retry": {
-      "q": "В трёх словах в конце *-es*, а в одном — просто *-s*. Найди его.",
+      "q": "В трёх словах на конце просто *-s*, а в одном — *-es*. Найди его.",
       "cards": [
        {
-        "t": "brushes",
-        "why": "brush кончается на *sh* → brushes, с -es."
+        "t": "bananas",
+        "why": "banana кончается на *a* → bananas, просто -s."
        },
        {
-        "t": "foxes",
-        "why": "fox кончается на *x* → foxes, с -es."
+        "t": "chips",
+        "why": "chip кончается на *p* → chips, просто -s. ch тут в начале."
        },
        {
-        "t": "cars",
+        "t": "chairs",
+        "why": "chair кончается на *r* → chairs, просто -s. ch тут в начале."
+       },
+       {
+        "t": "sandwiches",
         "ok": true,
-        "why": "car кончается на *r* — тут просто *-s*: cars. А в остальных словах -es."
-       },
-       {
-        "t": "potatoes",
-        "why": "potato — запоминаем: potatoes, с -es."
+        "why": "sandwich кончается на *ch* → sandwich*es*. Только тут -es."
        }
       ],
-      "why": "*-es* — после s, ss, sh, ch, x: brushes, foxes. И запомни: potatoes. car кончается на r — cars."
+      "why": "*-es* — когда ch на конце: sandwiches. chips и chairs начинаются с ch — им просто *-s*."
      }
     },
     {
      "q": "Три слова написаны правильно, а одно — с ошибкой. Найди его.",
      "cards": [
       {
-       "t": "watches",
-       "why": "watch кончается на *ch* → watches. Верно."
+       "t": "sandwiches",
+       "why": "sandwich кончается на *ch* → sandwiches. Верно."
       },
       {
-       "t": "tomatoes",
-       "why": "tomato — tomatoes, это слово запоминаем. Верно."
+       "t": "burgers",
+       "why": "burger кончается на *r* → burgers. Верно."
       },
       {
-       "t": "balles",
+       "t": "egges",
        "ok": true,
-       "why": "ball кончается на *l* — тут просто *-s*: balls. -es здесь лишнее."
+       "why": "egg кончается на *g* — тут просто *-s*: eggs. -es здесь лишнее."
       },
       {
-       "t": "glasses",
-       "why": "glass кончается на *ss* → glasses. Верно."
+       "t": "chairs",
+       "why": "chair кончается на *r* → chairs. Верно."
       }
      ],
-     "why": "*-es* — только после s, ss, sh, ch, x, o. После других букв — просто *-s*: balls.",
+     "why": "*-es* — только когда слово кончается на ch. После других букв — просто *-s*: eggs.",
      "retry": {
       "q": "Три слова написаны правильно, а одно — с ошибкой. Найди его.",
       "cards": [
        {
-        "t": "buses",
-        "why": "bus кончается на *s* → buses. Верно."
+        "t": "chips",
+        "why": "chip кончается на *p* → chips. Верно."
        },
        {
-        "t": "egges",
+        "t": "sandwichs",
         "ok": true,
-        "why": "egg кончается на *g* — тут просто *-s*: eggs. -es здесь лишнее."
+        "why": "sandwich кончается на *ch* — нужно *-es*: sandwiches."
        },
        {
-        "t": "boxes",
-        "why": "box кончается на *x* → boxes. Верно."
+        "t": "apples",
+        "why": "apple кончается на *e* → apples. Верно."
        },
        {
-        "t": "sandwiches",
-        "why": "sandwich кончается на *ch* → sandwiches. Верно."
+        "t": "bananas",
+        "why": "banana кончается на *a* → bananas. Верно."
        }
       ],
-      "why": "*-es* — только после s, ss, sh, ch, x, o. После других букв — просто *-s*: eggs."
+      "why": "Слово кончается на *ch* → *-es*: sandwiches."
      }
     }
    ]
