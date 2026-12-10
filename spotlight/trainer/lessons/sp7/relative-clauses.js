@@ -9,49 +9,49 @@ window.LESSON = {
  "title": "Relative clauses: who, which, that, whose, when, where, why",
  "video": "10+/Relative pronouns and adverbs.mp4",
  "memo": {
-  "rule": "Придаточное определительное отвечает на вопрос *какой?* и начинается со слова-связки.",
+  "rule": "Хотим уточнить, *какой* человек, предмет или место? Ставим после него слово-связку — по-русски это «который», «чей», «где», «когда».",
   "table": {
    "head": [
-    "О ком / о чём",
     "Связка",
+    "По-русски",
     "Пример"
    ],
    "rows": [
     [
-     "люди",
-     "{b:who} / {b:that}",
-     "a friend {b:who} lives in London"
+     "{b:who}\n{b:that}",
+     "*который* — о людях",
+     "a *friend* {b:who} lives in London\nдруг, {b:который} живёт в Лондоне"
     ],
     [
-     "предметы, животные",
-     "{g:which} / {g:that}",
-     "the camera {g:which} I bought"
+     "{b:which}\n{b:that}",
+     "*который* — о предметах и животных",
+     "the *camera* {b:which} I bought\nфотоаппарат, {b:который} я купил"
     ],
     [
-     "чей?",
-     "{p:whose}",
-     "the boy {p:whose} father is a writer"
+     "{b:whose}",
+     "*чей*",
+     "the *boy* {b:whose} father is a writer\nмальчик, {b:чей} папа — писатель"
     ],
     [
-     "время",
-     "{o:when}",
-     "the day {o:when} we met"
+     "{b:where}",
+     "*где*",
+     "the *town* {b:where} I was born\nгород, {b:где} я родился"
     ],
     [
-     "место",
-     "{o:where}",
-     "the town {o:where} I was born"
+     "{b:when}",
+     "*когда*",
+     "the *day* {b:when} we met\nдень, {b:когда} мы встретились"
     ],
     [
-     "причина",
-     "{o:why}",
-     "the reason {o:why} she left"
+     "{b:why}",
+     "*почему* — после the reason",
+     "the *reason* {b:why} she left\nпричина, {b:почему} она ушла"
     ]
    ]
   },
   "tables": [
    {
-    "title": "Можно ли убрать связку?",
+    "title": "Когда связку можно не говорить",
     "head": [
      "",
      "Пример",
@@ -60,17 +60,17 @@ window.LESSON = {
     "rows": [
      [
       "{g:Можно}",
-      "The book ({g:that}) *I* am reading is great.",
-      "после связки идёт новое подлежащее (*I*)"
+      "The book ({b:that}) *I* am reading is great.\nКнига, (которую) я читаю, — отличная.",
+      "после связки идёт *кто-то другой* (I)"
      ],
      [
       "{r:Нельзя}",
-      "The girl {b:who} *lives* next door is kind.",
-      "связка сама подлежащее — после неё сразу глагол"
+      "The girl {b:who} *lives* next door is kind.\nДевочка, которая живёт рядом, — добрая.",
+      "после связки сразу *глагол*"
      ],
      [
       "{r:Нельзя}",
-      "the boy {p:whose} father…",
+      "the boy {b:whose} father…",
       "*whose* не убирается никогда"
      ]
     ]
