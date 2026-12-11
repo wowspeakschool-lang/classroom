@@ -283,7 +283,7 @@ window.LESSON = {
        },
        {
         "t": "My little brother can sit still never at parties.",
-        "why": "*never* не ставят в конец фразы. Место — после *can*: *can never sit*."
+        "why": "*never* не ставят после *still*. Место — после *can*: *can never sit*."
        }
       ]
      }
