@@ -10,7 +10,7 @@ window.LESSON = {
    "head": [
     "",
     "Пример",
-    "Что значит"
+    "Форма"
    ],
    "rows": [
     [
@@ -31,7 +31,7 @@ window.LESSON = {
     [
      "{p:want, require}",
      "The car wants {o:washing}.\nМашину пора помыть.\nThe form requires {o:signing}.\nАнкету надо подписать.",
-     "= needs {o:-ing}"
+     "= needs\n{o:-ing}"
     ]
    ]
   },
