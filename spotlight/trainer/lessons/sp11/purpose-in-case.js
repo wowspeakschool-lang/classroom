@@ -1127,7 +1127,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Соедини части",
-   "hint": "in case — «на случай, если» (время по первой части); for fear of / lest — «боясь, чтобы не».",
+   "hint": "in case — «на случай, если» (время по первой части); for fear of / lest — «боясь, что / чтобы не».",
    "items": [
     {
      "pairs": [
