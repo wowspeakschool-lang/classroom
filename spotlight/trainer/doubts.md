@@ -63,3 +63,5 @@
 - sp9 present-simple-schedules: «is starting» засчитывается ошибкой — в задании прямо просят Present Simple.
 - sp9 past-perfect: в «Собери предложение» порядок «already had opened» засчитывается ошибкой (возможен, но маркирован).
 - sp9 reported-speech: «I live in a small village» → засчитывается только lived; lives (факт всё ещё верен) — ошибка, т. к. урок учит сдвигу.
+- sp9 inf-ing-stop-try: в «Верно/неверно» «try to turn it off and on again» отмечено «Неверно» (по логике урока способ — try -ing), хотя фраза грамматична.
+- sp9 need-ing: «wants to be washed» засчитывается ошибкой (урок учит need/want + -ing).
