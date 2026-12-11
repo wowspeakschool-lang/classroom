@@ -7434,6 +7434,159 @@
     "Passive Voice: by в вопросах с who/whom/which",
     "Passive Voice: когда агент опускается (they, people, someone…)"
    ]
+  },
+  {
+   "id": "sp10-passive-uses",
+   "grade": 10,
+   "title": "Зачем нужен пассив: My phone was stolen; written by Leroux",
+   "file": "lessons/sp10/passive-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — исполнитель неизвестен/неважен/очевиден",
+    "Passive Voice: значение — действие важнее исполнителя (новости, инструкции, реклама)",
+    "Passive Voice: значение — акцент на исполнителе"
+   ]
+  },
+  {
+   "id": "sp10-passive-uses-more",
+   "grade": 10,
+   "title": "Пассив: Mistakes were made; Passengers are requested to…",
+   "file": "lessons/sp10/passive-uses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — уход от ответственности",
+    "Passive Voice: значение — формальность, вежливость"
+   ]
+  },
+  {
+   "id": "sp10-passive-special",
+   "grade": 10,
+   "title": "Пассив: I was given a ticket; It suits me; He got hurt",
+   "file": "lessons/sp10/passive-special.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: глаголы с двумя дополнениями (give, offer, send…)",
+    "Passive Voice: глаголы без пассива (непереходные; have, fit, suit, resemble…)",
+    "Passive Voice: get вместо be"
+   ]
+  },
+  {
+   "id": "sp10-modal-verbs-overview",
+   "grade": 10,
+   "title": "Модальные глаголы: что что значит — must, mustn't, don't have to, should, might",
+   "file": "lessons/sp10/modal-verbs-overview.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: обзор значений модальных (систематизация)"
+   ]
+  },
+  {
+   "id": "sp10-indirect-questions",
+   "grade": 10,
+   "title": "Indirect questions: Could you tell me where…? I wonder if…",
+   "file": "lessons/sp10/indirect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indirect questions: Could you tell me…? / Do you know…? — прямой порядок слов",
+    "Indirect questions: I wonder / I want to know / I doubt — без вопросительного знака"
+   ]
+  },
+  {
+   "id": "sp10-relative-clauses",
+   "grade": 10,
+   "title": "Relative clauses: who, which, that, whose, when, where, why",
+   "file": "lessons/sp10/relative-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: who(m) / which / that — люди и предметы",
+    "Relative clauses: whose — принадлежность",
+    "Relative clauses: опущение who/which/that (дополнение vs подлежащее)",
+    "Relative clauses: относительные наречия when / where / why"
+   ]
+  },
+  {
+   "id": "sp10-reported-modals-more",
+   "grade": 10,
+   "title": "Reported Speech: must → had to, needn't → didn't need to; should не меняется",
+   "file": "lessons/sp10/reported-modals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: must → had to (обязанность) / must (вывод)",
+    "Reported Speech: modal verbs: needn't → didn't need to / didn't have to / wouldn't have to",
+    "Reported Speech: modal verbs: не меняются (would, could, used to, mustn't, should, might, ought to, had better)"
+   ]
+  },
+  {
+   "id": "sp10-reported-commands",
+   "grade": 10,
+   "title": "Reported commands: told me to…, asked me not to…, advised, suggested",
+   "file": "lessons/sp10/reported-commands.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported commands: приказы — order/tell + sb + (not) to-inf",
+    "Reported requests: ask/beg + sb + (not) to-inf",
+    "Reported advice: advise + sb + (not) to-inf",
+    "Reported suggestions: suggest + -ing / that sb (should) …"
+   ]
+  },
+  {
+   "id": "sp10-reported-questions",
+   "grade": 10,
+   "title": "Reported questions: asked if…, asked where I lived",
+   "file": "lessons/sp10/reported-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported questions: общие вопросы — if/whether",
+    "Reported questions: специальные вопросы — то же вопросительное слово",
+    "Reported questions: прямой порядок слов, без «?», без please/well/oh"
+   ]
+  },
+  {
+   "id": "sp10-reported-questions-more",
+   "grade": 10,
+   "title": "Reported questions: wanted to know, wondered — сдвиг времён",
+   "file": "lessons/sp10/reported-questions-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported questions: сдвиг времён, местоимений и слов времени",
+    "Reported questions: вводящие глаголы ask, inquire, wonder, want to know"
+   ]
+  },
+  {
+   "id": "sp10-reporting-verbs",
+   "grade": 10,
+   "title": "Reporting verbs: refused to, warned me to, explained how to",
+   "file": "lessons/sp10/reporting-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + to-inf (agree, claim, offer, promise, refuse, threaten…)",
+    "Reporting verbs: + sb + to-inf (advise, allow, encourage, order, remind, warn…)",
+    "Reporting verbs: explain/wonder + вопросительное слово (+ to-inf / clause)"
+   ]
+  },
+  {
+   "id": "sp10-reporting-verbs-more",
+   "grade": 10,
+   "title": "Reporting verbs: accused him of, apologised for, claimed that; пересказ разговора",
+   "file": "lessons/sp10/reporting-verbs-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + (предлог +) -ing (accuse sb of, apologise for, deny, insist on, suggest…)",
+    "Reporting verbs: + that-clause (agree, claim, explain, inform sb, promise…)",
+    "Reporting verbs: пересказ диалогов — связки, восклицания, краткие ответы, question tags"
+   ]
   }
  ]
 }

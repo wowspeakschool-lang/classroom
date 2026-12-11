@@ -5515,6 +5515,35 @@ window.TRAINER_CATALOG = {
          "title": "Passive: by or with? Who was it written by?",
          "href": "lessons/sp10/passive-by-with.html",
          "video": false
+        },
+        {
+         "id": "sp10-passive-uses",
+         "title": "Зачем нужен пассив: My phone was stolen; written by Leroux",
+         "href": "lessons/sp10/passive-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp10-passive-uses-more",
+         "title": "Пассив: Mistakes were made; Passengers are requested to…",
+         "href": "lessons/sp10/passive-uses-more.html",
+         "video": false
+        },
+        {
+         "id": "sp10-passive-special",
+         "title": "Пассив: I was given a ticket; It suits me; He got hurt",
+         "href": "lessons/sp10/passive-special.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (revision)",
+       "lessons": [
+        {
+         "id": "sp10-modal-verbs-overview",
+         "title": "Модальные глаголы: что что значит — must, mustn't, don't have to, should, might",
+         "href": "lessons/sp10/modal-verbs-overview.html",
+         "video": false
         }
        ]
       }
@@ -5537,6 +5566,12 @@ window.TRAINER_CATALOG = {
          "title": "Relative clauses: …, which surprised me; most of whom; whose / of which",
          "href": "lessons/sp10/relative-clauses-more.html",
          "video": false
+        },
+        {
+         "id": "sp10-relative-clauses",
+         "title": "Relative clauses: who, which, that, whose, when, where, why",
+         "href": "lessons/sp10/relative-clauses.html",
+         "video": true
         }
        ]
       },
@@ -5570,6 +5605,63 @@ window.TRAINER_CATALOG = {
          "id": "sp10-reported-modals",
          "title": "Reported Speech: can → could, may → might, will / shall → would",
          "href": "lessons/sp10/reported-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp10-reported-modals-more",
+         "title": "Reported Speech: must → had to, needn't → didn't need to; should не меняется",
+         "href": "lessons/sp10/reported-modals-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported questions",
+       "lessons": [
+        {
+         "id": "sp10-indirect-questions",
+         "title": "Indirect questions: Could you tell me where…? I wonder if…",
+         "href": "lessons/sp10/indirect-questions.html",
+         "video": true
+        },
+        {
+         "id": "sp10-reported-questions",
+         "title": "Reported questions: asked if…, asked where I lived",
+         "href": "lessons/sp10/reported-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp10-reported-questions-more",
+         "title": "Reported questions: wanted to know, wondered — сдвиг времён",
+         "href": "lessons/sp10/reported-questions-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported commands/requests",
+       "lessons": [
+        {
+         "id": "sp10-reported-commands",
+         "title": "Reported commands: told me to…, asked me not to…, advised, suggested",
+         "href": "lessons/sp10/reported-commands.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reporting verbs (special introductory verbs)",
+       "lessons": [
+        {
+         "id": "sp10-reporting-verbs",
+         "title": "Reporting verbs: refused to, warned me to, explained how to",
+         "href": "lessons/sp10/reporting-verbs.html",
+         "video": false
+        },
+        {
+         "id": "sp10-reporting-verbs-more",
+         "title": "Reporting verbs: accused him of, apologised for, claimed that; пересказ разговора",
+         "href": "lessons/sp10/reporting-verbs-more.html",
          "video": false
         }
        ]

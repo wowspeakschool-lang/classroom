@@ -86,3 +86,5 @@
 - sp10 every-each: «almost / nearly every» — пример к «every = все», прямо в подтеме не назван. articles-the-zero: диалог начинается с a villa → the villa (a — соседняя подтема, для контраста).
 - sp10 reported-speech-no-shift: для вечных истин шаг назад в памятке «допустим, но лучше не делать»; ошибкой считаются только had + V3 и will, «said water boiled» ошибкой не объявлено.
 - sp10 wish: после I/he/she принимаются was и were (was — разговорное). wish-would: на вопрос «что эмоциональнее» I wish засчитан неверным (проверка естественности). passive-by-with: «by someone / by people» отмечены как «так не говорят».
+- sp10 modal-verbs-overview / indirect-questions: тема в g10.json — «Modal verbs (revision)» и «Reported questions» (в каталоге — «Modal verbs (functions)» и «Indirect questions»).
+- sp10 reported-commands: «to not + глагол» засчитывается ошибкой (по учебнику not to). reported-modals-more: needn't о будущем — принимается только wouldn't have to.
