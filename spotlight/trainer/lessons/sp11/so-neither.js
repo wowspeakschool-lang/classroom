@@ -565,29 +565,29 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "My mum will drive us to the station."
+        "t": "I'll take my camera."
        },
        {
         "who": 1,
-        "t": "___ my dad! Great, we can all go together.",
+        "t": "___ I! We can take lots of photos.",
         "opts": [
          {
           "t": "So will",
           "ok": true,
-          "why": "В первой фразе will → *So will* my dad."
+          "why": "I'll = I will → *So will* I."
          },
          {
-          "t": "So does",
-          "why": "do / does — только если помощника нет. Тут will → *So will*."
+          "t": "So do",
+          "why": "do / does — только если помощника нет. Тут I'll = I will → *So will* I."
          },
          {
           "t": "Neither will",
-          "why": "Neither — к отрицанию. Тут утверждение → *So will*."
+          "why": "Neither — к отрицанию. Тут утверждение → *So will* I."
          }
         ]
        }
       ],
-      "why": "So am I (I'm), Neither did I (didn't), So will my dad (will)."
+      "why": "So am I (I'm), Neither did I (didn't), So will I (I'll)."
      }
     }
    ]

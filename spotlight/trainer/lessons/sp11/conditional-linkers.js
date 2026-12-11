@@ -46,7 +46,7 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "Only if *в середине*",
+      "Only if *в конце*",
       "You {o:will be} allowed in only if you are dressed formally.\nТебя пустят, только если ты будешь в официальной одежде."
      ],
      [
