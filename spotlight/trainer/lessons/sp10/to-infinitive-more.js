@@ -238,23 +238,23 @@ window.LESSON = {
      "pairs": [
       {
        "l": "Liz is old enough",
-       "r": "to get a part-time job.",
-       "why": "Достаточно взрослая — значит, может работать."
+       "r": "to stay at home alone.",
+       "why": "Достаточно взрослая — значит, может оставаться дома одна."
       },
       {
        "l": "The sofa is too big",
-       "r": "to fit into our car.",
-       "why": "Слишком большой — значит, в машину не влезет."
+       "r": "to fit through the door.",
+       "why": "Слишком большой — значит, в дверь не пройдёт."
       },
       {
        "l": "I haven't got enough money",
-       "r": "to go to the cinema.",
-       "why": "Денег не хватает — в кино не пойти."
+       "r": "to pay for the taxi.",
+       "why": "Денег не хватает — за такси не заплатить."
       },
       {
        "l": "Tom was the first",
-       "r": "to finish the test.",
-       "why": "the first + to V: первым закончил тест."
+       "r": "to cross the finish line.",
+       "why": "the first + to V: первым пересёк финишную черту."
       },
       {
        "l": "I need a magazine",

@@ -330,20 +330,20 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Let's go to the shopping centre and ___ for some summer clothes.",
+       "t": "I'd like to go to the shopping centre and ___ for some summer clothes.",
        "opts": [
         {
          "t": "look",
          "ok": true,
-         "why": "После and второй глагол без to, в простой форме: go … and *look*."
+         "why": "После and второй глагол без to, в простой форме: to go … and *look*."
         },
         {
          "t": "looking",
-         "why": "Второй глагол в той же форме, что и первый (go): *look*, а не looking."
+         "why": "Второй глагол в той же форме, что и первый (to go): *look*, а не looking."
         },
         {
          "t": "looked",
-         "why": "Это просьба-план на субботу, прошедшее время не подходит: go … and *look*."
+         "why": "Это план на субботу, прошедшее время не подходит: to go … and *look*."
         }
        ]
       },

@@ -4602,6 +4602,62 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 1 · Strong ties",
+     "topics": [
+      {
+       "topic": "Present Perfect",
+       "lessons": [
+        {
+         "id": "sp10-present-perfect-just",
+         "title": "Present Perfect с just: I've just met her!",
+         "href": "lessons/sp10/present-perfect-just.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp10-present-perfect-continuous-form",
+         "title": "Present Perfect Continuous: I've been waiting",
+         "href": "lessons/sp10/present-perfect-continuous-form.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-perfect-continuous",
+         "title": "Present Perfect Continuous: как долго и что видно",
+         "href": "lessons/sp10/present-perfect-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-perfect-continuous-more",
+         "title": "Present Perfect Continuous: снова и снова и «Кто брал мои…?!»",
+         "href": "lessons/sp10/present-perfect-continuous-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect vs Past Simple",
+       "lessons": [
+        {
+         "id": "sp10-present-perfect-vs-past-simple",
+         "title": "Present Perfect или Past Simple: сказано, когда?",
+         "href": "lessons/sp10/present-perfect-vs-past-simple.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-perfect-vs-past-simple-period",
+         "title": "Present Perfect или Past Simple: закончилось или длится?",
+         "href": "lessons/sp10/present-perfect-vs-past-simple-period.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 2 · Living & Spending",
      "topics": [
       {

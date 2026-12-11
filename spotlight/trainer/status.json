@@ -6108,6 +6108,74 @@
     "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est",
     "Comparatives & Superlatives: прилагательные с двумя способами (clever, quiet, friendly…)"
    ]
+  },
+  {
+   "id": "sp10-present-perfect-just",
+   "grade": 10,
+   "title": "Present Perfect с just: I've just met her!",
+   "file": "lessons/sp10/present-perfect-just.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — недавно завершённое действие (just)"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-continuous-form",
+   "grade": 10,
+   "title": "Present Perfect Continuous: I've been waiting",
+   "file": "lessons/sp10/present-perfect-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: образование (have/has been + V-ing)"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-continuous",
+   "grade": 10,
+   "title": "Present Perfect Continuous: как долго и что видно",
+   "file": "lessons/sp10/present-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)",
+    "Present Perfect Continuous: значение — видимый результат длительного действия"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-continuous-more",
+   "grade": 10,
+   "title": "Present Perfect Continuous: снова и снова и «Кто брал мои…?!»",
+   "file": "lessons/sp10/present-perfect-continuous-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — повторяющиеся действия до настоящего",
+    "Present Perfect Continuous: значение — раздражение/критика"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-vs-past-simple",
+   "grade": 10,
+   "title": "Present Perfect или Past Simple: сказано, когда?",
+   "file": "lessons/sp10/present-perfect-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: указанное время vs неуказанное время"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-vs-past-simple-period",
+   "grade": 10,
+   "title": "Present Perfect или Past Simple: закончилось или длится?",
+   "file": "lessons/sp10/present-perfect-vs-past-simple-period.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
+   ]
   }
  ]
 }
