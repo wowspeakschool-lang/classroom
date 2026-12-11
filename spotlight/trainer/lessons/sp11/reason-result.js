@@ -12,44 +12,36 @@ window.LESSON = {
   "table": {
    "title": "Причина: почему?",
    "head": [
-    "Слово",
-    "Что после",
+    "Слово + что после",
     "Пример"
    ],
    "rows": [
     [
-     "{b:because}\n{b:as}",
-     "предложение\n(кто + глагол)",
+     "{b:because / as}\n+ предложение",
      "I was late {b:because} I missed the bus.\nЯ опоздал, потому что пропустил автобус."
     ],
     [
-     "{b:for}\n(книжное)",
-     "предложение, только после запятой",
+     "{b:for} + предложение\n(книжное, только после запятой)",
      "He felt calm, {b:for} he was well prepared.\nОн был спокоен, ибо хорошо подготовился."
     ],
     [
-     "{b:on the grounds that}\n(официально)",
-     "предложение",
-     "They refused {b:on the grounds that} it was too late.\nОни отказали на том основании, что было поздно."
+     "{b:on the grounds that}\n+ предложение (официально)",
+     "They refused {b:on the grounds that} it was late.\nОни отказали на том основании, что было поздно."
     ],
     [
-     "{o:because of}\n{o:due to}",
-     "сущ. / -ing",
+     "{o:because of / due to}\n+ сущ. / -ing",
      "The match was cancelled {o:due to} the rain.\nМатч отменили из-за дождя."
     ],
     [
-     "{o:due to the fact that}\n{o:because of the fact that}",
-     "предложение",
+     "{o:due to the fact that}\n{o:because of the fact that}\n+ предложение",
      "It was cancelled {o:due to the fact that} it was raining.\nЕго отменили из-за того, что шёл дождь."
     ],
     [
-     "{p:the reason for}",
-     "сущ.",
+     "{p:the reason for}\n+ сущ.",
      "Exams are the reason {p:for} his stress.\nЭкзамены — причина его стресса."
     ],
     [
-     "{p:the reason (why)}",
-     "предложение",
+     "{p:the reason (why)}\n+ предложение",
      "That's the reason {p:why} I'm tired.\nВот почему я устал."
     ]
    ]

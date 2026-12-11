@@ -7817,6 +7817,77 @@
     "Present Perfect: значение — незаконченный период (today, this week, so far)",
     "Present Perfect: значение — акцент на количестве (seven times this week)"
    ]
+  },
+  {
+   "id": "sp11-will-predictions",
+   "grade": 11,
+   "title": "will: предсказания и решения в момент речи",
+   "file": "lessons/sp11/will-predictions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp11-will-hopes",
+   "grade": 11,
+   "title": "will: надежды, страхи, помощь, комментарии",
+   "file": "lessons/sp11/will-hopes.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — надежды, страхи, предложения, комментарии"
+   ]
+  },
+  {
+   "id": "sp11-be-going-to-form",
+   "grade": 11,
+   "title": "am / is / are going to: как построить",
+   "file": "lessons/sp11/be-going-to-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)"
+   ]
+  },
+  {
+   "id": "sp11-be-going-to",
+   "grade": 11,
+   "title": "going to: планы и прогнозы по признакам",
+   "file": "lessons/sp11/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
+  },
+  {
+   "id": "sp11-will-vs-going-to",
+   "grade": 11,
+   "title": "will или going to?",
+   "file": "lessons/sp11/will-vs-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: will vs be going to — решение в момент речи vs план",
+    "Future forms: will vs be going to — прогноз-мнение vs прогноз по признакам"
+   ]
+  },
+  {
+   "id": "sp11-future-forms-review",
+   "grade": 11,
+   "title": "Все способы сказать о будущем",
+   "file": "lessons/sp11/future-forms-review.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: обзор всех способов выражения будущего",
+    "Future forms: Present Continuous — договорённости на ближайшее будущее",
+    "Future forms: Future Continuous/Future Perfect в системе будущих форм"
+   ]
   }
  ]
 }

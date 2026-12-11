@@ -5782,6 +5782,57 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp11-will-predictions",
+         "title": "will: предсказания и решения в момент речи",
+         "href": "lessons/sp11/will-predictions.html",
+         "video": true
+        },
+        {
+         "id": "sp11-will-hopes",
+         "title": "will: надежды, страхи, помощь, комментарии",
+         "href": "lessons/sp11/will-hopes.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp11-be-going-to-form",
+         "title": "am / is / are going to: как построить",
+         "href": "lessons/sp11/be-going-to-form.html",
+         "video": true
+        },
+        {
+         "id": "sp11-be-going-to",
+         "title": "going to: планы и прогнозы по признакам",
+         "href": "lessons/sp11/be-going-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future forms (comparison)",
+       "lessons": [
+        {
+         "id": "sp11-will-vs-going-to",
+         "title": "will или going to?",
+         "href": "lessons/sp11/will-vs-going-to.html",
+         "video": true
+        },
+        {
+         "id": "sp11-future-forms-review",
+         "title": "Все способы сказать о будущем",
+         "href": "lessons/sp11/future-forms-review.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

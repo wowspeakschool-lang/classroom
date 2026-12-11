@@ -324,17 +324,17 @@ window.LESSON = {
       "q": "I ___ for a present for my sister.",
       "opts": [
        {
-        "t": "'m looking",
+        "t": "am looking",
         "ok": true,
-        "why": "I → *am* ('m) → *I'm looking*."
+        "why": "I → *am* → *I am looking*."
        },
        {
-        "t": "'s looking",
-        "why": "С I нужно *am* ('m), не is: I'm looking."
+        "t": "is looking",
+        "why": "С I нужно *am*, не is: I am looking."
        },
        {
         "t": "looking",
-        "why": "Одного -ing мало: нужно *I'm looking*."
+        "why": "Одного -ing мало: нужно *I am looking*."
        }
       ]
      }
@@ -385,17 +385,17 @@ window.LESSON = {
        "t": "She ___ on the phone with her friend, as usual.",
        "opts": [
         {
-         "t": "'s chatting",
+         "t": "is chatting",
          "ok": true,
-         "why": "she → *'s*; chat: короткий → t удваивается, *chatting*."
+         "why": "she → *is*; chat: короткий → t удваивается, *chatting*."
         },
         {
-         "t": "'s chating",
+         "t": "is chating",
          "why": "chat — короткий, гласная + согласная: t удваивается, *chatting*."
         },
         {
          "t": "chatting",
-         "why": "Одного -ing мало: She*'s chatting*."
+         "why": "Одного -ing мало: She *is chatting*."
         }
        ]
       },
@@ -431,22 +431,22 @@ window.LESSON = {
        "t": "I ___ for you to come home!",
        "opts": [
         {
-         "t": "'m waiting",
+         "t": "am waiting",
          "ok": true,
-         "why": "I → *'m*; wait: две гласные (ai) — не удваиваем, *waiting*."
+         "why": "I → *am*; wait: две гласные (ai) — не удваиваем, *waiting*."
         },
         {
-         "t": "'m waitting",
+         "t": "am waitting",
          "why": "Перед t две гласные (ai) — t не удваивается: *waiting*."
         },
         {
          "t": "waiting",
-         "why": "Одного -ing мало: I*'m waiting*."
+         "why": "Одного -ing мало: I *am waiting*."
         }
        ]
       }
      ],
-     "why": "is making, 's chatting, are running, 'm waiting.",
+     "why": "is making, is chatting, are running, am waiting.",
      "retry": {
       "names": [
        "Olly",
@@ -532,22 +532,22 @@ window.LESSON = {
         "t": "I ___ every minute of it!",
         "opts": [
          {
-          "t": "'m enjoying",
+          "t": "am enjoying",
           "ok": true,
-          "why": "I → *'m*; enjoy — просто +ing: *enjoying*."
+          "why": "I → *am*; enjoy — просто +ing: *enjoying*."
          },
          {
-          "t": "'m enjoing",
+          "t": "am enjoing",
           "why": "y не выпадает: *enjoying*."
          },
          {
           "t": "enjoying",
-          "why": "Одного -ing мало: I*'m enjoying*."
+          "why": "Одного -ing мало: I *am enjoying*."
          }
         ]
        }
       ],
-      "why": "is giving, are cutting, is sitting, 'm enjoying."
+      "why": "is giving, are cutting, is sitting, am enjoying."
      }
     }
    ]
@@ -1028,8 +1028,7 @@ window.LESSON = {
       "src": "The children run in the park.",
       "task": "Начни так: The children …",
       "answers": [
-       "The children are running in the park.",
-       "The children're running in the park."
+       "The children are running in the park."
       ],
       "why": "the children — they → *are running*.",
       "wrong": [
