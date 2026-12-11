@@ -1634,5 +1634,58 @@
 "slope",
 "test out"
 ]
+},
+{
+"msg": 99,
+"k": 1,
+"module": 0,
+"kind": "redo",
+"terms": [
+"accessories",
+"fascinated",
+"go for a sporty look",
+"trusting",
+"be in a hurry",
+"designer outfit",
+"youth",
+"misty",
+"sunbather",
+"excuse"
+],
+"extra": true
+},
+{
+"msg": 99,
+"k": 2,
+"module": 0,
+"kind": "redo",
+"terms": [
+"candlelit",
+"disqualified",
+"anxiously",
+"ruler",
+"soothing",
+"waistline",
+"treat/cure",
+"nudge",
+"blank",
+"choreographer"
+],
+"extra": true
+},
+{
+"msg": 99,
+"k": 3,
+"module": 0,
+"kind": "redo",
+"terms": [
+"have an argument with sb",
+"handy",
+"splendid",
+"show off",
+"be off to",
+"faint-hearted"
+],
+"extra": true
 }
 ]

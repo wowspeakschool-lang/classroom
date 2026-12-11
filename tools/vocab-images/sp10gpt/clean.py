@@ -47,7 +47,7 @@ for p in glob.glob('out512/*/*.png'):
         if c == big: continue
         cy, cx = np.where(lab == c)
         inside = cx.min() >= x0 - 4 and cx.max() <= x1 + 4
-        keep[c] = sizes[c] >= 0.15 * sizes[big] or (inside and sizes[c] >= 0.01 * sizes[big] and cy.max() < ys.max() + 6)
+        keep[c] = sizes[c] >= 0.004 * sizes[big]   # выкидываем только крошки (точки от подписей)
     if keep[1:].all(): continue
     a[..., 3] = np.where(keep[lab] & m, a[..., 3], 0)
     m2 = a[..., 3] > 24; yy, xx = np.where(m2)
