@@ -110,7 +110,7 @@
 - sp11 reflexive-pronouns-more / passive-two-objects: по правилу учебника shave / wake up без -self, «A medal was given the nurse» — ошибка, хотя в живом английском встречается.
 - sp11 may-might-possibility: в общих истинах («Travelling by bus ___ be cheaper») принимается только can по правилу учебника, хотя may тоже возможно.
 - sp11 passive-tenses: «was carried» в «when we got to…» засчитано ошибкой (нужен процесс в тот момент — was being carried).
-- sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → only might.
+- sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → might, после вычитки принимается и could (в сортировке колонки could нет).
 - sp11 uncountable-singular: «Two weeks / ten miles» только с is по правилу учебника; в живой речи бывает и are.
 - sp11 countable-uncountable: breads, milks, flours засчитываются ошибкой (школьная норма), хотя в значении «сорта» встречаются.
 - sp11 conditional-2-were / wishes: was с I/he/she/it после if принимается наравне с were (в учебнике допустимы оба), но в устойчивом совете «If I were you» — только were, «If I was you» засчитывается ошибкой.
