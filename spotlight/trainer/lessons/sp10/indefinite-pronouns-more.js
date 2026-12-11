@@ -536,7 +536,7 @@ window.LESSON = {
    "type": "sort",
    "title": "is / are или has / have?",
    "say": "Разложи предложения: какой глагол нужен в пропуске?",
-   "hint": "everybody, nobody, something… — как he: is. Много людей или вещей (my friends, the shops) — are.",
+   "hint": "everybody, nobody, something… — как he: is, has. Много людей или вещей (my friends, the shops) — are, have.",
    "items": [
     {
      "cols": [

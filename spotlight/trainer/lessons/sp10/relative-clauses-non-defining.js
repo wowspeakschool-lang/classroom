@@ -1136,8 +1136,7 @@ window.LESSON = {
      ],
      "answer": "This is the teacher with whom I worked on the project.",
      "alt": [
-      "This is the teacher whom I worked on the project with.",
-      "This is the teacher who I worked on the project with."
+      "This is the teacher whom I worked on the project with."
      ],
      "why": "После предлога (with) о человеке — *whom*.",
      "extraWhy": {
@@ -1163,8 +1162,7 @@ window.LESSON = {
       ],
       "answer": "This is the website on which I found the answer.",
       "alt": [
-       "This is the website which I found the answer on.",
-       "This is the website that I found the answer on."
+       "This is the website which I found the answer on."
       ],
       "why": "После предлога (on) о предмете — *which*.",
       "extraWhy": {
