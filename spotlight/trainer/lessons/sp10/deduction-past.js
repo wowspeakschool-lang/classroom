@@ -834,7 +834,7 @@ window.LESSON = {
    "hint": "Ищи модальный + have и отмечай глагол сразу после have. Глаголы без модального — это факты в Past Simple.",
    "items": [
     {
-     "task": "Нажми на все глаголы в третьей форме (V3), которые стоят после модальный + have.",
+     "task": "Нажми на все глаголы в третьей форме (V3), которые стоят после «модальный + have».",
      "text": "Yesterday the river near our school turned red. A factory must have dumped paint into it. Some fish might have died. The council can't have known about it. We could have lost all the fish!",
      "ok": [
       12,
@@ -853,7 +853,7 @@ window.LESSON = {
      },
      "why": "Модальный + have + V3: must have dumped, might have died, can't have known, could have lost. turned — просто факт в Past Simple.",
      "retry": {
-      "task": "Нажми на все глаголы в третьей форме (V3), которые стоят после модальный + have.",
+      "task": "Нажми на все глаголы в третьей форме (V3), которые стоят после «модальный + have».",
       "text": "Last night a strong wind hit our town. It must have broken the old tree in the park. The tree could have fallen on a car! Luckily, nobody was there. Someone may have called the police.",
       "ok": [
        11,

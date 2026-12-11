@@ -209,7 +209,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Найди V3",
-   "hint": "V3 стоит сразу после has. Сами has отмечать не нужно.",
+   "hint": "V3 стоит после has — сразу или через also / even. Сами has отмечать не нужно.",
    "items": [
     {
      "task": "Нажми на все глаголы в третьей форме (V3).",
@@ -634,7 +634,7 @@ window.LESSON = {
    "type": "match",
    "title": "Соедини начало и конец",
    "say": "Собери предложения: подбери подходящее окончание.",
-   "hint": "Смотри на смысл: что можно испечь, посетить, прочитать, забить, сколько раз позвонить.",
+   "hint": "Смотри на смысл: что можно испечь, посетить, прочитать, забить, на кого лаять, сколько раз позвонить.",
    "items": [
     {
      "pairs": [
@@ -664,9 +664,9 @@ window.LESSON = {
        "why": "Забить можно голы: twelve goals this season."
       },
       {
-       "l": "Our dog has barked at the postman",
-       "r": "twice this morning.",
-       "why": "Лаять можно *сколько раз*: twice this morning."
+       "l": "Our dog has barked",
+       "r": "at the postman twice this morning.",
+       "why": "Лаять можно на почтальона: at the postman twice this morning."
       }
      ],
      "retry": {
@@ -749,7 +749,8 @@ window.LESSON = {
       "answers": [
        "Ben has phoned me four times this week.",
        "Ben's phoned me four times this week.",
-       "This week Ben has phoned me four times."
+       "This week Ben has phoned me four times.",
+       "This week Ben's phoned me four times."
       ],
       "why": "*this week* — неделя ещё идёт: *Ben has phoned*.",
       "wrong": [
@@ -800,7 +801,8 @@ window.LESSON = {
       "answers": [
        "Kate has written three poems this year.",
        "Kate's written three poems this year.",
-       "This year Kate has written three poems."
+       "This year Kate has written three poems.",
+       "This year Kate's written three poems."
       ],
       "why": "*this year* — год ещё идёт: *Kate has written*.",
       "wrong": [

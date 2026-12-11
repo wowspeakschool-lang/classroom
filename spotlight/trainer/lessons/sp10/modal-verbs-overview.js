@@ -417,7 +417,7 @@ window.LESSON = {
         },
         {
          "t": "Might",
-         "why": "might — «возможно». Так разрешения не спрашивают: *Can I…?*"
+         "why": "Might I…? — очень официально и старомодно, с другом так не говорят. Просто: *Can I…?*"
         }
        ]
       },
@@ -502,7 +502,7 @@ window.LESSON = {
          },
          {
           "t": "don't have to",
-          "why": "don't have to — «можно не забывать»? Нет: забывать нельзя — *mustn't*."
+          "why": "don't have to — «не обязательно забывать». А забывать билеты нельзя: *mustn't*."
          },
          {
           "t": "needn't",
@@ -667,7 +667,10 @@ window.LESSON = {
      "answers": [
       "needn't",
       "don't need to",
-      "don't have to"
+      "don't have to",
+      "need not",
+      "do not need to",
+      "do not have to"
      ],
      "why": "Не нужно — *needn't* (или don't need to, don't have to).",
      "wrong": [
@@ -691,7 +694,10 @@ window.LESSON = {
       "answers": [
        "don't have to",
        "needn't",
-       "don't need to"
+       "don't need to",
+       "do not have to",
+       "need not",
+       "do not need to"
       ],
       "why": "Не обязательно — *don't have to* (или needn't).",
       "wrong": [
@@ -803,7 +809,8 @@ window.LESSON = {
       "answers": [
        "You needn't bring your own skates.",
        "You don't need to bring your own skates.",
-       "You do not need to bring your own skates."
+       "You do not need to bring your own skates.",
+       "You need not bring your own skates."
       ],
       "why": "Не обязательно — *needn't* (или don't need to).",
       "wrong": [

@@ -918,7 +918,7 @@ window.LESSON = {
      ],
      "other": "Нужно: I have lost my keys.",
      "retry": {
-      "src": "The window was clean. Now it's broken. (somebody / break)",
+      "src": "The window was fine this morning. Now it's broken. (somebody / break)",
       "task": "Начни так: Somebody …",
       "answers": [
        "Somebody has broken the window.",

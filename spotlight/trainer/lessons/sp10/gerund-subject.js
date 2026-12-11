@@ -337,9 +337,10 @@ window.LESSON = {
     {
      "q": "Collecting old coins ___ (be) my grandad's hobby.",
      "answers": [
-      "is"
+      "is",
+      "was"
      ],
-     "why": "Занятие с -ing — одно дело, поэтому *is*.",
+     "why": "Занятие с -ing — одно дело, поэтому *is* (а если о прошлом — *was*).",
      "wrong": [
       {
        "a": [
@@ -821,8 +822,8 @@ window.LESSON = {
       "pairs": [
        {
         "l": "Saving money",
-        "r": "isn't always easy.",
-        "why": "Копить деньги не всегда легко."
+        "r": "helps you buy expensive things later.",
+        "why": "Если копить деньги, потом можно купить дорогие вещи."
        },
        {
         "l": "Getting up early",
@@ -836,8 +837,8 @@ window.LESSON = {
        },
        {
         "l": "Don't waste your time",
-        "r": "watching silly videos.",
-        "why": "Не трать время на глупые видео."
+        "r": "watching silly videos — do your homework!",
+        "why": "Не трать время на глупые видео — займись домашкой."
        },
        {
         "l": "I lost an hour",

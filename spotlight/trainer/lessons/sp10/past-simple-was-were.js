@@ -328,7 +328,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Tom ___ that film three times. (see)",
+     "q": "Tom ___ that film three times last month. (see)",
      "answers": [
       "saw"
      ],
@@ -374,7 +374,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "The actors ___ amazing in that film! (be)",
+     "q": "The actors ___ amazing in the film we saw last night! (be)",
      "answers": [
       "were"
      ],
