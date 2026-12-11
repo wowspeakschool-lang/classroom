@@ -129,7 +129,7 @@ window.LESSON = {
       },
       {
        "t": "said",
-       "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told me*."
+       "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told me*."
       },
       {
        "t": "talked",
@@ -146,7 +146,7 @@ window.LESSON = {
        },
        {
         "t": "said",
-        "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told us*."
+        "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told us*."
        },
        {
         "t": "spoke",
@@ -241,7 +241,7 @@ window.LESSON = {
       },
       {
        "t": "said me to",
-       "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *said to* wait (или told me to wait)."
+       "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *said to* wait (или told me to wait)."
       }
      ],
      "retry": {
@@ -258,7 +258,7 @@ window.LESSON = {
        },
        {
         "t": "said me to",
-        "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *said to* text (или told me to text)."
+        "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *said to* text (или told me to text)."
        }
       ]
      }
@@ -536,7 +536,7 @@ window.LESSON = {
         },
         {
          "t": "said",
-         "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told us*."
+         "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told us*."
         },
         {
          "t": "talked",
@@ -640,7 +640,7 @@ window.LESSON = {
          },
          {
           "t": "said",
-          "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told us*."
+          "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told us*."
          },
          {
           "t": "spoke",
@@ -813,7 +813,7 @@ window.LESSON = {
        "a": [
         "says"
        ],
-       "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told me*."
+       "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told me*."
       }
      ],
      "pick": {
@@ -833,7 +833,7 @@ window.LESSON = {
         "a": [
          "says"
         ],
-        "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *told us*."
+        "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *told us*."
        }
       ],
       "pick": {
@@ -976,7 +976,7 @@ window.LESSON = {
        "a": [
         "Mum said me to call her after school."
        ],
-       "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *said to call* her."
+       "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *said to call* her."
       },
       {
        "a": [
@@ -999,7 +999,7 @@ window.LESSON = {
         "a": [
          "Dad said me to wait for him outside."
         ],
-        "why": "После *said* «кому» без to не ставят. Можно *said to me* или *told me*: *said to wait*."
+        "why": "После *said* «кому» без to не ставят (только said *to* me). Здесь — *said to wait*."
        },
        {
         "a": [
