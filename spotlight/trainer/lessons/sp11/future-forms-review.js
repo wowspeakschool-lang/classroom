@@ -133,7 +133,7 @@ window.LESSON = {
         "why": "*takes off* — Present Simple, это расписание рейса."
        },
        {
-        "l": "At noon tomorrow we'll be sitting in the exam.",
+        "l": "At noon tomorrow we'll be sitting our history exam.",
         "r": "процесс в момент будущего",
         "why": "*we'll be sitting* — в этот момент будем в процессе."
        },
@@ -415,7 +415,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Lucky you! And this time next Friday ___ at school, as usual.",
+        "t": "Lucky you! And this time next Friday ___ in class, as usual.",
         "opts": [
          {
           "t": "I'll be sitting",
@@ -467,7 +467,9 @@ window.LESSON = {
      "q": "We ___ (meet) Aunt Liz at the café at 3 — she's booked a table.",
      "answers": [
       "'re meeting",
-      "are meeting"
+      "are meeting",
+      "are going to meet",
+      "'re going to meet"
      ],
      "why": "Договорились, столик заказан — *are meeting*.",
      "wrong": [
@@ -497,7 +499,9 @@ window.LESSON = {
       "q": "My brother ___ (play) in a concert tonight — the tickets are on the fridge.",
       "answers": [
        "is playing",
-       "'s playing"
+       "'s playing",
+       "is going to play",
+       "'s going to play"
       ],
       "why": "Всё назначено, билеты куплены — договорённость: *is playing*.",
       "wrong": [
@@ -923,14 +927,14 @@ window.LESSON = {
       "s": "The museum open at 10 on Sunday.",
       "bad": 2,
       "fix": [
-       "opens"
+       "opens",
+       "is open"
       ],
       "why": "Расписание — Present Simple, museum = it: *opens*.",
       "wrong": [
        {
         "a": [
-         "opening",
-         "is open"
+         "opening"
         ],
         "why": "Расписание — Present Simple: *opens*."
        }

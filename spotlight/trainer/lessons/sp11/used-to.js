@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "used to: I used to work very hard",
  "video": "10+/10+/Used to + infinitive + vanished things/14.08 Used to + infinitive + vanished things.mp4",
  "memo": {
-  "rule": "*used to* + глагол — «раньше (обычно) делал, а теперь нет». Так говорят о прошлых привычках и регулярных действиях.",
+  "rule": "*used to* + глагол — «раньше (обычно) делал, а теперь нет». Так говорят о прошлых привычках, регулярных действиях и о том, как было раньше (used to live, used to share a room).",
   "table": {
    "head": [
     "",

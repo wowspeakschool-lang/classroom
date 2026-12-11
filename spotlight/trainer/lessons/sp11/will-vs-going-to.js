@@ -94,7 +94,7 @@ window.LESSON = {
       {
        "t": "Look at that boy on the wall! He ___ fall.",
        "c": 1,
-       "why": "Видно, что мальчик падает, — признак: *He's going to fall*."
+       "why": "Видно, что мальчик вот-вот упадёт, — признак: *He's going to fall*."
       },
       {
        "t": "I think our team ___ win tomorrow.",
@@ -338,7 +338,7 @@ window.LESSON = {
         },
         {
          "t": "It'll",
-         "why": "will — для мнения без признаков. Тучи видны — *It's going to*."
+         "why": "will — для мнения без признаков. Небо видно — *It's going to*."
         },
         {
          "t": "It's go to",
@@ -705,7 +705,7 @@ window.LESSON = {
        {
         "s": "Watch out! You're going to fall!",
         "ok": true,
-        "why": "Верно: видно, что человек падает, — *going to*.",
+        "why": "Верно: видно, что человек вот-вот упадёт, — *going to*.",
         "brief": "Да: признаки — going to."
        },
        {
@@ -943,7 +943,7 @@ window.LESSON = {
        "is going to",
        "'s going to"
       ],
-      "why": "Видно, что коробка падает, — признак: *is going to* fall.",
+      "why": "Видно, что коробка вот-вот упадёт, — признак: *is going to* fall.",
       "wrong": [
        {
         "a": [
@@ -1027,7 +1027,7 @@ window.LESSON = {
       "will"
      ],
      "answer": "The vase is going to fall!",
-     "why": "Видно, что ваза падает, — признак: *is going to fall*.",
+     "why": "Видно, что ваза вот-вот упадёт, — признак: *is going to fall*.",
      "extraWhy": {
       "will": "Падение видно прямо сейчас — нужен going to, will лишнее."
      },
@@ -1078,14 +1078,17 @@ window.LESSON = {
       "going"
      ],
      "answer": "Don't worry, I'll help you.",
+     "alt": [
+      "I'll help you, don't worry."
+     ],
      "why": "Решение прямо сейчас: *I'll help you*.",
      "extraWhy": {
       "going": "Решаешь прямо сейчас — нужен will (I'll), going лишнее."
      },
      "wrong": [
       {
-       "a": "I'll help you don't worry.",
-       "why": "Сначала «не волнуйся», потом решение: *Don't worry, I'll help you*."
+       "a": "Don't worry, I'll you help.",
+       "why": "you — после глагола: I'll *help you*."
       }
      ],
      "other": "Схема: Don't worry, I'll help you.",

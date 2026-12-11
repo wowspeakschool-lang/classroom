@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "going to: планы и прогнозы по признакам",
  "video": "10+/10+/Future tenses + school and jobs/11.09 Future tenses + school and jobs.mp4",
  "memo": {
-  "rule": "*am / is / are going to* + глагол — когда говоришь о *плане* (решил(а) заранее) и когда *видишь признаки*, что что-то вот-вот случится.",
+  "rule": "*am / is / are going to* + глагол — когда говоришь о *плане* (решил(а) заранее) и когда *видишь признаки*, что что-то случится.",
   "table": {
    "head": [
     "",
@@ -119,7 +119,7 @@ window.LESSON = {
       {
        "t": "Watch out! The ladder is going to fall!",
        "c": 1,
-       "why": "Видно, что лестница падает, — признак."
+       "why": "Видно, что лестница вот-вот упадёт, — признак."
       },
       {
        "t": "We're going to repaint the kitchen at the weekend.",

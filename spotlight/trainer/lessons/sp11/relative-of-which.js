@@ -87,7 +87,7 @@ window.LESSON = {
     "why": "После *whose* — без the."
    }
   ],
-  "remember": "После {p:предлога} и после {p:of}: люди — {b:whom}, предметы — {b:which}. {r:Не who, не that, не them}.",
+  "remember": "После {p:предлога} и после {p:of}: люди — {b:whom}, предметы — {b:which}, «чьи» — {b:whose}. {r:Не who, не that, не them}.",
   "note": "В разговоре предлог часто уходит в конец: the girl (who) I wrote to. Но если предлог стоит впереди — только whom / which. А перед some of / most of + связка всегда ставят запятую.",
   "examples": [
    {

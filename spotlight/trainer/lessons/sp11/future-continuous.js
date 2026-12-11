@@ -281,7 +281,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Don't text me between 9 and 11 tomorrow. I ___ (sit) my History exam.",
+     "q": "Don't text me between 9 and 11 tomorrow. I ___ (sit) my history exam.",
      "answers": [
       "will be sitting",
       "'ll be sitting"

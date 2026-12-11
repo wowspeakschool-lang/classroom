@@ -74,7 +74,7 @@ window.LESSON = {
     "why": "every Sunday — «вообще, обычно»: *enjoys*."
    }
   ],
-  "remember": "*look, feel, hurt, ache* — верны обе формы, выбирай любую. *enjoy* + {o:-ing} — только когда удовольствие {o:прямо сейчас}.",
+  "remember": "*look, feel, hurt, ache* — верны обе формы, выбирай любую. *enjoy* в Continuous ({o:am / is / are enjoying}) — только когда удовольствие {o:прямо сейчас}.",
   "note": "look здесь — «выглядеть», feel — «чувствовать себя» (усталость, радость, волнение, болезнь). А know, want, like, need — только Simple.",
   "examples": [
    {

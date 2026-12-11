@@ -942,18 +942,18 @@ window.LESSON = {
      "why": "Нет дома: папа (has gone to) и сестра (has been in … since). Мама и брат вернулись (has been to).",
      "retry": {
       "task": "Нажми на имена (или слова) тех, кого сейчас нет дома.",
-      "text": "It's Saturday morning. Gran has been to the market and is making tea. Grandad has gone to the garage. My cousin Lucy has been to the park and is reading now. Uncle Bob has been in Spain for two weeks.",
+      "text": "It's Saturday morning. Gran has been to the market and is making tea. Grandad has gone to the garage. My cousin Lucy has been to the park and is reading now. My uncle has been in Spain for two weeks.",
       "ok": [
        13,
        32
       ],
       "notes": {
        "13": "Grandad has gone to the garage — дедушка ещё в гараже.",
-       "32": "Uncle Bob has been in Spain for two weeks — дядя всё ещё в Испании.",
+       "32": "My uncle has been in Spain for two weeks — дядя всё ещё в Испании.",
        "3": "Gran has been to the market — бабушка вернулась и заваривает чай.",
        "21": "Lucy has been to the park — Люси вернулась и читает."
       },
-      "why": "Нет дома: дедушка (has gone to) и дядя Боб (has been in … for). Бабушка и Люси вернулись (has been to)."
+      "why": "Нет дома: дедушка (has gone to) и дядя (has been in … for). Бабушка и Люси вернулись (has been to)."
      }
     }
    ]

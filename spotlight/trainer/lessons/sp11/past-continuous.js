@@ -96,7 +96,7 @@ window.LESSON = {
      "answers": [
       "was talking"
      ],
-     "why": "В 8 вечера разговор шёл: sister — одна: *was talking*.",
+     "why": "В 8 вечера разговор шёл, sister — одна: *was talking*.",
      "wrong": [
       {
        "a": [

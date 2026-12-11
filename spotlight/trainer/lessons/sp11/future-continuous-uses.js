@@ -643,7 +643,7 @@ window.LESSON = {
       {
        "t": "Will you be seeing Mia at the party?",
        "c": 0,
-       "why": "Вежливо узнаём планы — наверно, хотим что-то передать Мие."
+       "why": "Вежливо узнаём планы — наверное, хотим что-то передать Мие."
       },
       {
        "t": "The neighbours will be having their barbecue on Saturday, as usual.",
@@ -661,7 +661,7 @@ window.LESSON = {
        {
         "t": "Will you be driving to Gran's on Friday?",
         "c": 0,
-        "why": "Вежливо узнаём планы — наверно, хотим, чтобы подвезли."
+        "why": "Вежливо узнаём планы — наверное, хотим, чтобы подвезли."
        },
        {
         "t": "I'll be seeing Ben at training anyway, so I'll tell him.",
@@ -777,7 +777,8 @@ window.LESSON = {
       "answers": [
        "Mum will be driving to work tomorrow morning.",
        "Mum'll be driving to work tomorrow morning.",
-       "Mum will be driving to work tomorrow morning as usual."
+       "Mum will be driving to work tomorrow morning as usual.",
+       "Mum'll be driving to work tomorrow morning as usual."
       ],
       "why": "Как обычно, и так будет — *will be driving*.",
       "wrong": [

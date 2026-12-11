@@ -340,12 +340,12 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Don't forget to rest. My sister always slept well before races ___ feel tired.",
+        "t": "Don't forget to rest. My sister always went to bed early before races ___ feel tired.",
         "opts": [
          {
           "t": "so as not to",
           "ok": true,
-          "why": "Она высыпалась, *чтобы не* чувствовать усталость: so as not to feel."
+          "why": "Она рано ложилась, *чтобы не* чувствовать усталость: so as not to feel."
          },
          {
           "t": "so as to",

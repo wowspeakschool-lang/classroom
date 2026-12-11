@@ -855,7 +855,7 @@ window.LESSON = {
       "1": "used — на месте: «раньше играл» — used to."
      },
      "retry": {
-      "s": "We used to having picnics in the park every Sunday.",
+      "s": "We used to having picnics in the park every Sunday when I was little.",
       "bad": 3,
       "fix": [
        "have"
@@ -876,7 +876,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "My sister is used to share her things with me.",
+     "s": "My sister is used to share her things with me, so she doesn't mind.",
      "bad": 5,
      "fix": [
       "sharing"
@@ -895,7 +895,7 @@ window.LESSON = {
       "2": "is — на месте: «привыкла» — is used to."
      },
      "retry": {
-      "s": "Mum is used to cook for six people.",
+      "s": "Mum is used to cook for six people, so a big party doesn't scare her.",
       "bad": 4,
       "fix": [
        "cooking"
