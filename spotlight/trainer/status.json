@@ -8558,6 +8558,82 @@
     "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
     "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)"
    ]
+  },
+  {
+   "id": "sp11-modals-perfect",
+   "grade": 11,
+   "title": "must have, could have, should have — о прошлом",
+   "file": "lessons/sp11/modals-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): выводы о прошлом — must/may/might/could/can't + have V3",
+    "may/might: could/might/would + have V3 — было возможно, но не случилось",
+    "Modal verbs: значение — критика (could / should / ought to)"
+   ]
+  },
+  {
+   "id": "sp11-modals-overview",
+   "grade": 11,
+   "title": "Модальные глаголы и их заменители: обзор",
+   "file": "lessons/sp11/modals-overview.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: обзор значений модальных (систематизация)",
+    "Semi-modals: обзор — эквиваленты модальных (need, have (got) to, had better, be able to, used to)"
+   ]
+  },
+  {
+   "id": "sp11-can-may-permission",
+   "grade": 11,
+   "title": "Can I…? May I…? You can't — разрешение и запрет",
+   "file": "lessons/sp11/can-may-permission.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): can vs may — разрешение (may формальнее)",
+    "can (permission/request): can't — запрет"
+   ]
+  },
+  {
+   "id": "sp11-could-be-able-to",
+   "grade": 11,
+   "title": "could, was able to, will be able to — умел, смог, смогу",
+   "file": "lessons/sp11/could-be-able-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can/could (ability past): could — общая способность в прошлом",
+    "can/could (ability past): couldn't — неспособность в прошлом",
+    "can/could (ability past): was/were able to — способность в конкретной ситуации",
+    "can/could (ability past): be able to в других временах (will be able to)"
+   ]
+  },
+  {
+   "id": "sp11-may-might-possibility",
+   "grade": 11,
+   "title": "can, may, might, could — возможность",
+   "file": "lessons/sp11/may-might-possibility.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "may/might: can — общая (теоретическая) возможность",
+    "may/might: could/may/might — возможность в конкретной ситуации",
+    "may/might: возможность в вопросах — can/could/might, но не may"
+   ]
+  },
+  {
+   "id": "sp11-need-neednt",
+   "grade": 11,
+   "title": "need to, needn't, don't need to — нужно и не нужно",
+   "file": "lessons/sp11/need-neednt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)",
+    "need/needn't: need (= must) как эквивалент модального"
+   ]
   }
  ]
 }

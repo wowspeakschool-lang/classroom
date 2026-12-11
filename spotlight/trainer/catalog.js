@@ -6320,6 +6320,12 @@ window.TRAINER_CATALOG = {
          "title": "must be doing, should have done: формы после модальных",
          "href": "lessons/sp11/modal-infinitive-forms.html",
          "video": false
+        },
+        {
+         "id": "sp11-modals-overview",
+         "title": "Модальные глаголы и их заменители: обзор",
+         "href": "lessons/sp11/modals-overview.html",
+         "video": false
         }
        ]
       },
@@ -6330,6 +6336,56 @@ window.TRAINER_CATALOG = {
          "id": "sp11-modals-deduction",
          "title": "He must be at home. It can't be true. She may be late",
          "href": "lessons/sp11/modals-deduction.html",
+         "video": false
+        },
+        {
+         "id": "sp11-modals-perfect",
+         "title": "must have, could have, should have — о прошлом",
+         "href": "lessons/sp11/modals-perfect.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp11-can-may-permission",
+         "title": "Can I…? May I…? You can't — разрешение и запрет",
+         "href": "lessons/sp11/can-may-permission.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "can/could (ability past)",
+       "lessons": [
+        {
+         "id": "sp11-could-be-able-to",
+         "title": "could, was able to, will be able to — умел, смог, смогу",
+         "href": "lessons/sp11/could-be-able-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "may/might",
+       "lessons": [
+        {
+         "id": "sp11-may-might-possibility",
+         "title": "can, may, might, could — возможность",
+         "href": "lessons/sp11/may-might-possibility.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "need/needn't",
+       "lessons": [
+        {
+         "id": "sp11-need-neednt",
+         "title": "need to, needn't, don't need to — нужно и не нужно",
+         "href": "lessons/sp11/need-neednt.html",
          "video": false
         }
        ]

@@ -35,19 +35,16 @@ window.LESSON = {
     "title": "Что в конце: ? или точка",
     "head": [
      "",
-     "Начало",
-     "Почему"
+     "Начало фразы"
     ],
     "rows": [
      [
-      "{b:?}",
-      "Could you tell me…\nCan you tell me…\nDo you know…",
-      "мы *спрашиваем* собеседника"
+      "В конце {b:?}\n(спрашиваем)",
+      "Could you tell me…\nCan you tell me…\nDo you know…"
      ],
      [
-      "{o:.}",
-      "I wonder…\nI want to know…\nI doubt…",
-      "мы *сообщаем*, что нам интересно"
+      "В конце {o:точка}\n(сообщаем)",
+      "I wonder… — Интересно…\nI want to know… — Хочу знать…\nI doubt… — Сомневаюсь…"
      ]
     ]
    }

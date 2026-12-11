@@ -131,7 +131,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Выбери форму have",
-   "hint": "Посмотри на слова времени: right now / at the moment — am/is/are having; tomorrow, next week — will have; уже, ever — have/has had.",
+   "hint": "Посмотри на слова времени: right now / at the moment — am/is/are having; tomorrow, next week — will have; результат виден сейчас — have/has had; ещё раньше другого события в прошлом — had had.",
    "items": [
     {
      "q": "My arm still hurts, so tomorrow I ___ it X-rayed at the hospital.",
@@ -240,6 +240,42 @@ window.LESSON = {
        }
       ]
      }
+    },
+    {
+     "q": "When I saw Ann on Friday, she looked different — she ___ her hair cut.",
+     "opts": [
+      {
+       "t": "had had",
+       "ok": true,
+       "why": "Подстриглась ещё раньше, чем я её увидел (в прошлом), — Past Perfect: *had had*."
+      },
+      {
+       "t": "has had",
+       "why": "Рассказ о прошлом (I saw, looked): то, что случилось ещё раньше, — *had had*."
+      },
+      {
+       "t": "was having",
+       "why": "was having — процесс в тот момент. А стрижка уже была готова: *had had*."
+      }
+     ],
+     "retry": {
+      "q": "When I got to the hospital, Dad ___ his arm X-rayed already.",
+      "opts": [
+       {
+        "t": "had had",
+        "ok": true,
+        "why": "Сделали ещё раньше, чем я пришёл (в прошлом), — Past Perfect: *had had*."
+       },
+       {
+        "t": "has had",
+        "why": "Рассказ о прошлом (I got to): то, что случилось ещё раньше, — *had had*."
+       },
+       {
+        "t": "was having",
+        "why": "was having — процесс в тот момент. А рентген уже сделали (already): *had had*."
+       }
+      ]
+     }
     }
    ]
   },
@@ -289,7 +325,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Поставь have в нужное время",
    "say": "Впиши have в нужной форме (одно-два слова).",
-   "hint": "Меняется только have: сейчас — am/is/are having, за период до сейчас — have/has had, в будущем — will have. V3 уже стоит.",
+   "hint": "Меняется только have: сейчас — am/is/are having, в тот момент в прошлом — was/were having, за период до сейчас — have/has had, в будущем — will have. V3 уже стоит.",
    "items": [
     {
      "q": "At the moment we ___ (have) the roof repaired, so it's very noisy.",
@@ -427,6 +463,50 @@ window.LESSON = {
        }
       ],
       "other": "Впиши will и have."
+     }
+    },
+    {
+     "q": "When the storm started, we ___ (have) our fence repaired.",
+     "answers": [
+      "were having"
+     ],
+     "why": "В тот момент в прошлом шёл процесс — Past Continuous: *were having*.",
+     "wrong": [
+      {
+       "a": [
+        "had"
+       ],
+       "why": "had — просто «сделали». А здесь процесс в тот момент, когда началась буря: *were having*."
+      },
+      {
+       "a": [
+        "was having"
+       ],
+       "why": "We — *were* having."
+      }
+     ],
+     "other": "Впиши were и have с -ing.",
+     "retry": {
+      "q": "When I phoned Gran, she ___ (have) her hair done.",
+      "answers": [
+       "was having"
+      ],
+      "why": "В тот момент в прошлом шёл процесс — Past Continuous: *was having*.",
+      "wrong": [
+       {
+        "a": [
+         "had"
+        ],
+        "why": "had — просто «сделали». А здесь процесс в тот момент, когда я позвонил: *was having*."
+       },
+       {
+        "a": [
+         "were having"
+        ],
+        "why": "She — *was* having."
+       }
+      ],
+      "other": "Впиши was и have с -ing."
      }
     }
    ]
