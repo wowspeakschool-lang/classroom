@@ -923,7 +923,7 @@ window.LESSON = {
       "5": "*speak* — правильная форма, ошибка перед ним."
      },
      "retry": {
-      "s": "Grandpa is too tired for walk any further.",
+      "s": "Grandpa is too tired for walk home.",
       "bad": 4,
       "fix": [
        "to"
