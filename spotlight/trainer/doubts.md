@@ -90,3 +90,4 @@
 - sp10 reported-commands: «to not + глагол» засчитывается ошибкой (по учебнику not to). reported-modals-more: needn't о будущем — принимается только wouldn't have to.
 - sp10 conditionals-type-3-continuous: в gap «hadn't driven» засчитывается ошибкой (подсказка требует had been + V-ing), хотя по-английски так сказать можно.
 - sp10 future-perfect: «will + глагол + by…» засчитывается ошибкой (by — сигнал Future Perfect по учебнику), хотя «I'll finish it by 7» в живом английском верно.
+- sp10 present-simple-timetables: «is leaving / is beginning» для расписания засчитывается ошибкой (по учебнику Present Simple).

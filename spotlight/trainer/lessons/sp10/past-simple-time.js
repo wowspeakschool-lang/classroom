@@ -685,7 +685,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Our taxi ___ late. It came at ten, not at nine.",
+        "t": "Our taxi ___ late. It came at nine, not at eight.",
         "opts": [
          {
           "t": "was",

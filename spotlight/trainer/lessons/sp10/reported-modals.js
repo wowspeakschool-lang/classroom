@@ -711,7 +711,7 @@ window.LESSON = {
      ],
      "other": "Схема: Jack offered to + глагол …",
      "retry": {
-      "src": "\"Shall I download the app for you?\" said Sara.",
+      "src": "\"Shall I download the app for you?\" asked Sara.",
       "task": "Начни так: Sara offered …",
       "answers": [
        "Sara offered to download the app for me."

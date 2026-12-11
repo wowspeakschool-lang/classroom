@@ -150,7 +150,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "They ___ have seen the eagle — it flew away before they came.",
+      "q": "They ___ have seen the eagle — it flew away before they arrived.",
       "opts": [
        {
         "t": "couldn't",
