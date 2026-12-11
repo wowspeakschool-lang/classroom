@@ -13,24 +13,20 @@ window.LESSON = {
   "table": {
    "head": [
     "",
-    "Как",
     "Пример"
    ],
    "rows": [
     [
-     "Предсказание —\nмоё мнение",
-     "{p:I think / believe / expect / imagine}\n{p:I'm sure} + {b:will}",
+     "Мнение\n{p:I think}\n{p:I'm sure}",
      "{p:I think} you{b:'ll} get the job.\nДумаю, ты получишь эту работу."
     ],
     [
-     "Предсказание —\nдогадка",
-     "{b:will} {p:probably} + V\n{p:Perhaps} … {b:will} + V",
+     "Догадка\n{p:probably}\n{p:perhaps}",
      "She{b:'ll} {p:probably} pass.\nОна, наверное, сдаст."
     ],
     [
      "Решение\nв момент речи",
-     "{b:I'll} + V\n(не планировал(а) заранее)",
-     "I'm tired. I{b:'ll} take a break.\nЯ устал. Сделаю перерыв."
+     "I'm tired. I{b:'ll} take a break.\nЯ устал. Сделаю перерыв.\n(не планировал заранее)"
     ]
    ]
   },
@@ -52,7 +48,7 @@ window.LESSON = {
    }
   ],
   "remember": "Ты не планировал(а) заранее, а решил(а) прямо сейчас — {b:I'll} + V: I'll open the window. I'll have the soup.",
-  "note": "probably обычно стоит сразу после will: It'll probably rain. Perhaps — в начале: Perhaps it'll rain.",
+  "note": "Так же, как I think: I believe, I expect, I imagine + will. probably — сразу после will: It'll probably rain. Perhaps — в начале: Perhaps it'll rain.",
   "examples": [
    {
     "en": "I believe robots will do many jobs in the future.",

@@ -6248,6 +6248,83 @@
     "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация",
     "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)"
    ]
+  },
+  {
+   "id": "sp10-to-infinitive-more",
+   "grade": 10,
+   "title": "to + V после слов: the first to arrive, too cold to swim, enough money to buy",
+   "file": "lessons/sp10/to-infinitive-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после be the first/next/last",
+    "to-infinitive: после too/enough",
+    "to-infinitive: после существительных; so + adj + as to; only + to-inf; for + sb + to-inf"
+   ]
+  },
+  {
+   "id": "sp10-to-infinitive-phrases",
+   "grade": 10,
+   "title": "what to buy, stay in and watch, to be honest: to во фразах",
+   "file": "lessons/sp10/to-infinitive-phrases.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: вопросительное слово + to-inf (when to go)",
+    "to-infinitive: второй инфинитив после and/or без to",
+    "to-infinitive: устойчивые выражения (to tell you the truth, to be honest, to sum up…)"
+   ]
+  },
+  {
+   "id": "sp10-bare-infinitive",
+   "grade": 10,
+   "title": "Глагол без to: must pay, had better hurry, would rather stay; dare, help (to)",
+   "file": "lessons/sp10/bare-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: после модальных, had better, would rather",
+    "to-infinitive: dare — с to и без",
+    "Bare infinitive: help + (to) V"
+   ]
+  },
+  {
+   "id": "sp10-make-let-see-hear",
+   "grade": 10,
+   "title": "made me laugh, was made to wait; saw him cross / crossing",
+   "file": "lessons/sp10/make-let-see-hear.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: let/make/see/hear/feel + object + V; в пассиве + to (was made to)",
+    "-ing vs bare infinitive после see, hear, watch, feel — незавершённое vs завершённое"
+   ]
+  },
+  {
+   "id": "sp10-ing-or-to-meaning",
+   "grade": 10,
+   "title": "remember to buy / remember buying: remember, forget, stop, regret",
+   "file": "lessons/sp10/ing-or-to-meaning.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: forget/remember",
+    "Infinitive vs -ing: stop",
+    "Infinitive vs -ing: regret"
+   ]
+  },
+  {
+   "id": "sp10-ing-or-to-meaning-more",
+   "grade": 10,
+   "title": "try to do / try doing: try, mean, go on",
+   "file": "lessons/sp10/ing-or-to-meaning-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: try",
+    "Infinitive vs -ing: mean",
+    "Infinitive vs -ing: go on"
+   ]
   }
  ]
 }

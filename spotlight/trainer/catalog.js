@@ -4731,6 +4731,18 @@ window.TRAINER_CATALOG = {
          "title": "need doing: The walls need painting, My car wants cleaning",
          "href": "lessons/sp10/need-doing.html",
          "video": false
+        },
+        {
+         "id": "sp10-ing-or-to-meaning",
+         "title": "remember to buy / remember buying: remember, forget, stop, regret",
+         "href": "lessons/sp10/ing-or-to-meaning.html",
+         "video": false
+        },
+        {
+         "id": "sp10-ing-or-to-meaning-more",
+         "title": "try to do / try doing: try, mean, go on",
+         "href": "lessons/sp10/ing-or-to-meaning-more.html",
+         "video": false
         }
        ]
       },
@@ -4741,6 +4753,35 @@ window.TRAINER_CATALOG = {
          "id": "sp10-used-to-vs-be-used-to",
          "title": "used to do vs be / get used to doing",
          "href": "lessons/sp10/used-to-vs-be-used-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Infinitive / -ing form",
+       "lessons": [
+        {
+         "id": "sp10-to-infinitive-more",
+         "title": "to + V после слов: the first to arrive, too cold to swim, enough money to buy",
+         "href": "lessons/sp10/to-infinitive-more.html",
+         "video": false
+        },
+        {
+         "id": "sp10-to-infinitive-phrases",
+         "title": "what to buy, stay in and watch, to be honest: to во фразах",
+         "href": "lessons/sp10/to-infinitive-phrases.html",
+         "video": false
+        },
+        {
+         "id": "sp10-bare-infinitive",
+         "title": "Глагол без to: must pay, had better hurry, would rather stay; dare, help (to)",
+         "href": "lessons/sp10/bare-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp10-make-let-see-hear",
+         "title": "made me laugh, was made to wait; saw him cross / crossing",
+         "href": "lessons/sp10/make-let-see-hear.html",
          "video": false
         }
        ]

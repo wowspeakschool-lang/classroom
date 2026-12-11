@@ -893,22 +893,19 @@ window.LESSON = {
       "src": "In this photo, you are very similar to your grandad.",
       "task": "Начни так: In this photo, you look …",
       "answers": [
-       "In this photo, you look like your grandad.",
-       "In this photo you look like your grandad."
+       "In this photo, you look like your grandad."
       ],
       "why": "«Похож на» — *look like* + существительное.",
       "wrong": [
        {
         "a": [
-         "In this photo, you look as your grandad.",
-         "In this photo you look as your grandad."
+         "In this photo, you look as your grandad."
         ],
         "why": "Ты не дедушка, только похож — *like*."
        },
        {
         "a": [
-         "In this photo, you look your grandad.",
-         "In this photo you look your grandad."
+         "In this photo, you look your grandad."
         ],
         "why": "Перед существительным после look нужен *like*."
        }

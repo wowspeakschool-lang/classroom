@@ -727,9 +727,9 @@ window.LESSON = {
         "why": "might + have been + V-ing — долго до момента в прошлом."
        },
        {
-        "l": "Might she know the answer?",
-        "r": "Может, она знает ответ?",
-        "why": "Вопрос: might вперёд, без do."
+        "l": "Could she be at home?",
+        "r": "Может быть, она дома?",
+        "why": "Вопрос: could вперёд, без do."
        }
       ]
      }

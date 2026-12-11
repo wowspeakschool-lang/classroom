@@ -72,3 +72,4 @@
 ## Spotlight 10
 
 - sp10 present-simple-narrative: в памятке и заданиях есть «Here she comes!», «Here come + двое»; в учебнике только «Here comes Elaine!».
+- sp10 to-infinitive-phrases: в «Найди лишнее» добавлены «In conclusion», «All in all» — немного шире учебника.

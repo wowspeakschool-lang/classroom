@@ -283,6 +283,12 @@ window.LESSON = {
         "left"
        ],
        "why": "*left* — прошедшее. А поезд уходит завтра: *leaves*."
+      },
+      {
+       "a": [
+        "is leaving"
+       ],
+       "why": "Так говорят о своих планах. О поезде по расписанию — Present Simple: *leaves*."
       }
      ],
      "other": "По расписанию — Present Simple: глагол или глагол + s/es.",
@@ -305,6 +311,12 @@ window.LESSON = {
          "begun"
         ],
         "why": "Это прошедшее. А экзамен в пятницу: *begins*."
+       },
+       {
+        "a": [
+         "is beginning"
+        ],
+        "why": "Экзамен по расписанию — Present Simple: *begins*."
        }
       ],
       "other": "По расписанию — Present Simple: глагол или глагол + s/es."

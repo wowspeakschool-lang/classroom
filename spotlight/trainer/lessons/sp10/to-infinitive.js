@@ -23,7 +23,7 @@ window.LESSON = {
      "We {p:decided} {b:to} save money.\nМы решили копить деньги."
     ],
     [
-     "Прилагательные",
+     "Прилага-\nтельные",
      "happy, eager, kind, lucky, easy, nice…",
      "I was {p:lucky} {b:to} find a cheap ticket.\nМне повезло найти дешёвый билет."
     ],
