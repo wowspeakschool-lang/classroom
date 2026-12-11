@@ -6767,6 +6767,79 @@
    "subtopics": [
     "Present Simple: значение — расписания и программы (будущее по расписанию)"
    ]
+  },
+  {
+   "id": "sp10-will-vs-going-to",
+   "grade": 10,
+   "title": "will или going to? Все способы сказать о будущем",
+   "file": "lessons/sp10/will-vs-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: will vs be going to — решение в момент речи vs план",
+    "Future forms: will vs be going to — прогноз-мнение vs прогноз по признакам",
+    "Future forms: обзор всех способов выражения будущего"
+   ]
+  },
+  {
+   "id": "sp10-future-present-tenses",
+   "grade": 10,
+   "title": "Будущее в настоящем: договорились или расписание",
+   "file": "lessons/sp10/future-present-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future forms: Present Continuous — договорённости на ближайшее будущее",
+    "Future forms: Present Simple — расписания и программы"
+   ]
+  },
+  {
+   "id": "sp10-future-continuous",
+   "grade": 10,
+   "title": "Future Continuous: This time tomorrow I'll be…",
+   "file": "lessons/sp10/future-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Continuous: образование (will be + V-ing)",
+    "Future Continuous: значение — действие в процессе в момент будущего"
+   ]
+  },
+  {
+   "id": "sp10-future-continuous-more",
+   "grade": 10,
+   "title": "Future Continuous: Will you be using…? I'll be seeing him anyway",
+   "file": "lessons/sp10/future-continuous-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Continuous: значение — по распорядку/договорённости",
+    "Future Continuous: значение — вежливый вопрос о планах"
+   ]
+  },
+  {
+   "id": "sp10-future-perfect",
+   "grade": 10,
+   "title": "Future Perfect: By 2030 I will have finished school",
+   "file": "lessons/sp10/future-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Perfect: образование (will have + V3)",
+    "Future Perfect: значение — завершится к моменту в будущем"
+   ]
+  },
+  {
+   "id": "sp10-time-clauses",
+   "grade": 10,
+   "title": "Time clauses: when I get home, as soon as I've finished",
+   "file": "lessons/sp10/time-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Time clauses: Present Simple вместо будущего после when/before/after/until/as soon as…",
+    "Time clauses: Present Perfect в придаточном времени"
+   ]
   }
  ]
 }

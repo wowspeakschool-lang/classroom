@@ -5036,6 +5036,57 @@ window.TRAINER_CATALOG = {
          "title": "Time clauses: I wonder if he will… / If he comes…",
          "href": "lessons/sp10/time-clauses-more.html",
          "video": false
+        },
+        {
+         "id": "sp10-time-clauses",
+         "title": "Time clauses: when I get home, as soon as I've finished",
+         "href": "lessons/sp10/time-clauses.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Future forms (comparison)",
+       "lessons": [
+        {
+         "id": "sp10-will-vs-going-to",
+         "title": "will или going to? Все способы сказать о будущем",
+         "href": "lessons/sp10/will-vs-going-to.html",
+         "video": true
+        },
+        {
+         "id": "sp10-future-present-tenses",
+         "title": "Будущее в настоящем: договорились или расписание",
+         "href": "lessons/sp10/future-present-tenses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Continuous",
+       "lessons": [
+        {
+         "id": "sp10-future-continuous",
+         "title": "Future Continuous: This time tomorrow I'll be…",
+         "href": "lessons/sp10/future-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp10-future-continuous-more",
+         "title": "Future Continuous: Will you be using…? I'll be seeing him anyway",
+         "href": "lessons/sp10/future-continuous-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Perfect",
+       "lessons": [
+        {
+         "id": "sp10-future-perfect",
+         "title": "Future Perfect: By 2030 I will have finished school",
+         "href": "lessons/sp10/future-perfect.html",
+         "video": true
         }
        ]
       }
