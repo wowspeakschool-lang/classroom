@@ -268,9 +268,10 @@ window.LESSON = {
      }
     },
     {
-     "q": "Only if you book in advance ___ (you / get) a table.",
+     "q": "Only if you book in advance ___ (you / get) a table tonight.",
      "answers": [
-      "will you get"
+      "will you get",
+      "can you get"
      ],
      "why": "Only if впереди — дальше порядок как в вопросе: *will you get*.",
      "wrong": [
@@ -290,12 +291,12 @@ window.LESSON = {
        "a": [
         "do you get"
        ],
-       "why": "Речь о будущем: *will you get*."
+       "why": "Речь о будущем (tonight): *will you get*."
       }
      ],
      "other": "Only if … will you…",
      "retry": {
-      "q": "Only if you have a pass ___ (you / be) allowed into the lab.",
+      "q": "Only if you have a pass ___ (you / be) allowed into the lab tomorrow.",
       "answers": [
        "will you be"
       ],
@@ -311,7 +312,7 @@ window.LESSON = {
         "a": [
          "are you"
         ],
-        "why": "Речь о будущем: *will you be*."
+        "why": "Речь о будущем (tomorrow): *will you be*."
        },
        {
         "a": [

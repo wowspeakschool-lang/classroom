@@ -774,7 +774,7 @@ window.LESSON = {
    "hint": "«Кому» стоит сразу после told, asked, advised, begged, ordered.",
    "items": [
     {
-     "task": "Нажми на всех, кому велели, кого попросили или кому посоветовали (слово сразу после told, asked, advised, begged).",
+     "task": "Нажми на всех, кому велели, кого попросили или кому посоветовали (в the pupils и her brother — на pupils и brother).",
      "text": "Before the trip, Mr Ross told the pupils to bring warm clothes. He asked Lucy to bring a map. Her mum advised her not to forget her gloves. Then Lucy begged her brother to lend her his camera.",
      "ok": [
       7,
@@ -793,7 +793,7 @@ window.LESSON = {
      },
      "why": "told *the pupils*, asked *Lucy*, advised *her*, begged *her brother*.",
      "retry": {
-      "task": "Нажми на всех, кому велели, кого попросили или кому посоветовали (слово сразу после told, asked, advised, begged).",
+      "task": "Нажми на всех, кому велели, кого попросили или кому посоветовали (в the guests и his sister — на guests и sister).",
       "text": "At the radio station, the manager told Jack to speak slowly. She asked the guests not to touch the microphones. Jack's friend advised him to drink some water. Then Jack begged his sister to call the station.",
       "ok": [
        7,

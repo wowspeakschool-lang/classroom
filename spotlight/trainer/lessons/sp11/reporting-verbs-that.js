@@ -583,7 +583,7 @@ window.LESSON = {
         "why": "Сообщение: claimed *that*…"
        },
        {
-        "t": "The pilot informed us ___ we were landing.",
+        "t": "The pilot informed us ___ we would land in ten minutes.",
         "c": 0,
         "why": "Сообщение: informed us *that*…"
        },
@@ -692,7 +692,9 @@ window.LESSON = {
       "task": "Начни так: Max wondered how …",
       "answers": [
        "Max wondered how to turn on the telescope.",
-       "Max wondered how to turn the telescope on."
+       "Max wondered how to turn the telescope on.",
+       "Max wondered how he could turn on the telescope.",
+       "Max wondered how he could turn the telescope on."
       ],
       "why": "wonder how + *to* + глагол: wondered how to turn on the telescope.",
       "wrong": [

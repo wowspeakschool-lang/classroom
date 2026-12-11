@@ -654,7 +654,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "say": "Нажми на слово с ошибкой и впиши правильное.",
-   "hint": "Hardly — с when, No sooner — с than. Помощник: he / she / it → does; с третьей формой (seen) — have.",
+   "hint": "Hardly — с when, No sooner — с than. Помощник: he / she / it → does; с третьей формой (seen, been) — have.",
    "items": [
     {
      "s": "Hardly had we left the hotel than it started to rain.",
@@ -672,6 +672,7 @@ window.LESSON = {
       }
      ],
      "pick": {
+      "0": "*Hardly* оставляем — исправь пару к нему: Hardly … *when*.",
       "1": "*had* — верно: Hardly *had* we left. Ошибка дальше."
      },
      "retry": {
@@ -713,23 +714,23 @@ window.LESSON = {
       "0": "*Seldom* — верно: после него инверсия."
      },
      "retry": {
-      "s": "Never did I seen such a huge ship.",
+      "s": "Never did I been so happy on holiday.",
       "bad": 1,
       "fix": [
        "have",
        "had"
       ],
-      "why": "seen — третья форма → Never *have* I seen.",
+      "why": "been — третья форма → Never *have* I been.",
       "wrong": [
        {
         "a": [
          "do"
         ],
-        "why": "После do / did — глагол без окончаний. С seen нужен *have*."
+        "why": "После do / did третью форму не ставят. С been нужен *have*."
        }
       ],
       "pick": {
-       "3": "*seen* — верно, если помощник have. Ошибка в помощнике."
+       "3": "*been* — верно, если помощник have. Ошибка в помощнике."
       }
      }
     }

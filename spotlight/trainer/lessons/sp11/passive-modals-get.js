@@ -213,7 +213,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Впиши пассив с модальным",
    "say": "Впиши модальный, be и V3 глагола.",
-   "hint": "Модальный из скобок + be + V3 глагола. mustn't / must not + be + V3 — нельзя. Plastic — одно: has to; phones — много: have to.",
+   "hint": "Модальный из скобок + be + V3 глагола. mustn't / must not + be + V3 — нельзя. Plastic, project — одно: has to; много — have to.",
    "items": [
     {
      "q": "Medicines ___ (must / keep) in a safe place.",

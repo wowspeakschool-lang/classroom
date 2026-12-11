@@ -263,7 +263,8 @@ window.LESSON = {
     {
      "q": "'Sorry I didn't call you back,' Sam said to me. → Sam apologised for ___ (not / call) me back.",
      "answers": [
-      "not calling"
+      "not calling",
+      "not having called"
      ],
      "why": "После for — -ing, «не» — *not* перед ним: not calling.",
      "wrong": [

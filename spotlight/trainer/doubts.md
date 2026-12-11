@@ -113,7 +113,7 @@
 - sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → only might.
 - sp11 uncountable-singular: «Two weeks / ten miles» только с is по правилу учебника; в живой речи бывает и are.
 - sp11 countable-uncountable: breads, milks, flours засчитываются ошибкой (школьная норма), хотя в значении «сорта» встречаются.
-- sp11 conditional-2-were / wishes: was с I/he/she/it после if принимается наравне с were (в учебнике допустимы оба); If I were you подан как устойчивая фраза совета.
+- sp11 conditional-2-were / wishes: was с I/he/she/it после if принимается наравне с were (в учебнике допустимы оба), но в устойчивом совете «If I were you» — только were, «If I was you» засчитывается ошибкой.
 - sp11 much-many / inversion-negative / very-few-little: верные по-английски a lot of, обычный порядок слов, ответ без very засчитываются ошибкой, потому что задание прямо требует нужную форму (с пояснением «так тоже можно, но…»). Эмфатическое «Do come!» в урок не вошло.
 - sp11 reported-statements: после said засчитывается только сдвинутое время (Mike said he worked; works — ошибка), хотя для фактов, которые всё ещё верны, в живом английском допустимо и без сдвига.
 - sp11 conditional-linkers: but for показан с would have (как в справочнике 11 класса), то есть в уроке мелькает условное 3-го типа. unless-provided: в order засчитывается и вариант без запятой (движок запятые не проверяет).

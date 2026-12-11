@@ -490,7 +490,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "And Mum agreed on condition that I ___ all my money on the first day.",
+       "t": "And Mum will let me go on condition that I ___ all my money on the first day.",
        "opts": [
         {
          "t": "don't spend",
@@ -830,12 +830,12 @@ window.LESSON = {
        {
         "l": "You won't get fit",
         "r": "unless you exercise regularly.",
-        "why": "Не станешь спортивным, *если не* будешь заниматься регулярно."
+        "why": "Не придёшь в форму, *если не* будешь заниматься регулярно."
        },
        {
         "l": "We'll go to the beach",
         "r": "provided the weather is good.",
-        "why": "Пойдём на пляж *при условии*, что будет хорошая погода."
+        "why": "Пойдём на пляж *при условии, что* будет хорошая погода."
        },
        {
         "l": "You'll get the job",
