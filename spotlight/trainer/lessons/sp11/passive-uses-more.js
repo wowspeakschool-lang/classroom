@@ -267,7 +267,7 @@ window.LESSON = {
         "why": "Пассив без by — никто не назван."
        },
        {
-        "t": "Our new worker sent your parcel to the wrong address.",
+        "t": "Our new assistant sent your parcel to the wrong address.",
         "why": "Так говорящий *называет* виноватого. Чтобы не называть, — пассив без by: Your parcel *was sent*…"
        },
        {

@@ -815,8 +815,14 @@ window.LESSON = {
       "extraWhy": {
        "is": "После модального — *be*, а не is: might be cooking."
       },
-      "other": "Начни с She might be …"
-     }
+      "other": "Начни с She might be …",
+      "alt": [
+       "Now she might be cooking dinner."
+      ]
+     },
+     "alt": [
+      "Now they must be watching a film."
+     ]
     }
    ]
   },

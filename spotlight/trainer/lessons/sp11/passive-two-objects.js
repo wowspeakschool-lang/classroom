@@ -430,7 +430,7 @@ window.LESSON = {
         },
         {
          "t": "were you given it",
-         "why": "Без *by* получается «кому тебя дали?». «Кем?» — by в конце."
+         "why": "Без *by* вопрос «кем?» не получается: Who were you given it *by*?"
         },
         {
          "t": "gave you it by",

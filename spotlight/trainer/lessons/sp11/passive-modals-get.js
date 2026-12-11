@@ -670,7 +670,7 @@ window.LESSON = {
          },
          {
           "t": "stuck",
-          "why": "Без get здесь нельзя: автобус *застрял* — *got stuck*."
+          "why": "Без get (или be) так нельзя: автобус *застрял* — *got stuck*."
          }
         ]
        }
@@ -984,7 +984,7 @@ window.LESSON = {
       "why": "Ушибся — *got hurt*.",
       "wrong": [],
       "extraWhy": {
-       "hurted": "V3 от hurt — hurt; hurted такого слова нет."
+       "hurted": "V3 от hurt — hurt; слова hurted нет."
       },
       "other": "Начни с My brother got…"
      }

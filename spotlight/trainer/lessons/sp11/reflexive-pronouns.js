@@ -821,7 +821,10 @@ window.LESSON = {
        "her": "*her* — другая девочка. На себя — herself."
       },
       "other": "Начни с She looked at …"
-     }
+     },
+     "alt": [
+      "At the camp the children enjoyed themselves."
+     ]
     }
    ]
   },

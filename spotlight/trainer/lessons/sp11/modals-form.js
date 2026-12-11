@@ -599,7 +599,7 @@ window.LESSON = {
        "a": [
         "Do"
        ],
-       "why": "С модальными do не нужен, а ответ «I can» подсказывает: *Can* you speak…?"
+       "why": "Do you speak…? — тоже бывает, но ответ «I can» подсказывает: *Can* you speak…?"
       },
       {
        "a": [
@@ -622,7 +622,7 @@ window.LESSON = {
         "a": [
          "Do"
         ],
-        "why": "С модальными do не нужен: *May I* open the window?"
+        "why": "Ответ «you may» подсказывает модальный глагол: *May I* open the window?"
        },
        {
         "a": [

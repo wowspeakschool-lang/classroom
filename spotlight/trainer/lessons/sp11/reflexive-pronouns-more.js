@@ -693,7 +693,7 @@ window.LESSON = {
      }
     },
     {
-     "src": "Please, take some cake!",
+     "src": "Please take some cake!",
      "task": "Скажи с Help … to some cake! (гость один)",
      "answers": [
       "Help yourself to some cake!",

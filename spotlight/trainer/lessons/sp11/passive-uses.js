@@ -775,7 +775,7 @@ window.LESSON = {
      ],
      "other": "Впиши was и V3 глагола design.",
      "retry": {
-      "q": "The first aid course at our school ___ (run) by a real paramedic!",
+      "q": "Every year, the first aid course at our school ___ (run) by a real paramedic!",
       "answers": [
        "is run"
       ],

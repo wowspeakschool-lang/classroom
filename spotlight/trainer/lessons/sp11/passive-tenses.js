@@ -540,7 +540,7 @@ window.LESSON = {
        "The beach is being cleaned by volunteers this weekend.",
        "The beach is being cleaned this weekend by volunteers."
       ],
-      "why": "are cleaning (сейчас) → *is being cleaned*.",
+      "why": "are cleaning (Present Continuous) → *is being cleaned*.",
       "wrong": [
        {
         "a": [
@@ -984,7 +984,9 @@ window.LESSON = {
       "been"
      ],
      "answer": "A new bridge is being built now.",
-     "alt": [],
+     "alt": [
+      "Now a new bridge is being built."
+     ],
      "why": "Сейчас, процесс — *is being built*.",
      "wrong": [],
      "extraWhy": {
@@ -1005,7 +1007,9 @@ window.LESSON = {
        "been"
       ],
       "answer": "Our school is being repaired now.",
-      "alt": [],
+      "alt": [
+       "Now our school is being repaired."
+      ],
       "why": "Сейчас, процесс — *is being repaired*.",
       "wrong": [],
       "extraWhy": {
@@ -1031,7 +1035,9 @@ window.LESSON = {
       "being"
      ],
      "answer": "All the houses will have been rebuilt by May.",
-     "alt": [],
+     "alt": [
+      "By May all the houses will have been rebuilt."
+     ],
      "why": "К моменту в будущем — *will have been rebuilt*.",
      "wrong": [],
      "extraWhy": {
@@ -1055,7 +1061,9 @@ window.LESSON = {
        "be"
       ],
       "answer": "The road will have been cleared by the evening.",
-      "alt": [],
+      "alt": [
+       "By the evening the road will have been cleared."
+      ],
       "why": "К моменту в будущем — *will have been cleared*.",
       "wrong": [],
       "extraWhy": {

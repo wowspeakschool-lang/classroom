@@ -28,7 +28,7 @@ window.LESSON = {
     ],
     [
      "Вопрос",
-     "{p:Is / Was} + что + {o:V3}?",
+     "{p:Is / Are / Was / Were}\n+ что + {o:V3}?",
      "{p:Was} the driver {o:hurt}?\nВодитель пострадал?"
     ]
    ]
@@ -210,7 +210,7 @@ window.LESSON = {
       {
        "t": "are stung",
        "ok": true,
-       "why": "Каждое лето, много туристов — *are stung*."
+       "why": "Обычно (every summer), туристов много: *are stung*."
       },
       {
        "t": "is stung",
@@ -227,7 +227,7 @@ window.LESSON = {
        {
         "t": "are rescued",
         "ok": true,
-        "why": "Каждый год, много альпинистов — *are rescued*."
+        "why": "Обычно (every year), альпинистов много: *are rescued*."
        },
        {
         "t": "is rescued",
@@ -362,7 +362,7 @@ window.LESSON = {
    "type": "gap",
    "title": "Впиши глагол в пассиве",
    "say": "Впиши глагол в пассиве (одно-два слова).",
-   "hint": "be + V3. Посмотри, о прошлом ли речь (in 1965, last night) и сколько предметов: one — is / was, много — are / were.",
+   "hint": "be + V3. Посмотри, о прошлом ли речь (in 1965, last night) и сколько предметов: один — is / was, много — are / were.",
    "items": [
     {
      "q": "Our school ___ (build) in 1965.",
@@ -874,7 +874,9 @@ window.LESSON = {
       "build"
      ],
      "answer": "This hospital was built in 1890.",
-     "alt": [],
+     "alt": [
+      "In 1890 this hospital was built."
+     ],
      "why": "Прошлое: *was built*.",
      "wrong": [],
      "extraWhy": {
@@ -895,7 +897,9 @@ window.LESSON = {
        "is"
       ],
       "answer": "This bridge was built in 1894.",
-      "alt": [],
+      "alt": [
+       "In 1894 this bridge was built."
+      ],
       "why": "Прошлое: *was built*.",
       "wrong": [],
       "extraWhy": {
