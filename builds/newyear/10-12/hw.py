@@ -4,6 +4,7 @@ import json, re, os
 R = os.path.abspath(os.path.dirname(__file__) + '/../../..')
 M = "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/"
 V = "en_US-amy"
+SH = "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/"
 def tts(t): return {"text": t if t.endswith(('.', '!', '?')) else t + ".", "voice": V}
 def im(f): return M + f + ".webp"
 PIC = {"door": "w_door", "window": "w_window", "lamp": "w_lamp", "bell": "w_bell", "balloon": "w_balloon", "snowball": "w_snowball",
@@ -16,11 +17,11 @@ RU = {"door": "дверь", "window": "окно", "lamp": "лампа", "bell": 
 
 def hello(lvl):
     return ("text", {"html": f'<h2>New Year · Home Alone · 10–12 лет{lvl}</h2>'
-                     f'<p><img src="{im("girl_wave")}" alt="" style="width:150px;height:auto"> <img src="{im("boy_wave")}" alt="" style="width:150px;height:auto"></p>'
+                     f'<p><img src="{im("pair_wave")}" alt="" style="width:300px;max-width:100%;height:auto"></p>'
                      '<p>Привет! На уроке ты остался дома один и поймал двух воров 🏠 Вспомним слова из урока.</p><p>Начинаем!</p>'})
 
 
-BYE = ("text", {"html": f'<p><img src="{im("girl_jump")}" alt="" style="width:150px;height:auto"> <img src="{im("boy_jump")}" alt="" style="width:150px;height:auto"></p>'
+BYE = ("text", {"html": f'<p><img src="{im("pair_jump")}" alt="" style="width:300px;max-width:100%;height:auto"></p>'
                 '<p>Все задания сделаны — отличная работа! ⭐</p><p>Happy New Year! 🎄🎆</p>'})
 
 
@@ -36,19 +37,21 @@ QB = [("lamp", ["bell", "lamp", "phone"]), ("door", ["door", "window", "house"])
 EMO = [("I'm happy!", "boy", ["happy", "sad", "angry"]), ("I'm angry!", "girl", ["sad", "angry", "happy"]), ("I'm sad.", "boy", ["angry", "happy", "sad"]),
        ("I'm sad.", "girl", ["sad", "happy", "angry"]), ("I'm angry!", "boy", ["happy", "angry", "sad"]), ("I'm happy!", "girl", ["angry", "sad", "happy"])]
 LET = [("door", "d__oo__r"), ("lamp", "l__a__mp"), ("bell", "b__e__ll"), ("phone", "ph__o__ne"), ("house", "h__ou__se"), ("window", "w__i__nd__o__w")]
+YN = [("bell", "bell"), ("lamp", "phone"), ("window", "window"), ("door", "house"), ("balloon", "balloon"), ("snowball", "bell")]
 B = [hello(", начинающие"), cards(WB),
      ("quiz", {"title": "🔊 Послушай слово и выбери картинку", "questions": [
          {"q": "", "type": "single", "audio": "", "audio_tts": tts(a), "correct": [o.index(a)], "options": [{"text": w, "image": im(PIC[w])} for w in o]} for a, o in QB]}),
+     ("quiz", {"title": "🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми 👍, нет — нажми 👎", "questions": [
+         {"q": "", "type": "single", "audio": "", "audio_tts": tts(sw), "image": im(PIC[pw]), "correct": [0 if sw == pw else 1],
+          "options": [{"text": "Yes", "image": SH + "yes_thumb_up_sm.webp"}, {"text": "No", "image": SH + "no_thumb_down_sm.webp"}]} for sw, pw in YN]}),
      ("quiz", {"title": "🔊 How are you? Послушай и выбери, кто так говорит", "questions": [
          {"q": "", "type": "single", "audio": "", "audio_tts": tts(s), "correct": [o.index(s.split("'m ")[1].strip(".!"))],
           "options": [{"text": e, "image": im(f"{h}_{e}")} for e in o]} for s, h, o in EMO]}),
-     ("match", {"title": "Соедини картинку и слово", "pairs": [{"left_image": im(PIC[w]), "right": w} for w in WB]}),
-     ("gaps", {"title": "🔊 Послушай слово и впиши пропущенные буквы", "mode": "type", "text": "\n".join(m for _, m in LET),
-               "line_audio": ["" for _ in LET], "line_audio_tts": [tts(w) for w, _ in LET], "line_image": [im(PIC[w]) for w, _ in LET]}),
-     ("speaking", {"title": "🎤 Что ты видишь в доме?", "image": im("s2_house_lit"),
-                   "html": "<p>Посмотри на дом. Нажми на запись и назови по-английски всё, что видишь.</p><p><i>I can see a …</i></p>"}),
+     ("speaking", {"title": "🎤 Посмотри на картинки и назови по-английски все предметы по порядку", "image": im("beg_words"),
+                   "html": "<p>Нажми на запись и назови предметы по-английски — слева направо, сначала верхний ряд, потом нижний.</p>"}),
+     ("speaking", {"title": "🎤 Что ты видишь в доме?", "image": im("s2_house_lit"), "sample": "", "sample_tts": tts("I can see a snowball."),
+                   "html": "<p>Послушай образец 🔊 — так говорят, что видят. Потом нажми на запись и так же назови по-английски всё, что видишь в доме.</p>"}),
      BYE]
-for w, m in LET: assert m.replace("__", "") == w, w
 
 # ---------- advanced: burglar, bucket, feathers, rug, toy, net, stairs, police; be going to; on / under / next to / over ----------
 WA = ["burglar", "bucket", "feathers", "rug", "toy", "net", "stairs", "police"]
@@ -114,6 +117,7 @@ if v_l is null then insert into classroom_lessons(unit_id,title,kind,sort_order,
 insert into classroom_blocks(lesson_id,type,payload,sort_order) values
 {vals}
 on conflict (lesson_id,sort_order) do update set type=excluded.type,payload=excluded.payload;
+delete from classroom_blocks where lesson_id=v_l and sort_order>={len(blocks)};
 """
 
 

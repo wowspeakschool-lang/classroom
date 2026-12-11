@@ -3,7 +3,7 @@
   [
    "text",
    {
-    "html": "<h2>New Year · Home Alone · 10–12 лет, начинающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/girl_wave.webp\" alt=\"\" style=\"width:150px;height:auto\"> <img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/boy_wave.webp\" alt=\"\" style=\"width:150px;height:auto\"></p><p>Привет! На уроке ты остался дома один и поймал двух воров 🏠 Вспомним слова из урока.</p><p>Начинаем!</p>"
+    "html": "<h2>New Year · Home Alone · 10–12 лет, начинающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/pair_wave.webp\" alt=\"\" style=\"width:300px;max-width:100%;height:auto\"></p><p>Привет! На уроке ты остался дома один и поймал двух воров 🏠 Вспомним слова из урока.</p><p>Начинаем!</p>"
    }
   ],
   [
@@ -313,6 +313,152 @@
   [
    "quiz",
    {
+    "title": "🔊 Послушай слово и посмотри на картинку. Это она? Да — нажми 👍, нет — нажми 👎",
+    "questions": [
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "bell.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_bell.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     },
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "lamp.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_phone.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     },
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "window.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_window.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     },
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "door.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_house.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     },
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "balloon.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_balloon.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     },
+     {
+      "q": "",
+      "type": "single",
+      "audio": "",
+      "audio_tts": {
+       "text": "snowball.",
+       "voice": "en_US-amy"
+      },
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_bell.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Yes",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/yes_thumb_up_sm.webp"
+       },
+       {
+        "text": "No",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/no_thumb_down_sm.webp"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "quiz",
+   {
     "title": "🔊 How are you? Послушай и выбери, кто так говорит",
     "questions": [
      {
@@ -475,93 +621,11 @@
    }
   ],
   [
-   "match",
+   "speaking",
    {
-    "title": "Соедини картинку и слово",
-    "pairs": [
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_door.webp",
-      "right": "door"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_window.webp",
-      "right": "window"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_lamp.webp",
-      "right": "lamp"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_bell.webp",
-      "right": "bell"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_balloon.webp",
-      "right": "balloon"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_snowball.webp",
-      "right": "snowball"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_phone.webp",
-      "right": "phone"
-     },
-     {
-      "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_house.webp",
-      "right": "house"
-     }
-    ]
-   }
-  ],
-  [
-   "gaps",
-   {
-    "title": "🔊 Послушай слово и впиши пропущенные буквы",
-    "mode": "type",
-    "text": "d__oo__r\nl__a__mp\nb__e__ll\nph__o__ne\nh__ou__se\nw__i__nd__o__w",
-    "line_audio": [
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    "line_audio_tts": [
-     {
-      "text": "door.",
-      "voice": "en_US-amy"
-     },
-     {
-      "text": "lamp.",
-      "voice": "en_US-amy"
-     },
-     {
-      "text": "bell.",
-      "voice": "en_US-amy"
-     },
-     {
-      "text": "phone.",
-      "voice": "en_US-amy"
-     },
-     {
-      "text": "house.",
-      "voice": "en_US-amy"
-     },
-     {
-      "text": "window.",
-      "voice": "en_US-amy"
-     }
-    ],
-    "line_image": [
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_door.webp",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_lamp.webp",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_bell.webp",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_phone.webp",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_house.webp",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/w_window.webp"
-    ]
+    "title": "🎤 Посмотри на картинки и назови по-английски все предметы по порядку",
+    "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/beg_words.webp",
+    "html": "<p>Нажми на запись и назови предметы по-английски — слева направо, сначала верхний ряд, потом нижний.</p>"
    }
   ],
   [
@@ -569,13 +633,18 @@
    {
     "title": "🎤 Что ты видишь в доме?",
     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/s2_house_lit.webp",
-    "html": "<p>Посмотри на дом. Нажми на запись и назови по-английски всё, что видишь.</p><p><i>I can see a …</i></p>"
+    "sample": "",
+    "sample_tts": {
+     "text": "I can see a snowball.",
+     "voice": "en_US-amy"
+    },
+    "html": "<p>Послушай образец 🔊 — так говорят, что видят. Потом нажми на запись и так же назови по-английски всё, что видишь в доме.</p>"
    }
   ],
   [
    "text",
    {
-    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/girl_jump.webp\" alt=\"\" style=\"width:150px;height:auto\"> <img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/boy_jump.webp\" alt=\"\" style=\"width:150px;height:auto\"></p><p>Все задания сделаны — отличная работа! ⭐</p><p>Happy New Year! 🎄🎆</p>"
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/pair_jump.webp\" alt=\"\" style=\"width:300px;max-width:100%;height:auto\"></p><p>Все задания сделаны — отличная работа! ⭐</p><p>Happy New Year! 🎄🎆</p>"
    }
   ]
  ],
@@ -583,7 +652,7 @@
   [
    "text",
    {
-    "html": "<h2>New Year · Home Alone · 10–12 лет, продолжающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/girl_wave.webp\" alt=\"\" style=\"width:150px;height:auto\"> <img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/boy_wave.webp\" alt=\"\" style=\"width:150px;height:auto\"></p><p>Привет! На уроке ты остался дома один и поймал двух воров 🏠 Вспомним слова из урока.</p><p>Начинаем!</p>"
+    "html": "<h2>New Year · Home Alone · 10–12 лет, продолжающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/pair_wave.webp\" alt=\"\" style=\"width:300px;max-width:100%;height:auto\"></p><p>Привет! На уроке ты остался дома один и поймал двух воров 🏠 Вспомним слова из урока.</p><p>Начинаем!</p>"
    }
   ],
   [
@@ -1005,7 +1074,7 @@
   [
    "text",
    {
-    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/girl_jump.webp\" alt=\"\" style=\"width:150px;height:auto\"> <img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/boy_jump.webp\" alt=\"\" style=\"width:150px;height:auto\"></p><p>Все задания сделаны — отличная работа! ⭐</p><p>Happy New Year! 🎄🎆</p>"
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/10-12/pair_jump.webp\" alt=\"\" style=\"width:300px;max-width:100%;height:auto\"></p><p>Все задания сделаны — отличная работа! ⭐</p><p>Happy New Year! 🎄🎆</p>"
    }
   ]
  ]
