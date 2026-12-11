@@ -1,0 +1,4 @@
+insert into deck_folders (title, parent_folder_id, cover_emoji, author_id, is_school_library, "order")
+select 'Другие слова', m.id, '🧺', 'd0912d22-5cf7-4273-8113-33b42ad2cdf9', true, 99 from deck_folders m where m.parent_folder_id=(select id from deck_folders where title='Spotlight 9' and deleted_at is null) and m.deleted_at is null
+ and m.title in ('Module 1: Celebrations', 'Module 2: Life & Living', 'Module 3: See it to believe it', 'Module 4: Technology', 'Module 5: Art & Literature', 'Module 6: Town & Community', 'Module 7: Staying safe', 'Module 8: Challenges')
+ and not exists (select 1 from deck_folders x where x.parent_folder_id=m.id and x.title='Другие слова' and x.deleted_at is null)
