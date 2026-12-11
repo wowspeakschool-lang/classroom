@@ -765,7 +765,7 @@ const NUMW=["no","one","two","three","four","five","six","seven","eight","nine",
 SETUP.treeq=()=>{showScreen("treeq");livingRoom("treeq");const sc=$("treeq");sc.innerHTML="";
   if(!DECO.length)DECO=[{k:"n79_w_star",x:50.6,y:3,w:"20%"},{k:"n79_bell_red",x:44,y:40,w:"12%"},{k:"n79_bell_red",x:58,y:62,w:"12%"},{k:"n79_bell_gold",x:40,y:70,w:"12%"},{k:"n79_w_lights",x:50,y:52,w:""}];
   const t=el("div","dec-tree lit");sc.appendChild(t);t.appendChild(pic("t_tree","base"));
-  DECO.forEach(d=>{const e=d.k==="n79_w_lights"?mkLightRow():pic(d.k,"dec-item");e.style.left=d.x+"%";e.style.top=d.y+"%";e.style.width=d.k==="n79_w_lights"?(2*(4+(d.y-8)*.55)*.92)+"%":d.w;e.style.zIndex=d.k==="n79_w_lights"?2:3;t.appendChild(e);});
+  DECO.forEach(d=>{const e=d.k==="n79_w_lights"?mkLightRow():pic(d.k,"dec-item");e.style.left=d.x+"%";e.style.top=d.y+"%";e.style.width=d.k==="n79_w_lights"?(2*(2+(d.y-3)*.48)*.92)+"%":d.w;e.style.zIndex=d.k==="n79_w_lights"?2:3;t.appendChild(e);});
   const star=DECO.some(d=>d.k==="n79_w_star"),lights=DECO.some(d=>d.k==="n79_w_lights");const cnt={};let bells=0;
   DECO.forEach(d=>{const c=BELL_COL[d.k];if(c){cnt[c]=(cnt[c]||0)+1;bells++;}});
   const bellsTxt=(n,c)=>n===0?"There are no "+(c?c+" ":"")+"bells on the tree.":n===1?"There is one "+(c?c+" ":"")+"bell on the tree.":"There are "+NUMW[n]+" "+(c?c+" ":"")+"bells on the tree.";
