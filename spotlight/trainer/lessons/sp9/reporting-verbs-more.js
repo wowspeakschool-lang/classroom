@@ -35,7 +35,7 @@ window.LESSON = {
      ],
      [
       "{b:insist} {p:on}\nнастоять на",
-      "\"I'll pay!\" → Dad {b:insisted} {p:on} {o:paying}.\nПапа настоял, что заплатит он."
+      "\"I'll pay!\" → Dad {b:insisted} {p:on} {o:paying}.\nПапа настоял на том, чтобы заплатить самому."
      ],
      [
       "{b:boast} {p:about}\nхвастаться",
@@ -104,7 +104,7 @@ window.LESSON = {
    },
    {
     "en": "Our guide insisted on carrying the heavy bag.",
-    "ru": "Наш гид настоял на том, что понесёт тяжёлую сумку."
+    "ru": "Наш гид настоял на том, чтобы самому нести тяжёлую сумку."
    },
    {
     "en": "The instructor explained to us how to read a compass.",
@@ -359,7 +359,7 @@ window.LESSON = {
         },
         {
          "t": "that was the path",
-         "why": "После *that* — обычный порядок: the path *was*."
+         "why": "После *explain* «кому» без to не ставят: нужно *to us*."
         }
        ]
       }
@@ -402,7 +402,7 @@ window.LESSON = {
          },
          {
           "t": "us how to",
-          "why": "*explain* без «кому» напрямую: нужно *to us*."
+          "why": "После *explain* «кому» без to не ставят: нужно *to us*."
          }
         ]
        },

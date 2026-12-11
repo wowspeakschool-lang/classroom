@@ -162,7 +162,7 @@ window.LESSON = {
        {
         "t": "I doubt if the new game ___ (be) cheap when it comes out.",
         "c": 0,
-        "why": "*if* = «ли»: «сомневаюсь, что будет дешёвой» — *will be*. (А после *when it comes out* — без will.)"
+        "why": "*if* = «ли»: «сомневаюсь, будет ли она дешёвой» — *will be*. (А после *when it comes out* — без will.)"
        },
        {
         "t": "If the new game ___ (be) cheap, I'll buy it.",
@@ -489,7 +489,7 @@ window.LESSON = {
        "will be",
        "'ll be"
       ],
-      "why": "*if* после *I doubt* = «ли»: «сомневаюсь, что в следующем году он будет дешевле» — *will be*.",
+      "why": "*if* после *I doubt* = «ли»: «сомневаюсь, будет ли он дешевле в следующем году» — *will be*.",
       "wrong": [
        {
         "a": [

@@ -481,8 +481,8 @@ window.LESSON = {
          "why": "«Раньше (в Испании) ели в десять» — *used to + V*."
         },
         {
-         "t": "were used to eating",
-         "why": "*were used to eating* — «привыкли есть». Но здесь рассказ о том, как было раньше: *used to eat*."
+         "t": "got used to eating",
+         "why": "*got used to eating* — «привыкли есть» (пришлось привыкать). Но Карлос просто рассказывает, как было раньше: *used to eat*."
         },
         {
          "t": "are used to eating",
@@ -578,8 +578,8 @@ window.LESSON = {
           "why": "«Раньше держали кур и корову» — *used to + V*."
          },
          {
-          "t": "were used to keeping",
-          "why": "*were used to keeping* — «привыкли держать». Но дедушка рассказывает, как было раньше: *used to keep*."
+          "t": "are used to keeping",
+          "why": "*are used to keeping* — «сейчас привыкли держать». Но дедушка рассказывает, как было раньше в деревне: *used to keep*."
          },
          {
           "t": "got used to keeping",
@@ -715,7 +715,8 @@ window.LESSON = {
      "src": "When I was younger, I played the piano. I don't play it now.",
      "task": "Скажи одним предложением с used to. Начни с *I used to…*",
      "answers": [
-      "I used to play the piano."
+      "I used to play the piano.",
+      "I used to play the piano when I was younger."
      ],
      "why": "«Раньше играл, а теперь нет» — *used to + V*: I used to *play* the piano.",
      "wrong": [
@@ -738,7 +739,8 @@ window.LESSON = {
       "src": "We had a cat when I was little, but we don't have one now.",
       "task": "Скажи одним предложением с used to. Начни с *We used to…*",
       "answers": [
-       "We used to have a cat."
+       "We used to have a cat.",
+       "We used to have a cat when I was little."
       ],
       "why": "«Раньше была, а теперь нет» — *used to + V*: We used to *have* a cat.",
       "wrong": [
