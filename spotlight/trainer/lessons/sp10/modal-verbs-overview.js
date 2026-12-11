@@ -6,7 +6,7 @@ window.LESSON = {
  "group": "10+",
  "module": "Module 7 · Let's have fun",
  "topic": "Modal verbs (revision)",
- "title": "Модальные глаголы: что что значит — must, mustn't, don't have to, should, might",
+ "title": "Модальные глаголы: что означает каждый — must, mustn't, don't have to, should, might",
  "memo": {
   "rule": "У каждого модального глагола своё значение: умею, можно, надо, нельзя, не обязательно, советую, возможно, наверняка. Выбирай глагол по тому, *что хочешь сказать*.",
   "table": {

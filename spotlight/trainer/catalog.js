@@ -3429,7 +3429,7 @@ window.TRAINER_CATALOG = {
         },
         {
          "id": "sp8-modals-overview",
-         "title": "Модальные глаголы: что что значит — can, must, should, may…",
+         "title": "Модальные глаголы: что означает каждый — can, must, should, may…",
          "href": "lessons/sp8/modals-overview.html",
          "video": false
         },
@@ -5597,7 +5597,7 @@ window.TRAINER_CATALOG = {
        "lessons": [
         {
          "id": "sp10-modal-verbs-overview",
-         "title": "Модальные глаголы: что что значит — must, mustn't, don't have to, should, might",
+         "title": "Модальные глаголы: что означает каждый — must, mustn't, don't have to, should, might",
          "href": "lessons/sp10/modal-verbs-overview.html",
          "video": false
         }
