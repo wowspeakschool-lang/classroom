@@ -6423,6 +6423,29 @@ window.TRAINER_CATALOG = {
          "title": "need to, needn't, don't need to — нужно и не нужно",
          "href": "lessons/sp11/need-neednt.html",
          "video": false
+        },
+        {
+         "id": "sp11-neednt-have",
+         "title": "needn't have done и didn't have to",
+         "href": "lessons/sp11/neednt-have.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "should/shouldn't",
+       "lessons": [
+        {
+         "id": "sp11-should",
+         "title": "should: советы",
+         "href": "lessons/sp11/should.html",
+         "video": true
+        },
+        {
+         "id": "sp11-should-ought-had-better",
+         "title": "should, ought to, had better, Shall I…?",
+         "href": "lessons/sp11/should-ought-had-better.html",
+         "video": false
         }
        ]
       }
@@ -6438,6 +6461,18 @@ window.TRAINER_CATALOG = {
          "id": "sp11-say-tell",
          "title": "say, tell, speak, talk: told me, said to me, talk about",
          "href": "lessons/sp11/say-tell.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reported-statements",
+         "title": "He said (that) he was tired: косвенная речь",
+         "href": "lessons/sp11/reported-statements.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reported-time-words",
+         "title": "tomorrow → the next day; когда время не сдвигаем",
+         "href": "lessons/sp11/reported-time-words.html",
          "video": false
         }
        ]
@@ -6473,6 +6508,12 @@ window.TRAINER_CATALOG = {
          "title": "Reported questions: wanted to know, wondered, inquired — сдвиг времён",
          "href": "lessons/sp11/reported-questions-more.html",
          "video": false
+        },
+        {
+         "id": "sp11-indirect-questions",
+         "title": "Could you tell me…? I wonder…: косвенные вопросы",
+         "href": "lessons/sp11/indirect-questions.html",
+         "video": true
         }
        ]
       },

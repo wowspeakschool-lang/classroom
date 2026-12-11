@@ -9032,6 +9032,81 @@
     "Inversion: смысловой глагол после Here/There (There goes the bus — НО There it goes)",
     "Inversion: в прямой речи после цитаты (said Bill — НО he said)"
    ]
+  },
+  {
+   "id": "sp11-neednt-have",
+   "grade": 11,
+   "title": "needn't have done и didn't have to",
+   "file": "lessons/sp11/neednt-have.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "need/needn't: needn't have V3 — не было необходимости, но сделали",
+    "need/needn't: needn't have vs didn't have to"
+   ]
+  },
+  {
+   "id": "sp11-should",
+   "grade": 11,
+   "title": "should: советы",
+   "file": "lessons/sp11/should.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to"
+   ]
+  },
+  {
+   "id": "sp11-should-ought-had-better",
+   "grade": 11,
+   "title": "should, ought to, had better, Shall I…?",
+   "file": "lessons/sp11/should-ought-had-better.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: ought to (= should)",
+    "should/shouldn't: had better (= should)",
+    "should/shouldn't: Shall I…? — просьба о совете",
+    "Сравнение: совет — should / ought to / had better"
+   ]
+  },
+  {
+   "id": "sp11-indirect-questions",
+   "grade": 11,
+   "title": "Could you tell me…? I wonder…: косвенные вопросы",
+   "file": "lessons/sp11/indirect-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indirect questions: Could you tell me…? / Do you know…? — прямой порядок слов",
+    "Indirect questions: I wonder / I want to know / I doubt — без вопросительного знака"
+   ]
+  },
+  {
+   "id": "sp11-reported-statements",
+   "grade": 11,
+   "title": "He said (that) he was tired: косвенная речь",
+   "file": "lessons/sp11/reported-statements.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: прямая vs косвенная речь, that можно опустить",
+    "Reported Speech: сдвиг времён (Present → Past, Past → Past Perfect, will → would)",
+    "Reported Speech: смена местоимений"
+   ]
+  },
+  {
+   "id": "sp11-reported-time-words",
+   "grade": 11,
+   "title": "tomorrow → the next day; когда время не сдвигаем",
+   "file": "lessons/sp11/reported-time-words.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: слова времени и места (now → then, yesterday → the day before…)",
+    "Reported Speech: без сдвига времён — вводящий глагол в настоящем (up-to-date reporting)",
+    "Reported Speech: без сдвига времён — общие истины, условные 2/3 типа, wish, сразу после сказанного"
+   ]
   }
  ]
 }
