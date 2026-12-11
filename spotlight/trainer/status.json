@@ -7663,6 +7663,84 @@
     "Conditional linkers: only if (+ инверсия в главном предложении)",
     "Inversion: условные без if — Should/Were/Had + подлежащее"
    ]
+  },
+  {
+   "id": "sp11-would-prefer-rather",
+   "grade": 11,
+   "title": "I'd like to…, I'd prefer to…, I'd rather…: выбор прямо сейчас",
+   "file": "lessons/sp11/would-prefer-rather.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после would like/prefer/love — конкретное предпочтение",
+    "Expressing preference: I'd prefer + to-inf / noun (rather than) — конкретное предпочтение",
+    "Expressing preference: prefer + to-inf rather than + bare inf",
+    "Expressing preference: I'd rather + bare inf (than + bare inf)"
+   ]
+  },
+  {
+   "id": "sp11-ing-subject-spend",
+   "grade": 11,
+   "title": "-ing form: Breaking the law is wrong. I spent hours looking.",
+   "file": "lessons/sp11/ing-subject-spend.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: в роли подлежащего",
+    "-ing form: после spend/waste/lose + время/деньги"
+   ]
+  },
+  {
+   "id": "sp11-bare-infinitive",
+   "grade": 11,
+   "title": "Глагол без to: must obey, had better, would rather; help (to), dare; to go and have",
+   "file": "lessons/sp11/bare-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: после модальных, had better, would rather",
+    "Bare infinitive: help + (to) V",
+    "to-infinitive: второй инфинитив после and/or без to",
+    "to-infinitive: dare — с to и без"
+   ]
+  },
+  {
+   "id": "sp11-let-make-see",
+   "grade": 11,
+   "title": "made me laugh / was made to wait; saw him cross / crossing",
+   "file": "lessons/sp11/let-make-see.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Bare infinitive: let/make/see/hear/feel + object + V; в пассиве + to (was made to)",
+    "-ing vs bare infinitive после see, hear, watch, feel — незавершённое vs завершённое",
+    "Passive Voice: make/hear/see/help + to-inf в пассиве; see/hear/watch + -ing"
+   ]
+  },
+  {
+   "id": "sp11-to-infinitive-more",
+   "grade": 11,
+   "title": "too young to vote, old enough to drive, the first to arrive, only to find",
+   "file": "lessons/sp11/to-infinitive-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после too/enough",
+    "to-infinitive: после be the first/next/last",
+    "to-infinitive: после существительных; so + adj + as to; only + to-inf; for + sb + to-inf"
+   ]
+  },
+  {
+   "id": "sp11-to-infinitive-phrases",
+   "grade": 11,
+   "title": "what to do, how to help; to be honest, to sum up",
+   "file": "lessons/sp11/to-infinitive-phrases.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: вопросительное слово + to-inf (when to go)",
+    "to-infinitive: устойчивые выражения (to tell you the truth, to be honest, to sum up…)"
+   ]
   }
  ]
 }

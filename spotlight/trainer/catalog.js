@@ -5730,6 +5730,57 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 3 · Responsibility",
+     "topics": [
+      {
+       "topic": "Expressing preference",
+       "lessons": [
+        {
+         "id": "sp11-would-prefer-rather",
+         "title": "I'd like to…, I'd prefer to…, I'd rather…: выбор прямо сейчас",
+         "href": "lessons/sp11/would-prefer-rather.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Infinitive / -ing form",
+       "lessons": [
+        {
+         "id": "sp11-ing-subject-spend",
+         "title": "-ing form: Breaking the law is wrong. I spent hours looking.",
+         "href": "lessons/sp11/ing-subject-spend.html",
+         "video": false
+        },
+        {
+         "id": "sp11-bare-infinitive",
+         "title": "Глагол без to: must obey, had better, would rather; help (to), dare; to go and have",
+         "href": "lessons/sp11/bare-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp11-let-make-see",
+         "title": "made me laugh / was made to wait; saw him cross / crossing",
+         "href": "lessons/sp11/let-make-see.html",
+         "video": false
+        },
+        {
+         "id": "sp11-to-infinitive-more",
+         "title": "too young to vote, old enough to drive, the first to arrive, only to find",
+         "href": "lessons/sp11/to-infinitive-more.html",
+         "video": false
+        },
+        {
+         "id": "sp11-to-infinitive-phrases",
+         "title": "what to do, how to help; to be honest, to sum up",
+         "href": "lessons/sp11/to-infinitive-phrases.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Travel",
      "topics": [
       {

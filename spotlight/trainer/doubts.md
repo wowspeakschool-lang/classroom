@@ -94,3 +94,5 @@
 - sp10 comparatives-adverbs: «slower» вместо more slowly засчитывается ошибкой с оговоркой «в разговоре так говорят». ing-or-to-same: «Meg intends reading it first» засчитано верным (допустимо, но редко). ing-or-to-object: в памятке require без «кого» + -ing, в заданиях не проверяется.
 - sp10 articles-the-zero: «That's a hotel we stayed in last year» засчитывается ошибкой (ответ the), хотя a тоже грамматично при чтении «один из отелей».
 - sp10 relative-clauses-non-defining: разговорные «the teacher who I worked on the project with» не засчитываются (alt нельзя собрать из других слов).
+- sp11 bare-infinitive: второй to после and/or (to go and to have) засчитывается ошибкой по правилу учебника, хотя в живом английском встречается.
+- sp11 let-make-see: see/hear + V vs + V-ing — где возможны оба, верный задан контекстом («видел всё» / «застал в процессе»); в gap проверяются только make/let/help.

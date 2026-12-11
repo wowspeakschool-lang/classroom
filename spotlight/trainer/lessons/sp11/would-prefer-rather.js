@@ -19,22 +19,22 @@ window.LESSON = {
    "rows": [
     [
      "*хочу, с удовольствием*",
-     "{p:'d like / 'd love}\n+ {b:to} V",
+     "{p:would like}\n{p:would love}\n+ {b:to} V",
      "I{p:'d love} {b:to help} at the shelter.\nЯ бы с удовольствием помог в приюте."
     ],
     [
      "*предпочёл бы*",
-     "{p:'d prefer} + {b:to} V",
+     "{p:would prefer}\n+ {b:to} V",
      "I{p:'d prefer} {b:to stay} in tonight.\nЯ бы предпочёл остаться дома вечером."
     ],
     [
      "*предпочёл бы (что-то)*",
-     "{p:'d prefer} + сущ.",
+     "{p:would prefer}\n+ сущ.",
      "I{p:'d prefer} {b:juice}, please.\nЯ бы предпочёл сок."
     ],
     [
      "*лучше бы*",
-     "{p:'d rather} + V {r:без to}",
+     "{p:would rather}\n+ V {r:без to}",
      "I{p:'d rather} {b:walk}.\nЯ бы лучше пошёл пешком."
     ]
    ]
@@ -743,8 +743,12 @@ window.LESSON = {
      "answers": [
       "I'd prefer a sandwich rather than pizza.",
       "I would prefer a sandwich rather than pizza.",
+      "I'd prefer a sandwich rather than a pizza.",
+      "I would prefer a sandwich rather than a pizza.",
       "I'd prefer to have a sandwich rather than pizza.",
-      "I would prefer to have a sandwich rather than pizza."
+      "I would prefer to have a sandwich rather than pizza.",
+      "I'd prefer to have a sandwich rather than a pizza.",
+      "I would prefer to have a sandwich rather than a pizza."
      ],
      "why": "*would prefer* + предмет … *rather than* + предмет: I'd prefer *a sandwich* rather than *pizza*.",
      "wrong": [

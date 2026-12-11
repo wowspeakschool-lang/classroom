@@ -13,19 +13,16 @@ window.LESSON = {
   "table": {
    "head": [
     "",
-    "Как получается",
-    "Пример"
+    "Как получается и пример"
    ],
    "rows": [
     [
      "Правильные",
-     "глагол + {o:-ed}\n(на -e — только {o:-d})",
-     "We talk{o:ed} for hours.\nМы проговорили несколько часов.\nThey move{o:d} to Leeds.\nОни переехали в Лидс."
+     "глагол + {o:ed}; на -e — только + {o:d}\nWe talk{o:ed} for hours.\nМы проговорили несколько часов.\nThey move{o:d} to Leeds.\nОни переехали в Лидс."
     ],
     [
      "Неправильные",
-     "{p:особая форма} —\n2-я колонка таблицы Irregular Verbs",
-     "My aunt {p:came} to stay.\nК нам погостить приехала тётя."
+     "{p:особая форма} — 2-я колонка таблицы Irregular Verbs\nMy aunt {p:came} to stay.\nК нам погостить приехала тётя."
     ]
    ]
   },
@@ -979,8 +976,7 @@ window.LESSON = {
      "src": "Kate writes to her pen friend in Australia.",
      "task": "Начни с *Last week*",
      "answers": [
-      "Last week Kate wrote to her pen friend in Australia.",
-      "Last week, Kate wrote to her pen friend in Australia."
+      "Last week Kate wrote to her pen friend in Australia."
      ],
      "why": "write — неправильный: *wrote*.",
      "wrong": [
@@ -1002,8 +998,7 @@ window.LESSON = {
       "src": "Uncle Jim brings us presents.",
       "task": "Начни с *Last Christmas*",
       "answers": [
-       "Last Christmas Uncle Jim brought us presents.",
-       "Last Christmas, Uncle Jim brought us presents."
+       "Last Christmas Uncle Jim brought us presents."
       ],
       "why": "bring — неправильный: *brought*.",
       "wrong": [
