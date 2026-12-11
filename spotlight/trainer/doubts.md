@@ -103,3 +103,5 @@
 - sp11 relative-non-defining: движок не проверяет запятые, поэтому «нужны ли запятые» сделано выбором с объяснениями по-русски.
 - sp11 like-prefer-ing: после love / hate засчитываются и -ing, и to + глагол; строго -ing только после enjoy / dislike (пометка в памятке).
 - sp11 future-continuous-uses / used-to: верные по-английски «Are you using…?» и «took» вместо used to take засчитываются ошибкой с пояснением «так тоже можно, но здесь тренируем…».
+- sp11 ppc-more: «Someone has used my toothbrush every day this week» засчитывается ошибкой (по правилу урока нужен has been using), с отдельным пояснением.
+- sp11 purpose-for-ing: в уроке «with a view to + -ing»; в каталоге подтема называется «with the view to».

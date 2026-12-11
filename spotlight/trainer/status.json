@@ -8254,6 +8254,157 @@
     "have gone to vs have been to: уехал и не вернулся vs побывал",
     "have been in: находится там (в течение периода)"
    ]
+  },
+  {
+   "id": "sp11-present-perfect-vs-past-simple",
+   "grade": 11,
+   "title": "Present Perfect или Past Simple?",
+   "file": "lessons/sp11/present-perfect-vs-past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect vs Past Simple: указанное время vs неуказанное время",
+    "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
+   ]
+  },
+  {
+   "id": "sp11-ppc-form",
+   "grade": 11,
+   "title": "Present Perfect Continuous: have been + -ing",
+   "file": "lessons/sp11/ppc-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: образование (have/has been + V-ing)"
+   ]
+  },
+  {
+   "id": "sp11-present-perfect-continuous",
+   "grade": 11,
+   "title": "Present Perfect Continuous: как долго и что видно",
+   "file": "lessons/sp11/present-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — длительность до настоящего (since/for/how long)",
+    "Present Perfect Continuous: значение — видимый результат длительного действия"
+   ]
+  },
+  {
+   "id": "sp11-ppc-more",
+   "grade": 11,
+   "title": "Present Perfect Continuous: снова и снова и «Кто брал мои…?!»",
+   "file": "lessons/sp11/ppc-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect Continuous: значение — повторяющиеся действия до настоящего",
+    "Present Perfect Continuous: значение — раздражение/критика"
+   ]
+  },
+  {
+   "id": "sp11-will",
+   "grade": 11,
+   "title": "will: обещания, просьбы, угрозы",
+   "file": "lessons/sp11/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): значение — просьбы (Will you…?)",
+    "Future Simple (will): значение — угрозы и предупреждения"
+   ]
+  },
+  {
+   "id": "sp11-will-shall",
+   "grade": 11,
+   "title": "Maybe I'll… и Shall I / we…?",
+   "file": "lessons/sp11/will-shall.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): Shall I/we? — предложение, просьба о совете",
+    "Future Simple (will): значение — ещё не решили/не уверены (Maybe I'll…)"
+   ]
+  },
+  {
+   "id": "sp11-purpose-to-infinitive",
+   "grade": 11,
+   "title": "Цель: to, in order to, so as (not) to",
+   "file": "lessons/sp11/purpose-to-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of purpose: to / in order to / so as to + infinitive",
+    "Clauses of purpose: отрицательная цель — so as not / in order not to",
+    "to-infinitive: цель"
+   ]
+  },
+  {
+   "id": "sp11-purpose-so-that",
+   "grade": 11,
+   "title": "Цель: so that + can / could, won't / wouldn't",
+   "file": "lessons/sp11/purpose-so-that.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of purpose: so that + can/will, could/would",
+    "Clauses of purpose: отрицательная цель — so that + can't/won't, couldn't/wouldn't"
+   ]
+  },
+  {
+   "id": "sp11-purpose-in-case",
+   "grade": 11,
+   "title": "in case, for fear of, lest",
+   "file": "lessons/sp11/purpose-in-case.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of purpose: in case + Present / Past",
+    "Clauses of purpose: for fear / lest; for fear of"
+   ]
+  },
+  {
+   "id": "sp11-purpose-for-ing",
+   "grade": 11,
+   "title": "for + -ing, with the aim of, prevent from, avoid",
+   "file": "lessons/sp11/purpose-for-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of purpose: for + noun/-ing (назначение предмета)",
+    "Clauses of purpose: with the view to / with the aim of + -ing",
+    "Clauses of purpose: prevent … (from) + -ing / avoid + -ing"
+   ]
+  },
+  {
+   "id": "sp11-reason-result",
+   "grade": 11,
+   "title": "Причина и результат: because, due to, therefore",
+   "file": "lessons/sp11/reason-result.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Clauses of reason: as / because / for / on the grounds that",
+    "Clauses of reason: because of / due to (+ the fact that)",
+    "Clauses of reason: the reason for / the reason (why)",
+    "Clauses of result: as a result / as a consequence / consequently / therefore / so"
+   ]
+  },
+  {
+   "id": "sp11-so-such",
+   "grade": 11,
+   "title": "so и such: so tired, such a nice day",
+   "file": "lessons/sp11/so-such.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "so / such: such (a/an) + (прил.) + сущ.; such a lot of",
+    "so / such: so + прил./нареч.; so + many/much/few/little + сущ.",
+    "so / such: so + прил. + a(n) + сущ.",
+    "so / such: so … that / such … that (результат)"
+   ]
   }
  ]
 }

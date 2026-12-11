@@ -5803,6 +5803,18 @@ window.TRAINER_CATALOG = {
          "title": "will: надежды, страхи, помощь, комментарии",
          "href": "lessons/sp11/will-hopes.html",
          "video": false
+        },
+        {
+         "id": "sp11-will",
+         "title": "will: обещания, просьбы, угрозы",
+         "href": "lessons/sp11/will.html",
+         "video": true
+        },
+        {
+         "id": "sp11-will-shall",
+         "title": "Maybe I'll… и Shall I / we…?",
+         "href": "lessons/sp11/will-shall.html",
+         "video": true
         }
        ]
       },
@@ -6027,6 +6039,40 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Perfect vs Past Simple",
+       "lessons": [
+        {
+         "id": "sp11-present-perfect-vs-past-simple",
+         "title": "Present Perfect или Past Simple?",
+         "href": "lessons/sp11/present-perfect-vs-past-simple.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp11-ppc-form",
+         "title": "Present Perfect Continuous: have been + -ing",
+         "href": "lessons/sp11/ppc-form.html",
+         "video": true
+        },
+        {
+         "id": "sp11-present-perfect-continuous",
+         "title": "Present Perfect Continuous: как долго и что видно",
+         "href": "lessons/sp11/present-perfect-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp11-ppc-more",
+         "title": "Present Perfect Continuous: снова и снова и «Кто брал мои…?!»",
+         "href": "lessons/sp11/ppc-more.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -6052,6 +6098,57 @@ window.TRAINER_CATALOG = {
          "id": "sp11-relative-of-which",
          "title": "Relative clauses: to whom, of which, most of whom",
          "href": "lessons/sp11/relative-of-which.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Clauses of purpose",
+       "lessons": [
+        {
+         "id": "sp11-purpose-to-infinitive",
+         "title": "Цель: to, in order to, so as (not) to",
+         "href": "lessons/sp11/purpose-to-infinitive.html",
+         "video": false
+        },
+        {
+         "id": "sp11-purpose-so-that",
+         "title": "Цель: so that + can / could, won't / wouldn't",
+         "href": "lessons/sp11/purpose-so-that.html",
+         "video": false
+        },
+        {
+         "id": "sp11-purpose-in-case",
+         "title": "in case, for fear of, lest",
+         "href": "lessons/sp11/purpose-in-case.html",
+         "video": false
+        },
+        {
+         "id": "sp11-purpose-for-ing",
+         "title": "for + -ing, with the aim of, prevent from, avoid",
+         "href": "lessons/sp11/purpose-for-ing.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Clauses of reason",
+       "lessons": [
+        {
+         "id": "sp11-reason-result",
+         "title": "Причина и результат: because, due to, therefore",
+         "href": "lessons/sp11/reason-result.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "so / such",
+       "lessons": [
+        {
+         "id": "sp11-so-such",
+         "title": "so и such: so tired, such a nice day",
+         "href": "lessons/sp11/so-such.html",
          "video": false
         }
        ]
