@@ -248,7 +248,7 @@ window.LESSON = {
         "which",
         "that"
        ],
-       "why": "После which / that здесь не хватает in. О месте проще и правильнее — *where*."
+       "why": "После which / that здесь не хватает предлога в конце (at the hotel). О месте проще и правильнее — *where*."
       },
       {
        "a": [
@@ -270,7 +270,7 @@ window.LESSON = {
          "which",
          "that"
         ],
-        "why": "После which / that здесь не хватает in. О месте — *where*."
+        "why": "После which / that здесь не хватает предлога в конце (at the restaurant). О месте — *where*."
        },
        {
         "a": [

@@ -465,7 +465,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "В гостях у соседки",
-   "hint": "Готовые выражения: Make yourself at home, Help yourself. Предлог места → you; другой предлог о том же человеке → yourself.",
+   "hint": "Готовые выражения (make … at home, help …, enjoy …) — со словом на -self; одному — yourself, нескольким — yourselves. Предлог места → you.",
    "items": [
     {
      "names": [

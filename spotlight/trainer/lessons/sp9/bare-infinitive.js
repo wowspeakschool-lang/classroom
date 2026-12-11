@@ -1342,8 +1342,14 @@ window.LESSON = {
       "extraWhy": {
        "to": "После *would rather* частица *to* не нужна."
       },
-      "other": "Начни с Would you rather, потом два глагола через or."
-     }
+      "other": "Начни с Would you rather, потом два глагола через or.",
+      "alt": [
+       "Would you rather go or stay?"
+      ]
+     },
+     "alt": [
+      "Do you want to take the bus or walk?"
+     ]
     }
    ]
   }

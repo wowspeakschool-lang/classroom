@@ -61,3 +61,4 @@
 - sp9 future-forms: в сортировке договорённости засчитываются только в столбик Present Continuous, хотя памятка называет going to допустимым — проверить при вычитке.
 - sp9 present-continuous-uses: в задании «найди лишнее» today засчитан как сигнал Present Continuous (так в памятке и каталоге), хотя today бывает и с другими временами.
 - sp9 present-simple-schedules: «is starting» засчитывается ошибкой — в задании прямо просят Present Simple.
+- sp9 past-perfect: в «Собери предложение» порядок «already had opened» засчитывается ошибкой (возможен, но маркирован).

@@ -773,7 +773,8 @@ window.LESSON = {
      "src": "We met ourselves in front of the cinema.",
      "task": "Исправь предложение.",
      "answers": [
-      "We met in front of the cinema."
+      "We met in front of the cinema.",
+      "We met each other in front of the cinema."
      ],
      "why": "*meet* — без -self: We *met* in front of the cinema.",
      "wrong": [
@@ -1141,8 +1142,14 @@ window.LESSON = {
         "a": "I up woke at six.",
         "why": "Порядок: *woke up*, а не up woke."
        }
+      ],
+      "alt": [
+       "At six I woke up."
       ]
-     }
+     },
+     "alt": [
+      "Outside the cinema we met."
+     ]
     }
    ]
   }
