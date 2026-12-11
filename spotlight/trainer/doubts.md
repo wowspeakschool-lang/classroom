@@ -96,3 +96,4 @@
 - sp10 relative-clauses-non-defining: разговорные «the teacher who I worked on the project with» не засчитываются (alt нельзя собрать из других слов).
 - sp11 bare-infinitive: второй to после and/or (to go and to have) засчитывается ошибкой по правилу учебника, хотя в живом английском встречается.
 - sp11 let-make-see: see/hear + V vs + V-ing — где возможны оба, верный задан контекстом («видел всё» / «застал в процессе»); в gap проверяются только make/let/help.
+- sp11 present-perfect-period: с today / this morning Past Simple засчитывается ошибкой по учебнику; в заданиях везде подсказка, что период ещё идёт.

@@ -12,8 +12,8 @@ window.LESSON = {
   "table": {
    "head": [
     "",
-    "{b:used to} + глагол",
-    "{o:be used to} + -ing"
+    "{b:used to}\n+ глагол",
+    "{o:be used to}\n+ V-{o:ing}"
    ],
    "rows": [
     [
@@ -79,7 +79,7 @@ window.LESSON = {
    }
   ],
   "remember": "Есть {o:am / is / are} или {o:get} перед used to — дальше {o:-ing}. Нет — дальше глагол как в словаре: {b:used to work}.",
-  "note": "В used to + глагол to — часть глагола, как в to work. В be / get used to to — это «к» (привык к чему-то), поэтому дальше -ing или слово-предмет: I'm used to it.",
+  "note": "Почему так: в «used to work» to — просто часть глагола (как в to work). А в «be used to» to значит «к» (привык к чему-то), поэтому дальше -ing или слово-предмет: I'm used to it.",
   "examples": [
    {
     "en": "I used to work very hard. (I don't any more.)",

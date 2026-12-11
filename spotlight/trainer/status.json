@@ -7741,6 +7741,82 @@
     "to-infinitive: вопросительное слово + to-inf (when to go)",
     "to-infinitive: устойчивые выражения (to tell you the truth, to be honest, to sum up…)"
    ]
+  },
+  {
+   "id": "sp11-past-continuous-when-while",
+   "grade": 11,
+   "title": "Past Continuous: when и while",
+   "file": "lessons/sp11/past-continuous-when-while.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: значение — длительное действие, прерванное другим (when)",
+    "Past Continuous: значение — одновременные действия (while)"
+   ]
+  },
+  {
+   "id": "sp11-past-simple-vs-continuous",
+   "grade": 11,
+   "title": "Past Simple или Past Continuous?",
+   "file": "lessons/sp11/past-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple vs Past Continuous: прерванное (PC) и прерывающее (PS) действие",
+    "Past Simple vs Past Continuous: последовательные vs одновременные действия",
+    "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
+   ]
+  },
+  {
+   "id": "sp11-present-perfect-form",
+   "grade": 11,
+   "title": "Present Perfect: have / has + V3",
+   "file": "lessons/sp11/present-perfect-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: V3 правильных глаголов (-ed, орфография)",
+    "Present Perfect: V3 неправильных глаголов"
+   ]
+  },
+  {
+   "id": "sp11-present-perfect-uses",
+   "grade": 11,
+   "title": "Present Perfect: результат, just, время не важно",
+   "file": "lessons/sp11/present-perfect-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — результат в настоящем",
+    "Present Perfect: значение — неуказанное время в прошлом",
+    "Present Perfect: значение — недавно завершённое действие (just)"
+   ]
+  },
+  {
+   "id": "sp11-present-perfect-experience",
+   "grade": 11,
+   "title": "Present Perfect: опыт, for / since, маркеры",
+   "file": "lessons/sp11/present-perfect-experience.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)",
+    "Present Perfect: слова-маркеры already / yet / just / ever / never"
+   ]
+  },
+  {
+   "id": "sp11-present-perfect-period",
+   "grade": 11,
+   "title": "Present Perfect: today, this week, so far",
+   "file": "lessons/sp11/present-perfect-period.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — незаконченный период (today, this week, so far)",
+    "Present Perfect: значение — акцент на количестве (seven times this week)"
+   ]
   }
  ]
 }

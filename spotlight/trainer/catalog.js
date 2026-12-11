@@ -5730,6 +5730,62 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 1 · Relationships",
+     "topics": [
+      {
+       "topic": "Past Continuous",
+       "lessons": [
+        {
+         "id": "sp11-past-continuous-when-while",
+         "title": "Past Continuous: when и while",
+         "href": "lessons/sp11/past-continuous-when-while.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple vs Past Continuous",
+       "lessons": [
+        {
+         "id": "sp11-past-simple-vs-continuous",
+         "title": "Past Simple или Past Continuous?",
+         "href": "lessons/sp11/past-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect",
+       "lessons": [
+        {
+         "id": "sp11-present-perfect-form",
+         "title": "Present Perfect: have / has + V3",
+         "href": "lessons/sp11/present-perfect-form.html",
+         "video": false
+        },
+        {
+         "id": "sp11-present-perfect-uses",
+         "title": "Present Perfect: результат, just, время не важно",
+         "href": "lessons/sp11/present-perfect-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp11-present-perfect-experience",
+         "title": "Present Perfect: опыт, for / since, маркеры",
+         "href": "lessons/sp11/present-perfect-experience.html",
+         "video": true
+        },
+        {
+         "id": "sp11-present-perfect-period",
+         "title": "Present Perfect: today, this week, so far",
+         "href": "lessons/sp11/present-perfect-period.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 3 · Responsibility",
      "topics": [
       {
