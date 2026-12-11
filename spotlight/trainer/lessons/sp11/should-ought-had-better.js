@@ -856,7 +856,7 @@ window.LESSON = {
        {
         "s": "Will I open the window? (Мне открыть окно?)",
         "ok": false,
-        "why": "Спрашиваем, сделать ли нам что-то, — *Shall* I…?: Shall I open the window?",
+        "why": "Спрашиваем, сделать ли мне что-то, — *Shall* I…?: Shall I open the window?",
         "brief": "Shall I…?"
        },
        {
