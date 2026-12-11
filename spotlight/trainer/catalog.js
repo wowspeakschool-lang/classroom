@@ -5299,6 +5299,30 @@ window.TRAINER_CATALOG = {
          "title": "a / an и без артикля: один или вообще",
          "href": "lessons/sp10/articles-a-zero.html",
          "video": true
+        },
+        {
+         "id": "sp10-articles-the-unique",
+         "title": "Articles: the sun, the piano, the Thames, Everest",
+         "href": "lessons/sp10/articles-the-unique.html",
+         "video": true
+        },
+        {
+         "id": "sp10-articles-the-zero",
+         "title": "Articles: the hotel we stayed at / at school, on Monday",
+         "href": "lessons/sp10/articles-the-zero.html",
+         "video": true
+        },
+        {
+         "id": "sp10-articles-a-per",
+         "title": "Articles: twice a week, 50 km an hour, a cold",
+         "href": "lessons/sp10/articles-a-per.html",
+         "video": false
+        },
+        {
+         "id": "sp10-articles-the-names",
+         "title": "Articles: the Hilton, Harrods, the Smiths, the rich",
+         "href": "lessons/sp10/articles-the-names.html",
+         "video": false
         }
        ]
       },
@@ -5395,6 +5419,23 @@ window.TRAINER_CATALOG = {
          "id": "sp10-indefinite-pronouns-more",
          "title": "Anyone can do it; Everybody is here",
          "href": "lessons/sp10/indefinite-pronouns-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Determiners (every/each)",
+       "lessons": [
+        {
+         "id": "sp10-every-each",
+         "title": "Every / each: every room, each side",
+         "href": "lessons/sp10/every-each.html",
+         "video": true
+        },
+        {
+         "id": "sp10-each-of",
+         "title": "Each of us / every one of them",
+         "href": "lessons/sp10/each-of.html",
          "video": false
         }
        ]

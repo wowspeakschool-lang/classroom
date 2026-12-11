@@ -83,3 +83,4 @@
 - sp10 cant-prohibition: в пропусках засчитываются и may not / mustn't; одна карточка odd — I can't swim (умение) как контраст к запрету. have-to: mustn't только как неверный вариант и колонка для сравнения.
 - sp10 past-perfect / past-perfect-result: в пропусках засчитывается только Past Perfect, хотя в речи иногда допустим и Past Simple (because she forgot); спорные места переписаны через realised that…
 - sp10 past-simple-ed: «traveled» засчитывается ошибкой (американское написание; в учебнике travelled) — как и в sp7.
+- sp10 every-each: «almost / nearly every» — пример к «every = все», прямо в подтеме не назван. articles-the-zero: диалог начинается с a villa → the villa (a — соседняя подтема, для контраста).

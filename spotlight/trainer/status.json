@@ -7207,6 +7207,80 @@
     "Past Simple: значение — действие в прошлом (yesterday, ago)",
     "Past Simple: значение — действие в указанное время в прошлом"
    ]
+  },
+  {
+   "id": "sp10-articles-the-unique",
+   "grade": 10,
+   "title": "Articles: the sun, the piano, the Thames, Everest",
+   "file": "lessons/sp10/articles-the-unique.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles: the — уникальные объекты, музыкальные инструменты, исторические события",
+    "Articles: the и нулевой — географические названия"
+   ]
+  },
+  {
+   "id": "sp10-articles-the-zero",
+   "grade": 10,
+   "title": "Articles: the hotel we stayed at / at school, on Monday",
+   "file": "lessons/sp10/articles-the-zero.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles: the — известный, упомянутый ранее предмет",
+    "Articles: нулевой артикль — school, hospital, church, bed по назначению",
+    "Articles: нулевой артикль — имена, спорт, дни, месяцы, праздники, цвета, напитки, еда, языки"
+   ]
+  },
+  {
+   "id": "sp10-articles-a-per",
+   "grade": 10,
+   "title": "Articles: twice a week, 50 km an hour, a cold",
+   "file": "lessons/sp10/articles-a-per.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles: a/an = per; деньги, дроби, меры, частота, скорость",
+    "Articles: a/an с болезнями (a cold, но flu)"
+   ]
+  },
+  {
+   "id": "sp10-articles-the-names",
+   "grade": 10,
+   "title": "Articles: the Hilton, Harrods, the Smiths, the rich",
+   "file": "lessons/sp10/articles-the-names.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles: the и нулевой — театры, отели, музеи, газеты; названия с именем (Victoria Station, Harrods)",
+    "Articles: the — люди: фамилии, титулы, the + прилагательное (the rich)",
+    "Articles: a/the + ед. ч. — обобщение группы"
+   ]
+  },
+  {
+   "id": "sp10-every-each",
+   "grade": 10,
+   "title": "Every / each: every room, each side",
+   "file": "lessons/sp10/every-each.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Determiners (every/each): every + ед. ч. — вся группа (= all)",
+    "Determiners (every/each): each + ед. ч. — каждый в отдельности",
+    "Determiners (every/each): every vs each — о двух vs о трёх и более"
+   ]
+  },
+  {
+   "id": "sp10-each-of",
+   "grade": 10,
+   "title": "Each of us / every one of them",
+   "file": "lessons/sp10/each-of.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Determiners (every/each): each (one) of / every one of"
+   ]
   }
  ]
 }
