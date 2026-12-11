@@ -5310,6 +5310,30 @@ window.TRAINER_CATALOG = {
          "title": "Past Simple: значения — I got up, had breakfast and left",
          "href": "lessons/sp10/past-simple-uses.html",
          "video": false
+        },
+        {
+         "id": "sp10-past-simple-form",
+         "title": "Past Simple: правильные (-ed) и неправильные глаголы",
+         "href": "lessons/sp10/past-simple-form.html",
+         "video": true
+        },
+        {
+         "id": "sp10-past-simple-ed",
+         "title": "Past Simple: как пишется -ed (stopped, tried, stayed)",
+         "href": "lessons/sp10/past-simple-ed.html",
+         "video": true
+        },
+        {
+         "id": "sp10-past-simple-was-were",
+         "title": "Past Simple: одна форма для всех; was / were",
+         "href": "lessons/sp10/past-simple-was-were.html",
+         "video": true
+        },
+        {
+         "id": "sp10-past-simple-time",
+         "title": "Past Simple: yesterday, last week, two days ago, in 2010",
+         "href": "lessons/sp10/past-simple-time.html",
+         "video": true
         }
        ]
       },
@@ -5354,6 +5378,23 @@ window.TRAINER_CATALOG = {
          "id": "sp10-past-perfect-result",
          "title": "Past Perfect: результат в прошлом — her eyes were red, she had been crying",
          "href": "lessons/sp10/past-perfect-result.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Indefinite pronouns (some-/any-/no-/every-)",
+       "lessons": [
+        {
+         "id": "sp10-indefinite-pronouns",
+         "title": "somebody, anything, nowhere: люди, вещи, места; Nobody came",
+         "href": "lessons/sp10/indefinite-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp10-indefinite-pronouns-more",
+         "title": "Anyone can do it; Everybody is here",
+         "href": "lessons/sp10/indefinite-pronouns-more.html",
          "video": false
         }
        ]

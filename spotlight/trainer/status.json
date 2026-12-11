@@ -7137,6 +7137,76 @@
     "Past Perfect Continuous: значение — длительное действие с видимым результатом в прошлом",
     "Past Perfect vs Past Simple: с before/after без разницы"
    ]
+  },
+  {
+   "id": "sp10-indefinite-pronouns",
+   "grade": 10,
+   "title": "somebody, anything, nowhere: люди, вещи, места; Nobody came",
+   "file": "lessons/sp10/indefinite-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: производные — люди, вещи, места (somebody, anything, nowhere)",
+    "Indefinite pronouns: no- вместо not any (глагол утвердительный)"
+   ]
+  },
+  {
+   "id": "sp10-indefinite-pronouns-more",
+   "grade": 10,
+   "title": "Anyone can do it; Everybody is here",
+   "file": "lessons/sp10/indefinite-pronouns-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: any в утверждении = «любой, неважно кто/что»",
+    "Indefinite pronouns: глагол после производных — в ед. ч."
+   ]
+  },
+  {
+   "id": "sp10-past-simple-form",
+   "grade": 10,
+   "title": "Past Simple: правильные (-ed) и неправильные глаголы",
+   "file": "lessons/sp10/past-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp10-past-simple-ed",
+   "grade": 10,
+   "title": "Past Simple: как пишется -ed (stopped, tried, stayed)",
+   "file": "lessons/sp10/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed"
+   ]
+  },
+  {
+   "id": "sp10-past-simple-was-were",
+   "grade": 10,
+   "title": "Past Simple: одна форма для всех; was / were",
+   "file": "lessons/sp10/past-simple-was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: одна форма для всех лиц, исключение was/were"
+   ]
+  },
+  {
+   "id": "sp10-past-simple-time",
+   "grade": 10,
+   "title": "Past Simple: yesterday, last week, two days ago, in 2010",
+   "file": "lessons/sp10/past-simple-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — действие в прошлом (yesterday, ago)",
+    "Past Simple: значение — действие в указанное время в прошлом"
+   ]
   }
  ]
 }
