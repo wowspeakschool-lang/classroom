@@ -29,7 +29,7 @@ window.LESSON = {
     [
      "{b:say} + {g:to} + глагол",
      "«сказал сделать»",
-     "Mum {b:said} {g:to call} her.\nМама сказала ей позвонить."
+     "Mum {b:said} {g:to call} her.\nМама сказала позвонить ей."
     ],
     [
      "{p:talk / speak}",
@@ -551,7 +551,7 @@ window.LESSON = {
         {
          "t": "say",
          "ok": true,
-         "why": "Что сказала — *say*: What did she say?"
+         "why": "Что сказала — *say*: What did she say about it? Тут есть «что» (what), поэтому say about можно."
         },
         {
          "t": "talk",

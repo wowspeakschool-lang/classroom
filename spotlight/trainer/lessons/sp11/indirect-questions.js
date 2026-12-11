@@ -936,7 +936,7 @@ window.LESSON = {
    "hint": "do / does / did ушли — значит, глагол сам получает -s (настоящее) или вторую форму (прошлое).",
    "items": [
     {
-     "s": "Could you tell me where your sister work?",
+     "s": "Could you tell me where your sister work now?",
      "bad": 7,
      "fix": [
       "works"
@@ -953,7 +953,7 @@ window.LESSON = {
        "a": [
         "worked"
        ],
-       "why": "Речь о настоящем: your sister *works*."
+       "why": "Речь о настоящем (now): your sister *works*."
       }
      ],
      "pick": {
@@ -961,7 +961,7 @@ window.LESSON = {
       "5": "your — верно."
      },
      "retry": {
-      "s": "Do you know what time the library close?",
+      "s": "Do you know what time the library close today?",
       "bad": 7,
       "fix": [
        "closes"
@@ -978,7 +978,7 @@ window.LESSON = {
         "a": [
          "closed"
         ],
-        "why": "Речь о настоящем (расписание): the library *closes*."
+        "why": "Речь о сегодняшнем расписании (today): the library *closes*."
        }
       ],
       "pick": {

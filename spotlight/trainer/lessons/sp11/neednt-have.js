@@ -212,7 +212,7 @@ window.LESSON = {
       {
        "s": "I needn't have come so early. → Я пришёл поздно.",
        "ok": false,
-       "why": "needn't have come so early — пришёл рано, и зря. Значит, пришёл он рано, а не поздно.",
+       "why": "needn't have come so early — пришёл рано, и зря. Значит, я пришёл рано, а не поздно.",
        "brief": "Нет, пришёл рано."
       },
       {

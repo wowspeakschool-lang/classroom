@@ -362,7 +362,7 @@ window.LESSON = {
      ],
      "other": "Нужно should join.",
      "retry": {
-      "q": "Mark's car has been stolen twice! He ___ (fit) an alarm in it.",
+      "q": "Mark's car has been stolen twice! He ___ (fit) a car alarm.",
       "answers": [
        "should fit"
       ],

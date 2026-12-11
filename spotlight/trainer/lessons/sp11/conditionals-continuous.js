@@ -295,14 +295,14 @@ window.LESSON = {
    "hint": "Сейчас: was / were + -ing. Тогда: had been + -ing. Результат о прошлом: would have + V3.",
    "items": [
     {
-     "q": "If I ___ (not / work) this weekend, I would come to your party.",
+     "q": "If I ___ (not / work) right now, I would come to the café with you.",
      "answers": [
       "wasn't working",
       "weren't working",
       "was not working",
       "were not working"
      ],
-     "why": "Сейчас (эти выходные), в процессе — *wasn't working* (можно weren't).",
+     "why": "Сейчас, в процессе — *wasn't working* (можно weren't).",
      "wrong": [
       {
        "a": [
@@ -316,7 +316,7 @@ window.LESSON = {
        "a": [
         "hadn't been working"
        ],
-       "why": "Это о прошлом. А здесь эти выходные и would come — *wasn't working*."
+       "why": "Это о прошлом. А здесь right now и would come — *wasn't working*."
       },
       {
        "a": [
@@ -666,7 +666,9 @@ window.LESSON = {
       "If it wasn't snowing, we would go cycling.",
       "If it weren't snowing, we would go cycling.",
       "If it wasn't snowing, we'd go cycling.",
-      "If it weren't snowing, we'd go cycling."
+      "If it weren't snowing, we'd go cycling.",
+      "If it was not snowing, we would go cycling.",
+      "If it were not snowing, we would go cycling."
      ],
      "why": "Идёт снег → *If it wasn't snowing*; не можем → *we could go*.",
      "wrong": [
@@ -701,7 +703,9 @@ window.LESSON = {
        "If my brother was not using the computer, I could do my project.",
        "If my brother were not using the computer, I could do my project.",
        "If my brother wasn't using the computer, I would do my project.",
-       "If my brother wasn't using the computer, I'd do my project."
+       "If my brother wasn't using the computer, I'd do my project.",
+       "If my brother weren't using the computer, I would do my project.",
+       "If my brother weren't using the computer, I'd do my project."
       ],
       "why": "Брат сидит за компьютером → *If my brother wasn't using*; не могу → *I could do*.",
       "wrong": [

@@ -521,7 +521,7 @@ window.LESSON = {
       "lines": [
        {
         "who": 0,
-        "t": "The reception is empty. There's ___ here.",
+        "t": "The reception desk is empty. There's ___ here.",
         "opts": [
          {
           "t": "nobody",
@@ -843,7 +843,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова с ошибкой.",
-     "text": "I didn't see nobody on the beach this morning. There were hardly no people in the town too. I wanted to buy something, but the shops were closed. I couldn't find an open café anywhere!",
+     "text": "I didn't see nobody on the beach this morning. There were hardly no people in the town either. I wanted to buy something, but the shops were closed. I couldn't find an open café anywhere!",
      "ok": [
       3,
       12

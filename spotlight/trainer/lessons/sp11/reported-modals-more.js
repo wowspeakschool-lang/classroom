@@ -690,7 +690,9 @@ window.LESSON = {
      "task": "Перескажи: The guide said we …",
      "answers": [
       "The guide said we had to switch off our phones in the museum.",
-      "The guide said that we had to switch off our phones in the museum."
+      "The guide said that we had to switch off our phones in the museum.",
+      "The guide said we had to switch our phones off in the museum.",
+      "The guide said that we had to switch our phones off in the museum."
      ],
      "why": "must «надо» → *had to*, your → *our*.",
      "wrong": [

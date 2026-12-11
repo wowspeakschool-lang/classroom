@@ -78,7 +78,7 @@ window.LESSON = {
    "hint": "Можно? — *Can I…? / May I…?* (may — вежливее). Да — *Yes, you can / may*. Нельзя, против правил или закона — *can't / mustn't*. После них глагол без to; в вопросе — без do.",
    "items": [
     {
-     "q": "You're talking to the head teacher: «___ I leave early today, Mrs Johnson?»",
+     "q": "You're talking to the head teacher: \"___ I leave early today, Mrs Johnson?\"",
      "opts": [
       {
        "t": "May",
@@ -95,7 +95,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "You're at a hotel. You ask the receptionist: «___ I leave my suitcase here, please?»",
+      "q": "You're at a hotel. You ask the receptionist: \"___ I leave my suitcase here, please?\"",
       "opts": [
        {
         "t": "May",
@@ -114,7 +114,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "The sign says «No cycling». You ___ ride your bike in this park.",
+     "q": "The sign says \"No cycling\". You ___ ride your bike in this park.",
      "opts": [
       {
        "t": "can't",
@@ -331,7 +331,8 @@ window.LESSON = {
      "q": "I'm sorry, you ___ go in. The museum is closed today.",
      "answers": [
       "can't",
-      "cannot"
+      "cannot",
+      "mustn't"
      ],
      "why": "Нельзя — *can't*.",
      "wrong": [

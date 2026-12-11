@@ -436,9 +436,10 @@ window.LESSON = {
     {
      "q": "\"I may join the drama club,\" said Kate. → Kate said she ___ (may) join the drama club.",
      "answers": [
-      "might"
+      "might",
+      "could"
      ],
-     "why": "may → *might*.",
+     "why": "may → *might* (можно и could).",
      "wrong": [
       {
        "a": [
@@ -989,7 +990,8 @@ window.LESSON = {
      "s": "Mum said the post may be late because of the snow.",
      "bad": 4,
      "fix": [
-      "might"
+      "might",
+      "could"
      ],
      "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*.",
      "wrong": [

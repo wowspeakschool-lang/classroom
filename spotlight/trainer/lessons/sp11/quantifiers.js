@@ -774,9 +774,10 @@ window.LESSON = {
       "s": "— Was there much traffic? — No, not many.",
       "bad": 8,
       "fix": [
-       "much"
+       "much",
+       "a lot"
       ],
-      "why": "traffic не посчитать → Not *much*.",
+      "why": "traffic не посчитать → Not *much* (можно и not a lot).",
       "wrong": [
        {
         "a": [

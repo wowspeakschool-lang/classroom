@@ -287,7 +287,8 @@ window.LESSON = {
     {
      "q": "Your phone is ringing all the time! I wish you ___ (switch) it off.",
      "answers": [
-      "would switch"
+      "would switch",
+      "'d switch"
      ],
      "why": "Хотим, чтобы человек выключил телефон: I wish you *would switch* it off.",
      "wrong": [
@@ -316,7 +317,8 @@ window.LESSON = {
      "retry": {
       "q": "The TV is too loud. I wish you ___ (turn) it down.",
       "answers": [
-       "would turn"
+       "would turn",
+       "'d turn"
       ],
       "why": "Хотим, чтобы человек сделал тише: I wish you *would turn* it down.",
       "wrong": [
@@ -723,7 +725,8 @@ window.LESSON = {
      "src": "Please close the window.",
      "task": "Начни с I wish you…",
      "answers": [
-      "I wish you would close the window."
+      "I wish you would close the window.",
+      "I wish you'd close the window."
      ],
      "why": "Просьба → I wish you *would* + глагол.",
      "wrong": [
@@ -746,7 +749,8 @@ window.LESSON = {
       "src": "Please help me with my project.",
       "task": "Начни с I wish you…",
       "answers": [
-       "I wish you would help me with my project."
+       "I wish you would help me with my project.",
+       "I wish you'd help me with my project."
       ],
       "why": "Просьба → I wish you *would* + глагол.",
       "wrong": [
@@ -769,11 +773,12 @@ window.LESSON = {
     },
     {
      "src": "Don't use my phone!",
-     "task": "Начни с I wish you… (чтобы он этого НЕ делал)",
+     "task": "Начни с I wish you… (чтобы человек этого НЕ делал)",
      "answers": [
       "I wish you wouldn't use my phone.",
       "I wish you would not use my phone.",
-      "I wish you would stop using my phone."
+      "I wish you would stop using my phone.",
+      "I wish you'd stop using my phone."
      ],
      "why": "«Не делай» → I wish you *wouldn't* + глагол.",
      "wrong": [
@@ -793,11 +798,12 @@ window.LESSON = {
      "other": "I wish you wouldn't + глагол …",
      "retry": {
       "src": "Don't play loud music at night!",
-      "task": "Начни с I wish you… (чтобы он этого НЕ делал)",
+      "task": "Начни с I wish you… (чтобы человек этого НЕ делал)",
       "answers": [
        "I wish you wouldn't play loud music at night.",
        "I wish you would not play loud music at night.",
-       "I wish you would stop playing loud music at night."
+       "I wish you would stop playing loud music at night.",
+       "I wish you'd stop playing loud music at night."
       ],
       "why": "«Не делай» → I wish you *wouldn't* + глагол.",
       "wrong": [

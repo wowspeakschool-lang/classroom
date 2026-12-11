@@ -22,7 +22,7 @@ window.LESSON = {
      "You {g:should} / {g:ought to} *apologise*.\nТебе стоит извиниться."
     ],
     [
-     "Срочно",
+     "Настойчиво",
      "{o:had better} + V\n= {o:'d better}",
      "You{o:'d better} *hurry*, or you'll miss the bus.\nЛучше поторопись, а то опоздаешь на автобус."
     ],
@@ -345,7 +345,7 @@ window.LESSON = {
          },
          {
           "t": "should",
-          "why": "После should to не ставят: should take. А здесь есть to — значит, ought."
+          "why": "После should to не ставят: should tell. А здесь есть to — значит, ought."
          },
          {
           "t": "had better",
@@ -482,7 +482,7 @@ window.LESSON = {
         "had better to tell",
         "'d better to tell"
        ],
-       "why": "После had better — без to: had better *tell*."
+       "why": "После had better — без to. А по смыслу «лучше не»: had better *not* tell."
       },
       {
        "a": [
@@ -524,7 +524,7 @@ window.LESSON = {
          "had better to go",
          "'d better to go"
         ],
-        "why": "После had better — без to: had better *go*."
+        "why": "После had better — без to. А по смыслу «лучше не»: had better *not* go."
        },
        {
         "a": [
@@ -714,7 +714,9 @@ window.LESSON = {
       "You had better go to bed now.",
       "You'd better go to bed now.",
       "You had better go to bed.",
-      "You'd better go to bed."
+      "You'd better go to bed.",
+      "You had better go to bed now, or you'll be tired tomorrow.",
+      "You'd better go to bed now, or you'll be tired tomorrow."
      ],
      "why": "Настойчивый совет → *had better* + V: You had better go to bed now.",
      "wrong": [
@@ -745,7 +747,9 @@ window.LESSON = {
       "task": "Дай настойчивый совет с had better: You …",
       "answers": [
        "You had better take a map.",
-       "You'd better take a map."
+       "You'd better take a map.",
+       "You had better take a map, or you'll get lost.",
+       "You'd better take a map, or you'll get lost."
       ],
       "why": "Настойчивый совет → *had better* + V: You had better take a map.",
       "wrong": [
