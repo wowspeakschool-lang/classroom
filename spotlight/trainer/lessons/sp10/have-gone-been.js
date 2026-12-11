@@ -42,7 +42,7 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "She isn't here. He'll be back soon.\nего нет, он скоро вернётся",
+      "He isn't here. He'll be back soon.\nего нет, он скоро вернётся",
       "{o:gone to}"
      ],
      [
@@ -262,9 +262,9 @@ window.LESSON = {
         "why": "*been in* + since — с какого времени она там."
        },
        {
-        "l": "Ella has been to Paris three times.",
-        "r": "Элла ездила в Париж три раза.",
-        "why": "*been to* + three times — сколько раз побывала."
+        "l": "Ella has never been to Rome.",
+        "r": "Элла ни разу не была в Риме.",
+        "why": "*never been to* — ни разу не бывала."
        },
        {
         "l": "Ella's brother has gone to the cinema.",
@@ -497,7 +497,7 @@ window.LESSON = {
         },
         {
          "t": "gone to",
-         "why": "*gone to* — уехал и ещё там. А Олли в бассейне здесь, и речь о трёх поездках: *been to*."
+         "why": "*gone to* — уехал и ещё там. А Олли сейчас в бассейне, а не в Париже, и речь о трёх поездках: *been to*."
         },
         {
          "t": "been in",
@@ -1116,7 +1116,7 @@ window.LESSON = {
      },
      "why": "Нет дома: Mum (*gone to*) и Nick (*been in* + since). Dad и Granny — *been to*: съездили и вернулись.",
      "retry": {
-      "task": "Кого из друзей сейчас нет в городе? Нажми на имена тех, кто уехал и ещё там.",
+      "task": "Кого сейчас нет в городе? Нажми на имена тех, кто уехал и ещё там.",
       "text": "Sam has gone to the mountains with his friends. Kate has been to the mountains twice. Uncle Joe has been in Scotland for a month. Aunt Liz has been to Scotland too.",
       "ok": [
        0,

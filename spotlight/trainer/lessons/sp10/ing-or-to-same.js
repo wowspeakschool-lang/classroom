@@ -1095,7 +1095,10 @@ window.LESSON = {
        "saying": "*hate saying* — «терпеть не могу говорить вообще». Тут неловко прямо сейчас — *to say*."
       },
       "other": "Начни с I hate to say this, потом but…"
-     }
+     },
+     "alt": [
+      "I need help, but I hate to bother you."
+     ]
     }
    ]
   }

@@ -5453,6 +5453,12 @@ window.TRAINER_CATALOG = {
          "title": "Conditionals Type 3: If I had known…, I would have…",
          "href": "lessons/sp10/conditionals-type-3.html",
          "video": true
+        },
+        {
+         "id": "sp10-conditionals-type-3-continuous",
+         "title": "Conditionals Type 3: If I hadn't been driving so fast…",
+         "href": "lessons/sp10/conditionals-type-3-continuous.html",
+         "video": false
         }
        ]
       },
@@ -5480,6 +5486,56 @@ window.TRAINER_CATALOG = {
          "id": "sp10-wish-would",
          "title": "I wish you would…: If only you would stop!",
          "href": "lessons/sp10/wish-would.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 1)",
+       "lessons": [
+        {
+         "id": "sp10-conditionals-more",
+         "title": "Conditionals: when, unless, If you feel ill, stay in bed!",
+         "href": "lessons/sp10/conditionals-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 2)",
+       "lessons": [
+        {
+         "id": "sp10-conditionals-type-2",
+         "title": "Conditionals Type 2: If I had a million, I would…",
+         "href": "lessons/sp10/conditionals-type-2.html",
+         "video": true
+        },
+        {
+         "id": "sp10-conditionals-type-2-more",
+         "title": "Conditionals Type 2: If I were you…; If it wasn't raining…",
+         "href": "lessons/sp10/conditionals-type-2-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditional linkers (unless, provided…)",
+       "lessons": [
+        {
+         "id": "sp10-conditional-linkers",
+         "title": "Conditional linkers: provided, as long as, even if, otherwise, If you would…",
+         "href": "lessons/sp10/conditional-linkers.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Inversion",
+       "lessons": [
+        {
+         "id": "sp10-inversion-conditionals",
+         "title": "Inversion: Should you need…, Were I you…, Had I known…, Only if…",
+         "href": "lessons/sp10/inversion-conditionals.html",
          "video": false
         }
        ]

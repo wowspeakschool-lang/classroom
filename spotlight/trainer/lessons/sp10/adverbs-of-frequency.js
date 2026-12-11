@@ -235,7 +235,7 @@ window.LESSON = {
        "why": "Каждый день без исключений — 100%: *always*."
       },
       {
-       "l": "Nick goes to the gym on five or six days a week.",
+       "l": "Nick goes to the gym five or six days a week.",
        "r": "He usually goes to the gym.",
        "why": "Почти каждый день — около 75%: *usually*."
       },
@@ -310,7 +310,8 @@ window.LESSON = {
      ],
      "answer": "My brother usually plays computer games after school.",
      "alt": [
-      "Usually my brother plays computer games after school."
+      "Usually my brother plays computer games after school.",
+      "After school my brother usually plays computer games."
      ],
      "why": "*usually* стоит перед обычным глаголом *plays*.",
      "extraWhy": {

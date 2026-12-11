@@ -7587,6 +7587,82 @@
     "Reporting verbs: + that-clause (agree, claim, explain, inform sb, promise…)",
     "Reporting verbs: пересказ диалогов — связки, восклицания, краткие ответы, question tags"
    ]
+  },
+  {
+   "id": "sp10-conditionals-more",
+   "grade": 10,
+   "title": "Conditionals: when, unless, If you feel ill, stay in bed!",
+   "file": "lessons/sp10/conditionals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 0: when вместо if",
+    "Conditionals Type 1: unless = if not",
+    "Conditionals Type 1: главная часть с Imperative / can, must, may",
+    "Conditionals Type 1: запятая, если if-часть впереди"
+   ]
+  },
+  {
+   "id": "sp10-conditionals-type-2",
+   "grade": 10,
+   "title": "Conditionals Type 2: If I had a million, I would…",
+   "file": "lessons/sp10/conditionals-type-2.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: форма If + Past Simple — would/could/might + V",
+    "Conditionals Type 2: значение — воображаемая/маловероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp10-conditionals-type-2-more",
+   "grade": 10,
+   "title": "Conditionals Type 2: If I were you…; If it wasn't raining…",
+   "file": "lessons/sp10/conditionals-type-2-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: were/was для I, he, she, it",
+    "Conditionals Type 2: If I were you — совет",
+    "Conditionals Type 2: If + Past Continuous"
+   ]
+  },
+  {
+   "id": "sp10-conditionals-type-3-continuous",
+   "grade": 10,
+   "title": "Conditionals Type 3: If I hadn't been driving so fast…",
+   "file": "lessons/sp10/conditionals-type-3-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 3: If + Past Perfect Continuous"
+   ]
+  },
+  {
+   "id": "sp10-conditional-linkers",
+   "grade": 10,
+   "title": "Conditional linkers: provided, as long as, even if, otherwise, If you would…",
+   "file": "lessons/sp10/conditional-linkers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditional linkers: unless, provided/providing (that), as long as, on condition (that)",
+    "Conditional linkers: but for, otherwise, or else",
+    "Conditional linkers: what if, supposing, even if",
+    "Conditional linkers: will/would/should в if-части (просьба, раздражение, сомнение)"
+   ]
+  },
+  {
+   "id": "sp10-inversion-conditionals",
+   "grade": 10,
+   "title": "Inversion: Should you need…, Were I you…, Had I known…, Only if…",
+   "file": "lessons/sp10/inversion-conditionals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditional linkers: only if (+ инверсия в главном предложении)",
+    "Inversion: условные без if — Should/Were/Had + подлежащее"
+   ]
   }
  ]
 }
