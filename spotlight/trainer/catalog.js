@@ -5193,6 +5193,46 @@ window.TRAINER_CATALOG = {
          "title": "have to и don't have to — нужно и не нужно",
          "href": "lessons/sp10/have-to.html",
          "video": true
+        },
+        {
+         "id": "sp10-had-to",
+         "title": "had to, didn't have to, have got to",
+         "href": "lessons/sp10/had-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "need/needn't",
+       "lessons": [
+        {
+         "id": "sp10-need-neednt",
+         "title": "need to, needn't, don't need to",
+         "href": "lessons/sp10/need-neednt.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "should/shouldn't",
+       "lessons": [
+        {
+         "id": "sp10-should",
+         "title": "should / shouldn't: советы",
+         "href": "lessons/sp10/should.html",
+         "video": true
+        },
+        {
+         "id": "sp10-should-ought-to",
+         "title": "ought to = should: совет и долг",
+         "href": "lessons/sp10/should-ought-to.html",
+         "video": true
+        },
+        {
+         "id": "sp10-shall-i",
+         "title": "Shall I…? Помощь и совет",
+         "href": "lessons/sp10/shall-i.html",
+         "video": true
         }
        ]
       }
@@ -5247,6 +5287,17 @@ window.TRAINER_CATALOG = {
          "id": "sp10-adjectives-ed-ing",
          "title": "-ed или -ing: excited или exciting?",
          "href": "lessons/sp10/adjectives-ed-ing.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Articles (a/an/the/zero)",
+       "lessons": [
+        {
+         "id": "sp10-articles-a-zero",
+         "title": "a / an и без артикля: один или вообще",
+         "href": "lessons/sp10/articles-a-zero.html",
          "video": true
         }
        ]

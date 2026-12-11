@@ -6989,6 +6989,78 @@
     "Conditionals Type 1: форма If + Present Simple — will + V",
     "Conditionals Type 1: значение — реальная/вероятная ситуация в настоящем/будущем"
    ]
+  },
+  {
+   "id": "sp10-had-to",
+   "grade": 10,
+   "title": "had to, didn't have to, have got to",
+   "file": "lessons/sp10/had-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: had to — прошедшее время",
+    "have to: didn't have to — не было необходимости в прошлом",
+    "have to: have got to (= have to)"
+   ]
+  },
+  {
+   "id": "sp10-need-neednt",
+   "grade": 10,
+   "title": "need to, needn't, don't need to",
+   "file": "lessons/sp10/need-neednt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "need/needn't: need (= must) как эквивалент модального",
+    "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)"
+   ]
+  },
+  {
+   "id": "sp10-should",
+   "grade": 10,
+   "title": "should / shouldn't: советы",
+   "file": "lessons/sp10/should.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: значение — совет, рекомендация; утверждение should + глагол без to"
+   ]
+  },
+  {
+   "id": "sp10-should-ought-to",
+   "grade": 10,
+   "title": "ought to = should: совет и долг",
+   "file": "lessons/sp10/should-ought-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: ought to (= should)",
+    "should/shouldn't: значение — обязательство, долг (слабая обязанность)"
+   ]
+  },
+  {
+   "id": "sp10-shall-i",
+   "grade": 10,
+   "title": "Shall I…? Помощь и совет",
+   "file": "lessons/sp10/shall-i.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "should/shouldn't: Shall I…? — предложение помощи",
+    "should/shouldn't: Shall I…? — просьба о совете"
+   ]
+  },
+  {
+   "id": "sp10-articles-a-zero",
+   "grade": 10,
+   "title": "a / an и без артикля: один или вообще",
+   "file": "lessons/sp10/articles-a-zero.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Articles: a/an — первое упоминание, значение «один»",
+    "Articles: нулевой артикль — мн. ч. и неисчисляемые в общем значении"
+   ]
   }
  ]
 }
