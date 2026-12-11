@@ -98,3 +98,5 @@
 - sp11 let-make-see: see/hear + V vs + V-ing — где возможны оба, верный задан контекстом («видел всё» / «застал в процессе»); в gap проверяются только make/let/help.
 - sp11 present-perfect-period: с today / this morning Past Simple засчитывается ошибкой по учебнику; в заданиях везде подсказка, что период ещё идёт.
 - sp11 will-vs-going-to / future-forms-review: по правилу учебника план и признаки — going to; «I've bought the flour. Tomorrow I will bake…» засчитывается ошибкой, хотя will в живой речи встречается. Future Perfect в обзор будущих форм не включён (в каталоге 11 класса только Future Continuous).
+- sp11 present-simple-timetables: «will start / is starting» в двух заданиях засчитано ошибкой — урок учит именно Present Simple для расписаний.
+- sp11 present-simple-narrative: в обзоре пьесы Jack, Ernest, Algernon из «The Importance of Being Earnest» — сверить, что пьеса есть в модуле 1 учебника.

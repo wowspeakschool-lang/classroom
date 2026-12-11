@@ -8033,6 +8033,79 @@
     "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
     "Stative verbs: enjoy в Continuous — конкретное удовольствие"
    ]
+  },
+  {
+   "id": "sp11-present-simple-form",
+   "grade": 11,
+   "title": "Present Simple: I talk, she talks; fries, pays",
+   "file": "lessons/sp11/present-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp11-present-simple-uses",
+   "grade": 11,
+   "title": "Present Simple: routines, habits and facts",
+   "file": "lessons/sp11/present-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки",
+    "Present Simple: значение — постоянные состояния и действия"
+   ]
+  },
+  {
+   "id": "sp11-present-simple-timetables",
+   "grade": 11,
+   "title": "Present Simple: the play starts at 8:00",
+   "file": "lessons/sp11/present-simple-timetables.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — расписания и программы (будущее по расписанию)",
+    "Future forms: Present Simple — расписания и программы"
+   ]
+  },
+  {
+   "id": "sp11-present-simple-narrative",
+   "grade": 11,
+   "title": "Present Simple: Here comes the bus! He shoots, he scores!",
+   "file": "lessons/sp11/present-simple-narrative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — обзоры, спортивные комментарии, повествование",
+    "Present Simple: значение — восклицания (Here comes …!)"
+   ]
+  },
+  {
+   "id": "sp11-adverbs-of-frequency",
+   "grade": 11,
+   "title": "Adverbs of frequency: always 100% … never 0%",
+   "file": "lessons/sp11/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: место — перед смысловым глаголом, после be",
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов",
+    "Adverbs of frequency: шкала частотности в % (always 100% … never 0%)"
+   ]
+  },
+  {
+   "id": "sp11-present-continuous-form",
+   "grade": 11,
+   "title": "Present Continuous: I'm writing, she's sitting, we're beginning",
+   "file": "lessons/sp11/present-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
   }
  ]
 }

@@ -810,7 +810,7 @@ window.LESSON = {
   },
   {
    "type": "dialogue",
-   "title": "Где ты была?",
+   "title": "Чем ты занималась?",
    "hint": "Три части: *have / has* + *been* + глагол с *-ing*. has — для he / she / it; have — для I / you / we / they. Отрицание: *haven't / hasn't been* + V-ing. Вопрос: *Have / Has* + кто + *been* + V-ing?",
    "items": [
     {

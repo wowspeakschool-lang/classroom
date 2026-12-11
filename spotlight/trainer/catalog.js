@@ -5895,6 +5895,12 @@ window.TRAINER_CATALOG = {
          "title": "Present Continuous: Prices are rising. He's always borrowing my stuff!",
          "href": "lessons/sp11/present-continuous-always.html",
          "video": false
+        },
+        {
+         "id": "sp11-present-continuous-form",
+         "title": "Present Continuous: I'm writing, she's sitting, we're beginning",
+         "href": "lessons/sp11/present-continuous-form.html",
+         "video": false
         }
        ]
       },
@@ -5922,6 +5928,46 @@ window.TRAINER_CATALOG = {
          "id": "sp11-stative-verbs-exceptions",
          "title": "Исключения: look, feel, hurt, ache и enjoy в Continuous",
          "href": "lessons/sp11/stative-verbs-exceptions.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp11-present-simple-form",
+         "title": "Present Simple: I talk, she talks; fries, pays",
+         "href": "lessons/sp11/present-simple-form.html",
+         "video": false
+        },
+        {
+         "id": "sp11-present-simple-uses",
+         "title": "Present Simple: routines, habits and facts",
+         "href": "lessons/sp11/present-simple-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp11-present-simple-timetables",
+         "title": "Present Simple: the play starts at 8:00",
+         "href": "lessons/sp11/present-simple-timetables.html",
+         "video": true
+        },
+        {
+         "id": "sp11-present-simple-narrative",
+         "title": "Present Simple: Here comes the bus! He shoots, he scores!",
+         "href": "lessons/sp11/present-simple-narrative.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp11-adverbs-of-frequency",
+         "title": "Adverbs of frequency: always 100% … never 0%",
+         "href": "lessons/sp11/adverbs-of-frequency.html",
          "video": false
         }
        ]
