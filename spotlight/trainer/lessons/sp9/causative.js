@@ -53,7 +53,7 @@ window.LESSON = {
    {
     "bad": "I had cut my hair yesterday.",
     "good": "I had my hair cut yesterday.",
-    "why": "Порядок: have + *что* + V3. «had cut my hair» — «я сам подстриг»."
+    "why": "Порядок: have + *что* + V3. «had cut my hair» — «я (раньше) сам подстригся»."
    },
    {
     "bad": "Did you had your eyes checked?",
@@ -1015,8 +1015,14 @@ window.LESSON = {
         "why": "had checked my eyes — «я сам проверил». Порядок: had *my eyes* checked."
        }
       ],
-      "other": "Начни с I had my eyes, потом checked yesterday."
-     }
+      "other": "Начни с I had my eyes, потом checked yesterday.",
+      "alt": [
+       "Yesterday I had my eyes checked."
+      ]
+     },
+     "alt": [
+      "Last year we had our house painted."
+     ]
     },
     {
      "ru": "Тебе починили телефон?",

@@ -142,7 +142,7 @@ window.LESSON = {
         },
         {
          "t": "are hurt",
-         "why": "В Continuous после are нужен глагол с -ing: *are hurting*."
+         "why": "*are hurt* — «травмированы, ранены». А у Люси ноги болят от тесных туфель: *are hurting* (или просто *hurt*)."
         }
        ]
       },
@@ -218,7 +218,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Oh yes! But I've danced for hours and my legs ___.",
+        "t": "Oh yes! But I've been dancing for hours and my legs ___.",
         "opts": [
          {
           "t": "are aching",

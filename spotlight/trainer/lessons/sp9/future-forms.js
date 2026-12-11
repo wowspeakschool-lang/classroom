@@ -191,85 +191,85 @@ window.LESSON = {
   {
    "type": "sort",
    "title": "Какая форма нужна?",
-   "say": "Прочитай ситуацию и реши, какую форму будущего здесь лучше всего взять.",
-   "hint": "Только что решил или просто думаешь — will. Решил заранее или видишь признаки — going to. Договорился — Present Continuous.",
+   "say": "Прочитай фразу и реши, почему здесь выбрана именно эта форма будущего.",
+   "hint": "will — решаю прямо сейчас или просто думаю. going to — решил заранее или вижу признаки. Present Continuous (am / is / are + V-ing) — уже договорился.",
    "items": [
     {
      "cols": [
-      "will",
-      "be going to",
-      "Present Continuous"
+      "Решаю сейчас / мнение",
+      "План / признаки",
+      "Договорённость"
      ],
-     "why": "will — решение прямо сейчас или мнение. be going to — план, решённый заранее, или видимые признаки. Present Continuous — договорённость: есть время, место, билеты, другие люди.",
+     "why": "*will* — решение прямо сейчас или мнение. *be going to* — план, решённый заранее, или видимые признаки. Present Continuous — договорённость: есть время, место, билеты, другие люди.",
      "cards": [
       {
-       "t": "Друг говорит, что ему холодно, и ты тут же решаешь закрыть окно.",
+       "t": "— I'm cold. — I'll close the window.",
        "c": 0,
-       "why": "Решение прямо сейчас — *will*: I'll close the window."
+       "why": "Друг сказал, что ему холодно, и решение принято тут же — *will*."
       },
       {
-       "t": "Ты давно решил научиться программировать.",
+       "t": "I'm going to learn to code this year.",
        "c": 1,
-       "why": "План, решённый заранее, — *going to*: I'm going to learn to code."
+       "why": "Решил заранее — план: *going to*."
       },
       {
-       "t": "У тебя билеты на концерт в субботу, идёшь с сестрой.",
+       "t": "I'm meeting Kate at the cinema at 7 tonight.",
        "c": 2,
-       "why": "Есть билеты, день и компания — договорённость: I'm going to a concert on Saturday."
+       "why": "Есть время, место и другой человек — договорённость: Present Continuous."
       },
       {
-       "t": "Ты видишь, что мальчик сейчас упадёт с велосипеда.",
+       "t": "Look! That boy is going to fall off his bike.",
        "c": 1,
-       "why": "Видны признаки — *going to*: He's going to fall."
+       "why": "*Look!* — видны признаки: *going to*."
       },
       {
-       "t": "Ты думаешь, что через 50 лет машины будут летать.",
+       "t": "I think cars will fly in 50 years.",
        "c": 0,
-       "why": "Мнение о будущем — *will*: Cars will fly."
+       "why": "*I think* — мнение о будущем: *will*."
       },
       {
-       "t": "Ты записан к врачу на завтра на 10 утра.",
+       "t": "I'm seeing the doctor at 10 tomorrow.",
        "c": 2,
-       "why": "Запись на точное время — договорённость: I'm seeing the doctor at 10."
+       "why": "Запись к врачу на точное время — договорённость: Present Continuous."
       }
      ],
      "retry": {
       "cols": [
-       "will",
-       "be going to",
-       "Present Continuous"
+       "Решаю сейчас / мнение",
+       "План / признаки",
+       "Договорённость"
       ],
-      "why": "will — решение прямо сейчас или мнение. be going to — план, решённый заранее, или видимые признаки. Present Continuous — договорённость: есть время, место, билеты, другие люди.",
+      "why": "*will* — решение прямо сейчас или мнение. *be going to* — план, решённый заранее, или видимые признаки. Present Continuous — договорённость: есть время, место, билеты, другие люди.",
       "cards": [
        {
-        "t": "Звонят в дверь, и ты тут же решаешь открыть.",
+        "t": "— Someone's at the door. — I'll get it.",
         "c": 0,
-        "why": "Решение прямо сейчас — *will*: I'll get it."
+        "why": "Позвонили в дверь, и решение принято тут же — *will*."
        },
        {
-        "t": "Ты уже решил копить деньги на новый телефон.",
+        "t": "I'm going to save up for a new phone.",
         "c": 1,
-        "why": "План, решённый заранее, — *going to*: I'm going to save up."
+        "why": "Решил заранее — план: *going to*."
        },
        {
-        "t": "Вы с другом договорились встретиться у кино в 6.",
+        "t": "We're meeting outside the cinema at 6.",
         "c": 2,
-        "why": "Договорились о месте и времени — Present Continuous: We're meeting at 6."
+        "why": "Договорились о месте и времени — Present Continuous."
        },
        {
-        "t": "Ты видишь, что заряд телефона 1%.",
+        "t": "My phone is on 1%. It's going to die.",
         "c": 1,
-        "why": "Видны признаки — *going to*: It's going to die."
+        "why": "Заряд 1% — видны признаки: *going to*."
        },
        {
-        "t": "Ты уверен, что другу понравится твой подарок.",
+        "t": "I'm sure you'll love my present.",
         "c": 0,
-        "why": "Мнение о будущем — *will*: You'll love it."
+        "why": "*I'm sure* — мнение о будущем: *will*."
        },
        {
-        "t": "Родители купили билеты на самолёт в Рим на пятницу.",
+        "t": "We're flying to Rome on Friday. Mum has bought the tickets.",
         "c": 2,
-        "why": "Билеты куплены на точный день — договорённость: We're flying to Rome on Friday."
+        "why": "Билеты куплены на точный день — договорённость: Present Continuous."
        }
       ]
      }
@@ -544,7 +544,7 @@ window.LESSON = {
         },
         {
          "t": "you love",
-         "why": "*you love* — о том, что есть сейчас. Сэм робота ещё не видел — мнение о будущем: *you'll love*."
+         "why": "*you love* — о том, что есть сейчас. Сэм роботов ещё не видел — мнение о будущем: *you'll love*."
         }
        ]
       },
@@ -1014,7 +1014,7 @@ window.LESSON = {
        "brief": "Договорённость — V-ing."
       },
       {
-       "s": "Фраза «Look! The bus is coming. We will miss it!» — форма выбрана верно.",
+       "s": "Фраза «Look! The bus is leaving. We will miss it!» — форма выбрана верно.",
        "ok": false,
        "why": "*Look!* — видны признаки: *We're going to miss it!*",
        "brief": "Нужно going to."
@@ -1096,7 +1096,8 @@ window.LESSON = {
      ],
      "answer": "I'm meeting my friends at the station at six.",
      "alt": [
-      "At six I'm meeting my friends at the station."
+      "At six I'm meeting my friends at the station.",
+      "I'm meeting my friends at six at the station."
      ],
      "extra": [
       "will"

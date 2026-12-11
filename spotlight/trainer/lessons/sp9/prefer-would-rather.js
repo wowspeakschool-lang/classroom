@@ -930,8 +930,8 @@ window.LESSON = {
       {
        "s": "She'd prefer to sit in the front row.",
        "ok": true,
-       "why": "Всё верно: *I'd prefer* + to + глагол.",
-       "brief": "I'd prefer to sit."
+       "why": "Всё верно: *She'd prefer* + to + глагол.",
+       "brief": "She'd prefer to sit."
       },
       {
        "s": "I prefer watching films than reading books.",
