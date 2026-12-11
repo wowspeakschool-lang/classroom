@@ -4602,6 +4602,67 @@ window.TRAINER_CATALOG = {
    "group": "10+",
    "modules": [
     {
+     "module": "Module 2 · Living & Spending",
+     "topics": [
+      {
+       "topic": "Infinitive vs -ing (difference in meaning)",
+       "lessons": [
+        {
+         "id": "sp10-ing-or-to-same",
+         "title": "begin to / begin -ing, hate -ing / hate to",
+         "href": "lessons/sp10/ing-or-to-same.html",
+         "video": false
+        },
+        {
+         "id": "sp10-ing-or-to-object",
+         "title": "allow us to / allow -ing, sorry to / sorry for, afraid to / afraid of",
+         "href": "lessons/sp10/ing-or-to-object.html",
+         "video": false
+        },
+        {
+         "id": "sp10-need-doing",
+         "title": "need doing: The walls need painting, My car wants cleaning",
+         "href": "lessons/sp10/need-doing.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "used to",
+       "lessons": [
+        {
+         "id": "sp10-used-to-vs-be-used-to",
+         "title": "used to do vs be / get used to doing",
+         "href": "lessons/sp10/used-to-vs-be-used-to.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 3 · Schooldays & Work",
+     "topics": [
+      {
+       "topic": "Comparatives & Superlatives",
+       "lessons": [
+        {
+         "id": "sp10-comparatives-superlatives",
+         "title": "taller than, more famous, the tallest, the most famous",
+         "href": "lessons/sp10/comparatives-superlatives.html",
+         "video": true
+        },
+        {
+         "id": "sp10-comparatives-spelling",
+         "title": "bigger, nicer, easier, cleverer / more clever",
+         "href": "lessons/sp10/comparatives-spelling.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 6 · Food & Health",
      "topics": [
       {

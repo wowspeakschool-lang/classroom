@@ -6034,6 +6034,80 @@
     "Conditionals Type 3: значение — нереальная ситуация в прошлом",
     "Conditionals Type 3: значение — сожаление, критика"
    ]
+  },
+  {
+   "id": "sp10-ing-or-to-same",
+   "grade": 10,
+   "title": "begin to / begin -ing, hate -ing / hate to",
+   "file": "lessons/sp10/ing-or-to-same.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing без смены значения: begin, start, continue, intend",
+    "Infinitive vs -ing: hate"
+   ]
+  },
+  {
+   "id": "sp10-ing-or-to-object",
+   "grade": 10,
+   "title": "allow us to / allow -ing, sorry to / sorry for, afraid to / afraid of",
+   "file": "lessons/sp10/ing-or-to-object.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing: advise, allow, encourage, permit, require + object + to-inf / + -ing; в пассиве только to-inf",
+    "Infinitive vs -ing: be sorry to / for -ing; be afraid to / of -ing"
+   ]
+  },
+  {
+   "id": "sp10-need-doing",
+   "grade": 10,
+   "title": "need doing: The walls need painting, My car wants cleaning",
+   "file": "lessons/sp10/need-doing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing: need/require/want + -ing / to be done (пассивное значение)",
+    "Infinitive vs -ing: want (My car wants cleaning)"
+   ]
+  },
+  {
+   "id": "sp10-used-to-vs-be-used-to",
+   "grade": 10,
+   "title": "used to do vs be / get used to doing",
+   "file": "lessons/sp10/used-to-vs-be-used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "used to vs be/get used to + -ing"
+   ]
+  },
+  {
+   "id": "sp10-comparatives-superlatives",
+   "grade": 10,
+   "title": "taller than, more famous, the tallest, the most famous",
+   "file": "lessons/sp10/comparatives-superlatives.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: сравнительная степень — -er + than",
+    "Comparatives & Superlatives: сравнительная степень — more (многосложные)",
+    "Comparatives & Superlatives: превосходная степень — the -est + of/in",
+    "Comparatives & Superlatives: превосходная степень — the most"
+   ]
+  },
+  {
+   "id": "sp10-comparatives-spelling",
+   "grade": 10,
+   "title": "bigger, nicer, easier, cleverer / more clever",
+   "file": "lessons/sp10/comparatives-spelling.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: орфография -er/-est (удвоение, -e, y → i)",
+    "Comparatives & Superlatives: двусложные на -y/-er/-ow — -er/-est",
+    "Comparatives & Superlatives: прилагательные с двумя способами (clever, quiet, friendly…)"
+   ]
   }
  ]
 }
