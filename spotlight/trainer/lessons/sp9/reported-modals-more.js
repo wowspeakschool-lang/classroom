@@ -27,7 +27,7 @@ window.LESSON = {
      "They said they {o:would} be late.\nОни сказали, что опоздают."
     ],
     [
-     "{p:Shall I…?}\n(совет)",
+     "{p:What shall I…?}\n(совет)",
      "\"What {p:shall} I do?\"",
      "He asked what he {o:should} do.\nОн спросил, что ему делать."
     ],

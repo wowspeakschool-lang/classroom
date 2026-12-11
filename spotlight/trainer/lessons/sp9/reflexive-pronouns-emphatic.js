@@ -1146,10 +1146,7 @@ window.LESSON = {
       "alt": [
        "At six I woke up."
       ]
-     },
-     "alt": [
-      "Outside the cinema we met."
-     ]
+     }
     }
    ]
   }

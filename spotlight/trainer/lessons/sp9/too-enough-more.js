@@ -85,7 +85,7 @@ window.LESSON = {
    },
    {
     "en": "Is the kitchen big enough to have dinner in?",
-    "ru": "Кухня достаточно большая, чтобы в ней обедать?"
+    "ru": "Кухня достаточно большая, чтобы в ней ужинать?"
    },
    {
     "en": "We haven't got enough money to move to the city.",

@@ -45,7 +45,7 @@ window.LESSON = {
       "They allow {p:us} {b:to swim} here.\nНам разрешают здесь плавать."
      ],
      [
-      "Нет кто",
+      "Нет кого",
       "allow + V{o:-ing}",
       "They allow {o:swimming} here.\nЗдесь разрешают плавать."
      ],
@@ -94,7 +94,7 @@ window.LESSON = {
     "why": "В пассиве — только *to* + V."
    }
   ],
-  "remember": "allow / advise / encourage / permit / require: есть *кто* → {b:to} V; нет *кто* → V{o:-ing}; пассив → только {b:to} V.",
+  "remember": "allow / advise / encourage / permit / require: есть *кто* → {b:to} V; нет *кого* → V{o:-ing}; пассив → только {b:to} V.",
   "note": "*advise* — советовать, *encourage* — поощрять, *permit* — разрешать (официально), *require* — требовать, *intend* — собираться. *I hate to bother you, but…* — вежливое начало неприятной просьбы.",
   "examples": [
    {

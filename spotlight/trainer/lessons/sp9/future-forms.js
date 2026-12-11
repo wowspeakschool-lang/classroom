@@ -190,7 +190,7 @@ window.LESSON = {
   },
   {
    "type": "sort",
-   "title": "Какая форма нужна?",
+   "title": "Что значит эта форма?",
    "say": "Прочитай фразу и реши, почему здесь выбрана именно эта форма будущего.",
    "hint": "will — решаю прямо сейчас или просто думаю. going to — решил заранее или вижу признаки. Present Continuous (am / is / are + V-ing) — уже договорился.",
    "items": [
@@ -257,7 +257,7 @@ window.LESSON = {
         "why": "Договорились о месте и времени — Present Continuous."
        },
        {
-        "t": "My phone is on 1%. It's going to die.",
+        "t": "My phone is at 1%. It's going to die.",
         "c": 1,
         "why": "Заряд 1% — видны признаки: *going to*."
        },
@@ -756,6 +756,13 @@ window.LESSON = {
         "She's haveing dinner with her parents tonight."
        ],
        "why": "*have* теряет немое e: *having*."
+      },
+      {
+       "a": [
+        "She's going to have dinner with her parents tonight.",
+        "She is going to have dinner with her parents tonight."
+       ],
+       "why": "*going to* здесь тоже не ошибка, но в задании просят Present Continuous — для договорённости он лучше всего: *She's having dinner*."
       }
      ],
      "other": "She + is + having dinner with her parents tonight.",
@@ -782,6 +789,13 @@ window.LESSON = {
          "We fly to Rome on Friday."
         ],
         "why": "*We fly* — о том, что бывает обычно. Тут договорённость: *We're flying*."
+       },
+       {
+        "a": [
+         "We're going to fly to Rome on Friday.",
+         "We are going to fly to Rome on Friday."
+        ],
+        "why": "*going to* здесь тоже не ошибка, но в задании просят Present Continuous — для договорённости он лучше всего: *We're flying*."
        }
       ],
       "other": "We + are + flying to Rome on Friday."
