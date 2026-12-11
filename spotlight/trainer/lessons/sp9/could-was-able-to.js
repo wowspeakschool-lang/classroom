@@ -1131,7 +1131,7 @@ window.LESSON = {
       "could",
       "was able to"
      ],
-     "why": "Умение в прошлом, в шесть лет, — *could*.",
+     "why": "Умение в прошлом, в шесть лет, — *could* (или was able to).",
      "wrong": [
       {
        "a": [
@@ -1151,7 +1151,7 @@ window.LESSON = {
        "could",
        "was able to"
       ],
-      "why": "Умение в прошлом, в молодости, — *could*.",
+      "why": "Умение в прошлом, в молодости, — *could* (или was able to).",
       "wrong": [
        {
         "a": [

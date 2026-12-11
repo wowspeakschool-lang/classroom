@@ -460,24 +460,24 @@ window.LESSON = {
       "Mum",
       "Leo"
      ],
-     "scene": "Мама вернулась с работы, а Лео приготовил ужин.",
+     "scene": "Мама вернулась с работы, а Лео с папой приготовили ужин.",
      "lines": [
       {
        "who": 0,
-       "t": "Leo, did you make this dinner ___?",
+       "t": "Leo, did you and Dad make this dinner ___?",
        "opts": [
         {
-         "t": "by yourself",
+         "t": "by yourselves",
          "ok": true,
-         "why": "«Сам, без помощи» — *by yourself*."
+         "why": "Вас двое, «сами, без помощи» — *by yourselves*."
         },
         {
-         "t": "by you",
-         "why": "«Сам, в одиночку» — *by* + *yourself*."
+         "t": "by yourself",
+         "why": "*yourself* — для одного. Лео с папой — их двое: *by yourselves*."
         },
         {
-         "t": "yourself by",
-         "why": "Порядок: сначала *by*, потом *yourself*."
+         "t": "yourselves by",
+         "why": "Порядок: сначала *by*, потом *yourselves*."
         }
        ]
       },
@@ -539,7 +539,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "by yourself — сам; burnt myself, hurt yourself, enjoyed ourselves — сам себя.",
+     "why": "by yourselves — сами; burnt myself, hurt yourself, enjoyed ourselves — сам себя.",
      "retry": {
       "names": [
        "Kate",
