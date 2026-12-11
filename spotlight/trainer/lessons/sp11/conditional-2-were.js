@@ -568,7 +568,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Good idea. But they want people who are eighteen."
+        "t": "Good idea. But they only take people who are eighteen or over."
        },
        {
         "who": 1,
@@ -1101,8 +1101,7 @@ window.LESSON = {
      "s": "If I am you, I'd say sorry to her.",
      "bad": 2,
      "fix": [
-      "were",
-      "was"
+      "were"
      ],
      "why": "«На твоём месте» — If I *were* you.",
      "wrong": [
@@ -1112,6 +1111,12 @@ window.LESSON = {
         "will be"
        ],
        "why": "Это воображаемое — нужно прошедшее: If I *were* you."
+      },
+      {
+       "a": [
+        "was"
+       ],
+       "why": "«На твоём месте» — устойчивая фраза, в ней только *were*: If I were you."
       }
      ],
      "pick": {
@@ -1122,8 +1127,7 @@ window.LESSON = {
       "s": "If I am you, I wouldn't go there alone.",
       "bad": 2,
       "fix": [
-       "were",
-       "was"
+       "were"
       ],
       "why": "«На твоём месте» — If I *were* you.",
       "wrong": [
@@ -1133,6 +1137,12 @@ window.LESSON = {
          "will be"
         ],
         "why": "Это воображаемое — нужно прошедшее: If I *were* you."
+       },
+       {
+        "a": [
+         "was"
+        ],
+        "why": "«На твоём месте» — устойчивая фраза, в ней только *were*: If I were you."
        }
       ],
       "pick": {
