@@ -60,10 +60,11 @@ STORY = ("Two burglars came to my house at nine o’clock. A bucket of feathers 
          "Then a net of lights fell on them near the stairs. I called the police, and they took the burglars away. Happy New Year!")
 TF = [("Three burglars came to the house.", False), ("The burglars came at nine o’clock.", True), ("A bucket of feathers fell on the tall burglar.", True),
       ("The rug was sticky.", True), ("There were no toys on the floor.", False), ("The boy called the police.", True)]
-PREP = ("I’m going to put the bucket __over__ the door.\nI’m going to put the sticky rug __on__ the floor.\n"
-        "I’m going to put the toys __on__ the stairs.\nI’m going to put the snowballs __next to__ the window.\n"
-        "I’m going to put the balloons __under__ the table.")
-PREP_CH = [["over", "under", "next to"], ["on", "behind", "over"], ["on", "under", "next to"], ["next to", "on", "over"], ["under", "over", "behind"]]
+PREP = ("I’m going to put the bucket __over__ the door.\nI’m going to put the bell __on__ the door.\n"
+        "I’m going to put the toy __on__ the stairs.\nI’m going to put the balloon __next to__ the lamp.\n"
+        "I’m going to put the snowball __under__ the window.")
+PREP_IMG = ["p_over_door", "p_on_door", "p_on_stairs", "p_nextto_lamp", "p_under_window"]
+PREP_CH = [["over", "under", "next to"], ["on", "under", "over"], ["on", "under", "next to"], ["next to", "on", "over"], ["under", "over", "next to"]]
 ORD = [("I’m going to put the net on the stairs.", "s9_comic_net"), ("The burglars are going to come at nine.", "s3_front_dark"),
        ("The police are going to take the burglars away.", "s11_police")]
 WR = [("bucket", "ведро"), ("feathers", "перья"), ("net", "сетка"), ("stairs", "лестница"), ("burglar", "грабитель"), ("police", "полиция")]
@@ -73,8 +74,8 @@ A = [hello(", продолжающие"), cards(WA),
      ("quiz", {"title": "Прочитай рассказ мальчика для полиции. Верно или неверно?",
                "material": f'<p><img src="{im("s6_comic_feathers")}" alt="" style="width:100%;height:auto;border-radius:10px"></p><p>{STORY}</p>',
                "questions": [{"q": t, "type": "single", "correct": [0 if v else 1], "options": [{"text": "Верно"}, {"text": "Неверно"}]} for t, v in TF]}),
-     ("gaps", {"title": "Куда поставим ловушки? Выбери нужное слово", "mode": "choice", "text": PREP,
-               "choices": [c[1:] for c in PREP_CH]}),
+     ("gaps", {"title": "Куда поставим ловушки? Посмотри на картинку у каждого предложения и выбери нужное слово", "mode": "choice", "text": PREP,
+               "choices": [c[1:] for c in PREP_CH], "line_image": [im(x) for x in PREP_IMG]}),
      ("order", {"title": "Составь предложение", "items": [{"words": s.rstrip(".").split(" "), "sentence": s, "image": im(p)} for s, p in ORD]}),
      ("exact_input", {"title": "Посмотри на картинку и напиши слово по-английски", "items": [
          {"image": im(PIC[w]), "prompt": ru, "accept": [w, w.capitalize()]} for w, ru in WR]}),
