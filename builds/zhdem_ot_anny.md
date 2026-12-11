@@ -214,7 +214,9 @@
 
 
 
-🔴 **147.** New Year 10–12: посмотреть две домашки (черновики) и нажать «Озвучить пачкой» — 45 мест (домашка beginners перезалита 11.12). Beginners: https://app.wowteach.ru/?run=4559252a-d8af-41e9-aac9-b4df427e70d7&preview=1 · Advanced: https://app.wowteach.ru/?run=521ea402-fa2d-44db-90ee-0fcd65a5cefb&preview=1
+🔴 **148.** New Year 13+: сценарий и слова (builds/newyear/13/scenariy.md, текст в чате 11.12) — ок или что поменять.
+🔴 **149.** New Year 13+: фотографии стран — откуда берём (генерирует Анна фотореалистично / бесплатные стоки).
+🔴 **150.** New Year 13+: видео в начале (и в конце?) — пришлёт ли Анна файлом, как в 10–12.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
