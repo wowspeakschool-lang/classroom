@@ -26,6 +26,8 @@ def mask_of(im):
     (белый, светло-серый и нарисованная «шахматка» прозрачности)."""
     a = np.array(im.convert('RGBA')).astype(int)
     tr = a[..., 3] < 24
+    if tr.mean() > 0.2:   # настоящая прозрачность от ChatGPT — её и берём, белое в предметах не трогаем
+        return ~tr, True
     rgb = a[..., :3]
     light = tr | ((rgb.min(2) > 196) & (rgb.max(2) - rgb.min(2) < 14))
     lab, _ = label(light)
