@@ -48,7 +48,7 @@ window.LESSON = {
      ],
      [
       "{b:insisted} {p:on} — настоял",
-      "'I'll pay — I insist!' → She {b:insisted} {p:on} {o:paying}.\nОна настояла, что заплатит сама."
+      "'I'll pay — I insist!' → She {b:insisted} {p:on} {o:paying}.\nОна настояла на том, чтобы заплатить."
      ],
      [
       "{b:complained} {p:about} — жаловался",

@@ -8480,6 +8480,84 @@
     "Causative: значение — действие выполняет кто-то другой для подлежащего",
     "Causative: отрицания и вопросы с do/does/did"
    ]
+  },
+  {
+   "id": "sp11-passive-two-objects",
+   "grade": 11,
+   "title": "I was given… Who was it written by?",
+   "file": "lessons/sp11/passive-two-objects.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: глаголы с двумя дополнениями (give, offer, send…)",
+    "Passive Voice: by в вопросах с who/whom/which",
+    "Passive Voice: глаголы без пассива (непереходные; have, fit, suit, resemble…)"
+   ]
+  },
+  {
+   "id": "sp11-reflexive-pronouns",
+   "grade": 11,
+   "title": "myself … themselves: cut himself, by myself",
+   "file": "lessons/sp11/reflexive-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: формы myself … themselves",
+    "Reflexive pronouns: подлежащее = дополнение (cut himself)",
+    "Reflexive pronouns: by myself — «сам, в одиночку»"
+   ]
+  },
+  {
+   "id": "sp11-reflexive-pronouns-more",
+   "grade": 11,
+   "title": "Enjoy yourself! She isn't herself. I got up",
+   "file": "lessons/sp11/reflexive-pronouns-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reflexive pronouns: глаголы без возвратного местоимения (wash, dress, meet)",
+    "Reflexive pronouns: после be, feel, look, seem",
+    "Reflexive pronouns: после предлогов (но не предлогов места)",
+    "Reflexive pronouns: устойчивые выражения (Enjoy yourself!, Help yourself, Make yourself at home)"
+   ]
+  },
+  {
+   "id": "sp11-modals-form",
+   "grade": 11,
+   "title": "Модальные глаголы: must go, Can you…?, can't",
+   "file": "lessons/sp11/modals-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: общие правила формы — без -s/-ing/-ed, + инфинитив без to",
+    "Modal verbs: вопрос и отрицание (инверсия, not)"
+   ]
+  },
+  {
+   "id": "sp11-modal-infinitive-forms",
+   "grade": 11,
+   "title": "must be doing, should have done: формы после модальных",
+   "file": "lessons/sp11/modal-infinitive-forms.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: формы инфинитива — simple / continuous / perfect / perfect continuous",
+    "Modal verbs: + простой инфинитив (наст./буд.) vs + перфектный инфинитив (прошлое)"
+   ]
+  },
+  {
+   "id": "sp11-modals-deduction",
+   "grade": 11,
+   "title": "He must be at home. It can't be true. She may be late",
+   "file": "lessons/sp11/modals-deduction.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): must — уверенность (о настоящем)",
+    "Modal verbs (deduction): can't/couldn't — невозможность (о настоящем)",
+    "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
+    "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)"
+   ]
   }
  ]
 }

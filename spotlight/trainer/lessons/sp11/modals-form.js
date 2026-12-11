@@ -613,9 +613,10 @@ window.LESSON = {
       "q": "___ I open the window? — Yes, of course you may.",
       "answers": [
        "May",
-       "Can"
+       "Can",
+       "Could"
       ],
-      "why": "Ответ «you may» — значит, вопрос *May I* open…? (можно и Can I).",
+      "why": "Ответ «you may» — значит, вопрос *May I* open…? (можно и Can I, Could I).",
       "wrong": [
        {
         "a": [

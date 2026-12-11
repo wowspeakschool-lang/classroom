@@ -6272,6 +6272,67 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Passive Voice",
+       "lessons": [
+        {
+         "id": "sp11-passive-two-objects",
+         "title": "I was given… Who was it written by?",
+         "href": "lessons/sp11/passive-two-objects.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reflexive pronouns",
+       "lessons": [
+        {
+         "id": "sp11-reflexive-pronouns",
+         "title": "myself … themselves: cut himself, by myself",
+         "href": "lessons/sp11/reflexive-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp11-reflexive-pronouns-more",
+         "title": "Enjoy yourself! She isn't herself. I got up",
+         "href": "lessons/sp11/reflexive-pronouns-more.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 5 · Who are you?",
+     "topics": [
+      {
+       "topic": "Modal verbs (general)",
+       "lessons": [
+        {
+         "id": "sp11-modals-form",
+         "title": "Модальные глаголы: must go, Can you…?, can't",
+         "href": "lessons/sp11/modals-form.html",
+         "video": false
+        },
+        {
+         "id": "sp11-modal-infinitive-forms",
+         "title": "must be doing, should have done: формы после модальных",
+         "href": "lessons/sp11/modal-infinitive-forms.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (deduction)",
+       "lessons": [
+        {
+         "id": "sp11-modals-deduction",
+         "title": "He must be at home. It can't be true. She may be late",
+         "href": "lessons/sp11/modals-deduction.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

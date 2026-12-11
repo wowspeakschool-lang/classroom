@@ -107,3 +107,4 @@
 - sp11 purpose-for-ing: в уроке «with a view to + -ing»; в каталоге подтема называется «with the view to».
 - sp11 hate-sorry-afraid: строгий вариант по справочнику — «afraid of telling» и «I hate bothering you, but…» не засчитываются, хотя в живом английском встречаются. Мягкий вариант — правка в одну строку.
 - sp11 present-simple-narrative: «Here the bus comes!» засчитано ошибкой по правилу урока (редкий, но возможный порядок).
+- sp11 reflexive-pronouns-more / passive-two-objects: по правилу учебника shave / wake up без -self, «A medal was given the nurse» — ошибка, хотя в живом английском встречается.
