@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Present Perfect",
  "title": "Present Perfect: have/has + V3 — worked, written, been",
  "memo": {
-  "rule": "*Present Perfect* = {b:have} / {o:has} + третья форма глагола (V3). У правильных глаголов V3 — с окончанием *-ed*, у неправильных — из таблицы Irregular Verbs.",
+  "rule": "*Present Perfect* = {o:have} / {b:has} + третья форма глагола (V3). У правильных глаголов V3 — с окончанием *-ed*, у неправильных — из таблицы Irregular Verbs.",
   "table": {
    "title": "Как строится",
    "head": [
@@ -19,12 +19,12 @@ window.LESSON = {
    "rows": [
     [
      "I, you, we, they",
-     "{b:have} ('ve) + V3",
+     "{o:have} ('ve) + V3",
      "We{b:'ve bought} a present.\nМы купили подарок."
     ],
     [
      "he, she, it",
-     "{o:has} ('s) + V3",
+     "{b:has} ('s) + V3",
      "Sam {o:has broken} his arm.\nСэм сломал руку."
     ]
    ]
@@ -126,7 +126,7 @@ window.LESSON = {
     "why": "stop: короткое слово — удваиваем *p*."
    }
   ],
-  "remember": "{b:have} / {o:has} + V3. Неправильные глаголы: V3 — *третья* колонка таблицы, не вторая.",
+  "remember": "{o:have} / {b:has} + V3. Неправильные глаголы: V3 — *третья* колонка таблицы, не вторая.",
   "note": "В британском английском V3 от get — *got* (have got), а gotten — американский вариант. Сокращения: I've, you've, we've, they've; he's, she's, it's.",
   "examples": [
    {

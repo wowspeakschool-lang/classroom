@@ -92,3 +92,4 @@
 - sp10 future-perfect: «will + глагол + by…» засчитывается ошибкой (by — сигнал Future Perfect по учебнику), хотя «I'll finish it by 7» в живом английском верно.
 - sp10 present-simple-timetables: «is leaving / is beginning» для расписания засчитывается ошибкой (по учебнику Present Simple).
 - sp10 comparatives-adverbs: «slower» вместо more slowly засчитывается ошибкой с оговоркой «в разговоре так говорят». ing-or-to-same: «Meg intends reading it first» засчитано верным (допустимо, но редко). ing-or-to-object: в памятке require без «кого» + -ing, в заданиях не проверяется.
+- sp10 articles-the-zero: «That's a hotel we stayed in last year» засчитывается ошибкой (ответ the), хотя a тоже грамматично при чтении «один из отелей».
