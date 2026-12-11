@@ -584,7 +584,7 @@ window.LESSON = {
    "hint": "При пересказе вопроса исчезают do / does / did, «?» и слова вроде oh, well, please.",
    "items": [
     {
-     "task": "Нажми на все слова, которые в пересказе просто исчезнут (а не заменятся другими): Tim asked where he had put his compass. He asked if I could help him find it.",
+     "task": "Нажми на все слова, которые в пересказе просто исчезнут (а не заменятся другими): Tim asked where he put his compass. He asked if I could help him find it.",
      "text": "Tim: Oh, where did I put my compass? Well, can you help me find it, please?",
      "ok": [
       1,

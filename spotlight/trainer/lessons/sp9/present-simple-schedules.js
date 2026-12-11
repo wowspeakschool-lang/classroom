@@ -468,7 +468,7 @@ window.LESSON = {
        {
         "t": "The last bus leaves at 11.30 every night.",
         "c": 1,
-        "why": "*every night* — так каждый вечер."
+        "why": "*every night* — так каждую ночь."
        },
        {
         "t": "The festival ends next Sunday.",

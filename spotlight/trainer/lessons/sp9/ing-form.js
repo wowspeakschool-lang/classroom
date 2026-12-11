@@ -927,7 +927,9 @@ window.LESSON = {
      "answers": [
       "Mum suggested painting the kitchen.",
       "Mum suggested that we paint the kitchen.",
-      "Mum suggested that we should paint the kitchen."
+      "Mum suggested that we should paint the kitchen.",
+      "Mum suggested we paint the kitchen.",
+      "Mum suggested we should paint the kitchen."
      ],
      "why": "После *suggest* — -ing: Mum suggested *painting* the kitchen.",
      "wrong": [
@@ -951,7 +953,9 @@ window.LESSON = {
       "answers": [
        "Dad suggested moving to the country.",
        "Dad suggested that we move to the country.",
-       "Dad suggested that we should move to the country."
+       "Dad suggested that we should move to the country.",
+       "Dad suggested we move to the country.",
+       "Dad suggested we should move to the country."
       ],
       "why": "После *suggest* — -ing: Dad suggested *moving* to the country.",
       "wrong": [

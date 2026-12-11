@@ -537,7 +537,7 @@ window.LESSON = {
       "Alex",
       "Zoe"
      ],
-     "scene": "Алекс и Зои обсуждают планы на субботу. Вдруг начинается что-то неожиданное.",
+     "scene": "Алекс и Зои обсуждают планы на субботу. Вдруг Зои замечает, что чашка Алекса стоит на самом краю стола.",
      "lines": [
       {
        "who": 0,
@@ -914,7 +914,8 @@ window.LESSON = {
       "s": "The battery is at 1%. My phone dies any minute now!",
       "bad": 7,
       "fix": [
-       "is going to die"
+       "is going to die",
+       "'s going to die"
       ],
       "why": "1% заряда — признак, что телефон вот-вот сядет: *is going to die*.",
       "wrong": [

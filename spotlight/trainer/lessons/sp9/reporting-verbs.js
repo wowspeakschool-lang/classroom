@@ -702,7 +702,8 @@ window.LESSON = {
       "task": "Перескажи с remind: Dad reminded my sister …",
       "answers": [
        "Dad reminded my sister to feed the cat.",
-       "Dad reminded her to feed the cat."
+       "Dad reminded her to feed the cat.",
+       "Dad reminded my sister not to forget to feed the cat."
       ],
       "why": "*remind* + кому + *to*: reminded my sister to feed.",
       "wrong": [
@@ -717,12 +718,6 @@ window.LESSON = {
          "Dad reminded my sister feeding the cat."
         ],
         "why": "После *remind sb* — *to + глагол*: to feed."
-       },
-       {
-        "a": [
-         "Dad reminded my sister not to forget to feed the cat."
-        ],
-        "why": "*remind* уже значит «напомнить, чтобы не забыл» — проще: reminded my sister *to feed* the cat."
        }
       ],
       "other": "Начни: Dad reminded my sister to …"

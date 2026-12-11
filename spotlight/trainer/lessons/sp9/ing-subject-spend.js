@@ -278,10 +278,15 @@ window.LESSON = {
      "wrong": [
       {
        "a": [
-        "Live",
-        "To live"
+        "Live"
        ],
        "why": "Занятие в начале — с -ing: *Living*."
+      },
+      {
+       "a": [
+        "To live"
+       ],
+       "why": "Так тоже можно сказать, но звучит книжно, а здесь нужно слово на -ing: *Living*."
       },
       {
        "a": [
@@ -300,10 +305,15 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "Have",
-         "To have"
+         "Have"
         ],
         "why": "Занятие в начале — с -ing: *Having*."
+       },
+       {
+        "a": [
+         "To have"
+        ],
+        "why": "Так тоже можно сказать, но звучит книжно, а здесь нужно слово на -ing: *Having*."
        },
        {
         "a": [
@@ -823,14 +833,14 @@ window.LESSON = {
      "s": "Share a room with my sister is not easy.",
      "bad": 0,
      "fix": [
-      "Sharing"
+      "Sharing",
+      "To share"
      ],
      "why": "Занятие в начале — с -ing: *Sharing* a room…",
      "wrong": [
       {
        "a": [
-        "Shared",
-        "To share"
+        "Shared"
        ],
        "why": "Занятие в начале — с -ing: *Sharing*."
       }
@@ -839,14 +849,14 @@ window.LESSON = {
       "s": "Hoover the stairs is hard work.",
       "bad": 0,
       "fix": [
-       "Hoovering"
+       "Hoovering",
+       "To hoover"
       ],
       "why": "Занятие в начале — с -ing: *Hoovering* the stairs…",
       "wrong": [
        {
         "a": [
-         "Hoovered",
-         "To hoover"
+         "Hoovered"
         ],
         "why": "Занятие в начале — с -ing: *Hoovering*."
        }

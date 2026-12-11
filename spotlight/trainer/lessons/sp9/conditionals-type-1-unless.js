@@ -723,7 +723,7 @@ window.LESSON = {
         "brief": "Нужна запятая."
        },
        {
-        "s": "Unless it stops snowing, we won't go skiing.",
+        "s": "Unless it stops snowing, we won't go out.",
         "ok": true,
         "why": "После unless — без not, запятая на месте. Всё верно.",
         "brief": "Всё верно."
@@ -854,7 +854,7 @@ window.LESSON = {
       "Mr Hill",
       "Mia"
      ],
-     "scene": "Мия собирается в поход на байдарках. Инструктор, мистер Хилл, объясняет правила.",
+     "scene": "Мия собирается в поход на каноэ. Инструктор, мистер Хилл, объясняет правила.",
      "lines": [
       {
        "who": 0,

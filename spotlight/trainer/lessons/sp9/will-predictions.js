@@ -1082,7 +1082,7 @@ window.LESSON = {
         "brief": "will probably."
        },
        {
-        "s": "Фраза «I'm cold. — I'll close the window.» — это предсказание.",
+        "s": "Фраза «— I'm cold. — I'll close the window.» — это предсказание.",
         "ok": false,
         "why": "Человек узнал, что другу холодно, и тут же решил закрыть окно — это решение.",
         "brief": "Это решение."

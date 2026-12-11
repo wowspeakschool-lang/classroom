@@ -324,9 +324,9 @@ window.LESSON = {
        "why": "Москва одна — уточнение дополнительное: Moscow*,* which is the capital of Russia*,* …"
       },
       {
-       "t": "Mardi Gras which takes place in February is famous for its parades.",
+       "t": "Mardi Gras which is celebrated in New Orleans is famous for its parades.",
        "c": 0,
-       "why": "Праздник один — уточнение дополнительное: Mardi Gras*,* which takes place in February*,* …"
+       "why": "Праздник один — уточнение дополнительное: Mardi Gras*,* which is celebrated in New Orleans*,* …"
       },
       {
        "t": "The guests who came late missed the speeches.",
@@ -668,7 +668,7 @@ window.LESSON = {
        "Mia",
        "Oliver"
       ],
-      "scene": "Мия рассказывает Оливеру, как ходила на праздник Китайского Нового года в Лондоне.",
+      "scene": "Мия рассказывает Оливеру, как ходила на праздник китайского Нового года в Лондоне.",
       "lines": [
        {
         "who": 0,
@@ -731,7 +731,7 @@ window.LESSON = {
          {
           "t": "which",
           "ok": true,
-          "why": "*which* — про всю мысль: «дождь шёл весь день — и это никому не помешало»."
+          "why": "*which* — про всю мысль: «дождь шёл до самого вечера — и это никому не помешало»."
          },
          {
           "t": "what",

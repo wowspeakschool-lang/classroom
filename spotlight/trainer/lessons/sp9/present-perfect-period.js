@@ -606,7 +606,7 @@ window.LESSON = {
         {
          "t": "has taken",
          "ok": true,
-         "why": "this afternoon — этот день ещё не закончился: *has taken*. take → took → taken."
+         "why": "this afternoon — «сегодня днём», и день ещё не закончился: *has taken*. take → took → taken."
         },
         {
          "t": "has took",

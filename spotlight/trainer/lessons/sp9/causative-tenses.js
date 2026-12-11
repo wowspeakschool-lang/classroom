@@ -327,7 +327,8 @@ window.LESSON = {
      "answers": [
       "will have",
       "'ll have",
-      "am going to have"
+      "am going to have",
+      "'m going to have"
      ],
      "why": "Будущее (tomorrow): *will have* it replaced.",
      "wrong": [
@@ -350,7 +351,8 @@ window.LESSON = {
       "answers": [
        "will have",
        "'ll have",
-       "are going to have"
+       "are going to have",
+       "'re going to have"
       ],
       "why": "Будущее (next weekend): *will have* it washed.",
       "wrong": [
@@ -611,7 +613,9 @@ window.LESSON = {
      "task": "Начни с *We…*",
      "answers": [
       "We are having our garage repaired at the moment.",
-      "We're having our garage repaired at the moment."
+      "We're having our garage repaired at the moment.",
+      "We are having our garage repaired by a builder at the moment.",
+      "We're having our garage repaired by a builder at the moment."
      ],
      "why": "Процесс сейчас: are having + что + V3.",
      "wrong": [
@@ -634,7 +638,9 @@ window.LESSON = {
       "task": "Начни с *We…*",
       "answers": [
        "We are having our carpets cleaned right now.",
-       "We're having our carpets cleaned right now."
+       "We're having our carpets cleaned right now.",
+       "We are having our carpets cleaned by someone right now.",
+       "We're having our carpets cleaned by someone right now."
       ],
       "why": "Процесс сейчас: are having + что + V3.",
       "wrong": [
@@ -1079,8 +1085,14 @@ window.LESSON = {
         "why": "Сначала *что* (her hair), потом V3: is having her hair done."
        }
       ],
-      "other": "Начни с Anna is having her hair, потом done at the moment."
-     }
+      "other": "Начни с Anna is having her hair, потом done at the moment.",
+      "alt": [
+       "At the moment Anna is having her hair done."
+      ]
+     },
+     "alt": [
+      "At the moment we are having our roof repaired."
+     ]
     },
     {
      "ru": "Тебе нужно проверить зрение.",

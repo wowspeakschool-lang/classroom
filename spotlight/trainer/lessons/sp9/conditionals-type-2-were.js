@@ -35,7 +35,7 @@ window.LESSON = {
     "rows": [
      [
       "{g:сделай}",
-      "If I {b:were} you, I{p:'d} call 999.\nНа твоём месте я бы позвонил 999."
+      "If I {b:were} you, I{p:'d} call 999.\nНа твоём месте я бы позвонил по номеру 999."
      ],
      [
       "{r:не делай}",
@@ -444,7 +444,7 @@ window.LESSON = {
      ],
      "other": "If I were you — только were.",
      "retry": {
-      "q": "You've lost your bus pass? If I ___ (be) you, I'd call your parents.",
+      "q": "You've lost your bus pass? If I ___ (be) you, I'd ask at the ticket office.",
       "answers": [
        "were"
       ],

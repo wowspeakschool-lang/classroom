@@ -560,7 +560,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "They're very dirty. They should ___ too.",
+       "t": "They look really old. They should ___ too.",
        "opts": [
         {
          "t": "be painted",
@@ -598,7 +598,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Don't worry, this year it can ___ by three o'clock.",
+       "t": "Don't worry, this year everything can ___ by three o'clock.",
        "opts": [
         {
          "t": "be finished",
@@ -702,7 +702,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Then this year the money will be kept by me!"
+        "t": "Then this year the money will be looked after by a teacher!"
        }
       ],
       "why": "Модальный + be + V3: must be printed, should be put up, have to be baked. see в пассиве — was seen putting / to put."
@@ -776,7 +776,7 @@ window.LESSON = {
     },
     {
      "src": "People can recycle these cans.",
-     "task": "Перестрой в пассив. Начни: These cans…",
+     "task": "Перестрой в пассив (кто делает — не называй). Начни: These cans…",
      "answers": [
       "These cans can be recycled."
      ],
@@ -834,7 +834,7 @@ window.LESSON = {
     },
     {
      "src": "Someone saw the man climb over the fence.",
-     "task": "Перестрой в пассив. Начни: The man…",
+     "task": "Перестрой в пассив (кто делает — не называй). Начни: The man…",
      "answers": [
       "The man was seen to climb over the fence.",
       "The man was seen climbing over the fence."
@@ -857,7 +857,7 @@ window.LESSON = {
      "other": "Схема: The man + was seen + to climb / climbing.",
      "retry": {
       "src": "Someone heard the girl call for help.",
-      "task": "Перестрой в пассив. Начни: The girl…",
+      "task": "Перестрой в пассив (кто делает — не называй). Начни: The girl…",
       "answers": [
        "The girl was heard to call for help.",
        "The girl was heard calling for help."

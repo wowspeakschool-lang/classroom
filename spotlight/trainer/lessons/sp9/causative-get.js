@@ -1004,7 +1004,10 @@ window.LESSON = {
         "why": "had stolen her bike — «она (сама) украла». Порядок: had *her bike* stolen."
        }
       ],
-      "other": "Начни с Emma had her bike, потом stolen in the park."
+      "other": "Начни с Emma had her bike, потом stolen in the park.",
+      "alt": [
+       "In the park Emma had her bike stolen."
+      ]
      }
     },
     {

@@ -807,9 +807,9 @@ window.LESSON = {
         "brief": "Порядок верный."
        },
        {
-        "s": "The kids have finished just their cake.",
+        "s": "The kids have finished their cake just.",
         "ok": false,
-        "why": "just стоит перед V3: The kids *have just finished* their cake.",
+        "why": "just не ставят в конец — только перед V3: The kids *have just finished* their cake.",
         "brief": "just — перед V3."
        },
        {

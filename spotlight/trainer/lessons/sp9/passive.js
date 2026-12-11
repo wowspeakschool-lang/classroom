@@ -1083,8 +1083,14 @@ window.LESSON = {
         "why": "Порядок: сначала was, потом V3 — was built."
        }
       ],
-      "other": "Начни с This church was built, потом 500 years ago."
-     }
+      "other": "Начни с This church was built, потом 500 years ago.",
+      "alt": [
+       "500 years ago this church was built."
+      ]
+     },
+     "alt": [
+      "In 1890 this bridge was built."
+     ]
     },
     {
      "ru": "Улицы убирают каждое утро.",
@@ -1134,8 +1140,14 @@ window.LESSON = {
         "why": "Порядок: сначала are, потом V3 — are delivered."
        }
       ],
-      "other": "Начни с Letters are delivered, потом every day."
-     }
+      "other": "Начни с Letters are delivered, потом every day.",
+      "alt": [
+       "Every day letters are delivered."
+      ]
+     },
+     "alt": [
+      "Every morning the streets are cleaned."
+     ]
     }
    ]
   }

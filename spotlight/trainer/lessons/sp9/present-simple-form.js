@@ -259,7 +259,7 @@ window.LESSON = {
        },
        {
         "t": "comming",
-        "why": "Это не форма Present Simple. С *they* — просто *come*."
+        "why": "Такого слова нет (правильно пишется *coming*), и это не Present Simple. С *they* — просто *come*."
        }
       ]
      }
@@ -921,7 +921,7 @@ window.LESSON = {
         "tryes",
         "try"
        ],
-       "why": "Согласная + *y*: *y* меняем на *i* и добавляем *-es* — *tries*."
+       "why": "*my little brother* — он: нужно окончание, а после согласной *y* меняем на *i* и добавляем *-es* — *tries*."
       }
      ],
      "retry": {
@@ -940,7 +940,7 @@ window.LESSON = {
          "cryes",
          "cry"
         ],
-        "why": "Согласная + *y*: *y* меняем на *i* и добавляем *-es* — *cries*."
+        "why": "*the baby* — один (it): нужно окончание, а после согласной *y* меняем на *i* и добавляем *-es* — *cries*."
        }
       ]
      }

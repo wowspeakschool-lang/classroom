@@ -532,7 +532,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Tom ___ his guitar. Everything's ready!",
+       "t": "Tom ___ his guitar from home. Everything's ready!",
        "opts": [
         {
          "t": "has brought",
@@ -541,7 +541,7 @@ window.LESSON = {
         },
         {
          "t": "has bought",
-         "why": "*bought* — от buy («купил»). Том гитару принёс: bring → *brought*."
+         "why": "*bought* — от buy («купил»). Том принёс гитару из дома: bring → *brought*."
         },
         {
          "t": "has bringed",

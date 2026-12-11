@@ -82,8 +82,8 @@ window.LESSON = {
     "why": "После *had better* — глагол без *to*."
    }
   ],
-  "remember": "{p:will} → {o:would}; «{p:Shall I} carry it?» → {o:offered to}; «What {p:shall} I do?» → {o:should}. Остальные модальные — {g:без изменений}.",
-  "note": "Сдвиг касается только will и shall. Если в словах уже было would, could, might, should — оставляем как есть.",
+  "remember": "{p:will} → {o:would}; «{p:Shall I} carry it?» → {o:offered to}; «What {p:shall} I do?» → {o:should}. {g:should, ought to, had better, mustn't, used to} — {g:без изменений}.",
+  "note": "В этом уроке сдвигаются только will и shall (can, may, must — в прошлом уроке). Если в словах уже было would, could, might, should — оставляем как есть.",
   "examples": [
    {
     "en": "The leader said the climb would take six hours.",
@@ -107,7 +107,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Кто что сказал?",
-   "hint": "*will* → would; «Shall I…?» (помощь) → offered to; «What shall I…?» → should. Остальные модальные не меняются.",
+   "hint": "*will* → would; «Shall I…?» (помощь) → offered to; «What shall I…?» → should. *should, might, had better, used to* не меняются.",
    "items": [
     {
      "pairs": [
@@ -514,7 +514,7 @@ window.LESSON = {
   {
    "type": "odd",
    "title": "Найди лишнее",
-   "hint": "Меняются только *will* и *shall*. *should, might, could, ought to, had better, used to, mustn't, would* остаются.",
+   "hint": "Из этих слов меняются только *will* и *shall*. *should, might, could, ought to, had better, used to, mustn't, would* остаются.",
    "items": [
     {
      "q": "В пересказе после said модальный глагол не меняется — кроме одного предложения. Какого?",
@@ -541,7 +541,7 @@ window.LESSON = {
        "why": "*ought to* не меняется."
       }
      ],
-     "why": "Меняются will и shall; остальные модальные — нет.",
+     "why": "Из этих глаголов меняется только will; should, might, could, ought to — нет.",
      "retry": {
       "q": "В пересказе после said модальный глагол не меняется — кроме одного предложения. Какого?",
       "cards": [
@@ -567,7 +567,7 @@ window.LESSON = {
         "why": "*would* не меняется."
        }
       ],
-      "why": "Меняются will и shall; остальные модальные — нет."
+      "why": "Из этих глаголов меняется только will ('ll); had better, mustn't, used to, would — нет."
      }
     }
    ]
@@ -706,7 +706,7 @@ window.LESSON = {
   {
    "type": "sort",
    "title": "Меняется или нет?",
-   "hint": "После said меняются только *will* и *shall*. Остальные модальные остаются как были.",
+   "hint": "Из этих слов после said меняются только *will* и *shall*. Остальные остаются как были.",
    "items": [
     {
      "cols": [

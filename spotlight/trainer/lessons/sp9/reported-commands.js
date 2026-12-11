@@ -115,7 +115,7 @@ window.LESSON = {
        {
         "t": "not to forget",
         "ok": true,
-        "why": "Запрет в пересказе — *not to* + глагол."
+        "why": "Просьба «не делай» в пересказе — *not to* + глагол."
        },
        {
         "t": "don't forget",

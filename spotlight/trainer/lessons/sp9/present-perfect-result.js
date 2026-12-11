@@ -553,7 +553,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Poor him! OK, hurry up — the party ___!",
+       "t": "Poor thing! OK, hurry up — the party ___!",
        "opts": [
         {
          "t": "has started",
@@ -757,7 +757,7 @@ window.LESSON = {
      "why": "have hung, has built, have finished — действия уже были, а результат виден сейчас.",
      "retry": {
       "task": "Нажми на глаголы в Present Perfect (третью форму после have / has).",
-      "text": "Oh no, what a mess! The dog has knocked over the Christmas tree. It has broken three toys. Dad is angry, and Mum has hidden the dog in the kitchen.",
+      "text": "Oh no, what a mess! The dog has knocked over the Christmas tree. It has broken three decorations. Dad is angry, and Mum has hidden the dog in the kitchen.",
       "ok": [
        8,
        15,

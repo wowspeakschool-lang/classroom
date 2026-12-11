@@ -803,16 +803,16 @@ window.LESSON = {
      "why": "Весь рассказ в Present Simple, поэтому *saw* → *sees*, *started* → *starts*.",
      "retry": {
       "task": "Нажми на глаголы, которые выбиваются из рассказа: они стоят не в Present Simple.",
-      "text": "In the film, a young girl wants to become a dancer. Her father didn't like the idea, but she practises every day. Then a famous teacher saw her and invites her to a big school in London.",
+      "text": "In the film, a young girl wants to become a dancer. Her father hated the idea, but she practises every day. Then a famous teacher saw her and invites her to a big school in London.",
       "ok": [
        13,
-       26
+       25
       ],
       "notes": {
        "6": "*wants* — верно: обзор идёт в Present Simple.",
-       "19": "*practises* — верно: Present Simple, она — + s."
+       "18": "*practises* — верно: Present Simple, она — + s."
       },
-      "why": "Весь обзор в Present Simple, поэтому *didn't like* → *doesn't like*, *saw* → *sees*."
+      "why": "Весь обзор в Present Simple, поэтому *hated* → *hates*, *saw* → *sees*."
      }
     }
    ]

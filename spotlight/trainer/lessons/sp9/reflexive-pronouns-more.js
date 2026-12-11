@@ -273,7 +273,7 @@ window.LESSON = {
        {
         "l": "I'm not myself today.",
         "r": "Я сегодня сам не свой.",
-        "why": "*not be myself* — «быть не в себе, не как обычно»."
+        "why": "*not be myself* — «быть сам не свой, не как обычно»."
        }
       ]
      }

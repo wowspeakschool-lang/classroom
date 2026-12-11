@@ -274,7 +274,7 @@ window.LESSON = {
    "hint": "Прямо сейчас — после *Right now, At the moment, Listen!*. *this month, this week* — это период, а не эта минута.",
    "items": [
     {
-     "task": "Нажми только на глаголы, которые описывают действие прямо сейчас, в эту минуту (не в этот период).",
+     "task": "Нажми только на глаголы (на слово с -ing), которые описывают действие прямо сейчас, в эту минуту (не в этот период).",
      "text": "My uncle is living with us this month because he is repairing his flat. Right now he is cooking dinner for everyone, and Dad is helping him. Listen! He is singing in the kitchen.",
      "ok": [
       18,
@@ -287,7 +287,7 @@ window.LESSON = {
      },
      "why": "Прямо сейчас: *is cooking*, *is helping* (Right now), *is singing* (Listen!). А *is living … this month* и *is repairing* — в этот период.",
      "retry": {
-      "task": "Нажми только на глаголы, которые описывают действие прямо сейчас, в эту минуту (не в этот период).",
+      "task": "Нажми только на глаголы (на слово с -ing), которые описывают действие прямо сейчас, в эту минуту (не в этот период).",
       "text": "This week my sister is practising hard for the school concert. At the moment she is playing the piano in her room. Listen! She is singing too, and our cat is sitting next to her.",
       "ok": [
        16,

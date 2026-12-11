@@ -38,7 +38,7 @@ window.LESSON = {
     ],
     [
      "{b:while}\nпока",
-     "I'll wash up {b:while} you {g:make} the tea.\nЯ помою посуду, пока ты заваришь чай."
+     "I'll wash up {b:while} you {g:make} the tea.\nЯ помою посуду, пока ты будешь заваривать чай."
     ],
     [
      "{b:by the time}\nк тому времени, как",
@@ -79,7 +79,7 @@ window.LESSON = {
    {
     "bad": "You can't go out until you finished your homework.",
     "good": "You can't go out until you've finished your homework.",
-    "why": "Сделаешь к тому моменту — Present Perfect: *you've finished*."
+    "why": "*finished* — прошедшее. Нужно настоящее: *you've finished* (или *you finish*)."
    }
   ],
   "remember": "*will* — только в главной части. После *when, as soon as, until…* — {g:настоящее время}: I'll text you {b:when} I {g:arrive}.",
@@ -265,7 +265,9 @@ window.LESSON = {
     {
      "q": "I'll lend you my headphones when I ___ (get) back.",
      "answers": [
-      "get"
+      "get",
+      "have got",
+      "'ve got"
      ],
      "why": "После *when* о будущем — Present Simple: *when I get back*.",
      "wrong": [
@@ -287,7 +289,8 @@ window.LESSON = {
      "retry": {
       "q": "We'll leave as soon as the taxi ___ (arrive).",
       "answers": [
-       "arrives"
+       "arrives",
+       "has arrived"
       ],
       "why": "После *as soon as* — Present Simple. *the taxi* — оно: *arrives*.",
       "wrong": [

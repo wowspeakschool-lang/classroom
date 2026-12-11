@@ -217,9 +217,9 @@ window.LESSON = {
         "why": "Бабушек двое, это люди: *both of whom*."
        },
        {
-        "l": "We have lots of neighbours,",
-        "r": "some of whose dogs bark all night.",
-        "why": "«Собаки некоторых из них» — *some of whose dogs*."
+        "l": "Our street has lots of old houses,",
+        "r": "some of whose gardens are huge.",
+        "why": "«Сады некоторых из них» — *some of whose gardens*."
        },
        {
         "l": "Dad took 200 photos at the wedding,",
@@ -647,7 +647,9 @@ window.LESSON = {
      "task": "Скажи то же самое с of which.",
      "answers": [
       "That's the book the first page of which is missing.",
-      "That's the book of which the first page is missing."
+      "That's the book of which the first page is missing.",
+      "That is the book the first page of which is missing.",
+      "That is the book of which the first page is missing."
      ],
      "why": "*whose first page* = *the first page of which* (или of which the first page).",
      "wrong": [

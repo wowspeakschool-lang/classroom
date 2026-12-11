@@ -1061,8 +1061,14 @@ window.LESSON = {
         "why": "Порядок: is + being + V3 — is being repaired."
        }
       ],
-      "other": "Начни с Our street is being repaired, потом now."
-     }
+      "other": "Начни с Our street is being repaired, потом now.",
+      "alt": [
+       "Now our street is being repaired."
+      ]
+     },
+     "alt": [
+      "Now a new bridge is being built."
+     ]
     },
     {
      "ru": "К июню парк уже откроют.",
@@ -1092,7 +1098,7 @@ window.LESSON = {
      ],
      "other": "Начни с The park will have been opened, потом by June.",
      "retry": {
-      "ru": "К 2030 году построят новую школу.",
+      "ru": "К 2030 году новую школу уже построят.",
       "words": [
        "A",
        "new",
@@ -1118,8 +1124,14 @@ window.LESSON = {
         "why": "Порядок: will + have + been + V3."
        }
       ],
-      "other": "Начни с A new school will have been built, потом by 2030."
-     }
+      "other": "Начни с A new school will have been built, потом by 2030.",
+      "alt": [
+       "By 2030 a new school will have been built."
+      ]
+     },
+     "alt": [
+      "By June the park will have been opened."
+     ]
     }
    ]
   }
