@@ -670,7 +670,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "No problem! And remember ___ the door twice — it's a bit stiff.",
+        "t": "No problem! And remember ___ the door properly — the lock is a bit stiff.",
         "opts": [
          {
           "t": "to lock",

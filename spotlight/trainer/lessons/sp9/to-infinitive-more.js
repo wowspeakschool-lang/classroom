@@ -1274,12 +1274,12 @@ window.LESSON = {
        "you"
       ],
       "extra": [
-       "meeting"
+       "for"
       ],
       "answer": "It was a real pleasure to meet you.",
       "why": "*a pleasure + to V*: a real pleasure *to meet* you.",
       "extraWhy": {
-       "meeting": "После *a pleasure* в этой модели — *to V*: *to meet*."
+       "for": "После *a pleasure* сразу *to* + глагол: *for* здесь лишнее."
       },
       "other": "Начни с It was a real pleasure, потом to + глагол."
      }
