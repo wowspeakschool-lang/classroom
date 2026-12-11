@@ -723,7 +723,7 @@ window.LESSON = {
      }
     },
     {
-     "src": "I prefer to stay at home tonight.",
+     "src": "I'd prefer to stay at home tonight.",
      "task": "Используй would rather: I …",
      "answers": [
       "I'd rather stay at home tonight.",
@@ -750,25 +750,25 @@ window.LESSON = {
      ],
      "other": "Схема: I'd rather + глагол …",
      "retry": {
-      "src": "I prefer to walk to school.",
+      "src": "I'd prefer to walk to school today.",
       "task": "Используй would rather: I …",
       "answers": [
-       "I'd rather walk to school.",
-       "I would rather walk to school."
+       "I'd rather walk to school today.",
+       "I would rather walk to school today."
       ],
       "why": "*I'd rather* + глагол без to: I'd rather *walk*.",
       "wrong": [
        {
         "a": [
-         "I'd rather to walk to school.",
-         "I would rather to walk to school."
+         "I'd rather to walk to school today.",
+         "I would rather to walk to school today."
         ],
         "why": "После would rather to не ставят: I'd rather *walk*."
        },
        {
         "a": [
-         "I'd rather walking to school.",
-         "I would rather walking to school."
+         "I'd rather walking to school today.",
+         "I would rather walking to school today."
         ],
         "why": "После would rather -ing не ставят: I'd rather *walk*."
        }
