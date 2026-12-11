@@ -110,7 +110,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "OK! Is your older sister still at university in London?"
+       "t": "OK! Is your older sister back home?"
       },
       {
        "who": 1,
@@ -316,7 +316,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Max is always tired at the moment. He ___ for his exams these days.",
+     "q": "Max is so tired! He ___ for his exams these days.",
      "opts": [
       {
        "t": "is studying",

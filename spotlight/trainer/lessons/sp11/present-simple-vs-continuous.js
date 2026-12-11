@@ -869,7 +869,7 @@ window.LESSON = {
         "brief": "Нет: только в этом месяце."
        },
        {
-        "s": "This month Anna's mum sleeps in the daytime.",
+        "s": "This month Anna's mum is sleeping in the daytime.",
         "ok": true,
         "why": "she's sleeping in the daytime — пока работает ночью.",
         "brief": "Да: временно."
