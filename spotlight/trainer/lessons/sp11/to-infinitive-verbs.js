@@ -13,24 +13,24 @@ window.LESSON = {
   "table": {
    "head": [
     "",
-    "Слова",
+    "После каких слов",
     "Пример"
    ],
    "rows": [
     [
      "Глаголы",
-     "agree, decide, expect, hope, plan, promise, refuse, want",
+     "*agree, decide, expect, hope, plan, promise, refuse, want*",
      "The thief {b:refused to} answer.\nВор отказался отвечать."
     ],
     [
-     "Прилагательные",
-     "happy, glad, sad, eager, reluctant, willing, lucky",
+     "Чувства, удача",
+     "*happy, glad, sad, eager, reluctant, willing, lucky*",
      "I was {b:lucky to} find my wallet.\nМне повезло найти кошелёк."
     ],
     [
-     "It was … *of* you",
-     "kind, nice, clever, silly, rude",
-     "It was {b:kind of you to} help.\nОчень мило с твоей стороны, что ты помог."
+     "Оценка поступка",
+     "It was *kind, nice, clever, silly, rude* + {p:of} you",
+     "It was {b:kind of you to} help.\nОчень мило, что ты помог."
     ]
    ]
   },

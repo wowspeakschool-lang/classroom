@@ -752,7 +752,6 @@ window.LESSON = {
      "task": "Соедини с помощью therefore.",
      "answers": [
       "It was snowing heavily. Therefore, the school was closed.",
-      "It was snowing heavily; therefore, the school was closed.",
       "It was snowing heavily and therefore the school was closed."
      ],
      "why": "Сначала причина, потом *Therefore* + результат.",
@@ -771,7 +770,6 @@ window.LESSON = {
       "answers": [
        "Tom didn't revise. Therefore, he failed the test.",
        "Tom did not revise. Therefore, he failed the test.",
-       "Tom didn't revise; therefore, he failed the test.",
        "Tom didn't revise and therefore he failed the test."
       ],
       "why": "Сначала причина, потом *Therefore* + результат.",
