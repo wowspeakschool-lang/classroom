@@ -214,7 +214,7 @@
 
 
 
-🔴 **147.** New Year 10–12: посмотреть две домашки (черновики) и нажать «Озвучить пачкой» — 44 места. Beginners: https://app.wowteach.ru/?run=4559252a-d8af-41e9-aac9-b4df427e70d7&preview=1 · Advanced: https://app.wowteach.ru/?run=521ea402-fa2d-44db-90ee-0fcd65a5cefb&preview=1
+🔴 **147.** New Year 10–12: посмотреть две домашки (черновики) и нажать «Озвучить пачкой» — 45 мест (домашка beginners перезалита 11.12). Beginners: https://app.wowteach.ru/?run=4559252a-d8af-41e9-aac9-b4df427e70d7&preview=1 · Advanced: https://app.wowteach.ru/?run=521ea402-fa2d-44db-90ee-0fcd65a5cefb&preview=1
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
