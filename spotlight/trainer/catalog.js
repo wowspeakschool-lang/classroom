@@ -6527,6 +6527,29 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Reported Speech (introductory verbs)",
+       "lessons": [
+        {
+         "id": "sp11-reporting-verbs-to",
+         "title": "Reporting verbs + to: offered to help, reminded me to call",
+         "href": "lessons/sp11/reporting-verbs-to.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reporting-verbs-ing",
+         "title": "Reporting verbs + -ing: accused him of lying, suggested going",
+         "href": "lessons/sp11/reporting-verbs-ing.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reporting-verbs-that",
+         "title": "Reporting verbs: explained that…, wondered what to do",
+         "href": "lessons/sp11/reporting-verbs-that.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -6557,6 +6580,18 @@ window.TRAINER_CATALOG = {
          "id": "sp11-if-should-inversion",
          "title": "If you should… / Should you…: will, would, should после if и условные без if",
          "href": "lessons/sp11/if-should-inversion.html",
+         "video": false
+        },
+        {
+         "id": "sp11-unless-provided",
+         "title": "unless, provided, as long as: Unless you hurry, you'll miss the bus",
+         "href": "lessons/sp11/unless-provided.html",
+         "video": false
+        },
+        {
+         "id": "sp11-conditional-linkers",
+         "title": "Conditional linkers: even if, what if, otherwise, only if",
+         "href": "lessons/sp11/conditional-linkers.html",
          "video": false
         }
        ]
@@ -6591,6 +6626,17 @@ window.TRAINER_CATALOG = {
          "id": "sp11-conditional-3",
          "title": "Conditionals Type 3: If I had known, I would have come",
          "href": "lessons/sp11/conditional-3.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 1)",
+       "lessons": [
+        {
+         "id": "sp11-conditional-1",
+         "title": "Conditionals Type 1: If I pass my exams, I'll go to university",
+         "href": "lessons/sp11/conditional-1.html",
          "video": true
         }
        ]

@@ -92,7 +92,7 @@ window.LESSON = {
    },
    {
     "en": "If we hadn't missed the bus, we wouldn't have been late for the interview.",
-    "ru": "Если бы мы не опоздали на автобус, мы бы не опоздали на собеседование."
+    "ru": "Если бы мы не пропустили автобус, мы бы не опоздали на собеседование."
    },
    {
     "en": "If she had left earlier, she might have caught the train.",

@@ -643,7 +643,7 @@ window.LESSON = {
        "a": [
         "He must forget about the meeting."
        ],
-       "why": "*must forget* — о настоящем. О прошлом — *must have forgotten*."
+       "why": "*must forget* — «должен забыть», это не догадка. Догадка о прошлом — *must have forgotten*."
       },
       {
        "a": [
@@ -666,7 +666,7 @@ window.LESSON = {
         "a": [
          "They must hear the noise."
         ],
-        "why": "*must hear* — о настоящем. О прошлом — *must have heard*."
+        "why": "*must hear* — «должны слышать», это не догадка. Догадка о прошлом — *must have heard*."
        },
        {
         "a": [
@@ -1075,7 +1075,10 @@ window.LESSON = {
       "extraWhy": {
        "tell": "После have — 3-я форма: *told*, а не tell."
       }
-     }
+     },
+     "alt": [
+      "You could have at least said sorry!"
+     ]
     },
     {
      "ru": "Они, должно быть, переехали в другую квартиру.",

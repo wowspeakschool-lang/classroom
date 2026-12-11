@@ -9107,6 +9107,80 @@
     "Reported Speech: без сдвига времён — вводящий глагол в настоящем (up-to-date reporting)",
     "Reported Speech: без сдвига времён — общие истины, условные 2/3 типа, wish, сразу после сказанного"
    ]
+  },
+  {
+   "id": "sp11-reporting-verbs-to",
+   "grade": 11,
+   "title": "Reporting verbs + to: offered to help, reminded me to call",
+   "file": "lessons/sp11/reporting-verbs-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + to-inf (agree, claim, offer, promise, refuse, threaten…)",
+    "Reporting verbs: + sb + to-inf (advise, allow, encourage, order, remind, warn…)"
+   ]
+  },
+  {
+   "id": "sp11-reporting-verbs-ing",
+   "grade": 11,
+   "title": "Reporting verbs + -ing: accused him of lying, suggested going",
+   "file": "lessons/sp11/reporting-verbs-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + (предлог +) -ing (accuse sb of, apologise for, deny, insist on, suggest…)",
+    "Reported suggestions: suggest + -ing / that sb (should) …"
+   ]
+  },
+  {
+   "id": "sp11-reporting-verbs-that",
+   "grade": 11,
+   "title": "Reporting verbs: explained that…, wondered what to do",
+   "file": "lessons/sp11/reporting-verbs-that.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reporting verbs: + that-clause (agree, claim, explain, inform sb, promise…)",
+    "Reporting verbs: explain/wonder + вопросительное слово (+ to-inf / clause)"
+   ]
+  },
+  {
+   "id": "sp11-conditional-1",
+   "grade": 11,
+   "title": "Conditionals Type 1: If I pass my exams, I'll go to university",
+   "file": "lessons/sp11/conditional-1.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 1: форма If + Present Simple — will + V",
+    "Conditionals Type 1: значение — реальная/вероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp11-unless-provided",
+   "grade": 11,
+   "title": "unless, provided, as long as: Unless you hurry, you'll miss the bus",
+   "file": "lessons/sp11/unless-provided.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 1: unless = if not",
+    "Conditionals Type 1: запятая, если if-часть впереди",
+    "Conditional linkers: unless, provided/providing (that), as long as, on condition (that)"
+   ]
+  },
+  {
+   "id": "sp11-conditional-linkers",
+   "grade": 11,
+   "title": "Conditional linkers: even if, what if, otherwise, only if",
+   "file": "lessons/sp11/conditional-linkers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditional linkers: what if, supposing, even if",
+    "Conditional linkers: but for, otherwise, or else",
+    "Conditional linkers: only if (+ инверсия в главном предложении)"
+   ]
   }
  ]
 }

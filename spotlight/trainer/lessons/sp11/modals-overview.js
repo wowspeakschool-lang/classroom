@@ -199,7 +199,7 @@ window.LESSON = {
    "hint": "Смотри на смысл: можно — *can / may*; нельзя — *mustn't / can't*; надо — *must / have to / need to*; не надо — *needn't / don't have to*; совет — *should / ought to / had better*; возможно — *may / might / could*; смогу — *will be able to*.",
    "items": [
     {
-     "q": "The sign says «No swimming». You ___ swim here.",
+     "q": "The sign says \"No swimming\". You ___ swim here.",
      "opts": [
       {
        "t": "mustn't",
@@ -450,9 +450,10 @@ window.LESSON = {
      "q": "It's getting dark. We ___ go home now. (= should, 2 слова)",
      "answers": [
       "had better",
-      "'d better"
+      "'d better",
+      "ought to"
      ],
-     "why": "Совет «нам лучше» — *had better* + глагол без to.",
+     "why": "Совет «нам лучше» — *had better* + глагол без to. Подойдёт и *ought to*.",
      "wrong": [
       {
        "a": [
@@ -478,9 +479,10 @@ window.LESSON = {
       "q": "You look ill. You ___ stay in bed today. (= should, 2 слова)",
       "answers": [
        "had better",
-       "'d better"
+       "'d better",
+       "ought to"
       ],
-      "why": "Совет «тебе лучше» — *had better* + глагол без to.",
+      "why": "Совет «тебе лучше» — *had better* + глагол без to. Подойдёт и *ought to*.",
       "wrong": [
        {
         "a": [
@@ -1205,7 +1207,10 @@ window.LESSON = {
       ],
       "extraWhy": {
        "can": "*will can* не бывает. Будущее от can — be able to."
-      }
+      },
+      "alt": [
+       "On Saturday she will be able to help us."
+      ]
      }
     }
    ]
