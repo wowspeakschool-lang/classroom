@@ -6325,6 +6325,81 @@
     "Infinitive vs -ing: mean",
     "Infinitive vs -ing: go on"
    ]
+  },
+  {
+   "id": "sp10-stative-verbs",
+   "grade": 10,
+   "title": "Глаголы состояния: I know, а не I'm knowing; I think / I'm thinking",
+   "file": "lessons/sp10/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: глаголы состояния не употребляются в Continuous",
+    "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)",
+    "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)"
+   ]
+  },
+  {
+   "id": "sp10-stative-verbs-more",
+   "grade": 10,
+   "title": "Глаголы состояния: My head hurts = My head is hurting; I'm enjoying the party",
+   "file": "lessons/sp10/stative-verbs-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
+    "Stative verbs: enjoy в Continuous — конкретное удовольствие"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-form",
+   "grade": 10,
+   "title": "Present Perfect: have/has + V3 — worked, written, been",
+   "file": "lessons/sp10/present-perfect-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: утверждение (have/has + V3)",
+    "Present Perfect: V3 правильных глаголов (-ed, орфография)",
+    "Present Perfect: V3 неправильных глаголов"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-result",
+   "grade": 10,
+   "title": "Present Perfect: результат сейчас — I've lost my key",
+   "file": "lessons/sp10/present-perfect-result.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — результат в настоящем"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-time",
+   "grade": 10,
+   "title": "Present Perfect: today, this week, so far; сколько раз",
+   "file": "lessons/sp10/present-perfect-time.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — неуказанное время в прошлом",
+    "Present Perfect: значение — незаконченный период (today, this week, so far)",
+    "Present Perfect: значение — акцент на количестве (seven times this week)"
+   ]
+  },
+  {
+   "id": "sp10-present-perfect-experience",
+   "grade": 10,
+   "title": "Present Perfect: опыт и перемены; for / since; already, yet, just, ever, never",
+   "file": "lessons/sp10/present-perfect-experience.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Perfect: значение — жизненный опыт, перемены (ever/never)",
+    "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)",
+    "Present Perfect: слова-маркеры already / yet / just / ever / never"
+   ]
   }
  ]
 }

@@ -4612,6 +4612,30 @@ window.TRAINER_CATALOG = {
          "title": "Present Perfect с just: I've just met her!",
          "href": "lessons/sp10/present-perfect-just.html",
          "video": true
+        },
+        {
+         "id": "sp10-present-perfect-form",
+         "title": "Present Perfect: have/has + V3 — worked, written, been",
+         "href": "lessons/sp10/present-perfect-form.html",
+         "video": false
+        },
+        {
+         "id": "sp10-present-perfect-result",
+         "title": "Present Perfect: результат сейчас — I've lost my key",
+         "href": "lessons/sp10/present-perfect-result.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-perfect-time",
+         "title": "Present Perfect: today, this week, so far; сколько раз",
+         "href": "lessons/sp10/present-perfect-time.html",
+         "video": false
+        },
+        {
+         "id": "sp10-present-perfect-experience",
+         "title": "Present Perfect: опыт и перемены; for / since; already, yet, just, ever, never",
+         "href": "lessons/sp10/present-perfect-experience.html",
+         "video": true
         }
        ]
       },
@@ -4702,6 +4726,23 @@ window.TRAINER_CATALOG = {
          "id": "sp10-present-simple-vs-continuous",
          "title": "Present Simple vs Continuous: He usually walks, but this week he's cycling",
          "href": "lessons/sp10/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp10-stative-verbs",
+         "title": "Глаголы состояния: I know, а не I'm knowing; I think / I'm thinking",
+         "href": "lessons/sp10/stative-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp10-stative-verbs-more",
+         "title": "Глаголы состояния: My head hurts = My head is hurting; I'm enjoying the party",
+         "href": "lessons/sp10/stative-verbs-more.html",
          "video": false
         }
        ]
