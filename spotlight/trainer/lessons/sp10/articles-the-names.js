@@ -979,10 +979,10 @@ window.LESSON = {
        "brief": "Название с именем — без the."
       },
       {
-       "s": "The Browns have got three dogs.",
+       "s": "The President is visiting our city next week.",
        "ok": true,
-       "why": "Всё верно: вся семья — *the Browns*.",
-       "brief": "Вся семья — с the."
+       "why": "Всё верно: титул без имени — *the President*.",
+       "brief": "Титул без имени — с the."
       },
       {
        "s": "The elderly often need help with shopping.",
@@ -1003,7 +1003,7 @@ window.LESSON = {
        "brief": "Газета — с the."
       }
      ],
-     "why": "Отели, газеты, семьи, группы людей → *the*. Названия с именем → без артикля. Обо всём виде — *the whale* или *whales*.",
+     "why": "Отели, газеты, титулы без имени, группы людей → *the*. Названия с именем → без артикля. Обо всём виде — *the whale* или *whales*.",
      "retry": {
       "q": "Правильно ли употреблён артикль?",
       "labels": [
@@ -1024,10 +1024,10 @@ window.LESSON = {
         "brief": "Название с местом — без the."
        },
        {
-        "s": "The Wilsons are our new neighbours.",
-        "ok": true,
-        "why": "Всё верно: вся семья — *the Wilsons*.",
-        "brief": "Вся семья — с the."
+        "s": "Last year the Queen Elizabeth visited our town.",
+        "ok": false,
+        "why": "С именем титул идёт без артикля: *Queen Elizabeth visited…*",
+        "brief": "Титул с именем — без the."
        },
        {
         "s": "The dolphin is a very clever animal.",
@@ -1048,7 +1048,7 @@ window.LESSON = {
         "brief": "Harrods — без the."
        }
       ],
-      "why": "Театры, семьи → *the*; the young — глагол как для многих; Harrods, Heathrow Airport — без артикля."
+      "why": "Театры → *the*; титул с именем — без the; the young — глагол как для многих; Harrods, Heathrow Airport — без артикля."
      }
     }
    ]

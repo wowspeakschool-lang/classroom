@@ -288,7 +288,9 @@ window.LESSON = {
      "q": "This is a protected area. You ___ cut down trees here.",
      "answers": [
       "can't",
-      "cannot"
+      "cannot",
+      "mustn't",
+      "must not"
      ],
      "why": "Охраняемая территория — рубить деревья нельзя: *can't*.",
      "wrong": [
@@ -311,7 +313,9 @@ window.LESSON = {
       "q": "This beach is for turtles' nests. You ___ walk on the sand at night.",
       "answers": [
        "can't",
-       "cannot"
+       "cannot",
+       "mustn't",
+       "must not"
       ],
       "why": "Здесь гнёзда черепах — ходить по песку ночью нельзя: *can't*.",
       "wrong": [
@@ -335,7 +339,8 @@ window.LESSON = {
     {
      "q": "Swimming is allowed in this lake. You ___ swim here.",
      "answers": [
-      "can"
+      "can",
+      "may"
      ],
      "why": "Купаться разрешено: *can*.",
      "wrong": [
@@ -351,7 +356,8 @@ window.LESSON = {
      "retry": {
       "q": "Picnics are welcome in this park. You ___ have lunch here.",
       "answers": [
-       "can"
+       "can",
+       "may"
       ],
       "why": "Пикники здесь приветствуются: *can*.",
       "wrong": [
@@ -370,7 +376,8 @@ window.LESSON = {
      "q": "Visitors ___ (not / feed) the dolphins.",
      "answers": [
       "can't feed",
-      "cannot feed"
+      "cannot feed",
+      "mustn't feed"
      ],
      "why": "Запрет: *can't feed* — глагол без to и без -s.",
      "wrong": [
@@ -400,7 +407,8 @@ window.LESSON = {
       "q": "Fans ___ (not / take) bottles into the stadium.",
       "answers": [
        "can't take",
-       "cannot take"
+       "cannot take",
+       "mustn't take"
       ],
       "why": "Запрет: *can't take* — глагол без to и без -s.",
       "wrong": [
@@ -1124,6 +1132,9 @@ window.LESSON = {
      "extraWhy": {
       "to": "После can't to не ставят."
      },
+     "alt": [
+      "In the nature reserve, you can't pick flowers."
+     ],
      "other": "Запрет: кто + *can't* + глагол без to + остальное.",
      "retry": {
       "ru": "В музее нельзя трогать картины.",
@@ -1145,6 +1156,9 @@ window.LESSON = {
       "extraWhy": {
        "to": "После can't to не ставят."
       },
+      "alt": [
+       "In the museum, you can't touch the paintings."
+      ],
       "other": "Запрет: кто + *can't* + глагол без to + остальное."
      }
     }

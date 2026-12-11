@@ -18,17 +18,17 @@ window.LESSON = {
    "rows": [
     [
      "{b:were}\n{b:was}",
-     "с I, he, she, it: *were* (так правильнее) или *was* (в разговоре)",
+     "I, he, she, it:\n*were*\n(или *was*)",
      "If I {b:were} taller, I would play basketball.\nЕсли бы я был выше, я бы играл в баскетбол."
     ],
     [
      "совет",
-     "{b:If I were you}, I'd…\n«на твоём месте я бы…» — только *were*",
+     "«на твоём месте я бы…»\nтолько *were*",
      "{b:If I were you}, I'd {p:see} a doctor.\nНа твоём месте я бы сходил к врачу."
     ],
     [
      "{o:Past Continuous}",
-     "was / were + V-ing — то, что идёт *прямо сейчас*",
+     "*прямо сейчас*:\nwas / were + V-ing",
      "If it {o:wasn't raining}, we {p:would go} out.\nЕсли бы не шёл дождь, мы бы пошли гулять."
     ]
    ]

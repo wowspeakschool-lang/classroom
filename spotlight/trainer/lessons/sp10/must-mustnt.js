@@ -1047,6 +1047,9 @@ window.LESSON = {
      "extraWhy": {
       "don't": "С must не нужен don't: просто mustn't."
      },
+     "alt": [
+      "In summer, you mustn't leave dogs in the car."
+     ],
      "other": "Кто + *must / mustn't* + глагол без to + остальное.",
      "retry": {
       "ru": "Нельзя трогать птичьи яйца.",

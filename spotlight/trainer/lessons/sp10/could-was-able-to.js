@@ -1079,6 +1079,9 @@ window.LESSON = {
      "extraWhy": {
       "can't": "can't — о настоящем. В прошлом — couldn't."
      },
+     "alt": [
+      "When I was a child, I couldn't swim."
+     ],
      "other": "Кто + *could / couldn't / was (were) able to* + глагол + остальное.",
      "retry": {
       "ru": "В шесть лет моя сестра не умела кататься на велосипеде.",
@@ -1102,6 +1105,9 @@ window.LESSON = {
       "extraWhy": {
        "can't": "can't — о настоящем. В прошлом — couldn't."
       },
+      "alt": [
+       "When she was six, my sister couldn't ride a bike."
+      ],
       "other": "Кто + *could / couldn't / was (were) able to* + глагол + остальное."
      }
     }

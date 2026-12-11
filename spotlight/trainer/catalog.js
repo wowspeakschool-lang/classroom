@@ -5134,6 +5134,67 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "can (permission/request)",
+       "lessons": [
+        {
+         "id": "sp10-can-may-permission",
+         "title": "Can I…? May I…? — просим разрешения",
+         "href": "lessons/sp10/can-may-permission.html",
+         "video": false
+        },
+        {
+         "id": "sp10-cant-prohibition",
+         "title": "You can't park here — запрет с can't",
+         "href": "lessons/sp10/cant-prohibition.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "can/could (ability past)",
+       "lessons": [
+        {
+         "id": "sp10-could-was-able-to",
+         "title": "could, couldn't, was able to — умел или смог",
+         "href": "lessons/sp10/could-was-able-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "may/might",
+       "lessons": [
+        {
+         "id": "sp10-may-might-possibility",
+         "title": "can, may, might, could — возможность",
+         "href": "lessons/sp10/may-might-possibility.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "must/mustn't",
+       "lessons": [
+        {
+         "id": "sp10-must-mustnt",
+         "title": "must и mustn't — надо и нельзя",
+         "href": "lessons/sp10/must-mustnt.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "have to",
+       "lessons": [
+        {
+         "id": "sp10-have-to",
+         "title": "have to и don't have to — нужно и не нужно",
+         "href": "lessons/sp10/have-to.html",
+         "video": true
+        }
+       ]
       }
      ]
     },

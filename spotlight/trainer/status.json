@@ -6840,6 +6840,78 @@
     "Time clauses: Present Simple вместо будущего после when/before/after/until/as soon as…",
     "Time clauses: Present Perfect в придаточном времени"
    ]
+  },
+  {
+   "id": "sp10-can-may-permission",
+   "grade": 10,
+   "title": "Can I…? May I…? — просим разрешения",
+   "file": "lessons/sp10/can-may-permission.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): can vs may — разрешение (may формальнее)"
+   ]
+  },
+  {
+   "id": "sp10-cant-prohibition",
+   "grade": 10,
+   "title": "You can't park here — запрет с can't",
+   "file": "lessons/sp10/cant-prohibition.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can (permission/request): can't — запрет"
+   ]
+  },
+  {
+   "id": "sp10-could-was-able-to",
+   "grade": 10,
+   "title": "could, couldn't, was able to — умел или смог",
+   "file": "lessons/sp10/could-was-able-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "can/could (ability past): could — общая способность в прошлом",
+    "can/could (ability past): couldn't — неспособность в прошлом",
+    "can/could (ability past): was/were able to — способность в конкретной ситуации"
+   ]
+  },
+  {
+   "id": "sp10-may-might-possibility",
+   "grade": 10,
+   "title": "can, may, might, could — возможность",
+   "file": "lessons/sp10/may-might-possibility.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "may/might: can — общая (теоретическая) возможность",
+    "may/might: could/may/might — возможность в конкретной ситуации",
+    "may/might: возможность в вопросах — can/could/might, но не may"
+   ]
+  },
+  {
+   "id": "sp10-must-mustnt",
+   "grade": 10,
+   "title": "must и mustn't — надо и нельзя",
+   "file": "lessons/sp10/must-mustnt.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "must/mustn't: must — обязанность, необходимость",
+    "must/mustn't: mustn't — запрет"
+   ]
+  },
+  {
+   "id": "sp10-have-to",
+   "grade": 10,
+   "title": "have to и don't have to — нужно и не нужно",
+   "file": "lessons/sp10/have-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have to: значение — необходимость из-за обстоятельств (утверждение)",
+    "have to: don't / doesn't have to — отсутствие необходимости"
+   ]
   }
  ]
 }

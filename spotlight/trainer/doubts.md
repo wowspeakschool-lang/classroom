@@ -80,3 +80,4 @@
 - sp10 deduction-present: must have + V3 только в памятке, задания на него — в deduction-past. time-clauses-more: из if/unless/in case/supposing в задания взяты только when и if (по столбцу «Что именно в этом классе»).
 - sp10 adverbs-of-frequency-aux: неверные варианты только с always/never — often/sometimes перед can/will в живом английском иногда допустимы.
 - sp10 future-present-tenses: «is leaving / is starting» при явном расписании засчитывается ошибкой (правило учебника, как в sp7), хотя в живом английском так сказать можно.
+- sp10 cant-prohibition: в пропусках засчитываются и may not / mustn't; одна карточка odd — I can't swim (умение) как контраст к запрету. have-to: mustn't только как неверный вариант и колонка для сравнения.

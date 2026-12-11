@@ -241,7 +241,7 @@ window.LESSON = {
         "why": "*every Sunday* — повторялось: привычка."
        },
        {
-        "t": "She checked in, took the lift and opened her room.",
+        "t": "She checked in, took the lift and went to her room.",
         "c": 2,
         "why": "Действия идут одно за другим — цепочка."
        },
@@ -770,7 +770,7 @@ window.LESSON = {
    "hint": "Проверь, в Past Simple ли глагол, и правильно ли он образован.",
    "items": [
     {
-     "s": "Last summer we travel around Italy by car.",
+     "s": "Last summer we travel around Scotland by car.",
      "bad": 3,
      "fix": [
       "travelled",
