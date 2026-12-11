@@ -1,0 +1,1638 @@
+[
+{
+"msg": 1,
+"k": 1,
+"module": 1,
+"kind": "obj",
+"terms": [
+"bloom",
+"colt",
+"fierce",
+"stiff",
+"worn out",
+"shoot up",
+"hood",
+"sweatshirt",
+"housing",
+"accessories"
+]
+},
+{
+"msg": 1,
+"k": 2,
+"module": 1,
+"kind": "obj",
+"terms": [
+"chasing arrows",
+"fleece jacket",
+"loop",
+"material",
+"recycle bin",
+"recycling truck",
+"bead",
+"high-heeled"
+]
+},
+{
+"msg": 1,
+"k": 3,
+"module": 1,
+"kind": "scene",
+"terms": [
+"email",
+"fanatic",
+"fascinated",
+"send",
+"be into fashion",
+"catch a film",
+"do extreme sports",
+"do voluntary work",
+"go clubbing",
+"go for a sporty look"
+]
+},
+{
+"msg": 1,
+"k": 4,
+"module": 1,
+"kind": "scene",
+"terms": [
+"go on trips to the countryside",
+"go window shopping",
+"grab a bite",
+"take a look",
+"the great outdoors",
+"dedicated",
+"express",
+"mean",
+"respected",
+"supportive"
+]
+},
+{
+"msg": 1,
+"k": 5,
+"module": 1,
+"kind": "scene",
+"terms": [
+"trusting",
+"let down",
+"a pain in the neck",
+"get off one's back",
+"get on one's nerves",
+"give someone the cold shoulder",
+"like a bear with a sore head",
+"see eye to eye",
+"dare",
+"excite"
+]
+},
+{
+"msg": 2,
+"k": 1,
+"module": 1,
+"kind": "scene",
+"terms": [
+"fear",
+"look down on",
+"be in a hurry",
+"awkward",
+"baby face",
+"brighten",
+"cheerfully",
+"comical",
+"content",
+"crackle"
+]
+},
+{
+"msg": 2,
+"k": 2,
+"module": 1,
+"kind": "scene",
+"terms": [
+"delicate-looking",
+"disturb",
+"expressive",
+"fade",
+"light",
+"mindful",
+"pleasant",
+"quietly",
+"rapidly",
+"reflect"
+]
+},
+{
+"msg": 2,
+"k": 3,
+"module": 1,
+"kind": "scene",
+"terms": [
+"slender",
+"thoughtful",
+"timid",
+"twilight",
+"vain",
+"venture",
+"cut in",
+"sweep up",
+"advice/advise",
+"private"
+]
+},
+{
+"msg": 2,
+"k": 4,
+"module": 1,
+"kind": "scene",
+"terms": [
+"sports facilities",
+"get on (well) with",
+"show around",
+"be broke",
+"designer outfit",
+"fashionable",
+"individuality",
+"multi-cultural",
+"rip",
+"top designer"
+]
+},
+{
+"msg": 2,
+"k": 5,
+"module": 1,
+"kind": "scene",
+"terms": [
+"hit the shops",
+"pick up bargains",
+"stand out in a crowd",
+"counselling service",
+"employment",
+"guest speaker",
+"helpline",
+"placement agency",
+"reluctant",
+"suspect"
+]
+},
+{
+"msg": 3,
+"k": 1,
+"module": 1,
+"kind": "scene",
+"terms": [
+"tomboy",
+"youth",
+"a problem shared is a problem halved",
+"be made redundant",
+"manufacture",
+"beauty tips",
+"book review",
+"bravely",
+"chatroom",
+"conquer"
+]
+},
+{
+"msg": 3,
+"k": 2,
+"module": 1,
+"kind": "scene",
+"terms": [
+"contribution",
+"movie star",
+"news report",
+"radio programme",
+"rejection",
+"unsure",
+"bring up",
+"meet up",
+"have a fight",
+"sense of humour"
+]
+},
+{
+"msg": 3,
+"k": 3,
+"module": 1,
+"kind": "scene",
+"terms": [
+"tell the truth"
+]
+},
+{
+"msg": 3,
+"k": 4,
+"module": 2,
+"kind": "obj",
+"terms": [
+"console",
+"French window",
+"heap",
+"model engine",
+"tender",
+"tennis racquet",
+"pay phone",
+"popcorn",
+"filter",
+"spray"
+]
+},
+{
+"msg": 3,
+"k": 5,
+"module": 2,
+"kind": "obj",
+"terms": [
+"eel"
+]
+},
+{
+"msg": 4,
+"k": 1,
+"module": 2,
+"kind": "scene",
+"terms": [
+"extreme sport",
+"fare",
+"gliding",
+"household chores",
+"parachuting",
+"retailer",
+"saver",
+"shopping spree",
+"spender",
+"catch up"
+]
+},
+{
+"msg": 4,
+"k": 2,
+"module": 2,
+"kind": "scene",
+"terms": [
+"hand out",
+"by cheque",
+"by credit card",
+"dig deep in one's pocket",
+"in cash",
+"make ends meet",
+"action shot",
+"adventurous",
+"ambitious",
+"archery"
+]
+},
+{
+"msg": 4,
+"k": 3,
+"module": 2,
+"kind": "scene",
+"terms": [
+"cautious",
+"gardening",
+"martial arts",
+"outgoing",
+"white-water rafting",
+"come along",
+"slide down",
+"be off to",
+"play it cool",
+"accommodate"
+]
+},
+{
+"msg": 4,
+"k": 4,
+"module": 2,
+"kind": "scene",
+"terms": [
+"amaze",
+"select",
+"be on time",
+"work overtime",
+"get on",
+"take after",
+"take in",
+"take over",
+"take up",
+"win/earn"
+]
+},
+{
+"msg": 4,
+"k": 5,
+"module": 2,
+"kind": "scene",
+"terms": [
+"lend/borrow",
+"spend/save",
+"wages/salaries",
+"aloud",
+"bell",
+"bit",
+"charm",
+"convenience",
+"cross",
+"estate agent"
+]
+},
+{
+"msg": 5,
+"k": 1,
+"module": 2,
+"kind": "scene",
+"terms": [
+"inexperience",
+"merry",
+"mumps",
+"nursemaid",
+"nursery",
+"pantomime",
+"railway",
+"refurnish",
+"suburban",
+"tiled"
+]
+},
+{
+"msg": 5,
+"k": 2,
+"module": 2,
+"kind": "scene",
+"terms": [
+"well-loved",
+"get over",
+"go off",
+"pay calls",
+"diary entry",
+"drama club",
+"reminder",
+"championship",
+"director",
+"event"
+]
+},
+{
+"msg": 5,
+"k": 3,
+"module": 2,
+"kind": "scene",
+"terms": [
+"race course",
+"rower",
+"get out of breath",
+"spare",
+"dust",
+"indoors",
+"pollutant",
+"trap",
+"alien",
+"commander"
+]
+},
+{
+"msg": 5,
+"k": 4,
+"module": 2,
+"kind": "scene",
+"terms": [
+"creation",
+"detail",
+"disappointment",
+"exploration",
+"fairytale",
+"illness",
+"mission",
+"multinational",
+"navigator",
+"officer"
+]
+},
+{
+"msg": 5,
+"k": 5,
+"module": 2,
+"kind": "scene",
+"terms": [
+"resemble",
+"rigid",
+"view",
+"have a good sense of humour",
+"pay (close) attention to"
+]
+},
+{
+"msg": 6,
+"k": 1,
+"module": 3,
+"kind": "obj",
+"terms": [
+"overflowing",
+"tucked",
+"range"
+]
+},
+{
+"msg": 6,
+"k": 2,
+"module": 3,
+"kind": "scene",
+"terms": [
+"acrobatic",
+"co-educational school",
+"dread",
+"extra-curricular",
+"home schooling",
+"private school",
+"science lab",
+"single sex school",
+"earn a living",
+"sit an exam"
+]
+},
+{
+"msg": 6,
+"k": 3,
+"module": 3,
+"kind": "scene",
+"terms": [
+"applicant",
+"bank clerk",
+"beautician",
+"emergency service",
+"florist",
+"managing director",
+"risky",
+"shift work",
+"translator",
+"bring home the bacon"
+]
+},
+{
+"msg": 6,
+"k": 4,
+"module": 3,
+"kind": "scene",
+"terms": [
+"follow in one's footsteps",
+"jack-of-all-trades",
+"building site",
+"social worker",
+"stuntman",
+"pick at",
+"pick out",
+"ashamed",
+"beam",
+"depart"
+]
+},
+{
+"msg": 6,
+"k": 5,
+"module": 3,
+"kind": "scene",
+"terms": [
+"dimple",
+"fellow",
+"maternal instinct",
+"misty",
+"noiselessly",
+"purr",
+"shove",
+"sorrow",
+"sorrowfully",
+"sympathy"
+]
+},
+{
+"msg": 7,
+"k": 1,
+"module": 3,
+"kind": "scene",
+"terms": [
+"tie",
+"fix up",
+"learn something by heart",
+"sound asleep",
+"application",
+"identify",
+"business studies",
+"cheerleading",
+"driving lesson",
+"elementary school"
+]
+},
+{
+"msg": 7,
+"k": 2,
+"module": 3,
+"kind": "scene",
+"terms": [
+"high school",
+"independently",
+"journalism",
+"kindergarten",
+"put away",
+"event",
+"newly-born",
+"sunbather",
+"die out",
+"lay eggs"
+]
+},
+{
+"msg": 7,
+"k": 3,
+"module": 3,
+"kind": "scene",
+"terms": [
+"make a difference",
+"under threat",
+"bodybuilding",
+"competitive",
+"graduate",
+"well-mannered",
+"willingness",
+"under pressure"
+]
+},
+{
+"msg": 7,
+"k": 4,
+"module": 4,
+"kind": "obj",
+"terms": [
+"aluminium",
+"cage",
+"light bulb",
+"towel",
+"genetically modified",
+"bunch",
+"reptile",
+"sapling",
+"scale",
+"slate-coloured"
+]
+},
+{
+"msg": 7,
+"k": 5,
+"module": 4,
+"kind": "obj",
+"terms": [
+"track",
+"trunk",
+"bleach",
+"shellfish",
+"absorb",
+"carbohydrate",
+"chlorophyll",
+"convert",
+"root",
+"grow"
+]
+},
+{
+"msg": 8,
+"k": 1,
+"module": 4,
+"kind": "obj",
+"terms": [
+"medicine",
+"mixture",
+"resin",
+"tree bark",
+"boar",
+"collar",
+"Siberian tiger"
+]
+},
+{
+"msg": 8,
+"k": 2,
+"module": 4,
+"kind": "scene",
+"terms": [
+"chemicals",
+"compost",
+"excessive",
+"fertilizer",
+"packed",
+"replacement",
+"rinse",
+"sheet",
+"cut down on",
+"adoption"
+]
+},
+{
+"msg": 8,
+"k": 3,
+"module": 4,
+"kind": "scene",
+"terms": [
+"congest",
+"effort",
+"emission",
+"enclosure",
+"avid",
+"captivity",
+"cycle",
+"marine life",
+"phone call",
+"run away from"
+]
+},
+{
+"msg": 8,
+"k": 4,
+"module": 4,
+"kind": "scene",
+"terms": [
+"run over",
+"amazement",
+"clearing",
+"clumsy",
+"comrade",
+"describe",
+"ecstasy",
+"encounter",
+"endure",
+"fake"
+]
+},
+{
+"msg": 8,
+"k": 5,
+"module": 4,
+"kind": "scene",
+"terms": [
+"glitter",
+"hop",
+"intently",
+"liar",
+"limitless",
+"loudly",
+"monstrous",
+"overjoyed",
+"passionate",
+"prehistoric"
+]
+},
+{
+"msg": 9,
+"k": 1,
+"module": 4,
+"kind": "scene",
+"terms": [
+"shimmer",
+"specimen",
+"thud",
+"triumphantly",
+"put up with",
+"car exhaust",
+"excuse",
+"inconvenient",
+"crystal clear",
+"organism"
+]
+},
+{
+"msg": 9,
+"k": 2,
+"module": 4,
+"kind": "scene",
+"terms": [
+"chemical reaction",
+"obtain",
+"suck up",
+"canopy",
+"emergent",
+"humid",
+"renew",
+"tropical",
+"understorey",
+"stick out"
+]
+},
+{
+"msg": 9,
+"k": 3,
+"module": 4,
+"kind": "scene",
+"terms": [
+"befriend",
+"breed",
+"camouflage",
+"conservationist",
+"length",
+"stealthily",
+"vision",
+"come together",
+"sneak up",
+"set free"
+]
+},
+{
+"msg": 9,
+"k": 4,
+"module": 5,
+"kind": "obj",
+"terms": [
+"guide book",
+"hair dryer",
+"sickness pill",
+"sun glasses",
+"carpet bag",
+"mackintosh",
+"stockings",
+"stout",
+"sunlounger",
+"stuff"
+]
+},
+{
+"msg": 9,
+"k": 5,
+"module": 5,
+"kind": "obj",
+"terms": [
+"beach ball",
+"bucket",
+"digestive system",
+"drink can",
+"food wrapper",
+"jellyfish",
+"propeller",
+"sea lion",
+"sea turtle",
+"coffin"
+]
+},
+{
+"msg": 10,
+"k": 1,
+"module": 5,
+"kind": "obj",
+"terms": [
+"granite",
+"jewels",
+"limestone",
+"mummy"
+]
+},
+{
+"msg": 10,
+"k": 2,
+"module": 5,
+"kind": "scene",
+"terms": [
+"barber",
+"beggar",
+"candlelit",
+"coast",
+"comfort",
+"countless",
+"craftsman",
+"package holidays",
+"peak",
+"procession"
+]
+},
+{
+"msg": 10,
+"k": 3,
+"module": 5,
+"kind": "scene",
+"terms": [
+"rocky",
+"scenery",
+"shade",
+"sunrise",
+"teahouse",
+"trail",
+"traveller",
+"put up",
+"in the distance",
+"satisfied"
+]
+},
+{
+"msg": 10,
+"k": 4,
+"module": 5,
+"kind": "scene",
+"terms": [
+"suntan",
+"go on a cruise",
+"have a nice time",
+"What an absolute nightmare!",
+"heavy heart",
+"hit the road",
+"off the beaten track",
+"port of call",
+"border",
+"cover"
+]
+},
+{
+"msg": 10,
+"k": 5,
+"module": 5,
+"kind": "scene",
+"terms": [
+"disqualified",
+"northern",
+"uninhabited",
+"vast",
+"get in",
+"get off",
+"get on (with)",
+"astonishment",
+"bare",
+"bet"
+]
+},
+{
+"msg": 11,
+"k": 1,
+"module": 5,
+"kind": "scene",
+"terms": [
+"departure",
+"descend",
+"enquire",
+"grin",
+"pioneer",
+"plead",
+"purchase",
+"shut",
+"slip",
+"spread"
+]
+},
+{
+"msg": 11,
+"k": 2,
+"module": 5,
+"kind": "scene",
+"terms": [
+"steamer",
+"valet",
+"hold up",
+"set foot",
+"airport terminal",
+"altitude",
+"amused",
+"anxiously",
+"deafening",
+"frightened"
+]
+},
+{
+"msg": 11,
+"k": 3,
+"module": 5,
+"kind": "scene",
+"terms": [
+"hungrily",
+"patiently",
+"refreshed",
+"reunite",
+"scan",
+"shiver",
+"unafraid",
+"uncertain",
+"uncontrollably",
+"uneasy"
+]
+},
+{
+"msg": 11,
+"k": 4,
+"module": 5,
+"kind": "scene",
+"terms": [
+"wildly",
+"a clap of thunder",
+"catch a flight",
+"go for a walk",
+"pour with rain",
+"take a sip",
+"boat trip",
+"faint-hearted",
+"labyrinth",
+"workshop"
+]
+},
+{
+"msg": 11,
+"k": 5,
+"module": 5,
+"kind": "scene",
+"terms": [
+"get a bird's eye view",
+"have the experience of a lifetime",
+"hop on and off",
+"scared out of your wits",
+"take a ride",
+"arcade",
+"do some sightseeing",
+"confuse",
+"drain",
+"fisherman"
+]
+},
+{
+"msg": 12,
+"k": 1,
+"module": 5,
+"kind": "scene",
+"terms": [
+"marine litter",
+"fill up",
+"direction",
+"dirt",
+"pyramid",
+"ramp",
+"ruler",
+"tourist destination",
+"roll up"
+]
+},
+{
+"msg": 12,
+"k": 2,
+"module": 6,
+"kind": "obj",
+"terms": [
+"aubergine",
+"cinnamon",
+"fig",
+"fizzy",
+"grape",
+"lime",
+"oily",
+"peach",
+"pear",
+"plum"
+]
+},
+{
+"msg": 12,
+"k": 3,
+"module": 6,
+"kind": "obj",
+"terms": [
+"raspberry",
+"roasted",
+"still",
+"sweet",
+"toasted",
+"watermelon",
+"doughnut",
+"nut",
+"seed",
+"sugary"
+]
+},
+{
+"msg": 12,
+"k": 4,
+"module": 6,
+"kind": "obj",
+"terms": [
+"teaspoon",
+"well-balanced",
+"grain",
+"skimmed",
+"copper",
+"gruel",
+"ladle",
+"ladleful",
+"splash",
+"variety"
+]
+},
+{
+"msg": 12,
+"k": 5,
+"module": 6,
+"kind": "obj",
+"terms": [
+"haggis",
+"oatcake",
+"sherry trifle",
+"turnip",
+"canine",
+"cell",
+"crown",
+"incisor",
+"jaw bone",
+"milk teeth"
+]
+},
+{
+"msg": 13,
+"k": 1,
+"module": 6,
+"kind": "obj",
+"terms": [
+"molar",
+"toothpaste",
+"in good condition",
+"greenfly",
+"peelings",
+"tractor",
+"beetroot",
+"diced",
+"fatty",
+"lemon juice"
+]
+},
+{
+"msg": 13,
+"k": 2,
+"module": 6,
+"kind": "obj",
+"terms": [
+"minced",
+"pastry",
+"peeled",
+"shredded",
+"wedding cake",
+"wholesome"
+]
+},
+{
+"msg": 13,
+"k": 3,
+"module": 6,
+"kind": "scene",
+"terms": [
+"additive",
+"boost",
+"flop",
+"greedy",
+"grin",
+"handful",
+"rumble",
+"soothing",
+"tummy",
+"wrinkle"
+]
+},
+{
+"msg": 13,
+"k": 4,
+"module": 6,
+"kind": "scene",
+"terms": [
+"feel down in the dumps",
+"indigestion",
+"itchy",
+"underweight",
+"waistline",
+"call over",
+"catch a cold",
+"off colour",
+"get oneself back into shape",
+"dietician"
+]
+},
+{
+"msg": 13,
+"k": 5,
+"module": 6,
+"kind": "scene",
+"terms": [
+"give off",
+"put on",
+"ache/pain",
+"treat/cure",
+"cure/heal",
+"eager",
+"gaze",
+"grace",
+"hunger",
+"lick"
+]
+},
+{
+"msg": 14,
+"k": 1,
+"module": 6,
+"kind": "scene",
+"terms": [
+"nudge",
+"peer",
+"polish",
+"prayer",
+"selfishness",
+"shriek",
+"wink",
+"workhouse",
+"catch sight of",
+"as cool as a cucumber"
+]
+},
+{
+"msg": 14,
+"k": 2,
+"module": 6,
+"kind": "scene",
+"terms": [
+"assess",
+"booking",
+"choice",
+"decor",
+"funky",
+"inexperienced",
+"international",
+"popularity",
+"representative",
+"school canteen"
+]
+},
+{
+"msg": 14,
+"k": 3,
+"module": 6,
+"kind": "scene",
+"terms": [
+"tasteless",
+"upbeat",
+"bagpiper",
+"pipe",
+"recite",
+"be in for a treat",
+"blood vessel",
+"fasten",
+"grasp",
+"gum"
+]
+},
+{
+"msg": 14,
+"k": 4,
+"module": 6,
+"kind": "scene",
+"terms": [
+"tear",
+"ecosystem",
+"fertiliser",
+"insecticide",
+"machinery",
+"manure",
+"organic farming",
+"richness",
+"takeaway food"
+]
+},
+{
+"msg": 14,
+"k": 5,
+"module": 7,
+"kind": "obj",
+"terms": [
+"mouth-watering",
+"dressing-table",
+"engraving",
+"lock",
+"skull",
+"tragic",
+"wax",
+"blank",
+"cardboard box",
+"carton"
+]
+},
+{
+"msg": 15,
+"k": 1,
+"module": 7,
+"kind": "obj",
+"terms": [
+"hole punch",
+"matt",
+"newsprint",
+"paperboard",
+"shoe cabinet"
+]
+},
+{
+"msg": 15,
+"k": 2,
+"module": 7,
+"kind": "scene",
+"terms": [
+"addict",
+"anti-social",
+"blare",
+"educational",
+"gripping",
+"mall",
+"moving",
+"reserve",
+"square-eyed",
+"unwind"
+]
+},
+{
+"msg": 15,
+"k": 3,
+"module": 7,
+"kind": "scene",
+"terms": [
+"sing along",
+"couch potato",
+"(it's such) a good laugh",
+"aisle",
+"curtain",
+"music concert",
+"stalls",
+"usher",
+"oh my goodness",
+"be hard of hearing"
+]
+},
+{
+"msg": 15,
+"k": 4,
+"module": 7,
+"kind": "scene",
+"terms": [
+"sell like hot cakes",
+"air-conditioned",
+"applaud",
+"choreographer",
+"lifelike",
+"multi-storey",
+"red-blooded",
+"self-centred",
+"time-consuming",
+"turn over"
+]
+},
+{
+"msg": 15,
+"k": 5,
+"module": 7,
+"kind": "scene",
+"terms": [
+"audience/group",
+"viewer/spectator",
+"act/play",
+"set/setting",
+"absence",
+"chorus",
+"complexion",
+"court reporter",
+"elegantly",
+"flee"
+]
+},
+{
+"msg": 16,
+"k": 1,
+"module": 7,
+"kind": "scene",
+"terms": [
+"gala",
+"genius",
+"glory",
+"invade",
+"peculiar",
+"pupil",
+"quarrel",
+"resign",
+"retirement",
+"ruined"
+]
+},
+{
+"msg": 16,
+"k": 2,
+"module": 7,
+"kind": "scene",
+"terms": [
+"smack",
+"spectre",
+"speech",
+"stage designer",
+"staircase",
+"stalk",
+"superstitious",
+"terrorise",
+"theatre critic",
+"trembling"
+]
+},
+{
+"msg": 16,
+"k": 3,
+"module": 7,
+"kind": "scene",
+"terms": [
+"undertaker",
+"upturned",
+"at ease",
+"drop with a moan",
+"in terror",
+"laughable",
+"outstanding",
+"princess",
+"suspense",
+"terrifying"
+]
+},
+{
+"msg": 16,
+"k": 4,
+"module": 7,
+"kind": "scene",
+"terms": [
+"track",
+"housekeeper",
+"life-sized",
+"state-of-the-art",
+"wax modelling",
+"settle in",
+"amateur",
+"distortion",
+"enthusiasm",
+"heavy metal music"
+]
+},
+{
+"msg": 16,
+"k": 5,
+"module": 7,
+"kind": "scene",
+"terms": [
+"triumph",
+"harvest",
+"line",
+"pulping",
+"save",
+"scribble",
+"tear out",
+"agent",
+"debut",
+"fearless"
+]
+},
+{
+"msg": 17,
+"k": 1,
+"module": 7,
+"kind": "scene",
+"terms": [
+"recital",
+"blow up",
+"have an argument with sb"
+]
+},
+{
+"msg": 17,
+"k": 2,
+"module": 8,
+"kind": "obj",
+"terms": [
+"camcorder",
+"dictaphone",
+"MP3 player",
+"PDA (personal digital assistant)",
+"radio cassette player",
+"video mobile phone",
+"voice recorder",
+"Walkman®",
+"charged",
+"charger"
+]
+},
+{
+"msg": 17,
+"k": 3,
+"module": 8,
+"kind": "obj",
+"terms": [
+"hard drive",
+"lens",
+"memory card",
+"bar",
+"brass rail",
+"continuous",
+"flicker",
+"ivory",
+"luminous",
+"quartz rod"
+]
+},
+{
+"msg": 17,
+"k": 4,
+"module": 8,
+"kind": "obj",
+"terms": [
+"saddle",
+"screw",
+"starting lever",
+"time machine",
+"apparatus",
+"electric motor",
+"locomotive",
+"transmitter",
+"wireless",
+"boiling point"
+]
+},
+{
+"msg": 17,
+"k": 5,
+"module": 8,
+"kind": "obj",
+"terms": [
+"column",
+"molecule",
+"thermometer",
+"generator",
+"pie chart",
+"solar cell",
+"wind turbine",
+"biomobile",
+"casing",
+"cover"
+]
+},
+{
+"msg": 18,
+"k": 1,
+"module": 8,
+"kind": "obj",
+"terms": [
+"instruction booklet",
+"submarine",
+"timer"
+]
+},
+{
+"msg": 18,
+"k": 2,
+"module": 8,
+"kind": "scene",
+"terms": [
+"businesswoman",
+"handy",
+"social life",
+"techno freak",
+"university lecture",
+"be hooked on",
+"be (really) into sth",
+"be on the move",
+"keep a record",
+"jam"
+]
+},
+{
+"msg": 18,
+"k": 3,
+"module": 8,
+"kind": "scene",
+"terms": [
+"viewfinder",
+"in stock",
+"just in case",
+"back to the drawing board",
+"in the works",
+"put sth under the microscope",
+"petition",
+"software designer",
+"technician",
+"tight"
+]
+},
+{
+"msg": 18,
+"k": 4,
+"module": 8,
+"kind": "scene",
+"terms": [
+"up-to-date",
+"break into",
+"hand in",
+"keep one's promise",
+"learn/teach",
+"problem/trouble",
+"discover/invent",
+"anticipation",
+"confusedness",
+"deepness"
+]
+},
+{
+"msg": 18,
+"k": 5,
+"module": 8,
+"kind": "scene",
+"terms": [
+"faint",
+"greyness",
+"hazy",
+"headlong",
+"historian",
+"imminent",
+"merge",
+"motion",
+"murmur",
+"narrator"
+]
+},
+{
+"msg": 19,
+"k": 1,
+"module": 8,
+"kind": "scene",
+"terms": [
+"outline",
+"scaffolding",
+"sensation",
+"smash",
+"sound",
+"splendid",
+"streak",
+"succession",
+"swiftly",
+"twinkling"
+]
+},
+{
+"msg": 19,
+"k": 2,
+"module": 8,
+"kind": "scene",
+"terms": [
+"unsteady",
+"whirling",
+"debate",
+"distraction",
+"disturbance",
+"interruption",
+"technological achievement",
+"welfare",
+"show off",
+"in case of emergency"
+]
+},
+{
+"msg": 19,
+"k": 3,
+"module": 8,
+"kind": "scene",
+"terms": [
+"accurately",
+"computing",
+"marvel",
+"transmit",
+"contract",
+"freezing point",
+"friction",
+"nuclear reaction",
+"warm",
+"alternative energy"
+]
+},
+{
+"msg": 19,
+"k": 4,
+"module": 8,
+"kind": "scene",
+"terms": [
+"dam",
+"fossil fuels",
+"gas",
+"reservoir",
+"solar power station",
+"trap",
+"automatically",
+"biodegradable",
+"computer whizz",
+"environmental pollution"
+]
+},
+{
+"msg": 19,
+"k": 5,
+"module": 8,
+"kind": "scene",
+"terms": [
+"rival",
+"school notice",
+"slope",
+"test out"
+]
+}
+]
