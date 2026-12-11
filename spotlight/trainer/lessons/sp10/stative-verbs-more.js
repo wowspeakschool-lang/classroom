@@ -76,7 +76,7 @@ window.LESSON = {
    }
   ],
   "remember": "*look, feel, hurt, ache* — верны обе формы, выбирай любую. *enjoy* + {o:-ing} — только когда удовольствие {o:прямо сейчас}.",
-  "note": "Это касается только look = «выглядеть» и feel = «чувствовать себя». like, love, know, want — по-прежнему только Simple: I'm wanting, She's knowing — ошибка.",
+  "note": "Это касается look только в значении «выглядеть» и feel — «чувствовать себя». like, love, know, want — по-прежнему только Simple: I'm wanting, She's knowing — ошибка.",
   "examples": [
    {
     "en": "You look tired. = You're looking tired.",

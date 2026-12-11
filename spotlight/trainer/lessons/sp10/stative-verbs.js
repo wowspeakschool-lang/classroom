@@ -240,7 +240,7 @@ window.LESSON = {
    "type": "sort",
    "title": "Четыре группы",
    "say": "Разложи глаголы состояния по группам.",
-   "hint": "Органы чувств — глаза, уши, нос, язык. Мысли — голова. Чувства — сердце. Другие — владею, стою, вешу, нуждаюсь, содержу.",
+   "hint": "Органы чувств — глаза, уши, нос, язык. Мысли — голова. Чувства — сердце. Другие — владеть, стоить, весить, нуждаться, содержать.",
    "items": [
     {
      "cols": [
@@ -455,7 +455,7 @@ window.LESSON = {
         "is tasting",
         "'s tasting"
        ],
-       "why": "*is tasting* — «пробует». А суп ничего не пробует — он вкусный на вкус: *tastes*."
+       "why": "*is tasting* — «пробует». А суп ничего не пробует — речь о том, какой он на вкус: *tastes*."
       },
       {
        "a": [
@@ -604,7 +604,7 @@ window.LESSON = {
        "Mia",
        "Jack"
       ],
-      "scene": "Миа и Джек сидят в кафе после школы.",
+      "scene": "Мия и Джек сидят в кафе после школы.",
       "lines": [
        {
         "who": 0,
@@ -1027,7 +1027,7 @@ window.LESSON = {
    "type": "truefalse",
    "title": "Верно составлено?",
    "say": "Реши, правильно ли составлено каждое предложение.",
-   "hint": "Глаголы состояния (prefer, contain, believe…) в Continuous не бывают. Но think about, have lunch / a time, see = встречаться — действия.",
+   "hint": "Глаголы состояния (prefer, contain, believe…) в Continuous не бывают. Но think about, have lunch / a great time, see = встречаться — действия.",
    "items": [
     {
      "q": "Правильно ли составлено предложение?",
@@ -1042,7 +1042,7 @@ window.LESSON = {
        "s": "We're having a great time at Emily's party.",
        "ok": true,
        "why": "Верно: *have a great time* = «отлично проводить время» — действие.",
-       "brief": "have a time — действие."
+       "brief": "have a great time — действие."
       },
       {
        "s": "This box is containing old photos.",
@@ -1063,7 +1063,7 @@ window.LESSON = {
        "brief": "prefer — только Simple."
       }
      ],
-     "why": "Глаголы состояния (contain, prefer, remember) — только Simple. think about, have a good time — действия, их можно в Continuous.",
+     "why": "Глаголы состояния (contain, prefer, remember) — только Simple. think about, have a great time — действия, их можно в Continuous.",
      "retry": {
       "q": "Правильно ли составлено предложение?",
       "rows": [
