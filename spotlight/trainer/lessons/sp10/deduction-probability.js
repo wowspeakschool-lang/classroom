@@ -793,9 +793,10 @@ window.LESSON = {
      "s": "The weather ought improve by the weekend.",
      "bad": 2,
      "fix": [
-      "ought to"
+      "ought to",
+      "should"
      ],
-     "why": "ought всегда с to: *ought to improve*.",
+     "why": "ought всегда с to: *ought to improve* (можно и should improve).",
      "wrong": [
       {
        "a": [
@@ -811,9 +812,10 @@ window.LESSON = {
       "s": "Our team ought win easily.",
       "bad": 2,
       "fix": [
-       "ought to"
+       "ought to",
+       "should"
       ],
-      "why": "ought всегда с to: *ought to win*.",
+      "why": "ought всегда с to: *ought to win* (можно и should win).",
       "wrong": [
        {
         "a": [

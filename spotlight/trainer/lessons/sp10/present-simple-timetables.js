@@ -650,7 +650,7 @@ window.LESSON = {
    "hint": "По расписанию — Present Simple, даже о завтра: The bus *leaves* at 7 tomorrow. it / the train — с -s; they / the shops — без -s.",
    "items": [
     {
-     "ru": "Завтра поезд прибывает в Манчестер в 10:15.",
+     "ru": "Завтра поезд прибывает в Манчестер в десять часов.",
      "words": [
       "the",
       "train",
@@ -658,16 +658,17 @@ window.LESSON = {
       "in",
       "Manchester",
       "at",
-      "10:15",
+      "ten",
+      "o'clock",
       "tomorrow"
      ],
      "extra": [
       "arrived"
      ],
-     "answer": "The train arrives in Manchester at 10:15 tomorrow.",
+     "answer": "The train arrives in Manchester at ten o'clock tomorrow.",
      "alt": [
-      "Tomorrow the train arrives in Manchester at 10:15.",
-      "The train arrives in Manchester tomorrow at 10:15."
+      "Tomorrow the train arrives in Manchester at ten o'clock.",
+      "The train arrives in Manchester tomorrow at ten o'clock."
      ],
      "why": "По расписанию, даже о завтра: *arrives*.",
      "extraWhy": {
