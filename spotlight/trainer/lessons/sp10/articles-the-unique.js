@@ -361,7 +361,8 @@ window.LESSON = {
     {
      "q": "On the way to Siberia our plane flew over ___ (Urals).",
      "answers": [
-      "the Urals"
+      "the Urals",
+      "the Ural Mountains"
      ],
      "why": "Горная цепь — с *the*: *the Urals*.",
      "wrong": [
@@ -405,7 +406,8 @@ window.LESSON = {
     {
      "q": "Have you ever climbed ___ (Mount Elbrus)?",
      "answers": [
-      "Mount Elbrus"
+      "Mount Elbrus",
+      "Elbrus"
      ],
      "why": "Одна гора — без артикля: *Mount Elbrus*.",
      "wrong": [
