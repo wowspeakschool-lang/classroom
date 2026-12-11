@@ -44,7 +44,7 @@ window.LESSON = {
      ],
      [
       "*have* (= иметь), *fit, suit, resemble, lack*",
-      "This hat {g:suits} you.\nЭта шляпа тебе идёт.\n(не {r:You are suited})"
+      "This hat {g:suits} you.\nЭта шляпа тебе идёт.\n(не {r:is suited})"
      ]
     ]
    },
@@ -83,7 +83,7 @@ window.LESSON = {
     "why": "*fit* — без пассива."
    }
   ],
-  "remember": "Пассив бывает только у глаголов, после которых есть «кого? что?». {r:happen, arrive, disappear, fit, suit, resemble} — {r:без пассива}.",
+  "remember": "{r:Без пассива}: глаголы без «кого? что?» ({r:happen, take place, arrive, disappear}) и глаголы-состояния {r:have, fit, suit, resemble, lack}.",
   "note": "С get часто говорят: get hurt (пораниться), get lost (потеряться), get stuck (застрять), get broken (сломаться).",
   "examples": [
    {
@@ -407,7 +407,7 @@ window.LESSON = {
    "type": "sort",
    "title": "Бывает ли пассив?",
    "say": "Разложи глаголы по столбикам.",
-   "hint": "Пассив бывает, только если после глагола есть «кого? что?». happen, take place, arrive, come, disappear, have (= иметь), fit, suit, resemble — без пассива.",
+   "hint": "Без пассива: глаголы без «кого? что?» (happen, take place, arrive, come, disappear) и глаголы-состояния have (= иметь), fit, suit, resemble, lack.",
    "items": [
     {
      "cols": [
@@ -704,7 +704,7 @@ window.LESSON = {
   {
    "type": "highlight",
    "title": "Глаголы без пассива",
-   "hint": "Пассив бывает, только если после глагола есть «кого? что?». happen, take place, arrive, come, disappear, have (= иметь), fit, suit, resemble — без пассива.",
+   "hint": "Без пассива: глаголы без «кого? что?» (happen, take place, arrive, come, disappear) и глаголы-состояния have (= иметь), fit, suit, resemble, lack.",
    "items": [
     {
      "task": "Нажми на все глаголы, у которых не бывает пассива.",

@@ -126,11 +126,11 @@ window.LESSON = {
    },
    {
     "en": "\"I'll fix it tomorrow,\" said Mum. → Mum said she would fix it the next day.",
-    "ru": "Мама сказала, что починит его завтра."
+    "ru": "Мама сказала, что починит его на следующий день."
    },
    {
     "en": "\"We moved here a year ago,\" said Anna. → Anna said they had moved there a year before.",
-    "ru": "Анна сказала, что они переехали сюда год назад."
+    "ru": "Анна сказала, что они переехали туда за год до этого."
    }
   ]
  },
