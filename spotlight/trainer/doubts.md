@@ -111,3 +111,5 @@
 - sp11 may-might-possibility: в общих истинах («Travelling by bus ___ be cheaper») принимается только can по правилу учебника, хотя may тоже возможно.
 - sp11 passive-tenses: «was carried» в «when we got to…» засчитано ошибкой (нужен процесс в тот момент — was being carried).
 - sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → only might.
+- sp11 uncountable-singular: «Two weeks / ten miles» только с is по правилу учебника; в живой речи бывает и are.
+- sp11 countable-uncountable: breads, milks, flours засчитываются ошибкой (школьная норма), хотя в значении «сорта» встречаются.

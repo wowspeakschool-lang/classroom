@@ -6490,6 +6490,22 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 7 · In days to come",
+     "topics": [
+      {
+       "topic": "Wishes (I wish / If only)",
+       "lessons": [
+        {
+         "id": "sp11-wishes-would",
+         "title": "I wish you would…: If only it would stop!",
+         "href": "lessons/sp11/wishes-would.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Travel",
      "topics": [
       {
@@ -6499,6 +6515,46 @@ window.TRAINER_CATALOG = {
          "id": "sp11-both-either-neither-all-none",
          "title": "Both, either, neither, all, none, whole",
          "href": "lessons/sp11/both-either-neither-all-none.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Countable / Uncountable nouns",
+       "lessons": [
+        {
+         "id": "sp11-countable-uncountable",
+         "title": "Исчисляемые и неисчисляемые: two pens / bread, milk",
+         "href": "lessons/sp11/countable-uncountable.html",
+         "video": true
+        },
+        {
+         "id": "sp11-uncountable-singular",
+         "title": "Bread is…; Ten miles is a long way; a pity",
+         "href": "lessons/sp11/uncountable-singular.html",
+         "video": false
+        },
+        {
+         "id": "sp11-uncountable-traps",
+         "title": "Ловушки: advice, news, luggage; maths, flu; homework",
+         "href": "lessons/sp11/uncountable-traps.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Indefinite pronouns (some-/any-/no-/every-)",
+       "lessons": [
+        {
+         "id": "sp11-indefinite-pronouns",
+         "title": "somebody, anything, nowhere; hardly any",
+         "href": "lessons/sp11/indefinite-pronouns.html",
+         "video": true
+        },
+        {
+         "id": "sp11-indefinite-any-every",
+         "title": "Anyone can come; everybody is…",
+         "href": "lessons/sp11/indefinite-any-every.html",
          "video": false
         }
        ]

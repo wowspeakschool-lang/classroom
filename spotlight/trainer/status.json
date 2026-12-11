@@ -8791,6 +8791,82 @@
     "Reported requests: ask/beg + sb + (not) to-inf",
     "Reported advice: advise + sb + (not) to-inf"
    ]
+  },
+  {
+   "id": "sp11-wishes-would",
+   "grade": 11,
+   "title": "I wish you would…: If only it would stop!",
+   "file": "lessons/sp11/wishes-would.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + would + V — раздражение, просьба изменить поведение",
+    "Wishes: If only vs I wish — эмоциональность"
+   ]
+  },
+  {
+   "id": "sp11-countable-uncountable",
+   "grade": 11,
+   "title": "Исчисляемые и неисчисляемые: two pens / bread, milk",
+   "file": "lessons/sp11/countable-uncountable.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable: различие исчисляемых и неисчисляемых",
+    "Countable / Uncountable: неисчисляемые — еда и жидкости"
+   ]
+  },
+  {
+   "id": "sp11-uncountable-singular",
+   "grade": 11,
+   "title": "Bread is…; Ten miles is a long way; a pity",
+   "file": "lessons/sp11/uncountable-singular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable: неисчисляемые без a/an, глагол в ед. ч.",
+    "Countable / Uncountable: длительность, расстояние, деньги как целое — глагол в ед. ч.",
+    "Countable / Uncountable: исключения с a/an (a help, a pity, a shame)"
+   ]
+  },
+  {
+   "id": "sp11-uncountable-traps",
+   "grade": 11,
+   "title": "Ловушки: advice, news, luggage; maths, flu; homework",
+   "file": "lessons/sp11/uncountable-traps.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Countable / Uncountable: «ловушки» — advice, information, news, furniture, luggage, money",
+    "Countable / Uncountable: группы неисчисляемых — предметы, языки, игры, болезни, явления природы",
+    "Countable / Uncountable: составные неисчисляемые (homework, countryside, housework, seaside)"
+   ]
+  },
+  {
+   "id": "sp11-indefinite-pronouns",
+   "grade": 11,
+   "title": "somebody, anything, nowhere; hardly any",
+   "file": "lessons/sp11/indefinite-pronouns.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: производные — люди, вещи, места (somebody, anything, nowhere)",
+    "Indefinite pronouns: no- вместо not any (глагол утвердительный)",
+    "Indefinite pronouns (some-/any-/no-/every-): hardly any"
+   ]
+  },
+  {
+   "id": "sp11-indefinite-any-every",
+   "grade": 11,
+   "title": "Anyone can come; everybody is…",
+   "file": "lessons/sp11/indefinite-any-every.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Indefinite pronouns: any в утверждении = «любой, неважно кто/что»",
+    "Indefinite pronouns: every + ед. ч.; everybody, everything, everywhere",
+    "Indefinite pronouns: глагол после производных — в ед. ч."
+   ]
   }
  ]
 }

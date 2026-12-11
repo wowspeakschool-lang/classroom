@@ -696,27 +696,27 @@ window.LESSON = {
      ],
      "why": "Перед прилагательным — только a little: a little cold / expensive / noisy / tired.",
      "retry": {
-      "q": "С тремя словами говорят *very few*. С каким — нет?",
+      "q": "Три фразы составлены верно. Какая — с ошибкой?",
       "cards": [
        {
-        "t": "luggage",
+        "t": "a few sleepy",
         "ok": true,
-        "why": "Лишнее: luggage по-английски не считается → *very little* luggage."
+        "why": "Лишнее: перед прилагательным — *a little* sleepy, не a few."
        },
        {
-        "t": "flights",
-        "why": "Подходит: very few flights — очень мало рейсов."
+        "t": "a little hungry",
+        "why": "Верно: a little + прилагательное — «немного голодный»."
        },
        {
-        "t": "seats",
-        "why": "Подходит: very few seats — очень мало мест."
+        "t": "a little late",
+        "why": "Верно: a little + прилагательное — «немного поздно»."
        },
        {
-        "t": "tourists",
-        "why": "Подходит: very few tourists — очень мало туристов."
+        "t": "a little nervous",
+        "why": "Верно: a little + прилагательное — «немного нервничаю»."
        }
       ],
-      "why": "very few flights / seats / tourists. luggage не посчитать — very little."
+      "why": "Перед прилагательным — только a little: a little hungry / late / nervous / sleepy."
      }
     }
    ]

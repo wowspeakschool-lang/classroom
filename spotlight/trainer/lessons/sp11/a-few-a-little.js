@@ -514,7 +514,7 @@ window.LESSON = {
       "lines": [
        {
         "who": 0,
-        "t": "This town is so quiet! There are ___ tourists here.",
+        "t": "This town is so quiet! There are ___ tourists here — almost nobody!",
         "opts": [
          {
           "t": "few",
