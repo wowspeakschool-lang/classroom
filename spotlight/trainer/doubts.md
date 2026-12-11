@@ -68,3 +68,7 @@
 - sp9 prefer-would-rather: «I'd prefer staying» засчитывается ошибкой (норма учебника — I'd prefer + to-inf).
 - sp9 reported-modals: «She said she can't come» — ошибка (урок учит строгому сдвигу).
 - sp9 conditionals-continuous: в задании «Используй Continuous» ответ «had worn» не засчитывается.
+
+## Spotlight 10
+
+- sp10 present-simple-narrative: в памятке и заданиях есть «Here she comes!», «Here come + двое»; в учебнике только «Here comes Elaine!».

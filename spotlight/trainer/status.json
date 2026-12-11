@@ -6176,6 +6176,78 @@
    "subtopics": [
     "Present Perfect vs Past Simple: закончилось в прошлом vs длится до сих пор"
    ]
+  },
+  {
+   "id": "sp10-present-simple-narrative",
+   "grade": 10,
+   "title": "Present Simple: He shoots… he scores! Here comes the bus!",
+   "file": "lessons/sp10/present-simple-narrative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — обзоры, спортивные комментарии, повествование",
+    "Present Simple: значение — восклицания (Here comes …!)"
+   ]
+  },
+  {
+   "id": "sp10-present-continuous-form",
+   "grade": 10,
+   "title": "Present Continuous: am/is/are + V-ing; making, sitting",
+   "file": "lessons/sp10/present-continuous-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: утверждение (am/is/are + V-ing)",
+    "Present Continuous: орфография -ing"
+   ]
+  },
+  {
+   "id": "sp10-present-continuous-uses",
+   "grade": 10,
+   "title": "Present Continuous: now, these days, this week",
+   "file": "lessons/sp10/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)",
+    "Present Continuous: значение — временные ситуации"
+   ]
+  },
+  {
+   "id": "sp10-present-continuous-future",
+   "grade": 10,
+   "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+   "file": "lessons/sp10/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp10-present-continuous-changing",
+   "grade": 10,
+   "title": "Present Continuous: It's getting colder. He's always losing his keys!",
+   "file": "lessons/sp10/present-continuous-changing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
+    "Present Continuous: значение — always + раздражение"
+   ]
+  },
+  {
+   "id": "sp10-present-simple-vs-continuous",
+   "grade": 10,
+   "title": "Present Simple vs Continuous: He usually walks, but this week he's cycling",
+   "file": "lessons/sp10/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация",
+    "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)"
+   ]
   }
  ]
 }

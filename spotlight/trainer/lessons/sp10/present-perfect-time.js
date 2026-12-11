@@ -24,7 +24,7 @@ window.LESSON = {
     [
      "*Период ещё идёт*",
      "{g:today, this morning, this week, this year, so far}",
-     "Mum {b:has had} three coffees {g:today}.\nМама выпила сегодня три кофе."
+     "Mum {b:has had} three coffees {g:today}.\nМама выпила сегодня три чашки кофе."
     ],
     [
      "*Сколько раз, сколько штук*",

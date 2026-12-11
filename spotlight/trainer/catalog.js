@@ -4654,6 +4654,57 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Simple",
+       "lessons": [
+        {
+         "id": "sp10-present-simple-narrative",
+         "title": "Present Simple: He shoots… he scores! Here comes the bus!",
+         "href": "lessons/sp10/present-simple-narrative.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp10-present-continuous-form",
+         "title": "Present Continuous: am/is/are + V-ing; making, sitting",
+         "href": "lessons/sp10/present-continuous-form.html",
+         "video": false
+        },
+        {
+         "id": "sp10-present-continuous-uses",
+         "title": "Present Continuous: now, these days, this week",
+         "href": "lessons/sp10/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-continuous-future",
+         "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+         "href": "lessons/sp10/present-continuous-future.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-continuous-changing",
+         "title": "Present Continuous: It's getting colder. He's always losing his keys!",
+         "href": "lessons/sp10/present-continuous-changing.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp10-present-simple-vs-continuous",
+         "title": "Present Simple vs Continuous: He usually walks, but this week he's cycling",
+         "href": "lessons/sp10/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
