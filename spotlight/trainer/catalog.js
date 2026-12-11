@@ -5301,6 +5301,62 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp10-past-simple-uses",
+         "title": "Past Simple: значения — I got up, had breakfast and left",
+         "href": "lessons/sp10/past-simple-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Continuous",
+       "lessons": [
+        {
+         "id": "sp10-past-continuous",
+         "title": "Past Continuous: I was reading at 6 o'clock",
+         "href": "lessons/sp10/past-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp10-past-continuous-when-while",
+         "title": "Past Continuous: when и while — I was reading when…",
+         "href": "lessons/sp10/past-continuous-when-while.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple vs Past Continuous",
+       "lessons": [
+        {
+         "id": "sp10-past-simple-vs-continuous",
+         "title": "Past Simple или Past Continuous: walked или was walking?",
+         "href": "lessons/sp10/past-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Past Perfect",
+       "lessons": [
+        {
+         "id": "sp10-past-perfect",
+         "title": "Past Perfect: had left — что было раньше",
+         "href": "lessons/sp10/past-perfect.html",
+         "video": true
+        },
+        {
+         "id": "sp10-past-perfect-result",
+         "title": "Past Perfect: результат в прошлом — her eyes were red, she had been crying",
+         "href": "lessons/sp10/past-perfect-result.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

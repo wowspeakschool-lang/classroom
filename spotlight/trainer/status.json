@@ -7061,6 +7061,82 @@
     "Articles: a/an — первое упоминание, значение «один»",
     "Articles: нулевой артикль — мн. ч. и неисчисляемые в общем значении"
    ]
+  },
+  {
+   "id": "sp10-past-simple-uses",
+   "grade": 10,
+   "title": "Past Simple: значения — I got up, had breakfast and left",
+   "file": "lessons/sp10/past-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — завершённые действия без связи с настоящим",
+    "Past Simple: значение — повторяющиеся действия и привычки в прошлом",
+    "Past Simple: значение — последовательные действия"
+   ]
+  },
+  {
+   "id": "sp10-past-continuous",
+   "grade": 10,
+   "title": "Past Continuous: I was reading at 6 o'clock",
+   "file": "lessons/sp10/past-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: утверждение (was/were + V-ing)",
+    "Past Continuous: значение — действие в процессе в момент прошлого",
+    "Past Continuous: значение — фон и атмосфера в рассказе"
+   ]
+  },
+  {
+   "id": "sp10-past-continuous-when-while",
+   "grade": 10,
+   "title": "Past Continuous: when и while — I was reading when…",
+   "file": "lessons/sp10/past-continuous-when-while.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: значение — длительное действие, прерванное другим (when)",
+    "Past Continuous: значение — одновременные действия (while)"
+   ]
+  },
+  {
+   "id": "sp10-past-simple-vs-continuous",
+   "grade": 10,
+   "title": "Past Simple или Past Continuous: walked или was walking?",
+   "file": "lessons/sp10/past-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple vs Past Continuous: прерванное (PC) и прерывающее (PS) действие",
+    "Past Simple vs Past Continuous: последовательные vs одновременные действия",
+    "Past Simple vs Past Continuous: указанное время — завершённое vs в процессе"
+   ]
+  },
+  {
+   "id": "sp10-past-perfect",
+   "grade": 10,
+   "title": "Past Perfect: had left — что было раньше",
+   "file": "lessons/sp10/past-perfect.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect: образование (had + V3)",
+    "Past Perfect: значение — действие до другого действия/момента в прошлом"
+   ]
+  },
+  {
+   "id": "sp10-past-perfect-result",
+   "grade": 10,
+   "title": "Past Perfect: результат в прошлом — her eyes were red, she had been crying",
+   "file": "lessons/sp10/past-perfect-result.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect: значение — завершённое действие с результатом в прошлом",
+    "Past Perfect Continuous: значение — длительное действие с видимым результатом в прошлом",
+    "Past Perfect vs Past Simple: с before/after без разницы"
+   ]
   }
  ]
 }
