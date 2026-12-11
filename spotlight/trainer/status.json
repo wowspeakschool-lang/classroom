@@ -8867,6 +8867,80 @@
     "Indefinite pronouns: every + ед. ч.; everybody, everything, everywhere",
     "Indefinite pronouns: глагол после производных — в ед. ч."
    ]
+  },
+  {
+   "id": "sp11-if-should-inversion",
+   "grade": 11,
+   "title": "If you should… / Should you…: will, would, should после if и условные без if",
+   "file": "lessons/sp11/if-should-inversion.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditional linkers: will/would/should в if-части (просьба, раздражение, сомнение)",
+    "Inversion: условные без if — Should/Were/Had + подлежащее"
+   ]
+  },
+  {
+   "id": "sp11-conditional-2",
+   "grade": 11,
+   "title": "Conditionals Type 2: If I had a car, I would drive",
+   "file": "lessons/sp11/conditional-2.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: форма If + Past Simple — would/could/might + V",
+    "Conditionals Type 2: значение — воображаемая/маловероятная ситуация в настоящем/будущем"
+   ]
+  },
+  {
+   "id": "sp11-conditional-2-were",
+   "grade": 11,
+   "title": "Conditionals Type 2: If I were you…; If he were here…",
+   "file": "lessons/sp11/conditional-2-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: were/was для I, he, she, it",
+    "Conditionals Type 2: If I were you — совет"
+   ]
+  },
+  {
+   "id": "sp11-conditional-3",
+   "grade": 11,
+   "title": "Conditionals Type 3: If I had known, I would have come",
+   "file": "lessons/sp11/conditional-3.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 3: форма If + Past Perfect — would/could/might have + V3",
+    "Conditionals Type 3: значение — нереальная ситуация в прошлом",
+    "Conditionals Type 3: значение — сожаление, критика"
+   ]
+  },
+  {
+   "id": "sp11-conditionals-continuous",
+   "grade": 11,
+   "title": "Conditionals: If it wasn't raining…; If I had been listening…",
+   "file": "lessons/sp11/conditionals-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 2: If + Past Continuous",
+    "Conditionals Type 3: If + Past Perfect Continuous"
+   ]
+  },
+  {
+   "id": "sp11-wishes",
+   "grade": 11,
+   "title": "I wish / If only: I wish I were…, I wish I had known",
+   "file": "lessons/sp11/wishes.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + Past Simple/Continuous — желание изменить настоящее",
+    "Wishes: were вместо was",
+    "Wishes: I wish / If only + Past Perfect — сожаление о прошлом"
+   ]
   }
  ]
 }

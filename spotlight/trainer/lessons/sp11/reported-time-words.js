@@ -908,8 +908,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "Max says he was really happy in his new flat.",
-     "bad": 3,
+     "s": "Max is on the phone. He says he was at the station now.",
+     "bad": 8,
      "fix": [
       "is"
      ],
@@ -929,11 +929,11 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "1": "says — верно: Макс говорит сейчас.",
-      "7": "his — верно: квартира Макса."
+      "6": "says — верно: Макс говорит сейчас.",
+      "11": "station — верно."
      },
      "retry": {
-      "s": "My sister says she wanted a pet rabbit.",
+      "s": "My sister says she wanted a pet rabbit for her next birthday.",
       "bad": 4,
       "fix": [
        "wants"

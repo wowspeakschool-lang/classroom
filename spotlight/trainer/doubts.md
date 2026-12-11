@@ -113,3 +113,4 @@
 - sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → only might.
 - sp11 uncountable-singular: «Two weeks / ten miles» только с is по правилу учебника; в живой речи бывает и are.
 - sp11 countable-uncountable: breads, milks, flours засчитываются ошибкой (школьная норма), хотя в значении «сорта» встречаются.
+- sp11 conditional-2-were / wishes: was с I/he/she/it после if принимается наравне с were (в учебнике допустимы оба); If I were you подан как устойчивая фраза совета.

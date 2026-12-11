@@ -6500,6 +6500,57 @@ window.TRAINER_CATALOG = {
          "title": "I wish you would…: If only it would stop!",
          "href": "lessons/sp11/wishes-would.html",
          "video": false
+        },
+        {
+         "id": "sp11-wishes",
+         "title": "I wish / If only: I wish I were…, I wish I had known",
+         "href": "lessons/sp11/wishes.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditional linkers",
+       "lessons": [
+        {
+         "id": "sp11-if-should-inversion",
+         "title": "If you should… / Should you…: will, would, should после if и условные без if",
+         "href": "lessons/sp11/if-should-inversion.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 2)",
+       "lessons": [
+        {
+         "id": "sp11-conditional-2",
+         "title": "Conditionals Type 2: If I had a car, I would drive",
+         "href": "lessons/sp11/conditional-2.html",
+         "video": true
+        },
+        {
+         "id": "sp11-conditional-2-were",
+         "title": "Conditionals Type 2: If I were you…; If he were here…",
+         "href": "lessons/sp11/conditional-2-were.html",
+         "video": false
+        },
+        {
+         "id": "sp11-conditionals-continuous",
+         "title": "Conditionals: If it wasn't raining…; If I had been listening…",
+         "href": "lessons/sp11/conditionals-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 3)",
+       "lessons": [
+        {
+         "id": "sp11-conditional-3",
+         "title": "Conditionals Type 3: If I had known, I would have come",
+         "href": "lessons/sp11/conditional-3.html",
+         "video": true
         }
        ]
       }
