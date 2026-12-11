@@ -622,7 +622,7 @@ window.LESSON = {
          },
          {
           "t": "did invented",
-          "why": "*did* не нужен, а после него и так не было бы -ed. Правильно: *who invented*."
+          "why": "*did* в косвенном вопросе не ставят (и после did не бывает -ed). Правильно: *who invented*."
          }
         ]
        }
