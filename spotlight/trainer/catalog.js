@@ -5468,6 +5468,62 @@ window.TRAINER_CATALOG = {
        ]
       }
      ]
+    },
+    {
+     "module": "Module 8 · Technology",
+     "topics": [
+      {
+       "topic": "Relative pronouns / Relative clauses",
+       "lessons": [
+        {
+         "id": "sp10-relative-clauses-non-defining",
+         "title": "Relative clauses с запятыми: My laptop, which…; with whom, on which",
+         "href": "lessons/sp10/relative-clauses-non-defining.html",
+         "video": false
+        },
+        {
+         "id": "sp10-relative-clauses-more",
+         "title": "Relative clauses: …, which surprised me; most of whom; whose / of which",
+         "href": "lessons/sp10/relative-clauses-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech",
+       "lessons": [
+        {
+         "id": "sp10-reported-speech",
+         "title": "Reported Speech: He said (that) he was busy — шаг назад, now → then",
+         "href": "lessons/sp10/reported-speech.html",
+         "video": false
+        },
+        {
+         "id": "sp10-reported-speech-no-shift",
+         "title": "Reported Speech без шага назад: He says he is…; water boils at 100°C",
+         "href": "lessons/sp10/reported-speech-no-shift.html",
+         "video": false
+        },
+        {
+         "id": "sp10-say-tell",
+         "title": "say или tell: told me, said to me, talk about, tell the truth",
+         "href": "lessons/sp10/say-tell.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech: modal verbs",
+       "lessons": [
+        {
+         "id": "sp10-reported-modals",
+         "title": "Reported Speech: can → could, may → might, will / shall → would",
+         "href": "lessons/sp10/reported-modals.html",
+         "video": false
+        }
+       ]
+      }
+     ]
     }
    ]
   },

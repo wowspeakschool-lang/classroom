@@ -678,7 +678,7 @@ window.LESSON = {
    "type": "fix",
    "title": "Найди ошибку и исправь",
    "say": "В каждом предложении одна ошибка: нажми на неё и впиши правильное слово.",
-   "hint": "Время здесь менять было не нужно: says (сейчас) или вечная истина.",
+   "hint": "После *says* (сейчас) время не меняется — ни is, ни will.",
    "items": [
     {
      "s": "My brother says he was bored right now.",
@@ -719,40 +719,40 @@ window.LESSON = {
      }
     },
     {
-     "s": "The teacher told us that water had boiled at 100°C.",
-     "bad": 6,
+     "s": "Kate says she would come to the party tonight.",
+     "bad": 3,
      "fix": [
-      "boils"
+      "will"
      ],
-     "why": "Это правда всегда — время не меняем: water *boils*.",
+     "why": "*says* — время не меняется: Кейт сказала «I *will* come» → she *will* come.",
      "wrong": [
       {
        "a": [
-        "boil"
+        "shall"
        ],
-       "why": "Water — «она»: *boils*."
+       "why": "shall с she не ставят. Было will — так и остаётся: *will*."
       }
      ],
      "pick": {
-      "2": "*told us* — верно: told + кому."
+      "8": "*tonight* — верно: после says слова времени тоже не меняются."
      },
      "retry": {
-      "s": "Our science teacher said that the Earth had gone round the Sun.",
-      "bad": 7,
+      "s": "Dad says he would be home late today.",
+      "bad": 3,
       "fix": [
-       "goes"
+       "will"
       ],
-      "why": "Это правда всегда — время не меняем: the Earth *goes* round the Sun.",
+      "why": "*says* — время не меняется: папа сказал «I *will* be late» → he *will* be late.",
       "wrong": [
        {
         "a": [
-         "go"
+         "shall"
         ],
-        "why": "The Earth — «она»: *goes*."
+        "why": "shall с he не ставят. Было will — так и остаётся: *will*."
        }
       ],
       "pick": {
-       "3": "*said* — верно."
+       "7": "*today* — верно: после says слова времени тоже не меняются."
       }
      }
     }

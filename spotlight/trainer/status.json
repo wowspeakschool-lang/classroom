@@ -7281,6 +7281,83 @@
    "subtopics": [
     "Determiners (every/each): each (one) of / every one of"
    ]
+  },
+  {
+   "id": "sp10-relative-clauses-non-defining",
+   "grade": 10,
+   "title": "Relative clauses с запятыми: My laptop, which…; with whom, on which",
+   "file": "lessons/sp10/relative-clauses-non-defining.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: defining vs non-defining (запятые, без that)",
+    "Relative clauses: that не после запятой и не после предлога"
+   ]
+  },
+  {
+   "id": "sp10-relative-clauses-more",
+   "grade": 10,
+   "title": "Relative clauses: …, which surprised me; most of whom; whose / of which",
+   "file": "lessons/sp10/relative-clauses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: which, относящееся ко всему предложению",
+    "Relative clauses: of which / whose для предметов",
+    "Relative clauses: some of / most of + whom/which/whose"
+   ]
+  },
+  {
+   "id": "sp10-reported-speech",
+   "grade": 10,
+   "title": "Reported Speech: He said (that) he was busy — шаг назад, now → then",
+   "file": "lessons/sp10/reported-speech.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: прямая vs косвенная речь, that можно опустить",
+    "Reported Speech: сдвиг времён (Present → Past, Past → Past Perfect, will → would)",
+    "Reported Speech: слова времени и места (now → then, yesterday → the day before…)"
+   ]
+  },
+  {
+   "id": "sp10-reported-speech-no-shift",
+   "grade": 10,
+   "title": "Reported Speech без шага назад: He says he is…; water boils at 100°C",
+   "file": "lessons/sp10/reported-speech-no-shift.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: без сдвига времён — вводящий глагол в настоящем (up-to-date reporting)",
+    "Reported Speech: без сдвига времён — общие истины, условные 2/3 типа, wish, сразу после сказанного"
+   ]
+  },
+  {
+   "id": "sp10-say-tell",
+   "grade": 10,
+   "title": "say или tell: told me, said to me, talk about, tell the truth",
+   "file": "lessons/sp10/say-tell.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: say vs tell (say to sb, tell sb)",
+    "Reported Speech: say + to-inf; speak/talk about (не say about)",
+    "Reported Speech: устойчивые сочетания с say/tell/ask"
+   ]
+  },
+  {
+   "id": "sp10-reported-modals",
+   "grade": 10,
+   "title": "Reported Speech: can → could, may → might, will / shall → would",
+   "file": "lessons/sp10/reported-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: will/shall → would",
+    "Reported Speech: modal verbs: shall → should / would / offered",
+    "Reported Speech: modal verbs: can → could / would be able to",
+    "Reported Speech: modal verbs: may → might/could"
+   ]
   }
  ]
 }

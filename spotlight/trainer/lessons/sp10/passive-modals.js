@@ -23,7 +23,7 @@ window.LESSON = {
     ],
     [
      "have to",
-     "{b:has to be} + V3",
+     "{b:has / have\nto be} + V3",
      "The stage {b:has to be cleaned}.\nСцену нужно убрать."
     ],
     [
