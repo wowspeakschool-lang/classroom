@@ -1208,8 +1208,14 @@ window.LESSON = {
       "extraWhy": {
        "by": "by не нужен: и так ясно, что поймала полиция."
       },
-      "other": "Начни с The thief …"
-     }
+      "other": "Начни с The thief …",
+      "alt": [
+       "An hour later the thief was caught."
+      ]
+     },
+     "alt": [
+      "At the cinema my phone was stolen."
+     ]
     }
    ]
   }

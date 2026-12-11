@@ -240,7 +240,7 @@ window.LESSON = {
       34
      ],
      "notes": {
-      "4": "Верно: If he feels worse tomorrow*,* he will stay… — if-часть впереди.",
+      "4": "Верно: If Nick feels worse tomorrow*,* he will stay… — if-часть впереди.",
       "24": "Верно: When you have a cold*,* you need… — when-часть впереди.",
       "34": "Верно: If you see Nick*,* tell him… — if-часть впереди.",
       "1": "Запятая после Nick не нужна: часть с if ещё не закончилась — If Nick feels worse tomorrow*,*…",
@@ -258,7 +258,7 @@ window.LESSON = {
        31
       ],
       "notes": {
-       "5": "Верно: If it still hurts tomorrow*,* she will… — if-часть впереди.",
+       "5": "Верно: If Emma's ankle still hurts tomorrow*,* she will… — if-часть впереди.",
        "23": "Верно: When you hurt your ankle*,* you need… — when-часть впереди.",
        "31": "Верно: If you see Emma*,* give her… — if-часть впереди.",
        "2": "Запятая после ankle не нужна: часть с if ещё не закончилась — If Emma's ankle still hurts tomorrow*,*…",

@@ -597,7 +597,7 @@ window.LESSON = {
          },
          {
           "t": "won't never",
-          "why": "*never* уже значит «никогда не» — won't лишнее: *will never*."
+          "why": "*never* уже значит «никогда не» — второе «не» лишнее: вместо won't нужно *will never*."
          }
         ]
        },
@@ -620,7 +620,7 @@ window.LESSON = {
          },
          {
           "t": "can't never",
-          "why": "*never* уже значит «никогда не» — can't лишнее: *can never*."
+          "why": "*never* уже значит «никогда не» — второе «не» лишнее: вместо can't нужно *can never*."
          }
         ]
        },

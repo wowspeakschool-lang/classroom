@@ -150,9 +150,9 @@ window.LESSON = {
         "why": "*are used to getting* — «привыкли»."
        },
        {
-        "t": "She got used to the cold weather in a week.",
+        "t": "She'll soon get used to the cold weather.",
         "c": 2,
-        "why": "*got used to* — «привыкла» (процесс закончился)."
+        "why": "*will get used to* — «привыкнет»."
        }
       ],
       "why": "Нет be / get — «раньше». be used to — «привык». get used to (getting, got, will get) — «привыкаю, привыкну»."
@@ -523,7 +523,7 @@ window.LESSON = {
       },
       {
        "t": "used to living",
-       "why": "Без be после used to — глагол без -ing: *used to live*."
+       "why": "Без be перед used to — глагол без -ing: *used to live*."
       }
      ],
      "retry": {
@@ -540,7 +540,7 @@ window.LESSON = {
        },
        {
         "t": "used to selling",
-        "why": "Без be после used to — глагол без -ing: *used to sell*."
+        "why": "Без be перед used to — глагол без -ing: *used to sell*."
        }
       ]
      }

@@ -203,7 +203,7 @@ window.LESSON = {
       },
       {
        "t": "are",
-       "why": "По-русски «всё дешёвое», и everything — как it: *is*."
+       "why": "everything — «всё» как одно целое, как it: *is*, не are."
       }
      ],
      "retry": {
@@ -456,7 +456,7 @@ window.LESSON = {
       "lines": [
        {
         "who": 1,
-        "t": "Welcome to the castle! ___ can take photos here, it's free.",
+        "t": "Welcome to the castle! ___ can take photos here. It's free.",
         "opts": [
          {
           "t": "Anyone",
@@ -534,7 +534,7 @@ window.LESSON = {
   },
   {
    "type": "sort",
-   "title": "is или are?",
+   "title": "is / are или has / have?",
    "say": "Разложи предложения: какой глагол нужен в пропуске?",
    "hint": "everybody, nobody, something… — как he: is. Много людей или вещей (my friends, the shops) — are.",
    "items": [

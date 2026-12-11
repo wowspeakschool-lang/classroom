@@ -681,7 +681,8 @@ window.LESSON = {
      ],
      "answer": "Sarah usually does her homework after dinner.",
      "alt": [
-      "Usually Sarah does her homework after dinner."
+      "Usually Sarah does her homework after dinner.",
+      "After dinner Sarah usually does her homework."
      ],
      "why": "Привычный порядок дня: *usually does* (she: do → does).",
      "extraWhy": {

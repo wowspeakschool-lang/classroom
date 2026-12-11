@@ -91,7 +91,7 @@ window.LESSON = {
    {
     "bad": "Are you remember Kate?",
     "good": "Do you remember Kate?",
-    "why": "Вопрос — через *do / does*, без -ing."
+    "why": "remember — состояние: вопрос через *do / does*, а не через are."
    },
    {
     "bad": "Look! Dad is taste the soup.",
@@ -100,7 +100,7 @@ window.LESSON = {
    }
   ],
   "remember": "Считаю, знаю, помню, люблю, хочу, у меня есть, принадлежит, стоит → {b:без -ing}. А обдумываю, обедаю, встречаюсь, пробую, нюхаю, выступаю — это *действия*, тут {o:-ing} можно.",
-  "note": "fit тоже бывает двух видов: These jeans {b:fit} me (подходят по размеру) — They{o:'re fitting} a new door (устанавливают).",
+  "note": "fit тоже бывает двух видов: These jeans {b:fit} me (подходят по размеру) — They{o:'re fitting} a new door (устанавливают). А look, feel, enjoy иногда бывают с -ing — об этом следующий урок.",
   "examples": [
    {
     "en": "I believe that true friends are always honest with each other.",
@@ -380,7 +380,8 @@ window.LESSON = {
       "q": "My friend Liz ___ (have) long curly hair and freckles.",
       "answers": [
        "has",
-       "has got"
+       "has got",
+       "'s got"
       ],
       "why": "Здесь *have* = «иметь» (о внешности) — это состояние. Поэтому Present Simple: *has*.",
       "wrong": [
@@ -739,18 +740,18 @@ window.LESSON = {
      "why": "Глаголы состояния (loves, believes, prefers, wants, belongs) стоят в Present Simple. Действия (writing, having tea, wearing) — в Continuous.",
      "retry": {
       "task": "Нажми на все глаголы состояния.",
-      "text": "Beth hates noisy parties, but she loves music. At the moment she is playing the piano. Laurie is listening, and he understands her. He owns the big house next door.",
+      "text": "Beth hates noisy parties, but she loves music. At the moment she is playing the piano. Laurie is listening, and he understands her. His grandfather owns the big house next door.",
       "ok": [
        1,
        6,
        21,
-       24
+       25
       ],
       "notes": {
        "1": "*hates* — ненавидит: чувства.",
        "6": "*loves* — любит: чувства.",
        "21": "*understands* — понимает: мысли.",
-       "24": "*owns* — владеет: глагол состояния.",
+       "25": "*owns* — владеет (дедушка Лори): глагол состояния.",
        "13": "*is playing* — играет: это действие.",
        "18": "*is listening* — слушает: это действие (в отличие от hear — слышать)."
       },

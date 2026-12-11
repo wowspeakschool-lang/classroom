@@ -184,8 +184,8 @@ window.LESSON = {
      "pairs": [
       {
        "l": "We had been waiting at the airport for five hours",
-       "r": "when they told us the flight was cancelled.",
-       "why": "Ждали пять часов — и тут объявили, что рейс отменили."
+       "r": "when they finally called our flight.",
+       "why": "Ждали пять часов — и наконец объявили посадку."
       },
       {
        "l": "Sam had been swimming for only ten minutes",
@@ -603,7 +603,8 @@ window.LESSON = {
      "src": "They had been walking for hours.",
      "task": "Спроси, как долго: How long …?",
      "answers": [
-      "How long had they been walking?"
+      "How long had they been walking?",
+      "How long had they been walking for?"
      ],
      "why": "How long + *had they been walking*?",
      "wrong": [
@@ -631,7 +632,8 @@ window.LESSON = {
       "src": "She had been working at the hotel for years.",
       "task": "Спроси, как долго: How long …?",
       "answers": [
-       "How long had she been working at the hotel?"
+       "How long had she been working at the hotel?",
+       "How long had she been working at the hotel for?"
       ],
       "why": "How long + *had she been working* at the hotel?",
       "wrong": [
@@ -800,8 +802,14 @@ window.LESSON = {
       "extraWhy": {
        "for": "the morning — момент начала → *since*, не for."
       },
-      "other": "Начни с They had been walking …"
-     }
+      "other": "Начни с They had been walking …",
+      "alt": [
+       "When they saw the village, they had been walking since the morning."
+      ]
+     },
+     "alt": [
+      "When the storm started, we had been swimming for an hour."
+     ]
     }
    ]
   },

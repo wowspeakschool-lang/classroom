@@ -187,7 +187,7 @@ window.LESSON = {
       },
       {
        "l": "How many people were on the beach?",
-       "r": "Not many. The water was too cold to swim.",
+       "r": "Not many. The water was too cold to swim in.",
        "why": "people можно посчитать; вода холодная → *Not many*."
       },
       {
@@ -483,7 +483,7 @@ window.LESSON = {
          },
          {
           "t": "A lot",
-          "why": "A lot — «много». А было ледяно → *Very little*."
+          "why": "A lot — «много». А было ужасно холодно → *Very little*."
          }
         ]
        },
@@ -652,7 +652,7 @@ window.LESSON = {
     },
     {
      "src": "— How much money did you spend? — I spent a lot of money.",
-     "task": "Ответь коротко, без слова money (2 слова).",
+     "task": "Ответь коротко, без слова money (1–2 слова).",
      "answers": [
       "A lot.",
       "Lots."
@@ -833,7 +833,10 @@ window.LESSON = {
       "extraWhy": {
        "of": "Слова после lots нет → *of* не нужно."
       },
-      "other": "Начни с There's always lots …"
+      "other": "Начни с There's always lots …",
+      "alt": [
+       "In this town there's always lots going on."
+      ]
      }
     }
    ]

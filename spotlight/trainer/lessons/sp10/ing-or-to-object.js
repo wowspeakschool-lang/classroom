@@ -23,7 +23,7 @@ window.LESSON = {
      "They allow {p:us} {b:to pay} by card.\nНам разрешают платить картой."
     ],
     [
-     "Нет кто",
+     "Нет кого",
      "allow + V{o:‑ing}",
      "They allow {o:paying} by card.\nЗдесь можно платить картой."
     ],
@@ -147,9 +147,9 @@ window.LESSON = {
        "why": "Пассив (*are encouraged*) — только *to use*."
       },
       {
-       "t": "The bank requires … (fill in) a form.",
+       "t": "The museum doesn't permit … (use) flash.",
        "c": 1,
-       "why": "«Кого» нет: requires *filling in*."
+       "why": "«Кого» нет: doesn't permit *using*."
       }
      ],
      "why": "Есть «кто» после advise / allow / encourage / permit / require или пассив — to + V. «Кого» нет — V-ing.",
@@ -666,20 +666,20 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Great! I'd be afraid ___ mistakes in a new job.",
+        "t": "Great! I'd be afraid ___ the orders in a new job.",
         "opts": [
          {
-          "t": "of making",
+          "t": "of forgetting",
           "why": "Боялась бы, что это случится, — *afraid of + -ing*.",
           "ok": true
          },
          {
-          "t": "to make",
-          "why": "*afraid to* — «не решаюсь сделать». Ошибки нарочно не делают: *afraid of making*."
+          "t": "to forget",
+          "why": "*afraid to* — «не решаюсь сделать». Забывают не нарочно: *afraid of forgetting*."
          },
          {
-          "t": "of make",
-          "why": "После *of* — глагол с *-ing*: *of making*."
+          "t": "of forget",
+          "why": "После *of* — глагол с *-ing*: *of forgetting*."
          }
         ]
        },
@@ -761,7 +761,7 @@ window.LESSON = {
        },
        {
         "t": "I was afraid of missing the bus.",
-        "why": "Верно: боялся, что опоздаю на автобус, — *afraid of -ing*."
+        "why": "Верно: боялся, что опоздает на автобус, — *afraid of -ing*."
        }
       ],
       "why": "Есть «кто» — to V; «кого» нет — V-ing; пассив — to V; после for / of — V-ing."

@@ -1195,7 +1195,7 @@ window.LESSON = {
     {
      "ru": "Боюсь, ваза разбита.",
      "words": [
-      "i'm",
+      "I'm",
       "afraid",
       "the",
       "vase",
@@ -1215,7 +1215,7 @@ window.LESSON = {
      "retry": {
       "ru": "Боюсь, всё печенье съедено.",
       "words": [
-       "i'm",
+       "I'm",
        "afraid",
        "all",
        "the",

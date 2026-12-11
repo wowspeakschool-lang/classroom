@@ -87,7 +87,7 @@ window.LESSON = {
    },
    {
     "en": "She can recycle almost everything.",
-    "ru": "Она умеет перерабатывать почти всё."
+    "ru": "Она может сдать на переработку почти всё."
    },
    {
     "en": "Factories mustn't pollute the rivers.",

@@ -413,7 +413,7 @@ window.LESSON = {
         "from",
         "over"
        ],
-       "why": "Здесь нужно *to*: prefer swimming *to* running."
+       "why": "Нужно *to*: prefer swimming *to* running. (prefer … over … бывает в разговоре, но правило учебника — to.)"
       }
      ],
      "other": "Одно короткое слово: «чем».",
@@ -435,7 +435,7 @@ window.LESSON = {
          "from",
          "over"
         ],
-        "why": "Здесь нужно *to*: prefer tea *to* coffee."
+        "why": "Нужно *to*: prefer tea *to* coffee. (prefer … over … бывает в разговоре, но правило учебника — to.)"
        }
       ],
       "other": "Одно короткое слово: «чем»."
@@ -715,7 +715,7 @@ window.LESSON = {
         "from",
         "over"
        ],
-       "why": "Нужно *to*: prefer basketball *to* volleyball."
+       "why": "Нужно *to*: prefer basketball *to* volleyball. (prefer … over … бывает в разговоре, но правило учебника — to.)"
       }
      ],
      "pick": {
@@ -735,7 +735,7 @@ window.LESSON = {
          "from",
          "over"
         ],
-        "why": "Нужно *to*: prefers cats *to* dogs."
+        "why": "Нужно *to*: prefers cats *to* dogs. (prefer … over … бывает в разговоре, но правило учебника — to.)"
        }
       ],
       "pick": {

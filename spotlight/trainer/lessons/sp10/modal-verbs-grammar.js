@@ -897,7 +897,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "No, we ___. Look at the sign: «Do not feed the animals».",
+       "t": "No, we ___. Look at the sign: 'Do not feed the animals'.",
        "opts": [
         {
          "t": "can't",
@@ -1024,7 +1024,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "He might ___ the bags to the truck.",
+        "t": "He might ___ the bags to the van.",
         "opts": [
          {
           "t": "be carrying",
@@ -1134,7 +1134,7 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Они, наверное, сейчас сажают деревья.",
+     "ru": "Они, возможно, сейчас сажают деревья.",
      "words": [
       "they",
       "might",

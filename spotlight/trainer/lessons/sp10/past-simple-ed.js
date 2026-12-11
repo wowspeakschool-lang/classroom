@@ -43,7 +43,7 @@ window.LESSON = {
      "stop → sto{o:pped}\nостановился"
     ],
     [
-     "-l",
+     "одна гласная + l",
      "l {o:удваиваем} + ed",
      "travel → trave{o:lled}\nпутешествовал"
     ]

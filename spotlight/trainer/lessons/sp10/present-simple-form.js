@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Present Simple",
  "title": "Present Simple: he works, she watches, it flies",
  "memo": {
-  "rule": "Present Simple — просто глагол. Если речь об *одном* человеке или предмете (he / she / it, Tom, my mum) — добавляем *-s*.",
+  "rule": "Present Simple — просто глагол. Если речь об *одном* человеке или предмете (he / she / it, Tom, my mum — но не I и не you), добавляем *-s*.",
   "table": {
    "head": [
     "",

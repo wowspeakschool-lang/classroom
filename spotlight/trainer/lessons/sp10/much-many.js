@@ -587,7 +587,7 @@ window.LESSON = {
        "a": [
         "How many photos did you took?"
        ],
-       "why": "После did глагол без -ed: did you *take*."
+       "why": "После did — начальная форма: did you *take*."
       }
      ],
      "other": "Нужно: How many photos did you take?",

@@ -970,9 +970,9 @@ window.LESSON = {
     {
      "pairs": [
       {
-       "l": "Would you like to go out tonight?",
-       "r": "Thanks, but I'd rather stay in.",
-       "why": "Зовут гулять — отвечает, что лучше останется дома."
+       "l": "Shall we go out tonight or stay in?",
+       "r": "I'd rather stay in — I'm tired.",
+       "why": "Спрашивают, пойти гулять или остаться дома, — отвечает, что лучше останется дома."
       },
       {
        "l": "Tea or coffee?",
@@ -998,9 +998,9 @@ window.LESSON = {
      "retry": {
       "pairs": [
        {
-        "l": "Would you like to play tennis?",
+        "l": "Shall we play tennis or go swimming?",
         "r": "I'd rather go swimming.",
-        "why": "Зовут в теннис — лучше поплавать."
+        "why": "Предлагают теннис или бассейн — лучше поплавать."
        },
        {
         "l": "Pizza or pasta?",

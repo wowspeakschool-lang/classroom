@@ -1048,7 +1048,8 @@ window.LESSON = {
       "bad": 2,
       "fix": [
        "ache",
-       "are aching"
+       "are aching",
+       "'re aching"
       ],
       "why": "*My legs* — их много: без -s, *My legs ache* (или *are aching*).",
       "wrong": [
@@ -1127,7 +1128,7 @@ window.LESSON = {
      },
      "other": "Начни с How are you + глагол с -ing.",
      "retry": {
-      "ru": "У меня болит спина после тренировки.",
+      "ru": "У меня болит спина после футбольной тренировки.",
       "words": [
        "My",
        "back",

@@ -486,7 +486,7 @@ window.LESSON = {
         "brief": "«Если бы не начиналась рано» — значит, рано."
        },
        {
-        "s": "Max can sleep long in the mornings.",
+        "s": "Max can sleep late in the mornings.",
         "ok": false,
         "why": "I *could sleep* longer — «мог бы спать дольше». Значит, сейчас *не может*.",
         "brief": "«Мог бы спать дольше» — значит, не может."

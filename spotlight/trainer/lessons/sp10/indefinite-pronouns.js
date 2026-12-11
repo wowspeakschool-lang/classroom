@@ -310,7 +310,7 @@ window.LESSON = {
        "a": [
         "nothing"
        ],
-       "why": "nothing — «ничего», вещь. Дверь открывает человек → nobody."
+       "why": "nothing — «ничего», вещь. А ответить может только человек → nobody."
       }
      ],
      "other": "Нужно слово «никто»: no- + -body.",
@@ -719,7 +719,7 @@ window.LESSON = {
          "We buy nothing at the market.",
          "We didn't bought nothing at the market."
         ],
-        "why": "didn't убрали — прошедшее время остаётся: buy → *bought*."
+        "why": "Без didn't прошедшее время показывает сам глагол: buy → *bought*. И не два «не»: bought *nothing*."
        },
        {
         "a": [

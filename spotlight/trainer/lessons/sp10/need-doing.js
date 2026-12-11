@@ -356,24 +356,24 @@ window.LESSON = {
      }
     },
     {
-     "q": "Water is coming through the ceiling. The roof requires ___ (repair).",
+     "q": "Water is coming through the ceiling. The roof requires ___ (fix).",
      "answers": [
-      "repairing",
-      "to be repaired"
+      "fixing",
+      "to be fixed"
      ],
-     "why": "С вещью (крышей) надо что-то сделать: requires *repairing* или *to be repaired*.",
+     "why": "С вещью (крышей) надо что-то сделать: requires *fixing* или *to be fixed*.",
      "wrong": [
       {
        "a": [
-        "to repair"
+        "to fix"
        ],
-       "why": "Крыша сама ничего не чинит: *repairing* или *to be repaired*."
+       "why": "Крыша сама ничего не чинит: *fixing* или *to be fixed*."
       },
       {
        "a": [
-        "repair"
+        "fix"
        ],
-       "why": "После *require* голый глагол нельзя: *repairing* или *to be repaired*."
+       "why": "После *require* голый глагол нельзя: *fixing* или *to be fixed*."
       }
      ],
      "other": "С вещью — V-ing или to be + V3.",
@@ -542,7 +542,7 @@ window.LESSON = {
     },
     {
      "src": "Somebody needs to repair the washing machine.",
-     "task": "Начни с вещи: The washing machine needs…",
+     "task": "Начни с вещи: The washing machine needs… (дальше -ing или to be + V3)",
      "answers": [
       "The washing machine needs repairing.",
       "The washing machine needs to be repaired."
@@ -565,7 +565,7 @@ window.LESSON = {
      "other": "Начни: The washing machine needs … + -ing (или to be + V3).",
      "retry": {
       "src": "Somebody needs to cut the grass.",
-      "task": "Начни с вещи: The grass needs…",
+      "task": "Начни с вещи: The grass needs… (дальше -ing или to be + V3)",
       "answers": [
        "The grass needs cutting.",
        "The grass needs to be cut."

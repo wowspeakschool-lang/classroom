@@ -121,7 +121,7 @@ window.LESSON = {
       },
       {
        "t": "was taken place",
-       "why": "У *take place* пассива нет: нельзя «провести» сам концерт. Правильно: *took place*."
+       "why": "У *take place* пассива нет: «состояться» — это не то, что делают с чем-то. Правильно: *took place*."
       },
       {
        "t": "is taken place",
@@ -273,7 +273,7 @@ window.LESSON = {
         "a": [
          "Every student sent an invitation."
         ],
-        "why": "Получилось, что ученики сами отправили. А отправили им: *was sent*."
+        "why": "Получилось, что каждый ученик сам отправил приглашение. А отправили ему: *was sent*."
        },
        {
         "a": [
@@ -418,7 +418,7 @@ window.LESSON = {
       {
        "t": "give",
        "c": 0,
-       "why": "give кого-то что-то: I was given a ticket."
+       "why": "give кому-то что-то: I was given a ticket."
       },
       {
        "t": "send",
@@ -1072,7 +1072,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "A prize was given for the best dancer.",
+     "s": "A prize was given at the best dancer.",
      "bad": 4,
      "fix": [
       "to"

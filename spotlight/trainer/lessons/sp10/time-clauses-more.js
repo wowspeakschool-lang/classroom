@@ -676,7 +676,10 @@ window.LESSON = {
      "task": "Начни так: When I …",
      "answers": [
       "When I finish my exams, I'll go on holiday.",
-      "When I finish my exams, I will go on holiday."
+      "When I finish my exams, I will go on holiday.",
+      "When I've finished my exams, I'll go on holiday.",
+      "When I have finished my exams, I'll go on holiday.",
+      "When I have finished my exams, I will go on holiday."
      ],
      "why": "when = «когда (как только)» — союз: *finish* без will. will остаётся во второй части: *I'll go*.",
      "wrong": [
@@ -695,7 +698,10 @@ window.LESSON = {
       "task": "Начни так: When I …",
       "answers": [
        "When I leave school, I'll study medicine.",
-       "When I leave school, I will study medicine."
+       "When I leave school, I will study medicine.",
+       "When I've left school, I'll study medicine.",
+       "When I have left school, I'll study medicine.",
+       "When I have left school, I will study medicine."
       ],
       "why": "when = «когда (как только)» — союз: *leave* без will. will остаётся во второй части: *I'll study*.",
       "wrong": [
@@ -873,10 +879,10 @@ window.LESSON = {
         "brief": "Союз времени — get."
        },
        {
-        "s": "Nobody knows when the new teacher arrives tomorrow.",
+        "s": "Nobody knows when the rain stops.",
         "ok": false,
-        "why": "Nobody knows when = «никто не знает, когда?» — скрытый вопрос: *will arrive*.",
-        "brief": "Скрытый вопрос — will arrive."
+        "why": "Nobody knows when = «никто не знает, когда?» — скрытый вопрос: *will stop*.",
+        "brief": "Скрытый вопрос — will stop."
        },
        {
         "s": "If you miss the bus, you'll be late for school.",

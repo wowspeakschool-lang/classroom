@@ -192,29 +192,29 @@ window.LESSON = {
      "retry": {
       "pairs": [
        {
-        "l": "Ann looks after sick people in a hospital.",
-        "r": "She works as a nurse.",
-        "why": "Ухаживает за больными в больнице — *nurse*, медсестра."
+        "l": "Yuki comes from Tokyo.",
+        "r": "She speaks Japanese.",
+        "why": "Токио — Япония: *Japanese*."
        },
        {
-        "l": "Tom repairs cars.",
-        "r": "He works as a mechanic.",
-        "why": "Чинит машины — *mechanic*, механик."
+        "l": "Pedro comes from Lisbon.",
+        "r": "He speaks Portuguese.",
+        "why": "Лиссабон — Португалия: *Portuguese*."
        },
        {
-        "l": "Lisa teaches children at school.",
-        "r": "She works as a teacher.",
-        "why": "Учит детей в школе — *teacher*."
+        "l": "Eleni comes from Athens.",
+        "r": "She speaks Greek.",
+        "why": "Афины — Греция: *Greek*."
        },
        {
-        "l": "Mike cooks in a restaurant.",
-        "r": "He works as a chef.",
-        "why": "Готовит в ресторане — *chef*, повар."
+        "l": "Li comes from Beijing.",
+        "r": "He speaks Chinese.",
+        "why": "Пекин — Китай: *Chinese*."
        },
        {
-        "l": "Kate looks after sick animals.",
-        "r": "She works as a vet.",
-        "why": "Лечит животных — *vet*, ветеринар."
+        "l": "Olga comes from Moscow.",
+        "r": "She speaks Russian.",
+        "why": "Москва — Россия: *Russian*."
        }
       ]
      }
