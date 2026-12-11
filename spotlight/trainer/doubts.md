@@ -114,3 +114,4 @@
 - sp11 uncountable-singular: «Two weeks / ten miles» только с is по правилу учебника; в живой речи бывает и are.
 - sp11 countable-uncountable: breads, milks, flours засчитываются ошибкой (школьная норма), хотя в значении «сорта» встречаются.
 - sp11 conditional-2-were / wishes: was с I/he/she/it после if принимается наравне с were (в учебнике допустимы оба); If I were you подан как устойчивая фраза совета.
+- sp11 much-many / inversion-negative / very-few-little: верные по-английски a lot of, обычный порядок слов, ответ без very засчитываются ошибкой, потому что задание прямо требует нужную форму (с пояснением «так тоже можно, но…»). Эмфатическое «Do come!» в урок не вошло.

@@ -6609,6 +6609,73 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp11-a-few-a-little",
+         "title": "a few / a little и few / little: хватает или почти нет?",
+         "href": "lessons/sp11/a-few-a-little.html",
+         "video": true
+        },
+        {
+         "id": "sp11-very-few-little",
+         "title": "very few, very little и a little cold",
+         "href": "lessons/sp11/very-few-little.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "much/many/a lot of",
+       "lessons": [
+        {
+         "id": "sp11-much-many",
+         "title": "much, many, a lot of: сколько и как много?",
+         "href": "lessons/sp11/much-many.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Quantifiers",
+       "lessons": [
+        {
+         "id": "sp11-quantifiers",
+         "title": "a couple of, several, plenty of, a great deal of и просто a lot",
+         "href": "lessons/sp11/quantifiers.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "So / Neither / Nor (agreement)",
+       "lessons": [
+        {
+         "id": "sp11-so-neither",
+         "title": "So do I, Neither can I и as did his parents",
+         "href": "lessons/sp11/so-neither.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Inversion",
+       "lessons": [
+        {
+         "id": "sp11-inversion-negative",
+         "title": "Инверсия: Never have I…, Rarely do we…, Only then did I…",
+         "href": "lessons/sp11/inversion-negative.html",
+         "video": false
+        },
+        {
+         "id": "sp11-inversion-more",
+         "title": "Инверсия: So angry was he…, There goes the bus!, said Bill",
+         "href": "lessons/sp11/inversion-more.html",
+         "video": false
+        }
+       ]
       }
      ]
     }

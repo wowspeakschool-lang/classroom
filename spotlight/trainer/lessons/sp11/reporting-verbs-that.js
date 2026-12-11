@@ -525,9 +525,9 @@ window.LESSON = {
        "why": "Сообщение: agreed *that* it was…"
       },
       {
-       "t": "They informed us ___ the flight was late.",
+       "t": "She exclaimed ___ the view was amazing.",
        "c": 0,
-       "why": "Сообщение: informed us *that*…"
+       "why": "Сообщение: exclaimed *that*…"
       },
       {
        "t": "Dad boasted ___ he could fix anything.",
@@ -560,7 +560,7 @@ window.LESSON = {
        "why": "Вопрос «… ли?»: wondered *whether* he was telling the truth."
       }
      ],
-     "why": "agreed, informed, boasted, complained — that. explained how, wondered why / what / whether — вопросительные слова.",
+     "why": "agreed, exclaimed, boasted, complained — that. explained how, wondered why / what / whether — вопросительные слова.",
      "retry": {
       "cols": [
        "that",
@@ -583,9 +583,9 @@ window.LESSON = {
         "why": "Сообщение: claimed *that*…"
        },
        {
-        "t": "The guide explained ___ the cave was dangerous.",
+        "t": "The pilot informed us ___ we were landing.",
         "c": 0,
-        "why": "Сообщение: explained *that*…"
+        "why": "Сообщение: informed us *that*…"
        },
        {
         "t": "He explained to me ___ to download the file.",
@@ -608,7 +608,7 @@ window.LESSON = {
         "why": "Вопрос «почему?»: wondered *why* the dog was barking."
        }
       ],
-      "why": "promised, denied, claimed, explained that — сообщение. explained how, wondered where / whether / why — вопрос."
+      "why": "promised, denied, claimed, informed us that — сообщение. explained how, wondered where / whether / why — вопрос."
      }
     }
    ]
@@ -921,42 +921,42 @@ window.LESSON = {
      }
     },
     {
-     "s": "Tom promised that he will call me back.",
-     "bad": 4,
+     "s": "I wondered what say first.",
+     "bad": 3,
      "fix": [
-      "would"
+      "to say"
      ],
-     "why": "Рассказ о прошлом: will → *would*.",
+     "why": "wonder what + *to* + глагол: wondered what to say.",
      "wrong": [
       {
        "a": [
-        "shall"
+        "saying"
        ],
-       "why": "Рассказ о прошлом: will → *would*."
+       "why": "После wondered what — to + глагол: *to say*."
       }
      ],
      "pick": {
-      "1": "*promised* на месте. Ошибка — во времени дальше.",
-      "2": "*that* на месте: promised that…"
+      "2": "*what* на месте: wondered what… Не хватает to перед следующим словом.",
+      "1": "*wondered* на месте."
      },
      "retry": {
-      "s": "Kate claimed that she can speak three languages.",
-      "bad": 4,
+      "s": "She wondered how start the engine.",
+      "bad": 3,
       "fix": [
-       "could"
+       "to start"
       ],
-      "why": "Рассказ о прошлом: can → *could*.",
+      "why": "wonder how + *to* + глагол: wondered how to start.",
       "wrong": [
        {
         "a": [
-         "may"
+         "starting"
         ],
-        "why": "Рассказ о прошлом: can → *could*."
+        "why": "После wondered how — to + глагол: *to start*."
        }
       ],
       "pick": {
-       "1": "*claimed* на месте. Ошибка — во времени дальше.",
-       "2": "*that* на месте: claimed that…"
+       "2": "*how* на месте: wondered how… Не хватает to перед следующим словом.",
+       "1": "*wondered* на месте."
       }
      }
     },

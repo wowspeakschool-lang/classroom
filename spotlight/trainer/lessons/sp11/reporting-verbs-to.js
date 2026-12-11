@@ -763,7 +763,9 @@ window.LESSON = {
      "task": "Начни так: Lucy promised …",
      "answers": [
       "Lucy promised to send me the photos.",
-      "Lucy promised to send the photos to me."
+      "Lucy promised to send the photos to me.",
+      "Lucy promised that she would send me the photos.",
+      "Lucy promised she would send me the photos."
      ],
      "why": "promise + *to* + глагол; you → me: Lucy promised to send me the photos.",
      "wrong": [

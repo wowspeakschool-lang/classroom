@@ -8941,6 +8941,97 @@
     "Wishes: were вместо was",
     "Wishes: I wish / If only + Past Perfect — сожаление о прошлом"
    ]
+  },
+  {
+   "id": "sp11-a-few-a-little",
+   "grade": 11,
+   "title": "a few / a little и few / little: хватает или почти нет?",
+   "file": "lessons/sp11/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)",
+    "a few/a little: few / little — «мало»",
+    "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"
+   ]
+  },
+  {
+   "id": "sp11-very-few-little",
+   "grade": 11,
+   "title": "very few, very little и a little cold",
+   "file": "lessons/sp11/very-few-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: very few / very little",
+    "a few/a little: a little + прилагательное (a little cold)"
+   ]
+  },
+  {
+   "id": "sp11-much-many",
+   "grade": 11,
+   "title": "much, many, a lot of: сколько и как много?",
+   "file": "lessons/sp11/much-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+    "much/many/a lot of: much/many — вопросы",
+    "much/many/a lot of: much/many — отрицание"
+   ]
+  },
+  {
+   "id": "sp11-quantifiers",
+   "grade": 11,
+   "title": "a couple of, several, plenty of, a great deal of и просто a lot",
+   "file": "lessons/sp11/quantifiers.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Quantifiers: a couple of, several + исчисляемые мн. ч.",
+    "Quantifiers: a great deal of, plenty of",
+    "much/many/a lot of: краткие ответы и a lot / lots без существительного"
+   ]
+  },
+  {
+   "id": "sp11-so-neither",
+   "grade": 11,
+   "title": "So do I, Neither can I и as did his parents",
+   "file": "lessons/sp11/so-neither.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "So / Neither / Nor: So + aux + подлежащее — к утверждению",
+    "So / Neither / Nor: Neither/Nor + aux + подлежащее — к отрицанию",
+    "Inversion: согласие после as, so, neither/nor"
+   ]
+  },
+  {
+   "id": "sp11-inversion-negative",
+   "grade": 11,
+   "title": "Инверсия: Never have I…, Rarely do we…, Only then did I…",
+   "file": "lessons/sp11/inversion-negative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Inversion: после отрицательных наречий в начале (Never, Rarely, Seldom, Little, Hardly… when, No sooner… than, Not only… but also)",
+    "Inversion: после Only after/by/when/then, Not till/until, Not since — в главном предложении",
+    "Inversion: эмфатическая — форма (вспомогательный / do, does, did + подлежащее)"
+   ]
+  },
+  {
+   "id": "sp11-inversion-more",
+   "grade": 11,
+   "title": "Инверсия: So angry was he…, There goes the bus!, said Bill",
+   "file": "lessons/sp11/inversion-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Inversion: после So/Such в начале (результат)",
+    "Inversion: смысловой глагол после Here/There (There goes the bus — НО There it goes)",
+    "Inversion: в прямой речи после цитаты (said Bill — НО he said)"
+   ]
   }
  ]
 }
