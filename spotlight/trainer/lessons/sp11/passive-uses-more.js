@@ -503,7 +503,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Amy! Who was driving my car yesterday?"
+        "t": "Amy! Did you take my car yesterday?"
        },
        {
         "who": 0,

@@ -107,7 +107,7 @@ window.LESSON = {
    }
   ],
   "remember": "Глагол — на шаг в прошлое: is → {o:was}, like → {o:liked}, have done → {o:had done}, will → {o:would}. Начать можно с {p:asked}, {p:wanted to know}, {p:wondered}, {p:inquired}.",
-  "note": "Did you…? можно пересказать и с had done, и с простым прошедшим: asked if I *had seen* it / if I *saw* it. После wanted to know, wondered, inquired тоже нет «?» в конце.",
+  "note": "Слова времени меняем, когда пересказываем позже — в другой день. Did you…? можно пересказать и с had done, и с простым прошедшим: asked if I *had seen* it / if I *saw* it. После wanted to know, wondered, inquired тоже нет «?» в конце.",
   "examples": [
    {
     "en": "\"Have you sent the invitations?\" → Mum wanted to know if I had sent the invitations.",
@@ -206,7 +206,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "\"Will you call me tomorrow?\" Nick asked. → Nick asked if I would call him ___.",
+     "q": "\"Will you call me tomorrow?\" Nick asked. → On Monday Nick asked if I would call him ___.",
      "opts": [
       {
        "t": "the next day",
@@ -223,7 +223,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "\"What did you do yesterday?\" Sophie asked me. → Sophie asked me what I had done ___.",
+      "q": "\"What did you do yesterday?\" Sophie asked me. → Last week Sophie asked me what I had done ___.",
       "opts": [
        {
         "t": "the day before",
@@ -439,7 +439,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "\"Are you going to the concert tonight?\" asked Ruby. → Ruby asked if I was going to the concert ___.",
+     "q": "\"Are you going to the concert tonight?\" asked Ruby. → Last Friday Ruby asked if I was going to the concert ___.",
      "answers": [
       "that night"
      ],
@@ -460,7 +460,7 @@ window.LESSON = {
      ],
      "other": "Нужно that night.",
      "retry": {
-      "q": "\"Did you finish the project last week?\" asked the teacher. → The teacher asked if we had finished the project ___.",
+      "q": "\"Did you finish the project last week?\" asked the teacher. → Last month the teacher asked if we had finished the project ___.",
       "answers": [
        "the week before",
        "the previous week"
@@ -704,7 +704,7 @@ window.LESSON = {
    "items": [
     {
      "src": "\"Did you see the eclipse last night?\" Max asked me.",
-     "task": "Перескажи: Max asked me if I …",
+     "task": "Это было неделю назад. Перескажи: Max asked me if I …",
      "answers": [
       "Max asked me if I had seen the eclipse the night before.",
       "Max asked me if I had seen the eclipse the previous night.",
@@ -745,7 +745,7 @@ window.LESSON = {
      "other": "Схема: Max asked me if I had seen the eclipse the night before.",
      "retry": {
       "src": "\"Did you get my message yesterday?\" Lily asked me.",
-      "task": "Перескажи: Lily asked me if I …",
+      "task": "Это было неделю назад. Перескажи: Lily asked me if I …",
       "answers": [
        "Lily asked me if I had got her message the day before.",
        "Lily asked me if I had got her message the previous day.",
@@ -786,7 +786,7 @@ window.LESSON = {
     },
     {
      "src": "\"What are you doing now?\" Dad asked me.",
-     "task": "Перескажи: Dad wanted to know …",
+     "task": "Это было вчера. Перескажи: Dad wanted to know …",
      "answers": [
       "Dad wanted to know what I was doing then.",
       "Dad wanted to know what I was doing at that moment.",
@@ -812,7 +812,7 @@ window.LESSON = {
      "other": "Схема: Dad wanted to know what I was doing then.",
      "retry": {
       "src": "\"Where will you be tomorrow?\" Mia asked me.",
-      "task": "Перескажи: Mia wanted to know …",
+      "task": "Это было неделю назад. Перескажи: Mia wanted to know …",
       "answers": [
        "Mia wanted to know where I would be the next day.",
        "Mia wanted to know where I would be the following day."
@@ -1091,7 +1091,7 @@ window.LESSON = {
        "brief": "Верно."
       },
       {
-       "s": "\"Where were you yesterday?\" → He asked where I had been yesterday.",
+       "s": "\"Where were you yesterday?\" → Last week he asked where I had been yesterday.",
        "ok": false,
        "why": "yesterday → *the day before*.",
        "brief": "Нужно the day before."
@@ -1130,10 +1130,16 @@ window.LESSON = {
         "brief": "Верно."
        },
        {
-        "s": "\"Is this your bike?\" → He asked if this was my bike.",
+        "s": "\"Is this your bike?\" → He asked if that was my bike.",
+        "ok": true,
+        "why": "this → that — верно.",
+        "brief": "Верно."
+       },
+       {
+        "s": "\"Where do you live?\" → She wanted to know where did I live.",
         "ok": false,
-        "why": "this → *that*: if that was my bike.",
-        "brief": "Нужно that."
+        "why": "Без did, порядок прямой: *where I lived*.",
+        "brief": "Нужно where I lived."
        },
        {
         "s": "\"What did you buy?\" → She wanted to know what I had bought.",
@@ -1142,7 +1148,7 @@ window.LESSON = {
         "brief": "Верно."
        },
        {
-        "s": "\"Can you come now?\" → He asked if I could come now.",
+        "s": "\"Can you come now?\" → Yesterday he asked if I could come now.",
         "ok": false,
         "why": "now → *then*.",
         "brief": "Нужно then."

@@ -829,8 +829,8 @@ window.LESSON = {
      "q": "В четырёх фразах must при пересказе станет had to, в одной — останется must. Найди её.",
      "cards": [
       {
-       "t": "\"You must be quiet.\"",
-       "why": "Подходит: «надо вести себя тихо» → had to."
+       "t": "\"You must listen carefully.\"",
+       "why": "Подходит: «надо внимательно слушать» → had to."
       },
       {
        "t": "\"We must leave now.\"",

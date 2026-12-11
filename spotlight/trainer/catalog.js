@@ -6270,6 +6270,12 @@ window.TRAINER_CATALOG = {
          "title": "I had my arm X-rayed: have something done",
          "href": "lessons/sp11/causative.html",
          "video": false
+        },
+        {
+         "id": "sp11-causative-more",
+         "title": "have something done: I'm having my car repaired",
+         "href": "lessons/sp11/causative-more.html",
+         "video": false
         }
        ]
       },
@@ -6280,6 +6286,36 @@ window.TRAINER_CATALOG = {
          "id": "sp11-passive-two-objects",
          "title": "I was given… Who was it written by?",
          "href": "lessons/sp11/passive-two-objects.html",
+         "video": false
+        },
+        {
+         "id": "sp11-passive-form",
+         "title": "Passive Voice: is made, was built — by и with",
+         "href": "lessons/sp11/passive-form.html",
+         "video": false
+        },
+        {
+         "id": "sp11-passive-tenses",
+         "title": "Passive Voice: is being built, has been closed, will be opened",
+         "href": "lessons/sp11/passive-tenses.html",
+         "video": false
+        },
+        {
+         "id": "sp11-passive-uses",
+         "title": "Passive Voice: зачем — My bike was stolen",
+         "href": "lessons/sp11/passive-uses.html",
+         "video": false
+        },
+        {
+         "id": "sp11-passive-uses-more",
+         "title": "Passive Voice: Mistakes were made. Passengers are requested to…",
+         "href": "lessons/sp11/passive-uses-more.html",
+         "video": false
+        },
+        {
+         "id": "sp11-passive-modals-get",
+         "title": "Passive Voice: must be done, can be seen; got hurt",
+         "href": "lessons/sp11/passive-modals-get.html",
          "video": false
         }
        ]

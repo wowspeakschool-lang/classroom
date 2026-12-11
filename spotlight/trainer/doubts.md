@@ -109,3 +109,4 @@
 - sp11 present-simple-narrative: «Here the bus comes!» засчитано ошибкой по правилу урока (редкий, но возможный порядок).
 - sp11 reflexive-pronouns-more / passive-two-objects: по правилу учебника shave / wake up без -self, «A medal was given the nurse» — ошибка, хотя в живом английском встречается.
 - sp11 may-might-possibility: в общих истинах («Travelling by bus ___ be cheaper») принимается только can по правилу учебника, хотя may тоже возможно.
+- sp11 passive-tenses: «was carried» в «when we got to…» засчитано ошибкой (нужен процесс в тот момент — was being carried).

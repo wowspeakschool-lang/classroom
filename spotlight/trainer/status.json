@@ -8634,6 +8634,85 @@
     "need/needn't: needn't / don't need to — нет необходимости (наст./буд.)",
     "need/needn't: need (= must) как эквивалент модального"
    ]
+  },
+  {
+   "id": "sp11-causative-more",
+   "grade": 11,
+   "title": "have something done: I'm having my car repaired",
+   "file": "lessons/sp11/causative-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Causative: have sth done в разных временах (Continuous, Perfect, Future)",
+    "Causative: инфинитив, -ing и модальные (to have / having sth done)",
+    "Causative: get sth done вместо have",
+    "Causative: значение — неприятное происшествие (had his car stolen)"
+   ]
+  },
+  {
+   "id": "sp11-passive-form",
+   "grade": 11,
+   "title": "Passive Voice: is made, was built — by и with",
+   "file": "lessons/sp11/passive-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: форма be + V3 — Present Simple и Past Simple",
+    "Passive Voice: преобразование active → passive",
+    "Passive Voice: by + исполнитель vs with + инструмент/материал"
+   ]
+  },
+  {
+   "id": "sp11-passive-tenses",
+   "grade": 11,
+   "title": "Passive Voice: is being built, has been closed, will be opened",
+   "file": "lessons/sp11/passive-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: Continuous (is/was being + V3)",
+    "Passive Voice: Present/Past Perfect (has/had been + V3)",
+    "Passive Voice: Future Simple (will be + V3)",
+    "Passive Voice: Future Perfect (will have been + V3)"
+   ]
+  },
+  {
+   "id": "sp11-passive-uses",
+   "grade": 11,
+   "title": "Passive Voice: зачем — My bike was stolen",
+   "file": "lessons/sp11/passive-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — исполнитель неизвестен/неважен/очевиден",
+    "Passive Voice: значение — действие важнее исполнителя (новости, инструкции, реклама)",
+    "Passive Voice: значение — акцент на исполнителе",
+    "Passive Voice: когда агент опускается (they, people, someone…)"
+   ]
+  },
+  {
+   "id": "sp11-passive-uses-more",
+   "grade": 11,
+   "title": "Passive Voice: Mistakes were made. Passengers are requested to…",
+   "file": "lessons/sp11/passive-uses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: значение — уход от ответственности",
+    "Passive Voice: значение — формальность, вежливость"
+   ]
+  },
+  {
+   "id": "sp11-passive-modals-get",
+   "grade": 11,
+   "title": "Passive Voice: must be done, can be seen; got hurt",
+   "file": "lessons/sp11/passive-modals-get.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: инфинитив и модальные (has to be / can be + V3)",
+    "Passive Voice: get вместо be"
+   ]
   }
  ]
 }

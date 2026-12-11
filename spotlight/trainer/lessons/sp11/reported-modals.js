@@ -115,7 +115,7 @@ window.LESSON = {
       },
       {
        "t": "will",
-       "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*."
+       "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*."
       },
       {
        "t": "could",
@@ -132,7 +132,7 @@ window.LESSON = {
        },
        {
         "t": "will",
-        "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*."
+        "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*."
        },
        {
         "t": "might",
@@ -151,7 +151,7 @@ window.LESSON = {
       },
       {
        "t": "can't",
-       "why": "После *said* (в прошлом) can делает шаг назад → *could*: *couldn't*."
+       "why": "После *said* (в прошлом) can делает шаг назад. Нужно *couldn't*."
       },
       {
        "t": "wouldn't",
@@ -168,7 +168,7 @@ window.LESSON = {
        },
        {
         "t": "can",
-        "why": "После *said* (в прошлом) can делает шаг назад → *could*: *could*."
+        "why": "После *said* (в прошлом) can делает шаг назад. Нужно *could*."
        },
        {
         "t": "would",
@@ -187,7 +187,7 @@ window.LESSON = {
       },
       {
        "t": "may",
-       "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*."
+       "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
       },
       {
        "t": "must",
@@ -204,7 +204,7 @@ window.LESSON = {
        },
        {
         "t": "may",
-        "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*."
+        "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
        },
        {
         "t": "would",
@@ -365,7 +365,7 @@ window.LESSON = {
        "a": [
         "can"
        ],
-       "why": "После *said* (в прошлом) can делает шаг назад → *could*: *would be able to* / could."
+       "why": "После *said* (в прошлом) can делает шаг назад. Нужно *would be able to* / could."
       },
       {
        "a": [
@@ -387,7 +387,7 @@ window.LESSON = {
         "a": [
          "can"
         ],
-        "why": "После *said* (в прошлом) can делает шаг назад → *could*: *would be able to* / could."
+        "why": "После *said* (в прошлом) can делает шаг назад. Нужно *would be able to* / could."
        },
        {
         "a": [
@@ -410,7 +410,7 @@ window.LESSON = {
        "a": [
         "will"
        ],
-       "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*."
+       "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*."
       }
      ],
      "other": "Нужно would.",
@@ -427,7 +427,7 @@ window.LESSON = {
          "won't",
          "will not"
         ],
-        "why": "После *said* (в прошлом) will делает шаг назад → *would*: *wouldn't*."
+        "why": "После *said* (в прошлом) will делает шаг назад. Нужно *wouldn't*."
        }
       ],
       "other": "Нужно wouldn't."
@@ -444,7 +444,7 @@ window.LESSON = {
        "a": [
         "may"
        ],
-       "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*."
+       "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
       }
      ],
      "other": "Нужно might.",
@@ -460,7 +460,7 @@ window.LESSON = {
         "a": [
          "may not"
         ],
-        "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might not*."
+        "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might not*."
        }
       ],
       "other": "Нужно might not."
@@ -495,7 +495,7 @@ window.LESSON = {
         },
         {
          "t": "will",
-         "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*."
+         "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*."
         },
         {
          "t": "shall",
@@ -518,7 +518,7 @@ window.LESSON = {
         },
         {
          "t": "may",
-         "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*."
+         "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
         },
         {
          "t": "must",
@@ -596,11 +596,11 @@ window.LESSON = {
          },
          {
           "t": "will",
-          "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*."
+          "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*."
          },
          {
           "t": "can",
-          "why": "После *said* (в прошлом) can делает шаг назад → *could*: *could*. А раз обещание — *would*."
+          "why": "Доктор Холл не говорила «можем», она сообщила «we will visit» — will → *would*."
          }
         ]
        },
@@ -619,7 +619,7 @@ window.LESSON = {
          },
          {
           "t": "may",
-          "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*."
+          "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
          },
          {
           "t": "must",
@@ -642,7 +642,7 @@ window.LESSON = {
          },
          {
           "t": "can",
-          "why": "После *said* (в прошлом) can делает шаг назад → *could*: *could*."
+          "why": "После *said* (в прошлом) can делает шаг назад. Нужно *could*."
          },
          {
           "t": "would",
@@ -785,7 +785,7 @@ window.LESSON = {
         "Grandma said that she can not understand that text message.",
         "Grandma said that she can not understand this text message."
        ],
-       "why": "После *said* (в прошлом) can делает шаг назад → *could*: *couldn't*."
+       "why": "После *said* (в прошлом) can делает шаг назад. Нужно *couldn't*."
       },
       {
        "a": [
@@ -834,7 +834,7 @@ window.LESSON = {
          "Mr Hill said that he can not open that attachment.",
          "Mr Hill said that he can not open this attachment."
         ],
-        "why": "После *said* (в прошлом) can делает шаг назад → *could*: *couldn't*."
+        "why": "После *said* (в прошлом) can делает шаг назад. Нужно *couldn't*."
        },
        {
         "a": [
@@ -906,16 +906,16 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все модальные глаголы, которые получились из will, can и may.",
-     "text": "Yesterday Ann told me about her trip to Wales. She said she would send me some photos. She said she could speak a little Welsh now. She also said she might go back next summer.",
+     "text": "Yesterday Ann told me about her trip to Wales. She said she would send me some photos. She said she could speak a little Welsh. She also said she might go back next summer.",
      "ok": [
       12,
       20,
-      30
+      29
      ],
      "notes": {
       "12": "will → *would*.",
       "20": "can → *could*.",
-      "30": "may → *might*.",
+      "29": "may → *might*.",
       "2": "told — это «рассказала», не модальный глагол.",
       "10": "said — «сказала», не модальный глагол."
      },
@@ -951,7 +951,7 @@ window.LESSON = {
      "fix": [
       "could"
      ],
-     "why": "После *said* (в прошлом) can делает шаг назад → *could*: *could*.",
+     "why": "После *said* (в прошлом) can делает шаг назад. Нужно *could*.",
      "wrong": [
       {
        "a": [
@@ -970,7 +970,7 @@ window.LESSON = {
       "fix": [
        "would"
       ],
-      "why": "После *said* (в прошлом) will делает шаг назад → *would*: *would*.",
+      "why": "После *said* (в прошлом) will делает шаг назад. Нужно *would*.",
       "wrong": [
        {
         "a": [
@@ -991,7 +991,7 @@ window.LESSON = {
      "fix": [
       "might"
      ],
-     "why": "После *said* (в прошлом) may делает шаг назад → *might*: *might*.",
+     "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*.",
      "wrong": [
       {
        "a": [
@@ -1142,7 +1142,7 @@ window.LESSON = {
      "why": "can о будущем → *would be able to*.",
      "wrong": [],
      "extraWhy": {
-      "will": "После *said* (в прошлом) will делает шаг назад → *would*: *would* be able to."
+      "will": "После *said* (в прошлом) will делает шаг назад. Нужно *would* be able to."
      },
      "other": "Начни с He said he would …",
      "retry": {
@@ -1169,7 +1169,7 @@ window.LESSON = {
       "why": "can о будущем → *would be able to*.",
       "wrong": [],
       "extraWhy": {
-       "can": "После *said* (в прошлом) can делает шаг назад → *could*: *would be able to*."
+       "can": "После *said* (в прошлом) can делает шаг назад. Нужно *would be able to*."
       },
       "other": "Начни с She said she would …"
      }

@@ -472,7 +472,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "The car crashed into a tree. ___ the driver hurt?",
+     "q": "The car crashed into a tree last night. ___ the driver hurt?",
      "answers": [
       "Was"
      ],
@@ -489,6 +489,12 @@ window.LESSON = {
         "Were"
        ],
        "why": "The driver — один человек: *Was*."
+      },
+      {
+       "a": [
+        "Is"
+       ],
+       "why": "Авария была вчера (last night) — спрашиваем о прошлом: *Was*."
       }
      ],
      "other": "Впиши was или were.",
@@ -510,6 +516,12 @@ window.LESSON = {
          "Was"
         ],
         "why": "Students — много: *Were*."
+       },
+       {
+        "a": [
+         "Are"
+        ],
+        "why": "Пожар был вчера (last night) — спрашиваем о прошлом: *Were*."
        }
       ],
       "other": "Впиши was или were."
