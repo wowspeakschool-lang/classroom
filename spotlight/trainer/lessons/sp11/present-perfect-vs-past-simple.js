@@ -6,7 +6,7 @@ window.LESSON = {
  "group": "10+",
  "module": "Module 1 · Relationships",
  "topic": "Present Perfect vs Past Simple",
- "title": "Present Perfect или Past Simple: когда и до сих пор ли?",
+ "title": "Present Perfect или Past Simple?",
  "memo": {
   "rule": "{b:Past Simple} — сказано, *когда* это было, или действие *уже закончилось*. {p:Present Perfect} — время *не сказано* или действие *длится до сих пор*.",
   "table": {
