@@ -503,7 +503,7 @@ window.LESSON = {
       {
        "l": "I had my eyes tested",
        "r": "at the optician's.",
-       "why": "Зрение проверяют у окулиста (в оптике)."
+       "why": "Зрение проверяют в салоне оптики (optician's)."
       }
      ],
      "retry": {

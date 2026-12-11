@@ -60,7 +60,7 @@ window.LESSON = {
    },
    {
     "en": "I imagine Grandad will tell his old stories again.",
-    "ru": "Представляю, дедушка опять будет рассказывать свои старые истории."
+    "ru": "Думаю, дедушка опять будет рассказывать свои старые истории."
    },
    {
     "en": "Perhaps Kate will make up with her sister.",
@@ -308,7 +308,7 @@ window.LESSON = {
       "notes": {
        "2": "expect — «думаю, ожидаю»: мнение о будущем.",
        "15": "probably — «наверное»: догадка.",
-       "20": "imagine — «представляю»: мнение о будущем.",
+       "20": "imagine — «думаю, полагаю»: мнение о будущем.",
        "6": "will — сама форма будущего. Отметить нужно слово мнения.",
        "14": "will — сама форма будущего. Отметить нужно слово догадки рядом.",
        "21": "it'll — сама форма будущего. Отметить нужно слово мнения."
@@ -995,6 +995,9 @@ window.LESSON = {
       "makes"
      ],
      "answer": "I think they'll make up tomorrow.",
+     "alt": [
+      "I think tomorrow they'll make up."
+     ],
      "why": "Мнение о будущем: *I think they'll make up…*",
      "extraWhy": {
       "makes": "После 'll -s не ставят: they'll *make* up."

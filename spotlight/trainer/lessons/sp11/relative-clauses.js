@@ -50,7 +50,7 @@ window.LESSON = {
     "rows": [
      [
       "{g:Можно}",
-      "The book ({b:that}) *you* lent me is great.\nКнига, которую ты мне дал, — отличная.",
+      "The book ({b:that}) *you* lent me is great.\nКнига, которую ты мне одолжил, — отличная.",
       "после связки — *новое «кто»* (you)"
      ],
      [
@@ -151,9 +151,9 @@ window.LESSON = {
         "why": "Человек — *who*: волонтёр работает бесплатно."
        },
        {
-        "l": "A stress ball is a soft toy",
+        "l": "A stress ball is a soft ball",
         "r": "which you squeeze when you feel nervous.",
-        "why": "Игрушка — предмет: *which* you squeeze."
+        "why": "Мячик — предмет: *which* you squeeze."
        },
        {
         "l": "A lucky person is someone",
@@ -1133,7 +1133,7 @@ window.LESSON = {
      }
     },
     {
-     "ru": "Подарок, который ты мне подарил, — чудесный.",
+     "ru": "Подарок, который ты мне сделал, — чудесный.",
      "words": [
       "the",
       "present",

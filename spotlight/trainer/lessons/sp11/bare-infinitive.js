@@ -103,7 +103,7 @@ window.LESSON = {
     "why": "Возмущение *How dare you* — без to."
    }
   ],
-  "remember": "Из «модальных» с to только {p:ought} {b:to} и {p:have} {b:to} (= должен). Остальные — {r:без to}.",
+  "remember": "{p:must, can, should, may, might} — {r:без to}. А {p:ought} {b:to} и {p:have} {b:to} (= должен) — всегда с to.",
   "note": "«Лучше не…»: You'd better *not* go. I'd rather *not* say. После *and / or* второй глагол — в той же форме, что первый: to go … and *have*.",
   "examples": [
    {

@@ -594,9 +594,9 @@ window.LESSON = {
        "why": "-ing после выражения *it's no use*."
       },
       {
-       "t": "There's no point in lying.",
+       "t": "There's no point complaining.",
        "c": 1,
-       "why": "-ing после выражения *there's no point (in)*."
+       "why": "-ing после выражения *there's no point*."
       },
       {
        "t": "We object to paying for parking.",
@@ -865,7 +865,11 @@ window.LESSON = {
      "src": "'Let's call the police,' said Ann.",
      "task": "Начни с Ann suggested …",
      "answers": [
-      "Ann suggested calling the police."
+      "Ann suggested calling the police.",
+      "Ann suggested that we call the police.",
+      "Ann suggested that we should call the police.",
+      "Ann suggested we call the police.",
+      "Ann suggested we should call the police."
      ],
      "why": "После *suggest* — -ing: Ann suggested calling the police.",
      "wrong": [
@@ -882,7 +886,8 @@ window.LESSON = {
       "task": "Начни с Jack admitted …",
       "answers": [
        "Jack admitted breaking the window.",
-       "Jack admitted having broken the window."
+       "Jack admitted having broken the window.",
+       "Jack admitted to breaking the window."
       ],
       "why": "После *admit* — -ing: Jack admitted breaking the window.",
       "wrong": [

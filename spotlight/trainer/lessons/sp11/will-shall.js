@@ -839,9 +839,12 @@ window.LESSON = {
      "s": "Shall you help me with this box?",
      "bad": 0,
      "fix": [
-      "Will"
+      "Will",
+      "Would",
+      "Can",
+      "Could"
      ],
-     "why": "*Shall* — только с I и we. Просишь другого — *Will* you help me…?",
+     "why": "*Shall* — только с I и we. Просишь другого — *Will* you help me…? (Подойдёт и Would / Can / Could you…?)",
      "wrong": [
       {
        "a": [
@@ -859,9 +862,12 @@ window.LESSON = {
       "s": "Shall you lend me your bike?",
       "bad": 0,
       "fix": [
-       "Will"
+       "Will",
+       "Would",
+       "Can",
+       "Could"
       ],
-      "why": "*Shall* — только с I и we. Просишь другого — *Will* you lend me…?",
+      "why": "*Shall* — только с I и we. Просишь другого — *Will* you lend me…? (Подойдёт и Would / Can / Could you…?)",
       "wrong": [
        {
         "a": [

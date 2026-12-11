@@ -9,7 +9,7 @@ window.LESSON = {
  "title": "myself … themselves: cut himself, by myself",
  "video": "10+/10+/Reflexive pronouns/Reflexive pronouns.mp4",
  "memo": {
-  "rule": "Человек делает что-то *с самим собой* — после глагола ставим слово на {b:-self} (один) или {o:-selves} (много): Tom cut {b:himself} — Том порезался. *by myself* — «сам, в одиночку».",
+  "rule": "Человек делает что-то *с самим собой* — после глагола ставим слово на {b:‑self} (один) или {o:‑selves} (много): Tom cut {b:himself} — Том порезался. *by myself* — «сам, в одиночку».",
   "table": {
    "head": [
     "Кто",
@@ -78,7 +78,7 @@ window.LESSON = {
     ]
    },
    {
-    "title": "by + -self = «сам, в одиночку»",
+    "title": "by + ‑self = «сам, в одиночку»",
     "head": [
      "",
      "Пример"
@@ -112,8 +112,8 @@ window.LESSON = {
     "why": "«Сам, один» — *by myself*."
    }
   ],
-  "remember": "Один человек — {b:-self}, много — {o:-selves}. he → {b:himself}, they → {o:themselves} (не hisself, не theirselves).",
-  "note": "Глаголы, после которых часто стоит -self: hurt, cut, burn, enjoy, introduce, behave, dry, teach, look at, laugh at.",
+  "remember": "Один человек — {b:‑self}, много — {o:‑selves}. he → {b:himself}, they → {o:themselves} (не hisself, не theirselves).",
+  "note": "Глаголы, после которых часто стоит ‑self: hurt, cut, burn, enjoy, introduce, behave, dry, teach, look at, laugh at.",
   "examples": [
    {
     "en": "He cut himself while he was chopping vegetables.",

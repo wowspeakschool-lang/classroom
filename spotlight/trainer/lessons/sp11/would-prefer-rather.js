@@ -1080,7 +1080,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все глаголы, которые стоят без to после would rather, than или rather than.",
-     "text": "Mia's class is planning a charity day. Mia would rather sell cakes than wash cars. Her friend Leo would prefer to make posters rather than collect money. They would both love to raise a lot!",
+     "text": "Mia's class is planning a charity day. Mia would rather sell cakes than wash cars. Her friend Leo would prefer to make posters rather than collect money. They would both love to raise a lot of money!",
      "ok": [
       10,
       13,

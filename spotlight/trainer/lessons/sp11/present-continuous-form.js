@@ -799,18 +799,18 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на все слова с ошибкой: неправильно написано -ing или нет / не то am, is, are.",
-     "text": "It's Saturday morning at our house. Mum is makeing pancakes and Dad reading the newspaper. My little sister is siting on the floor and playing with the cat. I'm listening to music.",
+     "text": "It's Saturday morning at our house. Mum is makeing pancakes. Dad reading the newspaper. My little sister is siting on the floor and playing with the cat. I'm listening to music.",
      "ok": [
       8,
-      12,
-      19
+      11,
+      18
      ],
      "notes": {
       "8": "Ошибка: на -e — *making*.",
-      "12": "Ошибка: не хватает is — *Dad is reading*.",
-      "19": "Ошибка: sit — короткий, *sitting*.",
-      "24": "Верно: is sitting … and playing — is один на два глагола.",
-      "29": "Верно: ударение не на конце — *listening*."
+      "11": "Ошибка: не хватает is — *Dad is reading*.",
+      "18": "Ошибка: sit — короткий, *sitting*.",
+      "23": "Верно: is sitting … and playing — is один на два глагола.",
+      "28": "Верно: ударение не на конце — *listening*."
      },
      "why": "Mum is making, Dad is reading, my sister is sitting; I'm listening.",
      "retry": {
@@ -824,7 +824,7 @@ window.LESSON = {
       "notes": {
        "10": "Ошибка: на -e — *sunbathing*.",
        "20": "Ошибка: swim — короткий, *swimming*.",
-       "19": "Ошибка: their dad — он (he): *is* watching.",
+       "19": "Верно: my cousins — они (they), *are*.",
        "26": "Ошибка: their dad — он (he): *is* watching.",
        "14": "Верно: Grandma is reading.",
        "31": "Верно: на -e — *writing*."

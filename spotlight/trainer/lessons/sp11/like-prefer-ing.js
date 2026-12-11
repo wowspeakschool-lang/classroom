@@ -534,7 +534,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Ha! Mine prefers making a mess to ___ it!",
+       "t": "Ha! Mine prefers making a mess to ___ it up!",
        "opts": [
         {
          "t": "cleaning",

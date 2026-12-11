@@ -30,7 +30,7 @@ window.LESSON = {
     [
      "*хватает чего-то*",
      "{p:enough} + сущ.\n+ {b:to} V",
-     "We have {p:enough} time {b:to finish}.\nУ нас хватит времени закончить."
+     "We have {p:enough} time {b:to finish}.\nУ нас хватает времени, чтобы закончить."
     ],
     [
      "*первый, последний*",
@@ -265,7 +265,7 @@ window.LESSON = {
      "retry": {
       "pairs": [
        {
-        "l": "My goal is",
+        "l": "I'm studying law. My goal is",
         "r": "to become a lawyer.",
         "why": "*goal* + to: My goal is *to become*…"
        },
@@ -511,7 +511,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Typical! But it's never too late ___ .",
+       "t": "Typical! But it's never too late ___.",
        "opts": [
         {
          "t": "to try",
@@ -904,42 +904,42 @@ window.LESSON = {
    "hint": "После *too* + прил. — to, не for. После *the first*, *for* + кто, *so kind as* — to + глагол.",
    "items": [
     {
-     "s": "It's too cold for swim in the lake today.",
-     "bad": 3,
+     "s": "Lucy is too shy for speak in class.",
+     "bad": 4,
      "fix": [
       "to"
      ],
-     "why": "После *too cold* — to + глагол: too cold *to swim*.",
+     "why": "После *too shy* — to + глагол: too shy *to speak*.",
      "wrong": [
       {
        "a": [
         "for to"
        ],
-       "why": "Просто *to*: too cold *to swim*."
+       "why": "Просто *to*: too shy *to speak*."
       }
      ],
      "pick": {
-      "2": "*cold* стоит правильно — ошибка дальше.",
-      "4": "*swim* — правильная форма, ошибка перед ним."
+      "3": "*shy* стоит правильно — ошибка дальше.",
+      "5": "*speak* — правильная форма, ошибка перед ним."
      },
      "retry": {
-      "s": "This jacket is too small for wear.",
-      "bad": 5,
+      "s": "Grandpa is too tired for walk any further.",
+      "bad": 4,
       "fix": [
        "to"
       ],
-      "why": "После *too small* — to + глагол: too small *to wear*.",
+      "why": "После *too tired* — to + глагол: too tired *to walk*.",
       "wrong": [
        {
         "a": [
          "for to"
         ],
-        "why": "Просто *to*: too small *to wear*."
+        "why": "Просто *to*: too tired *to walk*."
        }
       ],
       "pick": {
-       "4": "*small* стоит правильно — ошибка дальше.",
-       "6": "*wear* — правильная форма, ошибка перед ним."
+       "3": "*tired* стоит правильно — ошибка дальше.",
+       "5": "*walk* — правильная форма, ошибка перед ним."
       }
      }
     },

@@ -96,7 +96,7 @@ window.LESSON = {
    {
     "bad": "Are you believing him?",
     "good": "Do you believe him?",
-    "why": "Вопрос — через *do / does*, без -ing."
+    "why": "believe — состояние: вопрос через *do / does*, без -ing."
    },
    {
     "bad": "Look! Grandma has a nap.",

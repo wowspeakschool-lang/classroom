@@ -839,8 +839,8 @@ window.LESSON = {
        },
        {
         "l": "Mum encouraged me to join the club.",
-        "r": "Мама уговорила меня вступить в клуб.",
-        "why": "*encouraged me to* — уговорила меня."
+        "r": "Мама подтолкнула меня вступить в клуб.",
+        "why": "*encouraged me to* — подтолкнула меня."
        },
        {
         "l": "The teacher advised us to check our answers.",

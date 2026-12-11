@@ -207,20 +207,20 @@ window.LESSON = {
      }
     },
     {
-     "q": "As I walked past the bank, I saw two men ___ on the door. I didn't stop to see what happened next.",
+     "q": "As I walked past the bank, I saw two men ___ by the door. I didn't stop to see what happened next.",
      "opts": [
       {
-       "t": "knocking",
+       "t": "standing",
        "ok": true,
-       "why": "Ты застал только кусочек действия и не видел, чем кончилось, — -ing: *knocking*."
+       "why": "Ты застал мужчин в процессе — они стояли, когда ты проходил мимо: *standing*."
       },
       {
-       "t": "knock",
-       "why": "Простая форма — когда видел всё действие до конца. Здесь только кусочек: *knocking*."
+       "t": "stand",
+       "why": "Простая форма — когда видел всё действие от начала до конца. Здесь ты застал их в процессе: *standing*."
       },
       {
-       "t": "to knock",
-       "why": "После *saw* + кто to не ставят. Здесь действие в процессе: *knocking*."
+       "t": "to stand",
+       "why": "После *saw* + кто to не ставят. Здесь действие в процессе: *standing*."
       }
      ],
      "retry": {
@@ -642,7 +642,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "No. But I heard a dog ___ , so I looked out. It was still barking when he rode off.",
+       "t": "No. But I heard a dog ___, so I looked out. It was still barking when he rode off.",
        "opts": [
         {
          "t": "barking",

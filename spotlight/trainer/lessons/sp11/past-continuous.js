@@ -522,7 +522,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "It was. Everyone ___ .",
+       "t": "It was. Everyone ___.",
        "opts": [
         {
          "t": "was laughing",
@@ -550,7 +550,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "At our family picnic last May. The sun ___ .",
+        "t": "At our family picnic last May. The sun ___.",
         "opts": [
          {
           "t": "was shining",

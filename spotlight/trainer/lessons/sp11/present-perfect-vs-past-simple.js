@@ -813,7 +813,7 @@ window.LESSON = {
      "notes": {
       "4": "*have known* — дружат до сих пор (since…) → Present Perfect.",
       "27": "*have stayed close* — близки до сих пор → Present Perfect.",
-      "31": "*has visited me twice* — когда, не сказано → Present Perfect."
+      "31": "*has visited me twice* — время не сказано → Present Perfect."
      },
      "why": "met (in 2012), moved (last year), visited her (in May) — Past Simple. have known, have stayed, has visited twice — Present Perfect.",
      "retry": {
@@ -826,7 +826,7 @@ window.LESSON = {
       ],
       "notes": {
        "3": "*has worked for fifteen years* — работает до сих пор → Present Perfect.",
-       "27": "*has helped hundreds of animals* — когда, не сказано → Present Perfect."
+       "27": "*has helped hundreds of animals* — время не сказано → Present Perfect."
       },
       "why": "studied (from 2003 to 2008), opened (in 2015), rescued (last week) — Past Simple. has worked, has helped — Present Perfect."
      }

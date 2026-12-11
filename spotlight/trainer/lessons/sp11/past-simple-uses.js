@@ -91,7 +91,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "We met two years ___ .",
+       "t": "We met two years ___.",
        "opts": [
         {
          "t": "ago",
@@ -152,7 +152,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Yesterday ___ . We went to the cinema.",
+       "t": "Yesterday ___. We went to the cinema.",
        "opts": [
         {
          "t": "evening",
@@ -218,7 +218,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Three weeks ___ , on my birthday.",
+        "t": "Three weeks ___, on my birthday.",
         "opts": [
          {
           "t": "ago",
@@ -895,7 +895,8 @@ window.LESSON = {
      ],
      "pick": {
       "1": "saw — верно: see → saw.",
-      "7": "café — верно."
+      "7": "café — верно.",
+      "4": "*night* — на месте. Ошибка в слове перед ним: «вчера вечером» — *last night*."
      },
      "retry": {
       "s": "Emma called me two hours before.",

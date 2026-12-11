@@ -76,7 +76,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Как дела у семьи?",
-   "hint": "Прямо сейчас, в эти дни, временно — am / is / are + V-ing. С I — am, с he / she — is, с они — are.",
+   "hint": "Прямо сейчас, в эти дни, временно — am / is / are + V-ing. С I — am, с he / she / it — is, с you / we / they — are.",
    "items": [
     {
      "names": [
@@ -333,7 +333,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Lily can't come out much. She ___ extra Maths lessons at present.",
+      "q": "Lily can't come out much. She ___ extra maths lessons at present.",
       "opts": [
        {
         "t": "is taking",
@@ -543,7 +543,8 @@ window.LESSON = {
      "retry": {
       "q": "My cousin ___ (share) my room for a few days.",
       "answers": [
-       "is sharing"
+       "is sharing",
+       "'s sharing"
       ],
       "why": "for a few days — временно; my cousin — он / она: *is sharing*. Немое -e выпадает.",
       "wrong": [
@@ -670,7 +671,7 @@ window.LESSON = {
      "why": "Не в эту минуту, а временно или в эти дни: *working* (this year), *looking* (пока папы нет), *helping* (these days). writing и cooking — прямо сейчас.",
      "retry": {
       "task": "Нажми на глаголы с -ing, которые описывают не эту минуту, а эти дни или временную ситуацию.",
-      "text": "Grandma is living with us for a few months. My parents are working late this week, and these days she is teaching me to cook. At the moment we are sitting in the garden. Look, my cat is chasing a butterfly!",
+      "text": "Grandma is living with us for a few months. My parents are working late this week, and these days Grandma is teaching me to cook. At the moment we are sitting in the garden. Look, my cat is chasing a butterfly!",
       "ok": [
        2,
        12,

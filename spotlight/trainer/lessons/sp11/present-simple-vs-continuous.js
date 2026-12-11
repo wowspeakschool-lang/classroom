@@ -302,7 +302,7 @@ window.LESSON = {
      },
      "why": "Временно, в эти дни: *working* (this month), *learning* (these days), *cooking* (пока папа учит китайский). works, cooks, eat — постоянно или регулярно.",
      "retry": {
-      "task": "Нажми на глаголы, которые говорят о временном — о том, что происходит в эти дни.",
+      "task": "Нажми на глаголы, которые говорят о временном — о том, что происходит сейчас или в эти дни.",
       "text": "My cousin Jake lives in Manchester. This week he is staying with us because his parents are travelling in Italy. He usually plays football on Saturdays, but at the moment he is helping my dad in the garden.",
       "ok": [
        10,
@@ -402,7 +402,8 @@ window.LESSON = {
      "retry": {
       "q": "My brother ___ (prepare) for his exams these days, so he's very busy.",
       "answers": [
-       "is preparing"
+       "is preparing",
+       "'s preparing"
       ],
       "why": "these days — в эти дни: *is preparing*.",
       "wrong": [
@@ -431,7 +432,8 @@ window.LESSON = {
     {
      "q": "Kate ___ (stay) with her aunt this month, but she usually lives with her mum.",
      "answers": [
-      "is staying"
+      "is staying",
+      "'s staying"
      ],
      "why": "this month — временно: *is staying*.",
      "wrong": [

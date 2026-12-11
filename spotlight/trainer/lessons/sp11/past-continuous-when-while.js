@@ -802,23 +802,23 @@ window.LESSON = {
       "9": "*found* — верно: короткое действие. Ошибка в слове перед ним."
      },
      "retry": {
-      "s": "Dad was reading a story to my little brother while he fell asleep.",
-      "bad": 9,
+      "s": "Dad was reading the newspaper while the doorbell rang.",
+      "bad": 5,
       "fix": [
        "when"
       ],
-      "why": "Перед коротким действием (*fell asleep*) — *when*.",
+      "why": "Перед коротким действием (*rang*) — *when*.",
       "wrong": [
        {
         "a": [
          "as"
         ],
-        "why": "*as* тоже вводит длинное действие, как while. Перед коротким (fell asleep) — *when*."
+        "why": "*as* тоже вводит длинное действие, как while. Перед коротким (rang) — *when*."
        }
       ],
       "pick": {
        "1": "*was reading* — верно: чтение длилось.",
-       "11": "*fell asleep* — верно: короткое действие. Ошибка в слове перед ним."
+       "8": "*rang* — верно: короткое действие. Ошибка в слове перед ним."
       }
      }
     },
@@ -895,10 +895,10 @@ window.LESSON = {
        "brief": "Не дописал — компьютер прервал."
       },
       {
-       "s": "We were waiting for the bus when we saw our teacher. → We saw our teacher at the bus stop.",
+       "s": "We were waiting for the bus when we saw our teacher. → We saw our teacher while we were waiting for the bus.",
        "ok": true,
-       "why": "Увидели учителя, пока ждали автобус, — значит, на остановке.",
-       "brief": "На остановке — верно."
+       "why": "Ожидание уже шло, и посреди него мы увидели учителя.",
+       "brief": "Пока ждали — верно."
       }
      ],
      "why": "Past Continuous — действие уже шло. Past Simple после when — короткое действие посреди него. while + оба в Past Continuous — одновременно.",

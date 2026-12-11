@@ -58,12 +58,12 @@ window.LESSON = {
       "They {g:never} go out on Mondays.\nПо понедельникам они никуда не ходят."
      ],
      [
-      "am / is / are",
+      "am / is / are\n(was / were)",
       "{b:is} + {g:always}",
       "She {b:is} {g:always} late.\nОна всегда опаздывает."
      ],
      [
-      "can, will, have, don't",
+      "can, will, must,\nhave, don't / doesn't",
       "{b:can} + {g:never} + глагол",
       "I {b:can} {g:never} find my keys.\nЯ никогда не могу найти ключи."
      ]

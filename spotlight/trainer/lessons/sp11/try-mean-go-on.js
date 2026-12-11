@@ -212,7 +212,7 @@ window.LESSON = {
       },
       {
        "l": "This job means working at night.",
-       "r": "Эта работа — значит работать по ночам.",
+       "r": "На этой работе придётся работать по ночам.",
        "why": "*means -ing* — «это значит»."
       },
       {
@@ -405,7 +405,7 @@ window.LESSON = {
   },
   {
    "type": "dialogue",
-   "title": "Субботний субботник",
+   "title": "Уборка парка",
    "hint": "*mean to* — собираться; *mean -ing* — «это значит». *go on to* — потом новое дело. *try hard to* — старался. *try -ing* — попробуй способ.",
    "items": [
     {
@@ -699,7 +699,8 @@ window.LESSON = {
       "src": "Mike won a school competition. After that, he played for the national team.",
       "task": "Перепиши одним предложением, начни так: Mike won a school competition and went on …",
       "answers": [
-       "Mike won a school competition and went on to play for the national team."
+       "Mike won a school competition and went on to play for the national team.",
+       "Mike won a school competition and then went on to play for the national team."
       ],
       "why": "Сборная — *новый* этап: went on *to play*.",
       "wrong": [

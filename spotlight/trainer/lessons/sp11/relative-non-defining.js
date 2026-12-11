@@ -707,7 +707,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Did you go alone?"
+        "t": "Did you go with your parents?"
        },
        {
         "who": 1,
@@ -1151,8 +1151,14 @@ window.LESSON = {
       },
       "answer": "Our coach, who is very strict, is a former champion.",
       "why": "Уточнение дополнительное: Our coach, *who* is very strict, is a former champion.",
-      "other": "Начни с Our coach, who …"
-     }
+      "other": "Начни с Our coach, who …",
+      "alt": [
+       "Our coach, who is a former champion, is very strict."
+      ]
+     },
+     "alt": [
+      "My sister, who is a doctor, lives in London."
+     ]
     },
     {
      "ru": "Я сдал все экзамены, что очень обрадовало маму.",

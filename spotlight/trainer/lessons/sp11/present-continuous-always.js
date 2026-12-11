@@ -446,7 +446,8 @@ window.LESSON = {
      "retry": {
       "q": "Our town ___ (get) bigger — they're building a lot of new houses.",
       "answers": [
-       "is getting"
+       "is getting",
+       "'s getting"
       ],
       "why": "Город растёт, меняется: *is getting*.",
       "wrong": [
@@ -481,7 +482,8 @@ window.LESSON = {
     {
      "q": "My brother ___ (always / leave) his football boots in the hall!",
      "answers": [
-      "is always leaving"
+      "is always leaving",
+      "'s always leaving"
      ],
      "why": "Раздражение: *is always leaving*. always — между is и -ing.",
      "wrong": [

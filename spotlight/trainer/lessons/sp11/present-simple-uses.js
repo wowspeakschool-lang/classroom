@@ -46,8 +46,8 @@ window.LESSON = {
       "каждый час / день, каждую неделю"
      ],
      [
-      "every {g:month / summer / year}",
-      "каждый месяц / лето / год"
+      "every {g:month / year / summer}",
+      "каждый месяц / год,\nкаждое лето"
      ],
      [
       "every {g:morning / evening}",

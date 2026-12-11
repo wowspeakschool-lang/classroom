@@ -92,7 +92,7 @@ window.LESSON = {
    {
     "bad": "Last night I phone my grandma.",
     "good": "Last night I phoned my grandma.",
-    "why": "Было вчера — нужно окончание *-ed*."
+    "why": "Было вчера вечером — нужна прошедшая форма: phone + d → *phoned*."
    }
   ],
   "remember": "Не уверен, правильный ли глагол? Загляни в таблицу Irregular Verbs в конце учебника: нет его там — добавляй {o:-ed}.",
@@ -510,7 +510,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Brilliant! All our relatives ___ .",
+       "t": "Brilliant! All our relatives ___.",
        "opts": [
         {
          "t": "came",
@@ -777,7 +777,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "4": "cousin — верно: «двоюродный брат»."
+      "4": "cousin — верно: «двоюродный брат» или «двоюродная сестра»."
      },
      "retry": {
       "s": "Last week my sister buyed a present for Mum.",

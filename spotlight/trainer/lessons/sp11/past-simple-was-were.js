@@ -747,7 +747,7 @@ window.LESSON = {
        {
         "t": "my cousins",
         "ok": true,
-        "why": "Лишнее: кузенов много — *were*."
+        "why": "Лишнее: двоюродных братьев и сестёр много — *were*."
        },
        {
         "t": "it",
@@ -864,7 +864,7 @@ window.LESSON = {
       },
       {
        "l": "The weather",
-       "r": "was terrible all week.",
+       "r": "was wet and windy all week.",
        "why": "Погода — *was*."
       }
      ],
@@ -887,7 +887,7 @@ window.LESSON = {
        },
        {
         "l": "Our first flat",
-        "r": "was very small.",
+        "r": "was very small, with just one room.",
         "why": "Квартира одна — *was*."
        },
        {

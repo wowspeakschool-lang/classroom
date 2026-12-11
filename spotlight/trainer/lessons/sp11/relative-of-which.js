@@ -99,8 +99,8 @@ window.LESSON = {
     "ru": "Давление сверстников — проблема, о которой мы часто говорим."
    },
    {
-    "en": "Jane has two cousins, both of whom are rude to her.",
-    "ru": "У Джейн две кузины, и обе с ней грубы."
+    "en": "Jane has three cousins, all of whom are rude to her.",
+    "ru": "У Джейн трое кузенов, и все они с ней грубы."
    },
    {
     "en": "Lowood is a school the rules of which are very strict.",
@@ -297,9 +297,9 @@ window.LESSON = {
        "why": "Школа — предмет: the rules *of which* («правила которой»)."
       },
       {
-       "l": "Jane has two cousins,",
-       "r": "both of whom are spoiled and rude.",
-       "why": "Кузин две, это люди: *both of whom*."
+       "l": "Jane has three cousins,",
+       "r": "all of whom are spoiled and rude.",
+       "why": "Кузенов трое, это люди: *all of whom*."
       },
       {
        "l": "At Lowood there are eighty girls,",
@@ -766,7 +766,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "A guide ___ we asked lots of questions.",
+        "t": "A guide ___ we listened for two hours.",
         "opts": [
          {
           "t": "to whom",
@@ -1106,10 +1106,10 @@ window.LESSON = {
        "brief": "Да: the rooms of which."
       },
       {
-       "s": "Jane has two cousins, both of them are rude to her.",
+       "s": "Jane has three cousins, all of them are rude to her.",
        "ok": false,
-       "why": "Чтобы связать в одно предложение — *both of whom* are rude to her.",
-       "brief": "Нужно: both of whom."
+       "why": "Чтобы связать в одно предложение — *all of whom* are rude to her.",
+       "brief": "Нужно: all of whom."
       }
      ],
      "labels": [

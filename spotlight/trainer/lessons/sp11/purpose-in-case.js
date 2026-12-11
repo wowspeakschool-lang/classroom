@@ -908,7 +908,9 @@ window.LESSON = {
        "have"
       ],
       "answer": "We drove slowly for fear of having an accident.",
-      "alt": [],
+      "alt": [
+       "We slowly drove for fear of having an accident."
+      ],
       "why": "for fear of + -ing: *having*.",
       "extraWhy": {
        "have": "После of — -ing: having, а не have."

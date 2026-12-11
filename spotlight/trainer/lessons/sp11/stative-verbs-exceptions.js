@@ -285,7 +285,8 @@ window.LESSON = {
      "q": "My back ___ (ache) after the long bike ride.",
      "answers": [
       "aches",
-      "is aching"
+      "is aching",
+      "'s aching"
      ],
      "why": "Верны обе формы: *aches* = *is aching*.",
      "wrong": [
@@ -313,7 +314,8 @@ window.LESSON = {
       "q": "My eyes ___ (hurt) — I've been on the computer for too long.",
       "answers": [
        "hurt",
-       "are hurting"
+       "are hurting",
+       "'re hurting"
       ],
       "why": "Верны обе формы: *hurt* = *are hurting*.",
       "wrong": [
@@ -343,7 +345,8 @@ window.LESSON = {
      "q": "Grandma ___ (look) very happy at her birthday party.",
      "answers": [
       "looks",
-      "is looking"
+      "is looking",
+      "'s looking"
      ],
      "why": "look = «выглядеть»: верны обе формы, *looks* = *is looking*.",
      "wrong": [

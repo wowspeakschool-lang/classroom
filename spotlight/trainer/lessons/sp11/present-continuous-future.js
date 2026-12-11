@@ -214,7 +214,8 @@ window.LESSON = {
     {
      "q": "My cousin ___ (get) married next month — we're all invited!",
      "answers": [
-      "is getting"
+      "is getting",
+      "'s getting"
      ],
      "why": "next month, все приглашены — свадьба уже назначена: *is getting*. t удваивается.",
      "wrong": [
@@ -865,7 +866,8 @@ window.LESSON = {
       "have": "После are нужен глагол с -ing: *having*."
      },
      "alt": [
-      "Tomorrow evening we are having dinner with our grandparents."
+      "Tomorrow evening we are having dinner with our grandparents.",
+      "We are having dinner tomorrow evening with our grandparents."
      ],
      "retry": {
       "ru": "В субботу я встречаюсь с двоюродной сестрой в торговом центре.",
@@ -891,7 +893,8 @@ window.LESSON = {
        "meet": "После am нужен глагол с -ing: *meeting*."
       },
       "alt": [
-       "On Saturday I am meeting my cousin at the shopping centre."
+       "On Saturday I am meeting my cousin at the shopping centre.",
+       "I am meeting my cousin on Saturday at the shopping centre."
       ]
      }
     }

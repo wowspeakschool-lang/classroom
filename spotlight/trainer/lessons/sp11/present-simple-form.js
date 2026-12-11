@@ -72,7 +72,7 @@ window.LESSON = {
     "why": "Перед y гласная (a) — просто *+s*."
    }
   ],
-  "remember": "Один (he, she, it, my sister, everyone) → глагол *с -s*. Несколько (they, my parents, Tom and Ann) → *без -s*.",
+  "remember": "he / she / it (my sister, everyone) → глагол *с -s*. I / you / we / they (my parents, Tom and Ann) → *без -s*.",
   "examples": [
    {
     "en": "My grandparents live in a small village.",

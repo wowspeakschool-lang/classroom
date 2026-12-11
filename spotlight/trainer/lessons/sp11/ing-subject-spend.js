@@ -620,7 +620,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Good idea! Let's not waste any more time ___ .",
+        "t": "Good idea! Let's not waste any more time ___.",
         "opts": [
          {
           "t": "arguing",
@@ -830,7 +830,9 @@ window.LESSON = {
      "task": "Используй waste: Don't waste …",
      "answers": [
       "Don't waste time arguing with him.",
-      "Don't waste your time arguing with him."
+      "Don't waste your time arguing with him.",
+      "Do not waste time arguing with him.",
+      "Do not waste your time arguing with him."
      ],
      "why": "*waste* + время + -ing: Don't waste time *arguing*.",
      "wrong": [
@@ -848,7 +850,9 @@ window.LESSON = {
       "task": "Используй waste: Don't waste …",
       "answers": [
        "Don't waste time worrying about the test.",
-       "Don't waste your time worrying about the test."
+       "Don't waste your time worrying about the test.",
+       "Do not waste time worrying about the test.",
+       "Do not waste your time worrying about the test."
       ],
       "why": "*waste* + время + -ing: Don't waste time *worrying*.",
       "wrong": [
@@ -1086,7 +1090,10 @@ window.LESSON = {
       },
       "answer": "Skateboarding here is not allowed.",
       "why": "Действие в начале — с -ing: *Skateboarding* … is not allowed.",
-      "other": "Начни с Skateboarding …"
+      "other": "Начни с Skateboarding …",
+      "alt": [
+       "Skateboarding is not allowed here."
+      ]
      }
     },
     {

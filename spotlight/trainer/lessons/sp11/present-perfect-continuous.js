@@ -257,9 +257,9 @@ window.LESSON = {
         "why": "Дедушка устал — он работал в саду."
        },
        {
-        "l": "Jake's eyes are tired.",
+        "l": "Jake can't stop yawning.",
         "r": "He's been playing computer games all night.",
-        "why": "Усталые глаза — след: всю ночь играл в компьютер."
+        "why": "Всё время зевает — след: всю ночь играл в компьютерные игры."
        }
       ]
      }
@@ -658,7 +658,7 @@ window.LESSON = {
         "opts": [
          {
           "t": "have been baking",
-          "why": "Пекла весь день — долгое действие → have been baking.",
+          "why": "Пекла всё время после обеда (all afternoon) — долгое действие → have been baking.",
           "ok": true
          },
          {
@@ -667,7 +667,7 @@ window.LESSON = {
          },
          {
           "t": "bake",
-          "why": "bake — так говорят о привычке. «Весь день» → have been baking."
+          "why": "bake — так говорят о привычке. «Всё время после обеда» → have been baking."
          }
         ]
        },

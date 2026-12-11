@@ -996,7 +996,7 @@ window.LESSON = {
       "ru": "Эти очки — для плавания.",
       "words": [
        "These",
-       "glasses",
+       "goggles",
        "are",
        "for",
        "swimming"
@@ -1004,7 +1004,7 @@ window.LESSON = {
       "extra": [
        "swim"
       ],
-      "answer": "These glasses are for swimming.",
+      "answer": "These goggles are for swimming.",
       "alt": [],
       "why": "Назначение предмета — *for swimming*.",
       "extraWhy": {

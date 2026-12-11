@@ -89,7 +89,7 @@ window.LESSON = {
    }
   ],
   "remember": "{p:what} {b:to do} = «что мне делать». I don't know {p:what} {b:to do} = I don't know what I should do.",
-  "note": "Готовые фразы ставим в начало предложения и отделяем запятой: *To sum up*, …",
+  "note": "Готовые фразы обычно ставим в начало предложения и отделяем запятой: *To sum up*, …",
   "examples": [
    {
     "en": "If you see a crime, do you know what to do?",
@@ -185,7 +185,7 @@ window.LESSON = {
    "hint": "Вопросительное слово + to + глагол. Готовые фразы — только целиком: To sum up, To be honest.",
    "items": [
     {
-     "q": "If you see a crime, do you know ___ ?",
+     "q": "If you see a crime, do you know ___?",
      "opts": [
       {
        "t": "what to do",
@@ -221,7 +221,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "___ , I think the new law is a good idea.",
+     "q": "___, I think the new law is a good idea.",
      "opts": [
       {
        "t": "To sum up",
@@ -238,7 +238,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "___ , I didn't like the film at all.",
+      "q": "___, I didn't like the film at all.",
       "opts": [
        {
         "t": "To be honest",
@@ -308,7 +308,7 @@ window.LESSON = {
      "lines": [
       {
        "who": 0,
-       "t": "Tom, I've found a wallet in the street. I don't know ___ .",
+       "t": "Tom, I've found a wallet in the street. I don't know ___.",
        "opts": [
         {
          "t": "what to do",
@@ -346,7 +346,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Yes. But ___ , I'm a bit nervous about talking to the police.",
+       "t": "Yes. But ___, I'm a bit nervous about talking to the police.",
        "opts": [
         {
          "t": "to be honest",
@@ -416,7 +416,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Easy! Write \"___ , let me explain the problem.\"",
+        "t": "Easy! Write \"___, let me explain the problem.\"",
         "opts": [
          {
           "t": "To begin with",
@@ -439,7 +439,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Write \"___ ,\" and then repeat your main idea.",
+        "t": "Write \"___,\" and then repeat your main idea.",
         "opts": [
          {
           "t": "To sum up",
@@ -458,7 +458,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Thanks! Now I just need to decide which examples ___ .",
+        "t": "Thanks! Now I just need to decide which examples ___.",
         "opts": [
          {
           "t": "to use",

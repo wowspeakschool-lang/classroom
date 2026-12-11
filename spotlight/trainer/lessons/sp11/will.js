@@ -941,9 +941,12 @@ window.LESSON = {
      "s": "Do you pass me that book, please?",
      "bad": 0,
      "fix": [
-      "Will"
+      "Will",
+      "Would",
+      "Can",
+      "Could"
      ],
-     "why": "Просьба — *Will you* pass me that book, please?",
+     "why": "Просьба — *Will you* pass me that book, please? (Подойдёт и Would / Can / Could you…?)",
      "wrong": [
       {
        "a": [
@@ -960,9 +963,12 @@ window.LESSON = {
       "s": "Do you carry this box for me, please?",
       "bad": 0,
       "fix": [
-       "Will"
+       "Will",
+       "Would",
+       "Can",
+       "Could"
       ],
-      "why": "Просьба — *Will you* carry this box for me, please?",
+      "why": "Просьба — *Will you* carry this box for me, please? (Подойдёт и Would / Can / Could you…?)",
       "wrong": [
        {
         "a": [
