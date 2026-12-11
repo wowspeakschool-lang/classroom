@@ -73,3 +73,6 @@
 
 - sp10 present-simple-narrative: в памятке и заданиях есть «Here she comes!», «Here come + двое»; в учебнике только «Here comes Elaine!».
 - sp10 to-infinitive-phrases: в «Найди лишнее» добавлены «In conclusion», «All in all» — немного шире учебника.
+- sp10 prefer-general: задания на «love / hate + -ing» переведены на enjoy / dislike — после love/hate возможен и to-infinitive, движок отклонил бы верное.
+- sp10 will-hopes: после I hope засчитывается и Present Simple (I hope you enjoy it) — это верный английский, хотя тема урока will.
+- sp10 will (просьбы): Can / Could в заданиях на просьбы не участвуют, чтобы не отклонять верный английский.

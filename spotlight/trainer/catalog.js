@@ -4746,6 +4746,17 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "have gone to / have been to / have been in",
+       "lessons": [
+        {
+         "id": "sp10-have-gone-been",
+         "title": "has gone to / has been to / has been in: где он сейчас?",
+         "href": "lessons/sp10/have-gone-been.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
@@ -4824,6 +4835,41 @@ window.TRAINER_CATALOG = {
          "title": "made me laugh, was made to wait; saw him cross / crossing",
          "href": "lessons/sp10/make-let-see-hear.html",
          "video": false
+        },
+        {
+         "id": "sp10-gerund-after-verbs",
+         "title": "-ing form: avoid eating, it's worth trying, look forward to seeing",
+         "href": "lessons/sp10/gerund-after-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp10-gerund-subject",
+         "title": "-ing form: Saving money is hard. Don't waste time worrying.",
+         "href": "lessons/sp10/gerund-subject.html",
+         "video": false
+        },
+        {
+         "id": "sp10-to-infinitive",
+         "title": "to-infinitive: decided to save, lucky to find, went out to buy",
+         "href": "lessons/sp10/to-infinitive.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Expressing preference (prefer / would rather)",
+       "lessons": [
+        {
+         "id": "sp10-prefer-general",
+         "title": "I prefer swimming to running: что нравится вообще",
+         "href": "lessons/sp10/prefer-general.html",
+         "video": true
+        },
+        {
+         "id": "sp10-prefer-rather",
+         "title": "I'd prefer to…, I'd rather…: что выберу сейчас",
+         "href": "lessons/sp10/prefer-rather.html",
+         "video": false
         }
        ]
       }
@@ -4845,6 +4891,52 @@ window.TRAINER_CATALOG = {
          "id": "sp10-comparatives-spelling",
          "title": "bigger, nicer, easier, cleverer / more clever",
          "href": "lessons/sp10/comparatives-spelling.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Future Simple (will)",
+       "lessons": [
+        {
+         "id": "sp10-will",
+         "title": "will: обещания, просьбы, угрозы",
+         "href": "lessons/sp10/will.html",
+         "video": true
+        },
+        {
+         "id": "sp10-will-maybe-shall",
+         "title": "Maybe I'll… и Shall I / we…?",
+         "href": "lessons/sp10/will-maybe-shall.html",
+         "video": true
+        },
+        {
+         "id": "sp10-will-predictions",
+         "title": "will: предсказания и решения в момент речи",
+         "href": "lessons/sp10/will-predictions.html",
+         "video": true
+        },
+        {
+         "id": "sp10-will-hopes",
+         "title": "will: надежды, страхи, помощь",
+         "href": "lessons/sp10/will-hopes.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "be going to",
+       "lessons": [
+        {
+         "id": "sp10-be-going-to",
+         "title": "be going to: планы и предсказания по признакам",
+         "href": "lessons/sp10/be-going-to.html",
+         "video": true
+        },
+        {
+         "id": "sp10-be-going-to-form",
+         "title": "am / is / are going to: решение уже принято",
+         "href": "lessons/sp10/be-going-to-form.html",
          "video": false
         }
        ]

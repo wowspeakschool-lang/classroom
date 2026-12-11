@@ -6400,6 +6400,155 @@
     "Present Perfect: значение — с прошлого до настоящего (stative verbs, for/since)",
     "Present Perfect: слова-маркеры already / yet / just / ever / never"
    ]
+  },
+  {
+   "id": "sp10-have-gone-been",
+   "grade": 10,
+   "title": "has gone to / has been to / has been in: где он сейчас?",
+   "file": "lessons/sp10/have-gone-been.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have gone to vs have been to: уехал и не вернулся vs побывал",
+    "have been in: находится там (в течение периода)"
+   ]
+  },
+  {
+   "id": "sp10-prefer-general",
+   "grade": 10,
+   "title": "I prefer swimming to running: что нравится вообще",
+   "file": "lessons/sp10/prefer-general.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Expressing preference: prefer + noun/-ing to noun/-ing — общее предпочтение",
+    "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение"
+   ]
+  },
+  {
+   "id": "sp10-prefer-rather",
+   "grade": 10,
+   "title": "I'd prefer to…, I'd rather…: что выберу сейчас",
+   "file": "lessons/sp10/prefer-rather.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Expressing preference: I'd prefer + to-inf / noun (rather than) — конкретное предпочтение",
+    "to-infinitive: после would like/prefer/love — конкретное предпочтение",
+    "Expressing preference: I'd rather + bare inf (than + bare inf)",
+    "Expressing preference: prefer + to-inf rather than + bare inf"
+   ]
+  },
+  {
+   "id": "sp10-gerund-after-verbs",
+   "grade": 10,
+   "title": "-ing form: avoid eating, it's worth trying, look forward to seeing",
+   "file": "lessons/sp10/gerund-after-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: после глаголов admit, avoid, consider, deny, fancy, go, imagine, mind, miss, practise, suggest…",
+    "-ing form: после выражений it's no use, it's (not) worth, can't help, there's no point…",
+    "-ing form: после предлогов (look forward to, be used to, object to…)"
+   ]
+  },
+  {
+   "id": "sp10-gerund-subject",
+   "grade": 10,
+   "title": "-ing form: Saving money is hard. Don't waste time worrying.",
+   "file": "lessons/sp10/gerund-subject.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: в роли подлежащего",
+    "-ing form: после spend/waste/lose + время/деньги"
+   ]
+  },
+  {
+   "id": "sp10-to-infinitive",
+   "grade": 10,
+   "title": "to-infinitive: decided to save, lucky to find, went out to buy",
+   "file": "lessons/sp10/to-infinitive.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после agree, decide, expect, hope, plan, promise, refuse, want",
+    "to-infinitive: после прилагательных (happy, eager, kind, lucky…); It was kind of you to…",
+    "to-infinitive: цель"
+   ]
+  },
+  {
+   "id": "sp10-will",
+   "grade": 10,
+   "title": "will: обещания, просьбы, угрозы",
+   "file": "lessons/sp10/will.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): утверждение (will/'ll + V)",
+    "Future Simple (will): значение — обещания",
+    "Future Simple (will): значение — просьбы (Will you…?)",
+    "Future Simple (will): значение — угрозы и предупреждения"
+   ]
+  },
+  {
+   "id": "sp10-will-maybe-shall",
+   "grade": 10,
+   "title": "Maybe I'll… и Shall I / we…?",
+   "file": "lessons/sp10/will-maybe-shall.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — ещё не решили/не уверены (Maybe I'll…)",
+    "Future Simple (will): Shall I/we? — предложение, просьба о совете"
+   ]
+  },
+  {
+   "id": "sp10-will-predictions",
+   "grade": 10,
+   "title": "will: предсказания и решения в момент речи",
+   "file": "lessons/sp10/will-predictions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — предсказание/предположение",
+    "Future Simple (will): значение — решение в момент речи"
+   ]
+  },
+  {
+   "id": "sp10-will-hopes",
+   "grade": 10,
+   "title": "will: надежды, страхи, помощь",
+   "file": "lessons/sp10/will-hopes.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Simple (will): значение — надежды, страхи, предложения, комментарии"
+   ]
+  },
+  {
+   "id": "sp10-be-going-to",
+   "grade": 10,
+   "title": "be going to: планы и предсказания по признакам",
+   "file": "lessons/sp10/be-going-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: значение — планы и намерения",
+    "be going to: значение — предсказание по очевидным признакам"
+   ]
+  },
+  {
+   "id": "sp10-be-going-to-form",
+   "grade": 10,
+   "title": "am / is / are going to: решение уже принято",
+   "file": "lessons/sp10/be-going-to-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be going to: утверждение (am/is/are going to + V)",
+    "be going to: значение — уже принятое решение на ближайшее будущее"
+   ]
   }
  ]
 }

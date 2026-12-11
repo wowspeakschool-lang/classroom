@@ -629,12 +629,12 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Well, my shop is ___ as far from home as your café. It takes me thirty minutes to get there, and you need only ten.",
+       "t": "Well, my shop is ___ as far from home as your café — three kilometres, not one.",
        "opts": [
         {
          "t": "three times",
          "ok": true,
-         "why": "30 = 10 × 3 — *three times* as far as."
+         "why": "3 км = 1 км × 3 — *three times* as far as."
         },
         {
          "t": "third times",

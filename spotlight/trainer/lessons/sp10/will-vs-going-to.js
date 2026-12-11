@@ -276,8 +276,8 @@ window.LESSON = {
        "why": "Мы *видим* признак (время на часах) — поэтому *going to*: are going to be late."
       },
       {
-       "t": "are",
-       "why": "*We are late* — «мы опаздываем» уже сейчас. О том, что видно по признакам, — *are going to be*."
+       "t": "going to be",
+       "why": "Пропущено *are*: We *are going to be* late."
       }
      ],
      "retry": {
@@ -352,7 +352,7 @@ window.LESSON = {
         },
         {
          "t": "make",
-         "why": "*you make* — «ты (обычно) получаешься». О будущем по мнению — *will make*."
+         "why": "*you make* — настоящее время. О будущем по мнению — *will make*."
         }
        ]
       },
@@ -370,8 +370,8 @@ window.LESSON = {
          "why": "Дэн *видит* признак (часы) — поэтому *going to*: We're going to be late."
         },
         {
-         "t": "We are",
-         "why": "*We are late* — «мы уже опоздали / опаздываем». Видно по часам, что опоздают: *We're going to be*."
+         "t": "We going to be",
+         "why": "Пропущено *are*: *We're going to be* late."
         }
        ]
       },
@@ -812,7 +812,7 @@ window.LESSON = {
         "why": "I'm sure — мнение: will."
        },
        {
-        "l": "We're having a job interview on Friday.",
+        "l": "I'm having a job interview on Friday.",
         "r": "договорились, время назначено",
         "why": "Собеседование назначено — am / is / are + -ing."
        },
