@@ -226,7 +226,7 @@ window.LESSON = {
   {
    "type": "gap",
    "title": "Впиши слово",
-   "say": "В скобках — подсказка. Вписывай одно слово.",
+   "say": "В скобках — подсказка.",
    "hint": "«Любой, кто угодно, где угодно» — any-. После -body, -one, -thing глагол как после he: has, is, knows.",
    "items": [
     {
@@ -286,13 +286,15 @@ window.LESSON = {
     {
      "q": "Everyone in our class ___ a pen friend. (have)",
      "answers": [
-      "has"
+      "has",
+      "has got"
      ],
      "why": "*Everyone* — как he: *has*.",
      "wrong": [
       {
        "a": [
-        "have"
+        "have",
+        "have got"
        ],
        "why": "По-русски «у всех есть», но everyone — как he: *has*."
       }
