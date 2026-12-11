@@ -663,6 +663,8 @@
             g.btns.forEach(function (x) { if (x) x.classList.toggle('sel', x === b); });
             g.node.innerHTML = fmt(ln.opts[i].t);
             g.node.classList.add('filled');
+            // краткая форма ('ll, 've…) прижимается к слову перед пропуском
+            g.node.style.marginLeft = /^'/.test(ln.opts[i].t) ? '-0.3em' : '';
             ctx.changed();
           });
           g.btns[i] = b; box.appendChild(b);
@@ -686,7 +688,9 @@
           if (!ok) g.btns[g.sel].classList.add('wrong');
           g.node.classList.add(ok ? 'right' : 'wrong');
           var c = g.ln.opts[ci], s = g.ln.opts[g.sel];
-          var full = esc(g.name) + ': ' + fmt(g.ln.t.replace('___', '*' + c.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ') + '*'));
+          var ct = c.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ');
+          // краткая форма ('ll, 've, 's…) прилипает к слову перед пропуском: I'll, а не I 'll
+          var full = esc(g.name) + ': ' + fmt(g.ln.t.replace(/^'/.test(ct) ? / ?___/ : '___', function () { return '*' + ct + '*'; }));
           if (ok) { good++; fb.push(line('ok', full + ' — ' + fmt(c.why))); }
           else fb.push(line('bad', esc(g.name) + ': твой ответ ' + qd(s.t.replace(/\{[a-z]:([^{}]*)\}/g, '$1').replace(/\*/g, '').replace(/\n/g, ' ')) + fmt(s.why) +
             '<br>Правильно: ' + full + ' — ' + fmt(c.why)));
