@@ -279,21 +279,16 @@ window.LESSON = {
     {
      "q": "Tom was seen ___ (leave) the building at midnight.",
      "answers": [
-      "to leave"
+      "to leave",
+      "leaving"
      ],
-     "why": "Пассив *was seen* — с to: was seen *to leave*.",
+     "why": "Пассив *was seen* — с to: was seen *to leave*. Можно и *was seen leaving* — «видели, как он выходил» (процесс).",
      "wrong": [
       {
        "a": [
         "leave"
        ],
        "why": "Это пассив (*was seen*), а в пассиве нужна частица *to*: *to leave*."
-      },
-      {
-       "a": [
-        "leaving"
-       ],
-       "why": "Здесь нужно *to + V*: was seen *to leave*."
       }
      ],
      "other": "Это пассив — нужна форма to + V.",
@@ -836,17 +831,11 @@ window.LESSON = {
       "s": "She was heard say something rude about the neighbours.",
       "bad": 3,
       "fix": [
-       "to say"
+       "to say",
+       "saying"
       ],
-      "why": "Пассив *was heard* — с to: was heard *to say*.",
-      "wrong": [
-       {
-        "a": [
-         "saying"
-        ],
-        "why": "После *was heard* в этой модели — *to V*: *to say*."
-       }
-      ],
+      "why": "Пассив *was heard* — с to: was heard *to say*. Можно и *was heard saying* — «слышали, как она говорила» (процесс).",
+      "wrong": [],
       "pick": {
        "2": "*heard* на месте. Ошибка в глаголе после него: в пассиве нужна частица to."
       }

@@ -106,7 +106,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Что это значит?",
-   "hint": "Вспомни таблицу: unless — «если не», even if — «даже если», as long as / provided — «только при условии», otherwise / or else — «иначе», what if / supposing — «а что, если», but for — «если бы не».",
+   "hint": "Вспомни таблицу из памятки. Подсказка: unless = if not; but for — о том, чего бы не случилось без кого-то или чего-то.",
    "items": [
     {
      "pairs": [

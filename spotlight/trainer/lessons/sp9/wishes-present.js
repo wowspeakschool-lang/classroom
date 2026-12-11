@@ -451,7 +451,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Страхи",
-   "hint": "Желание о сейчас: am → *weren't*, have → *had*, don't feel → *didn't feel*; идёт прямо сейчас — *weren't* + V-ing.",
+   "hint": "Желание о сейчас — на шаг назад: am / are / is → *were*, have → *had*, don't → *didn't*; идёт прямо сейчас — *weren't* + V-ing.",
    "items": [
     {
      "names": [
