@@ -481,7 +481,9 @@ window.LESSON = {
      "q": "If I had saved more money, I ___ (buy) that bike.",
      "answers": [
       "would have bought",
-      "'d have bought"
+      "'d have bought",
+      "could have bought",
+      "might have bought"
      ],
      "why": "После If I had saved — о прошлом: *would have bought* (buy — bought — bought).",
      "wrong": [
@@ -512,7 +514,9 @@ window.LESSON = {
       "q": "If she had asked for help, I ___ (help) her.",
       "answers": [
        "would have helped",
-       "'d have helped"
+       "'d have helped",
+       "could have helped",
+       "might have helped"
       ],
       "why": "После If she had asked — о прошлом: *would have helped*.",
       "wrong": [

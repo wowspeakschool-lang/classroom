@@ -93,7 +93,7 @@ window.LESSON = {
    }
   ],
   "remember": "Есть *кому* без to → {o:tell}. Нет кому или есть {g:to} кому → {b:say}. О чём говорили → {p:talk / speak about}.",
-  "note": "tell the truth, tell a lie, tell a story, tell a joke — всегда tell, даже если «кому» не сказано.",
+  "note": "tell the truth, tell a lie, tell a story, tell a joke — всегда tell, даже если «кому» не сказано. ask around — поспрашивать у разных людей.",
   "examples": [
    {
     "en": "The scientist told us that the signal came from space.",

@@ -421,7 +421,9 @@ window.LESSON = {
      "q": "If you had been listening, you ___ (know) what to do.",
      "answers": [
       "would have known",
-      "'d have known"
+      "'d have known",
+      "could have known",
+      "might have known"
      ],
      "why": "О прошлом — *would have known* (know — knew — known).",
      "wrong": [
@@ -452,7 +454,8 @@ window.LESSON = {
       "q": "If he hadn't been driving so fast, the police ___ (not / stop) him.",
       "answers": [
        "wouldn't have stopped",
-       "would not have stopped"
+       "would not have stopped",
+       "might not have stopped"
       ],
       "why": "О прошлом — *wouldn't have stopped*.",
       "wrong": [

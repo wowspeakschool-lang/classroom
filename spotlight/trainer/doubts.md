@@ -110,3 +110,4 @@
 - sp11 reflexive-pronouns-more / passive-two-objects: по правилу учебника shave / wake up без -self, «A medal was given the nurse» — ошибка, хотя в живом английском встречается.
 - sp11 may-might-possibility: в общих истинах («Travelling by bus ___ be cheaper») принимается только can по правилу учебника, хотя may тоже возможно.
 - sp11 passive-tenses: «was carried» в «when we got to…» засчитано ошибкой (нужен процесс в тот момент — was being carried).
+- sp11 reported-modals(-more): строго по учебнику must «надо» → had to, needn't → didn't need to (оставленные без изменений must/needn't не принимаются); из неизменяемых тренируется только should; may → only might.

@@ -6429,6 +6429,67 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 6 · Communication",
+     "topics": [
+      {
+       "topic": "Reported Speech",
+       "lessons": [
+        {
+         "id": "sp11-say-tell",
+         "title": "say, tell, speak, talk: told me, said to me, talk about",
+         "href": "lessons/sp11/say-tell.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs in Reported Speech",
+       "lessons": [
+        {
+         "id": "sp11-reported-modals",
+         "title": "Reported Speech: can → could, may → might, will / shall → would",
+         "href": "lessons/sp11/reported-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reported-modals-more",
+         "title": "Reported Speech: must → had to, needn't → didn't need to; should не меняется",
+         "href": "lessons/sp11/reported-modals-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported questions / Indirect questions",
+       "lessons": [
+        {
+         "id": "sp11-reported-questions",
+         "title": "Reported questions: asked if…, asked where I lived",
+         "href": "lessons/sp11/reported-questions.html",
+         "video": false
+        },
+        {
+         "id": "sp11-reported-questions-more",
+         "title": "Reported questions: wanted to know, wondered, inquired — сдвиг времён",
+         "href": "lessons/sp11/reported-questions-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Reported Speech (orders, requests, suggestions)",
+       "lessons": [
+        {
+         "id": "sp11-reported-commands",
+         "title": "Reported commands: told me to…, asked me not to…, advised me to…",
+         "href": "lessons/sp11/reported-commands.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 8 · Travel",
      "topics": [
       {

@@ -17,35 +17,35 @@ window.LESSON = {
    ],
    "rows": [
     [
-     "advice\nсовет, советы",
+     "*advice*\nсовет, советы",
      "Can you give me {g:some} advice?\nДай мне совет."
     ],
     [
-     "information\nсведения",
+     "*information*\nсведения",
      "I need {g:some} information.\nМне нужна информация."
     ],
     [
-     "news\nновость, новости",
+     "*news*\nновость, новости",
      "The news {b:is} good.\nНовости хорошие."
     ],
     [
-     "luggage, baggage\nбагаж, чемоданы",
+     "*luggage, baggage*\nбагаж, чемоданы",
      "My luggage {b:is} heavy.\nМои чемоданы тяжёлые."
     ],
     [
-     "furniture\nмебель",
+     "*furniture*\nмебель",
      "The furniture {b:is} new.\nМебель новая."
     ],
     [
-     "money\nденьги",
+     "*money*\nденьги",
      "Money {b:isn't} everything.\nДеньги — не главное."
     ],
     [
-     "accommodation\nжильё",
+     "*accommodation*\nжильё",
      "cheap accommodation\nдешёвое жильё"
     ],
     [
-     "traffic, weather,\ntravel, behaviour,\nstationery",
+     "*traffic, weather,\ntravel, behaviour,\nstationery*",
      "The weather {b:was} bad.\nПогода была плохая."
     ]
    ]

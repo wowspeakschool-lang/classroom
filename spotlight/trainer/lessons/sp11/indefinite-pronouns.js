@@ -19,17 +19,17 @@ window.LESSON = {
    "rows": [
     [
      "{b:some-}\nв «+»",
-     "somebody / someone\nsomething\nsomewhere",
+     "somebody,\nsomeone,\nsomething,\nsomewhere",
      "Somebody called you.\nТебе кто-то звонил."
     ],
     [
      "{o:any-}\nв «?» и после not",
-     "anybody / anyone\nanything\nanywhere",
+     "anybody,\nanyone,\nanything,\nanywhere",
      "I didn't buy {o:anything}.\nЯ ничего не купил."
     ],
     [
      "{r:no-}\n= not any-",
-     "nobody / no one\nnothing\nnowhere",
+     "nobody,\nno one,\nnothing,\nnowhere",
      "I bought {r:nothing}.\nЯ ничего не купил."
     ]
    ]
@@ -47,7 +47,7 @@ window.LESSON = {
       "There {r:wasn't} {o:anybody} there.\nТам никого не было."
      ],
      [
-      "{g:+} глагол + {r:no-}",
+      "{r:no-}\n(глагол без not)",
       "There {g:was} {r:nobody} there.\nТам никого не было."
      ],
      [
@@ -436,7 +436,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Don't panic. Let's look in your bag... No, there's ___ here, just tickets and a book.",
+       "t": "Don't panic. Let's look in your bag. Hmm, there's ___ in this pocket.",
        "opts": [
         {
          "t": "nothing",

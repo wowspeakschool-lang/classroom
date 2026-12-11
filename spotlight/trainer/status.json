@@ -8713,6 +8713,84 @@
     "Passive Voice: инфинитив и модальные (has to be / can be + V3)",
     "Passive Voice: get вместо be"
    ]
+  },
+  {
+   "id": "sp11-say-tell",
+   "grade": 11,
+   "title": "say, tell, speak, talk: told me, said to me, talk about",
+   "file": "lessons/sp11/say-tell.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: say vs tell (say to sb, tell sb)",
+    "Reported Speech: say + to-inf; speak/talk about (не say about)",
+    "Reported Speech: устойчивые сочетания с say/tell/ask"
+   ]
+  },
+  {
+   "id": "sp11-reported-modals",
+   "grade": 11,
+   "title": "Reported Speech: can → could, may → might, will / shall → would",
+   "file": "lessons/sp11/reported-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: can → could / would be able to",
+    "Reported Speech: modal verbs: may → might/could",
+    "Reported Speech: modal verbs: will/shall → would",
+    "Reported Speech: modal verbs: shall → should / would / offered"
+   ]
+  },
+  {
+   "id": "sp11-reported-modals-more",
+   "grade": 11,
+   "title": "Reported Speech: must → had to, needn't → didn't need to; should не меняется",
+   "file": "lessons/sp11/reported-modals-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported Speech: modal verbs: must → had to (обязанность) / must (вывод)",
+    "Reported Speech: modal verbs: needn't → didn't need to / didn't have to / wouldn't have to",
+    "Reported Speech: modal verbs: не меняются (would, could, used to, mustn't, should, might, ought to, had better)"
+   ]
+  },
+  {
+   "id": "sp11-reported-questions",
+   "grade": 11,
+   "title": "Reported questions: asked if…, asked where I lived",
+   "file": "lessons/sp11/reported-questions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported questions: общие вопросы — if/whether",
+    "Reported questions: специальные вопросы — то же вопросительное слово",
+    "Reported questions: прямой порядок слов, без «?», без please/well/oh"
+   ]
+  },
+  {
+   "id": "sp11-reported-questions-more",
+   "grade": 11,
+   "title": "Reported questions: wanted to know, wondered, inquired — сдвиг времён",
+   "file": "lessons/sp11/reported-questions-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported questions: вводящие глаголы ask, inquire, wonder, want to know",
+    "Reported questions: сдвиг времён, местоимений и слов времени"
+   ]
+  },
+  {
+   "id": "sp11-reported-commands",
+   "grade": 11,
+   "title": "Reported commands: told me to…, asked me not to…, advised me to…",
+   "file": "lessons/sp11/reported-commands.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Reported commands: приказы — order/tell + sb + (not) to-inf",
+    "Reported requests: ask/beg + sb + (not) to-inf",
+    "Reported advice: advise + sb + (not) to-inf"
+   ]
   }
  ]
 }

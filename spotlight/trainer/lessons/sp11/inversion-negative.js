@@ -60,11 +60,11 @@ window.LESSON = {
      ],
      [
       "{r:Hardly … when}\n{r:No sooner … than}",
-      "Hardly {b:had} we left {p:when} it began to rain.\nНе успели мы выйти, как пошёл дождь."
+      "Hardly {b:had} we left when it began to rain.\nНе успели мы выйти, как пошёл дождь."
      ],
      [
       "{r:Not only …}\n{r:but also}",
-      "Not only {b:is} it cheap, but it is {p:also} near the sea.\nЭто не только дёшево, но ещё и у моря."
+      "Not only {b:is} it cheap, but it is also near the sea.\nЭто не только дёшево, но ещё и у моря."
      ],
      [
       "{r:Under no}\n{r:circumstances}",
@@ -710,7 +710,7 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "0": "*Seldom* в начале — верно, после него инверсия. Ошибка в помощнике."
+      "0": "*Seldom* — верно: после него инверсия."
      },
      "retry": {
       "s": "Never did I seen such a huge ship.",

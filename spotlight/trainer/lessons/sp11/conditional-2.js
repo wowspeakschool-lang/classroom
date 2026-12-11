@@ -341,7 +341,9 @@ window.LESSON = {
      "q": "If you practised every day, you ___ (play) the piano much better.",
      "answers": [
       "would play",
-      "'d play"
+      "'d play",
+      "could play",
+      "might play"
      ],
      "why": "После *If you practised* — результат 2-го типа: *would play*.",
      "wrong": [

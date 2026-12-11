@@ -804,18 +804,18 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "You've been great help.",
-      "bad": 2,
+      "s": "What relief! We've found the hotel.",
+      "bad": 1,
       "fix": [
-       "a great"
+       "a relief"
       ],
-      "why": "help здесь — с a: You've been *a great* help.",
+      "why": "relief — исключение, с a: What *a relief*!",
       "wrong": [
        {
         "a": [
-         "the great"
+         "the relief"
         ],
-        "why": "Устойчивое выражение — *a* great help."
+        "why": "Устойчивое выражение — What *a* relief!"
        }
       ]
      }

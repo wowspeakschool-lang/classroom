@@ -78,7 +78,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "I wish I lived closer to school.",
-    "ru": "Жаль, что я живу не ближе к школе."
+    "ru": "Жаль, что я живу далеко от школы."
    },
    {
     "en": "I wish I were taller.",
