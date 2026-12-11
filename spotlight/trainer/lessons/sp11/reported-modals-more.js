@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Modal verbs in Reported Speech",
  "title": "Reported Speech: must → had to, needn't → didn't need to; should не меняется",
  "memo": {
-  "rule": "При пересказе через *said* *must* меняется по смыслу, *needn't* становится «не нужно было», а *should* остаётся как есть.",
+  "rule": "При пересказе через *said* *must* меняется по смыслу, *needn't* превращается в *didn't need to*, а *should* остаётся как есть.",
   "table": {
    "head": [
     "Сказали",

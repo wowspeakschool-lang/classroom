@@ -35,7 +35,7 @@ window.LESSON = {
     [
      "С числом\n(one, two…)",
      "{g:three} sandwich{o:es}\nтри бутерброда",
-     "{r:нельзя}: two breads ✗"
+     "{r:нельзя}: two breads"
     ]
    ]
   },
