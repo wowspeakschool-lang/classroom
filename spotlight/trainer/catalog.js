@@ -4986,6 +4986,62 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Time clauses",
+       "lessons": [
+        {
+         "id": "sp10-time-clauses-more",
+         "title": "Time clauses: I wonder if he will… / If he comes…",
+         "href": "lessons/sp10/time-clauses-more.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 4 · Earth Alert!",
+     "topics": [
+      {
+       "topic": "Modal verbs (overview)",
+       "lessons": [
+        {
+         "id": "sp10-modal-verbs-form",
+         "title": "Modal verbs: can save, must stop — без -s и без to",
+         "href": "lessons/sp10/modal-verbs-form.html",
+         "video": true
+        },
+        {
+         "id": "sp10-modal-verbs-grammar",
+         "title": "Modal verbs: Must we…? can't; must be sleeping, must have left",
+         "href": "lessons/sp10/modal-verbs-grammar.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Modal verbs (deduction)",
+       "lessons": [
+        {
+         "id": "sp10-deduction-present",
+         "title": "Modal verbs (deduction): must be, might be, can't be",
+         "href": "lessons/sp10/deduction-present.html",
+         "video": false
+        },
+        {
+         "id": "sp10-deduction-past",
+         "title": "Modal verbs (deduction): must have left, could have been hurt",
+         "href": "lessons/sp10/deduction-past.html",
+         "video": false
+        },
+        {
+         "id": "sp10-deduction-probability",
+         "title": "Modal verbs (probability): will (100%) or should / ought to (90%)?",
+         "href": "lessons/sp10/deduction-probability.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

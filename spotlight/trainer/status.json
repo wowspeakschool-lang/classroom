@@ -6626,6 +6626,79 @@
     "Like / As: as — роль, профессия; после regard, describe, be known; as usual, such as, the same as",
     "Like / As: like vs as — сходство vs реальная роль"
    ]
+  },
+  {
+   "id": "sp10-time-clauses-more",
+   "grade": 10,
+   "title": "Time clauses: I wonder if he will… / If he comes…",
+   "file": "lessons/sp10/time-clauses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Time clauses: when/if как вопросительное слово или после I don't know/wonder — с will",
+    "Time clauses: то же после if, unless, in case, supposing"
+   ]
+  },
+  {
+   "id": "sp10-modal-verbs-form",
+   "grade": 10,
+   "title": "Modal verbs: can save, must stop — без -s и без to",
+   "file": "lessons/sp10/modal-verbs-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: общие правила формы — без -s/-ing/-ed, + инфинитив без to"
+   ]
+  },
+  {
+   "id": "sp10-modal-verbs-grammar",
+   "grade": 10,
+   "title": "Modal verbs: Must we…? can't; must be sleeping, must have left",
+   "file": "lessons/sp10/modal-verbs-grammar.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs: вопрос и отрицание (инверсия, not)",
+    "Modal verbs: + простой инфинитив (наст./буд.) vs + перфектный инфинитив (прошлое)",
+    "Modal verbs: формы инфинитива — simple / continuous / perfect / perfect continuous"
+   ]
+  },
+  {
+   "id": "sp10-deduction-present",
+   "grade": 10,
+   "title": "Modal verbs (deduction): must be, might be, can't be",
+   "file": "lessons/sp10/deduction-present.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): must — уверенность (о настоящем)",
+    "Modal verbs (deduction): may/might/could — вероятность (о настоящем)",
+    "Modal verbs (deduction): can't/couldn't — невозможность (о настоящем)",
+    "must/mustn't: must — логический вывод"
+   ]
+  },
+  {
+   "id": "sp10-deduction-past",
+   "grade": 10,
+   "title": "Modal verbs (deduction): must have left, could have been hurt",
+   "file": "lessons/sp10/deduction-past.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): выводы о прошлом — must/may/might/could/can't + have V3",
+    "may/might: could/might/would + have V3 — было возможно, но не случилось"
+   ]
+  },
+  {
+   "id": "sp10-deduction-probability",
+   "grade": 10,
+   "title": "Modal verbs (probability): will (100%) or should / ought to (90%)?",
+   "file": "lessons/sp10/deduction-probability.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)"
+   ]
   }
  ]
 }
