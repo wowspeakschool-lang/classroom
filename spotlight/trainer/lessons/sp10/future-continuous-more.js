@@ -160,7 +160,7 @@ window.LESSON = {
       {
        "t": "Will you be using",
        "ok": true,
-       "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be using*…?"
+       "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be using*…?"
       },
       {
        "t": "Will you use",
@@ -177,7 +177,7 @@ window.LESSON = {
        {
         "t": "Will you be using",
         "ok": true,
-        "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be using*…?"
+        "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be using*…?"
        },
        {
         "t": "Will you use",
@@ -232,7 +232,7 @@ window.LESSON = {
       {
        "t": "Will you be staying",
        "ok": true,
-       "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be staying*…?"
+       "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be staying*…?"
       },
       {
        "t": "Will be you staying",
@@ -249,7 +249,7 @@ window.LESSON = {
        {
         "t": "Will you be leaving",
         "ok": true,
-        "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be leaving*…?"
+        "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be leaving*…?"
        },
        {
         "t": "Will be you leaving",
@@ -284,7 +284,7 @@ window.LESSON = {
         {
          "t": "will you be using",
          "ok": true,
-         "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *will you be using*…?"
+         "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *will you be using*…?"
         },
         {
          "t": "will be you using",
@@ -345,7 +345,7 @@ window.LESSON = {
         {
          "t": "will you be seeing",
          "ok": true,
-         "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *will you be seeing*…?"
+         "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *will you be seeing*…?"
         },
         {
          "t": "will you be see",
@@ -377,7 +377,7 @@ window.LESSON = {
          {
           "t": "will you be using",
           "ok": true,
-          "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *will you be using*…?"
+          "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *will you be using*…?"
          },
          {
           "t": "will be you using",
@@ -438,7 +438,7 @@ window.LESSON = {
          {
           "t": "Will you be coming",
           "ok": true,
-          "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be coming*…?"
+          "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be coming*…?"
          },
          {
           "t": "Will be you coming",
@@ -471,7 +471,7 @@ window.LESSON = {
      "answers": [
       "Will you be using"
      ],
-     "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be using*…?",
+     "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be using*…?",
      "wrong": [
       {
        "a": [
@@ -498,7 +498,7 @@ window.LESSON = {
       "answers": [
        "Will you be going"
       ],
-      "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be going*…?",
+      "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be going*…?",
       "wrong": [
        {
         "a": [
@@ -714,7 +714,7 @@ window.LESSON = {
      "answers": [
       "Will you be using your laptop tonight?"
      ],
-     "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be using* your laptop tonight?",
+     "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be using* your laptop tonight?",
      "wrong": [
       {
        "a": [
@@ -736,7 +736,7 @@ window.LESSON = {
       "answers": [
        "Will you be going to the shops later?"
       ],
-      "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be going* to the shops later?",
+      "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be going* to the shops later?",
       "wrong": [
        {
         "a": [
@@ -1019,7 +1019,7 @@ window.LESSON = {
      ],
      "answer": "Will you be using the printer this afternoon?",
      "alt": [],
-     "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be using*…?",
+     "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be using*…?",
      "wrong": [
       {
        "a": "Will be you using the printer this afternoon?",
@@ -1048,7 +1048,7 @@ window.LESSON = {
       ],
       "answer": "Will you be going past the post office later?",
       "alt": [],
-      "why": "Вежливо спрашиваем о планах — *Will* + кто + *be* + -ing?: *Will you be going*…?",
+      "why": "Вежливо спрашиваем о планах (Will + кто + be + -ing): *Will you be going*…?",
       "wrong": [
        {
         "a": "Will be you going past the post office later?",

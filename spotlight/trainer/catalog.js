@@ -4892,6 +4892,18 @@ window.TRAINER_CATALOG = {
          "title": "bigger, nicer, easier, cleverer / more clever",
          "href": "lessons/sp10/comparatives-spelling.html",
          "video": false
+        },
+        {
+         "id": "sp10-comparatives-irregular",
+         "title": "Irregular comparatives: better, worse, further, eldest",
+         "href": "lessons/sp10/comparatives-irregular.html",
+         "video": false
+        },
+        {
+         "id": "sp10-comparatives-adverbs",
+         "title": "Adverb comparatives: faster, more carefully, better",
+         "href": "lessons/sp10/comparatives-adverbs.html",
+         "video": true
         }
        ]
       },
@@ -4937,6 +4949,40 @@ window.TRAINER_CATALOG = {
          "id": "sp10-be-going-to-form",
          "title": "am / is / are going to: решение уже принято",
          "href": "lessons/sp10/be-going-to-form.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Types of comparison",
+       "lessons": [
+        {
+         "id": "sp10-comparative-structures",
+         "title": "Comparative structures: as tall as, less than, much bigger",
+         "href": "lessons/sp10/comparative-structures.html",
+         "video": true
+        },
+        {
+         "id": "sp10-comparative-structures-more",
+         "title": "Comparative structures: the more…, the better; bigger and bigger; by far",
+         "href": "lessons/sp10/comparative-structures-more.html",
+         "video": true
+        },
+        {
+         "id": "sp10-comparative-structures-extra",
+         "title": "Comparative structures: the same as; twice as big as",
+         "href": "lessons/sp10/comparative-structures-extra.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Like / As",
+       "lessons": [
+        {
+         "id": "sp10-like-as",
+         "title": "Like / As: works like a dog, works as a clerk",
+         "href": "lessons/sp10/like-as.html",
          "video": false
         }
        ]

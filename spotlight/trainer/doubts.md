@@ -76,3 +76,4 @@
 - sp10 prefer-general: задания на «love / hate + -ing» переведены на enjoy / dislike — после love/hate возможен и to-infinitive, движок отклонил бы верное.
 - sp10 will-hopes: после I hope засчитывается и Present Simple (I hope you enjoy it) — это верный английский, хотя тема урока will.
 - sp10 will (просьбы): Can / Could в заданиях на просьбы не участвуют, чтобы не отклонять верный английский.
+- sp10 comparative-structures*: тема в g10.json называется «Types of comparison» (в каталоге — «Comparative structures»); fewer убран — его нет в учебнике.

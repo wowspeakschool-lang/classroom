@@ -373,7 +373,7 @@ window.LESSON = {
       "won't be sleeping",
       "will not be sleeping"
      ],
-     "why": "Не: *won't be sleeping* — в полночь ты будешь не спать, а заниматься.",
+     "why": "Не: *won't be sleeping* — в полночь я буду не спать, а заниматься.",
      "wrong": [
       {
        "a": [
@@ -904,18 +904,18 @@ window.LESSON = {
      }
     },
     {
-     "s": "What will you doing at 5 tomorrow?",
-     "bad": 3,
+     "s": "This time tomorrow Sam will sitting in the exam hall.",
+     "bad": 5,
      "fix": [
-      "be doing"
+      "be sitting"
      ],
-     "why": "После *will* нужно *be*, а потом глагол с -ing: What will you *be doing*?",
+     "why": "После *will* нужно *be*, а потом глагол с -ing: Sam will *be sitting*.",
      "wrong": [
       {
        "a": [
-        "do"
+        "sit"
        ],
-       "why": "Спрашиваем о процессе в момент будущего: will you *be doing*."
+       "why": "*This time tomorrow* — процесс в момент будущего: will *be sitting*."
       }
      ],
      "retry": {
@@ -930,7 +930,7 @@ window.LESSON = {
         "a": [
          "stay"
         ],
-        "why": "Спрашиваем о процессе в момент будущего: will they *be staying*."
+        "why": "*This time next week* — процесс в момент будущего: will they *be staying*."
        }
       ]
      }
@@ -950,7 +950,7 @@ window.LESSON = {
        "why": "Момент в будущем, полёт будет идти: I'll be flying."
       },
       {
-       "t": "At 7 pm we … (have) dinner.",
+       "t": "Don't come at 7 — we … (have) dinner.",
        "why": "В 7 ужин будет идти: we'll be having dinner."
       },
       {

@@ -6549,6 +6549,83 @@
     "be going to: утверждение (am/is/are going to + V)",
     "be going to: значение — уже принятое решение на ближайшее будущее"
    ]
+  },
+  {
+   "id": "sp10-comparatives-irregular",
+   "grade": 10,
+   "title": "Irregular comparatives: better, worse, further, eldest",
+   "file": "lessons/sp10/comparatives-irregular.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: неправильные прилагательные (good, bad, many/much, little)",
+    "Comparatives & Superlatives: far — farther/further, old — elder/eldest"
+   ]
+  },
+  {
+   "id": "sp10-comparatives-adverbs",
+   "grade": 10,
+   "title": "Adverb comparatives: faster, more carefully, better",
+   "file": "lessons/sp10/comparatives-adverbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparatives & Superlatives: наречия — -er/-est (hard, fast, early)",
+    "Comparatives & Superlatives: наречия — more/most (slowly)",
+    "Comparatives & Superlatives: неправильные наречия (well, badly)"
+   ]
+  },
+  {
+   "id": "sp10-comparative-structures",
+   "grade": 10,
+   "title": "Comparative structures: as tall as, less than, much bigger",
+   "file": "lessons/sp10/comparative-structures.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: as … as / not as (so) … as",
+    "Comparative structures: less … than / the least … of/in",
+    "Comparative structures: much/a lot/far/a bit/slightly + comparative"
+   ]
+  },
+  {
+   "id": "sp10-comparative-structures-more",
+   "grade": 10,
+   "title": "Comparative structures: the more…, the better; bigger and bigger; by far",
+   "file": "lessons/sp10/comparative-structures-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: the + comparative …, the + comparative",
+    "Comparative structures: comparative and comparative (shorter and shorter)",
+    "Comparative structures: by far + the superlative"
+   ]
+  },
+  {
+   "id": "sp10-comparative-structures-extra",
+   "grade": 10,
+   "title": "Comparative structures: the same as; twice as big as",
+   "file": "lessons/sp10/comparative-structures-extra.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Comparative structures: the same … as",
+    "Comparative structures: twice / three times / half as … as"
+   ]
+  },
+  {
+   "id": "sp10-like-as",
+   "grade": 10,
+   "title": "Like / As: works like a dog, works as a clerk",
+   "file": "lessons/sp10/like-as.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Like / As: like — сходство; после feel, look, smell, taste, sound",
+    "Comparative structures: look/sound/smell/taste + like",
+    "Like / As: as — роль, профессия; после regard, describe, be known; as usual, such as, the same as",
+    "Like / As: like vs as — сходство vs реальная роль"
+   ]
   }
  ]
 }
