@@ -14,7 +14,7 @@
 * Spotlight 10 сделан так сразу (11.12.2026). 11.12.2026 переделаны 4, 5, 8, 9: Spotlight 4 — названия модулей
   и «Module N · другие слова»; Spotlight 5 — «другие слова» уроков собраны по модулю (5 и 9 — подпапки);
   Spotlight 8 и 9 — темы по смыслу заново (plan/g89_restructure.py, темы plan/g{8,9}_topics_*.json),
-  уроки без названия пока названы по виду работы («1a Reading & Vocabulary») — ждём Contents от Анны.
+  названия уроков — по Contents (plan/g89_lesson_names.py): тема чтения, без чтения — тема лексики.
   Снимок до переделки: folders_/decks_/words_deckid_backup_20261211_sp4589.
 
 ## 1. План колод (Claude)
