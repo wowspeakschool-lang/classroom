@@ -6699,6 +6699,74 @@
    "subtopics": [
     "Modal verbs (deduction): вероятность — will (100%) vs should/ought to (90%)"
    ]
+  },
+  {
+   "id": "sp10-adverbs-of-frequency",
+   "grade": 10,
+   "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+   "file": "lessons/sp10/adverbs-of-frequency.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: место — перед смысловым глаголом, после be",
+    "Adverbs of frequency: шкала частотности в % (always 100% … never 0%)"
+   ]
+  },
+  {
+   "id": "sp10-adverbs-of-frequency-aux",
+   "grade": 10,
+   "title": "Adverbs of frequency: has never been, can always help",
+   "file": "lessons/sp10/adverbs-of-frequency-aux.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adverbs of frequency: место — после вспомогательных и модальных глаголов"
+   ]
+  },
+  {
+   "id": "sp10-present-simple-form",
+   "grade": 10,
+   "title": "Present Simple: he works, she watches, it flies",
+   "file": "lessons/sp10/present-simple-form.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: утверждение (I/you/we/they V, he/she/it V-s)",
+    "Present Simple: орфография окончания -s/-es (3 л. ед. ч.)"
+   ]
+  },
+  {
+   "id": "sp10-present-simple-routine",
+   "grade": 10,
+   "title": "Present Simple: распорядок дня и привычки",
+   "file": "lessons/sp10/present-simple-routine.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — регулярные действия, распорядок дня, привычки"
+   ]
+  },
+  {
+   "id": "sp10-present-simple-states",
+   "grade": 10,
+   "title": "Present Simple: I live in…, she works as…",
+   "file": "lessons/sp10/present-simple-states.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — постоянные состояния и действия"
+   ]
+  },
+  {
+   "id": "sp10-present-simple-timetables",
+   "grade": 10,
+   "title": "Present Simple: The train leaves at 6 — будущее по расписанию",
+   "file": "lessons/sp10/present-simple-timetables.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple: значение — расписания и программы (будущее по расписанию)"
+   ]
   }
  ]
 }

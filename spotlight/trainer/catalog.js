@@ -4687,6 +4687,30 @@ window.TRAINER_CATALOG = {
          "title": "Present Simple: He shoots… he scores! Here comes the bus!",
          "href": "lessons/sp10/present-simple-narrative.html",
          "video": false
+        },
+        {
+         "id": "sp10-present-simple-form",
+         "title": "Present Simple: he works, she watches, it flies",
+         "href": "lessons/sp10/present-simple-form.html",
+         "video": false
+        },
+        {
+         "id": "sp10-present-simple-routine",
+         "title": "Present Simple: распорядок дня и привычки",
+         "href": "lessons/sp10/present-simple-routine.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-simple-states",
+         "title": "Present Simple: I live in…, she works as…",
+         "href": "lessons/sp10/present-simple-states.html",
+         "video": true
+        },
+        {
+         "id": "sp10-present-simple-timetables",
+         "title": "Present Simple: The train leaves at 6 — будущее по расписанию",
+         "href": "lessons/sp10/present-simple-timetables.html",
+         "video": true
         }
        ]
       },
@@ -4754,6 +4778,23 @@ window.TRAINER_CATALOG = {
          "id": "sp10-have-gone-been",
          "title": "has gone to / has been to / has been in: где он сейчас?",
          "href": "lessons/sp10/have-gone-been.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adverbs of frequency",
+       "lessons": [
+        {
+         "id": "sp10-adverbs-of-frequency",
+         "title": "Adverbs of frequency: always, usually, often, sometimes, never",
+         "href": "lessons/sp10/adverbs-of-frequency.html",
+         "video": true
+        },
+        {
+         "id": "sp10-adverbs-of-frequency-aux",
+         "title": "Adverbs of frequency: has never been, can always help",
+         "href": "lessons/sp10/adverbs-of-frequency-aux.html",
          "video": false
         }
        ]

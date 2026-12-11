@@ -78,3 +78,4 @@
 - sp10 will (просьбы): Can / Could в заданиях на просьбы не участвуют, чтобы не отклонять верный английский.
 - sp10 comparative-structures*: тема в g10.json называется «Types of comparison» (в каталоге — «Comparative structures»); fewer убран — его нет в учебнике.
 - sp10 deduction-present: must have + V3 только в памятке, задания на него — в deduction-past. time-clauses-more: из if/unless/in case/supposing в задания взяты только when и if (по столбцу «Что именно в этом классе»).
+- sp10 adverbs-of-frequency-aux: неверные варианты только с always/never — often/sometimes перед can/will в живом английском иногда допустимы.
