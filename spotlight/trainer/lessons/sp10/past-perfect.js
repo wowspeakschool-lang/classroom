@@ -826,7 +826,7 @@ window.LESSON = {
        "a": [
         "was"
        ],
-       "why": "*was broken* — другое значение. Здесь нужен Past Perfect: *had broken*."
+       "why": "*someone was broken the window* — так не говорят. Окно разбили раньше, чем мы пришли: *had broken*."
       }
      ],
      "retry": {

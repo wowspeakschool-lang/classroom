@@ -456,7 +456,7 @@ window.LESSON = {
    "hint": "Наречие отвечает на вопрос *как?* (работает как? говорит как?). Сравнение прилагательного (офис какой?) не отмечай.",
    "items": [
     {
-     "task": "Нажми на все формы сравнения *наречий*. Если форма из двух слов (more carefully) — отметь оба.",
+     "task": "Нажми на все формы сравнения *наречий*. Если форма из двух слов (more carefully) — отметь оба; *the* не отмечай.",
      "text": "Our new office is bigger than the old one, and everybody works harder now. Mike arrives earlier than the others, and Anna types the fastest of all. Mr Price speaks more slowly than our old boss, and the team does its job better than before.",
      "ok": [
       12,
@@ -477,7 +477,7 @@ window.LESSON = {
      },
      "why": "Наречия в сравнении: harder, earlier, the fastest, more slowly, better. bigger — прилагательное.",
      "retry": {
-      "task": "Нажми на все формы сравнения *наречий*. Если форма из двух слов (more carefully) — отметь оба.",
+      "task": "Нажми на все формы сравнения *наречий*. Если форма из двух слов (more carefully) — отметь оба; *the* не отмечай.",
       "text": "Tim's new bike is lighter than his old one, so he rides faster now. He trains harder than his friends and gets up the earliest in his family. In the last race he did better than last year, but his friend Max rode more carefully on the wet road.",
       "ok": [
        12,

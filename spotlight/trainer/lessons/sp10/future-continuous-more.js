@@ -155,7 +155,7 @@ window.LESSON = {
    "hint": "Вежливый вопрос о планах: Will + кто + be + глагол-ing? Действие и так случится: will be + глагол-ing.",
    "items": [
     {
-     "q": "___ the car tonight, Dad? I need a lift to the school disco.",
+     "q": "___ your laptop tonight, Dad? I need it for my history project.",
      "opts": [
       {
        "t": "Will you be using",
@@ -489,7 +489,7 @@ window.LESSON = {
        "a": [
         "Are you using"
        ],
-       "why": "*Are you using…?* — «ты сейчас пользуешься?». О планах на день — *Will you be using*…?"
+       "why": "*Are you using…?* о планах тоже возможно, но здесь тренируем вежливый вопрос в Future Continuous: *Will you be using*…?"
       }
      ],
      "other": "Впиши Will you be и глагол с -ing.",

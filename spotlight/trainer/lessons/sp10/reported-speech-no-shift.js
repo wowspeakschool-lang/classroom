@@ -724,7 +724,7 @@ window.LESSON = {
      "fix": [
       "will"
      ],
-     "why": "*says* — время не меняется: Кейт сказала «I *will* come» → she *will* come.",
+     "why": "*says* — время не меняется: Кейт говорит «I *will* come» → she *will* come.",
      "wrong": [
       {
        "a": [
@@ -742,7 +742,7 @@ window.LESSON = {
       "fix": [
        "will"
       ],
-      "why": "*says* — время не меняется: папа сказал «I *will* be late» → he *will* be late.",
+      "why": "*says* — время не меняется: папа говорит «I *will* be late» → he *will* be late.",
       "wrong": [
        {
         "a": [
@@ -772,7 +772,7 @@ window.LESSON = {
      ],
      "notes": {
       "5": "Это правда всегда — время не меняем: travels.",
-      "12": "had read — шаг назад: учитель говорила «I read». Это не вечная истина.",
+      "12": "had read — шаг назад: учительница говорила «I read…». Это не вечная истина.",
       "26": "Это правда всегда — время не меняем: needs.",
       "37": "would be — шаг назад от will be: урок в лаборатории — не вечная истина."
      },

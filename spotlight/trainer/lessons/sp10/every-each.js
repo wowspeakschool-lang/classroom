@@ -429,7 +429,7 @@ window.LESSON = {
       ],
       "cards": [
        {
-        "t": "a headphone in ___ ear",
+        "t": "an earphone in ___ ear",
         "c": 0,
         "why": "Ушей два → только *each*."
        },
@@ -528,7 +528,7 @@ window.LESSON = {
         {
          "t": "each",
          "ok": true,
-         "why": "У сумки две стороны → только *each*."
+         "why": "Карманы по бокам, бутылки две — значит, сторон две → только *each*."
         },
         {
          "t": "every",
@@ -762,7 +762,7 @@ window.LESSON = {
       },
       {
        "t": "on each side of the river",
-       "why": "Двух берегов — each. Верно."
+       "why": "Берегов два — each. Верно."
       },
       {
        "t": "every room",

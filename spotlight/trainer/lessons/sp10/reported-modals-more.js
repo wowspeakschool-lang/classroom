@@ -889,8 +889,8 @@ window.LESSON = {
    "hint": "При пересказе *must* («надо») → *had to* (можно оставить must); *must* («наверное») не меняется. *needn't* → *didn't need to / didn't have to*, а о будущем — *wouldn't have to*. would, could, used to, mustn't, should, might, ought to, had better — не меняются.",
    "items": [
     {
-     "s": "Mr Harris said that we have to finish the project by the end of the lesson.",
-     "bad": 5,
+     "s": "Last week Mr Harris said that we have to finish the project by the end of the lesson.",
+     "bad": 7,
      "fix": [
       "had"
      ],
@@ -904,8 +904,8 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "said стоит правильно.",
-      "7": "finish стоит правильно: после had to — глагол без изменений."
+      "4": "said стоит правильно.",
+      "9": "finish стоит правильно: после had to — глагол без изменений."
      },
      "retry": {
       "s": "Yesterday the coach said that we have to warm up before the match.",

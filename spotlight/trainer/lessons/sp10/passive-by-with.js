@@ -872,12 +872,12 @@ window.LESSON = {
    "hint": "Кто сделал — *by*, чем сделали — *with*.",
    "items": [
     {
-     "s": "This song was written with a sixteen-year-old girl.",
-     "bad": 4,
+     "s": "Romeo and Juliet was written with Shakespeare.",
+     "bad": 5,
      "fix": [
       "by"
      ],
-     "why": "Девушка — *кто* написал песню: *by*.",
+     "why": "Шекспир — *кто* написал пьесу: *by*.",
      "wrong": [
       {
        "a": [

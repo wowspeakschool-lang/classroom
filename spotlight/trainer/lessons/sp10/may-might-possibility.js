@@ -380,7 +380,7 @@ window.LESSON = {
      ],
      "other": "В этот раз — may / might / could. В вопросе — could / might / can, но не may.",
      "retry": {
-      "q": "Call Ann before you go. She ___ be at home now.",
+      "q": "Don't phone Ann now. She ___ be asleep.",
       "answers": [
        "might",
        "may",

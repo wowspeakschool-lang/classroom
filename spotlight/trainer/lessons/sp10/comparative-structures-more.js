@@ -316,7 +316,7 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Being a doctor is ___ the most stressful job in my family.",
+      "q": "Mum is a doctor. Her job is ___ the most stressful in our family.",
       "opts": [
        {
         "t": "by far",
@@ -776,7 +776,7 @@ window.LESSON = {
          },
          {
           "t": "more and more busy",
-          "why": "busy — короткое слово: *busier and busier*."
+          "why": "busy — на -y, берёт -er: *busier and busier*."
          },
          {
           "t": "the busier",
@@ -786,7 +786,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Yes, our new cakes are ___ the most popular thing we sell.",
+        "t": "Yes, our new cakes are ___ the most popular things we sell.",
         "opts": [
          {
           "t": "by far",
@@ -852,7 +852,7 @@ window.LESSON = {
          },
          {
           "t": "more and more easy",
-          "why": "easy — короткое слово: *easier and easier*."
+          "why": "easy — на -y, берёт -er: *easier and easier*."
          },
          {
           "t": "easiest and easiest",
@@ -894,9 +894,9 @@ window.LESSON = {
        "why": "Чем быстрее едешь, тем опаснее."
       },
       {
-       "l": "The earlier you leave,",
-       "r": "the sooner you arrive.",
-       "why": "Чем раньше выходишь, тем скорее приезжаешь."
+       "l": "The earlier you book tickets,",
+       "r": "the cheaper they are.",
+       "why": "Чем раньше покупаешь билеты, тем они дешевле."
       },
       {
        "l": "The harder you study,",

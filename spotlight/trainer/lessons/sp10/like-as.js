@@ -269,8 +269,8 @@ window.LESSON = {
        "why": "После sound перед существительным — *like*."
       },
       {
-       "t": "sounds",
-       "why": "Перед существительным (a good idea) после sound нужен *like*."
+       "t": "sounds such as",
+       "why": "*such as* приводит примеры. Здесь сходство — *sounds like* a good idea."
       }
      ],
      "retry": {
@@ -588,8 +588,8 @@ window.LESSON = {
           "why": "После sound перед существительным — *like*."
          },
          {
-          "t": "sounds",
-          "why": "Перед существительным (a great choice) нужен *like*."
+          "t": "sounds such as",
+          "why": "*such as* приводит примеры. Здесь сходство — *sounds like* a great choice."
          }
         ]
        },

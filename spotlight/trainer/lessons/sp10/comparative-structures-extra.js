@@ -840,7 +840,7 @@ window.LESSON = {
       ],
       "notes": {
        "33": "the same — «такой же», это не «во сколько раз».",
-       "6": "much better — «намного лучше», но не сказано, во сколько раз.",
+       "40": "much better — «намного лучше», но не сказано, во сколько раз.",
        "4": "twice — в два раза.",
        "15": "four times — в четыре раза, отмечаем оба слова.",
        "16": "four times — в четыре раза.",
@@ -903,15 +903,15 @@ window.LESSON = {
      "s": "Their house is twice as bigger as ours.",
      "bad": 5,
      "fix": [
-      "big"
+      "big",
+      "large"
      ],
      "why": "Между as … as — обычная форма: twice as *big* as.",
      "wrong": [
       {
        "a": [
         "biggest",
-        "more big",
-        "large"
+        "more big"
        ],
        "why": "Между as … as — обычная форма от big: *big*."
       }

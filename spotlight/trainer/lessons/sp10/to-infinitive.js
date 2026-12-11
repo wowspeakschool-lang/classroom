@@ -36,7 +36,7 @@ window.LESSON = {
   },
   "tables": [
    {
-    "title": "Как сказать «мило с твоей стороны»",
+    "title": "Фразы с It: It was kind of you to…, It's easy to…",
     "head": [
      "",
      "Пример"
@@ -44,7 +44,7 @@ window.LESSON = {
     "rows": [
      [
       "It was kind\nof you {b:to}…",
-      "It was kind of you {b:to} help me.\nОчень мило с твоей стороны, что ты помог."
+      "It was kind of you {b:to} help me.\nМило с твоей стороны, что ты мне помог."
      ],
      [
       "It's easy / hard\n{b:to}…",
@@ -245,13 +245,13 @@ window.LESSON = {
       "pairs": [
        {
         "l": "My parents agreed",
-        "r": "to let me go to the party.",
-        "why": "Родители согласились отпустить меня на вечеринку."
+        "r": "to let me stay up late on Saturday.",
+        "why": "Родители согласились разрешить мне в субботу лечь попозже."
        },
        {
         "l": "Tom promised",
-        "r": "to call me after school.",
-        "why": "Том пообещал позвонить мне после школы."
+        "r": "to give me back my book tomorrow.",
+        "why": "Том пообещал завтра вернуть мне мою книгу."
        },
        {
         "l": "It was nice of you",

@@ -708,26 +708,26 @@ window.LESSON = {
      }
     },
     {
-     "src": "Every month things in the shops cost more.",
+     "src": "Things in the shops cost more and more these days.",
      "task": "Скажи, что цены растут. Начни так: Prices …",
      "answers": [
       "Prices are going up.",
       "Prices are rising.",
-      "Prices are going up every month.",
-      "Prices are rising every month.",
       "Prices are getting higher.",
-      "Prices are getting higher every month.",
       "Prices are increasing.",
-      "Prices are increasing every month."
+      "Prices are going up these days.",
+      "Prices are rising these days.",
+      "Prices are getting higher these days.",
+      "Prices are increasing these days."
      ],
      "why": "Ситуация меняется: *Prices are going up* (или *are rising*).",
      "wrong": [
       {
        "a": [
         "Prices go up.",
-        "Prices go up every month.",
+        "Prices go up these days.",
         "Prices rise.",
-        "Prices rise every month."
+        "Prices rise these days."
        ],
        "why": "Перемена идёт сейчас — Present Continuous: *are going up*."
       },
@@ -741,20 +741,20 @@ window.LESSON = {
      ],
      "other": "Prices + are + going up.",
      "retry": {
-      "src": "Each week there is more light in the evenings.",
+      "src": "It is spring, and there is more and more light in the evenings.",
       "task": "Скажи, что дни становятся длиннее. Начни так: The days …",
       "answers": [
        "The days are getting longer.",
-       "The days are getting longer each week.",
+       "The days are getting longer and longer.",
        "The days are getting longer every week.",
-       "The days are getting longer and longer."
+       "The days are getting longer each week."
       ],
       "why": "Ситуация меняется: *The days are getting longer.*",
       "wrong": [
        {
         "a": [
          "The days get longer.",
-         "The days get longer each week."
+         "The days get longer and longer."
         ],
         "why": "Перемена идёт сейчас — Present Continuous: *are getting longer*."
        },

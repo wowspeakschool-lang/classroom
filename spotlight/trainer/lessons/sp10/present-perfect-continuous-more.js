@@ -55,7 +55,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "Tom has been borrowing my notes all term.",
-    "ru": "Том весь семестр берёт мои конспекты."
+    "ru": "Том всю четверть берёт мои конспекты."
    },
    {
     "en": "Who's been reading my diary?!",

@@ -1006,8 +1006,8 @@ window.LESSON = {
        },
        {
         "l": "The river is polluted.",
-        "r": "The factory needs to stop it.",
-        "why": "Река грязная — заводу *нужно* это прекратить."
+        "r": "The factory needs to stop polluting it.",
+        "why": "Река грязная — заводу *нужно* перестать её загрязнять."
        },
        {
         "l": "Tomorrow is Sunday.",

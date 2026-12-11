@@ -143,7 +143,7 @@ window.LESSON = {
        },
        {
         "l": "I've got so many bottles to recycle.",
-        "r": "Shall I take some to the bin?",
+        "r": "Shall I take some to the recycling bin?",
         "why": "Много бутылок — предлагаем отнести часть: *Shall I take…?*"
        }
       ]
@@ -843,7 +843,9 @@ window.LESSON = {
       "What shall I buy Mum?",
       "What shall I buy for Mum?",
       "What shall I buy for my mum's birthday?",
-      "What shall I buy my mum for her birthday?"
+      "What shall I buy my mum for her birthday?",
+      "What shall I buy my mum?",
+      "What shall I buy for my mum?"
      ],
      "why": "Просим совета: What *shall I* buy…?",
      "wrong": [
@@ -1155,7 +1157,7 @@ window.LESSON = {
        "a": [
         "do"
        ],
-       "why": "Where do I put…? — вопрос о том, куда я кладу обычно. Совет — *shall*: Where shall I put…?"
+       "why": "Where do I put…? — так спрашивают, куда положено класть по правилам. А совета просят с *shall*: Where shall I put…?"
       }
      ],
      "pick": {
@@ -1174,7 +1176,7 @@ window.LESSON = {
         "a": [
          "do"
         ],
-        "why": "What do I say…? — вопрос о том, что я говорю обычно. Совет — *shall*: What shall I say…?"
+        "why": "What do I say…? — так спрашивают, что положено говорить. А совета просят с *shall*: What shall I say…?"
        }
       ],
       "pick": {

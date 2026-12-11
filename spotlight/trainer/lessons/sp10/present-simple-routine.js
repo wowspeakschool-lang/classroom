@@ -728,7 +728,7 @@ window.LESSON = {
    "type": "sort",
    "title": "Регулярно или нет?",
    "say": "Какие выражения говорят, что это бывает регулярно?",
-   "hint": "Регулярно: every …, on + дни недели, at the weekend, once / twice a … .",
+   "hint": "Регулярно: every …, on + дни недели, at the weekend, once / twice a …",
    "items": [
     {
      "cols": [

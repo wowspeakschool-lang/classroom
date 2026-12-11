@@ -248,8 +248,8 @@ window.LESSON = {
        },
        {
         "l": "I'm going to the beach.",
-        "r": "You shouldn't leave your bag alone.",
-        "why": "На пляже *не стоит* оставлять сумку без присмотра — её могут украсть."
+        "r": "You shouldn't leave your bag on the sand.",
+        "why": "На пляже *не стоит* оставлять сумку на песке без присмотра — её могут украсть."
        },
        {
         "l": "Our electricity bill is too high.",
@@ -446,7 +446,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Someone can steal your things. You ___ (leave) your bag on the beach.",
+     "q": "Someone might steal your things. You ___ (leave) your bag on the beach.",
      "answers": [
       "shouldn't leave",
       "should not leave"
@@ -1095,7 +1095,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "You should leave your phone on the table in a café. Someone can steal it.",
+     "s": "You should leave your phone on the table in a café. Someone might steal it.",
      "bad": 1,
      "fix": [
       "shouldn't",
@@ -1113,7 +1113,7 @@ window.LESSON = {
      ],
      "pick": {
       "2": "leave — верно: после shouldn't глагол в начальной форме.",
-      "13": "steal — верно: can steal."
+      "13": "steal — верно: might steal."
      },
      "retry": {
       "s": "You should drop litter in the park. It's bad for the birds.",

@@ -353,7 +353,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "\"Please send me the photos.\" Grandma said to me. → Grandma asked me ___ her the photos.",
+     "q": "\"Please send me the photos,\" Grandma said to me. → Grandma asked me ___ her the photos.",
      "answers": [
       "to send"
      ],
@@ -380,7 +380,7 @@ window.LESSON = {
      ],
      "other": "Просьба: asked + кому + to + глагол.",
      "retry": {
-      "q": "\"Please fix my printer.\" Mum said to Dad. → Mum asked Dad ___ her printer.",
+      "q": "\"Please fix my printer,\" Mum said to Dad. → Mum asked Dad ___ her printer.",
       "answers": [
        "to fix"
       ],

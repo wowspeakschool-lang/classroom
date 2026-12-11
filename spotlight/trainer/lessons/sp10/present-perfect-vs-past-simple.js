@@ -555,7 +555,8 @@ window.LESSON = {
      "src": "I have seen this film. (last Saturday)",
      "task": "Добавь last Saturday: I … this film last Saturday.",
      "answers": [
-      "I saw this film last Saturday."
+      "I saw this film last Saturday.",
+      "Last Saturday I saw this film."
      ],
      "why": "last Saturday — время сказано → Past Simple: I *saw* this film last Saturday.",
      "wrong": [
@@ -578,7 +579,8 @@ window.LESSON = {
       "src": "Tom has finished his project. (an hour ago)",
       "task": "Добавь an hour ago: Tom … his project an hour ago.",
       "answers": [
-       "Tom finished his project an hour ago."
+       "Tom finished his project an hour ago.",
+       "An hour ago Tom finished his project."
       ],
       "why": "an hour ago — время сказано → Past Simple: Tom *finished* his project.",
       "wrong": [

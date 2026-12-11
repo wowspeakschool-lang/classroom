@@ -430,7 +430,7 @@ window.LESSON = {
          "is",
          "was"
         ],
-        "why": "is в вопрос не выносится: порядок прямой. Нужно *if / whether*."
+        "why": "Глагол (is → was) уже стоит на месте — после my phone. В пропуск нужно *if / whether*."
        }
       ],
       "other": "Вопрос «да / нет» → if / whether."

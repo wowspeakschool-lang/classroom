@@ -58,7 +58,7 @@ window.LESSON = {
      [
       "Суша",
       "пустыня:\n{g:the} Sahara\nСахара",
-      "страна, город, континент:\nItaly, Rome, Africa\nИталия, Рим, Африка\nулица, парк:\nOxford Street, Hyde Park"
+      "страна, город, континент:\nItaly, Rome, Africa\nИталия, Рим, Африка\nулица, парк:\nOxford Street, Hyde Park\nОксфорд-стрит, Гайд-парк"
      ]
     ]
    }
@@ -81,7 +81,7 @@ window.LESSON = {
    }
   ],
   "remember": "Вода и «наборы» (реки, моря, океаны, горные цепи, группы островов) и пустыни → {g:the}. Одно место на суше (страна, город, одна гора, один остров, континент) и *Lake* + название → {r:без артикля}.",
-  "note": "Слово *Lake* «съедает» артикль: *Lake Baikal*. Без него — снова с the: *the Baikal*. Со словами River, Sea, Ocean, Desert the остаётся: *the Volga River, the Pacific Ocean, the Sahara Desert*.",
+  "note": "Слово *Lake* «съедает» артикль: *Lake Baikal, Lake Geneva*. Со словами River, Sea, Ocean, Desert the остаётся: *the Volga River, the Pacific Ocean, the Sahara Desert*.",
   "examples": [
    {
     "en": "The sun was shining and the sky was blue.",

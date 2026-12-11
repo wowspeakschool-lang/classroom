@@ -58,9 +58,9 @@ window.LESSON = {
     "why": "Перед коротким действием — *when*, а не while."
    },
    {
-    "bad": "While Mum was cooking, Dad set the table.",
+    "bad": "While Mum was cooking, Dad setting the table.",
     "good": "While Mum was cooking, Dad was setting the table.",
-    "why": "Оба действия шли одновременно — оба в Past Continuous."
+    "why": "Оба действия шли одновременно — оба в Past Continuous, и у каждого нужен свой was / were."
    }
   ],
   "remember": "Длинное действие — {b:was / were + V-ing}. Короткое, которое его прервало, — {o:V2 / -ed}. {p:when} ставим перед коротким, {p:while} — перед длинным.",

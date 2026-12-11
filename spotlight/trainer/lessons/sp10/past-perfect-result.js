@@ -924,7 +924,7 @@ window.LESSON = {
        "a": [
         "was"
        ],
-       "why": "*was washed* — другое значение. Нужно *had washed*."
+       "why": "*Dad was washed them* — так не говорят. Окна помыли раньше: *had washed*."
       }
      ],
      "retry": {
@@ -950,7 +950,7 @@ window.LESSON = {
         "a": [
          "were"
         ],
-        "why": "*were missed* — другое значение. Нужно *had missed*."
+        "why": "*we were missed lunch* — так не говорят. Обед пропустили раньше: *had missed*."
        }
       ],
       "pick": {

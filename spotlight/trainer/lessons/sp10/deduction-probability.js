@@ -398,18 +398,18 @@ window.LESSON = {
      }
     },
     {
-     "q": "The forecast is absolutely sure: it ___ be sunny all weekend.",
+     "q": "The forecasters are absolutely sure: it ___ be sunny all weekend.",
      "answers": [
       "will"
      ],
-     "why": "«Абсолютно уверен» — 100%: *will*.",
+     "why": "«Абсолютно уверены» — 100%: *will*.",
      "wrong": [
       {
        "a": [
         "should",
         "ought to"
        ],
-       "why": "should / ought to — «скорее всего», около 90%. А прогноз абсолютно уверен: *will*."
+       "why": "should / ought to — «скорее всего», около 90%. А синоптики абсолютно уверены: *will*."
       }
      ],
      "other": "Обещание или полная уверенность — will. «Скорее всего, но не на 100%» — should или ought to.",

@@ -242,9 +242,9 @@ window.LESSON = {
         "why": "forget + V-ing — воспоминание о поездке."
        },
        {
-        "l": "We stopped chatting",
-        "r": "when the teacher came in.",
-        "why": "stop + V-ing — перестали болтать."
+        "l": "We stopped chatting —",
+        "r": "the teacher was looking at us.",
+        "why": "stop + V-ing — перестали болтать: учитель на нас смотрел."
        },
        {
         "l": "We stopped to chat",

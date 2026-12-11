@@ -602,7 +602,7 @@ window.LESSON = {
          {
           "t": "was able to",
           "ok": true,
-          "why": "Смогла один раз — *was able to* (teacher — она одна → was)."
+          "why": "Смог(ла) один раз — *was able to* (teacher — один человек → was)."
          },
          {
           "t": "were able to",
@@ -789,7 +789,8 @@ window.LESSON = {
      "s": "Yesterday the rescuers could find the lost hikers.",
      "bad": 3,
      "fix": [
-      "were able to"
+      "were able to",
+      "managed to"
      ],
      "why": "Смогли один раз, вчера — *were able to*.",
      "wrong": [
@@ -814,7 +815,8 @@ window.LESSON = {
       "s": "Last night the vet could save the injured fox.",
       "bad": 4,
       "fix": [
-       "was able to"
+       "was able to",
+       "managed to"
       ],
       "why": "Смог один раз, вчера вечером — *was able to*.",
       "wrong": [

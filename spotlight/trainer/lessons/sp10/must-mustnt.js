@@ -351,11 +351,11 @@ window.LESSON = {
      ],
      "other": "«Надо» — must, «нельзя» — mustn't.",
      "retry": {
-      "q": "Our goldfish has no water! We ___ change it now.",
+      "q": "The water in our goldfish tank is very dirty. We ___ change it now.",
       "answers": [
        "must"
       ],
-      "why": "Надо срочно сменить воду: *must*.",
+      "why": "Вода грязная — надо срочно её сменить: *must*.",
       "wrong": [
        {
         "a": [

@@ -21,7 +21,7 @@ window.LESSON = {
     ],
     [
      "\"Do you {b:like} it?\"",
-     "He asked if I {o:liked} it.\nОн спросил, нравится ли мне."
+     "He asked if I {o:liked} it.\nОн спросил, нравится ли мне это."
     ],
     [
      "\"Have you {b:finished}?\"\n\"Did you {b:finish}?\"",

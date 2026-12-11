@@ -582,7 +582,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Try ___ some ice on it after training. Now, first we'll practise passing, and then we'll go on to shooting.",
+        "t": "Try ___ some ice on it after training. Now, first we'll practise passing, and then we'll go on to practise shooting.",
         "opts": [
          {
           "t": "putting",

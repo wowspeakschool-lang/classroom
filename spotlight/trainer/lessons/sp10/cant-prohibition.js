@@ -310,7 +310,7 @@ window.LESSON = {
      ],
      "other": "Разрешено — *can*, запрещено — *can't* (cannot) + глагол без to.",
      "retry": {
-      "q": "This beach is for turtles' nests. You ___ walk on the sand at night.",
+      "q": "There are turtle nests on this beach. You ___ walk on the sand at night.",
       "answers": [
        "can't",
        "cannot",
@@ -377,7 +377,8 @@ window.LESSON = {
      "answers": [
       "can't feed",
       "cannot feed",
-      "mustn't feed"
+      "mustn't feed",
+      "must not feed"
      ],
      "why": "Запрет: *can't feed* — глагол без to и без -s.",
      "wrong": [
@@ -408,7 +409,8 @@ window.LESSON = {
       "answers": [
        "can't take",
        "cannot take",
-       "mustn't take"
+       "mustn't take",
+       "must not take"
       ],
       "why": "Запрет: *can't take* — глагол без to и без -s.",
       "wrong": [
@@ -847,7 +849,7 @@ window.LESSON = {
         "why": "«Нельзя» — You *can't* cut down trees in the forest."
        },
        {
-        "t": "В этом озере можно кататься на лодке.",
+        "t": "На этом озере можно кататься на лодке.",
         "c": 0,
         "why": "«Можно» — You *can* go boating on this lake."
        }

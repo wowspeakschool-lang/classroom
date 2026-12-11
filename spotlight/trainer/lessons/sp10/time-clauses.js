@@ -66,7 +66,7 @@ window.LESSON = {
     "why": "В главной части о будущем — *will*."
    }
   ],
-  "remember": "Сразу после when, as soon as, before, after, until, by the time — {r:никогда не will}. Только {g:Present Simple} (I get) или {p:Present Perfect} (I've finished).",
+  "remember": "В части со словом времени (when, as soon as, before, after, until, by the time) — {r:никогда не will}. Только {g:Present Simple} (I get) или {p:Present Perfect} (I've finished).",
   "note": "when — когда; as soon as — как только; before — перед тем как; after — после того как; until / till — пока не; while — пока, в то время как; by the time — к тому времени как; as — когда, по мере того как. Если часть со словом времени стоит первой, после неё запятая: When I get home, I'll call you.",
   "examples": [
    {
@@ -306,7 +306,9 @@ window.LESSON = {
      "q": "As soon as I get my results, I ___ (call) you.",
      "answers": [
       "will call",
-      "'ll call"
+      "'ll call",
+      "am going to call",
+      "'m going to call"
      ],
      "why": "В главной части о будущем говорят как обычно — с *will*: *I'll call* you.",
      "wrong": [

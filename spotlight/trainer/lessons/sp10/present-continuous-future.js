@@ -606,20 +606,20 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "On Thursday I ___ to my art club at four, but I'm free after five.",
+        "t": "On Thursday I ___ my cousin at the station at four, but I'm free after five.",
         "opts": [
          {
-          "t": "am going",
+          "t": "am meeting",
           "ok": true,
-          "why": "Занятие в кружке уже назначено — *am going*."
+          "why": "Встреча с кузеном на четверг уже назначена — *am meeting*."
          },
          {
-          "t": "go",
-          "why": "Это договорённость на четверг — *am going*."
+          "t": "meet",
+          "why": "Это договорённость на четверг — *am meeting*."
          },
          {
-          "t": "is going",
-          "why": "С I — *am*: am going."
+          "t": "is meeting",
+          "why": "С I — *am*: am meeting."
          }
         ]
        }
@@ -925,20 +925,20 @@ window.LESSON = {
       "8": "*come* — верно: Can you come?"
      },
      "retry": {
-      "s": "Kate starting her new job on Monday.",
+      "s": "Kate meeting her new boss on Monday.",
       "bad": 1,
       "fix": [
-       "is starting",
-       "'s starting"
+       "is meeting",
+       "'s meeting"
       ],
-      "why": "Не хватает is: *is starting*.",
+      "why": "Не хватает is: *is meeting*.",
       "wrong": [
        {
         "a": [
-         "starts",
-         "are starting"
+         "meets",
+         "are meeting"
         ],
-        "why": "Kate = she, договорённость: *is starting*."
+        "why": "Kate = she, договорённость: *is meeting*."
        }
       ],
       "pick": {

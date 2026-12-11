@@ -110,7 +110,7 @@ window.LESSON = {
       {
        "t": "It's going to rain. You should take an umbrella.",
        "c": 0,
-       "why": "Это совет: с зонтом не промокнешь."
+       "why": "Это совет: с зонтом не промокнёшь."
       },
       {
        "t": "You've got an exam tomorrow. You ought to go to bed early.",

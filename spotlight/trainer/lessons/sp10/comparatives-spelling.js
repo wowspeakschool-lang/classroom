@@ -809,7 +809,8 @@ window.LESSON = {
      "task": "Скажи по-другому: Tuesday was…",
      "answers": [
       "Tuesday was the hottest day this week.",
-      "Tuesday was the hottest day of the week."
+      "Tuesday was the hottest day of the week.",
+      "Tuesday was the hottest day of this week."
      ],
      "why": "«Самый жаркий», *hot* — удваиваем: *the hottest*.",
      "wrong": [

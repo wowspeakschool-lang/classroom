@@ -28,7 +28,7 @@ window.LESSON = {
     ],
     [
      "Нет",
-     "is{r:n't} / was{r:n't}\n+ V3",
+     "is{r:n't} / are{r:n't}\nwas{r:n't} / were{r:n't}\n+ V3",
      "Photos {r:aren't allowed} here.\nФотографировать здесь нельзя."
     ],
     [

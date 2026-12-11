@@ -1049,8 +1049,14 @@ window.LESSON = {
       "extraWhy": {
        "that": "После *of* *that* не ставят — нужно *which*."
       },
-      "other": "Схема: This is a phone + the screen of which + doesn't break."
-     }
+      "other": "Схема: This is a phone + the screen of which + doesn't break.",
+      "alt": [
+       "This is a phone of which the screen doesn't break."
+      ]
+     },
+     "alt": [
+      "This is a laptop of which the battery lasts all day."
+     ]
     },
     {
      "ru": "У меня два брата, и оба любят компьютерные игры.",
@@ -1101,7 +1107,10 @@ window.LESSON = {
       "extraWhy": {
        "them": "*of them* — только в новом предложении. Здесь одно предложение — *of which*."
       },
-      "other": "Схема: There are three museums in our town, one of which …"
+      "other": "Схема: There are three museums in our town, one of which …",
+      "alt": [
+       "In our town there are three museums, one of which is a science museum."
+      ]
      }
     }
    ]

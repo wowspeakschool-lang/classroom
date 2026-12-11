@@ -349,7 +349,7 @@ window.LESSON = {
       {
        "t": "shall we",
        "ok": true,
-       "why": "Просите совета: *What shall we buy her?* — «Что нам ей купить?»"
+       "why": "Просишь совета: *What shall we buy her?* — «Что нам ей купить?»"
       },
       {
        "t": "we shall",

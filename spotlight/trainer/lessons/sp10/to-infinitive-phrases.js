@@ -44,7 +44,7 @@ window.LESSON = {
     "rows": [
      [
       "{b:to V} {p:and} V\n{b:to V} {p:or} V",
-      "I want {b:to stay} in {p:and} {b:watch} a film.\nХочу остаться дома и посмотреть фильм.\n\nDo you want {b:to walk} {p:or} {b:take} the bus?\nПойдём пешком или поедем на автобусе?"
+      "I want {b:to stay} in {p:and} {b:watch} a film.\nХочу остаться дома и посмотреть фильм.\n\nDo you want {b:to walk} {p:or} {b:take} the bus?\nТы хочешь пойти пешком или поехать на автобусе?"
      ]
     ]
    },
@@ -112,7 +112,7 @@ window.LESSON = {
    },
    {
     "en": "To sum up, pocket money teaches us how to manage money.",
-    "ru": "Подводя итог: карманные деньги учат нас распоряжаться деньгами."
+    "ru": "Подводя итог, карманные деньги учат нас распоряжаться деньгами."
    }
   ]
  },
@@ -386,7 +386,7 @@ window.LESSON = {
        ]
       }
      ],
-     "why": "what / where + to V; второй глагол после and / or — без to: go out and *have*; готовые фразы: *to be honest*, *to tell you the truth*.",
+     "why": "what + to V: *what to do*; второй глагол после and / or — без to: to go … and *look*, to stay … or *go*; готовая фраза: *To tell you the truth*.",
      "retry": {
       "names": [
        "Tom",
@@ -471,7 +471,7 @@ window.LESSON = {
         ]
        }
       ],
-      "why": "what / how + to V; второй глагол после and / or — без to; готовые фразы: *to be honest*, *to begin with*."
+      "why": "what / how + to V: *what to get*, *how to get*; второй глагол после and — без to: to come … and *choose*; готовая фраза: *To be honest*."
      }
     }
    ]

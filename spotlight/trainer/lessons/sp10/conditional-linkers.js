@@ -1012,7 +1012,7 @@ window.LESSON = {
      "q": "Слева — английское предложение, справа — как его поняли. Верно ли поняли?",
      "rows": [
       {
-       "s": "*I'll come, provided I finish my homework.* = Я приду, только если доделаю уроки.",
+       "s": "*I'll come provided I finish my homework.* = Я приду, только если доделаю уроки.",
        "ok": true,
        "why": "*provided* — «при условии, что». Понято верно.",
        "brief": "provided — «при условии»."
@@ -1053,7 +1053,7 @@ window.LESSON = {
       "q": "Слева — английское предложение, справа — как его поняли. Верно ли поняли?",
       "rows": [
        {
-        "s": "*You can stay, as long as you're quiet.* = Можешь остаться, только если будешь вести себя тихо.",
+        "s": "*You can stay as long as you're quiet.* = Можешь остаться, только если будешь вести себя тихо.",
         "ok": true,
         "why": "*as long as* — «при условии, что». Понято верно.",
         "brief": "as long as — «при условии»."
@@ -1266,7 +1266,7 @@ window.LESSON = {
      }
     },
     {
-     "s": "I'm going to the beach even unless it's cold.",
+     "s": "I'm going to the beach even unless it rains.",
      "bad": 6,
      "fix": [
       "if"
@@ -1277,15 +1277,15 @@ window.LESSON = {
        "a": [
         "though"
        ],
-       "why": "*even though* — «хотя», о том, что точно есть. Здесь «даже если» — *even if*."
+       "why": "*even though* — «хотя», о том, что точно есть. А дождь только может пойти — «даже если»: *even if*."
       }
      ],
      "pick": {
       "5": "*even* — верно, ошибка в слове после него.",
-      "8": "*it's cold* — верно."
+      "8": "*it rains* — о будущем после even if — Present Simple, верно."
      },
      "retry": {
-      "s": "We'll have the barbecue even unless it's windy.",
+      "s": "We'll have the barbecue even unless it rains tomorrow.",
       "bad": 5,
       "fix": [
        "if"
@@ -1296,12 +1296,12 @@ window.LESSON = {
         "a": [
          "though"
         ],
-        "why": "*even though* — «хотя», о том, что точно есть. Здесь «даже если» — *even if*."
+        "why": "*even though* — «хотя», о том, что точно есть. А дождь только может пойти — «даже если»: *even if*."
        }
       ],
       "pick": {
        "4": "*even* — верно, ошибка в слове после него.",
-       "7": "*it's windy* — верно."
+       "7": "*it rains tomorrow* — о будущем после even if — Present Simple, верно."
       }
      }
     }

@@ -858,16 +858,16 @@ window.LESSON = {
      "why": "Yesterday → went, saw. was born — верно (ago). lives, plays — верно: это происходит сейчас (now).",
      "retry": {
       "task": "Нажми на все глаголы, которые должны быть в Past Simple, но стоят в настоящем.",
-      "text": "Last summer my cousin visit us. We take him to the lake every day. He lives in Canada now. He flew home two weeks ago.",
+      "text": "Last summer my cousin visit us. We take him to the lake every day. He lives in Canada now. He flew home in August.",
       "ok": [
        4,
        7
       ],
       "notes": {
        "15": "*now* — сейчас: lives — верно.",
-       "20": "two weeks ago — прошлое: flew — верно."
+       "20": "in August — прошлое: flew — верно."
       },
-      "why": "Last summer → visited, took. flew — верно (ago). lives — верно: он живёт там сейчас."
+      "why": "Last summer → visited, took. flew — верно (in August). lives — верно: он живёт там сейчас."
      }
     }
    ]

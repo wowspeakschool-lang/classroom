@@ -147,7 +147,7 @@ window.LESSON = {
       },
       {
        "t": "Must",
-       "why": "*Must I…?* — «Я обязан…?». А мальчик просит разрешения: *May I…?*"
+       "why": "*Must I…?* — «Я обязан…?». А ученик просит разрешения: *May I…?*"
       },
       {
        "t": "Do",
@@ -307,7 +307,8 @@ window.LESSON = {
      "q": "Tom: ___ I come in, Mrs Clark? Mrs Clark: Yes, of course.",
      "answers": [
       "May",
-      "Can"
+      "Can",
+      "Could"
      ],
      "why": "Просим разрешения войти: *May I* (вежливо, учителю) или *Can I*.",
      "wrong": [
@@ -329,7 +330,8 @@ window.LESSON = {
       "q": "Lucy: ___ I borrow your dictionary, Mr Wood? Mr Wood: Yes, here you are.",
       "answers": [
        "May",
-       "Can"
+       "Can",
+       "Could"
       ],
       "why": "Просим разрешения взять словарь: *May I* (вежливо, учителю) или *Can I*.",
       "wrong": [

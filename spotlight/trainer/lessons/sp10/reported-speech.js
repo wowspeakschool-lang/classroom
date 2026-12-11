@@ -204,7 +204,7 @@ window.LESSON = {
        {
         "l": "next week",
         "r": "the following week",
-        "why": "next week → *the following week* («на следующей неделе после того»)."
+        "why": "next week → *the following week* («на следующей неделе»)."
        }
       ]
      }
@@ -919,9 +919,9 @@ window.LESSON = {
         "why": "will → *would*: She said it would rain."
        },
        {
-        "t": "\"I know the answer.\"",
+        "t": "\"I need a charger.\"",
         "c": 0,
-        "why": "know → *knew*."
+        "why": "need → *needed*."
        },
        {
         "t": "\"He has called twice.\"",
@@ -1117,7 +1117,7 @@ window.LESSON = {
     {
      "ru": "Ник сказал, что его компьютер завис.",
      "words": [
-      "nick",
+      "Nick",
       "said",
       "his",
       "computer",
@@ -1136,7 +1136,7 @@ window.LESSON = {
      "retry": {
       "ru": "Эмма сказала, что потеряла наушники.",
       "words": [
-       "emma",
+       "Emma",
        "said",
        "she",
        "had",
@@ -1150,7 +1150,7 @@ window.LESSON = {
       "answer": "Emma said she had lost her headphones.",
       "why": "Эмма сказала «I've *lost* my headphones» → в пересказе *had lost*.",
       "extraWhy": {
-       "has": "*has* — из прямой речи. После said — шаг назад: *had* lost."
+       "has": "*has* — Present Perfect, а после said нужен шаг назад: *had* lost."
       },
       "other": "Схема: Emma said + she had lost + her headphones."
      }

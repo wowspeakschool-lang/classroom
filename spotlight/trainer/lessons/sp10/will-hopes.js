@@ -630,12 +630,12 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "q": "Next week our class is visiting a chocolate factory! — Wow, ___ delicious!",
+      "q": "Next week our class is visiting a chocolate factory! — Wow, ___ amazing!",
       "opts": [
        {
         "t": "that'll be",
         "ok": true,
-        "why": "Комментарий о будущем: *that'll be delicious!*"
+        "why": "Комментарий о будущем: *that'll be amazing!*"
        },
        {
         "t": "that be",
@@ -683,8 +683,8 @@ window.LESSON = {
       "pairs": [
        {
         "l": "I'm starting my new job on Monday.",
-        "r": "I hope you'll like it!",
-        "why": "Надежда: *I hope you'll like it*."
+        "r": "Good luck! I hope you'll enjoy your first day.",
+        "why": "Желаешь удачи на новой работе — надежда: *I hope you'll enjoy your first day*."
        },
        {
         "l": "My printer is broken, and I need my essay today.",

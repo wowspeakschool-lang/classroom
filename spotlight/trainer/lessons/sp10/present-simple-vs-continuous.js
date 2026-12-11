@@ -123,7 +123,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "Our house is very old, so this month we ___ with my grandparents.",
+     "q": "Workers are repairing our house, so this month we ___ with my grandparents.",
      "opts": [
       {
        "t": "are living",
@@ -615,11 +615,11 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на глаголы, которые описывают временную ситуацию.",
-     "text": "My cousin Max lives in Manchester and works as a cook. He speaks three languages. This month he is working in a hotel in Spain, and he is learning Spanish dishes. He is staying with friends there.",
+     "text": "My cousin Max lives in Manchester and works as a cook. He speaks three languages. This month he is working in a hotel in Spain, and he is learning to cook Spanish dishes. He is staying with friends there.",
      "ok": [
       19,
       28,
-      33
+      35
      ],
      "notes": {
       "3": "lives — Present Simple: живёт там постоянно.",

@@ -439,7 +439,7 @@ window.LESSON = {
       "answers": [
        "say"
       ],
-      "why": "*say* a word — сказать ни слова.",
+      "why": "didn't *say* a word — не сказал ни слова.",
       "wrong": [
        {
         "a": [
@@ -607,7 +607,7 @@ window.LESSON = {
   {
    "type": "match",
    "title": "Что это значит?",
-   "hint": "Вспомни сочетания из памятки.",
+   "hint": "Вспомни устойчивые сочетания с say, tell и ask.",
    "items": [
     {
      "pairs": [

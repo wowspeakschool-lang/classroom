@@ -375,7 +375,7 @@ window.LESSON = {
        "will give",
        "'ll give"
       ],
-      "why": "Угроза: «или я дам тебе дополнительное задание» — *will give*.",
+      "why": "Угроза: «или я дам тебе дополнительное домашнее задание» — *will give*.",
       "wrong": [
        {
         "a": [
@@ -868,7 +868,9 @@ window.LESSON = {
       "I'll send the application today.",
       "I will send the application today.",
       "I'll send the application today, I promise.",
-      "I will send the application today, I promise."
+      "I will send the application today, I promise.",
+      "I promise I'll send the application today.",
+      "I promise I will send the application today."
      ],
      "why": "Обещание: *I'll* + глагол без to — I'll send the application today.",
      "wrong": [
@@ -896,7 +898,9 @@ window.LESSON = {
        "I'll phone you after the exam.",
        "I will phone you after the exam.",
        "I'll phone you after the exam, I promise.",
-       "I will phone you after the exam, I promise."
+       "I will phone you after the exam, I promise.",
+       "I promise I'll phone you after the exam.",
+       "I promise I will phone you after the exam."
       ],
       "why": "Обещание: *I'll* + глагол без to — I'll phone you after the exam.",
       "wrong": [

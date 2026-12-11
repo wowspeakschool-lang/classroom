@@ -28,7 +28,7 @@ window.LESSON = {
   },
   "tables": [
    {
-    "title": "he, she, it",
+    "title": "Формы",
     "head": [
      "Кто",
      "Нужно",
@@ -119,7 +119,7 @@ window.LESSON = {
       },
       {
        "t": "has to",
-       "why": "we — они / мы: *have to*, а не has to."
+       "why": "we — мы: *have to*, а не has to."
       },
       {
        "t": "don't have to",
@@ -136,7 +136,7 @@ window.LESSON = {
        },
        {
         "t": "has to",
-        "why": "we — они / мы: *have to*, а не has to."
+        "why": "we — мы: *have to*, а не has to."
        },
        {
         "t": "don't have to",
@@ -155,7 +155,7 @@ window.LESSON = {
       },
       {
        "t": "have to",
-       "why": "My brother — он / она: *has to*, а не have to."
+       "why": "My brother — он: *has to*, а не have to."
       },
       {
        "t": "has",
@@ -172,7 +172,7 @@ window.LESSON = {
        },
        {
         "t": "have to",
-        "why": "Lily — он / она: *has to*, а не have to."
+        "why": "Lily — она: *has to*, а не have to."
        },
        {
         "t": "has",
@@ -236,7 +236,7 @@ window.LESSON = {
        "a": [
         "have to"
        ],
-       "why": "he — он / она: *has to*, а не have to."
+       "why": "he — он: *has to*, а не have to."
       },
       {
        "a": [
@@ -258,7 +258,7 @@ window.LESSON = {
         "a": [
          "has to"
         ],
-        "why": "they — они / мы: *have to*, а не has to."
+        "why": "they — они: *have to*, а не has to."
        },
        {
         "a": [
@@ -301,7 +301,7 @@ window.LESSON = {
      ],
      "other": "I / you / we / they — have to, don't have to; he / she / it — has to, doesn't have to.",
      "retry": {
-      "q": "We ___ hurry. The film starts at eight.",
+      "q": "We ___ hurry. It's only six, and the film starts at eight.",
       "answers": [
        "don't have to",
        "do not have to"
@@ -506,7 +506,7 @@ window.LESSON = {
         },
         {
          "t": "has to",
-         "why": "I — они / мы: *have to*, а не has to."
+         "why": "I — я: *have to*, а не has to."
         }
        ]
       },
@@ -559,7 +559,7 @@ window.LESSON = {
         },
         {
          "t": "have to",
-         "why": "My mum — он / она: *has to*, а не have to."
+         "why": "My mum — она: *has to*, а не have to."
         }
        ]
       }
@@ -583,7 +583,7 @@ window.LESSON = {
          },
          {
           "t": "has to",
-          "why": "I — они / мы: *have to*, а не has to."
+          "why": "I — я: *have to*, а не has to."
          }
         ]
        },
@@ -636,7 +636,7 @@ window.LESSON = {
          },
          {
           "t": "have to",
-          "why": "My brother — он / она: *has to*, а не have to."
+          "why": "My brother — он: *has to*, а не have to."
          }
         ]
        }
@@ -712,7 +712,7 @@ window.LESSON = {
        "a": [
         "Kate have to clean her rabbit's cage every week."
        ],
-       "why": "Kate — он / она: *has to*, а не have to."
+       "why": "Kate — она: *has to*, а не have to."
       },
       {
        "a": [
@@ -734,7 +734,7 @@ window.LESSON = {
         "a": [
          "Mark have to take his dog for a walk every evening."
         ],
-        "why": "Mark — он / она: *has to*, а не have to."
+        "why": "Mark — он: *has to*, а не have to."
        },
        {
         "a": [
@@ -808,7 +808,7 @@ window.LESSON = {
      "fix": [
       "has"
      ],
-     "why": "My sister — он / она: *has to*, а не have to.",
+     "why": "My sister — она: *has to*, а не have to.",
      "pick": {
       "3": "to — верно: has to. Ошибка в слове перед ним."
      },

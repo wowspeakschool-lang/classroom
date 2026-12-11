@@ -513,26 +513,26 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "That's great! And what are your ___ plans after school?",
+       "t": "That's great! Are you planning to go on to ___ education?",
        "opts": [
         {
          "t": "further",
          "ok": true,
-         "why": "«Дальнейшие» планы — в этом значении только *further*."
+         "why": "«Дальнейшее» образование — в этом значении только *further*."
         },
         {
          "t": "farther",
-         "why": "*farther* — только о расстоянии. «Дальнейшие планы» — *further*."
+         "why": "*farther* — только о расстоянии. «Дальнейшее образование» — *further education*."
         },
         {
          "t": "more far",
-         "why": "far — неправильное слово: farther / further. «Дальнейшие» — только *further*."
+         "why": "far — неправильное слово: farther / further. «Дальнейшее» — только *further*."
         }
        ]
       },
       {
        "who": 1,
-       "t": "I'd like to be a vet, like my sister. She's three years ___ than me.",
+       "t": "Yes! I'd like to be a vet, like my sister. She's three years ___ than me.",
        "opts": [
         {
          "t": "older",

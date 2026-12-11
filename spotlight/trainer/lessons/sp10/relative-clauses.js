@@ -720,7 +720,7 @@ window.LESSON = {
          },
          {
           "t": "when",
-          "why": "*when* — о времени. Музей — место: *where*."
+          "why": "*when* — о времени. Музеи — место: *where*."
          }
         ]
        },
@@ -906,7 +906,7 @@ window.LESSON = {
    "items": [
     {
      "task": "Нажми на связки, которые можно убрать.",
-     "text": "The laptop that I got for my birthday is amazing. The man who sold it to me was very helpful. The games which my brother plays on it are really fast. My friend whose laptop is very old is jealous! The camera that I use for video calls is great too.",
+     "text": "The laptop that I got for my birthday is amazing. The man who sold it to me was very helpful. The games which my brother plays on it are really fast. The boy whose laptop is very old is jealous! The camera that I use for video calls is great too.",
      "ok": [
       2,
       22,

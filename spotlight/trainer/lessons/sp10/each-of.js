@@ -856,9 +856,9 @@ window.LESSON = {
       "wrong": [
        {
         "a": [
-         "wanted"
+         "wanting"
         ],
-        "why": "Речь о настоящем, нужно *wants*."
+        "why": "После every one of нужен глагол как для одного: *wants*."
        }
       ],
       "pick": {

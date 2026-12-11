@@ -29,7 +29,7 @@ window.LESSON = {
     ],
     [
      "*До сих пор*",
-     "глаголы состояния\n+ {o:for} / {o:since}",
+     "началось раньше и длится сейчас\n+ {o:for} / {o:since}",
      "I{b:'ve known} Jo {o:for} five years.\nЯ знаю Джо пять лет."
     ]
    ]

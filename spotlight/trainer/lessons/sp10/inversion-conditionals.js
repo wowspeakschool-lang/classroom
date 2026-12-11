@@ -94,7 +94,7 @@ window.LESSON = {
   {
    "type": "choice",
    "title": "Should, Were или Had?",
-   "hint": "Посмотри на глагол после I / you / we и на вторую часть: начальная форма + совет → *Should*; V3 + would have → *Had*; be (I you, she taller) → *Were*.",
+   "hint": "Посмотри на глагол после I / you / we и на вторую часть: начальная форма + совет → *Should*; V3 + would have → *Had*; без глагола, «был бы» (I you, she taller) → *Were*.",
    "items": [
     {
      "q": "___ you need any more information, please contact the school nurse.",
@@ -760,7 +760,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "Don't worry. ___ I you, I'd practise the pie at home first.",
+       "t": "Don't worry. ___ I you, I'd practise making the pie at home first.",
        "opts": [
         {
          "t": "Were",

@@ -148,7 +148,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "If I hadn't been eating sweets all day, I ___ toothache.",
+     "q": "If I hadn't been eating sweets all day yesterday, I ___ toothache last night.",
      "opts": [
       {
        "t": "wouldn't have had",
@@ -157,7 +157,7 @@ window.LESSON = {
       },
       {
        "t": "wouldn't have",
-       "why": "*wouldn't have* toothache — «не болели бы зубы сейчас» (2-й тип). А зуб болел тогда: *wouldn't have had*."
+       "why": "*wouldn't have* toothache — «не болели бы зубы *сейчас*» (2-й тип). А зуб болел вчера вечером: *wouldn't have had*."
       },
       {
        "t": "won't have",
@@ -370,7 +370,7 @@ window.LESSON = {
      }
     },
     {
-     "q": "If I had been sleeping well, I ___ (not / feel) so tired at the exam.",
+     "q": "If I had been sleeping well, I ___ (not / feel) so tired in the exam.",
      "answers": [
       "wouldn't have felt",
       "would not have felt"
@@ -483,7 +483,7 @@ window.LESSON = {
       "q": "*Emma:* «If I hadn't been eating junk food for months, I wouldn't have put on weight. If I had been doing sport, I would have felt better.» Верно ли это?",
       "rows": [
        {
-        "s": "Emma was eating junk food for months.",
+        "s": "Emma had been eating junk food for months.",
         "ok": true,
         "why": "If I *hadn't been eating* junk food — «если бы не ела фастфуд». Значит, она его *ела*.",
         "brief": "«Если бы не ела» — значит, ела."

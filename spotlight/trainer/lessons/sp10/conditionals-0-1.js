@@ -564,17 +564,17 @@ window.LESSON = {
         "t": "Good idea. And if you win, I ___ you a big cake!",
         "opts": [
          {
-          "t": "'ll bake",
+          "t": "will bake",
           "ok": true,
-          "why": "Что будет в этот раз → *I'll bake*."
+          "why": "Что будет в этот раз → *will bake* (I'll bake)."
          },
          {
-          "t": "'ll bakes",
-          "why": "После will ('ll) — глагол без -s: I'll *bake*."
+          "t": "will bakes",
+          "why": "После will — глагол без -s: will *bake*."
          },
          {
-          "t": "'ll baking",
-          "why": "После will ('ll) — глагол без -ing: I'll *bake*."
+          "t": "will baking",
+          "why": "После will — глагол без -ing: will *bake*."
          }
         ]
        }
@@ -829,8 +829,14 @@ window.LESSON = {
       "extraWhy": {
        "will": "Это правило, так всегда → Present Simple, без will."
       },
-      "other": "Начни с If you don't wear …"
-     }
+      "other": "Начни с If you don't wear …",
+      "alt": [
+       "Your ears get cold if you don't wear a hat in winter."
+      ]
+     },
+     "alt": [
+      "We'll stay at home if it rains tomorrow."
+     ]
     }
    ]
   },

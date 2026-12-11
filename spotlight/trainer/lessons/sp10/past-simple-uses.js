@@ -71,7 +71,7 @@ window.LESSON = {
   "examples": [
    {
     "en": "Last August we went camping in Scotland.",
-    "ru": "Прошлым августом мы ходили в поход в Шотландии."
+    "ru": "В августе прошлого года мы ходили в поход в Шотландии."
    },
    {
     "en": "When I was ten, we often spent our holidays by the sea.",

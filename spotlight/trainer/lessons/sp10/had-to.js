@@ -366,7 +366,9 @@ window.LESSON = {
      "q": "It rained all night, so I ___ (не нужно было) water the garden in the morning.",
      "answers": [
       "didn't have to",
-      "did not have to"
+      "did not have to",
+      "didn't need to",
+      "did not need to"
      ],
      "why": "«Не нужно было» — *didn't have to*.",
      "wrong": [
@@ -397,7 +399,9 @@ window.LESSON = {
       "q": "The museum was free, so we ___ (не нужно было) buy tickets.",
       "answers": [
        "didn't have to",
-       "did not have to"
+       "did not have to",
+       "didn't need to",
+       "did not need to"
       ],
       "why": "«Не нужно было» — *didn't have to*.",
       "wrong": [
