@@ -864,10 +864,10 @@ window.LESSON = {
       "repaired"
      ],
      "extra": [
-      "repairing"
+      "repair"
      ],
      "extraWhy": {
-      "repairing": "После *to be* — V3: to be *repaired*."
+      "repair": "После *to be* — V3: to be *repaired*."
      },
      "answer": "The window needs to be repaired.",
      "why": "О вещи — needs *to be repaired*.",
@@ -883,10 +883,10 @@ window.LESSON = {
        "painted"
       ],
       "extra": [
-       "painting"
+       "paint"
       ],
       "extraWhy": {
-       "painting": "После *to be* — V3: to be *painted*."
+       "paint": "После *to be* — V3: to be *painted*."
       },
       "answer": "The roof needs to be painted.",
       "why": "О вещи — needs *to be painted*.",

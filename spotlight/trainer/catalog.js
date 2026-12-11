@@ -6221,6 +6221,57 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Infinitive / -ing form (difference in meaning)",
+       "lessons": [
+        {
+         "id": "sp11-remember-stop-regret",
+         "title": "to или -ing: remember, forget, stop, regret",
+         "href": "lessons/sp11/remember-stop-regret.html",
+         "video": false
+        },
+        {
+         "id": "sp11-try-mean-go-on",
+         "title": "to или -ing: try, mean, go on",
+         "href": "lessons/sp11/try-mean-go-on.html",
+         "video": false
+        },
+        {
+         "id": "sp11-hate-sorry-afraid",
+         "title": "to или -ing: hate, be sorry, be afraid",
+         "href": "lessons/sp11/hate-sorry-afraid.html",
+         "video": false
+        },
+        {
+         "id": "sp11-begin-start-allow",
+         "title": "begin, start, continue; allow, advise, require",
+         "href": "lessons/sp11/begin-start-allow.html",
+         "video": false
+        },
+        {
+         "id": "sp11-needs-doing",
+         "title": "need, want + -ing: My car needs washing",
+         "href": "lessons/sp11/needs-doing.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 4 · Danger!",
+     "topics": [
+      {
+       "topic": "Causative (have something done)",
+       "lessons": [
+        {
+         "id": "sp11-causative",
+         "title": "I had my arm X-rayed: have something done",
+         "href": "lessons/sp11/causative.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

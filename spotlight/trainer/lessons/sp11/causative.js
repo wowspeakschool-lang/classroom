@@ -100,7 +100,7 @@ window.LESSON = {
    },
    {
     "en": "They didn't have their car checked before the trip.",
-    "ru": "Они не проверили машину (в сервисе) перед поездкой."
+    "ru": "Они не отдали машину на проверку перед поездкой."
    }
   ]
  },
@@ -1021,9 +1021,9 @@ window.LESSON = {
         "brief": "didn't have — верно."
        },
        {
-        "s": "Did they have the wound clean?",
+        "s": "Did you have your bike repair?",
         "ok": false,
-        "why": "После have + что — V3: the wound *cleaned*.",
+        "why": "После have + что — V3: your bike *repaired*.",
         "brief": "Нужна V3."
        },
        {

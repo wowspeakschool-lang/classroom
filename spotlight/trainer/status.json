@@ -8405,6 +8405,81 @@
     "so / such: so + прил. + a(n) + сущ.",
     "so / such: so … that / such … that (результат)"
    ]
+  },
+  {
+   "id": "sp11-remember-stop-regret",
+   "grade": 11,
+   "title": "to или -ing: remember, forget, stop, regret",
+   "file": "lessons/sp11/remember-stop-regret.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: forget/remember",
+    "Infinitive vs -ing: stop",
+    "Infinitive vs -ing: regret"
+   ]
+  },
+  {
+   "id": "sp11-try-mean-go-on",
+   "grade": 11,
+   "title": "to или -ing: try, mean, go on",
+   "file": "lessons/sp11/try-mean-go-on.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: try",
+    "Infinitive vs -ing: mean",
+    "Infinitive vs -ing: go on"
+   ]
+  },
+  {
+   "id": "sp11-hate-sorry-afraid",
+   "grade": 11,
+   "title": "to или -ing: hate, be sorry, be afraid",
+   "file": "lessons/sp11/hate-sorry-afraid.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive vs -ing: hate",
+    "Infinitive vs -ing: be sorry to / for -ing; be afraid to / of -ing"
+   ]
+  },
+  {
+   "id": "sp11-begin-start-allow",
+   "grade": 11,
+   "title": "begin, start, continue; allow, advise, require",
+   "file": "lessons/sp11/begin-start-allow.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing без смены значения: begin, start, continue, intend",
+    "Infinitive / -ing: advise, allow, encourage, permit, require + object + to-inf / + -ing; в пассиве только to-inf"
+   ]
+  },
+  {
+   "id": "sp11-needs-doing",
+   "grade": 11,
+   "title": "need, want + -ing: My car needs washing",
+   "file": "lessons/sp11/needs-doing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Infinitive / -ing: need/require/want + -ing / to be done (пассивное значение)",
+    "Infinitive vs -ing: want (My car wants cleaning)"
+   ]
+  },
+  {
+   "id": "sp11-causative",
+   "grade": 11,
+   "title": "I had my arm X-rayed: have something done",
+   "file": "lessons/sp11/causative.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Causative: форма have + object + V3",
+    "Causative: значение — действие выполняет кто-то другой для подлежащего",
+    "Causative: отрицания и вопросы с do/does/did"
+   ]
   }
  ]
 }

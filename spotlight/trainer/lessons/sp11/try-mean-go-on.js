@@ -217,7 +217,7 @@ window.LESSON = {
       },
       {
        "l": "He went on to talk about our rights.",
-       "r": "Потом он перешёл к нашим правам.",
+       "r": "Потом он заговорил о наших правах.",
        "why": "*went on to* — перешёл к новой теме."
       },
       {
@@ -682,7 +682,8 @@ window.LESSON = {
      "src": "Kate studied law at university. After that, she became a judge.",
      "task": "Перепиши одним предложением, начни так: Kate studied law at university and went on …",
      "answers": [
-      "Kate studied law at university and went on to become a judge."
+      "Kate studied law at university and went on to become a judge.",
+      "Kate studied law at university and then went on to become a judge."
      ],
      "why": "Стала судьёй — *новый* этап: went on *to become*.",
      "wrong": [
