@@ -8106,6 +8106,82 @@
     "Present Continuous: утверждение (am/is/are + V-ing)",
     "Present Continuous: орфография -ing"
    ]
+  },
+  {
+   "id": "sp11-relative-clauses",
+   "grade": 11,
+   "title": "Relative clauses: who, which, that, whose",
+   "file": "lessons/sp11/relative-clauses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: who(m) / which / that — люди и предметы",
+    "Relative clauses: whose — принадлежность",
+    "Relative clauses: опущение who/which/that (дополнение vs подлежащее)"
+   ]
+  },
+  {
+   "id": "sp11-relative-non-defining",
+   "grade": 11,
+   "title": "Relative clauses: запятые, that и which = «что»",
+   "file": "lessons/sp11/relative-non-defining.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Relative clauses: defining vs non-defining (запятые, без that)",
+    "Relative clauses: that не после запятой и не после предлога",
+    "Relative clauses: which, относящееся ко всему предложению"
+   ]
+  },
+  {
+   "id": "sp11-relative-of-which",
+   "grade": 11,
+   "title": "Relative clauses: to whom, of which, most of whom",
+   "file": "lessons/sp11/relative-of-which.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Prepositions in relative clauses: предлог + whom/which (that невозможен)",
+    "Relative clauses: of which / whose для предметов",
+    "Relative clauses: some of / most of + whom/which/whose"
+   ]
+  },
+  {
+   "id": "sp11-ing-form-verbs",
+   "grade": 11,
+   "title": "-ing form: avoid doing, it's no use crying, look forward to seeing",
+   "file": "lessons/sp11/ing-form-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: после глаголов admit, avoid, consider, deny, fancy, go, imagine, mind, miss, practise, suggest…",
+    "-ing form: после выражений it's no use, it's (not) worth, can't help, there's no point…",
+    "-ing form: после предлогов (look forward to, be used to, object to…)"
+   ]
+  },
+  {
+   "id": "sp11-to-infinitive-verbs",
+   "grade": 11,
+   "title": "to-infinitive: decide to go, happy to help, kind of you to…",
+   "file": "lessons/sp11/to-infinitive-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "to-infinitive: после agree, decide, expect, hope, plan, promise, refuse, want",
+    "to-infinitive: после прилагательных (happy, eager, kind, lucky…); It was kind of you to…"
+   ]
+  },
+  {
+   "id": "sp11-like-prefer-ing",
+   "grade": 11,
+   "title": "I like swimming. I prefer tea to coffee",
+   "file": "lessons/sp11/like-prefer-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение",
+    "Expressing preference: prefer + noun/-ing to noun/-ing — общее предпочтение"
+   ]
   }
  ]
 }

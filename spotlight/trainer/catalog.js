@@ -5975,6 +5975,34 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 2 · Where there's a will there's a way",
+     "topics": [
+      {
+       "topic": "Relative pronouns / Relative clauses",
+       "lessons": [
+        {
+         "id": "sp11-relative-clauses",
+         "title": "Relative clauses: who, which, that, whose",
+         "href": "lessons/sp11/relative-clauses.html",
+         "video": true
+        },
+        {
+         "id": "sp11-relative-non-defining",
+         "title": "Relative clauses: запятые, that и which = «что»",
+         "href": "lessons/sp11/relative-non-defining.html",
+         "video": false
+        },
+        {
+         "id": "sp11-relative-of-which",
+         "title": "Relative clauses: to whom, of which, most of whom",
+         "href": "lessons/sp11/relative-of-which.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 3 · Responsibility",
      "topics": [
       {
@@ -6020,6 +6048,24 @@ window.TRAINER_CATALOG = {
          "title": "what to do, how to help; to be honest, to sum up",
          "href": "lessons/sp11/to-infinitive-phrases.html",
          "video": false
+        },
+        {
+         "id": "sp11-ing-form-verbs",
+         "title": "-ing form: avoid doing, it's no use crying, look forward to seeing",
+         "href": "lessons/sp11/ing-form-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp11-to-infinitive-verbs",
+         "title": "to-infinitive: decide to go, happy to help, kind of you to…",
+         "href": "lessons/sp11/to-infinitive-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp11-like-prefer-ing",
+         "title": "I like swimming. I prefer tea to coffee",
+         "href": "lessons/sp11/like-prefer-ing.html",
+         "video": true
         }
        ]
       }

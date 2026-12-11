@@ -100,3 +100,5 @@
 - sp11 will-vs-going-to / future-forms-review: по правилу учебника план и признаки — going to; «I've bought the flour. Tomorrow I will bake…» засчитывается ошибкой, хотя will в живой речи встречается. Future Perfect в обзор будущих форм не включён (в каталоге 11 класса только Future Continuous).
 - sp11 present-simple-timetables: «will start / is starting» в двух заданиях засчитано ошибкой — урок учит именно Present Simple для расписаний.
 - sp11 present-simple-narrative: в обзоре пьесы Jack, Ernest, Algernon из «The Importance of Being Earnest» — сверить, что пьеса есть в модуле 1 учебника.
+- sp11 relative-non-defining: движок не проверяет запятые, поэтому «нужны ли запятые» сделано выбором с объяснениями по-русски.
+- sp11 like-prefer-ing: после love / hate засчитываются и -ing, и to + глагол; строго -ing только после enjoy / dislike (пометка в памятке).
