@@ -445,10 +445,10 @@ window.LESSON = {
        "a": [
         "may"
        ],
-       "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might*."
+       "why": "После *said* (в прошлом) may делает шаг назад. Нужно *might* (или could)."
       }
      ],
-     "other": "Нужно might.",
+     "other":"Нужно might (или could).",
      "retry": {
       "q": "\"We may not have a signal in the mountains,\" said Dad. → Dad said we ___ (may not) have a signal in the mountains.",
       "answers": [
