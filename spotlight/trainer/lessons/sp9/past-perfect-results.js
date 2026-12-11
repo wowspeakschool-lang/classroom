@@ -333,9 +333,9 @@ window.LESSON = {
         "why": "Разбил — разовое действие, итог: had broken."
        },
        {
-        "t": "Mia was out of breath. She … (run) all the way to school.",
+        "t": "Mia was out of breath. She … (run) in the park for half an hour.",
         "c": 1,
-        "why": "Бежала всю дорогу — долгое занятие, запыхалась: had been running."
+        "why": "Бегала полчаса — долгое занятие, запыхалась: had been running."
        },
        {
         "t": "There were no biscuits left. Max … (eat) them all.",
@@ -372,7 +372,8 @@ window.LESSON = {
     {
      "q": "Lucy's hands were covered in paint. She ___ (paint) her room all morning.",
      "answers": [
-      "had been painting"
+      "had been painting",
+      "'d been painting"
      ],
      "why": "Руки в краске — следы долгого занятия (*all morning*): *had been painting*.",
      "wrong": [
@@ -399,7 +400,8 @@ window.LESSON = {
      "retry": {
       "q": "Max's eyes were red. He ___ (play) computer games for hours.",
       "answers": [
-       "had been playing"
+       "had been playing",
+       "'d been playing"
       ],
       "why": "Красные глаза — следы долгого занятия (*for hours*): *had been playing*.",
       "wrong": [
@@ -456,7 +458,8 @@ window.LESSON = {
      "retry": {
       "q": "The tourists couldn't take any photos because the battery ___ (die).",
       "answers": [
-       "had died"
+       "had died",
+       "'d died"
       ],
       "why": "Батарея села — разовое действие, итог: *had died*.",
       "wrong": [
@@ -485,7 +488,8 @@ window.LESSON = {
     {
      "q": "There was no food in the fridge. Somebody ___ (eat) everything!",
      "answers": [
-      "had eaten"
+      "had eaten",
+      "'d eaten"
      ],
      "why": "Съели всё — итог: *had* + V3, eat — ate — *eaten*.",
      "wrong": [
@@ -512,7 +516,8 @@ window.LESSON = {
      "retry": {
       "q": "The phone was in pieces. My little brother ___ (drop) it.",
       "answers": [
-       "had dropped"
+       "had dropped",
+       "'d dropped"
       ],
       "why": "Уронил — разовое действие, итог: *had dropped* (p удваивается).",
       "wrong": [
@@ -750,7 +755,7 @@ window.LESSON = {
        "a": [
         "It had rained all night."
        ],
-       "why": "*had rained* — итог. А мокрая дорога — следы долгого дождя, для них *had been raining*."
+       "why": "Так тоже можно сказать, но *had rained* — про итог. Здесь объясняем следы долгого дождя (мокрая дорога) — нужно *had been raining*."
       }
      ],
      "other": "It had been + rain с -ing + all night.",
@@ -785,7 +790,7 @@ window.LESSON = {
         "a": [
          "She had danced for hours."
         ],
-        "why": "*had danced* — итог. А усталость — следы долгого занятия, для них *had been dancing*."
+        "why": "Так тоже можно сказать, но *had danced* — про итог. Здесь объясняем следы долгого занятия (усталость) — нужно *had been dancing*."
        }
       ],
       "other": "She had been + dance с -ing + for hours."

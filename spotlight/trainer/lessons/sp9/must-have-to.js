@@ -701,7 +701,7 @@ window.LESSON = {
        },
        {
         "l": "Passengers must show their tickets —",
-        "r": "it's the railway's rule.",
+        "r": "it's a railway rule.",
         "why": "Билет показать обязательно: таково правило."
        },
        {

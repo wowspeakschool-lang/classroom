@@ -383,7 +383,7 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Everything ___ at the sports centre — ropes, harnesses and shoes.",
+       "t": "Everything ___ at the sports centre — ropes, gloves and shoes.",
        "opts": [
         {
          "t": "is",

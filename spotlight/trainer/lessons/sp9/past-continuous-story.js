@@ -48,7 +48,7 @@ window.LESSON = {
    }
   ],
   "remember": "*while* + два длинных действия — оба {b:was / were + V-ing}. Фон рассказа — {b:Past Continuous}, события — {g:Past Simple}.",
-  "note": "*while* ставится перед длинным действием и может стоять в начале или в середине: While I was reading, … / … while I was reading. Если подлежащее одно, was можно не повторять: She was sitting by the fire and (was) reading.",
+  "note": "*while* ставится перед длинным действием и может стоять в начале или в середине: While I was reading, … / … while I was reading. Если оба действия делает один и тот же человек, was можно не повторять: She was sitting by the fire and (was) reading.",
   "examples": [
    {
     "en": "It was a dark night. The wind was howling and the rain was beating against the windows.",

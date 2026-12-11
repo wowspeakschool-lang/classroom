@@ -612,7 +612,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "They ___ lunch in the canteen.",
+        "t": "They ___ a snack in the canteen.",
         "opts": [
          {
           "t": "were having",
@@ -625,7 +625,7 @@ window.LESSON = {
          },
          {
           "t": "had",
-          "why": "*had* — «пообедали». А в 4 часа обед шёл: *were having*."
+          "why": "*had* — «перекусили». А в 4 часа перекус шёл: *were having*."
          }
         ]
        },
@@ -832,7 +832,7 @@ window.LESSON = {
      "alt": [
       "We were watching a horror film at 9 pm."
      ],
-     "other": "Время — в начале или в конце, в середине: we were + V-ing.",
+     "other": "Время — в начале или в конце, а в середине — we were + V-ing.",
      "retry": {
       "ru": "В полночь дети спали.",
       "words": [
@@ -854,7 +854,7 @@ window.LESSON = {
       "alt": [
        "The children were sleeping at midnight."
       ],
-      "other": "Время — в начале или в конце, в середине: the children were + V-ing."
+      "other": "Время — в начале или в конце, а в середине — the children were + V-ing."
      }
     }
    ]

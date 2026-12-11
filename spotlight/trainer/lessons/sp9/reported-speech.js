@@ -125,7 +125,7 @@ window.LESSON = {
    }
   ],
   "remember": "Шаг назад: am / is → {o:was}, are → {o:were}, have / has done → {o:had done}, will → {o:would}.",
-  "note": "*that* после said можно пропустить: He said (that) he was tired. Слова времени (tomorrow, yesterday…) меняем, когда пересказываем в другой день или в другом месте.",
+  "note": "*that* после said можно пропустить: He said (that) he was tired. Слова времени (tomorrow, yesterday…) меняем, когда пересказываем в другой день, а here → there — когда пересказываем в другом месте.",
   "examples": [
    {
     "en": "Liz said that she was training for a marathon.",
@@ -624,7 +624,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "Amazing! Does she still train?"
+        "t": "Amazing! How often did she train?"
        },
        {
         "who": 1,

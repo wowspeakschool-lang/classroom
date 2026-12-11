@@ -769,7 +769,7 @@ window.LESSON = {
         "a": [
          "My cousin has gone to London for three days."
         ],
-        "why": "Здесь важно, что она уже три дня там: *has been in London for three days*."
+        "why": "*has gone to London for three days* — «уехала в Лондон на три дня» (на какой срок). А нужно сказать, что она уже три дня там: *has been in London for three days*."
        },
        {
         "a": [

@@ -78,7 +78,7 @@ window.LESSON = {
    }
   ],
   "remember": "*by* + кто оставляем, только если это новое и важное: {p:by a famous architect}. *by someone, by people, by them* — убираем.",
-  "note": "Самое важное и новое в английском предложении обычно стоит в конце — поэтому *by Picasso* ставят последним.",
+  "note": "Самое важное и новое в английском предложении обычно стоит в конце — поэтому *by a famous architect* ставят последним.",
   "examples": [
    {
     "en": "Our car was stolen last night.",
@@ -567,7 +567,7 @@ window.LESSON = {
         "The new park will opened next month.",
         "The new park will be open next month."
        ],
-       "why": "Нужно *will be* + 3-я форма: *will be opened*."
+       "why": "Нужно *will be* + 3-я форма: *will be opened* (*will be open* — «будет открыт», это уже не пассив)."
       }
      ],
      "other": "Схема: The new park + will be + V3.",
@@ -1123,6 +1123,9 @@ window.LESSON = {
         "a": "My bag stolen was on the bus.",
         "why": "Пассив: *was stolen*, а не stolen was."
        }
+      ],
+      "alt": [
+       "On the bus my bag was stolen."
       ]
      }
     },

@@ -879,7 +879,7 @@ window.LESSON = {
       ],
       "rows": [
        {
-        "s": "My grandparents would live in a small village.",
+        "s": "My grandparents would live in a small village when they were young.",
         "ok": false,
         "why": "«Жили» — состояние — would с ним не ставят, только *used to*. They *used to live*.",
         "brief": "Состояние — used to."
@@ -1096,8 +1096,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "There would be a big park near our school.",
-     "bad": 1,
+     "s": "When I was little, there would be a big park near our school.",
+     "bad": 5,
      "fix": [
       "used to"
      ],
@@ -1111,11 +1111,11 @@ window.LESSON = {
       }
      ],
      "pick": {
-      "2": "*be* на месте. Ошибка в слове перед ним."
+      "6": "*be* на месте. Ошибка в слове перед ним."
      },
      "retry": {
-      "s": "There would be lots of shops in this street.",
-      "bad": 1,
+      "s": "Ten years ago, there would be lots of shops in this street.",
+      "bad": 4,
       "fix": [
        "used to"
       ],
@@ -1129,7 +1129,7 @@ window.LESSON = {
        }
       ],
       "pick": {
-       "2": "*be* на месте. Ошибка в слове перед ним."
+       "5": "*be* на месте. Ошибка в слове перед ним."
       }
      }
     }

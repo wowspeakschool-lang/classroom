@@ -382,7 +382,7 @@ window.LESSON = {
        "a": [
         "where"
        ],
-       "why": "Нужен не место, а человек: *who to ask*."
+       "why": "Речь не о месте, а о человеке: *who to ask*."
       }
      ],
      "other": "Подумай, о чём вопрос: кого? что? где?",
@@ -404,7 +404,7 @@ window.LESSON = {
         "a": [
          "where"
         ],
-        "why": "Нужен не место, а люди: *who to invite*."
+        "why": "Речь не о месте, а о людях: *who to invite*."
        }
       ],
       "other": "Подумай, о чём вопрос: кого? что? где?"
@@ -675,7 +675,7 @@ window.LESSON = {
         "t": "I will. Thanks, Sam!"
        }
       ],
-      "why": "Вопросительное слово + *to V*: who to ask, where to buy, how to get. Готовые фразы — с *To*: To tell you the truth, To begin with."
+      "why": "Вопросительное слово + *to V*: where to go, how to get, which bus to take. Готовые фразы — с *To*: To tell you the truth, To begin with."
      }
     }
    ]
@@ -725,7 +725,8 @@ window.LESSON = {
      "src": "I don't know what I should say to our new neighbours.",
      "task": "Скажи короче: вопросительное слово + to.",
      "answers": [
-      "I don't know what to say to our new neighbours."
+      "I don't know what to say to our new neighbours.",
+      "I do not know what to say to our new neighbours."
      ],
      "why": "*what I should say* = *what to say*: подлежащее и should убираем, ставим *to*.",
      "wrong": [

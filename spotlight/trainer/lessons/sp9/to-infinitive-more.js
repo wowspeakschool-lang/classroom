@@ -332,7 +332,8 @@ window.LESSON = {
     {
      "q": "Is there a better way ___ (save) energy at home?",
      "answers": [
-      "to save"
+      "to save",
+      "of saving"
      ],
      "why": "После *way* («способ») — *to V*: a better way *to save* energy.",
      "wrong": [
@@ -658,26 +659,26 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "Oh, sorry! I'll tell Dad. Do you need something ___ in it?",
+        "t": "Oh, sorry! I'll tell Dad. Would you like something ___? We've got lemonade.",
         "opts": [
          {
-          "t": "to put",
+          "t": "to drink",
           "ok": true,
-          "why": "*something + to V* — «что-нибудь, что можно положить»: something *to put* in it."
+          "why": "*something + to V* — «что-нибудь попить»: something *to drink*."
          },
          {
-          "t": "putting",
-          "why": "После *something* в этом значении — *to V*: *to put*."
+          "t": "drinking",
+          "why": "После *something* в этом значении — *to V*: *to drink*."
          },
          {
-          "t": "for put",
-          "why": "*for* + глагол так не говорят. Нужно *to put*."
+          "t": "for drink",
+          "why": "*for* + глагол так не говорят. Нужно *to drink*."
          }
         ]
        },
        {
         "who": 0,
-        "t": "No, that's all. Welcome to the street!"
+        "t": "No, thanks. Welcome to the street!"
        }
       ],
       "why": "*would like / love + to V*, *the first + to V*, *so kind as to + V*, *something + to V* — везде инфинитив с to."
@@ -1286,7 +1287,7 @@ window.LESSON = {
     {
      "ru": "Я бы предпочёл снять квартиру в центре города.",
      "words": [
-      "i'd",
+      "I'd",
       "prefer",
       "to",
       "rent",

@@ -330,7 +330,8 @@ window.LESSON = {
     {
      "q": "Mark ___ (dig) in the garden for two hours when he found the old box.",
      "answers": [
-      "had been digging"
+      "had been digging",
+      "'d been digging"
      ],
      "why": "Копал два часа *до* того, как нашёл ящик: *had been* + V-ing. dig — di*gg*ing.",
      "wrong": [
@@ -357,7 +358,8 @@ window.LESSON = {
      "retry": {
       "q": "The girls ___ (sit) by the fire for an hour when they heard footsteps.",
       "answers": [
-       "had been sitting"
+       "had been sitting",
+       "'d been sitting"
       ],
       "why": "Сидели час *до* того, как услышали шаги: *had been* + V-ing. sit — si*tt*ing.",
       "wrong": [
@@ -386,7 +388,8 @@ window.LESSON = {
     {
      "q": "When we finally reached the castle, it ___ (rain) for six hours.",
      "answers": [
-      "had been raining"
+      "had been raining",
+      "'d been raining"
      ],
      "why": "Дождь шёл шесть часов *до* того момента, как добрались: *had been raining*.",
      "wrong": [
@@ -413,7 +416,8 @@ window.LESSON = {
      "retry": {
       "q": "When the police arrived, the alarm ___ (ring) for twenty minutes.",
       "answers": [
-       "had been ringing"
+       "had been ringing",
+       "'d been ringing"
       ],
       "why": "Сигнализация звенела двадцать минут *до* приезда полиции: *had been ringing*.",
       "wrong": [

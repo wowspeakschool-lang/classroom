@@ -330,9 +330,9 @@ window.LESSON = {
        "why": "Действия по очереди: opened, read, smiled."
       },
       {
-       "t": "At 10 am the class … (write) a test.",
+       "t": "At 10 am the students … (write) a test.",
        "c": 1,
-       "why": "В 10 утра тест шёл: was writing."
+       "why": "В 10 утра тест шёл: were writing."
       },
       {
        "t": "At 10 am the test … (start).",
@@ -524,7 +524,7 @@ window.LESSON = {
        },
        {
         "who": 1,
-        "t": "At nine o'clock I ___ still on the bus, and the lesson was already starting!",
+        "t": "At nine o'clock I ___ on the bus, and the lesson was just starting!",
         "opts": [
          {
           "t": "was sitting",

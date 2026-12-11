@@ -1119,12 +1119,12 @@ window.LESSON = {
       "town"
      ],
      "extra": [
-      "were"
+      "lose"
      ],
      "answer": "We got lost in the old town.",
      "why": "Неожиданно: We *got lost*.",
      "extraWhy": {
-      "were": "*got* уже заменяет *were* — второй глагол не нужен."
+      "lose": "После *got* — 3-я форма: lose – lost – *lost*."
      },
      "wrong": [
       {
@@ -1144,12 +1144,12 @@ window.LESSON = {
        "match"
       ],
       "extra": [
-       "was"
+       "hurted"
       ],
       "answer": "My brother got hurt in the match.",
       "why": "Неожиданно: My brother *got hurt*.",
       "extraWhy": {
-       "was": "*got* уже заменяет *was* — второй глагол не нужен."
+       "hurted": "*hurted* не бывает: hurt – hurt – *hurt*."
       },
       "wrong": [
        {

@@ -787,7 +787,10 @@ window.LESSON = {
         "why": "С существительным *enough* — *перед* ним: enough bedrooms."
        }
       ],
-      "other": "Начни с There aren't enough bedrooms, потом in the house for all of us."
+      "other": "Начни с There aren't enough bedrooms, потом in the house for all of us.",
+      "alt": [
+       "There aren't enough bedrooms for all of us in the house."
+      ]
      }
     },
     {
@@ -918,7 +921,7 @@ window.LESSON = {
       "fix": [
        "to swim"
       ],
-      "why": "«Достаточно тёплое, *чтобы* купаться» — после прилагательное + enough *to + глагол*: to swim.",
+      "why": "«Достаточно тёплое, *чтобы* купаться» — после «прилагательное + enough» идёт *to + глагол*: to swim.",
       "wrong": [
        {
         "a": [

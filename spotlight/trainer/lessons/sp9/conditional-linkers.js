@@ -710,7 +710,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "I know. If he ___ leave them there, someone will steal the car one day!",
+        "t": "I know. If he ___ leave them there, someone will get into the house one day!",
         "opts": [
          {
           "t": "will",

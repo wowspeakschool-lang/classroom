@@ -403,8 +403,8 @@ window.LESSON = {
       },
       {
        "l": "Will you be coming to the robotics club on Friday?",
-       "r": "Of course! I never miss it.",
-       "why": "Спрашивают про кружок — ответ: «Конечно, я никогда его не пропускаю»."
+       "r": "Of course! I never miss a club meeting.",
+       "why": "Спрашивают про кружок — ответ: «Конечно, я никогда не пропускаю занятия кружка»."
       },
       {
        "l": "Will you be watching the match tonight?",

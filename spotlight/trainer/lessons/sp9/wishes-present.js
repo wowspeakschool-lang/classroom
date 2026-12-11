@@ -86,7 +86,7 @@ window.LESSON = {
    },
    {
     "en": "She wishes she lived closer to the sea.",
-    "ru": "Ей жаль, что она живёт не у моря."
+    "ru": "Ей жаль, что она живёт так далеко от моря."
    }
   ]
  },

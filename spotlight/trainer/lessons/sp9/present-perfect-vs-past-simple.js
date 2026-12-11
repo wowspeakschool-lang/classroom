@@ -529,7 +529,7 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "How exciting! Say congratulations from me."
+        "t": "How exciting! Give them my congratulations."
        }
       ],
       "why": "Опыт без времени — *have you ever been*; yet — *haven't left*. Время сказано или подробности о прошлом — *got married*, *did they have*."
@@ -756,7 +756,7 @@ window.LESSON = {
         "a": [
          "has"
         ],
-        "why": "По-русски «у него собака с дня рождения», а по-английски, когда длится до сих пор, — *has had*."
+        "why": "По-русски «у него собака со дня рождения», а по-английски, когда длится до сих пор, — *has had*."
        },
        {
         "a": [
@@ -791,7 +791,7 @@ window.LESSON = {
      "why": "Past Simple (Last Halloween): *organised*, *wore*, *dressed* up. *have been*, *'ve kept* — Present Perfect, *will wear* — будущее.",
      "retry": {
       "task": "Нажми на все глаголы в Past Simple.",
-      "text": "My family has celebrated Diwali for years. Last year we lit hundreds of candles and Mum cooked special sweets. My cousins came from India. I've never seen so many lights!",
+      "text": "My family has celebrated Diwali for years. Last year we lit hundreds of candles and Mum made special sweets. My cousins came from India. I've never seen so many lights!",
       "ok": [
        10,
        16,
@@ -801,7 +801,7 @@ window.LESSON = {
        "3": "*has celebrated for years* — Present Perfect: празднуем до сих пор.",
        "26": "*'ve never seen* — Present Perfect (never, время не сказано)."
       },
-      "why": "Past Simple (Last year): *lit*, *cooked*, *came*. *has celebrated*, *'ve never seen* — Present Perfect."
+      "why": "Past Simple (Last year): *lit*, *made*, *came*. *has celebrated*, *'ve never seen* — Present Perfect."
      }
     }
    ]

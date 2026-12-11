@@ -68,8 +68,8 @@ window.LESSON = {
     "why": "«Слишком» — *too* (две o). *to* — это «к, в»."
    },
    {
-    "bad": "This cottage is too lovely! Let's buy it.",
-    "good": "This cottage is very lovely! Let's buy it.",
+    "bad": "This cottage is too pretty! Let's buy it.",
+    "good": "This cottage is very pretty! Let's buy it.",
     "why": "Если это хорошо — *very*. *too* — когда мешает."
    }
   ],
@@ -590,7 +590,9 @@ window.LESSON = {
      "task": "Скажи то же самое с enough: This room isn't …",
      "answers": [
       "This room isn't big enough.",
-      "This room is not big enough."
+      "This room is not big enough.",
+      "This room isn't large enough.",
+      "This room is not large enough."
      ],
      "why": "*too small* = *not big enough* — «недостаточно большая».",
      "wrong": [
@@ -667,7 +669,9 @@ window.LESSON = {
       "task": "Скажи то же самое с enough: He doesn't speak …",
       "answers": [
        "He doesn't speak loudly enough.",
-       "He does not speak loudly enough."
+       "He does not speak loudly enough.",
+       "He doesn't speak loud enough.",
+       "He does not speak loud enough."
       ],
       "why": "*too quietly* = *not loudly enough* — «недостаточно громко».",
       "wrong": [
@@ -682,12 +686,6 @@ window.LESSON = {
          "He doesn't speak quietly enough."
         ],
         "why": "*not quietly enough* — «недостаточно тихо». А смысл — «слишком тихо», то есть *not loudly enough*."
-       },
-       {
-        "a": [
-         "He doesn't speak loud enough."
-        ],
-        "why": "После speak нужно наречие: *loudly enough*."
        }
       ],
       "other": "Начни так: He doesn't speak … — дальше наречие «громко» и enough."
@@ -868,7 +866,10 @@ window.LESSON = {
         "why": "*too* ставится *перед* наречием: *too loudly*."
        }
       ],
-      "other": "Начни с My brother talks on the phone, в конце — too loudly."
+      "other": "Начни с My brother talks on the phone, в конце — too loudly.",
+      "alt": [
+       "My brother talks too loudly on the phone."
+      ]
      }
     }
    ]

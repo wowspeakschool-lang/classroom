@@ -59,3 +59,5 @@
 - sp9 reported-speech-no-backshift: для общих истин засчитывается только вариант без сдвига времени (по учебнику), хотя сдвиг в живом английском встречается.
 - sp9 comparatives-adverbs: «more badly» засчитывается ошибкой (по учебнику worse), хотя в живом английском встречается.
 - sp9 future-forms: в сортировке договорённости засчитываются только в столбик Present Continuous, хотя памятка называет going to допустимым — проверить при вычитке.
+- sp9 present-continuous-uses: в задании «найди лишнее» today засчитан как сигнал Present Continuous (так в памятке и каталоге), хотя today бывает и с другими временами.
+- sp9 present-simple-schedules: «is starting» засчитывается ошибкой — в задании прямо просят Present Simple.

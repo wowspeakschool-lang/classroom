@@ -134,9 +134,9 @@ window.LESSON = {
         "why": "Зачем Том взял стремянку? Чтобы покрасить потолок: *to paint*."
        },
        {
-        "l": "I turned on the light",
-        "r": "to find my keys.",
-        "why": "Зачем включил свет? Чтобы найти ключи: *to find*."
+        "l": "I opened the fridge",
+        "r": "to get some juice.",
+        "why": "Зачем открыл холодильник? Чтобы взять сок: *to get*."
        },
        {
         "l": "They saved money",

@@ -224,9 +224,10 @@ window.LESSON = {
     {
      "q": "When Mia opened her bag, she saw that somebody ___ (take) her diary.",
      "answers": [
-      "had taken"
+      "had taken",
+      "'d taken"
      ],
-     "why": "Дневник взяли *раньше*, чем Миа открыла сумку: *had* + V3 — take — took — *taken*.",
+     "why": "Дневник взяли *раньше*, чем Мия открыла сумку: *had* + V3 — take — took — *taken*.",
      "wrong": [
       {
        "a": [

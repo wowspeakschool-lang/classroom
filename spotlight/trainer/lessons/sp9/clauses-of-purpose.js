@@ -540,7 +540,7 @@ window.LESSON = {
       },
       {
        "who": 0,
-       "t": "She wants it ___ video calls with my uncle in Australia.",
+       "t": "She needs it ___ video calls with my uncle in Australia.",
        "opts": [
         {
          "t": "to make",

@@ -956,7 +956,7 @@ window.LESSON = {
      "why": "could — умение вообще; was able to — удалось в тот раз.",
      "retry": {
       "task": "Нажми на все could, которые говорят об умении вообще (а не о том, что удалось один раз).",
-      "text": "My aunt could ski really well as a teenager. Last winter she got lost in the snow. She was able to find a mountain hut. She could also make a fire, so she kept warm all night.",
+      "text": "My aunt could ski really well as a teenager. Last winter she got lost in the snow. She was able to find a mountain hut. She could also make a fire without matches — her dad had taught her as a child.",
       "ok": [
        2,
        26
@@ -1128,7 +1128,8 @@ window.LESSON = {
      "s": "When I was six, I can ride a horse.",
      "bad": 5,
      "fix": [
-      "could"
+      "could",
+      "was able to"
      ],
      "why": "Умение в прошлом, в шесть лет, — *could*.",
      "wrong": [
@@ -1147,7 +1148,8 @@ window.LESSON = {
       "s": "When Dad was young, he can run very fast.",
       "bad": 5,
       "fix": [
-       "could"
+       "could",
+       "was able to"
       ],
       "why": "Умение в прошлом, в молодости, — *could*.",
       "wrong": [

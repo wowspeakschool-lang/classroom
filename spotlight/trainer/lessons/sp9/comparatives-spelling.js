@@ -592,7 +592,7 @@ window.LESSON = {
      "why": "Удвоение: hot → hottest, big → bigger, sad → saddest. quiet → quieter (две гласные), funny → funnier (y → i).",
      "retry": {
       "task": "Нажми на все слова, где при -er / -est *удвоилась* согласная.",
-      "text": "The art club meets in the biggest room of the school. Today it's wetter and colder than yesterday, so everyone is inside. The busiest teacher is Mr Hall, and the nicest is Ms Green. The reddest painting is mine!",
+      "text": "The art club meets in the biggest room in the school. Today it's wetter and colder than yesterday, so everyone is inside. The busiest teacher is Mr Hall, and the nicest is Ms Green. The reddest painting is mine!",
       "ok": [
        6,
        13,

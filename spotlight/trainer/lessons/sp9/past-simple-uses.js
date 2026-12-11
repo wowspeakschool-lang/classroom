@@ -20,7 +20,7 @@ window.LESSON = {
      "Leonardo da Vinci {g:painted} the Mona Lisa.\nЛеонардо да Винчи написал «Мону Лизу»."
     ],
     [
-     "{o:Привычка}\nповторялось много раз: *often, always, every…*",
+     "{o:Привычка}\nдействие повторялось много раз: *often, always, every…*",
      "As a child, I {o:often} {g:had} nightmares.\nВ детстве мне часто снились кошмары."
     ],
     [

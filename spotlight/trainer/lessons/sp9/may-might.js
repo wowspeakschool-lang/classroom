@@ -268,7 +268,7 @@ window.LESSON = {
       },
       {
        "t": "Does",
-       "why": "После does нужно было бы «it be» — так нельзя. Вопрос о возможности: Could it be…?"
+       "why": "*Does it be…?* так не говорят. Вопрос о возможности: Could it be…?"
       }
      ],
      "retry": {
@@ -285,7 +285,7 @@ window.LESSON = {
        },
        {
         "t": "does",
-        "why": "После does нужно было бы «it be» — так нельзя. Вопрос о возможности: Who might it be?"
+        "why": "*Who does it be?* так не говорят. Вопрос о возможности: Who might it be?"
        }
       ]
      }
@@ -460,26 +460,26 @@ window.LESSON = {
        },
        {
         "who": 0,
-        "t": "And where ___ we leave our bags?",
+        "t": "And where ___ we buy some cold drinks?",
         "opts": [
          {
           "t": "could",
           "ok": true,
-          "why": "Вопрос о возможности: Where *could* we leave…?"
+          "why": "Вопрос о возможности: Where *could* we buy…?"
          },
          {
           "t": "may",
-          "why": "В вопросах о возможности may не ставят: Where could we leave…?"
+          "why": "В вопросах о возможности may не ставят: Where could we buy…?"
          },
          {
           "t": "could to",
-          "why": "После could — без to: could we leave."
+          "why": "После could — без to: could we buy."
          }
         ]
        },
        {
         "who": 1,
-        "t": "In the beach café. They've got lockers."
+        "t": "At the beach café. It's open all day."
        }
       ],
       "why": "can — так бывает вообще; may / might — может быть, в этот раз; в вопросе — could / might, не may."
@@ -643,8 +643,8 @@ window.LESSON = {
        },
        {
         "l": "Don't go near the edge of the cliff.",
-        "r": "Rocks can fall at any time.",
-        "why": "Камни могут упасть в любой момент — не подходи к краю."
+        "r": "Cliff edges can break off suddenly.",
+        "why": "Край скалы может внезапно обвалиться — не подходи к нему."
        },
        {
         "l": "Close the windows.",

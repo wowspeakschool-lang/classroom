@@ -396,8 +396,8 @@ window.LESSON = {
        },
        {
         "l": "I've got so much maths homework!",
-        "r": "Shall I help you with it?",
-        "why": "Много домашки — предлагаешь помощь: *Shall I help you?*"
+        "r": "Shall I explain the difficult tasks?",
+        "why": "Много домашки — предлагаешь помощь: *Shall I explain…?*"
        }
       ]
      }
@@ -835,12 +835,12 @@ window.LESSON = {
    "hint": "*shall* — только с I и we. Обещание — *I'll + V*; *Shall we…?* — это предложение.",
    "items": [
     {
-     "q": "В каком вопросе shall стоит неправильно?",
+     "q": "В каком вопросе с shall ошибка?",
      "cards": [
       {
-       "t": "Shall he fix it?",
+       "t": "Shall I to fix it?",
        "ok": true,
-       "why": "*shall* ставят только с I и we. С he так не говорят."
+       "why": "После *shall* — глагол без to: Shall I *fix* it?"
       },
       {
        "t": "Shall I fix it?",
@@ -876,7 +876,8 @@ window.LESSON = {
         "why": "*I'll help you* — обещание помочь."
        }
       ]
-     }
+     },
+     "why": "После *shall* — глагол без to: Shall I fix…?, Shall we start…?"
     }
    ]
   },
@@ -1150,8 +1151,14 @@ window.LESSON = {
         "why": "Сразу после I'll — глагол: I'll call you."
        }
       ],
-      "other": "Начни с I'll call you…"
-     }
+      "other": "Начни с I'll call you…",
+      "alt": [
+       "I promise I'll call you this evening."
+      ]
+     },
+     "alt": [
+      "I promise I'll help you with the presentation."
+     ]
     },
     {
      "ru": "Давай поиграем в шахматы онлайн?",

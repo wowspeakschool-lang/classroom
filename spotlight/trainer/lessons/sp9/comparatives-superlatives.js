@@ -69,7 +69,7 @@ window.LESSON = {
    }
   ],
   "remember": "Двоих — *-er / more + than*. Из всех — *the -est / the most + in / of*. Перед превосходной степенью всегда *the*.",
-  "note": "«Чем» — *than* (не then). Одно слово — один способ: либо -er / -est, либо more / most, вместе никогда (не more older).",
+  "note": "«Чем» — *than* (не then). Одно слово — один способ: либо -er / -est, либо more / most, вместе никогда (не more older). Исключение — двусложные слова на -y: easy — easier, the easiest.",
   "examples": [
    {
     "en": "The Hermitage is older than the Tretyakov Gallery.",

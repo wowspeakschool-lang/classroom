@@ -86,7 +86,7 @@ window.LESSON = {
     "why": "*happen* — без пассива."
    }
   ],
-  "remember": "Пассив бывает только там, где есть «кого / что». *happen, arrive, have, fit, suit, resemble* — всегда в обычной форме.",
+  "remember": "Пассив бывает только там, где есть «кого / что». У *happen, arrive* их нет, а *have, fit, suit, resemble* в пассив не ставят никогда — всегда обычная форма.",
   "note": "Начать с человека — естественнее: *I was offered a job* звучит лучше, чем *A job was offered to me*.",
   "examples": [
    {
@@ -266,7 +266,7 @@ window.LESSON = {
      "other": "Схема: Every family + was + V3 + a letter.",
      "retry": {
       "src": "They offered my sister a job at the library.",
-      "task": "Перестрой в пассив. Начни: My sister…",
+      "task": "Перестрой в пассив (кто делает — не называй). Начни: My sister…",
       "answers": [
        "My sister was offered a job at the library."
       ],
@@ -681,7 +681,7 @@ window.LESSON = {
         },
         {
          "t": "is resembling",
-         "why": "*resemble* — «быть похожим», в форме -ing не употребляется: *resembles*."
+         "why": "*resemble* — «быть похожим», в форме -ing обычно не употребляется: *resembles*."
         }
        ]
       },

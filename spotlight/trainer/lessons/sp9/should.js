@@ -735,7 +735,7 @@ window.LESSON = {
    "items": [
     {
      "task": "В записке три ошибки. Нажми на каждое неправильное слово.",
-     "text": "Dear Jack, before you go out, you should to close all the windows. You shouldn't leaving the key under the mat. Your sister should takes her phone with her. And you both should come home by six. Mum",
+     "text": "Dear Jack, before you go out, you should to close all the windows. You shouldn't leaving the key under the mat. Your sister should takes her phone with her. And you should both come home by six. Mum",
      "ok": [
       8,
       15,
@@ -750,7 +750,7 @@ window.LESSON = {
      "why": "Ошибки: should *to* close (to лишнее), shouldn't *leaving* (нужно leave), should *takes* (нужно take). А should come — верно.",
      "retry": {
       "task": "В записке три ошибки. Нажми на каждое неправильное слово.",
-      "text": "Dear Lily, when you walk home from the station, you should to use the main road. You shouldn't talking to strangers. Your friend Kim should goes with you. And you both should text me when you get home. Dad",
+      "text": "Dear Lily, when you walk home from the station, you should to use the main road. You shouldn't talking to strangers. Your friend Kim should goes with you. And you should both text me when you get home. Dad",
       "ok": [
        11,
        18,

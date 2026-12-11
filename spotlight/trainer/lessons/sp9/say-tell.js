@@ -94,7 +94,7 @@ window.LESSON = {
    {
     "bad": "We said about the film.",
     "good": "We talked about the film.",
-    "why": "«Говорить о» — *talk / speak about*."
+    "why": "«Говорить о» — *talk / speak about*. С say нужно «что»: said *something* about."
    }
   ],
   "remember": "{o:tell} + кому: told {o:me}. {b:say} + {b:to} кому: said {b:to} me.",
@@ -547,7 +547,7 @@ window.LESSON = {
         },
         {
          "t": "say",
-         "why": "*say about* так не говорят. «Говорить о» — *talk about*."
+         "why": "Без «что» *say about* не говорят (можно What did he say about…?). Просто «говорить о» — *talk about*."
         },
         {
          "t": "tell",
@@ -655,7 +655,7 @@ window.LESSON = {
          },
          {
           "t": "say",
-          "why": "*say about* так не говорят. «Говорить о» — *talk about*."
+          "why": "Без «что» *say about* не говорят (можно What did he say about…?). Просто «говорить о» — *talk about*."
          },
          {
           "t": "tell",

@@ -719,7 +719,7 @@ window.LESSON = {
        {
         "t": "The plants need watering.",
         "ok": true,
-        "why": "*need watering* — с цветами надо что-то сделать. Делает не «цветок», поэтому лишняя."
+        "why": "*need watering* — с цветами надо что-то сделать, а человек здесь сам ничего не делает. Поэтому лишняя."
        },
        {
         "t": "I need to water the plants.",
@@ -800,8 +800,14 @@ window.LESSON = {
         "why": "Сначала *needs*, потом *repairing*."
        }
       ],
-      "other": "Начни с Your bike, потом needs repairing, а в конце — before the trip."
-     }
+      "other": "Начни с Your bike, потом needs repairing, а в конце — before the trip.",
+      "alt": [
+       "Before the trip, your bike needs repairing."
+      ]
+     },
+     "alt": [
+      "Before the weekend, these old windows need cleaning."
+     ]
     },
     {
      "ru": "Все ковры в доме нужно пропылесосить.",

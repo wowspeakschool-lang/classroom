@@ -487,7 +487,7 @@ window.LESSON = {
          },
          {
           "t": "have you ever been to",
-          "why": "После Could you tell me — *if* и порядок как в утверждении: *if you have been*."
+          "why": "После Could you tell me — *if* и порядок как в утверждении: *if you have ever been*."
          }
         ]
        },

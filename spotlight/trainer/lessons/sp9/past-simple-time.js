@@ -319,17 +319,17 @@ window.LESSON = {
      }
     },
     {
-     "q": "In 2004 scientists ___ (search) the whole lake with special cameras.",
+     "q": "In 2003 scientists ___ (search) the whole lake with special cameras.",
      "answers": [
       "searched"
      ],
-     "why": "*In 2004* — время в прошлом: Past Simple. search — *searched*.",
+     "why": "*In 2003* — время в прошлом: Past Simple. search — *searched*.",
      "wrong": [
       {
        "a": [
         "search"
        ],
-       "why": "*In 2004* — это прошлое: нужно *searched*."
+       "why": "*In 2003* — это прошлое: нужно *searched*."
       },
       {
        "a": [
@@ -1054,7 +1054,7 @@ window.LESSON = {
       ],
       "notes": {
        "2": "*believe* — Present Simple: люди верят и сейчас.",
-       "5": "*lives* — Present Simple: так думают сейчас.",
+       "5": "*lives* — Present Simple: по мнению этих людей, Бигфут живёт там и сейчас.",
        "39": "*has* — Present Simple: ответа нет и сейчас (still)."
       },
       "why": "В Past Simple то, что было в названное время: in 1967 *filmed*, *became*, last year *studied*. believe, lives, has — это и сейчас так (Present Simple)."

@@ -30,7 +30,7 @@ window.LESSON = {
     [
      "*следы*",
      "сейчас видно ← долго что-то делал (может, уже закончил)",
-     "Your hands are in flour. {g:Have} you {b:been} bak{o:ing}?\nУ тебя руки в муке. Ты пёк?"
+     "Your hands are covered in flour. {g:Have} you {b:been} bak{o:ing}?\nУ тебя руки в муке. Ты пёк?"
     ]
    ]
   },

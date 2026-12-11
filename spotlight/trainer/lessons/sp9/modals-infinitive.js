@@ -83,7 +83,7 @@ window.LESSON = {
    }
   ],
   "remember": "Модальный глагол сам не меняется. Время показывает глагол после него: {b:be / do / be doing} — сейчас, {p:have done / have been doing} — уже было.",
-  "note": "must — «наверное, точно»; might, could — «может быть»; can't — «не может быть»; should — «следует». После модального глагола всегда *have*, а не has.",
+  "note": "must — «наверняка, скорее всего»; might, could — «может быть»; can't — «не может быть»; should — «следует». После модального глагола всегда *have*, а не has.",
   "examples": [
    {
     "en": "The lights are off. They must be asleep.",

@@ -732,7 +732,7 @@ window.LESSON = {
         "a": [
          "Kate's brother lives in Wales, doesn't she?"
         ],
-        "why": "Брат — это *he*, а не she (Kate's — это только «Кейт»)."
+        "why": "Брат — это *he*, а не she: Kate's только говорит, чей это брат."
        },
        {
         "a": [
@@ -763,7 +763,7 @@ window.LESSON = {
       "8": "Верно: can, «+» → can't she.",
       "19": "Верно: won — прошлое, «+» → didn't they."
      },
-     "why": "Ошибки: *Tom likes maps, doesn't he?* (помощник does) и *It wasn't cold, was it?* («−» → хвостик без not).",
+     "why": "Неверны два хвостика. Правильно: *Tom likes maps, doesn't he?* (помощник does) и *It wasn't cold, was it?* («−» → хвостик без not).",
      "retry": {
       "task": "Нажми на глагол в хвостике, если хвостик *неправильный*.",
       "text": "Your dad is a pilot, isn't he? You didn't see the bear, didn't you? Lucy will come, won't she? The boys play rugby, aren't they? We should go now, shouldn't we?",
@@ -776,7 +776,7 @@ window.LESSON = {
        "17": "Верно: will, «+» → won't she.",
        "29": "Верно: should, «+» → shouldn't we."
       },
-      "why": "Ошибки: *You didn't see the bear, did you?* («−» → без not) и *The boys play rugby, don't they?* (помощник do)."
+      "why": "Неверны два хвостика. Правильно: *You didn't see the bear, did you?* («−» → без not) и *The boys play rugby, don't they?* (помощник do)."
      }
     }
    ]

@@ -706,7 +706,7 @@ window.LESSON = {
       "7": "Верно: Let's → shall we.",
       "17": "Верно: Let me → will you."
      },
-     "why": "Ошибки: *Don't be silly, will you?* и *I'm your friend, aren't I?*",
+     "why": "Неверны два хвостика. Правильно: *Don't be silly, will you?* и *I'm your friend, aren't I?*",
      "retry": {
       "task": "Нажми на первое слово хвостика, если хвостик *неправильный*.",
       "text": "Let's swim, will we? I'm the captain, aren't I? Close the window, will you? Don't run, don't you? I'm not late, am I?",
@@ -719,7 +719,7 @@ window.LESSON = {
        "12": "Верно: просьба → will you.",
        "21": "Верно: I'm not — «−» → am I."
       },
-      "why": "Ошибки: *Let's swim, shall we?* и *Don't run, will you?*"
+      "why": "Неверны два хвостика. Правильно: *Let's swim, shall we?* и *Don't run, will you?*"
      }
     }
    ]

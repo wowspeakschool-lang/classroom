@@ -638,7 +638,7 @@ window.LESSON = {
        "Olga",
        "Sam"
       ],
-      "scene": "Утром Ольга находит на кухне перевёрнутую корзину и пустую тарелку.",
+      "scene": "Утром Ольга находит на кухне пустую тарелку из-под торта.",
       "lines": [
        {
         "who": 0,
@@ -1171,7 +1171,9 @@ window.LESSON = {
       "was"
      ],
      "answer": "It must have been just a dream.",
-     "alt": [],
+     "alt": [
+      "It must just have been a dream."
+     ],
      "why": "Уверенный вывод о прошлом: *must have been*.",
      "extraWhy": {
       "was": "*was* — 2-я форма. После have нужна 3-я: *been*."
