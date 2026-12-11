@@ -8182,6 +8182,78 @@
     "-ing form: после like, love, enjoy, prefer, dislike, hate — общее предпочтение",
     "Expressing preference: prefer + noun/-ing to noun/-ing — общее предпочтение"
    ]
+  },
+  {
+   "id": "sp11-future-continuous",
+   "grade": 11,
+   "title": "Future Continuous: This time next week I'll be…",
+   "file": "lessons/sp11/future-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Continuous: образование (will be + V-ing)",
+    "Future Continuous: значение — действие в процессе в момент будущего"
+   ]
+  },
+  {
+   "id": "sp11-future-continuous-uses",
+   "grade": 11,
+   "title": "Future Continuous: Will you be using the car tonight?",
+   "file": "lessons/sp11/future-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Future Continuous: значение — вежливый вопрос о планах",
+    "Future Continuous: значение — по распорядку/договорённости"
+   ]
+  },
+  {
+   "id": "sp11-used-to",
+   "grade": 11,
+   "title": "used to: I used to work very hard",
+   "file": "lessons/sp11/used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "used to: значение — прошлые привычки и регулярные действия"
+   ]
+  },
+  {
+   "id": "sp11-be-get-used-to",
+   "grade": 11,
+   "title": "be / get used to: I'm used to working hard",
+   "file": "lessons/sp11/be-get-used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be/get used to: be used to + -ing — привык",
+    "be/get used to: get used to + -ing — привыкаю"
+   ]
+  },
+  {
+   "id": "sp11-used-to-vs-be-used-to",
+   "grade": 11,
+   "title": "used to do или be used to doing?",
+   "file": "lessons/sp11/used-to-vs-be-used-to.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "be/get used to vs used to + V (to — предлог vs частица)",
+    "used to vs be/get used to + -ing",
+    "-ing form: be/get used to + -ing vs used to + V"
+   ]
+  },
+  {
+   "id": "sp11-have-gone-been",
+   "grade": 11,
+   "title": "has gone to / has been to / has been in",
+   "file": "lessons/sp11/have-gone-been.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "have gone to vs have been to: уехал и не вернулся vs побывал",
+    "have been in: находится там (в течение периода)"
+   ]
   }
  ]
 }

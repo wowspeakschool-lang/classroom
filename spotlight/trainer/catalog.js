@@ -5971,6 +5971,62 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Future Continuous",
+       "lessons": [
+        {
+         "id": "sp11-future-continuous",
+         "title": "Future Continuous: This time next week I'll be…",
+         "href": "lessons/sp11/future-continuous.html",
+         "video": true
+        },
+        {
+         "id": "sp11-future-continuous-uses",
+         "title": "Future Continuous: Will you be using the car tonight?",
+         "href": "lessons/sp11/future-continuous-uses.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "used to",
+       "lessons": [
+        {
+         "id": "sp11-used-to",
+         "title": "used to: I used to work very hard",
+         "href": "lessons/sp11/used-to.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "be/get used to",
+       "lessons": [
+        {
+         "id": "sp11-be-get-used-to",
+         "title": "be / get used to: I'm used to working hard",
+         "href": "lessons/sp11/be-get-used-to.html",
+         "video": false
+        },
+        {
+         "id": "sp11-used-to-vs-be-used-to",
+         "title": "used to do или be used to doing?",
+         "href": "lessons/sp11/used-to-vs-be-used-to.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Perfect (have gone to / have been to / have been in)",
+       "lessons": [
+        {
+         "id": "sp11-have-gone-been",
+         "title": "has gone to / has been to / has been in",
+         "href": "lessons/sp11/have-gone-been.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
