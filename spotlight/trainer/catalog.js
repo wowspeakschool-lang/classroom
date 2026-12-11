@@ -5740,6 +5740,12 @@ window.TRAINER_CATALOG = {
          "title": "Past Continuous: when и while",
          "href": "lessons/sp11/past-continuous-when-while.html",
          "video": true
+        },
+        {
+         "id": "sp11-past-continuous",
+         "title": "Past Continuous: I was talking at 8 pm; the sun was shining",
+         "href": "lessons/sp11/past-continuous.html",
+         "video": true
         }
        ]
       },
@@ -5831,6 +5837,41 @@ window.TRAINER_CATALOG = {
          "title": "Все способы сказать о будущем",
          "href": "lessons/sp11/future-forms-review.html",
          "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Past Simple",
+       "lessons": [
+        {
+         "id": "sp11-past-simple",
+         "title": "Past Simple: правильные и неправильные глаголы (worked, went)",
+         "href": "lessons/sp11/past-simple.html",
+         "video": true
+        },
+        {
+         "id": "sp11-past-simple-ed",
+         "title": "Past Simple: как пишется -ed (waved, cried, skipped)",
+         "href": "lessons/sp11/past-simple-ed.html",
+         "video": true
+        },
+        {
+         "id": "sp11-past-simple-was-were",
+         "title": "Past Simple: одна форма для всех; was / were",
+         "href": "lessons/sp11/past-simple-was-were.html",
+         "video": true
+        },
+        {
+         "id": "sp11-past-simple-uses",
+         "title": "Past Simple: yesterday, two days ago, in 2010",
+         "href": "lessons/sp11/past-simple-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp11-past-simple-uses-more",
+         "title": "Past Simple: давно, повторялось, одно за другим",
+         "href": "lessons/sp11/past-simple-uses-more.html",
+         "video": false
         }
        ]
       }

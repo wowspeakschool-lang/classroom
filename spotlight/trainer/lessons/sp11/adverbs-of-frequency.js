@@ -191,7 +191,7 @@ window.LESSON = {
       {
        "t": "My brother always helps me.",
        "ok": true,
-       "why": "Перед обычным глаголом: кто + always + глагол. *always helps*."
+       "why": "Перед обычным глаголом: *always helps*."
       },
       {
        "t": "My brother helps always me.",
@@ -208,7 +208,7 @@ window.LESSON = {
        {
         "t": "Lucy usually calls me after school.",
         "ok": true,
-        "why": "Перед обычным глаголом: кто + always + глагол. *usually calls*."
+        "why": "Перед обычным глаголом: *usually calls*."
        },
        {
         "t": "Lucy calls usually me after school.",
@@ -227,7 +227,7 @@ window.LESSON = {
       {
        "t": "are always",
        "ok": true,
-       "why": "После am / is / are: She is always late. → *are always*."
+       "why": "После am / is / are → *are always*."
       },
       {
        "t": "always are",
@@ -244,7 +244,7 @@ window.LESSON = {
        {
         "t": "is never",
         "ok": true,
-        "why": "После am / is / are: She is always late. → *is never*."
+        "why": "После am / is / are → *is never*."
        },
        {
         "t": "never is",
@@ -263,7 +263,7 @@ window.LESSON = {
       {
        "t": "can never remember",
        "ok": true,
-       "why": "После can, will, have: I can never remember. → *can never remember*."
+       "why": "После can / will → *can never remember*."
       },
       {
        "t": "never can remember",
@@ -280,7 +280,7 @@ window.LESSON = {
        {
         "t": "can always ask",
         "ok": true,
-        "why": "После can, will, have: I can never remember. → *can always ask*."
+        "why": "После can / will → *can always ask*."
        },
        {
         "t": "always can ask",
@@ -311,7 +311,7 @@ window.LESSON = {
       "late"
      ],
      "answer": "My brother is often late.",
-     "why": "После am / is / are: She is always late. → *is often*.",
+     "why": "После am / is / are → *is often*.",
      "extra": [
       "never"
      ],
@@ -328,7 +328,7 @@ window.LESSON = {
        "together"
       ],
       "answer": "We usually have dinner together.",
-      "why": "Перед обычным глаголом: кто + always + глагол. *usually have*.",
+      "why": "Перед обычным глаголом: *usually have*.",
       "extra": [
        "are"
       ],
@@ -351,7 +351,7 @@ window.LESSON = {
       "day"
      ],
      "answer": "I will never forget that day.",
-     "why": "После can, will, have: I can never remember. → *will never forget*.",
+     "why": "После can / will → *will never forget*.",
      "extra": [
       "don't"
      ],
@@ -368,7 +368,7 @@ window.LESSON = {
        "me"
       ],
       "answer": "You can always call me.",
-      "why": "После can, will, have: I can never remember. → *can always call*.",
+      "why": "После can / will → *can always call*.",
       "extra": [
        "never"
       ],
@@ -402,7 +402,7 @@ window.LESSON = {
         {
          "t": "is always",
          "ok": true,
-         "why": "После am / is / are: She is always late. → *is always*."
+         "why": "После am / is / are → *is always*."
         },
         {
          "t": "always is",
@@ -448,7 +448,7 @@ window.LESSON = {
         {
          "t": "usually go",
          "ok": true,
-         "why": "Перед обычным глаголом: кто + always + глагол. *usually go*."
+         "why": "Перед обычным глаголом: *usually go*."
         },
         {
          "t": "go usually",
@@ -471,7 +471,7 @@ window.LESSON = {
         {
          "t": "can always",
          "ok": true,
-         "why": "После can, will, have: I can never remember. → *can always*."
+         "why": "После can / will → *can always*."
         },
         {
          "t": "always can",
@@ -503,7 +503,7 @@ window.LESSON = {
          {
           "t": "always tells",
           "ok": true,
-          "why": "Перед обычным глаголом: кто + always + глагол. *always tells*."
+          "why": "Перед обычным глаголом: *always tells*."
          },
          {
           "t": "tells always",
@@ -526,7 +526,7 @@ window.LESSON = {
          {
           "t": "is never",
           "ok": true,
-          "why": "После am / is / are: She is always late. → *is never*."
+          "why": "После am / is / are → *is never*."
          },
          {
           "t": "never is",
@@ -549,7 +549,7 @@ window.LESSON = {
          {
           "t": "can always",
           "ok": true,
-          "why": "После can, will, have: I can never remember. → *can always*."
+          "why": "После can / will → *can always*."
          },
          {
           "t": "always can",
@@ -688,7 +688,7 @@ window.LESSON = {
      "answers": [
       "always cooks"
      ],
-     "why": "Перед обычным глаголом: кто + always + глагол. Dad — he: *always cooks*.",
+     "why": "Перед обычным глаголом, и Dad — он (he): *always cooks*.",
      "wrong": [
       {
        "a": [
@@ -709,7 +709,7 @@ window.LESSON = {
       "answers": [
        "often visits"
       ],
-      "why": "Перед обычным глаголом: кто + always + глагол. my aunt — she: *often visits*.",
+      "why": "Перед обычным глаголом, и my aunt — она (she): *often visits*.",
       "wrong": [
        {
         "a": [
@@ -732,7 +732,7 @@ window.LESSON = {
      "answers": [
       "is never"
      ],
-     "why": "После am / is / are: She is always late. → *is never*.",
+     "why": "После am / is / are → *is never*.",
      "wrong": [
       {
        "a": [
@@ -753,7 +753,7 @@ window.LESSON = {
       "answers": [
        "are usually"
       ],
-      "why": "После am / is / are: She is always late. → *are usually*.",
+      "why": "После am / is / are → *are usually*.",
       "wrong": [
        {
         "a": [
@@ -776,7 +776,7 @@ window.LESSON = {
      "answers": [
       "can always trust"
      ],
-     "why": "После can, will, have: I can never remember. → *can always trust*.",
+     "why": "После can / will → *can always trust*.",
      "wrong": [
       {
        "a": [
@@ -869,7 +869,7 @@ window.LESSON = {
      "answers": [
       "My best friend always tells me the truth."
      ],
-     "why": "Перед обычным глаголом: кто + always + глагол. *always tells*.",
+     "why": "Перед обычным глаголом: *always tells*.",
      "wrong": [
       {
        "a": [
@@ -886,7 +886,7 @@ window.LESSON = {
       "answers": [
        "My uncle often forgets my name."
       ],
-      "why": "Перед обычным глаголом: кто + always + глагол. *often forgets*.",
+      "why": "Перед обычным глаголом: *often forgets*.",
       "wrong": [
        {
         "a": [
@@ -904,7 +904,7 @@ window.LESSON = {
      "answers": [
       "My sister is usually in a good mood."
      ],
-     "why": "После am / is / are: She is always late. → *is usually*.",
+     "why": "После am / is / are → *is usually*.",
      "wrong": [
       {
        "a": [
@@ -920,7 +920,7 @@ window.LESSON = {
       "answers": [
        "Our teacher is never late."
       ],
-      "why": "После am / is / are: She is always late. → *is never*.",
+      "why": "После am / is / are → *is never*.",
       "wrong": [
        {
         "a": [
@@ -938,7 +938,7 @@ window.LESSON = {
      "answers": [
       "I can always count on my friends."
      ],
-     "why": "После can, will, have: I can never remember. → *can always count*.",
+     "why": "После can / will → *can always count*.",
      "wrong": [
       {
        "a": [

@@ -36,14 +36,14 @@ window.LESSON = {
     ],
     "rows": [
      [
-      "{g:Есть кого}",
+      "{g:Есть «кого»}",
       "They allow {g:us} {b:to use} the gym.\nНам разрешают пользоваться спортзалом.",
       "кого + {b:to} + глагол"
      ],
      [
-      "{r:Нет кого}",
+      "{r:Нет «кого»}",
       "They don't allow {o:using} phones.\nПользоваться телефонами не разрешают.",
-      "сразу {o:-ing}"
+      "сразу\n{o:-ing}"
      ],
      [
       "{p:be allowed}\n{p:be required}…",

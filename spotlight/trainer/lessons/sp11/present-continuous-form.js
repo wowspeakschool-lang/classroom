@@ -45,27 +45,27 @@ window.LESSON = {
      [
       "почти все",
       "+ {o:ing}",
-      "build → build{o:ing}\nsmell → smell{o:ing}"
+      "build{o:ing}, smell{o:ing}"
      ],
      [
       "на -e",
       "e {r:выпадает}",
-      "bake → bak{o:ing}\nsunbathe → sunbath{o:ing}"
+      "bak{o:ing} (bake),\nsunbath{o:ing} (sunbathe)"
      ],
      [
       "короткий: гласная + согласная",
-      "согласная {o:удваивается}",
-      "sit → si{o:tting}\nstop → sto{o:pping}"
+      "{o:удвоение}",
+      "si{o:tting}, sto{o:pping}"
      ],
      [
       "ударение на последнем слоге",
-      "согласная {o:удваивается}",
-      "begin → begi{o:nning}\noccur → occu{o:rring}"
+      "{o:удвоение}",
+      "begi{o:nning}, occu{o:rring}"
      ],
      [
       "{p:но} ударение не на конце",
       "без удвоения",
-      "discover → discover{o:ing}"
+      "discover{o:ing}"
      ]
     ]
    }

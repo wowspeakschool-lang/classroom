@@ -421,7 +421,7 @@ window.LESSON = {
          },
          {
           "t": "am walk",
-          "why": "*is / are* не нужен: в Present Simple просто глагол. I *walk*."
+          "why": "*am / is / are* не нужен: в Present Simple просто глагол. I *walk*."
          }
         ]
        },
@@ -467,7 +467,7 @@ window.LESSON = {
          },
          {
           "t": "is laugh",
-          "why": "*is / are* не нужен: в Present Simple просто глагол. Everyone *laughs*."
+          "why": "*am / is / are* не нужен: в Present Simple просто глагол. Everyone *laughs*."
          }
         ]
        },

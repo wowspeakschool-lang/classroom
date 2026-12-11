@@ -7888,6 +7888,78 @@
     "Future forms: Present Continuous — договорённости на ближайшее будущее",
     "Future forms: Future Continuous/Future Perfect в системе будущих форм"
    ]
+  },
+  {
+   "id": "sp11-past-simple",
+   "grade": 11,
+   "title": "Past Simple: правильные и неправильные глаголы (worked, went)",
+   "file": "lessons/sp11/past-simple.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: правильные глаголы — утверждение (-ed)",
+    "Past Simple: неправильные глаголы — утверждение"
+   ]
+  },
+  {
+   "id": "sp11-past-simple-ed",
+   "grade": 11,
+   "title": "Past Simple: как пишется -ed (waved, cried, skipped)",
+   "file": "lessons/sp11/past-simple-ed.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: орфография -ed"
+   ]
+  },
+  {
+   "id": "sp11-past-simple-was-were",
+   "grade": 11,
+   "title": "Past Simple: одна форма для всех; was / were",
+   "file": "lessons/sp11/past-simple-was-were.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: одна форма для всех лиц, исключение was/were"
+   ]
+  },
+  {
+   "id": "sp11-past-simple-uses",
+   "grade": 11,
+   "title": "Past Simple: yesterday, two days ago, in 2010",
+   "file": "lessons/sp11/past-simple-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — действие в прошлом (yesterday, ago)",
+    "Past Simple: значение — действие в указанное время в прошлом"
+   ]
+  },
+  {
+   "id": "sp11-past-simple-uses-more",
+   "grade": 11,
+   "title": "Past Simple: давно, повторялось, одно за другим",
+   "file": "lessons/sp11/past-simple-uses-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Simple: значение — завершённые действия без связи с настоящим",
+    "Past Simple: значение — повторяющиеся действия и привычки в прошлом",
+    "Past Simple: значение — последовательные действия"
+   ]
+  },
+  {
+   "id": "sp11-past-continuous",
+   "grade": 11,
+   "title": "Past Continuous: I was talking at 8 pm; the sun was shining",
+   "file": "lessons/sp11/past-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Continuous: утверждение (was/were + V-ing)",
+    "Past Continuous: значение — действие в процессе в момент прошлого",
+    "Past Continuous: значение — фон и атмосфера в рассказе"
+   ]
   }
  ]
 }

@@ -734,6 +734,9 @@ window.LESSON = {
      "extraWhy": {
       "is": "*is* / *are* не нужен: в Present Simple просто глагол."
      },
+     "alt": [
+      "Every Saturday my brother plays football."
+     ],
      "retry": {
       "ru": "Мои родители ездят в Испанию каждое лето.",
       "words": [
@@ -752,7 +755,10 @@ window.LESSON = {
       ],
       "extraWhy": {
        "goes": "my parents — они (they): -es не нужен, *go*."
-      }
+      },
+      "alt": [
+       "Every summer my parents go to Spain."
+      ]
      }
     },
     {
@@ -772,6 +778,9 @@ window.LESSON = {
      "extraWhy": {
       "evenings": "После every — единственное число: *evening*."
      },
+     "alt": [
+      "Every evening Grandma calls us."
+     ],
      "retry": {
       "ru": "Наша учительница говорит по-французски.",
       "words": [
