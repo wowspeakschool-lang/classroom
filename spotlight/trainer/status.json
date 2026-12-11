@@ -7358,6 +7358,82 @@
     "Reported Speech: modal verbs: can → could / would be able to",
     "Reported Speech: modal verbs: may → might/could"
    ]
+  },
+  {
+   "id": "sp10-wish",
+   "grade": 10,
+   "title": "I wish / If only: I wish I were taller, I wish I had listened",
+   "file": "lessons/sp10/wish.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + Past Simple/Continuous — желание изменить настоящее",
+    "Wishes: were вместо was",
+    "Wishes: I wish / If only + Past Perfect — сожаление о прошлом"
+   ]
+  },
+  {
+   "id": "sp10-wish-would",
+   "grade": 10,
+   "title": "I wish you would…: If only you would stop!",
+   "file": "lessons/sp10/wish-would.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Wishes: I wish / If only + would + V — раздражение, просьба изменить поведение",
+    "Wishes: If only vs I wish — эмоциональность"
+   ]
+  },
+  {
+   "id": "sp10-passive-voice",
+   "grade": 10,
+   "title": "Passive Voice: is made, was built",
+   "file": "lessons/sp10/passive-voice.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: форма be + V3 — Present Simple и Past Simple",
+    "Passive Voice: преобразование active → passive"
+   ]
+  },
+  {
+   "id": "sp10-passive-tenses",
+   "grade": 10,
+   "title": "Passive tenses: is being built, has been sold, will be shown",
+   "file": "lessons/sp10/passive-tenses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: Continuous (is/was being + V3)",
+    "Passive Voice: Present/Past Perfect (has/had been + V3)",
+    "Passive Voice: Future Simple (will be + V3)",
+    "Passive Voice: Future Perfect (will have been + V3)"
+   ]
+  },
+  {
+   "id": "sp10-passive-modals",
+   "grade": 10,
+   "title": "Passive with modals: can be seen, was made to wait",
+   "file": "lessons/sp10/passive-modals.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: инфинитив и модальные (has to be / can be + V3)",
+    "Passive Voice: make/hear/see/help + to-inf в пассиве; see/hear/watch + -ing"
+   ]
+  },
+  {
+   "id": "sp10-passive-by-with",
+   "grade": 10,
+   "title": "Passive: by or with? Who was it written by?",
+   "file": "lessons/sp10/passive-by-with.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Passive Voice: by + исполнитель vs with + инструмент/материал",
+    "Passive Voice: by в вопросах с who/whom/which",
+    "Passive Voice: когда агент опускается (they, people, someone…)"
+   ]
   }
  ]
 }

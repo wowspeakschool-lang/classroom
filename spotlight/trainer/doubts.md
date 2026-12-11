@@ -85,3 +85,4 @@
 - sp10 past-simple-ed: «traveled» засчитывается ошибкой (американское написание; в учебнике travelled) — как и в sp7.
 - sp10 every-each: «almost / nearly every» — пример к «every = все», прямо в подтеме не назван. articles-the-zero: диалог начинается с a villa → the villa (a — соседняя подтема, для контраста).
 - sp10 reported-speech-no-shift: для вечных истин шаг назад в памятке «допустим, но лучше не делать»; ошибкой считаются только had + V3 и will, «said water boiled» ошибкой не объявлено.
+- sp10 wish: после I/he/she принимаются was и were (was — разговорное). wish-would: на вопрос «что эмоциональнее» I wish засчитан неверным (проверка естественности). passive-by-with: «by someone / by people» отмечены как «так не говорят».

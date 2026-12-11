@@ -5466,6 +5466,57 @@ window.TRAINER_CATALOG = {
          "video": true
         }
        ]
+      },
+      {
+       "topic": "Wishes (I wish / If only)",
+       "lessons": [
+        {
+         "id": "sp10-wish",
+         "title": "I wish / If only: I wish I were taller, I wish I had listened",
+         "href": "lessons/sp10/wish.html",
+         "video": false
+        },
+        {
+         "id": "sp10-wish-would",
+         "title": "I wish you would…: If only you would stop!",
+         "href": "lessons/sp10/wish-would.html",
+         "video": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "module": "Module 7 · Let's have fun",
+     "topics": [
+      {
+       "topic": "Passive Voice",
+       "lessons": [
+        {
+         "id": "sp10-passive-voice",
+         "title": "Passive Voice: is made, was built",
+         "href": "lessons/sp10/passive-voice.html",
+         "video": false
+        },
+        {
+         "id": "sp10-passive-tenses",
+         "title": "Passive tenses: is being built, has been sold, will be shown",
+         "href": "lessons/sp10/passive-tenses.html",
+         "video": false
+        },
+        {
+         "id": "sp10-passive-modals",
+         "title": "Passive with modals: can be seen, was made to wait",
+         "href": "lessons/sp10/passive-modals.html",
+         "video": false
+        },
+        {
+         "id": "sp10-passive-by-with",
+         "title": "Passive: by or with? Who was it written by?",
+         "href": "lessons/sp10/passive-by-with.html",
+         "video": false
+        }
+       ]
       }
      ]
     },
