@@ -992,19 +992,19 @@ window.LESSON = {
       }
      ],
      "retry": {
-      "s": "If you had asked me, I would helped you.",
+      "s": "If you had asked me, I will have helped you.",
       "bad": 6,
       "fix": [
-       "would have"
+       "would"
       ],
-      "why": "Результат в прошлом: *would have* + V3 — would have helped.",
+      "why": "Результат в прошлом, которого не было: *would have* + V3 — would have helped.",
       "wrong": [
        {
         "a": [
-         "will",
+         "shall",
          "had"
         ],
-        "why": "Нужно *would have*: would have helped."
+        "why": "Нужно *would*: would have helped."
        }
       ]
      }

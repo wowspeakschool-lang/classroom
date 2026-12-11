@@ -287,46 +287,46 @@ window.LESSON = {
    "hint": "Предлог места (behind, in front of, near) → him, her, us… Другой предлог, о том же человеке → -self. Сколько людей: yourself или yourselves?",
    "items": [
     {
-     "q": "Emma was angry with ___ because she forgot about the meeting.",
+     "q": "I was angry with ___ because I forgot about the meeting.",
      "answers": [
-      "herself"
+      "myself"
      ],
-     "why": "*with* — не предлог места, а злилась Эмма на *саму себя* → *herself*.",
+     "why": "*with* — не предлог места, а злился я на *самого себя* → *myself*.",
      "wrong": [
       {
        "a": [
-        "her"
+        "me"
        ],
-       "why": "*her* — это кто-то другой. Эмма злилась на саму себя: после with нужно *herself*."
+       "why": "О себе самом после with говорят *myself*, а не me."
       },
       {
        "a": [
         "himself",
-        "itself"
+        "meself"
        ],
-       "why": "Эмма — она → *herself*."
+       "why": "Я → *myself* (не meself)."
       }
      ],
      "other": "После обычного предлога о том же человеке — слово на -self.",
      "retry": {
-      "q": "Tom often talks to ___ when he's repairing his bike.",
+      "q": "I often talk to ___ when I'm repairing my bike.",
       "answers": [
-       "himself"
+       "myself"
       ],
-      "why": "*to* — не предлог места, а говорит Том *сам с собой* → *himself*.",
+      "why": "*to* — не предлог места, а говорю я *сам с собой* → *myself*.",
       "wrong": [
        {
         "a": [
-         "him"
+         "me"
         ],
-        "why": "*him* — это кто-то другой. Том говорит сам с собой: после to нужно *himself*."
+        "why": "О себе самом после to говорят *myself*, а не me."
        },
        {
         "a": [
-         "hisself",
-         "herself"
+         "meself",
+         "himself"
         ],
-        "why": "Том — он, слово пишется *himself* (не hisself)."
+        "why": "Я → *myself* (не meself)."
        }
       ],
       "other": "После обычного предлога о том же человеке — слово на -self."
