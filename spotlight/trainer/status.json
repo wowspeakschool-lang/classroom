@@ -6912,6 +6912,83 @@
     "have to: значение — необходимость из-за обстоятельств (утверждение)",
     "have to: don't / doesn't have to — отсутствие необходимости"
    ]
+  },
+  {
+   "id": "sp10-past-perfect-continuous",
+   "grade": 10,
+   "title": "Past Perfect Continuous: had been waiting for an hour when…",
+   "file": "lessons/sp10/past-perfect-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Past Perfect Continuous: образование (had been + V-ing)",
+    "Past Perfect Continuous: значение — длительность до другого прошлого действия"
+   ]
+  },
+  {
+   "id": "sp10-a-few-a-little",
+   "grade": 10,
+   "title": "a few / a little, few / little: немного или мало?",
+   "file": "lessons/sp10/a-few-a-little.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: a few — с исчисляемыми мн. ч. («несколько»)",
+    "a few/a little: a little — с неисчисляемыми («немного»)",
+    "a few/a little: few / little — «мало»",
+    "a few/a little: a few vs few, a little vs little — «немного, но достаточно» vs «почти нет»"
+   ]
+  },
+  {
+   "id": "sp10-much-many",
+   "grade": 10,
+   "title": "a lot of, much, many: How many? How much?",
+   "file": "lessons/sp10/much-many.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "much/many/a lot of: a lot of / lots of — в утверждениях (исчисляемые и неисчисляемые)",
+    "much/many/a lot of: much/many — вопросы",
+    "much/many/a lot of: much/many — отрицание"
+   ]
+  },
+  {
+   "id": "sp10-quantifiers-more",
+   "grade": 10,
+   "title": "very few, very little; How many? — Not many. / A lot.",
+   "file": "lessons/sp10/quantifiers-more.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "a few/a little: very few / very little",
+    "much/many/a lot of: краткие ответы и a lot / lots без существительного"
+   ]
+  },
+  {
+   "id": "sp10-adjectives-ed-ing",
+   "grade": 10,
+   "title": "-ed или -ing: excited или exciting?",
+   "file": "lessons/sp10/adjectives-ed-ing.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Adjectives -ed/-ing: -ed — что чувствует человек (amazed)",
+    "Adjectives -ed/-ing: -ing — каков предмет/явление (amazing)"
+   ]
+  },
+  {
+   "id": "sp10-conditionals-0-1",
+   "grade": 10,
+   "title": "Conditionals 0 и 1: If you heat ice, it melts. If it rains, we'll stay.",
+   "file": "lessons/sp10/conditionals-0-1.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Conditionals Type 0: форма If/When + Present Simple — Present Simple",
+    "Conditionals Type 0: значение — общие истины, научные факты",
+    "Conditionals Type 1: форма If + Present Simple — will + V",
+    "Conditionals Type 1: значение — реальная/вероятная ситуация в настоящем/будущем"
+   ]
   }
  ]
 }

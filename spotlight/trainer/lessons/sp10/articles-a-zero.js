@@ -471,30 +471,30 @@ window.LESSON = {
      }
     },
     {
-     "q": "We need ___ (information) about trains to Paris.",
+     "q": "___ (information) is easy to find online these days.",
      "answers": [
-      "information"
+      "Information"
      ],
      "why": "information — неисчисляемое: без артикля.",
      "wrong": [
       {
        "a": [
-        "an information",
-        "a information"
+        "An information",
+        "A information"
        ],
        "why": "information — неисчисляемое, с a/an не бывает."
       },
       {
        "a": [
-        "informations"
+        "Informations"
        ],
        "why": "У information нет множественного числа."
       },
       {
        "a": [
-        "the information"
+        "The information"
        ],
-       "why": "Речь не о какой-то определённой информации — без артикля."
+       "why": "Речь об информации вообще — без the."
       }
      ],
      "other": "Впиши слова из скобок — подумай, нужен ли a / an.",
@@ -822,16 +822,11 @@ window.LESSON = {
      "s": "I want to buy postcard for my grandma.",
      "bad": 4,
      "fix": [
-      "a postcard"
+      "a postcard",
+      "postcards"
      ],
-     "why": "Одна открытка, которую можно посчитать, — без a нельзя: *a postcard*.",
+     "why": "Одна открытка, которую можно посчитать, — без a нельзя: *a postcard* (или много — *postcards*).",
      "wrong": [
-      {
-       "a": [
-        "postcards"
-       ],
-       "why": "Можно и так сказать, но тогда это много открыток. Здесь одна — *a postcard*."
-      },
       {
        "a": [
         "an postcard"

@@ -563,7 +563,7 @@ window.LESSON = {
         "brief": "Начался раньше 8."
        },
        {
-        "s": "At 8 pm we watched a film. → The film was in the middle at 8.",
+        "s": "At 8 pm we watched a film. → The film was already on at 8.",
         "ok": false,
         "why": "*watched* — в 8 мы *начали* смотреть фильм.",
         "brief": "Начали в 8."

@@ -594,7 +594,7 @@ window.LESSON = {
       "extraWhy": {
        "will": "Помощь предлагают с *shall*, а не will: Shall I…?"
       },
-      "other": "Shall + I + help you + with what?"
+      "other": "Shall + I + help you + с чем?"
      }
     },
     {

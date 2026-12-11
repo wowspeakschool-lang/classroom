@@ -5199,6 +5199,61 @@ window.TRAINER_CATALOG = {
      ]
     },
     {
+     "module": "Module 5 · Holidays",
+     "topics": [
+      {
+       "topic": "Past Perfect Continuous",
+       "lessons": [
+        {
+         "id": "sp10-past-perfect-continuous",
+         "title": "Past Perfect Continuous: had been waiting for an hour when…",
+         "href": "lessons/sp10/past-perfect-continuous.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "a few/a little",
+       "lessons": [
+        {
+         "id": "sp10-a-few-a-little",
+         "title": "a few / a little, few / little: немного или мало?",
+         "href": "lessons/sp10/a-few-a-little.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "much/many/a lot of",
+       "lessons": [
+        {
+         "id": "sp10-much-many",
+         "title": "a lot of, much, many: How many? How much?",
+         "href": "lessons/sp10/much-many.html",
+         "video": true
+        },
+        {
+         "id": "sp10-quantifiers-more",
+         "title": "very few, very little; How many? — Not many. / A lot.",
+         "href": "lessons/sp10/quantifiers-more.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Adjectives -ed/-ing",
+       "lessons": [
+        {
+         "id": "sp10-adjectives-ed-ing",
+         "title": "-ed или -ing: excited или exciting?",
+         "href": "lessons/sp10/adjectives-ed-ing.html",
+         "video": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "module": "Module 6 · Food & Health",
      "topics": [
       {
@@ -5208,6 +5263,17 @@ window.TRAINER_CATALOG = {
          "id": "sp10-conditionals-type-3",
          "title": "Conditionals Type 3: If I had known…, I would have…",
          "href": "lessons/sp10/conditionals-type-3.html",
+         "video": true
+        }
+       ]
+      },
+      {
+       "topic": "Conditionals (Type 0)",
+       "lessons": [
+        {
+         "id": "sp10-conditionals-0-1",
+         "title": "Conditionals 0 и 1: If you heat ice, it melts. If it rains, we'll stay.",
+         "href": "lessons/sp10/conditionals-0-1.html",
          "video": true
         }
        ]

@@ -902,12 +902,12 @@ window.LESSON = {
    "hint": "Результат в прошлом — had (не has / have). После had — V3, после had been — V-ing.",
    "items": [
     {
-     "s": "The floor was wet because Dad has washed it.",
+     "s": "The windows were clean because Dad has washed them.",
      "bad": 6,
      "fix": [
       "had"
      ],
-     "why": "Пол был мокрым *тогда* — *had washed*.",
+     "why": "Окна были чистыми *тогда* — *had washed*.",
      "opts": [
       "had",
       "have",

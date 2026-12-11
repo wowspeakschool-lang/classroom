@@ -435,22 +435,26 @@ window.LESSON = {
       },
       {
        "who": 1,
-       "t": "Poor you! What ___ your sister doing?",
-       "opts": [
-        {
-         "t": "was",
-         "ok": true,
-         "why": "*your sister* — она: *was* doing."
-        },
-        {
-         "t": "were",
-         "why": "*your sister* — одна: *was*."
-        }
-       ]
+       "t": "Poor you! And your sister?"
       },
       {
        "who": 0,
-       "t": "She was laughing at me the whole time!"
+       "t": "She ___ at me the whole time!",
+       "opts": [
+        {
+         "t": "was laughing",
+         "ok": true,
+         "why": "Смеялась всё это время — длинное действие: *was laughing*."
+        },
+        {
+         "t": "were laughing",
+         "why": "*she* — *was*."
+        },
+        {
+         "t": "was laugh",
+         "why": "После was — глагол с -ing: *was laughing*."
+        }
+       ]
       }
      ],
      "why": "Длинные действия — was / were + V-ing, короткие — Past Simple. when — перед коротким, while — перед длинным.",
@@ -725,7 +729,7 @@ window.LESSON = {
         "brief": "Одновременно — верно."
        },
        {
-        "s": "Leo was skiing when he broke his leg. → Leo broke his leg after his holiday.",
+        "s": "Leo was skiing when he broke his leg. → Leo broke his leg at home after skiing.",
         "ok": false,
         "why": "Он сломал ногу *во время* катания: was skiing — длилось, broke — прервало.",
         "brief": "Во время катания."
@@ -833,15 +837,15 @@ window.LESSON = {
      "why": "Перед коротким действием (*began*) — *when*.",
      "opts": [
       "when",
-      "and",
+      "so",
       "because"
      ],
      "wrong": [
       {
        "a": [
-        "and"
+        "so"
        ],
-       "why": "Нужно связать: спали — и в это время началась гроза. Перед коротким действием — *when*."
+       "why": "*so* — «поэтому»: гроза началась не из-за того, что мы спали. Перед коротким действием — *when*."
       },
       {
        "a": [
@@ -859,15 +863,15 @@ window.LESSON = {
       "why": "Перед коротким действием (*started*) — *when*.",
       "opts": [
        "when",
-       "and",
+       "so",
        "because"
       ],
       "wrong": [
        {
         "a": [
-         "and"
+         "so"
         ],
-        "why": "Нужно связать: читал — и в это время пошёл снег. Перед коротким действием — *when*."
+        "why": "*so* — «поэтому»: снег пошёл не из-за того, что я читал. Перед коротким действием — *when*."
        },
        {
         "a": [

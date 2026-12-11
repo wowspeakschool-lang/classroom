@@ -174,12 +174,12 @@ window.LESSON = {
    "hint": "had + третья форма глагола. Неправильные — по таблице: go — went — gone.",
    "items": [
     {
-     "q": "We couldn't check in because we ___ (forget) our passports at home.",
+     "q": "When we arrived at the hotel, we realised that we ___ (forget) our passports.",
      "answers": [
       "had forgotten",
       "'d forgotten"
      ],
-     "why": "Забыли *раньше*, чем пытались заселиться: forget — forgot — *forgotten*.",
+     "why": "Забыли *раньше*, чем это заметили: forget — forgot — *forgotten*.",
      "wrong": [
       {
        "a": [
@@ -198,12 +198,12 @@ window.LESSON = {
      ],
      "other": "Нужно had + V3 от forget.",
      "retry": {
-      "q": "Mia was upset because she ___ (lose) her new sunglasses.",
+      "q": "When Mia got to the beach, she realised that she ___ (lose) her new sunglasses.",
       "answers": [
        "had lost",
        "'d lost"
       ],
-      "why": "Потеряла *раньше*, чем расстроилась: lose — lost — *lost*.",
+      "why": "Потеряла *раньше*, чем это заметила: lose — lost — *lost*.",
       "wrong": [
        {
         "a": [
