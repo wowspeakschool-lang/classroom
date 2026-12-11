@@ -8,7 +8,7 @@ window.LESSON = {
  "topic": "Present Perfect",
  "title": "Present Perfect: have / has + V3",
  "memo": {
-  "rule": "Present Perfect = {b:have} / {o:has} + *третья форма* глагола (V3).",
+  "rule": "Present Perfect = {o:have} / {b:has} + *третья форма* глагола (V3).",
   "table": {
    "head": [
     "",
@@ -18,13 +18,13 @@ window.LESSON = {
    "rows": [
     [
      "I, you, we, they",
-     "{b:have} + V3\nкоротко: {b:'ve}",
-     "We {b:have} *visited* our cousins.\nМы навестили двоюродных братьев."
+     "{o:have} + V3\nкоротко: {o:'ve}",
+     "We {o:have} *visited* our cousins.\nМы навестили двоюродных братьев."
     ],
     [
      "he, she, it",
-     "{o:has} + V3\nкоротко: {o:'s}",
-     "My sister {o:has} *moved* to London.\nМоя сестра переехала в Лондон."
+     "{b:has} + V3\nкоротко: {b:'s}",
+     "My sister {b:has} *moved* to London.\nМоя сестра переехала в Лондон."
     ]
    ]
   },
@@ -120,7 +120,7 @@ window.LESSON = {
     "why": "plan — короткое слово: удвой n."
    }
   ],
-  "remember": "{b:have} / {o:has} + V3. У правильных глаголов V3 = V2 (-ed), у неправильных — *третья колонка* таблицы.",
+  "remember": "{o:have} / {b:has} + V3. У правильных глаголов V3 = V2 (-ed), у неправильных — *третья колонка* таблицы.",
   "note": "У некоторых глаголов две формы, обе верны: learnt / learned, burnt / burned, dreamt / dreamed.",
   "examples": [
    {

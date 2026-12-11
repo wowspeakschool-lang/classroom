@@ -578,7 +578,7 @@ window.LESSON = {
           "why": "Неизвестно или неважно, кто, — *by someone / by people / by them* не пишут: Two people *were injured*."
          },
          {
-          "t": "were injured by something",
+          "t": "were injured by someone",
           "why": "Неизвестно или неважно, кто, — *by someone / by people / by them* не пишут: Two people *were injured*."
          }
         ]

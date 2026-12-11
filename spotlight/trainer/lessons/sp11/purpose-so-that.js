@@ -343,9 +343,10 @@ window.LESSON = {
     {
      "q": "I'm sending you the link now so that you ___ watch the video tonight.",
      "answers": [
-      "can"
+      "can",
+      "will"
      ],
-     "why": "I'm sending — сейчас: *can*.",
+     "why": "I'm sending — сейчас: *can* (или will).",
      "wrong": [
       {
        "a": [

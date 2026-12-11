@@ -617,7 +617,7 @@ window.LESSON = {
       {
        "l": "Look at that tower of plates!",
        "r": "It's going to fall!",
-       "why": "Видно, что башня шатается, — признак: *It's going to fall*."
+       "why": "Видно, что башня вот-вот упадёт, — признак: *It's going to fall*."
       },
       {
        "l": "Will Grandad like the party?",
