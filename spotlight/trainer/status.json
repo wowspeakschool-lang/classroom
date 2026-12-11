@@ -7960,6 +7960,79 @@
     "Past Continuous: значение — действие в процессе в момент прошлого",
     "Past Continuous: значение — фон и атмосфера в рассказе"
    ]
+  },
+  {
+   "id": "sp11-present-continuous-uses",
+   "grade": 11,
+   "title": "Present Continuous: now, these days, this week",
+   "file": "lessons/sp11/present-continuous-uses.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — действие сейчас (now)",
+    "Present Continuous: значение — действие в настоящий период (these days)",
+    "Present Continuous: значение — временные ситуации"
+   ]
+  },
+  {
+   "id": "sp11-present-continuous-future",
+   "grade": 11,
+   "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+   "file": "lessons/sp11/present-continuous-future.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — запланированное будущее"
+   ]
+  },
+  {
+   "id": "sp11-present-continuous-always",
+   "grade": 11,
+   "title": "Present Continuous: Prices are rising. He's always borrowing my stuff!",
+   "file": "lessons/sp11/present-continuous-always.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Continuous: значение — меняющиеся и развивающиеся ситуации",
+    "Present Continuous: значение — always + раздражение"
+   ]
+  },
+  {
+   "id": "sp11-present-simple-vs-continuous",
+   "grade": 11,
+   "title": "Present Simple vs Continuous: He lives here / He's staying here this week",
+   "file": "lessons/sp11/present-simple-vs-continuous.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Present Simple vs Present Continuous: повторяющиеся действия vs настоящий период (these days)",
+    "Present Simple vs Present Continuous: постоянное состояние vs временная ситуация"
+   ]
+  },
+  {
+   "id": "sp11-stative-verbs",
+   "grade": 11,
+   "title": "Глаголы состояния: I know, а не I'm knowing; I think / I'm thinking",
+   "file": "lessons/sp11/stative-verbs.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: глаголы состояния не употребляются в Continuous",
+    "Stative verbs: группы глаголов (восприятие, мышление, чувства, прочие)",
+    "Stative verbs: разное значение в Simple и Continuous (think, have, see, taste…)"
+   ]
+  },
+  {
+   "id": "sp11-stative-verbs-exceptions",
+   "grade": 11,
+   "title": "Исключения: look, feel, hurt, ache и enjoy в Continuous",
+   "file": "lessons/sp11/stative-verbs-exceptions.html",
+   "status": "вычитать",
+   "since": "2026-12-10",
+   "subtopics": [
+    "Stative verbs: look, feel, hurt, ache — Simple = Continuous",
+    "Stative verbs: enjoy в Continuous — конкретное удовольствие"
+   ]
   }
  ]
 }

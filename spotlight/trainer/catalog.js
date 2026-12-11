@@ -5874,6 +5874,57 @@ window.TRAINER_CATALOG = {
          "video": false
         }
        ]
+      },
+      {
+       "topic": "Present Continuous",
+       "lessons": [
+        {
+         "id": "sp11-present-continuous-uses",
+         "title": "Present Continuous: now, these days, this week",
+         "href": "lessons/sp11/present-continuous-uses.html",
+         "video": true
+        },
+        {
+         "id": "sp11-present-continuous-future",
+         "title": "Present Continuous о будущем: I'm meeting Tom tonight",
+         "href": "lessons/sp11/present-continuous-future.html",
+         "video": true
+        },
+        {
+         "id": "sp11-present-continuous-always",
+         "title": "Present Continuous: Prices are rising. He's always borrowing my stuff!",
+         "href": "lessons/sp11/present-continuous-always.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Present Simple vs Present Continuous",
+       "lessons": [
+        {
+         "id": "sp11-present-simple-vs-continuous",
+         "title": "Present Simple vs Continuous: He lives here / He's staying here this week",
+         "href": "lessons/sp11/present-simple-vs-continuous.html",
+         "video": false
+        }
+       ]
+      },
+      {
+       "topic": "Stative verbs",
+       "lessons": [
+        {
+         "id": "sp11-stative-verbs",
+         "title": "Глаголы состояния: I know, а не I'm knowing; I think / I'm thinking",
+         "href": "lessons/sp11/stative-verbs.html",
+         "video": true
+        },
+        {
+         "id": "sp11-stative-verbs-exceptions",
+         "title": "Исключения: look, feel, hurt, ache и enjoy в Continuous",
+         "href": "lessons/sp11/stative-verbs-exceptions.html",
+         "video": false
+        }
+       ]
       }
      ]
     },

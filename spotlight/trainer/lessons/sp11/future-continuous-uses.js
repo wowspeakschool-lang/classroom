@@ -750,7 +750,9 @@ window.LESSON = {
      "task": "Скажи, что завтра это тоже будет, как обычно. Начни с I'll be…",
      "answers": [
       "I'll be seeing Ben at school tomorrow.",
-      "I will be seeing Ben at school tomorrow."
+      "I will be seeing Ben at school tomorrow.",
+      "I'll be seeing Ben at school tomorrow as usual.",
+      "I will be seeing Ben at school tomorrow as usual."
      ],
      "why": "Как обычно, и так будет — *I'll be seeing*.",
      "wrong": [
@@ -774,7 +776,8 @@ window.LESSON = {
       "task": "Скажи, что завтра утром это тоже будет, как обычно. Начни с Mum will be…",
       "answers": [
        "Mum will be driving to work tomorrow morning.",
-       "Mum'll be driving to work tomorrow morning."
+       "Mum'll be driving to work tomorrow morning.",
+       "Mum will be driving to work tomorrow morning as usual."
       ],
       "why": "Как обычно, и так будет — *will be driving*.",
       "wrong": [
