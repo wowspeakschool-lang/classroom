@@ -450,7 +450,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Интервью для газеты",
-   "hint": "Время на шаг назад: have → had, make → made, will → would. «my» блогерши в пересказе — *her*.",
+   "hint": "Время на шаг назад: have → had, make → made, will → would. «my» в пересказе — по смыслу: *her* или *his*.",
    "items": [
     {
      "names": [

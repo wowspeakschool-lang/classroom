@@ -497,7 +497,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Переезд закончен",
-   "hint": "Сделали, но зря — *needn't have* + V3 (hired, done). Делать не пришлось — *didn't have to* + V (buy).",
+   "hint": "Сделали, но зря — *needn't have* + V3 (hired, made). Делать не пришлось — *didn't have to* + V (buy, hire).",
    "items": [
     {
      "names": [

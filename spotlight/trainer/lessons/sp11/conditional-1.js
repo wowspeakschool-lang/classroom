@@ -862,8 +862,8 @@ window.LESSON = {
      }
     },
     {
-     "s": "If it rains, we cancel the trip.",
-     "bad": 4,
+     "s": "If it rains tomorrow, we cancel the trip.",
+     "bad": 5,
      "fix": [
       "will cancel",
       "'ll cancel"
@@ -881,8 +881,8 @@ window.LESSON = {
       "2": "*rains* на месте: после if — Present Simple."
      },
      "retry": {
-      "s": "If you miss the bus, you are late for school.",
-      "bad": 6,
+      "s": "If you miss the bus tomorrow, you are late for school.",
+      "bad": 7,
       "fix": [
        "will be",
        "'ll be"

@@ -395,7 +395,7 @@ window.LESSON = {
   {
    "type": "dialogue",
    "title": "Новая квартира",
-   "hint": "Хороший совет — *should* + V. Плохая идея — *shouldn't* + V. Без to, без -s, без doesn't.",
+   "hint": "Хороший совет — *should* + V. Плохая идея — *shouldn't* + V. Без to, без -s, без don't.",
    "items": [
     {
      "names": [

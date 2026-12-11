@@ -273,7 +273,7 @@ window.LESSON = {
       "will you get",
       "can you get"
      ],
-     "why": "Only if впереди — дальше порядок как в вопросе: *will you get*.",
+     "why": "Only if впереди — дальше порядок как в вопросе: *will you get* (или *can you get*).",
      "wrong": [
       {
        "a": [
