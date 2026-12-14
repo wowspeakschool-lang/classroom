@@ -11,7 +11,7 @@ OUT = os.path.join(REPO, 'lessons', 'mvu_1012'); os.makedirs(OUT + '/plans', exi
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_1012/'
 MEDIA = ST + 'media/mvu_1012/'
-PLAN_NAME = 'mvu_1012_plan_20261209_v2'
+PLAN_NAME = 'mvu_1012_plan_20261214'
 PLAN_DOCX, PLAN_PDF = SITE + f'plans/{PLAN_NAME}.docx', SITE + f'plans/{PLAN_NAME}.pdf'
 
 # ── чек-лист Анны (Demo 10-12 Assessment chart): девять блоков GG1–GG3; чтение — отдельной строкой, в выбор программы не идёт ──
@@ -38,13 +38,15 @@ TOPIC_RU = {'read': 'чтение', 'things': 'предметы вокруг и 
 PASS = 4   # блок пройден, если 4 из 6 и больше — как в остальных вводных
 
 # ── допрос: вопросы из слов (игра Анны «Criminal», Unjumble) ──
-UNJUMBLE = [('Where are you from?', ['tobe']), ('How old are you?', ['tobe']), ('What is your favourite school subject?', ['tobe']),
-            ('Do you wear glasses?', ['ps1']), ('Where were you yesterday?', ['past']), ('What food did you eat yesterday?', ['past']),
-            ('What do you do?', ['ps1']), ('What do you like?', ['ps1'])]
+UNJUMBLE = [  # вопрос с пропуском ___, варианты, верный, темы (решение Анны 14.12: снова пропуски с вариантами)
+    ('Where ___ you from?', ['are', 'is', 'do'], 0, ['tobe']), ('How old ___ you?', ['is', 'are', 'am'], 1, ['tobe']),
+    ('What ___ your favourite school subject?', ['are', 'do', 'is'], 2, ['tobe']), ('___ you wear glasses?', ['Do', 'Are', 'Does'], 0, ['ps1']),
+    ('Where ___ you yesterday?', ['was', 'were', 'did'], 1, ['past']), ('What food ___ you eat yesterday?', ['did', 'do', 'were'], 0, ['past']),
+    ('What ___ you do?', ['are', 'does', 'do'], 2, ['ps1']), ('What ___ he like?', ['do', 'does', 'is'], 1, ['ps2'])]
 # ── ответы подозреваемого: картинка-подсказка (замена колеса «Answers, answers», решение Анны 07.12) ──
 ANSWERS = [('Where are you from?', ['obj/a_flag_v2']), ('How old are you?', ['obj/a_cake_v2', 'txt:26']), ('What is your favourite school subject?', ['obj/a_lab_v2']),
            ('Do you wear glasses?', ['txt:YES!']), ('Where were you yesterday?', ['obj/a_farm_v2']), ('What food did you eat yesterday?', ['obj/candy_v2']),
-           ('What do you do?', ['obj/cook']), ('What do you like?', ['obj/elephant', 'obj/basketball']), ('What are you doing now?', ['obj/runner'])]
+           ('What do you do?', ['obj/cook']), ('What do you like?', ['obj/elephant', 'obj/basketball'])]
 # ── сейф: код из цифр (игра Анны «Crime 2»; «next to» заменено на «opposite», ответ Анны 07.12) ──
 QUIZ = [  # картинка, вопрос, варианты, верный, цифра, темы, широкая картинка
     ('obj/runner', 'What is he doing?', ['He am running now.', 'He are running now.', 'He is running now.'], 2, '4', ['pcont'], False),
@@ -54,6 +56,8 @@ QUIZ = [  # картинка, вопрос, варианты, верный, ци
     ('bg/dogs', 'The brown dog is … than the grey dog.', ['taller', 'shorter', 'more tall'], 0, '1', ['compar'], True),
     ('bg/theatre_street', 'Where is the theatre?', ['The theatre is in front of the post office.', 'The theatre is opposite the post office.', 'The theatre is behind the post office.'], 2, '6', ['town'], True),
     ('obj/cat_fish', 'Which is true?', ['This cat can fly.', 'This cat can talk.', 'This cat can catch fish.'], 2, '3', ['can'], False),
+    ('obj/elephant', 'Which is true?', ['It has got small ears and a short nose.', 'It has got big ears and a long nose.', 'It have got big ears and a long nose.'], 1, '5', ['appearance'], False),
+    ('obj/cook', 'He always smiles and helps people. He is …', ['bossy', 'lazy', 'friendly'], 2, '8', ['personality'], False),
 ]
 # ── психологический портрет (Speaking cards «Demo 10-12», только сильным) ──
 PORTRAIT = [('What chores do you usually do at home? What chores do your family members do?', ['house', 'psvspc']),
@@ -64,7 +68,7 @@ PORTRAIT = [('What chores do you usually do at home? What chores do your family 
             ('Have you ever cooked dinner for your family? What did you make?', ['presperf']),
             ('What kind of house would you like to live in?', ['house']),
             ('What will your life be like in 10 years? Will robots help you at home?', ['will', 'tech'])]
-AUTO = {t for _, ts in UNJUMBLE for t in ts} | {t for q in QUIZ for t in q[5]} | {'appearance'}
+AUTO = {t for *_, ts in UNJUMBLE for t in ts} | {t for q in QUIZ for t in q[5]} | {'appearance'}
 
 SCREEN_RU = {'hello': 'Привет', 'theft': 'Кража формулы', 'key': 'Улика: ключ', 'diff': 'What’s different?', 'interrogation': 'Допрос: вопросы',
              'answers': 'Ответы подозреваемого', 'safe': 'Сейф: код', 'password': 'Enter a password', 'lineup': 'Кто преступник?',
@@ -90,10 +94,9 @@ PROMPTS = {
                 P('Where were you yesterday? What food did you eat yesterday?', 'I was on a farm. / I ate sweets.', 'past', 'food'),
                 P('What do you do?', 'I’m a cook.', 'jobs'),
                 P('What do you like? What does the suspect like?', 'I like elephants and basketball. / He likes basketball.', 'animals', 'sport', 'ps2'),
-                P('What are you doing now?', 'I’m running.', 'pcont'),
                 P('Look at our clues! The suspect eats sweets and likes Chemistry — like our criminal!', '—')],
     'safe': [P('Take a pen and paper! A right answer gives a number — write it down! (ребёнок выбирает A, B или C; Next — показать верный ответ без балла)', 'Баллы ставит игра.'),
-             P('Tell me the password!', 'Four, nine, two, seven, one, six, three.')],
+             P('Tell me the password!', 'Four, nine, two, seven, one, six, three, five, eight.')],
     'password': [P('Enter the password! (ребёнок набирает код комментированием или диктует вам; Next — следующая цифра)', 'Four, nine, two…')],
     'lineup': [P('Listen! Who is the criminal? (🔊 — ещё раз; урок считает сам)', 'Number three!'),
                P('What is he wearing? Has he got a beard? Is he tall or short?', 'He’s wearing a red jacket. / No, he hasn’t.', 'appearance'),
@@ -143,28 +146,28 @@ row('Кража', 'Расскажите историю: в лаборатори�
 row('Улика: ключ', 'Как настоящие детективы, мы нашли ключ от лаборатории — преступник выронил его, когда убегал. Нажмите на ключ — он уйдёт в строку улик вверху слева. ' + N + 'ключ в строку улик, потом к лаборатории.',
     'Look! A clue! What is it? Where is it?', 'Смотри, улика! Что это? Где она?', 'It’s a key. It’s on the street.')
 part('🔬 ЛАБОРАТОРИЯ')
-row('What’s different?', 'Лаборатория на весь экран. Кнопка «Before / Now» показывает её до кражи (на столе формула) и сейчас (формулы нет, зато преступник оставил вещи). Ребёнок переключает картинку и находит, что появилось: перчатки на полу, маска и очки на столе, кепка на табурете, конфета у стола. Нажимаете вы или он сам (комментирование); найденная вещь обводится красным и улетает в строку улик наверху. Если нужно, помогайте вопросами и примерами. В конце попросите ещё раз назвать все улики по-английски — они понадобятся. '
+row('What’s different?', 'Две картинки лаборатории рядом: «Before» — до кражи, «Now» — сейчас. Отличий шесть: формула со стола пропала, а преступник оставил пять вещей — перчатки на полу, маску и очки на столе, кепку на табурете, конфету у стола. Набор для опытов стоит на обеих картинках. Ребёнок называет отличие, нажимаете вы или он сам (комментирование); найденная улика улетает в строку наверху. '
     + N + 'следующее отличие, в конце появляется детектив.',
     'Let’s find the difference! In picture 1 there is a mask, in picture 2 there isn’t a mask. What is it? What colour is it? How many gloves can you see? Where is the candy? Let’s name our clues again!',
     'Найди отличия! Что это? Какого цвета? Сколько перчаток? Где конфета? Назовём улики ещё раз!',
     'There are six gloves in picture 1. There are four gloves in picture 2. There is a cap on the table. There is a candy under the table.')
 part('🚨 ДОПРОС')
-row('Допрос: вопросы', 'С уликами справились, нашли подозреваемых — их нужно допросить. Составляем вопросы: слова перемешаны, ребёнок нажимает их по порядку, неверное слово дрожит. Вопрос собран — ребёнок читает его вслух. Восемь вопросов. Если сложно — наводите; совсем не получается — Next доставляет слова (без балла), а ребёнок читает вопрос. Урок считает сам: собран без ошибок — балл. '
+row('Допрос: вопросы', 'С уликами справились, нашли подозреваемых — их нужно допросить. Составляем вопросы: в вопросе пропуск, ребёнок выбирает слово из трёх (are / is / do, was / were / did…). Неверный вариант краснеет, верный встаёт в пропуск, ребёнок читает вопрос вслух. Восемь вопросов. Стрелками ‹ › можно вернуться к прошлому вопросу и разобрать ошибку. Совсем не получается — Next показывает верный ответ (без балла). '
     + N + 'следующее слово. «⏭ Skip» — сразу к ответам.',
     'Let’s make the questions for the suspects! Read the question!', 'Составим вопросы для подозреваемых! Прочитай вопрос!',
     'Where are you from? How old are you? What is your favourite school subject? Do you wear glasses? Where were you yesterday? What food did you eat yesterday? What do you do? What do you like?')
 row('Ответы подозреваемого', 'Чтобы быть хорошим детективом, нужно встать на место преступника. Вы задаёте вопросы, ребёнок отвечает за подозреваемого полным предложением; подсказка — картинка на экране компьютера (вопрос там же). Сопоставьте с уликами: подозреваемый ел конфеты и любит химию. Затем — новая подсказка: сейф с видеозаписью камер, но у него секретный код. '
     + N + 'следующий вопрос с картинкой.',
-    'Answer for the suspect! Where are you from? How old are you? What is your favourite school subject? Do you wear glasses? Where were you yesterday? What food did you eat yesterday? What do you do? What do you like? What does he like? What are you doing now?',
+    'Answer for the suspect! Where are you from? How old are you? What is your favourite school subject? Do you wear glasses? Where were you yesterday? What food did you eat yesterday? What do you do? What do you like? What does he like?',
     'Ответь за подозреваемого!',
-    'I’m from the UK. I’m 26. Chemistry. Yes, I do. I was on a farm. I ate sweets. I’m a cook. I like elephants and basketball. He likes basketball. I’m running.')
+    'I’m from the UK. I’m 26. Chemistry. Yes, I do. I was on a farm. I ate sweets. I’m a cook. I like elephants and basketball. He likes basketball.')
 part('🔐 СЕЙФ')
-row('Сейф: код', 'Чтобы открыть сейф, нужен код. Возьмите с ребёнком ручку и листок: верный ответ даёт цифру — записываем. Семь вопросов с картинкой и вариантами A, B, C; ребёнок сам читает и выбирает. Верный ответ — на кнопке появляется цифра и улетает в ячейку кода; неверный — кнопка дрожит, цифры нет. При необходимости помогайте наводящими вопросами. Урок считает сам: верно с первой попытки — балл. В конце: «Tell me the password!» '
+row('Сейф: код', 'Чтобы открыть сейф, нужен код. Возьмите с ребёнком ручку и листок: верный ответ даёт цифру — записываем. Девять вопросов с картинкой и вариантами A, B, C; ребёнок сам читает и выбирает. Верный ответ — на кнопке появляется цифра и улетает в ячейку кода; неверный — кнопка дрожит, цифры нет. При необходимости помогайте наводящими вопросами. Урок считает сам: верно с первой попытки — балл. В конце: «Tell me the password!» '
     + N + 'показать верный ответ (без балла). «⏭ Skip» — сразу к паролю.',
     'Take a pen and paper! Let’s start! What is he doing? What is he going to do? Tell me the password!', 'Бери ручку и листок! Скажи пароль!',
-    'He is running now. He ate breakfast yesterday. He is going to sleep. He has got a lot of books. Taller. Behind the post office. This cat can catch fish. — 4 9 2 7 1 6 3')
-row('Enter a password', 'На сейфе клавиатура. Если у ребёнка есть комментирование — пусть наберёт код сам; если нет — диктует, набираете вы (код 4927163). Верно — сейф открывается; неверно — табло дрожит и очищается. ' + N + 'следующая цифра.',
-    'Enter the password!', 'Введи пароль!', 'Four, nine, two, seven, one, six, three.')
+    'He is running now. He ate breakfast yesterday. He is going to sleep. He has got a lot of books. Taller. Behind the post office. This cat can catch fish. It has got big ears and a long nose. Friendly. — 4 9 2 7 1 6 3 5 8')
+row('Enter a password', 'На сейфе клавиатура. Если у ребёнка есть комментирование — пусть наберёт код сам; если нет — диктует, набираете вы (код 492716358). Верно — сейф открывается; неверно — табло дрожит и очищается. ' + N + 'следующая цифра.',
+    'Enter the password!', 'Введи пароль!', 'Four, nine, two, seven, one, six, three, five, eight.')
 part('🕵 ПРЕСТУПНИК')
 row('Кто преступник?', 'В сейфе видеозапись, эксперты составили по ней описание преступника. Нажмите «🔊 Listen» (можно несколько раз): «He is a thin man. He has got brown hair. He hasn’t got a moustache or a beard. He is wearing a blue T-shirt, a red jacket and black trousers. He looks bossy.» Ребёнок выбирает одного из трёх у ростомера — нажатием или называет номер. Урок считает сам: угадал с первой попытки — балл за внешность. Спросите про одежду и характер. '
     + N + 'послушать, ещё Next — показать преступника.',
@@ -205,12 +208,12 @@ PLAN_HEAD = ("body{font-family:'Segoe UI',Arial,sans-serif;background:#f4effb;co
 
 D = dict(media=MEDIA, v2=[], audio=audio, video={},
          quiz=[dict(img=i, q=q, opts=o, ok=k, digit=d, topics=t, wide=w) for i, q, o, k, d, t, w in QUIZ],
-         unjumble=[dict(q=q, topics=t) for q, t in UNJUMBLE], answers=[dict(q=q, img=i) for q, i in ANSWERS], portrait=[q for q, _ in PORTRAIT],
+         unjumble=[dict(q=q, opts=o, ok=k, topics=t) for q, o, k, t in UNJUMBLE], answers=[dict(q=q, img=i) for q, i in ANSWERS], portrait=[q for q, _ in PORTRAIT],
          checklist=[dict(title=t, prog=p, extra=x, topics=[[i, n] for i, n in ts]) for t, p, ts, x in CHECKLIST],
          topic_ru=TOPIC_RU, prompts=PROMPTS, screen_ru=SCREEN_RU, note=NOTE, preload=sorted(names))
 D['pass'] = PASS
 AW = {}
-for _, ts in UNJUMBLE:
+for *_, ts in UNJUMBLE:
     for t in ts: AW.setdefault(t, []).append('interrogation')
 for q in QUIZ:
     for t in q[5]: AW.setdefault(t, []).append('safe')

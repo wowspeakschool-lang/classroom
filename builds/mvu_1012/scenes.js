@@ -29,48 +29,65 @@ function build() {
   // 3. «What’s different?» — лаборатория до и после; нашли отличие — улики встают в ряд под фотографиями
   // До кражи на столе стоит формула; сейчас её нет, зато преступник оставил вещи. Обе картинки рядом, отличие можно нажать на любой.
   const BEFORE = [['formula', 46, 47.5, 15]];
+  const COMMON = [['obj/a_lab_v2', 55, 47.5, 22]]; // в обеих картинках — чтобы «Before» не была пустой
   const NOW = [ // [улика, x, низ, высота] — в % картинки
-    ['gloves', 24, 89, 13], ['mask', 31, 48, 9], ['glasses', 63, 47.5, 7.5], ['cap', 79, 47.5, 10], ['candy', 58, 91, 6.5]];
+    ['gloves', 24, 89, 13], ['mask', 31, 48, 9], ['glasses', 67, 47.5, 7.5], ['cap', 79, 47.5, 10], ['candy', 58, 91, 6.5]];
   const PW = 49.2, PT = 15, PH = 64, VW = PW * 16 / (PH * 9) / (16 / 9) * 100, X0 = 52.5 - VW / 2; // окно картинки: X0…X0+VW % ширины
   const px = x => (x - X0) / VW * 100;
   add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, onSkip: () => gotEv(['gloves', 'mask', 'glasses', 'cap', 'candy']), next: 'interrogation', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'What’s different?');
+    n.append(el('div', { cls: 'dim' })); title(n, 'Find 6 differences!');
     const panel = (x, t, cls) => { const d = el('div', { cls: 'labpic', style: `left:${x}%;top:${PT}%;width:${PW}%;height:${PH}%` }, el('img', { src: img('bg/lab_day'), style: `position:absolute;top:0;height:100%;width:${10000 / VW}%;left:${-X0 / VW * 100}%;max-width:none` }), el('div', { cls: 'whentag ' + cls }, t)); n.append(d); return d; };
     const PB = panel(.5, 'BEFORE', 'bef'), PN = panel(100 - PW - .5, 'NOW', '');
+    [PB, PN].forEach(P => COMMON.forEach(([src, x, y, h]) => put(P, src, px(x), y, h, '')));
     BEFORE.forEach(([k, x, y, h]) => put(PB, evImg(k), px(x), y, h, ''));
     NOW.forEach(([k, x, y, h]) => put(PN, evImg(k), px(x), y, h, ''));
     let found = 0;
-    const hits = NOW.map(([k, x, y, h]) => {
+    const DIFFS = [...NOW, ...BEFORE];  // пять улик появились + формула пропала
+    const hits = DIFFS.map(([k, x, y, h]) => {
       const r = Math.max(h * PH / PW * 9 / 16 * 1.6, 9);
       const pair = [PB, PN].map(P => { const sp = el('button', { cls: 'spot dspot', style: `left:${px(x)}%;top:${y - h / 2}%;width:${r}%;height:${r * PW / PH * 16 / 9}%` }); P.append(sp); return sp; });
-      const hit = () => { if (pair[0].dataset.t) return; found++; pair.forEach(sp => { sp.dataset.t = 1; sp.classList.add('found'); }); SND.ok(); gotEv([k]); if (found === NOW.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
+      const hit = () => { if (pair[0].dataset.t) return; found++; pair.forEach(sp => { sp.dataset.t = 1; sp.classList.add('found'); }); SND.ok(); if (k !== 'formula') gotEv([k]); if (found === DIFFS.length) { $('.title').textContent = 'Well done, detective!'; setTimeout(() => confetti(), 300); } };
       pair.forEach(sp => sp.onclick = hit); hit.done = () => !!pair[0].dataset.t; return hit;
     });
     steps(hits.map(h => () => h.done() ? false : h()));
   } });
-  // 4. Комната допроса: «Make the questions!» — вопрос из перемешанных слов
+  // 4. Комната допроса: «Complete the questions!» — пропуск и три варианта (решение Анны 14.12); ‹ › — вернуться к решённым и разобрать
   add({ id: 'interrogation', bg: 'bg/interrogation_v2', keysBar: true, skip: 'answers', next: 'answers', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Make the questions!');
-    const card = el('div', { cls: 'ucard' }); n.append(card);
-    let q = 0, done = false;
-    function render() {
-      const words = D.unjumble[q].q.split(' '); let pos = 0, clean = true, auto = false;
-      card.innerHTML = '';
-      card.append(el('div', { cls: 'qn' }, `${q + 1} / ${D.unjumble.length}`));
-      const line = el('div', { cls: 'uline' }), bank = el('div', { cls: 'ubank' }); card.append(line, bank);
-      words.forEach(() => line.append(el('span', { cls: 'uslot' })));
-      const tiles = shuffle(words.map((w, i) => ({ w, i }))).map(({ w }) => { const b = el('button', { cls: 'tile' }, w); b.onclick = () => tap(b); bank.append(b); return b; });
-      function tap(b, isAuto) {
-        if (b.dataset.used || done) return;
-        if (b.textContent !== words[pos]) { clean = false; b.classList.remove('shake2'); void b.offsetWidth; b.classList.add('shake2'); SND.bad(); return; }
-        if (isAuto) auto = true;
-        b.dataset.used = 1; b.style.visibility = 'hidden'; line.children[pos].textContent = words[pos]; line.children[pos].classList.add('on'); pos++; SND.pop();
-        if (pos === words.length) { line.classList.add('good'); SND.ok(); if (!auto) D.unjumble[q].topics.forEach(t => autoMark(t, clean)); setTimeout(() => { q++; if (q < D.unjumble.length) render(); else finish(); }, 1300); }
-      }
-      card.step = () => { if (pos >= words.length) return true; const b = tiles.find(t => !t.dataset.used && t.textContent === words[pos]); tap(b, true); return true; };
+    n.append(el('div', { cls: 'dim' })); title(n, 'Complete the questions!');
+    const card = el('div', { cls: 'qcard', style: 'top:64%' }); n.append(card);
+    const U = D.unjumble, res = U.map(() => null);   // res[i] — какой вариант выбран верным (после ответа)
+    let q = 0, done = false, first = true, busy = false;
+    const full = (Q, w) => Q.q.replace('___', w);
+    function render(v = q) {
+      const Q = U[v], past = v < q || res[v] != null; if (!past) { first = true; busy = false; }
+      card.innerHTML = ''; card.dataset.v = v;
+      const nav = el('div', { cls: 'qnav' });
+      const back = el('button', { cls: 'qarr' }, '‹'); back.disabled = v === 0; back.onclick = () => render(v - 1);
+      const fwd = el('button', { cls: 'qarr' }, '›'); fwd.disabled = v >= q; fwd.onclick = () => render(v + 1);
+      nav.append(back, fwd);
+      const line = el('div', { cls: 'gq' });
+      Q.q.split('___').forEach((part, i) => { if (i) line.append(el('span', { cls: 'gslot' + (past ? ' on' : '') }, past ? Q.opts[Q.ok] : '?')); line.append(part); });
+      card.append(el('div', { cls: 'qn' }, nav, `${v + 1} / ${U.length}`), line);
+      const opts = el('div', { cls: 'qo grow' });
+      Q.opts.forEach((t, i) => {
+        const btn = el('button', { cls: 'opt' }, el('b', {}, 'ABC'[i]), t);
+        if (past) { if (i === Q.ok) btn.classList.add('good'); btn.disabled = true; }
+        else btn.onclick = () => answer(i, btn);
+        opts.append(btn);
+      });
+      card.append(opts);
+      card.step = () => { if (v !== q) { render(q); return true; } if (busy) return true; answer(Q.ok, opts.children[Q.ok], true); return true; };
       MW.refresh();
     }
-    function finish() { done = true; card.innerHTML = ''; card.append(el('div', { cls: 'big', style: 'color:#4f2a9a;text-shadow:none;text-align:center' }, 'Well done!')); confetti(); }
+    function answer(i, btn, auto) {
+      const Q = U[q]; if (busy || done) return;
+      if (i !== Q.ok) { first = false; btn.classList.add('bad'); btn.disabled = true; SND.bad(); return; }
+      busy = true; btn.classList.add('good'); SND.ok(); res[q] = i;
+      const slot = card.querySelector('.gslot'); if (slot) { slot.textContent = Q.opts[Q.ok]; slot.classList.add('on'); }
+      if (!auto) Q.topics.forEach(t => autoMark(t, first));
+      setTimeout(() => { q++; if (q < U.length) render(); else finish(); }, 1200);
+    }
+    function finish() { done = true; render(U.length - 1); confetti(); }
     render();
     SCREENS[cur].step = () => done ? false : card.step();
   } });
@@ -83,6 +100,10 @@ function build() {
       const A = D.answers[k]; scr.innerHTML = '';
       scr.append(el('div', { cls: 'mtag' }, 'CASE FILE'), el('div', { cls: 'mq' }, el('span', { cls: 'mn' }, `${k + 1}/${D.answers.length}`), A.q),
         el('div', { cls: 'mpics popin' }, ...A.img.map(p => p.startsWith('txt:') ? el('div', { cls: 'mtxt' }, p.slice(4)) : el('img', { src: img(p) }))));
+      const nav = el('div', { cls: 'qnav mnav' });
+      const back = el('button', { cls: 'qarr' }, '‹'); back.disabled = k === 0; back.onclick = () => { k--; showK(); };
+      const fwd = el('button', { cls: 'qarr' }, '›'); fwd.disabled = k >= D.answers.length - 1; fwd.onclick = () => { k++; showK(); };
+      nav.append(back, fwd); scr.append(nav);
       SND.pop(); MW.refresh();
     };
     scr.append(el('div', { cls: 'mtag' }, 'CASE FILE'), el('div', { cls: 'mq' }, 'Who are you?'));

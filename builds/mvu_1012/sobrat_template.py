@@ -66,6 +66,12 @@ CSS = """.screen{animation:scrin .4s ease}
 .qnav{float:right;display:flex;gap:.4em}
 .qarr{font-size:1.3em;font-weight:900;width:2em;height:1.6em;border:0;border-radius:.5em;background:#7b4bd6;color:#fff;cursor:pointer;line-height:1}
 .qarr:disabled{opacity:.25;cursor:default}
+.gq{font-size:2.1em;font-weight:800;color:#2a1a3a;text-align:center;margin:.3em 0 .6em}
+.gslot{display:inline-block;min-width:3.2em;margin:0 .25em;padding:0 .3em;border-bottom:.12em solid #7b4bd6;color:#b9a6dc;text-align:center}
+.gslot.on{color:#1f8a4c;border-color:#1f8a4c}
+.qo.grow{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}
+.qo.grow .opt{text-align:center}
+.mnav{position:absolute;right:3%;bottom:4%;float:none;z-index:6}
 .qb{display:flex;gap:1.4em;align-items:center}
 .qimg{height:19em;width:19em;object-fit:contain;border-radius:.9em;flex:none;background:#eee6f7}
 .qimg.wide{width:30em;object-fit:cover}
