@@ -1,0 +1,1438 @@
+[
+{
+"row": 1,
+"term": "accommodate",
+"ru": "предоставлять жилье",
+"pos": "v",
+"section": "1a",
+"db": [
+"размещать, устраивать"
+]
+},
+{
+"row": 3,
+"term": "alien to",
+"ru": "чуждый, несвойственный",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 5,
+"term": "authority",
+"ru": "власть, авторитет",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 7,
+"term": "birth rate",
+"ru": "уровень рождаемости, коэффициент рождаемости",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 8,
+"term": "brother-in-law",
+"ru": "зять (муж сестры), шурин (брат жены), деверь (брат мужа)",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 9,
+"term": "concept",
+"ru": "идея, понятие",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 11,
+"term": "cradle",
+"ru": "исток, начало",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 12,
+"term": "cultural traditions",
+"ru": "культурные традиции",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 13,
+"term": "divorced",
+"ru": "разведенный",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 14,
+"term": "drop",
+"ru": "понижать, снижать",
+"pos": "v",
+"section": "1a",
+"db": [
+"бросать",
+"капля",
+"ронять",
+"ронять, уронить"
+]
+},
+{
+"row": 17,
+"term": "elder",
+"ru": "старший, старшие",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 18,
+"term": "engaged",
+"ru": "помолвленный",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 19,
+"term": "ex-husband",
+"ru": "бывший муж",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 20,
+"term": "extended",
+"ru": "большой, огромный",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 21,
+"term": "foster",
+"ru": "воспитывать, передавать на воспитание",
+"pos": "v",
+"section": "1a",
+"db": []
+},
+{
+"row": 24,
+"term": "great-grandfather",
+"ru": "прадед",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 25,
+"term": "half sister",
+"ru": "сводная сестра",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 26,
+"term": "hierarchy",
+"ru": "иерархия",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 27,
+"term": "honour",
+"ru": "честь",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 28,
+"term": "immediate",
+"ru": "ближайший",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 29,
+"term": "in-laws",
+"ru": "родня со стороны жены или мужа",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 30,
+"term": "marriage",
+"ru": "свадьба, бракосочетание",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 31,
+"term": "married",
+"ru": "женатый, замужем",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 32,
+"term": "maternal",
+"ru": "по материнской линии",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 33,
+"term": "mother-in-law",
+"ru": "теща, свекровь",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 35,
+"term": "nuclear",
+"ru": "семья, состоящая из родителей и детей",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 36,
+"term": "nucleus",
+"ru": "центр, ядро",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 40,
+"term": "policy",
+"ru": "политика",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 41,
+"term": "ranking",
+"ru": "ранг, положение в обществе",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 42,
+"term": "regard",
+"ru": "уважать, считаться с",
+"pos": "v",
+"section": "1a",
+"db": []
+},
+{
+"row": 43,
+"term": "relation",
+"ru": "родство",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 46,
+"term": "reputation",
+"ru": "репутация",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 48,
+"term": "senior",
+"ru": "старшекурсник, старшеклассник, старший по званию или возрасту",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 49,
+"term": "separated",
+"ru": "проживающий отдельно от супруга(и)",
+"pos": "adj",
+"section": "1a",
+"db": []
+},
+{
+"row": 52,
+"term": "single parent family",
+"ru": "семья, в которой только один из родителей",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 53,
+"term": "stepfather",
+"ru": "отчим",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 58,
+"term": "twin sister",
+"ru": "сестра-близнец",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 60,
+"term": "wedding",
+"ru": "свадьба, венчание",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 61,
+"term": "widow",
+"ru": "вдова",
+"pos": "n",
+"section": "1a",
+"db": []
+},
+{
+"row": 62,
+"term": "care for",
+"ru": "заботиться (о ком-либо), позаботиться",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": [
+"любить"
+]
+},
+{
+"row": 63,
+"term": "comply with",
+"ru": "соответствовать, подчиняться правилам",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": []
+},
+{
+"row": 65,
+"term": "get on (well/badly)",
+"ru": "ладить",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": []
+},
+{
+"row": 66,
+"term": "pass away",
+"ru": "умереть, скончаться",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": []
+},
+{
+"row": 67,
+"term": "reflect on",
+"ru": "отражаться на, бросать тень на",
+"pos": "phr v",
+"section": "1a Phrasal verbs",
+"db": []
+},
+{
+"row": 68,
+"term": "take priority",
+"ru": "пользоваться преимуществом, приоритетом",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 69,
+"term": "under one roof",
+"ru": "под одной крышей",
+"pos": "phr",
+"section": "1a Phrases",
+"db": []
+},
+{
+"row": 72,
+"term": "argue (with)",
+"ru": "спорить",
+"pos": "v",
+"section": "1b",
+"db": []
+},
+{
+"row": 74,
+"term": "bighead",
+"ru": "хвастун",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 75,
+"term": "busybody",
+"ru": "сплетник; человек, ввязывающийся не в свое дело",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 76,
+"term": "chatterbox",
+"ru": "болтун",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 78,
+"term": "concern",
+"ru": "иметь отношение (к чему-либо), касаться",
+"pos": "v",
+"section": "1b",
+"db": []
+},
+{
+"row": 84,
+"term": "interfere",
+"ru": "вмешиваться",
+"pos": "v",
+"section": "1b",
+"db": []
+},
+{
+"row": 85,
+"term": "involve",
+"ru": "вовлекать",
+"pos": "v",
+"section": "1b",
+"db": []
+},
+{
+"row": 87,
+"term": "near",
+"ru": "близкий",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 89,
+"term": "nosy parker",
+"ru": "человек, всюду сующий свой нос",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 91,
+"term": "pleased with",
+"ru": "быть довольным",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 93,
+"term": "property",
+"ru": "собственность",
+"pos": "n",
+"section": "1b",
+"db": [
+"имущество"
+]
+},
+{
+"row": 97,
+"term": "smart alec",
+"ru": "умник",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 98,
+"term": "troublemaker",
+"ru": "нарушитель порядка, проказник",
+"pos": "n",
+"section": "1b",
+"db": []
+},
+{
+"row": 100,
+"term": "usual",
+"ru": "обычный",
+"pos": "adj",
+"section": "1b",
+"db": []
+},
+{
+"row": 103,
+"term": "agree to sth",
+"ru": "соглашаться",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 104,
+"term": "approve of sb/sth",
+"ru": "одобрять, утверждать",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 106,
+"term": "dig up",
+"ru": "выкапывать",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 107,
+"term": "get away from",
+"ru": "отделаться, удрать, ускользнуть",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 108,
+"term": "go ahead",
+"ru": "продолжать",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 109,
+"term": "go on",
+"ru": "случаться",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": [
+"продолжать",
+"продолжаться"
+]
+},
+{
+"row": 110,
+"term": "keep sth down",
+"ru": "не увеличивать",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 111,
+"term": "object to sth",
+"ru": "возражать",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 115,
+"term": "tell off",
+"ru": "отчитывать, бранить",
+"pos": "phr v",
+"section": "1b Phrasal verbs",
+"db": []
+},
+{
+"row": 116,
+"term": "be close to sb",
+"ru": "быть близким к кому-либо",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 117,
+"term": "be sb's own flesh and blood",
+"ru": "быть плотью и кровью",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 118,
+"term": "black sheep",
+"ru": "белая ворона, отщепенец",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 119,
+"term": "break a promise",
+"ru": "нарушать обещание, не сдерживать слово",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 120,
+"term": "get on like a house on fire",
+"ru": "быть в хороших отношениях",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 122,
+"term": "have a quick word",
+"ru": "перекинуться парой слов",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 124,
+"term": "have sth in common",
+"ru": "иметь что-то общее",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 125,
+"term": "keep yourself to yourself",
+"ru": "быть не очень общительным человеком",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 127,
+"term": "make friends with sb",
+"ru": "становиться друзьями",
+"pos": "phr",
+"section": "1b Phrases",
+"db": [
+"подружиться с кем-либо"
+]
+},
+{
+"row": 129,
+"term": "pick a fight",
+"ru": "ввязываться",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 130,
+"term": "put the blame on sb",
+"ru": "возлагать вину, сваливать вину",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 131,
+"term": "say hello to sb",
+"ru": "здороваться",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 133,
+"term": "see sth in sb",
+"ru": "видеть схожие черты, узнавать",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 134,
+"term": "the apple of sb's eye",
+"ru": "зеница ока, очень любимый",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 135,
+"term": "ups and downs",
+"ru": "превратности судьбы, взлеты и падения",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 136,
+"term": "wear the pants",
+"ru": "верховодить, руководить, командовать",
+"pos": "phr",
+"section": "1b Phrases",
+"db": []
+},
+{
+"row": 138,
+"term": "ashamed of",
+"ru": "пристыженный, стыдиться, стесняться",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 139,
+"term": "attached to",
+"ru": "привязанный к кому-либо",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 140,
+"term": "bound",
+"ru": "непременный, готовый",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 141,
+"term": "certain",
+"ru": "определенный, неизменный, постоянный",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 143,
+"term": "due",
+"ru": "должный, ожидаемый",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 145,
+"term": "hurried",
+"ru": "спешащий",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 154,
+"term": "steal",
+"ru": "украсть, стащить",
+"pos": "v",
+"section": "1c",
+"db": [
+"воровать",
+"воровать, красть",
+"красть"
+]
+},
+{
+"row": 155,
+"term": "sure",
+"ru": "уверенный",
+"pos": "adj",
+"section": "1c",
+"db": []
+},
+{
+"row": 156,
+"term": "washing powder",
+"ru": "стиральный порошок",
+"pos": "n",
+"section": "1c",
+"db": []
+},
+{
+"row": 157,
+"term": "trip over sth",
+"ru": "споткнуться",
+"pos": "phr v",
+"section": "1c Phrasal verbs",
+"db": []
+},
+{
+"row": 158,
+"term": "on the point of",
+"ru": "быть готовым что-либо сделать",
+"pos": "phr",
+"section": "1c Phrases",
+"db": []
+},
+{
+"row": 159,
+"term": "betrayal",
+"ru": "измена, предательство",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 160,
+"term": "bothered",
+"ru": "беспокойный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 163,
+"term": "clergyman",
+"ru": "священник",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 164,
+"term": "devoted",
+"ru": "преданный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 165,
+"term": "drowsy",
+"ru": "сонный",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 166,
+"term": "envious",
+"ru": "завистливый, завидующий",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 171,
+"term": "herd",
+"ru": "стадо",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 173,
+"term": "hypocrisy",
+"ru": "лицемерие",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 174,
+"term": "irony",
+"ru": "ирония",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 178,
+"term": "pack",
+"ru": "стая",
+"pos": "n",
+"section": "1d",
+"db": [
+"упаковать",
+"упаковывать"
+]
+},
+{
+"row": 179,
+"term": "pluck",
+"ru": "срывать",
+"pos": "v",
+"section": "1d",
+"db": []
+},
+{
+"row": 182,
+"term": "sack",
+"ru": "большая сумка, саквояж",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 183,
+"term": "scarlet",
+"ru": "алый",
+"pos": "adj",
+"section": "1d",
+"db": []
+},
+{
+"row": 184,
+"term": "set",
+"ru": "набор, комплект",
+"pos": "n",
+"section": "1d",
+"db": [
+"заходить",
+"устанавливать",
+"устанавливать, определять"
+]
+},
+{
+"row": 186,
+"term": "sternly",
+"ru": "строго, сурово",
+"pos": "adv",
+"section": "1d",
+"db": []
+},
+{
+"row": 187,
+"term": "swarm",
+"ru": "рой",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 188,
+"term": "temptation",
+"ru": "соблазн, искушение, приманка",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 189,
+"term": "unselfishness",
+"ru": "бескорыстие",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 190,
+"term": "water rat",
+"ru": "водяная крыса",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 191,
+"term": "wit",
+"ru": "остроумие",
+"pos": "n",
+"section": "1d",
+"db": []
+},
+{
+"row": 192,
+"term": "be in trouble",
+"ru": "быть в беде, иметь неприятности",
+"pos": "phr",
+"section": "1d Phrases",
+"db": []
+},
+{
+"row": 194,
+"term": "on credit",
+"ru": "в долг, взаймы",
+"pos": "phr",
+"section": "1d Phrases",
+"db": []
+},
+{
+"row": 195,
+"term": "accentuate",
+"ru": "делать ударение, подчеркивать важность",
+"pos": "v",
+"section": "1e",
+"db": []
+},
+{
+"row": 199,
+"term": "bun",
+"ru": "пучок",
+"pos": "n",
+"section": "1e",
+"db": []
+},
+{
+"row": 200,
+"term": "cheekbone",
+"ru": "скула",
+"pos": "n",
+"section": "1e",
+"db": []
+},
+{
+"row": 202,
+"term": "clean-shaven",
+"ru": "чисто выбритый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 204,
+"term": "constantly",
+"ru": "постоянно",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 205,
+"term": "dark-skinned",
+"ru": "темнокожий",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 208,
+"term": "down-to-earth",
+"ru": "практичный, приземленный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 209,
+"term": "dyed",
+"ru": "крашеный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 210,
+"term": "expertly",
+"ru": "умело, мастерски, со знанием дела",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 212,
+"term": "fidget",
+"ru": "ерзать, нервничать",
+"pos": "v",
+"section": "1e",
+"db": []
+},
+{
+"row": 213,
+"term": "freckled",
+"ru": "веснушчатый, конопатый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 214,
+"term": "grumpy",
+"ru": "сердитый, сварливый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 215,
+"term": "hooked",
+"ru": "крючковатый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 216,
+"term": "hot-tempered",
+"ru": "вспыльчивый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 220,
+"term": "incredibly",
+"ru": "невероятно, неслыханно, неправдоподобно",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 221,
+"term": "marvellous",
+"ru": "изумительный",
+"pos": "adj",
+"section": "1e",
+"db": [
+"чудесный, удивительный"
+]
+},
+{
+"row": 223,
+"term": "neatly-combed",
+"ru": "аккуратно причесанный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 224,
+"term": "occasionally",
+"ru": "изредка, временами",
+"pos": "adv",
+"section": "1e",
+"db": []
+},
+{
+"row": 227,
+"term": "pale-skinned",
+"ru": "белокожий",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 228,
+"term": "permed",
+"ru": "кудрявый, завитой",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 230,
+"term": "petite",
+"ru": "маленький, крошечный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 231,
+"term": "piercing",
+"ru": "пронизывающий, пронзительный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 232,
+"term": "ponytail",
+"ru": "хвост",
+"pos": "n",
+"section": "1e",
+"db": []
+},
+{
+"row": 233,
+"term": "rosy",
+"ru": "румяный",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 235,
+"term": "sparkling",
+"ru": "сверкающий",
+"pos": "adj",
+"section": "1e",
+"db": [
+"газированный"
+]
+},
+{
+"row": 236,
+"term": "spiky",
+"ru": "стиль укладки волос с острыми прядями",
+"pos": "adj",
+"section": "1e",
+"db": [
+"колючий",
+"торчащие"
+]
+},
+{
+"row": 239,
+"term": "tanned",
+"ru": "загорелый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 240,
+"term": "tear-filled",
+"ru": "наполненный слезами",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 241,
+"term": "trustworthy",
+"ru": "надежный, заслуживающий доверия",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 243,
+"term": "wrinkled",
+"ru": "морщинистый",
+"pos": "adj",
+"section": "1e",
+"db": []
+},
+{
+"row": 245,
+"term": "light up",
+"ru": "засиять от счастья",
+"pos": "phr v",
+"section": "1e Phrasal verbs",
+"db": []
+},
+{
+"row": 246,
+"term": "be on the go",
+"ru": "быть занятым",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 247,
+"term": "feel down",
+"ru": "быть расстроенным, унылым",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 248,
+"term": "fold one's arms",
+"ru": "скрестить руки на груди",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 249,
+"term": "make up one's mind",
+"ru": "надумать, решить",
+"pos": "phr",
+"section": "1e Phrases",
+"db": []
+},
+{
+"row": 253,
+"term": "household name",
+"ru": "широко известная личность",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 254,
+"term": "integrated",
+"ru": "комплексный",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 255,
+"term": "migrant",
+"ru": "переселенец, мигрант",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 256,
+"term": "mixed-race",
+"ru": "люди смешанной расы",
+"pos": "adj",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 257,
+"term": "origin",
+"ru": "происхождение",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 258,
+"term": "racism",
+"ru": "расизм",
+"pos": "n",
+"section": "Culture Corner 1",
+"db": []
+},
+{
+"row": 261,
+"term": "be unheard of",
+"ru": "быть неизвестным",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 262,
+"term": "make up the majority",
+"ru": "составлять большинство",
+"pos": "phr",
+"section": "Culture Corner 1 Phrases",
+"db": []
+},
+{
+"row": 265,
+"term": "coal mine",
+"ru": "угольная шахта",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 266,
+"term": "cotton mill",
+"ru": "хлопкопрядильная фабрика",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 267,
+"term": "fairground",
+"ru": "ярмарочная площадь",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 268,
+"term": "firework display",
+"ru": "показ фейерверка",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 269,
+"term": "household",
+"ru": "семья, домочадцы, домашние",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 272,
+"term": "running water",
+"ru": "водопровод",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 273,
+"term": "servant",
+"ru": "слуга",
+"pos": "n",
+"section": "Across the Curriculum: History",
+"db": []
+},
+{
+"row": 277,
+"term": "council",
+"ru": "совет, орган местного самоуправления",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 281,
+"term": "limited",
+"ru": "ограниченный",
+"pos": "adj",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 283,
+"term": "preserve",
+"ru": "охранять, оберегать, хранить",
+"pos": "v",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 284,
+"term": "raw material",
+"ru": "сырье",
+"pos": "n",
+"section": "Going Green 1",
+"db": []
+},
+{
+"row": 290,
+"term": "filter out",
+"ru": "фильтровать, отсеивать",
+"pos": "phr v",
+"section": "Going Green 1 Phrasal verbs",
+"db": []
+},
+{
+"row": 292,
+"term": "be sick and tired",
+"ru": "надоесть до смерти",
+"pos": "phr",
+"section": "Going Green 1 Phrases",
+"db": [
+"устать от чего-либо"
+]
+},
+{
+"row": 294,
+"term": "take turns",
+"ru": "делать поочередно",
+"pos": "phr",
+"section": "Going Green 1 Phrases",
+"db": []
+}
+]

@@ -1,0 +1,1441 @@
+[
+{
+"row": 1810,
+"term": "archaeological",
+"ru": "археологический",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1811,
+"term": "battle",
+"ru": "битва",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1812,
+"term": "bay",
+"ru": "залив, бухта",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1814,
+"term": "canal",
+"ru": "водный канал",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1816,
+"term": "city state",
+"ru": "город-государство",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1818,
+"term": "craftsmanship",
+"ru": "мастерство, тонкая (искусная) работа",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1820,
+"term": "edge",
+"ru": "лезвие",
+"pos": "n",
+"section": "8a",
+"db": [
+"край"
+]
+},
+{
+"row": 1822,
+"term": "feat",
+"ru": "подвиг, мастерство, достижение",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1824,
+"term": "foot",
+"ru": "подножие",
+"pos": "n",
+"section": "8a",
+"db": [
+"стопа",
+"ступня"
+]
+},
+{
+"row": 1826,
+"term": "forecast",
+"ru": "прогнозировать, предсказывать",
+"pos": "v",
+"section": "8a",
+"db": []
+},
+{
+"row": 1829,
+"term": "gymnasium",
+"ru": "тренажерный зал",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1830,
+"term": "high priestess",
+"ru": "верховная жрица",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1831,
+"term": "honour",
+"ru": "почитать, чтить",
+"pos": "v",
+"section": "8a",
+"db": []
+},
+{
+"row": 1832,
+"term": "hot spring",
+"ru": "горячий источник, гейзер",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1833,
+"term": "inhabit",
+"ru": "населять",
+"pos": "v",
+"section": "8a",
+"db": []
+},
+{
+"row": 1834,
+"term": "inhabited",
+"ru": "населенный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1835,
+"term": "invader",
+"ru": "захватчик",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1837,
+"term": "known",
+"ru": "известный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1839,
+"term": "lost",
+"ru": "утраченный, пропавший, утерянный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1841,
+"term": "monk",
+"ru": "монах",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1842,
+"term": "mountain range",
+"ru": "горный хребет",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1845,
+"term": "mystic",
+"ru": "мистик",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1846,
+"term": "offering",
+"ru": "подношение",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1847,
+"term": "otherwise",
+"ru": "иначе",
+"pos": "adv",
+"section": "8a",
+"db": []
+},
+{
+"row": 1848,
+"term": "plain",
+"ru": "равнина",
+"pos": "n",
+"section": "8a",
+"db": [
+"однотонный",
+"простой",
+"простой, обыкновенный"
+]
+},
+{
+"row": 1852,
+"term": "preserved",
+"ru": "сохраненный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1853,
+"term": "property",
+"ru": "свойство",
+"pos": "n",
+"section": "8a",
+"db": [
+"имущество"
+]
+},
+{
+"row": 1854,
+"term": "remains",
+"ru": "останки, развалины, руины",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1856,
+"term": "residence",
+"ru": "резиденция",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1857,
+"term": "ruin",
+"ru": "руины",
+"pos": "n",
+"section": "8a",
+"db": [
+"уничтожать"
+]
+},
+{
+"row": 1859,
+"term": "spiritual",
+"ru": "духовный",
+"pos": "adj",
+"section": "8a",
+"db": []
+},
+{
+"row": 1863,
+"term": "strive",
+"ru": "прилагать усилия, стараться",
+"pos": "v",
+"section": "8a",
+"db": []
+},
+{
+"row": 1867,
+"term": "treasury",
+"ru": "сокровищница",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1869,
+"term": "victory",
+"ru": "победа",
+"pos": "n",
+"section": "8a",
+"db": []
+},
+{
+"row": 1872,
+"term": "worship",
+"ru": "поклоняться",
+"pos": "v",
+"section": "8a",
+"db": []
+},
+{
+"row": 1874,
+"term": "bring sth to life",
+"ru": "оживлять",
+"pos": "phr",
+"section": "8a Phrases",
+"db": []
+},
+{
+"row": 1875,
+"term": "air traffic control",
+"ru": "диспетчерская служба воздушного транспорта",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1877,
+"term": "baggage re-claim",
+"ru": "отдел выдачи багажа",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1878,
+"term": "board",
+"ru": "подниматься на борт",
+"pos": "v",
+"section": "8b",
+"db": [
+"доска",
+"доска (для сноуборда)",
+"садиться в самолет, на корабль"
+]
+},
+{
+"row": 1880,
+"term": "cabin crew",
+"ru": "экипаж самолета, бортпроводники",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1881,
+"term": "check-in",
+"ru": "регистрация",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1882,
+"term": "conveyor belt",
+"ru": "ленточный транспортер багажа",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1883,
+"term": "departures board",
+"ru": "доска информации о вылете, табло",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1885,
+"term": "duty free shop",
+"ru": "магазин беспошлинной торговли",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1886,
+"term": "expired",
+"ru": "просроченный, истекший",
+"pos": "adj",
+"section": "8b",
+"db": []
+},
+{
+"row": 1887,
+"term": "jet lag",
+"ru": "усталость от долгого перелета, чувство дискомфорта от перемены часового пояса",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1888,
+"term": "lounge",
+"ru": "зал ожидания в аэропорту",
+"pos": "n",
+"section": "8b",
+"db": [
+"комната отдыха"
+]
+},
+{
+"row": 1889,
+"term": "nap",
+"ru": "короткий сон днем",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1890,
+"term": "overhear",
+"ru": "подслушивать, нечаянно услышать",
+"pos": "v",
+"section": "8b",
+"db": []
+},
+{
+"row": 1893,
+"term": "stopover",
+"ru": "промежуточная остановка в пути",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1894,
+"term": "strike",
+"ru": "бастовать",
+"pos": "v",
+"section": "8b",
+"db": [
+"ударять, бить, нападать"
+]
+},
+{
+"row": 1895,
+"term": "take-off slot",
+"ru": "время вылета",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1896,
+"term": "visibility",
+"ru": "видимость",
+"pos": "n",
+"section": "8b",
+"db": []
+},
+{
+"row": 1897,
+"term": "squeeze past sb",
+"ru": "протискиваться",
+"pos": "phr",
+"section": "8b Phrases",
+"db": []
+},
+{
+"row": 1898,
+"term": "bowing",
+"ru": "поклон",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 1901,
+"term": "insurance",
+"ru": "страхование",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 1902,
+"term": "rate",
+"ru": "оценивать",
+"pos": "v",
+"section": "8c",
+"db": []
+},
+{
+"row": 1903,
+"term": "resort",
+"ru": "курорт",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 1904,
+"term": "vacancy",
+"ru": "незанятое место, свободное место",
+"pos": "n",
+"section": "8c",
+"db": []
+},
+{
+"row": 1905,
+"term": "take time off",
+"ru": "отдыхать",
+"pos": "phr",
+"section": "8c Phrases",
+"db": []
+},
+{
+"row": 1907,
+"term": "armpit",
+"ru": "подмышка",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1908,
+"term": "assume",
+"ru": "предполагать",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1909,
+"term": "attempt",
+"ru": "пытаться",
+"pos": "v",
+"section": "8d",
+"db": [
+"попытка"
+]
+},
+{
+"row": 1910,
+"term": "bend",
+"ru": "нагибаться, сгибаться",
+"pos": "v",
+"section": "8d",
+"db": [
+"изгиб"
+]
+},
+{
+"row": 1911,
+"term": "bind",
+"ru": "связывать",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1912,
+"term": "blizzard",
+"ru": "метель, буря, пурга",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1913,
+"term": "bolt",
+"ru": "молния",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1914,
+"term": "breeze",
+"ru": "легкий ветерок, бриз",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1915,
+"term": "clap",
+"ru": "хлопок",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1916,
+"term": "cord",
+"ru": "веревка, канат",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1917,
+"term": "distinct",
+"ru": "ясный, отчетливый",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1918,
+"term": "downpour",
+"ru": "ливень, проливной дождь",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1919,
+"term": "driven",
+"ru": "гонимый",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1924,
+"term": "fastened",
+"ru": "закрепленный, прикрепленный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1926,
+"term": "flake",
+"ru": "легкий или пушистый комок, хлопья",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1928,
+"term": "gale",
+"ru": "ураган, штормовой ветер",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1932,
+"term": "headstrong",
+"ru": "упрямый, своевольный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1935,
+"term": "latitude",
+"ru": "географическая широта",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1936,
+"term": "leap",
+"ru": "скачок, прыжок",
+"pos": "n",
+"section": "8d",
+"db": [
+"перепрыгивать",
+"прыгать, перепрыгивать (в горизонтальном направлении)"
+]
+},
+{
+"row": 1938,
+"term": "likewise",
+"ru": "подобно, также, аналогично",
+"pos": "adv",
+"section": "8d",
+"db": []
+},
+{
+"row": 1939,
+"term": "literary",
+"ru": "литературный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1940,
+"term": "loosen",
+"ru": "ослабить",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1941,
+"term": "method",
+"ru": "метод",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1943,
+"term": "overturn",
+"ru": "переворачиваться",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1944,
+"term": "particulars",
+"ru": "подробное описание",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1945,
+"term": "peg",
+"ru": "колышек",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1946,
+"term": "pompous",
+"ru": "напыщенный, высокопарный",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1948,
+"term": "proper",
+"ru": "правильный, должный",
+"pos": "adj",
+"section": "8d",
+"db": [
+"подходящий"
+]
+},
+{
+"row": 1950,
+"term": "satirical",
+"ru": "смешной, насмешливый",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1951,
+"term": "self-important",
+"ru": "важничающий, с большим самомнением, много о себе думающий",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1954,
+"term": "shrill",
+"ru": "пронзительный, громкий, визгливый",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1957,
+"term": "soundly",
+"ru": "хорошо, умело",
+"pos": "adv",
+"section": "8d",
+"db": []
+},
+{
+"row": 1958,
+"term": "split",
+"ru": "расщеплять, раскалывать",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1959,
+"term": "spy",
+"ru": "замечать",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1961,
+"term": "suffice",
+"ru": "удовлетворять, быть достаточным",
+"pos": "v",
+"section": "8d",
+"db": []
+},
+{
+"row": 1962,
+"term": "thigh",
+"ru": "бедро",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1964,
+"term": "tide",
+"ru": "течение",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1965,
+"term": "uneasiness",
+"ru": "неудобство, дискомфорт",
+"pos": "n",
+"section": "8d",
+"db": []
+},
+{
+"row": 1969,
+"term": "well-intentioned",
+"ru": "благожелательный, с добрыми намерениями",
+"pos": "adj",
+"section": "8d",
+"db": []
+},
+{
+"row": 1970,
+"term": "become of",
+"ru": "случаться, становиться",
+"pos": "phr v",
+"section": "8d Phrasal verbs",
+"db": []
+},
+{
+"row": 1971,
+"term": "get clear of",
+"ru": "отделаться, разделаться",
+"pos": "phr v",
+"section": "8d Phrasal verbs",
+"db": []
+},
+{
+"row": 1972,
+"term": "get loose",
+"ru": "освободиться, вырваться на свободу",
+"pos": "phr",
+"section": "8d Phrasal verbs",
+"db": []
+},
+{
+"row": 1973,
+"term": "get soaking wet",
+"ru": "промокнуть",
+"pos": "phr",
+"section": "8d Phrasal verbs",
+"db": []
+},
+{
+"row": 1974,
+"term": "wrench out",
+"ru": "дергать, рвать, вырывать",
+"pos": "phr v",
+"section": "8d Phrasal verbs",
+"db": []
+},
+{
+"row": 1975,
+"term": "as fortune directs you",
+"ru": "как угодно судьбе",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1976,
+"term": "at length",
+"ru": "наконец, в конце концов",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1977,
+"term": "be in the utmost astonishment",
+"ru": "быть пораженным, удивленным",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1978,
+"term": "by way of admiration",
+"ru": "в восхищении",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1979,
+"term": "run back in fright",
+"ru": "отступать, убегать",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1980,
+"term": "trust yourself to the mercy of",
+"ru": "доверить себя на милость кого-либо",
+"pos": "phr",
+"section": "8d Phrases",
+"db": []
+},
+{
+"row": 1981,
+"term": "blazing",
+"ru": "полыхающий",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 1983,
+"term": "chirp",
+"ru": "чирикать, щебетать",
+"pos": "v",
+"section": "8e",
+"db": []
+},
+{
+"row": 1984,
+"term": "cricket",
+"ru": "сверчок",
+"pos": "n",
+"section": "8e",
+"db": [
+"крикет"
+]
+},
+{
+"row": 1985,
+"term": "crunch",
+"ru": "хруст, треск",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 1986,
+"term": "currently",
+"ru": "теперь, в настоящий момент",
+"pos": "adv",
+"section": "8e",
+"db": []
+},
+{
+"row": 1987,
+"term": "curved",
+"ru": "закрученный, закругленный",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 1988,
+"term": "dense",
+"ru": "густой, плотный",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 1989,
+"term": "dock",
+"ru": "док, причал",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 1992,
+"term": "leisurely",
+"ru": "неспешно",
+"pos": "adv",
+"section": "8e",
+"db": []
+},
+{
+"row": 1993,
+"term": "lush",
+"ru": "покрытый пышной растительностью",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 1994,
+"term": "marshmallow",
+"ru": "зефир",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 1995,
+"term": "orchard",
+"ru": "фруктовый сад",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 1996,
+"term": "pace",
+"ru": "шаг, походка",
+"pos": "n",
+"section": "8e",
+"db": [
+"скорость"
+]
+},
+{
+"row": 1998,
+"term": "roast",
+"ru": "жарить, поджаривать",
+"pos": "v",
+"section": "8e",
+"db": [
+"жареный",
+"зажаренный, запечённый",
+"запекать",
+"запекать на огне"
+]
+},
+{
+"row": 1999,
+"term": "scent",
+"ru": "аромат",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2000,
+"term": "shady",
+"ru": "тенистый",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 2002,
+"term": "struck",
+"ru": "пораженный, впечатленный",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 2003,
+"term": "stunningly",
+"ru": "потрясающе",
+"pos": "adv",
+"section": "8e",
+"db": []
+},
+{
+"row": 2004,
+"term": "supplement",
+"ru": "добавка, дополнение",
+"pos": "n",
+"section": "8e",
+"db": []
+},
+{
+"row": 2005,
+"term": "trickling",
+"ru": "текущий, стекающий",
+"pos": "adj",
+"section": "8e",
+"db": []
+},
+{
+"row": 2007,
+"term": "pull up",
+"ru": "останавливаться, причаливать",
+"pos": "phr v",
+"section": "8e Phrasal verbs",
+"db": []
+},
+{
+"row": 2008,
+"term": "beforehand",
+"ru": "заблаговременно",
+"pos": "adv",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2009,
+"term": "burp",
+"ru": "рыгать",
+"pos": "v",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2010,
+"term": "convention",
+"ru": "собрание, съезд",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2011,
+"term": "disrespectful",
+"ru": "неуважительный",
+"pos": "adj",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2012,
+"term": "equality",
+"ru": "равенство, равноправие",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2013,
+"term": "eye contact",
+"ru": "зрительный контакт",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2014,
+"term": "gross",
+"ru": "грубый, вульгарный",
+"pos": "adj",
+"section": "Culture Corner 8",
+"db": [
+"омерзительный, отвратительный"
+]
+},
+{
+"row": 2016,
+"term": "maintain",
+"ru": "поддерживать, сохранять",
+"pos": "v",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2018,
+"term": "punctuality",
+"ru": "пунктуальность",
+"pos": "n",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2020,
+"term": "tip",
+"ru": "оставлять на чай",
+"pos": "v",
+"section": "Culture Corner 8",
+"db": [
+"верхушка, кончик",
+"подсказка, совет"
+]
+},
+{
+"row": 2021,
+"term": "valued",
+"ru": "ценный",
+"pos": "adj",
+"section": "Culture Corner 8",
+"db": []
+},
+{
+"row": 2023,
+"term": "cut ahead",
+"ru": "опережать",
+"pos": "phr v",
+"section": "Culture Corner 8 Phrasal verbs",
+"db": []
+},
+{
+"row": 2024,
+"term": "the done thing",
+"ru": "принятая (традициями) вещь",
+"pos": "phr",
+"section": "Culture Corner 8 Phrases",
+"db": []
+},
+{
+"row": 2025,
+"term": "art establishment",
+"ru": "влиятельные круги в области искусств",
+"pos": "n",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2027,
+"term": "comforting",
+"ru": "успокаивающий",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2031,
+"term": "depiction",
+"ru": "отображение, изображение",
+"pos": "n",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2032,
+"term": "emerging",
+"ru": "восходящий, становящийся известным",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2036,
+"term": "Impressionism",
+"ru": "импрессионизм",
+"pos": "n",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2037,
+"term": "legacy",
+"ru": "наследие",
+"pos": "n",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2039,
+"term": "multiple",
+"ru": "разнообразный",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2040,
+"term": "perspective",
+"ru": "перспектива",
+"pos": "n",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2042,
+"term": "prosperous",
+"ru": "богатый, состоятельный",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2043,
+"term": "revolutionise",
+"ru": "менять, производить коренные изменения",
+"pos": "v",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2045,
+"term": "shifting",
+"ru": "непостоянный, меняющийся, движущийся",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2046,
+"term": "vibrant",
+"ru": "энергичный, живой",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2047,
+"term": "visionary",
+"ru": "фантастический, воображаемый, нереальный",
+"pos": "adj",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2048,
+"term": "widely",
+"ru": "широко",
+"pos": "adv",
+"section": "Across the Curriculum: Art & Design",
+"db": []
+},
+{
+"row": 2049,
+"term": "bridge the gap",
+"ru": "заполнять промежуток",
+"pos": "phr",
+"section": "Across the Curriculum: Art & Design Phrases",
+"db": []
+},
+{
+"row": 2050,
+"term": "look at sth in a new light",
+"ru": "увидеть в новом свете",
+"pos": "phr",
+"section": "Across the Curriculum: Art & Design Phrases",
+"db": []
+},
+{
+"row": 2051,
+"term": "take by storm",
+"ru": "завоевывать, покорять",
+"pos": "phr",
+"section": "Across the Curriculum: Art & Design Phrases",
+"db": []
+},
+{
+"row": 2053,
+"term": "damp",
+"ru": "влажный",
+"pos": "adj",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2054,
+"term": "excavation",
+"ru": "раскопки",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2055,
+"term": "feature",
+"ru": "показывать",
+"pos": "v",
+"section": "Going Green 8",
+"db": [
+"особенность",
+"характеристика, особенность"
+]
+},
+{
+"row": 2059,
+"term": "gothic",
+"ru": "готический",
+"pos": "adj",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2060,
+"term": "heritage site",
+"ru": "место, представляющее большую ценность",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2061,
+"term": "legitimately",
+"ru": "законно",
+"pos": "adv",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2062,
+"term": "looting",
+"ru": "грабеж, мародерство",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2063,
+"term": "monastery",
+"ru": "монастырь",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2064,
+"term": "officially",
+"ru": "официально",
+"pos": "adv",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2066,
+"term": "Renaissance",
+"ru": "ренессанс",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2067,
+"term": "sculpt",
+"ru": "ваять, лепить",
+"pos": "v",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2069,
+"term": "stronghold",
+"ru": "крепость",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+},
+{
+"row": 2070,
+"term": "value",
+"ru": "ценность",
+"pos": "n",
+"section": "Going Green 8",
+"db": []
+}
+]

@@ -1,0 +1,1686 @@
+[
+{
+"row": 824,
+"term": "agonising",
+"ru": "мучительный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 826,
+"term": "ascent",
+"ru": "восхождение, подъем",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 828,
+"term": "bold",
+"ru": "храбрый, смелый",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 832,
+"term": "collarbone",
+"ru": "ключица",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 833,
+"term": "conquer",
+"ru": "преодолевать, одолевать",
+"pos": "v",
+"section": "4a",
+"db": [
+"завоевывать"
+]
+},
+{
+"row": 835,
+"term": "crippled",
+"ru": "покалеченный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 836,
+"term": "cure",
+"ru": "вылечить",
+"pos": "v",
+"section": "4a",
+"db": []
+},
+{
+"row": 837,
+"term": "descent",
+"ru": "спуск",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 841,
+"term": "excruciating",
+"ru": "мучительный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 842,
+"term": "fracture",
+"ru": "трещина, разлом, пролом",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 843,
+"term": "frostbitten",
+"ru": "обмороженный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 844,
+"term": "harsh",
+"ru": "резкий",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 845,
+"term": "heel",
+"ru": "пятка",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 846,
+"term": "hip",
+"ru": "бедро",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 848,
+"term": "hurtful",
+"ru": "болезненный",
+"pos": "adj",
+"section": "4a",
+"db": [
+"обидный"
+]
+},
+{
+"row": 849,
+"term": "hypothermia",
+"ru": "переохлаждение",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 852,
+"term": "internal",
+"ru": "внутренний, душевный",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 853,
+"term": "irresistible",
+"ru": "неотразимый, непреодолимый",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 854,
+"term": "miraculously",
+"ru": "чудесным образом",
+"pos": "adv",
+"section": "4a",
+"db": []
+},
+{
+"row": 855,
+"term": "mountaineer",
+"ru": "альпинист",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 857,
+"term": "nagging",
+"ru": "надоедливый, противный, ворчливый",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 858,
+"term": "nail",
+"ru": "ноготь",
+"pos": "n",
+"section": "4a",
+"db": [
+"гвоздь"
+]
+},
+{
+"row": 861,
+"term": "path",
+"ru": "тропинка, дорожка",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 863,
+"term": "pitch black",
+"ru": "черный, как смоль",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 866,
+"term": "severe",
+"ru": "сильный",
+"pos": "adj",
+"section": "4a",
+"db": [
+"серьезный"
+]
+},
+{
+"row": 867,
+"term": "shin",
+"ru": "голень",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 873,
+"term": "stiff",
+"ru": "одеревенелый, окостеневший",
+"pos": "adj",
+"section": "4a",
+"db": [
+"упругий"
+]
+},
+{
+"row": 876,
+"term": "summit",
+"ru": "вершина",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 877,
+"term": "supposedly",
+"ru": "возможно, якобы, предположительно",
+"pos": "adv",
+"section": "4a",
+"db": []
+},
+{
+"row": 878,
+"term": "swollen",
+"ru": "распухший, опухший",
+"pos": "adj",
+"section": "4a",
+"db": []
+},
+{
+"row": 883,
+"term": "unconscious",
+"ru": "бессознательный",
+"pos": "adj",
+"section": "4a",
+"db": [
+"без сознания"
+]
+},
+{
+"row": 884,
+"term": "void",
+"ru": "пустота",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 886,
+"term": "willpower",
+"ru": "воля",
+"pos": "n",
+"section": "4a",
+"db": []
+},
+{
+"row": 889,
+"term": "against all odds",
+"ru": "несмотря ни на что",
+"pos": "phr",
+"section": "4a Phrases",
+"db": []
+},
+{
+"row": 890,
+"term": "hold on to",
+"ru": "держаться за",
+"pos": "phr",
+"section": "4a Phrases",
+"db": []
+},
+{
+"row": 891,
+"term": "narrow escape",
+"ru": "быть на волосок от гибели",
+"pos": "phr",
+"section": "4a Phrases",
+"db": []
+},
+{
+"row": 893,
+"term": "antibiotics",
+"ru": "антибиотики",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 895,
+"term": "blocked",
+"ru": "заложенный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 896,
+"term": "blow",
+"ru": "прочищать нос, сморкаться",
+"pos": "v",
+"section": "4b",
+"db": [
+"дуть"
+]
+},
+{
+"row": 897,
+"term": "bug",
+"ru": "вирус",
+"pos": "n",
+"section": "4b",
+"db": [
+"докучать, надоедать",
+"насекомое"
+]
+},
+{
+"row": 899,
+"term": "chickenpox",
+"ru": "ветряная оспа, ветрянка",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 900,
+"term": "contagious",
+"ru": "заразный, инфекционный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 903,
+"term": "dull",
+"ru": "тупая, ноющая",
+"pos": "adj",
+"section": "4b",
+"db": [
+"скучный",
+"унылый; скучный; бестолковый"
+]
+},
+{
+"row": 906,
+"term": "hacking",
+"ru": "сухой, отрывистый",
+"pos": "adj",
+"section": "4b",
+"db": [
+"взлом"
+]
+},
+{
+"row": 907,
+"term": "hay fever",
+"ru": "сенная лихорадка, аллергия на цветочную пыльцу",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 908,
+"term": "heart attack",
+"ru": "сердечный приступ",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 909,
+"term": "hoarse",
+"ru": "хриплый, осипший",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 910,
+"term": "infection",
+"ru": "инфекция",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 914,
+"term": "rash",
+"ru": "сыпь",
+"pos": "n",
+"section": "4b",
+"db": []
+},
+{
+"row": 916,
+"term": "runny",
+"ru": "мокрый, сопливый",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 917,
+"term": "slight",
+"ru": "легкий",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 920,
+"term": "splitting",
+"ru": "сильный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 921,
+"term": "spot",
+"ru": "прыщик",
+"pos": "n",
+"section": "4b",
+"db": [
+"замечать",
+"замечать, определять",
+"место",
+"обнаруживать, обозначать",
+"обнаруживать, определять местонахождение"
+]
+},
+{
+"row": 922,
+"term": "streaming",
+"ru": "сильный",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 924,
+"term": "throbbing",
+"ru": "пульсирующий",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 925,
+"term": "thumping",
+"ru": "сильный, стучащий",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 926,
+"term": "tickly",
+"ru": "щекочущий",
+"pos": "adj",
+"section": "4b",
+"db": []
+},
+{
+"row": 928,
+"term": "vomit",
+"ru": "тошнить, рвать",
+"pos": "v",
+"section": "4b",
+"db": []
+},
+{
+"row": 929,
+"term": "wheeze",
+"ru": "сопеть, хрипеть",
+"pos": "v",
+"section": "4b",
+"db": []
+},
+{
+"row": 932,
+"term": "abandon",
+"ru": "покидать",
+"pos": "v",
+"section": "4c",
+"db": []
+},
+{
+"row": 933,
+"term": "arson",
+"ru": "поджог",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 935,
+"term": "broadband Internet connection",
+"ru": "высокоскоростной Интернет",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 936,
+"term": "cast",
+"ru": "гипс",
+"pos": "n",
+"section": "4c",
+"db": [
+"актерский состав",
+"актёрский состав",
+"распределение ролей",
+"труппа, актерский состав"
+]
+},
+{
+"row": 937,
+"term": "cinema complex",
+"ru": "кинокомплекс",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 939,
+"term": "debris",
+"ru": "развалины",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 942,
+"term": "identity",
+"ru": "личность",
+"pos": "n",
+"section": "4c",
+"db": [
+"зд. имя"
+]
+},
+{
+"row": 944,
+"term": "lawn",
+"ru": "луг, лужайка",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 945,
+"term": "link",
+"ru": "соединяться, соединять",
+"pos": "v",
+"section": "4c",
+"db": [
+"ссылка"
+]
+},
+{
+"row": 949,
+"term": "observe",
+"ru": "наблюдать, замечать",
+"pos": "v",
+"section": "4c",
+"db": []
+},
+{
+"row": 950,
+"term": "operation",
+"ru": "операция",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 953,
+"term": "sense",
+"ru": "чувствовать",
+"pos": "v",
+"section": "4c",
+"db": [
+"чутьё"
+]
+},
+{
+"row": 954,
+"term": "shoot",
+"ru": "стрелять",
+"pos": "v",
+"section": "4c",
+"db": [
+"снимать фильм"
+]
+},
+{
+"row": 958,
+"term": "tow truck",
+"ru": "эвакуатор, машина техпомощи",
+"pos": "n",
+"section": "4c",
+"db": []
+},
+{
+"row": 962,
+"term": "about",
+"ru": "около, рядом",
+"pos": "adv",
+"section": "4d",
+"db": []
+},
+{
+"row": 965,
+"term": "be admitted",
+"ru": "быть допущенным",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 966,
+"term": "burst",
+"ru": "импульс, порыв, пулеметная очередь",
+"pos": "n",
+"section": "4d",
+"db": [
+"лопать(ся)"
+]
+},
+{
+"row": 971,
+"term": "emerge",
+"ru": "появляться, показываться, возникать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 973,
+"term": "extent",
+"ru": "объем, протяжение, размер, пространство",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 976,
+"term": "glimpse",
+"ru": "мимолетный взгляд",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 977,
+"term": "grope",
+"ru": "идти наощупь",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 978,
+"term": "guide",
+"ru": "показывать путь, проводить, вести",
+"pos": "v",
+"section": "4d",
+"db": [
+"гид",
+"гид, экскурсовод"
+]
+},
+{
+"row": 979,
+"term": "hail",
+"ru": "окликать",
+"pos": "v",
+"section": "4d",
+"db": [
+"град"
+]
+},
+{
+"row": 982,
+"term": "labour",
+"ru": "трудиться, работать",
+"pos": "v",
+"section": "4d",
+"db": []
+},
+{
+"row": 985,
+"term": "row",
+"ru": "грести",
+"pos": "v",
+"section": "4d",
+"db": [
+"ряд"
+]
+},
+{
+"row": 987,
+"term": "speck",
+"ru": "пятнышко, крупинка",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 988,
+"term": "stretch",
+"ru": "протяжение, отрезок",
+"pos": "n",
+"section": "4d",
+"db": [
+"участок, полоса"
+]
+},
+{
+"row": 990,
+"term": "string",
+"ru": "натягивать",
+"pos": "v",
+"section": "4d",
+"db": [
+"веревка",
+"нитка, шнурок"
+]
+},
+{
+"row": 991,
+"term": "stuff",
+"ru": "вещи",
+"pos": "n",
+"section": "4d",
+"db": [
+"набивать",
+"оборудование, оснастка"
+]
+},
+{
+"row": 994,
+"term": "wasting illness",
+"ru": "изнурительная болезнь",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 997,
+"term": "youngster",
+"ru": "подросток, молодой человек",
+"pos": "n",
+"section": "4d",
+"db": []
+},
+{
+"row": 998,
+"term": "get about",
+"ru": "начинать (вы)ходить после болезни",
+"pos": "phr v",
+"section": "4d Phrasal verbs",
+"db": []
+},
+{
+"row": 999,
+"term": "put in",
+"ru": "добавлять",
+"pos": "phr v",
+"section": "4d Phrasal verbs",
+"db": []
+},
+{
+"row": 1000,
+"term": "shake off",
+"ru": "избавляться",
+"pos": "phr v",
+"section": "4d Phrasal verbs",
+"db": []
+},
+{
+"row": 1001,
+"term": "track down",
+"ru": "выслеживать",
+"pos": "phr v",
+"section": "4d Phrasal verbs",
+"db": []
+},
+{
+"row": 1002,
+"term": "at once",
+"ru": "немедленно, сразу же",
+"pos": "phr",
+"section": "4d Phrases",
+"db": []
+},
+{
+"row": 1003,
+"term": "break the good news",
+"ru": "сообщать хорошие новости",
+"pos": "phr",
+"section": "4d Phrases",
+"db": []
+},
+{
+"row": 1004,
+"term": "not have the least doubt",
+"ru": "быть совершенно уверенным в чем-либо",
+"pos": "phr",
+"section": "4d Phrases",
+"db": []
+},
+{
+"row": 1005,
+"term": "accuracy",
+"ru": "точность",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1006,
+"term": "airlift",
+"ru": "перевозить пассажиров по воздуху",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1012,
+"term": "chopper",
+"ru": "вертолет",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1013,
+"term": "coastguard",
+"ru": "береговая охрана",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1014,
+"term": "consequence",
+"ru": "последствие",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1017,
+"term": "dash",
+"ru": "стремительно двигаться куда-либо",
+"pos": "v",
+"section": "4e",
+"db": [
+"мчаться, нестись"
+]
+},
+{
+"row": 1018,
+"term": "delight",
+"ru": "восторг",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1019,
+"term": "distress call",
+"ru": "сигнал о помощи",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1020,
+"term": "eternity",
+"ru": "вечность",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1021,
+"term": "evaluate",
+"ru": "оценивать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1022,
+"term": "exclaim",
+"ru": "восклицать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1023,
+"term": "freighter",
+"ru": "грузовое транспортное судно",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1024,
+"term": "frustrate",
+"ru": "расстраивать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1025,
+"term": "giggle",
+"ru": "хихикать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1026,
+"term": "gobble",
+"ru": "есть",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1027,
+"term": "gratefully",
+"ru": "благодарно",
+"pos": "adv",
+"section": "4e",
+"db": []
+},
+{
+"row": 1029,
+"term": "gust",
+"ru": "порыв ветра",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1030,
+"term": "heartbroken",
+"ru": "убитый горем",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1031,
+"term": "hover",
+"ru": "парить",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1033,
+"term": "lark",
+"ru": "жаворонок",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1036,
+"term": "miraculous",
+"ru": "чудесный, удивительный",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1038,
+"term": "motionless",
+"ru": "обездвиженный",
+"pos": "adj",
+"section": "4e",
+"db": [
+"неподвижный"
+]
+},
+{
+"row": 1039,
+"term": "munch",
+"ru": "жевать, чавкать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1041,
+"term": "plotline",
+"ru": "сюжетная линия",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1043,
+"term": "refuel",
+"ru": "дозаправиться, пополнить запасы топлива",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1045,
+"term": "rescue mission",
+"ru": "миссия спасения",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1046,
+"term": "rescue unit",
+"ru": "спасательная группа, спасательный отряд",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1048,
+"term": "rock",
+"ru": "качаться",
+"pos": "v",
+"section": "4e",
+"db": [
+"рок",
+"скала"
+]
+},
+{
+"row": 1049,
+"term": "screech",
+"ru": "издавать визжащий звук",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1050,
+"term": "sequence",
+"ru": "последовательность",
+"pos": "n",
+"section": "4e",
+"db": []
+},
+{
+"row": 1053,
+"term": "sinking",
+"ru": "тонущий",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1055,
+"term": "snap",
+"ru": "ломаться",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1056,
+"term": "snatch",
+"ru": "схватить, ухватить",
+"pos": "v",
+"section": "4e",
+"db": [
+"хватать"
+]
+},
+{
+"row": 1058,
+"term": "stride",
+"ru": "идти широким шагом",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1059,
+"term": "stumble",
+"ru": "спотыкаться",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1061,
+"term": "throb",
+"ru": "стучать, пульсировать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1062,
+"term": "thump",
+"ru": "глухо стучать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1063,
+"term": "thunder",
+"ru": "ворваться с грохотом",
+"pos": "v",
+"section": "4e",
+"db": [
+"гром"
+]
+},
+{
+"row": 1065,
+"term": "trapped",
+"ru": "захваченный, в ловушке",
+"pos": "adj",
+"section": "4e",
+"db": []
+},
+{
+"row": 1067,
+"term": "wail",
+"ru": "стонать, причитать",
+"pos": "v",
+"section": "4e",
+"db": []
+},
+{
+"row": 1068,
+"term": "yell",
+"ru": "вопить, визжать",
+"pos": "v",
+"section": "4e",
+"db": [
+"кричать"
+]
+},
+{
+"row": 1069,
+"term": "as happy as a lark",
+"ru": "веселый, жизнерадостный",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1070,
+"term": "as plain as day",
+"ru": "простой, очевидный",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1071,
+"term": "as quick as a flash",
+"ru": "очень быстрый, как молния",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1072,
+"term": "as sick as a dog",
+"ru": "плохо себя чувствовать",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1073,
+"term": "as white as a sheet",
+"ru": "белый как лист; бледный",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1074,
+"term": "catch sb's eye",
+"ru": "привлекать чье-либо внимание",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1075,
+"term": "die to meet sb",
+"ru": "очень хотеть с кем-то увидеться",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1076,
+"term": "frozen with fear",
+"ru": "замереть от страха",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1077,
+"term": "gasp for breath",
+"ru": "хватать ртом воздух",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1078,
+"term": "go like clockwork",
+"ru": "работать, как часы",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1079,
+"term": "have a memory like a sieve",
+"ru": "иметь девичью память",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1080,
+"term": "in recognition of",
+"ru": "в знак признания, признательности",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1081,
+"term": "leap into action",
+"ru": "быстро начать делать что-либо",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1082,
+"term": "long face",
+"ru": "унылое, мрачное лицо",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1083,
+"term": "lose consciousness",
+"ru": "потерять сознание",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1085,
+"term": "run aground",
+"ru": "сесть на мель",
+"pos": "phr",
+"section": "4e Phrases",
+"db": []
+},
+{
+"row": 1087,
+"term": "barrack",
+"ru": "казарма",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1089,
+"term": "broom",
+"ru": "метла",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1091,
+"term": "consult",
+"ru": "консультироваться",
+"pos": "v",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1093,
+"term": "dedicate",
+"ru": "посвящать, отдавать много времени на что-то",
+"pos": "v",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1096,
+"term": "filth",
+"ru": "грязь",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1097,
+"term": "issue",
+"ru": "проблема",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1100,
+"term": "literally",
+"ru": "буквально, дословно",
+"pos": "adv",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1101,
+"term": "medical supplies",
+"ru": "медикаменты; медицинское оборудование",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1102,
+"term": "rotten",
+"ru": "прогнивший",
+"pos": "adj",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1103,
+"term": "scrubbing brush",
+"ru": "жесткая щетка",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1104,
+"term": "sewage",
+"ru": "нечистоты",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1105,
+"term": "sponge",
+"ru": "губка",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1107,
+"term": "supplies",
+"ru": "оборудование",
+"pos": "n",
+"section": "Culture Corner 4",
+"db": [
+"припасы, продовольствие, провиант"
+]
+},
+{
+"row": 1108,
+"term": "unsanitary",
+"ru": "антисанитарный",
+"pos": "adj",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1109,
+"term": "unventilated",
+"ru": "непроветриваемый",
+"pos": "adj",
+"section": "Culture Corner 4",
+"db": []
+},
+{
+"row": 1111,
+"term": "around the clock",
+"ru": "круглые сутки",
+"pos": "phr",
+"section": "Culture Corner 4 Phrases",
+"db": []
+},
+{
+"row": 1112,
+"term": "astonishingly",
+"ru": "удивительно",
+"pos": "adv",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1113,
+"term": "blaze",
+"ru": "пламя",
+"pos": "n",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1115,
+"term": "commemorate",
+"ru": "почтить память",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1116,
+"term": "demolish",
+"ru": "сносить, разрушать",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1118,
+"term": "ember",
+"ru": "уголь",
+"pos": "n",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1119,
+"term": "engulf",
+"ru": "поглощать, захватывать",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1120,
+"term": "extinguish",
+"ru": "гасить, тушить",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1121,
+"term": "fierce",
+"ru": "ожесточенный, дикий",
+"pos": "adj",
+"section": "Across the curriculum: History",
+"db": [
+"жестокий, лютый"
+]
+},
+{
+"row": 1122,
+"term": "ignite",
+"ru": "зажигать, запаливать",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1123,
+"term": "oven",
+"ru": "печь",
+"pos": "n",
+"section": "Across the curriculum: History",
+"db": [
+"духовка"
+]
+},
+{
+"row": 1124,
+"term": "overcrowded",
+"ru": "переполненный",
+"pos": "adj",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1125,
+"term": "rage",
+"ru": "бушевать",
+"pos": "v",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1126,
+"term": "spark",
+"ru": "искра",
+"pos": "n",
+"section": "Across the curriculum: History",
+"db": []
+},
+{
+"row": 1129,
+"term": "die down",
+"ru": "затихать, утихать",
+"pos": "phr v",
+"section": "Across the curriculum: History Phrasal verbs",
+"db": []
+},
+{
+"row": 1130,
+"term": "bone dry",
+"ru": "абсолютно сухой",
+"pos": "phr",
+"section": "Across the curriculum: History Phrases",
+"db": []
+},
+{
+"row": 1131,
+"term": "on fire",
+"ru": "в огне",
+"pos": "phr",
+"section": "Across the curriculum: History Phrases",
+"db": []
+},
+{
+"row": 1132,
+"term": "pay dearly",
+"ru": "дорого платить за что-то; расплачиваться",
+"pos": "phr",
+"section": "Across the curriculum: History Phrases",
+"db": []
+},
+{
+"row": 1135,
+"term": "clippings",
+"ru": "обрезки",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1138,
+"term": "entangle",
+"ru": "запутывать",
+"pos": "v",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1140,
+"term": "excess",
+"ru": "избыток, излишек",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1143,
+"term": "hose",
+"ru": "поливать из шланга",
+"pos": "v",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1144,
+"term": "hosepipe",
+"ru": "шланг",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1148,
+"term": "restore",
+"ru": "восстанавливать",
+"pos": "v",
+"section": "Going Green 4",
+"db": [
+"реставрировать"
+]
+},
+{
+"row": 1149,
+"term": "runoff",
+"ru": "сточные воды",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1151,
+"term": "sprinkler",
+"ru": "разбрызгиватель",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1152,
+"term": "storm drain",
+"ru": "ливневый дренаж",
+"pos": "n",
+"section": "Going Green 4",
+"db": []
+},
+{
+"row": 1153,
+"term": "stream",
+"ru": "поток",
+"pos": "n",
+"section": "Going Green 4",
+"db": [
+"ручей",
+"стримить"
+]
+},
+{
+"row": 1156,
+"term": "waterway",
+"ru": "водный путь",
+"pos": "n",
+"section": "Going Green 4",
+"db": [
+"судоходный канал"
+]
+},
+{
+"row": 1158,
+"term": "dispose of",
+"ru": "избавляться, выбрасывать",
+"pos": "phr v",
+"section": "Going Green 4 Phrasal verbs",
+"db": []
+},
+{
+"row": 1159,
+"term": "spell bad news",
+"ru": "означать плохие новости",
+"pos": "phr",
+"section": "Going Green 4 Phrases",
+"db": []
+}
+]

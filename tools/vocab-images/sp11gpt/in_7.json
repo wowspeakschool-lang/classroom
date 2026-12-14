@@ -1,0 +1,1025 @@
+[
+{
+"row": 1615,
+"term": "banish",
+"ru": "изгонять, выгонять",
+"pos": "v",
+"section": "7a",
+"db": []
+},
+{
+"row": 1616,
+"term": "candidate",
+"ru": "кандидат",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1618,
+"term": "congress",
+"ru": "конгресс",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1620,
+"term": "defeat",
+"ru": "побеждать",
+"pos": "v",
+"section": "7a",
+"db": [
+"нанести поражение"
+]
+},
+{
+"row": 1622,
+"term": "failing",
+"ru": "недостаток",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1623,
+"term": "failure",
+"ru": "провал, неудача",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1626,
+"term": "hopeless",
+"ru": "безнадежный",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1627,
+"term": "initially",
+"ru": "с самого начала, первоначально",
+"pos": "adv",
+"section": "7a",
+"db": []
+},
+{
+"row": 1628,
+"term": "insurmountable",
+"ru": "непреодолимый",
+"pos": "adj",
+"section": "7a",
+"db": []
+},
+{
+"row": 1629,
+"term": "long",
+"ru": "страстно желать, стремиться к чему-либо",
+"pos": "v",
+"section": "7a",
+"db": [
+"длинный"
+]
+},
+{
+"row": 1632,
+"term": "perseverance",
+"ru": "упорство, настойчивость",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1633,
+"term": "perspiration",
+"ru": "потение, выделение пота",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1637,
+"term": "self-doubt",
+"ru": "неуверенность в себе",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1639,
+"term": "symphony",
+"ru": "симфония",
+"pos": "n",
+"section": "7a",
+"db": []
+},
+{
+"row": 1640,
+"term": "come up against",
+"ru": "сталкиваться с",
+"pos": "phr v",
+"section": "7a Phrasal verbs",
+"db": []
+},
+{
+"row": 1641,
+"term": "end in",
+"ru": "приводить к, оканчиваться",
+"pos": "phr v",
+"section": "7a Phrasal verbs",
+"db": []
+},
+{
+"row": 1642,
+"term": "run for",
+"ru": "выставлять свою кандидатуру на выборах, баллотироваться",
+"pos": "phr v",
+"section": "7a Phrasal verbs",
+"db": []
+},
+{
+"row": 1643,
+"term": "a dream come true",
+"ru": "осуществление мечты",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1644,
+"term": "dash one's hopes",
+"ru": "разбить чьи-либо надежды",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1645,
+"term": "get one's hopes up",
+"ru": "питать надежды, обнадеживаться",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1646,
+"term": "give up hope",
+"ru": "потерять надежду",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1647,
+"term": "have high hopes of",
+"ru": "возлагать большие надежды на",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1648,
+"term": "in the hope that",
+"ru": "в надежде, что",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1649,
+"term": "pin one's hopes on",
+"ru": "возлагать надежды на кого-либо",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1650,
+"term": "take steps",
+"ru": "предпринимать шаги, попытки",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1651,
+"term": "take things as they come",
+"ru": "принимать как есть",
+"pos": "phr",
+"section": "7a Phrases",
+"db": []
+},
+{
+"row": 1652,
+"term": "apprenticeship",
+"ru": "период обучения",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1656,
+"term": "course",
+"ru": "курс",
+"pos": "n",
+"section": "7b",
+"db": [
+"блюдо (часть обеда)",
+"скаковой круг, поле"
+]
+},
+{
+"row": 1658,
+"term": "enrol",
+"ru": "зачислять в учебное заведение/на курсы",
+"pos": "v",
+"section": "7b",
+"db": []
+},
+{
+"row": 1661,
+"term": "flatmate",
+"ru": "сосед по комнате",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1663,
+"term": "grant",
+"ru": "стипендия",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1665,
+"term": "lesson",
+"ru": "урок",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1670,
+"term": "prospectus",
+"ru": "проспект",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1672,
+"term": "quality",
+"ru": "характерная черта",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1675,
+"term": "seminar",
+"ru": "семинар",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1677,
+"term": "syllabus",
+"ru": "расписание занятий, программа курса лекций",
+"pos": "n",
+"section": "7b",
+"db": []
+},
+{
+"row": 1678,
+"term": "tough",
+"ru": "сложный",
+"pos": "adj",
+"section": "7b",
+"db": [
+"нелегкий, трудный",
+"трудный",
+"тяжелый, строгий, плотный"
+]
+},
+{
+"row": 1679,
+"term": "go into",
+"ru": "тщательно рассматривать, вникать, вступать",
+"pos": "phr v",
+"section": "7b Phrasal verbs",
+"db": []
+},
+{
+"row": 1680,
+"term": "drop out",
+"ru": "бросать обучение",
+"pos": "phr v",
+"section": "7b Phrasal verbs",
+"db": []
+},
+{
+"row": 1682,
+"term": "beat around the bush",
+"ru": "ходить вокруг да около",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1683,
+"term": "carry the can",
+"ru": "нести ответственность, отдуваться за других",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1684,
+"term": "dream up an excuse",
+"ru": "придумывать оправдание",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1685,
+"term": "have the time of one's life",
+"ru": "отлично проводить время, наслаждаться жизнью, веселиться на славу",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1686,
+"term": "not be one's cup of tea",
+"ru": "не то, что нужно",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1687,
+"term": "you can't teach an old dog new tricks",
+"ru": "старого учить, что мертвого лечить",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1688,
+"term": "you live and learn",
+"ru": "век живи — век учись",
+"pos": "phr",
+"section": "7b Phrases",
+"db": []
+},
+{
+"row": 1690,
+"term": "conceive",
+"ru": "постигать, понимать, осмысливать",
+"pos": "v",
+"section": "7c",
+"db": []
+},
+{
+"row": 1691,
+"term": "contrary",
+"ru": "противоположный",
+"pos": "adj",
+"section": "7c",
+"db": []
+},
+{
+"row": 1692,
+"term": "post",
+"ru": "почта",
+"pos": "n",
+"section": "7c",
+"db": [
+"пост",
+"публиковать"
+]
+},
+{
+"row": 1694,
+"term": "meet a deadline",
+"ru": "успеть закончить работу к установленному сроку",
+"pos": "phr",
+"section": "7c Phrases",
+"db": []
+},
+{
+"row": 1695,
+"term": "convey",
+"ru": "передавать информацию",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 1697,
+"term": "extensively",
+"ru": "подробно, тщательно",
+"pos": "adv",
+"section": "7d",
+"db": []
+},
+{
+"row": 1700,
+"term": "greed",
+"ru": "жадность",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1703,
+"term": "impostor",
+"ru": "обманщик, самозванец, мошенник",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1704,
+"term": "inspiring",
+"ru": "вдохновительный, вдохновляющий",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1705,
+"term": "knighthood",
+"ru": "рыцарство, достоинство, рыцарское поведение",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1708,
+"term": "motivated",
+"ru": "заинтересованный, целенаправленный",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1709,
+"term": "motivational",
+"ru": "мотивационный, заинтересовывающий",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1710,
+"term": "neglect",
+"ru": "забывать, запускать, забрасывать",
+"pos": "v",
+"section": "7d",
+"db": [
+"зд. бросить, покинуть"
+]
+},
+{
+"row": 1711,
+"term": "pile",
+"ru": "кипа, груда",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1713,
+"term": "secluded",
+"ru": "уединенный, изолированный, удаленный",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1714,
+"term": "stanza",
+"ru": "куплет, строфа",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1715,
+"term": "stoop",
+"ru": "сутулиться, наклоняться",
+"pos": "v",
+"section": "7d",
+"db": []
+},
+{
+"row": 1719,
+"term": "turn",
+"ru": "очередь",
+"pos": "n",
+"section": "7d",
+"db": [
+"поворот"
+]
+},
+{
+"row": 1720,
+"term": "unforgiving",
+"ru": "неумолимый, беспощадный",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1721,
+"term": "verse",
+"ru": "стих, строфа",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1722,
+"term": "virtue",
+"ru": "достоинство",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1723,
+"term": "will",
+"ru": "воля, сила воли",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1725,
+"term": "worn-out",
+"ru": "потертый, изношенный, отработанный",
+"pos": "adj",
+"section": "7d",
+"db": []
+},
+{
+"row": 1726,
+"term": "worth",
+"ru": "ценность, значение, достоинство",
+"pos": "n",
+"section": "7d",
+"db": []
+},
+{
+"row": 1727,
+"term": "build on",
+"ru": "основывать",
+"pos": "phr v",
+"section": "7d Phrasal verbs",
+"db": []
+},
+{
+"row": 1728,
+"term": "go through",
+"ru": "выдержать, пройти через",
+"pos": "phr v",
+"section": "7d Phrasal verbs",
+"db": [
+"зд. расходовать"
+]
+},
+{
+"row": 1729,
+"term": "hold on",
+"ru": "не сдаваться, держаться",
+"pos": "phr v",
+"section": "7d Phrasal verbs",
+"db": []
+},
+{
+"row": 1730,
+"term": "breathe a word",
+"ru": "обмолвиться, сказать о чем-либо",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1731,
+"term": "give way to",
+"ru": "уступать",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1732,
+"term": "keep your head",
+"ru": "сдерживаться, оставаться спокойным",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1733,
+"term": "make allowance for",
+"ru": "учитывать, принимать во внимание",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1734,
+"term": "the common touch",
+"ru": "талант общения с людьми из разных слоев общества",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1735,
+"term": "twist the truth",
+"ru": "искажать истину",
+"pos": "phr",
+"section": "7d Phrases",
+"db": []
+},
+{
+"row": 1736,
+"term": "actual",
+"ru": "фактический, действительный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1737,
+"term": "appalling",
+"ru": "ужасный, отталкивающий",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1738,
+"term": "careers fair",
+"ru": "ярмарка вакансий",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1740,
+"term": "draughty",
+"ru": "продуваемый насквозь, расположенный на сквозняке",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1744,
+"term": "entitled",
+"ru": "уполномоченный, получивший право",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1748,
+"term": "facility",
+"ru": "оборудование",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1749,
+"term": "faulty",
+"ru": "ошибочный, работающий с ошибками",
+"pos": "adj",
+"section": "7e",
+"db": [
+"бракованный, поврежденный",
+"неисправный"
+]
+},
+{
+"row": 1750,
+"term": "feedback",
+"ru": "ответная реакция, отклик, отзыв",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1751,
+"term": "hesitate",
+"ru": "колебаться, сомневаться",
+"pos": "v",
+"section": "7e",
+"db": []
+},
+{
+"row": 1753,
+"term": "option",
+"ru": "выбор, предмет выбора",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1754,
+"term": "partial refund",
+"ru": "частичное возмещение",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1755,
+"term": "prompt",
+"ru": "быстрый, проворный, исполнительный",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1756,
+"term": "reference library",
+"ru": "библиотека справочной литературы без выдачи книг на руки",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1758,
+"term": "social committee",
+"ru": "социальный комитет, общественная организация",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1761,
+"term": "standard",
+"ru": "стандарт",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1763,
+"term": "upcoming",
+"ru": "предстоящий",
+"pos": "adj",
+"section": "7e",
+"db": []
+},
+{
+"row": 1764,
+"term": "web design",
+"ru": "дизайн веб-страниц",
+"pos": "n",
+"section": "7e",
+"db": []
+},
+{
+"row": 1766,
+"term": "on average",
+"ru": "в среднем",
+"pos": "phr",
+"section": "7e Phrases",
+"db": []
+},
+{
+"row": 1767,
+"term": "on request",
+"ru": "по запросу, по требованию",
+"pos": "phr",
+"section": "7e Phrases",
+"db": []
+},
+{
+"row": 1771,
+"term": "hang-out",
+"ru": "место для проведения свободного времени",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 1772,
+"term": "interactive",
+"ru": "взаимодействующий",
+"pos": "adj",
+"section": "Culture Corner 7",
+"db": [
+"интерактивный"
+]
+},
+{
+"row": 1773,
+"term": "lowdown",
+"ru": "подноготная, истинная правда",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 1774,
+"term": "meagre",
+"ru": "скудный",
+"pos": "adj",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 1775,
+"term": "one-on-one",
+"ru": "один на один",
+"pos": "adj",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 1777,
+"term": "tutorial",
+"ru": "занятие в университете или колледже",
+"pos": "n",
+"section": "Culture Corner 7",
+"db": []
+},
+{
+"row": 1778,
+"term": "scrape by",
+"ru": "быть ограниченным в средствах на существование",
+"pos": "phr v",
+"section": "Culture Corner 7 Phrasal verbs",
+"db": []
+},
+{
+"row": 1779,
+"term": "sign up",
+"ru": "подписаться",
+"pos": "phr v",
+"section": "Culture Corner 7 Phrasal verbs",
+"db": []
+},
+{
+"row": 1780,
+"term": "get carried away",
+"ru": "увлечься, восхищаться",
+"pos": "phr",
+"section": "Culture Corner 7 Phrases",
+"db": []
+},
+{
+"row": 1781,
+"term": "cheer",
+"ru": "ободрять, веселить",
+"pos": "v",
+"section": "Across the Curriculum: Citizenship",
+"db": [
+"поощрять, поддерживать одобрительными восклицаниями"
+]
+},
+{
+"row": 1782,
+"term": "equation",
+"ru": "формула, математическое уравнение",
+"pos": "n",
+"section": "Across the Curriculum: Citizenship",
+"db": []
+},
+{
+"row": 1784,
+"term": "retirement home",
+"ru": "дом престарелых",
+"pos": "n",
+"section": "Across the Curriculum: Citizenship",
+"db": []
+},
+{
+"row": 1786,
+"term": "spare change",
+"ru": "лишняя мелочь",
+"pos": "n",
+"section": "Across the Curriculum: Citizenship",
+"db": []
+},
+{
+"row": 1787,
+"term": "wise",
+"ru": "умный",
+"pos": "adj",
+"section": "Across the Curriculum: Citizenship",
+"db": [
+"мудрый"
+]
+},
+{
+"row": 1788,
+"term": "aware",
+"ru": "осведомленный, знающий",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1790,
+"term": "cemetery",
+"ru": "кладбище",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1796,
+"term": "murdered",
+"ru": "убитый",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1797,
+"term": "occupational therapist",
+"ru": "специалист по терапии труда",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1798,
+"term": "outspoken",
+"ru": "прямой, откровенный",
+"pos": "adj",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1799,
+"term": "poacher",
+"ru": "браконьер",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1800,
+"term": "privilege",
+"ru": "привилегия, преимущество",
+"pos": "n",
+"section": "Going Green 7",
+"db": []
+},
+{
+"row": 1801,
+"term": "soul",
+"ru": "душа",
+"pos": "n",
+"section": "Going Green 7",
+"db": [
+"соул"
+]
+},
+{
+"row": 1805,
+"term": "declare war on",
+"ru": "объявить войну",
+"pos": "phr",
+"section": "Going Green 7 Phrases",
+"db": []
+},
+{
+"row": 1806,
+"term": "earn sb's trust",
+"ru": "заслуживать доверие",
+"pos": "phr",
+"section": "Going Green 7 Phrases",
+"db": []
+},
+{
+"row": 1807,
+"term": "meet the same fate",
+"ru": "попасть в похожую ситуацию, встретить такую же судьбу",
+"pos": "phr",
+"section": "Going Green 7 Phrases",
+"db": []
+},
+{
+"row": 1808,
+"term": "work miracles",
+"ru": "творить чудеса",
+"pos": "phr",
+"section": "Going Green 7 Phrases",
+"db": []
+}
+]

@@ -1,0 +1,1316 @@
+[
+{
+"row": 1160,
+"term": "abandoned",
+"ru": "заброшенный",
+"pos": "adj",
+"section": "5a",
+"db": [
+"зд. брошенный, покинутый"
+]
+},
+{
+"row": 1162,
+"term": "B & B",
+"ru": "номер в гостинице с включенным в стоимость завтраком",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1163,
+"term": "barely",
+"ru": "едва",
+"pos": "adv",
+"section": "5a",
+"db": []
+},
+{
+"row": 1166,
+"term": "boom town",
+"ru": "быстро растущий город",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1168,
+"term": "choke",
+"ru": "задыхаться, душить",
+"pos": "v",
+"section": "5a",
+"db": []
+},
+{
+"row": 1169,
+"term": "cosmopolitan",
+"ru": "всемирный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1170,
+"term": "couch",
+"ru": "диван, кушетка",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1171,
+"term": "cramped",
+"ru": "тесный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1172,
+"term": "disused",
+"ru": "вышедший из употребления",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1174,
+"term": "drug addict",
+"ru": "наркоман",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1175,
+"term": "fixed address",
+"ru": "постоянный адрес",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1176,
+"term": "foster home",
+"ru": "семья, принявшая на воспитание ребенка",
+"pos": "n",
+"section": "5a",
+"db": [
+"приют"
+]
+},
+{
+"row": 1177,
+"term": "fully-furnished",
+"ru": "полностью обставленный мебелью",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1179,
+"term": "hostel",
+"ru": "дешевый отель, хостел",
+"pos": "n",
+"section": "5a",
+"db": [
+"недорогая гостиница, общежитие",
+"турбаза, общежитие"
+]
+},
+{
+"row": 1181,
+"term": "inner",
+"ru": "внутренний",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1182,
+"term": "load",
+"ru": "множество, масса",
+"pos": "n",
+"section": "5a",
+"db": [
+"загружать"
+]
+},
+{
+"row": 1183,
+"term": "odd",
+"ru": "случайный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1184,
+"term": "office building",
+"ru": "офисное здание",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1185,
+"term": "pedestrianised",
+"ru": "закрытый для автомобильного движения",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1186,
+"term": "posh",
+"ru": "роскошный, пафосный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1187,
+"term": "poverty",
+"ru": "бедность",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1191,
+"term": "rough",
+"ru": "неспокойный, опасный",
+"pos": "adj",
+"section": "5a",
+"db": [
+"суровый, лютый"
+]
+},
+{
+"row": 1192,
+"term": "run-down",
+"ru": "пришедший в негодность, обветшалый",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1193,
+"term": "scarce",
+"ru": "скудный, недостаточный, дефицитный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1195,
+"term": "shanty",
+"ru": "хижина, хибара, лачуга",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1196,
+"term": "sort of",
+"ru": "вроде того",
+"pos": "phr",
+"section": "5a",
+"db": []
+},
+{
+"row": 1197,
+"term": "soup kitchen",
+"ru": "бесплатная столовая для бедных",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1198,
+"term": "squat",
+"ru": "приют, ночлежка",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1200,
+"term": "sub-zero",
+"ru": "ниже нуля",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1201,
+"term": "temporary",
+"ru": "временный",
+"pos": "adj",
+"section": "5a",
+"db": []
+},
+{
+"row": 1203,
+"term": "vicious circle",
+"ru": "замкнутый круг, порочный круг",
+"pos": "n",
+"section": "5a",
+"db": []
+},
+{
+"row": 1206,
+"term": "whatsoever",
+"ru": "какой бы ни",
+"pos": "adv",
+"section": "5a",
+"db": []
+},
+{
+"row": 1207,
+"term": "break out of",
+"ru": "вырываться",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1208,
+"term": "date from",
+"ru": "берущий начало от",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1210,
+"term": "open up",
+"ru": "открываться, рассказывать о своих чувствах",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1211,
+"term": "run out",
+"ru": "заканчиваться",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": [
+"кончаться"
+]
+},
+{
+"row": 1213,
+"term": "take sb on",
+"ru": "нанимать кого-либо на работу",
+"pos": "phr v",
+"section": "5a Phrasal verbs",
+"db": []
+},
+{
+"row": 1215,
+"term": "take pity on",
+"ru": "сжалиться, жалеть кого-либо",
+"pos": "phr",
+"section": "5a Phrases",
+"db": []
+},
+{
+"row": 1216,
+"term": "alley",
+"ru": "переулок",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1220,
+"term": "foul",
+"ru": "гадить",
+"pos": "v",
+"section": "5b",
+"db": []
+},
+{
+"row": 1223,
+"term": "health risk",
+"ru": "риск для здоровья",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1225,
+"term": "offensive",
+"ru": "обидный, оскорбительный",
+"pos": "adj",
+"section": "5b",
+"db": []
+},
+{
+"row": 1229,
+"term": "pirate CD/DVD",
+"ru": "пиратская копия",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1232,
+"term": "roadworks",
+"ru": "дорожные работы",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1233,
+"term": "stink",
+"ru": "вонять, плохо пахнуть",
+"pos": "v",
+"section": "5b",
+"db": []
+},
+{
+"row": 1234,
+"term": "stray animal",
+"ru": "бездомное животное",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1235,
+"term": "street hawker",
+"ru": "уличный продавец",
+"pos": "n",
+"section": "5b",
+"db": []
+},
+{
+"row": 1236,
+"term": "everything but the kitchen sink",
+"ru": "все подряд",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1237,
+"term": "have a roof over our heads",
+"ru": "иметь крышу над головой",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1239,
+"term": "lead sb up the garden path",
+"ru": "водить за нос, обманывать",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1240,
+"term": "throw money down the drain",
+"ru": "тратить деньги попусту",
+"pos": "phr",
+"section": "5b Phrases",
+"db": []
+},
+{
+"row": 1241,
+"term": "cluttered",
+"ru": "захламленный, заставленный",
+"pos": "adj",
+"section": "5c",
+"db": []
+},
+{
+"row": 1242,
+"term": "crash helmet",
+"ru": "защитный шлем",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1243,
+"term": "obligation",
+"ru": "обязанность",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1244,
+"term": "prohibition",
+"ru": "запрет",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1245,
+"term": "prosperity",
+"ru": "достаток",
+"pos": "n",
+"section": "5c",
+"db": []
+},
+{
+"row": 1246,
+"term": "renovate",
+"ru": "обновлять, улучшать",
+"pos": "v",
+"section": "5c",
+"db": [
+"реставрировать"
+]
+},
+{
+"row": 1248,
+"term": "give sb a lift",
+"ru": "подвозить кого-либо",
+"pos": "phr",
+"section": "5c Phrases",
+"db": []
+},
+{
+"row": 1249,
+"term": "acre",
+"ru": "акр",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1250,
+"term": "ancestry",
+"ru": "происхождение",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1251,
+"term": "anxiety",
+"ru": "нервозность, волнение",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1253,
+"term": "apprehension",
+"ru": "дурное предчувствие",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1256,
+"term": "bow",
+"ru": "лук",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1258,
+"term": "burden",
+"ru": "обязательство",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1259,
+"term": "characterisation",
+"ru": "характеристика, описание",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1260,
+"term": "circumstance",
+"ru": "обстоятельство",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1262,
+"term": "crimson",
+"ru": "малиновый, темно-красный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1263,
+"term": "descendant",
+"ru": "потомок",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1265,
+"term": "dignified",
+"ru": "величественный, возвышенный, обладающий чувством собственного достоинства",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1267,
+"term": "district",
+"ru": "район",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1269,
+"term": "emerald",
+"ru": "изумрудный, ярко-зеленый",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1270,
+"term": "estate",
+"ru": "поместье, имение, владение",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1271,
+"term": "evergreen",
+"ru": "вечнозеленый",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1272,
+"term": "fancy",
+"ru": "дорогой",
+"pos": "adj",
+"section": "5d",
+"db": [
+"нравиться",
+"нравиться, любить"
+]
+},
+{
+"row": 1274,
+"term": "fit",
+"ru": "оснащать, экипировать",
+"pos": "v",
+"section": "5d",
+"db": [
+"в хорошей физической форме",
+"подходить по размеру, быть впору"
+]
+},
+{
+"row": 1276,
+"term": "gifted",
+"ru": "одаренный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1277,
+"term": "gravel",
+"ru": "гравий",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1278,
+"term": "greenhouse",
+"ru": "теплица, парник",
+"pos": "n",
+"section": "5d",
+"db": [
+"оранжерея"
+]
+},
+{
+"row": 1279,
+"term": "grumbling",
+"ru": "ворчливый",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1281,
+"term": "innocence",
+"ru": "невиновность",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1282,
+"term": "issue",
+"ru": "выпускать, издавать, публиковать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1284,
+"term": "lodge",
+"ru": "сторожка, будка",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1285,
+"term": "manor",
+"ru": "поместье",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1287,
+"term": "misfortune",
+"ru": "неудача",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1288,
+"term": "moral",
+"ru": "нравственный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1289,
+"term": "ornamental",
+"ru": "декоративный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1290,
+"term": "pasture",
+"ru": "пастбище",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1291,
+"term": "publisher",
+"ru": "издательство",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1292,
+"term": "semi-fictional",
+"ru": "наполовину выдуманный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1293,
+"term": "set",
+"ru": "расположенный",
+"pos": "adj",
+"section": "5d",
+"db": [
+"заходить",
+"устанавливать",
+"устанавливать, определять"
+]
+},
+{
+"row": 1296,
+"term": "somewhat",
+"ru": "немного, в некоторой степени",
+"pos": "adv",
+"section": "5d",
+"db": []
+},
+{
+"row": 1297,
+"term": "squeeze",
+"ru": "выжимать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1298,
+"term": "stable",
+"ru": "конюшня",
+"pos": "n",
+"section": "5d",
+"db": []
+},
+{
+"row": 1300,
+"term": "tend",
+"ru": "ухаживать, заботиться, присматривать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1301,
+"term": "thrive",
+"ru": "процветать, преуспевать",
+"pos": "v",
+"section": "5d",
+"db": []
+},
+{
+"row": 1302,
+"term": "troublesome",
+"ru": "проблемный",
+"pos": "adj",
+"section": "5d",
+"db": []
+},
+{
+"row": 1303,
+"term": "fall in with",
+"ru": "соглашаться с чем-либо",
+"pos": "phr v",
+"section": "5d Phrasal verbs",
+"db": []
+},
+{
+"row": 1304,
+"term": "by hook or by crook",
+"ru": "всеми возможными путями",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1305,
+"term": "claim kin",
+"ru": "претендовать на родство",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1306,
+"term": "come in sight",
+"ru": "появляться",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1307,
+"term": "devote yourself to sb/sth",
+"ru": "посвящать себя чему-либо",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1308,
+"term": "in full view",
+"ru": "на виду у всех, в поле зрения",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1309,
+"term": "take sb/sth for granted",
+"ru": "принимать как должное",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1310,
+"term": "there and then",
+"ru": "немедленно",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1311,
+"term": "throw upon sb's shoulders",
+"ru": "сбрасывать на чьи-либо плечи",
+"pos": "phr",
+"section": "5d Phrases",
+"db": []
+},
+{
+"row": 1313,
+"term": "apartment block",
+"ru": "жилой дом",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1314,
+"term": "communal area",
+"ru": "совместная территория",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1318,
+"term": "crime rate",
+"ru": "уровень преступности",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1321,
+"term": "exterior",
+"ru": "наружный, внешний",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1322,
+"term": "factual",
+"ru": "фактический, основанный на фактах",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1323,
+"term": "funding",
+"ru": "финансирование, субсидирование",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1324,
+"term": "greenery",
+"ru": "зелень, растительность",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1325,
+"term": "housing estate",
+"ru": "жилой массив, микрорайон, населенный пункт",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1326,
+"term": "immensely",
+"ru": "в огромной степени, чрезвычайно",
+"pos": "adv",
+"section": "5e",
+"db": []
+},
+{
+"row": 1327,
+"term": "implement",
+"ru": "выполнять, осуществлять",
+"pos": "v",
+"section": "5e",
+"db": []
+},
+{
+"row": 1329,
+"term": "intercom",
+"ru": "интерком, внутренняя телефонная связь",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1332,
+"term": "purpose",
+"ru": "цель",
+"pos": "n",
+"section": "5e",
+"db": []
+},
+{
+"row": 1335,
+"term": "submit",
+"ru": "представлять на рассмотрение",
+"pos": "v",
+"section": "5e",
+"db": []
+},
+{
+"row": 1336,
+"term": "uninhabited",
+"ru": "необитаемый, нежилой",
+"pos": "adj",
+"section": "5e",
+"db": [
+"незаселенный"
+]
+},
+{
+"row": 1338,
+"term": "well-stocked",
+"ru": "с большим выбором товаров",
+"pos": "adj",
+"section": "5e",
+"db": []
+},
+{
+"row": 1339,
+"term": "carry out",
+"ru": "исполнять",
+"pos": "phr v",
+"section": "5e Phrasal verbs",
+"db": [
+"выполнять",
+"выполнять, осуществлять"
+]
+},
+{
+"row": 1341,
+"term": "do up",
+"ru": "ремонтировать",
+"pos": "phr v",
+"section": "5e Phrasal verbs",
+"db": []
+},
+{
+"row": 1342,
+"term": "tow away",
+"ru": "эвакуировать, буксировать на место стоянки",
+"pos": "phr v",
+"section": "5e Phrasal verbs",
+"db": []
+},
+{
+"row": 1346,
+"term": "loft",
+"ru": "чердак",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1347,
+"term": "outskirts",
+"ru": "окраина, окрестности",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1348,
+"term": "pattern",
+"ru": "образец, пример, шаблон",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": [
+"модель, выкройка, контур, узор",
+"рисунок",
+"узор"
+]
+},
+{
+"row": 1349,
+"term": "property",
+"ru": "владение",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": [
+"имущество"
+]
+},
+{
+"row": 1350,
+"term": "railing",
+"ru": "ограда",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1353,
+"term": "slate",
+"ru": "шифер, шиферная плитка",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1354,
+"term": "stained glass",
+"ru": "витражное стекло, витраж",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1356,
+"term": "terrace",
+"ru": "ряд стандартных домиков вдоль улицы",
+"pos": "n",
+"section": "Culture Corner 5",
+"db": []
+},
+{
+"row": 1359,
+"term": "agency",
+"ru": "агентство",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1360,
+"term": "amenity",
+"ru": "жизненные удобства",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1361,
+"term": "authority",
+"ru": "полномочие, ответственность",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1363,
+"term": "decent",
+"ru": "приемлемый",
+"pos": "adj",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1364,
+"term": "dweller",
+"ru": "обитатель, жилец",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1368,
+"term": "malnutrition",
+"ru": "недоедание, недостаточное питание",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1370,
+"term": "prospect",
+"ru": "перспектива",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1371,
+"term": "resolve",
+"ru": "решать",
+"pos": "v",
+"section": "Across the Curriculum: Geography",
+"db": [
+"принимать решение, разрешать (конфликт)"
+]
+},
+{
+"row": 1372,
+"term": "sanitation",
+"ru": "санитария, улучшение санитарных условий",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1373,
+"term": "slum",
+"ru": "трущоба",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1375,
+"term": "urbanisation",
+"ru": "урбанизация, рост городов",
+"pos": "n",
+"section": "Across the Curriculum: Geography",
+"db": []
+},
+{
+"row": 1377,
+"term": "worthless",
+"ru": "ничего не стоящий, никчемный",
+"pos": "adj",
+"section": "Across the Curriculum: Geography",
+"db": [
+"бесполезный"
+]
+},
+{
+"row": 1380,
+"term": "gain ownership",
+"ru": "стать владельцем",
+"pos": "phr",
+"section": "Across the Curriculum: Geography Phrases",
+"db": []
+},
+{
+"row": 1381,
+"term": "bulldoze",
+"ru": "валить, расчищать бульдозером",
+"pos": "v",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1382,
+"term": "commuter",
+"ru": "загородный житель, совершающий регулярные поездки в город (на работу)",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1384,
+"term": "derelict",
+"ru": "брошенный, ненужный",
+"pos": "adj",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1387,
+"term": "inadequate",
+"ru": "неподходящий, неадекватный",
+"pos": "adj",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1389,
+"term": "oppose",
+"ru": "возражать, быть против",
+"pos": "v",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1390,
+"term": "recreation",
+"ru": "место отдыха",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1392,
+"term": "restricted",
+"ru": "запрещенный, ограниченный",
+"pos": "adj",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1393,
+"term": "suburbia",
+"ru": "пригород",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1394,
+"term": "surrounded",
+"ru": "окруженный",
+"pos": "adj",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1395,
+"term": "town planner",
+"ru": "градостроитель",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1396,
+"term": "traffic congestion",
+"ru": "автомобильная пробка, затор",
+"pos": "n",
+"section": "Going Green 5",
+"db": []
+},
+{
+"row": 1398,
+"term": "force sb out",
+"ru": "заставлять/принуждать кого-либо покинуть какое-либо место",
+"pos": "phr v",
+"section": "Going Green 5 Phrasal verbs",
+"db": []
+},
+{
+"row": 1399,
+"term": "spread out",
+"ru": "распространять",
+"pos": "phr v",
+"section": "Going Green 5 Phrasal verbs",
+"db": []
+},
+{
+"row": 1400,
+"term": "swallow sth up",
+"ru": "исчезать, заглатывать",
+"pos": "phr",
+"section": "Going Green 5 Phrases",
+"db": []
+},
+{
+"row": 1402,
+"term": "visually pleasing",
+"ru": "приятный внешне",
+"pos": "phr",
+"section": "Going Green 5 Phrases",
+"db": []
+}
+]

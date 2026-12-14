@@ -1,0 +1,1319 @@
+[
+{
+"row": 554,
+"term": "arrest",
+"ru": "арестовывать",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 555,
+"term": "bruised",
+"ru": "побитый, в кровоподтеках",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 557,
+"term": "burgle",
+"ru": "красть со взломом",
+"pos": "v",
+"section": "3a",
+"db": [
+"взламывать"
+]
+},
+{
+"row": 561,
+"term": "convict",
+"ru": "выносить приговор, осуждать",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 564,
+"term": "culprit",
+"ru": "преступник, виновник",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 565,
+"term": "deceive",
+"ru": "обманывать, сбивать с толку",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 566,
+"term": "distract",
+"ru": "отвлекать, уводить в сторону",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 569,
+"term": "fine",
+"ru": "штраф",
+"pos": "n",
+"section": "3a",
+"db": [
+"отличный",
+"хороший",
+"хороший, прекрасный"
+]
+},
+{
+"row": 570,
+"term": "fraud",
+"ru": "обман, мошенничество",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 571,
+"term": "fraud victim",
+"ru": "жертва мошенничества, обмана",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 572,
+"term": "fraudster",
+"ru": "мошенник, аферист",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 574,
+"term": "guilty",
+"ru": "виновный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 575,
+"term": "gullible",
+"ru": "легковерный, доверчивый",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 576,
+"term": "identify",
+"ru": "опознавать, узнавать, идентифицировать",
+"pos": "v",
+"section": "3a",
+"db": [
+"определять"
+]
+},
+{
+"row": 577,
+"term": "idiot",
+"ru": "глупец, идиот, дурак",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 579,
+"term": "imprisonment",
+"ru": "заключение",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 584,
+"term": "lately",
+"ru": "за последнее время, в последнее время",
+"pos": "adv",
+"section": "3a",
+"db": []
+},
+{
+"row": 585,
+"term": "lottery",
+"ru": "лотерея",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 586,
+"term": "mess",
+"ru": "помет",
+"pos": "n",
+"section": "3a",
+"db": [
+"беспорядок",
+"беспорядок, грязь"
+]
+},
+{
+"row": 588,
+"term": "minor",
+"ru": "незначительный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 589,
+"term": "mugging",
+"ru": "уличное ограбление",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 590,
+"term": "nasty",
+"ru": "ненастный, противный",
+"pos": "adj",
+"section": "3a",
+"db": [
+"неприятный, негодный, плохой",
+"опасный, мерзкий",
+"опасный, неприятный",
+"отвратительный"
+]
+},
+{
+"row": 591,
+"term": "offence",
+"ru": "нарушение",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 593,
+"term": "petty",
+"ru": "незначительный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 595,
+"term": "process",
+"ru": "работать, обрабатывать",
+"pos": "v",
+"section": "3a",
+"db": []
+},
+{
+"row": 597,
+"term": "scam",
+"ru": "афера",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 600,
+"term": "shaken up",
+"ru": "взволнованный, потрясенный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 602,
+"term": "so-called",
+"ru": "так называемый",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 606,
+"term": "trespass",
+"ru": "посягательство, нарушение владения",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 609,
+"term": "unlawful",
+"ru": "незаконный, противозаконный",
+"pos": "adj",
+"section": "3a",
+"db": []
+},
+{
+"row": 610,
+"term": "winnings",
+"ru": "выигрыш",
+"pos": "n",
+"section": "3a",
+"db": []
+},
+{
+"row": 613,
+"term": "reach for",
+"ru": "потянуться",
+"pos": "phr v",
+"section": "3a Phrasal verbs",
+"db": []
+},
+{
+"row": 614,
+"term": "wipe sth off",
+"ru": "протирать, стирать",
+"pos": "phr v",
+"section": "3a Phrasal verbs",
+"db": []
+},
+{
+"row": 615,
+"term": "break the law",
+"ru": "нарушать закон",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 616,
+"term": "by any means",
+"ru": "любым путем",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 617,
+"term": "by force",
+"ru": "силой",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 618,
+"term": "come out of nowhere",
+"ru": "появиться из ниоткуда",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 619,
+"term": "catch sb in the act",
+"ru": "поймать на месте",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 620,
+"term": "catch sb red handed",
+"ru": "поймать с поличным",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 621,
+"term": "drive sb",
+"ru": "подвозить кого-либо",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 622,
+"term": "fall for sth",
+"ru": "попасться на удочку, обмануться",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 623,
+"term": "find sb guilty",
+"ru": "признать кого-либо виновным",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 624,
+"term": "out of the blue",
+"ru": "ни с того, ни с сего; неожиданно, внезапно",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 625,
+"term": "take sb for a ride",
+"ru": "обманывать, провести, подшутить",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 626,
+"term": "take sb to court",
+"ru": "представить кого-либо перед судом",
+"pos": "phr",
+"section": "3a Phrases",
+"db": []
+},
+{
+"row": 627,
+"term": "abolish",
+"ru": "прекращать",
+"pos": "v",
+"section": "3b",
+"db": []
+},
+{
+"row": 629,
+"term": "criticise",
+"ru": "критиковать",
+"pos": "v",
+"section": "3b",
+"db": []
+},
+{
+"row": 630,
+"term": "deal",
+"ru": "иметь дело",
+"pos": "v",
+"section": "3b",
+"db": []
+},
+{
+"row": 632,
+"term": "deny",
+"ru": "не допускать, препятствовать",
+"pos": "v",
+"section": "3b",
+"db": [
+"отрицать",
+"отрицать, отвергать"
+]
+},
+{
+"row": 633,
+"term": "disgust",
+"ru": "отвращение",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 634,
+"term": "ethnic origin",
+"ru": "этническое происхождение",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 638,
+"term": "obvious",
+"ru": "очевидный",
+"pos": "adj",
+"section": "3b",
+"db": []
+},
+{
+"row": 640,
+"term": "outrage",
+"ru": "возмущение",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 641,
+"term": "outrageous",
+"ru": "возмутительный, оскорбительный",
+"pos": "adj",
+"section": "3b",
+"db": []
+},
+{
+"row": 643,
+"term": "regardless",
+"ru": "невзирая на",
+"pos": "adv",
+"section": "3b",
+"db": []
+},
+{
+"row": 644,
+"term": "reject",
+"ru": "отвергать",
+"pos": "v",
+"section": "3b",
+"db": []
+},
+{
+"row": 646,
+"term": "sex",
+"ru": "пол",
+"pos": "n",
+"section": "3b",
+"db": []
+},
+{
+"row": 650,
+"term": "violate",
+"ru": "нарушать",
+"pos": "v",
+"section": "3b",
+"db": []
+},
+{
+"row": 651,
+"term": "accept responsibility",
+"ru": "взять ответственность на себя, признать вину",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 652,
+"term": "do one's bit",
+"ru": "делать свое дело, исполнять свой долг",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 653,
+"term": "give sb the responsibility of sth",
+"ru": "возложить ответственность",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 654,
+"term": "have the responsibility to do sth",
+"ru": "нести ответственность",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 655,
+"term": "mess around",
+"ru": "бездельничать, хулиганить",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 656,
+"term": "take responsibility for",
+"ru": "брать на себя ответственность за что-либо",
+"pos": "phr",
+"section": "3b Phrases",
+"db": []
+},
+{
+"row": 658,
+"term": "additional",
+"ru": "дополнительный",
+"pos": "adj",
+"section": "3c",
+"db": []
+},
+{
+"row": 659,
+"term": "charge",
+"ru": "обвинять в нарушении закона",
+"pos": "v",
+"section": "3c",
+"db": [
+"бросаться (в атаку)",
+"запрашивать цену",
+"заряжать",
+"плата"
+]
+},
+{
+"row": 661,
+"term": "chore",
+"ru": "рутинная работа, работа по дому",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 662,
+"term": "conman",
+"ru": "жулик, ловкач, мошенник, проходимец",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 663,
+"term": "conceal",
+"ru": "скрывать",
+"pos": "v",
+"section": "3c",
+"db": []
+},
+{
+"row": 664,
+"term": "exceed",
+"ru": "превышать",
+"pos": "v",
+"section": "3c",
+"db": []
+},
+{
+"row": 665,
+"term": "ID",
+"ru": "удостоверение личности",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 666,
+"term": "loss",
+"ru": "потеря, утрата",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 670,
+"term": "requirement",
+"ru": "требование",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 672,
+"term": "transaction",
+"ru": "сделка, операция",
+"pos": "n",
+"section": "3c",
+"db": []
+},
+{
+"row": 675,
+"term": "draw up",
+"ru": "составлять список",
+"pos": "phr v",
+"section": "3c Phrasal verbs",
+"db": []
+},
+{
+"row": 676,
+"term": "pick sb up",
+"ru": "забрать, подобрать",
+"pos": "phr v",
+"section": "3c Phrasal verbs",
+"db": [
+"подвезти, подбросить кого-либо"
+]
+},
+{
+"row": 677,
+"term": "do one's fair share",
+"ru": "выполнять равную часть работы",
+"pos": "phr",
+"section": "3c Phrases",
+"db": []
+},
+{
+"row": 678,
+"term": "alongside",
+"ru": "рядом, бок о бок, около",
+"pos": "adv",
+"section": "3d",
+"db": []
+},
+{
+"row": 680,
+"term": "chatter",
+"ru": "стучать зубами",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 682,
+"term": "coarse",
+"ru": "грубый",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 684,
+"term": "confront",
+"ru": "столкнуться, стоять против",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 686,
+"term": "debtor",
+"ru": "должник",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 687,
+"term": "earnestly",
+"ru": "искренне",
+"pos": "adv",
+"section": "3d",
+"db": []
+},
+{
+"row": 689,
+"term": "fearful",
+"ru": "страшный, пугающий",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 690,
+"term": "file",
+"ru": "напильник",
+"pos": "n",
+"section": "3d",
+"db": [
+"файл",
+"файл, документ"
+]
+},
+{
+"row": 692,
+"term": "growl",
+"ru": "ворчать, ругать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 693,
+"term": "hardship",
+"ru": "невзгоды, сложности, трудности",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 696,
+"term": "lame",
+"ru": "хромать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 700,
+"term": "liver",
+"ru": "печень",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 703,
+"term": "nettle",
+"ru": "крапива",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 706,
+"term": "profound",
+"ru": "основательный",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 707,
+"term": "rag",
+"ru": "лоскут",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 708,
+"term": "ravenous",
+"ru": "прожорливый",
+"pos": "adj",
+"section": "3d",
+"db": []
+},
+{
+"row": 709,
+"term": "seize",
+"ru": "хватать",
+"pos": "v",
+"section": "3d",
+"db": [
+"зд. конфисковывать"
+]
+},
+{
+"row": 711,
+"term": "soak",
+"ru": "промокать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 712,
+"term": "steeple",
+"ru": "колокольня, шпиль собора",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 715,
+"term": "tight",
+"ru": "тугой, плотный",
+"pos": "adj",
+"section": "3d",
+"db": [
+"непроницаемый, надежный",
+"облегающий",
+"тесный (об одежде), обтягивающий"
+]
+},
+{
+"row": 716,
+"term": "tilt",
+"ru": "наклонять, опрокидывать",
+"pos": "v",
+"section": "3d",
+"db": []
+},
+{
+"row": 717,
+"term": "timidly",
+"ru": "робко, запуганно",
+"pos": "adv",
+"section": "3d",
+"db": []
+},
+{
+"row": 718,
+"term": "tombstone",
+"ru": "надгробие",
+"pos": "n",
+"section": "3d",
+"db": []
+},
+{
+"row": 720,
+"term": "point to",
+"ru": "указывать, показывать",
+"pos": "phr v",
+"section": "3d Phrasal verbs",
+"db": []
+},
+{
+"row": 721,
+"term": "smother in",
+"ru": "покрывать",
+"pos": "phr v",
+"section": "3d Phrasal verbs",
+"db": []
+},
+{
+"row": 722,
+"term": "speak up",
+"ru": "повышать голос",
+"pos": "phr v",
+"section": "3d Phrasal verbs",
+"db": []
+},
+{
+"row": 723,
+"term": "hold your nose",
+"ru": "зажимать нос",
+"pos": "phr",
+"section": "3d Phrases",
+"db": []
+},
+{
+"row": 724,
+"term": "have half a mind to",
+"ru": "быть склонным сделать что-либо",
+"pos": "phr",
+"section": "3d Phrases",
+"db": []
+},
+{
+"row": 726,
+"term": "address",
+"ru": "обращаться",
+"pos": "v",
+"section": "3e",
+"db": [
+"адрес"
+]
+},
+{
+"row": 727,
+"term": "alternative",
+"ru": "альтернативный",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 730,
+"term": "banned",
+"ru": "запрещенный",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 731,
+"term": "colloquial",
+"ru": "повседневный, обыденный",
+"pos": "adj",
+"section": "3e",
+"db": [
+"разговорный"
+]
+},
+{
+"row": 734,
+"term": "crew",
+"ru": "экипаж",
+"pos": "n",
+"section": "3e",
+"db": [
+"команда",
+"команда (на корабле или самолете)"
+]
+},
+{
+"row": 736,
+"term": "financially",
+"ru": "финансово",
+"pos": "adv",
+"section": "3e",
+"db": []
+},
+{
+"row": 737,
+"term": "independence",
+"ru": "независимость",
+"pos": "n",
+"section": "3e",
+"db": []
+},
+{
+"row": 738,
+"term": "individual",
+"ru": "личность",
+"pos": "n",
+"section": "3e",
+"db": [
+"индивидуальный"
+]
+},
+{
+"row": 743,
+"term": "over-generalise",
+"ru": "обобщать",
+"pos": "v",
+"section": "3e",
+"db": []
+},
+{
+"row": 746,
+"term": "politically-minded",
+"ru": "политически направленный",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 747,
+"term": "quotation",
+"ru": "цитата",
+"pos": "n",
+"section": "3e",
+"db": []
+},
+{
+"row": 748,
+"term": "restate",
+"ru": "переформулировать, повторно излагать",
+"pos": "v",
+"section": "3e",
+"db": []
+},
+{
+"row": 749,
+"term": "rhetorical question",
+"ru": "риторический вопрос",
+"pos": "n",
+"section": "3e",
+"db": []
+},
+{
+"row": 751,
+"term": "struggle",
+"ru": "бороться",
+"pos": "v",
+"section": "3e",
+"db": []
+},
+{
+"row": 753,
+"term": "summarise",
+"ru": "подводить итог",
+"pos": "v",
+"section": "3e",
+"db": []
+},
+{
+"row": 755,
+"term": "unwise",
+"ru": "неразумный",
+"pos": "adj",
+"section": "3e",
+"db": []
+},
+{
+"row": 757,
+"term": "viewpoint",
+"ru": "точка зрения",
+"pos": "n",
+"section": "3e",
+"db": []
+},
+{
+"row": 762,
+"term": "declaration",
+"ru": "провозглашение",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 763,
+"term": "depict",
+"ru": "изображать",
+"pos": "v",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 765,
+"term": "gateway",
+"ru": "ворота, вход",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 766,
+"term": "homeland",
+"ru": "родина, место рождения",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 768,
+"term": "huddle",
+"ru": "толпиться",
+"pos": "v",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 769,
+"term": "immigration",
+"ru": "иммиграция, переселение",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 770,
+"term": "inscription",
+"ru": "надпись, посвящение",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 773,
+"term": "life-size",
+"ru": "в натуральную величину",
+"pos": "adj",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 776,
+"term": "opportunity",
+"ru": "возможность",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 777,
+"term": "oppression",
+"ru": "угнетение",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 778,
+"term": "ray",
+"ru": "луч",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 780,
+"term": "robe",
+"ru": "мантия",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 781,
+"term": "symbolic",
+"ru": "символический",
+"pos": "adj",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 783,
+"term": "tablet",
+"ru": "мемориальная доска",
+"pos": "n",
+"section": "Culture Corner 3",
+"db": [
+"планшет",
+"таблетка"
+]
+},
+{
+"row": 785,
+"term": "would-be",
+"ru": "мечтающий, претендующий",
+"pos": "adj",
+"section": "Culture Corner 3",
+"db": []
+},
+{
+"row": 786,
+"term": "pass through",
+"ru": "пройти через",
+"pos": "phr v",
+"section": "Culture Corner 3 Phrasal verbs",
+"db": []
+},
+{
+"row": 791,
+"term": "concern",
+"ru": "беспокойство",
+"pos": "n",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 794,
+"term": "dignity",
+"ru": "достоинство",
+"pos": "n",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 795,
+"term": "injustice",
+"ru": "несправедливость",
+"pos": "n",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 797,
+"term": "morally",
+"ru": "нравственно, морально",
+"pos": "adv",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 798,
+"term": "practise",
+"ru": "практиковаться, тренироваться",
+"pos": "v",
+"section": "Across the curriculum: Citizenship",
+"db": [
+"упражняться"
+]
+},
+{
+"row": 799,
+"term": "race",
+"ru": "раса",
+"pos": "n",
+"section": "Across the curriculum: Citizenship",
+"db": [
+"гонка"
+]
+},
+{
+"row": 800,
+"term": "simplified",
+"ru": "упрощенный",
+"pos": "adj",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 802,
+"term": "torture",
+"ru": "пытать",
+"pos": "v",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 804,
+"term": "universal",
+"ru": "универсальный",
+"pos": "adj",
+"section": "Across the curriculum: Citizenship",
+"db": []
+},
+{
+"row": 805,
+"term": "achievable",
+"ru": "достижимый, достигаемый",
+"pos": "adj",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 806,
+"term": "carpool",
+"ru": "совместное пользование автомобилем",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 807,
+"term": "compost heap",
+"ru": "компостная куча",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 809,
+"term": "disposable",
+"ru": "одноразовый",
+"pos": "adj",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 811,
+"term": "ground",
+"ru": "гуща",
+"pos": "n",
+"section": "Going Green 3",
+"db": [
+"земля"
+]
+},
+{
+"row": 814,
+"term": "rechargeable",
+"ru": "перезаряжаемый",
+"pos": "adj",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 819,
+"term": "target",
+"ru": "цель",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 820,
+"term": "unprocessed",
+"ru": "необработанный",
+"pos": "adj",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 821,
+"term": "wildlife reserve",
+"ru": "заповедник",
+"pos": "n",
+"section": "Going Green 3",
+"db": []
+},
+{
+"row": 822,
+"term": "be in one's best interest",
+"ru": "быть в чьих-либо интересах",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+},
+{
+"row": 823,
+"term": "reduce one's impact on sth",
+"ru": "сокращать эффект на что-либо",
+"pos": "phr",
+"section": "Going Green 3 Phrases",
+"db": []
+}
+]

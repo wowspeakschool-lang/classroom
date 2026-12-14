@@ -1,0 +1,1215 @@
+[
+{
+"row": 1403,
+"term": "abduct",
+"ru": "похищать",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1406,
+"term": "analyse",
+"ru": "анализировать",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1407,
+"term": "antenna",
+"ru": "антенна",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1408,
+"term": "beam",
+"ru": "испускать сигналы, светить; луч",
+"pos": "v/n",
+"section": "6a",
+"db": [
+"сиять, лучезарно улыбаться"
+]
+},
+{
+"row": 1409,
+"term": "broadcast",
+"ru": "вещание, трансляция",
+"pos": "n",
+"section": "6a",
+"db": [
+"радио- или телепередача, программа; вести передачу, передавать в новостях, по радио"
+]
+},
+{
+"row": 1410,
+"term": "comb",
+"ru": "прочесывать, тщательно проверять",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1411,
+"term": "comet",
+"ru": "комета",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1412,
+"term": "confine",
+"ru": "ограничивать",
+"pos": "v",
+"section": "6a",
+"db": []
+},
+{
+"row": 1413,
+"term": "convincing",
+"ru": "убедительный",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1414,
+"term": "cosmos",
+"ru": "космос",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1415,
+"term": "discouraging",
+"ru": "обескураживающий, смущающий",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1417,
+"term": "extraterrestrial",
+"ru": "внеземной",
+"pos": "adj",
+"section": "6a",
+"db": []
+},
+{
+"row": 1418,
+"term": "flash",
+"ru": "вспышка",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1419,
+"term": "galaxy",
+"ru": "галактика",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1420,
+"term": "grain",
+"ru": "крупинка",
+"pos": "n",
+"section": "6a",
+"db": [
+"зд. песчинка",
+"зерно"
+]
+},
+{
+"row": 1422,
+"term": "hypothesis",
+"ru": "гипотеза, предположение",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1424,
+"term": "intentionally",
+"ru": "намеренно, специально, умышленно",
+"pos": "adv",
+"section": "6a",
+"db": []
+},
+{
+"row": 1425,
+"term": "laser",
+"ru": "лазер",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1431,
+"term": "radio wave",
+"ru": "радиоволна",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1434,
+"term": "screensaver",
+"ru": "экранная заставка",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1435,
+"term": "shred",
+"ru": "клочок",
+"pos": "n",
+"section": "6a",
+"db": []
+},
+{
+"row": 1440,
+"term": "point out",
+"ru": "показывать, обращать внимание, рассказывать",
+"pos": "phr v",
+"section": "6a Phrasal verbs",
+"db": [
+"заметить"
+]
+},
+{
+"row": 1442,
+"term": "tune in",
+"ru": "настраиваться",
+"pos": "phr v",
+"section": "6a Phrasal verbs",
+"db": []
+},
+{
+"row": 1443,
+"term": "all the same",
+"ru": "без разницы, безразлично, все равно",
+"pos": "phr",
+"section": "6a Phrases",
+"db": []
+},
+{
+"row": 1444,
+"term": "at some point",
+"ru": "в какой-то определенный момент",
+"pos": "phr",
+"section": "6a Phrases",
+"db": []
+},
+{
+"row": 1445,
+"term": "face the fact",
+"ru": "смотреть фактам в лицо",
+"pos": "phr",
+"section": "6a Phrases",
+"db": []
+},
+{
+"row": 1446,
+"term": "sweep the skies",
+"ru": "изучать небо через телескоп",
+"pos": "phr",
+"section": "6a Phrases",
+"db": []
+},
+{
+"row": 1448,
+"term": "association",
+"ru": "ассоциация",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1449,
+"term": "blazing row",
+"ru": "бурная ссора, жаркий спор",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1450,
+"term": "broadsheet",
+"ru": "широкополосная газета",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1452,
+"term": "covering",
+"ru": "оболочка, покрытие",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1453,
+"term": "depressing",
+"ru": "угнетающий, гнетущий",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1455,
+"term": "exclusive",
+"ru": "эксклюзивный, единственный в своем роде",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1456,
+"term": "feature",
+"ru": "очерк, тематическая статья",
+"pos": "n",
+"section": "6b",
+"db": [
+"особенность",
+"характеристика, особенность"
+]
+},
+{
+"row": 1460,
+"term": "gutter press",
+"ru": "желтая пресса",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1463,
+"term": "interrupt",
+"ru": "вмешаться, прекращать",
+"pos": "v",
+"section": "6b",
+"db": [
+"прерывать, перебивать (разговор)"
+]
+},
+{
+"row": 1464,
+"term": "kid",
+"ru": "дразнить, подшучивать, шутить",
+"pos": "v",
+"section": "6b",
+"db": [
+"ребенок"
+]
+},
+{
+"row": 1467,
+"term": "nervous breakdown",
+"ru": "нервный срыв, нервное расстройство",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1468,
+"term": "newsagent",
+"ru": "газетный киоск; магазин, продающий печатные издания",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1469,
+"term": "news bulletin",
+"ru": "сводка новостей",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1470,
+"term": "news flash",
+"ru": "экстренное информационное сообщение",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1471,
+"term": "press",
+"ru": "пресса",
+"pos": "n",
+"section": "6b",
+"db": [
+"нажимать"
+]
+},
+{
+"row": 1473,
+"term": "sack",
+"ru": "увольнять с работы",
+"pos": "v",
+"section": "6b",
+"db": []
+},
+{
+"row": 1474,
+"term": "scan",
+"ru": "внимательно рассматривать, изучать",
+"pos": "v",
+"section": "6b",
+"db": [
+"зд. проверять компьютер на наличие вирусов",
+"осматривать"
+]
+},
+{
+"row": 1475,
+"term": "scandal",
+"ru": "скандальное происшествие",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1476,
+"term": "shameful",
+"ru": "позорный",
+"pos": "adj",
+"section": "6b",
+"db": []
+},
+{
+"row": 1478,
+"term": "tabloid",
+"ru": "малоформатная газета",
+"pos": "n",
+"section": "6b",
+"db": []
+},
+{
+"row": 1479,
+"term": "unfold",
+"ru": "развертывать",
+"pos": "v",
+"section": "6b",
+"db": []
+},
+{
+"row": 1480,
+"term": "update",
+"ru": "свежие новости",
+"pos": "n",
+"section": "6b",
+"db": [
+"обновление",
+"обновлять"
+]
+},
+{
+"row": 1482,
+"term": "talk back",
+"ru": "возражать, дерзить, огрызаться",
+"pos": "phr v",
+"section": "6b Phrasal verbs",
+"db": []
+},
+{
+"row": 1483,
+"term": "actions speak louder than words",
+"ru": "поступок говорит сам за себя, больше дела — меньше слов",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1484,
+"term": "hit the headlines",
+"ru": "попасть в заголовки",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1485,
+"term": "run a story",
+"ru": "помещать рассказ, печатать рассказ",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1486,
+"term": "speak of the devil",
+"ru": "легок на помине",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1487,
+"term": "speak the same language",
+"ru": "говорить на одном языке, понимать друг друга с полуслова",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1488,
+"term": "speak with a forked tongue",
+"ru": "говорить одно, а думать другое",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1489,
+"term": "speak one's mind",
+"ru": "высказывать свою точку зрения",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1490,
+"term": "sweet talk sb",
+"ru": "делать комплименты, умасливать",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1491,
+"term": "take sth with a pinch of salt",
+"ru": "относиться к чему-либо с недоверием, скептически",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1492,
+"term": "talk in riddles",
+"ru": "говорить загадками",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1493,
+"term": "talk to the wall",
+"ru": "говорить в никуда; как об стенку горох",
+"pos": "phr",
+"section": "6b Phrases",
+"db": []
+},
+{
+"row": 1495,
+"term": "assure",
+"ru": "уверять",
+"pos": "v",
+"section": "6c",
+"db": []
+},
+{
+"row": 1498,
+"term": "patronise",
+"ru": "покровительствовать, опекать",
+"pos": "v",
+"section": "6c",
+"db": []
+},
+{
+"row": 1500,
+"term": "announce",
+"ru": "оглашать, анонсировать",
+"pos": "v",
+"section": "6d",
+"db": [
+"объявлять",
+"объявлять, заявлять, извещать"
+]
+},
+{
+"row": 1501,
+"term": "apprehensively",
+"ru": "с опаской, предчувствуя недоброе",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1502,
+"term": "baa",
+"ru": "блеять",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1504,
+"term": "benefit",
+"ru": "приносить/извлекать пользу",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1506,
+"term": "cherish",
+"ru": "лелеять, заботиться, ухаживать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1509,
+"term": "croak",
+"ru": "квакать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1510,
+"term": "cry",
+"ru": "крик",
+"pos": "n",
+"section": "6d",
+"db": [
+"кричать",
+"кричать, плакать",
+"плакать"
+]
+},
+{
+"row": 1511,
+"term": "decisively",
+"ru": "решительно",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1515,
+"term": "faithfulness",
+"ru": "верность, преданность",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1516,
+"term": "fiercely",
+"ru": "свирепо, жестоко",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1517,
+"term": "gently",
+"ru": "нежно",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1518,
+"term": "harsh",
+"ru": "суровый",
+"pos": "adj",
+"section": "6d",
+"db": []
+},
+{
+"row": 1519,
+"term": "hiss",
+"ru": "шипеть",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1521,
+"term": "meow",
+"ru": "мяукать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1522,
+"term": "moo",
+"ru": "мычать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1523,
+"term": "neigh",
+"ru": "ржать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1524,
+"term": "oink",
+"ru": "хрюкать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1525,
+"term": "overturn",
+"ru": "опрокидывать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1526,
+"term": "pant",
+"ru": "часто и тяжело дышать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1527,
+"term": "quack",
+"ru": "крякать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1528,
+"term": "regard",
+"ru": "рассматривать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1529,
+"term": "reluctantly",
+"ru": "неохотно, скрепя сердце",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1530,
+"term": "remainder",
+"ru": "остаток",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1531,
+"term": "savagely",
+"ru": "жестоко, свирепо, подобно дикарю",
+"pos": "adv",
+"section": "6d",
+"db": []
+},
+{
+"row": 1534,
+"term": "sharp",
+"ru": "отчетливый, резкий",
+"pos": "adj",
+"section": "6d",
+"db": [
+"острый",
+"пронзительный, громкий"
+]
+},
+{
+"row": 1536,
+"term": "tame",
+"ru": "приручать, дрессировать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1537,
+"term": "trot",
+"ru": "идти рысью",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1538,
+"term": "twitch",
+"ru": "резко дернуть, дергаться",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1539,
+"term": "unwillingness",
+"ru": "нежелание",
+"pos": "n",
+"section": "6d",
+"db": []
+},
+{
+"row": 1540,
+"term": "wag",
+"ru": "вилять (хвостом)",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1541,
+"term": "whine",
+"ru": "скулить, подвывать",
+"pos": "v",
+"section": "6d",
+"db": []
+},
+{
+"row": 1542,
+"term": "attribute to",
+"ru": "приписывать кому-либо что-либо",
+"pos": "phr v",
+"section": "6d Phrasal verbs",
+"db": []
+},
+{
+"row": 1543,
+"term": "drag on sth",
+"ru": "тянуть что-либо с усилием",
+"pos": "phr v",
+"section": "6d Phrasal verbs",
+"db": []
+},
+{
+"row": 1544,
+"term": "spring out",
+"ru": "отпрыгивать",
+"pos": "phr v",
+"section": "6d Phrasal verbs",
+"db": []
+},
+{
+"row": 1545,
+"term": "be dear to",
+"ru": "много значить для кого-то",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1546,
+"term": "be of value",
+"ru": "иметь значение, быть важным, быть значимым",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1547,
+"term": "in vain",
+"ru": "зря, впустую",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1548,
+"term": "turn upon sb",
+"ru": "обращаться против кого-либо",
+"pos": "phr",
+"section": "6d Phrases",
+"db": []
+},
+{
+"row": 1550,
+"term": "argument",
+"ru": "аргумент",
+"pos": "n",
+"section": "6e",
+"db": [
+"спор"
+]
+},
+{
+"row": 1552,
+"term": "compulsory",
+"ru": "принудительный, обязательный",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1553,
+"term": "curiosity",
+"ru": "любознательность, любопытство",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1556,
+"term": "frustrating",
+"ru": "разочаровывающий",
+"pos": "adj",
+"section": "6e",
+"db": []
+},
+{
+"row": 1557,
+"term": "intrusion",
+"ru": "вторжение, появление без приглашения",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1562,
+"term": "source",
+"ru": "источник",
+"pos": "n",
+"section": "6e",
+"db": []
+},
+{
+"row": 1563,
+"term": "vision",
+"ru": "видение, восприятие",
+"pos": "n",
+"section": "6e",
+"db": [
+"зрение"
+]
+},
+{
+"row": 1564,
+"term": "expose sb to sth",
+"ru": "знакомить кого-либо с чем-либо",
+"pos": "phr v",
+"section": "6e Phrasal verbs",
+"db": []
+},
+{
+"row": 1565,
+"term": "in view of",
+"ru": "принимая во внимание, имея в виду",
+"pos": "phr",
+"section": "6e Phrases",
+"db": []
+},
+{
+"row": 1566,
+"term": "colony",
+"ru": "колония",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1567,
+"term": "decline",
+"ru": "уменьшаться, снижаться",
+"pos": "v",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1568,
+"term": "fluently",
+"ru": "без запинки, бегло",
+"pos": "adv",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1569,
+"term": "invade",
+"ru": "вторгаться, нападать",
+"pos": "v",
+"section": "Culture Corner 6",
+"db": [
+"занимать, захватывать"
+]
+},
+{
+"row": 1570,
+"term": "invasion",
+"ru": "вторжение",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1572,
+"term": "native",
+"ru": "родной, местный",
+"pos": "adj",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1573,
+"term": "native tongue",
+"ru": "родной язык",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1574,
+"term": "occupation",
+"ru": "оккупация, захват",
+"pos": "n",
+"section": "Culture Corner 6",
+"db": [
+"занятие"
+]
+},
+{
+"row": 1575,
+"term": "overall",
+"ru": "общий, полный, всеобщий",
+"pos": "adj",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1576,
+"term": "primarily",
+"ru": "в первую очередь, главным образом",
+"pos": "adv",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1577,
+"term": "revive",
+"ru": "возрождаться, воскресать",
+"pos": "v",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1578,
+"term": "roughly",
+"ru": "приблизительно, в общих чертах",
+"pos": "adv",
+"section": "Culture Corner 6",
+"db": []
+},
+{
+"row": 1581,
+"term": "destined",
+"ru": "назначенный, предопределенный",
+"pos": "adj",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1582,
+"term": "efficient",
+"ru": "рациональный, целесообразный",
+"pos": "adj",
+"section": "Across the Curriculum: ICT",
+"db": [
+"эффективный",
+"эффективный, действенный"
+]
+},
+{
+"row": 1584,
+"term": "instant messenger",
+"ru": "средство диалогового общения через Интернет",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1585,
+"term": "loft",
+"ru": "голубятня",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1586,
+"term": "messenger",
+"ru": "посыльный",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1588,
+"term": "puff",
+"ru": "облако",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1590,
+"term": "stock",
+"ru": "акции компании, ценные бумаги",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": [
+"ассортимент товаров"
+]
+},
+{
+"row": 1591,
+"term": "telegraph",
+"ru": "телеграф",
+"pos": "n",
+"section": "Across the Curriculum: ICT",
+"db": []
+},
+{
+"row": 1593,
+"term": "get sth across",
+"ru": "передавать что-либо",
+"pos": "phr v",
+"section": "Across the Curriculum: ICT Phrasal verbs",
+"db": []
+},
+{
+"row": 1594,
+"term": "no matter how",
+"ru": "не имеет значения как",
+"pos": "phr",
+"section": "Across the Curriculum: ICT Phrases",
+"db": []
+},
+{
+"row": 1595,
+"term": "take your pick",
+"ru": "выбирайте",
+"pos": "phr",
+"section": "Across the Curriculum: ICT Phrases",
+"db": []
+},
+{
+"row": 1596,
+"term": "blast",
+"ru": "оглушать",
+"pos": "v",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1597,
+"term": "breed",
+"ru": "размножать",
+"pos": "v",
+"section": "Going Green 6",
+"db": [
+"порода",
+"разводить, выводить"
+]
+},
+{
+"row": 1599,
+"term": "drastic",
+"ru": "сильный, глубокий",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1600,
+"term": "drill",
+"ru": "сверлить, бурить",
+"pos": "v",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1601,
+"term": "explosive",
+"ru": "взрывчатка",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1604,
+"term": "hearing bubble",
+"ru": "предел слышимости",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1605,
+"term": "intense",
+"ru": "интенсивный",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1606,
+"term": "low-frequency sound waves",
+"ru": "низкочастотные волны",
+"pos": "n",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1608,
+"term": "mate",
+"ru": "спаривать",
+"pos": "v",
+"section": "Going Green 6",
+"db": [
+"товарищ",
+"товарищ, друг, приятель"
+]
+},
+{
+"row": 1609,
+"term": "offshore",
+"ru": "офшорный (на некотором расстоянии от берега)",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1611,
+"term": "stranded",
+"ru": "выброшенный на берег, оказавшийся на мели",
+"pos": "adj",
+"section": "Going Green 6",
+"db": []
+},
+{
+"row": 1613,
+"term": "keep track of sth",
+"ru": "следить за чем-либо",
+"pos": "phr",
+"section": "Going Green 6 Phrases",
+"db": []
+}
+]

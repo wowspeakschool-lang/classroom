@@ -1,0 +1,1337 @@
+[
+{
+"row": 295,
+"term": "adapt",
+"ru": "приспосабливать",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 296,
+"term": "alert",
+"ru": "бдительный, настороженный",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 297,
+"term": "attitude",
+"ru": "отношение, позиция",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 298,
+"term": "bear",
+"ru": "выносить, терпеть",
+"pos": "v",
+"section": "2a",
+"db": [
+"медведь"
+]
+},
+{
+"row": 300,
+"term": "bloodstream",
+"ru": "кровоток",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 302,
+"term": "challenge",
+"ru": "сложная задача, вызов",
+"pos": "n",
+"section": "2a",
+"db": [
+"испытание"
+]
+},
+{
+"row": 303,
+"term": "chunk",
+"ru": "кусок",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 306,
+"term": "depression",
+"ru": "депрессия, уныние",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 307,
+"term": "disbelief",
+"ru": "неверие, недоверие",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 309,
+"term": "dumb",
+"ru": "тупой, глупый",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 310,
+"term": "element",
+"ru": "элемент, составная часть, компонент",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 314,
+"term": "facial",
+"ru": "лицевой",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 317,
+"term": "groan",
+"ru": "стонать, охать",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 321,
+"term": "illogically",
+"ru": "нелогично",
+"pos": "adv",
+"section": "2a",
+"db": []
+},
+{
+"row": 322,
+"term": "indifferently",
+"ru": "безразлично, равнодушно",
+"pos": "adv",
+"section": "2a",
+"db": []
+},
+{
+"row": 324,
+"term": "judge",
+"ru": "судить",
+"pos": "v",
+"section": "2a",
+"db": [
+"судья"
+]
+},
+{
+"row": 325,
+"term": "lowdown",
+"ru": "информация, факты",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 327,
+"term": "mess",
+"ru": "неприятность",
+"pos": "n",
+"section": "2a",
+"db": [
+"беспорядок",
+"беспорядок, грязь"
+]
+},
+{
+"row": 328,
+"term": "mount",
+"ru": "нарастать, усиливаться",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 330,
+"term": "nutritious",
+"ru": "питательный",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 331,
+"term": "overwhelmed",
+"ru": "сокрушенный, пораженный",
+"pos": "adj",
+"section": "2a",
+"db": []
+},
+{
+"row": 332,
+"term": "priority",
+"ru": "приоритет, первоочередность",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 334,
+"term": "rationally",
+"ru": "разумно, рационально",
+"pos": "adv",
+"section": "2a",
+"db": []
+},
+{
+"row": 335,
+"term": "reaction",
+"ru": "реакция",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 336,
+"term": "relieve",
+"ru": "облегчать, снижать, ослаблять",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 337,
+"term": "run-up",
+"ru": "подготовка, преддверие",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 339,
+"term": "shallow",
+"ru": "неглубокий",
+"pos": "adj",
+"section": "2a",
+"db": [
+"поверхностный"
+]
+},
+{
+"row": 340,
+"term": "shrug",
+"ru": "пожимать плечами",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 342,
+"term": "snarl",
+"ru": "ворчать, огрызаться",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 343,
+"term": "stammer",
+"ru": "заикаться",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 344,
+"term": "stamp",
+"ru": "топать ногой",
+"pos": "v",
+"section": "2a",
+"db": [
+"марка"
+]
+},
+{
+"row": 345,
+"term": "strain",
+"ru": "напряжение, нагрузка",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 346,
+"term": "symptom",
+"ru": "симптом",
+"pos": "n",
+"section": "2a",
+"db": []
+},
+{
+"row": 349,
+"term": "tense",
+"ru": "натягивать, напрягать",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 350,
+"term": "tremble",
+"ru": "дрожать, трястись, трепетать",
+"pos": "v",
+"section": "2a",
+"db": []
+},
+{
+"row": 352,
+"term": "break sth down",
+"ru": "разбивать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"разделять что-либо"
+]
+},
+{
+"row": 353,
+"term": "break up with sb",
+"ru": "прекращать отношения",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 354,
+"term": "build up",
+"ru": "укреплять",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"постепенно создавать"
+]
+},
+{
+"row": 355,
+"term": "deal with",
+"ru": "вести дела",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"иметь дело с",
+"ладить (с людьми), иметь дело с кем-либо, чем-либо",
+"разбираться с",
+"разобраться, решить",
+"справляться с чем-либо"
+]
+},
+{
+"row": 356,
+"term": "get at",
+"ru": "критиковать, высмеивать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 359,
+"term": "give over",
+"ru": "передавать, вручать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 362,
+"term": "take on",
+"ru": "принимать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": []
+},
+{
+"row": 363,
+"term": "take up",
+"ru": "браться за, начинать",
+"pos": "phr v",
+"section": "2a Phrasal verbs",
+"db": [
+"занимать",
+"зд. занимать",
+"приступить, взяться"
+]
+},
+{
+"row": 364,
+"term": "be fed up with sth",
+"ru": "пресытиться, быть сытым по горло",
+"pos": "phr",
+"section": "2a Phrases",
+"db": [
+"устать от чего-либо"
+]
+},
+{
+"row": 365,
+"term": "be killing sb",
+"ru": "изнурять",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 366,
+"term": "be over",
+"ru": "окончиться, завершиться",
+"pos": "phr",
+"section": "2a Phrases",
+"db": [
+"заканчиваться"
+]
+},
+{
+"row": 367,
+"term": "be under stress",
+"ru": "беспокоиться, быть в стрессовой ситуации",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 368,
+"term": "be up",
+"ru": "достигать, случаться, выходить",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 369,
+"term": "be up to one's eyes in sth",
+"ru": "быть занятым",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 370,
+"term": "feel the strain of sth",
+"ru": "быть в напряженной ситуации",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 371,
+"term": "get sb down",
+"ru": "угнетать, расстраивать",
+"pos": "phr",
+"section": "2a Phrases",
+"db": [
+"огорчать"
+]
+},
+{
+"row": 372,
+"term": "get sth off one's chest",
+"ru": "облегчить душу, признаться в чем-либо",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 373,
+"term": "get things out of proportion",
+"ru": "преувеличивать, делать из мухи слона",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 374,
+"term": "get out of hand",
+"ru": "отбиться от рук",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 375,
+"term": "give sb a hard time",
+"ru": "издеваться, сурово обращаться",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 376,
+"term": "in a nutshell",
+"ru": "в двух словах, кратко",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 377,
+"term": "in the long term",
+"ru": "в перспективе, когда-нибудь",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 378,
+"term": "keep one on their toes",
+"ru": "держать в тонусе, не давать расслабиться",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 380,
+"term": "lose one's temper",
+"ru": "потерять самообладание, выйти из себя",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 381,
+"term": "take one's mind off sth",
+"ru": "забыть, перестать думать",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 382,
+"term": "take sth easy",
+"ru": "не волноваться",
+"pos": "phr",
+"section": "2a Phrases",
+"db": []
+},
+{
+"row": 384,
+"term": "constant",
+"ru": "постоянный",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 386,
+"term": "discourage",
+"ru": "не одобрять, препятствовать",
+"pos": "v",
+"section": "2b",
+"db": []
+},
+{
+"row": 387,
+"term": "dissuade",
+"ru": "отговаривать, разубеждать",
+"pos": "v",
+"section": "2b",
+"db": []
+},
+{
+"row": 388,
+"term": "effect",
+"ru": "эффект",
+"pos": "n",
+"section": "2b",
+"db": [
+"достигать"
+]
+},
+{
+"row": 389,
+"term": "explode",
+"ru": "взрывать",
+"pos": "v",
+"section": "2b",
+"db": [
+"взорваться, разразиться"
+]
+},
+{
+"row": 396,
+"term": "odd",
+"ru": "лишний",
+"pos": "adj",
+"section": "2b",
+"db": []
+},
+{
+"row": 397,
+"term": "peer",
+"ru": "ровесник",
+"pos": "n",
+"section": "2b",
+"db": [
+"вглядываться"
+]
+},
+{
+"row": 398,
+"term": "permit",
+"ru": "разрешать",
+"pos": "v",
+"section": "2b",
+"db": []
+},
+{
+"row": 402,
+"term": "rough",
+"ru": "грубый, шершавый",
+"pos": "adj",
+"section": "2b",
+"db": [
+"суровый, лютый"
+]
+},
+{
+"row": 403,
+"term": "tough",
+"ru": "грубый, жесткий",
+"pos": "adj",
+"section": "2b",
+"db": [
+"нелегкий, трудный",
+"трудный",
+"тяжелый, строгий, плотный"
+]
+},
+{
+"row": 404,
+"term": "teasing",
+"ru": "издевательство",
+"pos": "n",
+"section": "2b",
+"db": []
+},
+{
+"row": 405,
+"term": "vandalise",
+"ru": "бесчинствовать, хулиганить, разрушать",
+"pos": "v",
+"section": "2b",
+"db": []
+},
+{
+"row": 407,
+"term": "come over sb",
+"ru": "охватить",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 408,
+"term": "fit in with",
+"ru": "подходить, соответствовать чему-либо",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 409,
+"term": "give in",
+"ru": "уступать, признавать",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 410,
+"term": "go over",
+"ru": "изучать",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 411,
+"term": "hang out with",
+"ru": "составить компанию",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": [
+"проводить время, общаться с"
+]
+},
+{
+"row": 412,
+"term": "pick at",
+"ru": "есть нехотя",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": [
+"ковыряться (о еде)"
+]
+},
+{
+"row": 414,
+"term": "stand up for",
+"ru": "отстаивать, противостоять",
+"pos": "phr v",
+"section": "2b Phrasal verbs",
+"db": []
+},
+{
+"row": 415,
+"term": "make sb feel guilty",
+"ru": "заставлять чувствовать себя виноватым",
+"pos": "phr",
+"section": "2b Phrases",
+"db": []
+},
+{
+"row": 416,
+"term": "tell a lie",
+"ru": "лгать",
+"pos": "phr",
+"section": "2b Phrases",
+"db": []
+},
+{
+"row": 420,
+"term": "boast",
+"ru": "хвастаться",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 424,
+"term": "insult",
+"ru": "оскорблять",
+"pos": "v",
+"section": "2c",
+"db": []
+},
+{
+"row": 426,
+"term": "omit",
+"ru": "пропускать",
+"pos": "v",
+"section": "2c",
+"db": [
+"зд. опускать"
+]
+},
+{
+"row": 430,
+"term": "accustomed to",
+"ru": "привыкший",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 431,
+"term": "abuse",
+"ru": "оскорблять, ругать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 434,
+"term": "bellow",
+"ru": "кричать, вопить",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 435,
+"term": "bewildered",
+"ru": "смущенный, озадаченный, сбитый с толку",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 436,
+"term": "blow",
+"ru": "удар",
+"pos": "n",
+"section": "2d",
+"db": [
+"дуть"
+]
+},
+{
+"row": 440,
+"term": "dependant",
+"ru": "иждивенец",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 441,
+"term": "disgraceful",
+"ru": "позорный, бесчестный",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 443,
+"term": "endure",
+"ru": "терпеть, переносить, выдерживать испытание",
+"pos": "v",
+"section": "2d",
+"db": [
+"вынести, вытерпеть"
+]
+},
+{
+"row": 444,
+"term": "eventually",
+"ru": "в конечном счете, в итоге",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 445,
+"term": "fling",
+"ru": "метать, швырять",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 446,
+"term": "governess",
+"ru": "гувернантка",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 447,
+"term": "grasp",
+"ru": "ухватиться",
+"pos": "v",
+"section": "2d",
+"db": [
+"хватать, зажимать"
+]
+},
+{
+"row": 448,
+"term": "headlong",
+"ru": "стремительно, опрометью, сломя голову",
+"pos": "adv",
+"section": "2d",
+"db": [
+"безудержный"
+]
+},
+{
+"row": 450,
+"term": "hurl",
+"ru": "бросать с силой, метнуть",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 453,
+"term": "infliction",
+"ru": "нанесение ущерба",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 454,
+"term": "instinctively",
+"ru": "инстинктивно",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 456,
+"term": "obedient",
+"ru": "послушный, покорный",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 457,
+"term": "orphaned",
+"ru": "осиротевший",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 459,
+"term": "predominate",
+"ru": "преобладать, превалировать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 461,
+"term": "rummage",
+"ru": "рыться, искать, копаться",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 464,
+"term": "shortly",
+"ru": "скоро, вскоре",
+"pos": "adv",
+"section": "2d",
+"db": []
+},
+{
+"row": 466,
+"term": "sneaking",
+"ru": "крадущийся",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 468,
+"term": "terror",
+"ru": "ужас, страх, террор",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 470,
+"term": "thrust",
+"ru": "толкать",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 471,
+"term": "totter",
+"ru": "ковылять, идти неровной походкой",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 472,
+"term": "trickle",
+"ru": "струиться, течь тонкой струйкой",
+"pos": "v",
+"section": "2d",
+"db": []
+},
+{
+"row": 473,
+"term": "tyrant",
+"ru": "тиран, деспот",
+"pos": "n",
+"section": "2d",
+"db": []
+},
+{
+"row": 474,
+"term": "wicked",
+"ru": "злой",
+"pos": "adj",
+"section": "2d",
+"db": []
+},
+{
+"row": 475,
+"term": "take over",
+"ru": "перенимать",
+"pos": "phr v",
+"section": "2d Phrasal verbs",
+"db": [
+"брать под контроль, контролировать",
+"принимать должность от другого"
+]
+},
+{
+"row": 476,
+"term": "draw a parallel",
+"ru": "сравнивать, провести параллель",
+"pos": "phr",
+"section": "2d Phrases",
+"db": []
+},
+{
+"row": 477,
+"term": "take sb's side",
+"ru": "принимать чью-либо сторону, поддерживать кого-либо",
+"pos": "phr",
+"section": "2d Phrases",
+"db": []
+},
+{
+"row": 478,
+"term": "clarify",
+"ru": "разъяснять, прояснять, пояснять",
+"pos": "v",
+"section": "2e",
+"db": []
+},
+{
+"row": 479,
+"term": "cosmetic surgery",
+"ru": "косметическая хирургия",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 481,
+"term": "pal",
+"ru": "друг, приятель, товарищ",
+"pos": "n",
+"section": "2e",
+"db": []
+},
+{
+"row": 482,
+"term": "reception",
+"ru": "прием",
+"pos": "n",
+"section": "2e",
+"db": [
+"стойка администратора"
+]
+},
+{
+"row": 484,
+"term": "tricky",
+"ru": "трудный, мудреный, сложный",
+"pos": "adj",
+"section": "2e",
+"db": []
+},
+{
+"row": 485,
+"term": "bunk off",
+"ru": "сбежать",
+"pos": "phr v",
+"section": "2e Phrasal verbs",
+"db": []
+},
+{
+"row": 487,
+"term": "on behalf of",
+"ru": "от имени кого-либо",
+"pos": "phr",
+"section": "2e Phrases",
+"db": []
+},
+{
+"row": 490,
+"term": "comfort",
+"ru": "утешение, поддержка",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": [
+"удобство, комфорт"
+]
+},
+{
+"row": 491,
+"term": "confidential",
+"ru": "конфиденциальный, доверительный, секретный",
+"pos": "adj",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 492,
+"term": "counsel",
+"ru": "совет",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 495,
+"term": "fundraise",
+"ru": "сбор средств",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 496,
+"term": "further",
+"ru": "дальнейший, дополнительный",
+"pos": "adj",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 498,
+"term": "scheme",
+"ru": "схема",
+"pos": "n",
+"section": "Culture Corner 2",
+"db": []
+},
+{
+"row": 505,
+"term": "backbone",
+"ru": "позвоночник",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 508,
+"term": "digestion",
+"ru": "пищеварение",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 509,
+"term": "enable",
+"ru": "давать возможность",
+"pos": "v",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 513,
+"term": "heart rate",
+"ru": "частота сердцебиения",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 514,
+"term": "hormone",
+"ru": "гормон",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 515,
+"term": "intelligence",
+"ru": "ум",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": [
+"интеллект, рассудок",
+"ум"
+]
+},
+{
+"row": 516,
+"term": "nervous system",
+"ru": "нервная система",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 517,
+"term": "organ",
+"ru": "орган",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 518,
+"term": "pan",
+"ru": "сковорода",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 519,
+"term": "process",
+"ru": "движение, процесс",
+"pos": "n",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 521,
+"term": "sensory",
+"ru": "чувствительный",
+"pos": "adj",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 523,
+"term": "stimulate",
+"ru": "стимулировать",
+"pos": "v",
+"section": "Across the Curriculum: Science",
+"db": []
+},
+{
+"row": 526,
+"term": "pass on",
+"ru": "передавать",
+"pos": "phr v",
+"section": "Across the Curriculum: Science Phrasal verbs",
+"db": []
+},
+{
+"row": 527,
+"term": "send out",
+"ru": "излучать, испускать",
+"pos": "phr v",
+"section": "Across the Curriculum: Science Phrasal verbs",
+"db": [
+"отправлять"
+]
+},
+{
+"row": 529,
+"term": "biodegradable",
+"ru": "биологически разлагаемый",
+"pos": "adj",
+"section": "Going Green 2",
+"db": [
+"биоразлагаемый"
+]
+},
+{
+"row": 530,
+"term": "bubble wrap",
+"ru": "пузырчатый упаковочный материал",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 532,
+"term": "concentrated",
+"ru": "концентрированный",
+"pos": "adj",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 534,
+"term": "content",
+"ru": "содержимое",
+"pos": "n",
+"section": "Going Green 2",
+"db": [
+"довольный"
+]
+},
+{
+"row": 537,
+"term": "dump",
+"ru": "сваливать, выбрасывать, сбрасывать",
+"pos": "v",
+"section": "Going Green 2",
+"db": [
+"бросать"
+]
+},
+{
+"row": 538,
+"term": "fabric softener",
+"ru": "смягчитель ткани",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 541,
+"term": "package",
+"ru": "упаковка, сверток",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 542,
+"term": "packaging",
+"ru": "упаковочный материал",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 543,
+"term": "preserve",
+"ru": "сохранять",
+"pos": "v",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 544,
+"term": "solid waste",
+"ru": "твердые отходы",
+"pos": "n",
+"section": "Going Green 2",
+"db": []
+},
+{
+"row": 546,
+"term": "tray",
+"ru": "контейнер, неглубокий ящик",
+"pos": "n",
+"section": "Going Green 2",
+"db": [
+"лоток"
+]
+},
+{
+"row": 549,
+"term": "cut back",
+"ru": "уменьшать, сокращать, использовать меньшую часть",
+"pos": "phr v",
+"section": "Going Green 2 Phrasal verbs",
+"db": []
+},
+{
+"row": 551,
+"term": "be down to",
+"ru": "быть основанием для чего-либо",
+"pos": "phr",
+"section": "Going Green 2 Phrases",
+"db": []
+},
+{
+"row": 552,
+"term": "in bulk",
+"ru": "большими партиями",
+"pos": "phr",
+"section": "Going Green 2 Phrases",
+"db": []
+}
+]
