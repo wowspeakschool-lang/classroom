@@ -437,7 +437,7 @@ function ask(w, text) {
 }
 function lamp(word, x = 92, y = 20) {
   const b = el('button', 'lamp', `<img src="${U('bulb')}" alt="">`); b.style.left = x + '%'; b.style.top = y + '%';
-  b.onclick = e => { e.stopPropagation(); sfx.ding(); const t = el('div', 'lampw', TXT(word())); later(() => t.remove(), 2000); };
+  b.onclick = e => { e.stopPropagation(); sfx.ding(); scr.querySelectorAll('.lampw').forEach(q => q.remove()); const t = el('div', 'lampw', TXT(word())); later(() => t.remove(), 1000); };   // слово видно 1 с (Анна, 14.12.2026)
   return b;
 }
 function praise(x = 50, y = 50) { sfx.ok(); sparkle(x, y, 12); }
@@ -915,7 +915,7 @@ GAMES.sled = (W, NW, done) => {
   });
 };
 
-/* письмо по буквам (Ледяные буквы и Слепи снеговика): первая буква дана, неверная отскакивает, лампочка — слово на 2 с */
+/* письмо по буквам (Ледяные буквы и Слепи снеговика): первая буква дана, неверная отскакивает, лампочка — слово на 1 с */
 function spell(W, done, opt) {
   setBg(opt.bg || 'snow_meadow');
   hint1(opt.title);
