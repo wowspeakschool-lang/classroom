@@ -461,11 +461,15 @@ GAMES.puzzle = (W, NW, done) => {
       g.fillStyle = '#e8f5ff'; g.fillRect(0, 0, S, S);
       const k = Math.min((S * .86) / img.width, (S * .86) / img.height); g.drawImage(img, (S - img.width * k) / 2, (S - img.height * k) / 2, img.width * k, img.height * k);
       const url = cv.toDataURL();
-      const box = el('div', 'pz'); let order = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8]); while (order.every((v, i) => v === i)) order = shuffle(order);
+      // пустые кусочки (один фон) одинаковые: их взаимный порядок не важен — иначе собранный пазл не засчитывался (Анна, 14.12.2026)
+      const blank = [...Array(9)].map((_, v) => { const d = g.getImageData((v % 3) * 200, Math.floor(v / 3) * 200, 200, 200).data;
+        for (let q = 0; q < d.length; q += 16) if (Math.abs(d[q] - 232) + Math.abs(d[q + 1] - 245) + Math.abs(d[q + 2] - 255) > 24) return false; return true; });
+      const solved = () => order.every((v, j) => v === j || (blank[v] && blank[j]));
+      const box = el('div', 'pz'); let order = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8]); while (solved()) order = shuffle(order);
       let sel = null;
       const draw = () => { box.innerHTML = ''; order.forEach((v, i) => { const t = el('div', 'tile' + (sel === i ? ' sel' : ''), null, box); t.style.backgroundImage = `url(${url})`; t.style.backgroundPosition = `${(v % 3) * 50}% ${Math.floor(v / 3) * 50}%`;
         t.onclick = () => { if (sel === null) { sel = i; sfx.pop(); draw(); return; } [order[sel], order[i]] = [order[i], order[sel]]; sel = null; sfx.crack(); draw();
-          if (order.every((v, j) => v === j)) { box.classList.add('solved'); praise(40, 50); say(w); if (reads()) { const c = el('div', 'tag big', TXT(w)); c.style.left = '40%'; c.style.top = '90%'; } fr.step(); if (++r < 2) later(round, 1800); } }; }); };
+          if (solved()) { box.classList.add('solved'); praise(40, 50); say(w); if (reads()) { const c = el('div', 'tag big', TXT(w)); c.style.left = '40%'; c.style.top = '90%'; } fr.step(); if (++r < 2) later(round, 1800); } }; }); };
       draw();
     };
   }
