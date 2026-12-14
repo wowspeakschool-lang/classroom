@@ -472,6 +472,7 @@ function spots(panes, Z, onFound, lx = 94, ly = 20) {
     const e = el('div', 'zone', null, pane); e.style.left = (x0 + x1) / 2 / IW * 100 + '%'; e.style.top = (y0 + y1) / 2 / IH * 100 + '%';
     e.style.width = (x1 - x0) / IW * 100 + m * 2 + '%'; e.style.height = (y1 - y0) / IH * 100 + m * 3 + '%'; return e; }) }));
   zs.forEach(z => z.els.forEach(e => e.onclick = ev => { ev.stopPropagation(); if (z.found) return; z.found = true; idle = 0;
+    zs.filter(q => q !== z && q.w && q.w === z.w).forEach(q => { q.found = true; q.els.forEach(e2 => e2.classList.add('ring')); });   // одна вещь нарисована дважды — засчитываем обе
     z.els.forEach(q => { q.classList.remove('pulse'); q.classList.add('ring'); });
     sfx.ok(); const e0 = z.els[z.els.length - 1], r = e0.getBoundingClientRect(), S = scr.getBoundingClientRect();
     const tx = (r.left + r.width / 2 - S.left) / S.width * 100, ty = (r.top - S.top) / S.height * 100;
@@ -525,24 +526,20 @@ GAMES.puzzle = (W, NW, done) => {
   round();
 };
 
-/* Найди спрятанное по списку: вещи спрятаны в ванной; список — словами или картинками («пока не читаю») */
-const HIDE = [[12, 47, 25], [44, 76, -15], [86, 70, 30], [58, 40, 0], [93, 47, -20], [36, 68, 12], [64, 74, 20], [22, 75, -30], [80, 30, 15], [6, 72, 8]];   // ниже 78% — полоска со словами (Анна, 14.12.2026)
+/* Найди предметы (7–9, день 5; Анна, 14.12.2026): большая картинка-праздник с кучей предметов, среди них 7 наших вещей.
+   Внизу список (словами или картинками для «не читаю»), нашёл — кружок и слово, лампочка подсвечивает одну вещь.
+   Полотенце на картинке нарисовано дважды — засчитывается любое. */
 GAMES.hidden = (W, NW, done) => {
-  setBg('bathroom_empty');
-  hint1('Найди в ванной всё, что в списке');
-  const targets = shuffle(W).slice(0, 5), decoys = shuffle(['fish', 'boot', 'icicle', 'snowball', 'cake']).slice(0, 3);   // приманки — не вещи из словаря: невыученное в игре не показываем (Анна, 14.12.2026)
-  const all = shuffle([...targets, ...decoys]), spots = shuffle(HIDE);
-  const fr = frame(5, done);
+  setBg('hidden_scene');
+  hint1('Найди на картинке всё, что в списке');
+  const Z = [{ b: [70, 515, 115, 640], w: 'toothbrush' }, { b: [205, 700, 290, 805], w: 'toothpaste' }, { b: [1195, 388, 1270, 458], w: 'cup' },
+    { b: [1040, 730, 1170, 800], w: 'soap' }, { b: [383, 272, 465, 412], w: 'towel' }, { b: [1538, 212, 1642, 412], w: 'towel' },
+    { b: [982, 236, 1052, 302], w: 'comb' }, { b: [512, 672, 618, 748], w: 'sponge' }].filter(z => W.includes(z.w));
+  const targets = [...new Set(Z.map(z => z.w))], fr = frame(targets.length, done);
   const list = el('div', 'list');
   const chip = {}; targets.forEach(w => { chip[w] = el('div', 'li', MODE() === 'ear' ? `<img src="${U(pic(w))}" alt="">` : TXT(w), list); if (MODE() === 'ear') chip[w].onclick = () => say(w); });
-  all.forEach((w, i) => {
-    const [x, y, rot] = spots[i]; const it = sp(pic(w), x, y, 7.5, 'click'); it.style.rotate = rot + 'deg'; it.style.filter = 'brightness(.92) saturate(.85)';
-    it.onclick = () => {
-      if (it._f) return; say(w);
-      if (!targets.includes(w)) { sfx.no(); re(it, 'shake'); return; }
-      it._f = true; it.style.filter = ''; it.classList.add('glow'); chip[w].classList.add('got'); praise(x, y); fr.step();
-    };
-  });
+  const pane = el('div', 'pane flat'); pane.style.cssText += 'left:0;top:0;width:100%;height:100%';
+  spots([pane], Z, z => { chip[z.w].classList.add('got'); fr.step(); }, 94, 86);   // лампочка внизу: вверху справа она закрывала полотенце
 };
 
 /* Повтори цепочку: пингвинёнок называет 2–4 вещи — нажми их в том же порядке */
