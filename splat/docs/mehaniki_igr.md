@@ -138,3 +138,19 @@ tooth и penguin остаются в играх как знакомые по у�
 | 7 | bath (Пузыри) | slippers (Санки) | timer (Квест) |
 
 Запас: 4–6 — slippers, bubbles; 7–9 — duck, sponge, hairbrush; 10–12 — hairbrush, comb, slippers, scale.
+
+## Вещи ванной по возрастам — вариант 3 (14.12.2026): только гигиена
+
+Убраны не-гигиенические (duck, bath, mirror, slippers, bathrobe, timer). Зеркало и ванна остаются в комнате как обстановка, но не слова.
+
+| день | 4–6 (игра) | 7–9 (игра) | 10–12 (игра) |
+|---|---|---|---|
+| 1 | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup |
+| 2 | soap (Почисти зубки) | soap (Кроты) | floss (Кроты) |
+| 3 | towel (Кубики) | towel (Отличия) | mouthwash (Что не так?) |
+| 4 | water (Тени) | comb (Пазл) | shampoo (Ледяные буквы) |
+| 5 | sponge (Сугробы) | sponge (Найди спрятанное) | sponge (Снеговик) |
+| 6 | comb (Фонарик) | shampoo (Цепочка) | hairbrush (По описанию) |
+| 7 | shampoo (Пузыри) | floss (Санки) | shower gel (Квест) |
+
+Запас: washcloth, hairbrush, nail brush, tissues, shower gel, hand cream.
