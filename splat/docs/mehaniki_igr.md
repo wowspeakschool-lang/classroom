@@ -154,3 +154,18 @@ tooth и penguin остаются в играх как знакомые по у�
 | 7 | shampoo (Пузыри) | floss (Санки) | shower gel (Квест) |
 
 Запас: washcloth, hairbrush, nail brush, tissues, shower gel, hand cream.
+
+## Вещи ванной — вариант 4 (14.12.2026): сложность по возрастам, у 10–12 в день 1 четыре слова
+
+| день | 4–6 (самые лёгкие) | 7–9 (чуть сложнее) | 10–12 (сложнее) |
+|---|---|---|---|
+| 1 | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup, towel |
+| 2 | soap | soap | floss |
+| 3 | towel | towel | mouthwash |
+| 4 | water | comb | shampoo |
+| 5 | sponge | sponge | tissues |
+| 6 | comb | hairbrush | hairbrush |
+| 7 | shampoo | floss | shower gel |
+| всего | 9 | 9 | 10 |
+
+Запас: 4–6 — bubbles, tissue; 7–9 — shampoo, water; 10–12 — washcloth, nail brush, hand cream, conditioner.
