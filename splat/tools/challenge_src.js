@@ -583,7 +583,7 @@ GAMES.sled = (W, NW, done) => {
   hint1('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
-  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .0095;
+  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012;   // чуть быстрее (Анна, 14.12.2026)
   let off = 0, jump = 0, jv = 0, items = [], nextX = 70, target = pick(W), streak = 0, playing = true, tt = 0;
   ask(target);
   const bag = sp('backpack', 7, 88, 14); bag.style.zIndex = 16;
@@ -592,8 +592,7 @@ GAMES.sled = (W, NW, done) => {
     while (nextX - off < 115) {
       const w = Math.random() < .42 ? target : pick(['cake', 'candy', 'soda', ...W.filter(v => v !== target)]);
       const i = sp(['cake', 'candy', 'soda'].includes(w) ? w : pic(w), 120, 50, SIZE); i.style.zIndex = 12;
-      const ar = w === target ? null : el('div', 'jumpar', '⬆');
-      items.push({ i, w, X: nextX, ar }); nextX += 26 + Math.random() * 14;
+      items.push({ i, w, X: nextX }); nextX += 28 + Math.random() * 14;   // стрелочки убраны (Анна, 14.12.2026)
     }
   }
   scr.onpointerdown = e => { if (e.target.closest('button')) return; if (playing && jump === 0) { jv = JV; jump = -.001; tone(300, 0, .2, 'sine', .14, 700); } };
@@ -611,7 +610,6 @@ GAMES.sled = (W, NW, done) => {
       if (o.flying) return true;
       const x = o.X - off, y = g(o.X) - SIZE / 2;
       o.i.style.left = x + '%'; o.i.style.top = y + '%';
-      if (o.ar) { const near = !o.done && x - PX < 20 && x - PX > ZONE; o.ar.style.left = x + '%'; o.ar.style.top = y - SIZE * 1.1 + '%'; o.ar.style.opacity = near ? 1 : 0; }
       if (!o.done) {
         const dx = x - PX;
         if (Math.abs(dx) < ZONE && air) o.cleared = true;
@@ -625,7 +623,7 @@ GAMES.sled = (W, NW, done) => {
         } else if (Math.abs(dx) < 1 && !air && !o.cleared) { o.done = true; sfx.no(); re(pen, 'shake'); o.i.style.opacity = .35; }
         else if (dx < -ZONE) { o.done = true; if (o.cleared) sfx.ding(); }
       }
-      if (x < -10) { o.i.remove(); o.ar && o.ar.remove(); return false; }
+      if (x < -10) { o.i.remove(); return false; }
       return true;
     });
   });
@@ -758,7 +756,7 @@ GAMES.quest = (W, NW, done) => {
     const need = ws[r];
     hint1('Что это? Нажми на картинку');
     key.style.visibility = 'hidden';
-    shuffle([need, ...shuffle(W.filter(v => v !== need)).slice(0, 2)]).forEach((w, i) => { const c = card(w, 34 + i * 16, 50, .6, { cap: false }); c.onclick = () => {
+    shuffle([need, ...shuffle(W.filter(v => v !== need)).slice(0, 2)]).forEach((w, i) => { const c = card(w, 34 + i * 16, 50, .6, { cap: false }); c.style.zIndex = 22; c.onclick = () => {
       if (c._d) return;
       if (w !== need) { sfx.no(); re(c, 'shake'); return; }
       c._d = true; c.classList.add('sel'); say(w); praise(34 + i * 16, 50); fr.step();
