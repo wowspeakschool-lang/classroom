@@ -77,6 +77,8 @@ CSS = r"""
 @keyframes hotglow{0%{box-shadow:0 0 0 calc(var(--u)*.35) #ffd54a,0 0 calc(var(--u)*3) #ffd54a}100%{box-shadow:0 0 0 0 rgba(255,213,74,0),0 0 0 rgba(255,213,74,0)}}
 .sledflash{position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .3s;pointer-events:none;z-index:30}.sledflash.on{opacity:.95}
 .strip{position:absolute;top:0;height:100%;width:168.75%;max-width:none;pointer-events:none}
+.sledsky{position:absolute;inset:0;background-size:auto 100%;background-repeat:repeat-x;pointer-events:none}
+.sledground{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 .lamp{position:absolute;transform:translate(-50%,-50%);border:none;background:#fff;border-radius:50%;width:calc(var(--u)*6);height:calc(var(--u)*6);cursor:pointer;z-index:30;box-shadow:0 calc(var(--u)*.35) 0 rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center}
 .lamp img{height:80%}
 .bgx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s;pointer-events:none}.bgx.on{opacity:1}

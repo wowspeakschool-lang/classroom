@@ -565,49 +565,52 @@ GAMES.chain = (W, NW, done) => {
 
 /* Санки: пингвинёнок едет с горки; названное собирает, всё остальное перепрыгивает (нажми, чтобы прыгнуть) */
 GAMES.sled = (W, NW, done) => {
-  // бесконечная горка (Анна, 14.12.2026): едем без остановки, горка кончилась — вспышка снега и следующая.
-  // Нужное собираем в рюкзак, остальное перепрыгиваем. Правка 14.12.2026 («даже у меня не получается»):
+  // Бесконечный спуск (Анна, 14.12.2026: «чтобы он ехал, ехал и ехал», не начинал заново): небо медленно плывёт,
+  // по снежным холмам пингвинёнок едет без остановок. Нужное собираем в рюкзак, остальное перепрыгиваем:
   // прыжок ~0,8 с и чуть вперёд; засчитан, если пингвинёнок был в воздухе хоть миг, пока вещь проезжала под ним;
-  // вещи меньше и реже; перед лишней вещью — стрелочка ⬆; перепрыгнутые остаются лежать на склоне.
-  bg.src = ''; document.getElementById('bgfill').src = U('sled_slope');
-  const strip = el('img', 'strip'); strip.src = U('sled_slope');
+  // перед лишней вещью — стрелочка ⬆; перепрыгнутые остаются лежать и уезжают назад.
+  bg.src = ''; document.getElementById('bgfill').src = U('snow_meadow');
+  const sky = el('div', 'sledsky'); sky.style.backgroundImage = `url("${U('sled_bg')}")`;
+  const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'sledground');
+  svg.setAttribute('viewBox', '0 0 100 100'); svg.setAttribute('preserveAspectRatio', 'none');
+  svg.innerHTML = '<defs><linearGradient id="sg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6e9fb"/></linearGradient>' +
+    '<linearGradient id="sg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f9ff"/><stop offset="1" stop-color="#cfe2f6"/></linearGradient></defs>' +
+    '<path id="hb" fill="url(#sg2)" opacity=".9"/><path id="hf" fill="url(#sg1)" stroke="#bcd8f3" stroke-width=".35" vector-effect="non-scaling-stroke"/>';
+  scr.appendChild(svg); const hb = svg.querySelector('#hb'), hf = svg.querySelector('#hf');
+  const g = X => 70 + 5.5 * Math.sin(X / 21) + 2.6 * Math.sin(X / 8.3 + 1.3);            // линия снега спереди
+  const gb = X => 58 + 4 * Math.sin(X / 17 + 2) + 2 * Math.sin(X / 6.1);                 // дальние холмы
+  const path = (fn, o) => { let d = `M0 100 L0 ${fn(o).toFixed(2)}`; for (let x = 2; x <= 100; x += 2) d += ` L${x} ${fn(o + x).toFixed(2)}`; return d + ' L100 100 Z'; };
   hint1('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
-  const TR = [[0, 22], [.05, 25.5], [.1, 31.5], [.15, 38.2], [.2, 44.2], [.25, 49.5], [.3, 54], [.35, 57.7], [.4, 60.7], [.45, 63.7], [.5, 66], [.6, 70.5], [.7, 74.2], [.8, 78], [.9, 81.7], [1, 84.7]];
-  const ty = f => { for (let i = 1; i < TR.length; i++) if (f <= TR[i][0]) { const [a, b] = [TR[i - 1], TR[i]]; return a[1] + (b[1] - a[1]) * (f - a[0]) / (b[0] - a[0]); } return 84.7; };
-  const SW = 168.75, PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07;
-  let off = 0, jump = 0, jv = 0, items = [], nextF = .28, target = pick(W), streak = 0, playing = true, fading = false, tt = 0;
+  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .0095;
+  let off = 0, jump = 0, jv = 0, items = [], nextX = 70, target = pick(W), streak = 0, playing = true, tt = 0;
   ask(target);
-  const bag = sp('backpack', 7, 86, 15); bag.style.zIndex = 16;
-  const pen = sp('pn_sled', PX, 30, 20); pen.style.zIndex = 15;
-  const flash = el('div', 'sledflash');
+  const bag = sp('backpack', 7, 88, 14); bag.style.zIndex = 16;
+  const pen = sp('pn_sled', PX, 50, 20); pen.style.zIndex = 15;
   function spawn() {
-    while (nextF < .96 && nextF * SW - off < 112) {
+    while (nextX - off < 115) {
       const w = Math.random() < .42 ? target : pick(['cake', 'candy', 'soda', ...W.filter(v => v !== target)]);
       const i = sp(['cake', 'candy', 'soda'].includes(w) ? w : pic(w), 120, 50, SIZE); i.style.zIndex = 12;
       const ar = w === target ? null : el('div', 'jumpar', '⬆');
-      items.push({ i, w, f: nextF, ar }); nextF += .15 + Math.random() * .08;
+      items.push({ i, w, X: nextX, ar }); nextX += 26 + Math.random() * 14;
     }
   }
   scr.onpointerdown = e => { if (e.target.closest('button')) return; if (playing && jump === 0) { jv = JV; jump = -.001; tone(300, 0, .2, 'sine', .14, 700); } };
-  loop((dt, t) => {
+  loop(dt => {
     if (!playing) return;
-    tt += dt; off += dt * .0095; spawn();
-    if (!fading && off >= SW - 100) {
-      fading = true; flash.classList.add('on'); sfx.snow();
-      later(() => { off = 0; nextF = .28; items.forEach(o => { o.i.remove(); o.ar && o.ar.remove(); }); items = []; flash.classList.remove('on'); fading = false; }, 350);
-    }
-    strip.style.left = -off + '%';
+    tt += dt; off += dt * V; spawn();
+    sky.style.backgroundPositionX = -off * .25 / 100 * sky.clientWidth + 'px';
+    hb.setAttribute('d', path(gb, off * .55)); hf.setAttribute('d', path(g, off));
     if (jump) { jump += jv * dt; jv += G * dt; if (jump >= 0) { jump = 0; jv = 0; } }
-    const air = jump < -2.5, lean = jump ? 2.5 : 0;
-    const f = (PX + off) / SW, py = ty(f) - 8 + jump;
-    pen.style.left = PX + lean + '%'; pen.style.top = py + '%'; pen.style.rotate = (jump ? 2 : 12 + Math.sin(tt / 140) * 2.5) + 'deg';
-    if (Math.random() < .04 && !jump) sparkle(PX - 6, ty(f) - 2, 3, '❄');
+    const air = jump < -2.5, lean = jump ? 2.5 : 0, gy = g(off + PX), slope = (g(off + PX + 1) - g(off + PX - 1)) / 2;
+    pen.style.left = PX + lean + '%'; pen.style.top = gy - 8 + jump + '%';
+    pen.style.rotate = (jump ? 2 : 8 + slope * 9 + Math.sin(tt / 140) * 2) + 'deg';
+    if (Math.random() < .04 && !jump) sparkle(PX - 6, gy - 1, 3, '❄');
     items = items.filter(o => {
       if (o.flying) return true;
-      const x = o.f * SW - off, y = ty(o.f) - SIZE / 2;
-      o.i.style.left = x + '%'; o.i.style.top = y + '%';   // всегда едет вместе со склоном — и перепрыгнутая тоже
+      const x = o.X - off, y = g(o.X) - SIZE / 2;
+      o.i.style.left = x + '%'; o.i.style.top = y + '%';
       if (o.ar) { const near = !o.done && x - PX < 20 && x - PX > ZONE; o.ar.style.left = x + '%'; o.ar.style.top = y - SIZE * 1.1 + '%'; o.ar.style.opacity = near ? 1 : 0; }
       if (!o.done) {
         const dx = x - PX;
@@ -615,10 +618,10 @@ GAMES.sled = (W, NW, done) => {
         if (o.w === target) {
           if (Math.abs(dx) < 2.5 && !air) {   // собрал — вещь летит в рюкзак
             o.done = o.flying = true; sfx.ok(); o.i.style.zIndex = 17;
-            fly(o.i, 7, 82, .4, 550).then(() => { o.i.remove(); re(bag, 'hop'); sfx.pop(); });
+            fly(o.i, 7, 84, .4, 550).then(() => { o.i.remove(); re(bag, 'hop'); sfx.pop(); });
             fr.step(); got++;
             if (++streak >= 2 && got < N) { streak = 0; const p = target; target = pick(W.filter(v => v !== p)); later(() => ask(target), 1000); }
-          } else if (dx < -ZONE) o.done = true;   // проехал мимо нужной — без наказания
+          } else if (dx < -ZONE) o.done = true;
         } else if (Math.abs(dx) < 1 && !air && !o.cleared) { o.done = true; sfx.no(); re(pen, 'shake'); o.i.style.opacity = .35; }
         else if (dx < -ZONE) { o.done = true; if (o.cleared) sfx.ding(); }
       }
