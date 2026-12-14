@@ -23,12 +23,12 @@ const AGES = {
     games: [['catch'], ['moles'], ['diff'], ['puzzle'], ['hidden'], ['chain'], ['sled']] },
   '10-12': { title: '10–12 лет', mode: 'word',
     days: [['toothbrush', 'toothpaste', 'cup', 'towel'], ['floss'], ['mouthwash'], ['shampoo'], ['tissues'], ['hairbrush'], ['shower_gel']],
-    games: [['catch'], ['molesFast'], ['wrong'], ['letters'], ['snowman'], ['describe', 'truefalse'], ['quest']] },
+    games: [['catch'], ['molesFast'], ['wrong'], ['letters'], ['snowman'], ['truefalse'], ['quest']] },
 };
 const GNAME = { catch: 'Рюкзак и «Лови!»', teeth: 'Почисти зубки + Дай только полезное', cubes: 'Ледяные кубики', shadows: 'Чьи тени?',
   drifts: 'Сугробы', torch: 'Фонарик', bubbles: 'Мыльные пузыри', moles: 'Кроты-снежки', molesFast: 'Кроты на скорость',
   diff: 'Найди отличия', puzzle: 'Собери пазл', hidden: 'Найди спрятанное по списку', chain: 'Повтори цепочку', sled: 'Санки',
-  letters: 'Ледяные буквы', wrong: 'Что не так?', snowman: 'Слепи снеговика', describe: 'Найди по описанию', truefalse: 'Правда или ложь', quest: 'Квест' };
+  letters: 'Ледяные буквы', wrong: 'Что не так?', snowman: 'Слепи снеговика', describe: 'Найди по описанию', truefalse: 'Правда или ложь', quest: 'Открой все двери' };
 const WARM = [null, null, 'listen', 'pairs', 'missing', 'yesno', 'cabinet', 'places'];
 const WNAME = { listen: 'Послушай и выбери', pairs: 'Соедини пары', missing: 'Что пропало?', yesno: 'Да или нет', cabinet: 'Что в шкафчике?', places: 'Разложи по местам' };
 
@@ -93,7 +93,7 @@ function ask(w, text) {
 }
 function lamp(word, x = 92, y = 20) {
   const b = el('button', 'lamp', `<img src="${U('bulb')}" alt="">`); b.style.left = x + '%'; b.style.top = y + '%';
-  b.onclick = e => { e.stopPropagation(); sfx.ding(); scr.querySelectorAll('.lampw').forEach(q => q.remove()); const t = el('div', 'lampw', TXT(word())); later(() => t.remove(), 1000); };   // слово видно 1 с (Анна, 14.12.2026)
+  b.onclick = e => { e.stopPropagation(); sfx.ding(); scr.querySelectorAll('.lampw').forEach(q => q.remove()); const t = el('div', 'lampw', TXT(word())); const c = scr.querySelector('.spellcard'); if (c) t.style.left = c.style.left; later(() => t.remove(), 1000); };   // слово видно 1 с (Анна, 14.12.2026)
   return b;
 }
 function praise(x = 50, y = 50) { sfx.ok(); sparkle(x, y, 12); }
@@ -575,36 +575,38 @@ GAMES.sled = (W, NW, done) => {
 function spell(W, done, opt) {
   setBg(opt.bg || 'snow_meadow');
   hint1(opt.title);
-  const ws = shuffle(W).slice(0, opt.n); let r = 0, w, pos, slots, tiles;
+  const cx = opt.cx || 50;   // ось столбика: картинка → клеточки → буквы (Анна, 14.12.2026: «коряво расположено»)
+  const ws = shuffle(W).slice(0, opt.n); let r = 0, w, pos, slots;
   const fr = frame(opt.n, () => later(done, opt.end || 0));
-  lamp(() => w);
-  const picEl = sp('brush', opt.px || 22, 42, 32, 'pop'); picEl.style.zIndex = 5;
-  sayBtn((opt.px || 22) - 12, 22, () => say(w));
+  lamp(() => w, cx + 14, 31);
+  const card = el('div', 'spellcard'); card.style.left = cx + '%';
+  const picEl = sp('brush', cx, 31, 26, 'pop'); picEl.style.zIndex = 21;
+  const sb = sayBtn(cx - 14, 31, () => say(w)); sb.style.zIndex = 21;
   function round() {
-    scr.querySelectorAll('.lt,.slotrow').forEach(e => e.remove());
+    scr.querySelectorAll('.ltrow,.slotrow,.lampw').forEach(e => e.remove());
     w = ws[r]; picEl.src = U(pic(w)); re(picEl, 'pop'); const word = TXT(w);
-    const row = el('div', 'slotrow'); row.style.left = (opt.rx || 60) + '%';
-    slots = [...word].map((ch, i) => { const s = el('div', 'slot' + (ch === ' ' ? ' sp' : ''), i === 0 || ch === ' ' ? ch : '', row); return s; });
+    const row = el('div', 'slotrow'); row.style.left = cx + '%';
+    slots = [...word].map((ch, i) => el('div', 'slot' + (ch === ' ' ? ' sp' : '') + (i === 0 ? ' given' : ''), i === 0 || ch === ' ' ? ch : '', row));
     pos = 1; while (word[pos] === ' ') pos++;
     const need = [...word].filter((c, i) => i > 0 && c !== ' ');
     const extra = shuffle('abcdeghilmnoprstuw'.split('').filter(c => !need.includes(c))).slice(0, opt.extra);
-    const L = shuffle([...need, ...extra]);
-    tiles = L.map((ch, i) => { const t = el('button', 'lt', ch); const per = Math.min(10, 80 / L.length); t.style.left = 50 + (i - (L.length - 1) / 2) * per + (opt.tx || 0) + '%'; t.style.top = '82%';
+    const lr = el('div', 'ltrow'); lr.style.left = cx + '%';
+    shuffle([...need, ...extra]).forEach(ch => { const t = el('button', 'lt', ch, lr);
       t.onclick = () => {
         if (t._u) return;
         if (ch !== word[pos]) { sfx.no(); re(t, 'shake'); return; }
-        t._u = true; sfx.crack(); t.style.opacity = 0; slots[pos].textContent = ch; re(slots[pos], 'pop');
+        t._u = true; sfx.crack(); t.classList.add('used'); slots[pos].textContent = ch; slots[pos].classList.add('on'); re(slots[pos], 'pop');
         pos++; while (word[pos] === ' ') pos++;
-        if (pos >= word.length) { praise(60, 60); say(w); opt.onWord && opt.onWord(r); fr.step(); if (++r < ws.length) later(round, 1300); }
-      }; return t; });
+        if (pos >= word.length) { praise(cx, 52); say(w); opt.onWord && opt.onWord(r); fr.step(); if (++r < ws.length) later(round, 1300); }
+      }; });
   }
   round();
 }
 GAMES.letters = (W, NW, done) => spell(W, done, { title: 'Ледяные буквы: собери слово', n: 5, extra: 2 });
 GAMES.snowman = (W, NW, done) => {
-  let st = 0; const sm = sp('build_1', 18, 58, 46); sm.style.opacity = 0; sm.style.transition = 'opacity .4s';
-  spell(W, done, { title: 'Напиши слово — снеговик вырастет!', n: 6, extra: 4, px: 52, rx: 62, tx: 10, end: 1500,
-    onWord() { st++; sm.style.opacity = 1; sm.src = U('build_' + st); re(sm, 'pop'); sfx.snow(); if (st === 6) { sparkle(18, 50, 24, '❄'); sfx.magic(); say('p_welldone'); } } });
+  let st = 0; const sm = sp('build_1', 15, 60, 50); sm.style.opacity = .3; sm.style.transition = 'opacity .4s';
+  spell(W, done, { title: 'Напиши слово — снеговик вырастет!', n: 6, extra: 3, cx: 60, end: 1500,
+    onWord() { st++; sm.style.opacity = 1; sm.src = U('build_' + st); re(sm, 'pop'); sfx.snow(); if (st === 6) { sparkle(15, 52, 24, '❄'); sfx.magic(); say('p_welldone'); } } });
 };
 
 /* Что не так?: в ванной оказались чужие вещи — найди их и скажи, что должно стоять на этом месте */
