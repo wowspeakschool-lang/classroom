@@ -613,7 +613,8 @@ GAMES.sled = (W, NW, done) => {
             o.done = o.flying = true; sfx.ok(); o.i.style.zIndex = 17;
             fly(o.i, 7, 84, .4, 550).then(() => { o.i.remove(); re(bag, 'hop'); sfx.pop(); });
             fr.step(); got++;
-            if (++streak >= 2 && got < N) { streak = 0; const p = target; target = pick(W.filter(v => v !== p)); later(() => ask(target), 1000); }
+            if (++streak >= 2) { streak = 0; const p = target; target = pick(W.filter(v => v !== p)); }
+            if (got < N) later(() => ask(target), 1000);   // слово звучит перед каждой вещью, даже если та же (Анна, 14.12.2026)
           } else if (dx < -ZONE) o.done = true;
         } else if (Math.abs(dx) < 1 && !air && !o.cleared) { o.done = true; sfx.no(); re(pen, 'shake'); o.i.style.opacity = .35; }
         else if (dx < -ZONE) { o.done = true; if (o.cleared) sfx.ding(); }
