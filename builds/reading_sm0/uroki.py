@@ -10,7 +10,7 @@
 к этому уроку (карта букв — CLAUDE.md, раздел «SM0: в чтении только пройденные
 буквы»). Поэтому у каждого урока свой список слов.
 """
-from common import sort2, quiz_read, tf, order_slova, match_pary, chitay
+from common2 import sort2, quiz_read, tf, order_slova, match_pary, chitay
 
 U = []   # уроки по порядку
 
@@ -389,3 +389,131 @@ urok(5, 'Homework 2', 'Повторяем чтение: звуки и слова
          ('В каком слове есть <b>ar</b>?', ['cat', 'car', 'cut'], 1),
          ('Какое слово заканчивается на <b>ck</b>?', ['sock', 'sing', 'star'], 0)]),
      chitay('Прочитай слова вслух 🎤', ['chin', 'shop', 'car', 'duck', 'day', 'sea'])])
+
+
+# ─── 10.12.2026. Задания с картинками убраны (решение Анны) ─────────────────
+# «Там, где нужно соединить что-то с картинкой, прочитать слово и соединить
+# с картинкой, это не подходит»: в курсе чтения ученик слова не переводит и
+# значения не знает. Семь скопированных из SM0 блоков заменены на чтение.
+from common2 import slushay_vybery
+
+ZAMENY = [
+    (0, 'Homework 5', 'k6', [('red', ['red', 'rip', 'rat']),
+                             ('kit', ['kid', 'kin', 'kit']),
+                             ('ran', ['ran', 'rat', 'red'])]),
+    (1, 'Homework 3', 'k5', [('big', ['bag', 'big', 'bit']),
+                             ('leg', ['leg', 'lot', 'log']),
+                             ('dig', ['dog', 'dig', 'dip'])]),
+    (1, 'Homework 6', 'k7', [('six', ['six', 'sit', 'sip']),
+                             ('fox', ['fix', 'fox', 'fun']),
+                             ('vet', ['van', 'vet', 'wet'])]),
+    (2, 'Homework 5', 'k2', [('cake', ['cake', 'cap', 'cat']),
+                             ('gate', ['gate', 'get', 'got']),
+                             ('name', ['name', 'nap', 'net'])]),
+    (2, 'Homework 6', 'k6', [('pine', ['pin', 'pine', 'pit']),
+                             ('kite', ['kit', 'kite', 'kid']),
+                             ('cape', ['cap', 'cape', 'cat'])]),
+    (3, 'Homework 6', 'k5', [('chin', ['chin', 'chip', 'ship']),
+                             ('chop', ['shop', 'chop', 'chip']),
+                             ('chip', ['ship', 'chip', 'chin'])]),
+    (4, 'Homework 6', 'k8', [('sea', ['sea', 'say', 'set']),
+                             ('eat', ['eat', 'at', 'ate']),
+                             ('tea', ['tea', 'ten', 'tie'])]),
+]
+
+# В ДЗ 1 юнита 0 пройдены только s и a — настоящих слов ещё нет, поэтому
+# вместо «где написано as» ставим чтение вслух: учитель слышит, как ребёнок читает.
+from common2 import chitay as _chitay
+_x0 = [y for y in U if y['u'] == 0 and y['hw'] == 'Homework 1'][0]
+_x0['novye'][1] = _chitay('Прочитай вслух 🎤', ['s', 'a', 'as', 'sa'])
+
+
+for _u, _hw, _tok, _punkty in ZAMENY:
+    _x = [y for y in U if y['u'] == _u and y['hw'] == _hw][0]
+    _x['novye'].append(slushay_vybery(
+        'Послушай слово и выбери, как оно пишется', _punkty))
+    _x['poryadok'][_x['poryadok'].index(_tok)] = 'n%d' % (len(_x['novye']) - 1)
+
+
+# ─── Одна механика — один раз в домашке ────────────────────────────────────
+# Два одинаковых задания в одной домашке — это одно и то же дважды (правило
+# 05.11.2026). Повтор переделываем в свободную механику на тех же словах:
+# впиши букву → собери из букв → прочитай вслух.
+from common2 import vpishi_bukvu, slushay_soberi, slushay_vybery, chitay as _ch
+import re as _re
+
+
+def _meh(t, p):
+    z = p.get('title', '')
+    if t == 'quiz' and 'как оно пишется' in z:
+        return 'A'
+    if t == 'order' and 'собери' in z.lower():
+        return 'B'
+    if t == 'gaps':
+        return 'C'
+    if t == 'sort' and p['groups'][0].get('audio'):
+        return 'D'
+    if t == 'speaking':
+        return 'E'
+    return 'прочее'
+
+
+def _slova_zadaniya(t, p):
+    if t == 'quiz':
+        return [q['options'][q['correct'][0]]['text'] for q in p['questions']]
+    if t == 'order':
+        return [''.join(i['words']) for i in p['items']]
+    if t == 'gaps':
+        return [_re.sub(r'_+', '', x) for x in p['text'].split('\n')]
+    if t == 'sort':
+        return [c['text'] for c in p['cards']]
+    return []
+
+
+for _x in U:
+    _vse = [_meh(t, p) for t, p in _x['novye']]
+    _zanyato = set()
+    for _n, (_t, _p) in enumerate(_x['novye']):
+        _m = _vse[_n]
+        if _m == 'прочее' or _m not in _zanyato:
+            _zanyato.add(_m)
+            continue
+        _sl = [w for w in _slova_zadaniya(_t, _p) if len(w) >= 3][:3]
+        _svobodno = [k for k in ('C', 'B', 'E', 'A')
+                     if k not in _zanyato and k not in set(_vse[_n + 1:])]
+        if len(_sl) < 2 or not _svobodno:
+            continue
+        _k = _svobodno[0]
+        if _k == 'C':
+            _x['novye'][_n] = vpishi_bukvu(
+                'Послушай слово и впиши пропущенную букву',
+                [(w, len(w) // 2) for w in _sl])
+        elif _k == 'B':
+            _x['novye'][_n] = slushay_soberi(
+                'Послушай слово и собери его из букв 🔤', _sl)
+        elif _k == 'E':
+            _x['novye'][_n] = _ch('Прочитай слова вслух 🎤', _sl)
+        else:
+            _x['novye'][_n] = slushay_vybery(
+                'Послушай слово и выбери, как оно пишется',
+                [(w, sorted({w, _sl[(j + 1) % len(_sl)], _sl[(j + 2) % len(_sl)]}))
+                 for j, w in enumerate(_sl)
+                 if len({w, _sl[(j + 1) % len(_sl)], _sl[(j + 2) % len(_sl)]}) == 3])
+        _vse[_n] = _k
+        _zanyato.add(_k)
+
+
+# Если свободных механик в уроке не осталось, два «послушай слово и выбери»
+# сливаем в одно задание: ребёнок листает пункты внутри блока.
+for _x in U:
+    _a = [n for n, (t, p) in enumerate(_x['novye'])
+          if _meh(t, p) == 'A' and ('n%d' % n) in _x['poryadok']]
+    if len(_a) < 2:
+        continue
+    _pervyj, _vtoroj = _a[0], _a[1]
+    _q1 = _x['novye'][_pervyj][1]['questions']
+    _bylo_slova = {q['options'][q['correct'][0]]['text'] for q in _q1}
+    for _q in _x['novye'][_vtoroj][1]['questions']:
+        if _q['options'][_q['correct'][0]]['text'] not in _bylo_slova:
+            _q1.append(_q)
+    _x['poryadok'].remove('n%d' % _vtoroj)
