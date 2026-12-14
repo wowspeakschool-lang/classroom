@@ -726,13 +726,15 @@ GAMES.truefalse = (W, NW, done) => {
 
 /* Шифр снеговика (10–12, день 7; Анна, 14.12.2026): снеговик унёс вещи и оставил записки значками.
    Внизу ключ «значок → буква» (только буквы из слов игры). Нажимаешь буквы — слово собирается под значками;
-   собрал — выбери картинку, следы ведут дальше. 4 записки, лампочка подсвечивает в ключе нужный значок. */
+   собрал — выбери картинку, и открывается одна из 4 дверей (Анна, 14.12.2026: вместо следов — двери, вариант Б).
+   Лампочка подсвечивает в ключе нужный значок. */
 const SYM = ['🦷', '🪥', '🧼', '🫧', '🧴', '🛁', '🧽', '💧', '❄️', '⛄', '🧣', '🧤', '🐧', '🌙', '⭐', '🌲', '🍎', '🎁', '🔔', '🧊', '🍪', '🐟'];
 GAMES.quest = (W, NW, done) => {
   const ws = shuffle(W.filter(w => !w.includes('_') && w.length <= 9)).slice(0, 4), ROOMS = ['corridor_doors', 'corridor_doors', 'castle_room_night', 'castle_room_night'];
   const letters = [...new Set(ws.join('').toUpperCase())].sort(), sym = {}; shuffle(SYM).slice(0, letters.length).forEach((g, i) => sym[letters[i]] = g);
-  const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {}, steps = 0;
-  const key = el('div', 'ckey');
+  const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {};
+  const doors = el('div', 'cdoors'); const dl = ws.map(() => el('div', 'cdoor', '<i>⛄</i><b></b>', doors));
+  const key = el('div', 'ckey'); key.style.gridTemplateColumns = `repeat(${Math.ceil(letters.length / 2)}, 1fr)`;
   letters.forEach(L => { const k = el('button', 'ck', `<span>${sym[L]}</span><b>${L}</b>`, key); keys[L] = k; k.onclick = () => press(L, k); });
   lamp(() => '', 94, 22).onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };
   function note() {
@@ -756,14 +758,13 @@ GAMES.quest = (W, NW, done) => {
     shuffle([need, ...shuffle(W.filter(v => v !== need)).slice(0, 2)]).forEach((w, i) => { const c = card(w, 34 + i * 16, 50, .6, { cap: false }); c.onclick = () => {
       if (c._d) return;
       if (w !== need) { sfx.no(); re(c, 'shake'); return; }
-      c._d = true; c.classList.add('sel'); say(w); praise(34 + i * 16, 50); fr.step(); foot(steps++);
+      c._d = true; c.classList.add('sel'); say(w); praise(34 + i * 16, 50); fr.step(); dl[r].classList.add('open'); sfx.chest();
       r++; later(r < ws.length ? note : final, 1500);
     }; });
   }
-  function foot(n) { for (let i = 0; i < 2; i++) { const k = n * 2 + i; const s = el('div', 'foot', '👣'); s.style.left = 10 + k * 10 + '%'; s.style.top = 66 + (k % 2 ? -3 : 3) + '%'; s.style.animationDelay = i * 160 + 'ms'; } }
   function final() {
-    scr.querySelectorAll('.cnote,.card,.ckey,.foot,.lamp').forEach(e => e.remove());
-    setBg('vanna_' + VAN[ST.age][6]); hint1('Следы привели в ванную…');
+    scr.querySelectorAll('.cnote,.card,.ckey,.cdoors,.lamp').forEach(e => e.remove());
+    setBg('vanna_' + VAN[ST.age][6]); hint1('Последняя дверь открыта — это ванная…');
     const sm = sp('build_6', 50, 62, 46, 'pop'); sm.style.opacity = 0;
     later(() => { sm.style.opacity = 1; re(sm, 'pop'); sfx.magic(); sparkle(50, 50, 20, '🫧'); hint1('Воришка — снеговик! Он тоже хотел помыться 🛁'); }, 900);
     later(done, 4200);
