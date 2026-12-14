@@ -20,7 +20,7 @@ const AGES = {
     games: [['catch'], ['teeth'], ['cubes'], ['shadows'], ['drifts'], ['torch'], ['bubbles']] },
   '7-9': { title: '7–9 лет', mode: 'cap',
     days: [['toothbrush', 'toothpaste', 'cup'], ['soap'], ['towel'], ['comb'], ['sponge'], ['hairbrush'], ['floss']],
-    games: [['catch'], ['moles'], ['diff'], ['puzzle'], ['hidden'], ['chain'], ['sled', 'letters']] },
+    games: [['catch'], ['moles'], ['diff'], ['puzzle'], ['hidden'], ['chain'], ['sled']] },
   '10-12': { title: '10–12 лет', mode: 'word',
     days: [['toothbrush', 'toothpaste', 'cup', 'towel'], ['floss'], ['mouthwash'], ['shampoo'], ['tissues'], ['hairbrush'], ['shower_gel']],
     games: [['catch'], ['molesFast'], ['wrong'], ['letters'], ['snowman'], ['describe', 'truefalse'], ['quest']] },
