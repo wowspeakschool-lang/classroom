@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Челлендж: игры по возрастам — прототип</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Мини-сайт SPLAT Kids × WowSpeak: главная, «7 льдинок до замка» (7 игр), конкурс «Своими руками».
+   Как и урок, всё живёт на сцене 16:9, вписанной в окно: координаты — в % сцены, размеры — от её ширины
+   (--u = 1% ширины), поэтому одинаково выглядит на телефоне (горизонтально), планшете и компьютере. */
+:root{--blue:#4fb3ff;--blue-d:#2a86d6;--mint:#33c7b0;--mint-d:#1f9e8b;--sun:#ffd23f;--red:#e3262f;
+  --ink:#2d3a5c;--disp:'Fredoka','Nunito',sans-serif;--text:'Nunito','Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}html{background:#1d2a4a}
+body{font-family:var(--text);color:var(--ink);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:center;touch-action:none}
+#stage{position:relative;width:min(100vw,177.78vh);height:min(56.25vw,100vh);overflow:hidden;background:#cfe8f7;--u:calc(min(100vw,177.78vh)/100)}
+/* iPhone/iPad: 100vh включает спрятанную панель Safari, и низ сцены уезжал бы под неё — берём видимую высоту (dvh) */
+@supports (height:100dvh){#stage{width:min(100vw,177.78dvh);height:min(56.25vw,100dvh);--u:calc(min(100vw,177.78dvh)/100)}}
+/* поля вокруг сцены на планшетах 4:3 — тот же фон, размытый, а не тёмные полосы */
+#bgfill{position:fixed;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(24px) brightness(.85);z-index:-1}
+/* мелкий текст на маленьких телефонах не мельче 10–11 px */
+.sub,.tb,.pill,.hint{font-size:max(calc(var(--u)*1.3),11px)}
+.hint small{font-size:.8em}
+.panel p,.check,.moon,.lockmsg{font-size:max(calc(var(--u)*1.5),12px)}
+.contest li,.contest .soon{font-size:max(calc(var(--u)*1.4),10px)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#scr{position:absolute;inset:0}
+img{-webkit-user-drag:none;user-drag:none}
+.sp{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+.sp.click{pointer-events:auto;cursor:pointer}
+
+/* верх */
+.top{position:absolute;left:0;right:0;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u)*1);padding:calc(var(--u)*1) calc(var(--u)*1.4)}
+/* общий логотип (вариант 1, Анна 11.11.2026): плашки SPLAT KIDS и WowSpeak одной высоты --lh — как в PDF */
+.logo{--lh:calc(var(--u)*3.4);display:flex;align-items:center;gap:calc(var(--lh)*.16);font-family:'Fredoka',sans-serif;font-weight:700;line-height:1}
+.logo .sk{box-sizing:border-box;height:var(--lh);width:calc(var(--lh)*1.155);background:url(data:image/webp;base64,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) center/contain no-repeat;border-radius:0;padding:0;box-shadow:none;display:block;flex:0 0 auto}
+/* официальный логотип SPLAT Kids картинкой (прислан Анной 04.12.2026); текст оставлен для экранных читалок */
+.logo .sk{position:relative}.logo .sk b,.logo .sk i{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.logo .x{color:#2d3a5c;font-family:'Nunito',sans-serif;font-weight:900;font-size:calc(var(--lh)*.5);text-shadow:none}
+.logo .ws{box-sizing:border-box;height:var(--lh);display:flex;align-items:center;padding:0 calc(var(--lh)*.3);background:#fff;color:#2d3a5c;border:calc(var(--lh)*.045) solid #2d3a5c;border-radius:calc(var(--lh)*.15);font-size:calc(var(--lh)*.44);font-weight:700}
+.tb{border:none;background:#fff;border-radius:999px;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.25);padding:calc(var(--u)*.6) calc(var(--u)*1.2);cursor:pointer;color:var(--ink);box-shadow:0 calc(var(--u)*.25) 0 rgba(0,0,0,.15);white-space:nowrap}
+.tb.lesson{background:linear-gradient(180deg,#ffe27a,#f2a81d);box-shadow:0 calc(var(--u)*.3) 0 #c98410}
+.tb:active{transform:translateY(2px);box-shadow:none}
+.pill{background:rgba(255,255,255,.88);border-radius:999px;padding:calc(var(--u)*.5) calc(var(--u)*1.4);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.4);display:flex;align-items:center;gap:calc(var(--u)*.6);white-space:nowrap}
+.hint{position:absolute;left:50%;top:calc(var(--u)*3.4);transform:translate(-50%,-50%);z-index:20;background:rgba(255,255,255,.92);border-radius:999px;padding:calc(var(--u)*.5) calc(var(--u)*1.6);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.5);white-space:nowrap;box-shadow:0 calc(var(--u)*.3) calc(var(--u)*1) rgba(45,58,92,.15)}
+.hint small{font-size:.75em;opacity:.7;margin-left:calc(var(--u)*.3)}
+
+/* кнопки */
+.btn{position:absolute;transform:translate(-50%,-50%);border:none;border-radius:999px;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.4);padding:calc(var(--u)*1) calc(var(--u)*2.6);cursor:pointer;color:#fff;background:linear-gradient(180deg,#5fe0cb,var(--mint-d));box-shadow:0 calc(var(--u)*.5) 0 #167a6b;z-index:25;white-space:nowrap}
+.btn.blue{background:linear-gradient(180deg,#7cc8ff,var(--blue-d));box-shadow:0 calc(var(--u)*.5) 0 #1d6fb8}
+.btn.sun{background:linear-gradient(180deg,#ffe27a,#f2a81d);color:var(--ink);box-shadow:0 calc(var(--u)*.5) 0 #c98410}
+.btn:active{transform:translate(-50%,calc(-50% + 3px));box-shadow:none}
+.btn.big.nb{font-size:calc(var(--u)*2.3);padding:calc(var(--u)*1.55) calc(var(--u)*2)}
+.btn.big{font-size:calc(var(--u)*3);padding:calc(var(--u)*1.3) calc(var(--u)*3.4);min-width:calc(var(--u)*27)}
+.btn.ready{animation:breath 1.3s ease-in-out infinite}
+.say{position:absolute;transform:translate(-50%,-50%);border:none;background:var(--blue);color:#fff;border-radius:50%;width:calc(var(--u)*5.6);height:calc(var(--u)*5.6);font-size:calc(var(--u)*2.6);cursor:pointer;box-shadow:0 calc(var(--u)*.35) 0 var(--blue-d);z-index:22}
+.say:active{transform:translate(-50%,calc(-50% + 2px));box-shadow:none}
+.close{position:absolute;left:calc(var(--u)*1.4);top:calc(var(--u)*1.2);z-index:31}
+
+/* прогресс игры — снежинки */
+.prog{position:absolute;right:calc(var(--u)*1.4);top:calc(var(--u)*1.2);z-index:31;display:flex;gap:calc(var(--u)*.4);background:rgba(255,255,255,.85);border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*.9)}
+.prog b{font-size:calc(var(--u)*1.9);line-height:1;filter:grayscale(1);opacity:.3;transition:.4s}
+.prog b.on{filter:none;opacity:1;animation:pop .5s}
+
+/* карточки */
+.card{position:absolute;transform:translate(-50%,-50%);background:#fff;border-radius:calc(var(--u)*2);padding:calc(var(--u)*1);cursor:pointer;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.6) rgba(45,58,92,.22);display:flex;align-items:center;justify-content:center;transition:left .6s ease,top .6s ease,scale .6s ease,opacity .5s}
+.card img{height:calc(var(--u)*13);width:calc(var(--u)*13);object-fit:contain;pointer-events:none}
+
+/* общие анимации */
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 calc(var(--u)*-1)}}
+@keyframes shake{0%,100%{rotate:0deg}20%{rotate:-10deg}40%{rotate:9deg}60%{rotate:-7deg}80%{rotate:5deg}}
+@keyframes pop{0%{scale:.3;opacity:0}70%{scale:1.1}100%{scale:1;opacity:1}}
+@keyframes breath{0%,100%{scale:1}50%{scale:1.08}}
+@keyframes dust{0%,100%{rotate:0deg;translate:0 0}15%{rotate:-14deg;translate:calc(var(--u)*-1) 0}30%{rotate:12deg;translate:calc(var(--u)*1) 0}45%{rotate:-10deg}60%{rotate:8deg}75%{rotate:-5deg}}
+@keyframes hop{0%,100%{translate:0 0}40%{translate:0 calc(var(--u)*-4)}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 calc(var(--u)*1) #fff3a8) drop-shadow(0 0 calc(var(--u)*2) #ffe27a)}50%{filter:drop-shadow(0 0 calc(var(--u)*2) #fff8c8) drop-shadow(0 0 calc(var(--u)*4) #ffd23f)}}
+.bob{animation:bob 2.6s ease-in-out infinite}
+.shake{animation:shake .5s}
+.dust{animation:dust .9s ease-in-out}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.hop{animation:hop .5s ease-out}
+.glow{animation:glow 1.6s ease-in-out infinite}
+.fx{position:absolute;pointer-events:none;z-index:40}
+
+/* главная */
+.stars{display:flex;gap:calc(var(--u)*.25)}
+.stars i{font-style:normal;font-size:calc(var(--u)*1.7);filter:grayscale(1);opacity:.5}
+.stars i.on{filter:none;opacity:1}
+.headline{position:absolute;left:50%;top:calc(var(--u)*6.6);transform:translateX(-50%);z-index:24;width:max-content;max-width:64%;text-align:center;background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1.6);font-family:var(--disp);font-weight:700;font-size:max(calc(var(--u)*1.75),12px);line-height:1.25;color:var(--ink);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.18)}
+.btn.lessonbtn{font-size:max(calc(var(--u)*1.9),12px);padding:calc(var(--u)*.8) calc(var(--u)*2.2);box-shadow:0 calc(var(--u)*.4) 0 #c98410,0 0 0 calc(var(--u)*.35) rgba(255,255,255,.85)}
+.sub{position:absolute;transform:translate(-50%,0);z-index:24;width:max-content;max-width:40%;text-align:center;background:rgba(255,255,255,.9);border-radius:999px;padding:calc(var(--u)*.35) calc(var(--u)*1.2);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.3);box-shadow:0 calc(var(--u)*.2) calc(var(--u)*.6) rgba(45,58,92,.15)}
+.toast{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);z-index:70;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.6) calc(var(--u)*1.6);font-weight:800;font-size:calc(var(--u)*1.4);animation:pop .4s both}
+
+/* карта */
+.floe{position:absolute;transform:translate(-50%,-50%);cursor:pointer;z-index:5}
+.floe img{width:100%;display:block;pointer-events:none;filter:drop-shadow(0 calc(var(--u)*.4) calc(var(--u)*.6) rgba(20,60,110,.35))}
+.floe .n{position:absolute;left:34%;top:46%;transform:translate(-50%,-50%);font-family:var(--disp);font-weight:700;color:#fff;background:var(--blue-d);border:calc(var(--u)*.3) solid #fff;border-radius:50%;width:2em;height:2em;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.floe.done .n{background:linear-gradient(180deg,#ffe27a,#f2a81d);color:var(--ink)}
+.floe.lock img{filter:grayscale(.85) brightness(1.05) contrast(.85) opacity(.82) drop-shadow(0 calc(var(--u)*.3) calc(var(--u)*.5) rgba(20,60,110,.25))}
+.floe.lock .n{background:rgba(150,170,195,.92);font-size:.85em}
+.floe.today .n{animation:breath 1.3s ease-in-out infinite}
+.lockmsg{position:absolute;z-index:26;transform:translate(-50%,-100%);background:#fff;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.6) calc(var(--u)*1.2);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.4);white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.2);pointer-events:none}
+
+/* окно дня и итоги */
+.dim{position:absolute;inset:0;z-index:50;background:rgba(20,40,80,.45);display:flex;align-items:center;justify-content:center}
+.panel{position:relative;background:#fff;border-radius:calc(var(--u)*2.6);padding:calc(var(--u)*2) calc(var(--u)*3);min-width:calc(var(--u)*46);max-width:calc(var(--u)*70);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*1.2);box-shadow:0 calc(var(--u)*1) calc(var(--u)*4) rgba(0,0,0,.3);animation:pop .45s cubic-bezier(.3,1.6,.5,1) both;text-align:center}
+.panel h2{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3)}
+.panel p{font-weight:800;font-size:calc(var(--u)*1.5);line-height:1.3}
+.panel .x{position:absolute;right:calc(var(--u)*1.2);top:calc(var(--u)*1);border:none;background:none;font-size:calc(var(--u)*2.2);cursor:pointer;color:#8a96b0}
+.panel .row{display:flex;align-items:center;gap:calc(var(--u)*1.6)}
+.panel .pb{position:static;transform:none}
+.panel .pb:active{transform:translateY(3px)}
+.check{display:flex;align-items:center;gap:calc(var(--u)*1);background:#eef7ff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.9) calc(var(--u)*1.6);cursor:pointer;font-weight:800;font-size:calc(var(--u)*1.6)}
+.check .box{width:calc(var(--u)*3.2);height:calc(var(--u)*3.2);border-radius:calc(var(--u)*.8);border:calc(var(--u)*.3) solid var(--blue-d);background:#fff;display:flex;align-items:center;justify-content:center;font-size:calc(var(--u)*2.2);color:var(--mint-d)}
+.check.on{background:#e3faf4}.check.on .box{border-color:var(--mint-d)}
+.panel .pb.off{filter:grayscale(1);opacity:.45;cursor:default;animation:none}
+.gamepic{display:flex;align-items:center;gap:calc(var(--u)*1);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.9)}
+.gamepic img{height:calc(var(--u)*7);width:auto;max-width:calc(var(--u)*12);object-fit:contain;border-radius:calc(var(--u)*.6)}
+.bigstar{font-size:calc(var(--u)*9);line-height:1;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+.bigstar.off{filter:grayscale(1);opacity:.35}
+.moon{background:#24345e;color:#fff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.8) calc(var(--u)*1.6);font-weight:800;font-size:calc(var(--u)*1.5)}
+
+/* игра 2 — зубки */
+.spot{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#c9b25c 0,#d8c470 45%,rgba(216,196,112,0) 72%);pointer-events:none;z-index:6}
+.foam{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#fff 45%,#e9f6ff 70%,#cfe9fb 100%);border:1px solid rgba(160,200,230,.6);pointer-events:none;z-index:8}
+
+/* игра 3 — кубики */
+.cube{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*13.5);height:calc(var(--u)*13.5);cursor:pointer}
+.cube>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;transition:opacity .35s}
+.cube>img.it{left:18%;top:18%;width:64%;height:64%;opacity:0;scale:.5;transition:opacity .3s,scale .35s cubic-bezier(.3,1.6,.5,1)}
+.cube.open>img.it{opacity:1;scale:1}
+.cube.open>img.ice{opacity:.4}
+.crack{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .2s}
+.cube.open .crack{opacity:.9}
+
+/* игра 4 — тени */
+.shadow{filter:brightness(0) opacity(.28)}
+.shadow.filled{filter:none;transition:filter .5s}
+.drag{cursor:grab;pointer-events:auto;touch-action:none}
+.drag.held{cursor:grabbing;z-index:30;scale:1.1;filter:drop-shadow(0 calc(var(--u)*1) calc(var(--u)*1) rgba(0,0,0,.3))}
+
+/* игра 6 — фонарик */
+#dark{position:absolute;inset:0;z-index:12;pointer-events:none;transition:opacity 1.2s}
+
+/* игра 7 — пузыри */
+.bub{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*12);height:calc(var(--u)*12);border-radius:50%;cursor:pointer;z-index:10;
+  background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.95) 0,rgba(255,255,255,.4) 12%,rgba(255,255,255,.08) 40%,rgba(180,225,255,.25) 75%,rgba(120,200,255,.55) 100%);
+  border:calc(var(--u)*.2) solid rgba(255,255,255,.8);box-shadow:inset 0 0 calc(var(--u)*1.5) rgba(140,210,255,.6);display:flex;align-items:center;justify-content:center}
+.bub img{width:62%;height:62%;object-fit:contain;pointer-events:none}
+
+/* конкурс */
+.contest{position:absolute;left:3%;right:15%;top:13%;bottom:5%;background:rgba(255,255,255,.95);border-radius:calc(var(--u)*2.4);box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(45,58,92,.25);display:flex;gap:calc(var(--u)*2.4);padding:calc(var(--u)*2) calc(var(--u)*2.6);z-index:5}
+.contest .txt{flex:1.25;display:flex;flex-direction:column;gap:calc(var(--u)*1)}
+.contest h1{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.9);line-height:1.1}
+.contest h1 small{display:block;font-size:.5em;color:var(--blue-d);letter-spacing:.02em;margin-bottom:calc(var(--u)*.4)}
+.contest .task{font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.9);line-height:1.25;background:#eef7ff;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.8) calc(var(--u)*1.2)}
+.contest ol{list-style:none;display:flex;flex-direction:column;gap:calc(var(--u)*.75)}
+.contest li{display:flex;gap:calc(var(--u)*.9);align-items:flex-start;font-weight:800;font-size:calc(var(--u)*1.4);line-height:1.3}
+.contest li b{flex:0 0 auto;width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);border-radius:50%;background:var(--blue-d);color:#fff;font-family:var(--disp);display:flex;align-items:center;justify-content:center;font-size:calc(var(--u)*1.4)}
+.contest li em{font-style:normal;color:var(--red)}
+.contest .soon{margin-top:auto;font-weight:800;font-size:calc(var(--u)*1.35);color:#5c6a8a;background:#fff8e0;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.7) calc(var(--u)*1.2)}
+.contest .pics{flex:1;display:flex;flex-direction:column;gap:calc(var(--u)*1);align-items:center;justify-content:center}
+.contest .words{display:grid;grid-template-columns:repeat(5,1fr);gap:calc(var(--u)*.8);width:100%}
+.contest .words button{border:none;background:#f3f8fd;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.7);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.3)}
+.contest .words img{height:calc(var(--u)*7);width:100%;object-fit:contain}
+.contest .words span{font-size:calc(var(--u)*1.3)}
+.contest .ex{width:100%;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#f3f8fd;border-radius:calc(var(--u)*1.4);position:relative;overflow:hidden}
+.contest .ex img{max-width:94%;max-height:94%;object-fit:contain;border-radius:calc(var(--u)*.6);box-shadow:0 4px 14px rgba(0,0,0,.15);rotate:-1.5deg}
+.contest .ex .lab{position:absolute;left:calc(var(--u)*1);top:calc(var(--u)*.8);background:#fff;border-radius:999px;padding:calc(var(--u)*.2) calc(var(--u)*.9);font-weight:800;font-size:calc(var(--u)*1.1);z-index:1}
+
+/* телефон вертикально — просим повернуть */
+#rotate{display:none;position:fixed;inset:0;z-index:100;background:#2a5fa0;color:#fff;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px;font-family:var(--disp);font-weight:600;font-size:22px}
+#rotate .rot-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3)}
+#rotate .rot-links button{background:#ffd23f;color:var(--ink);margin-top:0}
+#rotate .ph{font-size:64px;animation:rot 2s ease-in-out infinite}
+#rotate button{border:none;background:#fff;color:#2a5fa0;border-radius:999px;padding:10px 20px;font-family:var(--disp);font-weight:600;font-size:16px;margin-top:12px}
+@keyframes rot{0%,30%{rotate:0deg}60%,100%{rotate:-90deg}}
+@media (orientation:portrait) and (max-width:820px),(orientation:portrait) and (pointer:coarse){body:not(.anyway) #rotate{display:flex}}
+
+
+/* ---------- прототип челленджа ---------- */
+.agesw{display:flex;background:rgba(255,255,255,.9);border-radius:999px;padding:calc(var(--u)*.3);gap:calc(var(--u)*.3)}
+.agesw button{border:none;background:none;border-radius:999px;padding:calc(var(--u)*.5) calc(var(--u)*1.2);font-family:var(--disp);font-weight:600;font-size:max(calc(var(--u)*1.35),11px);color:var(--ink);cursor:pointer}
+.agesw button.on{background:var(--blue-d);color:#fff}
+.pill small{font-size:.75em;opacity:.7}
+.daybar{position:absolute;left:1%;right:1%;bottom:1.5%;z-index:26;display:grid;grid-template-columns:repeat(7,1fr);gap:calc(var(--u)*.6)}
+.daybar button{border:none;background:rgba(255,255,255,.94);border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.5);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.2);font-family:var(--disp);color:var(--ink);box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.12)}
+.daybar b{font-size:calc(var(--u)*2);width:calc(var(--u)*3.2);height:calc(var(--u)*3.2);border-radius:50%;background:var(--blue-d);color:#fff;display:flex;align-items:center;justify-content:center}
+.daybar .done b{background:linear-gradient(180deg,#ffe27a,#f2a81d)}
+.daybar span{font-weight:600;font-size:max(calc(var(--u)*1.05),9px);line-height:1.1;text-align:center}
+.tag{position:absolute;transform:translate(-50%,-50%);z-index:35;background:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8);box-shadow:0 4px 12px rgba(0,0,0,.2);animation:pop .3s both;pointer-events:none}
+.tag.big{font-size:calc(var(--u)*3)}
+.card .cap{position:absolute;left:50%;bottom:calc(var(--u)*-2.2);transform:translateX(-50%);background:#fff;border-radius:999px;padding:calc(var(--u)*.2) calc(var(--u)*1);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.4);white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.card.wordonly{min-width:calc(var(--u)*20);height:calc(var(--u)*9)}
+.card.wordonly .cap{position:static;transform:none;box-shadow:none;font-size:calc(var(--u)*5)}
+.card.shadowc img{filter:brightness(0) opacity(.3)}
+.card.sel{outline:calc(var(--u)*.5) solid var(--sun)}
+.card.ok{outline:calc(var(--u)*.5) solid var(--mint);opacity:.75}
+.ask{position:absolute;left:50%;top:calc(var(--u)*8.2);transform:translate(-50%,-50%);z-index:24;display:flex;align-items:center;gap:calc(var(--u)*1);background:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.6) calc(var(--u)*.4) calc(var(--u)*.5);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.2);font-family:var(--disp)}
+.ask b{font-size:calc(var(--u)*3);color:var(--blue-d)}
+.ask span{font-weight:600;font-size:calc(var(--u)*1.6)}
+.sayb{border:none;background:var(--blue);color:#fff;border-radius:50%;width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);font-size:calc(var(--u)*2);cursor:pointer;flex:0 0 auto}
+.ynword{font-family:var(--disp);font-size:calc(var(--u)*4);background:#fff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.4) calc(var(--u)*2)}
+.ynb{border:none;border-radius:calc(var(--u)*1.6);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);padding:calc(var(--u)*.8) calc(var(--u)*3);cursor:pointer;color:#fff}
+.ynb.y{background:linear-gradient(180deg,#5fe0cb,var(--mint-d));box-shadow:0 calc(var(--u)*.5) 0 #167a6b}
+.ynb.n{background:linear-gradient(180deg,#ff9b9b,#e3262f);box-shadow:0 calc(var(--u)*.5) 0 #a3161d}
+.hole{position:absolute;transform:translate(-50%,-100%);overflow:hidden;cursor:pointer;z-index:10}
+.hole img{position:absolute;left:12%;width:76%;height:80%;object-fit:contain;object-position:bottom;top:100%;transition:top .25s ease-out;pointer-events:none}
+.hole.up img{top:20%}
+.timer{position:absolute;right:calc(var(--u)*1.4);top:calc(var(--u)*5.2);z-index:31;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1.2);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8)}
+.pane{position:absolute;overflow:hidden;border-radius:calc(var(--u)*1.2);border:calc(var(--u)*.35) solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.2);aspect-ratio:auto}
+.pane>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pit{position:absolute;transform:translate(-50%,-50%);width:auto;pointer-events:none}
+.zone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5}
+.zone.ring{border:calc(var(--u)*.35) solid #e3262f;box-shadow:0 0 0 calc(var(--u)*.2) #fff;animation:pop .4s both}
+.pz{position:absolute;left:40%;top:52%;transform:translate(-50%,-50%);width:calc(var(--u)*34);height:calc(var(--u)*34);display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*.4);background:#fff;padding:calc(var(--u)*.4);border-radius:calc(var(--u)*1.4);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.pz .tile{background-size:300% 300%;border-radius:calc(var(--u)*.5);cursor:pointer;transition:outline .1s}
+.pz .tile.sel{outline:calc(var(--u)*.45) solid var(--sun);z-index:1}
+.pz.solved{gap:0;transition:gap .5s}
+.list{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:25;display:flex;gap:calc(var(--u)*.8);background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1)}
+.list .li{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.2) calc(var(--u)*1);border-radius:calc(var(--u)*1);background:#eef7ff;display:flex;align-items:center}
+.list .li img{height:calc(var(--u)*5);width:calc(var(--u)*5);object-fit:contain}
+.list .li.got{background:#d7f7ef;text-decoration:line-through;opacity:.6}
+.strip{position:absolute;top:0;height:100%;width:168.75%;max-width:none;pointer-events:none}
+.lamp{position:absolute;transform:translate(-50%,-50%);border:none;background:#fff;border-radius:50%;width:calc(var(--u)*6);height:calc(var(--u)*6);cursor:pointer;z-index:30;box-shadow:0 calc(var(--u)*.35) 0 rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center}
+.lamp img{height:80%}
+.lampw{position:absolute;left:62%;top:30%;transform:translate(-50%,-50%);z-index:40;background:#fff8d6;border:calc(var(--u)*.3) solid var(--sun);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.6) calc(var(--u)*2.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*4.4);color:var(--ink);animation:pop .3s both;pointer-events:none}
+.slotrow{position:absolute;top:60%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*.5);z-index:20}
+.slot{width:calc(var(--u)*4.6);height:calc(var(--u)*5.6);background:#fff;border:calc(var(--u)*.3) solid #9cc7ea;border-radius:calc(var(--u)*.9);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);color:var(--ink)}
+.slot.sp{background:none;border:none;width:calc(var(--u)*2)}
+.lt{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*6);height:calc(var(--u)*6);border:none;border-radius:calc(var(--u)*1.2);background:linear-gradient(160deg,#f4fbff,#bfe3fb);box-shadow:inset 0 0 0 calc(var(--u)*.25) #fff,0 calc(var(--u)*.45) 0 #7fb6dc;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);color:var(--blue-d);cursor:pointer;transition:opacity .3s;z-index:20}
+.choose{position:absolute;transform:translate(-50%,0);z-index:40;background:#fff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.8) calc(var(--u)*1.2);box-shadow:0 8px 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:calc(var(--u)*.5);align-items:stretch;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.6);animation:pop .3s both}
+.choose button{border:none;background:#eef7ff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2);color:var(--ink);cursor:pointer}
+.desc{position:absolute;left:50%;top:calc(var(--u)*8.4);transform:translate(-50%,-50%);z-index:30;background:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.8) calc(var(--u)*.4) calc(var(--u)*.6);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*2.4);display:flex;gap:calc(var(--u)*1);align-items:center;white-space:nowrap;box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.2)}
+.desc b{color:var(--blue-d)}
+.tf{position:absolute;left:50%;top:88%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*3);z-index:30}
+.shadow.click{pointer-events:auto}
+</style>
+</head>
+<body>
+<img id="bgfill" alt="">
+<div id="stage">
+  <img class="bg" id="bg" alt="">
+  <div id="scr"></div>
+</div>
+<div id="rotate"><div class="ph">📱</div><div>Поверните телефон —<br>играть удобнее, когда экран лежит горизонтально</div><button onclick="document.body.classList.add('anyway')">Продолжить так</button></div>
+<script>
+/* звуковые эффекты синтезируются в браузере, как в уроке */
+let AC = null;
+function ac() { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === 'suspended') AC.resume(); return AC; }
+function tone(f, t0, dur, type = 'sine', vol = .18, f2) {
+  const c = ac(), o = c.createOscillator(), g = c.createGain(), t = c.currentTime + t0;
+  o.type = type; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .015); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+  o.connect(g).connect(c.destination); o.start(t); o.stop(t + dur + .05);
+}
+function noise(t0, dur, vol = .12, hp = 1500) {
+  const c = ac(), n = c.sampleRate * dur, b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / n);
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime + t0;
+  s.buffer = b; f.type = 'highpass'; f.frequency.value = hp; g.gain.value = vol; s.connect(f).connect(g).connect(c.destination); s.start(t);
+}
+const sfx = {
+  ok() { tone(660, 0, .14, 'triangle'); tone(880, .1, .14, 'triangle'); tone(1320, .2, .22, 'triangle', .14); },
+  no() { tone(260, 0, .18, 'sine', .14, 200); tone(210, .14, .22, 'sine', .12, 160); },
+  ding() { tone(1568, 0, .5, 'sine', .12); tone(2093, .06, .5, 'sine', .08); },
+  pop() { tone(500, 0, .12, 'sine', .2, 1400); noise(0, .08, .06, 3000); },
+  magic() { [988, 1175, 1319, 1568, 1976].forEach((f, i) => tone(f, i * .07, .3, 'sine', .1)); },
+  snow() { noise(0, .45, .1, 2500); },
+  crack() { noise(0, .12, .16, 4000); tone(1800, 0, .06, 'square', .04, 900); },
+  freeze() { [1976, 1568, 1319].forEach((f, i) => tone(f, i * .05, .2, 'sine', .06)); },
+  scrub() { noise(0, .09, .05, 5000); },
+  water() { for (let i = 0; i < 6; i++) tone(600 + Math.random() * 900, i * .06, .1, 'sine', .07, 300); },
+  chest() { tone(200, 0, .18, 'triangle', .14, 260); [784, 988, 1175, 1568].forEach((f, i) => tone(f, .18 + i * .08, .35, 'sine', .1)); },
+  win() { [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, i * .11, .22, 'triangle', .14)); },
+  boom() { noise(0, .5, .1, 300); tone(90, 0, .4, 'sine', .16, 40); },
+};
+// звук разблокируем первым касанием; на iPhone — ещё и на touchend/click, и не реагируем на беззвучный режим, где это можно
+try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+/* ---------- конструкторы ---------- */
+const stage = document.getElementById('stage'), scr = document.getElementById('scr'), bg = document.getElementById('bg');
+let timers = [], loops = [];
+function later(fn, ms) { const id = setTimeout(fn, ms); timers.push(id); return id; }
+function loop(fn) { let on = true, last = performance.now(); const f = t => { if (!on) return; const dt = Math.min(t - last, 50); last = t; fn(dt, t); requestAnimationFrame(f); }; requestAnimationFrame(f); loops.push(() => on = false); }
+function clear() { timers.forEach(clearTimeout); timers = []; loops.forEach(s => s()); loops = []; scr.innerHTML = ''; scr.onpointermove = scr.onpointerdown = scr.onpointerup = null; document.onkeydown = null; }
+function el(tag, cls, html, parent = scr) { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; parent.appendChild(e); return e; }
+function setBg(n) { bg.src = U(n); document.getElementById('bgfill').src = U(n); }
+// картинка с центром в точке (x, y); h — высота в % сцены
+function sp(name, x, y, h, cls = '', parent = scr) {
+  const i = el('img', 'sp ' + cls, null, parent); i.src = U(name); i.alt = ''; i.draggable = false;
+  i.style.left = x + '%'; i.style.top = y + '%'; i.style.height = h + '%'; i.style.width = 'auto';
+  if (!i.complete) { i.style.visibility = 'hidden'; i.addEventListener('load', () => { i.style.visibility = ''; }, { once: true }); }
+  return i;
+}
+function btn(text, x, y, cls, fn, parent = scr) { const b = el('button', 'btn ' + (cls || ''), text, parent); b.style.left = x + '%'; b.style.top = y + '%'; b.onclick = e => { e.stopPropagation(); fn(e); }; return b; }
+function sayBtn(x, y, fn) { const b = el('button', 'say', '🔊'); b.style.left = x + '%'; b.style.top = y + '%'; b.onclick = e => { e.stopPropagation(); fn(); }; return b; }
+const hint = t => el('div', 'hint', t);
+function re(e, cls) { e.classList.remove(cls); void e.offsetWidth; e.classList.add(cls); }
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const pick = a => a[Math.floor(Math.random() * a.length)];
+// координаты указателя в % сцены
+function pt(e) { const r = stage.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * 100, y: (e.clientY - r.top) / r.height * 100 }; }
+function sparkle(x, y, n = 14, sym = '✨') {
+  for (let k = 0; k < n; k++) {
+    const s = el('div', 'fx', sym); const a = Math.random() * Math.PI * 2, d = 4 + Math.random() * 9;
+    s.style.cssText += `left:${x}%;top:${y}%;font-size:calc(var(--u)*${1.2 + Math.random() * 1.6});transform:translate(-50%,-50%);transition:all .8s ease-out;opacity:1`;
+    requestAnimationFrame(() => requestAnimationFrame(() => { s.style.left = x + Math.cos(a) * d + '%'; s.style.top = y + Math.sin(a) * d * 1.6 + '%'; s.style.opacity = 0; }));
+    setTimeout(() => s.remove(), 900);
+  }
+}
+function confetti(n = 70) {
+  const cols = ['#4fb3ff', '#33c7b0', '#ffd23f', '#ffffff', '#e3262f', '#7cc8ff'];
+  for (let k = 0; k < n; k++) {
+    const c = el('div', 'fx'); const x = Math.random() * 100;
+    c.style.cssText += `left:${x}%;top:-4%;width:calc(var(--u)*${.6 + Math.random() * .8});height:calc(var(--u)*${.9 + Math.random()});background:${pick(cols)};border-radius:2px;z-index:60;transition:top ${1.6 + Math.random() * 1.4}s cubic-bezier(.3,.6,.6,1),left 2.4s ease-out,rotate 2.4s linear;`;
+    requestAnimationFrame(() => requestAnimationFrame(() => { c.style.top = '108%'; c.style.left = x + (Math.random() - .5) * 20 + '%'; c.style.rotate = (Math.random() * 900) + 'deg'; }));
+    setTimeout(() => c.remove(), 3200);
+  }
+}
+// полёт элемента в точку (в %) с уменьшением
+function fly(e, x, y, scale = .3, ms = 600) {
+  e.style.transition = `left ${ms}ms cubic-bezier(.5,0,.6,1),top ${ms}ms cubic-bezier(.3,-.4,.6,1),scale ${ms}ms,opacity ${ms}ms`;
+  e.style.left = x + '%'; e.style.top = y + '%'; e.style.scale = scale;
+  return new Promise(r => setTimeout(r, ms));
+}
+function logo(parent) { return el('div', 'logo', '<span class="sk"><b>SPLAT</b><i>KIDS</i></span><span class="x">×</span><span class="ws">WowSpeak</span>', parent); }
+function modal(title, text) {
+  const dim = el('div', 'dim'); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  const p = el('div', 'panel', null, dim);
+  el('h2', '', title, p); el('p', '', text, p);
+  el('button', 'btn pb', 'Хорошо', p).onclick = () => dim.remove();
+}
+/* ===== Челлендж v2: прототип игр по возрастам (14.12.2026) =====
+   Источник для splat/challenge.html — собирается splat/tools/build_challenge.py вместе с общей частью index.html.
+   Решения Анны — splat/docs/resheniya.md и mehaniki_igr.md: слово дня = пропавшая вещь из ванной пингвинёнка;
+   день = рюкзак с новым словом → разминка на все слова → игра дня; подсказка-лампочка показывает слово на 2 с. */
+
+const GIMG = new Set(["apple", "bathroom_empty", "broccoli", "build_1", "build_2", "build_3", "build_4", "build_5", "build_6", "bulb", "cabinet_ajar", "cabinet_closed", "cabinet_open", "carrot", "cheese", "chips", "chocolate", "comb", "cookie", "corridor_doors", "donut", "door_blue", "door_blue_open", "door_green", "door_green_open", "door_red", "door_red_open", "door_yellow", "door_yellow_open", "floss", "gummy_bears", "hairbrush", "heart_cracked", "heart_full", "ice_field_holes", "lollipop", "milk", "mouthwash", "pn_door", "pn_hide", "pn_read", "pn_sled", "pn_throw", "pn_wash", "shampoo", "shower_gel", "sled_slope", "snowman_1", "snowman_2", "snowman_3", "soap", "soap_dish", "sponge", "strawberry", "tissues", "towel", "water"]);
+const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
+const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
+const U = n => BIMG ? (BIMG[n] || '') : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
+const PIC = { toothbrush: 'brush', toothpaste: 'tube', cup: 'cup', tooth: 'magic_tooth', penguin: 'p_happy', shower_gel: 'shower_gel', gummy_bears: 'gummy_bears' };
+const pic = w => PIC[w] || w;
+const TXT = w => w.replace('_', ' ');
+const HYG = ['toothbrush', 'toothpaste', 'cup', 'soap', 'towel', 'water', 'sponge', 'comb', 'shampoo', 'floss', 'mouthwash', 'tissues', 'hairbrush', 'shower_gel'];
+const GOOD = ['apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry'], BAD = ['lollipop', 'donut', 'chocolate', 'chips', 'cookie', 'gummy_bears'];
+
+/* ---------- возрасты: слова по дням и игры дня (вариант 4 слов, раскладка игр — mehaniki_igr.md) ---------- */
+const AGES = {
+  '4-6': { title: '4–6 лет', mode: 'pic',
+    days: [['toothbrush', 'toothpaste', 'cup'], ['soap'], ['towel'], ['water'], ['sponge'], ['comb'], ['shampoo']],
+    games: [['catch'], ['teeth'], ['cubes'], ['shadows'], ['drifts'], ['torch'], ['bubbles']] },
+  '7-9': { title: '7–9 лет', mode: 'cap',
+    days: [['toothbrush', 'toothpaste', 'cup'], ['soap'], ['towel'], ['comb'], ['sponge'], ['hairbrush'], ['floss']],
+    games: [['catch'], ['moles'], ['diff'], ['puzzle'], ['hidden'], ['chain'], ['sled', 'letters']] },
+  '10-12': { title: '10–12 лет', mode: 'word',
+    days: [['toothbrush', 'toothpaste', 'cup', 'towel'], ['floss'], ['mouthwash'], ['shampoo'], ['tissues'], ['hairbrush'], ['shower_gel']],
+    games: [['catch'], ['molesFast'], ['wrong'], ['letters'], ['snowman'], ['describe', 'truefalse'], ['quest']] },
+};
+const GNAME = { catch: 'Рюкзак и «Лови!»', teeth: 'Почисти зубки + Дай только полезное', cubes: 'Ледяные кубики', shadows: 'Чьи тени?',
+  drifts: 'Сугробы', torch: 'Фонарик', bubbles: 'Мыльные пузыри', moles: 'Кроты-снежки', molesFast: 'Кроты на скорость',
+  diff: 'Найди отличия', puzzle: 'Собери пазл', hidden: 'Найди спрятанное по списку', chain: 'Повтори цепочку', sled: 'Санки',
+  letters: 'Ледяные буквы', wrong: 'Что не так?', snowman: 'Слепи снеговика', describe: 'Найди по описанию', truefalse: 'Правда или ложь', quest: 'Квест' };
+const WARM = [null, null, 'listen', 'pairs', 'missing', 'yesno', 'cabinet', 'places'];
+const WNAME = { listen: 'Послушай и выбери', pairs: 'Соедини пары', missing: 'Чего не стало?', yesno: 'Да или нет', cabinet: 'Что в шкафчике?', places: 'Разложи по местам' };
+
+/* места вещей в ванной (bathroom_empty): x, низ вещи (поверхность), высота — в % сцены */
+const SLOT = {
+  soap: [7.6, 61.5, 7], cup: [26.8, 61.5, 11], toothbrush: [30.4, 61.5, 15], towel: [28.2, 52.5, 13],
+  toothpaste: [64.4, 34.6, 8.5], shampoo: [68.4, 34.6, 13], shower_gel: [72.8, 34.6, 12.5], mouthwash: [77.2, 34.6, 11],
+  comb: [64.8, 44.3, 8.5], hairbrush: [69, 44.3, 9.5], floss: [73.4, 44.3, 7], tissues: [77.5, 44.3, 7.5],
+  sponge: [73, 58.5, 8], water: [82, 58.5, 11],
+};
+
+/* ---------- звук: слова — файлы SpeechKit (audio/<слово>.mp3), фразы — голос браузера ---------- */
+const audio = {}, buf = {};
+const AFILE = { penguin: 'penguin' };
+const src = w => BAUD ? (BAUD[w] || '') : `audio/${AFILE[w] || w}.mp3`;
+function load(ws) {
+  ws.forEach(w => { if (buf[w]) return; buf[w] = 1;
+    fetch(src(w)).then(r => r.arrayBuffer()).then(d => new Promise((ok, no) => ac().decodeAudioData(d, ok, no))).then(b => { buf[w] = b; }).catch(() => { buf[w] = 0; }); });
+}
+function say(w) {
+  const b = buf[w];
+  if (b && b !== 1 && AC && AC.state === 'running') { const s = AC.createBufferSource(); s.buffer = b; s.connect(AC.destination); s.start(); return; }
+  const a = audio[w] || (audio[w] = new Audio(src(w))); a.currentTime = 0; a.play().catch(() => {});
+}
+function speak(t) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = .85; speechSynthesis.speak(u); } catch (e) {} }
+['pointerdown', 'touchend', 'click'].forEach(t => document.addEventListener(t, () => { ac(); load([...HYG, ...GOOD, ...BAD, 'p_welldone', 'p_yummy']); }, { passive: true }));
+
+/* ---------- состояние прототипа ---------- */
+const KEY = 'splat_ch2_proto';
+let ST = { age: '7-9', read: true, done: {} };
+try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} }
+const A = () => AGES[ST.age];
+const DONE = () => ST.done[ST.age] || (ST.done[ST.age] = {});
+// режим показа слова: pic — только картинка и звук (4–6), cap — картинка, звук и подпись, ear — 7–9 «пока не читаю», word — только слово (10–12)
+const MODE = () => ST.age === '7-9' ? (ST.read ? 'cap' : 'ear') : A().mode;
+const reads = () => ['cap', 'word'].includes(MODE());
+const wordsTo = d => A().days.slice(0, d).flat();      // все слова к концу дня d
+const collected = () => { const r = []; A().days.forEach((ws, i) => { if (DONE()[i + 1]) r.push(...ws); }); return r; };
+
+/* ---------- общие кусочки ---------- */
+function frame(total, onDone) {
+  const pr = el('div', 'prog', '<b>❄️</b>'.repeat(total)); let k = 0;
+  return { step() { const b = pr.children[k++]; if (b) b.classList.add('on'); if (k === total) later(onDone, 900); return k; } };
+}
+// карточка со словом: картинка + подпись (в режимах, где ребёнок читает)
+function card(w, x, y, s = .7, opt = {}) {
+  const cap = opt.cap != null ? opt.cap : reads();
+  const c = el('div', 'card' + (opt.cls ? ' ' + opt.cls : ''), (opt.noPic ? '' : `<img src="${U(pic(w))}" alt="">`) + (cap ? `<span class="cap">${TXT(w)}</span>` : ''));
+  c.style.left = x + '%'; c.style.top = y + '%'; c.style.scale = s; c.dataset.w = w; return c;
+}
+// задание: в 4–6 и «пока не читаю» — звук, у читающих — звук и слово, в 10–12 — только слово (звук после ответа)
+let askEl = null;
+function ask(w, text) {
+  if (askEl) askEl.remove();
+  const m = MODE();
+  askEl = el('div', 'ask');
+  if (m !== 'word') { const b = el('button', 'sayb', '🔊', askEl); b.onclick = e => { e.stopPropagation(); say(w); }; later(() => say(w), 350); }
+  if (m === 'cap' || m === 'word') el('b', '', text || TXT(w), askEl);
+  if (m === 'pic' || m === 'ear') el('span', '', 'Слушай', askEl);
+}
+function lamp(word, x = 92, y = 20) {
+  const b = el('button', 'lamp', `<img src="${U('bulb')}" alt="">`); b.style.left = x + '%'; b.style.top = y + '%';
+  b.onclick = e => { e.stopPropagation(); sfx.ding(); const t = el('div', 'lampw', TXT(word())); later(() => t.remove(), 2000); };
+  return b;
+}
+function praise(x = 50, y = 50) { sfx.ok(); sparkle(x, y, 12); }
+function topBar(title, back) { el('button', 'tb close', '✕').onclick = back || home; if (title) hint(title); }
+function next(fn) { return () => { clear(); fn(); }; }
+
+/* ---------- главная прототипа: ванная пингвинёнка = словарик + 7 дней ---------- */
+function home() {
+  clear(); setBg('bathroom_empty'); askEl = null;
+  const t = el('div', 'top');
+  const sw = el('div', 'agesw', null, t);
+  Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
+  if (ST.age === '7-9') { const r = el('button', 'tb', ST.read ? '📖 читаю' : '👂 пока не читаю', t); r.title = 'Режим выбирает родитель'; r.onclick = () => { ST.read = !ST.read; save(); home(); }; }
+  el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
+  el('button', 'tb', '↺ Сначала', t).onclick = () => { ST.done[ST.age] = {}; save(); home(); };
+  // вещи, которые уже нашли, стоят на своих местах; нажал — слово звучит и видно 2 секунды
+  const got = collected();
+  HYG.forEach(w => {
+    if (!got.includes(w)) return;
+    const [x, yb, h] = SLOT[w]; const i = sp(pic(w), x, yb - h / 2, h, 'click');
+    i.onclick = () => { say(w); re(i, 'hop'); const c = el('div', 'tag', TXT(w)); c.style.left = x + '%'; c.style.top = yb - h - 3 + '%'; later(() => c.remove(), 2000); };
+  });
+  sp(collected().length === A().days.flat().length ? 'ph_jump' : 'ph_stand', 49, 77, 30, 'bob');
+  el('div', 'sub', got.length ? 'Нажми на вещь — услышишь слово' : 'Ванная пингвинёнка пустая — найдём пропавшие вещи!').style.cssText += 'left:50%;top:15%';
+  const bar = el('div', 'daybar');
+  for (let d = 1; d <= 7; d++) {
+    const b = el('button', DONE()[d] ? 'done' : '', `<b>${DONE()[d] ? '⭐' : d}</b><span>${A().games[d - 1].map(g => GNAME[g]).join(' / ')}</span>`, bar);
+    b.onclick = () => dayPanel(d);
+  }
+}
+
+function dayPanel(d) {
+  const dim = el('div', 'dim'); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  const p = el('div', 'panel', null, dim);
+  el('button', 'x', '✕', p).onclick = () => dim.remove();
+  el('h2', '', `День ${d} · ${A().title}`, p);
+  const nw = A().days[d - 1];
+  el('p', '', (d === 1 ? 'Новые слова: ' : 'Новое слово: ') + nw.map(TXT).join(', '), p);
+  el('p', '', (d === 1 ? 'Рюкзак' : `Рюкзак → разминка «${WNAME[WARM[d]]}»`) + ' → игра дня', p).style.color = '#5c6a8a';
+  const row = el('div', 'row', null, p);
+  A().games[d - 1].forEach((g, i) => { if (g === 'letters' && MODE() === 'ear') return; el('button', 'btn pb' + (i ? ' blue' : ''), (A().games[d - 1].length > 1 ? (i ? 'Вариант Б: ' : 'Вариант А: ') : '▶ ') + GNAME[g], row).onclick = () => { dim.remove(); startDay(d, g); }; });
+  const r2 = el('div', 'row', null, p); r2.style.fontSize = 'calc(var(--u)*1.2)';
+  el('button', 'tb', 'Только рюкзак', r2).onclick = () => { dim.remove(); clear(); topBar(); intro(d, home); };
+  if (WARM[d]) el('button', 'tb', 'Только разминка', r2).onclick = () => { dim.remove(); clear(); topBar(); WARMS[WARM[d]](wordsTo(d), home); };
+  el('button', 'tb', 'Только игра', r2).onclick = () => { dim.remove(); clear(); topBar(); GAMES[A().games[d - 1][0]](wordsTo(d), nw, home); };
+}
+
+function startDay(d, g) {
+  load(wordsTo(d));
+  clear(); topBar();
+  intro(d, next(() => { topBar(); const go = next(() => { topBar(); GAMES[g](wordsTo(d), A().days[d - 1], () => dayDone(d)); });
+    if (WARM[d]) WARMS[WARM[d]](wordsTo(d), go); else go(); }));
+}
+
+function dayDone(d) {
+  clear(); DONE()[d] = true; save();
+  setBg('bathroom_empty');
+  collected().forEach(w => { if (A().days[d - 1].includes(w)) return; const [x, yb, h] = SLOT[w]; sp(pic(w), x, yb - h / 2, h); });
+  const pen = sp('ph_jump', 49, 77, 30, 'bob');
+  // найденная сегодня вещь прилетает на своё место
+  A().days[d - 1].forEach((w, k) => {
+    const [x, yb, h] = SLOT[w]; const i = sp(pic(w), 50, 55, h * 2.2, 'pop');
+    later(() => { say(w); fly(i, x, yb - h / 2, 1, 900).then(() => { i.style.height = h + '%'; sparkle(x, yb - h / 2, 12); sfx.ding(); }); }, 900 + k * 1200);
+  });
+  const last = A().days[d - 1].length * 1200 + 1800;
+  later(() => {
+    sfx.win(); confetti();
+    const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
+    el('h2', '', d === 7 ? 'Ванная собрана! 🎉' : 'Молодец! 🎉', p);
+    el('div', 'bigstar', '⭐', p);
+    el('p', '', d === 7 ? 'Пингвинёнок чистит зубки в своей ванной. Конкурс рисунков открыт! 🎨' : `Вещь «${A().days[d - 1].map(TXT).join(', ')}» вернулась в ванную пингвинёнка`, p);
+    el('div', 'moon', '🌙 Не забудь почистить зубки вечером!', p);
+    el('button', 'btn pb', 'В ванную ▶', p).onclick = home;
+    if (d === 7) { pen.src = U('ph_brush'); }
+  }, last);
+}
+
+/* ---------- рюкзак: из него выпрыгивают новые слова ---------- */
+function intro(d, done) {
+  setBg('snow_meadow');
+  const ws = A().days[d - 1];
+  sp('p_wave', 13, 60, 46, 'bob');
+  const bag = sp('backpack', 52, 80, 26, 'click');
+  let h = hint(d === 1 ? 'Нажми на рюкзак: что пропало из ванной пингвинёнка?' : 'Нажми на рюкзак: какая вещь нашлась сегодня?');
+  const xs = ws.length === 1 ? [50] : ws.map((_, i) => 50 + (i - (ws.length - 1) / 2) * 18);
+  let i = 0, busy = false;
+  bag.onclick = () => {
+    if (busy || i >= ws.length) return; busy = true; re(bag, 'hop'); sfx.pop();
+    const w = ws[i], x = xs[i]; i++;
+    const c = card(w, 52, 76, .3); c.style.opacity = 0; c.onclick = () => { say(w); re(c, 'hop'); };
+    if (MODE() === 'word' || MODE() === 'cap') c.querySelector('.cap') || el('span', 'cap', TXT(w), c);
+    requestAnimationFrame(() => requestAnimationFrame(() => { c.style.left = x + '%'; c.style.top = '34%'; c.style.scale = ws.length > 3 ? .7 : .85; c.style.opacity = 1; }));
+    later(() => {
+      say(w); busy = false;
+      if (i === ws.length) { h.remove(); h = hint('Нажимай на картинки, слушай и повторяй'); bag.classList.remove('click'); btn('Дальше ▶', 50, 90, 'sun ready', done); }
+    }, 650);
+  };
+}
+
+/* =================== разминки (на все слова, что уже есть) =================== */
+const WARMS = {
+  // Послушай и выбери: 4 раза по 3 картинки
+  listen(W, done) {
+    hint('Разминка: послушай и выбери'); setBg('snow_meadow');
+    const fr = frame(4, done); let r = 0;
+    function round() {
+      scr.querySelectorAll('.card').forEach(c => c.remove());
+      const opts = shuffle(W).slice(0, 3), t = pick(opts); ask(t);
+      opts.forEach((w, i) => { const c = card(w, 28 + i * 22, 60, .8, { cap: false }); c.onclick = () => {
+        if (w !== t) { sfx.no(); re(c, 'shake'); return; }
+        praise(28 + i * 22, 55); say(w); fr.step(); if (++r < 4) later(round, 900); }; });
+    }
+    round();
+  },
+  // Соедини пары: картинка ↔ слово (кто читает) или картинка ↔ тень (4–6 и «пока не читаю»)
+  pairs(W, done) {
+    hint(reads() ? 'Разминка: соедини картинку и слово' : 'Разминка: соедини картинку и тень'); setBg('snow_meadow');
+    const ws = shuffle(W).slice(0, 4), fr = frame(4, done); let sel = null;
+    const R = shuffle(ws);
+    ws.forEach((w, i) => {
+      const c = card(w, 28, 22 + i * 19, .5, { cap: false }); c.onclick = () => { if (c._ok) return; scr.querySelectorAll('.card.sel').forEach(x => x.classList.remove('sel')); sel = c; c.classList.add('sel'); say(w); };
+      const w2 = R[i]; const r = reads() ? card(w2, 70, 22 + i * 19, .5, { noPic: true, cap: true, cls: 'wordonly' }) : card(w2, 70, 22 + i * 19, .5, { cap: false, cls: 'shadowc' });
+      r.onclick = () => {
+        if (!sel || r._ok) return;
+        if (sel.dataset.w !== w2) { sfx.no(); re(r, 'shake'); return; }
+        sel._ok = r._ok = true; sel.classList.remove('sel'); sel.classList.add('ok'); r.classList.add('ok'); r.classList.remove('shadowc'); praise(70, 22 + i * 19); say(w2); sel = null; fr.step();
+      };
+    });
+  },
+  // Чего не стало?: 4 вещи, пингвинёнок закрывает глаза, одна пропадает
+  missing(W, done) {
+    hint('Разминка: запомни вещи'); setBg('snow_meadow');
+    const fr = frame(2, done); let r = 0;
+    function round() {
+      scr.querySelectorAll('.card,.sp.tmp,.btn').forEach(c => c.remove());
+      const ws = shuffle(W).slice(0, 4), gone = pick(ws);
+      const cs = ws.map((w, i) => card(w, 20 + i * 20, 45, .65, { cap: false }));
+      btn('Готово, запомнил! ▶', 50, 85, 'sun ready', () => {
+        scr.querySelectorAll('.btn').forEach(b => b.remove());
+        const pen = sp('pn_hide', 50, 50, 50, 'pop tmp'); pen.style.zIndex = 30; sfx.snow();
+        later(() => {
+          pen.remove(); cs[ws.indexOf(gone)].style.opacity = 0; hint('Чего не стало?');
+          const opts = shuffle([gone, ...shuffle(W.filter(w => !ws.includes(w) || w !== gone)).filter(w => w !== gone).slice(0, 2)]);
+          opts.forEach((w, i) => { const c = card(w, 30 + i * 20, 82, .45, { cap: MODE() === 'word', noPic: MODE() === 'word', cls: MODE() === 'word' ? 'wordonly' : '' }); c.onclick = () => {
+            if (w !== gone) { sfx.no(); re(c, 'shake'); return; }
+            const g = cs[ws.indexOf(gone)]; g.style.opacity = 1; re(g, 'pop'); praise(30 + i * 20, 80); say(w); fr.step(); if (++r < 2) later(round, 1300); }; });
+        }, 1600);
+      });
+    }
+    round();
+  },
+  // Да или нет: картинка и слово — совпадают?
+  yesno(W, done) {
+    hint('Разминка: это правда? Да или нет'); setBg('snow_meadow');
+    const fr = frame(5, done); let r = 0;
+    function round() {
+      scr.querySelectorAll('.card,.yn').forEach(c => c.remove());
+      const w = pick(W), right = Math.random() < .5, sw = right ? w : pick(W.filter(x => x !== w));
+      card(w, 50, 46, .95, { cap: false });
+      const m = MODE(); if (m !== 'word') later(() => say(sw), 400);
+      const s = el('div', 'yn'); s.style.cssText = 'position:absolute;left:50%;top:76%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*3);align-items:center;z-index:25';
+      if (m !== 'pic' && m !== 'ear') el('b', 'ynword', TXT(sw), s);
+      if (m !== 'word') { const b = el('button', 'sayb', '🔊', s); b.onclick = () => say(sw); }
+      [['✔', true], ['✖', false]].forEach(([t, v]) => { const b = el('button', 'ynb ' + (v ? 'y' : 'n'), t, s); b.onclick = () => {
+        if (v !== right) { sfx.no(); re(b, 'shake'); return; }
+        praise(50, 46); if (m === 'word') say(sw); fr.step(); if (++r < 5) later(round, 900); }; });
+    }
+    round();
+  },
+  // Что в шкафчике?: шкафчик открывается на миг — что там?
+  cabinet(W, done) {
+    hint('Разминка: смотри внимательно — что в шкафчике?'); setBg('bathroom_empty');
+    const fr = frame(3, done); let r = 0;
+    const cab = sp('cabinet_closed', 50, 46, 50);
+    function round() {
+      scr.querySelectorAll('.card,.tmp').forEach(c => c.remove());
+      const w = pick(W);
+      later(() => {
+        cab.src = U('cabinet_open'); sfx.pop(); const it = sp(pic(w), 50, 48, 20, 'tmp pop');
+        later(() => {
+          it.remove(); cab.src = U('cabinet_closed'); sfx.freeze();
+          const opts = shuffle([w, ...shuffle(W.filter(x => x !== w)).slice(0, 2)]);
+          opts.forEach((o, i) => { const c = card(o, 30 + i * 20, 85, .45, { cap: MODE() === 'word', noPic: MODE() === 'word', cls: MODE() === 'word' ? 'wordonly' : '' }); c.onclick = () => {
+            if (o !== w) { sfx.no(); re(c, 'shake'); return; }
+            praise(30 + i * 20, 82); say(o); fr.step(); if (++r < 3) later(round, 1000); }; });
+        }, 1500);
+      }, 700);
+    }
+    round();
+  },
+  // Разложи по местам: вещь — на свою тень в ванной
+  places(W, done) {
+    hint('Разминка: поставь вещь на её место'); setBg('bathroom_empty');
+    const ws = shuffle(W), fr = frame(ws.length, done); let k = 0;
+    const sh = {};
+    ws.forEach(w => { const [x, yb, h] = SLOT[w]; const s = sp(pic(w), x, yb - h / 2, h, 'click shadow'); sh[w] = s;
+      s.onclick = () => { const cur = ws[k]; if (!cur) return;
+        if (w !== cur) { sfx.no(); re(s, 'shake'); return; }
+        s.classList.add('filled'); praise(x, yb - h / 2); say(w); fr.step(); k++; scr.querySelectorAll('.card').forEach(c => c.remove()); if (k < ws.length) later(show, 600); }; });
+    function show() { const c = card(ws[k], 50, 78, .62); if (MODE() !== 'word') later(() => say(ws[k]), 300); c.onclick = () => say(ws[k]); }
+    show();
+  },
+};
+
+/* =================== игры дня =================== */
+const GAMES = {};
+
+/* «Лови!» — названная вещь падает, пингвинёнок ловит; снежки и другие вещи не ловим */
+GAMES.catch = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Лови то, что назовут <small>— води пальцем</small>');
+  let playing = true;
+  const fr = frame(5, () => { playing = false; done(); });
+  const pen = sp('p_happy', 50, 80, 30); pen.style.zIndex = 8;
+  let px = 50, tx = 50, target = pick(W), items = [], spawnT = 300, since = 0;
+  ask(target);
+  scr.onpointermove = scr.onpointerdown = e => { tx = Math.max(8, Math.min(92, pt(e).x)); };
+  loop(dt => {
+    if (!playing) return;
+    px += (tx - px) * Math.min(1, dt / 120); pen.style.left = px + '%';
+    spawnT -= dt;
+    if (spawnT <= 0) {
+      spawnT = ST.age === '10-12' ? 1150 : 1500; since++;
+      let w; if (since >= 3 || Math.random() < .35) { w = target; since = 0; } else w = Math.random() < .4 ? 'snowball' : pick(W.filter(x => x !== target));
+      const x = 10 + Math.random() * 80, it = sp(w === 'snowball' ? 'snowball' : pic(w), x, -10, w === 'snowball' ? 9 : 14);
+      items.push({ it, w, x, y: -10, v: (ST.age === '10-12' ? .014 : .011) + Math.random() * .004, r: (Math.random() - .5) * .05 });
+    }
+    items.forEach(o => {
+      if (o.bounce) { o.v += .00006 * dt; o.x += o.bounce * .03 * dt; o.it.style.left = o.x + '%'; }
+      o.y += o.v * dt; o.it.style.top = o.y + '%'; o.it.style.rotate = (o.r * o.y * 10) + 'deg';
+      if (!o.hit && o.y > 64 && o.y < 76 && Math.abs(o.x - px) < 9) {
+        o.hit = true;
+        if (o.w === target) {
+          sfx.ok(); say(o.w); o.it.style.transition = 'scale .3s,opacity .3s'; o.it.style.scale = .3; o.it.style.opacity = 0; sparkle(px, 66, 10); re(pen, 'hop');
+          if (fr.step() < 5) { const prev = target; target = pick(W.filter(x => x !== prev)); since = 2; later(() => ask(target), 900); }
+        } else {
+          sfx.no(); pen.src = U('p_surprised'); re(pen, 'dust'); later(() => { pen.src = U('p_happy'); }, 900);
+          if (o.w === 'snowball') { o.it.style.opacity = 0; sfx.snow(); sparkle(px, 62, 18, '❄'); } else { o.bounce = (o.x < px ? -1 : 1); o.v = -.02; }
+        }
+      }
+    });
+    items = items.filter(o => { if (o.y > 110) { o.it.remove(); return false; } return true; });
+  });
+};
+
+/* Кроты-снежки: вещи выскакивают из лунок, кидаем снежок в названную */
+const HOLES = [[26.6, 39, 15], [50.2, 39, 15], [73.6, 39, 15], [23.3, 55, 17], [50.2, 55, 17], [77.2, 55, 17], [17.3, 75, 20], [50.2, 75, 20], [82.8, 75, 20]];
+function moles(W, done, fast) {
+  setBg('ice_field_holes');
+  hint(fast ? 'Кроты на скорость: попади снежком в то, что назовут!' : 'Кидай снежок в то, что назовут!');
+  const N = fast ? 8 : 6; let playing = true, t0 = performance.now();
+  const timer = fast ? el('div', 'timer', '0.0 с') : null;
+  const fr = frame(N, () => { playing = false; if (timer) { const s = ((performance.now() - t0) / 1000).toFixed(1); hint(`Твоё время: ${s} с`); } later(done, 900); });
+  const pen = sp('pn_throw', 93, 86, 24); pen.style.zIndex = 20;
+  let target = pick(W), since = 0; ask(target);
+  const busy = new Set();
+  const stay = fast ? 1100 : 1900, gap = fast ? 450 : 800;
+  function pop() {
+    if (!playing) return;
+    const free = HOLES.map((_, i) => i).filter(i => !busy.has(i)); if (!free.length) return later(pop, gap);
+    const hi = pick(free), [x, y, w] = HOLES[hi]; busy.add(hi);
+    since++; const it = (since >= 3 || Math.random() < .4) ? (since = 0, target) : pick(W.filter(v => v !== target));
+    const box = el('div', 'hole'); box.style.left = x + '%'; box.style.top = y + '%'; box.style.width = w + '%'; box.style.height = w * 1.25 + '%';
+    const im = el('img', '', null, box); im.src = U(pic(it)); im.alt = '';
+    if (reads() && !fast) {}
+    requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('up')));
+    let gone = false;
+    const hide = () => { if (gone) return; gone = true; box.classList.remove('up'); setTimeout(() => { box.remove(); busy.delete(hi); }, 300); };
+    box.onclick = () => {
+      if (gone || !playing) return;
+      const s = sp('snowball', 90, 78, 7); s.style.zIndex = 25; sfx.pop(); pen.style.rotate = '-8deg'; later(() => pen.style.rotate = '', 300);
+      fly(s, x, y - w * .5, .8, 280).then(() => {
+        s.remove(); sfx.snow(); sparkle(x, y - w * .5, 10, '❄');
+        if (it === target) { say(it); praise(x, y - w * .5); hide(); if (fr.step() < N) { const p = target; target = pick(W.filter(v => v !== p)); since = 2; later(() => ask(target), 500); } }
+        else { sfx.no(); re(box, 'shake'); }
+      });
+    };
+    later(hide, stay);
+    later(pop, gap);
+  }
+  if (timer) loop(() => { if (playing) timer.textContent = ((performance.now() - t0) / 1000).toFixed(1) + ' с'; });
+  later(pop, 900);
+}
+GAMES.moles = (W, NW, done) => moles(W, done, false);
+GAMES.molesFast = (W, NW, done) => moles(W, done, true);
+
+/* Найди отличия: две ванные, справа 4 отличия — чего-то нет или стоит другое */
+GAMES.diff = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Найди 4 отличия на правой картинке');
+  const P = [[1.5, 20, 47.5], [51, 20, 47.5]];
+  const pans = P.map(([l, t, w]) => { const d = el('div', 'pane'); d.style.cssText += `left:${l}%;top:${t}%;width:${w}%;height:${w}%`; el('img', '', null, d).src = U('bathroom_empty'); return d; });
+  const place = HYG.filter(w => SLOT[w]);
+  const shown = shuffle(place).slice(0, 10);
+  const diffs = shuffle(shown).slice(0, 4).map((w, i) => ({ w, kind: i % 2 ? 'swap' : 'gone', other: i % 2 ? pick(place.filter(x => !shown.includes(x))) : null }));
+  const fr = frame(4, done);
+  const put = (pane, w, x, yb, h) => { h *= 1.3; const i = el('img', 'pit', null, pane); i.src = U(pic(w)); i.style.left = x + '%'; i.style.top = yb - h / 2 + '%'; i.style.height = h + '%'; return i; };
+  shown.forEach(w => {
+    const [x, yb, h] = SLOT[w], d = diffs.find(o => o.w === w);
+    put(pans[0], w, x, yb, h);
+    if (!d) put(pans[1], w, x, yb, h); else if (d.kind === 'swap') put(pans[1], d.other, x, yb, h);
+    if (d) [0, 1].forEach(k => {
+      const z = el('div', 'zone', null, pans[k]); z.style.left = x + '%'; z.style.top = yb - h / 2 + '%'; z.style.width = '11%'; z.style.height = Math.max(h * 1.3, 11) + 3 + '%';
+      z.onclick = e => { e.stopPropagation(); if (d.found) return; d.found = true; scr.querySelectorAll('.zone').forEach(q => { if (q.style.left === z.style.left && q.style.top === z.style.top) q.classList.add('ring'); }); sfx.ok(); say(w); fr.step(); };
+    });
+  });
+  pans.forEach(p => p.onclick = () => { sfx.no(); });
+};
+
+/* Собери пазл: картинка вещи разрезана на 9 кусочков — меняй местами два кусочка */
+GAMES.puzzle = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Собери пазл: нажми на два кусочка — они поменяются местами');
+  const list = [NW[0], pick(W.filter(w => w !== NW[0]))]; let r = 0;
+  const fr = frame(2, done);
+  sp('pb_stand', 88, 64, 42, 'bob');
+  function round() {
+    scr.querySelectorAll('.pz,.card').forEach(e => e.remove());
+    const w = list[r], img = new Image(); img.src = U(pic(w));
+    img.onload = () => {
+      const S = 600, cv = document.createElement('canvas'); cv.width = cv.height = S; const g = cv.getContext('2d');
+      g.fillStyle = '#e8f5ff'; g.fillRect(0, 0, S, S);
+      const k = Math.min((S * .86) / img.width, (S * .86) / img.height); g.drawImage(img, (S - img.width * k) / 2, (S - img.height * k) / 2, img.width * k, img.height * k);
+      const url = cv.toDataURL();
+      const box = el('div', 'pz'); let order = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8]); while (order.every((v, i) => v === i)) order = shuffle(order);
+      let sel = null;
+      const draw = () => { box.innerHTML = ''; order.forEach((v, i) => { const t = el('div', 'tile' + (sel === i ? ' sel' : ''), null, box); t.style.backgroundImage = `url(${url})`; t.style.backgroundPosition = `${(v % 3) * 50}% ${Math.floor(v / 3) * 50}%`;
+        t.onclick = () => { if (sel === null) { sel = i; sfx.pop(); draw(); return; } [order[sel], order[i]] = [order[i], order[sel]]; sel = null; sfx.crack(); draw();
+          if (order.every((v, j) => v === j)) { box.classList.add('solved'); praise(40, 50); say(w); if (reads()) { const c = el('div', 'tag big', TXT(w)); c.style.left = '40%'; c.style.top = '90%'; } fr.step(); if (++r < 2) later(round, 1800); } }; }); };
+      draw();
+    };
+  }
+  round();
+};
+
+/* Найди спрятанное по списку: вещи спрятаны в ванной; список — словами или картинками («пока не читаю») */
+const HIDE = [[12, 47, 25], [44, 88, -15], [86, 72, 30], [58, 40, 0], [93, 47, -20], [36, 70, 12], [62, 84, 20], [20, 86, -30], [80, 30, 15], [6, 74, 8]];
+GAMES.hidden = (W, NW, done) => {
+  setBg('bathroom_empty');
+  hint('Найди в ванной всё, что в списке');
+  const targets = shuffle(W).slice(0, 5), decoys = shuffle(HYG.filter(w => !W.includes(w))).slice(0, 3);
+  const all = shuffle([...targets, ...decoys]), spots = shuffle(HIDE);
+  const fr = frame(5, done);
+  const list = el('div', 'list');
+  const chip = {}; targets.forEach(w => { chip[w] = el('div', 'li', MODE() === 'ear' ? `<img src="${U(pic(w))}" alt="">` : TXT(w), list); if (MODE() === 'ear') chip[w].onclick = () => say(w); });
+  all.forEach((w, i) => {
+    const [x, y, rot] = spots[i]; const it = sp(pic(w), x, y, 7.5, 'click'); it.style.rotate = rot + 'deg'; it.style.filter = 'brightness(.92) saturate(.85)';
+    it.onclick = () => {
+      if (it._f) return; say(w);
+      if (!targets.includes(w)) { sfx.no(); re(it, 'shake'); return; }
+      it._f = true; it.style.filter = ''; it.classList.add('glow'); chip[w].classList.add('got'); praise(x, y); fr.step();
+    };
+  });
+};
+
+/* Повтори цепочку: пингвинёнок называет 2–4 вещи — нажми их в том же порядке */
+GAMES.chain = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Слушай цепочку и нажми вещи в том же порядке');
+  const LEN = [2, 3, 3, 4]; let r = 0, seq = [], k = 0, lock = true;
+  const fr = frame(4, done);
+  const pen = sp('p_happy', 12, 60, 40, 'bob');
+  const ws = shuffle(W).slice(0, 6);
+  ws.forEach((w, i) => { const c = card(w, 32 + (i % 3) * 22, i < 3 ? 38 : 72, .6, { cap: false }); c.onclick = () => {
+    if (lock) return; say(w);
+    if (w !== seq[k]) { sfx.no(); re(c, 'shake'); k = 0; lock = true; later(play, 900); return; }
+    re(c, 'hop'); sparkle(32 + (i % 3) * 22, i < 3 ? 38 : 72, 6);
+    if (++k === seq.length) { lock = true; praise(50, 50); re(pen, 'hop'); fr.step(); if (++r < 4) later(round, 1200); }
+  }; });
+  function round() { seq = []; for (let i = 0; i < LEN[r]; i++) seq.push(pick(ws.filter(w => w !== seq[i - 1]))); play(); }
+  function play() { lock = true; k = 0; seq.forEach((w, i) => later(() => { say(w); re(pen, 'hop'); }, 600 + i * 1100)); later(() => { lock = false; }, 600 + seq.length * 1100); }
+  sayBtn(7, 22, () => { if (!lock) play(); });
+  round();
+};
+
+/* Санки: пингвинёнок едет с горки; названное собирает, всё остальное перепрыгивает (нажми, чтобы прыгнуть) */
+GAMES.sled = (W, NW, done) => {
+  bg.src = ''; document.getElementById('bgfill').src = U('sled_slope');
+  const strip = el('img', 'strip'); strip.src = U('sled_slope');
+  hint('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
+  const fr = frame(6, done);
+  // трасса: x картинки (0..1) → y сцены (%)
+  const TR = [[0, 22], [.05, 25.5], [.1, 31.5], [.15, 38.2], [.2, 44.2], [.25, 49.5], [.3, 54], [.35, 57.7], [.4, 60.7], [.45, 63.7], [.5, 66], [.6, 70.5], [.7, 74.2], [.8, 78], [.9, 81.7], [1, 84.7]];
+  const ty = f => { for (let i = 1; i < TR.length; i++) if (f <= TR[i][0]) { const [a, b] = [TR[i - 1], TR[i]]; return a[1] + (b[1] - a[1]) * (f - a[0]) / (b[0] - a[0]); } return 83; };
+  const SW = 168.75, PX = 22;   // ширина полосы в % сцены; пингвинёнок стоит в 22% слева
+  let run = 0, off = 0, jump = 0, jv = 0, items = [], target, playing = false;
+  const pen = sp('pn_sled', PX, 30, 20); pen.style.zIndex = 15;
+  function start() {
+    items.forEach(o => o.i.remove()); items = []; off = 0; target = pick(W); ask(target);
+    const kinds = shuffle([target, target, target, 'cake', 'candy', pick(W.filter(w => w !== target))]);
+    kinds.forEach((w, i) => { const f = .22 + i * .12; const i2 = sp(['cake', 'candy', 'soda'].includes(w) ? w : pic(w), 0, 0, 11); i2.style.zIndex = 12; items.push({ i: i2, w, f }); });
+    playing = true;
+  }
+  scr.onpointerdown = () => { if (playing && jump === 0) { jv = -.11; jump = .001; tone(300, 0, .2, 'sine', .14, 700); } };
+  loop(dt => {
+    if (!playing) return;
+    off += dt * .0115; const maxOff = SW - 100;
+    strip.style.left = -off + '%';
+    if (jump) { jump += jv * dt; jv += .00042 * dt; if (jump >= 0) { jump = 0; jv = 0; } }
+    const f = (PX + off) / SW; pen.style.top = ty(f) - 8 + jump + '%'; pen.style.rotate = '12deg';
+    items.forEach(o => {
+      const x = o.f * SW - off; o.i.style.left = x + '%'; o.i.style.top = ty(o.f) - 5 + '%';
+      if (!o.hit && Math.abs(x - PX) < 4) {
+        o.hit = true; const air = jump < -4;
+        if (o.w === target) { if (!air) { sfx.ok(); say(o.w); o.i.style.opacity = 0; sparkle(PX, ty(f) - 8, 8); fr.step(); } else { sfx.no(); } }
+        else if (!air) { sfx.no(); re(pen, 'shake'); o.i.style.opacity = .3; }
+        else sfx.ding();
+      }
+    });
+    if (off >= maxOff) { playing = false; if (++run < 3) later(start, 700); }
+  });
+  start();
+};
+
+/* письмо по буквам (Ледяные буквы и Слепи снеговика): первая буква дана, неверная отскакивает, лампочка — слово на 2 с */
+function spell(W, done, opt) {
+  setBg(opt.bg || 'snow_meadow');
+  hint(opt.title);
+  const ws = shuffle(W).slice(0, opt.n); let r = 0, w, pos, slots, tiles;
+  const fr = frame(opt.n, () => later(done, opt.end || 0));
+  lamp(() => w);
+  const picEl = sp('brush', opt.px || 22, 42, 32, 'pop'); picEl.style.zIndex = 5;
+  sayBtn((opt.px || 22) - 12, 22, () => say(w));
+  function round() {
+    scr.querySelectorAll('.lt,.slotrow').forEach(e => e.remove());
+    w = ws[r]; picEl.src = U(pic(w)); re(picEl, 'pop'); const word = TXT(w);
+    const row = el('div', 'slotrow'); row.style.left = (opt.rx || 60) + '%';
+    slots = [...word].map((ch, i) => { const s = el('div', 'slot' + (ch === ' ' ? ' sp' : ''), i === 0 || ch === ' ' ? ch : '', row); return s; });
+    pos = 1; while (word[pos] === ' ') pos++;
+    const need = [...word].filter((c, i) => i > 0 && c !== ' ');
+    const extra = shuffle('abcdeghilmnoprstuw'.split('').filter(c => !need.includes(c))).slice(0, opt.extra);
+    const L = shuffle([...need, ...extra]);
+    tiles = L.map((ch, i) => { const t = el('button', 'lt', ch); const per = Math.min(10, 80 / L.length); t.style.left = 50 + (i - (L.length - 1) / 2) * per + (opt.tx || 0) + '%'; t.style.top = '82%';
+      t.onclick = () => {
+        if (t._u) return;
+        if (ch !== word[pos]) { sfx.no(); re(t, 'shake'); return; }
+        t._u = true; sfx.crack(); t.style.opacity = 0; slots[pos].textContent = ch; re(slots[pos], 'pop');
+        pos++; while (word[pos] === ' ') pos++;
+        if (pos >= word.length) { praise(60, 60); say(w); opt.onWord && opt.onWord(r); fr.step(); if (++r < ws.length) later(round, 1300); }
+      }; return t; });
+  }
+  round();
+}
+GAMES.letters = (W, NW, done) => spell(W, done, { title: 'Ледяные буквы: собери слово', n: 5, extra: 2 });
+GAMES.snowman = (W, NW, done) => {
+  let st = 0; const sm = sp('build_1', 18, 58, 46); sm.style.opacity = 0; sm.style.transition = 'opacity .4s';
+  spell(W, done, { title: 'Напиши слово — снеговик вырастет!', n: 6, extra: 4, px: 52, rx: 62, tx: 10, end: 1500,
+    onWord() { st++; sm.style.opacity = 1; sm.src = U('build_' + st); re(sm, 'pop'); sfx.snow(); if (st === 6) { sparkle(18, 50, 24, '❄'); sfx.magic(); say('p_welldone'); } } });
+};
+
+/* Что не так?: в ванной оказались чужие вещи — найди их и скажи, что должно стоять на этом месте */
+GAMES.wrong = (W, NW, done) => {
+  setBg('bathroom_empty');
+  hint('Что не так? Найди чужие вещи в ванной');
+  const ODD = ['fish', 'boot', 'icicle', 'snowball', 'cake'];
+  const ws = W.filter(w => SLOT[w]), swap = shuffle(ws).slice(0, 5);
+  const fr = frame(5, done);
+  ws.forEach((w, i) => {
+    const [x, yb, h] = SLOT[w], odd = swap.indexOf(w);
+    if (odd < 0) { sp(pic(w), x, yb - h / 2, h); return; }
+    const o = sp(ODD[odd], x, yb - h / 2, h * 1.05, 'click'); let open = false;
+    o.onclick = () => {
+      if (open) return; open = true; sfx.pop(); re(o, 'shake'); later(() => o.style.opacity = 0, 300);
+      const box = el('div', 'choose'); box.style.left = Math.min(80, Math.max(20, x)) + '%'; box.style.top = Math.min(70, yb + 8) + '%';
+      el('div', '', 'What should be here?', box);
+      shuffle([w, ...shuffle(W.filter(v => v !== w)).slice(0, 2)]).forEach(v => { const b = el('button', '', TXT(v), box); b.onclick = e => { e.stopPropagation();
+        if (v !== w) { sfx.no(); re(b, 'shake'); return; }
+        box.remove(); o.remove(); const it = sp(pic(w), x, yb - h / 2, h, 'pop'); praise(x, yb - h / 2); say(w); fr.step(); }; });
+    };
+  });
+};
+
+/* места в ванной для «описания» и «правды или лжи» */
+const PLACES = [
+  { n: 'on the shelf', pts: [[65, 31], [70, 31], [75, 31]], h: 12 }, { n: 'in the bathtub', pts: [[78, 55], [86, 55]], h: 12 },
+  { n: 'in the sink', pts: [[14, 56], [20, 56]], h: 10 }, { n: 'on the floor', pts: [[30, 86], [66, 88]], h: 13 },
+  { n: 'in the cabinet', pts: [[86.5, 33]], h: 10 }, { n: 'under the window', pts: [[47, 62], [53, 62]], h: 10 },
+];
+/* Найди по описанию: одна и та же вещь в двух местах — найди ту, о которой написано */
+GAMES.describe = (W, NW, done) => {
+  setBg('bathroom_empty');
+  const fr = frame(6, done); let r = 0;
+  function round() {
+    scr.querySelectorAll('.sp,.ask,.desc').forEach(e => e.remove());
+    const t = pick(W), pl = shuffle(PLACES).slice(0, 4), right = pl[0];
+    const d = el('div', 'desc'); const sb = el('button', 'sayb', '🔊', d); el('span', '', `Find the <b>${TXT(t)}</b> ${right.n}.`, d); sb.onclick = () => speak(`Find the ${TXT(t)} ${right.n}.`);
+    pl.forEach((p, i) => {
+      const [x, y] = pick(p.pts), w = i < 2 ? t : pick(W.filter(v => v !== t)); const it = sp(pic(w), x, y, p.h, 'click pop');
+      if (p.n === 'in the cabinet') { it.style.zIndex = 2; }
+      it.onclick = () => {
+        if (i !== 0) { sfx.no(); re(it, 'shake'); return; }
+        it.classList.add('glow'); praise(x, y); say(t); fr.step(); if (++r < 6) later(round, 1200);
+      };
+    });
+  }
+  round();
+};
+/* Правда или ложь: картинка ванной и предложение */
+GAMES.truefalse = (W, NW, done) => {
+  setBg('bathroom_empty');
+  const fr = frame(6, done); let r = 0;
+  function round() {
+    scr.querySelectorAll('.sp,.desc,.tf').forEach(e => e.remove());
+    const pl = shuffle(PLACES).slice(0, 3), ws = shuffle(W).slice(0, 3);
+    pl.forEach((p, i) => { const [x, y] = p.pts[0]; sp(pic(ws[i]), x, y, p.h, 'pop'); });
+    const truth = Math.random() < .5, k = Math.floor(Math.random() * 3), place = truth ? pl[k].n : pl[(k + 1) % 3].n;
+    const s = `The ${TXT(ws[k])} is ${place}.`;
+    const d = el('div', 'desc'); const sb = el('button', 'sayb', '🔊', d); el('span', '', s, d); sb.onclick = () => speak(s);
+    const b = el('div', 'tf');
+    [['True ✔', true], ['False ✖', false]].forEach(([t, v]) => { const x = el('button', 'ynb ' + (v ? 'y' : 'n'), t, b); x.onclick = () => {
+      if (v !== truth) { sfx.no(); re(x, 'shake'); return; }
+      praise(50, 50); fr.step(); if (++r < 6) later(round, 900); }; });
+  }
+  round();
+};
+
+/* Квест: записки на дверях замка — возьми вещь и открой нужную дверь */
+GAMES.quest = (W, NW, done) => {
+  setBg('corridor_doors');
+  const ARCH = [[21.9, 24.4, 68.5], [47.5, 30.8, 63.8], [64, 34.5, 60], [74.9, 37.7, 57.4]];
+  const COL = shuffle(['blue', 'red', 'green', 'yellow']);
+  const doors = ARCH.map(([x, t, b], i) => { const h = (b - t) * 1.28; const d = sp('door_' + COL[i], x, b - h / 2 + 1.5, h, 'click'); d.dataset.c = COL[i]; return d; });
+  const pen = sp('pn_read', 90, 74, 34); pen.style.zIndex = 20;
+  const fr = frame(4, () => { sfx.magic(); hint('Все двери открыты — ванная готова!'); later(done, 1800); });
+  const order = shuffle(COL); let r = 0, held = null, need;
+  function round() {
+    scr.querySelectorAll('.card,.desc').forEach(e => e.remove()); held = null;
+    need = pick(W); const c = order[r], s = `Take the ${TXT(need)} and open the ${c} door.`;
+    const d = el('div', 'desc'); const sb = el('button', 'sayb', '🔊', d); el('span', '', `📜 ${s}`, d); sb.onclick = () => speak(s);
+    shuffle([need, ...shuffle(W.filter(v => v !== need)).slice(0, 2)]).forEach((w, i) => { const k = card(w, 30 + i * 16, 84, .5, { cap: false }); k.onclick = () => {
+      if (w !== need) { sfx.no(); re(k, 'shake'); return; }
+      held = w; scr.querySelectorAll('.card').forEach(q => q.classList.remove('sel')); k.classList.add('sel'); say(w); sfx.pop(); }; });
+  }
+  doors.forEach((d, i) => d.onclick = () => {
+    if (d._open) return;
+    if (!held) { sfx.no(); re(d, 'shake'); hint('Сначала возьми вещь из записки'); return; }
+    if (d.dataset.c !== order[r]) { sfx.no(); re(d, 'shake'); return; }
+    d._open = true; d.src = U('door_' + d.dataset.c + '_open'); sfx.chest(); sparkle(ARCH[i][0], 45, 14); fr.step();
+    if (++r < 4) later(round, 1100);
+  });
+  round();
+};
+
+/* ===== 4–6 лет: игры сайта на словах дня (код перенесён из index.html, слова — из дня) ===== */
+GAMES.teeth = (W, NW, done) => gTeeth(() => { clear(); topBar(); healthy(done); });
+
+/* Дай только полезное: пингвинёнку — полезное, сладкое — нет */
+function healthy(done) {
+  setBg('snow_meadow');
+  hint('Дай пингвинёнку только полезное для зубок');
+  const pen = sp('p_happy', 16, 60, 46, 'bob');
+  const fr = frame(4, done); let fed = 0;
+  const g = shuffle(GOOD).slice(0, 4), b = shuffle(BAD).slice(0, 4), all = shuffle([...g, ...b]);
+  all.forEach((w, i) => {
+    const x = 40 + (i % 4) * 15, y = i < 4 ? 38 : 70; const c = card(w, x, y, .55, { cap: false });
+    c.onclick = () => {
+      if (c._d) return; say(w);
+      if (BAD.includes(w)) { later(sfx.no, 300); re(c, 'shake'); pen.src = U('p_sad'); re(pen, 'shake'); later(() => pen.src = U('p_happy'), 900); c.style.filter = 'grayscale(.7)'; return; }
+      c._d = true; fly(c, 18, 52, .2, 600).then(() => { c.remove(); pen.src = U('ph_jump'); re(pen, 'hop'); sfx.pop(); say('p_yummy'); later(() => pen.src = U('p_happy'), 700); fr.step(); });
+    };
+  });
+}
+
+GAMES.cubes = (W, NW, done) => {
+  setBg('snow_meadow');
+  const pen = sp('pb_stand', 90, 62, 46, 'bob');
+  hint('Найди пары. Слушай и повторяй');
+  const five = [NW[0], ...shuffle(W.filter(w => w !== NW[0])).slice(0, 4)];
+  const fr = frame(5, done);
+  const deck = shuffle([...five, ...five]);
+  let open = [], lock = false;
+  deck.forEach((w, i) => {
+    const x = 10 + (i % 5) * 15, y = i < 5 ? 38 : 72;
+    const c = el('div', 'cube'); c.style.left = x + '%'; c.style.top = y + '%';
+    c.innerHTML = `<img class="ice" src="${U('ice_cube')}" alt=""><img class="it" src="${U(pic(w))}" alt="">`;
+    c.onclick = () => {
+      if (lock || c.classList.contains('open')) return;
+      c.classList.add('open'); sfx.crack(); say(w); open.push({ c, w });
+      if (open.length < 2) return;
+      lock = true; const [a, b] = open; open = [];
+      if (a.w === b.w) later(() => { sfx.ok(); re(pen, 'hop'); [a, b].forEach(o => { o.c.style.transition = 'left .6s ease-in,top .6s ease-in,scale .6s,opacity .6s'; o.c.style.left = '90%'; o.c.style.top = '55%'; o.c.style.scale = .3; o.c.style.opacity = 0; o.c.style.pointerEvents = 'none'; }); fr.step(); lock = false; }, 700);
+      else later(() => { a.c.classList.remove('open'); b.c.classList.remove('open'); sfx.freeze(); lock = false; }, 1300);
+    };
+  });
+};
+
+GAMES.shadows = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Перетащи вещь на её тень. Слушай и повторяй');
+  const fr = frame(8, done);
+  let round = 0;
+  function play() {
+    scr.querySelectorAll('.shadow,.drag,.placed').forEach(e => e.remove());
+    const ws = round ? shuffle(W).slice(0, 4) : [NW[0], ...shuffle(W.filter(w => w !== NW[0])).slice(0, 3)];
+    const xs = shuffle([18, 39, 61, 82]), ys = shuffle([18, 39, 61, 82]);
+    let left = 4;
+    ws.forEach((w, i) => {
+      const sx = xs[i], sy = 40, ix = ys[i], iy = 78, H = w === 'toothbrush' || w === 'comb' ? 22 : 15;
+      const sh = sp(pic(w), sx, sy, H, 'shadow pop');
+      const it = sp(pic(w), ix, iy, H, 'drag pop');
+      let held = false, ox = 0, oy = 0;
+      it.onpointerdown = e => { if (it._done) return; e.preventDefault(); e.stopPropagation(); it.setPointerCapture(e.pointerId); held = true; it.classList.add('held'); say(w);
+        const p = pt(e); ox = parseFloat(it.style.left) - p.x; oy = parseFloat(it.style.top) - p.y; it.style.transition = 'none'; };
+      it.onpointermove = e => { if (!held) return; const p = pt(e); it.style.left = p.x + ox + '%'; it.style.top = p.y + oy + '%'; };
+      it.onpointerup = it.onpointercancel = () => {
+        if (!held) return; held = false; it.classList.remove('held');
+        const x = parseFloat(it.style.left), y = parseFloat(it.style.top), dx = sx - x, dy = (sy - y) * 9 / 16;
+        it.style.transition = 'left .35s ease-out,top .35s ease-out';
+        if (dx * dx + dy * dy < 120) { it.style.left = sx + '%'; it.style.top = sy + '%'; it._done = true; it.classList.remove('drag'); it.classList.add('placed'); setTimeout(() => { sh.classList.add('filled'); it.style.opacity = 0; }, 350); sfx.ok(); sparkle(sx, sy, 12); say(w); fr.step(); if (--left === 0 && ++round < 2) later(play, 1400); }
+        else { it.style.left = ix + '%'; it.style.top = iy + '%'; }
+      };
+    });
+  }
+  play();
+};
+
+GAMES.drifts = (W, NW, done) => {
+  setBg('snow_meadow');
+  hint('Что в сугробе? Назови и нажми! <small>Слушай и повторяй</small>');
+  const fr = frame(10, done);
+  let round = 0;
+  function play() {
+    scr.querySelectorAll('.drift,.hid').forEach(e => e.remove());
+    const ws = round ? shuffle(W).slice(0, 5) : [NW[0], ...shuffle(W.filter(w => w !== NW[0])).slice(0, 4)]; let left = 5;
+    shuffle(ws).forEach((w, i) => {
+      const x = 12 + i * 19, y = 70;
+      const it = sp(pic(w), x, y - 9, 18, 'hid'); it.style.zIndex = 10 + 2 * i; it.style.rotate = (round ? 180 : 0) + 'deg';
+      const m = sp(i % 2 ? 'mound2' : 'mound1', x, y, 27, 'click drift'); m.style.zIndex = 11 + 2 * i;
+      m.onclick = () => {
+        if (m._open) return; m._open = true; sfx.snow(); sparkle(x, y - 6, 16, '❄'); m.style.transition = 'opacity .5s,scale .5s'; m.style.opacity = 0; m.style.scale = 1.2;
+        it.style.zIndex = 30; it.style.transition = 'top .5s cubic-bezier(.3,1.5,.5,1),rotate .5s'; it.style.top = y - 8 + '%'; it.style.rotate = '0deg';
+        later(() => { say(w); sfx.ok(); sparkle(x, y - 10, 10); re(it, 'hop'); }, 450);
+        fr.step(); if (--left === 0 && ++round < 2) later(play, 2200);
+      };
+    });
+  }
+  play();
+};
+
+GAMES.torch = (W, NW, done) => {
+  setBg('castle_room_night');
+  const POS = [[23, 60, 10], [78, 30, 11], [86, 55, 11], [52, 47, 9], [40, 82, 10]];
+  const ws = [NW[0], ...shuffle(W.filter(w => w !== NW[0])).slice(0, 4)], its = {};
+  shuffle(ws).forEach((w, i) => { const [x, y, h] = POS[i]; its[w] = sp(pic(w), x, y, h, 'click'); its[w].style.zIndex = 5; its[w]._p = [x, y]; });
+  const dark = el('div'); dark.id = 'dark';
+  let lx = 50, ly = 55;
+  const paint = () => { dark.style.background = `radial-gradient(circle calc(var(--u)*11) at ${lx}% ${ly}%, rgba(8,12,35,0) 0, rgba(8,12,35,0) 60%, rgba(8,12,35,.95) 100%)`; };
+  paint();
+  scr.onpointermove = scr.onpointerdown = e => { const p = pt(e); lx = p.x; ly = p.y; paint(); };
+  let h = hint('Свети фонариком и найди то, что услышишь');
+  const fr = frame(5, () => {});
+  const order = shuffle(ws); let r = 0, target = order[0];
+  sayBtn(7, 22, () => say(target)); later(() => say(target), 800);
+  ws.forEach(w => its[w].onclick = () => {
+    if (its[w]._found || r >= order.length) return;
+    if (w !== target) { sfx.no(); re(its[w], 'shake'); return; }
+    its[w]._found = true; its[w].classList.add('glow'); sfx.ding(); say(w); sparkle(its[w]._p[0], its[w]._p[1], 12); r++; fr.step();
+    if (r < order.length) { target = order[r]; later(() => say(target), 1200); }
+    else later(() => { dark.style.opacity = 0; sfx.magic(); h.remove(); hint('Ура! Свет включился!'); later(done, 2000); }, 900);
+  });
+};
+
+GAMES.bubbles = (W, NW, done) => {
+  setBg('snow_meadow');
+  const P0 = { x: 50, y: 80 };
+  const pen = sp('ph_stand', P0.x, P0.y, 30); pen.style.zIndex = 12;
+  hint('Лопни пузырь с тем, что услышишь. <small>Слушай и повторяй</small>');
+  let target = pick(W), playing = true, bubs = [], spawnT = 300, since = 0;
+  const fr = frame(5, () => { playing = false; later(done, 600); });
+  sayBtn(7, 22, () => say(target)); later(() => say(target), 700);
+  loop((dt, t) => {
+    if (!playing) return;
+    spawnT -= dt;
+    if (spawnT <= 0 && bubs.length < 6) {
+      spawnT = 1300; since++;
+      let w; if (since >= 3 || Math.random() < .35) { w = target; since = 0; } else w = pick(W.filter(x => x !== target));
+      const x = 10 + Math.random() * 80;
+      const b = el('div', 'bub', `<img src="${U(pic(w))}" alt="">`); b.style.left = x + '%'; b.style.top = '108%';
+      const o = { b, w, x, y: 108, vx: (Math.random() - .5) * .02, vy: -(.008 + Math.random() * .003), ph: Math.random() * 6 };
+      b.onclick = () => {
+        if (!playing || o.dead) return;
+        if (w === target) { o.dead = true; sfx.pop(); say(w); sparkle(o.x, o.y, 14, '🫧'); b.style.transition = 'scale .25s,opacity .25s'; b.style.scale = 1.5; b.style.opacity = 0; setTimeout(() => b.remove(), 300);
+          pen.src = U('ph_jump'); re(pen, 'hop'); later(() => { pen.src = U('ph_stand'); }, 600);
+          if (fr.step() < 5) { const prev = target; target = pick(W.filter(x => x !== prev)); since = 2; later(() => say(target), 1100); } }
+        else { sfx.no(); re(b, 'shake'); re(pen, 'shake'); }
+      };
+      bubs.push(o);
+    }
+    bubs.forEach(o => { if (o.dead) return; o.y += o.vy * dt; o.x += o.vx * dt + Math.sin(t / 700 + o.ph) * .02; if (o.x < 8 || o.x > 92) o.vx = -o.vx; o.b.style.left = o.x + '%'; o.b.style.top = o.y + '%'; if (o.y < -12) { o.dead = true; o.b.remove(); } });
+    bubs = bubs.filter(o => !o.dead);
+  });
+};
+
+/* «Почисти зубки» сайта — без изменений (слова tooth/toothbrush/toothpaste/cup) */
+function gTeeth(done) {
+  setBg('snow_meadow');
+  const pen = sp('p_happy', 9, 62, 40, 'bob');
+  const TX = 54, TY = 40, TW = 60, th = TW * 265 / 700 * 16 / 9;
+  const teeth = sp('teeth', TX, TY, th);
+  let h = hint('Слушай, повторяй и найди картинку внизу');
+  const fr = frame(9, () => {});
+  ['toothbrush', 'toothpaste', 'tooth', 'cup'].forEach((w, j) => { const c = el('div', 'card', `<img src="${U(pic(w))}" alt="">`); c.style.left = 35 + j * 13 + '%'; c.style.top = '87%'; c.style.scale = .55; c.onclick = () => pickTool(w, c); });
+  const steps = ['toothbrush', 'toothpaste', 'BRUSH', 'cup']; let st = 0, phase = 'pick', brush = null;
+  const askT = () => later(() => say(steps[st]), 500);
+  sayBtn(7, 22, () => { if (phase === 'pick') say(steps[st]); });
+  askT();
+  function pickTool(w, c) {
+    if (phase !== 'pick') return;
+    if (w !== steps[st]) { sfx.no(); re(c, 'shake'); later(() => say(steps[st]), 500); return; }
+    sfx.ok(); say(w); fr.step(); phase = 'wait';
+    if (w === 'toothbrush') { brush = sp('brush', 86, 62, 34, 'pop'); later(nx, 1300); }
+    else if (w === 'toothpaste') { brush.src = U('brush_paste'); brush.style.height = '26%'; re(brush, 'pop'); sfx.pop(); later(nx, 1300); }
+    else if (w === 'cup') rinse();
+    c.style.transition = 'opacity .4s'; c.style.opacity = .35; c.style.pointerEvents = 'none';
+  }
+  function nx() { st++; if (steps[st] === 'BRUSH') { phase = 'brush'; h.remove(); h = hint('Почисти зубки щёткой'); return; } phase = 'pick'; h.remove(); h = hint('Слушай, повторяй и найди картинку внизу'); askT(); }
+  const TC = [.15, .30, .45, .60, .745, .89].map(f => TX - TW / 2 + TW * f), spots = [];
+  TC.forEach((x, t) => { for (let k = 0; k < 2; k++) { const s = el('div', 'spot'); const sx = x + (k ? 1.7 : -1.7), sy = TY - th / 2 + th * (.17 + .26 * k); s.style.cssText += `left:${sx}%;top:${sy}%;width:4.4%;height:${4.4 * 16 / 9}%;opacity:1`; spots.push({ s, x: sx, y: sy, t, dirt: 1 }); } });
+  const clean = [0, 0, 0, 0, 0, 0]; let nClean = 0, down = false, last = 0;
+  function mv(e) {
+    if (phase !== 'brush') return; const p = pt(e);
+    brush.style.left = p.x + 6.5 + '%'; brush.style.top = p.y - 8 + '%'; brush.style.zIndex = 9;
+    if (!down && e.pointerType !== 'mouse') return;
+    spots.forEach(o => { if (o.dirt <= 0) return; const dx = o.x - p.x, dy = (o.y - p.y) * 9 / 16;
+      if (dx * dx + dy * dy < 14) { o.dirt -= .09; if (o.dirt < .15) o.dirt = 0; o.s.style.opacity = o.dirt; if (performance.now() - last > 80) { last = performance.now(); sfx.scrub(); }
+        if (o.dirt <= 0 && !clean[o.t] && !spots.some(q => q.t === o.t && q.dirt > 0)) { clean[o.t] = 1; sfx.ding(); sparkle(TC[o.t], TY - th * .15, 10); fr.step();
+          if (++nClean === 6) { phase = 'wait'; later(() => { brush.style.opacity = 0; nx(); }, 1200); } } } });
+  }
+  scr.onpointerdown = e => { down = true; mv(e); }; scr.onpointerup = () => { down = false; }; scr.onpointermove = mv;
+  function rinse() {
+    const cup = sp('cup', 82, 62, 18, 'pop'); sfx.water();
+    later(() => { cup.style.transition = 'rotate .5s'; cup.style.rotate = '-35deg'; }, 400);
+    later(() => { teeth.classList.add('glow'); pen.src = U('ph_jump'); re(pen, 'hop'); sparkle(TX, TY, 22); sfx.magic(); }, 1200);
+    later(done, 2800);
+  }
+}
+
+home();
+</script>
+</body>
+</html>

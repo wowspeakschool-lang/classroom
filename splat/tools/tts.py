@@ -24,6 +24,14 @@ EN = {  # английский голос — слова и фразы урок�
              'Brush, brush, brush your teeth. Round and round, round and round. '
              'Brush, brush, brush your teeth. Big, big smile!',
 }
+# челлендж v2 (14.12.2026): вещи ванной по возрастам и еда для «Дай только полезное»
+for _w in ['soap', 'towel', 'water', 'sponge', 'comb', 'shampoo', 'floss', 'mouthwash', 'tissues',
+           'hairbrush', 'apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry', 'lollipop',
+           'donut', 'chocolate', 'chips', 'cookie']:
+    EN[_w] = _w
+EN.update({'shower_gel': 'shower gel', 'gummy_bears': 'gummy bears', 'p_welldone': 'Well done!',
+           'p_yummy': 'Yummy!', 'p_notforteeth': 'No, no! Not for my teeth!'})
+
 RU = {  # русский голос — подсказки тренажёра для детей, которые ещё не читают
     'r_welcome': 'Привет! Это Зубной замок Сплат Кидс. Нажми «Играть» — и полетели!',
     'r_menu': 'Выбирай игру!',

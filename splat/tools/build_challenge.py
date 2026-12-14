@@ -1,0 +1,120 @@
+"""Собирает splat/challenge.html — прототип игр челленджа по возрастам (14.12.2026).
+
+Общая часть (стили сцены, звуки, конструкторы) берётся из splat/index.html, чтобы не расходиться с сайтом;
+своё — из splat/tools/challenge_src.js и CSS ниже.   python3 splat/tools/build_challenge.py
+"""
+import json, os
+
+ROOT = os.path.join(os.path.dirname(__file__), '..')
+idx = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read().split('\n')
+
+def find(prefix, start=0):
+    for i in range(start, len(idx)):
+        if idx[i].startswith(prefix):
+            return i
+    raise SystemExit('не найдено: ' + prefix)
+
+css_end = find('/* ---------- страницы для родителей')
+sfx_a, sfx_b = find('/* звуковые эффекты'), find('try { if (navigator.audioSession')
+con_a, con_b = find('/* ---------- конструкторы'), find('function toast(')
+
+head = '\n'.join(idx[:css_end]).replace('<title>7 дней с пингвинёнком — SPLAT Kids × WowSpeak</title>',
+                                       '<title>Челлендж: игры по возрастам — прототип</title>')
+files = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'media', 'games')) if f.endswith('.webp'))
+
+CSS = r"""
+/* ---------- прототип челленджа ---------- */
+.agesw{display:flex;background:rgba(255,255,255,.9);border-radius:999px;padding:calc(var(--u)*.3);gap:calc(var(--u)*.3)}
+.agesw button{border:none;background:none;border-radius:999px;padding:calc(var(--u)*.5) calc(var(--u)*1.2);font-family:var(--disp);font-weight:600;font-size:max(calc(var(--u)*1.35),11px);color:var(--ink);cursor:pointer}
+.agesw button.on{background:var(--blue-d);color:#fff}
+.pill small{font-size:.75em;opacity:.7}
+.daybar{position:absolute;left:1%;right:1%;bottom:1.5%;z-index:26;display:grid;grid-template-columns:repeat(7,1fr);gap:calc(var(--u)*.6)}
+.daybar button{border:none;background:rgba(255,255,255,.94);border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*.5);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.2);font-family:var(--disp);color:var(--ink);box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.12)}
+.daybar b{font-size:calc(var(--u)*2);width:calc(var(--u)*3.2);height:calc(var(--u)*3.2);border-radius:50%;background:var(--blue-d);color:#fff;display:flex;align-items:center;justify-content:center}
+.daybar .done b{background:linear-gradient(180deg,#ffe27a,#f2a81d)}
+.daybar span{font-weight:600;font-size:max(calc(var(--u)*1.05),9px);line-height:1.1;text-align:center}
+.tag{position:absolute;transform:translate(-50%,-50%);z-index:35;background:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8);box-shadow:0 4px 12px rgba(0,0,0,.2);animation:pop .3s both;pointer-events:none}
+.tag.big{font-size:calc(var(--u)*3)}
+.card .cap{position:absolute;left:50%;bottom:calc(var(--u)*-2.2);transform:translateX(-50%);background:#fff;border-radius:999px;padding:calc(var(--u)*.2) calc(var(--u)*1);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.4);white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.card.wordonly{min-width:calc(var(--u)*20);height:calc(var(--u)*9)}
+.card.wordonly .cap{position:static;transform:none;box-shadow:none;font-size:calc(var(--u)*5)}
+.card.shadowc img{filter:brightness(0) opacity(.3)}
+.card.sel{outline:calc(var(--u)*.5) solid var(--sun)}
+.card.ok{outline:calc(var(--u)*.5) solid var(--mint);opacity:.75}
+.ask{position:absolute;left:50%;top:calc(var(--u)*8.2);transform:translate(-50%,-50%);z-index:24;display:flex;align-items:center;gap:calc(var(--u)*1);background:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.6) calc(var(--u)*.4) calc(var(--u)*.5);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.2);font-family:var(--disp)}
+.ask b{font-size:calc(var(--u)*3);color:var(--blue-d)}
+.ask span{font-weight:600;font-size:calc(var(--u)*1.6)}
+.sayb{border:none;background:var(--blue);color:#fff;border-radius:50%;width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);font-size:calc(var(--u)*2);cursor:pointer;flex:0 0 auto}
+.ynword{font-family:var(--disp);font-size:calc(var(--u)*4);background:#fff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.4) calc(var(--u)*2)}
+.ynb{border:none;border-radius:calc(var(--u)*1.6);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);padding:calc(var(--u)*.8) calc(var(--u)*3);cursor:pointer;color:#fff}
+.ynb.y{background:linear-gradient(180deg,#5fe0cb,var(--mint-d));box-shadow:0 calc(var(--u)*.5) 0 #167a6b}
+.ynb.n{background:linear-gradient(180deg,#ff9b9b,#e3262f);box-shadow:0 calc(var(--u)*.5) 0 #a3161d}
+.hole{position:absolute;transform:translate(-50%,-100%);overflow:hidden;cursor:pointer;z-index:10}
+.hole img{position:absolute;left:12%;width:76%;height:80%;object-fit:contain;object-position:bottom;top:100%;transition:top .25s ease-out;pointer-events:none}
+.hole.up img{top:20%}
+.timer{position:absolute;right:calc(var(--u)*1.4);top:calc(var(--u)*5.2);z-index:31;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1.2);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8)}
+.pane{position:absolute;overflow:hidden;border-radius:calc(var(--u)*1.2);border:calc(var(--u)*.35) solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.2);aspect-ratio:auto}
+.pane>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pit{position:absolute;transform:translate(-50%,-50%);width:auto;pointer-events:none}
+.zone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5}
+.zone.ring{border:calc(var(--u)*.35) solid #e3262f;box-shadow:0 0 0 calc(var(--u)*.2) #fff;animation:pop .4s both}
+.pz{position:absolute;left:40%;top:52%;transform:translate(-50%,-50%);width:calc(var(--u)*34);height:calc(var(--u)*34);display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*.4);background:#fff;padding:calc(var(--u)*.4);border-radius:calc(var(--u)*1.4);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.pz .tile{background-size:300% 300%;border-radius:calc(var(--u)*.5);cursor:pointer;transition:outline .1s}
+.pz .tile.sel{outline:calc(var(--u)*.45) solid var(--sun);z-index:1}
+.pz.solved{gap:0;transition:gap .5s}
+.list{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:25;display:flex;gap:calc(var(--u)*.8);background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1)}
+.list .li{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.2) calc(var(--u)*1);border-radius:calc(var(--u)*1);background:#eef7ff;display:flex;align-items:center}
+.list .li img{height:calc(var(--u)*5);width:calc(var(--u)*5);object-fit:contain}
+.list .li.got{background:#d7f7ef;text-decoration:line-through;opacity:.6}
+.strip{position:absolute;top:0;height:100%;width:168.75%;max-width:none;pointer-events:none}
+.lamp{position:absolute;transform:translate(-50%,-50%);border:none;background:#fff;border-radius:50%;width:calc(var(--u)*6);height:calc(var(--u)*6);cursor:pointer;z-index:30;box-shadow:0 calc(var(--u)*.35) 0 rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center}
+.lamp img{height:80%}
+.lampw{position:absolute;left:62%;top:30%;transform:translate(-50%,-50%);z-index:40;background:#fff8d6;border:calc(var(--u)*.3) solid var(--sun);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.6) calc(var(--u)*2.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*4.4);color:var(--ink);animation:pop .3s both;pointer-events:none}
+.slotrow{position:absolute;top:60%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*.5);z-index:20}
+.slot{width:calc(var(--u)*4.6);height:calc(var(--u)*5.6);background:#fff;border:calc(var(--u)*.3) solid #9cc7ea;border-radius:calc(var(--u)*.9);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);color:var(--ink)}
+.slot.sp{background:none;border:none;width:calc(var(--u)*2)}
+.lt{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*6);height:calc(var(--u)*6);border:none;border-radius:calc(var(--u)*1.2);background:linear-gradient(160deg,#f4fbff,#bfe3fb);box-shadow:inset 0 0 0 calc(var(--u)*.25) #fff,0 calc(var(--u)*.45) 0 #7fb6dc;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.4);color:var(--blue-d);cursor:pointer;transition:opacity .3s;z-index:20}
+.choose{position:absolute;transform:translate(-50%,0);z-index:40;background:#fff;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.8) calc(var(--u)*1.2);box-shadow:0 8px 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:calc(var(--u)*.5);align-items:stretch;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.6);animation:pop .3s both}
+.choose button{border:none;background:#eef7ff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2);color:var(--ink);cursor:pointer}
+.desc{position:absolute;left:50%;top:calc(var(--u)*8.4);transform:translate(-50%,-50%);z-index:30;background:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.8) calc(var(--u)*.4) calc(var(--u)*.6);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*2.4);display:flex;gap:calc(var(--u)*1);align-items:center;white-space:nowrap;box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.2)}
+.desc b{color:var(--blue-d)}
+.tf{position:absolute;left:50%;top:88%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*3);z-index:30}
+.shadow.click{pointer-events:auto}
+"""
+
+BODY = """</style>
+</head>
+<body>
+<img id="bgfill" alt="">
+<div id="stage">
+  <img class="bg" id="bg" alt="">
+  <div id="scr"></div>
+</div>
+<div id="rotate"><div class="ph">📱</div><div>Поверните телефон —<br>играть удобнее, когда экран лежит горизонтально</div><button onclick="document.body.classList.add('anyway')">Продолжить так</button></div>
+<script>
+"""
+
+src = open(os.path.join(os.path.dirname(__file__), 'challenge_src.js'), encoding='utf-8').read()
+src = src.replace('GAME_FILES', json.dumps(files))
+out = head + '\n' + CSS + BODY + '\n'.join(idx[sfx_a:sfx_b + 1]) + '\n' + '\n'.join(idx[con_a:con_b]) + '\n' + src + '</script>\n</body>\n</html>\n'
+open(os.path.join(ROOT, 'challenge.html'), 'w', encoding='utf-8').write(out)
+print('ok', len(out))
+
+# --bundle ПУТЬ: один файл со всеми картинками и звуками внутри — посмотреть без сайта
+import sys, re, base64
+if '--bundle' in sys.argv:
+    dest = sys.argv[sys.argv.index('--bundle') + 1]
+    names = set(re.findall(r"['\"]([a-z0-9_]+)['\"]", src))
+    img, aud = {}, {}
+    for d in ('games', 'lesson', 'site'):
+        for f in os.listdir(os.path.join(ROOT, 'media', d)):
+            n = f[:-5]
+            if f.endswith('.webp') and n in names and n not in img:
+                img[n] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', d, f), 'rb').read()).decode()
+    for f in os.listdir(os.path.join(ROOT, 'audio')):
+        n = f[:-4]
+        if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth')):
+            aud[n] = 'data:audio/mpeg;base64,' + base64.b64encode(open(os.path.join(ROOT, 'audio', f), 'rb').read()).decode()
+    b = out.replace('/*IMG*/null/*IMG_END*/', json.dumps(img)).replace('/*AUD*/null/*AUD_END*/', json.dumps(aud))
+    open(dest, 'w', encoding='utf-8').write(b)
+    print('bundle', dest, len(b) // 1024, 'КБ,', len(img), 'картинок,', len(aud), 'звуков')
