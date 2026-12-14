@@ -67,7 +67,7 @@ CSS = r"""
 .pz .tile{background-size:300% 300%;border-radius:calc(var(--u)*.5);cursor:pointer;transition:outline .1s}
 .pz .tile.sel{outline:calc(var(--u)*.45) solid var(--sun);z-index:1}
 .pz.solved{gap:0;transition:gap .5s}
-.list{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:25;display:flex;gap:calc(var(--u)*.8);background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1)}
+.list{position:absolute;left:50%;bottom:1%;transform:translateX(-50%);z-index:25;display:flex;gap:calc(var(--u)*.6);background:rgba(255,255,255,.6);backdrop-filter:blur(3px);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.4) calc(var(--u)*.8)}
 .list .li{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.2) calc(var(--u)*1);border-radius:calc(var(--u)*1);background:#eef7ff;display:flex;align-items:center}
 .list .li img{height:calc(var(--u)*5);width:calc(var(--u)*5);object-fit:contain}
 .list .li.got{background:#d7f7ef;text-decoration:line-through;opacity:.6}
@@ -79,6 +79,22 @@ CSS = r"""
 .strip{position:absolute;top:0;height:100%;width:168.75%;max-width:none;pointer-events:none}
 .lamp{position:absolute;transform:translate(-50%,-50%);border:none;background:#fff;border-radius:50%;width:calc(var(--u)*6);height:calc(var(--u)*6);cursor:pointer;z-index:30;box-shadow:0 calc(var(--u)*.35) 0 rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center}
 .lamp img{height:80%}
+.bgx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s;pointer-events:none}.bgx.on{opacity:1}
+.jumpar{position:absolute;transform:translate(-50%,-50%);z-index:13;font-size:calc(var(--u)*2.6);color:#2f80ed;transition:opacity .2s;pointer-events:none;animation:jb .5s ease-in-out infinite alternate}
+@keyframes jb{to{margin-top:calc(var(--u)*-.8)}}
+.tfw{position:absolute;left:50%;top:68%;transform:translate(-50%,-50%);z-index:25;display:flex;gap:calc(var(--u)*1.2);align-items:center;background:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*2.4) calc(var(--u)*.4) calc(var(--u)*.6);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.2)}
+.tfw b{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*4);color:var(--ink)}
+.tf{position:absolute;left:50%;top:85%;transform:translate(-50%,-50%);z-index:25;display:flex;gap:calc(var(--u)*3)}
+.cnote{position:absolute;left:50%;top:22%;transform:translate(-50%,-50%);z-index:25;display:flex;gap:calc(var(--u)*.6);background:#fff8e6;border:calc(var(--u)*.3) dashed #e0b56a;border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.8) calc(var(--u)*1.2);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.4) rgba(45,58,92,.25)}
+.cc{display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.3)}
+.cc b{width:calc(var(--u)*4.4);height:calc(var(--u)*4.6);border-radius:calc(var(--u)*.8);background:#fff;border:calc(var(--u)*.25) solid #cfe0f5;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:calc(var(--u)*3);color:var(--ink)}
+.cc span{font-size:calc(var(--u)*3.2);line-height:1}
+.cc.cur b{border-color:var(--sun);box-shadow:0 0 0 calc(var(--u)*.3) #ffe58a}.cc.ok b{background:#d7f7ef;border-color:#5fe0cb}
+.ckey{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);z-index:25;display:flex;flex-wrap:wrap;justify-content:center;gap:calc(var(--u)*.6);width:86%;background:rgba(255,255,255,.75);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.8)}
+.ck{border:none;border-radius:calc(var(--u)*1);background:#fff;box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;padding:calc(var(--u)*.3) calc(var(--u)*.8);cursor:pointer;min-width:calc(var(--u)*5.4)}
+.ck span{font-size:calc(var(--u)*2.8);line-height:1.1}.ck b{font-family:var(--disp);font-size:calc(var(--u)*2.4);color:var(--blue-d)}
+.ck.pulse{animation:hotglow 2s ease-out}
+
 .lampw{position:absolute;left:62%;top:31%;transform:translate(-50%,-50%);z-index:40;background:#fff8d6;border:calc(var(--u)*.3) solid var(--sun);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.6) calc(var(--u)*2.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*4.4);color:var(--ink);animation:pop .3s both;pointer-events:none}
 .spellcard{position:absolute;top:54%;width:calc(var(--u)*68);height:78%;transform:translate(-50%,-50%);background:rgba(255,255,255,.55);backdrop-filter:blur(6px);border-radius:calc(var(--u)*3);box-shadow:0 calc(var(--u)*.6) calc(var(--u)*2) rgba(40,90,140,.15);z-index:19}
 .slotrow{position:absolute;top:58%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*.6);z-index:21}

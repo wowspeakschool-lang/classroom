@@ -46,6 +46,7 @@ CLUE = {'toothbrush': 'You brush your teeth with it.', 'toothpaste': 'You put it
         'shower gel': 'It is pink. You wash in the shower with it.'}
 SENT += list(CLUE.values()) + ['Look! Footprints!', 'The thief is a snowman! He wanted to be clean too.']
 skey = lambda t: 's_' + _re.sub(r'[^a-z]+', '_', t.lower()).strip('_')
+SENT = []   # предложений в челлендже нет (Анна, 14.12.2026): правда/ложь и шифр — по словам
 for _t in SENT:
     EN[skey(_t)] = _t
 

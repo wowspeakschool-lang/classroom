@@ -20,19 +20,15 @@ for age, days in DAYS.items():
 out.append('<h2>Еда · «Дай только полезное» (4–6)</h2>')
 for w in ['apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry']: out.append(row(w, T.EN[w], 'полезное'))
 for w in ['lollipop', 'donut', 'chocolate', 'chips', 'cookie', 'gummy_bears']: out.append(row(w, T.EN[w], 'сладкое'))
-out.append('<h2>Правда или ложь (10–12, день 6)</h2>')
-for t in T.SENT:
-    if t.startswith('The ') and not t.startswith('The thief'): out.append(row(T.skey(t), t))
-out.append('<h2>Следы воришки (10–12, день 7)</h2>')
-for w, t in T.CLUE.items(): out.append(row(T.skey(t), t, w))
-for t in ['Look! Footprints!', 'The thief is a snowman! He wanted to be clean too.']: out.append(row(T.skey(t), t))
+out.append('<h2>Дополнительные слова · «Найди отличия» (7–9) и «Что не так?» (10–12)</h2>')
+for w, t in [('green_scarf', 'green scarf'), ('snowman', 'snowman'), ('bed', 'bed'), ('bathtub', 'bathtub')]: out.append(row(w, t))
 page = '''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Челлендж — все слова и фразы</title><style>
 body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:16px;background:#f4f8ff;color:#123}
 h1{font-size:22px}h2{font-size:18px;margin:26px 0 8px;color:#1d5fd0}.r{display:flex;align-items:center;gap:12px;background:#fff;border-radius:10px;padding:8px 12px;margin:5px 0}
 button{width:40px;height:40px;border:0;border-radius:50%;background:#1d5fd0;color:#fff;font-size:16px;cursor:pointer;flex:none}.t{font-size:17px;flex:1}.n{color:#678;font-size:13px}
-.r.on{outline:2px solid #1d5fd0}</style></head><body><h1>Челлендж «7 дней здоровой улыбки» — все слова и фразы</h1>
-<p>Всё озвучено одним голосом. Нажмите ▶. Если слово звучит неправильно — напишите его, перезапишем или заменим.</p>
+.r.on{outline:2px solid #1d5fd0}</style></head><body><h1>Челлендж «7 дней здоровой улыбки» — все слова</h1>
+<p>Предложений в играх нет — только слова. Нажмите ▶. Если слово звучит неправильно — напишите его, перезапишем или заменим.</p>
 ''' + '\n'.join(out) + '''<script>let au=new Audio();function p(b){document.querySelectorAll('.r.on').forEach(e=>e.classList.remove('on'));b.parentNode.classList.add('on');au.pause();au=new Audio(b.dataset.s);au.play()}</script></body></html>'''
 open(sys.argv[1], 'w', encoding='utf-8').write(page)
 print('ok', len(page) // 1024, 'КБ', len(out), 'строк')
