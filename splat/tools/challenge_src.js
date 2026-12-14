@@ -60,7 +60,7 @@ function say(w) {
 }
 const skey = t => 's_' + t.toLowerCase().replace(/[^a-z]+/g, '_').replace(/^_+|_+$/g, '');
 function speak(t) { say(skey(t)); }
-['pointerdown', 'touchend', 'click'].forEach(t => document.addEventListener(t, () => { ac(); load([...HYG, ...GOOD, ...BAD, 'p_welldone']); }, { passive: true }));
+['pointerdown', 'touchend', 'click'].forEach(t => document.addEventListener(t, () => { ac(); load([...HYG, ...GOOD, ...BAD]); }, { passive: true }));
 
 /* ---------- состояние прототипа ---------- */
 const KEY = 'splat_ch2_proto';
@@ -641,7 +641,7 @@ GAMES.letters = (W, NW, done) => spell(W, done, { title: 'Ледяные бук�
 GAMES.snowman = (W, NW, done) => {
   let st = 0; const sm = sp('build_1', 15, 60, 50); sm.style.opacity = .3; sm.style.transition = 'opacity .4s';
   spell(W, done, { title: 'Напиши слово — снеговик вырастет!', n: 6, extra: 3, cx: 60, end: 1500,
-    onWord() { st++; sm.style.opacity = 1; sm.src = U('build_' + st); re(sm, 'pop'); sfx.snow(); if (st === 6) { sparkle(15, 52, 24, '❄'); sfx.magic(); say('p_welldone'); } } });
+    onWord() { st++; sm.style.opacity = 1; sm.src = U('build_' + st); re(sm, 'pop'); sfx.snow(); if (st === 6) { sparkle(15, 52, 24, '❄'); sfx.magic(); } } });
 };
 
 /* Что не так? (10–12, день 3): открытый дом, 4 комнаты, 8 вещей не на своих местах (Анна, 14.12.2026) */

@@ -20,7 +20,6 @@ for age, days in DAYS.items():
 out.append('<h2>Еда · «Дай только полезное» (4–6)</h2>')
 for w in ['apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry']: out.append(row(w, T.EN[w], 'полезное'))
 for w in ['lollipop', 'donut', 'chocolate', 'chips', 'cookie', 'gummy_bears']: out.append(row(w, T.EN[w], 'сладкое'))
-out.append('<h2>Похвала</h2>' + row('p_welldone', 'Well done!', '«Слепи снеговика», снеговик готов'))
 out.append('<h2>Правда или ложь (10–12, день 6)</h2>')
 for t in T.SENT:
     if t.startswith('The ') and not t.startswith('The thief'): out.append(row(T.skey(t), t))

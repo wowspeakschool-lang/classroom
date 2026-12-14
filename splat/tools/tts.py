@@ -29,7 +29,7 @@ for _w in ['soap', 'towel', 'water', 'sponge', 'comb', 'shampoo', 'floss', 'mout
            'hairbrush', 'apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry', 'lollipop',
            'donut', 'chocolate', 'chips', 'cookie']:
     EN[_w] = _w
-EN.update({'shower_gel': 'shower gel', 'gummy_bears': 'gummy bears', 'p_welldone': 'Well done!',
+EN.update({'shower_gel': 'shower gel', 'gummy_bears': 'gummy bears',
            'p_yummy': 'Yummy!', 'p_notforteeth': 'No, no! Not for my teeth!'})
 
 # предложения игр 10–12 (14.12.2026): одним голосом с остальным, вместо голоса браузера
@@ -38,9 +38,7 @@ _W10 = ['toothbrush', 'toothpaste', 'cup', 'towel', 'floss', 'mouthwash', 'shamp
 _PL = ['on the shelf', 'in the bathtub', 'in the sink', 'on the floor', 'in the cabinet', 'under the window']
 SENT = []
 for _w in _W10:
-    SENT += [f'Find the {_w} {_p}.' for _p in _PL]
     SENT += [f"The {_w} {'are' if _w == 'tissues' else 'is'} {_p}." for _p in _PL]
-    SENT += [f'Take the {_w} and open the {_c} door.' for _c in ['blue', 'red', 'green', 'yellow']]
 CLUE = {'toothbrush': 'You brush your teeth with it.', 'toothpaste': 'You put it on your toothbrush.', 'cup': 'You put water in it.',
         'towel': 'It is soft and blue. You dry your face with it.', 'floss': 'It is a thin string. You clean between your teeth with it.',
         'mouthwash': 'It is green. You rinse your mouth with it.', 'shampoo': 'You wash your hair with it.',
