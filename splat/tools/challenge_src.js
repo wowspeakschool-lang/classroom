@@ -34,16 +34,9 @@ const WNAME = { listen: 'Послушай и выбери', pairs: 'Соедин
 
 /* ванная по дням: готовые картинки, каждая — вчерашняя + вещь дня (решение Анны 14.12.2026, media/games/vanna) */
 const VAN = { '4-6': ['a1', 'a2', 'a3', 'b4', 'b5', 'b6', 'b7'], '7-9': ['a1', 'a2', 'a3', 'c4', 'c5', 'c6', 'c7'], '10-12': ['d1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7'] };
+const VBOX = {"a1":{"cup":[21.9,50.2,27.9,58.7],"toothbrush":[28.9,45.2,30.3,59.2],"toothpaste":[20.5,56.6,28.1,61.2]},"a2":{"toothbrush":[23.6,45.4,24.8,58.7],"cup":[25.7,51.0,31.0,57.9],"toothpaste":[25.4,56.0,32.6,59.5],"soap":[5.0,56.7,11.5,61.5]},"a3":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9]},"b4":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"water":[69.1,50.8,72.9,59.6]},"b5":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"water":[69.1,50.8,72.9,59.6],"sponge":[87.9,56.9,93.2,63.1]},"b6":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"water":[69.1,50.8,72.9,59.6],"sponge":[87.9,56.9,93.2,63.1],"comb":[64.6,41.0,71.1,44.4]},"b7":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"water":[69.1,50.8,72.9,59.6],"sponge":[87.9,56.9,93.2,63.1],"comb":[64.6,41.0,71.1,44.4],"shampoo":[64.8,25.6,68.2,35.3]},"c4":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"comb":[62.8,41.1,71.4,44.5]},"c5":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"comb":[62.8,41.1,71.4,44.5],"sponge":[87.8,57.3,93.4,62.8]},"c6":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"comb":[62.8,41.1,71.4,44.5],"sponge":[87.8,57.3,93.4,62.8],"hairbrush":[71.8,40.8,78.9,44.4]},"c7":{"cup":[17.9,53.1,22.4,59.0],"toothbrush":[23.4,45.4,24.8,59.5],"toothpaste":[17.3,57.6,23.5,60.8],"soap":[5.0,56.7,11.5,61.5],"towel":[26.0,40.1,33.1,65.9],"comb":[62.8,41.1,71.4,44.5],"sponge":[87.8,57.3,93.4,62.8],"hairbrush":[71.7,40.8,78.8,44.4],"floss":[79.1,41.0,81.8,47.7]},"d1":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0]},"d2":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5]},"d3":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5],"mouthwash":[73.7,26.1,78.1,36.1]},"d4":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5],"mouthwash":[73.7,26.1,78.1,36.1],"shampoo":[65.1,25.7,68.8,36.1]},"d5":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5],"mouthwash":[73.7,26.1,78.1,36.1],"shampoo":[65.1,25.7,68.8,36.1],"tissues":[61.8,37.8,67.0,45.5]},"d6":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5],"mouthwash":[73.7,26.1,78.1,36.1],"shampoo":[65.1,25.7,68.8,36.1],"tissues":[61.8,37.8,67.0,45.5],"hairbrush":[70.8,40.2,76.3,45.2]},"d7":{"cup":[17.3,53.1,21.8,59.0],"toothbrush":[23.1,44.3,24.6,60.0],"toothpaste":[16.0,57.6,22.8,61.3],"towel":[25.5,41.7,32.6,67.0],"floss":[76.1,38.3,80.7,45.5],"mouthwash":[73.7,26.1,78.1,36.1],"shampoo":[65.1,25.7,68.8,36.1],"tissues":[61.8,37.8,67.0,45.5],"hairbrush":[70.8,40.2,76.3,45.2],"shower_gel":[69.3,26.1,73.2,36.1]}};   // где на картинке ванной лежит каждая вещь, % (x0, y0, x1, y1)
 const vanImg = n => n ? 'vanna_' + VAN[ST.age][n - 1] : 'bathroom_empty';
 const daysDone = () => { let n = 0; while (n < 7 && DONE()[n + 1]) n++; return n; };
-/* словарик под картинкой ванной: карточки выученных вещей, нажал — слово звучит и видно 2 секунды */
-function wordStrip(ws, y = 81) {
-  const n = ws.length, step = Math.min(10, 78 / Math.max(1, n - 1));
-  return ws.map((w, i) => { const x = n === 1 ? 50 : 50 + (i - (n - 1) / 2) * step; const c = card(w, x, y, .42, { cap: false });
-    c.onclick = () => { say(w); re(c, 'hop'); scr.querySelectorAll('.tag').forEach(t => t.remove()); const t = el('div', 'tag', TXT(w)); t.style.left = x + '%'; t.style.top = y - 10 + '%'; later(() => t.remove(), 2000); };
-    return c; });
-}
-
 /* места вещей в ванной (bathroom_empty): x, низ вещи (поверхность), высота — в % сцены */
 const SLOT = {
   soap: [7.6, 61.5, 7], cup: [26.8, 61.5, 11], toothbrush: [30.4, 61.5, 15], towel: [28, 50.5, 9.5],
@@ -155,9 +148,19 @@ function home() {
 function bathroom() {
   const n = daysDone(); clear(); setBg(vanImg(n));
   el('button', 'tb close', '← На карту').onclick = home;
-  sp(n === 7 ? 'ph_jump' : 'ph_stand', 50, 66, 30, 'bob');
-  wordStrip(wordsTo(n));
-  hint1(n ? 'Нажми на карточку — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
+  sp(n === 7 ? 'ph_jump' : 'ph_stand', 50, 70, 26, 'bob');
+  hotspots(n);
+  hint1(n ? 'Нажми на вещь — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
+}
+/* словарик = сама ванная: нажал на вещь на картинке — слово звучит и видно 2 секунды (Анна, 14.12.2026) */
+function hotspots(n, glow = []) {
+  if (!n) return;
+  const bx = VBOX[VAN[ST.age][n - 1]];
+  Object.entries(bx).forEach(([w, [x0, y0, x1, y1]]) => {
+    const h = el('div', 'hot' + (glow.includes(w) ? ' on' : '')); h.style.cssText += `left:${x0 - .8}%;top:${y0 - 1.2}%;width:${x1 - x0 + 1.6}%;height:${y1 - y0 + 2.4}%`;
+    h.onclick = e => { e.stopPropagation(); say(w); re(h, 'on'); scr.querySelectorAll('.tag').forEach(t => t.remove());
+      const t = el('div', 'tag', TXT(w)); t.style.left = (x0 + x1) / 2 + '%'; t.style.top = Math.max(6, y0 - 4) + '%'; later(() => t.remove(), 2000); };
+  });
 }
 
 function dayPanel(d) {
@@ -198,7 +201,7 @@ function startDay(d) {
 function dayDone(d) {
   clear(); DONE()[d] = true; save();
   setBg(vanImg(d - 1));            // вчерашняя ванная…
-  const pen = sp('ph_jump', 50, 66, 30, 'bob');
+  const pen = sp('ph_jump', 50, 70, 26, 'bob');
   const NWd = A().days[d - 1];
   // …найденные сегодня вещи по очереди показываются крупно и встают в ванную — картинка сменяется на сегодняшнюю
   NWd.forEach((w, k) => {
@@ -207,7 +210,7 @@ function dayDone(d) {
   });
   later(() => {
     const f = el('div', 'sledflash'); requestAnimationFrame(() => f.classList.add('on'));
-    later(() => { setBg(vanImg(d)); scr.querySelectorAll('.sp.pop').forEach(e => e.remove()); f.classList.remove('on'); later(() => f.remove(), 500); sparkle(50, 45, 18); sfx.magic(); wordStrip(wordsTo(d)); }, 350);
+    later(() => { setBg(vanImg(d)); scr.querySelectorAll('.sp.pop').forEach(e => e.remove()); f.classList.remove('on'); later(() => f.remove(), 500); sparkle(50, 45, 18); sfx.magic(); hotspots(d, NWd); }, 350);
   }, 500 + NWd.length * 1200 + 300);
   const last = NWd.length * 1200 + 2600;
   later(() => {
@@ -393,6 +396,17 @@ GAMES.catch = (W, NW, done) => {
   });
 };
 
+/* бросок снежка: короткая дуга с вращением, 0,22 с (Анна, 14.12.2026: «летели долго и коряво») */
+function throwBall(x0, y0, x1, y1, ms = 220) {
+  const s = sp('snowball', x0, y0, 6); s.style.zIndex = 25; s.style.transition = 'none';
+  const t0 = performance.now(), lift = 8 + Math.abs(x1 - x0) * .12;
+  return new Promise(ok => { (function step(t) {
+    const k = Math.min(1, (t - t0) / ms), e = k * (2 - k);
+    s.style.left = x0 + (x1 - x0) * e + '%'; s.style.top = y0 + (y1 - y0) * e - lift * 4 * k * (1 - k) + '%';
+    s.style.rotate = k * 540 + 'deg'; s.style.scale = 1 - k * .35;
+    if (k < 1) requestAnimationFrame(step); else { s.remove(); ok(); }
+  })(t0); });
+}
 /* Кроты-снежки: вещи выскакивают из лунок, кидаем снежок в названную */
 const HOLES = [[26.6, 39, 15], [50.2, 39, 15], [73.6, 39, 15], [23.3, 55, 17], [50.2, 55, 17], [77.2, 55, 17], [17.3, 75, 20], [50.2, 75, 20], [82.8, 75, 20]];
 function moles(W, done, fast) {
@@ -418,9 +432,9 @@ function moles(W, done, fast) {
     const hide = () => { if (gone) return; gone = true; box.classList.remove('up'); setTimeout(() => { box.remove(); busy.delete(hi); }, 300); };
     box.onclick = () => {
       if (gone || !playing) return;
-      const s = sp('snowball', 90, 78, 7); s.style.zIndex = 25; sfx.pop(); pen.style.rotate = '-8deg'; later(() => pen.style.rotate = '', 300);
-      fly(s, x, y - w * .5, .8, 280).then(() => {
-        s.remove(); sfx.snow(); sparkle(x, y - w * .5, 10, '❄');
+      sfx.pop(); pen.style.rotate = '-10deg'; later(() => pen.style.rotate = '', 220);
+      throwBall(88, 74, x, y - w * .5).then(() => {
+        sfx.snow(); sparkle(x, y - w * .5, 10, '❄');
         if (it === target) { say(it); praise(x, y - w * .5); hide(); if (fr.step() < N) { const p = target; target = pick(W.filter(v => v !== p)); since = 2; later(() => ask(target), 500); } }
         else { sfx.no(); re(box, 'shake'); }
       });
