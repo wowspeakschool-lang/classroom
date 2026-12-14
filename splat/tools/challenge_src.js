@@ -34,7 +34,7 @@ const WNAME = { listen: 'Послушай и выбери', pairs: 'Соедин
 
 /* места вещей в ванной (bathroom_empty): x, низ вещи (поверхность), высота — в % сцены */
 const SLOT = {
-  soap: [7.6, 61.5, 7], cup: [26.8, 61.5, 11], toothbrush: [30.4, 61.5, 15], towel: [28.2, 52.5, 13],
+  soap: [7.6, 61.5, 7], cup: [26.8, 61.5, 11], toothbrush: [30.4, 61.5, 15], towel: [28, 50.5, 9.5],
   toothpaste: [64.4, 34.6, 8.5], shampoo: [68.4, 34.6, 13], shower_gel: [72.8, 34.6, 12.5], mouthwash: [77.2, 34.6, 11],
   comb: [64.8, 44.3, 8.5], hairbrush: [69, 44.3, 9.5], floss: [73.4, 44.3, 7], tissues: [77.5, 44.3, 7.5],
   sponge: [73, 58.5, 8], water: [82, 58.5, 11],
@@ -429,9 +429,9 @@ GAMES.diff = (W, NW, done) => {
   hint1('Найди 4 отличия на правой картинке');
   const P = [[1.5, 20, 47.5], [51, 20, 47.5]];
   const pans = P.map(([l, t, w]) => { const d = el('div', 'pane'); d.style.cssText += `left:${l}%;top:${t}%;width:${w}%;height:${w}%`; el('img', '', null, d).src = U('bathroom_empty'); return d; });
-  const place = HYG.filter(w => SLOT[w]);
-  const shown = shuffle(place).slice(0, 10);
-  const diffs = shuffle(shown).slice(0, 4).map((w, i) => ({ w, kind: i % 2 ? 'swap' : 'gone', other: i % 2 ? pick(place.filter(x => !shown.includes(x))) : null }));
+  // в ванной только то, что ребёнок уже нашёл к этому дню (Анна, 14.12.2026); вместо вещи может стоять другая знакомая
+  const shown = W.filter(w => SLOT[w]);
+  const diffs = shuffle(shown).slice(0, 4).map((w, i) => ({ w, kind: i % 2 ? 'swap' : 'gone', other: i % 2 ? pick(shown.filter(x => x !== w)) : null }));
   const fr = frame(4, done);
   const put = (pane, w, x, yb, h) => { h *= 1.3; const i = el('img', 'pit', null, pane); i.src = U(pic(w)); i.style.left = x + '%'; i.style.top = yb - h / 2 + '%'; i.style.height = h + '%'; return i; };
   shown.forEach(w => {
