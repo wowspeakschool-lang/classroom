@@ -845,16 +845,17 @@ GAMES.chain = (W, NW, done) => {
   hint1('Слушай цепочку и нажми вещи в том же порядке');
   const LEN = [2, 3, 3, 4]; let r = 0, seq = [], k = 0, lock = true;
   const fr = frame(4, done);
-  const pen = sp('p_happy', 12, 60, 40, 'bob');
+  // пингвинёнок стоит спокойно, радуется только за всю цепочку (Анна, 14.12.2026)
+  const pen = sp('pb_stand', 12, 60, 40);
   const ws = shuffle(W).slice(0, 6);
   ws.forEach((w, i) => { const c = card(w, 32 + (i % 3) * 22, i < 3 ? 38 : 72, .6, { cap: false }); c.onclick = () => {
     if (lock) return; say(w);
     if (w !== seq[k]) { sfx.no(); re(c, 'shake'); k = 0; lock = true; later(play, 900); return; }
     re(c, 'hop'); sparkle(32 + (i % 3) * 22, i < 3 ? 38 : 72, 6);
-    if (++k === seq.length) { lock = true; praise(50, 50); re(pen, 'hop'); fr.step(); if (++r < 4) later(round, 1200); }
+    if (++k === seq.length) { lock = true; praise(50, 50); pen.src = U('p_happy'); re(pen, 'hop'); later(() => pen.src = U('pb_stand'), 1100); fr.step(); if (++r < 4) later(round, 1200); }
   }; });
   function round() { seq = []; for (let i = 0; i < LEN[r]; i++) seq.push(pick(ws.filter(w => w !== seq[i - 1]))); play(); }
-  function play() { lock = true; k = 0; seq.forEach((w, i) => later(() => { say(w); re(pen, 'hop'); }, 600 + i * 1100)); later(() => { lock = false; }, 600 + seq.length * 1100); }
+  function play() { lock = true; k = 0; seq.forEach((w, i) => later(() => say(w), 600 + i * 1100)); later(() => { lock = false; }, 600 + seq.length * 1100); }
   sayBtn(7, 22, () => { if (!lock) play(); });
   round();
 };
