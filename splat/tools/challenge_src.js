@@ -727,14 +727,14 @@ GAMES.truefalse = (W, NW, done) => {
    4 ключика — сам выбираешь, какую из 4 арок коридора открыть; за одной следы. Нажал на следы — нас «затягивает»
    в арку, и мы в ванной, где снеговик-воришка. Лампочка подсвечивает в ключе нужный значок. */
 const SYM = ['🦷', '🪥', '🧼', '🫧', '🧴', '🛁', '🧽', '💧', '❄️', '⛄', '🧣', '🧤', '🐧', '🌙', '⭐', '🌲', '🍎', '🎁', '🔔', '🧊', '🍪', '🐟'];
-const ARCH = [[14.6, 24.3, 29.1, 68.7], [42.9, 30.2, 51.4, 63.5], [61.4, 34.6, 66.5, 59.7], [73.1, 37.8, 76.6, 56.9]];   // арки на corridor_doors, % сцены
+const ARCH = [[14.7, 24.0, 31.0, 68.5], [42.9, 30.0, 53.1, 63.8], [61.1, 33.8, 68.0, 60.1], [73.1, 36.7, 77.9, 57.4]];   // двери на corridor_locked (картинка Анны 14.12.2026), % сцены
 GAMES.quest = (W, NW, done) => {
-  setBg('corridor_doors');
+  setBg('corridor_locked');
   const ws = shuffle(W.filter(w => !w.includes('_') && w.length <= 9)).slice(0, 4);
   const letters = [...new Set(ws.join('').toUpperCase())].sort(), sym = {}; shuffle(SYM).slice(0, letters.length).forEach((g, i) => sym[letters[i]] = g);
   const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {}, got = 0;
   const kbar = el('div', 'kbar'); const ks = ws.map(() => el('span', '', '🗝', kbar));
-  const doors = ARCH.map(([x0, y0, x1, y1]) => { const d = el('div', 'adoor', '<b>🔒</b>'); d.style.cssText += `left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%`; return d; });
+  const doors = ARCH.map(([x0, y0, x1, y1]) => { const d = el('div', 'adoor', '<b></b>'); d.style.cssText += `left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%`; return d; });
   const key = el('div', 'ckey'); key.style.gridTemplateColumns = `repeat(${Math.ceil(letters.length / 2)}, 1fr)`;
   letters.forEach(L => { const k = el('button', 'ck', `<span>${sym[L]}</span><b>${L}</b>`, key); keys[L] = k; k.onclick = () => press(L, k); });
   const lb = lamp(() => '', 94, 22); lb.onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };

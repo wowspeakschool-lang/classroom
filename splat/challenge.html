@@ -256,10 +256,10 @@ img{-webkit-user-drag:none;user-drag:none}
 .ck.pulse{animation:hotglow 2s ease-out}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
-.adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/28% 28% 0 0;background:linear-gradient(180deg,#d8ecff,#9ecbf5);box-shadow:inset 0 0 0 calc(var(--u)*.3) rgba(255,255,255,.8),inset 0 calc(var(--u)*-1) calc(var(--u)*1.6) rgba(40,90,160,.25);display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
+.adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/30% 30% 0 0;display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
 .adoor b{font-size:calc(var(--u)*2.6);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.4)}
 .adoor.can{cursor:pointer;animation:hotglow 1.6s ease-out infinite}
-.adoor.open{background:rgba(10,20,60,.15);box-shadow:none;animation:none}
+.adoor.open{background:radial-gradient(ellipse at 50% 80%,#2a3f86,#0d1b4d 75%);box-shadow:inset 0 0 calc(var(--u)*1.5) rgba(0,0,0,.5);animation:none}
 .adoor.open b{color:#cfe6ff}
 .adoor.steps i{font-style:normal;display:block;rotate:-90deg;animation:stepp 1s ease-in-out infinite alternate}
 @keyframes stepp{from{opacity:.5;scale:.9}to{opacity:1;scale:1.1}}
@@ -386,7 +386,7 @@ function modal(title, text) {
    Решения Анны — splat/docs/resheniya.md и mehaniki_igr.md: слово дня = пропавшая вещь из ванной пингвинёнка;
    день = рюкзак с новым словом → разминка на все слова → игра дня; подсказка-лампочка показывает слово на 2 с. */
 
-const GIMG = new Set(["apple", "bathroom_empty", "broccoli", "build_1", "build_2", "build_3", "build_4", "build_5", "build_6", "bulb", "cabinet2_closed", "cabinet2_open", "cabinet_ajar", "cabinet_closed", "cabinet_open", "carrot", "cheese", "chips", "chocolate", "comb", "cookie", "corridor_doors", "donut", "door_blue", "door_blue_open", "door_green", "door_green_open", "door_red", "door_red_open", "door_yellow", "door_yellow_open", "floss", "gummy_bears", "hairbrush", "heart_cracked", "heart_full", "hidden_scene", "hike_a", "hike_b", "ice_field_holes", "lollipop", "milk", "mouthwash", "pn_door", "pn_hide", "pn_read", "pn_sled", "pn_throw", "pn_wash", "scene_house", "shampoo", "shower_gel", "sled_bg", "sled_slope", "snowman_1", "snowman_2", "snowman_3", "soap", "soap_dish", "sponge", "strawberry", "tissues", "towel", "water"]);
+const GIMG = new Set(["apple", "bathroom_empty", "broccoli", "build_1", "build_2", "build_3", "build_4", "build_5", "build_6", "bulb", "cabinet2_closed", "cabinet2_open", "cabinet_ajar", "cabinet_closed", "cabinet_open", "carrot", "cheese", "chips", "chocolate", "comb", "cookie", "corridor_doors", "corridor_locked", "donut", "door_blue", "door_blue_open", "door_green", "door_green_open", "door_red", "door_red_open", "door_yellow", "door_yellow_open", "floss", "gummy_bears", "hairbrush", "heart_cracked", "heart_full", "hidden_scene", "hike_a", "hike_b", "ice_field_holes", "lollipop", "milk", "mouthwash", "pn_door", "pn_hide", "pn_read", "pn_sled", "pn_throw", "pn_wash", "scene_house", "shampoo", "shower_gel", "sled_bg", "sled_slope", "snowman_1", "snowman_2", "snowman_3", "soap", "soap_dish", "sponge", "strawberry", "tissues", "towel", "water"]);
 const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
 const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
 const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
@@ -1110,14 +1110,14 @@ GAMES.truefalse = (W, NW, done) => {
    4 ключика — сам выбираешь, какую из 4 арок коридора открыть; за одной следы. Нажал на следы — нас «затягивает»
    в арку, и мы в ванной, где снеговик-воришка. Лампочка подсвечивает в ключе нужный значок. */
 const SYM = ['🦷', '🪥', '🧼', '🫧', '🧴', '🛁', '🧽', '💧', '❄️', '⛄', '🧣', '🧤', '🐧', '🌙', '⭐', '🌲', '🍎', '🎁', '🔔', '🧊', '🍪', '🐟'];
-const ARCH = [[14.6, 24.3, 29.1, 68.7], [42.9, 30.2, 51.4, 63.5], [61.4, 34.6, 66.5, 59.7], [73.1, 37.8, 76.6, 56.9]];   // арки на corridor_doors, % сцены
+const ARCH = [[14.7, 24.0, 31.0, 68.5], [42.9, 30.0, 53.1, 63.8], [61.1, 33.8, 68.0, 60.1], [73.1, 36.7, 77.9, 57.4]];   // двери на corridor_locked (картинка Анны 14.12.2026), % сцены
 GAMES.quest = (W, NW, done) => {
-  setBg('corridor_doors');
+  setBg('corridor_locked');
   const ws = shuffle(W.filter(w => !w.includes('_') && w.length <= 9)).slice(0, 4);
   const letters = [...new Set(ws.join('').toUpperCase())].sort(), sym = {}; shuffle(SYM).slice(0, letters.length).forEach((g, i) => sym[letters[i]] = g);
   const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {}, got = 0;
   const kbar = el('div', 'kbar'); const ks = ws.map(() => el('span', '', '🗝', kbar));
-  const doors = ARCH.map(([x0, y0, x1, y1]) => { const d = el('div', 'adoor', '<b>🔒</b>'); d.style.cssText += `left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%`; return d; });
+  const doors = ARCH.map(([x0, y0, x1, y1]) => { const d = el('div', 'adoor', '<b></b>'); d.style.cssText += `left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%`; return d; });
   const key = el('div', 'ckey'); key.style.gridTemplateColumns = `repeat(${Math.ceil(letters.length / 2)}, 1fr)`;
   letters.forEach(L => { const k = el('button', 'ck', `<span>${sym[L]}</span><b>${L}</b>`, key); keys[L] = k; k.onclick = () => press(L, k); });
   const lb = lamp(() => '', 94, 22); lb.onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };

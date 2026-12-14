@@ -98,10 +98,10 @@ CSS = r"""
 .ck.pulse{animation:hotglow 2s ease-out}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
-.adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/28% 28% 0 0;background:linear-gradient(180deg,#d8ecff,#9ecbf5);box-shadow:inset 0 0 0 calc(var(--u)*.3) rgba(255,255,255,.8),inset 0 calc(var(--u)*-1) calc(var(--u)*1.6) rgba(40,90,160,.25);display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
+.adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/30% 30% 0 0;display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
 .adoor b{font-size:calc(var(--u)*2.6);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.4)}
 .adoor.can{cursor:pointer;animation:hotglow 1.6s ease-out infinite}
-.adoor.open{background:rgba(10,20,60,.15);box-shadow:none;animation:none}
+.adoor.open{background:radial-gradient(ellipse at 50% 80%,#2a3f86,#0d1b4d 75%);box-shadow:inset 0 0 calc(var(--u)*1.5) rgba(0,0,0,.5);animation:none}
 .adoor.open b{color:#cfe6ff}
 .adoor.steps i{font-style:normal;display:block;rotate:-90deg;animation:stepp 1s ease-in-out infinite alternate}
 @keyframes stepp{from{opacity:.5;scale:.9}to{opacity:1;scale:1.1}}
