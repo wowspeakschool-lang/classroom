@@ -121,3 +121,20 @@
 
 tooth и penguin остаются в играх как знакомые по уроку, но в ванную не собираются. Еда (apple, candy) — в «Дай только полезное» и «Кротах» без заучивания, как в уроке.
 Запас предметов ванной: duck, sponge, shampoo, mouthwash, bath, slippers, bathrobe, hairbrush.
+
+## Вещи ванной по возрастам — вариант 2 (14.12.2026)
+
+Новое слово каждый день, включая 7-й; слова разные по возрастам. Итого 9 у каждой группы.
+Ванная рисуется одна со всеми местами; каждой группе показываем свои 9.
+
+| день | 4–6 (игра) | 7–9 (игра) | 10–12 (игра) |
+|---|---|---|---|
+| 1 | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup | toothbrush, toothpaste, cup |
+| 2 | soap (Почисти зубки) | soap (Кроты) | floss (Кроты) |
+| 3 | towel (Кубики) | towel (Отличия) | mouthwash (Что не так?) |
+| 4 | duck (Тени) | comb (Пазл) | shampoo (Ледяные буквы) |
+| 5 | sponge (Сугробы) | shampoo (Найди спрятанное) | sponge (Снеговик) |
+| 6 | mirror (Фонарик) | mirror (Цепочка) | bathrobe (По описанию) |
+| 7 | bath (Пузыри) | slippers (Санки) | timer (Квест) |
+
+Запас: 4–6 — slippers, bubbles; 7–9 — duck, sponge, hairbrush; 10–12 — hairbrush, comb, slippers, scale.
