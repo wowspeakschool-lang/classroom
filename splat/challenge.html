@@ -560,10 +560,6 @@ function dayPanel(d) {
   ch.onclick = () => { ok = !ok; ch.classList.toggle('on', ok); ch.querySelector('.box').textContent = ok ? '✔' : ''; go.classList.toggle('off', !ok); go.classList.toggle('ready', ok); if (ok) sfx.ok(); };
   go.onclick = () => { if (!ok) { re(ch, 'shake'); sfx.no(); return; } dim.remove(); startDay(d); };
   if (DONE()[d]) el('p', '', '⭐ Звезда этого дня уже твоя!', p).style.color = '#5c6a8a';
-  const r2 = el('div', 'row devrow', '<small>для проверки:</small>', p);
-  el('button', 'tb', 'рюкзак', r2).onclick = () => { dim.remove(); clear(); topBar(); intro(d, home); };
-  if (WARM[d]) el('button', 'tb', 'разминка', r2).onclick = () => { dim.remove(); clear(); topBar(); WARMS[WARM[d]](wordsTo(d), home); };
-  gamesOf(d).forEach(g => { el('button', 'tb', GNAME[g], r2).onclick = () => { dim.remove(); clear(); topBar(); GAMES[g](wordsTo(d), A().days[d - 1], home); }; });
 }
 
 // день: рюкзак → разминка → игры дня по очереди (если игр две — обе, решение Анны 14.12.2026) → вещь в ванную
