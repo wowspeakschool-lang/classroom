@@ -210,6 +210,9 @@ img{-webkit-user-drag:none;user-drag:none}
 .hole{position:absolute;transform:translate(-50%,-100%);overflow:hidden;cursor:pointer;z-index:10}
 .hole img{position:absolute;left:12%;width:76%;height:80%;object-fit:contain;object-position:bottom;top:100%;transition:top .25s ease-out;pointer-events:none}
 .hole.up img{top:20%}
+/* вещь выныривает из воды: передний край воды закрывает её низ (14.12.2026) */
+.hole::after{content:'';position:absolute;left:0;right:0;bottom:0;height:24%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(35,125,205,.95) 0%,rgba(70,160,225,.75) 45%,rgba(120,195,240,0) 72%);pointer-events:none;opacity:0;transition:opacity .2s}
+.hole.up::after{opacity:1}
 .timer{position:absolute;right:calc(var(--u)*1.4);top:calc(var(--u)*5.2);z-index:31;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1.2);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8)}
 .pane{position:absolute;overflow:hidden;border-radius:calc(var(--u)*1.2);border:calc(var(--u)*.35) solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.2);aspect-ratio:auto}
 .pane>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -452,7 +455,9 @@ function home() {
   const t = el('div', 'top');
   const sw = el('div', 'agesw', null, t);
   Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
-  if (ST.age === '7-9') { const r = el('button', 'tb', ST.read ? '📖 читаю' : '👂 пока не читаю', t); r.title = 'Режим выбирает родитель'; r.onclick = () => { ST.read = !ST.read; save(); home(); }; }
+  // переключатель режима 7–9: слева «читаю», справа «не читаю» — видно сразу, какой включён (Анна, 14.12.2026)
+  if (ST.age === '7-9') { const rs = el('div', 'agesw', null, t); rs.title = 'Режим выбирает родитель';
+    [[true, '📖 читаю'], [false, '👂 не читаю']].forEach(([v, txt]) => { el('button', ST.read === v ? 'on' : '', txt, rs).onclick = () => { ST.read = v; save(); home(); }; }); }
   el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
   el('button', 'tb', '🛁 Ванная пингвинёнка', t).onclick = bathroom;
   // для проверки прототипа: открыть все дни и начать заново
@@ -737,7 +742,7 @@ function moles(W, done, fast) {
     const free = HOLES.map((_, i) => i).filter(i => !busy.has(i)); if (!free.length) return later(pop, gap);
     const hi = pick(free), [x, y, w] = HOLES[hi]; busy.add(hi);
     since++; const it = (since >= 3 || Math.random() < .4) ? (since = 0, target) : pick(W.filter(v => v !== target));
-    const box = el('div', 'hole'); box.style.left = x + '%'; box.style.top = y + '%'; box.style.width = w + '%'; box.style.height = w * 1.25 + '%';
+    const box = el('div', 'hole'); box.style.left = x + '%'; box.style.top = y + w * .18 + '%'; box.style.width = w + '%'; box.style.height = w * 1.25 + '%';
     const im = el('img', '', null, box); im.src = U(pic(it)); im.alt = '';
     if (reads() && !fast) {}
     requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('up')));

@@ -52,6 +52,9 @@ CSS = r"""
 .hole{position:absolute;transform:translate(-50%,-100%);overflow:hidden;cursor:pointer;z-index:10}
 .hole img{position:absolute;left:12%;width:76%;height:80%;object-fit:contain;object-position:bottom;top:100%;transition:top .25s ease-out;pointer-events:none}
 .hole.up img{top:20%}
+/* вещь выныривает из воды: передний край воды закрывает её низ (14.12.2026) */
+.hole::after{content:'';position:absolute;left:0;right:0;bottom:0;height:24%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(35,125,205,.95) 0%,rgba(70,160,225,.75) 45%,rgba(120,195,240,0) 72%);pointer-events:none;opacity:0;transition:opacity .2s}
+.hole.up::after{opacity:1}
 .timer{position:absolute;right:calc(var(--u)*1.4);top:calc(var(--u)*5.2);z-index:31;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1.2);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.8)}
 .pane{position:absolute;overflow:hidden;border-radius:calc(var(--u)*1.2);border:calc(var(--u)*.35) solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.2);aspect-ratio:auto}
 .pane>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

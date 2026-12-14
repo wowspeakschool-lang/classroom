@@ -112,7 +112,9 @@ function home() {
   const t = el('div', 'top');
   const sw = el('div', 'agesw', null, t);
   Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
-  if (ST.age === '7-9') { const r = el('button', 'tb', ST.read ? '📖 читаю' : '👂 пока не читаю', t); r.title = 'Режим выбирает родитель'; r.onclick = () => { ST.read = !ST.read; save(); home(); }; }
+  // переключатель режима 7–9: слева «читаю», справа «не читаю» — видно сразу, какой включён (Анна, 14.12.2026)
+  if (ST.age === '7-9') { const rs = el('div', 'agesw', null, t); rs.title = 'Режим выбирает родитель';
+    [[true, '📖 читаю'], [false, '👂 не читаю']].forEach(([v, txt]) => { el('button', ST.read === v ? 'on' : '', txt, rs).onclick = () => { ST.read = v; save(); home(); }; }); }
   el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
   el('button', 'tb', '🛁 Ванная пингвинёнка', t).onclick = bathroom;
   // для проверки прототипа: открыть все дни и начать заново
@@ -397,7 +399,7 @@ function moles(W, done, fast) {
     const free = HOLES.map((_, i) => i).filter(i => !busy.has(i)); if (!free.length) return later(pop, gap);
     const hi = pick(free), [x, y, w] = HOLES[hi]; busy.add(hi);
     since++; const it = (since >= 3 || Math.random() < .4) ? (since = 0, target) : pick(W.filter(v => v !== target));
-    const box = el('div', 'hole'); box.style.left = x + '%'; box.style.top = y + '%'; box.style.width = w + '%'; box.style.height = w * 1.25 + '%';
+    const box = el('div', 'hole'); box.style.left = x + '%'; box.style.top = y + w * .18 + '%'; box.style.width = w + '%'; box.style.height = w * 1.25 + '%';
     const im = el('img', '', null, box); im.src = U(pic(it)); im.alt = '';
     if (reads() && !fast) {}
     requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('up')));
