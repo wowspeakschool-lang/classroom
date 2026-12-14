@@ -173,7 +173,6 @@ function dayPanel(d) {
   let ok = false;
   const ch = el('div', 'check', '<span class="box"></span>☀️ Утром почистили зубки', p);
   const row = el('div', 'row', null, p);
-  el('div', 'gamepic', `<span>${(d === 1 ? ['Рюкзак'] : ['Рюкзак', WNAME[WARM[d]]]).concat(gamesOf(d).map(g => GNAME[g])).join(' → ')}</span>`, row);
   const go = el('button', 'btn pb off', DONE()[d] ? '↻ Ещё раз' : '▶ Играть', row);
   ch.onclick = () => { ok = !ok; ch.classList.toggle('on', ok); ch.querySelector('.box').textContent = ok ? '✔' : ''; go.classList.toggle('off', !ok); go.classList.toggle('ready', ok); if (ok) sfx.ok(); };
   go.onclick = () => { if (!ok) { re(ch, 'shake'); sfx.no(); return; } dim.remove(); startDay(d); };
