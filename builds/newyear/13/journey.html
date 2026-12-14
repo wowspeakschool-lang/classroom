@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Year 13+ · Around the World at Midnight — путешествие (демо)</title>
+<style>
+:root{--gold:#ffd84d;--ink:#0b1630;--glass:rgba(16,28,60,.55)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#020a1c;color:#fff;font-family:'Segoe UI',Roboto,Arial,sans-serif;overflow:hidden;user-select:none}
+.stage{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);height:min(56.25vw,100vh);transform:translate(-50%,-50%);overflow:hidden;overflow:clip;background:#061433}
+/* --- the map with the camera --- */
+#cam{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0;transition:transform 1.6s cubic-bezier(.45,.05,.25,1)}
+#map{position:absolute;inset:0;width:100%;height:100%}
+.city-dot{fill:#ffcf70;filter:url(#glow)}
+.night-light{fill:#ffcf70;opacity:.55}
+.mid{transition:opacity .6s}
+.plate{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.btn{font:700 clamp(14px,2.2vh,22px)/1 inherit;font-family:inherit;padding:.7em 1.3em;border-radius:999px;border:0;cursor:pointer;background:linear-gradient(#ffcf4d,#f5a623);color:#2a1700;box-shadow:0 4px 0 #b8720e,0 8px 18px rgba(0,0,0,.3)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b8720e}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.35)}
+/* --- the departure board (split-flap) --- */
+#board{position:absolute;right:1.6%;top:2.6%;padding:10px 12px;z-index:30;background:#101214;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.5),inset 0 0 0 2px #2b2f34}
+#board .hd{font:800 clamp(9px,1.35vh,13px)/1 monospace;color:#f5c542;letter-spacing:.2em;margin:0 0 7px 2px}
+.row{display:flex;gap:10px;margin:4px 0;align-items:center}
+.row.next .cell:last-child .fl{color:#7dff8a}.row.next{animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.55}}
+.cell{display:flex;gap:2px}
+.fl{width:clamp(11px,1.9vh,19px);height:clamp(17px,2.9vh,28px);background:linear-gradient(#24282d 50%,#1b1e22 50%);border-radius:3px;font:700 clamp(11px,1.9vh,18px)/clamp(17px,2.9vh,28px) monospace;color:#f2f2f2;text-align:center;position:relative;box-shadow:inset 0 -1px 0 #000}
+.fl::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#000;opacity:.7}
+.fl.flip{animation:flip .07s linear}
+@keyframes flip{50%{transform:scaleY(.15)}}
+/* --- passport button and the book --- */
+#pBtn{position:absolute;left:1.6%;top:2.6%;z-index:30;font-size:clamp(22px,4vh,40px);width:2.1em;height:2.1em;border-radius:16px;cursor:pointer;border:0;background:linear-gradient(#7a1622,#4d0c15);box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 0 0 2px #c79a3a}
+#pBtn .n{position:absolute;right:-6px;top:-6px;font:800 14px/22px inherit;font-family:inherit;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#3a2500}
+#pass{position:absolute;inset:0;z-index:60;display:none;align-items:center;justify-content:center;background:rgba(2,6,18,.6)}
+#pass.on{display:flex}
+.book{position:relative;width:min(86%,980px);aspect-ratio:1.42;perspective:2000px}
+.cover{position:absolute;right:0;width:50%;height:100%;border-radius:4px 16px 16px 4px;background:radial-gradient(circle at 50% 40%,#8a1a28,#4a0a14);box-shadow:0 20px 50px rgba(0,0,0,.6),inset 0 0 0 3px #c79a3a;transform-origin:left center;transition:transform 1.1s cubic-bezier(.6,0,.3,1);z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4%;backface-visibility:hidden}
+.book.open .cover{transform:rotateY(-178deg)}
+.cover .globe{width:34%;aspect-ratio:1;border-radius:50%;border:3px solid #e2b85a;background:repeating-linear-gradient(90deg,transparent 0 22%,rgba(226,184,90,.8) 22% 24%),repeating-linear-gradient(0deg,transparent 0 22%,rgba(226,184,90,.8) 22% 24%)}
+.cover .t{font:800 clamp(14px,3vh,30px)/1.1 Georgia,serif;color:#e8c46a;letter-spacing:.18em;text-align:center}
+.pages{position:absolute;inset:0;display:flex;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.page{flex:1;position:relative;background:repeating-linear-gradient(135deg,#f4ecd8 0 6px,#efe5cc 6px 12px);color:#3a2a10;padding:4% 5%}
+.page+.page{border-left:2px solid #d8c9a4;box-shadow:inset 14px 0 18px -14px rgba(0,0,0,.35)}
+.page h3{font:800 clamp(12px,2.4vh,22px)/1 Georgia,serif;letter-spacing:.12em;color:#7a1622;margin-bottom:6%}
+.idp{display:flex;gap:6%;align-items:center}
+.idp .ph{width:30%;aspect-ratio:.8;border:2px solid #b9a678;background:#e6dcc0;display:flex;align-items:center;justify-content:center;font-size:clamp(30px,7vh,70px)}
+.idp .f{font:600 clamp(11px,1.9vh,17px)/1.7 Georgia,serif}
+.idp .f b{display:block;font:800 clamp(14px,2.8vh,26px)/1.2 Georgia,serif;color:#2a1d08}
+.mrz{position:absolute;left:5%;right:5%;bottom:5%;font:700 clamp(9px,1.6vh,15px)/1.4 monospace;color:#6d5d39;letter-spacing:.12em;word-break:break-all}
+.slots{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6% 4%;height:84%}
+.slot{position:relative}
+.stamp{position:absolute;left:50%;top:50%;width:96%;aspect-ratio:1.5;transform:translate(-50%,-50%) rotate(var(--r));border:4px double var(--c);border-radius:var(--br);color:var(--c);display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 clamp(10px,2vh,19px)/1.15 'Courier New',monospace;letter-spacing:.08em;text-align:center;opacity:.88;mix-blend-mode:multiply}
+.stamp small{font-size:.62em;font-weight:800}
+.stamp .ic{font-size:1.5em;line-height:1}
+.stamp.land{animation:thump .45s cubic-bezier(.3,1.6,.6,1) both}
+@keyframes thump{0%{transform:translate(-50%,-50%) rotate(var(--r)) scale(3);opacity:0}70%{opacity:.95}100%{transform:translate(-50%,-50%) rotate(var(--r)) scale(1);opacity:.88}}
+.ink{position:absolute;left:50%;top:50%;width:120%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,var(--c) 0 2%,transparent 3%) 0 0/14% 14%;opacity:0;pointer-events:none}
+.ink.go{animation:ink .6s ease-out}
+@keyframes ink{0%{opacity:.5;transform:translate(-50%,-50%) scale(.4)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}}
+.pnav{position:absolute;bottom:-11%;left:0;right:0;display:flex;justify-content:center;gap:14px}
+/* --- dialogs: ask the way, landing --- */
+#panel{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);z-index:40;padding:16px 24px;text-align:center;min-width:52%;display:none}
+#panel.on{display:block;animation:up .4s ease-out}
+@keyframes up{from{opacity:0;transform:translate(-50%,20px)}}
+#panel .q{font:700 clamp(14px,2.4vh,24px)/1.3 inherit;font-family:inherit;margin-bottom:10px;color:#cfe0ff}
+#panel .say{font:800 clamp(20px,4vh,40px)/1.2 inherit;font-family:inherit;margin:8px 0 12px;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+#panel .say i{font-style:normal;color:var(--gold)}
+.tr{display:flex;justify-content:center;gap:14px;margin:6px 0 12px}
+.tr button{font-size:clamp(28px,5.5vh,56px);width:1.8em;height:1.8em;border-radius:18px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);cursor:pointer;transition:.2s}
+.tr button.sel{border-color:var(--gold);background:rgba(255,216,77,.2);transform:scale(1.08)}
+.tr button.no{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+/* --- the vehicle --- */
+#veh{position:absolute;left:0;top:0;z-index:20;font-size:clamp(26px,5vh,52px);transform:translate(-50%,-50%);pointer-events:none;display:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
+/* --- the city --- */
+#city{position:absolute;inset:0;z-index:35;display:none;align-items:center;justify-content:center;overflow:hidden}
+#city.on{display:flex}
+#city .ph{position:absolute;inset:0;background-size:cover;background-position:center;animation:kb 14s ease-out both}
+@keyframes kb{from{transform:scale(1.18)}to{transform:scale(1)}}
+#city .ttl{position:relative;z-index:2;text-align:center}
+#city .ttl b{display:block;font:900 clamp(34px,9vh,96px)/1 inherit;font-family:inherit;letter-spacing:.06em;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+#city .ttl span{display:inline-block;margin-top:10px;font:700 clamp(16px,3vh,30px)/1.2 inherit;font-family:inherit;color:var(--gold);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+#fw{position:absolute;inset:0;z-index:1;pointer-events:none}
+#title{position:absolute;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh;background:radial-gradient(ellipse at center,rgba(6,20,51,.35),rgba(2,8,24,.92));text-align:center}
+#title h1{font:900 clamp(26px,6vh,64px)/1.05 inherit;font-family:inherit;letter-spacing:.02em}
+#title h1 i{font-style:normal;color:var(--gold)}
+#title p{color:#cfe0ff;font-size:clamp(14px,2.2vh,22px)}
+#title input{font:700 clamp(16px,2.6vh,26px)/1 inherit;font-family:inherit;padding:.6em 1em;border-radius:14px;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;text-align:center;width:min(70%,420px);outline:none}
+#ticket{position:absolute;left:50%;top:50%;z-index:55;width:min(64%,640px);transform:translate(-50%,-50%);display:none}
+#ticket.on{display:block;animation:print 1.4s cubic-bezier(.2,.8,.3,1) both}
+@keyframes print{from{clip-path:inset(0 0 100% 0);transform:translate(-50%,-80%)}to{clip-path:inset(0 0 0 0);transform:translate(-50%,-50%)}}
+.tk{display:flex;border-radius:16px;overflow:hidden;background:#fff;color:#1c2540;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.tk .l{flex:1;padding:4% 5%}.tk .r{width:30%;padding:4% 4%;border-left:3px dashed #c9d3ea;background:#f3f6fd}
+.tk h4{font:900 clamp(12px,2.2vh,20px)/1 inherit;font-family:inherit;color:#2c6bed;letter-spacing:.12em;margin-bottom:6%}
+.tk .bg{display:flex;align-items:center;gap:4%;font:900 clamp(20px,4.5vh,44px)/1 inherit;font-family:inherit}
+.tk .bg span{font-size:.5em;color:#8a93ad}
+.tk .k{font:700 clamp(10px,1.6vh,15px)/1.8 inherit;font-family:inherit;color:#6a7491}.tk .k b{color:#1c2540}
+.bar{height:22%;margin-top:8%;background:repeating-linear-gradient(90deg,#1c2540 0 2px,transparent 2px 4px,#1c2540 4px 7px,transparent 7px 9px,#1c2540 9px 10px,transparent 10px 13px)}
+#hint{position:absolute;left:50%;top:2.8%;transform:translateX(-50%);z-index:30;padding:8px 18px;font:700 clamp(12px,2vh,20px)/1.2 inherit;font-family:inherit;display:none;text-align:center}
+#hint.on{display:block}
+#replayBtn{display:none}
+.demo-note{position:absolute;left:1.6%;bottom:2%;z-index:30;font-size:12px;color:#9fb3da;opacity:.8}
+</style></head>
+<body>
+<div class="stage" id="stage">
+  <div id="cam"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <div id="veh"></div>
+  <button id="pBtn" title="Passport">🛂<span class="n" id="pN">0</span></button>
+  <div id="board"><div class="hd">✈ DEPARTURES · 31 DEC</div><div id="rows"></div></div>
+  <div id="hint" class="plate"></div>
+  <div id="panel" class="plate"></div>
+  <div id="city"><div class="ph" id="cityPh"></div><canvas id="fw"></canvas><div class="ttl" id="cityT"></div></div>
+  <div id="ticket"></div>
+  <div id="pass"><div class="book" id="book"><div class="pages" id="pages"></div><div class="cover"><div class="globe"></div><div class="t">PASSPORT<br><small style="font-size:.5em;letter-spacing:.3em">WORLD TRAVELLER</small></div></div>
+    <div class="pnav"><button class="btn ghost" id="pPrev">←</button><button class="btn" id="pClose">Close ✕</button><button class="btn ghost" id="pNext">→</button></div></div></div>
+  <div id="title">
+    <h1>Around the World<br><i>at Midnight</i> 🌍</h1>
+    <p>Новый год идёт вокруг Земли. Догони полночь в семи городах!</p>
+    <input id="name" placeholder="Your name" maxlength="18">
+    <button class="btn" id="go">Print my passport ✈</button>
+  </div>
+  <div class="demo-note">Демо: фото городов и транспорт появятся после генерации картинок</div>
+</div>
+<script>
+const MAP=/*MAP*/null;
+const $=id=>document.getElementById(id);
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
+const NS="http://www.w3.org/2000/svg",sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+/* ---------- sound (Web Audio, nothing to download) ---------- */
+let AC=null;const audio=()=>{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();return AC;};
+function tone(f,d,type="sine",v=.08,f2){try{const a=audio(),o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.setValueAtTime(f,a.currentTime);if(f2)o.frequency.exponentialRampToValueAtTime(f2,a.currentTime+d);g.gain.setValueAtTime(v,a.currentTime);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+d);o.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+d);}catch(e){}}
+function noise(d,v=.15,lp=900){try{const a=audio(),b=a.createBuffer(1,a.sampleRate*d,a.sampleRate),c=b.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=(Math.random()*2-1)*Math.pow(1-i/c.length,2);const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();f.type="lowpass";f.frequency.value=lp;g.gain.value=v;s.buffer=b;s.connect(f);f.connect(g);g.connect(a.destination);s.start();}catch(e){}}
+const sFlap=()=>noise(.03,.05,4000),sThump=()=>{noise(.18,.5,300);tone(90,.2,"sine",.25,50);},sBoom=()=>{noise(.6,.25,700);},sDing=()=>{tone(880,.5,"sine",.08);setTimeout(()=>tone(1320,.6,"sine",.06),120);},sNo=()=>tone(220,.18,"triangle",.08,160);
+const sEngine={plane:()=>{noise(2.4,.05,500);tone(140,2.2,"sawtooth",.015,220);},ship:()=>{tone(110,1.2,"sine",.12);setTimeout(()=>tone(98,1.4,"sine",.1),300);},train:()=>{for(let i=0;i<10;i++)setTimeout(()=>noise(.06,.12,600),i*230);setTimeout(()=>{tone(620,.5,"square",.03);tone(740,.5,"square",.03);},300);},balloon:()=>{noise(.8,.12,2500);setTimeout(()=>noise(.8,.1,2500),900);},sleigh:()=>{for(let i=0;i<14;i++)setTimeout(()=>tone(1500+Math.random()*900,.12,"sine",.03),i*150);}};
+/* ---------- the route ---------- */
+const VEH={plane:{ic:"✈️",name:"plane",trail:"plane"},ship:{ic:"🚢",name:"ship",trail:"ship"},train:{ic:"🚆",name:"train",trail:"train"},balloon:{ic:"🎈",name:"balloon",trail:"balloon"},sleigh:{ic:"🛷",name:"sleigh",trail:"sleigh"}};
+const STOPS=[
+ {id:"Sydney",country:"AUSTRALIA",tz:"UTC+11",col:"#1f6fd1",br:"50%",ic:"🎆",by:"plane",msg:"Happy New Year, Sydney!",bg:"radial-gradient(circle at 60% 30%,#3a2a6e,#0a1230 70%)"},
+ {id:"Tokyo",country:"JAPAN",tz:"UTC+9",col:"#c8102e",br:"14px",ic:"🔔",by:"ship",msg:"Akemashite omedetou, Tokyo!",bg:"radial-gradient(circle at 50% 30%,#4a1d2a,#0a0f24 70%)"},
+ {id:"Copenhagen",country:"DENMARK",tz:"UTC+1",col:"#b0122b",br:"50%/40%",ic:"🪑",by:"plane",msg:"Godt nytår, Copenhagen!",bg:"radial-gradient(circle at 50% 30%,#1d3a5a,#081224 70%)"},
+ {id:"Madrid",country:"SPAIN",tz:"UTC+1",col:"#c47a00",br:"8px",ic:"🍇",by:"train",msg:"¡Feliz Año Nuevo, Madrid!",bg:"radial-gradient(circle at 50% 30%,#5a3a12,#140c06 70%)"},
+ {id:"London",country:"UK",tz:"UTC+0",col:"#1b3d8f",br:"50%",ic:"🕛",by:"balloon",msg:"Happy New Year, London!",bg:"radial-gradient(circle at 50% 30%,#22305a,#070b1c 70%)"},
+ {id:"Rio",country:"BRAZIL",tz:"UTC−3",col:"#13894a",br:"40% 10%",ic:"🌊",by:"plane",msg:"Feliz Ano Novo, Rio!",bg:"radial-gradient(circle at 50% 30%,#12505a,#04121c 70%)"},
+ {id:"New York",country:"USA",tz:"UTC−5",col:"#6b2bb0",br:"16px",ic:"🗽",by:"sleigh",msg:"Happy New Year, New York!",bg:"radial-gradient(circle at 50% 30%,#3d1d6a,#0a0620 70%)"}];
+const HOME="Moscow";
+const TRAILSTYLE={plane:{stroke:"#ffffff",w:3,dash:"10 9",glow:1},ship:{stroke:"#5fd3ff",w:3,dash:"2 7",glow:1},train:{stroke:"#ffb347",w:5,dash:"3 5",glow:0},balloon:{stroke:"#ff7ad9",w:3,dash:"1 9",glow:1},sleigh:{stroke:"#ffd84d",w:4,dash:"1 6",glow:1}};
+/* ---------- draw the map ---------- */
+const svg=$("map");const W=MAP.W,H=MAP.H;const VX=389,VW=1556;/* lon −110…170: New York … Sydney */svg.setAttribute("viewBox",`${VX} ${MAP.y1} ${VW} ${H}`);svg.setAttribute("preserveAspectRatio","xMidYMid meet");
+svg.innerHTML=`<defs><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+<linearGradient id="midg" x1="0" x2="1"><stop offset="0" stop-color="#ffd84d" stop-opacity="0"/><stop offset=".5" stop-color="#ffd84d" stop-opacity=".28"/><stop offset="1" stop-color="#ffd84d" stop-opacity="0"/></linearGradient>
+<radialGradient id="oc" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#0b2252"/><stop offset="1" stop-color="#030b22"/></radialGradient></defs>
+<rect x="0" y="${MAP.y1}" width="${W}" height="${H}" fill="url(#oc)"/>
+<path d="${MAP.land}" fill="#132a55" stroke="#3f63a3" stroke-width="1.2"/>
+<path d="${MAP.borders}" fill="none" stroke="#2a4884" stroke-width=".6" opacity=".8"/>
+<g id="lights"></g><rect id="midBand" class="mid" x="-80" y="${MAP.y1}" width="160" height="${H}" fill="url(#midg)" opacity="0"/><g id="trails"></g><g id="cities"></g>`;
+const P=k=>{const c=MAP.cities[k];return [c[0],c[1]+MAP.y1];};
+MAP.lights.forEach(([x,y])=>{$("lights").appendChild(sv("circle",{cx:x,cy:y+MAP.y1,r:2.6,class:"night-light"}));});
+const cityG={};
+[HOME,...STOPS.map(s=>s.id)].forEach(k=>{const [x,y]=P(k);const g=sv("g",{});g.appendChild(sv("circle",{cx:x,cy:y,r:7,class:"city-dot"}));
+  const lo={Moscow:[12,26],Copenhagen:[-14,-12,"end"],London:[-12,-6,"end"],Madrid:[-12,22,"end"]}[k]||[11,-9];
+  const t=sv("text",{x:x+lo[0],y:y+lo[1],"text-anchor":lo[2]||"start",fill:"#e8f0ff","font-size":"22","font-weight":"700","font-family":"Segoe UI,Arial",style:"paint-order:stroke;stroke:#061433;stroke-width:5px"});t.textContent=k;g.appendChild(t);$("cities").appendChild(g);cityG[k]=g;});
+/* ---------- camera: show a box of the map (map units) ---------- */
+const stage=$("stage");
+function viewBox(x0,y0,x1,y1,pad=.18){const sw=stage.clientWidth,sh=stage.clientHeight;
+  // the svg uses "slice": find the scale of map units to pixels at zoom 1
+  const s=Math.min(sw/VW,sh/H),ox=(sw-VW*s)/2-VX*s,oy=(sh-H*s)/2;
+  const bw=(x1-x0)*(1+pad*2)||1,bh=(y1-y0)*(1+pad*2)||1;let z=Math.min(sw/(bw*s),sh/(bh*s));z=Math.max(1,Math.min(z,5));
+  const cx=(x0+x1)/2,cy=(y0+y1)/2-MAP.y1;let tx=sw/2-(ox+cx*s)*z,ty=sh/2-(oy+cy*s)*z;
+  tx=Math.min(0,Math.max(sw-sw*z,tx));ty=Math.min(0,Math.max(sh-sh*z,ty));
+  $("cam").style.transform=`translate(${tx}px,${ty}px) scale(${z})`;return {z,tx,ty,s,ox,oy};}
+function toScreen(x,y,c){return [(c.ox+x*c.s)*c.z+c.tx,(c.oy+(y-MAP.y1)*c.s)*c.z+c.ty];}
+let CAM=null;const camAll=()=>{CAM=viewBox(VX,MAP.y1,VX+VW,MAP.y1+H,0);};
+/* ---------- the midnight band: east of it the New Year has come ---------- */
+function midnightAt(k){const [x,y]=P(k);const b=$("midBand");b.setAttribute("opacity","1");b.style.transition="none";b.setAttribute("x",x-80);}
+/* ---------- the departure board ---------- */
+const CH=" ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789:.·";
+function flapTo(cellEl,txt,len){txt=(txt+" ".repeat(len)).slice(0,len).toUpperCase();const fl=[...cellEl.children];
+  fl.forEach((f,i)=>{const target=txt[i];let n=4+Math.floor(Math.random()*8)+i;const step=()=>{if(n--<=0){f.textContent=target;return;}f.textContent=CH[Math.floor(Math.random()*CH.length)];f.classList.remove("flip");void f.offsetWidth;f.classList.add("flip");if(i===0)sFlap();setTimeout(step,55);};step();});}
+function mkRow(){const r=el("div","row");[10,5,9].forEach(n=>{const c=el("div","cell");for(let i=0;i<n;i++)c.appendChild(el("div","fl"," "));r.appendChild(c);});$("rows").appendChild(r);return r;}
+const rows=[mkRow(),mkRow(),mkRow()];
+function board(cur){// cur = index of the next stop
+  for(let r=0;r<3;r++){const k=cur-1+r;const row=rows[r];row.classList.remove("next");
+    let a="",b="",c="";if(k>=0&&k<STOPS.length){const s=STOPS[k];a=s.id;b="00:00";c=k<cur?"CELEBRATED":k===cur?"BOARDING":"NEXT";if(k===cur)row.classList.add("next");}
+    else if(k===STOPS.length){a="ALL CITIES";b="2027";c="HAPPY NY!";}
+    const cs=row.children;setTimeout(()=>{flapTo(cs[0],a,10);flapTo(cs[1],b,5);flapTo(cs[2],c,9);},r*180);}}
+/* ---------- the passport ---------- */
+let NAME="TRAVELLER",stamps=[],ppage=0;
+function stampEl(s,land){const d=el("div","stamp"+(land?" land":""));d.style.setProperty("--c",s.col);d.style.setProperty("--r",(s.rot)+"deg");d.style.setProperty("--br",s.br);
+  d.innerHTML=`<div class="ic">${s.ic}</div>${s.id.toUpperCase()}<small>${s.country} · 31 DEC</small><small>${VEH[s.by].ic} BY ${VEH[s.by].name.toUpperCase()}</small>`;return d;}
+function renderPass(landIdx){const pg=$("pages");pg.innerHTML="";
+  const spreads=Math.ceil((STOPS.length+1)/4)+0;// spread 0: id page + stamps 0..3, spread 1: stamps 4..7
+  const L=el("div","page"),R=el("div","page");
+  if(ppage===0){L.innerHTML=`<h3>PASSPORT</h3><div class="idp"><div class="ph">🧑</div><div class="f">Name<b>${NAME}</b>Route<b style="font-size:.9em">Around the World</b>Date<b style="font-size:.9em">31 DEC 2026</b></div></div><div class="mrz">P&lt;WLD${NAME.replace(/\s/g,"&lt;").toUpperCase()}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>MIDNIGHT&lt;&lt;7&lt;CITIES&lt;&lt;&lt;&lt;2027&lt;&lt;&lt;</div>`;
+    R.appendChild(slotGrid(0,landIdx));}
+  else{L.appendChild(slotGrid(4,landIdx,3));R.innerHTML=`<h3>2027</h3><div style="height:80%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4%;text-align:center;font:700 clamp(12px,2.2vh,20px)/1.4 Georgia,serif;color:#7a1622"><div style="font-size:3em">${stamps.length>=STOPS.length?"🌍":"🔒"}</div>${stamps.length>=STOPS.length?"World Traveller<br><span style=\"color:#3a2a10\">"+NAME+"</span>":"7 stamps — and this page opens"}</div>`;}
+  pg.appendChild(L);pg.appendChild(R);$("pPrev").style.visibility=ppage?"visible":"hidden";$("pNext").style.visibility=ppage?"hidden":"visible";}
+function slotGrid(from,landIdx,n=4){const w=el("div");w.style.height="100%";w.innerHTML=`<h3>VISAS</h3>`;const g=el("div","slots");
+  for(let i=from;i<from+n;i++){const sl=el("div","slot");const st=stamps.find(x=>x.i===i);if(st){sl.appendChild(stampEl(st,i===landIdx));if(i===landIdx){const ink=el("div","ink");ink.style.setProperty("--c",st.col);sl.appendChild(ink);setTimeout(()=>ink.classList.add("go"),300);}}g.appendChild(sl);}
+  w.appendChild(g);return w;}
+function openPass(landIdx){if(landIdx!=null)ppage=landIdx<4?0:1;renderPass(landIdx);$("pass").classList.add("on");const b=$("book");b.classList.remove("open");setTimeout(()=>b.classList.add("open"),250);if(landIdx!=null)setTimeout(sThump,600);}
+$("pBtn").onclick=()=>openPass();$("pClose").onclick=()=>{$("pass").classList.remove("on");if(afterPass){const f=afterPass;afterPass=null;f();}};
+$("pNext").onclick=()=>{ppage=1;renderPass();};$("pPrev").onclick=()=>{ppage=0;renderPass();};
+let afterPass=null;
+/* ---------- a trail between two cities ---------- */
+function arc(a,b){const [x0,y0]=a,[x1,y1]=b;const mx=(x0+x1)/2,my=(y0+y1)/2;const d=Math.hypot(x1-x0,y1-y0);const lift=Math.min(260,d*.32);return `M${x0},${y0} Q${mx},${my-lift} ${x1},${y1}`;}
+function drawTrail(a,b,kind,dur){const st=TRAILSTYLE[kind];const g=sv("g",{});const d=arc(a,b);
+  const id="m"+Math.random().toString(36).slice(2);const mask=sv("mask",{id,maskUnits:"userSpaceOnUse",x:0,y:MAP.y1-400,width:W,height:H+800});const mp=sv("path",{d,stroke:"#fff","stroke-width":st.w*4,fill:"none","stroke-linecap":"round"});mask.appendChild(mp);svg.querySelector("defs").appendChild(mask);
+  if(st.glow)g.appendChild(sv("path",{d,stroke:st.stroke,"stroke-width":st.w*3,fill:"none",opacity:.25,filter:"url(#soft)",mask:`url(#${id})`}));
+  if(kind==="train")g.appendChild(sv("path",{d,stroke:"#8a5a1a","stroke-width":2,fill:"none",mask:`url(#${id})`}));
+  g.appendChild(sv("path",{d,stroke:st.stroke,"stroke-width":st.w,fill:"none","stroke-dasharray":st.dash,"stroke-linecap":"round",mask:`url(#${id})`}));
+  $("trails").appendChild(g);const L=mp.getTotalLength();mp.setAttribute("stroke-dasharray",L+" "+L);mp.setAttribute("stroke-dashoffset",L);
+  return {path:mp,L,set:t=>mp.setAttribute("stroke-dashoffset",L*(1-t))};}
+/* ---------- fly ---------- */
+function fly(fromK,toK,kind,dur,done){const a=P(fromK),b=P(toK);
+  CAM=viewBox(Math.min(a[0],b[0]),Math.min(a[1],b[1])-Math.min(260,Math.hypot(b[0]-a[0],b[1]-a[1])*.32),Math.max(a[0],b[0]),Math.max(a[1],b[1]),.25);
+  setTimeout(()=>{const tr=drawTrail(a,b,kind,dur);const v=$("veh");v.textContent=VEH[kind].ic;v.style.display="block";sEngine[kind]();
+    const t0=performance.now();const flipX=b[0]<a[0];
+    const step=now=>{let t=Math.min(1,(now-t0)/dur);const e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;tr.set(e);
+      const p=tr.path.getPointAtLength(tr.L*e),q=tr.path.getPointAtLength(Math.min(tr.L,tr.L*e+2));const [sx,sy]=toScreen(p.x,p.y,CAM);
+      let ang=Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI;let tf=`translate(${sx}px,${sy}px) translate(-50%,-50%)`;
+      if(kind==="plane")tf+=` rotate(${ang+45}deg)`;else if(kind==="balloon")tf+=` translateY(${Math.sin(now/300)*6}px)`;else tf+=flipX?" scaleX(1)":" scaleX(-1)";
+      if(kind==="sleigh"&&Math.random()<.5)spark(sx,sy);
+      v.style.transform=tf;if(t<1)requestAnimationFrame(step);else{v.style.display="none";done&&done();}};
+    requestAnimationFrame(step);},1700);}
+function spark(x,y){const s=el("div");s.style.cssText=`position:absolute;left:${x}px;top:${y}px;width:5px;height:5px;border-radius:50%;background:#ffd84d;box-shadow:0 0 8px #ffd84d;z-index:19;pointer-events:none`;stage.appendChild(s);s.animate([{opacity:1,transform:"translate(0,0)"},{opacity:0,transform:`translate(${Math.random()*30-15}px,${10+Math.random()*25}px)`}],{duration:900}).onfinish=()=>s.remove();}
+/* ---------- fireworks on a canvas ---------- */
+let fwRun=false;
+function fireworks(ms){const c=$("fw"),x=c.getContext("2d");c.width=stage.clientWidth;c.height=stage.clientHeight;const parts=[];fwRun=true;const end=performance.now()+ms;let last=0;
+  const burst=()=>{const cx=c.width*(.15+Math.random()*.7),cy=c.height*(.12+Math.random()*.35),hue=Math.random()*360;sBoom();for(let i=0;i<70;i++){const a=Math.random()*Math.PI*2,s=1.5+Math.random()*4.5;parts.push({x:cx,y:cy,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:hue+Math.random()*30});}};
+  const loop=now=>{x.globalCompositeOperation="destination-out";x.fillStyle="rgba(0,0,0,.22)";x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation="lighter";
+    if(now<end&&now-last>420){burst();last=now;}
+    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.vy+=.06;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.l-=.013;if(p.l<=0){parts.splice(i,1);continue;}x.fillStyle=`hsla(${p.h},100%,65%,${p.l})`;x.beginPath();x.arc(p.x,p.y,2.2,0,7);x.fill();}
+    if(now<end||parts.length)requestAnimationFrame(loop);else{x.clearRect(0,0,c.width,c.height);fwRun=false;}};
+  requestAnimationFrame(loop);}
+/* ---------- the flow ---------- */
+let idx=0;const hint=t=>{const h=$("hint");if(!t){h.classList.remove("on");return;}h.innerHTML=t;h.classList.add("on");};
+function panel(html){const p=$("panel");if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
+function askWay(){const s=STOPS[idx];const from=idx?STOPS[idx-1].id:HOME;board(idx);camAll();midnightAt(s.id);hint(`It's almost midnight in <b style="color:#ffd84d">${s.id}</b>!`);
+  const opts=shuffle([s.by,...shuffle(Object.keys(VEH).filter(k=>k!==s.by)).slice(0,2)]);
+  const p=panel(`<div class="q">How do we get to ${s.id}? Выбери транспорт и скажи фразу.</div><div class="tr">${opts.map(k=>`<button data-k="${k}">${VEH[k].ic}</button>`).join("")}</div><div class="say" id="say">Let's go to <i>${s.id}</i> by …</div><button class="btn" id="goBtn" style="visibility:hidden">✓ Let's go!</button>`);
+  p.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{p.querySelectorAll(".tr button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");s.by=b.dataset.k;
+    $("say").innerHTML=`Let's go to <i>${s.id}</i> by <i>${VEH[s.by].name}</i>!`;$("goBtn").style.visibility="visible";tone(660,.12,"sine",.06);});
+  $("goBtn").onclick=()=>{panel(null);hint(null);fly(from,s.id,s.by,s.by==="balloon"?4200:3200,()=>land());};}
+function land(){const s=STOPS[idx];const [x,y]=P(s.id);CAM=viewBox(x-30,y-20,x+30,y+20,0);
+  setTimeout(()=>{const c=$("city");$("cityPh").style.background=s.bg;$("cityT").innerHTML=`<b>${s.id.toUpperCase()}</b><span>00:00 · ${s.msg}</span>`;c.classList.add("on");sDing();fireworks(5200);
+    const dot=cityG[s.id].querySelector("circle");dot.setAttribute("r",11);dot.style.fill="#7dff8a";
+    setTimeout(()=>{panel(`<div class="q">${s.id}: здесь будет задание города (${s.ic})</div><button class="btn" id="stampBtn">🛂 Get a stamp</button>`);
+      $("stampBtn").onclick=()=>{panel(null);stamps.push({...s,i:idx,rot:Math.round(Math.random()*24-12)});$("pN").textContent=stamps.length;
+        afterPass=()=>{c.classList.remove("on");idx++;if(idx<STOPS.length)askWay();else finale();};openPass(idx);};},2200);},1700);}
+function finale(){board(STOPS.length);camAll();hint("🎉 Midnight has gone round the whole Earth!");$("midBand").setAttribute("opacity","0");
+  panel(`<div class="say">HAPPY NEW YEAR! 🌍</div><button class="btn" id="rp">▶ Replay the journey</button> <button class="btn ghost" id="pp">🛂 My passport</button>`);
+  $("rp").onclick=replay;$("pp").onclick=()=>openPass();fireworks(4000);}
+function replay(){panel(null);hint(null);camAll();const trs=[...$("trails").children];trs.forEach(t=>t.style.opacity=0);
+  let i=0;const next=()=>{if(i>=trs.length){finale();return;}const t=trs[i];t.style.transition="opacity .5s";t.style.opacity=1;const k=STOPS[i].id;const d=cityG[k].querySelector("circle");d.animate([{r:22,fill:"#ffd84d"},{r:11}],{duration:900});sDing();i++;setTimeout(next,1300);};next();}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+/* ---------- start: print the passport, then the boarding pass ---------- */
+$("go").onclick=()=>{audio();NAME=($("name").value.trim()||"Traveller").slice(0,18);$("title").style.transition="opacity .8s";$("title").style.opacity=0;setTimeout(()=>$("title").remove(),800);
+  camAll();board(0);const tk=$("ticket");tk.innerHTML=`<div class="tk"><div class="l"><h4>✈ BOARDING PASS</h4><div class="k">PASSENGER <b>${NAME.toUpperCase()}</b></div><div class="bg">MOSCOW <span>→</span> 7 CITIES <span>→</span> MIDNIGHT</div><div class="k">FLIGHT <b>NY-2027</b> &nbsp; DATE <b>31 DEC</b> &nbsp; GATE <b>00:00</b></div></div><div class="r"><h4>SEAT</h4><div class="bg">1A</div><div class="bar"></div></div></div>`;
+  for(let i=0;i<22;i++)setTimeout(()=>noise(.04,.06,3000),i*55);tk.classList.add("on");
+  setTimeout(()=>{panel(`<button class="btn" id="tkOk">Let's start! ✈</button>`);$("tkOk").onclick=()=>{tk.classList.remove("on");panel(null);askWay();};},1600);};
+window.addEventListener("resize",()=>{if(CAM)camAll();});
+camAll();
+</script>
+</body></html>
