@@ -725,24 +725,26 @@ GAMES.truefalse = (W, NW, done) => {
 };
 
 /* Шифр снеговика (10–12, день 7; Анна, 14.12.2026): снеговик унёс вещи и оставил записки значками.
-   Внизу ключ «значок → буква» (только буквы из слов игры). Нажимаешь буквы — слово собирается под значками;
-   собрал — выбери картинку, и открывается одна из 4 дверей (Анна, 14.12.2026: вместо следов — двери, вариант Б).
-   Лампочка подсвечивает в ключе нужный значок. */
+   Внизу ключ «значок → буква» (только буквы из слов игры). Собрал слово — выбрал картинку — получил ключик 🗝.
+   4 ключика — сам выбираешь, какую из 4 арок коридора открыть; за одной следы. Нажал на следы — нас «затягивает»
+   в арку, и мы в ванной, где снеговик-воришка. Лампочка подсвечивает в ключе нужный значок. */
 const SYM = ['🦷', '🪥', '🧼', '🫧', '🧴', '🛁', '🧽', '💧', '❄️', '⛄', '🧣', '🧤', '🐧', '🌙', '⭐', '🌲', '🍎', '🎁', '🔔', '🧊', '🍪', '🐟'];
+const ARCH = [[14.6, 24.3, 29.1, 68.7], [42.9, 30.2, 51.4, 63.5], [61.4, 34.6, 66.5, 59.7], [73.1, 37.8, 76.6, 56.9]];   // арки на corridor_doors, % сцены
 GAMES.quest = (W, NW, done) => {
-  const ws = shuffle(W.filter(w => !w.includes('_') && w.length <= 9)).slice(0, 4), ROOMS = ['corridor_doors', 'corridor_doors', 'castle_room_night', 'castle_room_night'];
+  setBg('corridor_doors');
+  const ws = shuffle(W.filter(w => !w.includes('_') && w.length <= 9)).slice(0, 4);
   const letters = [...new Set(ws.join('').toUpperCase())].sort(), sym = {}; shuffle(SYM).slice(0, letters.length).forEach((g, i) => sym[letters[i]] = g);
-  const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {};
-  const doors = el('div', 'cdoors'); const dl = ws.map(() => el('div', 'cdoor', '<i>⛄</i><b></b>', doors));
+  const fr = frame(4, () => {}); let r = 0, pos = 0, word = '', cells = [], keys = {}, got = 0;
+  const kbar = el('div', 'kbar'); const ks = ws.map(() => el('span', '', '🗝', kbar));
+  const doors = ARCH.map(([x0, y0, x1, y1]) => { const d = el('div', 'adoor', '<b>🔒</b>'); d.style.cssText += `left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%`; return d; });
   const key = el('div', 'ckey'); key.style.gridTemplateColumns = `repeat(${Math.ceil(letters.length / 2)}, 1fr)`;
   letters.forEach(L => { const k = el('button', 'ck', `<span>${sym[L]}</span><b>${L}</b>`, key); keys[L] = k; k.onclick = () => press(L, k); });
-  lamp(() => '', 94, 22).onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };
+  const lb = lamp(() => '', 94, 22); lb.onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };
   function note() {
     scr.querySelectorAll('.cnote,.card').forEach(e => e.remove());
-    if (r === 0 || ROOMS[r] !== ROOMS[r - 1]) setBg(ROOMS[r]);
-    hint1(r ? 'Следующая записка! Расшифруй слово' : 'Снеговик унёс вещи и оставил записки шифром. Расшифруй!');
+    hint1(r ? 'Следующая записка! Расшифруй слово' : 'Снеговик унёс вещи и запер двери. Расшифруй записки — получишь ключики!');
     word = ws[r].toUpperCase(); pos = 0;
-    const n = el('div', 'cnote'); cells = [...word].map(L => { const c = el('div', 'cc', `<b></b><span>${sym[L]}</span>`, n); return c; });
+    const n = el('div', 'cnote'); cells = [...word].map(L => el('div', 'cc', `<b></b><span>${sym[L]}</span>`, n));
     cells[0].classList.add('cur');
   }
   function press(L, k) {
@@ -755,18 +757,40 @@ GAMES.quest = (W, NW, done) => {
   function choose() {
     const need = ws[r];
     hint1('Что это? Нажми на картинку');
+    key.style.visibility = 'hidden';
     shuffle([need, ...shuffle(W.filter(v => v !== need)).slice(0, 2)]).forEach((w, i) => { const c = card(w, 34 + i * 16, 50, .6, { cap: false }); c.onclick = () => {
       if (c._d) return;
       if (w !== need) { sfx.no(); re(c, 'shake'); return; }
-      c._d = true; c.classList.add('sel'); say(w); praise(34 + i * 16, 50); fr.step(); dl[r].classList.add('open'); sfx.chest();
-      r++; later(r < ws.length ? note : final, 1500);
+      c._d = true; c.classList.add('sel'); say(w); praise(34 + i * 16, 50); fr.step();
+      ks[got].classList.add('on'); re(ks[got], 'pop'); got++; sfx.chest();   // ключик
+      r++; later(() => { key.style.visibility = ''; r < ws.length ? note() : pickDoor(); }, 1500);
     }; });
   }
+  function pickDoor() {
+    scr.querySelectorAll('.cnote,.card,.ckey,.lamp').forEach(e => e.remove());
+    hint1('4 ключика! Выбери дверь и открой — за какой спрятались следы?');
+    const steps = Math.floor(Math.random() * 4); let left = 4;
+    doors.forEach((d, i) => { d.classList.add('can'); d.onclick = () => {
+      if (d._o || !left) return; d._o = true; left--; ks[left].classList.remove('on'); sfx.crack();
+      d.classList.add('open');
+      if (i !== steps) { d.querySelector('b').textContent = '❄'; hint1('Пусто… Попробуй другую дверь'); return; }
+      doors.forEach(q => q.classList.remove('can'));
+      d.querySelector('b').innerHTML = '<i>👣</i><i>👣</i><i>👣</i>'; d.classList.add('steps'); sfx.magic();
+      hint1('Следы! Нажми на них — пойдём за снеговиком');
+      d.onclick = () => { d.onclick = null; dive(i); };
+    }; });
+  }
+  function dive(i) {   // «затягивает» в арку: приближаемся к ней, потом ванная
+    const [x0, y0, x1, y1] = ARCH[i], ox = (x0 + x1) / 2, oy = (y0 + y1) / 2;
+    [bg, scr].forEach(e => { e.style.transformOrigin = `${ox}% ${oy}%`; e.style.transition = 'transform .9s cubic-bezier(.5,0,.8,.4), opacity .9s'; e.style.transform = 'scale(6)'; });
+    sfx.snow();
+    later(() => { [bg, scr].forEach(e => { e.style.transition = 'none'; e.style.transform = ''; }); final(); }, 900);
+  }
   function final() {
-    scr.querySelectorAll('.cnote,.card,.ckey,.cdoors,.lamp').forEach(e => e.remove());
-    setBg('vanna_' + VAN[ST.age][6]); hint1('Последняя дверь открыта — это ванная…');
+    scr.querySelectorAll('.adoor,.kbar').forEach(e => e.remove());
+    setBg('vanna_' + VAN[ST.age][6]); hint1('Следы привели в ванную…');
     const sm = sp('build_6', 50, 62, 46, 'pop'); sm.style.opacity = 0;
-    later(() => { sm.style.opacity = 1; re(sm, 'pop'); sfx.magic(); sparkle(50, 50, 20, '🫧'); hint1('Воришка — снеговик! Он тоже хотел помыться 🛁'); }, 900);
+    later(() => { sm.style.opacity = 1; re(sm, 'pop'); sfx.magic(); sparkle(50, 50, 20, '🫧'); hint1('Воришка — снеговик! Он тоже хотел помыться 🛁'); }, 700);
     later(done, 4200);
   }
   note();

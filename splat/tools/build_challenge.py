@@ -96,13 +96,16 @@ CSS = r"""
 .ck{border:none;border-radius:calc(var(--u)*1);background:#fff;box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;padding:calc(var(--u)*.3) calc(var(--u)*.8);cursor:pointer;min-width:calc(var(--u)*5.4)}
 .ck span{font-size:calc(var(--u)*2.8);line-height:1.1}.ck b{font-family:var(--disp);font-size:calc(var(--u)*2.4);color:var(--blue-d)}
 .ck.pulse{animation:hotglow 2s ease-out}
-.cdoors{position:absolute;left:3%;top:85%;transform:translateY(-50%);z-index:24;display:flex;gap:calc(var(--u)*.8)}
-.cdoor{position:relative;width:calc(var(--u)*5.6);height:calc(var(--u)*8.4);border-radius:calc(var(--u)*2.8) calc(var(--u)*2.8) calc(var(--u)*.6) calc(var(--u)*.6);background:#1d2a5a;box-shadow:inset 0 0 calc(var(--u)*1.2) rgba(0,0,0,.6),0 0 0 calc(var(--u)*.35) #fff;overflow:hidden;perspective:300px}
-.cdoor i{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);font-style:normal;font-size:calc(var(--u)*3.6);opacity:0;transition:opacity .5s .35s;filter:brightness(.55)}
-.cdoor b{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#8ec5ff,#cfe6ff 45%,#9fcfff);transform-origin:left center;transition:transform .7s cubic-bezier(.4,0,.3,1);box-shadow:inset calc(var(--u)*-.4) 0 0 rgba(0,0,0,.08)}
-.cdoor b::after{content:'';position:absolute;right:18%;top:52%;width:calc(var(--u)*.8);height:calc(var(--u)*.8);border-radius:50%;background:#f4c542}
-.cdoor.open b{transform:rotateY(-105deg)}.cdoor.open i{opacity:1}
-.cdoor.open{box-shadow:inset 0 0 calc(var(--u)*1.2) rgba(0,0,0,.6),0 0 0 calc(var(--u)*.35) #ffd54a,0 0 calc(var(--u)*2) #ffd54a}
+.kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
+.kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
+.adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/28% 28% 0 0;background:linear-gradient(180deg,#d8ecff,#9ecbf5);box-shadow:inset 0 0 0 calc(var(--u)*.3) rgba(255,255,255,.8),inset 0 calc(var(--u)*-1) calc(var(--u)*1.6) rgba(40,90,160,.25);display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
+.adoor b{font-size:calc(var(--u)*2.6);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.4)}
+.adoor.can{cursor:pointer;animation:hotglow 1.6s ease-out infinite}
+.adoor.open{background:rgba(10,20,60,.15);box-shadow:none;animation:none}
+.adoor.open b{color:#cfe6ff}
+.adoor.steps i{font-style:normal;display:block;rotate:-90deg;animation:stepp 1s ease-in-out infinite alternate}
+@keyframes stepp{from{opacity:.5;scale:.9}to{opacity:1;scale:1.1}}
+.adoor.steps{cursor:pointer;background:radial-gradient(ellipse at 50% 70%,#fff6d6,#ffe08a 70%);box-shadow:0 0 calc(var(--u)*2.4) #ffd54a}
 
 .lampw{position:absolute;left:62%;top:31%;transform:translate(-50%,-50%);z-index:40;background:#fff8d6;border:calc(var(--u)*.3) solid var(--sun);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*.6) calc(var(--u)*2.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*4.4);color:var(--ink);animation:pop .3s both;pointer-events:none}
 .spellcard{position:absolute;top:54%;width:calc(var(--u)*68);height:78%;transform:translate(-50%,-50%);background:rgba(255,255,255,.55);backdrop-filter:blur(6px);border-radius:calc(var(--u)*3);box-shadow:0 calc(var(--u)*.6) calc(var(--u)*2) rgba(40,90,140,.15);z-index:19}
