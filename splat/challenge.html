@@ -227,6 +227,7 @@ img{-webkit-user-drag:none;user-drag:none}
 .list .li{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.2) calc(var(--u)*1);border-radius:calc(var(--u)*1);background:#eef7ff;display:flex;align-items:center}
 .list .li img{height:calc(var(--u)*5);width:calc(var(--u)*5);object-fit:contain}
 .list .li.got{background:#d7f7ef;text-decoration:line-through;opacity:.6}
+.sledflash{position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .3s;pointer-events:none;z-index:30}.sledflash.on{opacity:.95}
 .strip{position:absolute;top:0;height:100%;width:168.75%;max-width:none;pointer-events:none}
 .lamp{position:absolute;transform:translate(-50%,-50%);border:none;background:#fff;border-radius:50%;width:calc(var(--u)*6);height:calc(var(--u)*6);cursor:pointer;z-index:30;box-shadow:0 calc(var(--u)*.35) 0 rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center}
 .lamp img{height:80%}
@@ -862,41 +863,56 @@ GAMES.chain = (W, NW, done) => {
 
 /* Санки: пингвинёнок едет с горки; названное собирает, всё остальное перепрыгивает (нажми, чтобы прыгнуть) */
 GAMES.sled = (W, NW, done) => {
+  // бесконечная горка (Анна, 14.12.2026): едем без остановки, горка кончилась — вспышка снега и следующая;
+  // вещи маленькие, нужное собираем в рюкзак, остальное перепрыгиваем; цель меняется после каждых двух найденных
   bg.src = ''; document.getElementById('bgfill').src = U('sled_slope');
   const strip = el('img', 'strip'); strip.src = U('sled_slope');
   hint1('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
-  const fr = frame(6, done);
-  // трасса: x картинки (0..1) → y сцены (%)
+  const N = 6; let got = 0;
+  const fr = frame(N, () => { playing = false; later(done, 600); });
   const TR = [[0, 22], [.05, 25.5], [.1, 31.5], [.15, 38.2], [.2, 44.2], [.25, 49.5], [.3, 54], [.35, 57.7], [.4, 60.7], [.45, 63.7], [.5, 66], [.6, 70.5], [.7, 74.2], [.8, 78], [.9, 81.7], [1, 84.7]];
-  const ty = f => { for (let i = 1; i < TR.length; i++) if (f <= TR[i][0]) { const [a, b] = [TR[i - 1], TR[i]]; return a[1] + (b[1] - a[1]) * (f - a[0]) / (b[0] - a[0]); } return 83; };
-  const SW = 168.75, PX = 22;   // ширина полосы в % сцены; пингвинёнок стоит в 22% слева
-  let run = 0, off = 0, jump = 0, jv = 0, items = [], target, playing = false;
+  const ty = f => { for (let i = 1; i < TR.length; i++) if (f <= TR[i][0]) { const [a, b] = [TR[i - 1], TR[i]]; return a[1] + (b[1] - a[1]) * (f - a[0]) / (b[0] - a[0]); } return 84.7; };
+  const SW = 168.75, PX = 22, SIZE = 8;
+  let off = 0, jump = 0, jv = 0, items = [], nextF = .26, target = pick(W), streak = 0, playing = true, fading = false, tt = 0;
+  ask(target);
+  const bag = sp('backpack', 7, 86, 15); bag.style.zIndex = 16;
   const pen = sp('pn_sled', PX, 30, 20); pen.style.zIndex = 15;
-  function start() {
-    items.forEach(o => o.i.remove()); items = []; off = 0; target = pick(W); ask(target);
-    const kinds = shuffle([target, target, target, 'cake', 'candy', pick(W.filter(w => w !== target))]);
-    kinds.forEach((w, i) => { const f = .22 + i * .12; const i2 = sp(['cake', 'candy', 'soda'].includes(w) ? w : pic(w), 0, 0, 11); i2.style.zIndex = 12; items.push({ i: i2, w, f }); });
-    playing = true;
+  const flash = el('div', 'sledflash');
+  function spawn() {   // следующая вещь, когда до неё доехали глазами
+    while (nextF < .96 && nextF * SW - off < 112) {
+      const w = Math.random() < .42 ? target : pick(['cake', 'candy', 'soda', ...W.filter(v => v !== target)]);
+      const i = sp(['cake', 'candy', 'soda'].includes(w) ? w : pic(w), 120, 50, SIZE); i.style.zIndex = 12;
+      items.push({ i, w, f: nextF }); nextF += .1 + Math.random() * .07;
+    }
   }
-  scr.onpointerdown = () => { if (playing && jump === 0) { jv = -.11; jump = .001; tone(300, 0, .2, 'sine', .14, 700); } };
-  loop(dt => {
+  scr.onpointerdown = e => { if (e.target.closest('button')) return; if (playing && jump === 0) { jv = -.1; jump = -.001; tone(300, 0, .2, 'sine', .14, 700); } };
+  loop((dt, t) => {
     if (!playing) return;
-    off += dt * .0115; const maxOff = SW - 100;
+    tt += dt; off += dt * .0095; spawn();
+    if (!fading && off >= SW - 100) {   // горка кончилась — следующая
+      fading = true; flash.classList.add('on'); sfx.snow();
+      later(() => { off = 0; nextF = .26; items.forEach(o => o.i.remove()); items = []; flash.classList.remove('on'); fading = false; }, 350);
+    }
     strip.style.left = -off + '%';
     if (jump) { jump += jv * dt; jv += .00042 * dt; if (jump >= 0) { jump = 0; jv = 0; } }
-    const f = (PX + off) / SW; pen.style.top = ty(f) - 8 + jump + '%'; pen.style.rotate = '12deg';
+    const f = (PX + off) / SW, py = ty(f) - 8 + jump;
+    pen.style.top = py + '%'; pen.style.rotate = (jump ? 4 : 12 + Math.sin(tt / 140) * 2.5) + 'deg';
+    if (Math.random() < .04 && !jump) sparkle(PX - 6, ty(f) - 2, 3, '❄');
     items.forEach(o => {
-      const x = o.f * SW - off; o.i.style.left = x + '%'; o.i.style.top = ty(o.f) - 5 + '%';
-      if (!o.hit && Math.abs(x - PX) < 4) {
-        o.hit = true; const air = jump < -4;
-        if (o.w === target) { if (!air) { sfx.ok(); say(o.w); o.i.style.opacity = 0; sparkle(PX, ty(f) - 8, 8); fr.step(); } else { sfx.no(); } }
-        else if (!air) { sfx.no(); re(pen, 'shake'); o.i.style.opacity = .3; }
-        else sfx.ding();
-      }
+      if (o.done) return;
+      const x = o.f * SW - off; o.i.style.left = x + '%'; o.i.style.top = ty(o.f) - SIZE / 2 + '%';
+      if (Math.abs(x - PX) < 3) {
+        o.done = true; const air = jump < -SIZE * .6;
+        if (o.w === target && !air) {   // собрал — вещь летит в рюкзак
+          sfx.ok(); say(o.w); o.i.style.zIndex = 17;
+          fly(o.i, 7, 82, .4, 550).then(() => { o.i.remove(); re(bag, 'hop'); sfx.pop(); });
+          fr.step(); got++;
+          if (++streak >= 2 && got < N) { streak = 0; const p = target; target = pick(W.filter(v => v !== p)); later(() => ask(target), 700); }
+        } else if (o.w !== target && !air) { sfx.no(); re(pen, 'shake'); o.i.style.opacity = .35; }
+        else if (o.w !== target) sfx.ding();
+      } else if (x < -10) { o.done = true; o.i.remove(); }
     });
-    if (off >= maxOff) { playing = false; if (++run < 3) later(start, 700); }
   });
-  start();
 };
 
 /* письмо по буквам (Ледяные буквы и Слепи снеговика): первая буква дана, неверная отскакивает, лампочка — слово на 2 с */
