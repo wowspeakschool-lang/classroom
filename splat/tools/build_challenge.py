@@ -125,6 +125,9 @@ if '--bundle' in sys.argv:
             n = f[:-5]
             if f.endswith('.webp') and n in names and n not in img:
                 img[n] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', d, f), 'rb').read()).decode()
+    for f in os.listdir(os.path.join(ROOT, 'media', 'games', 'vanna')):   # ванная по дням: имя в коде vanna_<файл>
+        if f.endswith('.webp'):
+            img['vanna_' + f[:-5]] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', 'games', 'vanna', f), 'rb').read()).decode()
     for f in os.listdir(os.path.join(ROOT, 'audio')):
         n = f[:-4]
         if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth') or n.startswith('s_')):

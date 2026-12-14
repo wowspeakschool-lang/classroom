@@ -6,7 +6,7 @@
 const GIMG = new Set(GAME_FILES);
 const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
 const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
-const U = n => BIMG ? (BIMG[n] || '') : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
+const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
 const PIC = { toothbrush: 'brush', toothpaste: 'tube', cup: 'cup', tooth: 'magic_tooth', penguin: 'p_happy', shower_gel: 'shower_gel', gummy_bears: 'gummy_bears' };
 const pic = w => PIC[w] || w;
 const TXT = w => w.replace('_', ' ');
@@ -31,6 +31,18 @@ const GNAME = { catch: 'Рюкзак и «Лови!»', teeth: 'Почисти �
   letters: 'Ледяные буквы', wrong: 'Что не так?', snowman: 'Слепи снеговика', describe: 'Найди по описанию', truefalse: 'Правда или ложь', quest: 'Открой все двери' };
 const WARM = [null, null, 'listen', 'pairs', 'missing', 'yesno', 'cabinet', 'places'];
 const WNAME = { listen: 'Послушай и выбери', pairs: 'Соедини пары', missing: 'Что пропало?', yesno: 'Да или нет', cabinet: 'Что в шкафчике?', places: 'Разложи по местам' };
+
+/* ванная по дням: готовые картинки, каждая — вчерашняя + вещь дня (решение Анны 14.12.2026, media/games/vanna) */
+const VAN = { '4-6': ['a1', 'a2', 'a3', 'b4', 'b5', 'b6', 'b7'], '7-9': ['a1', 'a2', 'a3', 'c4', 'c5', 'c6', 'c7'], '10-12': ['d1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7'] };
+const vanImg = n => n ? 'vanna_' + VAN[ST.age][n - 1] : 'bathroom_empty';
+const daysDone = () => { let n = 0; while (n < 7 && DONE()[n + 1]) n++; return n; };
+/* словарик под картинкой ванной: карточки выученных вещей, нажал — слово звучит и видно 2 секунды */
+function wordStrip(ws, y = 81) {
+  const n = ws.length, step = Math.min(10, 78 / Math.max(1, n - 1));
+  return ws.map((w, i) => { const x = n === 1 ? 50 : 50 + (i - (n - 1) / 2) * step; const c = card(w, x, y, .42, { cap: false });
+    c.onclick = () => { say(w); re(c, 'hop'); scr.querySelectorAll('.tag').forEach(t => t.remove()); const t = el('div', 'tag', TXT(w)); t.style.left = x + '%'; t.style.top = y - 10 + '%'; later(() => t.remove(), 2000); };
+    return c; });
+}
 
 /* места вещей в ванной (bathroom_empty): x, низ вещи (поверхность), высота — в % сцены */
 const SLOT = {
@@ -141,16 +153,11 @@ function home() {
 
 /* ванная пингвинёнка = словарик: найденные вещи на местах, нажал — слово звучит и видно 2 секунды */
 function bathroom() {
-  clear(); setBg('bathroom_empty');
+  const n = daysDone(); clear(); setBg(vanImg(n));
   el('button', 'tb close', '← На карту').onclick = home;
-  const got = collected();
-  HYG.forEach(w => {
-    if (!got.includes(w)) return;
-    const [x, yb, h] = SLOT[w]; const i = sp(pic(w), x, yb - h / 2, h, 'click');
-    i.onclick = () => { say(w); re(i, 'hop'); const c = el('div', 'tag', TXT(w)); c.style.left = x + '%'; c.style.top = yb - h - 3 + '%'; later(() => c.remove(), 2000); };
-  });
-  sp(got.length === A().days.flat().length ? 'ph_jump' : 'ph_stand', 49, 77, 30, 'bob');
-  hint1(got.length ? 'Нажми на вещь — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
+  sp(n === 7 ? 'ph_jump' : 'ph_stand', 50, 66, 30, 'bob');
+  wordStrip(wordsTo(n));
+  hint1(n ? 'Нажми на карточку — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
 }
 
 function dayPanel(d) {
@@ -190,15 +197,19 @@ function startDay(d) {
 
 function dayDone(d) {
   clear(); DONE()[d] = true; save();
-  setBg('bathroom_empty');
-  collected().forEach(w => { if (A().days[d - 1].includes(w)) return; const [x, yb, h] = SLOT[w]; sp(pic(w), x, yb - h / 2, h); });
-  const pen = sp('ph_jump', 49, 77, 30, 'bob');
-  // найденная сегодня вещь прилетает на своё место
-  A().days[d - 1].forEach((w, k) => {
-    const [x, yb, h] = SLOT[w]; const i = sp(pic(w), 50, 55, h * 2.2, 'pop');
-    later(() => { say(w); fly(i, x, yb - h / 2, 1, 900).then(() => { i.style.height = h + '%'; sparkle(x, yb - h / 2, 12); sfx.ding(); }); }, 900 + k * 1200);
+  setBg(vanImg(d - 1));            // вчерашняя ванная…
+  const pen = sp('ph_jump', 50, 66, 30, 'bob');
+  const NWd = A().days[d - 1];
+  // …найденные сегодня вещи по очереди показываются крупно и встают в ванную — картинка сменяется на сегодняшнюю
+  NWd.forEach((w, k) => {
+    const i = sp(pic(w), 30 + (k + .5) * 40 / NWd.length, 27, 20, 'pop'); i.style.zIndex = 30; i.style.opacity = 0;
+    later(() => { i.style.opacity = 1; re(i, 'pop'); say(w); const t = el('div', 'tag', TXT(w)); t.style.left = i.style.left; t.style.top = '42%'; later(() => t.remove(), 1500); }, 500 + k * 1200);
   });
-  const last = A().days[d - 1].length * 1200 + 1800;
+  later(() => {
+    const f = el('div', 'sledflash'); requestAnimationFrame(() => f.classList.add('on'));
+    later(() => { setBg(vanImg(d)); scr.querySelectorAll('.sp.pop').forEach(e => e.remove()); f.classList.remove('on'); later(() => f.remove(), 500); sparkle(50, 45, 18); sfx.magic(); wordStrip(wordsTo(d)); }, 350);
+  }, 500 + NWd.length * 1200 + 300);
+  const last = NWd.length * 1200 + 2600;
   later(() => {
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
@@ -481,7 +492,7 @@ const HIDE = [[12, 47, 25], [44, 88, -15], [86, 72, 30], [58, 40, 0], [93, 47, -
 GAMES.hidden = (W, NW, done) => {
   setBg('bathroom_empty');
   hint1('Найди в ванной всё, что в списке');
-  const targets = shuffle(W).slice(0, 5), decoys = shuffle(HYG.filter(w => !W.includes(w))).slice(0, 3);
+  const targets = shuffle(W).slice(0, 5), decoys = shuffle(['fish', 'boot', 'icicle', 'snowball', 'cake']).slice(0, 3);   // приманки — не вещи из словаря: невыученное в игре не показываем (Анна, 14.12.2026)
   const all = shuffle([...targets, ...decoys]), spots = shuffle(HIDE);
   const fr = frame(5, done);
   const list = el('div', 'list');
