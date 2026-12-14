@@ -32,6 +32,19 @@ for _w in ['soap', 'towel', 'water', 'sponge', 'comb', 'shampoo', 'floss', 'mout
 EN.update({'shower_gel': 'shower gel', 'gummy_bears': 'gummy bears', 'p_welldone': 'Well done!',
            'p_yummy': 'Yummy!', 'p_notforteeth': 'No, no! Not for my teeth!'})
 
+# предложения игр 10–12 (14.12.2026): одним голосом с остальным, вместо голоса браузера
+import re as _re
+_W10 = ['toothbrush', 'toothpaste', 'cup', 'towel', 'floss', 'mouthwash', 'shampoo', 'tissues', 'hairbrush', 'shower gel']
+_PL = ['on the shelf', 'in the bathtub', 'in the sink', 'on the floor', 'in the cabinet', 'under the window']
+SENT = []
+for _w in _W10:
+    SENT += [f'Find the {_w} {_p}.' for _p in _PL]
+    SENT += [f"The {_w} {'are' if _w == 'tissues' else 'is'} {_p}." for _p in _PL]
+    SENT += [f'Take the {_w} and open the {_c} door.' for _c in ['blue', 'red', 'green', 'yellow']]
+skey = lambda t: 's_' + _re.sub(r'[^a-z]+', '_', t.lower()).strip('_')
+for _t in SENT:
+    EN[skey(_t)] = _t
+
 RU = {  # русский голос — подсказки тренажёра для детей, которые ещё не читают
     'r_welcome': 'Привет! Это Зубной замок Сплат Кидс. Нажми «Играть» — и полетели!',
     'r_menu': 'Выбирай игру!',

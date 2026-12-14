@@ -80,6 +80,10 @@ CSS = r"""
 .desc b{color:var(--blue-d)}
 .tf{position:absolute;left:50%;top:88%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*3);z-index:30}
 .shadow.click{pointer-events:auto}
+.dev{position:absolute;left:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:30;display:flex;gap:calc(var(--u)*.6);opacity:.85}
+.devrow{flex-wrap:wrap;justify-content:center;gap:calc(var(--u)*.6)!important;font-size:calc(var(--u)*1.1);color:#7a86a3}
+.devrow .tb{font-size:max(calc(var(--u)*1.05),10px);background:#f3f6fb}
+.gamepic span{max-width:calc(var(--u)*34);line-height:1.2}
 """
 
 BODY = """</style>
@@ -113,7 +117,7 @@ if '--bundle' in sys.argv:
                 img[n] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', d, f), 'rb').read()).decode()
     for f in os.listdir(os.path.join(ROOT, 'audio')):
         n = f[:-4]
-        if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth')):
+        if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth') or n.startswith('s_')):
             aud[n] = 'data:audio/mpeg;base64,' + base64.b64encode(open(os.path.join(ROOT, 'audio', f), 'rb').read()).decode()
     b = out.replace('/*IMG*/null/*IMG_END*/', json.dumps(img)).replace('/*AUD*/null/*AUD_END*/', json.dumps(aud))
     open(dest, 'w', encoding='utf-8').write(b)
