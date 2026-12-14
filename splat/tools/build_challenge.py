@@ -60,6 +60,8 @@ CSS = r"""
 .pane>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pit{position:absolute;transform:translate(-50%,-50%);width:auto;pointer-events:none}
 .zone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5}
+.pane.flat{border:none;box-shadow:none;border-radius:0;background:none;z-index:4}
+.zone.pulse{box-shadow:0 0 0 calc(var(--u)*.4) #ffd54a,0 0 calc(var(--u)*3) calc(var(--u)*1) #ffd54a;animation:hotglow 2s ease-out}
 .zone.ring{border:calc(var(--u)*.35) solid #e3262f;box-shadow:0 0 0 calc(var(--u)*.2) #fff;animation:pop .4s both}
 .pz{position:absolute;left:40%;top:52%;transform:translate(-50%,-50%);width:calc(var(--u)*34);height:calc(var(--u)*34);display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*.4);background:#fff;padding:calc(var(--u)*.4);border-radius:calc(var(--u)*1.4);box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .pz .tile{background-size:300% 300%;border-radius:calc(var(--u)*.5);cursor:pointer;transition:outline .1s}
@@ -69,6 +71,7 @@ CSS = r"""
 .list .li{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.2) calc(var(--u)*1);border-radius:calc(var(--u)*1);background:#eef7ff;display:flex;align-items:center}
 .list .li img{height:calc(var(--u)*5);width:calc(var(--u)*5);object-fit:contain}
 .list .li.got{background:#d7f7ef;text-decoration:line-through;opacity:.6}
+.foot{position:absolute;transform:translate(-50%,-50%) rotate(90deg);font-size:calc(var(--u)*3);z-index:14;animation:pop .4s both;opacity:.85}
 .hot{position:absolute;z-index:15;border-radius:calc(var(--u)*1.2);cursor:pointer}
 .hot.on{animation:hotglow 1.6s ease-out}
 @keyframes hotglow{0%{box-shadow:0 0 0 calc(var(--u)*.35) #ffd54a,0 0 calc(var(--u)*3) #ffd54a}100%{box-shadow:0 0 0 0 rgba(255,213,74,0),0 0 0 rgba(255,213,74,0)}}

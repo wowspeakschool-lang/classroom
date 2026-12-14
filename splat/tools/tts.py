@@ -41,6 +41,12 @@ for _w in _W10:
     SENT += [f'Find the {_w} {_p}.' for _p in _PL]
     SENT += [f"The {_w} {'are' if _w == 'tissues' else 'is'} {_p}." for _p in _PL]
     SENT += [f'Take the {_w} and open the {_c} door.' for _c in ['blue', 'red', 'green', 'yellow']]
+CLUE = {'toothbrush': 'You brush your teeth with it.', 'toothpaste': 'You put it on your toothbrush.', 'cup': 'You put water in it.',
+        'towel': 'It is soft and blue. You dry your face with it.', 'floss': 'It is a thin string. You clean between your teeth with it.',
+        'mouthwash': 'It is green. You rinse your mouth with it.', 'shampoo': 'You wash your hair with it.',
+        'tissues': 'They are soft and white. You blow your nose with them.', 'hairbrush': 'You brush your hair with it.',
+        'shower gel': 'It is pink. You wash in the shower with it.'}
+SENT += list(CLUE.values()) + ['Look! Footprints!', 'The thief is a snowman! He wanted to be clean too.']
 skey = lambda t: 's_' + _re.sub(r'[^a-z]+', '_', t.lower()).strip('_')
 for _t in SENT:
     EN[skey(_t)] = _t
