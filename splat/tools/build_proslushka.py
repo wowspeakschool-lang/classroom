@@ -21,10 +21,12 @@ out.append('<h2>Еда · «Дай только полезное» (4–6)</h2>'
 for w in ['apple', 'carrot', 'cheese', 'milk', 'broccoli', 'strawberry']: out.append(row(w, T.EN[w], 'полезное'))
 for w in ['lollipop', 'donut', 'chocolate', 'chips', 'cookie', 'gummy_bears']: out.append(row(w, T.EN[w], 'сладкое'))
 out.append('<h2>Похвала</h2>' + row('p_welldone', 'Well done!', '«Слепи снеговика», снеговик готов'))
-for title, pref, note in [('Найди по описанию (10–12, день 6)', 'Find the', ''), ('Правда или ложь (10–12, день 6)', 'The ', ''), ('Квест (10–12, день 7)', 'Take the', '')]:
-    out.append(f'<h2>{title}</h2>')
-    for t in T.SENT:
-        if t.startswith(pref): out.append(row(T.skey(t), t))
+out.append('<h2>Правда или ложь (10–12, день 6)</h2>')
+for t in T.SENT:
+    if t.startswith('The ') and not t.startswith('The thief'): out.append(row(T.skey(t), t))
+out.append('<h2>Следы воришки (10–12, день 7)</h2>')
+for w, t in T.CLUE.items(): out.append(row(T.skey(t), t, w))
+for t in ['Look! Footprints!', 'The thief is a snowman! He wanted to be clean too.']: out.append(row(T.skey(t), t))
 page = '''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Челлендж — все слова и фразы</title><style>
 body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:16px;background:#f4f8ff;color:#123}
