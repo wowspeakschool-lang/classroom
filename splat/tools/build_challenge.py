@@ -82,6 +82,7 @@ CSS = r"""
 .shadow.click{pointer-events:auto}
 .dev{position:absolute;left:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:30;display:flex;gap:calc(var(--u)*.6);opacity:.85}
 .devrow{flex-wrap:wrap;justify-content:center;gap:calc(var(--u)*.6)!important;font-size:calc(var(--u)*1.1);color:#7a86a3}
+.skip{position:absolute;right:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:40;opacity:.85}
 .devrow .tb{font-size:max(calc(var(--u)*1.05),10px);background:#f3f6fb}
 .gamepic span{max-width:calc(var(--u)*34);line-height:1.2}
 """
