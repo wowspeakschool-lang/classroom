@@ -110,22 +110,28 @@ function next(fn) { return () => { clear(); fn(); }; }
 /* ---------- карта «7 льдинок до замка», как на сайте (Анна, 14.12.2026): день открывается, когда пройден прошлый ---------- */
 const FLOES = [null, [12, 85, 15], [29, 80, 13.5], [44, 74, 12], [55, 67, 10.5], [63, 60, 9.4], [70, 53.5, 8.4], [76, 47, 7.4]];
 const ALL = /[?&]all\b/.test(location.search);
+// на сайте ребёнку не видны переключатели возраста, «Пропустить» и кнопки проверки; ?dev — включить их (15.12.2026)
+const SITE = typeof siteHome === 'function', DEV = !SITE || /[?&]dev\b/.test(location.search) || !!BIMG;
 const unlocked = d => d === 1 || ALL || ST.all || !!DONE()[d - 1];
 const gamesOf = d => A().games[d - 1].filter(g => !(g === 'letters' && MODE() === 'ear'));
 function home() {
   clear(); setBg('map_sea'); askEl = null;
   const t = el('div', 'top');
+  if (SITE) el('button', 'tb', '← Домой', t).onclick = siteHome;
+  if (SITE) el('div', 'pill', '7 дней здоровой улыбки', t);
+  if (DEV) {
   const sw = el('div', 'agesw', null, t);
   Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
   // переключатель режима 7–9: слева «читаю», справа «не читаю» — видно сразу, какой включён (Анна, 14.12.2026)
   if (ST.age === '7-9') { const rs = el('div', 'agesw', null, t); rs.title = 'Режим выбирает родитель';
     [[true, '📖 читаю'], [false, '👂 не читаю']].forEach(([v, txt]) => { el('button', ST.read === v ? 'on' : '', txt, rs).onclick = () => { ST.read = v; save(); home(); }; }); }
+  }
   el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
   el('button', 'tb', '🛁 Ванная пингвинёнка', t).onclick = bathroom;
   // для проверки прототипа: открыть все дни и начать заново
-  const dev = el('div', 'dev');
+  if (DEV) { const dev = el('div', 'dev');
   el('button', 'tb', ST.all ? '🔓 все дни открыты' : '🔒 дни по порядку', dev).onclick = () => { ST.all = !ST.all; save(); home(); };
-  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; save(); home(); };
+  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; save(); home(); }; }
   let cur = 0; for (let n = 1; n <= 7; n++) if (DONE()[n]) cur = n;
   let marked = false;
   for (let n = 1; n <= 7; n++) {
@@ -190,7 +196,7 @@ function startDay(d) {
   let cur = -1;
   const run = i => { cur = i; clear(); topBar(); if (i >= steps.length) return dayDone(d);
     const go = () => { if (cur === i) run(i + 1); };
-    steps[i](go); const k = el('button', 'tb skip', '⏭ Пропустить'); k.onclick = go; };
+    steps[i](go); if (DEV) { const k = el('button', 'tb skip', '⏭ Пропустить'); k.onclick = go; } };
   run(0);
 }
 
@@ -259,7 +265,7 @@ function tracker(n, today, onClose) {
     const br = el('div', 'row', null, card);
     if (n >= 7) {
       card.classList.add('full'); sfx.win(); confetti(); sparkle(50, 50, 24, '⭐');
-      el('button', 'btn pb blue', '🏆 Конкурс открыт!', br).onclick = () => toast('Здесь на сайте откроется страница конкурса');
+      el('button', 'btn pb blue', '🏆 Конкурс открыт!', br).onclick = () => (SITE ? contest() : toast('Здесь на сайте откроется страница конкурса'));
     }
     el('button', 'btn pb', today ? 'Дальше ▶' : 'Закрыть', br).onclick = close;
   }

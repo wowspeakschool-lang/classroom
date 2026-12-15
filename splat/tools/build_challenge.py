@@ -6,7 +6,8 @@
 import json, os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
-idx = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read().split('\n')
+# общая часть — из tools/site_base.html (прежний сайт): index.html теперь собирается этим же скриптом (--site)
+idx = open(os.path.join(ROOT, 'tools', 'site_base.html'), encoding='utf-8').read().split('\n')
 
 def find(prefix, start=0):
     for i in range(start, len(idx)):
@@ -108,6 +109,9 @@ CSS = r"""
 .tc.thud{animation:thud .3s ease-out}@keyframes thud{40%{transform:scale(.9)}}
 .trk.full{box-shadow:0 0 calc(var(--u)*4) #ffd54a,0 calc(var(--u)*1.4) calc(var(--u)*4) rgba(10,30,80,.4);border-color:#ffd54a}
 .trk .row{display:flex;justify-content:center;gap:calc(var(--u)*1.6);margin-top:calc(var(--u)*1.8)}.trk .pb{position:static;transform:none}
+.agerow{justify-content:center;gap:calc(var(--u)*1.6)}.agerow .pb{font-size:calc(var(--u)*3);min-width:calc(var(--u)*11)}
+.agextra p{margin:calc(var(--u)*1.6) 0 calc(var(--u)*.8)}.agextra .agesw{display:inline-flex}.agextra .agesw button{font-size:calc(var(--u)*1.8)}
+.lockc{filter:grayscale(.5) opacity(.85)}
 .trkbtn{position:absolute;right:2%;top:3%;z-index:12}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
@@ -157,15 +161,32 @@ BODY = """</style>
 
 src = open(os.path.join(os.path.dirname(__file__), 'challenge_src.js'), encoding='utf-8').read()
 src = src.replace('GAME_FILES', json.dumps(files))
-out = head + '\n' + CSS + BODY + '\n'.join(idx[sfx_a:sfx_b + 1]) + '\n' + '\n'.join(idx[con_a:con_b]) + '\n' + src + '</script>\n</body>\n</html>\n'
-open(os.path.join(ROOT, 'challenge.html'), 'w', encoding='utf-8').write(out)
+import sys
+SITE = '--site' in sys.argv
+if not SITE:
+    out = head + '\n' + CSS + BODY + '\n'.join(idx[sfx_a:sfx_b + 1]) + '\n' + '\n'.join(idx[con_a:con_b]) + '\n' + src + '</script>\n</body>\n</html>\n'
+    open(os.path.join(ROOT, 'challenge.html'), 'w', encoding='utf-8').write(out)
+else:
+    # сайт целиком (15.12.2026): стили и страницы прежнего сайта + игры челленджа по возрастам вместо «7 льдинок»
+    st_end = find('</style>')
+    sh_a, sh_b = find('async function share'), find('const starsHtml')
+    pg_a, pg_b = find('/* ---------- страницы для родителей: открываются'), find('/* картинки — заранее')
+    body_a, body_b = find('<body>'), find('<script>', find('<body>'))
+    pages = '\n'.join(idx[pg_a:pg_b]).replace("pageEl.innerHTML = ''; home(); }", "pageEl.innerHTML = ''; siteHome(); }").replace('loadWords();', 'load(W5);')
+    site_js = open(os.path.join(os.path.dirname(__file__), 'site_src.js'), encoding='utf-8').read()
+    assert src.rstrip().endswith('home();')
+    src = src.rstrip()[:-len('home();')] + 'siteStart();\n'
+    out = ('\n'.join(idx[:st_end]) + '\n' + CSS + '</style>\n</head>\n' + '\n'.join(idx[body_a:body_b + 1]) + '\n'
+           + '\n'.join(idx[sfx_a:sfx_b + 1]) + '\n' + '\n'.join(idx[con_a:con_b]) + '\n' + '\n'.join(idx[sh_a:sh_b]) + '\n'
+           + site_js + '\n' + pages + '\n' + src + '</script>\n</body>\n</html>\n')
+    open(os.path.join(ROOT, 'site_new.html'), 'w', encoding='utf-8').write(out)
 print('ok', len(out))
 
 # --bundle ПУТЬ: один файл со всеми картинками и звуками внутри — посмотреть без сайта
 import sys, re, base64
 if '--bundle' in sys.argv:
     dest = sys.argv[sys.argv.index('--bundle') + 1]
-    names = set(re.findall(r"['\"]([a-z0-9_]+)['\"]", src))
+    names = set(re.findall(r"['\"]([a-z0-9_]+)['\"]", out))
     img, aud = {}, {}
     for d in ('games', 'lesson', 'site'):
         for f in os.listdir(os.path.join(ROOT, 'media', d)):
