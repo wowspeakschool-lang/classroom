@@ -13,9 +13,11 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/hello', next: 'theft', render(n) {
     title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em');
+    put(n, 'hero/ph_stand', 20, 97, 40, 'sway');
+    put(n, 'obj/splat_logo', 9, 24, 14, '');
   } });
   // 1. Кража формулы
-  add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { title(n, 'The secret formula is gone!', 'left:50%;max-width:70%'); } });
+  add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { title(n, 'The secret toothpaste formula is gone!', 'left:50%;max-width:70%'); put(n, 'hero/p_sad', 80, 97, 36, ''); } });
   // 2. Детектив находит ключ — ключ улетает в строку улик
   add({ id: 'key', bg: 'bg/key_street', keysBar: true, onSkip: () => gotEv(['key']), next: 'diff', render(n) {
     title(n, 'A clue!', 'left:40%');
@@ -225,6 +227,7 @@ function build() {
   // 11. Финал
   add({ id: 'bye', bg: 'bg/bye', render(n) {
     title(n, 'Case closed! Well done, detective!', 'top:16%;left:25%;max-width:46%;font-size:3.2em');
+    put(n, 'hero/ph_jump', 24, 97, 38, 'sway');
     confetti();
   } });
 }

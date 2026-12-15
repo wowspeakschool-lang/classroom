@@ -10,8 +10,8 @@ OUT = os.path.join(REPO, 'lessons', 'mvu_79_splat'); os.makedirs(OUT + '/plans',
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_79_splat/'
 MEDIA = ST + 'media/mvu_79_splat/'
-VIDEO = {'pets': SITE + 'video/pets_20261203_v2.mp4', 'shrek': SITE + 'video/shrek_20261203_v2.mp4'}
-PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_plan_20261204c.docx', SITE + 'plans/mvu_79_plan_20261204c.pdf'
+VIDEO = {'pets': ST + 'lessons/mvu_79/video/pets_20261203_v2.mp4', 'shrek': ST + 'lessons/mvu_79/video/shrek_20261203_v2.mp4'}
+PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_splat_plan_20261215.docx', SITE + 'plans/mvu_79_splat_plan_20261215.pdf'
 
 # ── чек-лист Анны (Demo 7-9 Assessment chart): SM1 Unit 0 и девять модулей SM1–SM3 ──
 CHECKLIST = [
@@ -52,7 +52,7 @@ AUTO = {t for q in QUIZ for t in q[3]} | {'hasgot'}
 
 SCREEN_RU = {'hello': 'Привет', 'sign': 'Указатель: чтение', 'count': 'Карта: считаем домики', 'map': 'Карта',
              'library': 'Замок: библиотека', 'clue_house': 'Подсказка: домик', 'town': 'Город', 'tom': 'Город: где Том?',
-             'clue_tree': 'Подсказка: дерево', 'forest': 'Лес', 'quiz': 'Лес: квиз', 'clue_dragon': 'Подсказка: дракон',
+             'clue_tree': 'Подсказка: дерево', 'forest': 'Лес', 'quiz': 'Лес: квиз', 'clue_dragon': 'Подсказка: пингвинёнок',
              'wizard': 'Дом волшебника', 'pets': 'Мультфильм: Pets (слабым)', 'shrek': 'Мультфильм: Shrek (сильным, SM3)',
              'clue_fish': 'Подсказка: рыбка', 'river': 'Река: сокровище', 'bye': 'Финал'}
 P = lambda q, a='', *t: dict(q=q, a=a, topics=list(t))
@@ -63,7 +63,7 @@ PROMPTS = {
              P('Read! Where do we go — left or right? (Next — предложение)', 'Go left to the magic land! / Left!', 'read')],
     'count': [P('What is it? (на карте: a bird, a cat, a house)', 'It’s a house. / It’s a bird.'),
               P('What colour are the houses? (blue, yellow)', 'Blue. / Yellow.', 'colours'),
-              P('How many blue houses? How many yellow houses? (нажимайте на домики — появится число)', 'Four. / Six.', 'count')],
+              P('How many blue houses? How many houses are there in the village? (нажимайте на домики — появится число)', 'Five. / Five.', 'count')],
     'map': [P('Where do we go next? Look at the clue! (подсказка — карточка справа; ребёнок сам нажимает место, Next — туда)', 'To the town! / To the forest!')],
     'library': [P('Look, a bottle! Open the bottle! Read! Let’s match the words and the books! (Next — бутылка открывается, записка «Match!»)', '—'),
                 P('What is it? Read! (сначала прочитать все слова)', 'Dog, frog, bird…', 'read', 'toys'),
@@ -87,8 +87,8 @@ PROMPTS = {
     'quiz': [P('Read the answers! Which one is right? (A, B или C — ребёнок называет или нажимает)', 'Баллы ставит игра.', 'read'),
              P('Do you play football? What sport do you like?', 'Yes, I do. / I like swimming.', 'sport'),
              P('What can you see in your room? (sofa, bed, chair)', 'There is a bed.', 'furniture')],
-    'clue_dragon': [P('Look! A clue! What is it? Is it big or small?', 'A dragon! It’s small.')],
-    'wizard': [P('Is it a wild dragon? No! It’s a pet. Is it big or small? (нажмите на дракона — дышит огнём)', 'It’s small.'),
+    'clue_dragon': [P('Look! A clue! What is it? Is it big or small?', 'A penguin! It’s small.')],
+    'wizard': [P('Is it a wild penguin? No! It’s a pet. Is it big or small? (нажмите на пингвинёнка — чистит зубы)', 'It’s small.'),
                P('What can you see in the room? (armchair, rug, mirror, fireplace)', 'It’s an armchair.', 'furniture'),
                P('Which cartoon? «Pets» — слабым, «Shrek» — сильным (темы SM3).', '—')],
     'pets': [P('What colour is it? What is it? Is he happy or sad? Big or small? How many…?', 'It’s white. / It’s a dog. / He’s happy.', 'colours'),
@@ -104,9 +104,9 @@ PROMPTS = {
               P('(1:10–1:30) What did Shrek do? — после показа действий', 'He ate / ran / walked / fought.', 'pastreg', 'pastirr'),
               P('(1:30–конец) What’s the weather like in this scene?', 'It’s sunny.', 'weather')],
     'clue_fish': [P('The last clue! What is it?', 'A fish!')],
-    'river': [P('Look! The treasure! Open the chest! Are you happy? (Next — сундук открывается)', 'Yes, I am!'),
-              P('How many coins? Let’s count!', 'Seven!', 'count'),
-              P('Would you like a coin?', 'Yes, please!', 'wouldlike'),
+    'river': [P('Look! Penguin’s treasure! Open the box! Are you happy? (Next — коробка открывается)', 'Yes, I am!'),
+              P('How many toothpastes? Let’s count!', 'Seven!', 'count'),
+              P('Would you like a toothpaste?', 'Yes, please!', 'wouldlike'),
               P('Did you like the lesson? Give it stars! (ребёнок сам нажимает звёзды)', '—')],
     'bye': [P('Did you like it? (по-русски: что понравилось, что нет). Позовите родителя!', '—')],
 }
@@ -149,10 +149,10 @@ row('1. Привет', 'Поздоровайтесь, узнайте имя. С�
 row('Указатель', 'Проверяем чтение. Спросите, знает ли ребёнок английские буквы и умеет ли читать. ' + N + 'по очереди появляются буквы, слова и предложение. Прочитал одно слово из четырёх — базовых навыков чтения нет: ставьте 0 и дальше ведите урок в обучающем стиле (см. рамку вверху).',
     'Do you know English letters? Read! Read the words! Where do we go — left or right?', 'Ты знаешь английские буквы? Прочитай! Прочитай слова! Куда нам идти — налево или направо?', 'A, C, R, W. Cat, pine, tree, house. Go left to the magic land!')
 row('Карта: домики', 'Рассмотрите карту волшебной страны. Ребёнок считает домики — нажмите на домик, над ним появится число. ' + N + 'следующий домик.',
-    'Look! What is it? What colour is it? How many blue houses? How many yellow houses?', 'Что это? Какого цвета? Сколько синих домиков? А жёлтых?', 'It’s a house. Blue. Four. Six.')
+    'Look! What is it? What colour is it? How many blue houses? How many houses are there in the village? How many pink houses?', 'Что это? Какого цвета? Сколько синих домиков? Сколько домиков в деревне? А розовых?', 'It’s a house. Blue. Five. Five. Two.')
 part('🗺 КАРТА — порядок мест: замок → город → лес → дом волшебника → река')
 row('Карта', 'Подсветки нет. Справа карточка «A clue!» с подсказкой, полученной на прошлом месте (в начале её нет — идём в замок). Спросите, куда идти дальше: ребёнок сам догадывается по подсказке и нажимает место. Верное — карта приближается, неверное — место качается («Not here!»). Пройденные места — с галочкой, подсказки собираются в строку вверху слева. ' + N + 'в верное место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
-    'Where is the treasure? Let’s go! Look at the clue! Where do we go next?', '', 'To the castle! To the town!')
+    'Where is Penguin’s treasure? Let’s go! Look at the clue! Where do we go next?', '', 'To the castle! To the town!')
 part('🏰 1. ЗАМОК — подсказка: домик')
 row('Библиотека', 'На полу бутылка с запиской: ребёнок «открывает» её (нажатие), записка разворачивается — «Match!». Объясните задание: в двух шкафах стоят книги с картинками на обложках, на ковре лежат слова — каждое слово ставим названием на свою книгу. Сначала попросите прочитать все слова. Все десять слов лежат на ковре сразу: ребёнок нажимает слово, потом книгу. Задавайте вопросы по словам. Последнее слово — house — это подсказка. '
     + N + 'открыть бутылку, закрыть записку, потом следующая книга встаёт на место. «⏭ Skip» — сразу к подсказке.',
@@ -170,7 +170,7 @@ row('Где Том?', 'Сначала скажите сами: «Listen! Where i
     + N + 'послушать, ещё Next — показать Тома. «⏭ Skip» — сразу к подсказке.',
     'Listen! Where is Tom? What’s he wearing?', 'Послушай! Где Том? Во что он одет?', 'Here! He’s wearing a green hat and a red jacket.')
 row('Подсказка', N + 'на карту, дерево появится на карточке «A clue!».', 'Tom gives us a clue! What is it?', '', 'A tree!')
-part('🌳 3. ЛЕС — подсказка: дракон')
+part('🌳 3. ЛЕС — подсказка: пингвинёнок')
 row('Лес', 'Бутылка у большого дерева. Записка — «Answer!»: скажите, что в лесу темно, верные ответы освещают дорогу. ' + N + 'бутылка, записка, потом квиз.',
     'Where is the bottle? Open it! The forest is dark! Answer the questions and find the way!', '', 'Behind the tree. / Next to the tree.')
 row('Квиз на тропинке', 'Десять вопросов: картинка и три ответа A, B, C. Ребёнок сам читает варианты и выбирает — нажатием, через удалённое управление или называет букву. За верный ответ на тропинке загорается камень. Урок считает баллы сам: верно с первой попытки. В последнем вопросе на площадке — дракон, это подсказка. '
@@ -178,12 +178,12 @@ row('Квиз на тропинке', 'Десять вопросов: карти
     'Read the answers! Which one is right? Do you play football? What sport do you like? What can you see in your room?',
     'Прочитай ответы! Какой правильный? Ты играешь в футбол? Какой спорт любишь? Что есть у тебя в комнате?',
     'Nineteen cakes. I play football on Mondays. … It’s a playground.')
-row('Подсказка', N + 'на карту, дракон появится на карточке «A clue!».', 'Look! A clue! What is it? Is it big or small?', 'Подсказка! Что это? Большой или маленький?', 'A dragon! It’s small.')
+row('Подсказка', N + 'на карту, пингвинёнок появится на карточке «A clue!».', 'Look! A clue! What is it? Is it big or small?', 'Подсказка! Что это? Большой или маленький?', 'A penguin! It’s small.')
 part('🧙 4. ДОМ ВОЛШЕБНИКА — подсказка: рыбка')
-row('Дом волшебника', 'Это не дикий, а домашний дракончик волшебника. Нажмите на него — дышит огнём. В волшебном зеркале два мультфильма — выберите один. ' + N + 'дракончик дышит огнём, потом «Pets».',
-    'Is it a wild dragon? No! It’s a pet! Is it big or small? What can you see in the room? Let’s see what pets do when their owners go out!',
-    'Это дикий дракон? Нет, домашний! Большой или маленький? Что есть в комнате? Посмотрим, что делают питомцы, когда хозяев нет дома!',
-    'It’s small. It’s an armchair.')
+row('Дом волшебника', 'Это не дикий, а домашний пингвинёнок волшебника. Нажмите на него — чистит зубы пастой Splat. В волшебном зеркале два мультфильма — выберите один. ' + N + 'дракончик дышит огнём, потом «Pets».',
+    'Is it a wild penguin? No! It’s a pet! Is it big or small? What is he doing? He’s brushing his teeth! What can you see in the room? Let’s see what pets do when their owners go out!',
+    'Это дикий пингвин? Нет, домашний! Что он делает? Чистит зубы! Большой или маленький? Что есть в комнате? Посмотрим, что делают питомцы, когда хозяев нет дома!',
+    'It’s small. He’s brushing his teeth. It’s an armchair.')
 row('Мультфильм: Pets', 'Вариант для слабых. Останавливайте видео и задавайте только те вопросы, на которые ребёнок может ответить. Смотреть до конца не нужно — главное, чтобы появилась рыбка (около 0:42): это подсказка. ' + N + 'к подсказке.',
     'What colour is it? What is it? Is he happy or sad? Big or small? How many…? Has she got a …? Have you got a …? Do you like cats? Do you like spiders?',
     'Какого цвета? Что это? Он весёлый или грустный? Большой или маленький? Сколько? У неё есть…? А у тебя? Ты любишь кошек? А пауков?',
@@ -193,16 +193,16 @@ row('Мультфильм: Shrek', 'Вариант для сильных — п�
     'Что Шрек делает утром? Что ты должен делать утром? Как часто чистишь зубы? Шрек был в лесу? Кто смешнее? Кто самый высокий? Что собирается сделать дракон? Что делал Шрек? Какая погода?',
     'He has a shower. I have to get up. Twice a day. Yes, he was. Donkey is funnier. It’s going to fly. He ran. It’s sunny.')
 row('Подсказка', N + 'на карту, рыбка появится на карточке «A clue!».', 'The last clue! What is it?', 'Последняя подсказка! Что это?', 'A fish!')
-part('🌊 5. РЕКА — сокровище')
-row('Сокровище', 'На дне реки сундук. Нажмите — откроется, монеты высыпятся на песок; считайте вместе (нажатие на монету — число). Потом ребёнок сам ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. ' + N + 'открыть сундук, следующая монета, звёзды.',
-    'Look! The treasure! Are you happy? How many coins? Let’s count! Would you like a coin? Did you like the lesson? Give it stars!',
-    'Смотри, сокровище! Ты рад? Сколько монет? Считаем! Хочешь монетку? Тебе понравился урок? Поставь звёзды!', 'Yes, I am! Seven! Yes, please!')
+part('🌊 5. ПОДО ЛЬДОМ — сокровище: годовой запас Splat Kids')
+row('Сокровище', 'На дне подарочная коробка — сокровище пингвинёнка, годовой запас Splat Kids. Нажмите — откроется, тюбики пасты высыпятся на песок; считайте вместе (нажатие на тюбик — число). Потом ребёнок сам ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. ' + N + 'открыть сундук, следующая монета, звёзды.',
+    'Look! Penguin’s treasure! A year of Splat Kids! Are you happy? How many toothpastes? Let’s count! Would you like a toothpaste? Did you like the lesson? Give it stars!',
+    'Смотри, сокровище пингвинёнка — паста Splat Kids на целый год! Ты рад? Сколько тюбиков? Считаем! Хочешь тюбик? Тебе понравился урок? Поставь звёзды!', 'Yes, I am! Seven! Yes, please!')
 row('🎉 Финал', 'Спросите по-русски, что понравилось и что нет. Обязательно позовите родителя — родитель может подключиться к Zoom, если его нет дома. Отчёт — внизу окна ✅. Дальше — продающая часть.',
-    'Well done! You found the treasure! Bye-bye!', 'Молодец! Ты нашёл сокровище! Пока!', '—')
+    'Well done! You found Penguin’s treasure! Brush your teeth every day! Bye-bye!', 'Молодец! Ты нашёл сокровище пингвинёнка! Чисти зубы каждый день! Пока!', '—')
 if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
 MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
-    ('Как идёт урок', 'Ищем сокровище в волшебной стране. Места строго по порядку: замок → город → лес → дом волшебника → река. На карте ничего не светится: справа карточка «A clue!» с последней подсказкой (домик, дерево, дракон, рыбка), и ребёнок сам догадывается, куда идти дальше. В каждом месте бутылка с запиской — одно-два слова («Match!», «Find Tom!», «Answer!»); само задание объясняете вы. На экране только названия мест и заданий — все вопросы и реплики в этом плане и в рамке «Сейчас на экране» окна ✅.'),
+    ('Как идёт урок', 'Ищем сокровище пингвинёнка — годовой запас пасты и щёток Splat Kids — в зимней волшебной стране. Пингвинёнок с щёткой и пастой встречает на первом экране и провожает на последнем. Места строго по порядку: замок → город → лес → дом волшебника → река. На карте ничего не светится: справа карточка «A clue!» с последней подсказкой (домик, дерево, дракон, рыбка), и ребёнок сам догадывается, куда идти дальше. В каждом месте бутылка с запиской — одно-два слова («Match!», «Find Tom!», «Answer!»); само задание объясняете вы. На экране только названия мест и заданий — все вопросы и реплики в этом плане и в рамке «Сейчас на экране» окна ✅.'),
     ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: открывает бутылку, ставит слово на книгу, показывает верный ответ в квизе. Можно нажимать и на сами предметы — тогда Next пропустит сделанное. В плане у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Маленькая кнопка «⏭ Skip» внизу слева есть там, где подсказка выдаётся только после задания: библиотека, «Где Том?», квиз в лесу. Если ребёнку трудно, нажмите её — подсказка выдастся сразу, урок пойдёт дальше.'),
     ('Если ребёнок не читает', 'Чтение проверяем на указателе, на книгах в библиотеке и в квизе. Если ребёнок не читает, все остальные задания всё равно проходим, но в обучающем стиле: вы сами читаете и задаёте вопросы, помогаете. Если ребёнок не с нуля (минимум Super Minds 1, Unit 4), но не читает — отчёт сам добавит: перед основной программой Reading Course Module 1.'),
@@ -246,12 +246,12 @@ plan_html = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>
              'body{font-family:Arial,sans-serif;color:#2a1a3a;font-size:11pt}table{border-collapse:collapse;width:100%}'
              'th,td{border:1px solid #bfb3d6;padding:4px 6px;vertical-align:top}th{background:#7b4bd6;color:#fff}' + PLAN_STYLE + '</style></head><body>'
              + re.sub(r'<p class="dl">.*?</p>', '', PLAN_INNER) + '</body></html>')
-open(os.path.join(OUT, 'plans', 'mvu_79_plan.html'), 'w').write(plan_html)
+open(os.path.join(OUT, 'plans', 'mvu_79_splat_plan_20261215.html'), 'w').write(plan_html)
 if '--docs' in sys.argv:
     d = os.path.join(OUT, 'plans')
-    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_79_plan.html')], check=True, capture_output=True)
+    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_79_splat_plan_20261215.html')], check=True, capture_output=True)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{d}/mvu_79_plan.html');await p.pdf({{path:'{d}/mvu_79_plan.pdf',format:'A4',landscape:true,printBackground:true,"
+          f"await p.goto('file://{d}/mvu_79_splat_plan_20261215.html');await p.pdf({{path:'{d}/mvu_79_splat_plan_20261215.pdf',format:'A4',landscape:true,printBackground:true,"
           "margin:{top:'10mm',bottom:'10mm',left:'10mm',right:'10mm'}});await b.close();})();")
     subprocess.run(['node', '-e', js], check=True)
     print(sorted(os.listdir(d)))

@@ -1,4 +1,4 @@
-"""Сборка вводного урока 4–6 (Wow Dragon) → lessons/mvu_46_splat/index.html + план в lessons/mvu_46_splat/plans/.
+"""Сборка вводного урока 4–6 (Wow Dragon & Penguin, версия Splat Kids) → lessons/mvu_46_splat/index.html + план в lessons/mvu_46_splat/plans/.
 python3 builds/mvu_46_splat/build.py            — урок и html плана
 python3 builds/mvu_46_splat/build.py --docs     — ещё Word (LibreOffice) и PDF (Playwright)
 """
@@ -33,7 +33,7 @@ SCREEN_RU = {'hello': 'Привет', 'dragon': 'Дракоша', 'map': 'Кар
              'missing': 'Дом: что пропало?', 'key_red': 'Красный ключ', 'forest': 'Лес', 'bushes': 'Лес: кто в кустах?',
              'riddle': 'Лес: загадка и дерево', 'key_blue': 'Голубой ключ', 'park': 'Парк', 'says': 'Парк: Дракоша говорит',
              'feed': 'Парк: покорми бабушку', 'key_green': 'Зелёный ключ', 'launch': 'Космос: отсчёт', 'space': 'Космос: планеты',
-             'key_yellow': 'Жёлтый ключ', 'jungle': 'Джунгли: сундук', 'bye': 'Финал'}
+             'key_yellow': 'Жёлтый ключ', 'jungle': 'Льдина: подарок', 'bye': 'Финал'}
 P = lambda q, a='', *t: dict(q=q, a=a, topics=list(t))
 PROMPTS = {
     'hello': [P('Hi! What’s your name? How are you?', 'I’m Masha. / I’m fine.')],
@@ -72,11 +72,11 @@ PROMPTS = {
               P('Where do you go on holiday? How do you travel?', 'By plane. / By car.', 'travel')],
     'key_yellow': [P('Hooray! We have all the keys! Where did we find them?', 'In the house, in the park, in the forest, in space.')],
     'jungle': [P('Which key? What colour is it? (ребёнок называет цвет — нажмите на этот ключ)', 'The red key!'),
-               P('What is it?', 'It’s a book!')],
+               P('What is it?', 'A toothbrush and toothpaste!')],
     'bye': [P('Did you like it? What did you like? (по-русски: что понравилось, что нет, чего не хватило)', '—')],
 }
 NOTE = {'feed': 'Еду урок считает сам: верно с первого раза — балл, иначе — нет. Кнопка 🔊 повторяет фразу.',
-        'map': 'Порядок: дом → парк → лес → космос → джунгли. Светится следующее место, пройденные — с галочкой. Next ведёт туда сам.',
+        'map': 'Порядок: дом → парк → лес → космос → льдина. Светится следующее место, пройденные — с галочкой. Next ведёт туда сам.',
         'space': 'Слабым: посчитать звёзды или планеты и нажать «⏭ Skip» — ключ выдастся сразу.',
         'jungle': 'Если ключей меньше четырёх, сундук не откроется — вернитесь на карту.'}
 ALL = {t for _, ts in CHECKLIST for t, _ in ts}
@@ -115,9 +115,9 @@ row('1. Привет', 'Представьтесь, спросите имя. С�
 row('2. Дракоша', 'Познакомьте с Дракошей, не забывайте TPR: показывайте «happy» и «sad» лицом. ' + N + 'Дракоша грустит → карта открывается, идём на карту.',
     'Look! This is Wow Dragon. Is he happy or sad? Are you happy?', 'Это Волшебный Дракоша. Он весёлый или грустный? А ты?', 'He’s happy. I’m happy.')
 row('3. История', 'Расскажите историю. Для сильных — спросите, что у Дракоши в руках.',
-    'Dragons guard treasure. Repeat: treasure! Dragon found an old treasure map. Let’s find four keys and open the treasure chest!',
-    'Драконы охраняют сокровища. Повтори: treasure! Дракоша нашёл старую карту сокровищ. Найдём четыре ключа и откроем сундук!', 'It’s a map. Treasure!')
-part('🗺 КАРТА — порядок мест: дом → парк → лес → космос → джунгли')
+    'Look! This is Penguin. He has a present for Dragon! Is Penguin happy or sad? He’s sad. He lost four keys. Let’s find four keys and open the present!',
+    'Смотри, это пингвинёнок. Он принёс Дракоше подарок! Он весёлый или грустный? Грустный: он потерял четыре ключа. Найдём четыре ключа и откроем сундук!', 'It’s a map. Treasure!')
+part('🗺 КАРТА — порядок мест: дом → парк → лес → космос → льдина')
 row('Карта', 'Дракоша стоит в углу карты. Следующее место светится — туда и идём. Пройденные места отмечены галочкой и ключом. ' + N + 'Дракоша идёт в светящееся место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
     'Look! What is it? Is it a house or a park? Where do you live? Let’s go!', 'Что это? Дом или парк? А ты где живёшь? Пойдём!', 'It’s a house. / It’s a park.')
 part('🏠 1. ДОМ — красный ключ')
@@ -162,15 +162,15 @@ row('Планеты', 'Слабым — посчитать звёзды или �
     'Что это? Сколько звёзд? Считаем! Тут жарко или холодно? Что это? Куда ты ездишь отдыхать? На чём?', 'It’s a planet. Seven stars! It’s cold. It’s a postcard. By plane.')
 row('Все ключи', 'Вспомните, где нашли каждый ключ. ' + N + 'ключ в связку; ещё Next — на карту.', 'Hooray! We have all the keys! Where did we find them?', 'Ура! Все ключи у нас! Где мы их нашли?', 'In the house, in the park…')
 part('🌴 5. ДЖУНГЛИ — сундук')
-row('Сундук', 'Ребёнок называет цвет — ключ этого цвета входит в свою скважину, и скважина загорается золотом. Когда горят все четыре, сундук открывается: Дракоша радуется, из сундука вылетает волшебная книга и прилетает ему в руки. ' + N + 'следующий ключ в скважину; потом — финал.',
-    'Look! A treasure chest! What’s in it? Gold? Which key? What colour? What is it?',
-    'Смотри, сундук с сокровищами! Что там? Золото? Какой ключ? Какого цвета? Что это?', 'The red key! It’s a book!')
-row('🎉 Финал', 'Это книга английского — наше сокровище, с Дракошей будем учиться дальше. Спросите по-русски, что понравилось и что нет, чего не хватило. Обязательно позовите родителя. Отчёт — в окне ✅ внизу.',
-    'Well done! It’s a magic English book! Did you like it? Bye-bye!', 'Молодец! Это волшебная книга английского! Тебе понравилось? Пока!', '—')
+row('Сундук', 'Подарок пингвинёнка — сундук с бантом. Ребёнок называет цвет — ключ этого цвета входит в свою скважину, и скважина загорается золотом. Когда горят все четыре, сундук открывается: Дракоша и пингвинёнок радуются, из сундука поднимаются щётка и паста Splat Kids — набор для улыбки. ' + N + 'следующий ключ в скважину; потом — финал.',
+    'Look! Penguin’s present! What’s in it? A toy? Which key? What colour? What is it?',
+    'Смотри, подарок пингвинёнка! Что там? Игрушка? Какой ключ? Какого цвета? Что это?', 'The red key! A toothbrush and toothpaste!')
+row('🎉 Финал', 'В подарке — щётка и паста: Дракоша и пингвинёнок будут чистить зубы, а с нами — учить английский дальше. Спросите по-русски, что понравилось и что нет, чего не хватило. Обязательно позовите родителя. Отчёт — в окне ✅ внизу.',
+    'Well done! Brush your teeth every day! Did you like it? Bye-bye!', 'Молодец! Чисти зубы каждый день! Тебе понравилось? Пока!', '—')
 if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
 MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
-    ('Как идёт урок', 'Дракоша нашёл карту сокровищ. Идём по местам строго по порядку: дом → парк → лес → космос → джунгли. На карте светится то место, куда идти сейчас. В каждом месте ребёнок отвечает на вопросы и играет, а в конце получает ключ. Ключи собираются в связку вверху слева, четыре ключа открывают сундук в джунглях.'),
+    ('Как идёт урок', 'Пингвинёнок Splat Kids принёс Дракоше подарок — сундук, но потерял четыре ключа. Пингвинёнок со щёткой и пастой встречает на первом экране и радуется у каждого ключа. Идём по местам строго по порядку: дом → парк → лес → космос → льдина. На карте светится то место, куда идти сейчас. В каждом месте ребёнок отвечает на вопросы и играет, а в конце получает ключ. Ключи собираются в связку вверху слева, четыре ключа открывают подарок на льдине.'),
     ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: Дракоша грустит, предмет летит в рюкзак, мишка перепрыгивает, ключ улетает в связку, открывается планета. Так ничего не пропустится. Можно и нажимать на сами предметы — тогда Next пропустит уже сделанное и сразу пойдёт дальше. В плане ниже у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Маленькая кнопка «⏭ Skip» внизу слева есть там, где ключ выдаётся только после задания: бабушка в парке, загадка в лесу, отсчёт и планеты в космосе. Если ребёнку трудно, нажмите её — ключ выдастся сразу, урок пойдёт дальше.'),
     ('Слабый ученик', 'Если ребёнок совсем ничего не знает, не мучаем: проходим ту же историю в обучающем формате — вместо вопросов цвета, числа, названия мест. Переключиться можно в любой момент. Сокровище находим всегда; в космосе слабые считают звёзды или планеты, дальше — «⏭ Skip».'),
@@ -181,7 +181,7 @@ MUST = [
 ]
 PLAN_INNER = (
     '<h1 style="color:#4f2a9a;margin:4px 0 10px">🐉 План урока: Wow Dragon — Treasure Quest (вводный урок 4–6)</h1>'
-    f'<p class="dl"><a href="{SITE}mvu_46_plan_20261202.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_plan_20261202.pdf" download>⬇ Скачать план (PDF)</a></p>'
+    f'<p class="dl"><a href="{SITE}mvu_46_splat_plan_20261215.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_splat_plan_20261215.pdf" download>⬇ Скачать план (PDF)</a></p>'
     '<div class="must"><h2>❗ Как работать с уроком — прочитайте обязательно</h2>' + ''.join(f'<p><b>{h}.</b> {x}</p>' for h, x in MUST) + '</div>'
     '<table class="plan"><tr><th>Шаг</th><th>Что делать</th><th>Teacher’s language</th><th>Ожидаемые ответы</th></tr>' + ''.join(rows) + '</table>'
 )
@@ -213,12 +213,12 @@ plan_html = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>
              'body{font-family:Arial,sans-serif;color:#2a1a3a;font-size:11pt}table{border-collapse:collapse;width:100%}'
              'th,td{border:1px solid #bfb3d6;padding:4px 6px;vertical-align:top}th{background:#7b4bd6;color:#fff}' + PLAN_STYLE + '</style></head><body>'
              + re.sub(r'<p class="dl">.*?</p>', '', PLAN_INNER) + '</body></html>')
-open(os.path.join(OUT, 'plans', 'mvu_46_plan.html'), 'w').write(plan_html)
+open(os.path.join(OUT, 'plans', 'mvu_46_splat_plan_20261215.html'), 'w').write(plan_html)
 if '--docs' in sys.argv:
     d = os.path.join(OUT, 'plans')
-    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_plan.html')], check=True, capture_output=True)
+    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_splat_plan_20261215.html')], check=True, capture_output=True)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{d}/mvu_46_plan.html');await p.pdf({{path:'{d}/mvu_46_plan.pdf',format:'A4',landscape:true,printBackground:true,"
+          f"await p.goto('file://{d}/mvu_46_splat_plan_20261215.html');await p.pdf({{path:'{d}/mvu_46_splat_plan_20261215.pdf',format:'A4',landscape:true,printBackground:true,"
           "margin:{top:'10mm',bottom:'10mm',left:'10mm',right:'10mm'}});await b.close();})();")
     subprocess.run(['node', '-e', js], check=True)
     print(sorted(os.listdir(d)))

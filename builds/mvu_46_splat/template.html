@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wow Dragon — Treasure Quest</title>
+<title>Wow Dragon & Penguin — Splat Kids</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
 <style>
@@ -216,12 +216,15 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/map', next: 'dragon', render(n) {
     n.append(el('div', { cls: 'dim' }));
-    title(n, 'Wow Dragon · Treasure Quest', 'font-size:1.8em');
-    put(n, 'hero/dragon_wave2', 82, 95, 46, 'sway');
+    title(n, 'Wow Dragon & Penguin', 'font-size:1.8em');
+    put(n, 'hero/dragon_wave2', 84, 95, 44, 'sway');
+    put(n, 'hero/ph_stand', 63, 95, 34, 'sway');
+    put(n, 'obj/splat_logo', 9, 24, 14, '');
   } });
   // 1. Дракоша: happy / sad, свиток-карта
-  add({ id: 'dragon', bg: 'bg/forest', next: 'map', render(n) {
+  add({ id: 'dragon', bg: 'bg/meadow', next: 'map', render(n) {
     title(n, 'Hello, Dragon!');
+    put(n, 'hero/p_sad', 16, 95, 30, '');   // Splat: пингвинёнок принёс подарок и потерял ключи
     let sad = false;
     let taps = 0, mapT = false;
     const d = put(n, 'hero/dragon_wave1', 38, 95, 46, 'glow', () => { if (sad) return; taps++; sad = true; d.classList.remove('glow'); swap(d, 'hero/dragon_sad'); SND.pop(); });
@@ -316,7 +319,8 @@ function build() {
   // Next на экране ключа забирает ключ сам, даже если на него не нажали — иначе сундук потом не откроется
 const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next: () => { if (!S.keys[c]) { S.keys[c] = true; save(); SND.key(); } return 'map'; }, render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, "It's a key! What colour is it?");
-    const d = put(n, jump, 32, 95, 46, 'bounce');
+    const d = put(n, jump, 30, 95, 46, 'bounce');
+    put(n, 'hero/ph_jump', 12, 95, 30, 'bounce');
     const k = put(n, 'obj/key_' + c, 66, 70, 26, 'glow bounce', () => {
       if (S.keys[c]) return; S.keys[c] = true; save(); SND.key(); confetti();
       flyTo(k, $('#keys').children[KEYS.indexOf(c)].getBoundingClientRect(), renderKeys);
@@ -473,11 +477,12 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
   keyScreen('yellow', 'bg/space', 'hero/dragon_jumpkey');
 
   // 7. Джунгли: К ключи по цвету
-  add({ id: 'jungle', bg: 'bg/jungle', keysBar: true, mapBtn: true, skip: 'bye', next: null, render(n) {
+  add({ id: 'jungle', bg: 'bg/finale', keysBar: true, mapBtn: true, skip: 'bye', next: null, render(n) {
     const all = KEYS.every(c => S.keys[c]);
     title(n, all ? 'Open the chest! Which key?' : 'We need four keys!');
     const chest = put(n, 'obj/chest_closed', 50, 90, 50, '');
-    const dr = put(n, 'hero/dragon_think', 22, 98, 46, 'flip');   // рост как на всех экранах, смотрит на сундук (замечания Анны 02.12)
+    const dr = put(n, 'hero/dragon_think', 24, 98, 46, 'flip');
+    const pg = put(n, 'hero/ph_stand', 8, 97, 30, '');   // рост как на всех экранах, смотрит на сундук (замечания Анны 02.12)
     if (!all) { const b = el('button', { cls: 'btn pur', style: 'position:absolute;left:50%;top:90%;transform:translateX(-50%);z-index:31' }, '🗺 Back to the map'); b.onclick = () => show('map'); n.append(b); return; }
     // скважины на сундуке: доли ширины картинки (по листу 9)
     const HOLE = { red: .25, blue: .414, green: .582, yellow: .751 }, HOLE_Y = .71;   // центры скважин в chest_closed (после выравнивания кадров)
@@ -507,22 +512,22 @@ const keyScreen = (c, bg, jump) => add({ id: 'key_' + c, bg, keysBar: true, next
       SND.key(); await wait(300);
       LIT.forEach(l => l.classList.add('off')); setTimeout(() => LIT.forEach(l => l.remove()), 700);
       swap(chest, 'obj/chest_open'); confetti();
-      swap(dr, 'hero/dragon_clap'); dr.classList.add('bounce');   // радуется, книги в руках ещё нет
-      const book = put(n, 'obj/book', 50, 66, 4, ''); book.style.zIndex = 6; book.style.transition = 'height 1.2s ease-out, top 1.2s ease-out';
-      requestAnimationFrame(() => requestAnimationFrame(() => { book.style.height = '28%'; book.style.top = '50%'; }));
-      $('.title').textContent = "What is it? It's a magic book!";
-      await wait(1900);   // книга повисела над сундуком — летит к Дракоше в руки
-      book.style.transition = 'left 1.1s ease-in-out, top 1.1s ease-in-out, height 1.1s ease-in-out, opacity .3s ease 1s';
-      book.style.left = '22%'; book.style.top = '80%'; book.style.height = '12%'; book.style.opacity = 0;
-      await wait(1050); swap(dr, 'hero/dragon_book'); SND.ok(); setTimeout(() => book.remove(), 400);
+      swap(dr, 'hero/dragon_clap'); dr.classList.add('bounce'); swap(pg, 'hero/ph_jump'); pg.classList.add('bounce');
+      // Splat: в подарке — набор для улыбки: щётка и паста
+      const gift = [put(n, 'obj/brush_paste', 44, 66, 4, ''), put(n, 'obj/tube', 57, 66, 4, '')];
+      gift.forEach(g => { g.style.zIndex = 6; g.style.transition = 'height 1.2s ease-out, top 1.2s ease-out'; });
+      requestAnimationFrame(() => requestAnimationFrame(() => { gift[0].style.height = '22%'; gift[0].style.top = '48%'; gift[1].style.height = '30%'; gift[1].style.top = '46%'; }));
+      $('.title').textContent = "What is it? A toothbrush and toothpaste!";
+      SND.ok();
       $('#nextBtn').style.display = ''; SCREENS[cur].next = 'bye';
     }
   } });
   // 8. Финал
-  add({ id: 'bye', bg: 'bg/jungle', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Well done! Bye-bye!');
-    put(n, 'hero/dragon_wave2', 40, 95, 46, 'sway');
-    put(n, 'obj/book', 66, 80, 34, 'glow');
+  add({ id: 'bye', bg: 'bg/finale', render(n) {
+    n.append(el('div', { cls: 'dim' })); title(n, 'Well done! Brush your teeth! Bye-bye!');
+    put(n, 'hero/dragon_wave2', 36, 95, 46, 'sway');
+    put(n, 'hero/ph_brush', 64, 95, 40, 'sway');
+    put(n, 'obj/splat_logo', 9, 24, 14, '');
     confetti();
   } });
 }

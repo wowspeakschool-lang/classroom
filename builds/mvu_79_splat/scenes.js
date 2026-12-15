@@ -33,6 +33,8 @@ function build() {
   add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
     n.append(el('div', { cls: 'dim' }));
     title(n, 'Treasure Hunt', 'top:36%;font-size:3.6em');
+    put(n, 'hero/ph_stand', 80, 96, 46, 'sway');
+    put(n, 'obj/splat_logo', 10, 24, 15, '');
   } });
   // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному
   add({ id: 'sign', bg: 'bg/sign', next: 'count', render(n) {
@@ -48,7 +50,7 @@ function build() {
     sc.onclick = more; SCREENS[cur].step = more;
   } });
   // 2. Карта: считаем домики
-  const BLUE = [[31.5, 34], [33.8, 30.5], [37.3, 30.5], [39.5, 34.5]], YEL = [[64.8, 49], [67.7, 46.5], [70.2, 48], [73.2, 45.5], [75.5, 49.5], [72, 52.5]];
+  const BLUE = [[31, 28.5], [33.8, 27.5], [37.3, 29], [31.5, 33.5], [39, 34]], YEL = [[62.5, 50], [65.5, 47.5], [70.5, 45.5], [69.5, 53], [75.5, 49]];   // Splat-карта: 5 синих домиков и 5 домиков в деревне
   add({ id: 'count', bg: 'bg/map', next: 'map', render(n) {
     title(n, 'How many houses?');
     const mk = (arr, cls) => { let c = 0; return arr.map(([x, y]) => { const b = el('button', { cls: 'cnt ' + cls, style: `left:${x}%;top:${y}%` }); b.onclick = () => { if (b.dataset.n) return; b.dataset.n = ++c; b.textContent = c; b.classList.add('on'); SND.pop(); }; n.append(b); return b; }); };
@@ -56,10 +58,10 @@ function build() {
     steps(bs.map(b => () => b.dataset.n ? false : b.onclick()));
   } });
   // 3. Карта: места по порядку; подсветки нет — подсказка с прошлого места показана карточкой сбоку, ребёнок сам выбирает место
-  const PL = { castle: [17, 55, 10], town: [35.8, 32, 9], forest: [24, 81, 12], wizard: [76, 24, 9], river: [57, 87, 10] };
+  const PL = { castle: [18, 50, 10], town: [35.8, 32, 9], forest: [24, 81, 12], wizard: [76, 24, 9], river: [57, 87, 10] };
   const ORDER = ['castle', 'town', 'forest', 'wizard', 'river'];
   const GO = { castle: 'library', town: 'town', forest: 'forest', wizard: 'wizard', river: 'river' };
-  const CLUE = { town: 'obj/clue_house_v2', forest: 'obj/clue_tree_v2', wizard: 'obj/dragon_sit', river: 'obj/clue_fish' };
+  const CLUE = { town: 'obj/clue_house_v2', forest: 'obj/clue_tree_v2', wizard: 'obj/peng', river: 'obj/clue_fish' };
   const NEXTP = () => ORDER.find(p => !S.done[p]) || 'river';
   add({ id: 'map', bg: 'bg/map', keysBar: true, render(n) {
     let busy = false;
@@ -188,14 +190,14 @@ function build() {
     S.quizAt = 0; render();
     SCREENS[cur].step = () => { if (done) return false; if (busy) return true; const bs = card.querySelectorAll('.opt'); const b = bs[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
   } });
-  clueScreen('clue_dragon', 'bg/forest', 'obj/dragon_sit', 'forest', 50);
+  clueScreen('clue_dragon', 'bg/forest', 'obj/peng', 'forest', 50);
 
   // 7. Дом волшебника: дракончик дышит огнём, мультфильм в зеркале
   const MIRROR = 'left:35.8%;top:18.9%;width:38.2%;height:38.7%';
   add({ id: 'wizard', bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'pets', render(n) {
     title(n, 'The wizard’s house');
-    let fire = false, tapped = false;
-    const d = put(n, 'obj/dragon_sit', 52, 97, 38, 'glow', () => { tapped = true; fire = !fire; swap(d, fire ? 'obj/dragon_fire' : 'obj/dragon_sit'); fire ? SND.whoosh() : SND.pop(); d.classList.remove('glow'); });
+    let fire = false, tapped = false;   // Splat: пингвинёнок по нажатию чистит зубы
+    const d = put(n, 'obj/peng', 52, 97, 38, 'glow', () => { tapped = true; fire = !fire; swap(d, fire ? 'obj/peng_brush' : 'obj/peng'); SND.pop(); d.classList.remove('glow'); });
     const box = el('div', { cls: 'mirror', style: MIRROR },
       el('button', { cls: 'btn vbtn', onclick: () => show('pets') }, '▶ The Secret Life of Pets'),
       el('button', { cls: 'btn pur vbtn', onclick: () => show('shrek') }, '▶ Shrek'));
@@ -204,7 +206,7 @@ function build() {
   } });
   ['pets', 'shrek'].forEach(v => add({ id: v, bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'clue_fish', render(n) {
     const vd = el('video', { cls: 'mvid', style: MIRROR, src: D.video[v], controls: '', preload: 'auto', playsinline: '' }); n.append(vd);
-    put(n, 'obj/dragon_sit', 22, 99, 30, '');
+    put(n, 'obj/peng', 22, 99, 30, '');
     vd.play().catch(() => {});
   } }));
   clueScreen('clue_fish', 'bg/wizard', 'obj/clue_fish', 'wizard');
@@ -224,7 +226,7 @@ function build() {
       SND.key(); confetti();
       let c = 0;
       POS.slice(0, N).forEach(([x, y], i) => setTimeout(() => {
-        const k = put(n, 'obj/coin', 50, 70, 8, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
+        const k = put(n, 'obj/tube', 50, 70, 13, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
         k.style.pointerEvents = 'auto'; k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1)';
         requestAnimationFrame(() => requestAnimationFrame(() => { k.style.left = x + '%'; k.style.top = y + '%'; })); coins.push(k); SND.pop();
       }, 400 + i * 160));
@@ -244,7 +246,9 @@ function build() {
   // 9. Финал
   add({ id: 'bye', bg: 'bg/map', render(n) {
     n.append(el('div', { cls: 'dim' })); title(n, 'Well done! See you soon!', 'top:20%;font-size:2.8em');
-    put(n, 'obj/chest_open', 50, 92, 44, 'bounce');
+    put(n, 'obj/chest_open', 42, 92, 44, 'bounce');
+    put(n, 'hero/ph_jump', 74, 94, 40, 'sway');
+    put(n, 'obj/splat_logo', 10, 24, 15, '');
     confetti();
   } });
 }
