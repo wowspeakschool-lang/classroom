@@ -179,7 +179,7 @@ else:
     out = ('\n'.join(idx[:st_end]) + '\n' + CSS + '</style>\n</head>\n' + '\n'.join(idx[body_a:body_b + 1]) + '\n'
            + '\n'.join(idx[sfx_a:sfx_b + 1]) + '\n' + '\n'.join(idx[con_a:con_b]) + '\n' + '\n'.join(idx[sh_a:sh_b]) + '\n'
            + site_js + '\n' + pages + '\n' + src + '</script>\n</body>\n</html>\n')
-    open(os.path.join(ROOT, 'site_new.html'), 'w', encoding='utf-8').write(out)
+    open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(out)   # выложено по «выкладывай» Анны 15.12.2026
 print('ok', len(out))
 
 # --bundle ПУТЬ: один файл со всеми картинками и звуками внутри — посмотреть без сайта
