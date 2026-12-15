@@ -68,6 +68,8 @@ html,body{height:100%;background:#020a1c;color:#fff;font-family:'Segoe UI',Robot
 .tr button{font-size:clamp(28px,5.5vh,56px);width:1.8em;height:1.8em;border-radius:18px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);cursor:pointer;transition:.2s}
 .tr button.sel{border-color:var(--gold);background:rgba(255,216,77,.2);transform:scale(1.08)}
 .tr button.no{animation:shake .4s}
+.tr button.off{opacity:.35;filter:grayscale(1)}
+.why{min-height:1.4em;font:700 clamp(13px,2vh,20px)/1.3 inherit;font-family:inherit;color:#ffb3b3;margin:-4px 0 6px}
 @keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 /* --- the vehicle --- */
 #veh{position:absolute;left:0;top:0;z-index:20;font-size:clamp(26px,5vh,52px);transform:translate(-50%,-50%);pointer-events:none;display:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
@@ -134,13 +136,13 @@ const sEngine={plane:()=>{noise(2.4,.05,500);tone(140,2.2,"sawtooth",.015,220);}
 /* ---------- the route ---------- */
 const VEH={plane:{ic:"✈️",name:"plane",trail:"plane"},ship:{ic:"🚢",name:"ship",trail:"ship"},train:{ic:"🚆",name:"train",trail:"train"},balloon:{ic:"🎈",name:"balloon",trail:"balloon"},sleigh:{ic:"🛷",name:"sleigh",trail:"sleigh"}};
 const STOPS=[
- {id:"Sydney",country:"AUSTRALIA",tz:"UTC+11",col:"#1f6fd1",br:"50%",ic:"🎆",by:"plane",msg:"Happy New Year, Sydney!",bg:"radial-gradient(circle at 60% 30%,#3a2a6e,#0a1230 70%)"},
- {id:"Tokyo",country:"JAPAN",tz:"UTC+9",col:"#c8102e",br:"14px",ic:"🔔",by:"ship",msg:"Akemashite omedetou, Tokyo!",bg:"radial-gradient(circle at 50% 30%,#4a1d2a,#0a0f24 70%)"},
- {id:"Copenhagen",country:"DENMARK",tz:"UTC+1",col:"#b0122b",br:"50%/40%",ic:"🪑",by:"plane",msg:"Godt nytår, Copenhagen!",bg:"radial-gradient(circle at 50% 30%,#1d3a5a,#081224 70%)"},
- {id:"Madrid",country:"SPAIN",tz:"UTC+1",col:"#c47a00",br:"8px",ic:"🍇",by:"train",msg:"¡Feliz Año Nuevo, Madrid!",bg:"radial-gradient(circle at 50% 30%,#5a3a12,#140c06 70%)"},
- {id:"London",country:"UK",tz:"UTC+0",col:"#1b3d8f",br:"50%",ic:"🕛",by:"balloon",msg:"Happy New Year, London!",bg:"radial-gradient(circle at 50% 30%,#22305a,#070b1c 70%)"},
- {id:"Rio",country:"BRAZIL",tz:"UTC−3",col:"#13894a",br:"40% 10%",ic:"🌊",by:"plane",msg:"Feliz Ano Novo, Rio!",bg:"radial-gradient(circle at 50% 30%,#12505a,#04121c 70%)"},
- {id:"New York",country:"USA",tz:"UTC−5",col:"#6b2bb0",br:"16px",ic:"🗽",by:"sleigh",msg:"Happy New Year, New York!",bg:"radial-gradient(circle at 50% 30%,#3d1d6a,#0a0620 70%)"}];
+ {id:"Sydney",country:"AUSTRALIA",tz:"UTC+11",col:"#1f6fd1",br:"50%",ic:"🎆",ok:["plane"],by:"plane",msg:"Happy New Year, Sydney!",bg:"radial-gradient(circle at 60% 30%,#3a2a6e,#0a1230 70%)"},
+ {id:"Tokyo",country:"JAPAN",tz:"UTC+9",col:"#c8102e",br:"14px",ic:"🔔",ok:["plane","ship"],by:"plane",msg:"Akemashite omedetou, Tokyo!",bg:"radial-gradient(circle at 50% 30%,#4a1d2a,#0a0f24 70%)"},
+ {id:"Copenhagen",country:"DENMARK",tz:"UTC+1",col:"#b0122b",br:"50%/40%",ic:"🪑",ok:["plane"],by:"plane",msg:"Godt nytår, Copenhagen!",bg:"radial-gradient(circle at 50% 30%,#1d3a5a,#081224 70%)"},
+ {id:"Madrid",country:"SPAIN",tz:"UTC+1",col:"#c47a00",br:"8px",ic:"🍇",ok:["plane","train"],by:"plane",msg:"¡Feliz Año Nuevo, Madrid!",bg:"radial-gradient(circle at 50% 30%,#5a3a12,#140c06 70%)"},
+ {id:"London",country:"UK",tz:"UTC+0",col:"#1b3d8f",br:"50%",ic:"🕛",ok:["plane","train"],by:"plane",msg:"Happy New Year, London!",bg:"radial-gradient(circle at 50% 30%,#22305a,#070b1c 70%)"},
+ {id:"Rio",country:"BRAZIL",tz:"UTC−3",col:"#13894a",br:"40% 10%",ic:"🌊",ok:["plane","ship"],by:"plane",msg:"Feliz Ano Novo, Rio!",bg:"radial-gradient(circle at 50% 30%,#12505a,#04121c 70%)"},
+ {id:"New York",country:"USA",tz:"UTC−5",col:"#6b2bb0",br:"16px",ic:"🗽",ok:["plane","ship"],by:"plane",msg:"Happy New Year, New York!",bg:"radial-gradient(circle at 50% 30%,#3d1d6a,#0a0620 70%)"}];
 const HOME="Moscow";
 const TRAILSTYLE={plane:{stroke:"#ffffff",w:3,dash:"10 9",glow:1},ship:{stroke:"#5fd3ff",w:3,dash:"2 7",glow:1},train:{stroke:"#ffb347",w:5,dash:"3 5",glow:0},balloon:{stroke:"#ff7ad9",w:3,dash:"1 9",glow:1},sleigh:{stroke:"#ffd84d",w:4,dash:"1 6",glow:1}};
 /* ---------- draw the map ---------- */
@@ -232,15 +234,19 @@ function fireworks(ms){const c=$("fw"),x=c.getContext("2d");c.width=stage.client
     for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.vy+=.06;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.l-=.013;if(p.l<=0){parts.splice(i,1);continue;}x.fillStyle=`hsla(${p.h},100%,65%,${p.l})`;x.beginPath();x.arc(p.x,p.y,2.2,0,7);x.fill();}
     if(now<end||parts.length)requestAnimationFrame(loop);else{x.clearRect(0,0,c.width,c.height);fwRun=false;}};
   requestAnimationFrame(loop);}
+/* ---------- only real ways to travel (Anna 15.12): the others are greyed and say why ---------- */
+const WAYS=["plane","train","ship"];
+function whyNot(k,s){if(k==="train")return s.id==="Tokyo"?"🏝 Japan is an island — no train from Australia!":s.id==="Copenhagen"?"🏝 Japan is an island — no train from Tokyo!":`🌊 There's an ocean — no train to ${s.id}!`;
+  if(k==="ship")return ["Sydney","Madrid","London"].includes(s.id)?`🏔 No sea route there — we can't sail to ${s.id}!`:"⏳ Too far by ship — midnight won't wait!";return "";}
 /* ---------- the flow ---------- */
 let idx=0;const hint=t=>{const h=$("hint");if(!t){h.classList.remove("on");return;}h.innerHTML=t;h.classList.add("on");};
 function panel(html){const p=$("panel");if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
 function askWay(){const s=STOPS[idx];const from=idx?STOPS[idx-1].id:HOME;board(idx);camAll();midnightAt(s.id);hint(`It's almost midnight in <b style="color:#ffd84d">${s.id}</b>!`);
-  const opts=shuffle([s.by,...shuffle(Object.keys(VEH).filter(k=>k!==s.by)).slice(0,2)]);
-  const p=panel(`<div class="q">How do we get to ${s.id}? Выбери транспорт и скажи фразу.</div><div class="tr">${opts.map(k=>`<button data-k="${k}">${VEH[k].ic}</button>`).join("")}</div><div class="say" id="say">Let's go to <i>${s.id}</i> by …</div><button class="btn" id="goBtn" style="visibility:hidden">✓ Let's go!</button>`);
-  p.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{p.querySelectorAll(".tr button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");s.by=b.dataset.k;
+  const opts=WAYS;
+  const p=panel(`<div class="q">How do we get to ${s.id}? Выбери транспорт и скажи фразу.</div><div class="tr">${opts.map(k=>`<button data-k="${k}"${s.ok.includes(k)?"":' class="off"'}>${VEH[k].ic}</button>`).join("")}</div><div class="why" id="why"></div><div class="say" id="say">Let's go to <i>${s.id}</i> by …</div><button class="btn" id="goBtn" style="visibility:hidden">✓ Let's go!</button>`);
+  p.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{if(b.classList.contains("off")){b.classList.remove("no");void b.offsetWidth;b.classList.add("no");sNo();$("why").textContent=whyNot(b.dataset.k,s);return;}$("why").textContent="";p.querySelectorAll(".tr button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");s.by=b.dataset.k;
     $("say").innerHTML=`Let's go to <i>${s.id}</i> by <i>${VEH[s.by].name}</i>!`;$("goBtn").style.visibility="visible";tone(660,.12,"sine",.06);});
-  $("goBtn").onclick=()=>{panel(null);hint(null);fly(from,s.id,s.by,s.by==="balloon"?4200:3200,()=>land());};}
+  $("goBtn").onclick=()=>{panel(null);hint(null);fly(from,s.id,s.by,s.by==="ship"?4000:3200,()=>land());};}
 function land(){const s=STOPS[idx];const [x,y]=P(s.id);CAM=viewBox(x-30,y-20,x+30,y+20,0);
   setTimeout(()=>{const c=$("city");$("cityPh").style.background=s.bg;$("cityT").innerHTML=`<b>${s.id.toUpperCase()}</b><span>00:00 · ${s.msg}</span>`;c.classList.add("on");sDing();fireworks(5200);
     const dot=cityG[s.id].querySelector("circle");dot.setAttribute("r",11);dot.style.fill="#7dff8a";
