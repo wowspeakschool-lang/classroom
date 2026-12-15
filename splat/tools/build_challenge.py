@@ -96,6 +96,19 @@ CSS = r"""
 .ck{border:none;border-radius:calc(var(--u)*1);background:#fff;box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;padding:calc(var(--u)*.3) calc(var(--u)*.8);cursor:pointer;min-width:calc(var(--u)*5.4)}
 .ck span{font-size:calc(var(--u)*2.8);line-height:1.1}.ck b{font-family:var(--disp);font-size:calc(var(--u)*2.4);color:var(--blue-d)}
 .ck.pulse{animation:hotglow 2s ease-out}
+.trk{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76%;background:#fffdf6;border-radius:calc(var(--u)*2.4);padding:calc(var(--u)*2) calc(var(--u)*2.4) calc(var(--u)*2.4);box-shadow:0 calc(var(--u)*1.4) calc(var(--u)*4) rgba(10,30,80,.4);text-align:center;border:calc(var(--u)*.45) solid #cfe5ff;animation:trkin .45s cubic-bezier(.3,1.4,.5,1)}
+@keyframes trkin{from{transform:translate(-50%,40%) scale(.8);opacity:0}}
+.trk h2{margin:0 0 calc(var(--u)*1.8);color:#24365e;font-size:calc(var(--u)*2.6)}
+.trow{display:flex;justify-content:space-between}
+.tday{width:13%;font-weight:900;color:#24365e;font-size:calc(var(--u)*1.4)}
+.tc{position:relative;width:calc(var(--u)*8);height:calc(var(--u)*8);margin:0 auto calc(var(--u)*.7);border-radius:50%;border:calc(var(--u)*.3) dashed #b9cde8;background:#f3f7fd}
+.tday.now .tc{border-color:#ffb300;background:#fff7d9;animation:hotglow 1.4s ease-out infinite}
+.tprint{position:absolute;left:-6%;top:-6%;width:112%;height:112%;object-fit:contain;pointer-events:none}
+.ttool{position:absolute;left:50%;top:0;height:calc(var(--u)*13);z-index:5;transform-origin:50% 100%;pointer-events:none}
+.tc.thud{animation:thud .3s ease-out}@keyframes thud{40%{transform:scale(.9)}}
+.trk.full{box-shadow:0 0 calc(var(--u)*4) #ffd54a,0 calc(var(--u)*1.4) calc(var(--u)*4) rgba(10,30,80,.4);border-color:#ffd54a}
+.trk .row{display:flex;justify-content:center;gap:calc(var(--u)*1.6);margin-top:calc(var(--u)*1.8)}.trk .pb{position:static;transform:none}
+.trkbtn{position:absolute;right:2%;top:3%;z-index:12}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
 .adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/30% 30% 0 0;display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}

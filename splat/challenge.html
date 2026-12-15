@@ -254,6 +254,19 @@ img{-webkit-user-drag:none;user-drag:none}
 .ck{border:none;border-radius:calc(var(--u)*1);background:#fff;box-shadow:0 calc(var(--u)*.3) 0 rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;padding:calc(var(--u)*.3) calc(var(--u)*.8);cursor:pointer;min-width:calc(var(--u)*5.4)}
 .ck span{font-size:calc(var(--u)*2.8);line-height:1.1}.ck b{font-family:var(--disp);font-size:calc(var(--u)*2.4);color:var(--blue-d)}
 .ck.pulse{animation:hotglow 2s ease-out}
+.trk{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76%;background:#fffdf6;border-radius:calc(var(--u)*2.4);padding:calc(var(--u)*2) calc(var(--u)*2.4) calc(var(--u)*2.4);box-shadow:0 calc(var(--u)*1.4) calc(var(--u)*4) rgba(10,30,80,.4);text-align:center;border:calc(var(--u)*.45) solid #cfe5ff;animation:trkin .45s cubic-bezier(.3,1.4,.5,1)}
+@keyframes trkin{from{transform:translate(-50%,40%) scale(.8);opacity:0}}
+.trk h2{margin:0 0 calc(var(--u)*1.8);color:#24365e;font-size:calc(var(--u)*2.6)}
+.trow{display:flex;justify-content:space-between}
+.tday{width:13%;font-weight:900;color:#24365e;font-size:calc(var(--u)*1.4)}
+.tc{position:relative;width:calc(var(--u)*8);height:calc(var(--u)*8);margin:0 auto calc(var(--u)*.7);border-radius:50%;border:calc(var(--u)*.3) dashed #b9cde8;background:#f3f7fd}
+.tday.now .tc{border-color:#ffb300;background:#fff7d9;animation:hotglow 1.4s ease-out infinite}
+.tprint{position:absolute;left:-6%;top:-6%;width:112%;height:112%;object-fit:contain;pointer-events:none}
+.ttool{position:absolute;left:50%;top:0;height:calc(var(--u)*13);z-index:5;transform-origin:50% 100%;pointer-events:none}
+.tc.thud{animation:thud .3s ease-out}@keyframes thud{40%{transform:scale(.9)}}
+.trk.full{box-shadow:0 0 calc(var(--u)*4) #ffd54a,0 calc(var(--u)*1.4) calc(var(--u)*4) rgba(10,30,80,.4);border-color:#ffd54a}
+.trk .row{display:flex;justify-content:center;gap:calc(var(--u)*1.6);margin-top:calc(var(--u)*1.8)}.trk .pb{position:static;transform:none}
+.trkbtn{position:absolute;right:2%;top:3%;z-index:12}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
 .adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/30% 30% 0 0;display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
@@ -386,7 +399,7 @@ function modal(title, text) {
    Решения Анны — splat/docs/resheniya.md и mehaniki_igr.md: слово дня = пропавшая вещь из ванной пингвинёнка;
    день = рюкзак с новым словом → разминка на все слова → игра дня; подсказка-лампочка показывает слово на 2 с. */
 
-const GIMG = new Set(["apple", "bathroom_empty", "broccoli", "build_1", "build_2", "build_3", "build_4", "build_5", "build_6", "bulb", "cabinet2_closed", "cabinet2_open", "cabinet_ajar", "cabinet_closed", "cabinet_open", "carrot", "cheese", "chips", "chocolate", "comb", "cookie", "corridor_doors", "corridor_locked", "donut", "door_blue", "door_blue_open", "door_green", "door_green_open", "door_red", "door_red_open", "door_yellow", "door_yellow_open", "floss", "gummy_bears", "hairbrush", "heart_cracked", "heart_full", "hidden_scene", "hike_a", "hike_b", "ice_field_holes", "lollipop", "milk", "mouthwash", "pn_door", "pn_hide", "pn_read", "pn_sled", "pn_throw", "pn_wash", "scene_house", "shampoo", "shower_gel", "sled_bg", "sled_slope", "snowman_1", "snowman_2", "snowman_3", "soap", "soap_dish", "sponge", "strawberry", "tissues", "towel", "water"]);
+const GIMG = new Set(["apple", "bathroom_empty", "broccoli", "build_1", "build_2", "build_3", "build_4", "build_5", "build_6", "bulb", "cabinet2_closed", "cabinet2_open", "cabinet_ajar", "cabinet_closed", "cabinet_open", "carrot", "cheese", "chips", "chocolate", "comb", "cookie", "corridor_doors", "corridor_locked", "donut", "door_blue", "door_blue_open", "door_green", "door_green_open", "door_red", "door_red_open", "door_yellow", "door_yellow_open", "floss", "gummy_bears", "hairbrush", "heart_cracked", "heart_full", "hidden_scene", "hike_a", "hike_b", "ice_field_holes", "lollipop", "milk", "mouthwash", "pn_door", "pn_hide", "pn_read", "pn_sled", "pn_throw", "pn_wash", "scene_house", "shampoo", "shower_gel", "sled_bg", "sled_slope", "snowman_1", "snowman_2", "snowman_3", "soap", "soap_dish", "sponge", "stamp_print", "stamp_tool", "strawberry", "tissues", "towel", "water"]);
 const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
 const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
 const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
@@ -533,6 +546,7 @@ function bathroom() {
   el('button', 'tb close', '← На карту').onclick = home;
   sp(n === 7 ? 'ph_jump' : 'ph_stand', 50, 70, 26, 'bob');
   hotspots(n);
+  el('button', 'tb trkbtn', `📋 Мой трекер ${n}/7`).onclick = () => tracker(n, 0);
   hint1(n ? 'Нажми на вещь — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
 }
 /* словарик = сама ванная: нажал на вещь на картинке — слово звучит и видно 2 секунды (Анна, 14.12.2026) */
@@ -605,7 +619,8 @@ function dayDone(d) {
     nb.complete ? go() : nb.addEventListener('load', go, { once: true });
   }, swapAt);
   const last = swapAt + 2600;
-  later(() => {
+  later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
+  function panel() {
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
     el('h2', '', d === 7 ? 'Ванная собрана! 🎉' : 'Молодец! 🎉', p);
@@ -616,7 +631,47 @@ function dayDone(d) {
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
-  }, last);
+  }
+}
+
+/* трекер «7 дней здоровой улыбки» живёт в ванной (Анна, 15.12.2026): после дня выезжает карточка,
+   штамп опускается на сегодняшний кружок — «хоп» — и остаётся оттиск. В ванной — кнопка «Мой трекер». */
+function tracker(n, today, onClose) {
+  const dim = el('div', 'dim trkdim'), card = el('div', 'trk', null, dim);
+  el('h2', '', '7 дней здоровой улыбки', card);
+  const row = el('div', 'trow', null, card), cells = [];
+  for (let k = 1; k <= 7; k++) {
+    const c = el('div', 'tday' + (k === today ? ' now' : ''), null, row);
+    const o = el('div', 'tc', null, c); cells.push(o);
+    el('b', '', (k === 7 ? '🏆 ' : '') + 'DAY ' + k, c);
+    if (k <= n && k !== today) print(o, false);
+  }
+  const close = () => { dim.remove(); onClose && onClose(); };
+  function print(o, anim) {
+    const i = el('img', 'tprint', null, o); i.src = U('stamp_print'); i.style.rotate = (Math.random() * 30 - 18).toFixed(0) + 'deg';
+    if (anim) i.animate([{ transform: 'scale(1.35)', opacity: 0 }, { transform: 'scale(.95)', opacity: 1, offset: .6 }, { transform: 'scale(1)', opacity: 1 }], { duration: 380, easing: 'ease-out' });
+  }
+  function finish() {
+    const br = el('div', 'row', null, card);
+    if (n >= 7) {
+      card.classList.add('full'); sfx.win(); confetti(); sparkle(50, 50, 24, '⭐');
+      el('button', 'btn pb blue', '🏆 Конкурс открыт!', br).onclick = () => toast('Здесь на сайте откроется страница конкурса');
+    }
+    el('button', 'btn pb', today ? 'Дальше ▶' : 'Закрыть', br).onclick = close;
+  }
+  if (!today) return finish();
+  const o = cells[today - 1];
+  later(() => {   // штамп опускается, сжимается при ударе, оттиск, штамп уходит вверх
+    const t = el('img', 'ttool', null, o); t.src = U('stamp_tool');
+    t.animate([{ transform: 'translate(-50%,-160%) rotate(-8deg)', opacity: 0 }, { transform: 'translate(-50%,-130%) rotate(-8deg)', opacity: 1, offset: .35 },
+      { transform: 'translate(-50%,-62%) scaleY(1)', offset: .78 }, { transform: 'translate(-50%,-58%) scaleY(.86)', offset: .86 }, { transform: 'translate(-50%,-62%) scaleY(1)' }],
+      { duration: 900, easing: 'ease-in', fill: 'forwards' });
+    later(() => { noise(0, .12, .35, 200); tone(90, 0, .18, 'sine', .3, 50); print(o, true); o.parentNode.classList.remove('now'); re(o, 'thud');
+      const r = o.getBoundingClientRect(), st = stage.getBoundingClientRect();
+      sparkle((r.left + r.width / 2 - st.left) / st.width * 100, (r.top + r.height / 2 - st.top) / st.height * 100, 10, '⭐'); }, 790);
+    later(() => t.animate([{ transform: 'translate(-50%,-62%)', opacity: 1 }, { transform: 'translate(-50%,-190%) rotate(6deg)', opacity: 0 }], { duration: 500, easing: 'ease-in', fill: 'forwards' }), 1150);
+    later(finish, 1700);
+  }, 700);
 }
 
 /* ---------- рюкзак: из него выпрыгивают новые слова ---------- */

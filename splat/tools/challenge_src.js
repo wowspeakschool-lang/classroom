@@ -150,6 +150,7 @@ function bathroom() {
   el('button', 'tb close', '← На карту').onclick = home;
   sp(n === 7 ? 'ph_jump' : 'ph_stand', 50, 70, 26, 'bob');
   hotspots(n);
+  el('button', 'tb trkbtn', `📋 Мой трекер ${n}/7`).onclick = () => tracker(n, 0);
   hint1(n ? 'Нажми на вещь — услышишь слово' : 'Ванная пустая — найдём пропавшие вещи!');
 }
 /* словарик = сама ванная: нажал на вещь на картинке — слово звучит и видно 2 секунды (Анна, 14.12.2026) */
@@ -222,7 +223,8 @@ function dayDone(d) {
     nb.complete ? go() : nb.addEventListener('load', go, { once: true });
   }, swapAt);
   const last = swapAt + 2600;
-  later(() => {
+  later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
+  function panel() {
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
     el('h2', '', d === 7 ? 'Ванная собрана! 🎉' : 'Молодец! 🎉', p);
@@ -233,7 +235,47 @@ function dayDone(d) {
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
-  }, last);
+  }
+}
+
+/* трекер «7 дней здоровой улыбки» живёт в ванной (Анна, 15.12.2026): после дня выезжает карточка,
+   штамп опускается на сегодняшний кружок — «хоп» — и остаётся оттиск. В ванной — кнопка «Мой трекер». */
+function tracker(n, today, onClose) {
+  const dim = el('div', 'dim trkdim'), card = el('div', 'trk', null, dim);
+  el('h2', '', '7 дней здоровой улыбки', card);
+  const row = el('div', 'trow', null, card), cells = [];
+  for (let k = 1; k <= 7; k++) {
+    const c = el('div', 'tday' + (k === today ? ' now' : ''), null, row);
+    const o = el('div', 'tc', null, c); cells.push(o);
+    el('b', '', (k === 7 ? '🏆 ' : '') + 'DAY ' + k, c);
+    if (k <= n && k !== today) print(o, false);
+  }
+  const close = () => { dim.remove(); onClose && onClose(); };
+  function print(o, anim) {
+    const i = el('img', 'tprint', null, o); i.src = U('stamp_print'); i.style.rotate = (Math.random() * 30 - 18).toFixed(0) + 'deg';
+    if (anim) i.animate([{ transform: 'scale(1.35)', opacity: 0 }, { transform: 'scale(.95)', opacity: 1, offset: .6 }, { transform: 'scale(1)', opacity: 1 }], { duration: 380, easing: 'ease-out' });
+  }
+  function finish() {
+    const br = el('div', 'row', null, card);
+    if (n >= 7) {
+      card.classList.add('full'); sfx.win(); confetti(); sparkle(50, 50, 24, '⭐');
+      el('button', 'btn pb blue', '🏆 Конкурс открыт!', br).onclick = () => toast('Здесь на сайте откроется страница конкурса');
+    }
+    el('button', 'btn pb', today ? 'Дальше ▶' : 'Закрыть', br).onclick = close;
+  }
+  if (!today) return finish();
+  const o = cells[today - 1];
+  later(() => {   // штамп опускается, сжимается при ударе, оттиск, штамп уходит вверх
+    const t = el('img', 'ttool', null, o); t.src = U('stamp_tool');
+    t.animate([{ transform: 'translate(-50%,-160%) rotate(-8deg)', opacity: 0 }, { transform: 'translate(-50%,-130%) rotate(-8deg)', opacity: 1, offset: .35 },
+      { transform: 'translate(-50%,-62%) scaleY(1)', offset: .78 }, { transform: 'translate(-50%,-58%) scaleY(.86)', offset: .86 }, { transform: 'translate(-50%,-62%) scaleY(1)' }],
+      { duration: 900, easing: 'ease-in', fill: 'forwards' });
+    later(() => { noise(0, .12, .35, 200); tone(90, 0, .18, 'sine', .3, 50); print(o, true); o.parentNode.classList.remove('now'); re(o, 'thud');
+      const r = o.getBoundingClientRect(), st = stage.getBoundingClientRect();
+      sparkle((r.left + r.width / 2 - st.left) / st.width * 100, (r.top + r.height / 2 - st.top) / st.height * 100, 10, '⭐'); }, 790);
+    later(() => t.animate([{ transform: 'translate(-50%,-62%)', opacity: 1 }, { transform: 'translate(-50%,-190%) rotate(6deg)', opacity: 0 }], { duration: 500, easing: 'ease-in', fill: 'forwards' }), 1150);
+    later(finish, 1700);
+  }, 700);
 }
 
 /* ---------- рюкзак: из него выпрыгивают новые слова ---------- */
