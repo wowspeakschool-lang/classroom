@@ -203,3 +203,4 @@
 - 15.12.2026: новый сайт собирается `python3 splat/tools/build_challenge.py --site` → splat/site_new.html (основа — tools/site_base.html, свой код — tools/site_src.js). index.html заменяем на него только по «выкладывай».
 - 15.12.2026: новый сайт выложен (index.html, по «Выкладывай сайт» Анны). Прежний — tools/site_base.html и история git.
 - 15.12.2026: сайт выложен в main (a802cb9f), проверен вживую: https://classroom.wowteach.ru/splat/ — выбор возраста, игры, без кнопок проверки. Работа сессии идёт в ветке claude/clever-bardeen-oks78m, сайт публикуется из main: выкладка = перенос папки splat в main.
+- 15.12.2026: заголовок страницы урока — «Урок с пингвинёнком» (№206).
