@@ -78,7 +78,7 @@
 "18_2|forecast": "18_2_v2",
 "18_2|gymnasium": "18_2_v2",
 "18_2|high priestess": "18_2_v2",
-"18_2|honour": "21_5",
+"18_2|honour": "23_1",
 "18_2|inhabit": "18_2",
 "18_2|invader": "18_2",
 "9_1|narrow escape": "21_4",
@@ -133,8 +133,8 @@
 "16_2|unforgiving": "21_5",
 "16_3|hesitate": "21_5",
 "16_4|upcoming": "21_5",
-"17_2|expired": "21_2",
-"18_3|worship": "21_5",
+"17_2|expired": "23_1",
+"18_3|worship": "23_1",
 "18_4|duty free shop": "21_5",
 "19_1|driven": "21_5",
 "19_1|headstrong": "21_5",
@@ -161,7 +161,34 @@
 "17_3|satirical": "17_3",
 "17_3|tide": "17_3",
 "17_3|blazing": "17_3",
-"17_3|chirp": "17_3"
+"17_3|chirp": "17_3",
+"17_4|cricket": "17_4",
+"17_4|curved": "17_4",
+"17_4|dense": "17_4",
+"17_4|dock": "17_4",
+"17_4|lush": "17_4",
+"17_4|marshmallow": "17_4",
+"17_4|orchard": "17_4",
+"17_4|shady": "17_4",
+"17_4|supplement": "17_4",
+"17_4|trickling": "17_4",
+"17_5|equality": "17_5",
+"17_5|valued": "17_5",
+"17_5|Impressionism": "17_5",
+"17_5|multiple": "17_5",
+"17_5|perspective": "17_5",
+"17_5|shifting": "17_5",
+"17_5|visionary": "17_5",
+"17_5|gothic": "17_5",
+"17_5|heritage site": "17_5",
+"17_5|monastery": "17_5",
+"18_1|Renaissance": "18_1",
+"18_1|stronghold": "18_1",
+"6_1|culprit": "23_1",
+"6_3|winnings": "23_1",
+"19_5|revolutionise": "23_1",
+"9_3|be admitted": "23_1",
+"9_5|delight": "23_1"
 },
 "redo": [
 {
@@ -275,12 +302,14 @@
 {
 "n": 223,
 "tag": "6_1",
-"term": "culprit"
+"term": "culprit",
+"done": true
 },
 {
 "n": 241,
 "tag": "6_3",
-"term": "winnings"
+"term": "winnings",
+"done": true
 },
 {
 "n": 302,
@@ -435,14 +464,14 @@
 {
 "n": 857,
 "tag": "19_5",
-"term": "revolutionise"
+"term": "revolutionise",
+"done": true
 }
 ],
 "skip": [
 "8_4|soundly"
 ],
 "hold": [
-"9_3|be admitted",
-"9_5|delight"
+"18_1|Renaissance"
 ]
 }
