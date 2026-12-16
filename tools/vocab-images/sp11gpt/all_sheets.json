@@ -1,0 +1,1639 @@
+[
+{
+"msg": 1,
+"k": 1,
+"module": 1,
+"kind": "obj",
+"terms": [
+"birth rate",
+"drop",
+"hierarchy",
+"married",
+"nucleus",
+"ups and downs",
+"washing powder",
+"sack",
+"scarlet",
+"set"
+]
+},
+{
+"msg": 1,
+"k": 2,
+"module": 1,
+"kind": "obj",
+"terms": [
+"swarm",
+"water rat",
+"sparkling",
+"running water",
+"raw material",
+"filter out"
+]
+},
+{
+"msg": 1,
+"k": 3,
+"module": 1,
+"kind": "scene",
+"terms": [
+"authority",
+"cultural traditions",
+"divorced",
+"elder",
+"engaged",
+"marriage",
+"regard",
+"twin sister",
+"wedding",
+"widow"
+]
+},
+{
+"msg": 1,
+"k": 4,
+"module": 1,
+"kind": "scene",
+"terms": [
+"care for",
+"get on (well/badly)",
+"under one roof",
+"argue (with)",
+"bighead",
+"busybody",
+"chatterbox",
+"interfere",
+"involve",
+"nosy parker"
+]
+},
+{
+"msg": 1,
+"k": 5,
+"module": 1,
+"kind": "scene",
+"terms": [
+"pleased with",
+"smart alec",
+"troublemaker",
+"agree to sth",
+"approve of sb/sth",
+"dig up",
+"get away from",
+"object to sth",
+"tell off",
+"black sheep"
+]
+},
+{
+"msg": 2,
+"k": 1,
+"module": 1,
+"kind": "scene",
+"terms": [
+"have a quick word",
+"have sth in common",
+"keep yourself to yourself",
+"put the blame on sb",
+"say hello to sb",
+"wear the pants",
+"ashamed of",
+"attached to",
+"hurried",
+"trip over sth"
+]
+},
+{
+"msg": 2,
+"k": 2,
+"module": 1,
+"kind": "scene",
+"terms": [
+"bothered",
+"clergyman",
+"devoted",
+"drowsy",
+"envious",
+"herd",
+"pack",
+"pluck",
+"sternly",
+"temptation"
+]
+},
+{
+"msg": 2,
+"k": 3,
+"module": 1,
+"kind": "scene",
+"terms": [
+"unselfishness",
+"be in trouble",
+"bun",
+"cheekbone",
+"clean-shaven",
+"dark-skinned",
+"dyed",
+"expertly",
+"fidget",
+"freckled"
+]
+},
+{
+"msg": 2,
+"k": 4,
+"module": 1,
+"kind": "scene",
+"terms": [
+"grumpy",
+"hooked",
+"hot-tempered",
+"neatly-combed",
+"pale-skinned",
+"permed",
+"petite",
+"piercing",
+"ponytail",
+"rosy"
+]
+},
+{
+"msg": 2,
+"k": 5,
+"module": 1,
+"kind": "scene",
+"terms": [
+"spiky",
+"tanned",
+"wrinkled",
+"light up",
+"be on the go",
+"feel down",
+"fold one's arms",
+"migrant",
+"coal mine",
+"cotton mill"
+]
+},
+{
+"msg": 3,
+"k": 1,
+"module": 1,
+"kind": "scene",
+"terms": [
+"fairground",
+"firework display",
+"servant",
+"preserve",
+"take turns"
+]
+},
+{
+"msg": 3,
+"k": 2,
+"module": 2,
+"kind": "obj",
+"terms": [
+"adapt",
+"alert",
+"bloodstream",
+"chunk",
+"element",
+"nutritious",
+"snarl",
+"get things out of proportion",
+"odd",
+"rough"
+]
+},
+{
+"msg": 3,
+"k": 3,
+"module": 2,
+"kind": "obj",
+"terms": [
+"fit in with",
+"trickle",
+"tricky",
+"confidential",
+"scheme",
+"backbone",
+"digestion",
+"heart rate",
+"nervous system",
+"organ"
+]
+},
+{
+"msg": 3,
+"k": 4,
+"module": 2,
+"kind": "obj",
+"terms": [
+"pan",
+"sensory",
+"send out",
+"bubble wrap",
+"concentrated",
+"content",
+"fabric softener",
+"package",
+"packaging",
+"preserve"
+]
+},
+{
+"msg": 3,
+"k": 5,
+"module": 2,
+"kind": "obj",
+"terms": [
+"solid waste"
+]
+},
+{
+"msg": 4,
+"k": 1,
+"module": 2,
+"kind": "scene",
+"terms": [
+"bear",
+"depression",
+"disbelief",
+"groan",
+"indifferently",
+"judge",
+"overwhelmed",
+"relieve",
+"shallow",
+"shrug"
+]
+},
+{
+"msg": 4,
+"k": 2,
+"module": 2,
+"kind": "scene",
+"terms": [
+"stamp",
+"strain",
+"symptom",
+"tense",
+"tremble",
+"break up with sb",
+"build up",
+"get at",
+"give over",
+"be under stress"
+]
+},
+{
+"msg": 4,
+"k": 3,
+"module": 2,
+"kind": "scene",
+"terms": [
+"get sth off one's chest",
+"get out of hand",
+"lose one's temper",
+"take one's mind off sth",
+"take sth easy",
+"dissuade",
+"peer",
+"permit",
+"tough",
+"vandalise"
+]
+},
+{
+"msg": 4,
+"k": 4,
+"module": 2,
+"kind": "scene",
+"terms": [
+"give in",
+"go over",
+"stand up for",
+"make sb feel guilty",
+"tell a lie",
+"boast",
+"bellow",
+"bewildered",
+"blow",
+"fling"
+]
+},
+{
+"msg": 4,
+"k": 5,
+"module": 2,
+"kind": "scene",
+"terms": [
+"governess",
+"headlong",
+"hurl",
+"instinctively",
+"obedient",
+"rummage",
+"sneaking",
+"terror",
+"thrust",
+"totter"
+]
+},
+{
+"msg": 5,
+"k": 1,
+"module": 2,
+"kind": "scene",
+"terms": [
+"tyrant",
+"wicked",
+"take sb's side",
+"pal",
+"reception",
+"bunk off",
+"comfort",
+"counsel",
+"fundraise",
+"pass on"
+]
+},
+{
+"msg": 5,
+"k": 2,
+"module": 2,
+"kind": "scene",
+"terms": [
+"dump",
+"in bulk"
+]
+},
+{
+"msg": 5,
+"k": 3,
+"module": 3,
+"kind": "obj",
+"terms": [
+"lottery",
+"sex",
+"exceed",
+"ID",
+"coarse",
+"file",
+"liver",
+"nettle",
+"rag",
+"steeple"
+]
+},
+{
+"msg": 5,
+"k": 4,
+"module": 3,
+"kind": "obj",
+"terms": [
+"tight",
+"tombstone",
+"smother in",
+"banned",
+"quotation",
+"gateway",
+"inscription",
+"robe",
+"tablet",
+"compost heap"
+]
+},
+{
+"msg": 5,
+"k": 5,
+"module": 3,
+"kind": "obj",
+"terms": [
+"disposable",
+"ground",
+"rechargeable",
+"target",
+"unprocessed"
+]
+},
+{
+"msg": 6,
+"k": 1,
+"module": 3,
+"kind": "scene",
+"terms": [
+"arrest",
+"bruised",
+"convict",
+"culprit",
+"deceive",
+"distract",
+"fine",
+"fraud",
+"fraud victim",
+"fraudster"
+]
+},
+{
+"msg": 6,
+"k": 2,
+"module": 3,
+"kind": "scene",
+"terms": [
+"guilty",
+"gullible",
+"identify",
+"idiot",
+"imprisonment",
+"mugging",
+"offence",
+"process",
+"scam",
+"shaken up"
+]
+},
+{
+"msg": 6,
+"k": 3,
+"module": 3,
+"kind": "scene",
+"terms": [
+"trespass",
+"winnings",
+"reach for",
+"wipe sth off",
+"break the law",
+"by force",
+"come out of nowhere",
+"catch sb in the act",
+"catch sb red handed",
+"drive sb"
+]
+},
+{
+"msg": 6,
+"k": 4,
+"module": 3,
+"kind": "scene",
+"terms": [
+"fall for sth",
+"find sb guilty",
+"out of the blue",
+"take sb for a ride",
+"take sb to court",
+"criticise",
+"deny",
+"disgust",
+"outrage",
+"reject"
+]
+},
+{
+"msg": 6,
+"k": 5,
+"module": 3,
+"kind": "scene",
+"terms": [
+"violate",
+"accept responsibility",
+"do one's bit",
+"give sb the responsibility of sth",
+"mess around",
+"take responsibility for",
+"charge",
+"chore",
+"conman",
+"conceal"
+]
+},
+{
+"msg": 7,
+"k": 1,
+"module": 3,
+"kind": "scene",
+"terms": [
+"loss",
+"transaction",
+"draw up",
+"do one's fair share",
+"alongside",
+"chatter",
+"confront",
+"debtor",
+"fearful",
+"growl"
+]
+},
+{
+"msg": 7,
+"k": 2,
+"module": 3,
+"kind": "scene",
+"terms": [
+"hardship",
+"lame",
+"ravenous",
+"seize",
+"soak",
+"tilt",
+"timidly",
+"point to",
+"speak up",
+"hold your nose"
+]
+},
+{
+"msg": 7,
+"k": 3,
+"module": 3,
+"kind": "scene",
+"terms": [
+"address",
+"independence",
+"struggle",
+"unwise",
+"declaration",
+"depict",
+"huddle",
+"immigration",
+"life-size",
+"ray"
+]
+},
+{
+"msg": 7,
+"k": 4,
+"module": 3,
+"kind": "scene",
+"terms": [
+"pass through",
+"concern",
+"carpool",
+"wildlife reserve"
+]
+},
+{
+"msg": 7,
+"k": 5,
+"module": 4,
+"kind": "obj",
+"terms": [
+"collarbone",
+"fracture",
+"heel",
+"hip",
+"nail",
+"shin",
+"summit",
+"antibiotics",
+"bug",
+"infection"
+]
+},
+{
+"msg": 8,
+"k": 1,
+"module": 4,
+"kind": "obj",
+"terms": [
+"rash",
+"spot",
+"throbbing",
+"broadband Internet connection",
+"cast",
+"link",
+"tow truck",
+"chopper",
+"freighter",
+"hover"
+]
+},
+{
+"msg": 8,
+"k": 2,
+"module": 4,
+"kind": "obj",
+"terms": [
+"lark",
+"sequence",
+"go like clockwork",
+"barrack",
+"broom",
+"medical supplies",
+"rotten",
+"scrubbing brush",
+"sponge",
+"supplies"
+]
+},
+{
+"msg": 8,
+"k": 3,
+"module": 4,
+"kind": "obj",
+"terms": [
+"ember",
+"spark",
+"bone dry",
+"clippings",
+"hosepipe",
+"sprinkler",
+"storm drain"
+]
+},
+{
+"msg": 8,
+"k": 4,
+"module": 4,
+"kind": "scene",
+"terms": [
+"agonising",
+"ascent",
+"bold",
+"conquer",
+"cure",
+"descent",
+"excruciating",
+"frostbitten",
+"harsh",
+"hypothermia"
+]
+},
+{
+"msg": 8,
+"k": 5,
+"module": 4,
+"kind": "scene",
+"terms": [
+"irresistible",
+"mountaineer",
+"nagging",
+"path",
+"pitch black",
+"stiff",
+"swollen",
+"void",
+"willpower",
+"hold on to"
+]
+},
+{
+"msg": 9,
+"k": 1,
+"module": 4,
+"kind": "scene",
+"terms": [
+"narrow escape",
+"blocked",
+"blow",
+"chickenpox",
+"contagious",
+"dull",
+"hacking",
+"hay fever",
+"heart attack",
+"hoarse"
+]
+},
+{
+"msg": 9,
+"k": 2,
+"module": 4,
+"kind": "scene",
+"terms": [
+"runny",
+"splitting",
+"tickly",
+"vomit",
+"wheeze",
+"abandon",
+"arson",
+"cinema complex",
+"debris",
+"lawn"
+]
+},
+{
+"msg": 9,
+"k": 3,
+"module": 4,
+"kind": "scene",
+"terms": [
+"observe",
+"operation",
+"be admitted",
+"emerge",
+"glimpse",
+"grope",
+"guide",
+"hail",
+"labour",
+"row"
+]
+},
+{
+"msg": 9,
+"k": 4,
+"module": 4,
+"kind": "scene",
+"terms": [
+"speck",
+"string",
+"stuff",
+"youngster",
+"get about",
+"put in",
+"track down",
+"break the good news",
+"accuracy",
+"airlift"
+]
+},
+{
+"msg": 9,
+"k": 5,
+"module": 4,
+"kind": "scene",
+"terms": [
+"coastguard",
+"delight",
+"distress call",
+"evaluate",
+"frustrate",
+"giggle",
+"gobble",
+"gratefully",
+"gust",
+"heartbroken"
+]
+},
+{
+"msg": 10,
+"k": 1,
+"module": 4,
+"kind": "scene",
+"terms": [
+"munch",
+"refuel",
+"rescue mission",
+"rescue unit",
+"rock",
+"screech",
+"sinking",
+"snap",
+"stride",
+"stumble"
+]
+},
+{
+"msg": 10,
+"k": 2,
+"module": 4,
+"kind": "scene",
+"terms": [
+"thump",
+"thunder",
+"trapped",
+"wail",
+"as happy as a lark",
+"as quick as a flash",
+"as sick as a dog",
+"as white as a sheet",
+"catch sb's eye",
+"die to meet sb"
+]
+},
+{
+"msg": 10,
+"k": 3,
+"module": 4,
+"kind": "scene",
+"terms": [
+"frozen with fear",
+"gasp for breath",
+"in recognition of",
+"leap into action",
+"long face",
+"lose consciousness",
+"run aground",
+"consult",
+"filth",
+"sewage"
+]
+},
+{
+"msg": 10,
+"k": 4,
+"module": 4,
+"kind": "scene",
+"terms": [
+"unsanitary",
+"unventilated",
+"blaze",
+"commemorate",
+"demolish",
+"engulf",
+"extinguish",
+"ignite",
+"overcrowded",
+"rage"
+]
+},
+{
+"msg": 10,
+"k": 5,
+"module": 4,
+"kind": "scene",
+"terms": [
+"die down",
+"on fire",
+"entangle",
+"hose",
+"runoff",
+"dispose of"
+]
+},
+{
+"msg": 11,
+"k": 1,
+"module": 5,
+"kind": "obj",
+"terms": [
+"couch",
+"office building",
+"run-down",
+"shanty",
+"sub-zero",
+"stray animal",
+"crash helmet",
+"prohibition",
+"ancestry",
+"crimson"
+]
+},
+{
+"msg": 11,
+"k": 2,
+"module": 5,
+"kind": "obj",
+"terms": [
+"district",
+"emerald",
+"gravel",
+"lodge",
+"manor",
+"ornamental",
+"apartment block",
+"intercom",
+"purpose",
+"railing"
+]
+},
+{
+"msg": 11,
+"k": 3,
+"module": 5,
+"kind": "obj",
+"terms": [
+"slate",
+"stained glass",
+"terrace",
+"derelict",
+"restricted"
+]
+},
+{
+"msg": 11,
+"k": 4,
+"module": 5,
+"kind": "scene",
+"terms": [
+"B & B",
+"boom town",
+"choke",
+"cramped",
+"disused",
+"fully-furnished",
+"pedestrianised",
+"posh",
+"poverty",
+"rough"
+]
+},
+{
+"msg": 11,
+"k": 5,
+"module": 5,
+"kind": "scene",
+"terms": [
+"scarce",
+"soup kitchen",
+"squat",
+"break out of",
+"open up",
+"take sb on",
+"take pity on",
+"alley",
+"pirate CD/DVD",
+"roadworks"
+]
+},
+{
+"msg": 12,
+"k": 1,
+"module": 5,
+"kind": "scene",
+"terms": [
+"stink",
+"street hawker",
+"everything but the kitchen sink",
+"have a roof over our heads",
+"throw money down the drain",
+"cluttered",
+"prosperity",
+"give sb a lift",
+"anxiety",
+"apprehension"
+]
+},
+{
+"msg": 12,
+"k": 2,
+"module": 5,
+"kind": "scene",
+"terms": [
+"descendant",
+"dignified",
+"estate",
+"evergreen",
+"fancy",
+"fit",
+"gifted",
+"grumbling",
+"issue",
+"misfortune"
+]
+},
+{
+"msg": 12,
+"k": 3,
+"module": 5,
+"kind": "scene",
+"terms": [
+"pasture",
+"publisher",
+"squeeze",
+"stable",
+"tend",
+"thrive",
+"come in sight",
+"throw upon sb's shoulders",
+"communal area",
+"greenery"
+]
+},
+{
+"msg": 12,
+"k": 4,
+"module": 5,
+"kind": "scene",
+"terms": [
+"housing estate",
+"submit",
+"well-stocked",
+"do up",
+"tow away",
+"loft",
+"outskirts",
+"malnutrition",
+"sanitation",
+"slum"
+]
+},
+{
+"msg": 12,
+"k": 5,
+"module": 5,
+"kind": "scene",
+"terms": [
+"urbanisation",
+"gain ownership",
+"bulldoze",
+"commuter",
+"oppose",
+"recreation",
+"suburbia",
+"surrounded",
+"town planner",
+"traffic congestion"
+]
+},
+{
+"msg": 13,
+"k": 1,
+"module": 5,
+"kind": "scene",
+"terms": [
+"force sb out",
+"swallow sth up"
+]
+},
+{
+"msg": 13,
+"k": 2,
+"module": 6,
+"kind": "obj",
+"terms": [
+"antenna",
+"comet",
+"extraterrestrial",
+"galaxy",
+"laser",
+"radio wave",
+"screensaver",
+"shred",
+"broadsheet",
+"newsagent"
+]
+},
+{
+"msg": 13,
+"k": 3,
+"module": 6,
+"kind": "obj",
+"terms": [
+"tabloid",
+"baa",
+"croak",
+"hiss",
+"meow",
+"moo",
+"neigh",
+"oink",
+"pant",
+"quack"
+]
+},
+{
+"msg": 13,
+"k": 4,
+"module": 6,
+"kind": "obj",
+"terms": [
+"remainder",
+"trot",
+"wag",
+"whine",
+"source",
+"decline",
+"instant messenger",
+"loft",
+"puff",
+"telegraph"
+]
+},
+{
+"msg": 13,
+"k": 5,
+"module": 6,
+"kind": "obj",
+"terms": [
+"offshore"
+]
+},
+{
+"msg": 14,
+"k": 1,
+"module": 6,
+"kind": "scene",
+"terms": [
+"abduct",
+"analyse",
+"beam",
+"comb",
+"cosmos",
+"flash",
+"point out",
+"tune in",
+"sweep the skies",
+"blazing row"
+]
+},
+{
+"msg": 14,
+"k": 2,
+"module": 6,
+"kind": "scene",
+"terms": [
+"depressing",
+"kid",
+"news bulletin",
+"news flash",
+"press",
+"sack",
+"unfold",
+"talk back",
+"hit the headlines",
+"sweet talk sb"
+]
+},
+{
+"msg": 14,
+"k": 3,
+"module": 6,
+"kind": "scene",
+"terms": [
+"talk to the wall",
+"cherish",
+"faithfulness",
+"gently",
+"harsh",
+"overturn",
+"tame",
+"drag on sth",
+"spring out",
+"curiosity"
+]
+},
+{
+"msg": 14,
+"k": 4,
+"module": 6,
+"kind": "scene",
+"terms": [
+"intrusion",
+"revive",
+"messenger",
+"take your pick",
+"blast",
+"drill",
+"low-frequency sound waves",
+"stranded"
+]
+},
+{
+"msg": 14,
+"k": 5,
+"module": 7,
+"kind": "obj",
+"terms": [
+"prospectus",
+"syllabus",
+"contrary",
+"pile",
+"secluded",
+"stanza",
+"worn-out",
+"facility",
+"standard",
+"meagre"
+]
+},
+{
+"msg": 15,
+"k": 1,
+"module": 7,
+"kind": "obj",
+"terms": [
+"equation",
+"spare change",
+"cemetery"
+]
+},
+{
+"msg": 15,
+"k": 2,
+"module": 7,
+"kind": "scene",
+"terms": [
+"banish",
+"candidate",
+"congress",
+"failure",
+"hopeless",
+"insurmountable",
+"long",
+"perseverance",
+"perspiration",
+"self-doubt"
+]
+},
+{
+"msg": 15,
+"k": 3,
+"module": 7,
+"kind": "scene",
+"terms": [
+"symphony",
+"come up against",
+"run for",
+"a dream come true",
+"dash one's hopes",
+"get one's hopes up",
+"give up hope",
+"have high hopes of",
+"in the hope that",
+"pin one's hopes on"
+]
+},
+{
+"msg": 15,
+"k": 4,
+"module": 7,
+"kind": "scene",
+"terms": [
+"take steps",
+"apprenticeship",
+"course",
+"enrol",
+"flatmate",
+"grant",
+"lesson",
+"seminar",
+"go into",
+"drop out"
+]
+},
+{
+"msg": 15,
+"k": 5,
+"module": 7,
+"kind": "scene",
+"terms": [
+"beat around the bush",
+"carry the can",
+"dream up an excuse",
+"have the time of one's life",
+"not be one's cup of tea",
+"you can't teach an old dog new tricks",
+"you live and learn",
+"conceive",
+"post",
+"meet a deadline"
+]
+},
+{
+"msg": 16,
+"k": 1,
+"module": 7,
+"kind": "scene",
+"terms": [
+"convey",
+"extensively",
+"greed",
+"impostor",
+"inspiring",
+"knighthood",
+"motivated",
+"motivational",
+"neglect",
+"stoop"
+]
+},
+{
+"msg": 16,
+"k": 2,
+"module": 7,
+"kind": "scene",
+"terms": [
+"turn",
+"unforgiving",
+"verse",
+"will",
+"build on",
+"go through",
+"hold on",
+"breathe a word",
+"give way to",
+"keep your head"
+]
+},
+{
+"msg": 16,
+"k": 3,
+"module": 7,
+"kind": "scene",
+"terms": [
+"the common touch",
+"twist the truth",
+"appalling",
+"careers fair",
+"draughty",
+"feedback",
+"hesitate",
+"option",
+"partial refund",
+"prompt"
+]
+},
+{
+"msg": 16,
+"k": 4,
+"module": 7,
+"kind": "scene",
+"terms": [
+"reference library",
+"social committee",
+"upcoming",
+"web design",
+"hang-out",
+"one-on-one",
+"tutorial",
+"scrape by",
+"sign up",
+"get carried away"
+]
+},
+{
+"msg": 16,
+"k": 5,
+"module": 7,
+"kind": "scene",
+"terms": [
+"retirement home",
+"occupational therapist",
+"outspoken",
+"poacher",
+"privilege",
+"earn sb's trust",
+"work miracles"
+]
+},
+{
+"msg": 17,
+"k": 1,
+"module": 8,
+"kind": "obj",
+"terms": [
+"bay",
+"canal",
+"city state",
+"edge",
+"hot spring",
+"inhabited",
+"mountain range",
+"plain",
+"preserved",
+"remains"
+]
+},
+{
+"msg": 17,
+"k": 2,
+"module": 8,
+"kind": "obj",
+"terms": [
+"residence",
+"ruin",
+"treasury",
+"conveyor belt",
+"departures board",
+"expired",
+"visibility",
+"resort",
+"blizzard",
+"bolt"
+]
+},
+{
+"msg": 17,
+"k": 3,
+"module": 8,
+"kind": "obj",
+"terms": [
+"cord",
+"distinct",
+"flake",
+"gale",
+"latitude",
+"peg",
+"satirical",
+"tide",
+"blazing",
+"chirp"
+]
+},
+{
+"msg": 17,
+"k": 4,
+"module": 8,
+"kind": "obj",
+"terms": [
+"cricket",
+"curved",
+"dense",
+"dock",
+"lush",
+"marshmallow",
+"orchard",
+"shady",
+"supplement",
+"trickling"
+]
+},
+{
+"msg": 17,
+"k": 5,
+"module": 8,
+"kind": "obj",
+"terms": [
+"equality",
+"valued",
+"Impressionism",
+"multiple",
+"perspective",
+"shifting",
+"visionary",
+"gothic",
+"heritage site",
+"monastery"
+]
+},
+{
+"msg": 18,
+"k": 1,
+"module": 8,
+"kind": "obj",
+"terms": [
+"Renaissance",
+"stronghold"
+]
+},
+{
+"msg": 18,
+"k": 2,
+"module": 8,
+"kind": "scene",
+"terms": [
+"archaeological",
+"craftsmanship",
+"feat",
+"foot",
+"forecast",
+"gymnasium",
+"high priestess",
+"honour",
+"inhabit",
+"invader"
+]
+},
+{
+"msg": 18,
+"k": 3,
+"module": 8,
+"kind": "scene",
+"terms": [
+"known",
+"lost",
+"monk",
+"mystic",
+"offering",
+"spiritual",
+"strive",
+"victory",
+"worship",
+"bring sth to life"
+]
+},
+{
+"msg": 18,
+"k": 4,
+"module": 8,
+"kind": "scene",
+"terms": [
+"air traffic control",
+"baggage re-claim",
+"cabin crew",
+"check-in",
+"duty free shop",
+"jet lag",
+"lounge",
+"nap",
+"overhear",
+"stopover"
+]
+},
+{
+"msg": 18,
+"k": 5,
+"module": 8,
+"kind": "scene",
+"terms": [
+"strike",
+"take-off slot",
+"squeeze past sb",
+"bowing",
+"insurance",
+"rate",
+"vacancy",
+"take time off",
+"armpit",
+"bend"
+]
+},
+{
+"msg": 19,
+"k": 1,
+"module": 8,
+"kind": "scene",
+"terms": [
+"bind",
+"breeze",
+"clap",
+"downpour",
+"driven",
+"fastened",
+"headstrong",
+"loosen",
+"overturn",
+"pompous"
+]
+},
+{
+"msg": 19,
+"k": 2,
+"module": 8,
+"kind": "scene",
+"terms": [
+"self-important",
+"shrill",
+"soundly",
+"split",
+"spy",
+"thigh",
+"uneasiness",
+"well-intentioned",
+"get clear of",
+"get loose"
+]
+},
+{
+"msg": 19,
+"k": 3,
+"module": 8,
+"kind": "scene",
+"terms": [
+"get soaking wet",
+"wrench out",
+"be in the utmost astonishment",
+"by way of admiration",
+"run back in fright",
+"trust yourself to the mercy of",
+"crunch",
+"leisurely",
+"pace",
+"scent"
+]
+},
+{
+"msg": 19,
+"k": 4,
+"module": 8,
+"kind": "scene",
+"terms": [
+"struck",
+"pull up",
+"beforehand",
+"convention",
+"disrespectful",
+"eye contact",
+"maintain",
+"punctuality",
+"tip",
+"cut ahead"
+]
+},
+{
+"msg": 19,
+"k": 5,
+"module": 8,
+"kind": "scene",
+"terms": [
+"comforting",
+"depiction",
+"emerging",
+"legacy",
+"prosperous",
+"revolutionise",
+"vibrant",
+"bridge the gap",
+"look at sth in a new light",
+"take by storm"
+]
+},
+{
+"msg": 20,
+"k": 1,
+"module": 8,
+"kind": "scene",
+"terms": [
+"damp",
+"excavation",
+"feature",
+"looting",
+"sculpt"
+]
+}
+]
