@@ -14,15 +14,26 @@ begin
   select id into v_sm0 from classroom_courses where slug = 'sm0';
 
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Unit 0 · Буквы s a t p i n d e r k$$, 0) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 0) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Unit 0 · Буквы s a t p i n d e r k$$, 0);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 0;
+   where course_id = v_course and sort_order = 0
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 0
@@ -74,10 +85,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 0
@@ -134,10 +149,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 3$$, 'homework', 2, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 3$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 3$$, 'homework', 2, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 3$$;
+   where unit_id = v_unit and title = $$Homework 3$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 0
@@ -200,10 +219,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 4$$, 'homework', 3, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 4$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 4$$, 'homework', 3, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 4$$;
+   where unit_id = v_unit and title = $$Homework 4$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 0
@@ -266,10 +289,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 5$$, 'homework', 4, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 5$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 5$$, 'homework', 4, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 5$$;
+   where unit_id = v_unit and title = $$Homework 5$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 0
@@ -333,15 +360,26 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Unit 1 · Буквы m h l o g b f u c w v x$$, 1) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 1) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Unit 1 · Буквы m h l o g b f u c w v x$$, 1);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 1;
+   where course_id = v_course and sort_order = 1
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -404,10 +442,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -469,10 +511,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 3$$, 'homework', 2, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 3$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 3$$, 'homework', 2, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 3$$;
+   where unit_id = v_unit and title = $$Homework 3$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -534,10 +580,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 4$$, 'homework', 3, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 4$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 4$$, 'homework', 3, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 4$$;
+   where unit_id = v_unit and title = $$Homework 4$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -593,10 +643,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 5$$, 'homework', 4, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 5$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 5$$, 'homework', 4, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 5$$;
+   where unit_id = v_unit and title = $$Homework 5$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -658,10 +712,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 6$$, 'homework', 5, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 6$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 6$$, 'homework', 5, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 6$$;
+   where unit_id = v_unit and title = $$Homework 6$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 1
@@ -723,15 +781,26 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Unit 2 · Буквы y z j qu, алфавит и волшебная e$$, 2) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 2) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Unit 2 · Буквы y z j qu, алфавит и волшебная e$$, 2);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 2;
+   where course_id = v_course and sort_order = 2
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -793,10 +862,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -860,10 +933,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 3$$, 'homework', 2, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 3$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 3$$, 'homework', 2, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 3$$;
+   where unit_id = v_unit and title = $$Homework 3$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -918,10 +995,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 4$$, 'homework', 3, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 4$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 4$$, 'homework', 3, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 4$$;
+   where unit_id = v_unit and title = $$Homework 4$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -978,10 +1059,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 5$$, 'homework', 4, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 5$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 5$$, 'homework', 4, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 5$$;
+   where unit_id = v_unit and title = $$Homework 5$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -1038,10 +1123,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 6$$, 'homework', 5, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 6$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 6$$, 'homework', 5, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 6$$;
+   where unit_id = v_unit and title = $$Homework 6$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 2
@@ -1099,15 +1188,26 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Unit 3 · Волшебная e, ee, th, sh, ch$$, 3) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 3) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Unit 3 · Волшебная e, ee, th, sh, ch$$, 3);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 3;
+   where course_id = v_course and sort_order = 3
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1165,10 +1265,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1225,10 +1329,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 3$$, 'homework', 2, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 3$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 3$$, 'homework', 2, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 3$$;
+   where unit_id = v_unit and title = $$Homework 3$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1285,10 +1393,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 4$$, 'homework', 3, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 4$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 4$$, 'homework', 3, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 4$$;
+   where unit_id = v_unit and title = $$Homework 4$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1345,10 +1457,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 5$$, 'homework', 4, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 5$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 5$$, 'homework', 4, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 5$$;
+   where unit_id = v_unit and title = $$Homework 5$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1405,10 +1521,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 6$$, 'homework', 5, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 6$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 6$$, 'homework', 5, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 6$$;
+   where unit_id = v_unit and title = $$Homework 6$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 3
@@ -1466,15 +1586,26 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Unit 4 · Звуки ar, ck, ng, ai, ay, ea$$, 4) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 4) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Unit 4 · Звуки ar, ck, ng, ai, ay, ea$$, 4);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 4;
+   where course_id = v_course and sort_order = 4
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1530,10 +1661,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1583,10 +1718,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 3$$, 'homework', 2, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 3$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 3$$, 'homework', 2, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 3$$;
+   where unit_id = v_unit and title = $$Homework 3$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1636,10 +1775,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 4$$, 'homework', 3, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 4$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 4$$, 'homework', 3, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 4$$;
+   where unit_id = v_unit and title = $$Homework 4$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1696,10 +1839,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 5$$, 'homework', 4, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 5$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 5$$, 'homework', 4, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 5$$;
+   where unit_id = v_unit and title = $$Homework 5$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1755,10 +1902,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 6$$, 'homework', 5, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 6$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 6$$, 'homework', 5, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 6$$;
+   where unit_id = v_unit and title = $$Homework 6$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 4
@@ -1817,15 +1968,26 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, $$Final Revision · Повторяем чтение$$, 5) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = 5) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, $$Final Revision · Повторяем чтение$$, 5);
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = 5;
+   where course_id = v_course and sort_order = 5
+   order by created_at limit 1;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 1$$, 'homework', 0, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 1$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 1$$, 'homework', 0, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 1$$;
+   where unit_id = v_unit and title = $$Homework 1$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 5
@@ -1881,10 +2043,14 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
 
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, $$Homework 2$$, 'homework', 1, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = $$Homework 2$$) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, $$Homework 2$$, 'homework', 1, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = $$Homework 2$$;
+   where unit_id = v_unit and title = $$Homework 2$$
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = 5

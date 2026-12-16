@@ -59,17 +59,28 @@ begin
         if x['u'] != ua:
             ua = x['u']
             out.append("""
-  insert into classroom_units (course_id, title, sort_order)
-  values (v_course, {D}{t}{D}, {u}) on conflict do nothing;
+  -- 16.12.2026: уникальных индексов на classroom_units/lessons нет (только по id),
+  -- поэтому «on conflict do nothing» ничего не ловил и повторная заливка
+  -- создавала второй юнит и второй урок с тем же названием. Проверяем сами.
+  if not exists (select 1 from classroom_units
+                  where course_id = v_course and sort_order = {u}) then
+    insert into classroom_units (course_id, title, sort_order)
+    values (v_course, {D}{t}{D}, {u});
+  end if;
   select id into v_unit from classroom_units
-   where course_id = v_course and sort_order = {u};""".format(
+   where course_id = v_course and sort_order = {u}
+   order by created_at limit 1;""".format(
                 D=D, t=YUNITY[x['u']], u=x['u']))
         nomer = [y for y in U if y['u'] == x['u']].index(x)
         out.append("""
-  insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
-  values (v_unit, {D}{hw}{D}, 'homework', {ls}, false) on conflict do nothing;
+  if not exists (select 1 from classroom_lessons
+                  where unit_id = v_unit and title = {D}{hw}{D}) then
+    insert into classroom_lessons (unit_id, title, kind, sort_order, is_published)
+    values (v_unit, {D}{hw}{D}, 'homework', {ls}, false);
+  end if;
   select id into v_les from classroom_lessons
-   where unit_id = v_unit and title = {D}{hw}{D};
+   where unit_id = v_unit and title = {D}{hw}{D}
+   order by created_at limit 1;
   select l.id into v_old from classroom_lessons l
     join classroom_units u on u.id = l.unit_id
    where u.course_id = v_sm0 and u.sort_order = {u}
