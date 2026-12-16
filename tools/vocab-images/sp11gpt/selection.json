@@ -139,7 +139,9 @@
 "19_1|driven": "21_5",
 "19_1|headstrong": "21_5",
 "19_3|trust yourself to the mercy of": "21_5",
-"19_3|crunch": "21_5"
+"19_3|crunch": "21_5",
+"19_4|pull up": "22_1",
+"19_5|prosperous": "22_1"
 },
 "redo": [
 {
@@ -401,12 +403,14 @@
 {
 "n": 843,
 "tag": "19_4",
-"term": "pull up"
+"term": "pull up",
+"done": true
 },
 {
 "n": 856,
 "tag": "19_5",
-"term": "prosperous"
+"term": "prosperous",
+"done": true
 },
 {
 "n": 857,
