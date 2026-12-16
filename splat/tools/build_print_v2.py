@@ -484,7 +484,9 @@ def hidden79():
     for i, n in enumerate(names):
         yy = top + i * chh
         d.rounded_rectangle((colx0, yy + 6, W - M, yy + chh - 6), 22, outline=PURPLE, width=5, fill='white')
-        put(p, V(n), (colx0 + 20, yy + 18, colx0 + 230, yy + chh - 18))
+        # вещь вырезана из самой картинки — справа один в один (Анна, 16.12.2026)
+        crop = Image.open(os.path.join(T2, 'yarmarka_veshi', n + '.png')).convert('RGB')
+        fit_paste(p, crop, (colx0 + 20, yy + 16, colx0 + 250, yy + chh - 16), radius=14)
         cx, cy = W - M - 60, yy + chh // 2
         d.rounded_rectangle((cx - 26, cy - 26, cx + 26, cy + 26), 8, outline=PURPLE, width=5)
     return p
@@ -591,6 +593,14 @@ def symbol(d, k, cx, cy, r, col=INK):
         d.polygon([(cx - r, cy - r * .3), (cx + r * .1, cy - r * .3), (cx + r * .1, cy - r * .8), (cx + r, cy), (cx + r * .1, cy + r * .8), (cx + r * .1, cy + r * .3), (cx - r, cy + r * .3)], fill=col)
 
 
+ICONS = ['snowflake', 'mitten', 'tree', 'star', 'hat', 'snowball', 'icicle', 'sled', 'skate', 'moon', 'igloo', 'scarf']
+
+
+def ICON(i):
+    """Значки шифра — с листа Анны (промпт 2, 16.12.2026)."""
+    return Image.open(os.path.join(T2, 'shifr', ICONS[i] + '.png')).convert('RGBA')
+
+
 def cipher1012():
     letters = 'SOAPTWELFCMB'
     p, d = page('10-12', 'Тетрадь пингвинёнка', 'Шифр снеговика', 'Снеговик зашифровал четыре слова. Найди каждый значок в ключе\nи напиши под ним букву. Что получилось?')
@@ -599,7 +609,7 @@ def cipher1012():
     cw = (W - 2 * M) // 6
     for i, ch in enumerate(letters):
         cx, cy = M + (i % 6) * cw + cw // 2, top + 40 + (i // 6) * 190 + 60
-        symbol(d, i, cx - 40, cy, 36)
+        put(p, ICON(i), (cx - 95, cy - 55, cx - 5, cy + 55))
         d.text((cx + 40, cy), '= ' + ch, font=font('Nunito', 56, 'Black'), fill=INK, anchor='mm')
     words = ['SOAP', 'TOWEL', 'FLOSS', 'COMB']
     y = top + 450
@@ -609,7 +619,7 @@ def cipher1012():
         x0 = (W - n * step) // 2
         for k, ch in enumerate(w):
             cx = x0 + k * step + step // 2
-            symbol(d, letters.index(ch), cx, y + 55, 42)
+            put(p, ICON(letters.index(ch)), (cx - 55, y + 5, cx + 55, y + 110))
             d.rounded_rectangle((cx - 52, y + 120, cx + 52, y + 224), 14, outline=INK, width=4, fill='white')
         y += 300
     return p
