@@ -25,8 +25,14 @@ PURPLE = (124, 92, 170)
 AGE = {'4-6': '4–6 лет', '7-9': '7–9 лет', '10-12': '10–12 лет'}
 
 
+SPLAT_ITEMS = {'toothbrush': 'brush', 'toothpaste': 'tube'}   # щётка и паста — настоящие SPLAT (Анна, 16.12.2026)
+
+
 def V(name):
-    """Вещь с цветного листа (промпт 9, Анна 16.12.2026)."""
+    """Вещь с цветного листа (промпт 9, Анна 16.12.2026); щётка и паста — из урока, это товары SPLAT."""
+    if name in SPLAT_ITEMS:
+        im = Image.open(os.path.join(ROOT, 'media', 'lesson', SPLAT_ITEMS[name] + '.webp')).convert('RGBA')
+        return im.crop(im.split()[3].getbbox())
     return Image.open(os.path.join(T2, 'veshi', name + '.png')).convert('RGBA')
 
 
@@ -211,7 +217,7 @@ def stamp_slot(d, cx, cy, r):
 def diary(age):
     en = age == '10-12'
     title = 'My Smile Diary: 7 days' if en else 'Мой трекер: 7 дней здоровой улыбки'
-    sub = ('Почистил зубы утром и вечером — поставь галочку или нарисуй печать.\nВ конце строки напиши по-английски, чем ты сегодня пользовался.' if en else
+    sub = ('Почистил зубы утром и вечером — приклей наклейку или нарисуй печать.\nВ конце строки напиши по-английски, чем ты сегодня пользовался.' if en else
            'Почистил зубки утром и вечером — приклей наклейку\nили нарисуй печать в кружке этого дня.')
     p, d = page(age, 'Тетрадь пингвинёнка', title, sub)
     top, bot = M + 410, H - M - 110
@@ -240,15 +246,13 @@ def diary(age):
     # пример печати
     sp = stamp.resize((120, 120), Image.LANCZOS); p.paste(sp, (x_day + (120 if en else 470), top + rh // 2 - 60), sp)
     pages = [p]
-    if en:
-        return pages
     r_slot = rh // 2 - 26
-    p2, d2 = page(age, 'Тетрадь пингвинёнка', 'Наклейки для трекера', 'Вырежи и приклей в кружок дня.\nМожно распечатать на бумаге-самоклейке.')
+    p2, d2 = page(age, 'Тетрадь пингвинёнка', 'Наклейки для трекера', 'Вырежи наклейку по кругу и приклей в кружок дня. Слово под ней —\nподсказка, как пишется: его не вырезают. Можно печатать на самоклейке.')
     names = WORDS[age] + ['p_happy', 'p_wave', 'ph_jump', 'tooth', 'duck', 'ph_brush']
     cols, rows = 5, 6
-    top2, bot2 = M + 420, H - M - 100
+    top2, bot2 = M + 400, H - M - 140
     cw, ch = (W - 2 * M) // cols, (bot2 - top2) // rows
-    rr = r_slot - 6
+    rr = min(r_slot - 6, (bot2 - top2) // rows // 2 - 32)
     for k in range(cols * rows):
         c, r_ = k % cols, k // cols
         cx, cy = M + c * cw + cw // 2, top2 + r_ * ch + ch // 2
@@ -256,12 +260,9 @@ def diary(age):
         for a in range(0, 360, 12):
             d2.arc((cx - rr - 4, cy - rr - 4, cx + rr + 4, cy + rr + 4), a, a + 6, fill=(170, 178, 196), width=3)
         n = names[k % len(names)]
-        if age == '7-9' and n in WORDS[age]:
-            put(p2, P(n), (cx - rr * .6, cy - rr * .78, cx + rr * .6, cy + rr * .32))
-            f = font('Nunito', 24, 'Black')
-            d2.text((cx, cy + rr * .58), EN(n), font=f, fill=INK, anchor='mm')
-        else:
-            put(p2, P(n), (cx - rr * .72, cy - rr * .72, cx + rr * .72, cy + rr * .72))
+        put(p2, P(n), (cx - rr * .7, cy - rr * .7, cx + rr * .7, cy + rr * .7))
+        if n in WORDS[age]:   # подпись вне круга: вырезают только наклейку, слово — подсказка (Анна, 16.12.2026)
+            d2.text((cx, cy + rr + 30), EN(n), font=font('Nunito', 30, 'Black'), fill=INK, anchor='mm')
     pages.append(p2)
     return pages
 
@@ -481,7 +482,7 @@ def notebook79():
     pages = diary('7-9')
     pages += [match79(), letter79(), inline79(),
               maze_page('7-9', 'Лабиринт: к зубной щётке', 'Дойди до щётки и назови её по-английски.', 9, 10, 17, 'toothbrush', BLUE),
-              diff79(), hidden79(), memo('7-9')]
+              diff79(), hidden79(), by_words1012('7-9'), memo('7-9')]
     return pages
 
 
@@ -582,23 +583,23 @@ def cipher1012():
     letters = 'SOAPTWELFCMB'
     p, d = page('10-12', 'Тетрадь пингвинёнка', 'Шифр снеговика', 'Снеговик зашифровал четыре слова. Найди каждый значок в ключе\nи напиши под ним букву. Что получилось?')
     top = M + 400
-    d.rounded_rectangle((M, top, W - M, top + 420), 36, fill=SKY)
+    d.rounded_rectangle((M, top, W - M, top + 400), 36, fill=SKY)
     cw = (W - 2 * M) // 6
     for i, ch in enumerate(letters):
         cx, cy = M + (i % 6) * cw + cw // 2, top + 40 + (i // 6) * 190 + 60
         symbol(d, i, cx - 40, cy, 36)
         d.text((cx + 40, cy), '= ' + ch, font=font('Nunito', 56, 'Black'), fill=INK, anchor='mm')
     words = ['SOAP', 'TOWEL', 'FLOSS', 'COMB']
-    y = top + 500
+    y = top + 450
     for w in words:
         n = len(w)
         step = 170
         x0 = (W - n * step) // 2
         for k, ch in enumerate(w):
             cx = x0 + k * step + step // 2
-            symbol(d, letters.index(ch), cx, y + 60, 46)
-            d.rounded_rectangle((cx - 55, y + 135, cx + 55, y + 245), 14, outline=INK, width=4, fill='white')
-        y += 330
+            symbol(d, letters.index(ch), cx, y + 55, 42)
+            d.rounded_rectangle((cx - 52, y + 120, cx + 52, y + 224), 14, outline=INK, width=4, fill='white')
+        y += 300
     return p
 
 
@@ -641,29 +642,53 @@ def halves1012():
 
 
 def wordmaze1012():
-    p, d = page('10-12', 'Тетрадь пингвинёнка', 'Лабиринт правильных слов', 'Иди от START до FINISH только по клеточкам, где слово написано\nправильно. Ходить можно вверх, вниз, влево и вправо.')
-    C, R = 5, 6
-    path = [(0, 0), (0, 1), (1, 1), (2, 1), (2, 2), (2, 3), (1, 3), (1, 4), (1, 5), (2, 5), (3, 5), (4, 5)]
+    """Лабиринт с развилками (Анна, 16.12.2026): клетки соединены дорожками, правильных путей несколько,
+    есть тупики; линию можно вести только через правильно написанные слова."""
+    p, d = page('10-12', 'Тетрадь пингвинёнка', 'Лабиринт правильных слов',
+                'Проведи линию от START до FINISH по дорожкам. Шагать можно только\nна клеточки, где слово написано правильно. Дорог несколько — найди любую!')
+    MAP = ['GGG.GG',
+           '..G..G',
+           'GGGG.G',
+           'G..GGG',
+           'GG...G',
+           '.GGG.G',
+           '...GGG']
+    C, R = 6, 7
     good = ['towel', 'floss', 'soap', 'cup', 'shampoo', 'tissues', 'comb', 'sponge', 'water', 'mouthwash', 'hairbrush', 'toothpaste']
     bad = ['towal', 'flos', 'sope', 'kup', 'shampu', 'tisues', 'kom', 'spunge', 'woter', 'mousewash', 'hearbrush', 'toothpeste',
            'tavel', 'floos', 'sowp', 'kap', 'shempoo', 'tishues']
-    cell_w, cell_h = (W - 2 * M) // C, 205
-    top = M + 470
-    bi = 0
+    rnd = random.Random(7)
+    top, bot = M + 470, H - M - 120
+    cw, ch = (W - 2 * M) // C, (bot - top) // R
+    pw, ph = cw - 46, ch - 70
+    ctr = lambda c, r: (M + c * cw + cw // 2, top + r * ch + ch // 2)
+    # дорожки между всеми соседями — ребёнок сам выбирает, куда идти
     for r in range(R):
         for c in range(C):
-            x0, y0 = M + c * cell_w, top + r * cell_h
-            if (c, r) in path:
-                w = good[path.index((c, r))]
+            x, y = ctr(c, r)
+            if c + 1 < C:
+                d.line((x + pw // 2, y, x + cw - pw // 2, y), fill=(190, 200, 220), width=14)
+            if r + 1 < R:
+                d.line((x, y + ph // 2, x, y + ch - ph // 2), fill=(190, 200, 220), width=14)
+    gi = bi = 0
+    order_g = good[:]; rnd.shuffle(order_g)
+    order_b = bad[:]; rnd.shuffle(order_b)
+    for r in range(R):
+        for c in range(C):
+            x, y = ctr(c, r)
+            if MAP[r][c] == 'G':
+                w = order_g[gi % len(order_g)]; gi += 1
             else:
-                w = bad[bi % len(bad)]; bi += 1
-            d.rounded_rectangle((x0 + 8, y0 + 8, x0 + cell_w - 8, y0 + cell_h - 8), 24, fill=[SKY, (244, 250, 255)][(r + c) % 2], outline=(150, 170, 200), width=3)
-            size = 48
-            while d.textlength(w, font=font('Nunito', size, 'Black')) > cell_w - 40:
+                w = order_b[bi % len(order_b)]; bi += 1
+            d.rounded_rectangle((x - pw // 2, y - ph // 2, x + pw // 2, y + ph // 2), 26, fill=[SKY, (244, 250, 255)][(r + c) % 2], outline=(150, 170, 200), width=3)
+            size = 42
+            while d.textlength(w, font=font('Nunito', size, 'Black')) > pw - 24:
                 size -= 2
-            d.text((x0 + cell_w / 2, y0 + cell_h / 2), w, font=font('Nunito', size, 'Black'), fill=INK, anchor='mm')
-    d.text((M + cell_w / 2, top - 30), 'START', font=font('Nunito', 44, 'Black'), fill=MINT, anchor='mm')
-    d.text((M + 4.5 * cell_w, top + R * cell_h + 40), 'FINISH', font=font('Nunito', 44, 'Black'), fill=RED, anchor='mm')
+            d.text((x, y), w, font=font('Nunito', size, 'Black'), fill=INK, anchor='mm')
+    x, y = ctr(0, 0)
+    d.text((x, y - ph // 2 - 26), 'START', font=font('Nunito', 40, 'Black'), fill=MINT, anchor='mm')
+    x, y = ctr(C - 1, R - 1)
+    d.text((x, y + ph // 2 + 30), 'FINISH', font=font('Nunito', 40, 'Black'), fill=RED, anchor='mm')
     return p
 
 
@@ -694,8 +719,9 @@ def sudoku1012():
     return p
 
 
-def by_words1012():
-    p, d = page('10-12', 'Тетрадь пингвинёнка', 'Раскрась по словам', 'В каждом кусочке написано слово. Найди его в ключе\nи раскрась кусочек этим цветом.')
+def by_words1012(age='7-9'):
+    """Перенесена в 7–9 (Анна, 16.12.2026)."""
+    p, d = page(age, 'Тетрадь пингвинёнка', 'Раскрась по словам', 'В каждом кусочке написано слово. Найди его в ключе\nи раскрась кусочек этим цветом.')
     pal = {'white': (240, 240, 240), 'navy': (0, 50, 130), 'lblue': (150, 200, 245), 'yellow': (245, 215, 0), 'black': (55, 55, 55),
            'green': (30, 150, 50), 'orange': (245, 120, 0), 'red': (240, 30, 30), 'pink': (245, 130, 170)}
     key = [('towel', 'navy', (20, 50, 130)), ('water', 'lblue', (150, 200, 245)), ('cup', 'yellow', (250, 215, 0)), ('comb', 'black', (60, 60, 60)),
@@ -714,7 +740,7 @@ def by_words1012():
 
 def notebook1012():
     return diary('10-12') + [anagram1012(), wordsearch1012(), cipher1012(), mistakes1012(), halves1012(), wordmaze1012(),
-                             sudoku1012(), by_words1012(), memo('10-12')]
+                             sudoku1012(), memo('10-12')]
 
 
 FILES = {
