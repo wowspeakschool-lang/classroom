@@ -198,14 +198,12 @@
 
 
 
-🔴 **95.** New Year 7–9: пройти обновлённый урок в «Показе» (правки 1–11 выложены 03.12):
-   · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
-   · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
-
 🔴 **177.** New Year 13+: посмотреть переделанный урок (файлы `13plus_beginners.html`, `13plus_advanced.html` в чате 16.12) и домашки:
    · beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1
    · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
    Правки или «да» на выкладку урока; в домашках потом нажать «Озвучить пачкой».
+
+🔴 **178.** Экспонат года: открыть новый `eksponat_goda.html` (чат 16.12) — идут ли все семь моментов по порядку.
 
 
 
