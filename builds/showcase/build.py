@@ -12,9 +12,14 @@ M = [  # файл урока, экран, бонус, подпись
     ('newyear/7-9_beginners', 'myglobe', None, 'New Year', '7–9 лет', 'Мой снежный шар'),
     ('newyear/10-12_beginners', 'iftime', 'snow', 'New Year', '10–12 лет · Home Alone', 'Снежки по ворам'),
 ]
+# a hidden lesson must stay silent: its sounds play only while it is on screen
+MUTE = ('<script>window.__muted=true;(function(){var P=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){if(window.__muted)return Promise.resolve();return P.apply(this,arguments)};'
+        'var A=window.AudioContext||window.webkitAudioContext,L=[];if(A){var R=A.prototype.resume;var W=function(o){var c=o?new A(o):new A();L.push(c);if(window.__muted)c.suspend();return c};W.prototype=A.prototype;window.AudioContext=W;window.webkitAudioContext=W;'
+        'A.prototype.resume=function(){if(window.__muted)return Promise.resolve();return R.apply(this,arguments)};}'
+        'window.__setMuted=function(m){window.__muted=m;L.forEach(function(c){try{m?c.suspend():R.call(c)}catch(e){}});if(m)document.querySelectorAll("audio,video").forEach(function(a){a.pause()})};})();</script>')
 docs = {}
 for f, *_ in M:
-    docs.setdefault(f, open(f'{R}/lessons/{f}.html').read())
+    docs.setdefault(f, open(f'{R}/lessons/{f}.html').read().replace('<head>', '<head>' + MUTE, 1))
 moments = [dict(f=f, step=s, bonus=b, h=h, age=a, t=t) for f, s, b, h, a, t in M]
 page = r"""<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Экспонат года — интерактивные уроки WOW Speak</title>
@@ -58,7 +63,7 @@ function prep(k){const m=M[k],fr=F[k],w=fr.contentWindow,d=w.document;
  setTimeout(jump,500);}
 M.forEach((m,k)=>{const fr=document.createElement("iframe");fr.setAttribute("allow","autoplay; fullscreen");document.body.appendChild(fr);F[k]=fr;
  fr.onload=()=>{const d=fr.contentWindow.document;const wait=()=>d.getElementById("hwPre")?setTimeout(wait,200):prep(k);wait();};fr.srcdoc=DOCS[m.f];});
-function show(k){if(i>=0){const w=F[i].contentWindow;w.document.querySelectorAll("audio").forEach(a=>a.pause());}
+function show(k){F.forEach((f,j)=>{try{f.contentWindow.__setMuted(j!==k);}catch(e){}});
  F.forEach(f=>f.classList.remove("on"));i=k;F[k].classList.add("on");const m=M[k];
  document.getElementById("pn").textContent=(k+1)+" / "+M.length;document.getElementById("tag").innerHTML=m.h+" · "+m.age+"<small>"+m.t+"</small>";
  const w=F[k].contentWindow;try{(w.audio||w.actx||(()=>{}))();w.musicOn=true;w.playMusic&&w.playMusic();}catch(e){}}
