@@ -485,8 +485,8 @@ def hidden79():
         yy = top + i * chh
         d.rounded_rectangle((colx0, yy + 6, W - M, yy + chh - 6), 22, outline=PURPLE, width=5, fill='white')
         # вещь вырезана из самой картинки — справа один в один (Анна, 16.12.2026)
-        crop = Image.open(os.path.join(T2, 'yarmarka_veshi', n + '.png')).convert('RGB')
-        fit_paste(p, crop, (colx0 + 20, yy + 16, colx0 + 250, yy + chh - 16), radius=14)
+        cut = Image.open(os.path.join(T2, 'yarmarka_cut', n + '.png')).convert('RGBA')   # без фона (Анна, 16.12.2026)
+        put(p, cut, (colx0 + 24, yy + 18, colx0 + 250, yy + chh - 18))
         cx, cy = W - M - 60, yy + chh // 2
         d.rounded_rectangle((cx - 26, cy - 26, cx + 26, cy + 26), 8, outline=PURPLE, width=5)
     return p
