@@ -1745,5 +1745,14 @@
 "worship",
 "expired"
 ]
+},
+{
+"msg": 24,
+"k": 1,
+"module": 0,
+"kind": "redo",
+"terms": [
+"Renaissance"
+]
 }
 ]

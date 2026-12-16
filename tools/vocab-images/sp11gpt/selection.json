@@ -182,7 +182,7 @@
 "17_5|gothic": "17_5",
 "17_5|heritage site": "17_5",
 "17_5|monastery": "17_5",
-"18_1|Renaissance": "18_1",
+"18_1|Renaissance": "24_1",
 "18_1|stronghold": "18_1",
 "6_1|culprit": "23_1",
 "6_3|winnings": "23_1",
@@ -471,7 +471,5 @@
 "skip": [
 "8_4|soundly"
 ],
-"hold": [
-"18_1|Renaissance"
-]
+"hold": []
 }
