@@ -84,7 +84,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .mirror{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em}
 .vbtn{font-size:1.5em}
 .mvid{position:absolute;object-fit:cover;background:#000;border-radius:.4em}
-.coin{z-index:20}.coin .cn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:2em;font-weight:800;color:#7a4a00;text-shadow:0 0 .2em #fff}
+.coin{z-index:20}.coin .cn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:1.5em;height:1.5em;line-height:1.5em;text-align:center;border-radius:50%;background:#fff;border:.12em solid #f0b400;font-size:1.3em;top:auto;bottom:-.9em;transform:translateX(-50%);font-weight:800;color:#7a4a00;box-shadow:0 .1em .3em rgba(0,0,0,.25)}
 .stars{position:absolute;left:50%;top:13%;transform:translateX(-50%);display:flex;gap:.4em;background:rgba(255,255,255,.88);border-radius:1em;padding:.2em .8em;z-index:31}
 .stars button{border:0;background:transparent;font-size:3.2em;color:#cfc6dd;line-height:1}.stars button.on{color:#ffc93c;text-shadow:0 0 .2em #ffb300}
 """

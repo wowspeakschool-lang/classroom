@@ -168,7 +168,7 @@ button{font-family:inherit;cursor:pointer}
 .mirror{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em}
 .vbtn{font-size:1.5em}
 .mvid{position:absolute;object-fit:cover;background:#000;border-radius:.4em}
-.coin{z-index:20}.coin .cn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:2em;font-weight:800;color:#7a4a00;text-shadow:0 0 .2em #fff}
+.coin{z-index:20}.coin .cn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:1.5em;height:1.5em;line-height:1.5em;text-align:center;border-radius:50%;background:#fff;border:.12em solid #f0b400;font-size:1.3em;top:auto;bottom:-.9em;transform:translateX(-50%);font-weight:800;color:#7a4a00;box-shadow:0 .1em .3em rgba(0,0,0,.25)}
 .stars{position:absolute;left:50%;top:13%;transform:translateX(-50%);display:flex;gap:.4em;background:rgba(255,255,255,.88);border-radius:1em;padding:.2em .8em;z-index:31}
 .stars button{border:0;background:transparent;font-size:3.2em;color:#cfc6dd;line-height:1}.stars button.on{color:#ffc93c;text-shadow:0 0 .2em #ffb300}
 .hl{outline:.25em solid var(--gold);border-radius:1em}
@@ -513,19 +513,25 @@ function build() {
     const ch = put(n, 'obj/chest_closed', 50, 82, 30, 'glow', () => openChest());
     peng(n, 'hero/p_skate', 26, 90, 34, 'skate');
     const N = S.coins || (S.coins = 6 + Math.floor(Math.random() * 4)); save();
-    const POS = [[22, 70], [32, 80], [68, 80], [78, 70], [28, 92], [72, 92], [15, 84], [85, 84], [40, 94]];
+    // Тюбики вылетают из подарка по одному уже с цифрой — дети считают вместе с вылетом
+    // (замечание 32). Ложатся дугой над подарком и справа, пингвинёнка (слева) не закрывают.
+    const POS = Array.from({ length: N }, (_, i) => { const t = N > 1 ? i / (N - 1) : .5, a = (145 - 130 * t) * Math.PI / 180;
+      return [65 + 26 * Math.cos(a), 72 - 28 * Math.sin(a)]; });
+    let flown = 0;
     function openChest() {
       if (stage) return; stage = 1; ch.classList.remove('glow');
       // открытый сундук — своей картинкой и своей высотой: ширина и низ те же, что у закрытого (замечание Анны 04.12 — сундук сужался)
       const op = put(n, 'obj/chest_open', 50, 82, 33.8); op.style.opacity = 0; op.style.transition = 'opacity .45s ease';
       ch.style.transition = 'opacity .45s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; ch.style.opacity = 0; }));
       SND.key(); confetti();
-      let c = 0;
-      POS.slice(0, N).forEach(([x, y], i) => setTimeout(() => {
-        const k = put(n, 'obj/tube', 50, 70, 13, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
-        k.style.pointerEvents = 'auto'; k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1)';
-        requestAnimationFrame(() => requestAnimationFrame(() => { k.style.left = x + '%'; k.style.top = y + '%'; })); coins.push(k); SND.pop();
-      }, 400 + i * 160));
+      POS.forEach(([x, y], i) => setTimeout(() => {
+        const k = put(n, 'obj/tube', 50, 70, 18, 'coin'); k.style.opacity = 0;
+        k.append(el('span', { cls: 'cn' }, i + 1));
+        k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1), opacity .2s';
+        requestAnimationFrame(() => requestAnimationFrame(() => { k.style.opacity = 1; k.style.left = x + '%'; k.style.top = y + '%'; }));
+        coins.push(k); SND.pop();
+        if (++flown === N) setTimeout(stars, 1000);
+      }, 500 + i * 700));
     }
     let sbox = null;
     function stars() {
@@ -535,7 +541,7 @@ function build() {
     }
     SCREENS[cur].step = () => {
       if (stage === 0) { openChest(); return true; }
-      if (stage === 1) { const k = coins.find(x => !x.dataset.n); if (k) { k.onclick(); return true; } if (coins.length < N) return true; stars(); return true; }
+      if (stage === 1) { stars(); return true; }
       return false;
     };
   } });

@@ -11,7 +11,7 @@ ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_79_splat/'
 MEDIA = ST + 'media/mvu_79_splat/'
 VIDEO = {'pets': ST + 'lessons/mvu_79/video/pets_20261203_v2.mp4', 'shrek': ST + 'lessons/mvu_79/video/shrek_20261203_v2.mp4'}
-PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_splat_plan_20261216b.docx', SITE + 'plans/mvu_79_splat_plan_20261216b.pdf'
+PLAN_DOCX, PLAN_PDF = SITE + 'plans/mvu_79_splat_plan_20261216c.docx', SITE + 'plans/mvu_79_splat_plan_20261216c.pdf'
 
 # ── чек-лист Анны (Demo 7-9 Assessment chart): SM1 Unit 0 и девять модулей SM1–SM3 ──
 CHECKLIST = [
@@ -196,7 +196,7 @@ row('Мультфильм: Shrek', 'Вариант для сильных — п�
     'He has a shower. I have to get up. Twice a day. Yes, he was. Donkey is funnier. It’s going to fly. He ran. It’s sunny.')
 row('Подсказка', 'На экране крупно подсказка — коньки. ' + N + 'на карту: идём на замёрзшую реку.', 'The last clue! What is it? Where do we go?', 'Последняя подсказка! Что это? Куда идём?', 'Skates! To the river!')
 part('⛸ 5. ЗАМЁРЗШАЯ РЕКА — сокровище: годовой запас Splat Kids')
-row('Замёрзшая река', 'Река замёрзла, лёд крепкий. Посередине на льду стоит подарочный сундук — сокровище пингвинёнка, годовой запас Splat Kids; пингвинёнок катается рядом на коньках. Спросите, что он делает и умеет ли ребёнок кататься. Нажмите на сундук — откроется, тюбики пасты высыпятся на лёд; считайте вместе (нажатие на тюбик — число). Потом ребёнок сам ставит уроку от 1 до 5 звёзд. ' + N + 'открыть сундук, потом тюбики по одному, потом звёзды.',
+row('Замёрзшая река', 'Река замёрзла, лёд крепкий. Посередине на льду стоит подарочный сундук — сокровище пингвинёнка, годовой запас Splat Kids; пингвинёнок катается рядом на коньках. Спросите, что он делает и умеет ли ребёнок кататься. Нажмите на сундук — откроется, тюбики пасты вылетают из него по одному, на каждом сразу цифра — считайте вместе с вылетом (One, two, three…). Потом ребёнок сам ставит уроку от 1 до 5 звёзд. ' + N + 'открыть сундук (тюбики вылетят сами, с цифрами), потом звёзды.',
     'The river is frozen! What is Penguin doing? Can you skate? Look! Penguin’s treasure! A year of Splat Kids! Are you happy? How many toothpastes? Let’s count! Would you like a toothpaste? Did you like the lesson? Give it stars!',
     'Река замёрзла! Что делает пингвинёнок? Ты умеешь кататься на коньках? Смотри, сокровище пингвинёнка — паста Splat Kids на целый год! Ты рад? Сколько тюбиков? Считаем! Хочешь тюбик? Тебе понравился урок? Поставь звёзды!',
     'He’s skating. Yes, I can. Yes, I am! Seven! Yes, please!')
@@ -249,12 +249,12 @@ plan_html = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>
              'body{font-family:Arial,sans-serif;color:#2a1a3a;font-size:11pt}table{border-collapse:collapse;width:100%}'
              'th,td{border:1px solid #bfb3d6;padding:4px 6px;vertical-align:top}th{background:#7b4bd6;color:#fff}' + PLAN_STYLE + '</style></head><body>'
              + re.sub(r'<p class="dl">.*?</p>', '', PLAN_INNER) + '</body></html>')
-open(os.path.join(OUT, 'plans', 'mvu_79_splat_plan_20261216b.html'), 'w').write(plan_html)
+open(os.path.join(OUT, 'plans', 'mvu_79_splat_plan_20261216c.html'), 'w').write(plan_html)
 if '--docs' in sys.argv:
     d = os.path.join(OUT, 'plans')
-    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_79_splat_plan_20261216b.html')], check=True, capture_output=True)
+    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_79_splat_plan_20261216c.html')], check=True, capture_output=True)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{d}/mvu_79_splat_plan_20261216b.html');await p.pdf({{path:'{d}/mvu_79_splat_plan_20261216b.pdf',format:'A4',landscape:true,printBackground:true,"
+          f"await p.goto('file://{d}/mvu_79_splat_plan_20261216c.html');await p.pdf({{path:'{d}/mvu_79_splat_plan_20261216c.pdf',format:'A4',landscape:true,printBackground:true,"
           "margin:{top:'10mm',bottom:'10mm',left:'10mm',right:'10mm'}});await b.close();})();")
     subprocess.run(['node', '-e', js], check=True)
     print(sorted(os.listdir(d)))

@@ -227,19 +227,25 @@ function build() {
     const ch = put(n, 'obj/chest_closed', 50, 82, 30, 'glow', () => openChest());
     peng(n, 'hero/p_skate', 26, 90, 34, 'skate');
     const N = S.coins || (S.coins = 6 + Math.floor(Math.random() * 4)); save();
-    const POS = [[22, 70], [32, 80], [68, 80], [78, 70], [28, 92], [72, 92], [15, 84], [85, 84], [40, 94]];
+    // Тюбики вылетают из подарка по одному уже с цифрой — дети считают вместе с вылетом
+    // (замечание 32). Ложатся дугой над подарком и справа, пингвинёнка (слева) не закрывают.
+    const POS = Array.from({ length: N }, (_, i) => { const t = N > 1 ? i / (N - 1) : .5, a = (145 - 130 * t) * Math.PI / 180;
+      return [65 + 26 * Math.cos(a), 72 - 28 * Math.sin(a)]; });
+    let flown = 0;
     function openChest() {
       if (stage) return; stage = 1; ch.classList.remove('glow');
       // открытый сундук — своей картинкой и своей высотой: ширина и низ те же, что у закрытого (замечание Анны 04.12 — сундук сужался)
       const op = put(n, 'obj/chest_open', 50, 82, 33.8); op.style.opacity = 0; op.style.transition = 'opacity .45s ease';
       ch.style.transition = 'opacity .45s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; ch.style.opacity = 0; }));
       SND.key(); confetti();
-      let c = 0;
-      POS.slice(0, N).forEach(([x, y], i) => setTimeout(() => {
-        const k = put(n, 'obj/tube', 50, 70, 13, 'coin', () => { if (k.dataset.n) return; k.dataset.n = ++c; k.append(el('span', { cls: 'cn' }, c)); SND.pop(); if (c === N) setTimeout(stars, 700); });
-        k.style.pointerEvents = 'auto'; k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1)';
-        requestAnimationFrame(() => requestAnimationFrame(() => { k.style.left = x + '%'; k.style.top = y + '%'; })); coins.push(k); SND.pop();
-      }, 400 + i * 160));
+      POS.forEach(([x, y], i) => setTimeout(() => {
+        const k = put(n, 'obj/tube', 50, 70, 18, 'coin'); k.style.opacity = 0;
+        k.append(el('span', { cls: 'cn' }, i + 1));
+        k.style.transition = 'left .7s cubic-bezier(.3,1.4,.5,1), top .7s cubic-bezier(.3,1.4,.5,1), opacity .2s';
+        requestAnimationFrame(() => requestAnimationFrame(() => { k.style.opacity = 1; k.style.left = x + '%'; k.style.top = y + '%'; }));
+        coins.push(k); SND.pop();
+        if (++flown === N) setTimeout(stars, 1000);
+      }, 500 + i * 700));
     }
     let sbox = null;
     function stars() {
@@ -249,7 +255,7 @@ function build() {
     }
     SCREENS[cur].step = () => {
       if (stage === 0) { openChest(); return true; }
-      if (stage === 1) { const k = coins.find(x => !x.dataset.n); if (k) { k.onclick(); return true; } if (coins.length < N) return true; stars(); return true; }
+      if (stage === 1) { stars(); return true; }
       return false;
     };
   } });
