@@ -13,14 +13,14 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/hello', next: 'theft', render(n) {
     title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em');
-    put(n, 'hero/ph_stand', 20, 97, 40, 'sway');
-    put(n, 'obj/splat_logo', 9, 24, 14, '');
+    put(n, 'hero/pd_glass', 38, 97, 42, 'sway');   // пингвинёнок — помощник детектива (замечание 25)
   } });
   // 1. Кража формулы
-  add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { title(n, 'The secret toothpaste formula is gone!', 'left:50%;max-width:70%'); put(n, 'hero/p_sad', 80, 97, 36, ''); } });
+  add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { put(n, 'hero/p_sad_n', 82, 92, 42, ''); } });   // фразу говорит учитель (замечание 13)
   // 2. Детектив находит ключ — ключ улетает в строку улик
   add({ id: 'key', bg: 'bg/key_street', keysBar: true, onSkip: () => gotEv(['key']), next: 'diff', render(n) {
     title(n, 'A clue!', 'left:40%');
+    put(n, 'hero/pd_point', 15, 97, 42, '');   // показывает на ключ
     const k = put(n, evImg('key'), 30, 91, 10, 'glow bounce', () => {
       if (S.ev.key) return; SND.key(); confetti();
       flyTo(k, $('#keys').children[0].getBoundingClientRect(), () => gotEv(['key']));
@@ -30,10 +30,10 @@ function build() {
   } });
   // 3. «What’s different?» — лаборатория до и после; нашли отличие — улики встают в ряд под фотографиями
   // До кражи на столе стоит формула; сейчас её нет, зато преступник оставил вещи. Обе картинки рядом, отличие можно нажать на любой.
-  const BEFORE = [['formula', 46, 47.5, 15]];
-  const COMMON = [['obj/a_lab_v2', 55, 47.5, 22]]; // в обеих картинках — чтобы «Before» не была пустой
+  const BEFORE = [['formula', 44, 55, 14]];
+  const COMMON = [['obj/a_lab_v2', 62, 55, 20]]; // в обеих картинках — чтобы «Before» не была пустой
   const NOW = [ // [улика, x, низ, высота] — в % картинки
-    ['gloves', 24, 89, 13], ['mask', 31, 48, 9], ['glasses', 67, 47.5, 7.5], ['cap', 79, 47.5, 10], ['candy', 58, 91, 6.5]];
+    ['gloves', 22, 92, 11], ['mask', 30, 55, 8], ['glasses', 76, 56, 6], ['cap', 83, 62.5, 8], ['candy', 64, 94, 6]];   // замер по bg/lab_day 16.12: стол — верх 49–58 %, табурет — 61 %
   const PW = 49.2, PT = 15, PH = 64, VW = PW * 16 / (PH * 9) / (16 / 9) * 100, X0 = 52.5 - VW / 2; // окно картинки: X0…X0+VW % ширины
   const px = x => (x - X0) / VW * 100;
   add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, onSkip: () => gotEv(['gloves', 'mask', 'glasses', 'cap', 'candy']), next: 'interrogation', render(n) {
@@ -154,7 +154,7 @@ function build() {
       setTimeout(() => { q++; if (q < D.quiz.length) render(); else finish(); }, 1900);
     }
     function finish() {
-      done = true; card.style.display = 'none'; confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow');
+      done = true; card.style.display = 'none'; confetti(); put(n, 'obj/safe_v2', 50, 95, 46, 'popin glow'); put(n, 'hero/pd_glass', 81, 87, 40, 'popin');
       const rv = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:24%' }, '‹ Questions'); n.append(rv);
       rv.onclick = () => { if (card.style.display === 'none') { card.style.display = ''; render(D.quiz.length - 1); } else card.style.display = 'none'; };
     }
@@ -212,12 +212,11 @@ function build() {
   } });
   // 10. Формула найдена: преступник отдаёт очки, перчатки, конфету; в сейфе флакон, фейерверк, звёзды уроку
   add({ id: 'formula', bg: 'bg/lab_night', keysBar: true, next: 'bye', render(n) {
-    title(n, 'We found him!');
     put(n, 'obj/safe_open_v2', 50, 96, 66, '');
     let stage = 0, sbox = null;
     const set = v => { stage = v; S.fstage = Math.max(S.fstage || 0, v); save(); };
     const give = quick => { set(1); [['glasses', 8], ['gloves', 13], ['candy', 10]].forEach(([k, h], i) => { if (quick) { put(n, evImg(k), [7, 15.5, 23.5][i], 62, h, 'gift'); return; } setTimeout(() => { const d = put(n, evImg(k), 110, 62, h, 'gift'); d.style.transition = 'left .8s cubic-bezier(.3,1.3,.5,1)'; requestAnimationFrame(() => requestAnimationFrame(() => { d.style.left = [7, 15.5, 23.5][i] + '%'; })); SND.whoosh(); }, i * 350); }); };
-    const formula = quick => { set(2); $('.title').textContent = 'The formula!'; put(n, evImg('formula'), 48.6, 62.4, 15, quick ? 'glow' : 'popin glow'); if (!quick) { SND.key(); confetti(); } };
+    const formula = quick => { set(2); put(n, evImg('formula'), 48.6, 62.4, 15, quick ? 'glow' : 'popin glow'); put(n, 'hero/pd_jump', 14, 97, 33, quick ? 'sway' : 'popin'); if (!quick) { SND.key(); confetti(); } };
     const stars = () => { set(3); sbox = starsBox(n); if (S.rating) sbox.querySelectorAll('button').forEach((x, j) => x.classList.toggle('on', j < S.rating)); };
     // бонус для сильных: папка открывает вопросы «за преступника», Next с них возвращает сюда
     const sf = el('button', { cls: 'sfile' }, el('span', {}, '🔒'), 'SECRET FILE'); sf.onclick = () => { SND.pop(); show('portrait'); }; n.append(sf);
@@ -227,7 +226,7 @@ function build() {
   // 11. Финал
   add({ id: 'bye', bg: 'bg/bye', render(n) {
     title(n, 'Case closed! Well done, detective!', 'top:16%;left:25%;max-width:46%;font-size:3.2em');
-    put(n, 'hero/ph_jump', 24, 97, 38, 'sway');
+    put(n, 'hero/pd_jump', 22, 97, 42, 'sway');
     confetti();
   } });
 }

@@ -125,7 +125,17 @@ tail = re.sub(r'function report\(\) \{.*?\n\}', lambda m: REP, tail, count=1, fl
 tail = R(tail, "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }", "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); ((D.autowhere || {})[t] || []).forEach(sid => { if (!r.some(x => x.id === sid)) r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }")
 tail = R(tail, "'wowspeak_mvu46'", "'wowspeak_mvu1012'")
 tail = R(tail, "'wowspeak_mvu46_plan'", "'wowspeak_mvu1012_plan'")
-open(os.path.join(H, 'template.html'), 'w').write(core + '\n' + scenes + '\n' + tail)
+out = core + '\n' + scenes + '\n' + tail
+# Splat: парный знак «Splat Kids × WowSpeak» маленький на каждом экране, справа вверху (замечания 1 и 27);
+# на «Привет» вверху справа кнопки преподавателя — знак встаёт под них. Кнопка Listen не прыгает (замечание 17).
+out = R(out, '<div id="topbar">', '<img id="brandLogo" alt="Splat Kids × WowSpeak"><div id="topbar">')
+out = R(out, "$('#topbar').style.display = s.id === 'hello' ? '' : 'none';", "$('#topbar').style.display = s.id === 'hello' ? '' : 'none'; $('#brandLogo').classList.toggle('low', s.id === 'hello');")
+out = R(out, "function build() {", "function build() {\n  $('#brandLogo').src = img('obj/logo_pair');")
+out = R(out, '.hl{outline', """#brandLogo{position:absolute;right:1%;top:1.5%;height:5.2%;z-index:58;background:rgba(255,255,255,.88);border-radius:.6em;padding:.3em .55em;box-shadow:0 .15em .5em rgba(0,0,0,.25);pointer-events:none}
+#brandLogo.low{top:10%}
+.hear:active{transform:translateX(-50%) translateY(.1em)}
+.hl{outline""")
+open(os.path.join(H, 'template.html'), 'w').write(out)
 man = open(os.path.join(H, '..', 'mvu_46', 'manager.html')).read()
 man = R(man, 'Чек-лист — Wow Dragon 4–6', 'Чек-лист — Mystery 10–12')
 man = R(man, '✅ Чек-лист · Wow Dragon 4–6', '✅ Чек-лист · Mystery 10–12')
