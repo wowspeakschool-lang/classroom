@@ -612,6 +612,9 @@ function bindTabs(fn) { pageEl.querySelectorAll('.pg-agetabs button').forEach(b 
 function notebook(age) {
   if (typeof age !== 'string') age = printAge();
   const list = NOTEBOOK[age];
+  /* Кнопка «Скачать» и до перечня, и после (Анна, 16.12.2026) */
+  const dl = `<a class="pg-cta pg-dl" href="print/v2/tetrad_${age}.pdf" download="Тетрадь пингвинёнка ${age.replace('-', '–')} лет.pdf">⬇ Скачать тетрадь · ${age.replace('-', '–')} лет</a>
+    <p class="pg-small" style="text-align:center;margin-top:8px">Один файл PDF, листы А4</p>`;
   openPage(`
     <div class="pg-hero"><img src="${U('ph_stand')}" alt="">
       <div><div class="kick">Тетрадка пингвинёнка</div>
@@ -619,10 +622,10 @@ function notebook(age) {
         <p class="lead">Задания с пингвинёнком на бумаге: играем вместе с ребёнком, без телефона. Всё на листах А4, для каждого возраста — своя тетрадь.</p></div></div>
     <h2>Выберите возраст</h2>
     ${ageTabs(age)}
+    ${dl}
     <h2>Что внутри</h2>
     <ul class="pg-list">${list.map(([i, t, d]) => `<li><span>${i}</span><div><b>${t}</b><small>${d}</small></div></li>`).join('')}</ul>
-    <a class="pg-cta pg-dl" href="print/v2/tetrad_${age}.pdf" download="Тетрадь пингвинёнка ${age.replace('-', '–')} лет.pdf">⬇ Скачать тетрадь · ${age.replace('-', '–')} лет</a>
-    <p class="pg-small" style="text-align:center;margin-top:8px">Один файл PDF, листы А4</p>
+    ${dl}
     <h2>Слова из тетрадки</h2>
     <p class="pg-small">Нажмите — и послушайте, как они звучат.</p>
     <div class="pg-words">${W5.map(w => `<button data-w="${w}"><img src="${U(PIC[w])}" alt="">🔊</button>`).join('')}</div>`);
