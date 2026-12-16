@@ -19,7 +19,7 @@ for si, items in enumerate(sheets):
     for x in items: rowsheet[x['row']] = (si // 5 + 1, si % 5 + 1, x['term'])
 tags = set(json.load(open('drive_tags.json')).values())
 SEL = json.load(open('selection.json')); choose = SEL['choose']
-BAD = {f"{r['tag']}|{r['term']}" for r in SEL['redo']} | {'soundly'}
+BAD = {f"{r['tag']}|{r['term']}" for r in SEL['redo'] if not r.get('done')} | {'soundly'} | set(SEL.get('hold', []))
 def pick(msg, k, term):
     key = f'{msg}_{k}|{term}'
     if key in choose: return choose[key]

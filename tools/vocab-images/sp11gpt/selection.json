@@ -78,102 +78,177 @@
 "18_2|forecast": "18_2_v2",
 "18_2|gymnasium": "18_2_v2",
 "18_2|high priestess": "18_2_v2",
-"18_2|honour": "18_2",
+"18_2|honour": "21_5",
 "18_2|inhabit": "18_2",
 "18_2|invader": "18_2",
-"9_1|narrow escape": "9_1",
-"9_1|blow": "9_1"
+"9_1|narrow escape": "21_4",
+"9_1|blow": "9_1",
+"14_4|intrusion": "14_4_v5",
+"14_4|revive": "14_4_v5",
+"14_4|messenger": "14_4_v4",
+"14_4|take your pick": "14_4_v4",
+"14_4|blast": "14_4_v3",
+"14_4|drill": "14_4_v3",
+"14_4|low-frequency sound waves": "14_4_v4",
+"14_4|stranded": "14_4_v4",
+"14_5|prospectus": "14_5",
+"14_5|syllabus": "14_5",
+"14_5|contrary": "14_5",
+"14_5|pile": "14_5",
+"14_5|secluded": "14_5",
+"14_5|stanza": "14_5",
+"14_5|worn-out": "14_5",
+"14_5|facility": "14_5",
+"14_5|standard": "14_5",
+"14_5|meagre": "14_5",
+"1_2|swarm": "21_1",
+"1_2|filter out": "21_1",
+"1_5|black sheep": "21_3",
+"2_3|be in trouble": "21_3",
+"3_2|get things out of proportion": "21_1",
+"4_1|shallow": "21_3",
+"4_2|strain": "21_3",
+"4_2|tense": "21_3",
+"4_3|dissuade": "21_3",
+"4_4|blow": "21_3",
+"4_4|fling": "21_3",
+"4_5|hurl": "21_3",
+"4_5|thrust": "21_3",
+"5_1|reception": "21_4",
+"5_2|dump": "21_4",
+"5_2|in bulk": "21_4",
+"5_3|lottery": "21_1",
+"6_1|arrest": "21_4",
+"7_4|carpool": "21_4",
+"7_5|heel": "21_1",
+"7_5|hip": "21_1",
+"7_5|shin": "21_1",
+"8_3|ember": "21_1",
+"11_1|couch": "21_1",
+"11_1|run-down": "21_1",
+"11_1|shanty": "21_2",
+"11_1|ancestry": "21_2",
+"12_1|street hawker": "21_4",
+"15_5|you can't teach an old dog new tricks": "21_4",
+"16_2|unforgiving": "21_5",
+"16_3|hesitate": "21_5",
+"16_4|upcoming": "21_5",
+"17_2|expired": "21_2",
+"18_3|worship": "21_5",
+"18_4|duty free shop": "21_5",
+"19_1|driven": "21_5",
+"19_1|headstrong": "21_5",
+"19_3|trust yourself to the mercy of": "21_5",
+"19_3|crunch": "21_5"
 },
 "redo": [
 {
 "n": 11,
 "tag": "1_2",
-"term": "swarm"
+"term": "swarm",
+"done": true
 },
 {
 "n": 16,
 "tag": "1_2",
-"term": "filter out"
+"term": "filter out",
+"done": true
 },
 {
 "n": 46,
 "tag": "1_5",
-"term": "black sheep"
+"term": "black sheep",
+"done": true
 },
 {
 "n": 68,
 "tag": "2_3",
-"term": "be in trouble"
+"term": "be in trouble",
+"done": true
 },
 {
 "n": 109,
 "tag": "3_2",
-"term": "get things out of proportion"
+"term": "get things out of proportion",
+"done": true
 },
 {
 "n": 141,
 "tag": "4_1",
-"term": "shallow"
+"term": "shallow",
+"done": true
 },
 {
 "n": 144,
 "tag": "4_2",
-"term": "strain"
+"term": "strain",
+"done": true
 },
 {
 "n": 146,
 "tag": "4_2",
-"term": "tense"
+"term": "tense",
+"done": true
 },
 {
 "n": 158,
 "tag": "4_3",
-"term": "dissuade"
+"term": "dissuade",
+"done": true
 },
 {
 "n": 171,
 "tag": "4_4",
-"term": "blow"
+"term": "blow",
+"done": true
 },
 {
 "n": 172,
 "tag": "4_4",
-"term": "fling"
+"term": "fling",
+"done": true
 },
 {
 "n": 175,
 "tag": "4_5",
-"term": "hurl"
+"term": "hurl",
+"done": true
 },
 {
 "n": 181,
 "tag": "4_5",
-"term": "thrust"
+"term": "thrust",
+"done": true
 },
 {
 "n": 187,
 "tag": "5_1",
-"term": "reception"
+"term": "reception",
+"done": true
 },
 {
 "n": 193,
 "tag": "5_2",
-"term": "dump"
+"term": "dump",
+"done": true
 },
 {
 "n": 194,
 "tag": "5_2",
-"term": "in bulk"
+"term": "in bulk",
+"done": true
 },
 {
 "n": 195,
 "tag": "5_3",
-"term": "lottery"
+"term": "lottery",
+"done": true
 },
 {
 "n": 220,
 "tag": "6_1",
-"term": "arrest"
+"term": "arrest",
+"done": true
 },
 {
 "n": 223,
@@ -188,117 +263,140 @@
 {
 "n": 302,
 "tag": "7_4",
-"term": "carpool"
+"term": "carpool",
+"done": true
 },
 {
 "n": 306,
 "tag": "7_5",
-"term": "heel"
+"term": "heel",
+"done": true
 },
 {
 "n": 307,
 "tag": "7_5",
-"term": "hip"
+"term": "hip",
+"done": true
 },
 {
 "n": 309,
 "tag": "7_5",
-"term": "shin"
+"term": "shin",
+"done": true
 },
 {
 "n": 354,
 "tag": "8_3",
-"term": "ember"
+"term": "ember",
+"done": true
 },
 {
 "n": 381,
 "tag": "9_1",
-"term": "narrow escape"
+"term": "narrow escape",
+"done": true
 },
 {
 "n": 421,
 "tag": "11_1",
-"term": "couch"
+"term": "couch",
+"done": true
 },
 {
 "n": 423,
 "tag": "11_1",
-"term": "run-down"
+"term": "run-down",
+"done": true
 },
 {
 "n": 424,
 "tag": "11_1",
-"term": "shanty"
+"term": "shanty",
+"done": true
 },
 {
 "n": 429,
 "tag": "11_1",
-"term": "ancestry"
+"term": "ancestry",
+"done": true
 },
 {
 "n": 467,
 "tag": "12_1",
-"term": "street hawker"
+"term": "street hawker",
+"done": true
 },
 {
 "n": 640,
 "tag": "15_5",
-"term": "you can't teach an old dog new tricks"
+"term": "you can't teach an old dog new tricks",
+"done": true
 },
 {
 "n": 656,
 "tag": "16_2",
-"term": "unforgiving"
+"term": "unforgiving",
+"done": true
 },
 {
 "n": 671,
 "tag": "16_3",
-"term": "hesitate"
+"term": "hesitate",
+"done": true
 },
 {
 "n": 677,
 "tag": "16_4",
-"term": "upcoming"
+"term": "upcoming",
+"done": true
 },
 {
 "n": 747,
 "tag": "17_2",
-"term": "expired"
+"term": "expired",
+"done": true
 },
 {
 "n": 759,
 "tag": "18_2",
-"term": "honour"
+"term": "honour",
+"done": true
 },
 {
 "n": 780,
 "tag": "18_3",
-"term": "worship"
+"term": "worship",
+"done": true
 },
 {
 "n": 786,
 "tag": "18_4",
-"term": "duty free shop"
+"term": "duty free shop",
+"done": true
 },
 {
 "n": 816,
 "tag": "19_1",
-"term": "driven"
+"term": "driven",
+"done": true
 },
 {
 "n": 818,
 "tag": "19_1",
-"term": "headstrong"
+"term": "headstrong",
+"done": true
 },
 {
 "n": 837,
 "tag": "19_3",
-"term": "trust yourself to the mercy of"
+"term": "trust yourself to the mercy of",
+"done": true
 },
 {
 "n": 838,
 "tag": "19_3",
-"term": "crunch"
+"term": "crunch",
+"done": true
 },
 {
 "n": 843,
@@ -318,5 +416,9 @@
 ],
 "skip": [
 "8_4|soundly"
+],
+"hold": [
+"9_3|be admitted",
+"9_5|delight"
 ]
 }

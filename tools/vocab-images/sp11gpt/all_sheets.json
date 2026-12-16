@@ -1635,5 +1635,88 @@
 "looting",
 "sculpt"
 ]
+},
+{
+"msg": 21,
+"k": 1,
+"module": 0,
+"kind": "redo",
+"terms": [
+"swarm",
+"filter out",
+"get things out of proportion",
+"lottery",
+"heel",
+"hip",
+"shin",
+"ember",
+"couch",
+"run-down"
+]
+},
+{
+"msg": 21,
+"k": 2,
+"module": 0,
+"kind": "redo",
+"terms": [
+"shanty",
+"ancestry",
+"expired"
+]
+},
+{
+"msg": 21,
+"k": 3,
+"module": 0,
+"kind": "redo",
+"terms": [
+"black sheep",
+"be in trouble",
+"shallow",
+"strain",
+"tense",
+"dissuade",
+"blow",
+"fling",
+"hurl",
+"thrust"
+]
+},
+{
+"msg": 21,
+"k": 4,
+"module": 0,
+"kind": "redo",
+"terms": [
+"reception",
+"dump",
+"in bulk",
+"arrest",
+"culprit",
+"winnings",
+"carpool",
+"narrow escape",
+"street hawker",
+"you can't teach an old dog new tricks"
+]
+},
+{
+"msg": 21,
+"k": 5,
+"module": 0,
+"kind": "redo",
+"terms": [
+"unforgiving",
+"hesitate",
+"upcoming",
+"honour",
+"worship",
+"duty free shop",
+"driven",
+"headstrong",
+"trust yourself to the mercy of",
+"crunch"
+]
 }
 ]
