@@ -202,6 +202,8 @@
    · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
    · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
 
+🔴 **155.** New Year 13+: посмотреть урок «Around the World at Midnight» (файлы `13plus_beginners.html`, `13plus_advanced.html` в чате 16.12) — правки или «да» на выкладку.
+
 
 
 
