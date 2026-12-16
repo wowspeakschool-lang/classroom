@@ -37,6 +37,7 @@ def mask_of(im):
     return ~bg, (checker or tr.mean() > 0.2)
 
 
+NOCUT = set(json.load(open('nocut.json'))) if os.path.exists('nocut.json') else set()
 GRID = set(json.load(open('grid_tags.json'))) if os.path.exists('grid_tags.json') else set()
 def cut_grid(im, m, rowsplit, terms, out, tag):
     """Равная сетка; подпись — нижние строки ячейки, почти белые, с тёмным текстом."""
@@ -124,6 +125,7 @@ def cut(file, msg, k, tag):
     terms = AL[(msg, k)]['terms']
     rowsplit = rows_of(len(terms))
     m, cutout = mask_of(Image.open(os.path.join(D, file)))
+    if file in NOCUT: cutout = False   # белый фон с мягкими тенями, не «шахматка»: вырезка ела белое в предметах
     a0 = np.array(im)[..., 3]
     if cutout:
         im.putalpha(Image.fromarray(np.minimum(a0, (m * 255)).astype('uint8')))

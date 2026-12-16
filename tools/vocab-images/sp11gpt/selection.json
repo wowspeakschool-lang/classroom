@@ -1,0 +1,322 @@
+{
+"choose": {
+"8_1|rash": "8_1_v2",
+"8_1|spot": "8_1_v2",
+"8_1|throbbing": "8_1_v2",
+"8_1|broadband Internet connection": "8_1_v3",
+"8_1|cast": "8_1_v2",
+"8_1|link": "8_1_v3",
+"8_1|tow truck": "8_1_v3",
+"8_1|chopper": "8_1_v3",
+"8_1|freighter": "8_1_v3",
+"8_1|hover": "8_1_v2",
+"9_1|blocked": "9_1_v4",
+"9_1|chickenpox": "9_1_v4",
+"9_1|contagious": "9_1_v4",
+"9_1|dull": "9_1_v2",
+"9_1|hacking": "9_1_v4",
+"9_1|hay fever": "9_1_v4",
+"9_1|heart attack": "9_1",
+"9_1|hoarse": "9_1_v2",
+"13_1|force sb out": "13_1_v2",
+"13_1|swallow sth up": "13_1_v2",
+"13_2|antenna": "13_2_v2",
+"13_2|comet": "13_2_v2",
+"13_2|extraterrestrial": "13_2_v2",
+"13_2|galaxy": "13_2_v2",
+"13_2|laser": "13_2_v2",
+"13_2|radio wave": "13_2_v2",
+"13_2|screensaver": "13_2",
+"13_2|shred": "13_2_v2",
+"13_2|broadsheet": "13_2_v2",
+"13_2|newsagent": "13_2_v2",
+"13_3|tabloid": "13_3",
+"13_3|baa": "13_3",
+"13_3|croak": "13_3",
+"13_3|hiss": "13_3_v2",
+"13_3|meow": "13_3",
+"13_3|moo": "13_3",
+"13_3|neigh": "13_3",
+"13_3|oink": "13_3_v2",
+"13_3|pant": "13_3_v2",
+"13_3|quack": "13_3_v2",
+"13_4|remainder": "13_4",
+"13_4|trot": "13_4_v2",
+"13_4|wag": "13_4_v2",
+"13_4|whine": "13_4_v2",
+"13_4|source": "13_4_v2",
+"13_4|decline": "13_4",
+"13_4|instant messenger": "13_4_v2",
+"13_4|loft": "13_4",
+"13_4|puff": "13_4",
+"13_4|telegraph": "13_4_v2",
+"13_5|offshore": "13_5_v2",
+"17_1|bay": "17_1_v2",
+"17_1|canal": "17_1_v2",
+"17_1|city state": "17_1_v2",
+"17_1|edge": "17_1_v2",
+"17_1|hot spring": "17_1_v2",
+"17_1|inhabited": "17_1_v3",
+"17_1|mountain range": "17_1_v3",
+"17_1|plain": "17_1_v3",
+"17_1|preserved": "17_1_v4",
+"17_1|remains": "17_1_v3",
+"18_5|strike": "18_5_v2",
+"18_5|take-off slot": "18_5",
+"18_5|squeeze past sb": "18_5",
+"18_5|bowing": "18_5",
+"18_5|insurance": "18_5_v2",
+"18_5|rate": "18_5_v2",
+"18_5|vacancy": "18_5",
+"18_5|take time off": "18_5_v2",
+"18_5|armpit": "18_5",
+"18_5|bend": "18_5",
+"18_2|archaeological": "18_2_v2",
+"18_2|craftsmanship": "18_2_v2",
+"18_2|feat": "18_2_v2",
+"18_2|foot": "18_2",
+"18_2|forecast": "18_2_v2",
+"18_2|gymnasium": "18_2_v2",
+"18_2|high priestess": "18_2_v2",
+"18_2|honour": "18_2",
+"18_2|inhabit": "18_2",
+"18_2|invader": "18_2",
+"9_1|narrow escape": "9_1",
+"9_1|blow": "9_1"
+},
+"redo": [
+{
+"n": 11,
+"tag": "1_2",
+"term": "swarm"
+},
+{
+"n": 16,
+"tag": "1_2",
+"term": "filter out"
+},
+{
+"n": 46,
+"tag": "1_5",
+"term": "black sheep"
+},
+{
+"n": 68,
+"tag": "2_3",
+"term": "be in trouble"
+},
+{
+"n": 109,
+"tag": "3_2",
+"term": "get things out of proportion"
+},
+{
+"n": 141,
+"tag": "4_1",
+"term": "shallow"
+},
+{
+"n": 144,
+"tag": "4_2",
+"term": "strain"
+},
+{
+"n": 146,
+"tag": "4_2",
+"term": "tense"
+},
+{
+"n": 158,
+"tag": "4_3",
+"term": "dissuade"
+},
+{
+"n": 171,
+"tag": "4_4",
+"term": "blow"
+},
+{
+"n": 172,
+"tag": "4_4",
+"term": "fling"
+},
+{
+"n": 175,
+"tag": "4_5",
+"term": "hurl"
+},
+{
+"n": 181,
+"tag": "4_5",
+"term": "thrust"
+},
+{
+"n": 187,
+"tag": "5_1",
+"term": "reception"
+},
+{
+"n": 193,
+"tag": "5_2",
+"term": "dump"
+},
+{
+"n": 194,
+"tag": "5_2",
+"term": "in bulk"
+},
+{
+"n": 195,
+"tag": "5_3",
+"term": "lottery"
+},
+{
+"n": 220,
+"tag": "6_1",
+"term": "arrest"
+},
+{
+"n": 223,
+"tag": "6_1",
+"term": "culprit"
+},
+{
+"n": 241,
+"tag": "6_3",
+"term": "winnings"
+},
+{
+"n": 302,
+"tag": "7_4",
+"term": "carpool"
+},
+{
+"n": 306,
+"tag": "7_5",
+"term": "heel"
+},
+{
+"n": 307,
+"tag": "7_5",
+"term": "hip"
+},
+{
+"n": 309,
+"tag": "7_5",
+"term": "shin"
+},
+{
+"n": 354,
+"tag": "8_3",
+"term": "ember"
+},
+{
+"n": 381,
+"tag": "9_1",
+"term": "narrow escape"
+},
+{
+"n": 421,
+"tag": "11_1",
+"term": "couch"
+},
+{
+"n": 423,
+"tag": "11_1",
+"term": "run-down"
+},
+{
+"n": 424,
+"tag": "11_1",
+"term": "shanty"
+},
+{
+"n": 429,
+"tag": "11_1",
+"term": "ancestry"
+},
+{
+"n": 467,
+"tag": "12_1",
+"term": "street hawker"
+},
+{
+"n": 640,
+"tag": "15_5",
+"term": "you can't teach an old dog new tricks"
+},
+{
+"n": 656,
+"tag": "16_2",
+"term": "unforgiving"
+},
+{
+"n": 671,
+"tag": "16_3",
+"term": "hesitate"
+},
+{
+"n": 677,
+"tag": "16_4",
+"term": "upcoming"
+},
+{
+"n": 747,
+"tag": "17_2",
+"term": "expired"
+},
+{
+"n": 759,
+"tag": "18_2",
+"term": "honour"
+},
+{
+"n": 780,
+"tag": "18_3",
+"term": "worship"
+},
+{
+"n": 786,
+"tag": "18_4",
+"term": "duty free shop"
+},
+{
+"n": 816,
+"tag": "19_1",
+"term": "driven"
+},
+{
+"n": 818,
+"tag": "19_1",
+"term": "headstrong"
+},
+{
+"n": 837,
+"tag": "19_3",
+"term": "trust yourself to the mercy of"
+},
+{
+"n": 838,
+"tag": "19_3",
+"term": "crunch"
+},
+{
+"n": 843,
+"tag": "19_4",
+"term": "pull up"
+},
+{
+"n": 856,
+"tag": "19_5",
+"term": "prosperous"
+},
+{
+"n": 857,
+"tag": "19_5",
+"term": "revolutionise"
+}
+],
+"skip": [
+"8_4|soundly"
+]
+}

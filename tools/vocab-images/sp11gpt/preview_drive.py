@@ -5,6 +5,7 @@ import sys; sys.path.insert(0, '..')
 from lib import fname
 AL = {f"{s['msg']}_{s['k']}": s for s in json.load(open('all_sheets.json'))}
 RU = {}
+SR = json.load(open('sheet_rows.json')) if os.path.exists('sheet_rows.json') else {}
 for m in range(1, 9):
     for x in json.load(open(f'out_{m}.json')): RU.setdefault(x['term'], x['ru'])
 tags = json.load(open('drive_tags.json'))
@@ -47,7 +48,7 @@ for pg in range(0, len(rows), per):
                 d.text((x + 20, y + 80), 'нет', fill='red', font=fb)
             sh.paste(bg, (x, y))
             d.text((x, y + T + 2), f'{n}. {t}'[:26], fill='black', font=f)
-            d.text((x, y + T + 20), RU.get(t, '')[:26], fill=(90, 90, 90), font=f)
+            d.text((x, y + T + 20), SR.get(f"{'_'.join(tag.split('_')[:2])}|{t}", {}).get('ru', RU.get(t, ''))[:26], fill=(90, 90, 90), font=f)
     sh.save(f'drive_preview_{"new_" if NEW else ""}{pg // per + 1}.jpg', quality=85)
 json.dump(index, open('drive_index.json', 'w'), ensure_ascii=False)
 print(num, (len(rows) + per - 1) // per)
