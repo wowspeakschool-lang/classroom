@@ -10,9 +10,9 @@ core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79'")
 core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79')")
 core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu79')")
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start'")
-core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = [['castle', 'obj/clue_house_v3'], ['town', 'obj/clue_tree_v3'], ['forest', 'obj/clue_wizard'], ['wizard', 'obj/clue_skates']];")
+core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = () => [['castle', CLUEIMG.town], ['town', CLUEIMG.forest], ['forest', CLUEIMG.wizard], ['wizard', CLUEIMG.river]];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
-               "CLUES.forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));")
+               "CLUES().forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));")
 core = R(core, "Ключи и баллы чек-листа будут сброшены", "Пройденные места и баллы чек-листа будут сброшены")
 CSS = """.screen{animation:scrin .4s ease}
 @keyframes scrin{from{opacity:0}to{opacity:1}}
@@ -31,9 +31,12 @@ CSS = """.screen{animation:scrin .4s ease}
 .scrollbox.tall img{height:100%}.scrollbox.tall .sc{inset:14% 12% 17% 12%;gap:.35em}
 .sl.words{font-size:3em;line-height:1.12}.sl.sent{font-size:2.5em;line-height:1.15}
 .scrollbox.note .sc .nbig{font-size:2.3em;line-height:1}
-.cluecard{position:absolute;right:1.5%;top:14%;width:17%;background:rgba(255,250,235,.96);border:.25em solid #e0a92e;border-radius:1em;padding:.4em .6em .7em;z-index:25;text-align:center;box-shadow:0 .4em 1.2em rgba(0,0,0,.35)}
+.cluecard{position:absolute;right:1.5%;top:14%;width:20%;background:rgba(255,250,235,.96);border:.25em solid #e0a92e;border-radius:1em;padding:.45em;z-index:25;text-align:center;box-shadow:0 .4em 1.2em rgba(0,0,0,.35)}
 .cluecard .cl{font-weight:800;font-size:2em;color:#5a3412;margin-bottom:.2em}.cluecard img{width:100%;max-height:13em;object-fit:contain;filter:drop-shadow(0 .2em .3em rgba(0,0,0,.3))}
 @keyframes pshake{0%,100%{transform:translate(-50%,-50%) rotate(0)}25%{transform:translate(-50%,-50%) rotate(-8deg)}75%{transform:translate(-50%,-50%) rotate(8deg)}}\n.place.no{animation:pshake .5s;box-shadow:0 0 0 .3em rgba(226,85,85,.9)}
+.cluebig{position:absolute;left:27%;top:18%;width:46%;animation:cbob 2.4s ease-in-out infinite;z-index:20;background:rgba(255,250,235,.97);border:.35em solid #e0a92e;border-radius:1.4em;padding:.6em;box-shadow:0 .6em 2em rgba(0,0,0,.4)}
+@keyframes cbob{50%{transform:translateY(-3%)}}
+.cluebig img{display:block;width:100%;border-radius:1em}
 .nothere{position:absolute;left:50%;top:-1.6em;transform:translateX(-50%);background:#e25555;color:#fff;font-weight:800;font-size:1.4em;padding:.15em .6em;border-radius:.6em;white-space:nowrap;z-index:3}
 .popin{animation:popin .5s cubic-bezier(.3,1.5,.5,1)}
 @keyframes popin{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
@@ -60,7 +63,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .cracks{position:absolute;inset:0;animation:popin .3s ease}.cracks svg{width:100%;height:100%}
 .cracks polyline{fill:none;stroke:#3a7bb8;stroke-width:.55;stroke-linejoin:round;vector-effect:none}
 .skate{z-index:14;animation:glide 3.2s ease-in-out infinite alternate}
-@keyframes glide{from{margin-left:-6%}to{margin-left:30%}}
+@keyframes glide{from{margin-left:-9%;transform:translate(-50%,-100%) rotate(-4deg)}to{margin-left:9%;transform:translate(-50%,-100%) rotate(4deg)}}
 .skate.away{transition:opacity .7s ease;opacity:0}
 .peng{z-index:9}
 .peng.skate{z-index:14}

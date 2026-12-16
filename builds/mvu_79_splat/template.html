@@ -114,10 +114,13 @@ button{font-family:inherit;cursor:pointer}
 .scrollbox.tall img{height:100%}.scrollbox.tall .sc{inset:14% 12% 17% 12%;gap:.35em}
 .sl.words{font-size:3em;line-height:1.12}.sl.sent{font-size:2.5em;line-height:1.15}
 .scrollbox.note .sc .nbig{font-size:2.3em;line-height:1}
-.cluecard{position:absolute;right:1.5%;top:14%;width:17%;background:rgba(255,250,235,.96);border:.25em solid #e0a92e;border-radius:1em;padding:.4em .6em .7em;z-index:25;text-align:center;box-shadow:0 .4em 1.2em rgba(0,0,0,.35)}
+.cluecard{position:absolute;right:1.5%;top:14%;width:20%;background:rgba(255,250,235,.96);border:.25em solid #e0a92e;border-radius:1em;padding:.45em;z-index:25;text-align:center;box-shadow:0 .4em 1.2em rgba(0,0,0,.35)}
 .cluecard .cl{font-weight:800;font-size:2em;color:#5a3412;margin-bottom:.2em}.cluecard img{width:100%;max-height:13em;object-fit:contain;filter:drop-shadow(0 .2em .3em rgba(0,0,0,.3))}
 @keyframes pshake{0%,100%{transform:translate(-50%,-50%) rotate(0)}25%{transform:translate(-50%,-50%) rotate(-8deg)}75%{transform:translate(-50%,-50%) rotate(8deg)}}
 .place.no{animation:pshake .5s;box-shadow:0 0 0 .3em rgba(226,85,85,.9)}
+.cluebig{position:absolute;left:27%;top:18%;width:46%;animation:cbob 2.4s ease-in-out infinite;z-index:20;background:rgba(255,250,235,.97);border:.35em solid #e0a92e;border-radius:1.4em;padding:.6em;box-shadow:0 .6em 2em rgba(0,0,0,.4)}
+@keyframes cbob{50%{transform:translateY(-3%)}}
+.cluebig img{display:block;width:100%;border-radius:1em}
 .nothere{position:absolute;left:50%;top:-1.6em;transform:translateX(-50%);background:#e25555;color:#fff;font-weight:800;font-size:1.4em;padding:.15em .6em;border-radius:.6em;white-space:nowrap;z-index:3}
 .popin{animation:popin .5s cubic-bezier(.3,1.5,.5,1)}
 @keyframes popin{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
@@ -144,7 +147,7 @@ button{font-family:inherit;cursor:pointer}
 .cracks{position:absolute;inset:0;animation:popin .3s ease}.cracks svg{width:100%;height:100%}
 .cracks polyline{fill:none;stroke:#3a7bb8;stroke-width:.55;stroke-linejoin:round;vector-effect:none}
 .skate{z-index:14;animation:glide 3.2s ease-in-out infinite alternate}
-@keyframes glide{from{margin-left:-6%}to{margin-left:30%}}
+@keyframes glide{from{margin-left:-9%;transform:translate(-50%,-100%) rotate(-4deg)}to{margin-left:9%;transform:translate(-50%,-100%) rotate(4deg)}}
 .skate.away{transition:opacity .7s ease;opacity:0}
 .peng{z-index:9}
 .peng.skate{z-index:14}
@@ -188,7 +191,7 @@ const $ = s => document.querySelector(s);
 const el = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === 'cls') e.className = a[k]; else if (k === 'html') e.innerHTML = a[k]; else if (k === 'style') e.style.cssText = a[k]; else if (k.startsWith('on')) e[k] = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(c => c != null && e.append(c)); return e; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const wait = ms => new Promise(r => setTimeout(r, ms));
-const CLUES = [['castle', 'obj/clue_house_v3'], ['town', 'obj/clue_tree_v3'], ['forest', 'obj/clue_wizard'], ['wizard', 'obj/clue_skates']];
+const CLUES = () => [['castle', CLUEIMG.town], ['town', CLUEIMG.forest], ['forest', CLUEIMG.wizard], ['wizard', CLUEIMG.river]];
 
 /* ───────── состояние ───────── */
 const S0 = () => ({ student: { name: '', gender: 'm', age: '' }, auto: {}, oral: {}, override: {}, keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start' });
@@ -247,7 +250,7 @@ document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') re
 function renderKeys() {
   const k = $('#keys'); k.innerHTML = '';
   const s = SCREENS[cur]; k.style.display = s && s.keysBar ? 'flex' : 'none';
-  CLUES.forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));
+  CLUES().forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));
 }
 // предмет на сцене: x — центр, y — низ (в % сцены), h — высота в % сцены
 function put(node, name, x, y, h, cls = '', onclick) {
@@ -313,6 +316,9 @@ const textOn = (n, t, x, y, cls, st = '') => { const d = el('div', { cls, style:
 const peng = (n, name, x, y, h = 28, cls = '') => { const d = put(n, name, x, y, h, 'peng ' + cls); d.style.pointerEvents = 'none'; return d; };
 function popIn(d) { d.style.visibility = 'visible'; d.classList.remove('popin'); void d.offsetWidth; d.classList.add('popin'); SND.pop(); }
 
+// Картинки подсказок — ОДНО место. Ключ — место, КУДА ведёт подсказка.
+// Новые картинки (в стиле карты) ляжут под именами obj/clue_town_v4, obj/clue_forest_v4, obj/clue_castle_v4 — поменять строки ниже.
+var CLUEIMG = { town: 'obj/clue_house_v3', forest: 'obj/clue_tree_v3', wizard: 'obj/clue_wizard', river: 'obj/clue_skates' };
 function build() {
   // 16.12: маленький парный знак «Splat Kids × WowSpeak» — в верхней панели справа, на всех экранах
   if (!$('#topbar .brand')) $('#topbar').prepend(el('img', { cls: 'brand', src: img('obj/logo_pair'), alt: 'Splat Kids × WowSpeak' }));
@@ -321,7 +327,6 @@ function build() {
   add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
     n.append(el('div', { cls: 'dim' }));
     title(n, 'Treasure Hunt', 'top:16%;font-size:3.6em');
-    n.append(el('div', { cls: 'pbub', style: 'left:8%;top:40%;width:50%' }, 'I’ve got a map of the magic town! There’s a lost treasure. Help me find it!'));
     peng(n, 'hero/p_map', 76, 96, 56, 'sway');
   } });
   // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному
@@ -341,7 +346,6 @@ function build() {
   // 2. Карта: считаем домики
   const BLUE = [[31, 28.5], [33.8, 27.5], [37.3, 29], [31.5, 33.5], [39, 34]], YEL = [[62.5, 50], [65.5, 47.5], [70.5, 45.5], [69.5, 53], [75.5, 49]];   // Splat-карта: 5 синих домиков и 5 домиков в деревне
   add({ id: 'count', bg: 'bg/map', next: 'map', render(n) {
-    title(n, 'How many houses?');
     peng(n, 'hero/p_point2', 9, 90, 28, 'sway');
     const mk = (arr, cls) => { let c = 0; return arr.map(([x, y]) => { const b = el('button', { cls: 'cnt ' + cls, style: `left:${x}%;top:${y}%` }); b.onclick = () => { if (b.dataset.n) return; b.dataset.n = ++c; b.textContent = c; b.classList.add('on'); SND.pop(); }; n.append(b); return b; }); };
     const bs = [...mk(BLUE, 'blue'), ...mk(YEL, 'yel')];
@@ -351,13 +355,13 @@ function build() {
   const PL = { castle: [19, 47, 10], town: [34.5, 30, 10], forest: [27, 76, 12], wizard: [77, 21, 10], river: [58, 86, 11] };   // перемерено по Splat-карте 16.12
   const ORDER = ['castle', 'town', 'forest', 'wizard', 'river'];
   const GO = { castle: 'library', town: 'town', forest: 'forest', wizard: 'wizard', river: 'river' };
-  const CLUE = { town: 'obj/clue_house_v3', forest: 'obj/clue_tree_v3', wizard: 'obj/clue_wizard', river: 'obj/clue_skates' };
+  const CLUE = CLUEIMG;
   const NEXTP = () => ORDER.find(p => !S.done[p]) || 'river';
   add({ id: 'map', bg: 'bg/map', keysBar: true, render(n) {
     let busy = false;
     const nx = NEXTP();
     peng(n, 'hero/p_point2', 9, 90, 28, 'sway');
-    if (CLUE[nx]) n.append(el('div', { cls: 'cluecard' }, el('div', { cls: 'cl' }, 'A clue!'), el('img', { src: img(CLUE[nx]) })));
+    if (CLUE[nx]) n.append(el('div', { cls: 'cluecard' }, el('img', { src: img(CLUE[nx]) })));
     Object.entries(PL).forEach(([k, [x, y, r]]) => {
       const b = el('button', { cls: 'place', style: `left:${x}%;top:${y}%;width:${r}%;height:${r * 1.6}%`, title: k });
       if (S.done[k]) b.append(el('span', { cls: 'ok' }, '✓'));
@@ -366,7 +370,7 @@ function build() {
     });
     function no(b) {
       if (busy) return; SND.bad(); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no');
-      const t = el('span', { cls: 'nothere' }, 'Not here!'); b.append(t); setTimeout(() => { t.remove(); b.classList.remove('no'); }, 1200);
+      const t = el('span', { cls: 'nothere' }, '✗'); b.append(t); setTimeout(() => { t.remove(); b.classList.remove('no'); }, 1200);
     }
     function go(k) {
       if (busy) return; busy = true; SND.whoosh(); S.at = k; save();
@@ -386,15 +390,13 @@ function build() {
                [1012, 310, 1125, 470], [1175, 310, 1287, 470], [1330, 310, 1447, 470], [1068, 537, 1200, 710], [1275, 537, 1405, 710]];
   const cx = c => (c[0] + c[2]) / 2 / 16.72, ch = c => (c[3] - c[1]) / 9.41, cy = (c, f) => (c[1] + (c[3] - c[1]) * f) / 9.41;
   add({ id: 'library', bg: 'bg/library_books', keysBar: true, mapBtn: true, skip: 'clue_house', next: 'clue_house', render(n) {
-    title(n, 'The castle library');
     peng(n, 'hero/p_happy', 94.5, 86, 20, 'sway');
     let round = -1, sel = null, books = [];
     const words = LIB.flat();
     const pics = words.map((w, i) => { const c = COV[i]; const p = put(n, 'obj/' + w, cx(c), cy(c, .67), ch(c) * .54, 'pic', () => pick(p)); p.dataset.w = w; p.style.pointerEvents = 'auto'; return p; });
-    const bot = bottle(n, 12, 96, 10, el('div', { cls: 'nbig' }, 'Match!'), () => startRound());
+    const bot = bottle(n, 12, 96, 10, el('div', { cls: 'nbig' }, '📚'), () => startRound());
     function startRound() {
-      round++; if (round > 0) { $('.title').textContent = 'Well done!'; return; }
-      $('.title').textContent = 'Match!';
+      round++; if (round > 0) { confetti(); return; }
       pics.forEach(p => p.classList.add('glow'));
       books = shuffle(words).map((w, i) => { const b = el('button', { cls: 'book c' + (i % 5), style: `left:${20 + (i % 5) * 11.5}%;top:${i < 5 ? 86.5 : 94.5}%` }, w); b.dataset.w = w; b.onclick = () => { if (b.dataset.done) return; books.forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); SND.pop(); }; n.append(b); return b; });
     }
@@ -419,26 +421,24 @@ function build() {
     };
   } });
   // подсказка: большая картинка, «A clue! What is it?»; Next — место пройдено, на карту
-  const clueScreen = (id, bg, pic, place, h = 46, tt = 'A clue!') => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, tt);
-    put(n, pic, 50, 90, h, 'glow bounce');
+  const clueScreen = (id, bg, pic, place) => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
+    n.append(el('div', { cls: 'dim' }));
+    put(n, pic, 50, 90, 46, 'glow bounce');
     peng(n, 'hero/p_happy', 82, 92, 34, 'sway');
   } });
-  clueScreen('clue_house', 'bg/library_books', 'obj/clue_house_v3', 'castle');
+  clueScreen('clue_house', 'bg/library_books', CLUEIMG.town, 'castle');
 
   // 5. Город (town_v2): сначала весь город (преподаватель сам обводит предметы в Zoom и спрашивает); Next — бутылка на крыше → «Find Tom!» → сразу «Где Том?» (замечание Анны 04.12)
   add({ id: 'town', bg: 'bg/town_v3', keysBar: true, mapBtn: true, next: 'tom', render(n) {
-    title(n, 'The town');
     peng(n, 'hero/p_point2', 64.5, 99, 20, 'sway');
     let shown = false;
-    const bot = bottle(n, 72, 20, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
+    const bot = bottle(n, 72, 20, 7.5, el('div', { cls: 'nbig' }, '🔍'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
     const bEl = n.lastElementChild; bEl.style.visibility = 'hidden';
     const showBottle = () => { shown = true; bEl.style.visibility = 'visible'; bEl.style.opacity = 0; bEl.style.transition = 'opacity .4s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { bEl.style.opacity = 1; })); SND.pop(); };
     SCREENS[cur].step = () => { if (!shown) { showBottle(); return true; } return bot(); };
   } });
   // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
   add({ id: 'tom', bg: 'bg/town_v3', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
-    title(n, 'Find Tom!');
     peng(n, 'hero/p_happy', 89, 86, 22, 'sway');
     const hear = el('button', { cls: 'btn pur hear' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
@@ -454,13 +454,12 @@ function build() {
     setTimeout(() => { if (SCREENS[cur].id === 'tom') play(); }, 600);
     SCREENS[cur].step = () => { if (!heard) { play(); return true; } if (!found) { pick(boys[0], true, true); return true; } return false; };
   } });
-  clueScreen('clue_tree', 'bg/town_v3', 'obj/clue_tree_v3', 'town');
+  clueScreen('clue_tree', 'bg/town_v3', CLUEIMG.forest, 'town');
 
   // 6. Лес: бутылка у дерева → квиз на тропинке, за верный ответ загорается камень
   add({ id: 'forest', bg: 'bg/forest', keysBar: true, mapBtn: true, next: 'quiz', render(n) {
-    title(n, 'The forest');
     peng(n, 'hero/p_point2', 14, 90, 28, 'sway');
-    const bot = bottle(n, 70.5, 72, 8, el('div', { cls: 'nbig' }, 'Answer!'), () => next());
+    const bot = bottle(n, 70.5, 72, 8, el('div', { cls: 'nbig' }, '❓'), () => next());
     SCREENS[cur].step = bot;
   } });
   const STONES = [[63, 86], [49, 79], [37, 70], [33, 61], [40, 53], [47, 46], [54, 41], [58, 37], [56, 34], [54, 31.5]];
@@ -488,12 +487,11 @@ function build() {
     S.quizAt = 0; render();
     SCREENS[cur].step = () => { if (done) return false; if (busy) return true; const bs = card.querySelectorAll('.opt'); const b = bs[D.quiz[q].ok]; b.dataset.auto = '1'; answer(D.quiz[q].ok, b); return true; };
   } });
-  clueScreen('clue_wizard', 'bg/forest', 'obj/clue_wizard', 'forest');
+  clueScreen('clue_wizard', 'bg/forest', CLUEIMG.wizard, 'forest');
 
   // 7. Дом волшебника: дракончик дышит огнём, мультфильм в зеркале
   const MIRROR = 'left:35.8%;top:18.9%;width:38.2%;height:38.7%';
   add({ id: 'wizard', bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'pets', render(n) {
-    title(n, 'The wizard’s house');
     let fire = false, tapped = false;   // Splat: пингвинёнок по нажатию чистит зубы
     const d = put(n, 'obj/peng_v2', 52, 97, 36, 'glow', () => { tapped = true; fire = !fire; swap(d, fire ? 'obj/peng_brush_v2' : 'obj/peng_v2'); SND.pop(); d.classList.remove('glow'); });
     const box = el('div', { cls: 'mirror', style: MIRROR },
@@ -507,38 +505,19 @@ function build() {
     peng(n, 'hero/p_happy', 24, 92, 28, 'sway');
     vd.play().catch(() => {});
   } }));
-  clueScreen('clue_skates', 'bg/wizard', 'obj/clue_skates', 'wizard', 46, 'The last clue!');
+  clueScreen('clue_skates', 'bg/wizard', CLUEIMG.river, 'wizard');
 
-  // 8. Река: сундук на дне, монеты считаем, звёзды уроку
-  add({ id: 'river', bg: 'bg/underwater', keysBar: true, mapBtn: true, next: 'bye', render(n) {
-    // 16.12: сначала замёрзшая река — пингвинёнок катается на коньках, лёд трескается, сокровище подо льдом
-    title(n, 'The frozen river!');
-    let stage = 0, ice = 0; const coins = [];
-    const ch = put(n, 'obj/chest_closed', 50, 84, 36, '', () => { if (ice === 2) openChest(); });
-    const sheet = el('div', { cls: 'ice' }); n.append(sheet);
-    const sk = peng(n, 'hero/p_skate', 30, 86, 40, 'skate');
-    sheet.onclick = () => iceStep();
-    function iceStep() {
-      if (ice === 0) {
-        ice = 1; SND.bad(); $('.title').textContent = 'Crack!';
-        sheet.append(el('div', { cls: 'cracks', html: '<svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="50,55 44,40 47,28 38,12"/><polyline points="50,55 62,46 70,30 83,22"/><polyline points="50,55 58,68 56,82 64,96"/><polyline points="50,55 36,62 24,60 10,72"/><polyline points="44,40 30,36"/><polyline points="62,46 72,52 88,50"/></svg>' }));
-        sk.classList.add('shake');
-        return true;
-      }
-      if (ice === 1) {
-        ice = 2; SND.whoosh(); sheet.classList.add('gone'); sk.classList.add('away');
-        setTimeout(() => { sheet.remove(); sk.remove(); peng(n, 'hero/p_happy', 88, 52, 22, 'sway'); }, 800);
-        $('.title').textContent = 'The treasure!'; ch.classList.add('glow');
-        return true;
-      }
-      return false;
-    }
+  // 8. Замёрзшая река (16.12, замечание 31): лёд целый, сундук стоит на льду, пингвинёнок катается рядом
+  add({ id: 'river', bg: 'bg/river_ice', keysBar: true, mapBtn: true, next: 'bye', render(n) {
+    let stage = 0; const coins = [];
+    const ch = put(n, 'obj/chest_closed', 50, 82, 30, 'glow', () => openChest());
+    peng(n, 'hero/p_skate', 26, 90, 34, 'skate');
     const N = S.coins || (S.coins = 6 + Math.floor(Math.random() * 4)); save();
     const POS = [[22, 70], [32, 80], [68, 80], [78, 70], [28, 92], [72, 92], [15, 84], [85, 84], [40, 94]];
     function openChest() {
       if (stage) return; stage = 1; ch.classList.remove('glow');
       // открытый сундук — своей картинкой и своей высотой: ширина и низ те же, что у закрытого (замечание Анны 04.12 — сундук сужался)
-      const op = put(n, 'obj/chest_open', 50, 84, 40.6); op.style.opacity = 0; op.style.transition = 'opacity .45s ease';
+      const op = put(n, 'obj/chest_open', 50, 82, 33.8); op.style.opacity = 0; op.style.transition = 'opacity .45s ease';
       ch.style.transition = 'opacity .45s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { op.style.opacity = 1; ch.style.opacity = 0; }));
       SND.key(); confetti();
       let c = 0;
@@ -555,7 +534,6 @@ function build() {
       [1, 2, 3, 4, 5].forEach(i => { const b = el('button', {}, '★'); b.onclick = () => { S.rating = i; save(); SND.ok(); sbox.querySelectorAll('button').forEach((x, j) => x.classList.toggle('on', j < i)); MW.refresh(); }; sbox.append(b); });
     }
     SCREENS[cur].step = () => {
-      if (ice < 2) return iceStep();
       if (stage === 0) { openChest(); return true; }
       if (stage === 1) { const k = coins.find(x => !x.dataset.n); if (k) { k.onclick(); return true; } if (coins.length < N) return true; stars(); return true; }
       return false;
@@ -563,7 +541,7 @@ function build() {
   } });
   // 9. Финал
   add({ id: 'bye', bg: 'bg/map', render(n) {
-    n.append(el('div', { cls: 'dim' })); title(n, 'Well done! See you soon!', 'top:20%;font-size:2.8em');
+    n.append(el('div', { cls: 'dim' }));
     put(n, 'obj/chest_open', 42, 92, 44, 'bounce');
     peng(n, 'hero/ph_jump', 74, 94, 40, 'sway');
     confetti();
