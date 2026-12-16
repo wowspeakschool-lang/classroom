@@ -474,7 +474,8 @@ async function share() {
 /* ===== Сайт с челленджем (15.12.2026): главная, выбор возраста, страницы урока/тетрадки/конкурса =====
    Добавляется сборкой build_challenge.py --site. Регистрации пока нет: при первом входе — «Сколько тебе лет?» (Анна, 15.12.2026). */
 const W5 = ['tooth', 'toothbrush', 'toothpaste', 'cup', 'penguin'];
-const contestOpen = () => daysDone() >= 7;
+// для коллег (?all) конкурс открыт сразу, будто челлендж пройден (Анна, 16.12.2026)
+const contestOpen = () => ALL || daysDone() >= 7;
 function siteHome() {
   clear(); setBg('home_hero');
   const top = el('div', 'top'); logo(top);
