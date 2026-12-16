@@ -427,7 +427,7 @@ let timers=[],cleanups=[];
 function clearAll(){timers.forEach(t=>{clearInterval(t);clearTimeout(t);});timers=[];cleanups.forEach(f=>{try{f()}catch(e){}});cleanups=[];FW.auto=false;}
 const later=(f,ms)=>{const t=setTimeout(f,ms);timers.push(t);return t;};
 const hint=t=>{const h=$("hint");if(!t){h.classList.remove("on");return;}h.innerHTML=t;h.classList.add("on");};
-function panel(html){const p=$("panel");if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
+function panel(html){const p=$("panel");p.style.cssText="";if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
 function scene(bg,h,sub){const s=$("scene");s.style.backgroundImage=bg?`url("${img(bg)}")`:"none";s.innerHTML=(h?`<div class="h">${h}</div>`:"")+(sub?`<div class="sub">${sub}</div>`:"");s.classList.add("on");return s;}
 function taskLayer(){const t=$("task");t.innerHTML="";t.classList.add("on");return t;}
 function wigg(e){e.classList.remove("no");void e.offsetWidth;e.classList.add("no");sNo();}
@@ -773,13 +773,13 @@ function gCph(s){const sc=scene("g_cph_room",null,null);hint(ADV?"Stand on your 
   const boy=el("img","sprite");boy.src=img("j_boy_ready");boy.style.cssText="left:50%;bottom:22%;height:52%;transform:translateX(-50%);z-index:3;transition:bottom .35s ease-out,left .5s ease-out";sc.appendChild(boy);
   const p=panel(`<div class="clockd" id="ck">23:59:50</div><div style="margin-top:12px"><button class="btn" id="cs">Start the clock</button> <button class="btn blue" id="cj" style="display:none">JUMP!</button></div><div class="why" id="cw" style="color:#ffd27a"></div>`);p.style.bottom="auto";p.style.top="30%";p.style.left="20%";p.style.minWidth="0";
   let t0=0,run=false,done=false,auto=false,tick=null;
-  const reset=()=>{run=false;clearInterval(tick);boy.src=img("j_boy_ready");boy.style.bottom="22%";boy.style.left="50%";$("ck").textContent="23:59:50";$("ck").classList.remove("zero");$("cs").style.display="";$("cj").style.display="none";};
-  const start=()=>{if(run||done)return;run=true;t0=performance.now();$("cs").style.display="none";$("cj").style.display="";$("cw").textContent="";
-    tick=setInterval(()=>{const e=(performance.now()-t0)/1000;const sec=Math.floor(e);if(sec<10){$("ck").textContent="23:59:"+(50+sec);tone(1200,.04,"square",.03);}else{$("ck").textContent="00:00:00";$("ck").classList.add("zero");if(auto)jump();}
-      if(e>11.6&&run){run=false;clearInterval(tick);$("cw").textContent="Too late! Try again.";sNo();later(reset,1400);}},50);timers.push(tick);};
-  const jump=()=>{if(!run||done)return;const e=(performance.now()-t0)/1000;if(e<10){$("cw").textContent="Wait! It's not midnight yet.";sNo();return;}
+  const reset=()=>{run=false;clearInterval(tick);boy.src=img("j_boy_ready");boy.style.bottom="22%";boy.style.left="50%";($("ck")||{}).textContent="23:59:50";($("ck")||document.createElement("i")).classList.remove("zero");$("cs").style.display="";$("cj").style.display="none";};
+  const start=()=>{if(run||done)return;run=true;t0=performance.now();$("cs").style.display="none";$("cj").style.display="";($("cw")||{}).textContent="";
+    tick=setInterval(()=>{const e=(performance.now()-t0)/1000;const sec=Math.floor(e);if(sec<10){($("ck")||{}).textContent="23:59:"+(50+sec);tone(1200,.04,"square",.03);}else{($("ck")||{}).textContent="00:00:00";($("ck")||document.createElement("i")).classList.add("zero");if(auto)jump();}
+      if(e>11.6&&run){run=false;clearInterval(tick);($("cw")||{}).textContent="Too late! Try again.";sNo();later(reset,1400);}},50);timers.push(tick);};
+  const jump=()=>{if(!run||done)return;const e=(performance.now()-t0)/1000;if(e<10){($("cw")||{}).textContent="Wait! It's not midnight yet.";sNo();return;}
     done=true;run=false;clearInterval(tick);boy.src=img("j_boy_air");boy.style.bottom="36%";boy.style.left="62%";noise(.3,.2,1500);
-    later(()=>{boy.src=img("j_boy_land");boy.style.bottom="5%";boy.style.left="70%";sThump();$("cw").textContent="";$("cj").style.display="none";happy();bigTxt("We jumped into the New Year!","50%","34%","#ffd84d");},450);};
+    later(()=>{boy.src=img("j_boy_land");boy.style.bottom="5%";boy.style.left="70%";sThump();($("cw")||{}).textContent="";$("cj").style.display="none";happy();bigTxt("We jumped into the New Year!","50%","34%","#ffd84d");},450);};
   $("cs").onclick=start;$("cj").onclick=jump;
   cur.next=()=>{if(done)return false;if(!run){start();auto=true;return true;}auto=true;return true;};}
 
@@ -810,14 +810,14 @@ function gLondon(s){cityPhoto(s);const t=taskLayer();hint("Count down with Big B
 /* RIO · jump over seven waves, then make a wish */
 function gRio(s){const sc=scene("g_rio_beach",null,null);hint("Jump over seven waves! Press JUMP when the wave is at the yellow line.");
   const jl=el("div","jumpline");sc.appendChild(jl);const t=$("task");t.classList.add("on");t.innerHTML="";const cnt=counterBox(null,"0 / 7");
-  const p=panel(`<button class="btn" id="rs">Start the waves</button> <button class="btn blue" id="rj" style="display:none">JUMP!</button><div class="why" id="rw" style="color:#ffd27a"></div>`);
+  const p=panel(`<button class="btn" id="rs">Start the waves</button> <button class="btn blue" id="rj" style="display:none">JUMP!</button><div class="why" id="rw" style="color:#ffd27a"></div>`);p.style.bottom="auto";p.style.top="12%";
   let jumped=0,wave=null,wt0=0,run=false,auto=false,hit=false;const DUR=3400;
   const inWin=()=>{if(!wave)return false;const e=(performance.now()-wt0)/DUR;return e>.74&&e<.9;};
   const spawn=()=>{if(jumped>=7)return;hit=false;wave=el("img","wave");wave.src=img(["wave_low","wave_crest","wave_foam"][jumped%3]);sc.appendChild(wave);wt0=performance.now();
     const a=wave.animate([{left:"55%",top:"44%",width:"18%",opacity:.4},{left:"50%",top:"80%",width:"90%",opacity:1,offset:.8},{left:"50%",top:"104%",width:"130%",opacity:.9}],{duration:DUR,easing:"ease-in"});
-    const w=wave;a.onfinish=()=>{w.remove();if(!hit&&run){$("rw").textContent="Missed! Here comes the next wave.";}if(run)later(spawn,500);};
+    const w=wave;a.onfinish=()=>{w.remove();if(!hit&&run){($("rw")||{}).textContent="Missed! Here comes the next wave.";}if(run)later(spawn,500);};
     const chk=setInterval(()=>{jl.classList.toggle("hot",inWin());if(auto&&inWin()&&!hit)jump();if(!w.isConnected)clearInterval(chk);},60);timers.push(chk);};
-  const jump=()=>{if(!run)return;if(!inWin()){$("rw").textContent="Wait for the wave!";sNo();return;}if(hit)return;hit=true;jumped++;cnt.textContent=jumped+" / 7";$("rw").textContent="";sSplash();
+  const jump=()=>{if(!run)return;if(!inWin()){($("rw")||{}).textContent="Wait for the wave!";sNo();return;}if(hit)return;hit=true;jumped++;cnt.textContent=jumped+" / 7";($("rw")||{}).textContent="";sSplash();
     sc.animate([{transform:"translateY(0)"},{transform:"translateY(-6%)"},{transform:"translateY(0)"}],{duration:500,easing:"ease-out"});
     for(let i=0;i<14;i++){const d=el("div");d.style.cssText=`position:absolute;left:${30+Math.random()*40}%;top:84%;width:10px;height:10px;border-radius:50%;background:#e9fbff;z-index:41;pointer-events:none`;sc.appendChild(d);d.animate([{transform:"translate(0,0)",opacity:1},{transform:`translate(${Math.random()*200-100}px,${-80-Math.random()*120}px)`,opacity:0}],{duration:700}).onfinish=()=>d.remove();}
     if(jumped>=7){run=false;later(wish,900);}};

@@ -80,7 +80,7 @@ let timers=[],cleanups=[];
 function clearAll(){timers.forEach(t=>{clearInterval(t);clearTimeout(t);});timers=[];cleanups.forEach(f=>{try{f()}catch(e){}});cleanups=[];FW.auto=false;}
 const later=(f,ms)=>{const t=setTimeout(f,ms);timers.push(t);return t;};
 const hint=t=>{const h=$("hint");if(!t){h.classList.remove("on");return;}h.innerHTML=t;h.classList.add("on");};
-function panel(html){const p=$("panel");if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
+function panel(html){const p=$("panel");p.style.cssText="";if(!html){p.classList.remove("on");return p;}p.innerHTML=html;p.classList.remove("on");void p.offsetWidth;p.classList.add("on");return p;}
 function scene(bg,h,sub){const s=$("scene");s.style.backgroundImage=bg?`url("${img(bg)}")`:"none";s.innerHTML=(h?`<div class="h">${h}</div>`:"")+(sub?`<div class="sub">${sub}</div>`:"");s.classList.add("on");return s;}
 function taskLayer(){const t=$("task");t.innerHTML="";t.classList.add("on");return t;}
 function wigg(e){e.classList.remove("no");void e.offsetWidth;e.classList.add("no");sNo();}
