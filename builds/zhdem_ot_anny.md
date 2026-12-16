@@ -214,7 +214,6 @@
 
 
 
-🔴 **154.** New Year 13+: посмотреть новое фото Рио (превью в чате 16.12) и ответить «ок» или что переделать.
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
