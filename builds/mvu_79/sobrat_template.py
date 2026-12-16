@@ -50,6 +50,7 @@ CSS = """.screen{animation:scrin .4s ease}
 .book.sel{transform:translate(-50%,-75%) scale(1.12);outline:.18em solid #ffe07a}
 .book.tag{transform:translate(-50%,-50%);cursor:default;background:#fff3d6;color:#5a3412;border:.12em solid #8a5a1e;border-radius:.4em;padding:.05em .45em;font-size:1.3em;box-shadow:0 .1em .25em rgba(0,0,0,.35)}.book.tag.long{font-size:1em}
 .hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
+.hear:active{transform:translateX(-50%) translateY(.1em)}
 .stone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;transition:box-shadow .6s,background .6s}
 .stone.lit{background:radial-gradient(ellipse at center,rgba(255,236,140,.75),rgba(255,210,60,.25) 60%,rgba(255,210,60,0) 72%);box-shadow:0 0 1.6em .6em rgba(255,220,90,.55)}
 .qcard{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:78%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.35);transition:opacity .5s,transform .5s}

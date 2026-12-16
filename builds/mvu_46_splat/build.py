@@ -148,7 +148,7 @@ row('Лес', 'Зверей четверо: синяя птичка, медве�
     'Это джунгли или лес? Что это? Это кошка? Где живёт медведь? А лягушки? Кто это (их двое)? Это кошки? Кто это (близко)? А что там (далеко)?',
     'It’s a bear. It lives in the forest. They live in the pond. They are frogs. No, they aren’t. These are kittens. That’s a bear.')
 row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a bear? Are they frogs or kittens?', 'Кто прячется в кустах? Медведь? Это лягушки или котята?', 'It’s a bear! They’re frogs! They’re kittens!')
-row('Загадка и дерево', 'Ключ лежит в снегу на ветке ели, Дракоше не достать. На экране «Guess the riddle!» — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — но ключ всё ещё высоко, Дракоше не допрыгнуть. «Станем деревьями»: руки вверх и трясём. '
+row('Загадка и дерево', 'Ключ лежит в снегу на ветке ели, Дракоше не достать. На экране надписей нет — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — но ключ всё ещё высоко, Дракоше не допрыгнуть. «Станем деревьями»: руки вверх и трясём. '
     + N + 'верный ответ (птичка), потом три встряски — ключ падает в снег. «⏭ Skip» — сразу к ключу.',
     'I’m small. I’m blue. I can fly. Who am I? It’s too high! Let’s be trees! Hands up! Shake, shake, shake!',
     'Я маленькая, синяя, умею летать. Кто я? Высоко! Давай станем деревьями: руки вверх и трясём!', 'A bird!')
@@ -171,6 +171,7 @@ if ALL - plan_cov: sys.exit('!! темы чек-листа, которых не�
 MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
     ('Как идёт урок', 'Пингвинёнок Splat Kids принёс Дракоше подарок — сундук, но потерял четыре ключа. Пингвинёнок со щёткой и пастой встречает на первом экране и радуется у каждого ключа. Идём по местам строго по порядку: дом → парк → лес → космос → льдина. На карте светится то место, куда идти сейчас. В каждом месте ребёнок отвечает на вопросы и играет, а в конце получает ключ. Ключи собираются в связку вверху слева, четыре ключа открывают подарок на льдине.'),
+    ('Надписей на экране нет', 'На экранах нет ни фраз, ни инструкций — только картинки. Все вопросы, реплики героев и историю говорите вы по этому плану; на экране остаётся одно название урока на приветствии.'),
     ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг в сцене: Дракоша грустит, предмет летит в рюкзак, мишка перепрыгивает, ключ улетает в связку, открывается планета. Так ничего не пропустится. Можно и нажимать на сами предметы — тогда Next пропустит уже сделанное и сразу пойдёт дальше. В плане ниже у каждого шага написано, что делает Next.'),
     ('Кнопка Skip', 'Кнопка «⏭ Skip» внизу слева есть на каждом экране, кроме приветствия и прощания. Она пропускает весь текущий экран целиком: ключ выдаётся сразу, урок идёт дальше. В чек-лист пропущенное не идёт — тема остаётся неотмеченной, как будто её не спрашивали. Нужна, когда не хватает времени или видно, что ребёнок тему не знает.'),
     ('Слабый ученик', 'Если ребёнок совсем ничего не знает, не мучаем: проходим ту же историю в обучающем формате — вместо вопросов цвета, числа, названия мест. Переключиться можно в любой момент. Сокровище находим всегда; в космосе слабые считают звёзды или планеты, дальше — «⏭ Skip».'),
@@ -181,7 +182,7 @@ MUST = [
 ]
 PLAN_INNER = (
     '<h1 style="color:#4f2a9a;margin:4px 0 10px">🐉 План урока: Wow Dragon — Treasure Quest (вводный урок 4–6)</h1>'
-    f'<p class="dl"><a href="{SITE}mvu_46_splat_plan_20261216.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_splat_plan_20261216.pdf" download>⬇ Скачать план (PDF)</a></p>'
+    f'<p class="dl"><a href="{SITE}mvu_46_splat_plan_20261216b.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_splat_plan_20261216b.pdf" download>⬇ Скачать план (PDF)</a></p>'
     '<div class="must"><h2>❗ Как работать с уроком — прочитайте обязательно</h2>' + ''.join(f'<p><b>{h}.</b> {x}</p>' for h, x in MUST) + '</div>'
     '<table class="plan"><tr><th>Шаг</th><th>Что делать</th><th>Teacher’s language</th><th>Ожидаемые ответы</th></tr>' + ''.join(rows) + '</table>'
 )
@@ -213,12 +214,12 @@ plan_html = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>
              'body{font-family:Arial,sans-serif;color:#2a1a3a;font-size:11pt}table{border-collapse:collapse;width:100%}'
              'th,td{border:1px solid #bfb3d6;padding:4px 6px;vertical-align:top}th{background:#7b4bd6;color:#fff}' + PLAN_STYLE + '</style></head><body>'
              + re.sub(r'<p class="dl">.*?</p>', '', PLAN_INNER) + '</body></html>')
-open(os.path.join(OUT, 'plans', 'mvu_46_splat_plan_20261216.html'), 'w').write(plan_html)
+open(os.path.join(OUT, 'plans', 'mvu_46_splat_plan_20261216b.html'), 'w').write(plan_html)
 if '--docs' in sys.argv:
     d = os.path.join(OUT, 'plans')
-    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_splat_plan_20261216.html')], check=True, capture_output=True)
+    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_splat_plan_20261216b.html')], check=True, capture_output=True)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{d}/mvu_46_splat_plan_20261216.html');await p.pdf({{path:'{d}/mvu_46_splat_plan_20261216.pdf',format:'A4',landscape:true,printBackground:true,"
+          f"await p.goto('file://{d}/mvu_46_splat_plan_20261216b.html');await p.pdf({{path:'{d}/mvu_46_splat_plan_20261216b.pdf',format:'A4',landscape:true,printBackground:true,"
           "margin:{top:'10mm',bottom:'10mm',left:'10mm',right:'10mm'}});await b.close();})();")
     subprocess.run(['node', '-e', js], check=True)
     print(sorted(os.listdir(d)))

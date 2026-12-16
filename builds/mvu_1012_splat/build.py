@@ -11,7 +11,7 @@ OUT = os.path.join(REPO, 'lessons', 'mvu_1012_splat'); os.makedirs(OUT + '/plans
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/'
 SITE = ST + 'lessons/mvu_1012_splat/'
 MEDIA = ST + 'media/mvu_1012_splat/'
-PLAN_NAME = 'mvu_1012_splat_plan_20261216'
+PLAN_NAME = 'mvu_1012_splat_plan_20261216b'
 PLAN_DOCX, PLAN_PDF = SITE + f'plans/{PLAN_NAME}.docx', SITE + f'plans/{PLAN_NAME}.pdf'
 
 # ── чек-лист Анны (Demo 10-12 Assessment chart): девять блоков GG1–GG3; чтение — отдельной строкой, в выбор программы не идёт ──
@@ -148,13 +148,13 @@ row('Улика: ключ', 'Как настоящие детективы, мы 
 part('🔬 ЛАБОРАТОРИЯ')
 row('What’s different?', 'Две картинки лаборатории рядом: «Before» — до кражи, «Now» — сейчас. Отличий шесть: формула со стола пропала, а преступник оставил пять вещей — перчатки на полу, маску и очки на столе, кепку на табурете, конфету у стола. Набор для опытов стоит на обеих картинках. Ребёнок называет отличие, нажимаете вы или он сам (комментирование); найденная улика улетает в строку наверху. '
     + N + 'следующее отличие, в конце появляется детектив.',
-    'Let’s find the difference! In picture 1 there is a mask, in picture 2 there isn’t a mask. What is it? What colour is it? How many gloves can you see? Where is the candy? Let’s name our clues again!',
-    'Найди отличия! Что это? Какого цвета? Сколько перчаток? Где конфета? Назовём улики ещё раз!',
+    'Find 6 differences! In picture 1 there is a mask, in picture 2 there isn’t a mask. What is it? What colour is it? How many gloves can you see? Where is the candy? Let’s name our clues again! Well done, detective!',
+    'Найди 6 отличий! Что это? Какого цвета? Сколько перчаток? Где конфета? Назовём улики ещё раз! Молодец, детектив!',
     'There are six gloves in picture 1. There are four gloves in picture 2. There is a cap on the table. There is a candy under the table.')
 part('🚨 ДОПРОС')
 row('Допрос: вопросы', 'С уликами справились, нашли подозреваемых — их нужно допросить. Составляем вопросы: в вопросе пропуск, ребёнок выбирает слово из трёх (are / is / do, was / were / did…). Неверный вариант краснеет, верный встаёт в пропуск, ребёнок читает вопрос вслух. Восемь вопросов. Стрелками ‹ › можно вернуться к прошлому вопросу и разобрать ошибку. Совсем не получается — Next показывает верный ответ (без балла). '
     + N + 'следующее слово. «⏭ Skip» — сразу к ответам.',
-    'Let’s make the questions for the suspects! Read the question!', 'Составим вопросы для подозреваемых! Прочитай вопрос!',
+    'Complete the questions! Let’s make the questions for the suspects! Read the question!', 'Дополни вопросы! Составим вопросы для подозреваемых! Прочитай вопрос!',
     'Where are you from? How old are you? What is your favourite school subject? Do you wear glasses? Where were you yesterday? What food did you eat yesterday? What do you do? What do you like?')
 row('Ответы подозреваемого', 'Чтобы быть хорошим детективом, нужно встать на место преступника. Вы задаёте вопросы, ребёнок отвечает за подозреваемого полным предложением; подсказка — картинка на экране компьютера (вопрос там же). Сопоставьте с уликами: подозреваемый ел конфеты и любит химию. Затем — новая подсказка: сейф с видеозаписью камер, но у него секретный код. '
     + N + 'следующий вопрос с картинкой.',
@@ -164,21 +164,21 @@ row('Ответы подозреваемого', 'Чтобы быть хорош
 part('🔐 СЕЙФ')
 row('Сейф: код', 'Чтобы открыть сейф, нужен код. Возьмите с ребёнком ручку и листок: верный ответ даёт цифру — записываем. Девять вопросов с картинкой и вариантами A, B, C; ребёнок сам читает и выбирает. Верный ответ — на кнопке появляется цифра и улетает в ячейку кода; неверный — кнопка дрожит, цифры нет. При необходимости помогайте наводящими вопросами. Урок считает сам: верно с первой попытки — балл. В конце: «Tell me the password!» '
     + N + 'показать верный ответ (без балла). «⏭ Skip» — сразу к паролю.',
-    'Take a pen and paper! Let’s start! What is he doing? What is he going to do? Tell me the password!', 'Бери ручку и листок! Скажи пароль!',
+    'Crack the code! Take a pen and paper! Let’s start! What is he doing? What is he going to do? Tell me the password!', 'Разгадай код! Бери ручку и листок! Скажи пароль!',
     'He is running now. He ate breakfast yesterday. He is going to sleep. He has got a lot of books. Taller. Behind the post office. This cat can catch fish. It has got big ears and a long nose. Friendly. — 4 9 2 7 1 6 3 5 8')
 row('Enter a password', 'На сейфе клавиатура. Если у ребёнка есть комментирование — пусть наберёт код сам; если нет — диктует, набираете вы (код 492716358). Верно — сейф открывается; неверно — табло дрожит и очищается. ' + N + 'следующая цифра.',
     'Enter the password!', 'Введи пароль!', 'Four, nine, two, seven, one, six, three, five, eight.')
 part('🕵 ПРЕСТУПНИК')
 row('Кто преступник?', 'В сейфе видеозапись, эксперты составили по ней описание преступника. Нажмите «🔊 Listen» (можно несколько раз): «He is a thin man. He has got brown hair. He hasn’t got a moustache or a beard. He is wearing a blue T-shirt, a red jacket and black trousers. He looks bossy.» Ребёнок выбирает одного из трёх у ростомера — нажатием или называет номер. Урок считает сам: угадал с первой попытки — балл за внешность. Спросите про одежду и характер. '
     + N + 'послушать, ещё Next — показать преступника.',
-    'Listen! Who is the criminal? What is he wearing? Has he got a beard? He looks bossy. What is he like?', 'Послушай! Кто преступник? Во что он одет? Какой он по характеру?',
+    'Listen! Who is the criminal? What is he wearing? Has he got a beard? He looks bossy. What is he like? Got him!', 'Послушай! Кто преступник? Во что он одет? Какой он по характеру? Попался!',
     'Number three! He’s wearing a red jacket. No, he hasn’t. He’s bossy.')
 row('Формула найдена', 'Ура, мы нашли его! Он отдаёт очки, перчатки и конфету (точно сладкоежка!), а в сейфе — флакон с формулой пасты. Пингвинёнок прыгает от радости. Ребёнок ставит уроку от одной до пяти звёзд — оценка попадёт в отчёт. Справа папка «🔒 SECRET FILE» — бонусные вопросы для сильных (см. ниже). ' + N + 'улики, формула, звёзды.',
     'We found him! Are you happy? Did you like the lesson? Give it stars!', 'Мы его нашли! Ты рад? Поставь уроку звёзды!', 'Yes, I am!')
 row('Портрет преступника', '<b>Бонус, только если ребёнок явно сильный и знает материал GG1–GG2.</b> На экране «Формула найдена» лежит папка «🔒 SECRET FILE» — откройте её; остальным просто не нажимайте. «Подожди! Нужно убедиться, что преступник подходит под психологический портрет. Вдруг мы взяли не того? Отвечай на вопросы за него.» Восемь вопросов по одному; когда видно, что темы ребёнок не знает, дальше не продолжайте. Оценки — в окне ✅. '
     + N + 'следующий вопрос; после последнего — обратно к формуле.',
-    'Wait! Answer the questions for the criminal! What chores do you usually do at home? What are you doing right now? Which is better: shopping online or in a mall? Where did you go last summer? What were you doing yesterday at 7 p.m.? Have you ever cooked dinner? What kind of house would you like? What will your life be like in 10 years?',
-    'Подожди! Отвечай за преступника!', 'I usually tidy my room. I’m talking to you. Online — it’s faster. I went to the sea. I was watching TV. Yes, I have. A big house. I will be a doctor.')
+    'Secret file! Wait! Answer the questions for the criminal! What chores do you usually do at home? What are you doing right now? Which is better: shopping online or in a mall? Where did you go last summer? What were you doing yesterday at 7 p.m.? Have you ever cooked dinner? What kind of house would you like? What will your life be like in 10 years?',
+    'Секретная папка! Подожди! Отвечай за преступника!', 'I usually tidy my room. I’m talking to you. Online — it’s faster. I went to the sea. I was watching TV. Yes, I have. A big house. I will be a doctor.')
 row('🎉 Финал', 'Спросите по-русски, что понравилось и что нет. Обязательно позовите родителя — он может подключиться к Zoom, если его нет дома. Отчёт — внизу окна ✅. Дальше — продающая часть.',
     'Well done, detective! Case closed! Brush your teeth twice a day! Bye!', 'Молодец, детектив! Дело закрыто! Чисти зубы два раза в день!', '—')
 if ALL - plan_cov: sys.exit('!! темы чек-листа, которых нет в плане: ' + str([TNAME[t] for t in ALL - plan_cov]))
@@ -186,6 +186,7 @@ MUST = [
     ('Окна', 'На первом экране вверху две кнопки: ✅ открывает чек-лист, 📋 — этот план. Откройте оба до начала урока — дальше кнопок на экране нет, чтобы не мешать ребёнку. Окна отдельные: держите их у себя, ученику показывайте только экран урока (демонстрация экрана со звуком). Закрыли окно посреди урока — нажмите на клавиатуре C (чек-лист) или P (план), раскладка любая. В чек-листе сразу впишите имя, пол и возраст — они попадут в отчёт.'),
     ('Как идёт урок', 'Ребёнок — детектив: ищет секретную формулу зубной пасты, украденную из лаборатории пингвинёнка Splat Kids. Пингвинёнок — помощник детектива: в клетчатой шапке, с лупой и тюбиком пасты Splat стоит рядом с детективом на первом экране, у ключа, у открытого сейфа, когда формула найдена, и на последнем экране; грустный — на экране кражи. Ключ → отличия в лаборатории → допрос → ответы подозреваемого → код сейфа → пароль → кто преступник → портрет (сильным) → формула. Улики собираются в строку вверху слева. На экране только названия заданий — все вопросы и реплики в этом плане и в рамке «Сейчас на экране» окна ✅.'),
     ('Кнопка Next', 'Ведите урок кнопкой Next — она делает следующий шаг: показывает следующее отличие, ставит следующее слово вопроса, показывает верный ответ в коде сейфа, набирает цифру пароля. Можно нажимать и на сами предметы — тогда Next пропустит сделанное. В плане у каждого шага написано, что делает Next.'),
+    ('Текст на экранах', 'Заголовков и инструкций на экранах нет: всё, что нужно сказать ребёнку, — в колонке «Учитель говорит» этого плана. На экране остаются только сами задания (вопросы, варианты ответа) и метки Before / Now.'),
     ('Кнопка Skip', 'Кнопка «⏭ Skip» внизу слева есть на каждом экране, кроме приветствия и прощания. Она пропускает весь текущий экран целиком: улика выдаётся сразу, урок идёт дальше. В чек-лист пропущенное не идёт — тема остаётся неотмеченной, как будто её не спрашивали. Нужна, когда не хватает времени или видно, что ребёнок тему не знает.'),
     ('Если ребёнок не читает', 'Чтение проверяем на допросе (собранный вопрос ребёнок читает вслух) и в коде сейфа (варианты ответа). Не читает — остальные задания всё равно проходим, вы читаете сами. Отчёт сам добавит: сначала Reading Course Module 1.'),
     ('Слабый ученик', 'Если ребёнок совсем ничего не знает, не мучаем: проходим ту же историю в обучающем формате — спрашиваем про цвета (What colour is the cap?), числа, простые слова, учим названия улик. Переключиться можно в любой момент. Формулу находим всегда — даже с самыми слабыми.'),
