@@ -143,7 +143,7 @@
 
 **Что ждём от Анны**
 
-Сейчас ничего.
+🔴 **74.** Передать платформе ТЗ режима тренажёра «Знакомство» (`docs/tz_platforma_trener_znakomstvo.md`).
 
 **Что за мной**
 
@@ -202,6 +202,7 @@
    · beginners — https://app.wowteach.ru/?show=c3099f27-dcaf-49b9-a5a7-ad85d92917e2
    · advanced — https://app.wowteach.ru/?show=7ac0de0c-e32c-4a22-951d-37d47e660398
 
+🔴 **155.** New Year 13+: посмотреть урок «Around the World at Midnight» (файлы `13plus_beginners.html`, `13plus_advanced.html` в чате 16.12) — правки или «да» на выкладку.
 
 
 
@@ -214,8 +215,7 @@
 
 
 
-🔴 **153.** New Year 13+: посмотреть превью всех 14 картинок (три листа в чате 15.12 и лист 11–14) — «ок» или что переделать.
-🔴 **154.** New Year 13+: Рио (7) оставляем или перегенерируем в закрытой белой одежде (промпт в чате 15.12)?
+
 Концепция New Year — `builds/newyear/koncepciya.md`, решения — `builds/newyear/resheniya.md`.
 
 
