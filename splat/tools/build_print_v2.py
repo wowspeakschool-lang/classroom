@@ -435,27 +435,30 @@ def pattern46():
 
 
 def count46():
-    p, d = page('4-6', 'Тетрадь пингвинёнка', 'Сосчитай и напиши', 'Сколько на картинке щёток, стаканчиков, мыла и губок?\nНапиши цифру в клеточке.')
+    """«Посчитай» — вещи вперемешку на полках пингвинёнка (вариант Б, Анна, 16.12.2026)."""
+    p, d = page('4-6', 'Тетрадь пингвинёнка', 'Сосчитай и напиши', 'Посмотри на полки пингвинёнка. Сколько здесь щёток,\nстаканчиков, мыла и губок? Напиши цифру.')
     plan = [('toothbrush', 3), ('cup', 2), ('soap', 4), ('sponge', 5)]
-    box = (M, M + 400, W - M, M + 1500)
-    d.rounded_rectangle(box, 40, fill=SKY)
-    rnd = random.Random(4)
-    placed = []
-    for n, k in plan:
-        for _ in range(k):
-            for _try in range(500):
-                s = rnd.randint(185, 225)
-                x, y = rnd.randint(box[0] + 30, box[2] - 30 - s), rnd.randint(box[1] + 30, box[3] - 30 - s)
-                if all(abs(x - a) > (s + b) / 2 + 30 or abs(y - c) > (s + b) / 2 + 30 for a, c, b in placed):
-                    break
-            placed.append((x, y, s))
-            put(p, V(n), (x, y, x + s, y + s), angle=rnd.randint(-25, 25))
-    y0 = M + 1560
+    items = [n for n, k in plan for _ in range(k)]
+    random.Random(3).shuffle(items)
+    top, ans = M + 400, H - M - 330
+    per = [4, 3, 4, 3]
+    hh = (ans - 60 - top) // len(per)
+    it = iter(items)
+    for r, n in enumerate(per):
+        y = top + r * hh
+        sy = y + hh - 40
+        d.rounded_rectangle((M + 50, sy, W - M - 50, sy + 30), 12, fill=(222, 182, 132), outline=(165, 120, 75), width=4)
+        d.rectangle((M + 80, sy + 30, M + 110, sy + 52), fill=(190, 145, 95))
+        d.rectangle((W - M - 110, sy + 30, W - M - 80, sy + 52), fill=(190, 145, 95))
+        cw = (W - 2 * M - 160) / n
+        for c in range(n):
+            x0 = M + 80 + c * cw
+            put(p, V(next(it)), (x0 + 30, y + 30, x0 + cw - 30, sy - 4))
     cw = (W - 2 * M) // 4
     for i, (n, k) in enumerate(plan):
         x0 = M + i * cw
-        put(p, V(n), (x0 + 30, y0, x0 + 190, y0 + 200))
-        d.rounded_rectangle((x0 + 210, y0 + 40, x0 + 330, y0 + 160), 20, outline=INK, width=5, fill='white')
+        put(p, V(n), (x0 + 30, ans, x0 + 190, ans + 200))
+        d.rounded_rectangle((x0 + 210, ans + 40, x0 + 330, ans + 160), 20, outline=INK, width=5, fill='white')
     return p
 
 
