@@ -177,37 +177,60 @@ COLORINGS = {
 TAG = {'4-6': 50, '7-9': 42, '10-12': 37}
 
 
+def num_spot(im, ix, iy, r, taken=()):
+    """Место для кружка с цифрой у вещи: рядом с точкой вещи, на свободном белом, не на других кружках (Анна, 16.12.2026)."""
+    raw = np.asarray(im.convert('L')) < 128
+    ink = ndimage.binary_dilation(raw, iterations=2)
+    cs = np.pad(ink.cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    # белое внутри вещей (не связано с краем листа) — туда кружок лучше не ставить, только задеть край
+    lab, _ = ndimage.label(~ink)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    inside = ~np.isin(lab, list(edge)) & ~ink
+    ci = np.pad(inside.cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    best = None
+    for dist in range(0, int(r * 6), 4):
+        for a in np.linspace(0, 2 * np.pi, 32, endpoint=False):
+            cx, cy = ix + dist * np.cos(a), iy + dist * np.sin(a)
+            x0, y0, x1, y1 = int(cx - r), int(cy - r), int(cx + r), int(cy + r)
+            if x0 < 4 or y0 < 4 or x1 > im.width - 4 or y1 > im.height - 4:
+                continue
+            if any(np.hypot(cx - tx, cy - ty) < 2 * r + 8 for tx, ty in taken):
+                continue
+            cov = (cs[y1, x1] - cs[y0, x1] - cs[y1, x0] + cs[y0, x0]) / (4 * r * r)
+            ins = (ci[y1, x1] - ci[y0, x1] - ci[y1, x0] + ci[y0, x0]) / (4 * r * r)
+            sc = cov * 3 + ins * 1.2 + dist / (r * 6)
+            if best is None or sc < best[0]:
+                best = (sc, cx, cy)
+    return best[1], best[2]
+
+
 def coloring_pages(age):
+    """Лист для конкурса — только логотипы, картинка и слова (Анна, 16.12.2026): инструкции живут на сайте."""
     out = []
     for i, (title, path, tube, words) in enumerate(COLORINGS[age], 1):
         im = Image.open(path).convert('RGB')
         im = Image.eval(im, lambda v: 255 if v > 200 else v)
         if tube:
             add_tube(im, *tube)
-        # подписи — вариант Б (Анна, 16.12.2026): у вещи кружок с цифрой, слова — ключом под картинкой
+        r = 22
+        spots = []
+        for _, (x, y) in words:
+            spots.append(num_spot(im, x, y, r, spots))
         di = ImageDraw.Draw(im)
-        for n, (w, (x, y)) in enumerate(words, 1):
-            di.ellipse((x - 34, y - 34, x + 34, y + 34), fill='white', outline='black', width=4)
-            di.text((x, y), str(n), font=font('Nunito', 42, 'Black'), fill='black', anchor='mm')
+        for n, (cx, cy) in enumerate(spots, 1):
+            di.ellipse((cx - r, cy - r, cx + r, cy + r), fill='white', outline='black', width=3)
+            di.text((cx, cy), str(n), font=font('Nunito', 28, 'Black'), fill='black', anchor='mm')
         p = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(p)
         draw_logo(d, M, M, 92)
-        d.text((W - M, M + 30), 'Конкурс рисунков', font=font('Nunito', 34, 'ExtraBold'), fill=BLUE, anchor='rm')
-        d.text((W - M, M + 74), AGE[age], font=font('Nunito', 30, 'Bold'), fill=GREY, anchor='rm')
-        d.rounded_rectangle((M, M + 125, W - M, M + 185), 30, fill=(238, 246, 255))
-        d.text((W // 2, M + 155), f'Раскрась, сфотографируй лист и отправь: #МойПингвинёнокSPLAT или {SITE}',
-               font=font('Nunito', 25, 'Bold'), fill=GREY, anchor='mm')
-        d.text((W // 2, M + 250), f'Раскраска {i}. {title}', font=font('Nunito', 60, 'Black'), fill=INK, anchor='mm')
-        d.text((W // 2, M + 318), 'Найди вещи с цифрами, раскрась их и слова внизу. Назови их вслух!', font=font('Nunito', 34, 'Bold'), fill=GREY, anchor='mm')
         rows = (len(words) + 2) // 3
-        key_top = H - M - 100 - rows * 105
-        fit_paste(p, im, (M, M + 370, W - M, key_top - 20))
+        key_top = H - M - rows * 105
+        fit_paste(p, im, (M, M + 150, W - M, key_top - 30))
         cw = (W - 2 * M) / 3
         for n, (w, _) in enumerate(words):
             cx, cy = M + cw * (n % 3) + 50, key_top + 50 + (n // 3) * 105
             d.ellipse((cx - 34, cy - 34, cx + 34, cy + 34), outline='black', width=4)
             d.text((cx, cy), str(n + 1), font=font('Nunito', 42, 'Black'), fill='black', anchor='mm')
             d.text((cx + 58, cy), w, font=font('Nunito', 56, 'Black'), fill='white', stroke_width=3, stroke_fill='black', anchor='lm')
-        d.text((M, H - M - 10), 'Имя ______________________   Возраст ______', font=font('Nunito', 40, 'ExtraBold'), fill=INK, anchor='ls')
         out.append(p)
     return out
 
@@ -259,7 +282,7 @@ def diary(age):
     sp = stamp.resize((120, 120), Image.LANCZOS); p.paste(sp, (x_day + (120 if en else 470), top + rh // 2 - 60), sp)
     pages = [p]
     r_slot = rh // 2 - 26
-    p2, d2 = page(age, 'Тетрадь пингвинёнка', 'Наклейки для трекера', 'Вырежи наклейку по кругу и приклей в кружок дня. Слово под ней —\nподсказка, как пишется: его не вырезают. Можно печатать на самоклейке.')
+    p2, d2 = page(age, 'Тетрадь пингвинёнка', 'Наклейки для трекера', 'Вырежи наклейку по кругу и приклей в кружок дня.\nМожно распечатать на бумаге-самоклейке.')
     names = WORDS[age] + ['p_happy', 'p_wave', 'ph_jump', 'tooth', 'duck', 'ph_brush']
     cols, rows = 5, 6
     top2, bot2 = M + 400, H - M - 140
@@ -273,8 +296,6 @@ def diary(age):
             d2.arc((cx - rr - 4, cy - rr - 4, cx + rr + 4, cy + rr + 4), a, a + 6, fill=(170, 178, 196), width=3)
         n = names[k % len(names)]
         put(p2, P(n), (cx - rr * .7, cy - rr * .7, cx + rr * .7, cy + rr * .7))
-        if n in WORDS[age]:   # подпись вне круга: вырезают только наклейку, слово — подсказка (Анна, 16.12.2026)
-            d2.text((cx, cy + rr + 30), EN(n), font=font('Nunito', 30, 'Black'), fill=INK, anchor='mm')
     pages.append(p2)
     return pages
 
@@ -414,27 +435,30 @@ def pattern46():
 
 
 def count46():
-    p, d = page('4-6', 'Тетрадь пингвинёнка', 'Сосчитай и напиши', 'Сколько на картинке щёток, стаканчиков, мыла и губок?\nНапиши цифру в клеточке.')
+    """«Посчитай» — вещи вперемешку на полках пингвинёнка (вариант Б, Анна, 16.12.2026)."""
+    p, d = page('4-6', 'Тетрадь пингвинёнка', 'Сосчитай и напиши', 'Посмотри на полки пингвинёнка. Сколько здесь щёток,\nстаканчиков, мыла и губок? Напиши цифру.')
     plan = [('toothbrush', 3), ('cup', 2), ('soap', 4), ('sponge', 5)]
-    box = (M, M + 400, W - M, M + 1500)
-    d.rounded_rectangle(box, 40, fill=SKY)
-    rnd = random.Random(4)
-    placed = []
-    for n, k in plan:
-        for _ in range(k):
-            for _try in range(500):
-                s = rnd.randint(185, 225)
-                x, y = rnd.randint(box[0] + 30, box[2] - 30 - s), rnd.randint(box[1] + 30, box[3] - 30 - s)
-                if all(abs(x - a) > (s + b) / 2 + 30 or abs(y - c) > (s + b) / 2 + 30 for a, c, b in placed):
-                    break
-            placed.append((x, y, s))
-            put(p, V(n), (x, y, x + s, y + s), angle=rnd.randint(-25, 25))
-    y0 = M + 1560
+    items = [n for n, k in plan for _ in range(k)]
+    random.Random(3).shuffle(items)
+    top, ans = M + 400, H - M - 330
+    per = [4, 3, 4, 3]
+    hh = (ans - 60 - top) // len(per)
+    it = iter(items)
+    for r, n in enumerate(per):
+        y = top + r * hh
+        sy = y + hh - 40
+        d.rounded_rectangle((M + 50, sy, W - M - 50, sy + 30), 12, fill=(222, 182, 132), outline=(165, 120, 75), width=4)
+        d.rectangle((M + 80, sy + 30, M + 110, sy + 52), fill=(190, 145, 95))
+        d.rectangle((W - M - 110, sy + 30, W - M - 80, sy + 52), fill=(190, 145, 95))
+        cw = (W - 2 * M - 160) / n
+        for c in range(n):
+            x0 = M + 80 + c * cw
+            put(p, V(next(it)), (x0 + 30, y + 30, x0 + cw - 30, sy - 4))
     cw = (W - 2 * M) // 4
     for i, (n, k) in enumerate(plan):
         x0 = M + i * cw
-        put(p, V(n), (x0 + 30, y0, x0 + 190, y0 + 200))
-        d.rounded_rectangle((x0 + 210, y0 + 40, x0 + 330, y0 + 160), 20, outline=INK, width=5, fill='white')
+        put(p, V(n), (x0 + 30, ans, x0 + 190, ans + 200))
+        d.rounded_rectangle((x0 + 210, ans + 40, x0 + 330, ans + 160), 20, outline=INK, width=5, fill='white')
     return p
 
 
@@ -543,15 +567,36 @@ def hidden79():
         yy = top + i * chh
         d.rounded_rectangle((colx0, yy + 6, W - M, yy + chh - 6), 22, outline=PURPLE, width=5, fill='white')
         # вещь вырезана из самой картинки — справа один в один (Анна, 16.12.2026)
-        cut = Image.open(os.path.join(T2, 'yarmarka_cut', n + '.png')).convert('RGBA')   # без фона (Анна, 16.12.2026)
-        put(p, cut, (colx0 + 24, yy + 18, colx0 + 250, yy + chh - 18))
+        # просто предметы, как у 4–6; стакан — кружка с самой картинки (Анна, 16.12.2026)
+        it = Image.open(os.path.join(T2, 'yarmarka_cut', 'cup.png')).convert('RGBA') if n == 'cup' else V(n)
+        put(p, it, (colx0 + 24, yy + 18, colx0 + 250, yy + chh - 18))
         cx, cy = W - M - 60, yy + chh // 2
         d.rounded_rectangle((cx - 26, cy - 26, cx + 26, cy + 26), 8, outline=PURPLE, width=5)
     return p
 
 
+def words_page(age):
+    """«Мои слова» (Анна, 16.12.2026): чтобы вспомнить названия, даже если игры не проходили."""
+    names = WORDS[age]
+    p, d = page(age, 'Тетрадь пингвинёнка', 'Мои слова', 'Посмотри на картинки и прочитай слова.\nЗабыл, как пишется? Загляни сюда!')
+    cols = 3 if len(names) <= 9 else 2
+    rows = (len(names) + cols - 1) // cols
+    top, bot = M + 400, H - M - 110
+    cw, ch = (W - 2 * M) // cols, (bot - top) // rows
+    for i, n in enumerate(names):
+        x0, y0 = M + (i % cols) * cw, top + (i // cols) * ch
+        d.rounded_rectangle((x0 + 12, y0 + 12, x0 + cw - 12, y0 + ch - 12), 30, fill=[SKY, (255, 244, 205), (226, 246, 241), (255, 236, 240)][i % 4])
+        if cols == 3:
+            put(p, V(n), (x0 + 60, y0 + 30, x0 + cw - 60, y0 + ch - 110))
+            d.text((x0 + cw // 2, y0 + ch - 65), EN(n), font=font('Nunito', 50, 'Black'), fill=INK, anchor='mm')
+        else:
+            put(p, V(n), (x0 + 30, y0 + 25, x0 + 250, y0 + ch - 25))
+            d.text((x0 + 290, y0 + ch // 2), EN(n), font=font('Nunito', 54, 'Black'), fill=INK, anchor='lm')
+    return p
+
+
 def notebook79():
-    pages = diary('7-9')
+    pages = diary('7-9') + [words_page('7-9')]
     pages += [match79(), letter79(), inline79(),
               maze_page('7-9', 'Лабиринт: к зубной щётке', 'Дойди до щётки и назови её по-английски.', 9, 10, 17, 'toothbrush', BLUE),
               diff79(), hidden79(), by_words1012('7-9'), memo('7-9')]
@@ -819,7 +864,7 @@ def by_words1012(age='7-9'):
 
 
 def notebook1012():
-    return diary('10-12') + [anagram1012(), wordsearch1012(), cipher1012(), mistakes1012(), halves1012(), wordmaze1012(),
+    return diary('10-12') + [words_page('10-12'), anagram1012(), wordsearch1012(), cipher1012(), mistakes1012(), halves1012(), wordmaze1012(),
                              sudoku1012(), memo('10-12')]
 
 
