@@ -10,7 +10,7 @@ core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79'")
 core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79')")
 core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu79')")
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start'")
-core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = [['castle', 'obj/clue_house_v2'], ['town', 'obj/clue_tree_v2'], ['forest', 'obj/dragon_sit'], ['wizard', 'obj/clue_fish']];")
+core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = [['castle', 'obj/clue_house_v3'], ['town', 'obj/clue_tree_v3'], ['forest', 'obj/clue_wizard'], ['wizard', 'obj/clue_skates']];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
                "CLUES.forEach(([p, im]) => k.append(el('span', { cls: S.done[p] ? 'got' : '' }, S.done[p] ? el('img', { src: img(im) }) : null)));")
 core = R(core, "Ключи и баллы чек-листа будут сброшены", "Пройденные места и баллы чек-листа будут сброшены")
@@ -50,6 +50,22 @@ CSS = """.screen{animation:scrin .4s ease}
 .book.sel{transform:translate(-50%,-75%) scale(1.12);outline:.18em solid #ffe07a}
 .book.tag{transform:translate(-50%,-50%);cursor:default;background:#fff3d6;color:#5a3412;border:.12em solid #8a5a1e;border-radius:.4em;padding:.05em .45em;font-size:1.3em;box-shadow:0 .1em .25em rgba(0,0,0,.35)}.book.tag.long{font-size:1em}
 .hear{position:absolute;left:50%;top:13%;transform:translateX(-50%);z-index:31;font-size:1.6em}
+.hear:active{transform:translateX(-50%) translateY(.1em)}
+.brand{height:2.9em;width:auto;background:rgba(255,255,255,.9);border-radius:.6em;padding:.25em .45em;box-shadow:0 .1em .3em rgba(0,0,0,.25);pointer-events:none;align-self:center}
+.pbub{position:absolute;z-index:30;background:#fff;color:#2a1a3a;border:.18em solid #7b4bd6;border-radius:1.2em;padding:.7em 1em;font-size:2em;font-weight:800;line-height:1.25;box-shadow:0 .3em 1em rgba(0,0,0,.3)}
+.pbub::after{content:'';position:absolute;right:-1.1em;top:55%;border:.6em solid transparent;border-left:.8em solid #7b4bd6}
+.ice{position:absolute;inset:0;z-index:12;cursor:pointer;background:linear-gradient(170deg,rgba(235,247,255,.97),rgba(190,226,248,.95) 55%,rgba(160,210,240,.95));transition:opacity .8s ease}
+.ice::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 6%,rgba(255,255,255,.45) 6.5% 7%,rgba(255,255,255,0) 7.5% 19%)}
+.ice.gone{opacity:0;pointer-events:none}
+.cracks{position:absolute;inset:0;animation:popin .3s ease}.cracks svg{width:100%;height:100%}
+.cracks polyline{fill:none;stroke:#3a7bb8;stroke-width:.55;stroke-linejoin:round;vector-effect:none}
+.skate{z-index:14;animation:glide 3.2s ease-in-out infinite alternate}
+@keyframes glide{from{margin-left:-6%}to{margin-left:30%}}
+.skate.away{transition:opacity .7s ease;opacity:0}
+.peng{z-index:9}
+.peng.skate{z-index:14}
+#brandfix{position:absolute;right:1%;top:1.5%;z-index:59;display:none}
+#topbar[style*="none"] + #brandfix{display:block}
 .stone{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;transition:box-shadow .6s,background .6s}
 .stone.lit{background:radial-gradient(ellipse at center,rgba(255,236,140,.75),rgba(255,210,60,.25) 60%,rgba(255,210,60,0) 72%);box-shadow:0 0 1.6em .6em rgba(255,220,90,.55)}
 .qcard{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:78%;background:rgba(255,255,255,.96);border-radius:1.2em;padding:1em 1.4em;z-index:35;box-shadow:0 .6em 2em rgba(0,0,0,.35);transition:opacity .5s,transform .5s}

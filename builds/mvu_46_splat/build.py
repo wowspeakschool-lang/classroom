@@ -53,7 +53,7 @@ PROMPTS = {
                P('What are they? Are they cats? (пары: лягушки, котята)', 'They are frogs. / No, they aren’t.', 'they'),
                P('What’s this? (котята — близко) What’s that? (медведь — далеко)', 'These are kittens. / That’s a bear.', 'this')],
     'bushes': [P('Who’s behind the bush? (нажмите на куст — зверь выглянет)', 'It’s a bear! / They’re frogs!')],
-    'riddle': [P('I’m small. I’m blue. I can fly. Who am I?', 'A butterfly!', 'can'),
+    'riddle': [P('I’m small. I’m blue. I can fly. Who am I?', 'A bird!', 'can'),
                P('Let’s be trees! Hands up, shake! (нажмите на дерево три раза — ключ упадёт)', '—')],
     'key_blue': [P('What colour is the key?', 'It’s blue.')],
     'park': [P('Who’s this? Is it Granny? Who’s in your family?', 'It’s Granny. / This is my mum.', 'family'),
@@ -118,7 +118,7 @@ row('3. История', 'Расскажите историю. Для сильн
     'Look! This is Penguin. He has a present for Dragon! Is Penguin happy or sad? He’s sad. He lost four keys. Let’s find four keys and open the present!',
     'Смотри, это пингвинёнок. Он принёс Дракоше подарок! Он весёлый или грустный? Грустный: он потерял четыре ключа. Найдём четыре ключа и откроем сундук!', 'It’s a map. Treasure!')
 part('🗺 КАРТА — порядок мест: дом → парк → лес → космос → льдина')
-row('Карта', 'Дракоша стоит в углу карты. Следующее место светится — туда и идём. Пройденные места отмечены галочкой и ключом. ' + N + 'Дракоша идёт в светящееся место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
+row('Карта', 'Дракоша и пингвинёнок стоят в углу карты и ходят вместе. Следующее место светится — туда и идём. Пройденные места отмечены галочкой и ключом. ' + N + 'Дракоша с пингвинёнком идут в светящееся место. Кнопка «🗺 Map» внизу слева в любой момент возвращает на карту.',
     'Look! What is it? Is it a house or a park? Where do you live? Let’s go!', 'Что это? Дом или парк? А ты где живёшь? Пойдём!', 'It’s a house. / It’s a park.')
 part('🏠 1. ДОМ — красный ключ')
 row('Собираем рюкзак', 'Семь предметов: игрушки (мишка, машинка, кукла), школа (карандаш, книга), одежда (футболка под столом, носки). Ребёнок называет предмет — он улетает в рюкзак Дракоши. Спрашивайте и про комнату, и про то, что в рюкзаке. ' + N + 'следующий предмет летит в рюкзак.',
@@ -143,15 +143,15 @@ row('Покорми бабушку', 'Бабушка голодная и пла�
     'Бабушка голодная! Послушай! Что любит бабушка? А ты что любишь? А что любит мама?', 'She likes fish. I like pizza. My mum likes cake.')
 row('Ключ', N + 'ключ в связку; ещё Next — на карту.', 'Thank you! Here is a key! What colour is the key?', 'Спасибо! Вот ключ! Какого он цвета?', 'It’s green.')
 part('🌳 3. ЛЕС — голубой ключ')
-row('Лес', 'Зверей четверо: бабочка, медведь, пара лягушек у пруда, пара котят. Спрашивайте, кто это и где живёт. Медведь вдали — для «that», котята впереди — для «these». ' + N + 'звери по очереди подпрыгивают.',
+row('Лес', 'Зверей четверо: синяя птичка, медведь, пара лягушек у пруда, пара котят. Спрашивайте, кто это и где живёт. Медведь вдали — для «that», котята впереди — для «these». ' + N + 'звери по очереди подпрыгивают.',
     'What is it: jungle or forest? What is it? Is it a cat? Where does the bear live? Where do frogs live? What are they? Are they cats? What are these? What’s that?',
     'Это джунгли или лес? Что это? Это кошка? Где живёт медведь? А лягушки? Кто это (их двое)? Это кошки? Кто это (близко)? А что там (далеко)?',
     'It’s a bear. It lives in the forest. They live in the pond. They are frogs. No, they aren’t. These are kittens. That’s a bear.')
 row('Кто в кустах?', 'Пусть ребёнок угадает, кто прячется. ' + N + 'из-за следующего куста выглядывает зверь.', 'Who’s behind the bush? Is it a bear? Are they frogs or kittens?', 'Кто прячется в кустах? Медведь? Это лягушки или котята?', 'It’s a bear! They’re frogs! They’re kittens!')
-row('Загадка и дерево', 'Ключ висит на ветке, Дракоше не достать. На экране только «Who am I?» — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — но ключ всё ещё высоко, Дракоше не допрыгнуть. «Станем деревьями»: руки вверх и трясём. '
-    + N + 'верный ответ (бабочка), потом три встряски — ключ падает. «⏭ Skip» — сразу к ключу.',
+row('Загадка и дерево', 'Ключ лежит в снегу на ветке ели, Дракоше не достать. На экране «Guess the riddle!» — загадку говорите вы, с TPR: small — показать маленькое, blue — синее, fly — помахать руками. Ребёнок выбирает ответ — но ключ всё ещё высоко, Дракоше не допрыгнуть. «Станем деревьями»: руки вверх и трясём. '
+    + N + 'верный ответ (птичка), потом три встряски — ключ падает в снег. «⏭ Skip» — сразу к ключу.',
     'I’m small. I’m blue. I can fly. Who am I? It’s too high! Let’s be trees! Hands up! Shake, shake, shake!',
-    'Я маленькая, синяя, умею летать. Кто я? Высоко! Давай станем деревьями: руки вверх и трясём!', 'A butterfly!')
+    'Я маленькая, синяя, умею летать. Кто я? Высоко! Давай станем деревьями: руки вверх и трясём!', 'A bird!')
 row('Ключ', N + 'ключ в связку; ещё Next — на карту.', 'Hooray! Another key! What colour is the key?', 'Ура, ещё один ключ! Какого цвета?', 'It’s blue.')
 part('🚀 4. КОСМОС — жёлтый ключ')
 row('Отсчёт', 'Космос проходят все. Считайте вместе от 10 до 1. ' + N + 'минус один; на нуле цифра исчезает и ракета улетает.',
@@ -181,7 +181,7 @@ MUST = [
 ]
 PLAN_INNER = (
     '<h1 style="color:#4f2a9a;margin:4px 0 10px">🐉 План урока: Wow Dragon — Treasure Quest (вводный урок 4–6)</h1>'
-    f'<p class="dl"><a href="{SITE}mvu_46_splat_plan_20261215.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_splat_plan_20261215.pdf" download>⬇ Скачать план (PDF)</a></p>'
+    f'<p class="dl"><a href="{SITE}mvu_46_splat_plan_20261216.docx" download>⬇ Скачать план (Word)</a><a class="pdf" href="{SITE}mvu_46_splat_plan_20261216.pdf" download>⬇ Скачать план (PDF)</a></p>'
     '<div class="must"><h2>❗ Как работать с уроком — прочитайте обязательно</h2>' + ''.join(f'<p><b>{h}.</b> {x}</p>' for h, x in MUST) + '</div>'
     '<table class="plan"><tr><th>Шаг</th><th>Что делать</th><th>Teacher’s language</th><th>Ожидаемые ответы</th></tr>' + ''.join(rows) + '</table>'
 )
@@ -193,8 +193,8 @@ PLAN_HEAD = ("body{font-family:'Segoe UI',Arial,sans-serif;background:#f4effb;co
              '.dl a{display:inline-block;margin:0 8px 10px 0;padding:8px 16px;border-radius:10px;background:#7b4bd6;color:#fff;font-weight:700;text-decoration:none}.dl a.pdf{background:#e8631a}')
 
 EAT = [f for f in ['pizza', 'broccoli', 'icecream', 'fish', 'cake', 'apple', 'banana', 'carrot'] if os.path.exists(os.path.join(REPO, 'media', 'mvu_46_splat', 'hero', 'granny_eat_' + f + '.webp'))]
-names |= {'hero/granny_eat_' + f for f in EAT}
-BIRD = 'obj/bird_fly' if os.path.exists(os.path.join(REPO, 'media', 'mvu_46_splat', 'obj', 'bird_fly.webp')) else 'obj/bird'
+names |= {'hero/n_granny_eat_' + f for f in EAT}
+BIRD = 'obj/bird_fly_v2'
 names.add(BIRD)
 TBOX = os.path.exists(os.path.join(REPO, 'media', 'mvu_46_splat', 'obj', 'teddy_box.webp'))
 if TBOX: names.add('obj/teddy_box')
@@ -213,12 +213,12 @@ plan_html = ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>
              'body{font-family:Arial,sans-serif;color:#2a1a3a;font-size:11pt}table{border-collapse:collapse;width:100%}'
              'th,td{border:1px solid #bfb3d6;padding:4px 6px;vertical-align:top}th{background:#7b4bd6;color:#fff}' + PLAN_STYLE + '</style></head><body>'
              + re.sub(r'<p class="dl">.*?</p>', '', PLAN_INNER) + '</body></html>')
-open(os.path.join(OUT, 'plans', 'mvu_46_splat_plan_20261215.html'), 'w').write(plan_html)
+open(os.path.join(OUT, 'plans', 'mvu_46_splat_plan_20261216.html'), 'w').write(plan_html)
 if '--docs' in sys.argv:
     d = os.path.join(OUT, 'plans')
-    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_splat_plan_20261215.html')], check=True, capture_output=True)
+    subprocess.run(['soffice', '--headless', '--convert-to', 'docx:MS Word 2007 XML', '--outdir', d, os.path.join(d, 'mvu_46_splat_plan_20261216.html')], check=True, capture_output=True)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{d}/mvu_46_splat_plan_20261215.html');await p.pdf({{path:'{d}/mvu_46_splat_plan_20261215.pdf',format:'A4',landscape:true,printBackground:true,"
+          f"await p.goto('file://{d}/mvu_46_splat_plan_20261216.html');await p.pdf({{path:'{d}/mvu_46_splat_plan_20261216.pdf',format:'A4',landscape:true,printBackground:true,"
           "margin:{top:'10mm',bottom:'10mm',left:'10mm',right:'10mm'}});await b.close();})();")
     subprocess.run(['node', '-e', js], check=True)
     print(sorted(os.listdir(d)))

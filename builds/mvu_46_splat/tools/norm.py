@@ -1,28 +1,27 @@
-"""Кадры одного героя — в одну рамку и один масштаб, чтобы смена картинки не «прыгала».
-python3 builds/mvu_46_splat/tools/norm.py   (повторный запуск безопасен: исходники берутся из media/mvu_46_splat/hero/_src/)
-Каждый кадр: обрезка по альфе, масштаб группы, вставка в общий холст по низу и центру, поле 6 %."""
-import os, glob, shutil
+"""Splat 4–6: кадры одного героя — в одну рамку и один масштаб (замечание Анны 16.12: «сначала
+расплющенный, потом нормальный» и разный рост на разных экранах).
+Исходники — media/mvu_46_splat/hero/<имя>.webp (не меняются), результат — hero/n_<имя>.webp
+(новое имя: хранилище не перезаписывает загруженные файлы).
+Масштаб внутри группы выравнивается по размеру головы: листы генерировались в разном масштабе."""
+import os, glob
 from PIL import Image
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'media', 'mvu_46_splat')
-H, SRC = os.path.join(R, 'hero'), os.path.join(R, 'hero', '_src')
-os.makedirs(SRC, exist_ok=True)
-for f in glob.glob(H + '/*.webp'):
-    d = os.path.join(SRC, os.path.basename(f))
-    if not os.path.exists(d): shutil.copy(f, d)
+H = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'media', 'mvu_46_splat', 'hero')
 def crop(p):
     im = Image.open(p).convert('RGBA'); a = im.split()[3].point(lambda v: 255 if v > 24 else 0); return im.crop(a.getbbox())
-# масштаб: листы «бабушка ест» нарисованы крупнее листа с позами бабушки — приводим к одному росту
-SCALE = {f'granny_eat_{x}': 545 / 685 for x in 'pizza broccoli icecream fish cake apple banana carrot'.split()}
-GROUPS = {'dragon': [os.path.basename(f)[:-5] for f in glob.glob(SRC + '/dragon_*.webp')],
-          'granny': [os.path.basename(f)[:-5] for f in glob.glob(SRC + '/granny_*.webp')]}
-for g, names in GROUPS.items():
+EAT = 'pizza broccoli icecream fish cake apple banana carrot'.split()
+SCALE = {'dragon_wave2': .9, 'granny_stand': .8, 'granny_eat': .8, **{f'granny_eat_{x}': .8 for x in EAT}}
+SKIP = {'dragon_crouch', 'dragon_walk2'}   # старые кадры, в уроке не используются
+GROUPS = {'dragon': 'dragon_*', 'granny': 'granny_*', 'peng': '[p]*_*'}
+for g, pat in GROUPS.items():
     ims = {}
-    for n in names:
-        im = crop(os.path.join(SRC, n + '.webp')); k = SCALE.get(n, 1)
+    for f in sorted(glob.glob(os.path.join(H, pat + '.webp'))):
+        n = os.path.basename(f)[:-5]
+        if n.startswith('n_') or n in SKIP: continue
+        im = crop(f); k = SCALE.get(n, 1)
         if k != 1: im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
         ims[n] = im
-    W = max(i.width for i in ims.values()); Hh = max(i.height for i in ims.values()); m = int(max(W, Hh) * .06)
+    W = max(i.width for i in ims.values()); Hh = max(i.height for i in ims.values()); m = int(max(W, Hh) * .04)
     for n, im in ims.items():
         c = Image.new('RGBA', (W + 2 * m, Hh + 2 * m), (0, 0, 0, 0)); c.paste(im, (m + (W - im.width) // 2, m + Hh - im.height))
-        c.save(os.path.join(H, n + '.webp'), quality=88, method=6)
-    print(g, len(ims), 'кадров, холст', (W + 2 * m, Hh + 2 * m))
+        c.save(os.path.join(H, 'n_' + n + '.webp'), quality=88, method=6)
+    print(g, len(ims), 'кадров, холст', (W + 2 * m, Hh + 2 * m), {n: round(i.height / (Hh + 2 * m), 3) for n, i in ims.items() if n in ('dragon_wave1', 'granny_sad', 'ph_stand', 'granny_eat')})
