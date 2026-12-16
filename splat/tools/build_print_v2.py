@@ -567,7 +567,9 @@ def hidden79():
         yy = top + i * chh
         d.rounded_rectangle((colx0, yy + 6, W - M, yy + chh - 6), 22, outline=PURPLE, width=5, fill='white')
         # вещь вырезана из самой картинки — справа один в один (Анна, 16.12.2026)
-        put(p, V(n), (colx0 + 24, yy + 18, colx0 + 250, yy + chh - 18))   # просто предметы, как у 4–6 (Анна, 16.12.2026)
+        # просто предметы, как у 4–6; стакан — кружка с самой картинки (Анна, 16.12.2026)
+        it = Image.open(os.path.join(T2, 'yarmarka_cut', 'cup.png')).convert('RGBA') if n == 'cup' else V(n)
+        put(p, it, (colx0 + 24, yy + 18, colx0 + 250, yy + chh - 18))
         cx, cy = W - M - 60, yy + chh // 2
         d.rounded_rectangle((cx - 26, cy - 26, cx + 26, cy + 26), 8, outline=PURPLE, width=5)
     return p
