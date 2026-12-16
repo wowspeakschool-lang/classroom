@@ -36,7 +36,11 @@ body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRu
 ].forEach((t, i) => body.push(new Paragraph({ numbering: { reference: 'num', level: 0 }, spacing: { after: 80 },
   children: [new TextRun({ text: t, font: F, size: 22 })] })));
 body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun({ text: 'Список видео', font: F })] }));
-body.push(new TableOfContents('Список видео', { hyperlink: true, headingStyleRange: '1-2' }));
+for (const [g, gname] of [['7–9', 'Младшая группа'], ['10+', 'Старшая группа']]) {
+  body.push(p(gname, { bold: true, para: { spacing: { before: 120, after: 60 } } }));
+  for (const [code, , name] of VT.T.filter(t => t[1] === g))
+    body.push(p(`${code} · ${name}`, { size: 20, para: { spacing: { after: 20 } } }));
+}
 let missing = [];
 const groups = [['7–9', 'Младшая группа · 7–9 лет · Spotlight 2–4'], ['10+', 'Старшая группа · 10+ · Spotlight 5–11']];
 for (const [g, gname] of groups) {
@@ -68,7 +72,6 @@ for (const [g, gname] of groups) {
   }
 }
 const doc = new Document({
-  features: { updateFields: true },
   styles: {
     default: { document: { run: { font: F, size: 22 } } },
     paragraphStyles: [
