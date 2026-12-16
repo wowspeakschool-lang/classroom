@@ -1,0 +1,941 @@
+{
+ "beginners": [
+  [
+   "text",
+   {
+    "html": "<h2>New Year · Around the World at Midnight · 13+, начинающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/g_airport.webp\" alt=\"\" style=\"width:420px;max-width:100%;height:auto;border-radius:12px\"></p><p>Привет! На уроке ты встретил Новый год в семи городах мира — от Сиднея до Нью-Йорка. Вспомним слова и традиции.</p>"
+   }
+  ],
+  [
+   "flashcards",
+   {
+    "title": "Повторяем слова урока. Нажми на карточку — услышишь слово и увидишь перевод. Повтори слово вслух.",
+    "cards": [
+     {
+      "text": "plane",
+      "translation": "самолёт",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_plane.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "plane.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "train",
+      "translation": "поезд",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_train.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "train.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "ship",
+      "translation": "корабль",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_ship.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "ship.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "passport",
+      "translation": "паспорт",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_passport.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "passport.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "fireworks",
+      "translation": "салют",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_fireworks.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "fireworks.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "clock",
+      "translation": "часы",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_clock.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "clock.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "bell",
+      "translation": "колокол",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_bell.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "bell.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "grapes",
+      "translation": "виноград",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_grapes.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "grapes.",
+       "voice": "en_US-amy"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Послушай слово и соедини его с картинкой",
+    "pairs": [
+     {
+      "left": "🔊",
+      "right": "plane",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "plane.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_plane.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "train",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "train.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_train.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "ship",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "ship.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_ship.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "passport",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "passport.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_passport.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "fireworks",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "fireworks.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_fireworks.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "clock",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "clock.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_clock.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "bell",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "bell.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_bell.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "grapes",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "grapes.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_grapes.webp"
+     }
+    ]
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Чья это традиция? Посмотри на фото, прочитай и выбери страну",
+    "questions": [
+     {
+      "q": "People eat twelve grapes.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c4_madrid.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Spain"
+       },
+       {
+        "text": "Japan"
+       },
+       {
+        "text": "Brazil"
+       }
+      ]
+     },
+     {
+      "q": "The temple bell rings 108 times.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c2_tokyo_bell.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "the USA"
+       },
+       {
+        "text": "Japan"
+       },
+       {
+        "text": "Denmark"
+       }
+      ]
+     },
+     {
+      "q": "Families jump off chairs.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/d1_chair_jump.webp",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "Spain"
+       },
+       {
+        "text": "the UK"
+       },
+       {
+        "text": "Denmark"
+       }
+      ]
+     },
+     {
+      "q": "People jump over seven waves.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c6_rio.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Brazil"
+       },
+       {
+        "text": "Australia"
+       },
+       {
+        "text": "Japan"
+       }
+      ]
+     },
+     {
+      "q": "A big ball drops in Times Square.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c7_newyork.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "the UK"
+       },
+       {
+        "text": "the USA"
+       },
+       {
+        "text": "Spain"
+       }
+      ]
+     },
+     {
+      "q": "Fireworks over the Opera House.",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c1_sydney.webp",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "Denmark"
+       },
+       {
+        "text": "Brazil"
+       },
+       {
+        "text": "Australia"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "sort",
+   {
+    "title": "Распредели вещи: что взять в жаркий город, а что — в холодный",
+    "groups": [
+     {
+      "name": "Hot · Sydney, Rio",
+      "items": [
+       {
+        "text": "shorts",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_shorts.webp"
+       },
+       {
+        "text": "T-shirt",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_tshirt.webp"
+       },
+       {
+        "text": "sunglasses",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_sunglasses.webp"
+       },
+       {
+        "text": "sandals",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_sandals.webp"
+       }
+      ]
+     },
+     {
+      "name": "Cold · Tokyo, New York",
+      "items": [
+       {
+        "text": "coat",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_coat.webp"
+       },
+       {
+        "text": "hat",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_hat.webp"
+       },
+       {
+        "text": "scarf",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_scarf.webp"
+       },
+       {
+        "text": "gloves",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_gloves.webp"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Что тебе нужно в этом городе? Посмотри на фото и выбери слово",
+    "mode": "choice",
+    "text": "It’s cold in Tokyo. I need a __coat__.\nIt’s hot in Rio. I need __shorts__.\nIt’s cold in New York. I need __boots__.\nIt’s hot in Sydney. I need __sunglasses__.\nIt’s rainy in London. I need an __umbrella__.",
+    "choices": [
+     [
+      "T-shirt",
+      "cap"
+     ],
+     [
+      "gloves",
+      "scarf"
+     ],
+     [
+      "sandals",
+      "sun cream"
+     ],
+     [
+      "hat",
+      "coat"
+     ],
+     [
+      "sun cream",
+      "cap"
+     ]
+    ],
+    "line_image": [
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c2_tokyo_bell.webp",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c6_rio.webp",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c7_newyork.webp",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c1_sydney.webp",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c5_london.webp"
+    ]
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Составь предложение",
+    "items": [
+     {
+      "words": [
+       "Let’s",
+       "go",
+       "to",
+       "Tokyo",
+       "by",
+       "plane."
+      ],
+      "sentence": "Let’s go to Tokyo by plane.",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_plane.webp"
+     },
+     {
+      "words": [
+       "Let’s",
+       "go",
+       "to",
+       "Rio",
+       "by",
+       "ship."
+      ],
+      "sentence": "Let’s go to Rio by ship.",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/t_ship.webp"
+     },
+     {
+      "words": [
+       "I",
+       "need",
+       "a coat",
+       "in",
+       "Copenhagen."
+      ],
+      "sentence": "I need a coat in Copenhagen.",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c_coat.webp"
+     }
+    ]
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "Паспортный контроль: ответь офицеру на вопросы",
+    "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/ps_open.webp",
+    "html": "<p>Нажми на запись и ответь на каждый вопрос целым предложением.</p><p><b>What’s your name? How old are you? Where are you from? What can you do?</b></p><p><i>My name is … · I’m … · I’m from … · I can …</i></p>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/g_lanterns.webp\" alt=\"\" style=\"width:420px;max-width:100%;height:auto;border-radius:12px\"></p><p>Все задания сделаны. Happy New Year!</p>"
+   }
+  ]
+ ],
+ "advanced": [
+  [
+   "text",
+   {
+    "html": "<h2>New Year · Around the World at Midnight · 13+, продолжающие</h2><p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/g_airport.webp\" alt=\"\" style=\"width:420px;max-width:100%;height:auto;border-radius:12px\"></p><p>Привет! На уроке ты встретил Новый год в семи городах мира — от Сиднея до Нью-Йорка. Вспомним слова и традиции.</p>"
+   }
+  ],
+  [
+   "flashcards",
+   {
+    "title": "Повторяем слова урока. Нажми на карточку — услышишь слово и увидишь перевод. Повтори слово вслух.",
+    "cards": [
+     {
+      "text": "tradition",
+      "translation": "традиция",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_grapes.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "tradition.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "celebrate",
+      "translation": "праздновать",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_sparkler.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "celebrate.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "countdown",
+      "translation": "обратный отсчёт",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_ny_ball.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "countdown.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "wish",
+      "translation": "желание",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_lantern.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "wish.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "luck",
+      "translation": "удача",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_clover.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "luck.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "resolution",
+      "translation": "обещание себе на новый год",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_notebook.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "resolution.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "time zone",
+      "translation": "часовой пояс",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_clocks.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "time zone.",
+       "voice": "en_US-amy"
+      }
+     },
+     {
+      "text": "journey",
+      "translation": "путешествие",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_suitcase.webp",
+      "audio": "",
+      "audio_tts": {
+       "text": "journey.",
+       "voice": "en_US-amy"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Послушай слово и соедини его с картинкой",
+    "pairs": [
+     {
+      "left": "🔊",
+      "right": "tradition",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "tradition.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_grapes.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "celebrate",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "celebrate.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_sparkler.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "countdown",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "countdown.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_ny_ball.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "wish",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "wish.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_lantern.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "luck",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "luck.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_clover.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "resolution",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "resolution.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_notebook.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "time zone",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "time zone.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_clocks.webp"
+     },
+     {
+      "left": "🔊",
+      "right": "journey",
+      "left_audio": "",
+      "left_audio_tts": {
+       "text": "journey.",
+       "voice": "en_US-amy"
+      },
+      "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/a_suitcase.webp"
+     }
+    ]
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Прочитай текст о трёх традициях. Верно или неверно?",
+    "material": "<p><b>Three New Year traditions</b></p><p>In Japan people go to Buddhist temples on New Year’s Eve. The big temple bell rings 108 times. Families also eat long noodles called soba — long noodles mean a long life.</p><p>In Denmark the whole family stands on chairs just before midnight. When the clock strikes twelve, they jump into the New Year. Some people smash old plates on their friends’ doors.</p><p>In Brazil more than two million people come to Copacabana Beach. They wear white clothes for peace and good luck and jump over seven waves.</p>",
+    "questions": [
+     {
+      "q": "In Japan the temple bell rings 108 times.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "Japanese families eat short noodles for good luck.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "In Denmark people jump off chairs at midnight.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "Danish people break old cups on their own doors.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "In Brazil people wear black clothes on New Year’s Eve.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "People in Brazil jump over seven waves.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Прочитай и выбери страну: чья это традиция?",
+    "questions": [
+     {
+      "q": "People eat twelve grapes on the twelve chimes of the clock.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Spain"
+       },
+       {
+        "text": "Japan"
+       },
+       {
+        "text": "the USA"
+       }
+      ]
+     },
+     {
+      "q": "A glowing ball goes down in the last sixty seconds of the year.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "the UK"
+       },
+       {
+        "text": "the USA"
+       },
+       {
+        "text": "Australia"
+       }
+      ]
+     },
+     {
+      "q": "People count down with a great bell and sing “Auld Lang Syne”.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "Denmark"
+       },
+       {
+        "text": "Brazil"
+       },
+       {
+        "text": "the UK"
+       }
+      ]
+     },
+     {
+      "q": "More than a million people watch fireworks over the Harbour Bridge.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Australia"
+       },
+       {
+        "text": "Spain"
+       },
+       {
+        "text": "Japan"
+       }
+      ]
+     },
+     {
+      "q": "The King speaks to the country on TV at 6 p.m.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "the USA"
+       },
+       {
+        "text": "Denmark"
+       },
+       {
+        "text": "Brazil"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Планы на новый год: выбери нужную форму",
+    "mode": "choice",
+    "text": "Next year I __’m going to__ read more books.\nMy sister __is going to__ learn to cook.\nWe __are going to__ travel to Spain.\nMy friends __are going to__ do more sport.\nI __’m going to__ spend less time on my phone.",
+    "choices": [
+     [
+      "going to",
+      "am go to"
+     ],
+     [
+      "are going to",
+      "going"
+     ],
+     [
+      "is going to",
+      "going to"
+     ],
+     [
+      "is going to",
+      "am going to"
+     ],
+     [
+      "is going to",
+      "go to"
+     ]
+    ]
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "Посмотри на картинку и напиши слово по-английски",
+    "items": [
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c2_tokyo_bell.webp",
+      "prompt": "храм",
+      "accept": [
+       "temple",
+       "Temple"
+      ]
+     },
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/j_chair.webp",
+      "prompt": "стул",
+      "accept": [
+       "chair",
+       "Chair"
+      ]
+     },
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_grapes.webp",
+      "prompt": "виноград",
+      "accept": [
+       "grapes",
+       "Grapes"
+      ]
+     },
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/wave_crest.webp",
+      "prompt": "волны",
+      "accept": [
+       "waves",
+       "Waves"
+      ]
+     },
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_ny_ball.webp",
+      "prompt": "шар",
+      "accept": [
+       "ball",
+       "Ball"
+      ]
+     },
+     {
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/w_fireworks.webp",
+      "prompt": "салют",
+      "accept": [
+       "fireworks",
+       "Fireworks"
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "Напиши открытку из своего любимого города путешествия",
+    "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/c1_sydney.webp",
+    "html": "<p>Напиши 3–4 предложения: где ты, что видишь, что делают люди, какая там традиция.</p><p><i>Hello from … ! I can see … . People … . Happy New Year!</i></p>"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "Расскажи о своих планах на новый год",
+    "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/g_lanterns.webp",
+    "html": "<p>Нажми на запись и расскажи о трёх своих обещаниях на 2027 год. Объясни, почему.</p><p><i>Next year I’m going to … because …</i></p>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/13/g_lanterns.webp\" alt=\"\" style=\"width:420px;max-width:100%;height:auto;border-radius:12px\"></p><p>Все задания сделаны. Happy New Year!</p>"
+   }
+  ]
+ ]
+}
