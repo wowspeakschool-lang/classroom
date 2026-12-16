@@ -149,29 +149,29 @@ def tags(im, items, size):
 COLORINGS = {
     '4-6': [
         ('Пингвинёнок чистит зубки', os.path.join(ROOT, 'media/print/coloring_v2.png'), None,
-         [('toothbrush', (240, 720)), ('toothpaste', (850, 840)), ('cup', (170, 1290))]),
+         [('toothbrush', (125, 745)), ('toothpaste', (820, 940)), ('cup', (170, 1290))]),
         ('Пингвинёнок моет лапки', os.path.join(KON, 'r1_moet_lapki.png'), ((790, 1000, 1000, 1420), 0),
-         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (895, 1250))]),
+         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (895, 1155))]),
         ('Пингвинёнок купает мишку', os.path.join(KON, 'r2_kupaet_mishku.png'), None,
-         [('shampoo', (950, 470)), ('toothbrush', (230, 1090)), ('cup', (190, 1250)), ('toothpaste', (530, 1250)), ('comb', (930, 1270))]),
+         [('shampoo', (950, 470)), ('toothbrush', (230, 1090)), ('cup', (190, 1250)), ('toothpaste', (580, 1240)), ('comb', (930, 1270))]),
     ],
     '7-9': [
         ('Пингвинёнок в ванной', os.path.join(KON, 'r3_v_vannoj.png'), None,
-         [('toothbrush', (300, 720)), ('cup', (170, 1210)), ('toothpaste', (450, 1270)), ('soap', (840, 1240)), ('towel', (900, 600)), ('water', (500, 1010))]),
+         [('toothbrush', (300, 720)), ('cup', (170, 1210)), ('toothpaste', (310, 1280)), ('soap', (840, 1240)), ('towel', (900, 600)), ('water', (500, 1010))]),
         ('Пингвинёнок причёсывается', os.path.join(KON, 'r4_prichesyvaetsya.png'), None,
-         [('hairbrush', (240, 380)), ('comb', (300, 1250)), ('floss', (590, 1230)), ('toothpaste', (850, 1100))]),
+         [('hairbrush', (240, 380)), ('comb', (300, 1250)), ('floss', (590, 1230)), ('toothpaste', (905, 940))]),
         ('Пингвинёнок в ванне', os.path.join(KON, 'r5_v_vanne.png'), None,
-         [('sponge', (230, 560)), ('soap', (380, 1075)), ('toothpaste', (800, 1065)), ('towel', (860, 300)), ('duck', (850, 830))]),
+         [('sponge', (230, 560)), ('soap', (380, 1075)), ('toothpaste', (915, 1040)), ('towel', (860, 300)), ('duck', (850, 830))]),
     ],
     '10-12': [
         ('Ванная в ледяном замке', os.path.join(KON, 'r6_ledyanoj_zamok.png'), None,
-         [('toothbrush', (170, 480)), ('cup', (100, 600)), ('toothpaste', (250, 560)), ('towel', (870, 680)), ('bathtub', (590, 1150))]),
+         [('toothbrush', (170, 480)), ('cup', (100, 600)), ('toothpaste', (295, 445)), ('towel', (870, 680)), ('bathtub', (590, 1150))]),
         ('Полка пингвинёнка', os.path.join(KON, 'r7_polka.png'), None,
          [('shampoo', (290, 620)), ('shower gel', (580, 620)), ('mouthwash', (860, 620)), ('tissues', (280, 980)),
-          ('hairbrush', (770, 1000)), ('floss', (260, 1260)), ('toothpaste', (720, 1260))]),
+          ('hairbrush', (770, 1000)), ('floss', (260, 1260)), ('toothpaste', (548, 1260))]),
         ('После душа', os.path.join(KON, 'r8_posle_dusha.png'), ((870, 1060, 1040, 1330), -8),
          [('towel', (560, 1120)), ('mouthwash', (845, 770)), ('shower gel', (580, 170)), ('shampoo', (700, 170)),
-          ('tissues', (880, 180)), ('toothpaste', (955, 1200))]),
+          ('tissues', (880, 180)), ('toothpaste', (970, 1145))]),
     ],
 }
 TAG = {'4-6': 50, '7-9': 42, '10-12': 37}
@@ -184,7 +184,11 @@ def coloring_pages(age):
         im = Image.eval(im, lambda v: 255 if v > 200 else v)
         if tube:
             add_tube(im, *tube)
-        tags(im, words, TAG[age])
+        # подписи — вариант Б (Анна, 16.12.2026): у вещи кружок с цифрой, слова — ключом под картинкой
+        di = ImageDraw.Draw(im)
+        for n, (w, (x, y)) in enumerate(words, 1):
+            di.ellipse((x - 34, y - 34, x + 34, y + 34), fill='white', outline='black', width=4)
+            di.text((x, y), str(n), font=font('Nunito', 42, 'Black'), fill='black', anchor='mm')
         p = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(p)
         draw_logo(d, M, M, 92)
         d.text((W - M, M + 30), 'Конкурс рисунков', font=font('Nunito', 34, 'ExtraBold'), fill=BLUE, anchor='rm')
@@ -193,8 +197,16 @@ def coloring_pages(age):
         d.text((W // 2, M + 155), f'Раскрась, сфотографируй лист и отправь: #МойПингвинёнокSPLAT или {SITE}',
                font=font('Nunito', 25, 'Bold'), fill=GREY, anchor='mm')
         d.text((W // 2, M + 250), f'Раскраска {i}. {title}', font=font('Nunito', 60, 'Black'), fill=INK, anchor='mm')
-        d.text((W // 2, M + 318), 'Раскрась картинку и английские слова. Назови их вслух!', font=font('Nunito', 34, 'Bold'), fill=GREY, anchor='mm')
-        fit_paste(p, im, (M, M + 370, W - M, H - M - 90))
+        d.text((W // 2, M + 318), 'Найди вещи с цифрами, раскрась их и слова внизу. Назови их вслух!', font=font('Nunito', 34, 'Bold'), fill=GREY, anchor='mm')
+        rows = (len(words) + 2) // 3
+        key_top = H - M - 100 - rows * 105
+        fit_paste(p, im, (M, M + 370, W - M, key_top - 20))
+        cw = (W - 2 * M) / 3
+        for n, (w, _) in enumerate(words):
+            cx, cy = M + cw * (n % 3) + 50, key_top + 50 + (n // 3) * 105
+            d.ellipse((cx - 34, cy - 34, cx + 34, cy + 34), outline='black', width=4)
+            d.text((cx, cy), str(n + 1), font=font('Nunito', 42, 'Black'), fill='black', anchor='mm')
+            d.text((cx + 58, cy), w, font=font('Nunito', 56, 'Black'), fill='white', stroke_width=3, stroke_fill='black', anchor='lm')
         d.text((M, H - M - 10), 'Имя ______________________   Возраст ______', font=font('Nunito', 40, 'ExtraBold'), fill=INK, anchor='ls')
         out.append(p)
     return out
