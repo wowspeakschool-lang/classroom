@@ -37,6 +37,7 @@ def mask_of(im):
     return ~bg, (checker or tr.mean() > 0.2)
 
 
+ONLY = set(x for x in os.environ.get('ONLY', '').split(',') if x)
 NOCUT = set(json.load(open('nocut.json'))) if os.path.exists('nocut.json') else set()
 GRID = set(json.load(open('grid_tags.json'))) if os.path.exists('grid_tags.json') else set()
 def cut_grid(im, m, rowsplit, terms, out, tag):
@@ -200,6 +201,7 @@ for file, (msg, k) in MAP.items():
     if tag in done.values():
         tag += '_v' + str(sum(1 for v in done.values() if v == tag or v.startswith(tag + '_v')) + 1)
     done[file] = tag
+    if ONLY and file not in ONLY: continue   # ONLY=a.png,b.png — дорезать только новые листы
     cut(file, msg, k, tag)
 json.dump(done, open('drive_tags.json', 'w'), indent=0)
 print('ok', len(done))
