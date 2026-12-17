@@ -68,12 +68,12 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 .stage.vc{flex-direction:column;height:auto;gap:0}
 .vc .tw{--rot:-90deg;height:clamp(300px,34vw,400px);margin:calc(clamp(300px,34vw,400px)*-.3) 34% calc(clamp(300px,34vw,400px)*-.3) 0}
 .vc .blabel{order:-1;margin-bottom:10px}
-.vb .body,.vc .body{position:absolute;left:0;top:0;width:100%;height:84.6%;transform-origin:50% 100%;filter:drop-shadow(0 8px 14px rgba(42,12,184,.18))}
+.vb .body,.vc .body{z-index:3;position:absolute;left:0;top:0;width:100%;height:84.6%;transform-origin:50% 100%;filter:drop-shadow(0 8px 14px rgba(42,12,184,.18))}
 .vb .cap,.vc .cap{position:absolute;left:0;top:84.6%;width:100%;height:15.4%;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.12))}
 .vb .cap.pop,.vc .cap.pop{animation:capB .7s cubic-bezier(.2,.7,.3,1) forwards}
 @keyframes capB{to{transform:translate(160%,260%) rotate(300deg);opacity:0}}
 .vb .pow,.vc .pow{left:80%;top:100%;rotate:calc(-1*var(--rot))}
-.vb .paste,.vc .paste{left:32%;width:36%;top:86%;height:0;border-radius:0 0 999px 999px;background:linear-gradient(90deg,#ffb3dc,#ff6fb5 55%,#f0549f);box-shadow:inset 5px 0 0 rgba(255,255,255,.55),0 6px 16px rgba(247,114,200,.4)}
+.vb .paste,.vc .paste{left:33%;width:34%;top:80%;z-index:1;height:0;border-radius:0 0 999px 999px;background:linear-gradient(90deg,#ffb3dc,#ff6fb5 55%,#f0549f);box-shadow:inset 5px 0 0 rgba(255,255,255,.55),0 6px 16px rgba(247,114,200,.4)}
 .vb .paste.go,.vc .paste.go{animation:oozeB 1s cubic-bezier(.3,.8,.4,1) forwards}
 @keyframes oozeB{to{height:72%}}
 .vb .paste i,.vc .paste i{left:50%;translate:-50% 0;rotate:calc(-1*var(--rot))}
@@ -92,7 +92,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 @keyframes bob{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-6px)}}
 .snd{position:fixed;right:16px;bottom:16px;z-index:6;border:0;background:#fff;border-radius:999px;padding:8px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);cursor:pointer}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
-@media (min-width:1000px){.stage{padding-left:14vw}.peng{height:min(54vh,40vw)}}
+@media (min-width:1000px){.stage{padding-left:16vw}.note,.again{padding-left:16vw}.peng{height:min(72vh,46vw)}}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
 @media (max-width:700px){
   .wrap{padding-top:78px}
@@ -106,7 +106,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
   .vb ~ .note,.stage.vb + .note{margin-top:40px}
   .vtag{left:50%;bottom:70px;transform:translateX(-50%);white-space:nowrap}
   .blabel{padding:12px 18px}
-  .peng{height:26vh;left:-4vw;bottom:-2vh}
+  .peng{height:32vh;left:-6vw;bottom:-2vh}
   .note{max-width:72vw;margin-left:auto}
 }
 </style>
@@ -137,12 +137,13 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 <script>
 const PAGES = { '4-6': 13, '7-9': 11, '10-12': 11 };
 const AGE_T = { '4-6': '4–6 лет', '7-9': '7–9 лет', '10-12': '10–12 лет' };
-let age = '10-12', busy = false, sound = true, V = 'a';
+let age = '10-12', busy = false, sound = true, V = 'c';
 try { const v = new URLSearchParams(location.search).get('v'); if ('abc'.includes(v) && v) V = v; } catch (e) {}
 const VNAME = { a: 'Вариант А — свой тюбик', b: 'Вариант Б — тюбик SPLAT наискосок', c: 'Вариант В — тюбик SPLAT лёжа' };
 function buildTube() {
   const st = document.getElementById('stage'); st.className = 'stage v' + V;
-  document.getElementById('vtag').textContent = VNAME[V];
+  // подпись варианта — только когда вариант выбран в адресе (?v=…), для сравнения
+  const vt = document.getElementById('vtag'); vt.textContent = VNAME[V]; vt.style.display = /[?&]v=/.test(location.search) ? '' : 'none';
   const t = document.getElementById('tube');
   t.innerHTML = V === 'a' ? `<div class="body"><svg viewBox="0 0 600 200" preserveAspectRatio="none">
         <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f7f8fc"/><stop offset="1" stop-color="#e3e7f2"/></linearGradient>
