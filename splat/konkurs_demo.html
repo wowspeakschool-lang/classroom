@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Конкурс рисунков</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Страница конкурса — финал челленджа (схема Анны 17.12.2026): возраст здесь не выбираем — он уже известен;
+   слева пингвинёнок ровно в том, что ребёнок собрал за сторис; справа две кнопки-тюбика, ровно по центру. */
+:root{--ind:#2A0CB8;--pink:#F772C8;--yel:#FBE12F;--ink:#1b1450}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:Jost,system-ui,sans-serif;color:#fff;background:#1c0f6e;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.bg{position:fixed;inset:-20px;background-size:cover;background-position:center;filter:blur(6px) saturate(1.1);z-index:0}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(28,10,120,.55),rgba(28,10,120,.78) 45%,rgba(28,10,120,.88))}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:snow linear infinite}
+@keyframes snow{to{transform:translate(30px,110vh)}}
+.logos{position:fixed;top:18px;right:22px;z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.logos img{height:34px}.logos b{color:#8a83b8;font-weight:600}
+.wrap{position:relative;z-index:2;min-height:100vh;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:42% 58%;align-items:center;padding:70px 3vw 40px}
+/* пингвинёнок ребёнка */
+.me{position:relative;display:flex;flex-direction:column;align-items:center}
+.me img.p{position:relative;z-index:2;height:min(66vh,560px);filter:drop-shadow(0 18px 30px rgba(0,0,0,.35));animation:bob 2.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+.me .ice{position:absolute;bottom:4%;width:72%;height:15%;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#bfe6ff 55%,rgba(150,210,255,.0) 72%);z-index:1}
+.me .tw{position:absolute;z-index:3;font-size:22px;animation:tw 1.4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25;scale:.6}to{opacity:1;scale:1.2}}
+.me .got{position:relative;z-index:3;margin-top:-4px;font:700 22px Caveat;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.4)}
+/* текст и кнопки */
+.side{padding-left:2vw}
+.kick{font:700 14px Jost;letter-spacing:.12em;text-transform:uppercase;color:var(--yel)}
+h1{margin-top:10px;font:900 clamp(34px,4.6vw,62px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.005em}
+h1 em{font-style:normal;color:var(--yel)}
+.lead{margin-top:16px;font-size:clamp(16px,1.5vw,19px);opacity:.9;max-width:34em}
+.tubes{margin:34px auto 0;width:min(560px,100%);display:flex;flex-direction:column;gap:26px;align-items:center}
+.tube{position:relative;width:100%;height:118px;border:0;background:none;cursor:pointer;color:#fff;font:inherit;outline:none;transition:transform .15s}
+.tube:hover{transform:scale(1.025)}
+.tube.go .bd{animation:sq .45s ease-in-out}
+@keyframes sq{40%{transform:scale(.97,.86)}}
+.tube .bd{position:absolute;left:0;top:0;width:86%;height:100%}
+.tube svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tube .t{position:absolute;left:8%;right:4%;top:50%;translate:0 -54%;text-align:center}
+.tube .t b{display:block;font:800 clamp(22px,2.4vw,30px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.02em}
+.tube .t small{display:block;margin-top:6px;font:500 clamp(13px,1.2vw,15px) Jost;opacity:.9}
+.tube .cap{position:absolute;left:85%;top:24%;width:11%;height:52%;border-radius:8px 18px 18px 8px;background:repeating-linear-gradient(90deg,#fff 0 14%,#dfe3ef 14% 20%);box-shadow:inset -5px 0 8px rgba(0,0,0,.1),0 4px 10px rgba(0,0,0,.25)}
+.tube .cap.pop{animation:cap .7s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes cap{to{transform:translate(140%,-240%) rotate(380deg);opacity:0}}
+.tube .ps{position:absolute;left:85%;top:34%;height:32%;width:0;border-radius:0 999px 999px 0;box-shadow:inset 0 4px 0 rgba(255,255,255,.5)}
+.tube.pink .ps{background:linear-gradient(180deg,#ffc3e3,#ff6fb5)}
+.tube.blue .ps{background:linear-gradient(180deg,#bfe6ff,#4aa6ff)}
+.tube .ps.go{animation:ooze .7s ease-out forwards}
+@keyframes ooze{to{width:14%}}
+.poke{position:absolute;font:700 22px Caveat;color:var(--yel);white-space:nowrap;pointer-events:none}
+.poke.a{right:16%;top:-26px;rotate:-4deg}.poke.b{left:4%;bottom:-28px;rotate:3deg}
+.pills{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pill{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font:500 15px Jost;color:#fff;background:rgba(255,255,255,.08)}
+.pill.btn{cursor:pointer;background:#fff;color:var(--ind);font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-color:#fff}
+.done{margin:18px auto 0;width:min(560px,100%);display:none;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:18px;padding:12px 16px}
+.done.on{display:flex}.done img{width:74px;height:74px;object-fit:cover;border-radius:10px}
+.done b{display:block;color:var(--ind)}.done small{color:#6a62a8}
+.dim{position:fixed;inset:0;z-index:20;background:rgba(20,8,90,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.dim.on{display:flex}
+.dim .box{background:#fff;border-radius:22px;padding:20px;max-width:520px;text-align:center;color:var(--ind)}
+.dim img{max-width:100%;max-height:70vh;border-radius:12px}
+.dim .box p{margin-top:10px;font:700 22px Caveat}
+.dev{position:fixed;left:12px;bottom:12px;z-index:9;display:flex;gap:6px;flex-wrap:wrap;background:#fff;border-radius:12px;padding:6px 8px;font:500 13px Jost;color:var(--ind)}
+.dev select{font:inherit}
+/* телефон: в столбик, пингвинёнок поменьше, тюбики на всю ширину */
+@media (max-width:820px){
+  .logos{top:10px;right:50%;transform:translateX(50%);padding:6px 10px}.logos img{height:28px}
+  .wrap{grid-template-columns:1fr;padding:70px 16px 90px;text-align:center}
+  .side{padding:0;order:-1}
+  .lead{margin-left:auto;margin-right:auto}
+  .me img.p{height:42vh;margin-top:10px}
+  .tube{height:92px}
+  .poke{font-size:19px}
+}
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<div class="snow" id="snow"></div>
+<div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
+
+<div class="wrap">
+  <div class="me">
+    <img class="p" id="peng" src="media/games/garderob/p7.webp" alt="Твой пингвинёнок">
+    <div class="ice"></div>
+    <span class="tw" style="left:14%;top:30%">✨</span><span class="tw" style="right:12%;top:22%;animation-delay:.5s">⭐</span>
+    <span class="tw" style="right:18%;top:62%;animation-delay:.9s">✨</span><span class="tw" style="left:20%;top:72%;animation-delay:.3s">⭐</span>
+    <p class="got" id="got"></p>
+  </div>
+  <div class="side">
+    <p class="kick">🏆 Финал челленджа · день 7</p>
+    <h1>Нарисуй слова, <em>которые ты выучил</em> с WowSpeak и SPLAT Kids</h1>
+    <p class="lead">Ванная собрана, все вещи на местах. Теперь твой ход: нарисуй их!</p>
+    <div class="tubes">
+      <button class="tube pink" id="t1"><span class="poke a">жмякай меня 👇</span>
+        <span class="bd"><svg viewBox="0 0 500 120" preserveAspectRatio="none"><defs><linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8cc9"/><stop offset=".6" stop-color="#f45aa8"/><stop offset="1" stop-color="#d93f8d"/></linearGradient></defs>
+          <path d="M6 2 L470 18 Q498 20 498 40 L498 80 Q498 100 470 102 L6 118 Z" fill="url(#gp)"/><rect x="2" y="0" width="16" height="120" rx="3" fill="#e14e98"/>
+          <path d="M30 14 L460 26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/></svg>
+          <span class="t"><b>Скачать раскраски</b><small id="ageT">распечатай и рисуй</small></span></span>
+        <span class="cap"></span><span class="ps"></span></button>
+      <button class="tube blue" id="t2">
+        <span class="bd"><svg viewBox="0 0 500 120" preserveAspectRatio="none"><defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aa9ff"/><stop offset=".6" stop-color="#3b6cf0"/><stop offset="1" stop-color="#2a4fd0"/></linearGradient></defs>
+          <path d="M6 2 L470 18 Q498 20 498 40 L498 80 Q498 100 470 102 L6 118 Z" fill="url(#gb)"/><rect x="2" y="0" width="16" height="120" rx="3" fill="#2f5ad8"/>
+          <path d="M30 14 L460 26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/></svg>
+          <span class="t"><b>Загрузить рисунок</b><small>сфотографируй рисунок на телефон</small></span></span>
+        <span class="cap"></span><span class="ps"></span><span class="poke b">жмякай меня 👆</span></button>
+      <input type="file" id="file" accept="image/*" hidden>
+    </div>
+    <div class="done" id="done"><img id="prev" alt=""><div><b>Рисунок готов к отправке ✓</b><small>Отправку подключим на сайте — пока это превью</small></div></div>
+    <div class="pills"><span class="pill">🎁 [приз]</span><span class="pill">📅 до [дата]</span><button class="pill btn" id="ex">Посмотреть пример</button></div>
+  </div>
+</div>
+<div class="dim" id="dim"><div class="box"><img src="media/site/contest_example.webp" alt="Пример рисунка"><p>Вот так может выглядеть рисунок 🎨</p></div></div>
+
+<script>
+const AGE_T = { '4-6': '4–6 лет', '7-9': '7–9 лет', '10-12': '10–12 лет' };
+const VAN_LAST = { '4-6': 'b7', '7-9': 'c7', '10-12': 'd7' };
+const Q = new URLSearchParams(location.search);
+// возраст и собранные вещи берём из челленджа (тот же браузер); в адресе можно подменить для проверки
+let ST = {}; try { ST = JSON.parse(localStorage.getItem('splat_ch2_proto') || '{}'); } catch (e) {}
+let age = AGE_T[Q.get('age')] ? Q.get('age') : (AGE_T[ST.age] ? ST.age : '10-12');
+let n = Q.has('n') ? +Q.get('n') : ((ST.stories || {})[age] ?? 7);
+function render() {
+  n = Math.max(0, Math.min(7, n | 0));
+  document.getElementById('peng').src = `media/games/garderob/p${n}.webp`;
+  document.getElementById('got').textContent = n >= 7 ? 'твой пингвинёнок — во всём, что ты собрал!' : `твой пингвинёнок · собрано вещей: ${n} из 7`;
+  document.getElementById('bg').style.backgroundImage = `url(media/games/vanna/${VAN_LAST[age]}.webp)`;
+  document.getElementById('ageT').textContent = AGE_T[age] + ' · распечатай и рисуй';
+}
+// снег
+const sn = document.getElementById('snow');
+for (let i = 0; i < 40; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; const z = 3 + Math.random() * 5; s.style.width = s.style.height = z + 'px'; sn.appendChild(s); }
+function squeeze(t, after) {
+  const cap = t.querySelector('.cap'), ps = t.querySelector('.ps');
+  cap.className = 'cap'; ps.className = 'ps'; t.classList.remove('go'); void t.offsetWidth;
+  t.classList.add('go'); cap.classList.add('pop'); setTimeout(() => ps.classList.add('go'), 120);
+  setTimeout(() => { after(); setTimeout(() => { cap.className = 'cap'; ps.className = 'ps'; }, 1400); }, 750);
+}
+document.getElementById('t1').onclick = e => squeeze(e.currentTarget, () => {
+  const a = document.createElement('a'); a.href = `print/v2/raskraski_${age}.pdf`; a.download = `Раскраски ${AGE_T[age]}.pdf`; document.body.appendChild(a); a.click(); a.remove(); });
+document.getElementById('t2').onclick = e => squeeze(e.currentTarget, () => document.getElementById('file').click());
+document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return;
+  document.getElementById('prev').src = URL.createObjectURL(f); document.getElementById('done').classList.add('on'); };
+document.getElementById('ex').onclick = () => document.getElementById('dim').classList.add('on');
+document.getElementById('dim').onclick = () => document.getElementById('dim').classList.remove('on');
+// для коллег (?dev): посмотреть страницу для любого возраста и любого числа вещей
+if (Q.has('dev')) {
+  const d = document.createElement('div'); d.className = 'dev';
+  d.innerHTML = `возраст <select id="da">${Object.keys(AGE_T).map(k => `<option ${k === age ? 'selected' : ''} value="${k}">${AGE_T[k]}</option>`).join('')}</select>
+    вещей <select id="dn">${[0,1,2,3,4,5,6,7].map(k => `<option ${k === n ? 'selected' : ''}>${k}</option>`).join('')}</select>`;
+  document.body.appendChild(d);
+  d.querySelector('#da').onchange = e => { age = e.target.value; render(); };
+  d.querySelector('#dn').onchange = e => { n = +e.target.value; render(); };
+}
+render();
+</script>
+</body>
+</html>
