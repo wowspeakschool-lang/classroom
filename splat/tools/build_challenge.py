@@ -120,6 +120,7 @@ CSS = r"""
 .wcell small{font-size:calc(var(--u)*1.05);font-family:'Nunito',sans-serif;font-weight:800;color:#5c6a8a;margin-top:calc(var(--u)*.3)}
 .wcell.got{background:#fff3bf;opacity:1;box-shadow:inset 0 0 0 calc(var(--u)*.25) #ffd43b}
 .vidtip{background:#fff6d8;border-radius:14px;padding:.6em .9em;font-size:.9em;margin:.4em 0 .6em}
+.storyp{max-height:96%;overflow:auto}.storyp a.btn{text-decoration:none}.storyimg{display:block;height:min(52vh,calc(var(--u)*30));margin:.3em auto .6em;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .storybtn{position:absolute;right:2.5%;top:11%;z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
