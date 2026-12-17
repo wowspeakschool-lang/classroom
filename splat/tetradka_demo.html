@@ -101,13 +101,13 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 .again{font:500 15px Jost;color:var(--ind);background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:6px;visibility:hidden}
 .again.on{visibility:visible}
 /* пингвинёнок машет */
-.peng{position:fixed;left:-2vw;bottom:-3vh;height:min(62vh,52vw);z-index:4;transform-origin:50% 100%;animation:bob 2.4s ease-in-out infinite;pointer-events:none}
+.peng{position:fixed;left:3vw;bottom:2vh;height:min(60vh,50vw);z-index:4;transform-origin:50% 100%;animation:bob 2.4s ease-in-out infinite;pointer-events:none}
 @keyframes bob{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-6px)}}
 .svar{position:fixed;right:16px;bottom:62px;z-index:6;background:#fff;border-radius:999px;padding:6px 8px 6px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);display:flex;align-items:center;gap:6px}
 .svar button{width:32px;height:32px;border-radius:50%;border:0;background:#dfe6ff;color:var(--ind);font:700 15px Jost;cursor:pointer}.svar button.on{background:var(--ind);color:#fff}
 .snd{position:fixed;right:16px;bottom:16px;z-index:6;border:0;background:#fff;border-radius:999px;padding:8px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);cursor:pointer}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
-@media (min-width:1000px){.stage{padding-left:16vw}.note,.again{padding-left:16vw}.peng{height:min(72vh,46vw)}}
+@media (min-width:1000px){.stage{padding-left:16vw}.note,.again{padding-left:16vw}.peng{height:min(70vh,36vw)}}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
 @media (max-width:700px){
   .wrap{padding-top:78px}
@@ -121,7 +121,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
   .vb ~ .note,.stage.vb + .note{margin-top:40px}
   .vtag{left:50%;bottom:70px;transform:translateX(-50%);white-space:nowrap}
   .blabel{padding:12px 18px}
-  .peng{height:32vh;left:-6vw;bottom:-2vh}
+  .peng{height:30vh;left:2vw;bottom:1vh}
   .note{max-width:72vw;margin-left:auto}
 }
 </style>
