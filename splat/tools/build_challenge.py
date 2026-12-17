@@ -233,7 +233,7 @@ body{font-family:var(--text);color:var(--ink)}
 .mapttl .plq{text-shadow:none}
 .lockmsg{font-family:var(--disp);font-weight:600;color:var(--ind)}
 .agesw{border:2px dashed rgba(42,12,184,.25);background:rgba(255,255,255,.85)}
-.agesw button{font-family:var(--disp);font-weight:600;color:var(--ind)}
+.agesw button{font-family:var(--disp);font-weight:600;color:var(--ind);white-space:nowrap}
 .agesw button.on{background:var(--ind);color:#fff}
 .wardrobe{border-radius:calc(var(--u)*2)}
 .codein{border:1.5px solid var(--line);height:var(--bh);font-family:var(--disp)}
@@ -241,6 +241,66 @@ body{font-family:var(--text);color:var(--ink)}
 .vidtip{background:var(--lil)}
 .hashtag{background:var(--yel);color:var(--ind);font-weight:600;padding:0 .45em;border-radius:999px;white-space:nowrap}
 .waitnote{font-size:max(calc(var(--u)*2.3),16px);text-align:center;margin:.3em 0 .1em}
+.cabtip{position:absolute;left:73%;top:58%;z-index:21;font-size:calc(var(--u)*2.4);transform:rotate(-5deg);white-space:nowrap;text-shadow:0 0 calc(var(--u)*.6) #fff,0 0 calc(var(--u)*.6) #fff}
+.card.lit{outline:calc(var(--u)*.5) solid var(--yel);box-shadow:0 0 0 calc(var(--u)*1) rgba(251,225,47,.45),0 calc(var(--u)*.8) calc(var(--u)*2) rgba(42,12,184,.2);scale:1.08;transition:scale .2s}
+.onb{position:absolute;inset:0;z-index:90}
+.onbring{position:absolute;transform:translate(-50%,-50%);border-radius:calc(var(--u)*2.4);box-shadow:0 0 0 200vmax rgba(28,7,133,.55);outline:calc(var(--u)*.4) dashed var(--yel);outline-offset:calc(var(--u)*.4);transition:all .35s ease;pointer-events:none}
+.onbtip{position:absolute;width:calc(var(--u)*36);background:#fff;border-radius:calc(var(--u)*2);padding:calc(var(--u)*1.6) calc(var(--u)*2);box-shadow:0 calc(var(--u)*1.2) calc(var(--u)*3) rgba(28,7,133,.35);text-align:center}
+.onbtip small{font-family:var(--hand);font-weight:700;color:var(--pink);font-size:calc(var(--u)*2)}
+.onbtip p{font-family:var(--disp);font-weight:500;font-size:calc(var(--u)*1.7);line-height:1.35;margin:calc(var(--u)*.4) 0 calc(var(--u)*1);color:var(--ink)}
+.onbtip .row{display:flex;gap:calc(var(--u)*1.4);justify-content:center;align-items:center}
+.onbtip .btn{position:static;transform:none;animation:none}
+.onbtip .btn:active{transform:scale(.97)}
+.onbskip{background:none;border:0;font-family:var(--disp);font-weight:600;color:#8a86a0;text-decoration:underline;font-size:calc(var(--u)*1.3);cursor:pointer}
+.castlebtn{z-index:7}
+.devsw{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*6.4);z-index:12;display:flex;gap:calc(var(--u)*1)}
+/* страницы урока, тетрадки, конкурса в стиле лендингов WowSpeak (Анна, 17.12.2026: «блёкло, много текста») */
+body.paged{background:#F7F7F5}
+.pg.bp{font-family:'Jost',sans-serif;color:#3B3B44;max-width:960px;padding:16px 20px 56px}
+.bp .pg-back{font:600 14px Jost;text-transform:uppercase;letter-spacing:.04em;color:#2A0CB8;background:#fff;border:0;border-radius:999px;padding:10px 18px;box-shadow:0 6px 16px rgba(42,12,184,.14);cursor:pointer}
+.bp-logos{display:flex;align-items:center;gap:10px}.bp-logos img{height:34px}.bp-logos span{font:800 18px 'Fira Sans Condensed';color:#2A0CB8}
+.bp-hero{position:relative;background:#fff;border-radius:28px;padding:40px 36px 34px;margin-top:22px;box-shadow:0 18px 40px rgba(42,12,184,.12);overflow:visible}
+.bp-hero.small{padding:32px 36px 28px;text-align:center}
+.bp-hero::before{content:'';position:absolute;top:-12px;left:50%;width:120px;height:26px;margin-left:-60px;background:rgba(214,192,150,.85);transform:rotate(-3deg);clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
+.bp h1{font:800 clamp(34px,6vw,58px)/1 'Fira Sans Condensed',sans-serif;text-transform:uppercase;color:#2A0CB8;margin:10px 0 12px;max-width:640px;letter-spacing:-.01em}
+.bp-hero.small h1{margin-left:auto;margin-right:auto}
+.bp .plq{font-size:inherit}
+.bp-tag{display:inline-block;background:#F772C8;color:#fff;font:600 14px Jost;text-transform:uppercase;letter-spacing:.04em;padding:7px 16px;border-radius:999px;transform:rotate(-3deg)}
+.bp-lead{font-size:20px;font-weight:500;max-width:520px;margin:0 0 22px}
+.bp-hero.small .bp-lead{margin-left:auto;margin-right:auto}
+.bp-pen{position:absolute;right:28px;bottom:0;height:88%;max-height:300px}
+.bp-cta{display:inline-flex;align-items:center;gap:.4em;height:58px;padding:0 34px;border:0;border-radius:999px;background:#2A0CB8;color:#fff!important;font:600 17px Jost;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;box-shadow:0 12px 28px rgba(42,12,184,.28);cursor:pointer}
+.bp-cta.sm{height:46px;padding:0 22px;font-size:14px}
+.bp-small{font-size:14px;color:#6c6a7c;margin:10px 0 0}
+.bp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.bp-card{border-radius:22px;padding:22px;position:relative}
+.bp-card.c1{background:#ECE5FD;transform:rotate(-1deg)}.bp-card.c2{background:#CFE8FA;transform:rotate(.8deg)}.bp-card.c3{background:#F9C7E8;transform:rotate(-.6deg)}
+.bp-card b{font-size:34px}.bp-card i{font:800 normal 34px 'Fira Sans Condensed';color:#2A0CB8}
+.bp-card h3{font:800 22px/1.05 'Fira Sans Condensed';text-transform:uppercase;color:#2A0CB8;margin:8px 0 6px}
+.bp-card p{margin:0 0 8px;font-size:16px;font-weight:500}
+.bp-card a{color:#2A0CB8;font-weight:600}
+.bp .hashtag{font-size:16px}
+.bp-hand{font:700 28px Caveat,cursive;color:#F772C8;text-align:center;margin-top:28px;transform:rotate(-2deg)}
+.bp-tabs{display:flex;gap:8px;justify-content:center;margin:0 0 18px;flex-wrap:wrap}
+.bp-tabs button{font:600 14px Jost;text-transform:uppercase;color:#2A0CB8;background:#fff;border:2px dashed rgba(42,12,184,.25);border-radius:999px;padding:8px 16px;cursor:pointer}
+.bp-tabs button.on{background:#2A0CB8;color:#fff;border-style:solid}
+.bp-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:26px}
+.bp-thumbs.three{grid-template-columns:repeat(3,1fr)}
+.bp-thumbs figure{margin:0;background:#fff;border-radius:14px;padding:8px;box-shadow:0 8px 20px rgba(42,12,184,.1)}
+.bp-thumbs figure:nth-child(odd){transform:rotate(-1deg)}.bp-thumbs figure:nth-child(even){transform:rotate(1deg)}
+.bp-thumbs img{width:100%;display:block;border-radius:8px}
+.bp-thumbs figcaption{font-size:13px;font-weight:500;text-align:center;margin-top:6px;line-height:1.2}
+@media (max-width:700px){.bp-cards,.bp-thumbs.three{grid-template-columns:1fr}.bp-pen{position:static;height:180px;display:block;margin:10px auto 0}.bp-hero{padding:30px 20px 24px}}
+/* «🔊» с подписью «ещё раз» — видно, что можно послушать снова (Анна, 17.12.2026) */
+.sayb{position:relative}
+.sayb::after{content:'ещё раз';position:absolute;left:50%;top:100%;transform:translateX(-50%);font:600 calc(var(--u)*1) var(--disp);color:var(--ind);white-space:nowrap;text-transform:none;letter-spacing:0;margin-top:calc(var(--u)*.2)}
+.gip{text-align:center;max-width:calc(var(--u)*50)}
+.gipic{width:calc(var(--u)*12);height:calc(var(--u)*9);margin:0 auto calc(var(--u)*.6);border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--lil);display:flex;align-items:center;justify-content:center;font-size:calc(var(--u)*5.2)}
+.gitext{font-size:calc(var(--u)*1.75);line-height:1.35;margin:calc(var(--u)*.4) 0}
+.gitip{font-family:var(--hand);font-weight:700;color:var(--pink);font-size:calc(var(--u)*2.2);margin:0}
+.gisay{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*1.6);width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);border-radius:50%;background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.18);font-size:calc(var(--u)*1.9);border:0;cursor:pointer}
+.cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,7,133,.25);pointer-events:none}
+.cdown b{font-family:var(--head);font-weight:900;font-size:calc(var(--u)*13);color:#fff;text-transform:uppercase;text-shadow:0 calc(var(--u)*.5) 0 var(--ind),0 calc(var(--u)*1) calc(var(--u)*3) rgba(28,7,133,.5)}
 .card{border-radius:calc(var(--u)*1.8);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2) rgba(42,12,184,.16)}
 """
 
@@ -298,7 +358,7 @@ if '--bundle' in sys.argv:
             img['vanna_' + f[:-5]] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', 'games', 'vanna', f), 'rb').read()).decode()
     for f in os.listdir(os.path.join(ROOT, 'audio')):
         n = f[:-4]
-        if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth') or n.startswith('s_')):
+        if f.endswith('.mp3') and (n in names or n in ('penguin', 'tooth') or n.startswith('s_') or n.startswith('i_')):
             aud[n] = 'data:audio/mpeg;base64,' + base64.b64encode(open(os.path.join(ROOT, 'audio', f), 'rb').read()).decode()
     b = out.replace('/*IMG*/null/*IMG_END*/', json.dumps(img)).replace('/*AUD*/null/*AUD_END*/', json.dumps(aud))
     open(dest, 'w', encoding='utf-8').write(b)
