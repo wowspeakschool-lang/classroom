@@ -126,6 +126,7 @@ CSS = r"""
 .wdhot{cursor:pointer}
 .storysteps{text-align:left;margin:.2em auto .5em;max-width:92%;font-size:.92em;line-height:1.35}
 .codein{font:inherit;font-size:calc(var(--u)*1.6);padding:.35em .7em;border-radius:999px;border:3px solid #cfe3ff;width:calc(var(--u)*18);text-align:center;text-transform:uppercase}
+.devnote{background:#eef4ff;border:2px dashed #9cc0ff;border-radius:14px;padding:.45em .8em;font-size:.85em;margin:.5em 0 .2em}
 .storybtn{position:absolute;right:2.5%;top:11%;z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
