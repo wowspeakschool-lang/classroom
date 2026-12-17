@@ -336,13 +336,20 @@ function gameIntro(key, start) {
 }
 /* 3… 2… 1… «Поехали!» на плотном фоне; на «Поехали!» игра уже рисуется под ним, и фон плавно растворяется —
    без резкого скачка картинки (Анна, 17.12.2026) */
+/* отсчёт 3-2-1 — три вида на выбор (Анна, 17.12.2026: «раньше была более приятная картинка»), ?cd=a|b|c:
+   a — как раньше: лёгкая синяя дымка поверх окна, белые цифры; b — морозное стекло со снежинками, цифры в белом круге;
+   c — розово-жёлтый: цифры в жёлтом кружке. Во всех: на «Поехали!» экран мягко заливается светом, под ним
+   рисуется игра, и свет растворяется — без резкого скачка. */
+const CDV = (/[?&]cd=([abc])/.exec(location.search) || [, 'a'])[1];
 function countdown(start) {
-  const c = el('div', 'cdown'); const n = ['3', '2', '1', 'Поехали!']; let i = 0;
+  const c = el('div', 'cdown cd' + CDV); const n = ['3', '2', '1', 'Поехали!']; let i = 0;
+  if (CDV === 'b') for (let k = 0; k < 14; k++) { const f = el('i', 'cdflake', '❄', c); f.style.left = Math.random() * 100 + '%'; f.style.animationDelay = -Math.random() * 3 + 's'; }
   const tick = () => {
-    c.innerHTML = `<b>${n[i]}</b>`; re(c.firstChild, 'pop'); sfx.pop();
+    c.querySelectorAll('b').forEach(x => x.remove());
+    const d = el('b', '', n[i], c); re(d, 'pop'); sfx.pop();
     if (++i < n.length) return later(tick, 700);
-    start(); scr.appendChild(c);
-    later(() => { c.classList.add('out'); later(() => c.remove(), 500); }, 450);
+    later(() => { c.classList.add('veil');
+      later(() => { start(); scr.appendChild(c); c.querySelectorAll('b,.cdflake').forEach(x => x.remove()); c.classList.add('out'); later(() => c.remove(), 550); }, 260); }, 420);
   };
   tick();
 }
@@ -939,7 +946,7 @@ GAMES.sled = (W, NW, done) => {
   const g = X => 70 + 5.5 * Math.sin(X / 21) + 2.6 * Math.sin(X / 8.3 + 1.3);            // линия снега спереди
   const gb = X => 58 + 4 * Math.sin(X / 17 + 2) + 2 * Math.sin(X / 6.1);                 // дальние холмы
   const path = (fn, o) => { let d = `M0 100 L0 ${fn(o).toFixed(2)}`; for (let x = 2; x <= 100; x += 2) d += ` L${x} ${fn(o + x).toFixed(2)}`; return d + ' L100 100 Z'; };
-  hint1('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
+  // подсказки на экране нет — хватает окна перед игрой (Анна, 17.12.2026)
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
   const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012;   // чуть быстрее (Анна, 14.12.2026)

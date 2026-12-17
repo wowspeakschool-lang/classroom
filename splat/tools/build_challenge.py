@@ -303,9 +303,20 @@ body.paged{background:#F7F7F5}
 .gitext{font-size:calc(var(--u)*1.75);line-height:1.35;margin:calc(var(--u)*.4) 0}
 .gitip{font-family:var(--hand);font-weight:700;color:var(--pink);font-size:calc(var(--u)*2.2);margin:0}
 .gisay{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*1.6);width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);border-radius:50%;background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.18);font-size:calc(var(--u)*1.9);border:0;cursor:pointer}
-.cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#5b3fe0,#2A0CB8 70%);pointer-events:none;transition:opacity .5s ease}
+.cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;transition:background .26s ease,opacity .5s ease}
+.cdown b{position:relative;font-family:var(--head);font-weight:900;font-size:calc(var(--u)*13);text-transform:uppercase}
+.cdown.cda{background:rgba(28,7,133,.25)}
+.cdown.cda b{color:#fff;text-shadow:0 calc(var(--u)*.5) 0 var(--ind),0 calc(var(--u)*1) calc(var(--u)*3) rgba(28,7,133,.5)}
+.cdown.cda.veil{background:#e8eeff}
+.cdown.cdb{background:rgba(235,244,255,.35);backdrop-filter:blur(calc(var(--u)*.6));-webkit-backdrop-filter:blur(calc(var(--u)*.6))}
+.cdown.cdb b{color:var(--ind);background:#fff;border-radius:999px;min-width:calc(var(--u)*20);height:calc(var(--u)*20);display:flex;align-items:center;justify-content:center;padding:0 calc(var(--u)*4);font-size:calc(var(--u)*10);box-shadow:0 0 0 calc(var(--u)*1) rgba(255,255,255,.5),0 calc(var(--u)*1.5) calc(var(--u)*4) rgba(28,7,133,.25)}
+.cdown.cdb.veil{background:#fff}
+.cdflake{position:absolute;top:-6%;color:#fff;font-style:normal;font-size:calc(var(--u)*2.4);opacity:.9;animation:cdfall 3s linear infinite}
+@keyframes cdfall{to{transform:translate(calc(var(--u)*4),calc(var(--u)*62)) rotate(200deg)}}
+.cdown.cdc{background:rgba(247,114,200,.28)}
+.cdown.cdc b{color:var(--ind);background:var(--yel, #FBE12F);border-radius:999px;min-width:calc(var(--u)*18);height:calc(var(--u)*18);display:flex;align-items:center;justify-content:center;padding:0 calc(var(--u)*4);font-size:calc(var(--u)*9);rotate:-4deg;box-shadow:0 calc(var(--u)*.8) 0 #d6b800,0 calc(var(--u)*2) calc(var(--u)*4) rgba(28,7,133,.3)}
+.cdown.cdc.veil{background:#ffe6f4}
 .cdown.out{opacity:0}
-.cdown b{font-family:var(--head);font-weight:900;font-size:calc(var(--u)*13);color:#fff;text-transform:uppercase;text-shadow:0 calc(var(--u)*.5) 0 var(--ind),0 calc(var(--u)*1) calc(var(--u)*3) rgba(28,7,133,.5)}
 .card{border-radius:calc(var(--u)*1.8);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2) rgba(42,12,184,.16)}
 /* подпись — внутри карточки под картинкой, а не «пузырём» поверх края (Анна, 17.12.2026: «криво») */
 .card:has(> .cap):not(.wordonly){flex-direction:column;gap:calc(var(--u)*.4);padding:calc(var(--u)*1) calc(var(--u)*1) calc(var(--u)*.8)}
