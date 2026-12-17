@@ -113,6 +113,7 @@ function next(fn) { return () => { clear(); fn(); }; }
 const FLOES = [null, [12, 85, 15], [29, 80, 13.5], [44, 74, 12], [55, 67, 10.5], [63, 60, 9.4], [70, 53.5, 8.4], [76, 47, 7.4]];
 const ALL = /[?&]all\b/.test(location.search);
 // на сайте ребёнку не видны переключатели возраста, «Пропустить» и кнопки проверки; ?dev — включить их (15.12.2026)
+let PAGE_BACK = null;
 const SITE = typeof siteHome === 'function', DEV = !SITE || /[?&]dev\b/.test(location.search) || !!BIMG;
 const unlocked = d => d === 1 || ALL || ST.all || !!DONE()[d - 1];
 const gamesOf = d => A().games[d - 1].filter(g => !(g === 'letters' && MODE() === 'ear'));
@@ -135,6 +136,12 @@ function home() {
   if (DEV) { const dev = el('div', 'dev');
   el('button', 'tb', ST.all ? '🔓 все дни открыты' : '🔒 дни по порядку', dev).onclick = () => { ST.all = !ST.all; save(); home(); };
   el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; save(); home(); }; }
+  // на главной одна кнопка «Играть», остальное — здесь, внутри челленджа (Анна, 17.12.2026)
+  if (SITE) { const sb = el('div', 'sidebtns');
+    const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
+    el('button', 'tb sun', '🎁 Бесплатный урок', sb).onclick = go(lessonPage);
+    el('button', 'tb', '📒 Тетрадка', sb).onclick = go(() => notebook());
+    el('button', 'tb', contestOpen() ? '🏆 Конкурс' : '🔒 Конкурс', sb).onclick = () => contestOpen() ? go(() => contest())() : toast('Пройди 7 дней челленджа — и конкурс откроется 🏆'); }
   let cur = 0; for (let n = 1; n <= 7; n++) if (DONE()[n]) cur = n;
   let marked = false;
   for (let n = 1; n <= 7; n++) {
@@ -255,7 +262,11 @@ function dayDone(d) {
    Вещи надеваются цепочкой: картинка дня N = пингвинёнок во всех вещах 1…N (garderob/pN.webp), без склеек. */
 const CLOTHES = [['🦺', 'Курточка'], ['🧣', 'Шарф'], ['🧤', 'Варежки'], ['⛸️', 'Коньки'], ['🎧', 'Наушники'], ['🤓', 'Очки-звёздочки'], ['☕', 'Какао с зефирками']];
 function room() {
-  const n = STORIES(); clear(); setBg('garderob_room_open');
+  const n = STORIES(); clear(); setBg('garderob_room_closed');
+  // шкаф закрыт; нажал — открывается (Анна, 17.12.2026)
+  const wd = el('div', 'hot wdhot'); wd.style.cssText += 'left:72%;top:20%;width:23%;height:58%';
+  wd.onclick = () => { wd.remove(); sfx.magic(); const nb = el('img', 'bgx'); scr.prepend(nb); nb.src = U('garderob_room_open');
+    nb.onload = () => requestAnimationFrame(() => nb.classList.add('on')); };
   el('button', 'tb close', '← На карту').onclick = home;
   const pen = sp('garderob_p' + n, 50, 52, 64, 'bob'); pen.style.zIndex = 5;
   const sh = el('div', 'wardrobe');
@@ -280,18 +291,27 @@ function storyAsk(back) {
     el('button', 'btn pb', 'На карту ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); home(); };
     return;
   }
+  // как в адвенте (Анна, 17.12.2026): выложили сторис → пишут куратору → куратор присылает кодовое слово.
+  // Для коллег (?dev / ?all) — просто галочка «выложили».
+  const open = () => { dim.remove(); giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
   el('h2', '', '📸 Сторис = сюрприз для пингвинёнка', p);
-  el('p', '', 'Сохраните готовую картинку и выложите её в сторис с отметкой WowSpeak и SPLAT Kids (или своё фото, как ребёнок чистит зубы). Готово? Открывайте коробку!', p);
+  el('ol', 'storysteps', `<li>Сохраните готовую картинку (или сфотографируйте, как ребёнок чистит зубы) и выложите сторис с отметкой ${STORY_TAGS}.</li><li>Пришлите скриншот сторис нашему куратору: <b>${CURATOR}</b>.</li><li>Куратор пришлёт кодовое слово — введите его ниже, и коробка откроется!</li>`, p);
   el('button', 'btn pb sun', '🖼 Картинка для сторис', el('div', 'row', null, p)).onclick = () => storyCard(n + 1);
   const row = el('div', 'row', null, p);
-  el('button', 'btn pb blue', 'Позже', row).onclick = () => dim.remove();
-  el('button', 'btn pb', '✅ Выложили сторис', row).onclick = () => { dim.remove(); giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
+  const inp = el('input', 'codein', null, row); inp.placeholder = 'Кодовое слово';
+  el('button', 'btn pb', 'Открыть 🎁', row).onclick = () => {
+    if (inp.value.trim().toUpperCase() === STORY_CODES[n]) open();
+    else { re(inp, 'shake'); sfx.no(); toast('Код не подошёл — проверьте у куратора'); } };
+  if (DEV || ALL) el('button', 'btn pb blue', '✅ Выложили (для проверки)', el('div', 'row', null, p)).onclick = open;
 }
 /* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
 /* готовая сторис (Анна, 17.12.2026): картинка 1080×1920 — «DAY d OF 7», ванная этого дня, слова дня,
    логотипы и строка «пройди челлендж бесплатно». Мама сохраняет и выкладывает, ничего не придумывая.
    Ники для отметки пока заглушка (Анна, 17.12.2026: «пока оставь с заглушкой»). */
 const STORY_TAGS = '@wowspeak · @splatkids';
+const CURATOR = '@wowspeak_curator (контакт — заглушка)';
+// кодовое слово для каждой сторис по порядку (сторис 1 → курточка …); куратор присылает его после проверки
+const STORY_CODES = ['SNOWFLAKE', 'ICEBERG', 'IGLOO', 'SNOWBALL', 'BLIZZARD', 'ICICLE', 'COCOA'];
 function storyCard(d) {
   d = Math.max(1, Math.min(7, d || daysDone() || 1));
   const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;

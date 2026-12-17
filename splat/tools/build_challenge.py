@@ -121,6 +121,11 @@ CSS = r"""
 .wcell.got{background:#fff3bf;opacity:1;box-shadow:inset 0 0 0 calc(var(--u)*.25) #ffd43b}
 .vidtip{background:#fff6d8;border-radius:14px;padding:.6em .9em;font-size:.9em;margin:.4em 0 .6em}
 .storyp{max-height:96%;overflow:auto}.storyp a.btn{text-decoration:none}.storyimg{display:block;height:min(52vh,calc(var(--u)*30));margin:.3em auto .6em;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.sidebtns{position:absolute;right:2%;bottom:4%;z-index:12;display:flex;flex-direction:column;gap:calc(var(--u)*.8);align-items:stretch}
+.tb.sun{background:#ffd43b}
+.wdhot{cursor:pointer}
+.storysteps{text-align:left;margin:.2em auto .5em;max-width:92%;font-size:.92em;line-height:1.35}
+.codein{font:inherit;font-size:calc(var(--u)*1.6);padding:.35em .7em;border-radius:999px;border:3px solid #cfe3ff;width:calc(var(--u)*18);text-align:center;text-transform:uppercase}
 .storybtn{position:absolute;right:2.5%;top:11%;z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
@@ -187,7 +192,7 @@ else:
     sh_a, sh_b = find('async function share'), find('const starsHtml')
     pg_a, pg_b = find('/* ---------- страницы для родителей: открываются'), find('/* картинки — заранее')
     body_a, body_b = find('<body>'), find('<script>', find('<body>'))
-    pages = '\n'.join(idx[pg_a:pg_b]).replace("pageEl.innerHTML = ''; home(); }", "pageEl.innerHTML = ''; siteHome(); }").replace('loadWords();', 'load(W5);')
+    pages = '\n'.join(idx[pg_a:pg_b]).replace("pageEl.innerHTML = ''; home(); }", "pageEl.innerHTML = ''; const pb = PAGE_BACK; PAGE_BACK = null; (pb || siteHome)(); }").replace('loadWords();', 'load(W5);')
     site_js = open(os.path.join(os.path.dirname(__file__), 'site_src.js'), encoding='utf-8').read()
     assert src.rstrip().endswith('home();')
     src = src.rstrip()[:-len('home();')] + 'siteStart();\n'
