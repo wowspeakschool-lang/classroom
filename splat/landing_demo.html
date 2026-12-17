@@ -46,7 +46,7 @@ img{display:block;max-width:100%}
 .facts{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
 .facts span{font:600 15px Jost;background:rgba(255,255,255,.12);border-radius:12px;padding:8px 12px}
 .art{position:relative;height:min(78svh,640px)}
-.art .pen{position:absolute;left:50%;bottom:4%;height:86%;translate:-50% 0;filter:drop-shadow(0 24px 34px rgba(0,0,0,.4));animation:hop 2.2s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
+.art .pen{position:absolute;left:0;right:0;margin:0 auto;bottom:4%;height:86%;filter:drop-shadow(0 24px 34px rgba(0,0,0,.4));animation:hop 2.2s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
 @keyframes hop{0%,100%{transform:translateY(0) scale(1,1)}10%{transform:translateY(0) scale(1.05,.95)}35%{transform:translateY(-6%) scale(.97,1.03)}60%{transform:translateY(0) scale(1.03,.97)}75%{transform:none}}
 .art .ice{position:absolute;left:50%;bottom:0;width:78%;height:12%;translate:-50% 0;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#bfe6ff 55%,rgba(150,210,255,0) 72%)}
 .art .tube{position:absolute;right:-2%;top:8%;height:46%;rotate:18deg;animation:fl 3.4s ease-in-out infinite;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
@@ -54,7 +54,7 @@ img{display:block;max-width:100%}
 @keyframes fl{50%{transform:translateY(-16px) rotate(4deg)}}
 .art .bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,rgba(255,255,255,.15) 60%,rgba(255,255,255,.05));border:1.5px solid rgba(255,255,255,.5);animation:bub 5s linear infinite}
 @keyframes bub{from{transform:translateY(0);opacity:0}15%{opacity:1}to{transform:translateY(-60vh);opacity:0}}
-.scroll{position:absolute;left:50%;bottom:16px;translate:-50% 0;font-size:26px;color:var(--yel);animation:dn 1.4s ease-in-out infinite}
+.scroll{position:absolute;left:0;right:0;margin:0 auto;width:max-content;bottom:16px;font-size:26px;color:var(--yel);animation:dn 1.4s ease-in-out infinite}
 @keyframes dn{50%{transform:translateY(8px)}}
 
 /* бегущая строка */
@@ -83,7 +83,7 @@ img{display:block;max-width:100%}
 .bath .frame{position:relative;margin:22px auto 0;width:min(1000px,100%,calc((100svh - 260px) * 1672 / 941));aspect-ratio:1672/941;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:6px solid #fff}
 .bath .frame img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
 .bath .frame img.bg.on{opacity:1}
-.bath .pg{position:absolute;left:50%;bottom:3%;height:46%;translate:-50% 0;z-index:1;filter:drop-shadow(0 10px 12px rgba(60,40,120,.35));transition:opacity .25s;transform-origin:50% 100%}
+.bath .pg{position:absolute;left:0;right:0;margin:0 auto;bottom:3%;height:46%;z-index:1;filter:drop-shadow(0 10px 12px rgba(60,40,120,.35));transition:opacity .25s;transform-origin:50% 100%}
 .bath .pg.hop{animation:phop .6s cubic-bezier(.3,0,.4,1)}
 @keyframes phop{0%{transform:scale(1)}25%{transform:scale(1.06,.92)}55%{transform:translateY(-12%) scale(.96,1.05)}100%{transform:none}}
 .bath .day{position:absolute;left:14px;top:14px;z-index:2;background:var(--yel);color:var(--ind);border-radius:14px;padding:6px 14px;font:900 26px "Fira Sans Condensed";text-transform:uppercase}
@@ -159,6 +159,8 @@ img{display:block;max-width:100%}
 .foot{background:var(--ind2);color:rgba(255,255,255,.6);text-align:center;padding:22px;font-size:14px}
 
 /* липкая кнопка на телефоне */
+/* центрирование через margin:auto, а не translate: на iPhone (Safari/Telegram) translate вместе с анимацией transform
+   сбрасывался и пингвинёнок уезжал вправо (Анна, 18.12.2026, скрин с айфона) */
 /* кнопка «Начать челлендж» всегда под рукой, после первого экрана (Анна, 17.12.2026) */
 .stickycta{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;justify-content:center;transform:translateY(160%);transition:transform .35s}
 .stickycta.on{transform:none}
