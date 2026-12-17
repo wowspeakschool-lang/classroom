@@ -11,7 +11,8 @@ function siteHome() {
   el('div', 'pill', `📋 ${daysDone()}/7`, r).title = 'Печати в трекере «7 дней здоровой улыбки»';
   el('button', 'tb', '📤 Поделиться', r).onclick = share;
   // заголовок, который цепляет маму (Анна, 17.12.2026: вариант 1), ниже мельче — что дарим
-  el('div', 'headline', '<b class="hbig">Через 7 дней ребёнок сам покажет вам ванную — и назовёт всё по-английски</b>Дарим бесплатный урок английского от WowSpeak и SPLAT Kids и челлендж «7&nbsp;дней здоровой улыбки»&nbsp;🎁');
+  // заголовок-стикер в стиле WowSpeak: жёлтый овал, розовая плашка, ярлык возраста (Анна, 17.12.2026, превью v2)
+  el('div', 'headline', '<span class="agetag">4–12 лет</span><b class="hbig">Через <span class="oval">7 дней<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M6 22C8 6 88 2 95 17c5 12-30 20-58 19C14 35 2 28 9 14" fill="none" stroke="#FBE12F" stroke-width="3.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> ребёнок сам покажет вам ванную —<br>и назовёт всё <span class="plq">по-английски</span></b>Бесплатный урок от WowSpeak и SPLAT Kids + неделя весёлых заданий&nbsp;🎁');
   // одна главная кнопка «Играть»; урок, тетрадка и конкурс — внутри челленджа, на карте (Анна, 17.12.2026)
   btn('🎮 Играть', 50, 86, 'big ready playmain', home);
 }

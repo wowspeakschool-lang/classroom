@@ -121,7 +121,7 @@ function home() {
   clear(); setBg('map_sea'); askEl = null;
   const t = el('div', 'top');
   if (SITE) el('button', 'tb', '← Домой', t).onclick = siteHome;
-  if (SITE) el('div', 'pill', '7 дней здоровой улыбки', t);
+  if (SITE) el('div', 'mapttl', '7 дней <span class="plq">здоровой</span> улыбки', t);
   if (DEV) {
   const sw = el('div', 'agesw', null, t);
   Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
@@ -254,7 +254,7 @@ function dayDone(d) {
     if (d === 7) el('p', 'vidtip', '📱 Для родителей: снимите, как ребёнок идёт в свою ванную, показывает на настоящие вещи и называет их по-английски. Выложите в сторис рядом с видео первого дня!', p);
     const row = el('div', 'row', null, p);
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
-    el('button', 'btn pb blue', '📸 Сторис = сюрприз', row).onclick = () => { dim.remove(); storyAsk(room, panel); };
+    el('button', 'btn pb blue', '📸 Сторис-сюрприз', row).onclick = () => { dim.remove(); storyAsk(room, panel); };
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
   }
@@ -277,7 +277,7 @@ function room() {
     c.title = k < n ? t : 'Сторис ' + (k + 1);
     if (k >= n) el('small', '', '📸 ' + (k + 1), c);
   });
-  if (n < 7) el('button', 'btn pb storybtn', '📸 Сторис = сюрприз 🎁').onclick = () => storyAsk(room);
+  if (n < 7) el('button', 'btn pb storybtn', '📸 Сторис-сюрприз для пингвинёнка').onclick = () => storyAsk(room);
   hint1(n ? 'Пингвинёнок надел всё, что ты для него получил!' : 'Выложи сторис — и в коробке-сюрпризе будет вещь для пингвинёнка');
 }
 /* вещи — за сторис (Анна, 17.12.2026): проверить сторис сайт не может, поэтому верим на слово.
@@ -295,26 +295,31 @@ function storyAsk(back, cancel) {
     el('button', 'btn pb', 'На карту ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); home(); };
     return;
   }
-  // как в адвенте (Анна, 17.12.2026): выложили сторис → пишут куратору → куратор присылает кодовое слово.
-  // Для коллег (?dev / ?all) — просто галочка «выложили».
-  const open = () => { dim.remove(); giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
-  el('h2', '', '📸 Сторис = сюрприз для пингвинёнка', p);
-  el('ol', 'storysteps', `<li>Сохраните готовую картинку (или сфотографируйте, как ребёнок чистит зубы) и выложите сторис с отметкой ${STORY_TAGS}.</li><li>Пришлите скриншот сторис нашему куратору: <b>${CURATOR}</b>.</li><li>Куратор пришлёт кодовое слово — введите его ниже, и коробка откроется!</li>`, p);
-  el('button', 'btn pb sun', '🖼 Картинка для сторис', el('div', 'row', null, p)).onclick = () => storyCard(n + 1);
+  // сторис по хештегу (Анна, 17.12.2026): мама выкладывает сторис с #wowsplat, SMM отвечает в директ и просит
+  // почту регистрации, подарок выдаётся не сразу — до выдачи ребёнок видит «Ждём ⏳». Кодовые слова больше не нужны.
+  // Выдачу по почте делает сервисная страница SMM (пока не делаем — Анна, 17.12.2026). Для коллег — «Получить» сразу.
+  const open = () => { dim.remove(); if (ST.wait) delete ST.wait[ST.age]; giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
+  el('h2', '', 'Сторис — <span class="plq">сюрприз</span> для пингвинёнка', p);
+  el('ol', 'storysteps', `<li>Сохраните готовую картинку или фото, как ребёнок чистит зубы.</li><li>Выложите сторис с хештегом <span class="hashtag">${STORY_HASHTAG}</span> и отметкой ${STORY_TAGS}.</li><li>Мы ответим в директ и попросим почту, с которой вы зарегистрированы.</li>`, p);
+  const waiting = ST.wait && ST.wait[ST.age] === n + 1;
+  el('p', 'hand waitnote', waiting ? 'ждём ответа — подарок появится в комнате ⏳' : 'подарок появится в комнате ⏳', p);
   const row = el('div', 'row', null, p);
-  const inp = el('input', 'codein', null, row); inp.placeholder = 'Кодовое слово';
-  el('button', 'btn pb', 'Открыть 🎁', row).onclick = () => {
-    if (inp.value.trim().toUpperCase() === STORY_CODES[n]) open();
-    else { re(inp, 'shake'); sfx.no(); toast('Код не подошёл — проверьте у куратора'); } };
-  // для коллег окно такое же, как у детей, плюс пояснение и кнопка «Получить» без кода (Анна, 17.12.2026)
-  if (DEV || ALL) { el('p', 'devnote', '👀 Для коллег: здесь будет настоящий контакт куратора, сейчас заглушка. Писать никому не нужно — нажмите «Получить».', p);
+  el('button', 'btn pb blue', 'Позже', row).onclick = shut;
+  el('button', 'btn pb', '🖼 Картинка для сторис', row).onclick = () => storyCard(n + 1);
+  if (!waiting) el('button', 'btn pb sun', '✅ Выложили', el('div', 'row', null, p)).onclick = () => {
+    ST.wait = ST.wait || {}; ST.wait[ST.age] = n + 1; save(); toast('Ждём ответа в директе ⏳'); dim.remove(); back(); };
+  // для коллег окно такое же, как у детей, плюс пояснение и «Получить» без ожидания (Анна, 17.12.2026)
+  if (DEV || ALL) { el('p', 'devnote', '👀 Для коллег: у детей подарок появится после ответа SMM. Ждать не нужно — нажмите «Получить».', p);
     el('button', 'btn pb blue', '🎁 Получить (для проверки)', el('div', 'row', null, p)).onclick = open; }
 }
 /* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
 /* готовая сторис (Анна, 17.12.2026): картинка 1080×1920 — «DAY d OF 7», ванная этого дня, слова дня,
    логотипы и строка «пройди челлендж бесплатно». Мама сохраняет и выкладывает, ничего не придумывая.
    Ники для отметки пока заглушка (Анна, 17.12.2026: «пока оставь с заглушкой»). */
-const STORY_TAGS = '@wowspeak · @splatkids';
+const STORY_TAGS = '@wowspeak_online · @splat_global';
+const STORY_HASHTAG = '#wowsplat';
+// всплывающая подсказка: в сборке её не было (toast жил только в site_base), кнопка «🔒 Конкурс» молчала (17.12.2026)
+function toast(t) { const e = el('div', 'toast', t); setTimeout(() => e.remove(), 2200); }
 const CURATOR = '@wowspeak_curator (контакт — заглушка)';
 // кодовое слово для каждой сторис по порядку (сторис 1 → курточка …); куратор присылает его после проверки
 const STORY_CODES = ['SNOWFLAKE', 'ICEBERG', 'IGLOO', 'SNOWBALL', 'BLIZZARD', 'ICICLE', 'COCOA'];
@@ -350,7 +355,7 @@ function storyCard(d) {
     // призыв
     g.fillStyle = '#ffd43b'; rr(60, 1580, 960, 260, 48); g.fill();
     g.fillStyle = '#2d3a5c'; g.font = '900 58px Nunito'; g.fillText('Пройди челлендж бесплатно!', W / 2, 1665);
-    g.font = '600 44px Nunito'; g.fillText('classroom.wowteach.ru/splat', W / 2, 1735); g.fillText(STORY_TAGS, W / 2, 1800);
+    g.font = '600 44px Nunito'; g.fillText('classroom.wowteach.ru/splat', W / 2, 1735); g.fillText(STORY_HASHTAG + '  ' + STORY_TAGS, W / 2, 1800);
     c.toBlob(blob => {
       const url = URL.createObjectURL(blob), name = `splat_day${d}.png`;
       const dim = el('div', 'dim'), p = el('div', 'panel storyp', null, dim);

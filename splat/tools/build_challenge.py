@@ -166,6 +166,81 @@ CSS = r"""
 .skip{position:absolute;right:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:40;opacity:.85}
 .devrow .tb{font-size:max(calc(var(--u)*1.05),10px);background:#f3f6fb}
 .gamepic span{max-width:calc(var(--u)*34);line-height:1.2}
+/* ===== Фирменный стиль WowSpeak (Анна, 17.12.2026: «да» по превью v2) — как лендинги wowspeak-online.ru:
+   Fira Sans Condensed (заголовки ЗАГЛАВНЫМИ, индиго), Jost (текст и кнопки), Caveat (рукописное);
+   кнопки-таблетки одной высоты: главная индиго, вторая розовая, белая. Правила — wowspeak-platform/LANDING_DESIGN.md */
+:root{--ind:#2A0CB8;--ind-d:#1C0785;--pink:#F772C8;--yel:#FBE12F;--lil:#ECE5FD;--line:#E6E3EC;--ink:#3B3B44;
+  --disp:'Jost','Segoe UI',sans-serif;--text:'Jost','Segoe UI',sans-serif;--head:'Fira Sans Condensed','Arial Narrow',sans-serif;--hand:'Caveat',cursive;
+  --bh:calc(var(--u)*4.4)}
+body{font-family:var(--text);color:var(--ink)}
+.btn,.tb{font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:.45em;white-space:nowrap}
+.btn{height:var(--bh);padding:0 calc(var(--u)*3);font-size:max(calc(var(--u)*1.55),12px);color:#fff;background:var(--ind);box-shadow:0 calc(var(--u)*.9) calc(var(--u)*2.2) rgba(42,12,184,.32)}
+.btn.big{height:calc(var(--u)*6);font-size:max(calc(var(--u)*2.1),14px);padding:0 calc(var(--u)*4.6);min-width:0}
+.btn.big.nb{font-size:max(calc(var(--u)*2.1),14px);padding:0 calc(var(--u)*4.6)}
+.btn.blue{background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.4) rgba(42,12,184,.16)}
+.btn.sun,.btn.lessonbtn{background:var(--pink);color:#fff;box-shadow:0 calc(var(--u)*.8) calc(var(--u)*1.8) rgba(247,114,200,.38)}
+.btn:active{transform:translate(-50%,-50%) scale(.97);box-shadow:none}
+.panel .pb:active,.trk .pb:active{transform:scale(.97)}
+/* «дышит» вокруг своей середины: раньше scale складывался с translate(-50%,-50%) и кнопка «ехала» из угла */
+@keyframes breathc{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.06)}}
+.btn.ready{animation:breathc 1.4s ease-in-out infinite}
+.panel .btn.ready,.trk .btn.ready{animation:breath 1.4s ease-in-out infinite}
+.floe.today .n{animation:breathc 1.4s ease-in-out infinite}
+.tb{height:calc(var(--u)*3.7);padding:0 calc(var(--u)*1.8);font-size:max(calc(var(--u)*1.15),10px);color:var(--ind);background:#fff;box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.14)}
+.tb.sun{background:var(--pink);color:#fff;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.5) rgba(247,114,200,.38)}
+.tb:active{transform:scale(.97);box-shadow:none}
+.close.tb,.tb.close{width:calc(var(--u)*3.7);padding:0;font-size:0}
+.tb.close::before{content:'←';font-size:max(calc(var(--u)*1.7),14px)}
+/* счётчики — не кнопки: пунктирная рамка, без тени */
+.pill{height:calc(var(--u)*3.7);font-family:var(--disp);font-weight:600;color:var(--ind);background:rgba(255,255,255,.78);border:2px dashed rgba(42,12,184,.25);box-shadow:none;padding:0 calc(var(--u)*1.5);font-size:max(calc(var(--u)*1.2),10px)}
+.prog{height:calc(var(--u)*3.7);top:calc(var(--u)*1.2);align-items:center;background:rgba(255,255,255,.78);border:2px dashed rgba(42,12,184,.25);padding:0 calc(var(--u)*1.1)}
+/* верхняя строка: всё на одной линии */
+.top{padding:calc(var(--u)*1.2) calc(var(--u)*1.6);align-items:center}
+.close{top:calc(var(--u)*1.2);left:calc(var(--u)*1.6)}
+.hint{top:calc(var(--u)*1.2);transform:translateX(-50%);height:calc(var(--u)*3.7);display:flex;align-items:center;font-family:var(--disp);font-weight:600;color:var(--ind);background:#fff;box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.14);padding:0 calc(var(--u)*2)}
+.say{background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.18)}
+.say:active{transform:translate(-50%,-50%) scale(.95);box-shadow:none}
+/* окна — «стикеры» со скотчем */
+.dim{background:rgba(28,7,133,.35)}
+.panel,.trk{border-radius:calc(var(--u)*2.2);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*3.4) rgba(42,12,184,.22);border:none}
+.panel::before,.trk::before{content:'';position:absolute;top:calc(var(--u)*-1.1);left:50%;width:calc(var(--u)*10);height:calc(var(--u)*2.3);margin-left:calc(var(--u)*-5);background:rgba(214,192,150,.85);transform:rotate(-3deg);clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
+.panel h2,.trk h2{font-family:var(--head);font-weight:800;text-transform:uppercase;color:var(--ind);letter-spacing:-.01em;line-height:1.02}
+.panel h2{padding:0 calc(var(--u)*3)}
+.panel p{font-weight:500;color:var(--ink)}
+.panel .x{width:calc(var(--u)*3.4);height:calc(var(--u)*3.4);border-radius:50%;background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.1) rgba(42,12,184,.16);font-size:max(calc(var(--u)*1.5),12px);display:flex;align-items:center;justify-content:center}
+.check{background:var(--lil);font-weight:600}
+.check .box{border-color:var(--ind)}
+.check.on{background:#e3faf4}
+/* главная: заголовок-стикер */
+.headline{font-family:var(--disp);font-weight:500;color:var(--ink);background:#fff;border-radius:calc(var(--u)*2.2);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*3.4) rgba(42,12,184,.18);transform:translateX(-50%) rotate(-.8deg);top:calc(var(--u)*7);max-width:76%;padding:calc(var(--u)*1.6) calc(var(--u)*2.6) calc(var(--u)*1.3)}
+.headline::before{content:'';position:absolute;top:calc(var(--u)*-1.1);left:50%;width:calc(var(--u)*10);height:calc(var(--u)*2.3);margin-left:calc(var(--u)*-5);background:rgba(214,192,150,.85);transform:rotate(-3deg);clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
+.headline .hbig{font-family:var(--head);font-weight:800;text-transform:uppercase;color:var(--ind);font-size:1.75em;line-height:1.04;letter-spacing:-.01em;margin-bottom:.35em}
+.plq{position:relative;display:inline-block;background:var(--pink);color:#fff;padding:0 .22em;border-radius:.18em;transform:rotate(-2deg)}
+.plq::before,.plq::after{content:'';position:absolute;width:.2em;height:.2em;border-radius:50%;background:var(--pink);top:-.28em}
+.plq::before{left:-.17em}.plq::after{right:-.17em}
+.oval{position:relative;display:inline-block}
+.oval svg{position:absolute;left:-.35em;top:-.22em;width:calc(100% + .7em);height:calc(100% + .44em);pointer-events:none;overflow:visible}
+.agetag{position:absolute;left:calc(var(--u)*-2);top:calc(var(--u)*-1.4);background:var(--pink);color:#fff;font:600 max(calc(var(--u)*1.2),10px) var(--disp);text-transform:uppercase;letter-spacing:.04em;padding:calc(var(--u)*.55) calc(var(--u)*1.3);border-radius:999px;transform:rotate(-8deg);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.2) rgba(247,114,200,.4)}
+.hand{font-family:var(--hand);font-weight:700;color:var(--pink)}
+.freenote{position:absolute;z-index:26;font-size:max(calc(var(--u)*2.6),16px);transform:rotate(-6deg);white-space:nowrap}
+.sub{font-family:var(--disp);font-weight:500;color:var(--ink)}
+.toast{font-family:var(--disp);font-weight:600;background:var(--ind)}
+/* карта */
+.floe .n{font-family:var(--head);font-weight:800;background:var(--ind);border-color:#fff}
+.floe.done .n{background:#fff;color:var(--ind)}
+.mapttl{font-family:var(--head);font-weight:800;text-transform:uppercase;color:#fff;font-size:max(calc(var(--u)*2.5),16px);letter-spacing:-.01em;text-shadow:0 calc(var(--u)*.25) 0 var(--ind),0 calc(var(--u)*.5) calc(var(--u)*1.5) rgba(28,7,133,.45);white-space:nowrap}
+.mapttl .plq{text-shadow:none}
+.lockmsg{font-family:var(--disp);font-weight:600;color:var(--ind)}
+.agesw{border:2px dashed rgba(42,12,184,.25);background:rgba(255,255,255,.85)}
+.agesw button{font-family:var(--disp);font-weight:600;color:var(--ind)}
+.agesw button.on{background:var(--ind);color:#fff}
+.wardrobe{border-radius:calc(var(--u)*2)}
+.codein{border:1.5px solid var(--line);height:var(--bh);font-family:var(--disp)}
+.storysteps li::marker{color:var(--ind);font-family:var(--head);font-weight:800}
+.vidtip{background:var(--lil)}
+.hashtag{background:var(--yel);color:var(--ind);font-weight:600;padding:0 .45em;border-radius:999px;white-space:nowrap}
+.waitnote{font-size:max(calc(var(--u)*2.3),16px);text-align:center;margin:.3em 0 .1em}
+.card{border-radius:calc(var(--u)*1.8);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2) rgba(42,12,184,.16)}
 """
 
 BODY = """</style>
