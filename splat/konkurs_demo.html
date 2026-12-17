@@ -99,7 +99,8 @@ h1 em{font-style:normal;color:var(--yel)}
 /* поздравление при первом входе */
 .hi{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:radial-gradient(ellipse at 50% 40%,rgba(108,75,255,.92),rgba(28,10,110,.96));cursor:pointer;padding:20px}
 .hi.on{display:flex}
-.hi img{height:min(44vh,360px);animation:jmp 1s ease-in-out infinite}
+.hi img{height:min(44vh,360px);transform-origin:50% 100%}
+.hi.on img{animation:jmp 1s .3s ease-in-out 1}
 .hi h2{margin-top:10px;font:900 clamp(40px,7vw,90px)/.95 "Fira Sans Condensed";text-transform:uppercase}
 .hi h2 em{font-style:normal;color:var(--yel)}
 .hi p{margin-top:12px;font:600 18px Jost;opacity:.9}
@@ -168,7 +169,7 @@ h1 em{font-style:normal;color:var(--yel)}
   <div class="bt"><button class="y" id="send">📨 Отправить на конкурс</button><button class="w" id="again">Выбрать другой</button></div>
   <p class="note" id="note"></p>
 </div>
-<div class="hi" id="hi"><img src="media/lesson/p_jump.webp" alt=""><h2>Ты прошёл <em>челлендж!</em></h2><p>7 дней, 7 слов — ванная пингвинёнка собрана 🎉</p><button>К конкурсу ✨</button></div>
+<div class="hi" id="hi"><img src="media/lesson/p_happy.webp" alt=""><h2>Ты прошёл <em>челлендж!</em></h2><p>7 дней, 7 слов — ванная пингвинёнка собрана 🎉</p><button>К конкурсу ✨</button></div>
 <canvas id="conf"></canvas>
 <div class="dim" id="dim"><div class="box"><img src="media/site/contest_example.webp" alt="Пример рисунка"><p>Вот так может выглядеть рисунок 🎨</p></div></div>
 
