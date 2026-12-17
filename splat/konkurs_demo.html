@@ -152,7 +152,7 @@ document.getElementById('dim').onclick = () => document.getElementById('dim').cl
 // для коллег (?dev): посмотреть страницу для любого возраста и любого числа вещей
 if (Q.has('dev')) {
   const d = document.createElement('div'); d.className = 'dev';
-  d.innerHTML = `возраст <select id="da">${Object.keys(AGE_T).map(k => `<option ${k === age ? 'selected' : ''} value="${k}">${AGE_T[k]}</option>`).join('')}</select>
+  d.innerHTML = `👀 для коллег: возраст <select id="da">${Object.keys(AGE_T).map(k => `<option ${k === age ? 'selected' : ''} value="${k}">${AGE_T[k]}</option>`).join('')}</select>
     вещей <select id="dn">${[0,1,2,3,4,5,6,7].map(k => `<option ${k === n ? 'selected' : ''}>${k}</option>`).join('')}</select>`;
   document.body.appendChild(d);
   d.querySelector('#da').onchange = e => { age = e.target.value; render(); };
