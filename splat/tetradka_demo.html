@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Тетрадка пингвинёнка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Страница тетрадки «вау» — по схеме Анны 17.12.2026: большой пингвинёнок машет, фоном падают настоящие листы,
+   главная кнопка — тюбик SPLAT; нажал — колпачок отщёлкивается, выезжает паста с блёстками и буквами, сразу скачивается PDF. */
+:root{--ind:#2A0CB8;--pink:#F772C8;--rose:#ff5fa8;--sky:#6ec6ff;--ink:#1b1450;--bg1:#eef3ff;--bg2:#f6f0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--bg1),var(--bg2));overflow:hidden;-webkit-tap-highlight-color:transparent}
+/* фон: листы тетради медленно падают */
+#rain{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+#rain img{position:absolute;top:-40vh;width:clamp(120px,16vw,230px);border-radius:8px;box-shadow:0 6px 24px rgba(42,12,184,.12);opacity:.28;filter:saturate(.7);animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(0) rotate(var(--r0))}to{transform:translateY(150vh) rotate(var(--r1))}}
+#rain::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(246,242,255,.85),rgba(246,242,255,.35) 70%)}
+.logos{position:fixed;top:18px;right:22px;display:flex;align-items:center;gap:10px;z-index:5}
+.logos img{height:44px}.logos b{font-weight:600;color:#8a83b8}
+.wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;padding:clamp(56px,9vh,90px) 16px 0;text-align:center}
+h1{font-family:"Fira Sans Condensed";font-weight:900;text-transform:uppercase;color:var(--ind);font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:.01em}
+h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;display:inline-block;transform:rotate(-2deg)}
+.sub{margin-top:12px;font-size:clamp(16px,1.8vw,22px);color:#4a4380}
+.ages{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+.ages button{font:600 clamp(15px,1.5vw,19px) Jost;border:0;border-radius:999px;padding:.55em 1.3em;background:#dfe6ff;color:var(--ind);cursor:pointer;transition:.2s}
+.ages button.on{background:var(--ind);color:#fff;box-shadow:0 6px 18px rgba(42,12,184,.3)}
+/* тюбик — три варианта на выбор (Анна, 17.12.2026: «пришли превью всех»): ?v=a — нарисованный горизонтальный,
+   ?v=b — настоящий тюбик SPLAT наискосок, ?v=c — настоящий тюбик лёжа */
+.stage{position:relative;margin-top:clamp(24px,5vh,56px);width:min(980px,94vw);height:clamp(190px,26vw,280px);display:flex;align-items:center;justify-content:center;gap:2%}
+.tw{position:relative;cursor:pointer;--rot:0deg}
+.tw.go .body{animation:squeeze .5s ease-in-out}
+@keyframes squeeze{0%{transform:scale(1)}40%{transform:scale(.94,.84)}100%{transform:scale(1)}}
+.idle{animation:wob 2.6s ease-in-out infinite}
+@keyframes wob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.pow{position:absolute;font:700 clamp(22px,2.6vw,32px) Caveat;color:#8a83b8;opacity:0;z-index:5;pointer-events:none}
+.pow.on{animation:pow .8s ease-out forwards}
+@keyframes pow{0%{opacity:0;transform:scale(.4)}30%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:translateY(-20px)}}
+.paste{position:absolute;border-radius:0 999px 999px 0;background:linear-gradient(180deg,#ffb3dc,#ff6fb5 55%,#f0549f);box-shadow:inset 0 5px 0 rgba(255,255,255,.55),0 6px 16px rgba(247,114,200,.4);overflow:hidden;z-index:2}
+.paste i{position:absolute;font:italic 700 clamp(14px,2vw,24px) Jost;color:#fff;text-shadow:0 1px 3px rgba(180,0,90,.4)}
+.paste em{position:absolute;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 8px 3px #fff8;animation:tw .7s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.3;scale:.6}to{opacity:1;scale:1.2}}
+.spark{position:absolute;z-index:6;pointer-events:none;font-size:22px;animation:sp 1s ease-out forwards}
+@keyframes sp{to{transform:translate(var(--dx),var(--dy)) rotate(200deg);opacity:0}}
+/* A: свой горизонтальный тюбик */
+.va .tw{width:52%;height:72%;margin-right:30%}
+.va .body{position:absolute;inset:0}
+.va svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.va .tlogo{position:absolute;left:8%;top:30%;height:30%}
+.va .tpeng{position:absolute;left:20%;top:-14%;height:118%}
+.va .tlabel{position:absolute;left:47%;right:5%;top:28%;color:var(--ind);text-align:left}
+.va .tlabel b{display:block;font:900 clamp(18px,2.6vw,34px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.va .tlabel small{display:block;margin-top:.4em;font:600 clamp(11px,1.3vw,16px) Jost;color:#fff;background:var(--ind);border-radius:999px;padding:.2em .8em;width:max-content}
+.va .cap{position:absolute;left:98%;top:24%;height:52%;width:12%;border-radius:8px 22px 22px 8px;background:repeating-linear-gradient(180deg,#fff 0 9%,#e4e8f3 9% 13%);box-shadow:inset -6px 0 10px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.12);z-index:4}
+.va .cap.pop{animation:capA .7s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes capA{to{transform:translate(120%,-260%) rotate(380deg);opacity:0}}
+.va .pow{left:100%;top:-30%}
+.va .paste{left:99%;top:32%;height:36%;width:0}
+.va .paste.go{animation:oozeA 1s cubic-bezier(.3,.8,.4,1) forwards}
+@keyframes oozeA{to{width:56%}}
+.va .paste i{top:50%;translate:0 -50%}
+/* B и C: настоящий тюбик SPLAT; в его координатах колпачок снизу, паста идёт вниз; весь тюбик повёрнут */
+.vb .tw,.vc .tw{height:100%;aspect-ratio:220/520;rotate:var(--rot)}
+.vb .stage,.stage.vb{flex-direction:row-reverse}
+.vb .tw{--rot:-55deg;margin-left:4%;margin-bottom:8%}
+.stage.vc{flex-direction:column;height:auto;gap:0}
+.vc .tw{--rot:-90deg;height:clamp(300px,34vw,400px);margin:calc(clamp(300px,34vw,400px)*-.3) 34% calc(clamp(300px,34vw,400px)*-.3) 0}
+.vc .blabel{order:-1;margin-bottom:10px}
+.vb .body,.vc .body{position:absolute;left:0;top:0;width:100%;height:84.6%;transform-origin:50% 100%;filter:drop-shadow(0 8px 14px rgba(42,12,184,.18))}
+.vb .cap,.vc .cap{position:absolute;left:0;top:84.6%;width:100%;height:15.4%;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.12))}
+.vb .cap.pop,.vc .cap.pop{animation:capB .7s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes capB{to{transform:translate(160%,260%) rotate(300deg);opacity:0}}
+.vb .pow,.vc .pow{left:80%;top:100%;rotate:calc(-1*var(--rot))}
+.vb .paste,.vc .paste{left:32%;width:36%;top:86%;height:0;border-radius:0 0 999px 999px;background:linear-gradient(90deg,#ffb3dc,#ff6fb5 55%,#f0549f);box-shadow:inset 5px 0 0 rgba(255,255,255,.55),0 6px 16px rgba(247,114,200,.4)}
+.vb .paste.go,.vc .paste.go{animation:oozeB 1s cubic-bezier(.3,.8,.4,1) forwards}
+@keyframes oozeB{to{height:72%}}
+.vb .paste i,.vc .paste i{left:50%;translate:-50% 0;rotate:calc(-1*var(--rot))}
+.blabel{position:relative;z-index:3;cursor:pointer;background:#fff;border-radius:22px;padding:18px 24px;box-shadow:0 10px 30px rgba(42,12,184,.15);text-align:left;color:var(--ind);border:0;font:inherit;rotate:-2deg}
+.blabel::before{content:"";position:absolute;left:50%;top:-10px;width:70px;height:20px;translate:-50% 0;rotate:3deg;background:rgba(236,215,160,.85)}
+.blabel b{display:block;font:900 clamp(22px,3vw,40px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.blabel small{display:block;margin-top:.5em;font:600 clamp(12px,1.3vw,16px) Jost;color:#fff;background:var(--ind);border-radius:999px;padding:.25em .9em;width:max-content}
+.va .blabel{display:none}
+.vtag{position:fixed;left:16px;bottom:16px;z-index:7;background:var(--ind);color:#fff;border-radius:999px;padding:6px 14px;font:600 14px Jost}
+.note{margin-top:clamp(18px,4vh,34px);font:700 clamp(20px,2.4vw,28px) Caveat;color:#6a62a8;min-height:1.3em}
+.note.ok{color:var(--ind)}
+.again{font:500 15px Jost;color:var(--ind);background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:6px;visibility:hidden}
+.again.on{visibility:visible}
+/* пингвинёнок машет */
+.peng{position:fixed;left:-2vw;bottom:-3vh;height:min(62vh,52vw);z-index:4;transform-origin:50% 100%;animation:bob 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes bob{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-6px)}}
+.snd{position:fixed;right:16px;bottom:16px;z-index:6;border:0;background:#fff;border-radius:999px;padding:8px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);cursor:pointer}
+/* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
+@media (min-width:1000px){.stage{padding-left:14vw}.peng{height:min(54vh,40vw)}}
+/* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
+@media (max-width:700px){
+  .wrap{padding-top:78px}
+  .logos{top:12px;right:50%;transform:translateX(50%)}.logos img{height:34px}
+  .stage{height:46vw;margin-top:30px}
+  .va .tw{width:66%;margin-right:30%}
+  @keyframes oozeA{to{width:42%}}
+  .stage.vb{flex-direction:column-reverse;height:auto;gap:10px}
+  .vb .tw{height:46vw;margin:0 30% 0 0}
+  .vc .tw{height:50vw;margin:-14vw 40% -14vw 0}
+  .vb ~ .note,.stage.vb + .note{margin-top:40px}
+  .vtag{left:50%;bottom:70px;transform:translateX(-50%);white-space:nowrap}
+  .blabel{padding:12px 18px}
+  .peng{height:26vh;left:-4vw;bottom:-2vh}
+  .note{max-width:72vw;margin-left:auto}
+}
+</style>
+</head>
+<body>
+<div id="rain"></div>
+<div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
+
+<div class="wrap">
+  <h1>Тетрадка <span class="plq">пингвинёнка</span></h1>
+  <p class="sub">Задания на бумаге: играем вместе с ребёнком, без телефона</p>
+  <div class="ages" id="ages">
+    <button data-a="4-6">4–6 лет</button><button data-a="7-9">7–9 лет</button><button data-a="10-12" class="on">10–12 лет</button>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="tw idle" id="tube" role="button" aria-label="Скачать тетрадку"></div>
+    <button class="blabel" id="blabel"><b>Выдави задания</b><small class="agel">10–12 лет · PDF на А4</small></button>
+  </div>
+  <p class="note" id="note">нажми на тюбик 👆</p>
+  <button class="again" id="again">не скачалось? скачать ещё раз</button>
+</div>
+
+<img class="peng" src="media/lesson/p_wave.webp" alt="">
+<button class="snd" id="snd">🔊 звук вкл</button>
+<div class="vtag" id="vtag"></div>
+
+<script>
+const PAGES = { '4-6': 13, '7-9': 11, '10-12': 11 };
+const AGE_T = { '4-6': '4–6 лет', '7-9': '7–9 лет', '10-12': '10–12 лет' };
+let age = '10-12', busy = false, sound = true, V = 'a';
+try { const v = new URLSearchParams(location.search).get('v'); if ('abc'.includes(v) && v) V = v; } catch (e) {}
+const VNAME = { a: 'Вариант А — свой тюбик', b: 'Вариант Б — тюбик SPLAT наискосок', c: 'Вариант В — тюбик SPLAT лёжа' };
+function buildTube() {
+  const st = document.getElementById('stage'); st.className = 'stage v' + V;
+  document.getElementById('vtag').textContent = VNAME[V];
+  const t = document.getElementById('tube');
+  t.innerHTML = V === 'a' ? `<div class="body"><svg viewBox="0 0 600 200" preserveAspectRatio="none">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f7f8fc"/><stop offset="1" stop-color="#e3e7f2"/></linearGradient>
+        <clipPath id="c"><path d="M18 6 L560 44 Q592 46 592 62 L592 138 Q592 154 560 156 L18 194 Z"/></clipPath></defs>
+        <path d="M18 6 L560 44 Q592 46 592 62 L592 138 Q592 154 560 156 L18 194 Z" fill="url(#g)" stroke="#d9dcea" stroke-width="3"/>
+        <g clip-path="url(#c)"><rect width="600" height="40" fill="#ff8fc8"/><rect y="160" width="600" height="40" fill="#7fd0ff"/></g>
+        <rect x="6" y="4" width="22" height="192" rx="4" fill="#eef0f7" stroke="#d9dcea" stroke-width="3"/>
+        <path d="M10 14 h14 M10 30 h14 M10 46 h14 M10 62 h14 M10 78 h14 M10 94 h14 M10 110 h14 M10 126 h14 M10 142 h14 M10 158 h14 M10 174 h14" stroke="#cfd3e3" stroke-width="3"/>
+        <path d="M60 52 L520 72" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg>
+      <img class="tlogo" src="brand/splat_kids_logo.png" alt=""><img class="tpeng" src="media/lesson/p_happy.webp" alt="">
+      <span class="tlabel"><b>Выдави задания</b><small class="agel"></small></span></div>
+      <div class="cap" id="cap"></div><div class="pow" id="pow">щёлк!</div><div class="paste" id="paste"></div>`
+    : `<img class="body" src="media/lesson/tube_body.webp" alt=""><img class="cap" id="cap" src="media/lesson/tube_cap.webp" alt="">
+       <div class="pow" id="pow">щёлк!</div><div class="paste" id="paste"></div>`;
+}
+buildTube();
+try { const a = new URLSearchParams(location.search).get('age'); if (PAGES[a]) age = a; } catch (e) {}
+
+// фон — листы тетрадки этого возраста, медленно падают
+function rain() {
+  const r = document.getElementById('rain'); r.innerHTML = '';
+  const n = PAGES[age], cols = innerWidth < 700 ? 4 : 7;
+  for (let i = 0; i < cols * 2; i++) {
+    const im = document.createElement('img');
+    im.src = `print/v2/thumbs/tetrad_${age}_${String(i % n + 1).padStart(2, '0')}.webp`;
+    im.style.left = ((i % cols) / cols * 100 + Math.random() * 6 - 3) + '%';
+    const d = 26 + Math.random() * 16;
+    im.style.animationDuration = d + 's'; im.style.animationDelay = -(Math.random() * d + (i >= cols ? d / 2 : 0)) + 's';
+    im.style.setProperty('--r0', (Math.random() * 20 - 10) + 'deg'); im.style.setProperty('--r1', (Math.random() * 40 - 20) + 'deg');
+    r.appendChild(im);
+  }
+}
+function setAge(a) {
+  age = a;
+  document.querySelectorAll('#ages button').forEach(b => b.classList.toggle('on', b.dataset.a === a));
+  document.querySelectorAll('.agel').forEach(e => e.textContent = AGE_T[a] + ' · PDF на А4');
+  rain();
+}
+document.querySelectorAll('#ages button').forEach(b => b.onclick = () => { if (!busy) { reset(); setAge(b.dataset.a); } });
+
+// «бесячий» звук выдавливания: шум через фильтр, частота плывёт вверх-вниз (без файла, WebAudio)
+let ac;
+function squish() {
+  if (!sound) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const t = ac.currentTime, len = 0.9;
+    const buf = ac.createBuffer(1, ac.sampleRate * len, ac.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * 0.6;
+    const src = ac.createBufferSource(); src.buffer = buf;
+    const f = ac.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 6;
+    f.frequency.setValueAtTime(260, t); f.frequency.linearRampToValueAtTime(520, t + .25);
+    f.frequency.linearRampToValueAtTime(300, t + .5); f.frequency.linearRampToValueAtTime(700, t + .85);
+    const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(70, t); o.frequency.linearRampToValueAtTime(110, t + .8);
+    const og = ac.createGain(); og.gain.value = .05;
+    const g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.9, t + .05);
+    g.gain.setValueAtTime(.9, t + .7); g.gain.linearRampToValueAtTime(0, t + len);
+    src.connect(f); f.connect(g); o.connect(og); og.connect(g); g.connect(ac.destination);
+    src.start(t); o.start(t); src.stop(t + len); o.stop(t + len);
+    // щелчок колпачка
+    const c = ac.createOscillator(), cg = ac.createGain(); c.frequency.value = 1400;
+    cg.gain.setValueAtTime(.4, t); cg.gain.exponentialRampToValueAtTime(.001, t + .06);
+    c.connect(cg); cg.connect(ac.destination); c.start(t); c.stop(t + .07);
+  } catch (e) {}
+}
+document.getElementById('snd').onclick = e => { sound = !sound; e.target.textContent = sound ? '🔊 звук вкл' : '🔇 звук выкл'; };
+
+function download() {
+  const a = document.createElement('a');
+  a.href = `print/v2/tetrad_${age}.pdf`;
+  a.download = `Тетрадка пингвинёнка ${AGE_T[age]}.pdf`;
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function sparks(x, y) {
+  const st = document.querySelector('.stage');
+  for (let i = 0; i < 10; i++) {
+    const s = document.createElement('div'); s.className = 'spark'; s.textContent = ['✨', '⭐', '💖', '✨'][i % 4];
+    s.style.left = x + '%'; s.style.top = y + '%';
+    s.style.setProperty('--dx', (Math.random() * 160 - 40) + 'px'); s.style.setProperty('--dy', (Math.random() * -140 - 10) + 'px');
+    st.appendChild(s); setTimeout(() => s.remove(), 1000);
+  }
+}
+function reset() {
+  ['cap', 'pow', 'paste'].forEach(id => { const e = document.getElementById(id); e.className = id; });
+  document.getElementById('tube').classList.add('idle');
+  document.getElementById('paste').innerHTML = '';
+  const n = document.getElementById('note'); n.textContent = 'нажми на тюбик 👆'; n.className = 'note';
+  document.getElementById('again').classList.remove('on');
+}
+function go() {
+  if (busy) return; busy = true; reset();
+  const tube = document.getElementById('tube'), paste = document.getElementById('paste');
+  // буквы и блёстки в пасте
+  const L = 'AbCkStWpE';
+  for (let i = 0; i < 6; i++) { const b = document.createElement('i'); b.textContent = L[Math.floor(Math.random() * L.length)]; if (V === 'a') b.style.left = (8 + i * 15) + '%'; else b.style.top = (6 + i * 15) + '%'; paste.appendChild(b); }
+  for (let i = 0; i < 7; i++) { const s = document.createElement('em'); s.style.left = (5 + Math.random() * 88) + '%'; s.style.top = (15 + Math.random() * 65) + '%'; s.style.animationDelay = Math.random() * .7 + 's'; paste.appendChild(s); }
+  tube.classList.remove('go', 'idle'); void tube.offsetWidth; tube.classList.add('go');
+  document.getElementById('cap').classList.add('pop'); document.getElementById('pow').classList.add('on');
+  squish();
+  setTimeout(() => { paste.classList.add('go'); sparks(60, 50); }, 180);
+  setTimeout(() => {
+    download();
+    const n = document.getElementById('note'); n.textContent = '⬇ Скачивание началось — тетрадка уже у вас!'; n.className = 'note ok';
+    document.getElementById('again').classList.add('on');
+    busy = false;
+  }, 1150);
+}
+document.getElementById('tube').onclick = go;
+document.getElementById('blabel').onclick = go;
+document.getElementById('again').onclick = download;
+setAge(age);
+</script>
+</body>
+</html>
