@@ -44,7 +44,7 @@ function ageGate(canClose) {
 const PAGE_Q = new URLSearchParams(location.search).get('page');
 function openWin(page) {
   const q = new URLSearchParams(location.search); q.set('page', page);
-  const w = window.open(location.pathname + '?' + q.toString(), '_blank');
+  const w = window.open(page === 'contest' ? 'konkurs_demo.html' + (q.has('dev') ? '?dev' : '') : location.pathname + '?' + q.toString(), '_blank');
   if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
 }
 function siteStart() {
