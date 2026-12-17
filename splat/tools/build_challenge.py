@@ -127,6 +127,9 @@ CSS = r"""
 .storysteps{text-align:left;margin:.2em auto .5em;max-width:92%;font-size:.92em;line-height:1.35}
 .codein{font:inherit;font-size:calc(var(--u)*1.6);padding:.35em .7em;border-radius:999px;border:3px solid #cfe3ff;width:calc(var(--u)*18);text-align:center;text-transform:uppercase}
 .devnote{background:#eef4ff;border:2px dashed #9cc0ff;border-radius:14px;padding:.45em .8em;font-size:.85em;margin:.5em 0 .2em}
+
+.devget{position:absolute;right:calc(var(--u)*1.6);top:calc(var(--u)*6.4);z-index:12}
+.devnote .btn{position:static;transform:none;margin-left:calc(var(--u)*.6);height:calc(var(--u)*3.4)}
 .storybtn{position:absolute;right:calc(var(--u)*1.6);top:calc(var(--u)*1.2);z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
@@ -300,7 +303,8 @@ body.paged{background:#F7F7F5}
 .gitext{font-size:calc(var(--u)*1.75);line-height:1.35;margin:calc(var(--u)*.4) 0}
 .gitip{font-family:var(--hand);font-weight:700;color:var(--pink);font-size:calc(var(--u)*2.2);margin:0}
 .gisay{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*1.6);width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);border-radius:50%;background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.18);font-size:calc(var(--u)*1.9);border:0;cursor:pointer}
-.cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,7,133,.25);pointer-events:none}
+.cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#5b3fe0,#2A0CB8 70%);pointer-events:none;transition:opacity .5s ease}
+.cdown.out{opacity:0}
 .cdown b{font-family:var(--head);font-weight:900;font-size:calc(var(--u)*13);color:#fff;text-transform:uppercase;text-shadow:0 calc(var(--u)*.5) 0 var(--ind),0 calc(var(--u)*1) calc(var(--u)*3) rgba(28,7,133,.5)}
 .card{border-radius:calc(var(--u)*1.8);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2) rgba(42,12,184,.16)}
 /* подпись — внутри карточки под картинкой, а не «пузырём» поверх края (Анна, 17.12.2026: «криво») */
