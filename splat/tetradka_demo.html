@@ -44,7 +44,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
    ?v=b — настоящий тюбик SPLAT наискосок, ?v=c — настоящий тюбик лёжа */
 .stage{position:relative;margin-top:clamp(24px,5vh,56px);width:min(980px,94vw);height:clamp(190px,26vw,280px);display:flex;align-items:center;justify-content:center;gap:2%}
 .tw{position:relative;cursor:pointer;--rot:0deg}
-.tw.go .body{animation:squeeze .5s ease-in-out}
+.tw.go .body{animation:none} /* тюбик стоит на месте, паста выходит прямо из него (Анна, 17.12.2026) */
 @keyframes squeeze{0%{transform:scale(1)}40%{transform:scale(.94,.84)}100%{transform:scale(1)}}
 .idle{animation:wob 2.6s ease-in-out infinite}
 @keyframes wob{0%,100%{translate:0 0}50%{translate:0 -6px}}
@@ -183,7 +183,7 @@ try { const a = new URLSearchParams(location.search).get('age'); if (PAGES[a]) a
 // лист крупно, с листанием по всей тетради
 let zk = 0; const zoom = document.getElementById('zoom');
 function zoomShow() { const n = PAGES[age]; zk = (zk + n) % n;
-  document.getElementById('zi').src = `print/v2/tetrad_${age}_${String(zk + 1).padStart(2, '0')}.png`;
+  document.getElementById('zi').src = `print/v2/big/tetrad_${age}_${String(zk + 1).padStart(2, '0')}.webp`;
   document.getElementById('zc').textContent = `лист ${zk + 1} из ${n}`;
   const pg = zoom.querySelector('.pg'); pg.style.animation = 'none'; void pg.offsetWidth; pg.style.animation = ''; }
 function zoomOpen(k) { zk = k; zoomShow(); zoom.classList.add('on'); }
