@@ -48,6 +48,21 @@ h1 em{font-style:normal;color:var(--yel)}
 .drop{position:fixed;z-index:30;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#ff8cc9 45%,#e0469a);pointer-events:none}
 .easel{left:4%;top:8%;width:42%;height:88%}
 .easel i{position:absolute;bottom:0;width:6%;height:70%;background:linear-gradient(90deg,#c98a3c,#e6b06a);border-radius:6px}
+/* Мольберт, доработка (Анна, 17.12.2026): деревянный мольберт с полочкой и красками, свет на холст,
+   тюбик в лапе пульсирует, паста льётся лентой, после загрузки — табличка «Шедевр!» и радостный пингвинёнок */
+.ez{right:2%;top:0;width:46%;height:100%;pointer-events:none}
+.ez svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 16px 20px rgba(0,0,0,.35))}
+.glow{right:4%;top:-4%;width:42%;height:76%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,240,170,.55),rgba(255,240,170,0));opacity:.5;transition:opacity .6s,transform .6s}
+.glow.on{opacity:1;transform:scale(1.15)}
+.v3 .frame{border-color:#fff;border-width:clamp(5px,.9vw,9px);border-radius:4px;background:#fffdf7;box-shadow:0 10px 20px rgba(60,30,0,.35)}
+.v3 .frame::after{content:"";position:absolute;left:50%;top:-2px;width:22%;height:6%;translate:-50% 0;border-radius:0 0 6px 6px;background:linear-gradient(#d89b4e,#b87a33);z-index:2}
+.splat{width:3%;aspect-ratio:1;border-radius:50% 45% 55% 50%;opacity:.9}
+.ring{position:absolute;border-radius:50%;border:4px solid var(--yel);background:rgba(251,225,47,.15);animation:ring 1.4s ease-out infinite;pointer-events:none;z-index:5}
+@keyframes ring{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
+.ring.off{display:none}
+.sign{right:13%;top:69%;width:24%;z-index:4;background:var(--yel);color:var(--ind);border-radius:10px;padding:6px 8px;text-align:center;font:900 clamp(16px,2.2vw,26px) "Fira Sans Condensed";text-transform:uppercase;box-shadow:0 6px 0 #d6b800;transform:scale(0) rotate(-6deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.sign.on{transform:rotate(-4deg)}
+.stream{position:fixed;z-index:30;pointer-events:none;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ff9dd0 40%,#f0549f)}
 /* галерея снизу */
 .gal{position:relative;z-index:2;margin:26px auto 40px;width:min(980px,96vw)}
 .gal h2{font:900 30px "Fira Sans Condensed";text-transform:uppercase}
@@ -78,7 +93,7 @@ h1 em{font-style:normal;color:var(--yel)}
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc3e3"/><stop offset=".55" stop-color="#ff6fb5"/><stop offset="1" stop-color="#e0469a"/></linearGradient></defs></svg>
 <script>
 const V = { 1: 'В лапе', 2: 'Над головой', 3: 'Мольберт' };
-const v = +(new URLSearchParams(location.search).get('v') || 1) in V ? +(new URLSearchParams(location.search).get('v') || 1) : 1;
+const v = +(new URLSearchParams(location.search).get('v') || 3) in V ? +(new URLSearchParams(location.search).get('v') || 3) : 3;
 document.getElementById('sw').innerHTML = Object.entries(V).map(([k, t]) => `<a href="?v=${k}" class="${+k === v ? 'on' : ''}">${k}. ${t}</a>`).join('');
 for (let i = 0; i < 36; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; document.getElementById('snow').appendChild(s); }
 const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет'];
@@ -99,13 +114,25 @@ const L = {
       <div class="tube" id="tube" style="right:8%;bottom:6%;width:11%;rotate:-70deg">${TUBE}</div>
       <span class="poke" style="right:6%;bottom:30%">жмякай 👇</span>`,
   3: `<div class="ice"></div>
-      <div class="easel" style="left:auto;right:4%"><i style="left:14%;rotate:8deg"></i><i style="right:14%;rotate:-8deg"></i><i style="left:47%;height:60%;bottom:4%"></i></div>
-      <div class="frame" id="frame" style="right:8%;top:4%;width:34%;height:62%;rotate:2deg">${FR}</div>
-      <img class="peng" id="peng" src="media/lesson/ph_stand.webp" style="left:6%;bottom:3%;height:84%" alt="">
-      <span class="poke" style="left:42%;top:20%">жмякай 👇</span>`,
+      <div class="glow" id="glow"></div>
+      <div class="ez"><svg viewBox="0 0 350 560" preserveAspectRatio="none"><defs>
+          <linearGradient id="wd" x1="0" x2="1"><stop offset="0" stop-color="#b7772f"/><stop offset=".5" stop-color="#e6b06a"/><stop offset="1" stop-color="#a86a28"/></linearGradient></defs>
+        <rect x="170" y="40" width="14" height="500" rx="6" fill="#8f5a22" transform="rotate(4 177 300)"/>
+        <rect x="60" y="20" width="18" height="540" rx="7" fill="url(#wd)" transform="rotate(9 69 290)"/>
+        <rect x="272" y="20" width="18" height="540" rx="7" fill="url(#wd)" transform="rotate(-9 281 290)"/>
+        <rect x="40" y="360" width="270" height="18" rx="6" fill="url(#wd)"/>
+        <rect x="34" y="350" width="282" height="12" rx="5" fill="#c98a3c"/>
+        <circle cx="80" cy="345" r="9" fill="#F772C8"/><circle cx="104" cy="347" r="8" fill="#FBE12F"/><circle cx="126" cy="346" r="8" fill="#6aa9ff"/><circle cx="148" cy="347" r="7" fill="#8be3a0"/>
+        <rect x="235" y="330" width="40" height="8" rx="4" fill="#e06b4b" transform="rotate(-12 255 334)"/><rect x="268" y="326" width="14" height="10" rx="2" fill="#555" transform="rotate(-12 255 334)"/>
+      </svg></div>
+      <div class="frame" id="frame" style="right:10%;top:3%;width:36%;height:58%;rotate:1.5deg">${FR}</div>
+      <div class="sign" id="sign">Шедевр! ⭐</div>
+      <i class="splat" style="right:40%;bottom:5%;background:#F772C8"></i><i class="splat" style="right:8%;bottom:4%;background:#6aa9ff;width:2.4%"></i><i class="splat" style="right:30%;bottom:2%;background:#FBE12F;width:2%"></i>
+      <img class="peng" id="peng" src="media/lesson/ph_stand.webp" style="left:4%;bottom:3%;height:84%" alt="">
+      <span class="poke" style="left:40%;top:18%">жмякай 👇</span>`,
 };
 // в варианте 1 пингвинёнок держит рамку вместо щётки: щётку прячем за рамкой, тюбик — свой, у него в лапе
-document.getElementById('scene').innerHTML = L[v];
+document.getElementById('scene').innerHTML = L[v]; document.getElementById('scene').classList.add('v' + v);
 const frame = document.getElementById('frame'), tube = document.getElementById('tube'), hint = document.getElementById('hint'), peng = document.getElementById('peng');
 if (v === 1) { frame.style.zIndex = 3; tube.style.display = 'none'; document.querySelector('.poke').style.cssText = 'right:20%;top:18%'; }
 const word = document.getElementById('word'), word2 = document.getElementById('word2');
@@ -113,12 +140,20 @@ const len = 1400; [word, word2].forEach(w => { w.style.strokeDasharray = len; w.
 let written = false;
 // «тюбик» в варианте 1 — тот, что у пингвинёнка в лапе: невидимая зона поверх него
 // тюбик в лапе пингвинёнка (варианты 1 и 3): невидимая зона поверх него
-if (v === 1 || v === 3) { const hot = document.createElement('div'); hot.className = 'tube'; hot.id = 'tube'; hot.style.cssText = v === 1 ? 'right:23%;top:24%;width:15%;height:44%;filter:none;z-index:4' : 'left:42%;top:30%;width:13%;height:42%;filter:none;z-index:4'; document.getElementById('scene').appendChild(hot); }
+if (v === 1 || v === 3) { const hot = document.createElement('div'); hot.className = 'tube'; hot.id = 'tube'; hot.style.cssText = v === 1 ? 'right:23%;top:24%;width:15%;height:44%;filter:none;z-index:4' : 'left:39%;top:29%;width:18%;height:47%;filter:none;z-index:6'; document.getElementById('scene').appendChild(hot);
+  if (v === 3) { const r = document.createElement('i'); r.className = 'ring'; r.id = 'ring'; r.style.cssText = 'left:40.5%;top:34%;width:16%;aspect-ratio:1;z-index:5'; document.getElementById('scene').appendChild(r); } }
 const T = document.querySelectorAll('#tube'); const tubeEl = T[T.length - 1];
 function squirt() {
   if (written) return; written = true; tubeEl.classList.add('go');
   const a = tubeEl.getBoundingClientRect(), b = frame.getBoundingClientRect();
   const x0 = a.left + a.width * .5, y0 = a.top + a.height * (v === 2 ? .2 : .88);
+  const ring = document.getElementById('ring'); if (ring) ring.classList.add('off');
+  if (v === 3) { // лента пасты: много мелких капель одна за другой по дуге из горлышка к холсту
+    const x1 = b.left + b.width * .45, y1 = b.top + b.height * .5;
+    for (let i = 0; i < 34; i++) { const d = document.createElement('i'); d.className = 'stream'; document.body.appendChild(d);
+      d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.5)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 120 + 'px', transform: 'scale(1.3)', offset: .5 }, { left: x1 + (Math.random() - .5) * 40 + 'px', top: y1 + (Math.random() - .5) * 30 + 'px', transform: 'scale(.4)', opacity: 0 }],
+        { duration: 700, delay: i * 22, easing: 'ease-in-out', fill: 'forwards' }).onfinish = () => d.remove(); }
+  } else
   for (let i = 0; i < 14; i++) { const d = document.createElement('i'); d.className = 'drop'; document.body.appendChild(d);
     const x1 = b.left + b.width * (.2 + Math.random() * .6), y1 = b.top + b.height * (.45 + Math.random() * .2);
     d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.4)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 80 + 'px', transform: 'scale(1.2)', offset: .5 }, { left: x1 + 'px', top: y1 + 'px', transform: 'scale(.6)', opacity: .9 }],
@@ -133,6 +168,8 @@ document.getElementById('file').onchange = e => { const f = e.target.files[0]; i
 function put(src) {
   const ph = document.getElementById('ph'); ph.src = src; frame.classList.add('full'); peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay');
   confetti(1300); hint.textContent = 'ура! рисунок у пингвинёнка 🎉 — и уже в галерее';
+  if (v === 3) { document.getElementById('glow').classList.add('on'); document.getElementById('sign').classList.add('on');
+    setTimeout(() => { peng.src = 'media/lesson/p_happy.webp'; peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay'); }, 250); }
   setTimeout(() => { // копия рамки улетает в галерею
     const b = frame.getBoundingClientRect(), f = document.createElement('div'); f.className = 'fly'; f.innerHTML = `<img src="${src}">`;
     Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' }); document.body.appendChild(f);
