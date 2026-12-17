@@ -124,12 +124,12 @@ const TUBE = `<img src="media/lesson/tube.webp" alt="" style="width:100%">`;
 const L = {
   1: `<div class="ice"></div>
       <div class="frame" id="frame" style="left:6%;top:6%;width:34%;height:62%;rotate:-7deg">${FR}</div>
-      <img class="peng" id="peng" src="media/lesson/ph_stand.webp" style="left:26%;bottom:3%;height:86%" alt="">
+      <img class="peng" id="peng" src="media/lesson/ph_stand_hd.webp" style="left:26%;bottom:3%;height:86%" alt="">
       <div class="frame" style="display:none"></div>
       <div class="tube" id="tube" style="right:16%;top:24%;width:12%;rotate:18deg">${TUBE}</div>
       <span class="poke" style="right:4%;top:14%">жмякай 👇</span>`,
   2: `<div class="ice"></div>
-      <img class="peng" id="peng" src="media/lesson/p_happy.webp" style="left:50%;translate:-50% 0;bottom:3%;height:58%" alt="">
+      <img class="peng" id="peng" src="media/lesson/p_happy_hd.webp" style="left:50%;translate:-50% 0;bottom:3%;height:58%" alt="">
       <div class="frame" id="frame" style="left:50%;translate:-50% 0;top:0;width:27%;height:47%;rotate:3deg">${FR}</div>
       <div class="tube" id="tube" style="right:8%;bottom:6%;width:11%;rotate:-70deg">${TUBE}</div>
       <span class="poke" style="right:6%;bottom:30%">жмякай 👇</span>`,
@@ -148,7 +148,7 @@ const L = {
       <div class="frame" id="frame" style="right:10%;top:3%;width:36%;height:58%;rotate:1.5deg">${FR}</div>
       <div class="sign" id="sign">Шедевр! ⭐</div>
       <i class="splat" style="right:40%;bottom:5%;background:#F772C8"></i><i class="splat" style="right:8%;bottom:4%;background:#6aa9ff;width:2.4%"></i><i class="splat" style="right:30%;bottom:2%;background:#FBE12F;width:2%"></i>
-      <img class="peng" id="peng" src="media/lesson/ph_stand.webp" style="left:4%;bottom:3%;height:84%" alt="">
+      <img class="peng" id="peng" src="media/lesson/ph_stand_hd.webp" style="left:4%;bottom:3%;height:84%" alt="">
       <span class="poke" style="left:40%;top:18%">жмякай 👇</span>`,
 };
 // в варианте 1 пингвинёнок держит рамку вместо щётки: щётку прячем за рамкой, тюбик — свой, у него в лапе
@@ -213,7 +213,7 @@ function put(src) {
   const ph = document.getElementById('ph'); ph.src = src; frame.classList.add('full'); peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay');
   confetti(1300); hint.textContent = 'ура! рисунок у пингвинёнка 🎉 — и уже в галерее';
   if (v === 3) { document.getElementById('glow').classList.add('on'); document.getElementById('sign').classList.add('on');
-    setTimeout(() => { peng.src = 'media/lesson/p_happy.webp'; peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay'); }, 250); }
+    setTimeout(() => { peng.src = 'media/lesson/p_happy_hd.webp'; peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay'); }, 250); }
   setTimeout(() => { // копия рамки улетает в галерею
     const b = frame.getBoundingClientRect(), f = document.createElement('div'); f.className = 'fly'; f.innerHTML = `<img src="${src}">`;
     Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' }); document.body.appendChild(f);
