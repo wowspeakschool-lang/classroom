@@ -147,7 +147,7 @@ h1 em{font-style:normal;color:var(--yel)}
       <button class="bb p" id="t2"><span class="n">2</span><span><b>Загрузить рисунок</b><small>сфотографируй рисунок на телефон</small></span><span class="ic">📸</span></button>
       <input type="file" id="file" accept="image/*" hidden>
     </div>
-    <div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span><button class="pill btn" id="ex">Посмотреть пример</button></div>
+    <div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span></div>
   </div>
 </div>
 <section class="gal">
@@ -164,7 +164,7 @@ h1 em{font-style:normal;color:var(--yel)}
 </div>
 <div class="hi" id="hi"><img src="media/lesson/p_happy.webp" alt=""><h2>Ты прошёл <em>челлендж!</em></h2><p>7 дней, 7 слов — ванная пингвинёнка собрана 🎉</p><button>К конкурсу ✨</button></div>
 <canvas id="conf"></canvas>
-<div class="dim" id="dim"><div class="box"><img src="media/site/contest_example.webp" alt="Пример рисунка"><p>Вот так может выглядеть рисунок 🎨</p></div></div>
+<!-- «Посмотреть пример» убран (Анна, 17.12.2026): дети раскрашивают готовые раскраски, а примеры видны в галерее -->
 
 <script>
 const AGE_T = { '4-6': '4–6 лет', '7-9': '7–9 лет', '10-12': '10–12 лет' };
@@ -237,8 +237,6 @@ const showHi = () => { hi.classList.add('on'); confetti(1500); };
 hi.onclick = () => { hi.classList.remove('on'); try { localStorage.setItem('splat_konkurs_hi', '1'); } catch (e) {} };
 let seen = null; try { seen = localStorage.getItem('splat_konkurs_hi'); } catch (e) {}
 if (!seen || Q.has('dev')) setTimeout(showHi, 300);
-document.getElementById('ex').onclick = () => document.getElementById('dim').classList.add('on');
-document.getElementById('dim').onclick = () => document.getElementById('dim').classList.remove('on');
 // для коллег (?dev): посмотреть страницу для любого возраста и любого числа вещей
 if (Q.has('dev')) {
   const d = document.createElement('div'); d.className = 'dev';
