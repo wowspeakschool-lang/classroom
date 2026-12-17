@@ -1,9 +1,9 @@
 folder	subfolder	deck	module	section	term	translation	image	row
 Другие разделы		Let's Go!	Let's Go!		and	и		1
-Другие разделы		Let's Go!	Let's Go!		Fine, thanks!	Спасибо, хорошо!	draw	2
+Другие разделы		Let's Go!	Let's Go!		Fine, thanks!	Спасибо, хорошо!	n:https://app.wowteach.ru/trainer/media/spotlight2g/Fine_thanks.webp	2
 Другие разделы		Let's Go!	Let's Go!		go	идти, ходить	r	3
-Другие разделы		Let's Go!	Let's Go!		goodbye	до свидания	draw	4
-Другие разделы		Let's Go!	Let's Go!		hello	здравствуй(те)	draw	5
+Другие разделы		Let's Go!	Let's Go!		goodbye	до свидания	n:https://app.wowteach.ru/trainer/media/spotlight2g/goodbye.webp	4
+Другие разделы		Let's Go!	Let's Go!		hello	здравствуй(те)	n:https://app.wowteach.ru/trainer/media/spotlight2g/hello.webp	5
 Другие разделы		Let's Go!	Let's Go!		How are you?	Как дела?	r	6
 Другие разделы		Let's Go!	Let's Go!		I	я	r	7
 Другие разделы		Let's Go!	Let's Go!		Let's	давай(те)		8
@@ -14,17 +14,17 @@ folder	subfolder	deck	module	section	term	translation	image	row
 Starter Module		Hello!	Starter Module	Hello!	book	книга	r	13
 Starter Module		Hello!	Starter Module	Hello!	brother	брат	r	14
 Starter Module		Hello!	Starter Module	Hello!	children	дети	r	15
-Starter Module		Hello!	Starter Module	Hello!	daddy	папа	draw	16
+Starter Module		Hello!	Starter Module	Hello!	daddy	папа	n:https://app.wowteach.ru/trainer/media/spotlight2g/daddy.webp	16
 Starter Module		Hello!	Starter Module	Hello!	friend	друг	r	17
 Starter Module		Hello!	Starter Module	Hello!	grandma	бабушка	r	18
 Starter Module		Hello!	Starter Module	Hello!	grandpa	дедушка	r	19
-Starter Module		Hello!	Starter Module	Hello!	mummy	мама	draw	20
+Starter Module		Hello!	Starter Module	Hello!	mummy	мама	n:https://app.wowteach.ru/trainer/media/spotlight2g/mummy.webp	20
 Starter Module		Hello!	Starter Module	Hello!	pen	ручка	r	21
 Starter Module		Hello!	Starter Module	Hello!	pencil	карандаш	r	22
 Starter Module		Hello!	Starter Module	Hello!	sister	сестра	r	23
-Starter Module		Hello!	Starter Module	Hello!	sit down	садись, садитесь	draw	24
-Starter Module		Hello!	Starter Module	Hello!	stand up	встань(те)	draw	25
-Starter Module		Hello!	Starter Module	Hello!	workbook	тетрадь	draw	26
+Starter Module		Hello!	Starter Module	Hello!	sit down	садись, садитесь	n:https://app.wowteach.ru/trainer/media/spotlight2g/sit_down.webp	24
+Starter Module		Hello!	Starter Module	Hello!	stand up	встань(те)	n:https://app.wowteach.ru/trainer/media/spotlight2g/stand_up.webp	25
+Starter Module		Hello!	Starter Module	Hello!	workbook	тетрадь	n:https://app.wowteach.ru/trainer/media/spotlight2g/workbook.webp	26
 Starter Module		My Family!	Starter Module	My Family!	blue	голубой, синий	r	27
 Starter Module		My Family!	Starter Module	My Family!	colour	цвет	r	28
 Starter Module		My Family!	Starter Module	My Family!	family	семья	r	29
@@ -47,8 +47,8 @@ Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	radio	радио	r	45
 Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	see	видеть	r	46
 Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	table	стол	r	47
 Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	tree house	домик на дереве	r	48
-Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	What's this?	Что это?	draw	49
-Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	yes	да	draw	50
+Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	What's this?	Что это?	n:https://app.wowteach.ru/trainer/media/spotlight2g/What_s_this.webp	49
+Module 1		Unit 1: My Home!	Module 1	Unit 1: My Home!	yes	да	n:https://app.wowteach.ru/trainer/media/spotlight2g/yes.webp	50
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	bathroom	ванная комната	r	51
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	bedroom	спальня	r	52
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	black	чёрный	r	53
@@ -56,7 +56,7 @@ Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	brown	к�
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	garden	сад	r	55
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	he	он		56
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	kitchen	кухня	r	57
-Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	no	нет	draw	58
+Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	no	нет	n:https://app.wowteach.ru/trainer/media/spotlight2g/no.webp	58
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	she	она		59
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	they	они		60
 Module 1		Unit 2: Where's Chuckles?	Module 1	Unit 2: Where's Chuckles?	where	где		61
@@ -65,11 +65,11 @@ Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	door	дверь	r	6
 Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	eye	глаз	r	64
 Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	living room	гостиная	r	65
 Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	make	делать	r	66
-Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	on	на	draw	67
+Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	on	на	n:https://app.wowteach.ru/trainer/media/spotlight2g/on.webp	67
 Module 1		Unit 3: In the Bath!	Module 1	Unit 3: In the Bath!	window	окно	r	68
 Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	age	возраст	r	69
 Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	birthday	день рождения	r	70
-Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	candle	свеча	draw	71
+Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	candle	свеча	n:https://app.wowteach.ru/trainer/media/spotlight2g/candle.webp	71
 Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	city	город	r	72
 Module 2		Unit 4: My Birthday! · праздник	Module 2	Unit 4: My Birthday!	country	страна	r	73
 Module 2		Unit 4: My Birthday! · числа	Module 2	Unit 4: My Birthday!	eight	восемь	r	74
@@ -95,9 +95,9 @@ Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	chocolate	�
 Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	give	давать	r	94
 Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	please	пожалуйста	r	95
 Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	sandwich	бутерброд	r	96
-Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	Thank you!	Спасибо!	draw	97
+Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	Thank you!	Спасибо!	n:https://app.wowteach.ru/trainer/media/spotlight2g/Thank_you.webp	97
 Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	too	тоже		98
-Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	What's your favourite food?	Какая у тебя любимая еда?	draw	99
+Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	What's your favourite food?	Какая у тебя любимая еда?	n:https://app.wowteach.ru/trainer/media/spotlight2g/What_s_your_favourite_food.webp	99
 Module 2		Unit 5: Yummy Chocolate!	Module 2	Unit 5: Yummy Chocolate!	yummy	вкусный	r	100
 Module 2		Unit 6: My Favourite Food!	Module 2	Unit 6: My Favourite Food!	eat	есть	r	101
 Module 2		Unit 6: My Favourite Food!	Module 2	Unit 6: My Favourite Food!	ice cream	мороженое	r	102
@@ -105,34 +105,34 @@ Module 2		Unit 6: My Favourite Food!	Module 2	Unit 6: My Favourite Food!	milk	м
 Module 2		Unit 6: My Favourite Food!	Module 2	Unit 6: My Favourite Food!	orange juice	апельсиновый сок	r	104
 Module 2		Unit 6: My Favourite Food!	Module 2	Unit 6: My Favourite Food!	pizza	пицца	r	105
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		bread	хлеб	r	106
-Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		country	сельская местность	draw	107
+Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		country	сельская местность	n:https://app.wowteach.ru/trainer/media/spotlight2g/country.webp	107
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		help	помогать	r	108
-Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		like	любить	draw	109
+Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		like	любить	n:https://app.wowteach.ru/trainer/media/spotlight2g/like.webp	109
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		meat	мясо	r	110
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		pretty	прелестный, симпатичный	r	111
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		town	город	r	112
 Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		very	очень		113
-Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		want	хотеть	draw	114
-Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	bird house	скворечник	draw	115
-Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	gnome	гном	draw	116
+Другие разделы		The Town Mouse & The Country Mouse	The Town Mouse & The Country Mouse		want	хотеть	n:https://app.wowteach.ru/trainer/media/spotlight2g/want.webp	114
+Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	bird house	скворечник	n:https://app.wowteach.ru/trainer/media/spotlight2g/bird_house.webp	115
+Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	gnome	гном	n:https://app.wowteach.ru/trainer/media/spotlight2g/gnome.webp	116
 Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	greenhouse	теплица	r	117
 Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	people	люди	r	118
 Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	their	их (чьё?)		119
 Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	them	их (кого?)		120
-Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	UK	Соединённое Королевство (Великобритании и Северной Ирландии)	draw	121
+Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Gardens in the UK	UK	Соединённое Королевство (Великобритании и Северной Ирландии)	n:https://app.wowteach.ru/trainer/media/spotlight2g/UK.webp	121
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Food Favourites!	dish	блюдо	r	122
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Food Favourites!	popular	популярный	r	123
-Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	country house	загородный дом, дача	draw	124
+Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	country house	загородный дом, дача	n:https://app.wowteach.ru/trainer/media/spotlight2g/country_house.webp	124
 Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	fruit	фрукт, фрукты	r	125
-Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	grow	расти	draw	126
+Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	grow	расти	n:https://app.wowteach.ru/trainer/media/spotlight2g/grow.webp	126
 Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	Russia	Россия	r	127
-Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	vegetable	овощ	draw	128
+Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	vegetable	овощ	n:https://app.wowteach.ru/trainer/media/spotlight2g/vegetable.webp	128
 Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Gardens in Russia	village	деревня	r	129
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	2. Typical Russian Food	pie	пирог	r	130
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	2. Typical Russian Food	Russian	русский	r	131
 Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	animal	животное	r	132
 Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	bird	птица	r	133
-Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	chimp	шимпанзе	draw	134
+Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	chimp	шимпанзе	n:https://app.wowteach.ru/trainer/media/spotlight2g/chimp.webp	134
 Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	dance	танцевать	r	135
 Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	fish	рыба	r	136
 Module 3		Unit 7: My Animals!	Module 3	Unit 7: My Animals!	frog	лягушка	r	137
@@ -149,17 +149,17 @@ Module 3		Unit 8: I Can Jump!	Module 3	Unit 8: I Can Jump!	girl	девочка	r
 Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	circus	цирк	r	148
 Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	clown	клоун	r	149
 Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	funny	смешной	r	150
-Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	magician	фокусник	draw	151
-Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	swing	качаться	draw	152
-Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	ballerina	балерина	draw	153
+Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	magician	фокусник	n:https://app.wowteach.ru/trainer/media/spotlight2g/magician.webp	151
+Module 3		Unit 9: At the Circus!	Module 3	Unit 9: At the Circus!	swing	качаться	n:https://app.wowteach.ru/trainer/media/spotlight2g/swing.webp	152
+Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	ballerina	балерина	n:https://app.wowteach.ru/trainer/media/spotlight2g/ballerina.webp	153
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	doll	кукла	r	154
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	have fun	веселиться	r	155
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	his	его		156
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	shelf	полка	r	157
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	teddy bear	плюшевый, игрушечный медведь	r	158
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	toy	игрушка	r	159
-Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	toy box	коробка для игрушек	draw	160
-Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	toy soldier	игрушечный солдатик	draw	161
+Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	toy box	коробка для игрушек	n:https://app.wowteach.ru/trainer/media/spotlight2g/toy_box.webp	160
+Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	toy soldier	игрушечный солдатик	n:https://app.wowteach.ru/trainer/media/spotlight2g/toy_soldier.webp	161
 Module 4		Unit 10: My Toys!	Module 4	Unit 10: My Toys!	under	под	r	162
 Module 4		Unit 11: She's got blue eyes!	Module 4	Unit 11: She's got blue eyes!	clever	умный	r	163
 Module 4		Unit 11: She's got blue eyes!	Module 4	Unit 11: She's got blue eyes!	dark hair	тёмные волосы	r	164
@@ -170,26 +170,26 @@ Module 4		Unit 11: She's got blue eyes!	Module 4	Unit 11: She's got blue eyes!	m
 Module 4		Unit 11: She's got blue eyes!	Module 4	Unit 11: She's got blue eyes!	nose	нос	r	169
 Module 4		Unit 11: She's got blue eyes!	Module 4	Unit 11: She's got blue eyes!	wonderful	чудесный, прекрасный	r	170
 Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	ball	мяч	r	171
-Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	fair hair	светлые волосы	draw	172
-Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	jack-in-the-box	попрыгунчик (игрушка)	draw	173
+Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	fair hair	светлые волосы	n:https://app.wowteach.ru/trainer/media/spotlight2g/fair_hair.webp	172
+Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	jack-in-the-box	попрыгунчик (игрушка)	n:https://app.wowteach.ru/trainer/media/spotlight2g/jack_in_the_box.webp	173
 Module 4		Unit 12: Teddy's Wonderful!	Module 4	Unit 12: Teddy's Wonderful!	puppet	кукла (надевающаяся на руку)	s	174
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	boat	лодка	r	175
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	coat	пальто	r	176
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	hat	шляпа	r	177
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	holiday	праздник, отпуск	r	178
-Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's hot!	Жарко!	draw	179
-Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's raining!	Идёт дождь!	draw	180
-Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's sunny!	Солнечно!	draw	181
+Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's hot!	Жарко!	n:https://app.wowteach.ru/trainer/media/spotlight2g/It_s_hot.webp	179
+Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's raining!	Идёт дождь!	n:https://app.wowteach.ru/trainer/media/spotlight2g/It_s_raining.webp	180
+Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	It's sunny!	Солнечно!	n:https://app.wowteach.ru/trainer/media/spotlight2g/It_s_sunny.webp	181
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	jacket	куртка	r	182
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	play	играть	r	183
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	put on	надевать	r	184
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	shorts	шорты	r	185
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	take off	снимать	r	186
 Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	wear	носить	r	187
-Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	What's the weather like?	Какая сейчас погода?	draw	188
+Module 5		Unit 13: My Holidays!	Module 5	Unit 13: My Holidays!	What's the weather like?	Какая сейчас погода?	n:https://app.wowteach.ru/trainer/media/spotlight2g/What_s_the_weather_like.webp	188
 Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	island	остров	r	189
-Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	It's cold!	Холодно!	draw	190
-Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	It's windy!	Ветрено!	draw	191
+Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	It's cold!	Холодно!	n:https://app.wowteach.ru/trainer/media/spotlight2g/It_s_cold.webp	190
+Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	It's windy!	Ветрено!	n:https://app.wowteach.ru/trainer/media/spotlight2g/It_s_windy.webp	191
 Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	jeans	джинсы	r	192
 Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	magic	волшебный	r	193
 Module 5		Unit 14: It's Windy!	Module 5	Unit 14: It's Windy!	shoes	туфли	r	194
@@ -213,20 +213,20 @@ Module 5		Unit 15: A Magic Island!	Module 5	Unit 15: A Magic Island!	winter	зи
 Другие разделы		Where I Live and What I Do	Where I Live and What I Do		hospital	больница	r	212
 Другие разделы		Where I Live and What I Do	Where I Live and What I Do		zoo	зоопарк	r	213
 Другие разделы		Where I Live and What I Do	Where I Live and What I Do		cinema	кинотеатр	r	214
-Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Crazy about Animals!	crazy about	сходить с ума по чему-либо, кому-либо	draw	215
+Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Crazy about Animals!	crazy about	сходить с ума по чему-либо, кому-либо	n:https://app.wowteach.ru/trainer/media/spotlight2g/crazy_about.webp	215
 Другие разделы		Spotlight on the UK 1: Gardens · Crazy about Animals	Spotlight on the UK	1. Crazy about Animals!	especially	особенно		216
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	all kinds of	все виды		217
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	clothes	одежда	r	218
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	cute	симпатичный, славный	r	219
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	different	различный	r	220
-Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	Great Britain	Великобритания	draw	221
+Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	Great Britain	Великобритания	n:https://app.wowteach.ru/trainer/media/spotlight2g/Great_Britain.webp	221
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	2. Teddy Bear Shops	shop	магазин	r	222
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	3. Great Britain	capital	столица	r	223
 Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	3. Great Britain	bus	автобус	r	224
-Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	3. Great Britain	cab	такси	draw	225
+Другие разделы		Spotlight on the UK 2–3: Food · Teddy Bear Shops · Great Britain	Spotlight on the UK	3. Great Britain	cab	такси	n:https://app.wowteach.ru/trainer/media/spotlight2g/cab.webp	225
 Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Pets	lie	лежать	r	226
 Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Pets	pet	домашний питомец	r	227
-Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Pets	sheepdog	овчарка	draw	228
+Другие разделы		Spotlight on Russia 1: Gardens · Pets	Spotlight on Russia	1. Pets	sheepdog	овчарка	n:https://app.wowteach.ru/trainer/media/spotlight2g/sheepdog.webp	228
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	2. Russian Souvenirs	souvenir	сувенир	r	229
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	2. Russian Souvenirs	take	брать	r	230
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	2. Russian Souvenirs	traditional	традиционный	r	231
@@ -234,12 +234,12 @@ Module 5		Unit 15: A Magic Island!	Module 5	Unit 15: A Magic Island!	winter	зи
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	camp	детский лагерь	r	233
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	cool	прохладный	r	234
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	north	север	r	235
-Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	pick	собирать	draw	236
+Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	pick	собирать	n:https://app.wowteach.ru/trainer/media/spotlight2g/pick.webp	236
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	seaside	морское побережье	s	237
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	song	песня	r	238
-Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	south	юг	draw	239
+Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	south	юг	n:https://app.wowteach.ru/trainer/media/spotlight2g/south.webp	239
 Другие разделы		Spotlight on Russia 2–3: Food · Souvenirs · Holidays	Spotlight on Russia	3. Holidays in Russia	warm	тёплый	r	240
-Другие разделы		In the Classroom	In the Classroom		I'm sorry, I'm late. Can I come in?	Извините, я опоздал(а). Можно войти?	draw	241
-Другие разделы		In the Classroom	In the Classroom		Excuse me please, can I go out?	Извините, можно выйти?	draw	242
+Другие разделы		In the Classroom	In the Classroom		I'm sorry, I'm late. Can I come in?	Извините, я опоздал(а). Можно войти?	n:https://app.wowteach.ru/trainer/media/spotlight2g/I_m_sorry_I_m_late_Can_I_come_in.webp	241
+Другие разделы		In the Classroom	In the Classroom		Excuse me please, can I go out?	Извините, можно выйти?	n:https://app.wowteach.ru/trainer/media/spotlight2g/Excuse_me_please_can_I_go_out.webp	242
 Другие разделы		In the Classroom	In the Classroom		— Who is absent/away today? — Lena/Oleg is. (Nobody is). — What's the matter with her/him? — She/He is ill.	Кто сегодня отсутствует? Лена/Олег. (Никто). Что с ней/ним случилось? Она/Он болеет.		243
 Другие разделы		In the Classroom	In the Classroom		Do you speak English? — Yes, I do. I speak English a little.	Ты говоришь по-английски? Да. Я немного говорю по-английски.		244
