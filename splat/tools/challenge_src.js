@@ -519,7 +519,7 @@ function intro(d, done) {
     requestAnimationFrame(() => requestAnimationFrame(() => { c.style.left = x + '%'; c.style.top = '34%'; c.style.scale = ws.length > 3 ? .7 : .85; c.style.opacity = 1; }));
     later(() => {
       say(w); busy = false;
-      if (i === ws.length) { h.remove(); h = hint1('Нажимай на картинки, слушай и повторяй'); bag.classList.remove('click'); btn('Дальше ▶', 50, 90, 'sun ready', done); }
+      if (i === ws.length) { h.remove(); h = hint1('Нажимай на картинки, слушай и повторяй'); bag.classList.remove('click'); btn('Дальше ▶', 87, 91, 'sun ready', done); }   // «Дальше» — в правом нижнем углу, не на рюкзаке (Анна, 17.12.2026)
     }, 650);
   };
 }
