@@ -1,0 +1,882 @@
+[
+{
+"msg": 1,
+"k": 1,
+"terms": [
+"snowman",
+"Easter",
+"birthday cake",
+"candles",
+"card",
+"pan",
+"saucepan",
+"kettle",
+"microwave",
+"teapot"
+],
+"n": [
+9,
+55,
+57,
+58,
+61,
+208,
+209,
+210,
+214,
+215
+]
+},
+{
+"msg": 1,
+"k": 2,
+"terms": [
+"tray",
+"towel",
+"soap",
+"toothpaste",
+"comb",
+"shampoo",
+"sponge",
+"wheelbarrow",
+"pear",
+"peach"
+],
+"n": [
+216,
+221,
+222,
+224,
+226,
+227,
+228,
+267,
+272,
+277
+]
+},
+{
+"msg": 1,
+"k": 3,
+"terms": [
+"plum",
+"watermelon",
+"raspberry",
+"pepper",
+"aubergine",
+"beetroot",
+"tea",
+"cocoa",
+"milkshake",
+"smoothie"
+],
+"n": [
+278,
+280,
+283,
+293,
+298,
+299,
+304,
+305,
+308,
+311
+]
+},
+{
+"msg": 1,
+"k": 4,
+"terms": [
+"kefir",
+"doughnut",
+"cupcake",
+"candy floss",
+"a bowl of soup",
+"a cup of tea",
+"a glass of milk",
+"a packet of crisps",
+"a box of chocolates",
+"a slice of bread"
+],
+"n": [
+312,
+318,
+320,
+325,
+366,
+367,
+368,
+372,
+373,
+376
+]
+},
+{
+"msg": 1,
+"k": 5,
+"terms": [
+"a loaf of bread",
+"a piece of cake",
+"a bag of apples",
+"a tube of toothpaste",
+"a bunch of bananas",
+"pyjamas",
+"wellies",
+"flip-flops",
+"laces",
+"mittens"
+],
+"n": [
+377,
+378,
+379,
+380,
+381,
+393,
+403,
+404,
+407,
+412
+]
+},
+{
+"msg": 2,
+"k": 1,
+"terms": [
+"linen",
+"knitted",
+"flowery",
+"zigzag",
+"star-patterned",
+"cage",
+"pig",
+"hen",
+"rooster",
+"goose"
+],
+"n": [
+429,
+433,
+437,
+440,
+441,
+471,
+475,
+478,
+479,
+481
+]
+},
+{
+"msg": 2,
+"k": 2,
+"terms": [
+"turkey",
+"bull",
+"hedgehog",
+"jellyfish",
+"crab",
+"lobster",
+"walrus",
+"chick",
+"duckling",
+"piglet"
+],
+"n": [
+482,
+484,
+492,
+510,
+511,
+517,
+518,
+523,
+524,
+526
+]
+},
+{
+"msg": 2,
+"k": 3,
+"terms": [
+"bunny",
+"kid",
+"tadpole",
+"caterpillar",
+"sparrow",
+"crow",
+"seagull",
+"stork",
+"leaf",
+"root"
+],
+"n": [
+528,
+529,
+530,
+531,
+533,
+535,
+542,
+543,
+565,
+567
+]
+},
+{
+"msg": 2,
+"k": 4,
+"terms": [
+"trunk",
+"seed",
+"cactus",
+"moss",
+"fern",
+"oak",
+"pine",
+"birch",
+"lily",
+"poppy"
+],
+"n": [
+568,
+569,
+570,
+571,
+573,
+574,
+575,
+576,
+582,
+583
+]
+},
+{
+"msg": 2,
+"k": 5,
+"terms": [
+"dandelion",
+"violet",
+"lily of the valley",
+"petal",
+"stem",
+"bouquet",
+"alien",
+"carriage",
+"return ticket",
+"room key"
+],
+"n": [
+584,
+586,
+587,
+588,
+589,
+590,
+618,
+716,
+721,
+728
+]
+},
+{
+"msg": 3,
+"k": 1,
+"terms": [
+"glue",
+"crayons",
+"felt-tip pens",
+"brush",
+"chess",
+"skates",
+"jump rope",
+"harp",
+"recorder",
+"keyboard"
+],
+"n": [
+761,
+764,
+765,
+767,
+798,
+803,
+810,
+836,
+838,
+839
+]
+},
+{
+"msg": 3,
+"k": 2,
+"terms": [
+"puzzle",
+"blocks",
+"train set",
+"yo-yo",
+"spinning top",
+"dollhouse",
+"skipping rope",
+"popcorn",
+"encyclopedia",
+"page"
+],
+"n": [
+847,
+849,
+850,
+851,
+852,
+854,
+858,
+881,
+891,
+894
+]
+},
+{
+"msg": 3,
+"k": 3,
+"terms": [
+"medicine",
+"thermometer",
+"plaster",
+"bandage",
+"stethoscope",
+"pills",
+"drops",
+"cream",
+"vitamins",
+"cough sweets"
+],
+"n": [
+916,
+917,
+919,
+920,
+921,
+928,
+930,
+931,
+932,
+936
+]
+},
+{
+"msg": 3,
+"k": 4,
+"terms": [
+"fruit and vegetables",
+"charger",
+"game console",
+"e-book reader",
+"mouse",
+"folder",
+"icon",
+"webcam",
+"light",
+"rectangle"
+],
+"n": [
+943,
+960,
+962,
+964,
+982,
+989,
+990,
+993,
+1009,
+1013
+]
+},
+{
+"msg": 3,
+"k": 5,
+"terms": [
+"heart",
+"diamond",
+"cube",
+"cone",
+"cylinder",
+"pyramid",
+"hexagon",
+"one hundred",
+"two hundred",
+"five hundred"
+],
+"n": [
+1015,
+1017,
+1018,
+1020,
+1021,
+1022,
+1023,
+1053,
+1055,
+1056
+]
+},
+{
+"msg": 4,
+"k": 1,
+"terms": [
+"below",
+"cardboard",
+"clay",
+"iron",
+"card",
+"trolley",
+"a bunch of flowers",
+"a pile of books"
+],
+"n": [
+1084,
+1113,
+1116,
+1119,
+1126,
+1135,
+1218,
+1219
+]
+},
+{
+"msg": 4,
+"k": 2,
+"terms": [
+"falling leaves",
+"blossom",
+"sunrise",
+"sunset",
+"dawn",
+"dusk",
+"New Year",
+"Christmas",
+"Halloween",
+"grandchildren"
+],
+"n": [
+10,
+11,
+47,
+48,
+49,
+50,
+52,
+53,
+54,
+81
+]
+},
+{
+"msg": 4,
+"k": 3,
+"terms": [
+"tummy",
+"eyebrows",
+"freckles",
+"bossy",
+"angry",
+"scared",
+"confused",
+"adult",
+"grown-up",
+"flat"
+],
+"n": [
+92,
+105,
+113,
+128,
+131,
+132,
+142,
+164,
+167,
+173
+]
+},
+{
+"msg": 4,
+"k": 4,
+"terms": [
+"kitchen",
+"bathroom",
+"living room",
+"garage",
+"garden",
+"wash the dishes",
+"tidy the room",
+"sweep the floor",
+"mop the floor",
+"do the laundry"
+],
+"n": [
+174,
+176,
+177,
+180,
+181,
+230,
+232,
+233,
+234,
+235
+]
+},
+{
+"msg": 4,
+"k": 5,
+"terms": [
+"iron",
+"vacuum",
+"dust",
+"lay the table",
+"feed the pet",
+"wash my face",
+"have a shower",
+"weeds",
+"pull out weeds",
+"flower bed"
+],
+"n": [
+236,
+237,
+238,
+241,
+242,
+245,
+253,
+263,
+264,
+265
+]
+},
+{
+"msg": 5,
+"k": 1,
+"terms": [
+"mow the lawn",
+"waiter",
+"tip",
+"book a table",
+"crunchy",
+"puddle",
+"lead",
+"calf",
+"foal",
+"cub"
+],
+"n": [
+268,
+330,
+338,
+340,
+351,
+457,
+472,
+521,
+525,
+527
+]
+},
+{
+"msg": 5,
+"k": 2,
+"terms": [
+"woodpecker",
+"ocean",
+"star",
+"comet",
+"galaxy",
+"wildfire",
+"blizzard",
+"school",
+"trolleybus",
+"turn left"
+],
+"n": [
+541,
+596,
+609,
+616,
+620,
+632,
+633,
+635,
+678,
+682
+]
+},
+{
+"msg": 5,
+"k": 3,
+"terms": [
+"turn right",
+"crossroads",
+"check-in",
+"gate",
+"departures",
+"arrivals",
+"ticket office",
+"single ticket",
+"leave",
+"miss the train"
+],
+"n": [
+683,
+685,
+701,
+703,
+704,
+705,
+714,
+720,
+723,
+724
+]
+},
+{
+"msg": 5,
+"k": 4,
+"terms": [
+"book a room",
+"check in",
+"headteacher",
+"skating",
+"gardening",
+"knitting",
+"collecting stamps",
+"making models",
+"doing puzzles",
+"tag"
+],
+"n": [
+733,
+734,
+781,
+790,
+821,
+823,
+824,
+826,
+827,
+856
+]
+},
+{
+"msg": 5,
+"k": 5,
+"terms": [
+"hopscotch",
+"slide",
+"seesaw",
+"sandpit",
+"snowball fight",
+"sledge",
+"climbing frame",
+"film",
+"detective story",
+"sore throat"
+],
+"n": [
+857,
+860,
+861,
+862,
+863,
+864,
+867,
+869,
+889,
+904
+]
+},
+{
+"msg": 6,
+"k": 1,
+"terms": [
+"runny nose",
+"rash",
+"allergy",
+"appointment",
+"exercise",
+"fresh air",
+"drink water",
+"go for a walk",
+"wash your hands",
+"screen time"
+],
+"n": [
+905,
+909,
+911,
+922,
+939,
+941,
+942,
+944,
+946,
+949
+]
+},
+{
+"msg": 6,
+"k": 2,
+"terms": [
+"stay up late",
+"send a message",
+"video call",
+"post a photo",
+"log in",
+"click",
+"type",
+"delete",
+"internet",
+"billion"
+],
+"n": [
+950,
+969,
+971,
+973,
+976,
+984,
+985,
+987,
+991,
+1061
+]
+},
+{
+"msg": 6,
+"k": 3,
+"terms": [
+"last",
+"between",
+"near",
+"among",
+"swim",
+"hop",
+"skip",
+"queue",
+"sale",
+"the USA"
+],
+"n": [
+1075,
+1082,
+1085,
+1089,
+1093,
+1097,
+1098,
+1136,
+1137,
+1140
+]
+},
+{
+"msg": 6,
+"k": 4,
+"terms": [
+"Indian",
+"Egyptian",
+"Turkish",
+"Arabic",
+"Portuguese",
+"the Eiffel Tower",
+"Big Ben",
+"the Kremlin",
+"the Statue of Liberty",
+"the pyramids"
+],
+"n": [
+1163,
+1167,
+1168,
+1179,
+1180,
+1182,
+1183,
+1184,
+1185,
+1186
+]
+},
+{
+"msg": 6,
+"k": 5,
+"terms": [
+"the Great Wall of China",
+"the Colosseum",
+"Tower Bridge",
+"the Leaning Tower of Pisa",
+"Red Square",
+"the Taj Mahal",
+"Sydney Opera House",
+"Washington",
+"Berlin",
+"Beijing"
+],
+"n": [
+1187,
+1188,
+1189,
+1190,
+1191,
+1192,
+1193,
+1197,
+1199,
+1202
+]
+},
+{
+"msg": 7,
+"k": 1,
+"terms": [
+"Tokyo",
+"Cairo",
+"Ankara",
+"a herd of cows",
+"a flock of sheep",
+"a flock of birds",
+"a pack of wolves",
+"a school of fish",
+"a swarm of bees",
+"a pride of lions"
+],
+"n": [
+1203,
+1206,
+1207,
+1208,
+1209,
+1210,
+1211,
+1212,
+1213,
+1214
+]
+},
+{
+"msg": 7,
+"k": 2,
+"terms": [
+"a litter of puppies",
+"a team of players",
+"a crowd of people",
+"a family of ducks"
+],
+"n": [
+1215,
+1216,
+1217,
+1220
+]
+}
+]
