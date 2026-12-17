@@ -96,14 +96,14 @@ img{display:block;max-width:100%}
 /* 4. игры */
 .games{background:#fff;overflow:hidden}
 .reelw{position:relative;margin-top:36px}
-.reel{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:none;cursor:grab;scroll-behavior:smooth}
-.reel.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.reel{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 30px;scrollbar-width:none;cursor:grab}
+.reel.drag{cursor:grabbing}
 .reel.drag img{pointer-events:none}
 .arr{position:absolute;top:38%;z-index:2;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--ind);color:#fff;font:700 34px/1 Jost;box-shadow:0 8px 20px rgba(42,12,184,.3);transition:opacity .2s,transform .15s}
 .arr:hover{transform:scale(1.08)}.arr:disabled{opacity:0;pointer-events:none}
 .arr.l{left:-8px}.arr.r{right:-8px}
 .reel::-webkit-scrollbar{display:none}
-.card{flex:0 0 min(78vw,440px);scroll-snap-align:center;background:var(--lil);border-radius:24px;padding:12px;box-shadow:0 14px 30px rgba(42,12,184,.12)}
+.card{flex:0 0 min(78vw,440px);background:var(--lil);border-radius:24px;padding:12px;box-shadow:0 14px 30px rgba(42,12,184,.12)}
 .card img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%}
 .card b{display:block;margin:12px 6px 2px;font:900 24px "Fira Sans Condensed";text-transform:uppercase;color:var(--ind)}
 .card span{display:block;margin:0 6px 4px;color:#4a4380}
@@ -321,17 +321,30 @@ addEventListener('scroll', () => { const r = bath.getBoundingClientRect(), span 
 // карусель игр
 const G = [['catch', 'Лови!', 'Пингвинёнок ловит то, что прозвучало'], ['sled', 'Санки', 'Собирай нужное, перепрыгивай лишнее'], ['moles', 'Снежки', 'Попади снежком в названную вещь'],
   ['diff', 'Найди отличия', '5 отличий на зимнем привале'], ['chain', 'Повтори цепочку', 'Запомни слова и повтори по порядку'], ['hidden', 'Найди спрятанное', 'Вещи спрятались на картинке'], ['puzzle', 'Пазл', 'Собери картинку из кусочков']];
-document.getElementById('reel').innerHTML = G.map(([k, t, s]) => `<div class="card"><img src="media/landing/${k}.webp" alt="${t}" draggable="false"><b>${t}</b><span>${s}</span></div>`).join('');
+document.getElementById('reel').innerHTML = [...G, ...G].map(([k, t, s]) => `<div class="card"><img src="media/landing/${k}.webp" alt="${t}" draggable="false"><b>${t}</b><span>${s}</span></div>`).join('');
 const reel = document.getElementById('reel'), al = document.getElementById('al'), ar = document.getElementById('ar');
+// Лента игр едет сама и бесконечно (Анна, 17.12.2026): карточки идут дважды; дошли до второй копии — тихо возвращаемся на столько же назад.
 const step = () => reel.querySelector('.card').offsetWidth + 22;
-al.onclick = () => reel.scrollBy({ left: -step() }); ar.onclick = () => reel.scrollBy({ left: step() });
-const arrs = () => { al.disabled = reel.scrollLeft < 10; ar.disabled = reel.scrollLeft > reel.scrollWidth - reel.clientWidth - 10; };
-reel.addEventListener('scroll', arrs, { passive: true }); addEventListener('resize', arrs); setTimeout(arrs, 300);
-// мышью — перетаскиванием, как пальцем на телефоне
+const half = () => reel.scrollWidth / 2;
+let pos = 0, hold = 0, anim = null, last = performance.now();
+const wrap = () => { const h = half(); if (pos >= h) pos -= h; if (pos < 0) pos += h; };
+const jump = d => { anim = { from: pos, to: pos + d, t0: performance.now() }; hold = performance.now() + 2500; };
+al.onclick = () => jump(-step()); ar.onclick = () => jump(step());
 let dx = null, sl = 0;
-reel.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dx = e.clientX; sl = reel.scrollLeft; });
-addEventListener('pointermove', e => { if (dx === null) return; if (Math.abs(e.clientX - dx) > 4) reel.classList.add('drag'); reel.scrollLeft = sl - (e.clientX - dx); });
-addEventListener('pointerup', () => { if (dx === null) return; dx = null; reel.classList.remove('drag'); });
+reel.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dx = e.clientX; sl = pos; anim = null; });
+addEventListener('pointermove', e => { if (dx === null) return; if (Math.abs(e.clientX - dx) > 4) reel.classList.add('drag'); pos = sl - (e.clientX - dx); wrap(); });
+addEventListener('pointerup', () => { if (dx === null) return; dx = null; reel.classList.remove('drag'); hold = performance.now() + 2500; });
+// палец на телефоне: пока трогают — стоим, потом едем дальше с того места
+let touch = false;
+reel.addEventListener('touchstart', () => { touch = true; anim = null; }, { passive: true });
+reel.addEventListener('touchend', () => { touch = false; pos = reel.scrollLeft; hold = performance.now() + 2500; }, { passive: true });
+reel.addEventListener('mouseenter', () => { hold = Infinity; }); reel.addEventListener('mouseleave', () => { hold = performance.now() + 600; });
+(function tick(t) { const dt = Math.min(50, t - last); last = t;
+  if (!touch && dx === null) {
+    if (anim) { const k = Math.min(1, (t - anim.t0) / 500), e = 1 - Math.pow(1 - k, 3); pos = anim.from + (anim.to - anim.from) * e; if (k >= 1) anim = null; }
+    else if (t > hold) pos += dt * 0.045;
+    wrap(); reel.scrollLeft = pos; }
+  requestAnimationFrame(tick); })(last);
 // пингвинёнок наряжается сам по кругу
 const IT = ['🧥 курточка', '🧣 шарф', '🧤 варежки', '⛸ коньки', '🎧 наушники', '🕶 очки', '☕ какао'];
 const ds = document.getElementById('dstage'), items = document.getElementById('items');
