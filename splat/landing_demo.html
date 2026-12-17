@@ -154,9 +154,10 @@ img{display:block;max-width:100%}
 .foot{background:var(--ind2);color:rgba(255,255,255,.6);text-align:center;padding:22px;font-size:14px}
 
 /* липкая кнопка на телефоне */
-.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;justify-content:center;transform:translateY(140%);transition:transform .35s}
+/* кнопка «Начать челлендж» всегда под рукой, после первого экрана (Анна, 17.12.2026) */
+.stickycta{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;justify-content:center;transform:translateY(160%);transition:transform .35s}
 .stickycta.on{transform:none}
-.stickycta .cta{width:100%;justify-content:center;padding:16px;animation:none}
+.stickycta .cta{justify-content:center;padding:16px 28px;animation:none;box-shadow:0 6px 0 #d6b800,0 14px 30px rgba(28,10,110,.35)}
 
 @media (max-width:860px){
   .hero{padding-top:80px}
@@ -172,7 +173,7 @@ img{display:block;max-width:100%}
   .dress .grid{grid-template-columns:1fr}
   .dress .stage{height:52vh}
   .sec{padding:64px 16px}
-  .stickycta{display:flex}
+  .stickycta{left:12px;right:12px;bottom:12px}.stickycta .cta{width:100%}
   .bath .frame{border-width:4px;border-radius:16px}
   .bath .day{font-size:20px}.bath .word{font-size:16px}
 }
@@ -317,7 +318,7 @@ setDay(0);
 const bath = document.getElementById('bath');
 addEventListener('scroll', () => { const r = bath.getBoundingClientRect(), span = bath.offsetHeight - innerHeight;
   const p = Math.min(1, Math.max(0, -r.top / span)); setDay(Math.min(6, Math.floor(p * 7)));
-  document.getElementById('stk').classList.toggle('on', scrollY > innerHeight * .8 && document.body.scrollHeight - scrollY - innerHeight > 500); }, { passive: true });
+  document.getElementById('stk').classList.toggle('on', scrollY > innerHeight * .6 && !finalSeen); }, { passive: true });
 // карусель игр
 const G = [['catch', 'Лови!', 'Пингвинёнок ловит то, что прозвучало'], ['sled', 'Санки', 'Собирай нужное, перепрыгивай лишнее'], ['moles', 'Снежки', 'Попади снежком в названную вещь'],
   ['diff', 'Найди отличия', '5 отличий на зимнем привале'], ['chain', 'Повтори цепочку', 'Запомни слова и повтори по порядку'], ['hidden', 'Найди спрятанное', 'Вещи спрятались на картинке'], ['puzzle', 'Пазл', 'Собери картинку из кусочков']];
@@ -352,6 +353,9 @@ const P = [0, 1, 2, 3, 4, 5, 6, 7].map(n => { const im = document.createElement(
 items.innerHTML = IT.map(t => `<span>${t}</span>`).join('');
 let dn = 0; const tick = () => { P.forEach((im, k) => im.classList.toggle('on', k === dn)); [...items.children].forEach((s, k) => s.classList.toggle('on', k < dn)); dn = (dn + 1) % 9 > 7 ? 0 : dn + 1; };
 tick(); setInterval(tick, 1300);
+// в самом низу своя большая кнопка — липкую на это время прячем, чтобы не было двух одинаковых
+let finalSeen = false;
+new IntersectionObserver(es => { finalSeen = es[0].isIntersecting; document.getElementById('stk').classList.toggle('on', scrollY > innerHeight * .6 && !finalSeen); }).observe(document.querySelector('.final .cta'));
 // появление блоков при прокрутке
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .15 });
 document.querySelectorAll('.rv').forEach(e => io.observe(e));
