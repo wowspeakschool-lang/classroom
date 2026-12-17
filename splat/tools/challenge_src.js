@@ -241,6 +241,8 @@ function dayDone(d) {
   const last = swapAt + 2600;
   later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
   function panel() {
+    // запасной выход: если окно закроют, на экране остаётся «На карту» (17.12.2026)
+    if (!scr.querySelector('.close')) el('button', 'tb close', '← На карту').onclick = home;
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
     el('h2', '', d === 7 ? 'Ванная собрана! 🎉' : 'Молодец! 🎉', p);
@@ -252,7 +254,7 @@ function dayDone(d) {
     if (d === 7) el('p', 'vidtip', '📱 Для родителей: снимите, как ребёнок идёт в свою ванную, показывает на настоящие вещи и называет их по-английски. Выложите в сторис рядом с видео первого дня!', p);
     const row = el('div', 'row', null, p);
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
-    el('button', 'btn pb blue', '📸 Сторис = сюрприз', row).onclick = () => { dim.remove(); storyAsk(room); };
+    el('button', 'btn pb blue', '📸 Сторис = сюрприз', row).onclick = () => { dim.remove(); storyAsk(room, panel); };
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
   }
@@ -280,10 +282,12 @@ function room() {
 }
 /* вещи — за сторис (Анна, 17.12.2026): проверить сторис сайт не может, поэтому верим на слово.
    Одна вещь за один пройденный день, чтобы за вечер не «выложить» все семь. */
-function storyAsk(back) {
-  const n = STORIES(), dim = el('div', 'dim'); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+function storyAsk(back, cancel) {
+  // закрыли окно, не открыв коробку, — возвращаемся туда, откуда пришли, иначе экран остаётся без кнопок (17.12.2026)
+  const n = STORIES(), dim = el('div', 'dim'), shut = () => { dim.remove(); (cancel || back)(); };
+  dim.onclick = e => { if (e.target === dim) shut(); };
   const p = el('div', 'panel', null, dim);
-  el('button', 'x', '✕', p).onclick = () => dim.remove();
+  el('button', 'x', '✕', p).onclick = shut;
   if (n >= 7) { el('h2', '', 'Все вещи собраны! 🎉', p); el('p', '', 'Пингвинёнок одет с головы до лап.', p); return; }
   if (n >= daysDone()) {
     el('h2', '', 'Сначала пройди день ❄️', p);
