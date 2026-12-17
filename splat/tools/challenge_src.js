@@ -293,6 +293,8 @@ function startDay(d) {
 /* тексты окна — под каждую игру и под то, как она идёт в этом возрасте (Анна, 17.12.2026: «проверь, чтобы инструкция
    соответствовала игре»). m — режим: pic (4–6) и ear (7–9 не читает) — слово звучит; cap (7–9 читает) — звучит и написано;
    word (10–12) — только написано. В «Лови», «Снежках» и «Санках» слово всегда только звучит — читать на бегу тяжело. */
+/* Отсчёт 3-2-1 — только там, где надо быстро реагировать или запоминать (Анна, 17.12.2026); в спокойных играх сразу начинаем */
+const CD_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles', 'cabinet', 'missing'];
 const HEAR_GAMES = ['catch', 'moles', 'molesFast', 'sled'];
 let ASK_HEAR = false;
 const SPK = 'Не расслышал — нажми 🔊.';
@@ -332,7 +334,7 @@ function gameIntro(key, start) {
   el('h2', '', title, p);
   el('p', 'gitext', text, p);
   el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
-    dim.remove(); countdown(() => { ASK_HEAR = HEAR_GAMES.includes(key); start(); }); };
+    dim.remove(); const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); }; if (CD_GAMES.includes(key)) countdown(go); else go(); };
 }
 /* 3… 2… 1… «Поехали!» на плотном фоне; на «Поехали!» игра уже рисуется под ним, и фон плавно растворяется —
    без резкого скачка картинки (Анна, 17.12.2026) */
@@ -340,13 +342,13 @@ function gameIntro(key, start) {
    a — как раньше: лёгкая синяя дымка поверх окна, белые цифры; b — морозное стекло со снежинками, цифры в белом круге;
    c — розово-жёлтый: цифры в жёлтом кружке. Во всех: на «Поехали!» экран мягко заливается светом, под ним
    рисуется игра, и свет растворяется — без резкого скачка. */
-const CDV = (/[?&]cd=([abc])/.exec(location.search) || [, 'a'])[1];
+const CDV = 'a';
 function countdown(start) {
   const c = el('div', 'cdown cd' + CDV); const n = ['3', '2', '1', 'Поехали!']; let i = 0;
   if (CDV === 'b') for (let k = 0; k < 14; k++) { const f = el('i', 'cdflake', '❄', c); f.style.left = Math.random() * 100 + '%'; f.style.animationDelay = -Math.random() * 3 + 's'; }
   const tick = () => {
     c.querySelectorAll('b').forEach(x => x.remove());
-    const d = el('b', '', n[i], c); re(d, 'pop'); sfx.pop();
+    const d = el('b', i === n.length - 1 ? 'go' : '', n[i], c); re(d, 'pop'); sfx.pop();
     if (++i < n.length) return later(tick, 700);
     later(() => { c.classList.add('veil');
       later(() => { start(); scr.appendChild(c); c.querySelectorAll('b,.cdflake').forEach(x => x.remove()); c.classList.add('out'); later(() => c.remove(), 550); }, 260); }, 420);
