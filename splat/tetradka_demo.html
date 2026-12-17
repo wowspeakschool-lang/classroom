@@ -109,6 +109,8 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
 @media (min-width:1000px){.stage{padding-left:16vw}.note,.again{padding-left:16vw}.peng{height:min(70vh,36vw)}}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
+/* низкие телефоны (iPhone SE): пингвинёнок меньше, чтобы не закрывал подсказку (проверка экранов, 18.12.2026) */
+@media (max-width:700px) and (max-height:700px){.peng{height:22vh!important}}
 @media (max-width:700px){
   .wrap{padding-top:78px}
   .logos{top:12px;right:50%;transform:translateX(50%)}.logos img{height:34px}
