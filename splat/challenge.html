@@ -90,7 +90,8 @@ img{-webkit-user-drag:none;user-drag:none}
 .stars{display:flex;gap:calc(var(--u)*.25)}
 .stars i{font-style:normal;font-size:calc(var(--u)*1.7);filter:grayscale(1);opacity:.5}
 .stars i.on{filter:none;opacity:1}
-.headline{position:absolute;left:50%;top:calc(var(--u)*6.6);transform:translateX(-50%);z-index:24;width:max-content;max-width:64%;text-align:center;background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1.6);font-family:var(--disp);font-weight:700;font-size:max(calc(var(--u)*1.75),12px);line-height:1.25;color:var(--ink);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.18)}
+.headline .hbig{display:block;font-size:1.45em;line-height:1.15;margin-bottom:.25em;color:#1c4fa8}
+.headline{position:absolute;left:50%;top:calc(var(--u)*6.6);transform:translateX(-50%);z-index:24;width:max-content;max-width:70%;text-align:center;background:rgba(255,255,255,.92);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.6) calc(var(--u)*1.6);font-family:var(--disp);font-weight:700;font-size:max(calc(var(--u)*1.75),12px);line-height:1.25;color:var(--ink);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(45,58,92,.18)}
 .btn.lessonbtn{font-size:max(calc(var(--u)*1.9),12px);padding:calc(var(--u)*.8) calc(var(--u)*2.2);box-shadow:0 calc(var(--u)*.4) 0 #c98410,0 0 0 calc(var(--u)*.35) rgba(255,255,255,.85)}
 .sub{position:absolute;transform:translate(-50%,0);z-index:24;width:max-content;max-width:40%;text-align:center;background:rgba(255,255,255,.9);border-radius:999px;padding:calc(var(--u)*.35) calc(var(--u)*1.2);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.3);box-shadow:0 calc(var(--u)*.2) calc(var(--u)*.6) rgba(45,58,92,.15)}
 .toast{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);z-index:70;background:#24345e;color:#fff;border-radius:999px;padding:calc(var(--u)*.6) calc(var(--u)*1.6);font-weight:800;font-size:calc(var(--u)*1.4);animation:pop .4s both}
@@ -278,6 +279,7 @@ img{-webkit-user-drag:none;user-drag:none}
 .wcell small{font-size:calc(var(--u)*1.05);font-family:'Nunito',sans-serif;font-weight:800;color:#5c6a8a;margin-top:calc(var(--u)*.3)}
 .wcell.got{background:#fff3bf;opacity:1;box-shadow:inset 0 0 0 calc(var(--u)*.25) #ffd43b}
 .vidtip{background:#fff6d8;border-radius:14px;padding:.6em .9em;font-size:.9em;margin:.4em 0 .6em}
+.storyp{max-height:96%;overflow:auto}.storyp a.btn{text-decoration:none}.storyimg{display:block;height:min(52vh,calc(var(--u)*30));margin:.3em auto .6em;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .storybtn{position:absolute;right:2.5%;top:11%;z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
@@ -695,19 +697,72 @@ function storyAsk(back) {
     return;
   }
   el('h2', '', '📸 Сторис = сюрприз для пингвинёнка', p);
-  el('p', '', 'Сфотографируйте, как ребёнок чистит зубы, и выложите сторис с отметкой WowSpeak и SPLAT Kids. Готово? Открывайте коробку!', p);
+  el('p', '', 'Сохраните готовую картинку и выложите её в сторис с отметкой WowSpeak и SPLAT Kids (или своё фото, как ребёнок чистит зубы). Готово? Открывайте коробку!', p);
+  el('button', 'btn pb sun', '🖼 Картинка для сторис', el('div', 'row', null, p)).onclick = () => storyCard(n + 1);
   const row = el('div', 'row', null, p);
   el('button', 'btn pb blue', 'Позже', row).onclick = () => dim.remove();
   el('button', 'btn pb', '✅ Выложили сторис', row).onclick = () => { dim.remove(); giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
 }
 /* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
+/* готовая сторис (Анна, 17.12.2026): картинка 1080×1920 — «DAY d OF 7», ванная этого дня, слова дня,
+   логотипы и строка «пройди челлендж бесплатно». Мама сохраняет и выкладывает, ничего не придумывая.
+   Ники для отметки пока заглушка (Анна, 17.12.2026: «пока оставь с заглушкой»). */
+const STORY_TAGS = '@wowspeak · @splatkids';
+function storyCard(d) {
+  d = Math.max(1, Math.min(7, d || daysDone() || 1));
+  const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d'), words = A().days[d - 1] || [];
+  const srcs = { bath: U(vanImg(d)), pen: U('garderob_p' + STORIES()), sk: 'brand/splat_kids_logo.png', ws: 'brand/wowspeak_logo.png' };
+  words.forEach(w => srcs['w_' + w] = U(pic(w)));
+  const imgs = {}, keys = Object.keys(srcs);
+  Promise.all(keys.map(k => new Promise(ok => { const i = new Image(); i.onload = () => { imgs[k] = i; ok(); }; i.onerror = ok; i.src = srcs[k]; })))
+  .then(() => document.fonts.ready).then(() => {
+    const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+    const fit = (im, x, y, w, h) => { if (!im) return; const k = Math.min(w / im.width, h / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); };
+    const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#9fd8ff'); bg.addColorStop(1, '#e8f6ff'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#fff'; for (let i = 0; i < 70; i++) { g.globalAlpha = .5; g.beginPath(); g.arc((i * 397) % W, (i * 811) % H, 4 + i % 7, 0, 7); g.fill(); } g.globalAlpha = 1;
+    // логотипы
+    g.fillStyle = '#fff'; rr(150, 60, 780, 170, 85); g.fill();
+    fit(imgs.sk, 200, 80, 150, 130); g.fillStyle = '#2d3a5c'; g.font = '900 64px Nunito'; g.textAlign = 'center'; g.fillText('×', 430, 170); fit(imgs.ws, 500, 80, 390, 130);
+    // день
+    g.fillStyle = '#2d3a5c'; g.font = '700 120px Fredoka'; g.fillText(`DAY ${d} OF 7`, W / 2, 380);
+    g.font = '800 48px Nunito'; g.fillStyle = '#1c7ed6'; g.fillText('7 дней здоровой улыбки', W / 2, 450);
+    // ванная и пингвинёнок
+    g.save(); rr(60, 500, 960, 540, 48); g.clip(); fit(imgs.bath, 60, 500, 960, 540); g.restore();
+    g.lineWidth = 12; g.strokeStyle = '#fff'; rr(60, 500, 960, 540, 48); g.stroke();
+    fit(imgs.pen, 690, 760, 360, 480);
+    // слова дня
+    g.fillStyle = '#fff'; rr(60, 1100, 960, 430, 48); g.fill();
+    g.fillStyle = '#2d3a5c'; g.font = '700 52px Fredoka'; g.fillText(words.length > 1 ? 'Today I learned:' : 'Today I learned the word:', W / 2, 1180);
+    const n = words.length || 1, cw = 900 / n;
+    words.forEach((w, i) => { const x = 90 + cw * i; fit(imgs['w_' + w], x + 10, 1210, cw - 20, n > 2 ? 170 : 210);
+      g.fillStyle = '#1c7ed6'; let fs = n > 2 ? 56 : 72; do { g.font = `700 ${fs}px Fredoka`; fs -= 2; } while (g.measureText(TXT(w)).width > cw - 24 && fs > 24); g.fillText(TXT(w), x + cw / 2, 1490); });
+    // призыв
+    g.fillStyle = '#ffd43b'; rr(60, 1580, 960, 260, 48); g.fill();
+    g.fillStyle = '#2d3a5c'; g.font = '900 58px Nunito'; g.fillText('Пройди челлендж бесплатно!', W / 2, 1665);
+    g.font = '600 44px Nunito'; g.fillText('classroom.wowteach.ru/splat', W / 2, 1735); g.fillText(STORY_TAGS, W / 2, 1800);
+    c.toBlob(blob => {
+      const url = URL.createObjectURL(blob), name = `splat_day${d}.png`;
+      const dim = el('div', 'dim'), p = el('div', 'panel storyp', null, dim);
+      el('button', 'x', '✕', p).onclick = () => dim.remove();
+      el('h2', '', 'Картинка для сторис 📸', p);
+      const im = el('img', 'storyimg', null, p); im.src = url;
+      const row = el('div', 'row', null, p);
+      const file = new File([blob], name, { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] }))
+        el('button', 'btn pb', '📤 Поделиться', row).onclick = () => navigator.share({ files: [file] }).catch(() => {});
+      const a = el('a', 'btn pb blue', '⬇ Сохранить', row); a.href = url; a.download = name;
+    }, 'image/png');
+  });
+}
 function giftBox(d, next) {
   const dim = el('div', 'dim'), p = el('div', 'panel boxp', null, dim);
   el('h2', '', 'Сюрприз для пингвинёнка! 🎁', p);
-  el('p', '', 'Выбери любую коробку', p);
+  // одна коробка: вещи идут цепочкой, выбор из трёх был бы ненастоящим (Анна, 17.12.2026)
+  el('p', '', 'Нажми на коробку!', p);
   const row = el('div', 'boxes', null, p);
   let opened = false;
-  ['#ff6b6b', '#4dabf7', '#ffd43b'].forEach(col => {
+  ['#ff6b6b'].forEach(col => {
     const b = el('button', 'gbox', '🎁', row); b.style.background = col;
     b.onclick = () => {
       if (opened) return; opened = true; sfx.magic(); re(b, 'hop');

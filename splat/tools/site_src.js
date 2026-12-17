@@ -10,7 +10,8 @@ function siteHome() {
   el('button', 'tb', '👤 ' + A().title, r).onclick = () => ageGate(true);
   el('div', 'pill', `📋 ${daysDone()}/7`, r).title = 'Печати в трекере «7 дней здоровой улыбки»';
   el('button', 'tb', '📤 Поделиться', r).onclick = share;
-  el('div', 'headline', 'Дарим бесплатный урок английского от WowSpeak и SPLAT Kids<br>и челлендж «7 дней здоровой улыбки» 🎁');
+  // заголовок, который цепляет маму (Анна, 17.12.2026: вариант 1), ниже мельче — что дарим
+  el('div', 'headline', '<b class="hbig">Через 7 дней ребёнок сам покажет вам ванную — и назовёт всё по-английски</b>Дарим бесплатный урок английского от WowSpeak и SPLAT Kids и челлендж «7&nbsp;дней здоровой улыбки»&nbsp;🎁');
   btn('🎁 Записаться на бесплатный урок', 50, 92.5, 'sun lessonbtn ready', lessonPage);
   const S = (t, x, y) => { const e = el('div', 'sub', t); e.style.left = x + '%'; e.style.top = y + '%'; };
   btn('🎮 Играть', 19, 52, 'big', home);                S('Челлендж: чисти зубки<br>и собирай ванную пингвинёнка', 19, 59.5);
