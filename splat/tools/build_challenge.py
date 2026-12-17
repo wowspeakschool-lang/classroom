@@ -163,7 +163,8 @@ CSS = r"""
 .shadow.click{pointer-events:auto}
 .dev{position:absolute;left:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:30;display:flex;gap:calc(var(--u)*.6);opacity:.85}
 .devrow{flex-wrap:wrap;justify-content:center;gap:calc(var(--u)*.6)!important;font-size:calc(var(--u)*1.1);color:#7a86a3}
-.skip{position:absolute;right:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:40;opacity:.85}
+/* «Пропустить» (только у коллег) — слева под «←», чтобы правый нижний угол был у «Дальше» (Анна, 17.12.2026) */
+.skip{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*6.2);z-index:40;opacity:.85}
 .devrow .tb{font-size:max(calc(var(--u)*1.05),10px);background:#f3f6fb}
 .gamepic span{max-width:calc(var(--u)*34);line-height:1.2}
 /* ===== Фирменный стиль WowSpeak (Анна, 17.12.2026: «да» по превью v2) — как лендинги wowspeak-online.ru:
@@ -171,7 +172,10 @@ CSS = r"""
    кнопки-таблетки одной высоты: главная индиго, вторая розовая, белая. Правила — wowspeak-platform/LANDING_DESIGN.md */
 :root{--ind:#2A0CB8;--ind-d:#1C0785;--pink:#F772C8;--yel:#FBE12F;--lil:#ECE5FD;--line:#E6E3EC;--ink:#3B3B44;
   --disp:'Jost','Segoe UI',sans-serif;--text:'Jost','Segoe UI',sans-serif;--head:'Fira Sans Condensed','Arial Narrow',sans-serif;--hand:'Caveat',cursive;
-  --bh:calc(var(--u)*4.4)}
+}
+/* высота кнопок считается от --u, а --u задан на #stage — поэтому --bh тоже здесь (на :root он был пустым,
+   и кнопки получали высоту «по тексту», отсюда разный размер — 17.12.2026) */
+#stage{--bh:calc(var(--u)*4.4)}
 body{font-family:var(--text);color:var(--ink)}
 .btn,.tb{font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:.45em;white-space:nowrap}
 .btn{height:var(--bh);padding:0 calc(var(--u)*3);font-size:calc(var(--u)*1.55);color:#fff;background:var(--ind);box-shadow:0 calc(var(--u)*.9) calc(var(--u)*2.2) rgba(42,12,184,.32)}
