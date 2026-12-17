@@ -31,13 +31,14 @@ img{display:block;max-width:100%}
 .rv.on{opacity:1;transform:none}
 
 /* 1. первый экран */
-.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 70% 30%,#6c4bff 0,#3a17d0 35%,var(--ind2) 75%);padding:96px 18px 40px}
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 70% 30%,#6c4bff 0,#3a17d0 35%,var(--ind2) 75%);padding:110px 18px 56px}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero .in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;min-height:calc(100svh - 140px)}
-.logos{position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.logos{position:absolute;top:22px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .logos img{height:32px}.logos b{color:#8a83b8;font-weight:600}
 .hero .tag{display:inline-block;font:700 14px Jost;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px}
-.hero h1{margin-top:18px;font-size:clamp(40px,6.4vw,86px)}
+.hero h1{margin-top:18px;font-size:clamp(36px,4.8vw,70px)}
+.hero h1 .plq{white-space:nowrap;margin-top:.08em}
 .hero h1 .y{color:var(--yel)}
 .hero .lead{margin-top:18px;font-size:clamp(17px,1.7vw,21px);opacity:.92;max-width:30em}
 .hero .row{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
@@ -78,20 +79,29 @@ img{display:block;max-width:100%}
 /* 3. ванная собирается */
 .bath{background:var(--ind2);color:#fff;padding-bottom:0}
 .bath .stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
-.bath .frame{position:relative;margin:24px auto 0;width:min(1000px,100%);aspect-ratio:1672/941;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:6px solid #fff}
-.bath .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
-.bath .frame img.on{opacity:1}
+.bath .frame{position:relative;margin:22px auto 0;width:min(1000px,100%,calc((100svh - 230px) * 1672 / 941));aspect-ratio:1672/941;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:6px solid #fff}
+.bath .frame img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.bath .frame img.bg.on{opacity:1}
+.bath .pg{position:absolute;left:50%;bottom:3%;height:46%;translate:-50% 0;z-index:1;filter:drop-shadow(0 10px 12px rgba(60,40,120,.35));transition:opacity .25s;transform-origin:50% 100%}
+.bath .pg.hop{animation:phop .6s cubic-bezier(.3,0,.4,1)}
+@keyframes phop{0%{transform:scale(1)}25%{transform:scale(1.06,.92)}55%{transform:translateY(-12%) scale(.96,1.05)}100%{transform:none}}
 .bath .day{position:absolute;left:14px;top:14px;z-index:2;background:var(--yel);color:var(--ind);border-radius:14px;padding:6px 14px;font:900 26px "Fira Sans Condensed";text-transform:uppercase}
 .bath .word{position:absolute;right:14px;bottom:14px;z-index:2;background:#fff;color:var(--ind);border-radius:999px;padding:8px 18px;font:700 20px Jost;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .bath .word b{color:var(--pink)}
 .bath .dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
-.bath .dots i{width:34px;height:8px;border-radius:9px;background:rgba(255,255,255,.25);transition:.3s}
+.bath .dots i{width:34px;height:8px;border-radius:9px;background:rgba(255,255,255,.28);transition:.3s}
 .bath .dots i.on{background:var(--yel)}
 .bath .spacer{height:280vh}
 
 /* 4. игры */
 .games{background:#fff;overflow:hidden}
-.reel{margin-top:36px;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:none}
+.reelw{position:relative;margin-top:36px}
+.reel{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:none;cursor:grab;scroll-behavior:smooth}
+.reel.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.reel.drag img{pointer-events:none}
+.arr{position:absolute;top:38%;z-index:2;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--ind);color:#fff;font:700 34px/1 Jost;box-shadow:0 8px 20px rgba(42,12,184,.3);transition:opacity .2s,transform .15s}
+.arr:hover{transform:scale(1.08)}.arr:disabled{opacity:0;pointer-events:none}
+.arr.l{left:-8px}.arr.r{right:-8px}
 .reel::-webkit-scrollbar{display:none}
 .card{flex:0 0 min(78vw,440px);scroll-snap-align:center;background:var(--lil);border-radius:24px;padding:12px;box-shadow:0 14px 30px rgba(42,12,184,.12)}
 .card img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%}
@@ -153,7 +163,9 @@ img{display:block;max-width:100%}
   .hero .in{grid-template-columns:1fr;text-align:center;min-height:auto}
   .hero .row,.facts{justify-content:center}
   .hero .lead{margin-left:auto;margin-right:auto}
-  .art{height:46svh;order:-1;margin-top:6px}
+  .art{height:34svh;order:-1;margin-top:0}
+  .hero h1 br{display:none}
+  .arr{display:none}
   .logos{top:12px;padding:6px 10px}.logos img{height:26px}
   .steps,.gifts .gg{grid-template-columns:1fr}
   .nums{grid-template-columns:1fr 1fr}
@@ -175,8 +187,8 @@ img{display:block;max-width:100%}
   <div class="in">
     <div>
       <span class="tag">🦷 Челлендж для детей 4–12 лет</span>
-      <h1 class="h">Через 7 дней ребёнок сам покажет вам ванную — <span class="y">и назовёт всё</span> <span class="plq">по-английски</span></h1>
-      <p class="lead">Чистим зубки с SPLAT Kids, играем 10 минут с пингвинёнком WowSpeak — и каждый день в ванной появляется новая вещь и новое английское слово.</p>
+      <h1 class="h">7 дней — <br>и ребёнок назовёт <br><span class="y">всё в ванной</span> <br><span class="plq">по-английски</span></h1>
+      <p class="lead">Чистим зубки с SPLAT Kids, 10 минут играем с пингвинёнком — и каждый день в его ванной появляется новая вещь и новое английское слово.</p>
       <div class="row"><a class="cta" href="./">🎮 Начать челлендж</a><span class="hand free">бесплатно!</span></div>
       <div class="facts"><span>⏱ 10 минут в день</span><span>📱 прямо в телефоне</span><span>🎁 подарки каждый день</span></div>
     </div>
@@ -185,7 +197,7 @@ img{display:block;max-width:100%}
       <img class="tube" src="media/lesson/tube.webp" alt="">
       <div class="ice"></div>
       <img class="pen" src="media/lesson/ph_brush.webp" alt="Пингвинёнок чистит зубки">
-      <i class="bub" style="left:20%;bottom:20%;width:26px;height:26px"></i><i class="bub" style="left:70%;bottom:30%;width:18px;height:18px;animation-delay:1.6s"></i><i class="bub" style="left:40%;bottom:10%;width:34px;height:34px;animation-delay:3s"></i>
+      <i class="bub" style="left:6%;bottom:20%;width:26px;height:26px"></i><i class="bub" style="left:90%;bottom:30%;width:18px;height:18px;animation-delay:1.6s"></i><i class="bub" style="left:12%;bottom:8%;width:34px;height:34px;animation-delay:3s"></i>
     </div>
   </div>
   <div class="scroll">⌄</div>
@@ -215,7 +227,7 @@ img{display:block;max-width:100%}
 <section class="sec games"><div class="in">
   <p class="kick rv">Игры</p>
   <h2 class="h rv">Не урок, а <span class="plq">игра</span></h2>
-  <div class="reel" id="reel"></div>
+  <div class="reelw"><button class="arr l" id="al" aria-label="Назад">‹</button><div class="reel" id="reel"></div><button class="arr r" id="ar" aria-label="Дальше">›</button></div>
   <p class="hand hint">листай →</p>
 </div></section>
 
@@ -294,10 +306,13 @@ document.getElementById('mq').innerHTML = (WORDS.map(w => `<span>${w} ✦</span>
 // ванная по дням: картинка меняется при прокрутке
 const VAN = ['d1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7'], NEW = ['toothbrush · cup · toothpaste · towel', 'floss', 'mouthwash', 'shampoo', 'tissues', 'hairbrush', 'shower gel'];
 const fr = document.getElementById('frame'), dots = document.getElementById('dots');
-const ims = VAN.map((v, i) => { const im = document.createElement('img'); im.src = `media/games/vanna/${v}.webp`; im.alt = ''; fr.appendChild(im); dots.appendChild(document.createElement('i')); return im; });
+const POSE = ['p_wave', 'p_point', 'p_happy', 'ph_brush', 'p_surprised', 'p_point', 'ph_jump'];
+const pg = document.createElement('img'); pg.className = 'pg'; pg.alt = 'Пингвинёнок'; fr.appendChild(pg); POSE.forEach(n => { new Image().src = `media/lesson/${n}.webp`; });
+const ims = VAN.map((v, i) => { const im = document.createElement('img'); im.className = 'bg'; im.src = `media/games/vanna/${v}.webp`; im.alt = ''; fr.appendChild(im); dots.appendChild(document.createElement('i')); return im; });
 let cur = -1;
 function setDay(i) { if (i === cur) return; cur = i;
   ims.forEach((im, k) => im.classList.toggle('on', k === i)); [...dots.children].forEach((d, k) => d.classList.toggle('on', k <= i));
+  pg.src = `media/lesson/${POSE[i]}.webp`; pg.classList.remove('hop'); void pg.offsetWidth; pg.classList.add('hop');
   document.getElementById('dayN').textContent = 'День ' + (i + 1);
   document.getElementById('dayW').innerHTML = (i ? '+ ' : '') + `<b>${NEW[i]}</b>`; }
 setDay(0);
@@ -308,7 +323,17 @@ addEventListener('scroll', () => { const r = bath.getBoundingClientRect(), span 
 // карусель игр
 const G = [['catch', 'Лови!', 'Пингвинёнок ловит то, что прозвучало'], ['sled', 'Санки', 'Собирай нужное, перепрыгивай лишнее'], ['moles', 'Снежки', 'Попади снежком в названную вещь'],
   ['diff', 'Найди отличия', '5 отличий на зимнем привале'], ['chain', 'Повтори цепочку', 'Запомни слова и повтори по порядку'], ['hidden', 'Найди спрятанное', 'Вещи спрятались на картинке'], ['puzzle', 'Пазл', 'Собери картинку из кусочков']];
-document.getElementById('reel').innerHTML = G.map(([k, t, s]) => `<div class="card"><img src="media/landing/${k}.webp" alt="${t}" loading="lazy"><b>${t}</b><span>${s}</span></div>`).join('');
+document.getElementById('reel').innerHTML = G.map(([k, t, s]) => `<div class="card"><img src="media/landing/${k}.webp" alt="${t}" draggable="false"><b>${t}</b><span>${s}</span></div>`).join('');
+const reel = document.getElementById('reel'), al = document.getElementById('al'), ar = document.getElementById('ar');
+const step = () => reel.querySelector('.card').offsetWidth + 22;
+al.onclick = () => reel.scrollBy({ left: -step() }); ar.onclick = () => reel.scrollBy({ left: step() });
+const arrs = () => { al.disabled = reel.scrollLeft < 10; ar.disabled = reel.scrollLeft > reel.scrollWidth - reel.clientWidth - 10; };
+reel.addEventListener('scroll', arrs, { passive: true }); addEventListener('resize', arrs); setTimeout(arrs, 300);
+// мышью — перетаскиванием, как пальцем на телефоне
+let dx = null, sl = 0;
+reel.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dx = e.clientX; sl = reel.scrollLeft; });
+addEventListener('pointermove', e => { if (dx === null) return; if (Math.abs(e.clientX - dx) > 4) reel.classList.add('drag'); reel.scrollLeft = sl - (e.clientX - dx); });
+addEventListener('pointerup', () => { if (dx === null) return; dx = null; reel.classList.remove('drag'); });
 // пингвинёнок наряжается сам по кругу
 const IT = ['🧥 курточка', '🧣 шарф', '🧤 варежки', '⛸ коньки', '🎧 наушники', '🕶 очки', '☕ какао'];
 const ds = document.getElementById('dstage'), items = document.getElementById('items');
