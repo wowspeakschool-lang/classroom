@@ -15,6 +15,7 @@
 html{scroll-behavior:smooth}
 body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
 img{display:block;max-width:100%}
+.art img,.dress .stage img,.final img{max-width:none;width:auto}
 .h{font-family:"Fira Sans Condensed";font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:.005em}
 .plq{background:var(--pink);color:#fff;border-radius:.16em;padding:0 .16em;display:inline-block;transform:rotate(-2deg)}
 .hand{font-family:Caveat;font-weight:700}
@@ -102,7 +103,7 @@ img{display:block;max-width:100%}
 .dress{background:linear-gradient(180deg,#fff,var(--lil))}
 .dress .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;margin-top:20px}
 .dress .stage{position:relative;height:min(70vh,520px);display:flex;justify-content:center;align-items:flex-end}
-.dress .stage img{position:absolute;bottom:6%;height:90%;opacity:0;transition:opacity .45s,transform .45s;transform:scale(.96)}
+.dress .stage img{position:absolute;left:50%;translate:-50% 0;bottom:6%;height:90%;opacity:0;transition:opacity .45s,transform .45s;transform:scale(.96)}
 .dress .stage img.on{opacity:1;transform:none}
 .dress .stage .ice{position:absolute;bottom:0;width:70%;height:13%;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#cde9ff 55%,rgba(150,210,255,0) 72%)}
 .items{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
