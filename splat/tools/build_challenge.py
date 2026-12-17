@@ -308,6 +308,8 @@ body.paged{background:#F7F7F5}
 .cdown.cda{background:rgba(28,7,133,.25)}
 .cdown.cda b{color:#fff;text-shadow:0 calc(var(--u)*.5) 0 var(--ind),0 calc(var(--u)*1) calc(var(--u)*3) rgba(28,7,133,.5)}
 .cdown.cda.veil{background:#e8eeff}
+.cdown.cda{background:rgba(235,244,255,.3)}
+.cdown.cda b.go{color:var(--ind);text-shadow:none;background:#fff;border-radius:999px;height:calc(var(--u)*20);display:flex;align-items:center;justify-content:center;padding:0 calc(var(--u)*5);font-size:calc(var(--u)*10);box-shadow:0 0 0 calc(var(--u)*1) rgba(255,255,255,.5),0 calc(var(--u)*1.5) calc(var(--u)*4) rgba(28,7,133,.25)}
 .cdown.cdb{background:rgba(235,244,255,.35);backdrop-filter:blur(calc(var(--u)*.6));-webkit-backdrop-filter:blur(calc(var(--u)*.6))}
 .cdown.cdb b{color:var(--ind);background:#fff;border-radius:999px;min-width:calc(var(--u)*20);height:calc(var(--u)*20);display:flex;align-items:center;justify-content:center;padding:0 calc(var(--u)*4);font-size:calc(var(--u)*10);box-shadow:0 0 0 calc(var(--u)*1) rgba(255,255,255,.5),0 calc(var(--u)*1.5) calc(var(--u)*4) rgba(28,7,133,.25)}
 .cdown.cdb.veil{background:#fff}
