@@ -115,7 +115,41 @@ const ALL = /[?&]all\b/.test(location.search);
 // на сайте ребёнку не видны переключатели возраста, «Пропустить» и кнопки проверки; ?dev — включить их (15.12.2026)
 let PAGE_BACK = null;
 const SITE = typeof siteHome === 'function', DEV = !SITE || /[?&]dev\b/.test(location.search) || !!BIMG;
+/* ---------- жизни и календарь (Анна, 14.12 и 17.12.2026, №276 «да»):
+   один день челленджа = один календарный день; пропустил день — тает одна жизнь (два подряд — две);
+   жизни кончились и снова пропуск — начинаем с 1-го дня: ванная пустеет, вещи пингвинёнка и слова остаются.
+   Даты — по часам телефона; для проверки у коллег кнопка «🌙 +1 день» сдвигает «сегодня». ---------- */
+const DAYMS = 864e5;
+const dayNo = () => Math.floor((Date.now() + (ST.off || 0) * DAYMS - new Date().getTimezoneOffset() * 6e4) / DAYMS);
+const DD = () => (ST.dd = ST.dd || {})[ST.age] || (ST.dd[ST.age] = {});
+const LIVES = () => { ST.lives = ST.lives || {}; if (ST.lives[ST.age] == null) ST.lives[ST.age] = 3; return ST.lives[ST.age]; };
+const lastDone = () => { const n = daysDone(); return n ? DD()[n] : null; };
+// следующий день открывается только завтра — кроме «все дни открыты» у коллег
+const today_ok = d => d === 1 || ALL || ST.all || !DD()[d - 1] || dayNo() > DD()[d - 1];
 const unlocked = d => d === 1 || ALL || ST.all || !!DONE()[d - 1];
+function checkLives() {
+  if (ALL || ST.all) return null;
+  const n = daysDone(), last = lastDone(); if (!n || n >= 7 || last == null) return null;
+  const missed = Math.max(0, dayNo() - last - 1); ST.lost = ST.lost || {};
+  const fresh = missed - (ST.lost[ST.age] || 0); if (fresh <= 0) return null;
+  ST.lost[ST.age] = missed; const L0 = LIVES(); ST.lives[ST.age] = L0 - fresh;
+  if (ST.lives[ST.age] < 0) { ST.done[ST.age] = {}; ST.dd[ST.age] = {}; ST.lives[ST.age] = 3; ST.lost[ST.age] = 0; save(); return 'restart'; }
+  save(); return fresh;
+}
+function livesPanel(r) {
+  const dim = el('div', 'dim'), p = el('div', 'panel', null, dim);
+  if (r === 'restart') { el('h2', '', 'Начинаем заново ❄️', p);
+    el('p', '', 'Жизни закончились, и ванная пингвинёнка опустела. Но все слова, которые ты выучил, остались с тобой, и вещи пингвинёнка тоже! Попробуем ещё раз?', p); }
+  else { el('h2', '', r > 1 ? `Ой! Ты пропустил ${r} дня 💔` : 'Ой! Ты пропустил день 💔', p);
+    const L = LIVES(); el('p', '', (r > 1 ? 'Растаяли две жизни' : 'Одна жизнь растаяла') + ` — ${L ? 'осталось ' + ['', 'одна', 'две', 'три'][L] : 'больше жизней нет, не пропускай!'}. Продолжаем с того же места: почисти зубки и поиграй!`, p); }
+  el('button', 'btn pb', r === 'restart' ? 'Начать с 1-го дня ▶' : 'Продолжить ▶', el('div', 'row', null, p)).onclick = () => dim.remove();
+}
+function tomorrowPanel() {
+  const dim = el('div', 'dim'), p = el('div', 'panel', null, dim); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  el('h2', '', 'На сегодня всё! 🌙', p);
+  el('p', '', 'Следующая льдинка откроется завтра. Почисти зубки перед сном — и до встречи!', p);
+  el('button', 'btn pb', 'Хорошо ▶', el('div', 'row', null, p)).onclick = () => dim.remove();
+}
 const gamesOf = d => A().games[d - 1].filter(g => !(g === 'letters' && MODE() === 'ear'));
 function home() {
   clear(); setBg('map_sea'); askEl = null;
@@ -131,14 +165,17 @@ function home() {
   if (ST.age === '7-9') { const rs = el('div', 'agesw', null, dsw); rs.title = 'Режим выбирает родитель';
     [[true, '📖 читаю'], [false, '👂 не читаю']].forEach(([v, txt]) => { el('button', ST.read === v ? 'on' : '', txt, rs).onclick = () => { ST.read = v; save(); home(); }; }); }
   }
-  el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
+  const lr = checkLives(), L = LIVES();
+  el('div', 'pill', '❤️'.repeat(L) + '🤍'.repeat(3 - L) + ` <small>${['нет жизней', '1 жизнь', '2 жизни', '3 жизни'][L]}</small>`, t);
   // короткие подписи — чтобы верхняя строка помещалась на любом экране (17.12.2026)
   el('button', 'tb', '🛁 Ванная', t).onclick = bathroom;
   el('button', 'tb', '🧣 Комната', t).onclick = room;
   // для проверки прототипа: открыть все дни и начать заново
   if (DEV) { const dev = el('div', 'dev');
   el('button', 'tb', ST.all ? '🔓 все дни открыты' : '🔒 дни по порядку', dev).onclick = () => { ST.all = !ST.all; save(); home(); };
-  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; save(); home(); }; }
+  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; DD(); ST.dd[ST.age] = {}; LIVES(); ST.lives[ST.age] = 3; (ST.lost = ST.lost || {})[ST.age] = 0; save(); home(); };
+  // проверка жизней: «прошли сутки» — завтра откроется следующий день, а без игры два раза подряд тает жизнь
+  el('button', 'tb', '🌙 +1 день', dev).onclick = () => { ST.off = (ST.off || 0) + 1; save(); home(); }; }
   // на главной одна кнопка «Играть», остальное — здесь, внутри челленджа (Анна, 17.12.2026)
   if (SITE) { const sb = el('div', 'sidebtns');
     const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
@@ -155,6 +192,7 @@ function home() {
     f.innerHTML = `<img src="${U(n % 2 ? 'floe1' : 'floe2')}" alt=""><span class="n" style="font-size:calc(var(--u)*${(w / 6.5).toFixed(2)})">${done ? '⭐' : open ? n : '🔒'}</span>`;
     if (open && !done && !marked) { marked = true; f.classList.add('today'); }
     f.onclick = () => {
+      if (open && !done && !today_ok(n)) return tomorrowPanel();
       if (open) return dayPanel(n);
       re(f, 'shake'); sfx.no();
       const m = el('div', 'lockmsg', `Сначала пройди день ${n - 1} ❄️`); m.style.left = x + '%'; m.style.top = y - 4 + '%'; later(() => m.remove(), 1800);
@@ -163,6 +201,7 @@ function home() {
   const [px, py, pw] = FLOES[cur || 1];
   sp(cur === 7 ? 'ph_jump' : 'ph_stand', px + pw * .2, py - pw * 1.0, pw * 1.8, 'bob').style.zIndex = 6;
   if (SITE && !ST.onb) later(onboard, 500);
+  else if (lr) later(() => livesPanel(lr), 400);
 }
 
 /* подсказки при первом входе на карту (Анна, 17.12.2026, №258 «ок»): 5 шагов, кружок на нужном месте
@@ -309,7 +348,7 @@ function countdown(start) {
 }
 
 function dayDone(d) {
-  clear(); DONE()[d] = true; save();
+  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save();
   setBg(vanImg(d - 1));            // вчерашняя ванная…
   const pen = sp('ph_jump', 50, 70, 26, 'bob');
   const NWd = A().days[d - 1];
