@@ -63,6 +63,24 @@ h1 em{font-style:normal;color:var(--yel)}
 .sign{right:13%;top:69%;width:24%;z-index:4;background:var(--yel);color:var(--ind);border-radius:10px;padding:6px 8px;text-align:center;font:900 clamp(16px,2.2vw,26px) "Fira Sans Condensed";text-transform:uppercase;box-shadow:0 6px 0 #d6b800;transform:scale(0) rotate(-6deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
 .sign.on{transform:rotate(-4deg)}
 .stream{position:fixed;z-index:30;pointer-events:none;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ff9dd0 40%,#f0549f)}
+/* Мольберт, шаги на холсте (Анна, 17.12.2026: «непонятно, что нажать на тюбик, чтобы распечатать»):
+   на холсте сразу видно, что делать — шаг 1 кнопкой «Скачать раскраски», шаг 2 — «Показать мой рисунок». Тюбик — для красоты, паста летит сама. */
+.cv{position:absolute;inset:6%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.4vw,14px);text-align:center;color:var(--ind);z-index:3}
+.cv .st{font:800 clamp(11px,1.3vw,14px) Jost;letter-spacing:.12em;text-transform:uppercase;color:#9a93c6}
+.cv .ttl{font:900 clamp(18px,2.6vw,32px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.cv .big{border:0;cursor:pointer;border-radius:16px;padding:clamp(10px,1.4vw,16px) clamp(12px,1.8vw,20px);font:800 clamp(14px,1.7vw,20px)/1.1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.02em;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .12s}
+.cv .big span{font-size:clamp(28px,4vw,48px);line-height:1}
+.cv .big.y{background:var(--yel);color:var(--ind);box-shadow:0 6px 0 #d6b800;animation:pls 1.6s ease-in-out infinite}
+.cv .big.p{background:var(--pink);color:#fff;box-shadow:0 6px 0 #d2479f;animation:pls 1.6s ease-in-out infinite}
+.cv .big:active{transform:translateY(5px);box-shadow:none}
+@keyframes pls{50%{transform:scale(1.05)}}
+.cv small{font:600 clamp(11px,1.2vw,14px) Jost;color:#6a62a8}
+.cv.pop{animation:cvp .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes cvp{from{transform:scale(.7);opacity:0}}
+.full .cv{display:none}
+@media (max-width:600px){.cv .st,.cv small,.cv .steps2,.cv #back{display:none}.cv .big{padding:8px 10px;font-size:13px}.cv .big span{font-size:24px}}
+.steps2{display:flex;gap:8px;justify-content:center;margin-top:6px}
+.steps2 i{width:10px;height:10px;border-radius:50%;background:#d9d3f3}.steps2 i.on{background:var(--pink)}
 /* галерея снизу */
 .gal{position:relative;z-index:2;margin:26px auto 40px;width:min(980px,96vw)}
 .gal h2{font:900 30px "Fira Sans Condensed";text-transform:uppercase}
@@ -163,7 +181,31 @@ function squirt() {
   setTimeout(() => { hint.textContent = 'теперь нажми на рамку и выбери фото рисунка 📸'; }, 1500);
 }
 tubeEl.onclick = squirt;
-frame.onclick = () => { if (!written) { squirt(); return; } document.getElementById('file').click(); };
+frame.onclick = () => { if (v === 3) return; if (!written) { squirt(); return; } document.getElementById('file').click(); };
+if (v === 3) {
+  frame.style.cursor = 'default'; frame.querySelector('svg').style.display = 'none'; frame.querySelector('.dash').style.display = 'none';
+  document.querySelector('.poke').style.display = 'none'; const rg = document.getElementById('ring'); if (rg) rg.remove();
+  const cv = document.createElement('div'); cv.className = 'cv'; frame.appendChild(cv);
+  const AGE = (() => { try { return JSON.parse(localStorage.getItem('splat_ch2_proto') || '{}').age || '7-9'; } catch (e) { return '7-9'; } })();
+  const step = n => { cv.classList.remove('pop'); void cv.offsetWidth; cv.classList.add('pop');
+    cv.innerHTML = n === 1
+      ? `<p class="st">Шаг 1 из 2</p><button class="big y" id="s1"><span>🖨</span>Скачать раскраски</button><small>распечатай и раскрась</small><div class="steps2"><i class="on"></i><i></i></div>`
+      : `<p class="st">Шаг 2 из 2</p><button class="big p" id="s2"><span>📸</span>Показать мой рисунок</button><small>сфотографируй раскраску</small><div class="steps2"><i></i><i class="on"></i></div><a href="#" id="back" style="font:600 12px Jost;color:#9a93c6">скачать ещё раз</a>`;
+    hint.textContent = n === 1 ? 'раскрась слова, которые выучил, — и покажи пингвинёнку!' : 'раскрасил? сфотографируй и покажи пингвинёнку 📸';
+    if (n === 1) document.getElementById('s1').onclick = e => { e.stopPropagation(); paste(() => { download(); step(2); }); };
+    else { document.getElementById('s2').onclick = e => { e.stopPropagation(); document.getElementById('file').click(); };
+      document.getElementById('back').onclick = e => { e.preventDefault(); e.stopPropagation(); download(); }; } };
+  const download = () => { const a = document.createElement('a'); a.href = `print/v2/raskraski_${AGE}.pdf`; a.download = `Раскраски ${AGE}.pdf`; document.body.appendChild(a); a.click(); a.remove(); };
+  // паста из тюбика летит лентой на холст — просто красота, нажимать на тюбик не нужно
+  const paste = done => { const a = tubeEl.getBoundingClientRect(), b = frame.getBoundingClientRect(); tubeEl.classList.add('go');
+    const x0 = a.left + a.width * .5, y0 = a.top + a.height * .88, x1 = b.left + b.width * .5, y1 = b.top + b.height * .5;
+    for (let i = 0; i < 30; i++) { const d = document.createElement('i'); d.className = 'stream'; document.body.appendChild(d);
+      d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.5)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 120 + 'px', transform: 'scale(1.3)', offset: .5 }, { left: x1 + (Math.random() - .5) * 60 + 'px', top: y1 + (Math.random() - .5) * 40 + 'px', transform: 'scale(.4)', opacity: 0 }],
+        { duration: 650, delay: i * 18, easing: 'ease-in-out', fill: 'forwards' }).onfinish = () => d.remove(); }
+    setTimeout(() => { tubeEl.classList.remove('go'); done(); }, 900); };
+  tubeEl.onclick = () => { const b1 = document.getElementById('s1'); if (b1) b1.click(); };
+  step(1);
+}
 document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return; e.target.value = ''; put(URL.createObjectURL(f)); };
 function put(src) {
   const ph = document.getElementById('ph'); ph.src = src; frame.classList.add('full'); peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay');
