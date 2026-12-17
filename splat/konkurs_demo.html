@@ -89,8 +89,13 @@ h1 em{font-style:normal;color:var(--yel)}
 .gal h2{font:900 clamp(30px,3.6vw,48px)/1 "Fira Sans Condensed";text-transform:uppercase}
 .gal h2 em{font-style:normal;background:var(--pink);border-radius:.14em;padding:0 .15em;display:inline-block;rotate:-2deg}
 .gal .tag{font:600 13px Jost;background:rgba(255,255,255,.15);border-radius:999px;padding:5px 12px}
-.strip{margin-top:26px;display:flex;gap:26px;width:max-content;animation:mq 46s linear infinite;padding:16px 0}
-.gal:hover .strip{animation-play-state:paused}
+.gview{position:relative;margin-top:26px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.gview.drag{cursor:grabbing}
+.strip{display:flex;gap:26px;width:max-content;padding:16px 0;will-change:transform;transform:translate3d(0,0,0)}
+.pc img{pointer-events:none;-webkit-user-drag:none}
+.garr{position:absolute;top:50%;translate:0 -50%;z-index:3;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;background:#fff;color:var(--ind);font:700 32px/1 Jost;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.garr.l{left:14px}.garr.r{right:14px}
+@media (max-width:820px){.garr{width:44px;height:44px;font-size:26px}}
 @keyframes mq{to{transform:translateX(-50%)}}
 .pc{background:#fff;padding:10px 10px 12px;border-radius:6px;box-shadow:0 14px 26px rgba(0,0,0,.35);width:200px;color:var(--ind);text-align:center}
 .pc:nth-child(odd){rotate:-3deg}.pc:nth-child(even){rotate:2.5deg}
@@ -159,7 +164,7 @@ h1 em{font-style:normal;color:var(--yel)}
 </div>
 <section class="gal">
   <div class="hd"><h2>Рисунки <em>участников</em></h2><span class="tag">пример — здесь будут рисунки детей</span></div>
-  <div class="strip" id="strip"></div>
+  <div class="gview" id="gview"><button class="garr l" id="gl">‹</button><div class="strip" id="strip"></div><button class="garr r" id="gr">›</button></div>
 </section>
 <div class="room" id="room">
   <div class="sc" id="sc"><div class="fr"><img id="drw" alt="Твой рисунок"></div>
@@ -218,7 +223,24 @@ const tt = () => { let s = Math.max(0, (END - Date.now()) / 1000 | 0); const d =
 tt(); setInterval(tt, 20000);
 // галерея: примеры рисунков, лента едет по кругу
 const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет', 'Даня, 9 лет', 'Вера, 12 лет'];
-document.getElementById('strip').innerHTML = [0, 1].map(() => NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt=""><span>${t}</span></div>`).join('')).join('');
+document.getElementById('strip').innerHTML = [0, 1].map(() => NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt="" draggable="false"><span>${t}</span></div>`).join('')).join('');
+// Лента едет сама (сдвиг через transform — без рывков), её можно тянуть мышью и пальцем и листать стрелками (Анна, 17.12.2026).
+(() => { const v = document.getElementById('gview'), st = document.getElementById('strip');
+  let pos = 0, hold = 0, anim = null, last = performance.now(), dx = null, p0 = 0, moved = false;
+  const half = () => st.scrollWidth / 2, card = () => st.firstElementChild.offsetWidth + 26;
+  const wrap = () => { const h = half(); if (h) { pos %= h; if (pos < 0) pos += h; } };
+  const jump = d => { anim = { from: pos, to: pos + d, t0: performance.now() }; hold = performance.now() + 3000; };
+  document.getElementById('gl').onclick = e => { e.stopPropagation(); jump(-card()); };
+  document.getElementById('gr').onclick = e => { e.stopPropagation(); jump(card()); };
+  v.addEventListener('pointerdown', e => { if (e.target.closest('.garr')) return; dx = e.clientX; p0 = pos; anim = null; moved = false; v.setPointerCapture(e.pointerId); });
+  v.addEventListener('pointermove', e => { if (dx === null) return; const d = e.clientX - dx; if (Math.abs(d) > 4) { moved = true; v.classList.add('drag'); } pos = p0 - d; wrap(); });
+  const up = () => { if (dx === null) return; dx = null; v.classList.remove('drag'); hold = performance.now() + 3000; };
+  v.addEventListener('pointerup', up); v.addEventListener('pointercancel', up);
+  v.addEventListener('mouseenter', () => { hold = Infinity; }); v.addEventListener('mouseleave', () => { hold = performance.now() + 500; });
+  (function tick(t) { const dt = Math.min(50, t - last); last = t;
+    if (dx === null) { if (anim) { const k = Math.min(1, (t - anim.t0) / 500), e = 1 - Math.pow(1 - k, 3); pos = anim.from + (anim.to - anim.from) * e; if (k >= 1) anim = null; }
+      else if (t > hold) pos += dt * .04; }
+    wrap(); st.style.transform = `translate3d(${-pos}px,0,0)`; requestAnimationFrame(tick); })(last); })();
 // конфетти
 function confetti(ms) { const c = document.getElementById('conf'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
   const C = ['#F772C8', '#FBE12F', '#6aa9ff', '#fff', '#8be3a0']; const P = Array.from({ length: 160 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, w: 6 + Math.random() * 8, h: 8 + Math.random() * 10, vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3, r: Math.random() * 6, vr: -.2 + Math.random() * .4, c: C[Math.random() * C.length | 0] }));
