@@ -1,0 +1,14 @@
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_cellar.webp' where image_url='https://app.wowteach.ru/trainer/media/hw/sm1/u6/room_cellar.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_caf.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/3/26-1780925379042.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_school.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/3/32-1780925396576.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_car.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/7/80-1780929149779.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_swimming.webp' where image_url='https://app.wowteach.ru/trainer/media/hw/sm2/u8/s_swimming.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_bank.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/31/332-1785782084280.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_Chile.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/35/374-1785782595905.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_fog_gy.webp' where image_url='https://api.wowteach.ru/storage/v1/object/public/word-images/36/383-1785782801389.webp';
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_glue.webp' where id=4275;
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_blog.webp' where id=4333;
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_mints_sweets.webp' where id=4339;
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_sit.webp' where id=4350;
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_walls.webp' where id=4414;
+update words set image_url='https://app.wowteach.ru/trainer/media/fixes/s1_3d.webp' where id=4421;
