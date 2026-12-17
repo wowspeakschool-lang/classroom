@@ -35,28 +35,21 @@ body{font-family:Jost,system-ui,sans-serif;color:#fff;background:#1c0f6e;overflo
 h1{margin-top:10px;font:900 clamp(34px,4.6vw,62px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.005em}
 h1 em{font-style:normal;color:var(--yel)}
 .lead{margin-top:16px;font-size:clamp(16px,1.5vw,19px);opacity:.9;max-width:34em}
-.tubes{margin:30px auto 0;width:min(680px,100%);display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.tb{position:relative;border:0;background:none;cursor:pointer;color:var(--ind);font:inherit;outline:none;display:flex;flex-direction:column;align-items:center;padding:0 12% 0 0;-webkit-tap-highlight-color:transparent}
-.tb .lbl{position:relative;z-index:3;background:#fff;border-radius:20px;padding:14px 18px 15px;box-shadow:0 12px 30px rgba(0,0,0,.25);text-align:left;width:100%;rotate:-2deg;transition:transform .15s}
-.tb.blue .lbl{rotate:2deg}
-.tb .lbl::before{content:"";position:absolute;left:50%;top:-10px;width:64px;height:20px;translate:-50% 0;rotate:3deg;background:rgba(236,215,160,.9)}
-.tb .lbl b{display:block;font:900 clamp(22px,2.3vw,30px)/1 "Fira Sans Condensed";text-transform:uppercase}
-.tb .lbl small{display:inline-block;margin-top:8px;font:600 13px Jost;color:#fff;border-radius:999px;padding:3px 11px}
-.tb.pink .lbl small{background:var(--pink)}.tb.blue .lbl small{background:#3b6cf0}
-.tb:hover .lbl{transform:translateY(-3px)}
-.tb .tube{position:relative;width:100%;aspect-ratio:440/220;margin-top:-6px;rotate:-5deg}
-.tb.blue .tube{rotate:5deg}
-.tb .tube .bd{position:absolute;inset:0;width:100%;height:100%;z-index:2;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35));transform-origin:0 50%}
-.tb .tube .cp{position:absolute;left:99%;top:0;height:100%;z-index:2;filter:drop-shadow(0 8px 10px rgba(0,0,0,.3))}
-.tb.go .bd{animation:sq .5s ease-in-out}
-@keyframes sq{40%{transform:scale(.9,.84)}}
-.tb .cp.pop{animation:cap .8s cubic-bezier(.2,.7,.3,1) forwards}
-@keyframes cap{to{transform:translate(160%,-180%) rotate(400deg);opacity:0}}
-.tb .ps{position:absolute;left:100%;top:38%;height:24%;width:0;z-index:1;border-radius:0 999px 999px 0;box-shadow:inset 0 4px 0 rgba(255,255,255,.5)}
-.tb.pink .ps{background:linear-gradient(180deg,#ffc3e3,#ff6fb5)}
-.tb.blue .ps{background:linear-gradient(180deg,#bfe6ff,#4aa6ff)}
-.tb .ps.go{animation:ooze .7s ease-out forwards}
-@keyframes ooze{to{width:26%}}
+/* Кнопки без тюбиков (Анна, 17.12.2026: вариант 4) — две яркие фирменные кнопки, шаг 1 и шаг 2; тюбик стоит рядом с пингвинёнком */
+.tubes{margin:32px auto 0;width:min(560px,100%);display:flex;flex-direction:column;gap:18px}
+.bb{position:relative;display:flex;align-items:center;gap:16px;width:100%;border:0;cursor:pointer;text-align:left;border-radius:999px;padding:14px 30px 14px 14px;font:inherit;transition:transform .12s,box-shadow .12s}
+.bb .n{flex:none;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 28px "Fira Sans Condensed";background:#fff}
+.bb b{display:block;font:900 clamp(22px,2.4vw,30px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.02em}
+.bb small{display:block;margin-top:4px;font:600 14px Jost;opacity:.85}
+.bb .ic{margin-left:auto;font-size:30px}
+.bb.y{background:var(--yel);color:var(--ind);box-shadow:0 7px 0 #d6b800,0 16px 30px rgba(251,225,47,.35);animation:pulse 1.8s ease-in-out infinite}
+.bb.y .n{color:var(--ind)}
+.bb.p{background:var(--pink);color:#fff;box-shadow:0 7px 0 #d2479f,0 16px 30px rgba(247,114,200,.35)}
+.bb.p .n{color:var(--pink)}
+.bb:hover{transform:translateY(-2px)}
+.bb:active{transform:translateY(6px);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.me .tubeD{position:absolute;z-index:3;right:6%;bottom:9%;height:34%;rotate:12deg;filter:drop-shadow(0 12px 16px rgba(0,0,0,.35))}
 .poke{position:absolute;font:700 22px Caveat;color:var(--yel);white-space:nowrap;pointer-events:none}
 .poke{z-index:4}.poke.a{right:14%;top:-38px;rotate:-4deg}.poke.b{right:14%;top:-38px;rotate:3deg}
 .pills{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
@@ -125,9 +118,7 @@ h1 em{font-style:normal;color:var(--yel)}
   .side{padding:0;order:-1}
   .lead{margin-left:auto;margin-right:auto}
   .me img.p{height:42vh;margin-top:10px}
-  .tubes{gap:30px 14px;margin-top:40px}
-  .tb .lbl{padding:10px 12px}.tb .lbl small{font-size:11px;padding:2px 8px}
-  .poke{font-size:18px}
+  .bb{padding:10px 20px 10px 10px;gap:12px}.bb .n{width:42px;height:42px;font-size:22px}.bb small{font-size:12px}
   .pc{width:150px}
   .room .fr{border-width:3px}
 }
@@ -142,6 +133,7 @@ h1 em{font-style:normal;color:var(--yel)}
   <div class="me">
     <img class="p" id="peng" src="media/games/garderob/p7.webp" alt="Твой пингвинёнок">
     <div class="ice"></div>
+    <img class="tubeD" src="media/lesson/tube.webp" alt="">
     <span class="tw" style="left:14%;top:30%">✨</span><span class="tw" style="right:12%;top:22%;animation-delay:.5s">⭐</span>
     <span class="tw" style="right:18%;top:62%;animation-delay:.9s">✨</span><span class="tw" style="left:20%;top:72%;animation-delay:.3s">⭐</span>
     <p class="got" id="got"></p>
@@ -151,12 +143,8 @@ h1 em{font-style:normal;color:var(--yel)}
     <h1>Нарисуй слова, <em>которые ты выучил</em> с WowSpeak и SPLAT Kids</h1>
     <p class="lead">Ванная собрана, все вещи на местах. Теперь твой ход: нарисуй их!</p>
     <div class="tubes">
-      <button class="tb pink" id="t1"><span class="poke a">жмякай меня 👇</span>
-        <span class="lbl"><b>Скачать раскраски</b><small id="ageT">распечатай и рисуй</small></span>
-        <span class="tube"><span class="ps"></span><img class="bd" src="media/konkurs/tube_h.webp" alt=""><img class="cp" src="media/konkurs/cap_h.webp" alt=""></span></button>
-      <button class="tb blue" id="t2"><span class="poke b">а потом меня 👇</span>
-        <span class="lbl"><b>Загрузить рисунок</b><small>сфотографируй рисунок</small></span>
-        <span class="tube"><span class="ps"></span><img class="bd" src="media/konkurs/tube_h.webp" alt=""><img class="cp" src="media/konkurs/cap_h.webp" alt=""></span></button>
+      <button class="bb y" id="t1"><span class="n">1</span><span><b>Скачать раскраски</b><small id="ageT">распечатай и рисуй</small></span><span class="ic">🖨</span></button>
+      <button class="bb p" id="t2"><span class="n">2</span><span><b>Загрузить рисунок</b><small>сфотографируй рисунок на телефон</small></span><span class="ic">📸</span></button>
       <input type="file" id="file" accept="image/*" hidden>
     </div>
     <div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span><button class="pill btn" id="ex">Посмотреть пример</button></div>
@@ -196,15 +184,9 @@ function render() {
 // снег
 const sn = document.getElementById('snow');
 for (let i = 0; i < 40; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; const z = 3 + Math.random() * 5; s.style.width = s.style.height = z + 'px'; sn.appendChild(s); }
-function squeeze(t, after) {
-  const cap = t.querySelector('.cp'), ps = t.querySelector('.ps');
-  cap.classList.remove('pop'); ps.classList.remove('go'); t.classList.remove('go'); void t.offsetWidth;
-  t.classList.add('go'); cap.classList.add('pop'); setTimeout(() => ps.classList.add('go'), 150);
-  setTimeout(() => { after(); setTimeout(() => { cap.classList.remove('pop'); ps.classList.remove('go'); t.classList.remove('go'); }, 1400); }, 800);
-}
-document.getElementById('t1').onclick = e => squeeze(e.currentTarget, () => {
-  const a = document.createElement('a'); a.href = `print/v2/raskraski_${age}.pdf`; a.download = `Раскраски ${AGE_T[age]}.pdf`; document.body.appendChild(a); a.click(); a.remove(); });
-document.getElementById('t2').onclick = e => squeeze(e.currentTarget, () => document.getElementById('file').click());
+document.getElementById('t1').onclick = () => {
+  const a = document.createElement('a'); a.href = `print/v2/raskraski_${age}.pdf`; a.download = `Раскраски ${AGE_T[age]}.pdf`; document.body.appendChild(a); a.click(); a.remove(); };
+document.getElementById('t2').onclick = () => document.getElementById('file').click();
 // рисунок загружен — вешаем его в рамку на стене ванной
 const room = document.getElementById('room');
 document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return; e.target.value = '';
