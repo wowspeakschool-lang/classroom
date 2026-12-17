@@ -66,6 +66,8 @@ function speak(t) { say(skey(t)); }
 const KEY = 'splat_ch2_proto';
 let ST = { age: '7-9', read: true, done: {} };
 try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+// сколько сторис уже засчитано (вещей у пингвинёнка) — по возрасту, как и дни; не больше одной за пройденный день
+const STORIES = () => (ST.stories || (ST.stories = {}))[ST.age] || 0;
 function save() { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} }
 const A = () => AGES[ST.age];
 const DONE = () => ST.done[ST.age] || (ST.done[ST.age] = {});
@@ -230,7 +232,7 @@ function dayDone(d) {
     nb.complete ? go() : nb.addEventListener('load', go, { once: true });
   }, swapAt);
   const last = swapAt + 2600;
-  later(() => tracker(d, d, () => giftBox(d, panel)), last);   // после печати — коробка-сюрприз с вещью для пингвинёнка (Анна, 16.12.2026)   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
+  later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
   function panel() {
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
@@ -240,7 +242,7 @@ function dayDone(d) {
     el('div', 'moon', '🌙 Не забудь почистить зубки вечером!', p);
     const row = el('div', 'row', null, p);
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
-    el('button', 'btn pb blue', '🧣 В комнату', row).onclick = room;
+    el('button', 'btn pb blue', '📸 Сторис = сюрприз', row).onclick = () => { dim.remove(); storyAsk(room); };
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
   }
@@ -250,16 +252,36 @@ function dayDone(d) {
    Вещи надеваются цепочкой: картинка дня N = пингвинёнок во всех вещах 1…N (garderob/pN.webp), без склеек. */
 const CLOTHES = [['🦺', 'Курточка'], ['🧣', 'Шарф'], ['🧤', 'Варежки'], ['⛸️', 'Коньки'], ['🎧', 'Наушники'], ['🤓', 'Очки-звёздочки'], ['☕', 'Какао с зефирками']];
 function room() {
-  const n = daysDone(); clear(); setBg('garderob_room_open');
+  const n = STORIES(); clear(); setBg('garderob_room_open');
   el('button', 'tb close', '← На карту').onclick = home;
   const pen = sp('garderob_p' + n, 50, 52, 64, 'bob'); pen.style.zIndex = 5;
   const sh = el('div', 'wardrobe');
   CLOTHES.forEach(([e, t], k) => {
     const c = el('div', 'wcell' + (k < n ? ' got' : ''), k < n ? e : '🔒', sh);
-    c.title = k < n ? t : 'День ' + (k + 1);
-    if (k >= n) el('small', '', 'день ' + (k + 1), c);
+    c.title = k < n ? t : 'Сторис ' + (k + 1);
+    if (k >= n) el('small', '', '📸 ' + (k + 1), c);
   });
-  hint1(n ? 'Пингвинёнок надел всё, что ты для него нашёл!' : 'Пройди день — и в коробке-сюрпризе будет вещь для пингвинёнка');
+  if (n < 7) el('button', 'btn pb storybtn', '📸 Сторис = сюрприз 🎁').onclick = () => storyAsk(room);
+  hint1(n ? 'Пингвинёнок надел всё, что ты для него получил!' : 'Выложи сторис — и в коробке-сюрпризе будет вещь для пингвинёнка');
+}
+/* вещи — за сторис (Анна, 17.12.2026): проверить сторис сайт не может, поэтому верим на слово.
+   Одна вещь за один пройденный день, чтобы за вечер не «выложить» все семь. */
+function storyAsk(back) {
+  const n = STORIES(), dim = el('div', 'dim'); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  const p = el('div', 'panel', null, dim);
+  el('button', 'x', '✕', p).onclick = () => dim.remove();
+  if (n >= 7) { el('h2', '', 'Все вещи собраны! 🎉', p); el('p', '', 'Пингвинёнок одет с головы до лап.', p); return; }
+  if (n >= daysDone()) {
+    el('h2', '', 'Сначала пройди день ❄️', p);
+    el('p', '', 'Одна сторис — одна вещь за каждый пройденный день. Пройди следующий день — и снова выкладывай!', p);
+    el('button', 'btn pb', 'На карту ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); home(); };
+    return;
+  }
+  el('h2', '', '📸 Сторис = сюрприз для пингвинёнка', p);
+  el('p', '', 'Сфотографируйте, как ребёнок чистит зубы, и выложите сторис с отметкой WowSpeak и SPLAT Kids. Готово? Открывайте коробку!', p);
+  const row = el('div', 'row', null, p);
+  el('button', 'btn pb blue', 'Позже', row).onclick = () => dim.remove();
+  el('button', 'btn pb', '✅ Выложили сторис', row).onclick = () => { dim.remove(); giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
 }
 /* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
 function giftBox(d, next) {

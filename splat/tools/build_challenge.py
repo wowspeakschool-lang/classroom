@@ -119,6 +119,7 @@ CSS = r"""
 .wcell{width:calc(var(--u)*6.2);height:calc(var(--u)*6.2);border-radius:calc(var(--u)*1.1);background:#e9eef7;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:calc(var(--u)*3);line-height:1;opacity:.75}
 .wcell small{font-size:calc(var(--u)*1.05);font-family:'Nunito',sans-serif;font-weight:800;color:#5c6a8a;margin-top:calc(var(--u)*.3)}
 .wcell.got{background:#fff3bf;opacity:1;box-shadow:inset 0 0 0 calc(var(--u)*.25) #ffd43b}
+.storybtn{position:absolute;right:2.5%;top:11%;z-index:12}
 .boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
 .gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
 .gbox:hover{transform:translateY(-4px)}.gbox.dimmed{opacity:.3;pointer-events:none}.gbox.open{background:#fff!important;box-shadow:0 0 0 calc(var(--u)*.4) #ffd43b,0 0 calc(var(--u)*3) #ffd43b}
