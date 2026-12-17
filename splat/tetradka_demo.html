@@ -90,6 +90,8 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 /* пингвинёнок машет */
 .peng{position:fixed;left:-2vw;bottom:-3vh;height:min(62vh,52vw);z-index:4;transform-origin:50% 100%;animation:bob 2.4s ease-in-out infinite;pointer-events:none}
 @keyframes bob{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-6px)}}
+.svar{position:fixed;right:16px;bottom:62px;z-index:6;background:#fff;border-radius:999px;padding:6px 8px 6px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);display:flex;align-items:center;gap:6px}
+.svar button{width:32px;height:32px;border-radius:50%;border:0;background:#dfe6ff;color:var(--ind);font:700 15px Jost;cursor:pointer}.svar button.on{background:var(--ind);color:#fff}
 .snd{position:fixed;right:16px;bottom:16px;z-index:6;border:0;background:#fff;border-radius:999px;padding:8px 14px;font:500 14px Jost;color:var(--ind);box-shadow:0 4px 14px rgba(42,12,184,.15);cursor:pointer}
 /* телефон: вертикально, тюбик на всю ширину, пингвинёнок меньше */
 @media (min-width:1000px){.stage{padding-left:16vw}.note,.again{padding-left:16vw}.peng{height:min(72vh,46vw)}}
@@ -132,6 +134,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 
 <img class="peng" src="media/lesson/p_wave.webp" alt="">
 <button class="snd" id="snd">🔊 звук вкл</button>
+<div class="svar" id="svar">звук выдавливания: <button data-v="1" class="on">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button></div>
 <div class="vtag" id="vtag"></div>
 
 <script>
@@ -186,29 +189,45 @@ document.querySelectorAll('#ages button').forEach(b => b.onclick = () => { if (!
 
 // «бесячий» звук выдавливания: шум через фильтр, частота плывёт вверх-вниз (без файла, WebAudio)
 let ac;
-function squish() {
-  if (!sound) return;
+/* четыре варианта звука выдавливания — Анна выбирает на слух (17.12.2026); всё синтезом, без файлов */
+let SV = 1;
+function noise(len) { const buf = ac.createBuffer(1, ac.sampleRate * len, ac.sampleRate), d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; const s = ac.createBufferSource(); s.buffer = buf; return s; }
+function env(t, len, peak) { const g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + .04);
+  g.gain.setValueAtTime(peak, t + len * .75); g.gain.linearRampToValueAtTime(0, t + len); g.connect(ac.destination); return g; }
+function click(t) { const c = ac.createOscillator(), cg = ac.createGain(); c.frequency.value = 1400;
+  cg.gain.setValueAtTime(.4, t); cg.gain.exponentialRampToValueAtTime(.001, t + .06); c.connect(cg); cg.connect(ac.destination); c.start(t); c.stop(t + .07); }
+function squish(v) {
+  if (!sound) return; v = v || SV;
   try {
     ac = ac || new (window.AudioContext || window.webkitAudioContext)();
-    const t = ac.currentTime, len = 0.9;
-    const buf = ac.createBuffer(1, ac.sampleRate * len, ac.sampleRate), d = buf.getChannelData(0);
-    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * 0.6;
-    const src = ac.createBufferSource(); src.buffer = buf;
-    const f = ac.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 6;
-    f.frequency.setValueAtTime(260, t); f.frequency.linearRampToValueAtTime(520, t + .25);
-    f.frequency.linearRampToValueAtTime(300, t + .5); f.frequency.linearRampToValueAtTime(700, t + .85);
-    const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(70, t); o.frequency.linearRampToValueAtTime(110, t + .8);
-    const og = ac.createGain(); og.gain.value = .05;
-    const g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.9, t + .05);
-    g.gain.setValueAtTime(.9, t + .7); g.gain.linearRampToValueAtTime(0, t + len);
-    src.connect(f); f.connect(g); o.connect(og); og.connect(g); g.connect(ac.destination);
-    src.start(t); o.start(t); src.stop(t + len); o.stop(t + len);
-    // щелчок колпачка
-    const c = ac.createOscillator(), cg = ac.createGain(); c.frequency.value = 1400;
-    cg.gain.setValueAtTime(.4, t); cg.gain.exponentialRampToValueAtTime(.001, t + .06);
-    c.connect(cg); cg.connect(ac.destination); c.start(t); c.stop(t + .07);
+    const t = ac.currentTime; click(t);
+    if (v === 1) { // 1 — тянущийся «вжжжух» пасты
+      const len = .9, src = noise(len), f = ac.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 6;
+      f.frequency.setValueAtTime(260, t); f.frequency.linearRampToValueAtTime(520, t + .25); f.frequency.linearRampToValueAtTime(300, t + .5); f.frequency.linearRampToValueAtTime(700, t + .85);
+      const g = env(t, len, .55); src.connect(f); f.connect(g);
+      const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(70, t); o.frequency.linearRampToValueAtTime(110, t + .8);
+      const og = ac.createGain(); og.gain.value = .05; o.connect(og); og.connect(g); src.start(t); o.start(t); src.stop(t + len); o.stop(t + len);
+    } else if (v === 2) { // 2 — сочный «хлюп-хлюп»: шум дрожит, как густой крем
+      const len = .8, src = noise(len), f = ac.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 9;
+      f.frequency.setValueAtTime(180, t); f.frequency.exponentialRampToValueAtTime(900, t + .7);
+      const g = env(t, len, .7), lfo = ac.createOscillator(), lg = ac.createGain(); lfo.frequency.value = 16; lg.gain.value = .45;
+      const am = ac.createGain(); am.gain.value = .55; lfo.connect(lg); lg.connect(am.gain);
+      src.connect(f); f.connect(am); am.connect(g); src.start(t); lfo.start(t); src.stop(t + len); lfo.stop(t + len);
+    } else if (v === 3) { // 3 — смешной «пр-р-р» тюбика (самый бесячий)
+      const len = .75, o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(95, t); o.frequency.linearRampToValueAtTime(70, t + len);
+      const w = ac.createOscillator(), wg = ac.createGain(); w.frequency.value = 22; wg.gain.value = 25; w.connect(wg); wg.connect(o.frequency);
+      const f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 900; const g = env(t, len, .35);
+      o.connect(f); f.connect(g); o.start(t); w.start(t); o.stop(t + len); w.stop(t + len);
+    } else { // 4 — короткий мягкий «пшик»
+      const len = .35, src = noise(len), f = ac.createBiquadFilter(); f.type = 'highpass'; f.frequency.setValueAtTime(1200, t); f.frequency.linearRampToValueAtTime(3000, t + len);
+      const g = env(t, len, .35); src.connect(f); f.connect(g); src.start(t); src.stop(t + len);
+      const b = ac.createOscillator(), bg = ac.createGain(); b.type = 'sine'; b.frequency.setValueAtTime(500, t + .3); b.frequency.exponentialRampToValueAtTime(900, t + .4);
+      bg.gain.setValueAtTime(.3, t + .3); bg.gain.exponentialRampToValueAtTime(.001, t + .45); b.connect(bg); bg.connect(ac.destination); b.start(t + .3); b.stop(t + .46);
+    }
   } catch (e) {}
 }
+document.querySelectorAll('#svar button').forEach(b => b.onclick = () => { SV = +b.dataset.v; document.querySelectorAll('#svar button').forEach(x => x.classList.toggle('on', x === b)); sound = true; squish(SV); });
 document.getElementById('snd').onclick = e => { sound = !sound; e.target.textContent = sound ? '🔊 звук вкл' : '🔇 звук выкл'; };
 
 function download() {
