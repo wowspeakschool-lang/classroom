@@ -6,7 +6,7 @@ from PIL import Image
 from scipy.ndimage import label
 sys.path.insert(0, '..')
 from lib import fname, to_square
-p, msg, k, R, C = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5])
+p, msg, k, R = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]); CS = [int(c) for c in sys.argv[5].split(',')]; CS = CS * R if len(CS) == 1 else CS
 ins = int(sys.argv[6]) if len(sys.argv) > 6 else 4
 terms = [s for s in json.load(open('all_sheets.json')) if s['msg'] == msg and s['k'] == k][0]['terms']
 im = Image.open(p).convert('RGBA'); a = np.array(im).astype(int)
@@ -22,8 +22,9 @@ def segs(prof, gap):
     if s is not None: o.append((s, last + 1))
     return o
 for r in range(R):
+    C = CS[r]
     for c in range(C):
-        t = terms[r * C + c]
+        t = terms[sum(CS[:r]) + c]
         y0, y1 = H * r // R + ins, H * (r + 1) // R - ins; x0, x1 = W * c // C + ins, W * (c + 1) // C - ins
         mw = int(os.environ.get('XMARGIN', '0')) * (x1 - x0) // 100
         ex0, ex1 = max(0, x0 - mw), min(W, x1 + mw); l0 = x0 - ex0; l1 = l0 + (x1 - x0)
