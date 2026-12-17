@@ -87,7 +87,11 @@ h1 em{font-style:normal;color:var(--yel)}
 .gal{position:relative;z-index:2;margin:26px auto 40px;width:min(980px,96vw)}
 .gal h2{font:900 30px "Fira Sans Condensed";text-transform:uppercase}
 .gal h2 em{font-style:normal;background:var(--pink);border-radius:.14em;padding:0 .15em}
-.row{margin-top:14px;display:flex;gap:16px;overflow:hidden;padding:8px 4px}
+/* лента едет сама слева направо, без остановок при наведении (Анна, 17.12.2026: «то стоит, то идёт»); тянуть можно мышью и пальцем */
+.row{margin-top:14px;overflow:hidden;padding:8px 0;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.row.drag{cursor:grabbing}
+.strip{display:flex;gap:16px;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
+.pc img{pointer-events:none;-webkit-user-drag:none}
 .pc{flex:none;background:#fff;padding:8px 8px 10px;border-radius:6px;box-shadow:0 10px 20px rgba(0,0,0,.3);width:130px;color:var(--ind);text-align:center}
 .pc img{width:100%;aspect-ratio:368/520;object-fit:cover;border-radius:3px}
 .pc span{display:block;margin-top:4px;font:700 17px Caveat}
@@ -107,7 +111,7 @@ h1 em{font-style:normal;color:var(--yel)}
 <p class="hint" id="hint">нажми на тюбик 👆</p>
 <div class="scene" id="scene"></div>
 <button class="again" id="again">↺ ещё раз</button>
-<section class="gal"><h2>Рисунки <em>участников</em></h2><div class="row" id="row"></div></section>
+<section class="gal"><h2>Рисунки <em>участников</em></h2><div class="row" id="row"><div class="strip" id="strip"></div></div></section>
 <input type="file" id="file" accept="image/*" hidden>
 <canvas id="conf"></canvas>
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc3e3"/><stop offset=".55" stop-color="#ff6fb5"/><stop offset="1" stop-color="#e0469a"/></linearGradient></defs></svg>
@@ -116,9 +120,23 @@ const V = { 1: 'В лапе', 2: 'Над головой', 3: 'Мольберт' 
 const v = +(new URLSearchParams(location.search).get('v') || 3) in V ? +(new URLSearchParams(location.search).get('v') || 3) : 3;
 document.getElementById('sw').innerHTML = Object.entries(V).map(([k, t]) => `<a href="?v=${k}" class="${+k === v ? 'on' : ''}">${k}. ${t}</a>`).join('');
 for (let i = 0; i < 36; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; document.getElementById('snow').appendChild(s); }
-const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет'];
-const row = document.getElementById('row');
-row.innerHTML = NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt=""><span>${t}</span></div>`).join('');
+const half2 = () => strip.scrollWidth / 2;
+const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет', 'Даня, 9 лет', 'Вера, 12 лет'];
+const row = document.getElementById('row'), strip = document.getElementById('strip');
+const CARDS = NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt="" draggable="false"><span>${t}</span></div>`).join('');
+strip.innerHTML = CARDS + CARDS; // две копии подряд — лента бесконечная
+let gpos = 0, ghold = 0;
+(() => { let last = performance.now(), dx = null, p0 = 0;
+  const half = () => strip.scrollWidth / 2;
+  const wrap = () => { const h = half(); if (h) { gpos %= h; if (gpos > 0) gpos -= h; } };
+  row.addEventListener('pointerdown', e => { dx = e.clientX; p0 = gpos; row.setPointerCapture(e.pointerId); row.classList.add('drag'); });
+  row.addEventListener('pointermove', e => { if (dx === null) return; gpos = p0 + (e.clientX - dx); wrap(); });
+  const up = () => { if (dx === null) return; dx = null; row.classList.remove('drag'); ghold = performance.now() + 1200; };
+  row.addEventListener('pointerup', up); row.addEventListener('pointercancel', up);
+  (function tick(t) { const dt = Math.min(40, t - last); last = t;
+    if (dx === null && t > ghold) gpos += dt * .045;
+    wrap(); strip.style.transform = `translate3d(${gpos}px,0,0)`; requestAnimationFrame(tick); })(last);
+})();
 const FR = `<div class="dash"></div><svg viewBox="0 0 200 260"><text class="pst" id="word" x="100" y="142" text-anchor="middle" transform="rotate(-8 100 130)">Загрузи</text><text class="pst" id="word2" x="104" y="196" text-anchor="middle" transform="rotate(-8 100 180)" style="font-size:34px">рисунок</text></svg><img class="ph" id="ph" alt="">`;
 const TUBE = `<img src="media/lesson/tube.webp" alt="" style="width:100%">`;
 const L = {
@@ -219,7 +237,7 @@ function put(src) {
     Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' }); document.body.appendChild(f);
     row.scrollIntoView({ behavior: 'smooth', block: 'center' });
     setTimeout(() => { const r = row.getBoundingClientRect(); Object.assign(f.style, { left: r.left + 4 + 'px', top: r.top + 8 + 'px', width: '130px', height: '184px', opacity: .4 }); }, 450);
-    setTimeout(() => { f.remove(); const c = document.createElement('div'); c.className = 'pc me'; c.innerHTML = `<img src="${src}"><span>Это ты! ⭐</span>`; row.prepend(c); document.getElementById('again').classList.add('on'); }, 1400);
+    setTimeout(() => { f.remove(); const c = document.createElement('div'); c.className = 'pc me'; c.innerHTML = `<img src="${src}"><span>Это ты! ⭐</span>`; const c2 = c.cloneNode(true); strip.insertBefore(c2, strip.children[strip.children.length / 2]); strip.prepend(c); gpos = 0; ghold = performance.now() + 4000; document.getElementById('again').classList.add('on'); }, 1400);
   }, 1500);
 }
 document.getElementById('again').onclick = () => location.reload();
