@@ -212,15 +212,16 @@ body{font-family:var(--text);color:var(--ink)}
 .check .box{border-color:var(--ind)}
 .check.on{background:#e3faf4}
 /* главная: заголовок-стикер */
-.headline{font-family:var(--disp);font-weight:500;color:var(--ink);background:#fff;border-radius:calc(var(--u)*2.2);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*3.4) rgba(42,12,184,.18);transform:translateX(-50%) rotate(-.8deg);top:calc(var(--u)*7);max-width:76%;padding:calc(var(--u)*1.6) calc(var(--u)*2.6) calc(var(--u)*1.3)}
+/* заголовок не должен залезать на пингвинёнка (Анна, 17.12.2026): низ стикера — выше ~29% высоты сцены */
+.headline{font-family:var(--disp);font-weight:500;color:var(--ink);background:#fff;border-radius:calc(var(--u)*2);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*3.4) rgba(42,12,184,.18);transform:translateX(-50%) rotate(-.8deg);top:calc(var(--u)*4.6);max-width:72%;font-size:calc(var(--u)*1.4);padding:calc(var(--u)*1.1) calc(var(--u)*2.4) calc(var(--u)*.9)}
 .headline::before{content:'';position:absolute;top:calc(var(--u)*-1.1);left:50%;width:calc(var(--u)*10);height:calc(var(--u)*2.3);margin-left:calc(var(--u)*-5);background:rgba(214,192,150,.85);transform:rotate(-3deg);clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
-.headline .hbig{font-family:var(--head);font-weight:800;text-transform:uppercase;color:var(--ind);font-size:1.75em;line-height:1.04;letter-spacing:-.01em;margin-bottom:.35em}
+.headline .hbig{font-family:var(--head);font-weight:800;text-transform:uppercase;color:var(--ind);font-size:1.85em;line-height:1.04;letter-spacing:-.01em;margin-bottom:.3em}
 .plq{position:relative;display:inline-block;background:var(--pink);color:#fff;padding:0 .22em;border-radius:.18em;transform:rotate(-2deg)}
 .plq::before,.plq::after{content:'';position:absolute;width:.2em;height:.2em;border-radius:50%;background:var(--pink);top:-.28em}
 .plq::before{left:-.17em}.plq::after{right:-.17em}
 .oval{position:relative;display:inline-block}
 .oval svg{position:absolute;left:-.35em;top:-.22em;width:calc(100% + .7em);height:calc(100% + .44em);pointer-events:none;overflow:visible}
-.agetag{position:absolute;left:calc(var(--u)*-2);top:calc(var(--u)*-1.4);background:var(--pink);color:#fff;font:600 max(calc(var(--u)*1.2),10px) var(--disp);text-transform:uppercase;letter-spacing:.04em;padding:calc(var(--u)*.55) calc(var(--u)*1.3);border-radius:999px;transform:rotate(-8deg);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.2) rgba(247,114,200,.4)}
+.agetag{position:absolute;left:calc(var(--u)*-2);top:calc(var(--u)*-1.4);background:var(--pink);color:#fff;font:600 calc(var(--u)*1.2) var(--disp);text-transform:uppercase;letter-spacing:.04em;padding:calc(var(--u)*.55) calc(var(--u)*1.3);border-radius:999px;transform:rotate(-8deg);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.2) rgba(247,114,200,.4)}
 .hand{font-family:var(--hand);font-weight:700;color:var(--pink)}
 .freenote{position:absolute;z-index:26;font-size:max(calc(var(--u)*2.6),16px);transform:rotate(-6deg);white-space:nowrap}
 .sub{font-family:var(--disp);font-weight:500;color:var(--ink)}
