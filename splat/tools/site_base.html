@@ -919,7 +919,7 @@ const pageEl = document.getElementById('page');
 const devModal = () => pageModal('В разработке', 'Этот раздел скоро появится 💙');
 function openPage(html) {
   clear(); document.body.classList.add('paged'); pageEl.scrollTop = 0;
-  pageEl.innerHTML = `<div class="pg"><div class="pg-top"><button class="pg-back">← Назад</button><div class="logo"><span class="sk"><b>SPLAT</b><i>KIDS</i></span><span class="x">×</span><span class="ws">WowSpeak</span></div></div>${html}</div>`;
+  pageEl.innerHTML = `<div class="pg bp"><div class="pg-top"><button class="pg-back">← Назад</button><div class="bp-logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><span>×</span><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div></div>${html}</div>`;
   pageEl.querySelector('.pg-back').onclick = closePage;
   pageEl.querySelectorAll('[data-dev]').forEach(b => b.onclick = e => { e.preventDefault(); devModal(); });
   pageEl.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { ac(); loadWords(); say(b.dataset.w); });
@@ -931,29 +931,21 @@ function pageModal(title, text) {
   d.onclick = e => { if (e.target === d || e.target.tagName === 'BUTTON') d.remove(); };
 }
 
-/* страница бесплатного урока (мини-лендинг, Анна, 09.11.2026). Запись пока никуда не ведёт — «в разработке» */
+/* страница бесплатного урока (Анна, 17.12.2026): открывается в новом окне, фирменный стиль WowSpeak, мало текста.
+   Запись пока никуда не ведёт — «в разработке». Возраст 4–12, без описания под 4–6 (Анна, 16.12.2026) */
 function lessonPage() {
   openPage(`
-    <div class="pg-hero"><img src="${U('ph_stand')}" alt="">
-      <div><div class="kick">Бесплатный урок · онлайн · 20 минут</div>
-        <h1>Урок с пингвинёнком</h1>
-        <p class="lead">Урок-квест с пингвинёнком SPLAT Kids. Можно с нуля.</p>
-        <button class="pg-cta" data-dev>🎁 Записаться на бесплатный урок</button></div></div>
-    <h2>Как проходит урок</h2>
-    <div class="pg-grid two">
-      <div class="pg-card"><div class="n">1</div><h3>Сказка вместо зубрёжки</h3><p>Урок-квест с пингвинёнком: ребёнок помогает ему пройти все задания и по ходу говорит по-английски.</p></div>
-      <div class="pg-card"><div class="n">2</div><h3>Первые английские слова</h3><p>Ребёнок сам находит каждое новое слово, повторяет его, показывает жестом и закрепляет в мини-играх.</p></div>
-      <div class="pg-card"><div class="n">3</div><h3>Ребёнок говорит сам</h3><p>С первых минут ребёнок повторяет и называет слова по-английски. Преподаватель поддерживает и помогает, а весёлые движения к каждому слову помогают его запомнить.</p></div>
-      <div class="pg-card"><div class="n">4</div><h3>Сертификат и привычка</h3><p>В конце — сертификат «Защитник Зубного замка», а дома — челлендж «7 дней здоровой улыбки»: чистим зубки, играем и собираем ванную пингвинёнка.</p></div>
+    <div class="bp-hero"><span class="bp-tag">4–12 лет · бесплатно</span>
+      <h1>Урок-квест <span class="plq">с пингвинёнком</span></h1>
+      <p class="bp-lead">20 минут онлайн с преподавателем WowSpeak. Можно с нуля.</p>
+      <img class="bp-pen" src="${U('ph_stand')}" alt="">
+      <button class="bp-cta" data-dev>Записаться на урок</button></div>
+    <div class="bp-cards">
+      <div class="bp-card c1"><b>🎲</b><h3>Игра, а не зубрёжка</h3><p>Ребёнок помогает пингвинёнку пройти задания</p></div>
+      <div class="bp-card c2"><b>🗣️</b><h3>Говорит сам</h3><p>С первых минут называет слова по-английски</p></div>
+      <div class="bp-card c3"><b>🏅</b><h3>Сертификат</h3><p>«Защитник Зубного замка» в конце урока</p></div>
     </div>
-    <h2>Что вы увидите после урока</h2>
-    <div class="pg-card tint"><ul>
-      <li>с каким интересом ребёнок учит английский в игре;</li>
-      <li>как он занимается с преподавателем онлайн — сколько держит внимание, отвечает ли сам;</li>
-      <li>как он повторяет и запоминает новые английские слова.</li></ul></div>
-    <h2>Кто ведёт урок</h2>
-    <div class="pg-card tint2"><p>Преподаватели <b>WowSpeak</b> — онлайн-школы английского для детей 4–17 лет. Учим с 2012 года, у нас занимались больше 10 000 детей. Живые уроки через игру и общение.</p></div>
-    <div class="pg-foot"><button class="pg-cta" data-dev>🎁 Записаться на бесплатный урок</button><p class="pg-small" style="margin-top:10px">Урок проходит онлайн, нужен компьютер или планшет со звуком и камерой.</p></div>`);
+    <p class="bp-hand">учим детей 4–17 лет с 2012 года ✦</p>`);
 }
 
 /* «Тетрадка пингвинёнка» — материалы для печати (Анна, 09.11.2026): дневник привычки, памятка,
@@ -1000,31 +992,26 @@ const NOTEBOOK = {
   ],
 };
 function printAge() { return PRINT_AGES.some(([k]) => k === ST.age) ? ST.age : '4-6'; }
-function ageTabs(cur, onPick) {
-  return `<div class="pg-row pg-agetabs">${PRINT_AGES.map(([k, t]) =>
-    `<button class="pg-cta ${k === cur ? '' : 'blue'}" data-age="${k}">${t}</button>`).join('')}</div>`;
+// переключатель возрастов — только для коллег (?dev): ребёнок видит тетрадку и раскраски своего возраста (Анна, 17.12.2026)
+function ageTabs(cur) {
+  if (!DEV && !ALL) return '';
+  return `<div class="bp-tabs pg-agetabs">${PRINT_AGES.map(([k, t]) => `<button class="${k === cur ? 'on' : ''}" data-age="${k}">${t}</button>`).join('')}</div>`;
 }
 function bindTabs(fn) { pageEl.querySelectorAll('.pg-agetabs button').forEach(b => b.onclick = () => fn(b.dataset.age)); }
+const AGE_T = a => a.replace('-', '–') + ' лет';
+const thumbs = (kind, age) => { const n = { tetrad: { '4-6': 13, '7-9': 11, '10-12': 11 }, raskraski: { '4-6': 3, '7-9': 3, '10-12': 3 } }[kind][age];
+  return Array.from({ length: n }, (_, i) => `print/v2/thumbs/${kind}_${age}_${String(i + 1).padStart(2, '0')}.webp`); };
+/* тетрадка (Анна, 17.12.2026: «10 тысяч пунктов, непонятно»): превью листов + одна строка + «Скачать» */
 function notebook(age) {
   if (typeof age !== 'string') age = printAge();
-  const list = NOTEBOOK[age];
-  /* Кнопка «Скачать» и до перечня, и после (Анна, 16.12.2026) */
-  const dl = `<a class="pg-cta pg-dl" href="print/v2/tetrad_${age}.pdf" download="Тетрадь пингвинёнка ${age.replace('-', '–')} лет.pdf">⬇ Скачать тетрадь · ${age.replace('-', '–')} лет</a>
-    <p class="pg-small" style="text-align:center;margin-top:8px">Один файл PDF, листы А4</p>`;
   openPage(`
-    <div class="pg-hero"><img src="${U('ph_stand')}" alt="">
-      <div><div class="kick">Тетрадка пингвинёнка</div>
-        <h1>Распечатай и играй</h1>
-        <p class="lead">Задания с пингвинёнком на бумаге: играем вместе с ребёнком, без телефона. Всё на листах А4, для каждого возраста — своя тетрадь.</p></div></div>
-    <h2>Выберите возраст</h2>
-    ${ageTabs(age)}
-    ${dl}
-    <h2>Что внутри</h2>
-    <ul class="pg-list">${list.map(([i, t, d]) => `<li><span>${i}</span><div><b>${t}</b><small>${d}</small></div></li>`).join('')}</ul>
-    ${dl}
-    <h2>Слова из тетрадки</h2>
-    <p class="pg-small">Нажмите — и послушайте, как они звучат.</p>
-    <div class="pg-words">${W5.map(w => `<button data-w="${w}"><img src="${U(PIC[w])}" alt="">🔊</button>`).join('')}</div>`);
+    <div class="bp-hero small"><span class="bp-tag">${AGE_T(age)}</span>
+      <h1>Тетрадка <span class="plq">пингвинёнка</span></h1>
+      <p class="bp-lead">Распечатайте и играйте вместе — без телефона.</p>
+      ${ageTabs(age)}
+      <a class="bp-cta" href="print/v2/tetrad_${age}.pdf" download="Тетрадь пингвинёнка ${AGE_T(age)}.pdf">⬇ Скачать тетрадь</a>
+      <p class="bp-small">PDF · ${thumbs('tetrad', age).length} листов А4</p></div>
+    <div class="bp-thumbs">${thumbs('tetrad', age).map(t => `<figure><img src="${t}" alt="" loading="lazy"></figure>`).join('')}</div>`);
   bindTabs(a => notebook(a));
 }
 
@@ -1032,26 +1019,21 @@ function notebook(age) {
 const HASHTAG = '#МойПингвинёнокSPLAT';   // выбор Анны (09.11.2026)
 function contest(age) {
   if (typeof age !== 'string') age = printAge();
-  // страница короткая: пример и форма — во всплывающих окнах, чтобы до загрузки не листать (Анна, 09.11.2026)
+  // короче и ярче (Анна, 17.12.2026), открывается в новом окне; призы не озвучиваем (№259)
   openPage(`
-    <div class="pg-hero"><img src="${U('p_wave')}" alt="">
-      <div><div class="kick">Конкурс рисунков · WowSpeak × SPLAT Kids</div>
-        <h1>Нарисуй слова, которые ты выучил с WowSpeak и SPLAT Kids</h1>
-        <p class="lead">Главный герой рисунка — щётка или паста SPLAT Kids, её нарисуй обязательно. А рядом — английские слова из челленджа «7 дней здоровой улыбки».</p></div></div>
-    <h2>Как участвовать</h2>
-    <div class="pg-grid">
-      <div class="pg-card"><div class="n">1</div><h3>Нарисуйте</h3><p>Нарисуйте сами или скачайте раскраски для своего возраста: в каждой — пингвинёнок, паста SPLAT Kids и английские слова.</p>
-        ${ageTabs(age)}
-        <div class="pg-row"><button class="pg-cta blue" id="cEx">👀 Посмотреть пример</button><a class="pg-cta" href="print/v2/raskraski_${age}.pdf" download="Раскраски для конкурса ${age.replace('-', '–')} лет.pdf">⬇ Скачать раскраски · ${age.replace('-', '–')} лет</a></div></div>
-      <div class="pg-card"><div class="n">2</div><h3>Отправьте фото</h3><p>Выложите в соцсети с хештегом <b>${HASHTAG}</b> и отметьте SPLAT Kids и WowSpeak — или загрузите рисунок прямо здесь.</p>
-        <button class="pg-cta" id="cUp" style="font-size:18px">📤 Загрузить рисунок</button></div>
+    <div class="bp-hero"><span class="bp-tag">🏆 челлендж пройден!</span>
+      <h1>Конкурс <span class="plq">рисунков</span></h1>
+      <p class="bp-lead">Нарисуй пингвинёнка с пастой SPLAT Kids и подпиши слова, которые выучил.</p>
+      <img class="bp-pen" src="${U('p_wave')}" alt=""></div>
+    ${ageTabs(age)}
+    <div class="bp-cards steps">
+      <div class="bp-card c1"><i>1</i><h3>Скачай раскраску</h3><a class="bp-cta sm" href="print/v2/raskraski_${age}.pdf" download="Раскраски для конкурса ${AGE_T(age)}.pdf">⬇ Раскраски · ${AGE_T(age)}</a></div>
+      <div class="bp-card c2"><i>2</i><h3>Раскрась</h3><p>Или нарисуй сам — <a href="#" id="cEx">посмотри пример</a></p></div>
+      <div class="bp-card c3"><i>3</i><h3>Покажи нам</h3><p>Сторис с <b class="hashtag">#wowsplat</b> или</p><button class="bp-cta sm" id="cUp">📤 Загрузить</button></div>
     </div>
-    <div class="pg-strip">
-      <div class="pg-card tint"><h3>Призы</h3><p>[приз] — скоро расскажем.</p></div>
-      <div class="pg-card tint2"><h3>Сроки</h3><ul style="padding-left:18px"><li>Приём работ: [дата] — [дата]</li><li>Итоги: [дата]</li></ul></div>
-    </div>
-    <p class="pg-small" style="margin-top:12px">Оцениваем идею и старание, а не технику рисунка. Один ребёнок — одна работа. <a href="#" data-dev style="color:var(--blue-d)">Полные правила</a></p>`);
-  pageEl.querySelector('#cEx').onclick = contestExample;
+    <div class="bp-thumbs three">${thumbs('raskraski', age).map(t => `<figure><img src="${t}" alt="" loading="lazy"></figure>`).join('')}</div>
+    <p class="bp-small">Оцениваем идею и старание, а не технику. Один ребёнок — одна работа. <a href="#" data-dev>Правила</a></p>`);
+  pageEl.querySelector('#cEx').onclick = e => { e.preventDefault(); contestExample(); };
   pageEl.querySelector('#cUp').onclick = contestUpload;
   bindTabs(a => contest(a));
 }

@@ -40,4 +40,17 @@ function ageGate(canClose) {
     };
   });
 }
-function siteStart() { if (ST.ageSet) siteHome(); else ageGate(false); }
+/* урок и конкурс открываются в новом окне (Анна, 17.12.2026); «← Назад» там закрывает окно */
+const PAGE_Q = new URLSearchParams(location.search).get('page');
+function openWin(page) {
+  const q = new URLSearchParams(location.search); q.set('page', page);
+  const w = window.open(location.pathname + '?' + q.toString(), '_blank');
+  if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
+}
+function siteStart() {
+  if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
+    PAGE_BACK = () => { window.close(); siteHome(); };
+    return PAGE_Q === 'lesson' ? lessonPage() : contest();
+  }
+  if (ST.ageSet) siteHome(); else ageGate(false);
+}
