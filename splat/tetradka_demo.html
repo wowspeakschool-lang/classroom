@@ -134,7 +134,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 
 <img class="peng" src="media/lesson/p_wave.webp" alt="">
 <button class="snd" id="snd">🔊 звук вкл</button>
-<div class="svar" id="svar">звук выдавливания: <button data-v="1" class="on">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button></div>
+<div class="svar" id="svar" style="display:none">звук выдавливания: <button data-v="1" class="on">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button></div>
 <div class="vtag" id="vtag"></div>
 
 <script>
@@ -227,6 +227,7 @@ function squish(v) {
     }
   } catch (e) {}
 }
+if (/[?&]snd\b/.test(location.search)) document.getElementById('svar').style.display = '';
 document.querySelectorAll('#svar button').forEach(b => b.onclick = () => { SV = +b.dataset.v; document.querySelectorAll('#svar button').forEach(x => x.classList.toggle('on', x === b)); sound = true; squish(SV); });
 document.getElementById('snd').onclick = e => { sound = !sound; e.target.textContent = sound ? '🔊 звук вкл' : '🔇 звук выкл'; };
 
