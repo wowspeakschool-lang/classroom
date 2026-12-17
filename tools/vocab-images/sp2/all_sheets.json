@@ -1,0 +1,142 @@
+[
+{
+"msg": 1,
+"k": 1,
+"terms": [
+"workbook",
+"candle",
+"bird house",
+"gnome",
+"UK",
+"country house",
+"vegetable",
+"chimp",
+"toy box",
+"toy soldier"
+],
+"rows": [
+26,
+71,
+115,
+116,
+121,
+124,
+128,
+134,
+160,
+161
+]
+},
+{
+"msg": 1,
+"k": 2,
+"terms": [
+"jack-in-the-box",
+"Great Britain",
+"cab",
+"sheepdog"
+],
+"rows": [
+173,
+221,
+225,
+228
+]
+},
+{
+"msg": 1,
+"k": 3,
+"terms": [
+"Fine, thanks!",
+"goodbye",
+"hello",
+"daddy",
+"mummy",
+"sit down",
+"stand up",
+"What's this?",
+"yes",
+"no"
+],
+"rows": [
+2,
+4,
+5,
+16,
+20,
+24,
+25,
+49,
+50,
+58
+]
+},
+{
+"msg": 1,
+"k": 4,
+"terms": [
+"on",
+"Thank you!",
+"What's your favourite food?",
+"country",
+"like",
+"want",
+"grow",
+"magician",
+"swing",
+"ballerina"
+],
+"rows": [
+67,
+97,
+99,
+107,
+109,
+114,
+126,
+151,
+152,
+153
+]
+},
+{
+"msg": 1,
+"k": 5,
+"terms": [
+"fair hair",
+"It's hot!",
+"It's raining!",
+"It's sunny!",
+"What's the weather like?",
+"It's cold!",
+"It's windy!",
+"crazy about",
+"pick",
+"south"
+],
+"rows": [
+172,
+179,
+180,
+181,
+188,
+190,
+191,
+215,
+236,
+239
+]
+},
+{
+"msg": 2,
+"k": 1,
+"terms": [
+"I'm sorry, I'm late. Can I come in?",
+"Excuse me please, can I go out?"
+],
+"rows": [
+241,
+242
+]
+}
+]
