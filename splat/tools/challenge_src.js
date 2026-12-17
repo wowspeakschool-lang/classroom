@@ -6,7 +6,7 @@
 const GIMG = new Set(GAME_FILES);
 const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
 const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
-const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
+const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : n.startsWith('garderob_') ? 'media/games/garderob/' + n.slice(9) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
 const PIC = { toothbrush: 'brush', toothpaste: 'tube', cup: 'cup', tooth: 'magic_tooth', penguin: 'p_happy', shower_gel: 'shower_gel', gummy_bears: 'gummy_bears' };
 const pic = w => PIC[w] || w;
 const TXT = w => w.replace('_', ' ');
@@ -128,6 +128,7 @@ function home() {
   }
   el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
   el('button', 'tb', '🛁 Ванная пингвинёнка', t).onclick = bathroom;
+  el('button', 'tb', '🧣 Комната пингвинёнка', t).onclick = room;
   // для проверки прототипа: открыть все дни и начать заново
   if (DEV) { const dev = el('div', 'dev');
   el('button', 'tb', ST.all ? '🔓 все дни открыты' : '🔒 дни по порядку', dev).onclick = () => { ST.all = !ST.all; save(); home(); };
@@ -229,7 +230,7 @@ function dayDone(d) {
     nb.complete ? go() : nb.addEventListener('load', go, { once: true });
   }, swapAt);
   const last = swapAt + 2600;
-  later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
+  later(() => tracker(d, d, () => giftBox(d, panel)), last);   // после печати — коробка-сюрприз с вещью для пингвинёнка (Анна, 16.12.2026)   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
   function panel() {
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
@@ -239,9 +240,53 @@ function dayDone(d) {
     el('div', 'moon', '🌙 Не забудь почистить зубки вечером!', p);
     const row = el('div', 'row', null, p);
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
+    el('button', 'btn pb blue', '🧣 В комнату', row).onclick = room;
     el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
   }
+}
+
+/* комната пингвинёнка с гардеробом (Анна, 16.12.2026): за каждый день — одна вещь из коробки-сюрприза.
+   Вещи надеваются цепочкой: картинка дня N = пингвинёнок во всех вещах 1…N (garderob/pN.webp), без склеек. */
+const CLOTHES = [['🦺', 'Курточка'], ['🧣', 'Шарф'], ['🧤', 'Варежки'], ['⛸️', 'Коньки'], ['🎧', 'Наушники'], ['🤓', 'Очки-звёздочки'], ['☕', 'Какао с зефирками']];
+function room() {
+  const n = daysDone(); clear(); setBg('garderob_room_open');
+  el('button', 'tb close', '← На карту').onclick = home;
+  const pen = sp('garderob_p' + n, 50, 52, 64, 'bob'); pen.style.zIndex = 5;
+  const sh = el('div', 'wardrobe');
+  CLOTHES.forEach(([e, t], k) => {
+    const c = el('div', 'wcell' + (k < n ? ' got' : ''), k < n ? e : '🔒', sh);
+    c.title = k < n ? t : 'День ' + (k + 1);
+    if (k >= n) el('small', '', 'день ' + (k + 1), c);
+  });
+  hint1(n ? 'Пингвинёнок надел всё, что ты для него нашёл!' : 'Пройди день — и в коробке-сюрпризе будет вещь для пингвинёнка');
+}
+/* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
+function giftBox(d, next) {
+  const dim = el('div', 'dim'), p = el('div', 'panel boxp', null, dim);
+  el('h2', '', 'Сюрприз для пингвинёнка! 🎁', p);
+  el('p', '', 'Выбери любую коробку', p);
+  const row = el('div', 'boxes', null, p);
+  let opened = false;
+  ['#ff6b6b', '#4dabf7', '#ffd43b'].forEach(col => {
+    const b = el('button', 'gbox', '🎁', row); b.style.background = col;
+    b.onclick = () => {
+      if (opened) return; opened = true; sfx.magic(); re(b, 'hop');
+      row.querySelectorAll('.gbox').forEach(o => { if (o !== b) o.classList.add('dimmed'); });
+      const [e, t] = CLOTHES[d - 1];
+      later(() => { b.textContent = e; b.classList.add('open'); sparkle(50, 45, 12, '✨'); }, 450);
+      later(() => {
+        p.innerHTML = '';
+        el('h2', '', t + '! ✨', p);
+        const st = el('div', 'dress', null, p);
+        const a = el('img', '', null, st); a.src = U('garderob_p' + (d - 1));
+        const z = el('img', 'nw', null, st); z.src = U('garderob_p' + d);
+        later(() => { z.classList.add('on'); sfx.pop(); }, 500);
+        el('p', '', 'Пингвинёнок надел обновку. Все вещи — в его комнате 🧸', p);
+        el('button', 'btn pb', 'Дальше ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); next(); };
+      }, 1700);
+    };
+  });
 }
 
 /* трекер «7 дней здоровой улыбки» живёт в ванной (Анна, 15.12.2026): после дня выезжает карточка,

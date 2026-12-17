@@ -115,6 +115,16 @@ CSS = r"""
 .btn.big:hover+.sub{opacity:1}
 .lockc{filter:grayscale(.5) opacity(.85)}
 .trkbtn{position:absolute;right:2%;top:3%;z-index:12}
+.wardrobe{position:absolute;left:50%;bottom:2.5%;translate:-50% 0;display:flex;gap:calc(var(--u)*.9);z-index:12;background:rgba(255,255,255,.88);padding:calc(var(--u)*.8) calc(var(--u)*1.2);border-radius:calc(var(--u)*1.6);box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.wcell{width:calc(var(--u)*6.2);height:calc(var(--u)*6.2);border-radius:calc(var(--u)*1.1);background:#e9eef7;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:calc(var(--u)*3);line-height:1;opacity:.75}
+.wcell small{font-size:calc(var(--u)*1.05);font-family:'Nunito',sans-serif;font-weight:800;color:#5c6a8a;margin-top:calc(var(--u)*.3)}
+.wcell.got{background:#fff3bf;opacity:1;box-shadow:inset 0 0 0 calc(var(--u)*.25) #ffd43b}
+.boxes{display:flex;gap:calc(var(--u)*2.4);justify-content:center;margin:calc(var(--u)*1.6) 0}
+.gbox{width:calc(var(--u)*11);height:calc(var(--u)*11);border:0;border-radius:calc(var(--u)*2);font-size:calc(var(--u)*6);cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:opacity .3s,transform .3s}
+.gbox:hover{transform:translateY(-4px)}.gbox.dimmed{opacity:.3;pointer-events:none}.gbox.open{background:#fff!important;box-shadow:0 0 0 calc(var(--u)*.4) #ffd43b,0 0 calc(var(--u)*3) #ffd43b}
+.dress{position:relative;height:calc(var(--u)*30);aspect-ratio:652/868;margin:0 auto}
+.dress img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.dress img.nw{opacity:0;transition:opacity .6s}.dress img.nw.on{opacity:1}
 .kbar{position:absolute;left:3%;top:13%;z-index:25;display:flex;gap:calc(var(--u)*.5);background:rgba(255,255,255,.75);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*1)}
 .kbar span{font-size:calc(var(--u)*3);filter:grayscale(1) opacity(.35);transition:filter .4s}.kbar span.on{filter:none}
 .adoor{position:absolute;z-index:3;border-radius:50% 50% 0 0/30% 30% 0 0;display:flex;align-items:center;justify-content:center;transition:background .5s,box-shadow .4s}
@@ -195,6 +205,9 @@ if '--bundle' in sys.argv:
             n = f[:-5]
             if f.endswith('.webp') and n in names and n not in img:
                 img[n] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', d, f), 'rb').read()).decode()
+    for f in os.listdir(os.path.join(ROOT, 'media', 'games', 'garderob')):   # гардероб: garderob_<файл>
+        if f.endswith('.webp'):
+            img['garderob_' + f[:-5]] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', 'games', 'garderob', f), 'rb').read()).decode()
     for f in os.listdir(os.path.join(ROOT, 'media', 'games', 'vanna')):   # ванная по дням: имя в коде vanna_<файл>
         if f.endswith('.webp'):
             img['vanna_' + f[:-5]] = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ROOT, 'media', 'games', 'vanna', f), 'rb').read()).decode()
