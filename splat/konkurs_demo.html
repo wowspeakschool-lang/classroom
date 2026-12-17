@@ -35,32 +35,76 @@ body{font-family:Jost,system-ui,sans-serif;color:#fff;background:#1c0f6e;overflo
 h1{margin-top:10px;font:900 clamp(34px,4.6vw,62px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.005em}
 h1 em{font-style:normal;color:var(--yel)}
 .lead{margin-top:16px;font-size:clamp(16px,1.5vw,19px);opacity:.9;max-width:34em}
-.tubes{margin:34px auto 0;width:min(560px,100%);display:flex;flex-direction:column;gap:26px;align-items:center}
-.tube{position:relative;width:100%;height:118px;border:0;background:none;cursor:pointer;color:#fff;font:inherit;outline:none;transition:transform .15s}
-.tube:hover{transform:scale(1.025)}
-.tube.go .bd{animation:sq .45s ease-in-out}
-@keyframes sq{40%{transform:scale(.97,.86)}}
-.tube .bd{position:absolute;left:0;top:0;width:86%;height:100%}
-.tube svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.tube .t{position:absolute;left:8%;right:4%;top:50%;translate:0 -54%;text-align:center}
-.tube .t b{display:block;font:800 clamp(22px,2.4vw,30px)/1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.02em}
-.tube .t small{display:block;margin-top:6px;font:500 clamp(13px,1.2vw,15px) Jost;opacity:.9}
-.tube .cap{position:absolute;left:85%;top:24%;width:11%;height:52%;border-radius:8px 18px 18px 8px;background:repeating-linear-gradient(90deg,#fff 0 14%,#dfe3ef 14% 20%);box-shadow:inset -5px 0 8px rgba(0,0,0,.1),0 4px 10px rgba(0,0,0,.25)}
-.tube .cap.pop{animation:cap .7s cubic-bezier(.2,.7,.3,1) forwards}
-@keyframes cap{to{transform:translate(140%,-240%) rotate(380deg);opacity:0}}
-.tube .ps{position:absolute;left:85%;top:34%;height:32%;width:0;border-radius:0 999px 999px 0;box-shadow:inset 0 4px 0 rgba(255,255,255,.5)}
-.tube.pink .ps{background:linear-gradient(180deg,#ffc3e3,#ff6fb5)}
-.tube.blue .ps{background:linear-gradient(180deg,#bfe6ff,#4aa6ff)}
-.tube .ps.go{animation:ooze .7s ease-out forwards}
-@keyframes ooze{to{width:14%}}
+.tubes{margin:30px auto 0;width:min(680px,100%);display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.tb{position:relative;border:0;background:none;cursor:pointer;color:var(--ind);font:inherit;outline:none;display:flex;flex-direction:column;align-items:center;padding:0 12% 0 0;-webkit-tap-highlight-color:transparent}
+.tb .lbl{position:relative;z-index:3;background:#fff;border-radius:20px;padding:14px 18px 15px;box-shadow:0 12px 30px rgba(0,0,0,.25);text-align:left;width:100%;rotate:-2deg;transition:transform .15s}
+.tb.blue .lbl{rotate:2deg}
+.tb .lbl::before{content:"";position:absolute;left:50%;top:-10px;width:64px;height:20px;translate:-50% 0;rotate:3deg;background:rgba(236,215,160,.9)}
+.tb .lbl b{display:block;font:900 clamp(22px,2.3vw,30px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.tb .lbl small{display:inline-block;margin-top:8px;font:600 13px Jost;color:#fff;border-radius:999px;padding:3px 11px}
+.tb.pink .lbl small{background:var(--pink)}.tb.blue .lbl small{background:#3b6cf0}
+.tb:hover .lbl{transform:translateY(-3px)}
+.tb .tube{position:relative;width:100%;aspect-ratio:440/220;margin-top:-6px;rotate:-5deg}
+.tb.blue .tube{rotate:5deg}
+.tb .tube .bd{position:absolute;inset:0;width:100%;height:100%;z-index:2;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35));transform-origin:0 50%}
+.tb .tube .cp{position:absolute;left:99%;top:0;height:100%;z-index:2;filter:drop-shadow(0 8px 10px rgba(0,0,0,.3))}
+.tb.go .bd{animation:sq .5s ease-in-out}
+@keyframes sq{40%{transform:scale(.9,.84)}}
+.tb .cp.pop{animation:cap .8s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes cap{to{transform:translate(160%,-180%) rotate(400deg);opacity:0}}
+.tb .ps{position:absolute;left:100%;top:38%;height:24%;width:0;z-index:1;border-radius:0 999px 999px 0;box-shadow:inset 0 4px 0 rgba(255,255,255,.5)}
+.tb.pink .ps{background:linear-gradient(180deg,#ffc3e3,#ff6fb5)}
+.tb.blue .ps{background:linear-gradient(180deg,#bfe6ff,#4aa6ff)}
+.tb .ps.go{animation:ooze .7s ease-out forwards}
+@keyframes ooze{to{width:26%}}
 .poke{position:absolute;font:700 22px Caveat;color:var(--yel);white-space:nowrap;pointer-events:none}
-.poke.a{right:16%;top:-26px;rotate:-4deg}.poke.b{left:4%;bottom:-28px;rotate:3deg}
+.poke{z-index:4}.poke.a{right:14%;top:-38px;rotate:-4deg}.poke.b{right:14%;top:-38px;rotate:3deg}
 .pills{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .pill{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font:500 15px Jost;color:#fff;background:rgba(255,255,255,.08)}
 .pill.btn{cursor:pointer;background:#fff;color:var(--ind);font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-color:#fff}
-.done{margin:18px auto 0;width:min(560px,100%);display:none;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:18px;padding:12px 16px}
-.done.on{display:flex}.done img{width:74px;height:74px;object-fit:cover;border-radius:10px}
-.done b{display:block;color:var(--ind)}.done small{color:#6a62a8}
+.timer{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 8px 6px 16px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.35);font:500 15px Jost}
+.timer b{display:inline-flex;align-items:baseline;gap:2px;background:#fff;color:var(--ind);border-radius:10px;padding:3px 8px;font:800 18px "Fira Sans Condensed"}
+.timer b small{font:600 11px Jost;color:#6a62a8}
+/* рисунок висит в ванной */
+.room{position:fixed;inset:0;z-index:30;background:rgba(20,8,90,.72);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+.room.on{display:flex}
+.room .sc{position:relative;width:min(980px,100%,calc((100vh - 200px) * 1672 / 941));aspect-ratio:1672/941;border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.45);background-size:cover;background-position:center}
+.room .fr{position:absolute;left:8%;top:17%;width:15%;height:26%;background:#fff;border:clamp(4px,.8vw,9px) solid #e8b64c;border-radius:6px;box-shadow:inset 0 0 0 3px #fff,0 8px 16px rgba(80,50,0,.35);overflow:hidden;transform:scale(0) rotate(-8deg);rotate:-3deg}
+.room .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room.on .fr{animation:hang .7s .25s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes hang{to{transform:none}}
+.room .pg{position:absolute;left:46%;bottom:2%;height:48%;translate:-50% 0;filter:drop-shadow(0 10px 12px rgba(60,40,120,.35));transform-origin:50% 100%;animation:jmp 1s .8s ease-in-out 3}
+@keyframes jmp{30%{transform:translateY(-12%) scale(.96,1.05)}60%{transform:none}75%{transform:scale(1.05,.95)}}
+.room .sp{position:absolute;font-size:clamp(14px,2vw,26px);animation:tw 1s ease-in-out infinite alternate}
+.room h2{margin-top:16px;text-align:center;font:900 clamp(24px,3.4vw,40px)/1.05 "Fira Sans Condensed";text-transform:uppercase}
+.room h2 em{font-style:normal;color:var(--yel)}
+.room .bt{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.room .bt button{border:0;cursor:pointer;border-radius:999px;padding:12px 22px;font:700 16px Jost;text-transform:uppercase;letter-spacing:.03em}
+.room .bt .y{background:var(--yel);color:var(--ind);box-shadow:0 5px 0 #d6b800}
+.room .bt .w{background:#fff;color:var(--ind)}
+.room .note{margin-top:8px;font:500 14px Jost;opacity:.8;min-height:1.2em}
+/* галерея */
+.gal{position:relative;z-index:2;padding:10px 0 70px;overflow:hidden}
+.gal .hd{max-width:1240px;margin:0 auto;padding:0 3vw;display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+.gal h2{font:900 clamp(30px,3.6vw,48px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.gal h2 em{font-style:normal;background:var(--pink);border-radius:.14em;padding:0 .15em;display:inline-block;rotate:-2deg}
+.gal .tag{font:600 13px Jost;background:rgba(255,255,255,.15);border-radius:999px;padding:5px 12px}
+.strip{margin-top:26px;display:flex;gap:26px;width:max-content;animation:mq 46s linear infinite;padding:16px 0}
+.gal:hover .strip{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pc{background:#fff;padding:10px 10px 12px;border-radius:6px;box-shadow:0 14px 26px rgba(0,0,0,.35);width:200px;color:var(--ind);text-align:center}
+.pc:nth-child(odd){rotate:-3deg}.pc:nth-child(even){rotate:2.5deg}
+.pc img{width:100%;aspect-ratio:368/520;object-fit:cover;border-radius:3px}
+.pc span{display:block;margin-top:6px;font:700 20px Caveat}
+/* поздравление при первом входе */
+.hi{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:radial-gradient(ellipse at 50% 40%,rgba(108,75,255,.92),rgba(28,10,110,.96));cursor:pointer;padding:20px}
+.hi.on{display:flex}
+.hi img{height:min(44vh,360px);animation:jmp 1s ease-in-out infinite}
+.hi h2{margin-top:10px;font:900 clamp(40px,7vw,90px)/.95 "Fira Sans Condensed";text-transform:uppercase}
+.hi h2 em{font-style:normal;color:var(--yel)}
+.hi p{margin-top:12px;font:600 18px Jost;opacity:.9}
+.hi button{margin-top:22px;border:0;cursor:pointer;border-radius:999px;padding:16px 30px;background:var(--yel);color:var(--ind);font:700 18px Jost;text-transform:uppercase;box-shadow:0 6px 0 #d6b800}
+#conf{position:fixed;inset:0;z-index:45;pointer-events:none}
 .dim{position:fixed;inset:0;z-index:20;background:rgba(20,8,90,.6);display:none;align-items:center;justify-content:center;padding:20px}
 .dim.on{display:flex}
 .dim .box{background:#fff;border-radius:22px;padding:20px;max-width:520px;text-align:center;color:var(--ind)}
@@ -75,8 +119,11 @@ h1 em{font-style:normal;color:var(--yel)}
   .side{padding:0;order:-1}
   .lead{margin-left:auto;margin-right:auto}
   .me img.p{height:42vh;margin-top:10px}
-  .tube{height:92px}
-  .poke{font-size:19px}
+  .tubes{gap:30px 14px;margin-top:40px}
+  .tb .lbl{padding:10px 12px}.tb .lbl small{font-size:11px;padding:2px 8px}
+  .poke{font-size:18px}
+  .pc{width:150px}
+  .room .fr{border-width:3px}
 }
 </style>
 </head>
@@ -98,24 +145,31 @@ h1 em{font-style:normal;color:var(--yel)}
     <h1>Нарисуй слова, <em>которые ты выучил</em> с WowSpeak и SPLAT Kids</h1>
     <p class="lead">Ванная собрана, все вещи на местах. Теперь твой ход: нарисуй их!</p>
     <div class="tubes">
-      <button class="tube pink" id="t1"><span class="poke a">жмякай меня 👇</span>
-        <span class="bd"><svg viewBox="0 0 500 120" preserveAspectRatio="none"><defs><linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8cc9"/><stop offset=".6" stop-color="#f45aa8"/><stop offset="1" stop-color="#d93f8d"/></linearGradient></defs>
-          <path d="M6 2 L470 18 Q498 20 498 40 L498 80 Q498 100 470 102 L6 118 Z" fill="url(#gp)"/><rect x="2" y="0" width="16" height="120" rx="3" fill="#e14e98"/>
-          <path d="M30 14 L460 26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/></svg>
-          <span class="t"><b>Скачать раскраски</b><small id="ageT">распечатай и рисуй</small></span></span>
-        <span class="cap"></span><span class="ps"></span></button>
-      <button class="tube blue" id="t2">
-        <span class="bd"><svg viewBox="0 0 500 120" preserveAspectRatio="none"><defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aa9ff"/><stop offset=".6" stop-color="#3b6cf0"/><stop offset="1" stop-color="#2a4fd0"/></linearGradient></defs>
-          <path d="M6 2 L470 18 Q498 20 498 40 L498 80 Q498 100 470 102 L6 118 Z" fill="url(#gb)"/><rect x="2" y="0" width="16" height="120" rx="3" fill="#2f5ad8"/>
-          <path d="M30 14 L460 26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/></svg>
-          <span class="t"><b>Загрузить рисунок</b><small>сфотографируй рисунок на телефон</small></span></span>
-        <span class="cap"></span><span class="ps"></span><span class="poke b">жмякай меня 👆</span></button>
+      <button class="tb pink" id="t1"><span class="poke a">жмякай меня 👇</span>
+        <span class="lbl"><b>Скачать раскраски</b><small id="ageT">распечатай и рисуй</small></span>
+        <span class="tube"><span class="ps"></span><img class="bd" src="media/konkurs/tube_h.webp" alt=""><img class="cp" src="media/konkurs/cap_h.webp" alt=""></span></button>
+      <button class="tb blue" id="t2"><span class="poke b">а потом меня 👇</span>
+        <span class="lbl"><b>Загрузить рисунок</b><small>сфотографируй рисунок</small></span>
+        <span class="tube"><span class="ps"></span><img class="bd" src="media/konkurs/tube_h.webp" alt=""><img class="cp" src="media/konkurs/cap_h.webp" alt=""></span></button>
       <input type="file" id="file" accept="image/*" hidden>
     </div>
-    <div class="done" id="done"><img id="prev" alt=""><div><b>Рисунок готов к отправке ✓</b><small>Отправку подключим на сайте — пока это превью</small></div></div>
-    <div class="pills"><span class="pill">🎁 [приз]</span><span class="pill">📅 до [дата]</span><button class="pill btn" id="ex">Посмотреть пример</button></div>
+    <div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span><button class="pill btn" id="ex">Посмотреть пример</button></div>
   </div>
 </div>
+<section class="gal">
+  <div class="hd"><h2>Рисунки <em>участников</em></h2><span class="tag">пример — здесь будут рисунки детей</span></div>
+  <div class="strip" id="strip"></div>
+</section>
+<div class="room" id="room">
+  <div class="sc" id="sc"><div class="fr"><img id="drw" alt="Твой рисунок"></div>
+    <span class="sp" style="left:5%;top:14%">✨</span><span class="sp" style="left:22%;top:12%;animation-delay:.4s">⭐</span><span class="sp" style="left:21%;top:42%;animation-delay:.8s">✨</span>
+    <img class="pg" src="media/lesson/p_jump.webp" alt=""></div>
+  <h2>Твой рисунок <em>уже висит в ванной</em> пингвинёнка!</h2>
+  <div class="bt"><button class="y" id="send">📨 Отправить на конкурс</button><button class="w" id="again">Выбрать другой</button></div>
+  <p class="note" id="note"></p>
+</div>
+<div class="hi" id="hi"><img src="media/lesson/p_jump.webp" alt=""><h2>Ты прошёл <em>челлендж!</em></h2><p>7 дней, 7 слов — ванная пингвинёнка собрана 🎉</p><button>К конкурсу ✨</button></div>
+<canvas id="conf"></canvas>
 <div class="dim" id="dim"><div class="box"><img src="media/site/contest_example.webp" alt="Пример рисунка"><p>Вот так может выглядеть рисунок 🎨</p></div></div>
 
 <script>
@@ -137,26 +191,58 @@ function render() {
 const sn = document.getElementById('snow');
 for (let i = 0; i < 40; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; const z = 3 + Math.random() * 5; s.style.width = s.style.height = z + 'px'; sn.appendChild(s); }
 function squeeze(t, after) {
-  const cap = t.querySelector('.cap'), ps = t.querySelector('.ps');
-  cap.className = 'cap'; ps.className = 'ps'; t.classList.remove('go'); void t.offsetWidth;
-  t.classList.add('go'); cap.classList.add('pop'); setTimeout(() => ps.classList.add('go'), 120);
-  setTimeout(() => { after(); setTimeout(() => { cap.className = 'cap'; ps.className = 'ps'; }, 1400); }, 750);
+  const cap = t.querySelector('.cp'), ps = t.querySelector('.ps');
+  cap.classList.remove('pop'); ps.classList.remove('go'); t.classList.remove('go'); void t.offsetWidth;
+  t.classList.add('go'); cap.classList.add('pop'); setTimeout(() => ps.classList.add('go'), 150);
+  setTimeout(() => { after(); setTimeout(() => { cap.classList.remove('pop'); ps.classList.remove('go'); t.classList.remove('go'); }, 1400); }, 800);
 }
 document.getElementById('t1').onclick = e => squeeze(e.currentTarget, () => {
   const a = document.createElement('a'); a.href = `print/v2/raskraski_${age}.pdf`; a.download = `Раскраски ${AGE_T[age]}.pdf`; document.body.appendChild(a); a.click(); a.remove(); });
 document.getElementById('t2').onclick = e => squeeze(e.currentTarget, () => document.getElementById('file').click());
-document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return;
-  document.getElementById('prev').src = URL.createObjectURL(f); document.getElementById('done').classList.add('on'); };
+// рисунок загружен — вешаем его в рамку на стене ванной
+const room = document.getElementById('room');
+document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return; e.target.value = '';
+  document.getElementById('drw').src = URL.createObjectURL(f);
+  document.getElementById('sc').style.backgroundImage = `url(media/games/vanna/${VAN_LAST[age]}.webp)`;
+  document.getElementById('note').textContent = '';
+  room.classList.remove('on'); void room.offsetWidth; room.classList.add('on'); setTimeout(() => confetti(1200), 700); };
+document.getElementById('again').onclick = () => document.getElementById('file').click();
+document.getElementById('send').onclick = () => { document.getElementById('note').textContent = 'Отправку подключим на сайте — пока это превью.'; };
+room.onclick = e => { if (e.target === room) room.classList.remove('on'); };
+// таймер до конца конкурса — ДАТА-ЗАГЛУШКА, настоящую поставит тот, кто выкладывает страницу
+const END = new Date('2027-02-28T23:59:59+03:00');
+const tm = document.getElementById('timer');
+const tt = () => { let s = Math.max(0, (END - Date.now()) / 1000 | 0); const d = s / 86400 | 0; s -= d * 86400; const h = s / 3600 | 0; const m = (s - h * 3600) / 60 | 0;
+  tm.innerHTML = `⏳ до конца конкурса <b>${d}<small>дн</small></b><b>${String(h).padStart(2, '0')}<small>ч</small></b><b>${String(m).padStart(2, '0')}<small>мин</small></b>`; };
+tt(); setInterval(tt, 20000);
+// галерея: примеры рисунков, лента едет по кругу
+const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет', 'Даня, 9 лет', 'Вера, 12 лет'];
+document.getElementById('strip').innerHTML = [0, 1].map(() => NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt=""><span>${t}</span></div>`).join('')).join('');
+// конфетти
+function confetti(ms) { const c = document.getElementById('conf'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const C = ['#F772C8', '#FBE12F', '#6aa9ff', '#fff', '#8be3a0']; const P = Array.from({ length: 160 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, w: 6 + Math.random() * 8, h: 8 + Math.random() * 10, vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3, r: Math.random() * 6, vr: -.2 + Math.random() * .4, c: C[Math.random() * C.length | 0] }));
+  const t0 = performance.now();
+  (function f(t) { x.clearRect(0, 0, c.width, c.height); const end = t - t0 > ms;
+    P.forEach(p => { p.y += p.vy; p.x += p.vx; p.r += p.vr; if (p.y > c.height + 20 && !end) { p.y = -20; p.x = Math.random() * c.width; }
+      x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
+    if (!end || P.some(p => p.y < c.height + 20)) requestAnimationFrame(f); else x.clearRect(0, 0, c.width, c.height); })(t0); }
+// «Ты прошёл челлендж!» — один раз, при первом входе
+const hi = document.getElementById('hi');
+const showHi = () => { hi.classList.add('on'); confetti(1500); };
+hi.onclick = () => { hi.classList.remove('on'); try { localStorage.setItem('splat_konkurs_hi', '1'); } catch (e) {} };
+let seen = null; try { seen = localStorage.getItem('splat_konkurs_hi'); } catch (e) {}
+if (!seen || Q.has('dev')) setTimeout(showHi, 300);
 document.getElementById('ex').onclick = () => document.getElementById('dim').classList.add('on');
 document.getElementById('dim').onclick = () => document.getElementById('dim').classList.remove('on');
 // для коллег (?dev): посмотреть страницу для любого возраста и любого числа вещей
 if (Q.has('dev')) {
   const d = document.createElement('div'); d.className = 'dev';
   d.innerHTML = `👀 для коллег: возраст <select id="da">${Object.keys(AGE_T).map(k => `<option ${k === age ? 'selected' : ''} value="${k}">${AGE_T[k]}</option>`).join('')}</select>
-    вещей <select id="dn">${[0,1,2,3,4,5,6,7].map(k => `<option ${k === n ? 'selected' : ''}>${k}</option>`).join('')}</select>`;
+    вещей <select id="dn">${[0,1,2,3,4,5,6,7].map(k => `<option ${k === n ? 'selected' : ''}>${k}</option>`).join('')}</select> <button id="dh">🎉 поздравление</button>`;
   document.body.appendChild(d);
   d.querySelector('#da').onchange = e => { age = e.target.value; render(); };
   d.querySelector('#dn').onchange = e => { n = +e.target.value; render(); };
+  d.querySelector('#dh').onclick = showHi;
 }
 render();
 </script>
