@@ -1004,6 +1004,8 @@ const thumbs = (kind, age) => { const n = { tetrad: { '4-6': 13, '7-9': 11, '10-
 /* тетрадка (Анна, 17.12.2026: «10 тысяч пунктов, непонятно»): превью листов + одна строка + «Скачать» */
 function notebook(age) {
   if (typeof age !== 'string') age = printAge();
+  // тетрадка теперь отдельная страница с тюбиком (Анна, 18.12.2026, «284 да»); прежний экран ниже оставлен как был
+  { const q = new URLSearchParams(location.search); location.href = 'tetradka_demo.html?age=' + age + (q.has('dev') ? '&dev' : '') + (q.has('all') ? '&all' : ''); return; }
   openPage(`
     <div class="bp-hero small"><span class="bp-tag">${AGE_T(age)}</span>
       <h1>Тетрадка <span class="plq">пингвинёнка</span></h1>
@@ -1019,7 +1021,7 @@ function notebook(age) {
 const HASHTAG = '#МойПингвинёнокSPLAT';   // выбор Анны (09.11.2026)
 function contest(age) {
   // конкурс теперь отдельная страница с мольбертом (Анна, 17.12.2026, «294 да»); прежний экран ниже оставлен как был
-  { const q = new URLSearchParams(location.search); location.href = 'konkurs_demo.html' + (q.has('dev') ? '?dev' : ''); return; }
+  { const q = new URLSearchParams(location.search); location.href = 'konkurs_demo.html' + (q.has('dev') ? '?dev' + (q.has('all') ? '&all' : '') : ''); return; }
   if (typeof age !== 'string') age = printAge();
   // короче и ярче (Анна, 17.12.2026), открывается в новом окне; призы не озвучиваем (№259)
   openPage(`
