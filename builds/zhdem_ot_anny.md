@@ -201,5 +201,5 @@
    · beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1
    · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
 
-🔴 **187.** New Year 13+: посмотреть лист с 8 картинками новогодних действий (прислан в чат 18.12) — «ок» или что переделать.
+🔴 **188.** New Year 13+: домашки переделаны на новогодние фразы — посмотреть и нажать «Озвучить пачкой» («Контент» → «Медиа»), 32 места. beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1 · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
    Правки или «да» на выкладку урока; в домашках потом нажать «Озвучить пачкой».
