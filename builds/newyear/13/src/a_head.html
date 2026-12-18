@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>New Year Lesson — Around the World at Midnight (13+ /*LEVEL*/)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#ffd84d;--ok:#5be37d;--bad:#ff6b6b;--glass:rgba(12,20,44,.72);--f:'Segoe UI',Roboto,Arial,sans-serif}
+:root{--disp:'Baloo 2','Segoe UI',Arial,sans-serif;--gold:#ffd84d;--ok:#5be37d;--bad:#ff6b6b;--glass:rgba(12,20,44,.72);--f:'Segoe UI',Roboto,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#020a1c;color:#fff;font-family:var(--f);overflow:hidden;user-select:none}
 .stage{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);height:min(56.25vw,100vh);transform:translate(-50%,-50%);overflow:hidden;overflow:clip;background:#061433;container-type:size}
 img{-webkit-user-drag:none}
+#bdrop{position:fixed;inset:-40px;background:#061433 center/cover no-repeat;filter:blur(30px) brightness(.5) saturate(1.1)}
 button{font-family:var(--f)}
 /* map */
 #cam{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0;transition:transform 1.6s cubic-bezier(.45,.05,.25,1)}
@@ -15,6 +17,8 @@ button{font-family:var(--f)}
 .city-dot.todo{fill:#ffd84d;animation:dotp 1.2s ease-in-out infinite}
 @keyframes dotp{50%{opacity:.45}}
 .city-hit{fill:transparent;cursor:pointer}
+#here .hp{animation:herep 1.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes herep{0%{opacity:1;transform:scale(.5)}100%{opacity:0;transform:scale(1.9)}}
 .night-light{fill:#ffcf70;opacity:.55}
 .mid{transition:opacity .6s}
 .plate{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
@@ -94,8 +98,8 @@ button{font-family:var(--f)}
 .tbox{position:absolute;left:50%;bottom:11%;transform:translateX(-50%);padding:14px 22px;text-align:center;width:max-content;max-width:92%}
 .tbox.top{bottom:auto;top:4%}
 .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2cqh}
-.wc{width:clamp(64px,13.5cqh,140px);aspect-ratio:1;border-radius:14px;background:rgba(255,255,255,.94);color:#1c2540;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;transition:transform .2s,box-shadow .2s,opacity .3s;position:relative;box-shadow:0 4px 12px rgba(0,0,0,.35);border:0}
-.wc img{width:84%;height:68%;object-fit:contain}
+.wc{width:clamp(64px,13.5cqh,140px);aspect-ratio:.82;border-radius:14px;background:rgba(255,255,255,.94);color:#1c2540;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;transition:transform .2s,box-shadow .2s,opacity .3s;position:relative;box-shadow:0 4px 12px rgba(0,0,0,.35);border:0}
+.wc img{width:90%;height:74%;object-fit:contain}
 .wc span{font:800 clamp(10px,1.8cqh,17px)/1.1 var(--f);margin-top:3px;text-align:center;min-height:1.1em}
 .wc:hover{transform:translateY(-3px)}
 .wc.used{opacity:.5}
@@ -103,7 +107,12 @@ button{font-family:var(--f)}
 .cdn{font:900 clamp(14px,3cqh,30px)/1 Georgia,serif;color:#c8102e;width:84%;height:68%;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(90deg,#fff 0 8px,#f3f3f3 8px 16px);border-radius:8px;border:2px solid #1c2540}
 .counter{position:absolute;right:2%;top:16%;z-index:46;padding:8px 16px;font:900 clamp(16px,3.4cqh,34px)/1 var(--f);display:flex;align-items:center;gap:8px}
 .counter img{height:1.3em}
-.big{position:absolute;z-index:52;font:900 clamp(40px,14cqh,150px)/1 var(--f);text-shadow:0 6px 30px rgba(0,0,0,.7);pointer-events:none}
+.big{position:absolute;z-index:52;font:800 clamp(40px,14cqh,150px)/1 var(--disp);text-shadow:0 6px 30px rgba(0,0,0,.7);pointer-events:none;text-align:center;white-space:nowrap}
+.hny{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:55;text-align:center;pointer-events:none;width:92%}
+.hny b{display:block;font:800 clamp(44px,15cqh,160px)/1.05 var(--disp);background:linear-gradient(#fff6b8,#ffd84d 45%,#f0a020);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 22px rgba(0,0,0,.75))}
+.hny span{display:block;margin-top:2cqh;font:800 clamp(18px,5cqh,52px)/1.15 var(--disp);color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.stage.fin .tile,.stage.fin .clockd,.stage.fin .counter,.stage.fin #panel,.stage.fin #hint,.stage.fin #jl,.stage.fin .grape,.stage.fin .big,.stage.fin .tbox{display:none!important}
+.petal{position:absolute;z-index:54;pointer-events:none;border-radius:60% 0 60% 0}
 .float{position:absolute;z-index:53;font:900 clamp(18px,4cqh,40px)/1 var(--f);color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8);pointer-events:none;animation:floatup 1.8s ease-out forwards}
 @keyframes floatup{to{transform:translateY(-120px);opacity:0}}
 /* words on the photo */
@@ -115,11 +124,12 @@ button{font-family:var(--f)}
 .txt{font:600 clamp(15px,3cqh,30px)/1.5 var(--f);text-align:left;max-width:min(80cqw,980px)}
 .txt b{padding:0 .25em;border-radius:6px;color:#fff;background:var(--c)}
 /* facts */
-.fact{max-width:min(86cqw,1000px);text-align:center}
+.fact{width:min(86cqw,1000px);text-align:center}
 .fact .n{font:800 clamp(11px,1.8cqh,17px)/1 var(--f);letter-spacing:.3em;color:var(--gold);margin-bottom:8px}
 .opts{display:flex;justify-content:center;gap:1.4cqh;flex-wrap:wrap;margin:10px 0}
+.opts .opt{flex:0 0 clamp(120px,24cqh,240px);min-width:0}
 .opt{min-width:clamp(90px,18cqh,190px);padding:.7em 1em;border-radius:16px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font:800 clamp(14px,2.6cqh,26px)/1.15 var(--f);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
-.opt img{height:clamp(50px,11cqh,110px);object-fit:contain}
+.opt img{height:clamp(50px,11cqh,110px);width:100%;object-fit:contain}
 .opt.ok{border-color:var(--ok);background:rgba(91,227,125,.28)}
 .opt.bad{border-color:var(--bad);background:rgba(255,107,107,.2)}
 .ans{min-height:1.5em;font:700 clamp(13px,2.3cqh,23px)/1.35 var(--f);color:#c9ffd6;margin-top:8px}
@@ -190,12 +200,20 @@ button{font-family:var(--f)}
 .ring.open .wc{pointer-events:auto}
 .def{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);padding:10px 22px;font:700 clamp(13px,2.4cqh,24px)/1.3 var(--f);text-align:center;display:none;max-width:80%;z-index:4}
 .def.on{display:block;animation:up .3s}
-.pack{position:absolute;left:50%;top:58%;width:34%;transform:translate(-50%,-50%);z-index:1}
+.pack{position:absolute;top:66%;width:30%;transform:translate(-50%,-50%);z-index:1;transition:filter .2s}
+.pack.over{filter:drop-shadow(0 0 22px #ffd84d)}
+.pack .lab{position:absolute;left:50%;top:-4%;transform:translate(-50%,-100%);padding:6px 14px;border-radius:12px;font:800 clamp(12px,2.2cqh,22px)/1.25 var(--f);text-align:center;white-space:nowrap}
+.pack .lid{position:absolute;inset:0;width:100%;opacity:0;transition:opacity .5s}
+.pack.closed>img:first-child{opacity:0}.pack.closed .lid{opacity:1}.pack.closed .in{opacity:0}
+.pack .in{display:grid!important;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:3%;left:22%!important;right:22%!important;top:52%!important;bottom:9%!important;align-items:center;justify-items:center}
+.pack .in img{height:100%!important;width:100%;object-fit:contain;min-height:0;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
 .pack .in{position:absolute;left:12%;right:12%;top:52%;bottom:8%;display:flex;flex-wrap:wrap;gap:4px;align-content:flex-start;justify-content:center}
 .pack .in img{height:clamp(26px,5cqh,52px)}
-.cloth{position:absolute;z-index:2;width:clamp(64px,11cqh,110px);aspect-ratio:1;border-radius:14px;background:rgba(255,255,255,.92);padding:6px;cursor:pointer;transform:translate(-50%,-50%);transition:left .6s,top .6s,opacity .4s,transform .6s;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.cloth{position:absolute;z-index:6;touch-action:none;width:clamp(58px,10.5cqh,104px);aspect-ratio:1;border-radius:14px;background:rgba(255,255,255,.92);padding:6px;cursor:pointer;transform:translate(-50%,-50%);transition:left .6s,top .6s,opacity .4s,transform .6s;box-shadow:0 6px 14px rgba(0,0,0,.4)}
 .cloth img{width:100%;height:100%;object-fit:contain}
-.cloth.packed{opacity:0;transform:translate(-50%,-50%) scale(.3)}
+.cloth.packed{opacity:0;transform:translate(-50%,-50%) scale(.3);pointer-events:none}
+.cloth.sel{box-shadow:0 0 0 4px var(--gold),0 6px 14px rgba(0,0,0,.4)}
+.cloth.drag{transition:none;z-index:9;transform:translate(-50%,-50%) scale(1.12)}
 .zones{position:absolute;left:4%;right:4%;top:20%;display:flex;justify-content:space-between;pointer-events:none}
 .zones div{padding:6px 16px;border-radius:12px;font:800 clamp(13px,2.4cqh,24px)/1 var(--f)}
 /* duty free */
@@ -220,7 +238,14 @@ button{font-family:var(--f)}
 .polar.sel{transform:rotate(0) scale(1.08);box-shadow:0 0 0 4px var(--gold),0 8px 18px rgba(0,0,0,.5)}
 .polar.ok{opacity:.92}
 #strings{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height:100%}
-/* table */
+/* winter holidays mini-story */
+.hol{position:absolute;left:5%;right:5%;top:20%;bottom:13%;display:grid;grid-template-columns:repeat(3,1fr);gap:2.2cqh;z-index:3}
+.hcard{background:rgba(255,253,246,.96);color:#1c2540;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px rgba(0,0,0,.55);opacity:0;transform:translateY(30px) rotate(var(--r));transition:opacity .6s,transform .6s}
+.hcard.on{opacity:1;transform:translateY(0) rotate(var(--r))}
+.hcard .im{height:58%;background:#eef2f9 center/contain no-repeat}
+.hcard .im.cv{background-size:cover}
+.hcard .lb{font:800 clamp(13px,2.6cqh,26px)/1.1 var(--disp);color:#c8102e;padding:2.2% 5% 0}
+.hcard .tx{font:600 clamp(13px,2.7cqh,27px)/1.3 var(--f);padding:1.5% 5% 4%}
 .dish{position:absolute;left:50%;top:56%;width:24%;transform:translate(-50%,-50%);z-index:2;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
 .menu{position:absolute;left:4%;right:4%;bottom:5%;display:flex;justify-content:center;gap:1.2cqh;flex-wrap:wrap;z-index:3}
 /* lanterns */
@@ -267,6 +292,9 @@ button{font-family:var(--f)}
 .tb svg{width:58%;height:58%;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tb.off{opacity:.45}
 #nextBtn{font:800 clamp(14px,2.4cqh,24px)/1 var(--f);padding:.6em 1.1em;border-radius:999px;border:0;background:linear-gradient(#7dff8a,#2fbf5a);color:#05330f;cursor:pointer;box-shadow:0 4px 0 #1d7d3a}
+#skipBtn{font:800 clamp(12px,2cqh,20px)/1 var(--f);padding:.55em .9em;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(10,20,45,.75);color:#fff;cursor:pointer}
+#finBtn{position:absolute;left:1.2%;bottom:2%;z-index:90;font:800 clamp(12px,2cqh,20px)/1 var(--f);padding:.55em 1em;border-radius:999px;border:1px solid rgba(255,216,77,.7);background:rgba(10,20,45,.8);color:#ffd84d;cursor:pointer;display:none}
+#finBtn.on{display:block}
 #pg{font:700 clamp(11px,1.8cqh,17px)/1 var(--f);color:#c6d4f0;margin-right:4px;text-shadow:0 1px 4px #000}
 /* overlays */
 #bonus{position:absolute;inset:0;z-index:85;display:none;background:#061433 center/cover}
@@ -316,6 +344,7 @@ button{font-family:var(--f)}
 .loadmsg{left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 20px}
 </style></head>
 <body>
+<div id="bdrop"></div>
 <div class="stage" id="stage">
   <div id="cam"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg></div>
   <div id="veh"></div>
@@ -337,10 +366,12 @@ button{font-family:var(--f)}
     <div class="cnt">Travellers: <button id="tMinus">−</button><span id="tN">1</span><button id="tPlus">+</button><span class="pp" id="tPp"></span></div>
     <button class="btn" id="go">Start the journey</button>
   </div>
+  <button id="finBtn" title="Finish the journey now: passports and certificate">Finish</button>
   <div id="tbar"><span id="pg"></span>
     <button class="tb" id="musBtn" title="Music"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
     <button class="tb" id="bonBtn" title="Bonus games"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z"/></svg></button>
     <button class="tb" id="planBtn" title="Lesson plan"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8.5 10h7M8.5 14h7M8.5 18h4"/></svg></button>
+    <button id="skipBtn" title="Skip this task">Skip</button>
     <button class="tb" id="prevBtn" title="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button id="nextBtn">Next</button></div>
 </div>

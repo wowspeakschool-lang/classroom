@@ -1,10 +1,10 @@
 <script>
 /* ================= PASSPORTS + STAMPS ================= */
-const QBEG=[["What's your name?","My name is Anna."],["How old are you?","I'm thirteen."],["Where are you from?","I'm from Russia."],["What can you do?","I can play football."],["What do you like?","I like pizza."],["Have you got a pet?","Yes, I have a dog. / No, I haven't."],["What's your favourite colour?","My favourite colour is blue."]];
+const QBEG=[["What's your name?","My name is Anna."],["How old are you?","I'm thirteen."],["Where are you from?","I'm from Russia."],["What can you do?","I can play football."],["What do you like?","I like pizza."],["Have you got a pet?","Yes, I have. I've got a dog. / No, I haven't."],["What's your favourite colour?","My favourite colour is blue."]];
 const QADV=[["What's your name?","My name is …"],["Where are you from?","I'm from …"],["Why are you here?","I'm here to see the New Year celebrations."],["How long will you stay?","I'll stay for one night — until midnight!"],["What's in your bag?","There's a passport, a camera and some warm clothes."],["Where are you going next?","I'm going to … next."],["What was your favourite city on this trip?","My favourite city was … because …"]];
 function stampEl(s,land,i){const d=el("div","stamp"+(land?" land":""));d.style.setProperty("--c",s.col);d.style.setProperty("--r",((i%2?7:-6)+(i%3))+"deg");d.style.setProperty("--br",s.br);
   const lg=LEG.find(l=>l&&l.city===s.id);d.innerHTML=`${s.id.toUpperCase()}<small>${s.country}</small><small>31 DEC · ${(lg&&lg.by||"plane").toUpperCase()}</small>`;return d;}
-function renderPass(landId){const g=$("pgrid");g.innerHTML="";const w=TRAV>2?"min(46cqw,62cqh*1.607)":TRAV===2?"min(47cqw,80cqh*1.607)":"min(86cqw,80cqh*1.607)";
+function renderPass(landId){const g=$("pgrid");g.innerHTML="";const w=TRAV>2?"min(45cqw,38cqh*1.607)":TRAV===2?"min(47cqw,80cqh*1.607)":"min(86cqw,80cqh*1.607)";
   for(let p=0;p<TRAV;p++){const sp=el("div","pspread");sp.style.width=w;sp.style.backgroundImage=`url("${img("ps_open")}")`;
     const pe=PEOPLE[p]||{};sp.innerHTML=`<div class="who">${pe.name?`<small>NAME</small>${esc(pe.name)}`:`<small>TRAVELLER ${p+1}</small>`}${pe.fav?`<small>FAVOURITE CITY</small>${esc(pe.fav)}`:""}</div><div class="vs"></div>`;
     const vs=sp.querySelector(".vs");VISIT.forEach((id,i)=>{if(!STAMPED.has(id))return;const s=STOPS.find(x=>x.id===id);const st=stampEl(s,id===landId,i);if(id===landId)st.style.animationDelay=(p*.18+.5)+"s";vs.appendChild(st);});g.appendChild(sp);}
@@ -40,8 +40,8 @@ function fly(from,to,kind,dur,done){const pts=legPoints(from,to,kind);const xs=p
       v.style.transform=tf;if(t<1)requestAnimationFrame(step);else{v.style.display="none";done&&done();}};
     requestAnimationFrame(step);},1700);return tr;}
 /* ================= STEPS ENGINE ================= */
-const STEPS=[{id:"warm"},{id:"ticket"},{id:"suit"},{id:"pack"}];
-const LEGSUB=["route","arrive","control","words","text","facts","food","game"];
+const STEPS=[{id:"warm"},{id:"ticket"},{id:"pname"},{id:"suit"},{id:"pack"}];
+const LEGSUB=["route","land","read","facts","hol","game"];
 for(let k=0;k<7;k++)LEGSUB.forEach(x=>STEPS.push({id:x,k}));
 STEPS.push({id:"duty"},{id:"match"},{id:"cook"},{id:"wish"},{id:"pfill"},{id:"postcard"},{id:"final"},{id:"cert"});
 let stepIdx=-1,cur={};
@@ -51,18 +51,29 @@ function resetLayers(){clearAll();panel(null);hint(null);["task","scene","cert",
 function goStep(n){if(n<0||n>=STEPS.length)return;const st=STEPS[n];
   if(st.k!=null&&st.id!=="route"&&!VISIT[st.k]){/* cannot enter a city we have not chosen yet */let r=STEPS.findIndex(x=>x.id==="route"&&x.k===st.k);if(n<stepIdx){/*going back*/}n=r;}
   resetLayers();stepIdx=n;const s2=STEPS[n];cur={next:null};
-  $("pg").textContent=s2.k!=null&&VISIT[s2.k]?`${VISIT[s2.k]} · ${LEGSUB.indexOf(s2.id)+1}/8`:"";
-  $("pBtn").classList.toggle("on",n>=1);
-  ({warm:stWarm,ticket:stTicket,suit:stSuit,pack:stPack,route:stRoute,arrive:stArrive,control:stControl,words:stWords,text:stText,facts:stFacts,food:stFood,game:stGame,
+  $("pg").textContent=s2.k!=null&&VISIT[s2.k]&&s2.id!=="route"?`${VISIT[s2.k]} · ${LEGSUB.indexOf(s2.id)}/5`:"";
+  $("pBtn").classList.toggle("on",n>=1);$("finBtn").classList.toggle("on",s2.k!=null&&(VISIT.length>1||s2.id!=="route"));stage.classList.remove("fin");
+  if(s2.k==null||s2.id==="route")setBd(null);
+  ({warm:stWarm,ticket:stTicket,pname:stPname,suit:stSuit,pack:stPack,route:stRoute,land:stLand,read:stRead,facts:stFacts,hol:stHol,game:stGame,
     duty:stDuty,match:stMatch,cook:stCook,wish:stWish,pfill:stPfill,postcard:stPostcard,final:stFinal,cert:stCert})[s2.id](s2);}
 $("nextBtn").onclick=()=>{audio();if(stepIdx<0){$("go").click();return;}if($("bonus").classList.contains("on")){$("bonus").classList.remove("on");return;}if(closePass())return;if(cur.next&&cur.next()!==false)return;goStep(stepIdx+1);};
 $("prevBtn").onclick=()=>{if($("bonus").classList.contains("on")){$("bonus").classList.remove("on");return;}if(closePass())return;if(stepIdx>0)goStep(stepIdx-1);};
 document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA")return;if(e.key==="ArrowRight")$("nextBtn").click();if(e.key==="ArrowLeft")$("prevBtn").click();});
+/* teacher: Skip the task / Finish the journey */
+function quickLeg(k){const from=prevCity(k);const id=VISIT[k]||STOPS.map(s=>s.id).find(x=>!VISIT.slice(0,k).includes(x));VISIT[k]=id;VISIT.length=k+1;LEG.length=k;
+  const by=["plane","train","ship"].find(v=>canGo(from,id,v)&&v!=="plane")&&false||"plane";LEG[k]={city:id,by,trail:drawTrail(legPoints(from,id,by),by,true)};}
+$("skipBtn").onclick=()=>{audio();if(stepIdx<0)return;if($("bonus").classList.contains("on")){$("bonus").classList.remove("on");return;}closePass();const st=STEPS[stepIdx];
+  if(st.id==="route"&&!(LEG[st.k]&&LEG[st.k].trail))quickLeg(st.k);
+  if(st.id==="land"){const c=cityOf(st.k);if(c)STAMPED.add(c.id);}
+  if(stepIdx<STEPS.length-1)goStep(stepIdx+1);};
+$("finBtn").onclick=()=>{audio();const st=STEPS[stepIdx];if(st&&st.k!=null){const c=cityOf(st.k);if(c&&st.id!=="route")STAMPED.add(c.id);
+    if(st.id==="route"&&!(LEG[st.k]&&LEG[st.k].trail)){VISIT.length=st.k;LEG.length=st.k;}}
+  goStep(STEPS.findIndex(x=>x.id==="pfill"));};
 /* a helper: queue of actions for Next */
 function nexter(list){let i=0;return ()=>{while(i<list.length){const f=list[i++];if(f()!==false)return true;}return false;};}
 
 /* ================= 1 · WARM-UP ================= */
-const WARM=[["u_tree_v2","We decorate the tree.","We always decorate the tree together."],["u_fireworks_v2","We watch fireworks.","At midnight we watch the fireworks."],["u_dinner_v2","We have a big dinner.","We have a big family dinner."],["u_presents_v2","We open presents.","We open our presents in the morning."],["u_friends_v2","I party with friends.","I celebrate with my friends."],["u_tv_v2","We watch TV.","We watch the New Year show on TV."]];
+const WARM=[["u_tree_v2","We decorate the tree.","We always decorate the tree together."],["u_fireworks_v2","We watch fireworks.","At midnight we watch the fireworks."],["u_dinner_v2","We have a big dinner.","We have a big family dinner."],["u_presents_v2","We open presents.","We open our presents in the morning."],["u_friends_v2","I have a party with my friends.","I celebrate with my friends."],["u_tv_v2","We watch TV.","We watch the New Year show on TV."]];
 function stWarm(){const s=scene("g_home_eve",ADV?"How do you usually celebrate New Year?":"How do you celebrate New Year?",ADV?"Tap what you do. Then tell us more: <span class='gold'>We usually … · At midnight we …</span>":"Tap what you do. Say it!");
   const g=el("div","grid6");s.appendChild(g);
   WARM.forEach(([k,b,a])=>{const c=el("div","ph6 fadein",`<img src="${img(k)}" alt=""><div class="cp">${ADV?a:b}</div><div class="me2">Me too!</div>`);c.onclick=()=>{c.classList.toggle("on");if(c.classList.contains("on"))sYes();};g.appendChild(c);});
@@ -74,40 +85,64 @@ function stTicket(){scene("g_airport","Your boarding pass",ADV?"Read it. Where d
   t.innerHTML=`<div class="bp">BOARDING PASS</div><div class="bd"><div class="k">PASSENGERS <b>${TRAV}</b> &nbsp;·&nbsp; FLIGHT <b>NY 2027</b> &nbsp;·&nbsp; DATE <b>31 DEC</b></div><div class="rt" id="tkr">MOSCOW<span>to</span>7 CITIES</div><div class="k">DEPARTS <b>18:00</b> &nbsp;·&nbsp; GATE <b>12</b> &nbsp;·&nbsp; ARRIVES <b>AT MIDNIGHT</b></div></div><div class="seat"><small>SEAT</small>7A<small>CLASS</small>WOW</div>`;
   void t.offsetWidth;t.classList.add("on");for(let i=0;i<7;i++)later(()=>tone(1400+i*20,.04,"square",.02),i*120);
   fitText($("tkr"));
-  let k=0;const show=()=>{if(k)return false;k=1;t.classList.remove("on");openPass();panel(`<div class="q">${TRAV>1?"These are your passports.":"This is your passport."} ${ADV?"It's empty now — let's collect seven stamps!":"Let's get seven stamps!"}</div>`);return true;};
-  cur.next=show;}
+  cur.next=null;}
+/* names go into the passports right away; the favourite city comes at the end */
+function stPname(){const s=scene("g_airport",TRAV>1?"Your passports":"Your passport",TRAV>1?"Write your names. Then let's collect seven stamps!":"Write your name. Then let's collect seven stamps!");
+  for(let p=0;p<TRAV;p++)PEOPLE[p]=PEOPLE[p]||{name:"",fav:""};
+  const g=el("div","pgrid");g.style.cssText="position:absolute;left:3%;right:3%;top:19%;bottom:23%";s.appendChild(g);
+  const f=el("div","pform plate");s.appendChild(f);
+  const draw=()=>{g.innerHTML="";const w=TRAV>2?"min(40cqw,27cqh*1.607)":TRAV===2?"min(45cqw,46cqh*1.607)":"min(70cqw,52cqh*1.607)";
+    for(let p=0;p<TRAV;p++){const pe=PEOPLE[p];const sp=el("div","pspread");sp.style.width=w;sp.style.animation="none";sp.style.backgroundImage=`url("${img("ps_open")}")`;
+      sp.innerHTML=`<div class="who"><small>NAME</small>${esc(pe.name||"…")}</div><div class="vs"></div>`;g.appendChild(sp);}};
+  f.innerHTML=Array.from({length:TRAV},(_,p)=>`<input data-p="${p}" maxlength="16" placeholder="${TRAV>1?"Traveller "+(p+1):"Your name"}" value="${esc(PEOPLE[p].name)}" style="width:${TRAV>2?"11em":"14em"}">`).join("");
+  f.querySelectorAll("input").forEach(i=>{i.oninput=()=>{PEOPLE[+i.dataset.p].name=i.value.trim();draw();};i.onkeydown=e=>e.stopPropagation();});draw();
+  cur.next=()=>{const p=PEOPLE.findIndex((x,i)=>i<TRAV&&!x.name);if(p<0)return false;PEOPLE[p].name=TRAV>1?"Traveller "+(p+1):"Traveller";f.querySelector(`[data-p="${p}"]`).value=PEOPLE[p].name;draw();return true;};}
 function fitText(e){if(!e)return;let fs=parseFloat(getComputedStyle(e).fontSize);let n=0;while(e.scrollWidth>e.clientWidth+1&&n++<30){fs*=.94;e.style.fontSize=fs+"px";}}
 
 /* ================= 3 · SUITCASE: NEW WORDS ================= */
 function stSuit(){const s=scene("g_airport",ADV?"Pack your suitcase: new words":"Pack your suitcase!",ADV?"Tap the suitcase. Then tap a word: listen, say it and make a sentence.":"Tap the suitcase. Then tap a picture: listen and say.");
   const su=el("img","suit");su.src=img("a_suitcase");s.appendChild(su);const ring=el("div","ring");s.appendChild(ring);const def=el("div","def plate");s.appendChild(def);
-  const N=SUITW.length;const pos=SUITW.map((_,i)=>{const row=i<4?0:1,col=i%4;return [17+col*22,row?67:39];});
+  const N=SUITW.length;const pos=SUITW.map((_,i)=>{const row=i<4?0:1,col=i%4;return [17+col*22,row?69:38];});
   const cards=SUITW.map(([w,k,d],i)=>{const c=el("div","wc",`<img src="${img(k)}" alt=""><span>${w}</span>`);c.style.left="50%";c.style.top="56%";c.style.opacity=0;ring.appendChild(c);
     c.onclick=()=>{if(!ring.classList.contains("open"))return;sayW(w);cards.forEach(x=>x.classList.remove("ok"));c.classList.add("ok","seen");if(ADV){def.innerHTML=`<b class="gold">${w}</b> — ${d}`;def.classList.add("on");}checkAll();};return c;});
   let open=false;const doOpen=()=>{if(open)return;open=true;su.classList.add("wob");sThump();later(()=>{su.classList.add("open");ring.classList.add("open");cards.forEach((c,i)=>{later(()=>{c.style.left=pos[i][0]+"%";c.style.top=pos[i][1]+"%";c.style.opacity=1;tone(500+i*60,.12,"sine",.05);},i*90);});},900);};
   s.onclick=e=>{if(!open)doOpen();};
-  const checkAll=()=>{if(cards.every(c=>c.classList.contains("seen"))&&!$("panel").classList.contains("on"))panel(`<button class="btn" id="sgo">Let's pack our clothes!</button>`).querySelector("#sgo").onclick=()=>goStep(stepIdx+1);};
+  const checkAll=()=>{if(cards.every(c=>c.classList.contains("seen"))&&!$("panel").classList.contains("on"))panel(`<button class="btn" id="sgo">Let's pack our suitcases!</button>`).querySelector("#sgo").onclick=()=>goStep(stepIdx+1);};
   cur.next=()=>{if(!open){doOpen();return true;}const c=cards.find(x=>!x.classList.contains("seen"));if(c){c.click();return true;}return false;};}
 
-/* ================= 4 · PACKING: HOT AND COLD ================= */
-function stPack(){const s=scene("g_airport",ADV?"Hot or cold? Pack for the trip!":"Hot or cold? Pack your clothes!",ADV?"Tap a thing and say: <span class='gold'>I need … for Sydney because it's hot there.</span>":"Tap and say: <span class='gold'>I need shorts.</span>");
-  const pk=el("div","pack",`<img src="${img("t_suitcase_open")}" alt="" style="width:100%"><div class="in"></div>`);s.appendChild(pk);
-  const z=el("div","zones",`<div class="plate" style="color:#ffd27a">HOT · Sydney · Rio</div><div class="plate" style="color:#9fd8ff">COLD · Tokyo · Copenhagen · New York</div>`);s.appendChild(z);
-  const items=[];const place=(list,left)=>list.forEach(([w,k],i)=>{const c=el("div","cloth",`<img src="${img(k)}" alt="">`);const col=i%2,row=Math.floor(i/2);c.style.left=(left?8+col*11:81+col*11)+"%";c.style.top=(37+row*19)+"%";
-    c.onclick=()=>{if(c.classList.contains("packed"))return;sayW(w);c.classList.add("packed");floatTxt(w,rel(c)[0]-30,rel(c)[1]-40);later(()=>{const m=el("img");m.src=img(k);pk.querySelector(".in").appendChild(m);sYes();if(items.every(x=>x.classList.contains("packed")))panel(`<div class="say">Ready to fly!</div>`);},450);};s.appendChild(c);items.push(c);});
-  place(CLOTH.hot,true);place(CLOTH.cold,false);
-  cur.next=()=>{const c=items.find(x=>!x.classList.contains("packed"));if(c){c.click();return true;}return false;};}
+/* ================= 4 · PACKING: HOT AND COLD (drag into the right suitcase) ================= */
+function stPack(){const s=scene("g_airport",ADV?"Hot or cold? Pack two suitcases!":"Hot or cold? Pack two suitcases!",ADV?"Drag each thing into the right suitcase. Say: <span class='gold'>I need sunglasses for Rio because it's hot there.</span>":"Drag each thing into the right suitcase. Say: <span class='gold'>I need a coat.</span>");
+  const mk=(hot)=>{const list=hot?HOTC:COLDC;const pk=el("div","pack",`<img src="${img("t_suitcase_open")}" alt="" style="width:100%;display:block"><div class="in"></div><div class="lab plate" style="color:${hot?"#ffd27a":"#9fd8ff"}">${hot?"HOT":"COLD"}<br><small style="font-size:.8em">${list.map(([c,t])=>c+" "+t).join(" · ")}</small></div>`);
+    pk.style.left=hot?"26%":"74%";pk.dataset.hot=hot?1:0;s.appendChild(pk);return pk;};
+  const P=[mk(true),mk(false)];const all=shuffle([...CLOTH.hot.map(x=>[...x,1]),...CLOTH.cold.map(x=>[...x,0])]);
+  const items=[];let sel=null;
+  const why=(w,hot)=>!hot?`It's cold in ${COLDC[Math.floor(Math.random()*3)][0]}! Put ${NEEDP[w].replace(/^an? /,"the ")} in the COLD suitcase.`:`It's hot in ${HOTC[Math.floor(Math.random()*2)][0]}! Put ${NEEDP[w].replace(/^an? /,"the ")} in the HOT suitcase.`;
+  const put=(c,pk)=>{const [w,k,hot]=c._d;if(+pk.dataset.hot!==hot){wigg(c);sNo();panel(`<div class="why" style="margin:0;color:#ffd27a">${why(w,!!hot)}</div>`);back(c);return false;}
+    panel(null);c.classList.remove("sel");sel=null;c.classList.add("packed");sayW(w);floatTxt("I need "+NEEDP[w]+"!",rel(pk)[0]-80,rel(pk)[1]-60);
+    const m=el("img");m.src=img(k);m.style.cssText="width:100%;aspect-ratio:1;object-fit:contain";pk.querySelector(".in").appendChild(m);sYes();
+    if(items.every(x=>x.classList.contains("packed")))later(()=>{P.forEach(p=>{p.classList.add("over");p.animate([{transform:"translate(-50%,-50%)"},{transform:"translate(-50%,-58%)"},{transform:"translate(-50%,-50%)"}],{duration:600,easing:"ease-out"});});sThump();panel(`<div class="say">Ready to fly!</div>`);},700);return true;};
+  const back=c=>{c.style.left=c._x+"%";c.style.top=c._y+"%";};
+  all.forEach((d,i)=>{const c=el("div","cloth",`<img src="${img(d[1])}" alt="">`);c._d=d;c._x=5.5+i*8.1;c._y=28;back(c);s.appendChild(c);items.push(c);
+    c.onpointerdown=e=>{if(c.classList.contains("packed"))return;e.preventDefault();audio();c.setPointerCapture(e.pointerId);const sr=stage.getBoundingClientRect();let moved=false;const sx=e.clientX,sy=e.clientY;
+      const mv=ev=>{if(!moved&&Math.hypot(ev.clientX-sx,ev.clientY-sy)<6)return;moved=true;c.classList.add("drag");c.style.left=((ev.clientX-sr.left)/sr.width*100)+"%";c.style.top=((ev.clientY-sr.top)/sr.height*100)+"%";
+        P.forEach(p=>{const r=p.getBoundingClientRect();p.classList.toggle("over",ev.clientX>r.left&&ev.clientX<r.right&&ev.clientY>r.top-40&&ev.clientY<r.bottom);});};
+      const up=ev=>{c.onpointermove=null;c.onpointerup=null;c.classList.remove("drag");P.forEach(p=>p.classList.remove("over"));
+        if(!moved){if(sel===c){c.classList.remove("sel");sel=null;}else{items.forEach(x=>x.classList.remove("sel"));c.classList.add("sel");sel=c;sayW(d[0]);}return;}
+        const pk=P.find(p=>{const r=p.getBoundingClientRect();return ev.clientX>r.left&&ev.clientX<r.right&&ev.clientY>r.top-40&&ev.clientY<r.bottom;});if(pk)put(c,pk);else back(c);};
+      c.onpointermove=mv;c.onpointerup=up;};});
+  P.forEach(pk=>pk.onclick=()=>{if(sel)put(sel,pk);});
+  cur.next=()=>{const c=items.find(x=>!x.classList.contains("packed"));if(c){put(c,P[c._d[2]?0:1]);return true;}return false;};}
 
 /* ================= LEG · ROUTE (map, choose a city, transport, fly) ================= */
 function prevCity(k){return k===0?HOME:VISIT[k-1];}
 function cityStates(k){for(const id in cityG){const c=cityG[id];c.big=false;c.dot.classList.remove("todo");c.dot.style.fill="";
   if(id===HOME)continue;const vi=VISIT.indexOf(id);if(vi>=0&&vi<k){c.dot.style.fill="#7dff8a";}else if(vi===k){c.big=true;c.dot.style.fill="#ffd84d";}else c.dot.classList.add("todo");}sizeMarks(ZOOM);}
-function boardFor(k,chosen){const left=STOPS.filter(s=>{const vi=VISIT.indexOf(s.id);return vi<0||vi>=k;}).map(s=>s.id);
+function boardFor(k,chosen){document.querySelector("#board .hd").textContent=`FROM ${prevCity(k).toUpperCase()} · 31 DEC`;const left=STOPS.filter(s=>{const vi=VISIT.indexOf(s.id);return vi<0||vi>=k;}).map(s=>s.id);
   const rows=[...left].sort((a,b)=>(a===chosen?-1:b===chosen?1:0)).slice(0,3).map(id=>[id,"00:00",id===chosen?"BOARDING":"ON TIME",id===chosen]);boardShow(rows);}
-function stRoute(st){const k=st.k;camAll();cityStates(k);const from=prevCity(k);
+function stRoute(st){const k=st.k;camAll();cityStates(k);const from=prevCity(k);hereAt(from);cleanups.push(()=>hereAt(null));
   /* already flown this leg? show it and go on */
   if(LEG[k]&&LEG[k].trail){boardFor(k,LEG[k].city);hint(`${from} <span class="gold">to</span> ${LEG[k].city} · by ${LEG[k].by}`);cur.next=null;return;}
-  hint(k===0?`We are in <b>Moscow</b>. Where is it midnight first? Choose a city!`:`Midnight is coming! Choose the next city.`);boardFor(k,null);
+  hint(k===0?`We are in <b>Moscow</b>. Where is it midnight first? Choose a city!`:`We are in <b>${from}</b>. Midnight is coming! Choose the next city.`);boardFor(k,null);
   let chosen=null,by=null;
   const choose=id=>{if(VISIT.includes(id)&&VISIT.indexOf(id)<k)return;chosen=id;VISIT[k]=id;VISIT.length=k+1;LEG.length=k;cityStates(k);boardFor(k,id);sDing();askVehicle();};
   for(const id in cityG){if(id===HOME)continue;cityG[id].hit.onclick=()=>{if(!flying)choose(id);};}
@@ -117,21 +152,25 @@ function stRoute(st){const k=st.k;camAll();cityStates(k);const from=prevCity(k);
     p.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(!canGo(from,chosen,v)){wigg(b);$("why").textContent=whyNot(from,chosen,v);return;}
       p.querySelectorAll(".tr button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");by=v;$("why").textContent="";$("sayg").innerHTML=`Let's go to ${chosen} by <i>${v}</i>!`;sayW(v);$("fgo").style.visibility="visible";});
     $("fgo").onclick=go;};
-  const go=()=>{if(flying||!by)return;flying=true;panel(null);hint(null);$("board").classList.remove("on");LEG[k]={city:chosen,by};
+  const go=()=>{if(flying||!by)return;flying=true;panel(null);hint(null);hereAt(null);$("board").classList.remove("on");LEG[k]={city:chosen,by};
     LEG[k].trail=fly(from,chosen,by,by==="plane"?3600:4600,()=>{later(()=>goStep(stepIdx+1),500);});};
   cur.next=()=>{if(flying)return true;if(!chosen){const order=["Sydney","Tokyo","Copenhagen","Madrid","London","Rio","New York"];choose(order.find(x=>!VISIT.slice(0,k).includes(x)));return true;}
     if(!by){const v=["plane","train","ship"].find(x=>canGo(from,chosen,x));$("panel").querySelector(`[data-v="${v}"]`).click();return true;}go();return true;};}
 /* when we come back to an earlier route step, later legs stay as they are */
 
 /* ================= LEG · ARRIVE (photo, title, weather) ================= */
-function cityPhoto(s,dim){const c=$("city");c.classList.add("on");const ph=$("cityPh");ph.style.backgroundImage=`url("${img(s.ph)}")`;ph.className="ph"+(dim?" dim":"");return c;}
+function cityPhoto(s,dim){setBd(s.ph);const c=$("city");c.classList.add("on");const ph=$("cityPh");ph.style.backgroundImage=`url("${img(s.ph)}")`;ph.className="ph"+(dim?" dim":"");return c;}
 function stArrive(st){const s=cityOf(st.k);cityPhoto(s);$("cityPh").classList.add("kenb");
   $("cityT").innerHTML=`<small>${s.country}</small><b>${s.id}</b><span>Welcome to ${s.id}!</span>`;sDing();
   const t=taskLayer();const wx=el("div","wx plate fadein",`<div class="q" style="margin:0 0 4px">${ADV?"What's the weather like? What do you need?":"What do you need?"}</div><div class="t">${s.temp}</div><div class="o">${shuffle(s.wx).map(w=>`<button data-w="${w}"><img src="${img(CL[w])}" alt=""></button>`).join("")}</div>`);wx.style.animationDelay="1.2s";t.appendChild(wx);
   let done=false;wx.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(done)return;if(b.dataset.w!==s.wx[0]){wigg(b);return;}done=true;b.classList.add("ok");sayW(b.dataset.w);sYes();
-    $("cityT").classList.add("up");panel(`<div class="say">It's ${s.temp.replace("°C"," degrees")}. I need <i>${b.dataset.w==="sun cream"?"sun cream":(/s$/.test(b.dataset.w)?"":"a ")+b.dataset.w}</i>!</div>`);});
+    $("cityT").classList.add("up");panel(`<div class="say">It's ${s.temp.replace("°C"," degrees")}. I need <i>${NEEDP[b.dataset.w]}</i>!</div>`);});
   cur.next=()=>{if(!done){wx.querySelector(`[data-w="${s.wx[0]}"]`).click();return true;}return false;};}
 
+/* landing + passport control = one step */
+function stLand(st){stArrive(st);const a=cur.next;cur.next=()=>{if(a())return true;panel(null);$("cityT").innerHTML="";stControl(st);return true;};}
+/* words on the photo, then the text = one step */
+function stRead(st){stWords(st);const a=cur.next;cur.next=()=>{if(a())return true;hint(null);stText(st);return true;};}
 /* ================= LEG · PASSPORT CONTROL + STAMP ================= */
 function stControl(st){const s=cityOf(st.k);cityPhoto(s,true);const [q,smp]=(ADV?QADV:QBEG)[st.k];const t=taskLayer();
   const b=el("div","booth fadein",`<div class="hd">PASSPORT CONTROL · ${s.country}</div><div class="bub">${q}</div><div><button class="lamp" id="lmp" title="Example">${LAMP}</button></div><div class="smp" id="smp"></div><div style="margin-top:12px"><button class="btn" id="stp">Stamp it!</button></div>`);t.appendChild(b);
@@ -161,16 +200,16 @@ function stText(st){const s=cityOf(st.k);cityPhoto(s,true);const t=taskLayer();
 /* ================= LEG · FACTS (3, the last one leads into the game) ================= */
 function fmtN(v,f){return f==="min"?v+" minutes":Number(v).toLocaleString("en-US");}
 function stFacts(st){const s=cityOf(st.k);cityPhoto(s,true);const t=taskLayer();const box=el("div","tbox plate fact");box.style.bottom="auto";box.style.top="50%";box.style.transform="translate(-50%,-50%)";t.appendChild(box);
-  let i=0,solved=false,auto=null;
-  const show=()=>{solved=false;const F=s.facts[i];const f=ADV?F.adv:F.beg;box.className="tbox plate fact fadein";
-    let h=`<div class="n">FACT ${i+1} / 3 · ${s.id.toUpperCase()}</div><div class="q" style="font-size:clamp(15px,3cqh,30px)">${f.t==="tf"?"Fact or myth?<br>":""}${esc(f.q)}</div>`;
+  const FI=[1,2];let i=0,solved=false,auto=null;
+  const show=()=>{solved=false;const F=s.facts[FI[i]];const f=ADV?F.adv:F.beg;box.className="tbox plate fact fadein";
+    let h=`<div class="n">FACT ${i+1} / 2 · ${s.id.toUpperCase()}</div><div class="q" style="font-size:clamp(15px,3cqh,30px)">${f.t==="tf"?"Fact or myth?<br>":""}${esc(f.q)}</div>`;
     if(f.t==="opt")h+=`<div class="opts">${f.o.map((o,j)=>`<button class="opt" data-j="${j}">${f.im&&f.im[j]?`<img src="${img(f.im[j])}" alt="">`:""}${f.sw?`<span style="display:block;width:clamp(36px,7cqh,70px);aspect-ratio:1;border-radius:50%;background:${f.sw[j]};border:3px solid #fff"></span>`:""}${esc(o)}</button>`).join("")}</div>`;
     if(f.t==="tf")h+=`<div class="opts"><button class="opt" data-j="1">FACT</button><button class="opt" data-j="0">MYTH</button></div>`;
     if(f.t==="rng")h+=`<div class="rngv" id="rv">?</div><input type="range" class="rng" id="rg" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.min}"><div><button class="btn" id="rk">Check</button></div>`;
     if(f.t==="hc")h+=`<div class="hc"><input id="hi" inputmode="numeric" maxlength="5" placeholder="?"><button class="btn" id="hk">Check</button></div><div class="why" id="hw" style="color:#ffd27a"></div>`;
     if(f.t==="tl")h+=`<div class="tl">${f.o.map((o,j)=>`<button data-j="${j}" style="left:${12+j*38}%">${o}</button>`).join("")}</div>`;
     h+=`<div class="ans" id="fa"></div>`;box.innerHTML=h;
-    const win=()=>{solved=true;sYes();if(f.then&&!box.dataset.then){box.dataset.then=1;later(()=>thenQ(f.then),900);return;}$("fa").textContent=F.ans;if(i===2)confetti(40);};
+    const win=()=>{solved=true;sYes();if(f.then&&!box.dataset.then){box.dataset.then=1;later(()=>thenQ(f.then),900);return;}$("fa").textContent=F.ans;};
     const thenQ=g=>{solved=false;const d=el("div","fadein",`<div class="q" style="margin-top:10px">${esc(g.q)}</div><div class="opts">${g.o.map((o,j)=>`<button class="opt" data-k="${j}">${esc(o)}</button>`).join("")}</div>`);box.insertBefore(d,$("fa"));
       d.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{if(solved)return;if(+b.dataset.k!==g.a){b.classList.add("bad");wigg(b);return;}b.classList.add("ok");solved=true;sYes();$("fa").textContent=F.ans;});
       auto=()=>d.querySelector(`[data-k="${g.a}"]`).click();};
@@ -179,17 +218,19 @@ function stFacts(st){const s=cityOf(st.k);cityPhoto(s,true);const t=taskLayer();
     if(f.t==="tf")box.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{if(solved)return;if(!!+b.dataset.j!==f.a){b.classList.add("bad");wigg(b);return;}b.classList.add("ok");win();});
     if(f.t==="rng"){const rg=$("rg");rg.oninput=()=>{$("rv").textContent=fmtN(rg.value,f.fmt);tone(400+rg.value/f.max*500,.03,"sine",.03);};$("rk").onclick=()=>{if(solved)return;const v=+rg.value;$("rv").textContent=fmtN(f.a,f.fmt);$("rv").style.color=Math.abs(v-f.a)<=f.tol?"#7dff8a":"#ffd84d";$("fa").textContent=(Math.abs(v-f.a)<=f.tol?"Great guess! ":"Your guess: "+fmtN(v,f.fmt)+". ");rg.value=f.a;solved=true;sYes();later(()=>{$("fa").textContent+=F.ans;},300);};}
     if(f.t==="hc"){const hi=$("hi");hi.onkeydown=e=>{e.stopPropagation();if(e.key==="Enter")$("hk").click();};$("hk").onclick=()=>{if(solved)return;const v=parseInt(hi.value,10);if(isNaN(v))return;if(v===f.a){hi.style.borderColor="#7dff8a";$("hw").textContent="";win();return;}$("hw").textContent=v<f.a?"More!":"Less!";tone(v<f.a?700:300,.15,"triangle",.06);hi.select();};}};
-  const step=()=>{const f=ADV?s.facts[i].adv:s.facts[i].beg;if(!solved){if(auto){auto();return true;}
+  const step=()=>{const f=ADV?s.facts[FI[i]].adv:s.facts[FI[i]].beg;if(!solved){if(auto){auto();return true;}
       if(f.t==="opt"||f.t==="tl"){box.querySelector(`[data-j="${f.a}"]`).click();return true;}
       if(f.t==="tf"){box.querySelector(`[data-j="${f.a?1:0}"]`).click();return true;}
       if(f.t==="rng"){$("rg").value=f.a;$("rk").click();return true;}
       if(f.t==="hc"){$("hi").value=f.a;$("hk").click();return true;}}
-    if(i<2){i++;show();return true;}return false;};
+    if(i<1){i++;show();return true;}return false;};
   show();cur.next=step;}
 
-/* ================= LEG · FAMILY FOOD ================= */
-function stFood(st){const s=cityOf(st.k);const sc=scene("g_family_table",ADV?`What do families eat in ${s.country==="UK"?"the UK":s.country==="USA"?"the USA":s.country.charAt(0)+s.country.slice(1).toLowerCase()}?`:"Let's visit a family!",null);
-  const d=el("img","dish");d.src=img(s.food[0]);d.style.opacity=0;sc.appendChild(d);
-  later(()=>{d.style.transition="opacity .8s,transform .8s";d.style.opacity=1;tone(660,.3,"sine",.05);},300);
-  later(()=>panel(`<div class="say" style="font-size:clamp(15px,3cqh,30px)">${ADV?s.food[2]:s.food[1]}</div>`),900);cur.next=null;}
+/* ================= LEG · WINTER HOLIDAYS IN … (three cards) ================= */
+const CNAME=s=>s.country==="UK"?"the UK":s.country==="USA"?"the USA":s.country.charAt(0)+s.country.slice(1).toLowerCase();
+function stHol(st){const s=cityOf(st.k);const [scn,cards]=s.hol;const sc=scene(scn,`Winter holidays in ${CNAME(s)}`,ADV?"Read the cards. Which tradition do you like best? Why?":"Read. Do you like this tradition?");
+  const g=el("div","hol");sc.appendChild(g);
+  const cs=cards.map(([k,lb,b,a],i)=>{const c=el("div","hcard",`<div class="im${k?"":" cv"}" style="background-image:url('${img(k||scn)}')"></div><div class="lb">${esc(lb)}</div><div class="tx">${esc(ADV?a:b)}</div>`);c.style.setProperty("--r",[-1.5,1,-.5][i]+"deg");g.appendChild(c);return c;});
+  let n=0;const show=()=>{if(n>=cs.length)return false;cs[n].classList.add("on");tone(560+n*120,.25,"sine",.05);n++;return true;};
+  later(show,300);cur.next=show;}
 </script>
