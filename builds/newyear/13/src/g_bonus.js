@@ -1,6 +1,6 @@
 <script>
 /* ================= BONUS GAMES ================= */
-function openBonus(){const b=$("bonus");b.classList.add("on");b.style.backgroundImage=`url("${img("g_airport")}")`;
+function openBonus(){setBd("g_airport");const b=$("bonus");b.classList.add("on");b.style.backgroundImage=`url("${img("g_airport")}")`;
   b.innerHTML=`<div class="bh">Bonus games</div><button class="btn ghost back" id="bx">Close</button>
   <div class="bmenu"><div class="bcard" data-g="zoom"><div class="im" style="background-image:url('${img("c5_london")}');background-size:300%;background-position:19% 35%"></div><div class="tt">Zoom in<small>Which city is it?</small></div></div>
   <div class="bcard" data-g="hang"><div class="im c" style="background-image:url('${img("w_rocket")}')"></div><div class="tt">Rocket words<small>Guess the word</small></div></div>
