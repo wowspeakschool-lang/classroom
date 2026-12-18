@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Карточка урока — варианты</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Превью вариантов карточки «Индивидуальный урок в подарок» (Анна, 18.12.2026: «как ещё улучшить картинку?»).
+   Фото — преподаватель с wowspeak-online.ru/vacancy, розовый фон вырезан (media/lesson/teacher_cut.webp). */
+:root{--ind:#2A0CB8;--pink:#F772C8;--yel:#FBE12F}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Jost,sans-serif;background:#f3f1ff;color:var(--ind);padding:24px 16px 40px}
+.top{text-align:center;margin-bottom:22px}
+.top h1{font:900 clamp(26px,5vw,40px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.top p{margin-top:8px;opacity:.8}
+.wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;max-width:1340px;margin:0 auto}
+.lab{font:700 26px Caveat;margin:0 0 8px 6px}
+.gift{position:relative;border-radius:26px;padding:22px;color:#fff;overflow:hidden;min-height:400px;display:flex;flex-direction:column;background:linear-gradient(160deg,#5b3fe0,var(--ind))}
+.gift h3{font:900 34px/.98 "Fira Sans Condensed";text-transform:uppercase;position:relative;z-index:3}
+.gift p{margin-top:8px;font-size:17px;opacity:.92;position:relative;z-index:3}
+.stick{position:absolute;z-index:4;background:var(--yel);color:var(--ind);font:800 18px "Fira Sans Condensed";text-transform:uppercase;padding:8px 14px;border-radius:14px;rotate:-8deg;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.spark{position:absolute;color:var(--yel);font-size:22px;z-index:2;animation:tw 2s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.3;scale:.8}to{opacity:1;scale:1.1}}
+
+/* 1. Вместе с пингвинёнком */
+.v1 .scene{position:relative;margin:auto -22px -22px;height:250px}
+.v1 .t{position:absolute;right:4%;bottom:0;height:100%}
+.v1 .p{position:absolute;left:6%;bottom:0;height:62%}
+.v1 .stick{top:4%;left:10px}
+
+/* 2. Солнце */
+.v2 .scene{position:relative;margin:auto -22px -22px;height:250px}
+.v2 .sun{position:absolute;left:0;right:0;margin:0 auto;bottom:-70px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#fff3a0 0,var(--yel) 55%,rgba(251,225,47,0) 72%)}
+.v2 .t{position:absolute;left:0;right:0;margin:0 auto;bottom:0;height:100%}
+.v2 .stick{top:22%;right:14px}
+
+/* 3. Полароид */
+.v3 .scene{position:relative;margin-top:auto;height:250px}
+.v3 .pol{position:absolute;left:0;right:0;margin:0 auto;bottom:6px;width:190px;background:#fff;padding:10px 10px 34px;border-radius:6px;rotate:-5deg;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.v3 .pol .ph{height:180px;border-radius:3px;overflow:hidden;background:linear-gradient(160deg,#ffd6ee,#ff9fd6);position:relative}
+.v3 .pol .ph img{position:absolute;left:0;right:0;margin:0 auto;bottom:0;height:112%}
+.v3 .pol span{position:absolute;left:0;right:12px;bottom:6px;text-align:right;font:700 22px Caveat;color:var(--ind)}
+.v3 .tape{position:absolute;top:-12px;left:0;right:0;margin:0 auto;width:70px;height:22px;background:rgba(251,225,47,.85);rotate:3deg}
+.v3 .p{position:absolute;left:-14px;bottom:-24px;height:120px;rotate:-8deg}
+
+/* 4. Видеозвонок */
+.v4 .scene{position:relative;margin-top:auto;height:250px}
+.v4 .win{position:absolute;left:0;right:0;margin:0 auto;bottom:0;width:92%;height:220px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.v4 .bar{height:28px;background:#eef0ff;display:flex;align-items:center;gap:6px;padding:0 10px}
+.v4 .bar i{width:9px;height:9px;border-radius:50%;display:block}
+.v4 .bar i:nth-child(1){background:#ff6b6b}.v4 .bar i:nth-child(2){background:#ffd43b}.v4 .bar i:nth-child(3){background:#51cf66}
+.v4 .bar b{margin-left:auto;font:700 11px Jost;color:#e03131}
+.v4 .cam{position:relative;height:192px;background:linear-gradient(160deg,#ffd6ee,#ffb3df)}
+.v4 .cam img.t{position:absolute;left:0;right:0;margin:0 auto;bottom:0;height:118%}
+.v4 .mini{position:absolute;right:10px;bottom:10px;width:84px;height:84px;border-radius:12px;background:linear-gradient(160deg,#cfe8ff,#8fd8ff);border:3px solid #fff;overflow:hidden;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.v4 .mini img{position:absolute;left:0;right:0;margin:0 auto;bottom:-8px;height:110%}
+.v4 .hello{position:absolute;left:12px;top:12px;background:#fff;color:var(--ind);font:700 20px Caveat;padding:2px 12px;border-radius:12px 12px 12px 2px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.v4 .stick{bottom:14px;left:4px;top:auto}
+</style>
+</head>
+<body>
+<div class="top"><h1>Карточка «Урок в подарок»</h1><p>Четыре варианта — выберите номер</p></div>
+<div class="wrap">
+
+<div><p class="lab">1 · Вместе с пингвинёнком</p>
+<div class="gift v1"><h3>Индивидуальный урок в подарок</h3><p>Урок-квест с преподавателем WowSpeak и пингвинёнком.</p>
+  <div class="scene"><img class="p" src="media/lesson/p_wave_hd.webp" alt=""><img class="t" src="media/lesson/teacher_cut.webp" alt="Преподаватель WowSpeak"><span class="stick">🎁 в подарок</span></div></div></div>
+
+<div><p class="lab">2 · Солнце</p>
+<div class="gift v2"><h3>Индивидуальный урок в подарок</h3><p>Урок-квест с преподавателем WowSpeak и пингвинёнком.</p>
+  <div class="scene"><div class="sun"></div><img class="t" src="media/lesson/teacher_cut.webp" alt="Преподаватель WowSpeak"><span class="stick">🎁 1 урок</span>
+  <span class="spark" style="left:14%;top:30%">✦</span><span class="spark" style="left:22%;top:62%;animation-delay:.6s">✦</span><span class="spark" style="right:12%;top:62%;animation-delay:1.1s">✦</span></div></div></div>
+
+<div><p class="lab">3 · Полароид</p>
+<div class="gift v3"><h3>Индивидуальный урок в подарок</h3><p>Урок-квест с преподавателем WowSpeak и пингвинёнком.</p>
+  <div class="scene"><div class="pol"><span class="tape"></span><div class="ph"><img src="media/lesson/teacher_cut.webp" alt="Преподаватель WowSpeak"></div><span>твой учитель ♥</span></div>
+  <img class="p" src="media/lesson/p_wave_hd.webp" alt=""></div></div></div>
+
+<div><p class="lab">4 · Видеоурок</p>
+<div class="gift v4"><h3>Индивидуальный урок в подарок</h3><p>Урок-квест с преподавателем WowSpeak и пингвинёнком.</p>
+  <div class="scene"><div class="win"><div class="bar"><i></i><i></i><i></i><b>● онлайн</b></div>
+    <div class="cam"><img class="t" src="media/lesson/teacher_cut.webp" alt="Преподаватель WowSpeak"><span class="hello">Hello! 👋</span>
+      <div class="mini"><img src="media/lesson/p_wave_hd.webp" alt=""></div></div></div><span class="stick">🎁 в подарок</span></div></div></div>
+
+</div>
+<script src="blink.js"></script>
+</body>
+</html>
