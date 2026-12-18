@@ -2,11 +2,11 @@
 /* ================= BONUS GAMES ================= */
 function openBonus(){setBd("g_airport");const b=$("bonus");b.classList.add("on");b.style.backgroundImage=`url("${img("g_airport")}")`;
   b.innerHTML=`<div class="bh">Bonus games</div><button class="btn ghost back" id="bx">Close</button>
-  <div class="bmenu"><div class="bcard" data-g="zoom"><div class="im" style="background-image:url('${img("c5_london")}');background-size:300%;background-position:19% 35%"></div><div class="tt">Zoom in<small>Which city is it?</small></div></div>
+  <div class="bmenu"><div class="bcard" data-g="inv"><div class="im" style="background-image:url('${img("u_friends_v2")}')"></div><div class="tt">Invent a tradition<small>Make your own — it can be funny!</small></div></div><div class="bcard" data-g="zoom"><div class="im" style="background-image:url('${img("c5_london")}');background-size:300%;background-position:19% 35%"></div><div class="tt">Zoom in<small>Which city is it?</small></div></div>
   <div class="bcard" data-g="hang"><div class="im c" style="background-image:url('${img("w_rocket")}')"></div><div class="tt">Rocket words<small>Guess the word</small></div></div>
   <div class="bcard" data-g="diff"><div class="im" style="background-image:url('${img("diff_a")}')"></div><div class="tt">7 differences<small>Find them all</small></div></div>
-  <div class="bcard" data-g="mem"><div class="im" style="background-image:url('${img("c2_tokyo_bell")}')"></div><div class="tt">Memory<small>City and tradition</small></div></div></div>`;
-  $("bx").onclick=()=>b.classList.remove("on");b.querySelectorAll(".bcard").forEach(c=>c.onclick=()=>({zoom:gZoom,hang:gHang,diff:gDiff,mem:gMem})[c.dataset.g]());}
+</div>`;
+  $("bx").onclick=()=>b.classList.remove("on");b.querySelectorAll(".bcard").forEach(c=>c.onclick=()=>({inv:gInvent,zoom:gZoom,hang:gHang,diff:gDiff})[c.dataset.g]());}
 function bHead(t){const b=$("bonus");b.innerHTML=`<button class="btn ghost back" id="bb">Games</button><div class="bh">${t}</div>`;$("bb").onclick=openBonus;return b;}
 const ZP={Sydney:[19,59],Tokyo:[76,48],Copenhagen:[39,72],Madrid:[54,27],London:[19,35],Rio:[47,27],"New York":[55,10]};
 const ZPH={Copenhagen:"c3_copenhagen"};
@@ -30,6 +30,22 @@ function gDiff(){const b=bHead("Find 7 differences");const dots=el("div","dots",
   w.querySelectorAll(".im").forEach(m=>m.onclick=e=>{const r=m.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;
     const i=DIFF.findIndex((d,j)=>!found.has(j)&&Math.hypot((d[0]-x)*1.78,d[1]-y)<8);if(i<0){sNo();return;}found.add(i);mark(i);sYes();dots.children[found.size-1].classList.add("on");if(found.size===DIFF.length){fireworks(2500);}});
   hb.onclick=()=>{const i=DIFF.findIndex((d,j)=>!found.has(j));if(i>=0)mark(i,"hint");};}
+/* INVENT YOUR OWN TRADITION: three (four) reels, spin, rename, explain */
+const INV={when:["At midnight","On 1 January","Before dinner","After the fireworks","In the morning","On New Year's Eve"],
+  who:["everyone","the whole family","grandma","the cat","your best friend","the teacher"],
+  what:["jumps on one leg","eats a lemon","wears socks on their hands","sings to the fridge","rings a bell twelve times","dances with a broom","hugs a tree","throws snow in the air"],
+  why:["for good luck","for lots of money","for good marks","for a happy year","to make snow come","so the cat is happy"]};
+function gInvent(){const b=bHead("Invent your own New Year tradition!");const keys=ADV?["when","who","what","why"]:["when","who","what"];const cur2={};
+  const w=el("div","invw",`<div class="reels">${keys.map(k=>`<div class="reel" data-k="${k}"><small>${{when:"WHEN?",who:"WHO?",what:"WHAT?",why:"WHY?"}[k]}</small><b>?</b></div>`).join("")}</div>
+    <div class="invs" id="ivs">Spin the reels!</div>
+    <div style="margin-top:2cqh"><button class="btn" id="ivspin">Spin!</button></div>
+    <div class="invn"><input id="ivn" maxlength="30" placeholder="Give it a name: The Lemon Jump…"></div>
+    <div class="invq">${ADV?"Say: <span class='gold'>We call it … . It brings good luck because …</span>":"Say: <span class='gold'>In my family … !</span>"}</div>`);b.appendChild(w);
+  const say=()=>{if(keys.some(k=>!cur2[k]))return;let s=`${cur2.when}, ${cur2.who} ${cur2.what}`+(cur2.why?` ${cur2.why}`:"")+".";$("ivs").textContent=s;$("ivs").animate([{transform:"scale(.9)",opacity:.3},{transform:"scale(1)",opacity:1}],{duration:400});};
+  const spin=(k,d)=>{const r=w.querySelector(`[data-k="${k}"]`),bb=r.querySelector("b");let n=0;const L=INV[k];const tot=8+d*4;r.classList.add("spin");
+    const st=()=>{bb.textContent=L[Math.floor(Math.random()*L.length)];tone(500+n*20,.03,"square",.02);if(++n<tot)setTimeout(st,60+n*6);else{let v;do{v=L[Math.floor(Math.random()*L.length)];}while(L.length>1&&v===cur2[k]);cur2[k]=v;bb.textContent=v;r.classList.remove("spin");sDing();say();}};st();};
+  $("ivspin").onclick=()=>keys.forEach((k,i)=>spin(k,i));w.querySelectorAll(".reel").forEach(r=>r.onclick=()=>spin(r.dataset.k,0));
+  const n=$("ivn");n.onkeydown=e=>e.stopPropagation();}
 const MEMP=[["c1_sydney","w_fireworks"],["c2_tokyo_bell","w_temple_bell"],["c3_copenhagen","j_chair"],["c4_madrid","w_grapes"],["c5_london","w_clock"],["c6_rio","wave_crest"],["c7_newyork","w_ny_ball"]];
 function gMem(){const b=bHead("Memory: find the city and its tradition");const g=el("div","mem");b.appendChild(g);let open=[],lock=false,got=0;
   const cards=shuffle(MEMP.flatMap((p,i)=>[[p[0],i,false],[p[1],i,true]]));
