@@ -706,9 +706,9 @@ function stSuit(){const s=scene("g_airport",ADV?"Pack your suitcase: new words":
   const big=el("div","bigc");s.appendChild(big);const strip=el("div","strip");s.appendChild(strip);
   let open=false,i=-1;
   const show=()=>{i++;if(i>=SUITW.length)return false;const [w,k,d]=SUITW[i];
-    if(i>0){const prev=SUITW[i-1];const t=el("div","thumb",`<img src="${img(prev[1])}" alt=""><span>${prev[0]}</span>`);t.onclick=()=>sayW(prev[0]);strip.appendChild(t);t.animate([{transform:"scale(1.6)",opacity:0},{transform:"scale(1)",opacity:1}],{duration:350});}
-    big.innerHTML=`<img src="${img(k)}" alt=""><b>${w}</b>${ADV?`<small>${esc(d)}</small>`:""}<i>${i+1} / ${SUITW.length}</i>`;big.onclick=()=>sayW(w);
-    big.classList.remove("on");void big.offsetWidth;big.classList.add("on");tone(520+i*50,.15,"sine",.05);later(()=>sayW(w),450);
+    if(i>0){const prev=SUITW[i-1];const t=el("div","thumb",`<img src="${img(prev[1])}" alt=""><span>${prev[0]}</span>`);t.onclick=()=>{};strip.appendChild(t);t.animate([{transform:"scale(1.6)",opacity:0},{transform:"scale(1)",opacity:1}],{duration:350});}
+    big.innerHTML=`<img src="${img(k)}" alt=""><b>${w}</b>${ADV?`<small>${esc(d)}</small>`:""}<i>${i+1} / ${SUITW.length}</i>`;
+    big.classList.remove("on");void big.offsetWidth;big.classList.add("on");tone(520+i*50,.15,"sine",.05);
     if(i===SUITW.length-1)later(()=>panel(`<button class="btn" id="sgo">Let's pack our suitcases!</button>`).querySelector("#sgo").onclick=()=>goStep(stepIdx+1),900);
     return true;};
   const doOpen=()=>{if(open)return;open=true;su.classList.add("wob");sThump();later(()=>{su.classList.add("open");show();},900);};
@@ -795,7 +795,7 @@ function stWords(st){const s=cityOf(st.k);cityPhoto(s);const t=taskLayer();const
   hint(ADV?"New words: tap a square, listen and say.":"Tap a square. Listen and say.");
   const marks=s.words.map(([w,x,y,c],i)=>{const m=el("div","hs");m.style.left=x+"%";m.style.top=y+"%";m.style.setProperty("--c",c);t.appendChild(m);
     const lx=Math.min(84,Math.max(16,x+(x>50?-14:14))),ly=Math.min(78,Math.max(18,y+(y>50?-14:12)));
-    const show=()=>{if(m.classList.contains("on")){sayW(w);return;}m.classList.add("on");sayW(w);const l=el("div","hsl",w);l.style.left=lx+"%";l.style.top=ly+"%";l.style.setProperty("--c",c);t.appendChild(l);
+    const show=()=>{if(m.classList.contains("on"))return;m.classList.add("on");const l=el("div","hsl",w);l.style.left=lx+"%";l.style.top=ly+"%";l.style.setProperty("--c",c);t.appendChild(l);
       const li=sv("line",{x1:x+"%",y1:y+"%",x2:lx+"%",y2:ly+"%",stroke:c,"stroke-width":4,"stroke-linecap":"round"});ln.appendChild(li);};
     m.onclick=show;return m;});
   cur.next=()=>{const m=marks.find(x=>!x.classList.contains("on"));if(m){m.click();return true;}return false;};}
