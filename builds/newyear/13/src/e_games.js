@@ -49,19 +49,19 @@ function gTokyo(s){setBd("c2_tokyo_nobell");const c=$("city");c.classList.add("o
 
 /* COPENHAGEN · jump off the chair at midnight */
 function gCph(s){const sc=scene("g_cph_room",null,null);hint(ADV?"Stand on your chair too! Press JUMP exactly at 00:00:00.":"Stand up! Press JUMP at midnight!");
-  const ch=el("img","sprite");ch.src=img("j_chair");ch.style.cssText="left:50%;bottom:6%;height:32%;transform:translateX(-50%);z-index:2";sc.appendChild(ch);
-  const boy=el("img","sprite");boy.src=img("j_boy_ready");boy.style.cssText="left:50%;bottom:19%;height:52%;transform:translateX(-50%);z-index:3;transition:bottom .35s ease-out,left .5s ease-out";sc.appendChild(boy);
+  const ch=el("img","sprite");ch.src=img("j_chair");ch.style.cssText="left:50%;bottom:3%;height:42%;transform:translateX(-50%);z-index:2";sc.appendChild(ch);
+  const boy=el("img","sprite");boy.src=img("j_boy_ready");boy.style.cssText="left:50%;bottom:20%;height:66%;transform:translateX(-50%);z-index:3;transition:bottom .35s ease-out,left .5s ease-out";sc.appendChild(boy);
   const p=panel(`<div class="clockd" id="ck">23:59:50</div><div style="margin-top:12px"><button class="btn" id="cs">Start the clock</button> <button class="btn blue" id="cj" style="display:none">JUMP!</button></div><div class="why" id="cw" style="color:#ffd27a"></div>`);p.style.bottom="auto";p.style.top="30%";p.style.left="20%";p.style.minWidth="0";
-  let t0=0,run=false,done=false,auto=false,tick=null,last=-1;
-  const reset=()=>{run=false;last=-1;clearInterval(tick);boy.src=img("j_boy_ready");boy.style.bottom="19%";boy.style.left="50%";($("ck")||{}).textContent="23:59:50";($("ck")||document.createElement("i")).classList.remove("zero");$("cs").style.display="";$("cj").style.display="none";};
+  let t0=0,run=false,done=false,tick=null,last=-1;
+  const reset=()=>{run=false;last=-1;clearInterval(tick);boy.src=img("j_boy_ready");boy.style.bottom="20%";boy.style.left="50%";($("ck")||{}).textContent="23:59:50";($("ck")||document.createElement("i")).classList.remove("zero");$("cs").style.display="";$("cj").style.display="none";};
   const start=()=>{if(run||done)return;run=true;t0=performance.now();$("cs").style.display="none";$("cj").style.display="";($("cw")||{}).textContent="";
-    tick=setInterval(()=>{const e=(performance.now()-t0)/1000;const sec=Math.floor(e);if(sec<10){($("ck")||{}).textContent="23:59:"+(50+sec);if(sec!==last){last=sec;tone(sec%2?1150:1500,.05,"square",.035);}}else{($("ck")||{}).textContent="00:00:00";($("ck")||document.createElement("i")).classList.add("zero");if(auto)jump();}
+    tick=setInterval(()=>{const e=(performance.now()-t0)/1000;const sec=Math.floor(e);if(sec<10){($("ck")||{}).textContent="23:59:"+(50+sec);if(sec!==last){last=sec;tone(sec%2?1150:1500,.05,"square",.035);}}else{($("ck")||{}).textContent="00:00:00";($("ck")||document.createElement("i")).classList.add("zero");}
       if(e>13.5&&run){run=false;clearInterval(tick);($("cw")||{}).textContent="Too late! Try again.";sNo();later(reset,1400);}},50);timers.push(tick);};
   const jump=()=>{if(!run||done)return;const e=(performance.now()-t0)/1000;if(e<10){($("cw")||{}).textContent="Wait! It's not midnight yet.";sNo();return;}
-    done=true;run=false;clearInterval(tick);boy.src=img("j_boy_air");boy.style.bottom="36%";boy.style.left="62%";noise(.3,.2,1500);
+    done=true;run=false;clearInterval(tick);boy.src=img("j_boy_air");boy.style.bottom="27%";boy.style.left="62%";noise(.3,.2,1500);
     later(()=>{boy.src=img("j_boy_land");boy.style.bottom="2%";boy.style.left="70%";sThump();($("cw")||{}).textContent="";$("cj").style.display="none";happy("streamers","We jumped into the New Year!");},450);};
   $("cs").onclick=start;$("cj").onclick=jump;
-  cur.next=()=>{if(done)return false;if(!run){start();auto=true;return true;}auto=true;return true;};}
+  cur.next=()=>{if(done)return false;if(!run)start();return true;};}
 
 /* MADRID · twelve grapes on twelve chimes: one grape appears on the plate on every chime */
 const NUMW=["one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"];

@@ -20,21 +20,20 @@ function smoothPath(pts){if(pts.length===2){const [a,b]=pts;const mx=(a[0]+b[0])
 function legPoints(from,to,kind){const a=P(from),b=P(to);if(kind!=="ship")return [a,b];
   const key=OCEAN[from+"|"+to]?from+"|"+to:to+"|"+from;let w=(OCEAN[key]||[]).map(([lo,la])=>{const p=LL(lo,la);return [p[0],p[1]+MAP.y1];});if(!OCEAN[from+"|"+to])w=w.reverse();return [a,...w,b];}
 function drawTrail(pts,kind,instant){const st=TRAILSTYLE[kind];const g=sv("g",{});const d=smoothPath(pts);
-  const id="m"+Math.random().toString(36).slice(2);const mask=sv("mask",{id,maskUnits:"userSpaceOnUse",x:0,y:MAP.y1-400,width:W,height:H+800});const mp=sv("path",{d,stroke:"#fff","stroke-width":60,fill:"none","stroke-linecap":"round"});mask.appendChild(mp);svg.querySelector("defs").appendChild(mask);
+  const id="m"+Math.random().toString(36).slice(2);const mask=sv("mask",{id,maskUnits:"userSpaceOnUse",x:0,y:MAP.y1-400,width:W,height:H+800});const mp=sv("path",{d,stroke:"#fff","stroke-width":60,fill:"none","stroke-linecap":"butt"});mask.appendChild(mp);svg.querySelector("defs").appendChild(mask);
   const mk=(o)=>{const p=sv("path",Object.assign({d,fill:"none",mask:`url(#${id})`,"stroke-linecap":"round"},o));p.dataset.w=o["stroke-width"];if(o["stroke-dasharray"])p.dataset.dash=o["stroke-dasharray"];return p;};
   if(st.glow){const q=mk({stroke:st.stroke,"stroke-width":st.w*3,opacity:.25,filter:"url(#soft)"});g.appendChild(q);}
   if(kind==="train")g.appendChild(mk({stroke:"#8a5a1a","stroke-width":2}));
   g.appendChild(mk({stroke:st.stroke,"stroke-width":st.w,"stroke-dasharray":st.dash}));
   $("trails").appendChild(g);const L=mp.getTotalLength();mp.setAttribute("stroke-dasharray",L+" "+L);mp.setAttribute("stroke-dashoffset",instant?0:L);sizeMarks(ZOOM);
-  return {g,mask,path:mp,L,set:t=>mp.setAttribute("stroke-dashoffset",L*(1-t))};}
+  return {g,mask,path:mp,L,set:(t,lag=0)=>mp.setAttribute("stroke-dashoffset",L-Math.max(0,L*t-lag))};}
 function removeTrail(t){if(!t)return;t.g.remove();t.mask.remove();}
 function fly(from,to,kind,dur,done){const pts=legPoints(from,to,kind);const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
   const lift=kind==="ship"?0:Math.min(260,Math.hypot(pts[1][0]-pts[0][0],pts[1][1]-pts[0][1])*.32);
   CAM=viewBox(Math.min(...xs),Math.min(...ys)-lift,Math.max(...xs),Math.max(...ys),.25);
   const tr=drawTrail(pts,kind);later(()=>{const v=$("veh");const vh=VEH[kind];const hpx=Math.round(SH()*(vh.top?.16:.12));v.innerHTML=`<img src="${img(vh.img)}" alt="" style="height:${hpx}px">`;v.style.display="block";sEngine[kind]();
     const t0=performance.now();const goLeft=pts[pts.length-1][0]<pts[0][0];
-    const step=now=>{if(!v.isConnected)return;let t=Math.min(1,(now-t0)/dur);const e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;tr.set(e);
-      const p=tr.path.getPointAtLength(tr.L*e),q=tr.path.getPointAtLength(Math.min(tr.L,tr.L*e+3)),q0=tr.path.getPointAtLength(Math.max(0,tr.L*e-3));const [sx,sy]=toScreen(p.x,p.y,CAM);
+    const step=now=>{if(!v.isConnected)return;let t=Math.min(1,(now-t0)/dur);const e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;      const p=tr.path.getPointAtLength(tr.L*e),q=tr.path.getPointAtLength(Math.min(tr.L,tr.L*e+3)),q0=tr.path.getPointAtLength(Math.max(0,tr.L*e-3));const [sx,sy]=toScreen(p.x,p.y,CAM);const im=v.firstChild;const half=im?Math.max(im.offsetWidth,im.offsetHeight)/2:40;tr.set(e,t<1?(half+8)/(CAM.s*CAM.z):0);
       const ang=Math.atan2(q.y-q0.y,q.x-q0.x)*180/Math.PI;let tf=`translate(${sx}px,${sy}px) translate(-50%,-50%)`;
       if(vh.top)tf+=` rotate(${ang+90}deg)`;else tf+=goLeft?` rotate(${ang-180}deg)`:` scaleX(-1) rotate(${-ang}deg)`;
       v.style.transform=tf;if(t<1)requestAnimationFrame(step);else{v.style.display="none";done&&done();}};

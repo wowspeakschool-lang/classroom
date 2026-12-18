@@ -36,7 +36,7 @@ const DISH=DISH0;function stCook(){const s=scene("g_family_table",ADV?"And your 
 /* ================= WISHES — LANTERNS ================= */
 const WISHES=[];
 function stWish(){WISHES.length=0;const s=scene("g_lanterns",ADV?"My New Year resolutions":"My wishes for 2027",ADV?"Choose as many as you like or write your own. Say: <span class='gold'>Next year I'm going to …</span>":"Choose your wishes — as many as you like! Say: <span class='gold'>I want a bike!</span>");
-  const wl=el("div","wishes plate");s.appendChild(wl);const flyL=(label,k)=>{const l=el("div","lantern",`<img class="l" src="${img("a_lantern")}" alt=""><div class="w">${k?`<img src="${img(k)}" alt="">`:""}${esc(label)}</div>`);const x=10+((WISHES.length*23)%80);l.style.left=x+"%";l.style.top="62%";s.appendChild(l);
+  const wl=el("div","wishes plate"+(ADV?"":" g8"));s.appendChild(wl);const flyL=(label,k)=>{const l=el("div","lantern",`<img class="l" src="${img("a_lantern")}" alt="">`);const x=10+((WISHES.length*23)%80);l.style.left=x+"%";l.style.top="62%";s.appendChild(l);
     requestAnimationFrame(()=>requestAnimationFrame(()=>{l.style.top=(18+Math.random()*10)+"%";l.style.left=(x+(Math.random()*8-4))+"%";l.style.transform="translate(-50%,-50%) scale(.6)";}));tone(520,.6,"sine",.05);};
   const add=(label,k,b)=>{if(b)b.classList.add("on","off");WISHES.push(label);flyL(label,k);};
   if(ADV){RESL.forEach(w=>{const c=el("span","chip",w);c.onclick=()=>{if(!c.classList.contains("on"))add(w,null,c);};wl.appendChild(c);});
