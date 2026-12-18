@@ -1,7 +1,7 @@
 <script>
 /* ================= PASSPORTS + STAMPS ================= */
 const QBEG=[["What's your name?","My name is Anna."],["How old are you?","I'm thirteen."],["Where are you from?","I'm from Russia."],["What can you do?","I can play football."],["What do you like?","I like pizza."],["Have you got a pet?","Yes, I have. I've got a dog. / No, I haven't."],["What's your favourite colour?","My favourite colour is blue."]];
-const QADV=[["What's your name?","My name is …"],["Where are you from?","I'm from …"],["Why are you here?","I'm here to see the New Year celebrations."],["How long will you stay?","I'll stay for one night — until midnight!"],["What's in your bag?","There's a passport, a camera and some warm clothes."],["Where are you going next?","I'm going to … next."],["What was your favourite city on this trip?","My favourite city was … because …"]];
+const QADV=[["What's your name?","My name is …"],["Where are you from?","I'm from …"],["Why are you travelling?","I want to see the New Year celebrations."],["How long will you stay?","I'll stay for one night — until midnight!"],["What's in your bag?","There's a passport, a camera and some warm clothes."],["Where are you going?","I'm going to …"],["What was your favourite city on this trip?","My favourite city was … because …"]];
 function stampEl(s,land,i){const d=el("div","stamp"+(land?" land":""));d.style.setProperty("--c",s.col);d.style.setProperty("--r",((i%2?7:-6)+(i%3))+"deg");d.style.setProperty("--br",s.br);
   const lg=LEG.find(l=>l&&l.city===s.id);d.innerHTML=`${s.id.toUpperCase()}<small>${s.country}</small><small>31 DEC · ${(lg&&lg.by||"plane").toUpperCase()}</small>`;return d;}
 function renderPass(landId){const g=$("pgrid");g.innerHTML="";const w=TRAV>2?"min(45cqw,38cqh*1.607)":TRAV===2?"min(47cqw,80cqh*1.607)":"min(86cqw,80cqh*1.607)";
@@ -47,7 +47,7 @@ STEPS.push({id:"duty"},{id:"match"},{id:"cook"},{id:"wish"},{id:"pfill"},{id:"po
 let stepIdx=-1,cur={};
 const cityOf=k=>STOPS.find(s=>s.id===VISIT[k]);
 function resetLayers(){clearAll();panel(null);hint(null);["task","scene","cert","ticket","city","pass","board"].forEach(i=>$(i).classList.remove("on"));$("task").innerHTML="";$("scene").innerHTML="";$("veh").style.display="none";afterPass=null;
-  $("cityPh").className="ph";$("cityT").className="ttl";$("cityT").innerHTML="";stage.querySelectorAll(".big,.float").forEach(e=>e.remove());}
+  $("cityPh").className="ph";$("cityT").className="ttl";$("cityT").innerHTML="";stage.querySelectorAll(".big,.float,.cf,.petal,.hny").forEach(e=>e.remove());stage.classList.remove("fin");FW.parts.length=0;}
 function goStep(n){if(n<0||n>=STEPS.length)return;const st=STEPS[n];
   if(st.k!=null&&st.id!=="route"&&!VISIT[st.k]){/* cannot enter a city we have not chosen yet */let r=STEPS.findIndex(x=>x.id==="route"&&x.k===st.k);if(n<stepIdx){/*going back*/}n=r;}
   resetLayers();stepIdx=n;const s2=STEPS[n];cur={next:null};
@@ -100,15 +100,19 @@ function stPname(){const s=scene("g_airport",TRAV>1?"Your passports":"Your passp
 function fitText(e){if(!e)return;let fs=parseFloat(getComputedStyle(e).fontSize);let n=0;while(e.scrollWidth>e.clientWidth+1&&n++<30){fs*=.94;e.style.fontSize=fs+"px";}}
 
 /* ================= 3 · SUITCASE: NEW WORDS ================= */
-function stSuit(){const s=scene("g_airport",ADV?"Pack your suitcase: new words":"Pack your suitcase!",ADV?"Tap the suitcase. Then tap a word: listen, say it and make a sentence.":"Tap the suitcase. Then tap a picture: listen and say.");
-  const su=el("img","suit");su.src=img("a_suitcase");s.appendChild(su);const ring=el("div","ring");s.appendChild(ring);const def=el("div","def plate");s.appendChild(def);
-  const N=SUITW.length;const pos=SUITW.map((_,i)=>{const row=i<4?0:1,col=i%4;return [17+col*22,row?69:38];});
-  const cards=SUITW.map(([w,k,d],i)=>{const c=el("div","wc",`<img src="${img(k)}" alt=""><span>${w}</span>`);c.style.left="50%";c.style.top="56%";c.style.opacity=0;ring.appendChild(c);
-    c.onclick=()=>{if(!ring.classList.contains("open"))return;sayW(w);cards.forEach(x=>x.classList.remove("ok"));c.classList.add("ok","seen");if(ADV){def.innerHTML=`<b class="gold">${w}</b> — ${d}`;def.classList.add("on");}checkAll();};return c;});
-  let open=false;const doOpen=()=>{if(open)return;open=true;su.classList.add("wob");sThump();later(()=>{su.classList.add("open");ring.classList.add("open");cards.forEach((c,i)=>{later(()=>{c.style.left=pos[i][0]+"%";c.style.top=pos[i][1]+"%";c.style.opacity=1;tone(500+i*60,.12,"sine",.05);},i*90);});},900);};
+function stSuit(){const s=scene("g_airport",ADV?"Pack your suitcase: new words":"Pack your suitcase!",ADV?"Tap the suitcase. Listen, say the phrase and make a sentence.":"Tap the suitcase. Listen and say.");
+  const su=el("img","suit");su.src=img("a_suitcase");s.appendChild(su);
+  const big=el("div","bigc");s.appendChild(big);const strip=el("div","strip");s.appendChild(strip);
+  let open=false,i=-1;
+  const show=()=>{i++;if(i>=SUITW.length)return false;const [w,k,d]=SUITW[i];
+    if(i>0){const prev=SUITW[i-1];const t=el("div","thumb",`<img src="${img(prev[1])}" alt=""><span>${prev[0]}</span>`);t.onclick=()=>sayW(prev[0]);strip.appendChild(t);t.animate([{transform:"scale(1.6)",opacity:0},{transform:"scale(1)",opacity:1}],{duration:350});}
+    big.innerHTML=`<img src="${img(k)}" alt=""><b>${w}</b>${ADV?`<small>${esc(d)}</small>`:""}<i>${i+1} / ${SUITW.length}</i>`;big.onclick=()=>sayW(w);
+    big.classList.remove("on");void big.offsetWidth;big.classList.add("on");tone(520+i*50,.15,"sine",.05);later(()=>sayW(w),450);
+    if(i===SUITW.length-1)later(()=>panel(`<button class="btn" id="sgo">Let's pack our suitcases!</button>`).querySelector("#sgo").onclick=()=>goStep(stepIdx+1),900);
+    return true;};
+  const doOpen=()=>{if(open)return;open=true;su.classList.add("wob");sThump();later(()=>{su.classList.add("open");show();},900);};
   s.onclick=e=>{if(!open)doOpen();};
-  const checkAll=()=>{if(cards.every(c=>c.classList.contains("seen"))&&!$("panel").classList.contains("on"))panel(`<button class="btn" id="sgo">Let's pack our suitcases!</button>`).querySelector("#sgo").onclick=()=>goStep(stepIdx+1);};
-  cur.next=()=>{if(!open){doOpen();return true;}const c=cards.find(x=>!x.classList.contains("seen"));if(c){c.click();return true;}return false;};}
+  cur.next=()=>{if(!open){doOpen();return true;}if(i<0)return true;return show();};}
 
 /* ================= 4 · PACKING: HOT AND COLD (drag into the right suitcase) ================= */
 function stPack(){const s=scene("g_airport",ADV?"Hot or cold? Pack two suitcases!":"Hot or cold? Pack two suitcases!",ADV?"Drag each thing into the right suitcase. Say: <span class='gold'>I need sunglasses for Rio because it's hot there.</span>":"Drag each thing into the right suitcase. Say: <span class='gold'>I need a coat.</span>");
@@ -151,24 +155,29 @@ function stRoute(st){const k=st.k;camAll();cityStates(k);const from=prevCity(k);
   const askVehicle=()=>{by=null;const p=panel(`<div class="q">How do we get to <b>${chosen}</b>?</div><div class="tr">${["plane","train","ship"].map(v=>`<button data-v="${v}" class="${canGo(from,chosen,v)?"":"off"}"><img src="${img({plane:"t_plane",ship:"t_ship",train:"t_train"}[v])}" alt=""></button>`).join("")}</div><div class="why" id="why"></div><div class="say" id="sayg">Let's go to ${chosen} by <i>…</i>!</div><button class="btn" id="fgo" style="visibility:hidden">Let's go!</button>`);
     p.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(!canGo(from,chosen,v)){wigg(b);$("why").textContent=whyNot(from,chosen,v);return;}
       p.querySelectorAll(".tr button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");by=v;$("why").textContent="";$("sayg").innerHTML=`Let's go to ${chosen} by <i>${v}</i>!`;sayW(v);$("fgo").style.visibility="visible";});
-    $("fgo").onclick=go;};
+    $("fgo").onclick=control;};
+  let ctrlOn=false;const control=()=>{if(flying||!by||ctrlOn)return;ctrlOn=true;panel(null);hint(null);
+    const s=scene("g_airport",null,null);s.style.backgroundImage=`linear-gradient(rgba(2,8,24,.55),rgba(2,8,24,.55)),url("${img("g_airport")}")`;
+    const [qq,smp]=(ADV?QADV:QBEG)[k];
+    const b=el("div","booth fadein",`<div class="hd">PASSPORT CONTROL · DEPARTURE TO ${chosen.toUpperCase()}</div><div class="bub">${qq}</div><div><button class="lamp" id="lmp" title="Example">${LAMP}</button></div><div class="smp" id="smp"></div><div style="margin-top:12px"><button class="btn" id="cgo">Go to the gate!</button></div>`);s.appendChild(b);
+    $("lmp").onclick=()=>{$("smp").textContent=smp;tone(900,.1,"sine",.05);};
+    $("cgo").onclick=()=>{$("scene").classList.remove("on");$("scene").innerHTML="";setBd(null);go();};};
   const go=()=>{if(flying||!by)return;flying=true;panel(null);hint(null);hereAt(null);$("board").classList.remove("on");LEG[k]={city:chosen,by};
     LEG[k].trail=fly(from,chosen,by,by==="plane"?3600:4600,()=>{later(()=>goStep(stepIdx+1),500);});};
   cur.next=()=>{if(flying)return true;if(!chosen){const order=["Sydney","Tokyo","Copenhagen","Madrid","London","Rio","New York"];choose(order.find(x=>!VISIT.slice(0,k).includes(x)));return true;}
-    if(!by){const v=["plane","train","ship"].find(x=>canGo(from,chosen,x));$("panel").querySelector(`[data-v="${v}"]`).click();return true;}go();return true;};}
+    if(!by){const v=["plane","train","ship"].find(x=>canGo(from,chosen,x));$("panel").querySelector(`[data-v="${v}"]`).click();return true;}
+    if(!ctrlOn){control();return true;}$("cgo").click();return true;};}
 /* when we come back to an earlier route step, later legs stay as they are */
 
 /* ================= LEG · ARRIVE (photo, title, weather) ================= */
 function cityPhoto(s,dim){setBd(s.ph);const c=$("city");c.classList.add("on");const ph=$("cityPh");ph.style.backgroundImage=`url("${img(s.ph)}")`;ph.className="ph"+(dim?" dim":"");return c;}
 function stArrive(st){const s=cityOf(st.k);cityPhoto(s);$("cityPh").classList.add("kenb");
   $("cityT").innerHTML=`<small>${s.country}</small><b>${s.id}</b><span>Welcome to ${s.id}!</span>`;sDing();
-  const t=taskLayer();const wx=el("div","wx plate fadein",`<div class="q" style="margin:0 0 4px">${ADV?"What's the weather like? What do you need?":"What do you need?"}</div><div class="t">${s.temp}</div><div class="o">${shuffle(s.wx).map(w=>`<button data-w="${w}"><img src="${img(CL[w])}" alt=""></button>`).join("")}</div>`);wx.style.animationDelay="1.2s";t.appendChild(wx);
-  let done=false;wx.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(done)return;if(b.dataset.w!==s.wx[0]){wigg(b);return;}done=true;b.classList.add("ok");sayW(b.dataset.w);sYes();
-    $("cityT").classList.add("up");panel(`<div class="say">It's ${s.temp.replace("°C"," degrees")}. I need <i>${NEEDP[b.dataset.w]}</i>!</div>`);});
-  cur.next=()=>{if(!done){wx.querySelector(`[data-w="${s.wx[0]}"]`).click();return true;}return false;};}
+  let stamped=STAMPED.has(s.id);const doStamp=()=>{if(stamped)return false;stamped=true;STAMPED.add(s.id);openPass(s.id,2600);return true;};
+  later(doStamp,1600);cur.next=()=>doStamp();}
 
-/* landing + passport control = one step */
-function stLand(st){stArrive(st);const a=cur.next;cur.next=()=>{if(a())return true;panel(null);$("cityT").innerHTML="";stControl(st);return true;};}
+/* landing: photo, title, stamp */
+function stLand(st){stArrive(st);}
 /* words on the photo, then the text = one step */
 function stRead(st){stWords(st);const a=cur.next;cur.next=()=>{if(a())return true;hint(null);stText(st);return true;};}
 /* ================= LEG · PASSPORT CONTROL + STAMP ================= */

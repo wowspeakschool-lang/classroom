@@ -35,10 +35,10 @@ const DISH=DISH0;function stCook(){const s=scene("g_family_table",ADV?"And your 
 
 /* ================= WISHES — LANTERNS ================= */
 const WISHES=[];
-function stWish(){WISHES.length=0;const s=scene("g_lanterns",ADV?"My New Year resolutions":"My wishes for 2027",ADV?"Choose three or write your own. Say: <span class='gold'>Next year I'm going to …</span>":"Choose three. Say: <span class='gold'>I want a bike!</span>");
-  const wl=el("div","wishes plate");s.appendChild(wl);const flyL=(label,k)=>{const l=el("div","lantern",`<img class="l" src="${img("a_lantern")}" alt=""><div class="w">${k?`<img src="${img(k)}" alt="">`:""}${esc(label)}</div>`);const x=25+WISHES.length*25;l.style.left=x+"%";l.style.top="62%";s.appendChild(l);
+function stWish(){WISHES.length=0;const s=scene("g_lanterns",ADV?"My New Year resolutions":"My wishes for 2027",ADV?"Choose as many as you like or write your own. Say: <span class='gold'>Next year I'm going to …</span>":"Choose your wishes — as many as you like! Say: <span class='gold'>I want a bike!</span>");
+  const wl=el("div","wishes plate");s.appendChild(wl);const flyL=(label,k)=>{const l=el("div","lantern",`<img class="l" src="${img("a_lantern")}" alt=""><div class="w">${k?`<img src="${img(k)}" alt="">`:""}${esc(label)}</div>`);const x=10+((WISHES.length*23)%80);l.style.left=x+"%";l.style.top="62%";s.appendChild(l);
     requestAnimationFrame(()=>requestAnimationFrame(()=>{l.style.top=(18+Math.random()*10)+"%";l.style.left=(x+(Math.random()*8-4))+"%";l.style.transform="translate(-50%,-50%) scale(.6)";}));tone(520,.6,"sine",.05);};
-  const add=(label,k,b)=>{if(WISHES.length>=3){wigg(b);return;}if(b)b.classList.add("on","off");WISHES.push(label);flyL(label,k);};
+  const add=(label,k,b)=>{if(b)b.classList.add("on","off");WISHES.push(label);flyL(label,k);};
   if(ADV){RESL.forEach(w=>{const c=el("span","chip",w);c.onclick=()=>{if(!c.classList.contains("on"))add(w,null,c);};wl.appendChild(c);});
     const inp=el("input");inp.placeholder="…or write your own and press Enter";inp.maxLength=40;inp.style.cssText="font:700 clamp(13px,2.3cqh,22px)/1 var(--f);padding:.5em .8em;border-radius:12px;border:2px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;margin:6px;min-width:40%";
     inp.onkeydown=e=>{e.stopPropagation();if(e.key==="Enter"&&inp.value.trim()){add(inp.value.trim(),null,inp);inp.value="";}};wl.appendChild(inp);}
@@ -96,7 +96,7 @@ async function certFor(p){const c=document.createElement("canvas");c.width=1600;
   const pe=PEOPLE[p]||{};x.textAlign="left";x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";const L=ox+pw*.275,T=oy+ph*.2;
   x.fillText("NAME",L,T);x.fillStyle="#2a1d08";x.font="800 44px Georgia,serif";x.fillText(pe.name||"Traveller",L,T+48);
   x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText("FAVOURITE CITY",L,T+100);x.fillStyle="#2a1d08";x.font="800 38px Georgia,serif";x.fillText(pe.fav||"",L,T+144);
-  if(WISHES.length){x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText(ADV?"MY RESOLUTIONS":"MY WISHES",ox+pw*.06,oy+ph*.66);x.fillStyle="#2a1d08";x.font="700 28px Georgia,serif";WISHES.slice(0,3).forEach((w,i)=>x.fillText("· "+w,ox+pw*.06,oy+ph*.66+40+i*38));}
+  if(WISHES.length){x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText(ADV?"MY RESOLUTIONS":"MY WISHES",ox+pw*.06,oy+ph*.66);x.fillStyle="#2a1d08";x.font="700 28px Georgia,serif";const ws=WISHES.length>4?[...WISHES.slice(0,3),"… and "+(WISHES.length-3)+" more"]:WISHES;ws.forEach((w,i)=>x.fillText("· "+w,ox+pw*.06,oy+ph*.62+40+i*36));}
   VISIT.forEach((id,i)=>{if(!STAMPED.has(id))return;const s=STOPS.find(z=>z.id===id);const col=i%3,row=Math.floor(i/3);const cx=ox+pw*(.6+col*.14),cy=oy+ph*(.2+row*.28);
     x.save();x.translate(cx,cy);x.rotate(((i%2?7:-6)+(i%3))*Math.PI/180);x.globalAlpha=.88;x.strokeStyle=s.col;x.fillStyle=s.col;x.lineWidth=5;const w=180,h=118;
     x.beginPath();if(s.br==="50%")x.ellipse(0,0,w/2,h/2,0,0,7);else if(x.roundRect)x.roundRect(-w/2,-h/2,w,h,16);else x.rect(-w/2,-h/2,w,h);x.stroke();

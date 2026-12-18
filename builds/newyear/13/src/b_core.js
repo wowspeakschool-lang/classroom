@@ -77,7 +77,7 @@ function burst(px,py,hue){const c=FW.c;if(c.width!==SW()){c.width=SW();c.height=
   for(let i=0;i<80;i++){const a=Math.random()*Math.PI*2,s=1.5+Math.random()*4.8;FW.parts.push({x:cx,y:cy,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:h+Math.random()*30});}
   if(!FW.run){FW.run=true;requestAnimationFrame(fwLoop);}}
 function fireworks(ms){FW.auto=true;let n=0;const t=setInterval(()=>{burst();if(++n*420>ms){clearInterval(t);FW.auto=false;}},420);timers.push(t);}
-function confetti(n=120){for(let i=0;i<n;i++){const d=el("div");const s=6+Math.random()*8;d.style.cssText=`position:absolute;left:${Math.random()*100}%;top:-3%;width:${s}px;height:${s*1.6}px;background:hsl(${Math.random()*360},90%,60%);z-index:60;pointer-events:none;border-radius:2px`;stage.appendChild(d);
+function confetti(n=120){for(let i=0;i<n;i++){const d=el("div","cf");const s=6+Math.random()*8;d.style.cssText=`position:absolute;left:${Math.random()*100}%;top:-3%;width:${s}px;height:${s*1.6}px;background:hsl(${Math.random()*360},90%,60%);z-index:60;pointer-events:none;border-radius:2px`;stage.appendChild(d);
   d.animate([{transform:"translate(0,0) rotate(0)"},{transform:`translate(${Math.random()*120-60}px,${SH()*1.1}px) rotate(${Math.random()*720}deg)`}],{duration:2500+Math.random()*2000,easing:"ease-in"}).onfinish=()=>d.remove();}}
 function floatTxt(t,x,y){const f=el("div","float",t);f.style.left=x+"px";f.style.top=y+"px";stage.appendChild(f);setTimeout(()=>f.remove(),1900);}
 /* ---------- flow helpers ---------- */
