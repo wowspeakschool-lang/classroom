@@ -94,6 +94,26 @@ h1 em{font-style:normal;color:var(--yel)}
 .row.drag{cursor:grabbing}
 .strip{display:flex;gap:16px;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
 .pc img{pointer-events:none;-webkit-user-drag:none}
+.vote{position:relative;z-index:2;margin:10px auto 60px;width:min(460px,92vw);text-align:center}
+.vote h2{font:900 30px "Fira Sans Condensed";text-transform:uppercase}
+.vote h2 em{font-style:normal;background:var(--pink);border-radius:.14em;padding:0 .15em}
+.vlock{background:#fff;color:var(--ind);border-radius:20px;padding:16px;margin-top:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.vlock b{display:block;font:800 21px "Fira Sans Condensed";text-transform:uppercase}
+.vlock small{font-size:15px;opacity:.8}
+.vdev{margin-top:10px;font:600 13px Jost;border:0;border-radius:999px;padding:7px 14px;background:rgba(255,255,255,.18);color:#fff;cursor:pointer}
+.vh{position:sticky;top:8px;z-index:3;display:inline-flex;align-items:center;gap:10px;margin:14px 0 6px;background:#fff;color:var(--ind);border-radius:999px;padding:8px 16px;font:600 15px Jost;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.vh i{font-style:normal;font-size:22px;transition:opacity .3s}.vh i.used{opacity:.25}
+.vtip{font-size:15px;opacity:.9;margin-bottom:12px}
+.post{background:#fff;color:var(--ind);border-radius:22px;padding:10px;margin-top:16px;text-align:left}
+.post .pic{position:relative}
+.post .pic img{width:100%;aspect-ratio:368/520;object-fit:cover;border-radius:14px;display:block}
+.post .bar{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 2px;font:700 22px Caveat}
+.post .hb{border:0;background:none;font-size:32px;cursor:pointer;line-height:1;transition:transform .2s}
+.post .hb.on{transform:scale(1.2)}
+.post .mine{font:600 14px Jost;opacity:.7}
+.bigh{position:absolute;font-size:96px;left:50%;top:45%;translate:-50% -50%;pointer-events:none;animation:bigh .8s forwards}
+@keyframes bigh{0%{opacity:0;scale:.3}30%{opacity:1;scale:1.1}100%{opacity:0;scale:1}}
+.vfull{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:90vw;bottom:24px;z-index:9;background:var(--ind);color:#fff;border-radius:999px;padding:10px 18px;font:600 15px Jost;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .pc{flex:none;background:#fff;padding:8px 8px 10px;border-radius:6px;box-shadow:0 10px 20px rgba(0,0,0,.3);width:130px;color:var(--ind);text-align:center}
 .pc img{width:100%;aspect-ratio:368/520;object-fit:cover;border-radius:3px}
 .pc span{display:block;margin-top:4px;font:700 17px Caveat}
@@ -137,6 +157,9 @@ h1 em{font-style:normal;color:var(--yel)}
 <button class="again" id="again">↺ ещё раз</button>
 <div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span></div>
 <section class="gal"><h2>Рисунки <em>участников</em></h2><div class="row" id="row"><div class="strip" id="strip"></div></div></section>
+<!-- голосование (Анна, 18.12.2026): лента как в Инсте, у каждого 3 сердечка, случайный порядок, счётчиков нет, за себя нельзя;
+     открывается после конца приёма работ (END). Сейчас голоса хранятся только в браузере — серверная часть у руководителя. -->
+<section class="vote" id="vote"><h2>Голосуй <em>сердечками</em></h2><div id="vbody"></div></section>
 <input type="file" id="file" accept="image/*" hidden>
 <canvas id="conf"></canvas>
 <div class="hi" id="hi"><img src="media/lesson/p_happy_hd.webp" alt=""><h2>Ты прошёл <em>челлендж!</em></h2><p>7 дней, 7 слов — ванная пингвинёнка собрана 🎉</p><button>К конкурсу ▶</button></div>
@@ -262,10 +285,48 @@ function put(src) {
     Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' }); document.body.appendChild(f);
     row.scrollIntoView({ behavior: 'smooth', block: 'center' });
     setTimeout(() => { const r = row.getBoundingClientRect(); Object.assign(f.style, { left: r.left + 4 + 'px', top: r.top + 8 + 'px', width: '130px', height: '184px', opacity: .4 }); }, 450);
-    setTimeout(() => { f.remove(); const c = document.createElement('div'); c.className = 'pc me'; c.innerHTML = `<img src="${src}"><span>Это ты! ⭐</span>`; const c2 = c.cloneNode(true); strip.insertBefore(c2, strip.children[strip.children.length / 2]); strip.prepend(c); gpos = 0; ghold = performance.now() + 4000; document.getElementById('again').classList.add('on'); }, 1400);
+    setTimeout(() => { f.remove(); const c = document.createElement('div'); c.className = 'pc me'; c.innerHTML = `<img src="${src}"><span>Это ты! ⭐</span>`; const c2 = c.cloneNode(true); strip.insertBefore(c2, strip.children[strip.children.length / 2]); strip.prepend(c); MY = src; vote(); gpos = 0; ghold = performance.now() + 4000; document.getElementById('again').classList.add('on'); }, 1400);
   }, 1500);
 }
 document.getElementById('again').onclick = () => location.reload();
+
+/* ---------- голосование ---------- */
+const VQ = new URLSearchParams(location.search);
+let MY = null; // свой рисунок (после загрузки) — в ленте без сердечка
+let VOPEN = VQ.has('vote'); // ?vote — посмотреть голосование открытым (для коллег)
+function vote() {
+  const vb = document.getElementById('vbody');
+  const open = VOPEN || Date.now() > END;
+  const dev = VQ.has('dev') ? `<button class="vdev" id="vdev">для коллег: ${open ? 'показать как во время приёма работ' : 'показать открытым'}</button>` : '';
+  if (!open) {
+    vb.innerHTML = `<div class="vlock"><b>🔒 Голосование откроется [дата]</b><small>когда закончится приём рисунков — у каждого будет 3 сердечка ❤️❤️❤️</small></div>${dev}`;
+  } else {
+    let votes = []; try { votes = JSON.parse(localStorage.getItem('splat_votes') || '[]'); } catch (e) {}
+    const list = NM.map((n, i) => ({ id: 'g' + (i + 1), n, src: `media/konkurs/g${i + 1}.webp` }));
+    if (MY) list.push({ id: 'me', n: 'Это ты! ⭐', src: MY, mine: 1 });
+    for (let i = list.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [list[i], list[j]] = [list[j], list[i]]; } // у каждого свой порядок
+    vb.innerHTML = `${dev}<div class="vh" id="vh"></div><p class="vtip">Подари 3 сердечка самым любимым рисункам. Передумал — нажми ещё раз и забери.</p>` +
+      list.map(d => `<div class="post" data-id="${d.id}"><div class="pic"><img src="${d.src}" alt="" loading="lazy"></div><div class="bar"><span>${d.n}</span>${d.mine ? '<span class="mine">за свой рисунок голосовать нельзя</span>' : '<button class="hb">🤍</button>'}</div></div>`).join('');
+    const vh = document.getElementById('vh');
+    const upd = () => { const left = 3 - votes.length; vh.innerHTML = [0, 1, 2].map(i => `<i class="${i < left ? '' : 'used'}">❤️</i>`).join('') + `<span>${left ? 'осталось ' + left : 'все сердечки подарены'}</span>`;
+      vb.querySelectorAll('.post').forEach(p => { const h = p.querySelector('.hb'); if (h) { const on = votes.includes(p.dataset.id); h.classList.toggle('on', on); h.textContent = on ? '❤️' : '🤍'; } });
+      try { localStorage.setItem('splat_votes', JSON.stringify(votes)); } catch (e) {} };
+    const like = (p, toggle) => {
+      const id = p.dataset.id; if (id === 'me') return;
+      if (votes.includes(id)) { if (toggle) votes = votes.filter(v => v !== id); }
+      else if (votes.length < 3) { votes.push(id); const b = document.createElement('span'); b.className = 'bigh'; b.textContent = '❤️'; p.querySelector('.pic').appendChild(b); setTimeout(() => b.remove(), 800); }
+      else { document.querySelectorAll('.vfull').forEach(x => x.remove()); const t = document.createElement('div'); t.className = 'vfull'; t.textContent = 'Все 3 сердечка подарены — забери одно, чтобы подарить этому'; document.body.appendChild(t); setTimeout(() => t.remove(), 2400); }
+      upd();
+    };
+    vb.querySelectorAll('.post').forEach(p => {
+      const h = p.querySelector('.hb'); if (h) h.onclick = () => like(p, true);
+      const pic = p.querySelector('.pic'); pic.ondblclick = () => like(p, false);
+      let t = 0; pic.addEventListener('touchend', () => { const n = Date.now(); if (n - t < 300) like(p, false); t = n; });
+    });
+    upd();
+  }
+  const d = document.getElementById('vdev'); if (d) d.onclick = () => { VOPEN = !open; vote(); };
+}
 function confetti(ms) { const c = document.getElementById('conf'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
   const C = ['#F772C8', '#FBE12F', '#6aa9ff', '#fff', '#8be3a0']; const P = Array.from({ length: 140 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, w: 6 + Math.random() * 8, h: 8 + Math.random() * 10, vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3, r: Math.random() * 6, vr: -.2 + Math.random() * .4, c: C[Math.random() * C.length | 0] }));
   const t0 = performance.now();
@@ -277,6 +338,7 @@ function confetti(ms) { const c = document.getElementById('conf'), x = c.getCont
 if (new URLSearchParams(location.search).has('demo')) { squirt(); setTimeout(() => put('media/konkurs/g3.webp'), 2200); }
 // таймер до конца конкурса — дата-заглушка, настоящую поставит тот, кто выкладывает (см. docs/k_html.md)
 const END = new Date('2027-02-28T23:59:59+03:00');
+vote();
 const tm = document.getElementById('timer');
 const tt = () => { let s = Math.max(0, (END - Date.now()) / 1000 | 0); const d = s / 86400 | 0; s -= d * 86400; const h = s / 3600 | 0; const m = (s - h * 3600) / 60 | 0;
   tm.innerHTML = `⏳ до конца конкурса <b>${d}<small>дн</small></b><b>${String(h).padStart(2, '0')}<small>ч</small></b><b>${String(m).padStart(2, '0')}<small>мин</small></b>`; };
