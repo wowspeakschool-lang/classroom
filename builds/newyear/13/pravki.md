@@ -93,3 +93,5 @@
 - Кнопка Skip у учителя: пропустить текущее задание (переход к следующему шагу без выполнения) — для проверки и когда не успевают.
 - Грамматика 13+: «I need a umbrella» (в коде к слову приклеивался a) — сделать фразы на каждую вещь целиком; открытка: «the Times Square / the Big Ben / the jump» — подписи для открытки задать списком; «Lots of broken plates … means» → mean; «How many waves do they jump?» → jump over; «I party with friends» → I have a party with my friends; «The tower is Elizabeth Tower» → The tower is called Elizabeth Tower; образец «Have you got a pet?» → «Yes, I have. I've got a dog. / No, I haven't.»
 - Домашка 13+ beginners: «I need an __umbrella__» — артикль подсказывает ответ; сделать пропуск «__an umbrella__» с вариантами «sun cream», «a cap».
+- 18.12 (Анна): сборы — вещи перетаскивать в нужный чемодан (drag-and-drop), а не «нажми-нажми»; нажатие оставить запасным способом для Next.
+- 18.12 (Анна): слова урока — слова традиций и так идут как pre-teach в городах, нужен другой основной набор, более новогодний: слова или действия, без которых задания не решить. Предложены новогодние действия (чат 18.12, пункт 182), ждём выбора.
