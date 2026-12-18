@@ -120,3 +120,4 @@
 - Размытый фон вместо полос; плитки ответов одного размера; кнопки Skip и Finish; вопросы учителя и Finish — в плане.
 - Грамматика: an umbrella и все вещи фразами, mean, jump over, I have a party with my friends, is called Elizabeth Tower, Yes, I have. I've got a dog; подписи открытки списком.
 - Проверено: прогон кнопкой Next целиком (beginners 1600×900, 1 путешественник; advanced 1024×768, 4 путешественника) — ошибок нет; бонусы работают.
+- 18.12: «Выкладывай урок» — 13plus_beginners/advanced выложены в wowspeak-team gh-pages и wowspeak-platform public/lessons/newyear, проверено с app.wowteach.ru (200, маркер новой версии). Планы уроков в базе черновиками: New Year · 13+ beginners (408dcbf5-…), advanced (67625587-…), sort 5 и 6, с блоком «Домашнее задание».
