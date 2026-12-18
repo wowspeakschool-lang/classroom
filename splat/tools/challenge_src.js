@@ -298,6 +298,21 @@ function startDay(d) {
 /* Отсчёт 3-2-1 — только там, где надо быстро реагировать или запоминать (Анна, 17.12.2026); в спокойных играх сразу начинаем */
 const CD_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles', 'cabinet', 'missing'];
 const HEAR_GAMES = ['catch', 'moles', 'molesFast', 'sled'];
+/* Скорость в играх на быстроту (Анна, 18.12.2026, «Б + 1»): в окне перед игрой три карточки 🐢/🐧/🚀,
+   во время игры — плашка в углу с выпадающим списком; смена скорости начинает игру заново с 3-2-1.
+   Выбор запоминается (ST.speed), по умолчанию «Средне» = прежняя скорость. */
+const SPEED_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles'];
+const SPEEDS = [['🐢', 'Легко', 'медленно', .7], ['🐧', 'Средне', 'как обычно', 1], ['🚀', 'Сложно', 'быстро', 1.35]];
+const SPD = () => SPEEDS[ST.speed != null ? ST.speed : 1][3];
+function speedChip(restart) {
+  const cur = () => SPEEDS[ST.speed != null ? ST.speed : 1];
+  const chip = el('button', 'spchip', `<i>${cur()[0]}</i><span>${cur()[1]}</span> ▾`), pop = el('div', 'sppop');
+  SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}`, pop);
+    b.onclick = e => { e.stopPropagation(); pop.classList.remove('on'); if (k === (ST.speed != null ? ST.speed : 1)) return; ST.speed = k; save(); restart(); }; });
+  el('small', '', 'Выберешь — игра начнётся заново: 3… 2… 1…', pop);
+  [chip, pop].forEach(x => x.onpointerdown = x.onpointermove = e => e.stopPropagation());   // нажатие на плашку не двигает пингвинёнка
+  chip.onclick = e => { e.stopPropagation(); pop.classList.toggle('on'); };
+}
 let ASK_HEAR = false;
 const SPK = 'Не расслышал — нажми 🔊.';
 const INTRO = {
@@ -335,8 +350,13 @@ function gameIntro(key, start) {
   el('div', 'gipic', `<span>${emo}</span>`, p);
   el('h2', '', title, p);
   el('p', 'gitext', text, p);
+  const fast = SPEED_GAMES.includes(key);
+  if (fast) { const cs = el('div', 'spcards', null, p);
+    SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}<small>${L[2]}</small>`, cs);
+      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; }); }
+  const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); if (fast) speedChip(() => { clear(); countdown(go); }); };
   el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
-    dim.remove(); const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); }; if (CD_GAMES.includes(key)) countdown(go); else go(); };
+    dim.remove(); if (CD_GAMES.includes(key)) countdown(go); else go(); };
 }
 /* 3… 2… 1… «Поехали!» на плотном фоне; на «Поехали!» игра уже рисуется под ним, и фон плавно растворяется —
    без резкого скачка картинки (Анна, 17.12.2026) */
@@ -745,10 +765,10 @@ GAMES.catch = (W, NW, done) => {
     // скорость чуть растёт только к концу — с каждой пойманной
     const alive = items.filter(o => !o.hit && o.y < 80).length;
     if (spawnT <= 0 && alive < 3) {
-      spawnT = ST.age === '10-12' ? 1700 : 2100; since++;
+      spawnT = (ST.age === '10-12' ? 1700 : 2100) / SPD(); since++;
       let w; if (since >= 2 || Math.random() < .4) { w = target; since = 0; } else w = Math.random() < .4 ? 'snowball' : pick(W.filter(x => x !== target));
       const x = 10 + Math.random() * 80, it = sp(w === 'snowball' ? 'snowball' : pic(w), x, -10, w === 'snowball' ? 9 : 14); it.style.zIndex = 9;
-      items.push({ it, w, x, y: -10, v: ((ST.age === '10-12' ? .0095 : .0075) + Math.random() * .0015) * (1 + caught * .08), r: (Math.random() - .5) * .05 });
+      items.push({ it, w, x, y: -10, v: ((ST.age === '10-12' ? .0095 : .0075) + Math.random() * .0015) * (1 + caught * .08) * SPD(), r: (Math.random() - .5) * .05 });
     }
     items.forEach(o => {
       if (o.bounce) { o.v += .00006 * dt; o.x += o.bounce * .03 * dt; o.it.style.left = o.x + '%'; }
@@ -790,7 +810,7 @@ function moles(W, done, fast) {
   const pen = sp('pn_throw', 93, 86, 24); pen.style.zIndex = 20;
   let target = pick(W), since = 0; ask(target);
   const busy = new Set();
-  const stay = fast ? 1100 : 1900, gap = fast ? 450 : 800;
+  const stay = (fast ? 1100 : 1900) / SPD(), gap = (fast ? 450 : 800) / SPD();
   function pop() {
     if (!playing) return;
     const free = HOLES.map((_, i) => i).filter(i => !busy.has(i)); if (!free.length) return later(pop, gap);
@@ -806,6 +826,7 @@ function moles(W, done, fast) {
       if (gone || !playing) return;
       sfx.pop(); pen.style.rotate = '-10deg'; later(() => pen.style.rotate = '', 220);
       throwBall(88, 74, x, y - w * .5).then(() => {
+        if (!box.isConnected && !gone) return;   // игру начали заново, пока снежок летел
         sfx.snow(); sparkle(x, y - w * .5, 10, '❄');
         if (it === target) { praise(x, y - w * .5); hide(); if (fr.step() < N) { const p = target; target = pick(W.filter(v => v !== p)); since = 2; later(() => ask(target), 1000); } }
         else { sfx.no(); re(box, 'shake'); }
@@ -953,7 +974,7 @@ GAMES.sled = (W, NW, done) => {
   // подсказки на экране нет — хватает окна перед игрой (Анна, 17.12.2026)
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
-  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012;   // чуть быстрее (Анна, 14.12.2026)
+  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012 * SPD();   // чуть быстрее (Анна, 14.12.2026)
   let off = 0, jump = 0, jv = 0, items = [], nextX = 70, target = pick(W), streak = 0, playing = true, tt = 0;
   ask(target);
   const bag = sp('backpack', 7, 88, 14); bag.style.zIndex = 16;
@@ -1296,11 +1317,11 @@ GAMES.bubbles = (W, NW, done) => {
     if (!playing) return;
     spawnT -= dt;
     if (spawnT <= 0 && bubs.length < 6) {
-      spawnT = 1300; since++;
+      spawnT = 1300 / SPD(); since++;
       let w; if (since >= 3 || Math.random() < .35) { w = target; since = 0; } else w = pick(W.filter(x => x !== target));
       const x = 10 + Math.random() * 80;
       const b = el('div', 'bub', `<img src="${U(pic(w))}" alt="">`); b.style.left = x + '%'; b.style.top = '108%';
-      const o = { b, w, x, y: 108, vx: (Math.random() - .5) * .02, vy: -(.008 + Math.random() * .003), ph: Math.random() * 6 };
+      const o = { b, w, x, y: 108, vx: (Math.random() - .5) * .02, vy: -(.008 + Math.random() * .003) * SPD(), ph: Math.random() * 6 };
       b.onclick = () => {
         if (!playing || o.dead) return;
         if (w === target) { o.dead = true; sfx.pop(); sparkle(o.x, o.y, 14, '🫧'); b.style.transition = 'scale .25s,opacity .25s'; b.style.scale = 1.5; b.style.opacity = 0; setTimeout(() => b.remove(), 300);
