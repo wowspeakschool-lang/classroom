@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Уровни скорости — превью</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Fira+Sans+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Превью для согласования (18.12.2026): как выбирать скорость в играх Лови!, Снежки, Санки, Пузыри.
+   В игры не встроено — только картинка-макет поверх настоящего экрана «Лови!». */
+:root{--ind:#2A0CB8;--pink:#FF4FA3;--yel:#FBE12F;--lil:#ECE6FF;--ink:#2b2b3a}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f1ff;font-family:'Jost',sans-serif;color:var(--ink)}
+header{max-width:1100px;margin:0 auto;padding:22px 16px 6px}
+h1{font-family:'Fira Sans Condensed',sans-serif;font-weight:900;color:var(--ind);text-transform:uppercase;margin:0 0 6px;font-size:28px}
+header p{margin:0;font-size:16px;line-height:1.4}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.tabs b{width:100%;font-size:14px;color:#6b6890;font-weight:600;margin-top:6px}
+.tabs button{border:none;border-radius:999px;padding:9px 16px;font:600 15px 'Jost';background:#fff;color:var(--ind);cursor:pointer;box-shadow:0 2px 8px rgba(42,12,184,.12)}
+.tabs button.on{background:var(--ind);color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding:8px 16px 40px}
+.note{font-size:15px;margin:6px 0 12px;min-height:42px;line-height:1.4}
+.frame{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:18px;box-shadow:0 10px 30px rgba(42,12,184,.18)}
+.stage{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;background:url(media/preview/lvl_game.webp) center/cover}
+.dim{position:absolute;inset:0;background:rgba(40,30,110,.28);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center}
+.panel{position:relative;background:#fff;border-radius:28px;width:640px;padding:34px 44px 30px;text-align:center;box-shadow:0 20px 50px rgba(42,12,184,.25)}
+.panel:before{content:'';position:absolute;left:50%;top:-14px;width:128px;height:30px;transform:translateX(-50%) rotate(-2deg);background:rgba(214,196,150,.85)}
+.pic{width:150px;height:110px;margin:0 auto 10px;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--lil);display:flex;align-items:center;justify-content:center;font-size:62px}
+.panel h2{font-family:'Fira Sans Condensed';font-weight:900;color:var(--ind);text-transform:uppercase;font-size:36px;margin:0 0 10px}
+.panel p{font-size:18px;line-height:1.4;margin:0 0 18px;font-weight:500}
+.play{border:none;border-radius:999px;height:72px;padding:0 56px;background:var(--ind);color:#fff;font:700 26px 'Jost';text-transform:uppercase;letter-spacing:.03em;cursor:pointer;box-shadow:0 12px 26px rgba(42,12,184,.32)}
+.lab{font:600 14px 'Jost';color:#7a76a0;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
+
+/* А — три таблетки */
+.seg{display:inline-flex;gap:6px;background:#f1edff;border-radius:999px;padding:6px;margin-bottom:22px}
+.seg button{border:none;border-radius:999px;padding:10px 20px;font:600 19px 'Jost';background:transparent;color:var(--ind);cursor:pointer;transition:.2s}
+.seg button.on{background:#fff;box-shadow:0 4px 12px rgba(42,12,184,.2);transform:scale(1.04)}
+
+/* Б — три карточки */
+.cards{display:flex;justify-content:center;gap:14px;margin-bottom:22px}
+.cards button{width:140px;border:3px solid #e6e0ff;border-radius:22px;background:#fff;padding:10px 6px 8px;cursor:pointer;font:700 18px 'Jost';color:var(--ind);transition:.2s;position:relative}
+.cards button i{display:block;font-style:normal;font-size:40px;line-height:1.15}
+.cards button small{display:block;font:500 13px 'Jost';color:#7a76a0}
+.cards button.on{border-color:var(--ind);background:#f5f2ff;transform:translateY(-4px);box-shadow:0 8px 18px rgba(42,12,184,.18)}
+.cards button.on:after{content:'✓';position:absolute;right:-8px;top:-8px;width:28px;height:28px;border-radius:50%;background:var(--yel);color:var(--ind);font-size:17px;line-height:28px}
+
+/* В — снежинки */
+.flakes{display:flex;justify-content:center;align-items:center;gap:18px;margin-bottom:22px}
+.flakes .f{display:flex;gap:4px;cursor:pointer}
+.flakes .f span{font-size:38px;filter:grayscale(1) opacity(.35);transition:.2s}
+.flakes .f span.on{filter:none;transform:scale(1.1)}
+.flakes b{font:700 20px 'Jost';color:var(--ind);min-width:120px;text-align:left}
+
+/* во время игры */
+.chip{position:absolute;right:20px;top:78px;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 16px 8px 10px;font:700 17px 'Jost';color:var(--ind);box-shadow:0 6px 16px rgba(42,12,184,.2);cursor:pointer;border:none}
+.chip i{font-style:normal;font-size:24px}
+.pop{position:absolute;right:20px;top:132px;background:#fff;border-radius:20px;padding:10px;width:250px;box-shadow:0 14px 34px rgba(42,12,184,.28);display:none}
+.pop.on{display:block;animation:pp .2s both}
+@keyframes pp{from{opacity:0;transform:translateY(-6px)}}
+.pop button{display:flex;align-items:center;gap:10px;width:100%;border:none;background:none;border-radius:14px;padding:10px 12px;font:600 18px 'Jost';color:var(--ink);cursor:pointer;text-align:left}
+.pop button i{font-style:normal;font-size:24px}
+.pop button.on{background:#f1edff;color:var(--ind)}
+.pop small{display:block;font:500 13px 'Jost';color:#7a76a0;padding:6px 12px 2px;border-top:1px solid #eee;margin-top:6px}
+
+.spd{position:absolute;right:22px;top:80px;width:74px;height:74px;border-radius:50%;border:none;background:#fff;box-shadow:0 6px 16px rgba(42,12,184,.22);cursor:pointer;font-size:36px;display:flex;align-items:center;justify-content:center}
+.spd small{position:absolute;bottom:-26px;left:50%;transform:translateX(-50%);background:var(--ind);color:#fff;font:700 13px 'Jost';border-radius:999px;padding:3px 10px;white-space:nowrap}
+.toast{position:absolute;left:50%;top:300px;transform:translate(-50%,-50%);background:#fff;border-radius:24px;padding:16px 30px;font:800 34px 'Fira Sans Condensed';color:var(--ind);text-transform:uppercase;box-shadow:0 14px 34px rgba(42,12,184,.28);display:none}
+.toast.on{display:block;animation:pp .25s both}
+
+.pause{position:absolute;right:22px;top:80px;width:64px;height:64px;border-radius:50%;border:none;background:#fff;box-shadow:0 6px 16px rgba(42,12,184,.22);cursor:pointer;font:800 26px 'Jost';color:var(--ind)}
+.pm .panel{width:560px}
+.pm .row{display:flex;flex-direction:column;gap:12px;align-items:center}
+.ghost{border:3px solid var(--ind);background:#fff;color:var(--ind);border-radius:999px;height:60px;padding:0 40px;font:700 20px 'Jost';text-transform:uppercase;cursor:pointer}
+.v{display:none}.v.on{display:block}
+</style></head><body>
+<header>
+  <h1>Скорость в играх — превью</h1>
+  <p>Где будет: <b>Лови!, Снежки, Снежки на скорость, Санки, Пузыри</b> — там, где всё решает быстрота. Пока это только макет, в играх ничего не менялось. Кнопки можно нажимать.</p>
+  <div class="tabs" id="tabs">
+    <b>В окне перед игрой</b>
+    <button data-v="A" class="on">А · таблетки</button><button data-v="B">Б · карточки</button><button data-v="C">В · снежинки</button>
+    <b>Во время игры</b>
+    <button data-v="1">1 · плашка с меню</button><button data-v="2">2 · кнопка-переключатель</button><button data-v="3">3 · пауза</button>
+  </div>
+</header>
+<div class="wrap">
+  <div class="note" id="note"></div>
+  <div class="frame" id="frame"><div class="stage" id="stage">
+
+    <div class="v on" data-v="A"><div class="dim"><div class="panel">
+      <div class="pic">🧺</div><h2>Лови!</h2>
+      <p>Послушай, что назовут, и води пальцем — пингвинёнок поймает эту вещь. Не расслышал — нажми 🔊.</p>
+      <div class="seg pick"><button>🐢 Легко</button><button class="on">🐧 Средне</button><button>🚀 Сложно</button></div><br>
+      <button class="play">▶ Играть</button>
+    </div></div></div>
+
+    <div class="v" data-v="B"><div class="dim"><div class="panel">
+      <div class="pic">🧺</div><h2>Лови!</h2>
+      <p>Послушай, что назовут, и води пальцем — пингвинёнок поймает эту вещь.</p>
+      <div class="cards pick"><button><i>🐢</i>Легко<small>медленно</small></button><button class="on"><i>🐧</i>Средне<small>как обычно</small></button><button><i>🚀</i>Сложно<small>быстро</small></button></div>
+      <button class="play">▶ Играть</button>
+    </div></div></div>
+
+    <div class="v" data-v="C"><div class="dim"><div class="panel">
+      <div class="pic">🧺</div><h2>Лови!</h2>
+      <p>Послушай, что назовут, и води пальцем — пингвинёнок поймает эту вещь.</p>
+      <div class="lab">Сложность</div>
+      <div class="flakes"><div class="f" id="fl"><span class="on">❄️</span><span class="on">❄️</span><span>❄️</span></div><b id="flt">Средне</b></div>
+      <button class="play">▶ Играть</button>
+    </div></div></div>
+
+    <div class="v" data-v="1">
+      <button class="chip" id="chip"><i>🐧</i><span>Средне</span> ▾</button>
+      <div class="pop" id="pop"><button data-l="0"><i>🐢</i>Легко</button><button data-l="1" class="on"><i>🐧</i>Средне</button><button data-l="2"><i>🚀</i>Сложно</button><small>Выберешь — игра начнётся заново: 3… 2… 1…</small></div>
+    </div>
+
+    <div class="v" data-v="2">
+      <button class="spd" id="spd">🐧<small>Средне</small></button>
+      <div class="toast" id="toast"></div>
+    </div>
+
+    <div class="v" data-v="3">
+      <button class="pause" id="pz">❚❚</button>
+      <div class="dim pm" id="pm" style="display:none"><div class="panel">
+        <h2>Пауза</h2>
+        <div class="lab">Скорость</div>
+        <div class="seg pick"><button>🐢 Легко</button><button class="on">🐧 Средне</button><button>🚀 Сложно</button></div>
+        <div class="row"><button class="play" id="cont">▶ Продолжить</button><button class="ghost">↻ Начать заново</button></div>
+      </div></div>
+    </div>
+
+  </div></div>
+</div>
+<script>
+const NOTE = {
+  A: 'А. Три таблетки под текстом. Выбрано «Средне» — можно сразу жать «Играть». Компактно, окно почти не растёт.',
+  B: 'Б. Три карточки с картинками: черепаха, пингвинёнок, ракета. Крупно и понятно даже тем, кто не читает.',
+  C: 'В. Снежинки: одна — легко, две — средне, три — сложно. Нажимаешь на снежинку — меняется. Самое игровое, но надо догадаться.',
+  1: '1. Плашка «🐧 Средне ▾» в углу под счётом. Нажал — выпадает список, выбрал — игра начинается заново с 3-2-1.',
+  2: '2. Круглая кнопка: каждое нажатие — следующая скорость (🐢 → 🐧 → 🚀), на экране вспыхивает «Быстрее!» и игра начинается заново.',
+  3: '3. Кнопка паузы. Игра замирает, в окне — скорость, «Продолжить» и «Начать заново». Привычно по играм на телефоне, заодно можно передохнуть.'
+};
+const L = [['🐢', 'Легко', 'Медленнее!'], ['🐧', 'Средне', 'Как обычно!'], ['🚀', 'Сложно', 'Быстрее!']];
+function show(v) {
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.v == v));
+  document.querySelectorAll('.v').forEach(b => b.classList.toggle('on', b.dataset.v == v));
+  document.getElementById('note').textContent = NOTE[v];
+}
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.v));
+document.querySelectorAll('.pick').forEach(g => g.querySelectorAll('button').forEach(b => b.onclick = () => { g.querySelectorAll('button').forEach(x => x.classList.toggle('on', x == b)); }));
+const fl = [...document.querySelectorAll('#fl span')];
+fl.forEach((s, i) => s.onclick = () => { fl.forEach((x, k) => x.classList.toggle('on', k <= i)); document.getElementById('flt').textContent = L[i][1]; });
+const pop = document.getElementById('pop');
+document.getElementById('chip').onclick = () => pop.classList.toggle('on');
+pop.querySelectorAll('button').forEach(b => b.onclick = () => { const l = L[b.dataset.l]; pop.querySelectorAll('button').forEach(x => x.classList.toggle('on', x == b)); document.querySelector('#chip i').textContent = l[0]; document.querySelector('#chip span').textContent = l[1]; pop.classList.remove('on'); });
+let sp = 1; const toast = document.getElementById('toast');
+document.getElementById('spd').onclick = () => { sp = (sp + 1) % 3; const l = L[sp]; document.getElementById('spd').innerHTML = l[0] + '<small>' + l[1] + '</small>'; toast.textContent = l[0] + ' ' + l[2]; toast.classList.remove('on'); void toast.offsetWidth; toast.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => toast.classList.remove('on'), 1300); };
+document.getElementById('pz').onclick = () => document.getElementById('pm').style.display = 'flex';
+document.getElementById('cont').onclick = () => document.getElementById('pm').style.display = 'none';
+const fit = () => { const f = document.getElementById('frame'); document.getElementById('stage').style.transform = 'scale(' + f.clientWidth / 1280 + ')'; };
+addEventListener('resize', fit); fit();
+const q = new URLSearchParams(location.search); show(q.get('v') || 'A');
+if (q.has('open')) { pop.classList.add('on'); document.getElementById('pm').style.display = 'flex'; }
+</script>
+</body></html>
