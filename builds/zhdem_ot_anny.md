@@ -199,9 +199,7 @@
 
 
 
-🔴 **177.** New Year 13+: посмотреть переделанный урок (файлы `13plus_beginners.html`, `13plus_advanced.html` в чате 16.12) и домашки:
-   · beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1
-   · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
+🔴 **177.** New Year 13+: правки внесены 18.12 — посмотреть урок (файлы 13plus_beginners.html и 13plus_advanced.html в чате 18.12) и дать «да» на выкладку или новые правки.
 
 🔴 **188.** New Year 13+: домашки переделаны на новогодние фразы — посмотреть и нажать «Озвучить пачкой» («Контент» → «Медиа»), 32 места. beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1 · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
    Правки или «да» на выкладку урока; в домашках потом нажать «Озвучить пачкой».
