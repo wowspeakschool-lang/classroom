@@ -303,7 +303,42 @@ const HEAR_GAMES = ['catch', 'moles', 'molesFast', 'sled'];
    Выбор запоминается (ST.speed), по умолчанию «Средне» = прежняя скорость. */
 const SPEED_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles'];
 const SPEEDS = [['🐢', 'Легко', 'медленно', .7], ['🐧', 'Средне', 'как обычно', 1], ['🚀', 'Сложно', 'быстро', 1.35]];
-const SPD = () => SPEEDS[ST.speed != null ? ST.speed : 1][3];
+const SPD = () => LAB != null ? LAB : SPEEDS[ST.speed != null ? ST.speed : 1][3];
+/* Подбор скоростей (Анна, 18.12.2026): ?lab — пять скоростей на каждую игру, сыграть и отметить,
+   какая будет «Легко», «Средне», «Сложно». Только для подбора, детям не видно. */
+let LAB = null;
+const LABV = [.7, .85, 1, 1.2, 1.45];
+const LABG = [['catch', '🧺 Лови!'], ['moles', '❄️ Снежки'], ['molesFast', '⏱ Снежки на скорость'], ['sled', '🛷 Санки'], ['bubbles', '🫧 Пузыри']];
+let LABT = {}; try { LABT = JSON.parse(localStorage.getItem('splat_lab')) || {}; } catch (e) {}
+const LABN = ['', 'Легко', 'Средне', 'Сложно'];
+function labHome() {
+  clear(); LAB = null; setBg('snow_meadow'); askEl = null;
+  const dim = el('div', 'dim labdim'), p = el('div', 'panel lab', null, dim);
+  el('h2', '', 'Подбор скорости', p);
+  el('p', 'labtip', 'Нажми ▶, чтобы сыграть на этой скорости (3 — как сейчас «Средне»). Нажимай на плашку под ▶, чтобы отметить: Легко → Средне → Сложно. Внизу — готовый текст, его можно скопировать и прислать.', p);
+  const ag = el('div', 'agesw labage', null, p);
+  ['4-6', '7-9', '10-12'].forEach(a => { const b = el('button', ST.age === a ? 'on' : '', a + ' лет', ag); b.onclick = () => { ST.age = a; save(); labHome(); }; });
+  const tb = el('table', 'labt', null, p), hr = el('tr', '', '<th></th>', tb);
+  LABV.forEach((v, i) => el('th', '', `${i + 1}<small>×${String(v).replace('.', ',')}</small>`, hr));
+  LABG.forEach(([g, name]) => {
+    const r = el('tr', '', `<td class="gn">${name}</td>`, tb);
+    LABV.forEach((v, i) => { const td = el('td', '', null, r);
+      el('button', 'labplay', '▶', td).onclick = () => labPlay(g, v, i + 1, name);
+      const k = g + i, t = el('button', 'labtag t' + (LABT[k] || 0), LABN[LABT[k] || 0] || '·', td);
+      t.onclick = () => { LABT[k] = ((LABT[k] || 0) + 1) % 4; t.className = 'labtag t' + LABT[k]; t.textContent = LABN[LABT[k]] || '·'; ta.value = OUT(); try { localStorage.setItem('splat_lab', JSON.stringify(LABT)); } catch (e) {} }; });
+  });
+  const OUT = () => LABG.map(([g, name]) => name.replace(/^\S+ /, '') + ': ' + [1, 2, 3].map(n => { const all = LABV.map((_, j) => j).filter(j => LABT[g + j] === n).map(j => j + 1); return LABN[n].toLowerCase() + ' ' + (all.length ? all.join(' или ') : '?'); }).join(', ')).join('\n');
+  const ta = el('textarea', 'labout', null, p); ta.value = OUT(); ta.readOnly = true; ta.rows = 5;
+  el('button', 'tb', '📋 Скопировать, чтобы прислать', p).onclick = e => { ta.select(); try { navigator.clipboard.writeText(ta.value); } catch (x) { document.execCommand('copy'); } e.target.textContent = '✓ Скопировано'; };
+}
+function labPlay(g, v, n, name) {
+  clear(); LAB = v; ASK_HEAR = HEAR_GAMES.includes(g);
+  countdown(() => {
+    GAMES[g](A().days.flat().slice(0, 6), [], () => later(labHome, 400));
+    el('div', 'labbadge', `${name} · скорость ${n}`);
+    el('button', 'tb labback', '← К выбору скорости').onclick = labHome;
+  });
+}
 function speedChip(restart) {
   const cur = () => SPEEDS[ST.speed != null ? ST.speed : 1];
   const chip = el('button', 'spchip', `<i>${cur()[0]}</i><span>${cur()[1]}</span> ▾`), pop = el('div', 'sppop');
@@ -1381,4 +1416,4 @@ function gTeeth(done) {
   }
 }
 
-home();
+if (new URLSearchParams(location.search).has('lab')) labHome(); else home();
