@@ -797,6 +797,8 @@ const thumbs = (kind, age) => { const n = { tetrad: { '4-6': 13, '7-9': 11, '10-
 /* тетрадка (Анна, 17.12.2026: «10 тысяч пунктов, непонятно»): превью листов + одна строка + «Скачать» */
 function notebook(age) {
   if (typeof age !== 'string') age = printAge();
+  // тетрадка теперь отдельная страница с тюбиком (Анна, 18.12.2026, «284 да»); прежний экран ниже оставлен как был
+  { const q = new URLSearchParams(location.search); location.href = 'tetradka_demo.html?age=' + age + (q.has('dev') ? '&dev' : '') + (q.has('all') ? '&all' : ''); return; }
   openPage(`
     <div class="bp-hero small"><span class="bp-tag">${AGE_T(age)}</span>
       <h1>Тетрадка <span class="plq">пингвинёнка</span></h1>
@@ -812,7 +814,7 @@ function notebook(age) {
 const HASHTAG = '#МойПингвинёнокSPLAT';   // выбор Анны (09.11.2026)
 function contest(age) {
   // конкурс теперь отдельная страница с мольбертом (Анна, 17.12.2026, «294 да»); прежний экран ниже оставлен как был
-  { const q = new URLSearchParams(location.search); location.href = 'konkurs_demo.html' + (q.has('dev') ? '?dev' : ''); return; }
+  { const q = new URLSearchParams(location.search); location.href = 'konkurs_demo.html' + (q.has('dev') ? '?dev' + (q.has('all') ? '&all' : '') : ''); return; }
   if (typeof age !== 'string') age = printAge();
   // короче и ярче (Анна, 17.12.2026), открывается в новом окне; призы не озвучиваем (№259)
   openPage(`
@@ -1107,12 +1109,14 @@ function home() {
   else if (lr) later(() => livesPanel(lr), 400);
 }
 
-/* подсказки при первом входе на карту (Анна, 17.12.2026, №258 «ок»): 5 шагов, кружок на нужном месте
+/* подсказки при первом входе на карту (Анна, 17.12.2026, №258 «ок»): 6 шагов, кружок на нужном месте
    и облачко с текстом; «Дальше» / «Пропустить». Показываются один раз. */
 function onboard() {
   const byText = t => [...scr.querySelectorAll('.tb')].find(b => b.textContent.includes(t));
   const S = [
     [() => scr.querySelector('.floe.today') || scr.querySelector('.floe'), 'Каждый день — новая льдинка. Почисти зубки, отметь галочку и поиграй!'],
+    // шаг про жизни (Анна, 18.12.2026: «не хватает пояснения про жизни»)
+    [() => scr.querySelector('.lives') || [...scr.querySelectorAll('.pill')].find(p => p.textContent.includes('жизн')), 'Это твои 3 жизни ❤️ Один день — одна льдинка. Пропустил день — тает одна жизнь. Растаяли все и снова пропуск — начинаем с 1-го дня.'],
     [() => byText('Ванная'), 'Здесь ванная пингвинёнка: каждая найденная вещь возвращается на своё место.'],
     [() => byText('Комната'), 'Выложите сторис — и в коробке-сюрпризе будет вещь для пингвинёнка.'],
     [() => null, 'Пройди все 7 дней — и на замке откроется конкурс рисунков 🏆', [79, 30]],
