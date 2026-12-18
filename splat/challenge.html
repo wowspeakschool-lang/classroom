@@ -758,7 +758,7 @@ function home() {
   // на главной одна кнопка «Играть», остальное — здесь, внутри челленджа (Анна, 17.12.2026)
   if (SITE) { const sb = el('div', 'sidebtns');
     const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
-    el('button', 'tb sun', '🎁 Бесплатный урок', sb).onclick = () => openWin('lesson');
+    el('button', 'tb sun', '🎁 Урок в подарок', sb).onclick = () => openWin('lesson');
     el('button', 'tb', '📒 Тетрадка', sb).onclick = go(() => notebook());
     // конкурс — на самом замке и только когда все 7 дней пройдены (Анна, 17.12.2026)
     if (contestOpen()) { const c = el('button', 'btn sun ready castlebtn', '🏆 Конкурс'); c.style.left = '79%'; c.style.top = '24%'; c.onclick = () => openWin('contest'); } }
@@ -794,7 +794,7 @@ function onboard() {
     [() => byText('Ванная'), 'Здесь ванная пингвинёнка: каждая найденная вещь возвращается на своё место.'],
     [() => byText('Комната'), 'Выложите сторис — и в коробке-сюрпризе будет вещь для пингвинёнка.'],
     [() => null, 'Пройди все 7 дней — и на замке откроется конкурс рисунков 🏆', [79, 30]],
-    [() => scr.querySelector('.sidebtns'), 'Тетрадка для печати и бесплатный урок с преподавателем — здесь.'],
+    [() => scr.querySelector('.sidebtns'), 'Тетрадка для печати и индивидуальный урок в подарок — здесь.'],
   ];
   let i = 0;
   const dim = el('div', 'onb'), ring = el('div', 'onbring', null, dim), tip = el('div', 'onbtip', null, dim);
