@@ -353,7 +353,8 @@ function gameIntro(key, start) {
   const fast = SPEED_GAMES.includes(key);
   if (fast) { const cs = el('div', 'spcards', null, p);
     SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}<small>${L[2]}</small>`, cs);
-      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; }); }
+      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; });
+    el('p', 'spnote', 'Скорость можно поменять и в игре — кнопка справа вверху ↗', p); }
   const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); if (fast) speedChip(() => { clear(); countdown(go); }); };
   el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
     dim.remove(); if (CD_GAMES.includes(key)) countdown(go); else go(); };

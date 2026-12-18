@@ -460,7 +460,8 @@ body.paged{background:#F7F7F5}
 .gip{text-align:center;max-width:calc(var(--u)*50)}
 .gipic{width:calc(var(--u)*12);height:calc(var(--u)*9);margin:0 auto calc(var(--u)*.6);border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--lil);display:flex;align-items:center;justify-content:center;font-size:calc(var(--u)*5.2)}
 .gitext{font-size:calc(var(--u)*1.75);line-height:1.35;margin:calc(var(--u)*.4) 0}
-.spcards{display:flex;justify-content:center;gap:calc(var(--u)*1.1);margin:calc(var(--u)*1.2) 0 calc(var(--u)*1.6)}
+.spcards{display:flex;justify-content:center;gap:calc(var(--u)*1.1);margin:calc(var(--u)*1.2) 0 calc(var(--u)*.8)}
+.spnote{font-family:var(--disp);font-weight:500;font-size:calc(var(--u)*1.15);color:#7a76a0;margin:0 0 calc(var(--u)*1.4)}
 .spcards button{width:calc(var(--u)*10.6);border:calc(var(--u)*.24) solid #e6e0ff;border-radius:calc(var(--u)*1.7);background:#fff;padding:calc(var(--u)*.7) calc(var(--u)*.4) calc(var(--u)*.6);cursor:pointer;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.4);color:var(--ind);transition:transform .2s,box-shadow .2s,border-color .2s,background .2s;position:relative}
 .spcards button i{display:block;font-style:normal;font-size:calc(var(--u)*3.1);line-height:1.15}
 .spcards button small{display:block;font-weight:500;font-size:calc(var(--u)*1);color:#7a76a0}
@@ -948,7 +949,8 @@ function gameIntro(key, start) {
   const fast = SPEED_GAMES.includes(key);
   if (fast) { const cs = el('div', 'spcards', null, p);
     SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}<small>${L[2]}</small>`, cs);
-      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; }); }
+      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; });
+    el('p', 'spnote', 'Скорость можно поменять и в игре — кнопка справа вверху ↗', p); }
   const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); if (fast) speedChip(() => { clear(); countdown(go); }); };
   el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
     dim.remove(); if (CD_GAMES.includes(key)) countdown(go); else go(); };
