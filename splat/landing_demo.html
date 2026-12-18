@@ -134,7 +134,7 @@ img{display:block;max-width:100%}
 .gift h3{font-size:34px}.gift p{margin-top:8px;font-size:17px;opacity:.92}
 .gift.a{background:linear-gradient(160deg,#ff8cc9,#e0469a)}.gift.b{background:linear-gradient(160deg,#6aa9ff,#2a4fd0)}.gift.c{background:linear-gradient(160deg,#5b3fe0,var(--ind))}
 .gift .sheets{position:relative;margin-top:auto;height:150px}
-.gift .sheets img{position:absolute;bottom:-30px;width:42%;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:transform .3s}
+.gift .sheets img{position:absolute;bottom:-62px;height:210px;width:auto;max-width:44%;object-fit:cover;object-position:top; /* размер от высоты: на широкой карточке (планшет, телефон) листы были огромные и закрывали текст — проверка 18.12.2026 */border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:transform .3s}
 .gift .sheets img:nth-child(1){left:6%;rotate:-10deg}.gift .sheets img:nth-child(2){left:29%;rotate:2deg;z-index:2}.gift .sheets img:nth-child(3){left:52%;rotate:12deg}
 .gift:hover .sheets img{transform:translateY(-14px)}
 .gift .big{margin-top:auto;font:900 92px/1 "Fira Sans Condensed";opacity:.95}
