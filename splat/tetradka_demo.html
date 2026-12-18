@@ -96,7 +96,7 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
 .blabel small{display:block;margin-top:.5em;font:600 clamp(12px,1.3vw,16px) Jost;color:#fff;background:var(--ind);border-radius:999px;padding:.25em .9em;width:max-content}
 .va .blabel{display:none}
 .vtag{position:fixed;left:16px;bottom:16px;z-index:7;background:var(--ind);color:#fff;border-radius:999px;padding:6px 14px;font:600 14px Jost}
-.note{margin-top:clamp(18px,4vh,34px);font:700 clamp(20px,2.4vw,28px) Caveat;color:#6a62a8;min-height:1.3em}
+.note{margin-top:clamp(18px,4vh,34px);font:700 clamp(20px,2.4vw,28px) Caveat;color:#6a62a8;min-height:1.3em;max-width:min(760px,92vw);margin-left:auto;margin-right:auto}
 .note.ok{color:var(--ind)}
 .again{font:500 15px Jost;color:var(--ind);background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:6px;visibility:hidden}
 .again.on{visibility:visible}
@@ -124,7 +124,8 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
   .vb ~ .note,.stage.vb + .note{margin-top:40px}
   .vtag{left:50%;bottom:70px;transform:translateX(-50%);white-space:nowrap}
   .blabel{padding:12px 18px}
-  .peng{height:30vh;left:2vw;bottom:1vh;z-index:1} /* под текстом и кнопками, а не поверх (Анна, 18.12.2026) */
+  .peng{height:30vh;left:2vw;bottom:1vh;z-index:1}
+  .snd{right:10px;bottom:10px;width:42px;height:42px;padding:0;font-size:20px;line-height:42px} /* на телефоне кнопка звука — только значок: с надписью закрывала подсказку (проверка 18.12.2026) */ /* под текстом и кнопками, а не поверх (Анна, 18.12.2026) */
   .note{max-width:90vw;margin-left:auto;margin-right:auto;text-align:center;position:relative;z-index:5}
   /* «скачать ещё раз» справа и поверх пингвинёнка — его голова закрывала ссылку (Анна, 18.12.2026, скрин с телефона) */
   .again{display:block;position:relative;z-index:5;margin:8px auto 0;background:rgba(255,255,255,.9);border-radius:999px;padding:8px 14px;box-shadow:0 4px 12px rgba(42,12,184,.12)}
@@ -263,7 +264,9 @@ function squish(v) {
 }
 if (/[?&]snd\b/.test(location.search)) document.getElementById('svar').style.display = '';
 document.querySelectorAll('#svar button').forEach(b => b.onclick = () => { SV = +b.dataset.v; document.querySelectorAll('#svar button').forEach(x => x.classList.toggle('on', x === b)); sound = true; squish(SV); });
-document.getElementById('snd').onclick = e => { sound = !sound; e.target.textContent = sound ? '🔊 звук вкл' : '🔇 звук выкл'; };
+const sndLab = () => { document.getElementById('snd').textContent = innerWidth <= 700 ? (sound ? '🔊' : '🔇') : (sound ? '🔊 звук вкл' : '🔇 звук выкл'); };
+sndLab(); addEventListener('resize', sndLab);
+document.getElementById('snd').onclick = () => { sound = !sound; sndLab(); };
 
 function download() {
   const a = document.createElement('a');
