@@ -770,11 +770,11 @@ SETUP.treeq=()=>{showScreen("treeq");livingRoom("treeq");const sc=$("treeq");sc.
   DECO.forEach(d=>{const c=BELL_COL[d.k];if(c){cnt[c]=(cnt[c]||0)+1;bells++;}});
   const bellsTxt=(n,c)=>n===0?"There are no "+(c?c+" ":"")+"bells on the tree.":n===1?"There is one "+(c?c+" ":"")+"bell on the tree.":"There are "+NUMW[n]+" "+(c?c+" ":"")+"bells on the tree.";
   const Q=[];
-  if(ADV){Q.push({t:"There is a star on the top of the tree.",v:star});
+  if(ADV){Q.push({t:"There is a star at the top of the tree.",v:star});
     const cols=Object.keys(cnt);const c=cols.length?cols[Math.floor(Math.random()*cols.length)]:"red";const real=cnt[c]||0;const lie=Math.random()<.5;Q.push({t:bellsTxt(lie?real+1:real,c),v:!lie});
     const lie2=Math.random()<.5;Q.push({t:bellsTxt(lie2?bells+1:bells,null),v:!lie2});
     Q.push({t:"There are no lights on the tree.",v:!lights});}
-  else{Q.push({t:"What's on the top of the tree?",ic:"n79_w_star"});Q.push({t:"How many bells are there?",ic:"n79_bell_gold"});
+  else{Q.push({t:"What's at the top of the tree?",ic:"n79_w_star"});Q.push({t:"How many bells are there?",ic:"n79_bell_gold"});
     Q.push({t:"What colour are the bells?",ic:"n79_bell_red"});Q.push({t:"Are there lights on the tree?",ic:"n79_w_lights"});}
   const box=el("div","plate tq");sc.appendChild(box);let i=0,ok=0;setDots(Q.length,0);
   const show=()=>{if(i>=Q.length){box.innerHTML="🎄 <span class='gold'>Well done!</span>";markStepDone();return;}const q=Q[i];box.innerHTML="";

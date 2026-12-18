@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Карточка урока — варианты</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Превью карточки «Индивидуальный урок в подарок», набор 2 (Анна, 18.12.2026: «нравилось как было, с розовым фоном —
+   дай похожие вариации»). Фото преподавателя — wowspeak-online.ru/vacancy, розовое пятно нарисовано заново (SVG),
+   чтобы его можно было двигать и менять. */
+:root{--ind:#2A0CB8;--pink:#FF71CD;--yel:#FBE12F;--sky:#8FD8FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Jost,sans-serif;background:#f3f1ff;color:var(--ind);padding:24px 16px 40px}
+.top{text-align:center;margin-bottom:22px}
+.top h1{font:900 clamp(26px,5vw,40px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.top p{margin-top:8px;opacity:.8}
+.wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;max-width:1340px;margin:0 auto}
+.lab{font:700 26px Caveat;margin:0 0 8px 6px}
+.gift{position:relative;border-radius:26px;padding:22px;color:#fff;overflow:hidden;min-height:400px;display:flex;flex-direction:column;background:linear-gradient(160deg,#5b3fe0,var(--ind))}
+.gift h3{font:900 34px/.98 "Fira Sans Condensed";text-transform:uppercase;position:relative;z-index:3}
+.gift p{margin-top:8px;font-size:17px;opacity:.92;position:relative;z-index:3}
+.scene{position:relative;margin:auto -22px -22px;height:250px}
+.blob{position:absolute;left:0;right:0;margin:0 auto;bottom:-20px;width:270px;height:240px}
+.blob path{fill:var(--pink)}
+.t{position:absolute;left:0;right:0;margin:0 auto;bottom:0;height:100%;z-index:2}
+.stick{position:absolute;z-index:4;background:var(--yel);color:var(--ind);font:800 18px "Fira Sans Condensed";text-transform:uppercase;padding:8px 14px;border-radius:14px;rotate:-8deg;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.doodle{position:absolute;z-index:3;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.dash{position:absolute;z-index:1;fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:8 9;opacity:.6}
+/* вариации */
+.v2 .stick{top:8px;right:14px}
+.v3 .blob{width:320px;height:290px;bottom:-60px}.v3 .t{height:112%;bottom:-6%}
+.v4 .p{position:absolute;left:4%;bottom:-10px;height:46%;z-index:3;rotate:-6deg}
+.v5 .blob2{position:absolute;left:0;right:0;margin:0 auto;bottom:-10px;width:270px;height:240px;translate:28px -18px;rotate:12deg}.v5 .blob2 path{fill:var(--yel)}
+.v6 .blob path{fill:#fff;opacity:.95}
+.v6 .stick{background:var(--pink);color:#fff;top:12px;left:14px}
+</style>
+</head>
+<body>
+<div class="top"><h1>Карточка «Урок в подарок»</h1><p>Как было, с розовым фоном, — и похожие вариации. Выберите номер</p></div>
+<div class="wrap" id="wrap"></div>
+
+<script>
+const BP = '<path d="M138 8c46-6 96 18 116 62s8 88-10 124-54 58-104 52-96-18-116-58S-4 104 18 64 92 14 138 8z"/>';
+const BLOB = `<svg class="blob" viewBox="0 0 270 250">${BP}</svg>`;
+const T = '<img class="t" src="media/lesson/teacher_cut.webp" alt="Преподаватель WowSpeak">';
+const CAP = '<svg class="doodle" viewBox="0 0 60 50" style="width:64px;left:18px;top:8px;stroke:var(--yel)"><path d="M4 16 30 6l26 10-26 10z"/><path d="M14 20v12c6 6 26 6 32 0V20"/><path d="M52 18v14"/><circle cx="52" cy="35" r="2.5"/></svg>';
+const PUZ = '<svg class="doodle" viewBox="0 0 50 50" style="width:46px;right:16px;bottom:16px;stroke:var(--sky)"><path d="M10 14h10a5 5 0 1 1 10 0h10v10a5 5 0 1 0 0 10v10H30a5 5 0 1 0-10 0H10V34a5 5 0 1 1 0-10z"/></svg>';
+const STAR = (x, y, c) => `<svg class="doodle" viewBox="0 0 24 24" style="width:22px;left:${x};top:${y};stroke:${c}"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg>`;
+const DASH = '<svg class="dash" viewBox="0 0 340 250" style="left:0;top:0;width:100%;height:100%" preserveAspectRatio="none"><path d="M-10 230C60 160 30 60 120 30M250 240C320 170 300 90 350 40"/></svg>';
+const PEN = '<img class="p" src="media/lesson/p_wave_hd.webp" alt="">';
+const V = [
+  ['1 · Как было', 'v1', BLOB + T],
+  ['2 · Как было + «в подарок»', 'v2', BLOB + T + '<span class="stick">🎁 в подарок</span>'],
+  ['3 · Крупнее, как на сайте школы', 'v3', DASH + CAP + PUZ + BLOB + T],
+  ['4 · Пятно + пингвинёнок', 'v4', BLOB + T + PEN],
+  ['5 · Два пятна: розовое и жёлтое', 'v5', `<svg class="blob2" viewBox="0 0 270 250">${BP}</svg>` + BLOB + T + STAR('14%', '30%', 'var(--yel)') + STAR('80%', '18%', '#fff')],
+  ['6 · Белое пятно + розовая наклейка', 'v6', BLOB + T + '<span class="stick">🎁 в подарок</span>'],
+];
+document.getElementById('wrap').innerHTML = V.map(([lab, cls, inner]) => `<div><p class="lab">${lab}</p>
+  <div class="gift ${cls}"><h3>Индивидуальный урок в подарок</h3><p>Урок-квест с преподавателем WowSpeak и пингвинёнком.</p>
+  <div class="scene">${inner}</div></div></div>`).join('');
+</script>
+<script src="blink.js"></script>
+</body>
+</html>
