@@ -96,7 +96,7 @@ async function certFor(p){const c=document.createElement("canvas");c.width=1600;
   const pe=PEOPLE[p]||{};x.textAlign="left";x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";const L=ox+pw*.275,T=oy+ph*.2;
   x.fillText("NAME",L,T);x.fillStyle="#2a1d08";x.font="800 44px Georgia,serif";x.fillText(pe.name||"Traveller",L,T+48);
   x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText("FAVOURITE CITY",L,T+100);x.fillStyle="#2a1d08";x.font="800 38px Georgia,serif";x.fillText(pe.fav||"",L,T+144);
-  if(WISHES.length){x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText(ADV?"MY RESOLUTIONS":"MY WISHES",ox+pw*.06,oy+ph*.66);x.fillStyle="#2a1d08";x.font="700 28px Georgia,serif";const ws=WISHES.length>4?[...WISHES.slice(0,3),"… and "+(WISHES.length-3)+" more"]:WISHES;ws.forEach((w,i)=>x.fillText("· "+w,ox+pw*.06,oy+ph*.62+40+i*36));}
+  if(WISHES.length){x.fillStyle="#6d5d39";x.font="700 22px Georgia,serif";x.fillText(ADV?"MY RESOLUTIONS":"MY WISHES",ox+pw*.06,oy+ph*.66);x.fillStyle="#2a1d08";x.font="700 28px Georgia,serif";const ws=WISHES.length>4?[...WISHES.slice(0,3),"… and "+(WISHES.length-3)+" more"]:WISHES;ws.forEach((w,i)=>x.fillText("· "+w,ox+pw*.06,oy+ph*.66+38+i*34));}
   VISIT.forEach((id,i)=>{if(!STAMPED.has(id))return;const s=STOPS.find(z=>z.id===id);const col=i%3,row=Math.floor(i/3);const cx=ox+pw*(.6+col*.14),cy=oy+ph*(.2+row*.28);
     x.save();x.translate(cx,cy);x.rotate(((i%2?7:-6)+(i%3))*Math.PI/180);x.globalAlpha=.88;x.strokeStyle=s.col;x.fillStyle=s.col;x.lineWidth=5;const w=180,h=118;
     x.beginPath();if(s.br==="50%")x.ellipse(0,0,w/2,h/2,0,0,7);else if(x.roundRect)x.roundRect(-w/2,-h/2,w,h,16);else x.rect(-w/2,-h/2,w,h);x.stroke();

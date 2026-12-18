@@ -24,7 +24,7 @@ function sprite(k,css){const i=el("img","sprite");i.src=img(k);i.style.cssText+=
 /* SYDNEY · say the word, launch a rocket */
 function gSydney(s){cityPhoto(s,true);const t=taskLayer();hint(ADV?"Look at the picture. Say the word and make a sentence — then launch a rocket!":"Look. Say the word. Tap — launch a rocket!");
   const box=el("div","tbox",`<div class="cards"></div>`);t.appendChild(box);
-  const cards=shuffle(SUITW).map(([w,k])=>{const c=el("div","wc",`<img src="${img(k)}" alt=""><span></span>`);box.firstChild.appendChild(c);
+  const cards=shuffle(SUITW).map(([w,k])=>{const c=el("div","wc",`<img src="${cimg(k)}" alt=""><span></span>`);box.firstChild.appendChild(c);
     c.onclick=()=>{if(c.classList.contains("used"))return;c.classList.add("used","ok");c.querySelector("span").textContent=w;sayW(w);
       const [x,y]=rel(c);const r=el("img","sprite");r.src=img("w_rocket");r.style.cssText=`left:${x}px;top:${y}px;height:${SH()*.11}px;transform:translate(-50%,-50%)`;t.appendChild(r);
       const tx=SW()*(.15+Math.random()*.7),ty=SH()*(.12+Math.random()*.2);noise(.9,.06,3000);
@@ -40,7 +40,7 @@ function gTokyo(s){setBd("c2_tokyo_nobell");const c=$("city");c.classList.add("o
   const order=shuffle(SUITW);let r=0,busy=false;
   const round=()=>{if(r>=order.length){happy("snow","108 rings — a clean start for the new year!");return;}busy=false;const [w]=order[r];
     const opts=shuffle([order[r],...shuffle(SUITW.filter(x=>x[0]!==w)).slice(0,2)]);
-    box.innerHTML=`<div class="q" style="display:flex;align-items:center;justify-content:center;gap:12px">Listen <button class="tb" id="spk" title="Listen again" style="display:inline-flex"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button></div><div class="opts">${opts.map(([x,k])=>`<button class="opt" data-w="${x}"><img src="${img(k)}" alt="" style="height:clamp(70px,17cqh,180px)"></button>`).join("")}</div>`;
+    box.innerHTML=`<div class="q" style="display:flex;align-items:center;justify-content:center;gap:12px">Listen <button class="tb" id="spk" title="Listen again" style="display:inline-flex"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button></div><div class="opts">${opts.map(([x,k])=>`<button class="opt" data-w="${x}"><img src="${cimg(k)}" alt="" style="height:clamp(70px,17cqh,180px)"></button>`).join("")}</div>`;
     $("spk").onclick=()=>sayW(w);later(()=>sayW(w),400);
     box.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{if(busy)return;if(b.dataset.w!==w){b.classList.add("bad");wigg(b);return;}busy=true;b.classList.add("ok");b.insertAdjacentHTML("beforeend",`<span>${w}</span>`);
       bw.classList.remove("ring");void bw.offsetWidth;bw.classList.add("ring");sGong();for(let i=0;i<3;i++)later(()=>{const p=el("div","ripple");p.style.left="76%";p.style.top="44%";t.appendChild(p);later(()=>p.remove(),1700);},i*300);
@@ -90,7 +90,7 @@ function gLondon(s){cityPhoto(s);const t=taskLayer();hint("Count down with Big B
 /* RIO · white clothes, white flowers and a wish (no waves game) */
 function gRio(s){const sc=scene("g_rio_beach",ADV?"Make a wish for the new year!":"Make a wish!",ADV?"In Brazil people make a wish on New Year's Eve. Choose a wish and say: <span class='gold'>I wish for …</span>":"Choose a wish and say: <span class='gold'>I want …</span>");
   const items=ADV?["good luck","happiness","good friends","a trip abroad","peace","good marks"]:GIFTS.slice(0,8);let wished=0;
-  const pp=panel(`<div>${ADV?items.map(w=>`<span class="chip" data-w="${w}">${w}</span>`).join(""):items.map(([w,k])=>`<span class="gift" data-w="${w}"><img src="${img(k)}" alt=""><span>${w}</span></span>`).join("")}</div>`);
+  const pp=panel(`<div${ADV?"":" class='g4'"}>${ADV?items.map(w=>`<span class="chip" data-w="${w}">${w}</span>`).join(""):items.map(([w,k])=>`<span class="gift" data-w="${w}"><img src="${img(k)}" alt=""><span>${w}</span></span>`).join("")}</div>`);
   pp.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{if(b.classList.contains("on"))return;b.classList.add("on");sYes();wished++;floatTxt(ADV?"I wish for "+b.dataset.w+"!":"I want "+b.dataset.w+"!",SW()*.36,SH()*.42);
     if(wished===1)later(()=>celebrate("petals"),300);});
   cur.next=()=>{if(!wished){pp.querySelector("[data-w]").click();return true;}return false;};}
