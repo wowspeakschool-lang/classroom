@@ -523,6 +523,38 @@ body.paged{background:#F7F7F5}
 .gip{text-align:center;max-width:calc(var(--u)*50)}
 .gipic{width:calc(var(--u)*12);height:calc(var(--u)*9);margin:0 auto calc(var(--u)*.6);border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--lil);display:flex;align-items:center;justify-content:center;font-size:calc(var(--u)*5.2)}
 .gitext{font-size:calc(var(--u)*1.75);line-height:1.35;margin:calc(var(--u)*.4) 0}
+.spcards{display:flex;justify-content:center;gap:calc(var(--u)*1.1);margin:calc(var(--u)*1.2) 0 calc(var(--u)*.8)}
+.spnote{font-family:var(--disp);font-weight:500;font-size:calc(var(--u)*1.15);color:#7a76a0;margin:0 0 calc(var(--u)*1.4)}
+.spcards button{width:calc(var(--u)*10.6);border:calc(var(--u)*.24) solid #e6e0ff;border-radius:calc(var(--u)*1.7);background:#fff;padding:calc(var(--u)*.7) calc(var(--u)*.4) calc(var(--u)*.6);cursor:pointer;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.4);color:var(--ind);transition:transform .2s,box-shadow .2s,border-color .2s,background .2s;position:relative}
+.spcards button i{display:block;font-style:normal;font-size:calc(var(--u)*3.1);line-height:1.15}
+.spcards button small{display:block;font-weight:500;font-size:calc(var(--u)*1);color:#7a76a0}
+.spcards button.on{border-color:var(--ind);background:#f5f2ff;transform:translateY(calc(var(--u)*-.3));box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.4) rgba(42,12,184,.18)}
+.spcards button.on:after{content:'✓';position:absolute;right:calc(var(--u)*-.6);top:calc(var(--u)*-.6);width:calc(var(--u)*2.2);height:calc(var(--u)*2.2);border-radius:50%;background:#FBE12F;color:var(--ind);font-size:calc(var(--u)*1.3);line-height:calc(var(--u)*2.2)}
+.spchip{position:absolute;right:calc(var(--u)*1.6);top:calc(var(--u)*6);z-index:40;display:flex;align-items:center;gap:calc(var(--u)*.6);border:none;background:#fff;border-radius:999px;padding:calc(var(--u)*.6) calc(var(--u)*1.3) calc(var(--u)*.6) calc(var(--u)*.8);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.35);color:var(--ind);box-shadow:0 calc(var(--u)*.45) calc(var(--u)*1.2) rgba(42,12,184,.2);cursor:pointer}
+.spchip i{font-style:normal;font-size:calc(var(--u)*1.9)}
+.sppop{position:absolute;right:calc(var(--u)*1.6);top:calc(var(--u)*10.4);z-index:41;background:#fff;border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*.8);width:calc(var(--u)*19.5);box-shadow:0 calc(var(--u)*1.1) calc(var(--u)*2.6) rgba(42,12,184,.28);display:none}
+.sppop.on{display:block;animation:sppop .2s both}
+@keyframes sppop{from{opacity:0;transform:translateY(calc(var(--u)*-.5))}}
+.sppop button{display:flex;align-items:center;gap:calc(var(--u)*.8);width:100%;border:none;background:none;border-radius:calc(var(--u)*1.1);padding:calc(var(--u)*.8) calc(var(--u)*.9);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.4);color:var(--ink);cursor:pointer;text-align:left}
+.sppop button i{font-style:normal;font-size:calc(var(--u)*1.9)}
+.sppop button.on{background:#f1edff;color:var(--ind)}
+.sppop small{display:block;font-family:var(--disp);font-weight:500;font-size:calc(var(--u)*1);color:#7a76a0;padding:calc(var(--u)*.5) calc(var(--u)*.9) calc(var(--u)*.2);border-top:1px solid #eee;margin-top:calc(var(--u)*.5)}
+.timer{top:calc(var(--u)*10.4)}
+.dim.labdim{overflow:auto;align-items:flex-start;padding:calc(var(--u)*1.5) 0}
+.panel.lab{max-width:calc(var(--u)*76);text-align:center;margin:auto;padding:calc(var(--u)*1.6) calc(var(--u)*2.4)}
+.panel.lab h2{margin:0 0 calc(var(--u)*.4)}
+.labtip{font-size:calc(var(--u)*1.2);margin:0 0 calc(var(--u)*.8);line-height:1.35}
+.labage{display:inline-flex;margin-bottom:calc(var(--u)*.8)}.labage button.on{background:var(--ind);color:#fff}
+.labt{border-collapse:collapse;margin:0 auto calc(var(--u)*.8);font-family:var(--disp)}
+.labt th{font-size:calc(var(--u)*1.5);color:var(--ind);padding:0 calc(var(--u)*.5)}.labt th small{display:block;font-size:calc(var(--u)*.9);color:#7a76a0;font-weight:500}
+.labt td{padding:calc(var(--u)*.15) calc(var(--u)*.4);text-align:center}
+.labt td.gn{text-align:left;font-weight:700;font-size:calc(var(--u)*1.3);white-space:nowrap;padding-right:calc(var(--u)*1)}
+.labplay{width:calc(var(--u)*2.8);height:calc(var(--u)*2.8);border-radius:50%;border:none;background:var(--ind);color:#fff;font-size:calc(var(--u)*1.4);cursor:pointer;display:block;margin:0 auto calc(var(--u)*.3)}
+.labtag{border:2px dashed #cfc6ff;background:#fff;border-radius:999px;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*.95);padding:calc(var(--u)*.2) calc(var(--u)*.6);min-width:calc(var(--u)*6.4);cursor:pointer;color:#9b96c0;font-family:var(--disp)}
+.labtag.t1{background:#9BF0C4;border:2px solid #9BF0C4;color:#1b5e3c}.labtag.t2{background:#FBE12F;border:2px solid #FBE12F;color:#5a4a00}.labtag.t3{background:#FF9FD6;border:2px solid #FF9FD6;color:#7a1050}
+.labout{width:100%;font-family:var(--disp);font-size:calc(var(--u)*1.1);border:2px solid #e6e0ff;border-radius:calc(var(--u)*1);padding:calc(var(--u)*.6);margin-bottom:calc(var(--u)*.6);resize:none}
+.labbadge{position:absolute;left:50%;bottom:calc(var(--u)*1.2);transform:translateX(-50%);z-index:40;background:rgba(42,12,184,.85);color:#fff;border-radius:999px;padding:calc(var(--u)*.4) calc(var(--u)*1.4);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*1.3);pointer-events:none}
+.labback{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*1.2);z-index:40}
 .gitip{font-family:var(--hand);font-weight:700;color:var(--pink);font-size:calc(var(--u)*2.2);margin:0}
 .gisay{position:absolute;left:calc(var(--u)*1.6);top:calc(var(--u)*1.6);width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);border-radius:50%;background:#fff;color:var(--ind);box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.18);font-size:calc(var(--u)*1.9);border:0;cursor:pointer}
 .cdown{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;transition:background .26s ease,opacity .5s ease}
@@ -1203,6 +1235,57 @@ function startDay(d) {
 /* Отсчёт 3-2-1 — только там, где надо быстро реагировать или запоминать (Анна, 17.12.2026); в спокойных играх сразу начинаем */
 const CD_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles', 'cabinet', 'missing'];
 const HEAR_GAMES = ['catch', 'moles', 'molesFast', 'sled'];
+/* Скорость в играх на быстроту (Анна, 18.12.2026, «Б + 1»): в окне перед игрой три карточки 🐢/🐧/🚀,
+   во время игры — плашка в углу с выпадающим списком; смена скорости начинает игру заново с 3-2-1.
+   Выбор запоминается (ST.speed), по умолчанию «Средне» = прежняя скорость. */
+const SPEED_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles'];
+// множители подобраны на ?lab (Анна, 18.12.2026: «2, 3, 5» — легко ×0,85, средне ×1, сложно ×1,45)
+const SPEEDS = [['🐢', 'Легко', 'медленно', .85], ['🐧', 'Средне', 'как обычно', 1], ['🚀', 'Сложно', 'быстро', 1.45]];
+const SPD = () => LAB != null ? LAB : SPEEDS[ST.speed != null ? ST.speed : 1][3];
+/* Подбор скоростей (Анна, 18.12.2026): ?lab — пять скоростей на каждую игру, сыграть и отметить,
+   какая будет «Легко», «Средне», «Сложно». Только для подбора, детям не видно. */
+let LAB = null;
+const LABV = [.7, .85, 1, 1.2, 1.45];
+const LABG = [['catch', '🧺 Лови!'], ['moles', '❄️ Снежки'], ['molesFast', '⏱ Снежки на скорость'], ['sled', '🛷 Санки'], ['bubbles', '🫧 Пузыри']];
+let LABT = {}; try { LABT = JSON.parse(localStorage.getItem('splat_lab')) || {}; } catch (e) {}
+const LABN = ['', 'Легко', 'Средне', 'Сложно'];
+function labHome() {
+  clear(); LAB = null; setBg('snow_meadow'); askEl = null;
+  const dim = el('div', 'dim labdim'), p = el('div', 'panel lab', null, dim);
+  el('h2', '', 'Подбор скорости', p);
+  el('p', 'labtip', 'Нажми ▶, чтобы сыграть на этой скорости (3 — как сейчас «Средне»). Нажимай на плашку под ▶, чтобы отметить: Легко → Средне → Сложно. Внизу — готовый текст, его можно скопировать и прислать.', p);
+  const ag = el('div', 'agesw labage', null, p);
+  ['4-6', '7-9', '10-12'].forEach(a => { const b = el('button', ST.age === a ? 'on' : '', a + ' лет', ag); b.onclick = () => { ST.age = a; save(); labHome(); }; });
+  const tb = el('table', 'labt', null, p), hr = el('tr', '', '<th></th>', tb);
+  LABV.forEach((v, i) => el('th', '', `${i + 1}<small>×${String(v).replace('.', ',')}</small>`, hr));
+  LABG.forEach(([g, name]) => {
+    const r = el('tr', '', `<td class="gn">${name}</td>`, tb);
+    LABV.forEach((v, i) => { const td = el('td', '', null, r);
+      el('button', 'labplay', '▶', td).onclick = () => labPlay(g, v, i + 1, name);
+      const k = g + i, t = el('button', 'labtag t' + (LABT[k] || 0), LABN[LABT[k] || 0] || '·', td);
+      t.onclick = () => { LABT[k] = ((LABT[k] || 0) + 1) % 4; t.className = 'labtag t' + LABT[k]; t.textContent = LABN[LABT[k]] || '·'; ta.value = OUT(); try { localStorage.setItem('splat_lab', JSON.stringify(LABT)); } catch (e) {} }; });
+  });
+  const OUT = () => LABG.map(([g, name]) => name.replace(/^\S+ /, '') + ': ' + [1, 2, 3].map(n => { const all = LABV.map((_, j) => j).filter(j => LABT[g + j] === n).map(j => j + 1); return LABN[n].toLowerCase() + ' ' + (all.length ? all.join(' или ') : '?'); }).join(', ')).join('\n');
+  const ta = el('textarea', 'labout', null, p); ta.value = OUT(); ta.readOnly = true; ta.rows = 5;
+  el('button', 'tb', '📋 Скопировать, чтобы прислать', p).onclick = e => { ta.select(); try { navigator.clipboard.writeText(ta.value); } catch (x) { document.execCommand('copy'); } e.target.textContent = '✓ Скопировано'; };
+}
+function labPlay(g, v, n, name) {
+  clear(); LAB = v; ASK_HEAR = HEAR_GAMES.includes(g);
+  countdown(() => {
+    GAMES[g](A().days.flat().slice(0, 6), [], () => later(labHome, 400));
+    el('div', 'labbadge', `${name} · скорость ${n}`);
+    el('button', 'tb labback', '← К выбору скорости').onclick = labHome;
+  });
+}
+function speedChip(restart) {
+  const cur = () => SPEEDS[ST.speed != null ? ST.speed : 1];
+  const chip = el('button', 'spchip', `<i>${cur()[0]}</i><span>${cur()[1]}</span> ▾`), pop = el('div', 'sppop');
+  SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}`, pop);
+    b.onclick = e => { e.stopPropagation(); pop.classList.remove('on'); if (k === (ST.speed != null ? ST.speed : 1)) return; ST.speed = k; save(); restart(); }; });
+  el('small', '', 'Выберешь — игра начнётся заново: 3… 2… 1…', pop);
+  [chip, pop].forEach(x => x.onpointerdown = x.onpointermove = e => e.stopPropagation());   // нажатие на плашку не двигает пингвинёнка
+  chip.onclick = e => { e.stopPropagation(); pop.classList.toggle('on'); };
+}
 let ASK_HEAR = false;
 const SPK = 'Не расслышал — нажми 🔊.';
 const INTRO = {
@@ -1240,8 +1323,14 @@ function gameIntro(key, start) {
   el('div', 'gipic', `<span>${emo}</span>`, p);
   el('h2', '', title, p);
   el('p', 'gitext', text, p);
+  const fast = SPEED_GAMES.includes(key);
+  if (fast) { const cs = el('div', 'spcards', null, p);
+    SPEEDS.forEach((L, k) => { const b = el('button', k === (ST.speed != null ? ST.speed : 1) ? 'on' : '', `<i>${L[0]}</i>${L[1]}<small>${L[2]}</small>`, cs);
+      b.onclick = () => { ST.speed = k; save(); sfx.pop(); cs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; });
+    el('p', 'spnote', 'Скорость можно поменять и в игре — кнопка справа вверху ↗', p); }
+  const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); if (fast) speedChip(() => { clear(); countdown(go); }); };
   el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
-    dim.remove(); const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); }; if (CD_GAMES.includes(key)) countdown(go); else go(); };
+    dim.remove(); if (CD_GAMES.includes(key)) countdown(go); else go(); };
 }
 /* 3… 2… 1… «Поехали!» на плотном фоне; на «Поехали!» игра уже рисуется под ним, и фон плавно растворяется —
    без резкого скачка картинки (Анна, 17.12.2026) */
@@ -1650,10 +1739,10 @@ GAMES.catch = (W, NW, done) => {
     // скорость чуть растёт только к концу — с каждой пойманной
     const alive = items.filter(o => !o.hit && o.y < 80).length;
     if (spawnT <= 0 && alive < 3) {
-      spawnT = ST.age === '10-12' ? 1700 : 2100; since++;
+      spawnT = (ST.age === '10-12' ? 1700 : 2100) / SPD(); since++;
       let w; if (since >= 2 || Math.random() < .4) { w = target; since = 0; } else w = Math.random() < .4 ? 'snowball' : pick(W.filter(x => x !== target));
       const x = 10 + Math.random() * 80, it = sp(w === 'snowball' ? 'snowball' : pic(w), x, -10, w === 'snowball' ? 9 : 14); it.style.zIndex = 9;
-      items.push({ it, w, x, y: -10, v: ((ST.age === '10-12' ? .0095 : .0075) + Math.random() * .0015) * (1 + caught * .08), r: (Math.random() - .5) * .05 });
+      items.push({ it, w, x, y: -10, v: ((ST.age === '10-12' ? .0095 : .0075) + Math.random() * .0015) * (1 + caught * .08) * SPD(), r: (Math.random() - .5) * .05 });
     }
     items.forEach(o => {
       if (o.bounce) { o.v += .00006 * dt; o.x += o.bounce * .03 * dt; o.it.style.left = o.x + '%'; }
@@ -1695,7 +1784,7 @@ function moles(W, done, fast) {
   const pen = sp('pn_throw', 93, 86, 24); pen.style.zIndex = 20;
   let target = pick(W), since = 0; ask(target);
   const busy = new Set();
-  const stay = fast ? 1100 : 1900, gap = fast ? 450 : 800;
+  const stay = (fast ? 1100 : 1900) / SPD(), gap = (fast ? 450 : 800) / SPD();
   function pop() {
     if (!playing) return;
     const free = HOLES.map((_, i) => i).filter(i => !busy.has(i)); if (!free.length) return later(pop, gap);
@@ -1711,6 +1800,7 @@ function moles(W, done, fast) {
       if (gone || !playing) return;
       sfx.pop(); pen.style.rotate = '-10deg'; later(() => pen.style.rotate = '', 220);
       throwBall(88, 74, x, y - w * .5).then(() => {
+        if (!box.isConnected && !gone) return;   // игру начали заново, пока снежок летел
         sfx.snow(); sparkle(x, y - w * .5, 10, '❄');
         if (it === target) { praise(x, y - w * .5); hide(); if (fr.step() < N) { const p = target; target = pick(W.filter(v => v !== p)); since = 2; later(() => ask(target), 1000); } }
         else { sfx.no(); re(box, 'shake'); }
@@ -1858,7 +1948,7 @@ GAMES.sled = (W, NW, done) => {
   // подсказки на экране нет — хватает окна перед игрой (Анна, 17.12.2026)
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
-  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012;   // чуть быстрее (Анна, 14.12.2026)
+  const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012 * SPD();   // чуть быстрее (Анна, 14.12.2026)
   let off = 0, jump = 0, jv = 0, items = [], nextX = 70, target = pick(W), streak = 0, playing = true, tt = 0;
   ask(target);
   const bag = sp('backpack', 7, 88, 14); bag.style.zIndex = 16;
@@ -2201,11 +2291,11 @@ GAMES.bubbles = (W, NW, done) => {
     if (!playing) return;
     spawnT -= dt;
     if (spawnT <= 0 && bubs.length < 6) {
-      spawnT = 1300; since++;
+      spawnT = 1300 / SPD(); since++;
       let w; if (since >= 3 || Math.random() < .35) { w = target; since = 0; } else w = pick(W.filter(x => x !== target));
       const x = 10 + Math.random() * 80;
       const b = el('div', 'bub', `<img src="${U(pic(w))}" alt="">`); b.style.left = x + '%'; b.style.top = '108%';
-      const o = { b, w, x, y: 108, vx: (Math.random() - .5) * .02, vy: -(.008 + Math.random() * .003), ph: Math.random() * 6 };
+      const o = { b, w, x, y: 108, vx: (Math.random() - .5) * .02, vy: -(.008 + Math.random() * .003) * SPD(), ph: Math.random() * 6 };
       b.onclick = () => {
         if (!playing || o.dead) return;
         if (w === target) { o.dead = true; sfx.pop(); sparkle(o.x, o.y, 14, '🫧'); b.style.transition = 'scale .25s,opacity .25s'; b.style.scale = 1.5; b.style.opacity = 0; setTimeout(() => b.remove(), 300);
@@ -2264,7 +2354,7 @@ function gTeeth(done) {
   }
 }
 
-siteStart();
+if (new URLSearchParams(location.search).has('lab')) labHome(); else siteStart();
 </script>
 </body>
 </html>
