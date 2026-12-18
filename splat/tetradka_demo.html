@@ -130,11 +130,15 @@ h1 .plq{background:var(--pink);color:#fff;border-radius:.18em;padding:0 .18em;di
   /* «скачать ещё раз» справа и поверх пингвинёнка — его голова закрывала ссылку (Анна, 18.12.2026, скрин с телефона) */
   .again{display:block;position:relative;z-index:5;margin:8px auto 0;background:rgba(255,255,255,.9);border-radius:999px;padding:8px 14px;box-shadow:0 4px 12px rgba(42,12,184,.12)}
 }
+.back{position:absolute;top:18px;left:18px;z-index:6;font:600 16px Jost,sans-serif;color:#2a0cb8;background:#fff;border-radius:999px;padding:10px 18px;text-decoration:none;box-shadow:0 6px 18px rgba(42,12,184,.18)}
+.back:hover{background:#eef1ff}
+@media (max-width:600px){.back{top:10px;left:10px;padding:8px 13px;font-size:18px}.back span{display:none}}
 </style>
 </head>
 <body>
 <div id="rain"></div>
 <div class="zoom" id="zoom"><button class="nv l" id="zl">‹</button><div class="pg"><img id="zi" alt="Лист тетрадки"></div><button class="nv r" id="zr">›</button><button class="x" id="zx">✕</button><div class="ct"><span id="zc"></span><button id="zd">Скачать всю тетрадь</button></div></div>
+<a class="back" id="back" href="./">←<span> К челленджу</span></a>
 <div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
 
 <div class="wrap">
@@ -184,6 +188,8 @@ function buildTube() {
 }
 buildTube();
 try { const a = new URLSearchParams(location.search).get('age'); if (PAGES[a]) age = a; } catch (e) {}
+// пришли из челленджа без ?dev — вкладки возрастов прячем: ребёнок видит свою тетрадку (Анна, 18.12.2026)
+if (/[?&]age=/.test(location.search) && !/[?&]dev\b/.test(location.search)) document.getElementById('ages').style.display = 'none';
 
 // фон — листы тетрадки этого возраста, медленно падают
 // лист крупно, с листанием по всей тетради
@@ -314,5 +320,7 @@ document.getElementById('again').onclick = download;
 setAge(age);
 </script>
 <script src="blink.js"></script>
+<script>/* назад к челленджу, флаги коллег сохраняются (Анна, 18.12.2026) */
+(function(){var q=location.search,f=[];if(/[?&]dev\b/.test(q))f.push('dev');if(/[?&]all\b/.test(q))f.push('all');document.getElementById('back').href='./'+(f.length?'?'+f.join('&'):'');})();</script>
 </body>
 </html>
