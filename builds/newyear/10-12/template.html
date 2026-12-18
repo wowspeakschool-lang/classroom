@@ -309,8 +309,8 @@ body{background:#0e1a3a}
 .receipt-q{position:absolute;left:50%;top:max(16%,142px);transform:translateX(-50%);z-index:24;padding:8px 22px;font-size:clamp(18px,3vh,28px);white-space:nowrap}
 /* Д: snowball the burglars */
 .mole{position:absolute;overflow:hidden;z-index:6;cursor:pointer}
-.mole img.b{position:absolute;left:50%;width:120%;transform:translateX(-50%);top:100%;transition:top .35s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
-.mole.up img.b{top:8%}.mole.hit img.b{top:100%;transition:top .5s ease-in}
+.mole img.b{position:absolute;left:50%;width:104%;transform:translateX(-50%);top:100%;transition:top .35s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+.mole.up img.b{top:12%}.mframe{position:absolute;inset:0;pointer-events:none;background-repeat:no-repeat;clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,9% 7%,9% 86%,91% 86%,91% 7%,9% 7%)}.mole.hit img.b{top:100%;transition:top .5s ease-in}
 .mole-card{position:absolute;transform:translate(-50%,-100%) scale(0);z-index:8;width:5.4%;aspect-ratio:1;border-radius:14px;background:rgba(255,255,255,.92);border:3px solid #ffd84d;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.5,.5,1);box-shadow:0 6px 14px rgba(0,0,0,.4)}
 .mole-card.up{transform:translate(-50%,-100%) scale(1)}.mole-card img{max-width:84%;max-height:84%;pointer-events:none}.mole-card.no{animation:mshake .4s}
 @keyframes mshake{0%,100%{transform:translate(-50%,-100%) scale(1)}25%{transform:translate(calc(-50% - 8px),-100%) scale(1)}75%{transform:translate(calc(-50% + 8px),-100%) scale(1)}}
@@ -1027,11 +1027,11 @@ function backToBonusMenu(){$("roundDots").classList.remove("top");clearGameTimer
 $("bonusBack").onclick=backToBonusMenu;
 
 /* bonus: SNOWBALLS — things in the windows; name one, throw a snowball, the window lights up */
-const HOLES=[[30.2,24.6,36.6,40],[47.2,23.8,53.8,39],[64.2,24.6,70.6,40],[30,55.5,36.5,72.5],[64.2,55.5,70.8,72.5],[47,60,53.6,82]];
+const HOLES=[[30.2,24.6,36.6,43],[47.2,23.8,53.8,42],[64.2,24.6,70.6,43],[30,55.5,36.5,75.5],[64.2,55.5,70.8,75.5],[47,60,53.6,82]];
 const MOLES=["burglar_tall_sneak","burglar_round_sack","burglar_tall_scared","burglar_round_scared"];
 function startSnow(){const s=stageBg($("bonusStage"),"s4_front_party");const NEED=6;let got=0,cur=null,busy=false;setDots(NEED,0);
   const ask=el("div","plate top");$("bonusBody").appendChild(ask);
-  const holes=HOLES.map(h=>{const m=el("div","mole");m.style.left=h[0]+"%";m.style.top=h[1]+"%";m.style.width=(h[2]-h[0])+"%";m.style.height=(h[3]-h[1])+"%";const b=el("img","b");b.alt="";m.appendChild(b);s.appendChild(m);
+  const holes=HOLES.map(h=>{const m=el("div","mole");m.style.left=h[0]+"%";m.style.top=h[1]+"%";m.style.width=(h[2]-h[0])+"%";m.style.height=(h[3]-h[1])+"%";const b=el("img","b");b.alt="";m.appendChild(b);const fr=el("div","mframe");const w=h[2]-h[0],hh=h[3]-h[1];fr.style.backgroundImage="url("+img("s4_front_party")+")";fr.style.backgroundSize=(10000/w)+"% "+(10000/hh)+"%";fr.style.backgroundPosition=(100*h[0]/(100-w))+"% "+(100*h[1]/(100-hh))+"%";m.appendChild(fr);s.appendChild(m);
     const c=el("div","mole-card");c.style.left=(h[2]+3.4)+"%";c.style.top=((h[1]+h[3])/2+5)+"%";c.appendChild(el("img"));s.appendChild(c);return {m,b,c,h,w:null};});
   const hideAll=()=>holes.forEach(o=>{o.m.classList.remove("up");o.c.classList.remove("up");o.w=null;});
   const round=()=>{hideAll();busy=false;cur=CATCH_WORDS[Math.floor(Math.random()*CATCH_WORDS.length)];

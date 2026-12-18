@@ -1,7 +1,8 @@
 /* ===== Сайт с челленджем (15.12.2026): главная, выбор возраста, страницы урока/тетрадки/конкурса =====
    Добавляется сборкой build_challenge.py --site. Регистрации пока нет: при первом входе — «Сколько тебе лет?» (Анна, 15.12.2026). */
 const W5 = ['tooth', 'toothbrush', 'toothpaste', 'cup', 'penguin'];
-const contestOpen = () => daysDone() >= 7;
+// для коллег (?all) конкурс открыт сразу, будто челлендж пройден (Анна, 16.12.2026)
+const contestOpen = () => ALL || daysDone() >= 7;
 function siteHome() {
   clear(); setBg('home_hero');
   const top = el('div', 'top'); logo(top);
@@ -9,14 +10,11 @@ function siteHome() {
   el('button', 'tb', '👤 ' + A().title, r).onclick = () => ageGate(true);
   el('div', 'pill', `📋 ${daysDone()}/7`, r).title = 'Печати в трекере «7 дней здоровой улыбки»';
   el('button', 'tb', '📤 Поделиться', r).onclick = share;
-  el('div', 'headline', 'Дарим бесплатный урок английского от WowSpeak и SPLAT Kids<br>и челлендж «7 дней здоровой улыбки» 🎁');
-  btn('🎁 Записаться на бесплатный урок', 50, 92.5, 'sun lessonbtn ready', lessonPage);
-  const S = (t, x, y) => { const e = el('div', 'sub', t); e.style.left = x + '%'; e.style.top = y + '%'; };
-  btn('🎮 Играть', 19, 52, 'big', home);                S('Челлендж: чисти зубки<br>и собирай ванную пингвинёнка', 19, 59.5);
-  btn('📒 Тетрадка пингвинёнка', 19, 72, 'big nb', notebook); S('Распечатай и играй', 19, 79);
-  // конкурс открывается только после 7 дней челленджа (Анна, 15.12.2026)
-  if (contestOpen()) { btn('🏆 Конкурс открыт!', 81, 62, 'big blue', contest); S('Нарисуй рисунок и расскажи по-английски —<br>приз ждёт тебя 🎁', 81, 69); }
-  else { btn('🔒 Конкурс', 81, 62, 'big blue lockc', () => toast('Пройди 7 дней челленджа — и конкурс откроется 🏆')); S('Пройди 7 дней челленджа —<br>и конкурс откроется', 81, 69); }
+  // заголовок, который цепляет маму (Анна, 17.12.2026: вариант 1), ниже мельче — что дарим
+  // заголовок-стикер в стиле WowSpeak: розовая плашка (жёлтый овал убран — Анна, 17.12.2026: «обведено криво»), ярлык возраста (Анна, 17.12.2026, превью v2)
+  el('div', 'headline', '<span class="agetag">4–12 лет</span><b class="hbig">Через 7 дней ребёнок сам покажет вам ванную —<br>и назовёт всё <span class="plq">по-английски</span></b>Бесплатный урок от WowSpeak и SPLAT Kids + неделя весёлых заданий&nbsp;🎁');
+  // одна главная кнопка «Играть»; урок, тетрадка и конкурс — внутри челленджа, на карте (Анна, 17.12.2026)
+  btn('🎮 Играть', 50, 91, 'big ready playmain', home);   // внизу, с отступом от края — закрывает только лапки (Анна, 17.12.2026)
 }
 /* выбор возраста вместо регистрации: 4–6, 7–9, 10+; для 7–9 — читает ли ребёнок (режим игр) */
 function ageGate(canClose) {
@@ -42,4 +40,17 @@ function ageGate(canClose) {
     };
   });
 }
-function siteStart() { if (ST.ageSet) siteHome(); else ageGate(false); }
+/* урок и конкурс открываются в новом окне (Анна, 17.12.2026); «← Назад» там закрывает окно */
+const PAGE_Q = new URLSearchParams(location.search).get('page');
+function openWin(page) {
+  const q = new URLSearchParams(location.search); q.set('page', page);
+  const w = window.open(page === 'contest' ? 'konkurs_demo.html' + (q.has('dev') ? '?dev' : '') : location.pathname + '?' + q.toString(), '_blank');
+  if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
+}
+function siteStart() {
+  if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
+    PAGE_BACK = () => { window.close(); siteHome(); };
+    return PAGE_Q === 'lesson' ? lessonPage() : contest();
+  }
+  if (ST.ageSet) siteHome(); else ageGate(false);
+}

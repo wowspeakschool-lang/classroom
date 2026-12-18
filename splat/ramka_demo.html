@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Рамка пингвинёнка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Превью идеи Анны (17.12.2026): пингвинёнок держит пустую рамку и тюбик. Жмёшь на тюбик — пастой на рамке
+   пишется «ЗАГРУЗИ»; жмёшь на рамку — выбираешь фото, рисунок встаёт в рамку и улетает в галерею.
+   Три варианта расстановки. Это зарисовка из готовых картинок: для настоящей версии пингвинёнка с рамкой сгенерируем. */
+:root{--ind:#2A0CB8;--pink:#F772C8;--yel:#FBE12F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,system-ui,sans-serif;color:#fff;min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 30%,#6c4bff,#2a0cb8 55%,#1c0f6e);-webkit-tap-highlight-color:transparent}
+.sw{position:fixed;top:12px;left:50%;translate:-50% 0;z-index:20;display:flex;gap:6px;background:rgba(255,255,255,.14);border-radius:999px;padding:5px}
+.sw a{color:#fff;text-decoration:none;font:700 14px Jost;padding:8px 14px;border-radius:999px;white-space:nowrap}
+@media (max-width:600px){.sw a{font-size:12px;padding:7px 9px}h1{margin-top:62px;font-size:28px}}
+.sw a.on{background:#fff;color:var(--ind)}
+.snow i{position:fixed;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.6;animation:sn linear infinite;pointer-events:none}
+@keyframes sn{to{transform:translate(30px,110vh)}}
+h1{position:relative;z-index:2;text-align:center;margin-top:70px;font:900 clamp(30px,4.4vw,58px)/1 "Fira Sans Condensed";text-transform:uppercase}
+h1 em{font-style:normal;color:var(--yel)}
+.hint{position:relative;z-index:2;text-align:center;margin-top:8px;font:700 24px Caveat;color:var(--yel);min-height:1.3em}
+.scene{position:relative;z-index:2;margin:6px auto 0;width:min(760px,96vw);aspect-ratio:760/560}
+.scene>*{position:absolute}
+.ice{left:14%;right:14%;bottom:0;height:12%;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#bfe6ff 55%,rgba(150,210,255,0) 72%)}
+.peng{filter:drop-shadow(0 18px 26px rgba(0,0,0,.35));transform-origin:50% 100%}
+.peng.yay{animation:yay .9s ease-in-out}
+@keyframes yay{30%{transform:translateY(-6%) scale(.97,1.04)}60%{transform:none}75%{transform:scale(1.04,.96)}}
+/* рамка */
+.frame{cursor:pointer;background:#fff;border-radius:10px;border:clamp(6px,1.2vw,12px) solid #e8b64c;box-shadow:inset 0 0 0 4px #fff,0 18px 30px rgba(0,0,0,.35),inset 0 0 30px rgba(42,12,184,.08);overflow:hidden;transition:transform .2s}
+.frame:hover{transform:scale(1.03)}
+.frame .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.frame.full .ph{opacity:1}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.frame .dash{position:absolute;inset:8%;border:3px dashed #d9d3f3;border-radius:6px}
+.frame.full .dash,.frame.full svg{opacity:0;transition:opacity .3s}
+.pst{fill:none;stroke:url(#pg);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;font:700 50px Caveat;letter-spacing:1px}
+.pst.w{fill:none;stroke:#fff;stroke-width:2;opacity:.75}
+/* тюбик */
+.tube{cursor:pointer;filter:drop-shadow(0 12px 16px rgba(0,0,0,.35));transition:transform .15s}
+.tube:hover{transform:scale(1.04)}
+.tube.go{animation:press .45s ease-in-out}
+@keyframes press{40%{transform:scale(.95,.88)}}
+.poke{font:700 22px Caveat;color:var(--yel);white-space:nowrap;pointer-events:none;animation:bob 1.2s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-6px)}}
+.drop{position:fixed;z-index:30;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#ff8cc9 45%,#e0469a);pointer-events:none}
+.easel{left:4%;top:8%;width:42%;height:88%}
+.easel i{position:absolute;bottom:0;width:6%;height:70%;background:linear-gradient(90deg,#c98a3c,#e6b06a);border-radius:6px}
+/* Мольберт, доработка (Анна, 17.12.2026): деревянный мольберт с полочкой и красками, свет на холст,
+   тюбик в лапе пульсирует, паста льётся лентой, после загрузки — табличка «Шедевр!» и радостный пингвинёнок */
+.ez{right:2%;top:0;width:46%;height:100%;pointer-events:none}
+.ez svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 16px 20px rgba(0,0,0,.35))}
+.glow{right:4%;top:-4%;width:42%;height:76%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,240,170,.55),rgba(255,240,170,0));opacity:.5;transition:opacity .6s,transform .6s}
+.glow.on{opacity:1;transform:scale(1.15)}
+.v3 .frame{border-color:#fff;border-width:clamp(5px,.9vw,9px);border-radius:4px;background:#fffdf7;box-shadow:0 10px 20px rgba(60,30,0,.35)}
+.v3 .frame::after{content:"";position:absolute;left:50%;top:-2px;width:22%;height:6%;translate:-50% 0;border-radius:0 0 6px 6px;background:linear-gradient(#d89b4e,#b87a33);z-index:2}
+.splat{width:3%;aspect-ratio:2.4;border-radius:50% 45% 55% 50%;opacity:.9}
+/* мягкая тень на полу вместо белого овала-льдинки (Анна, 17.12.2026: «тень овальная не очень лежит») */
+.sh{position:absolute;bottom:2%;height:5%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(10,0,60,.55),rgba(10,0,60,.25) 45%,rgba(10,0,60,0) 70%);filter:blur(4px)}
+.ring{position:absolute;border-radius:50%;border:4px solid var(--yel);background:rgba(251,225,47,.15);animation:ring 1.4s ease-out infinite;pointer-events:none;z-index:5}
+@keyframes ring{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
+.ring.off{display:none}
+.sign{right:13%;top:69%;width:24%;z-index:4;background:var(--yel);color:var(--ind);border-radius:10px;padding:6px 8px;text-align:center;font:900 clamp(16px,2.2vw,26px) "Fira Sans Condensed";text-transform:uppercase;box-shadow:0 6px 0 #d6b800;transform:scale(0) rotate(-6deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.sign.on{transform:rotate(-4deg)}
+.stream{position:fixed;z-index:30;pointer-events:none;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ff9dd0 40%,#f0549f)}
+/* Мольберт, шаги на холсте (Анна, 17.12.2026: «непонятно, что нажать на тюбик, чтобы распечатать»):
+   на холсте сразу видно, что делать — шаг 1 кнопкой «Скачать раскраски», шаг 2 — «Показать мой рисунок». Тюбик — для красоты, паста летит сама. */
+.cv{position:absolute;inset:6%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.4vw,14px);text-align:center;color:var(--ind);z-index:3}
+.cv .st{font:800 clamp(11px,1.3vw,14px) Jost;letter-spacing:.12em;text-transform:uppercase;color:#9a93c6}
+.cv .ttl{font:900 clamp(18px,2.6vw,32px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.cv .big{border:0;cursor:pointer;border-radius:16px;padding:clamp(10px,1.4vw,16px) clamp(12px,1.8vw,20px);font:800 clamp(14px,1.7vw,20px)/1.1 "Fira Sans Condensed";text-transform:uppercase;letter-spacing:.02em;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .12s}
+.cv .big span{font-size:clamp(28px,4vw,48px);line-height:1}
+.cv .big.y{background:var(--yel);color:var(--ind);box-shadow:0 6px 0 #d6b800;animation:pls 1.6s ease-in-out infinite}
+.cv .big.p{background:var(--pink);color:#fff;box-shadow:0 6px 0 #d2479f;animation:pls 1.6s ease-in-out infinite}
+.cv .big:active{transform:translateY(5px);box-shadow:none}
+@keyframes pls{50%{transform:scale(1.05)}}
+.cv small{font:600 clamp(11px,1.2vw,14px) Jost;color:#6a62a8}
+.cv.pop{animation:cvp .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes cvp{from{transform:scale(.7);opacity:0}}
+.full .cv{display:none}
+@media (max-width:600px){.cv .st,.cv small,.cv .steps2,.cv #back{display:none}.cv .big{padding:8px 10px;font-size:13px}.cv .big span{font-size:24px}}
+.steps2{display:flex;gap:8px;justify-content:center;margin-top:6px}
+.steps2 i{width:10px;height:10px;border-radius:50%;background:#d9d3f3}.steps2 i.on{background:var(--pink)}
+/* галерея снизу */
+.gal{position:relative;z-index:2;margin:26px auto 40px;width:min(980px,96vw)}
+.gal h2{font:900 30px "Fira Sans Condensed";text-transform:uppercase}
+.gal h2 em{font-style:normal;background:var(--pink);border-radius:.14em;padding:0 .15em}
+/* лента едет сама слева направо, без остановок при наведении (Анна, 17.12.2026: «то стоит, то идёт»); тянуть можно мышью и пальцем */
+.row{margin-top:14px;overflow:hidden;padding:8px 0;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.row.drag{cursor:grabbing}
+.strip{display:flex;gap:16px;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
+.pc img{pointer-events:none;-webkit-user-drag:none}
+.pc{flex:none;background:#fff;padding:8px 8px 10px;border-radius:6px;box-shadow:0 10px 20px rgba(0,0,0,.3);width:130px;color:var(--ind);text-align:center}
+.pc img{width:100%;aspect-ratio:368/520;object-fit:cover;border-radius:3px}
+.pc span{display:block;margin-top:4px;font:700 17px Caveat}
+.pc.me{outline:4px solid var(--yel);animation:inn .6s cubic-bezier(.3,1.4,.5,1)}
+@keyframes inn{from{transform:scale(.3);opacity:0}}
+.fly{position:fixed;z-index:40;pointer-events:none;border:6px solid #e8b64c;border-radius:8px;background:#fff;overflow:hidden;transition:all .9s cubic-bezier(.5,0,.3,1)}
+.fly img{width:100%;height:100%;object-fit:cover}
+#conf{position:fixed;inset:0;z-index:45;pointer-events:none}
+.again{display:block;margin:10px auto 0;border:0;border-radius:999px;padding:10px 20px;background:#fff;color:var(--ind);font:700 14px Jost;cursor:pointer;visibility:hidden}
+.again.on{visibility:visible}
+</style>
+</head>
+<body>
+<div class="sw" id="sw"></div>
+<div class="snow" id="snow"></div>
+<h1>Нарисуй и <em>покажи пингвинёнку!</em></h1>
+<p class="hint" id="hint">нажми на тюбик 👆</p>
+<div class="scene" id="scene"></div>
+<button class="again" id="again">↺ ещё раз</button>
+<section class="gal"><h2>Рисунки <em>участников</em></h2><div class="row" id="row"><div class="strip" id="strip"></div></div></section>
+<input type="file" id="file" accept="image/*" hidden>
+<canvas id="conf"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc3e3"/><stop offset=".55" stop-color="#ff6fb5"/><stop offset="1" stop-color="#e0469a"/></linearGradient></defs></svg>
+<script>
+const V = { 1: 'В лапе', 2: 'Над головой', 3: 'Мольберт' };
+const v = +(new URLSearchParams(location.search).get('v') || 3) in V ? +(new URLSearchParams(location.search).get('v') || 3) : 3;
+document.getElementById('sw').innerHTML = Object.entries(V).map(([k, t]) => `<a href="?v=${k}" class="${+k === v ? 'on' : ''}">${k}. ${t}</a>`).join('');
+for (let i = 0; i < 36; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; document.getElementById('snow').appendChild(s); }
+const half2 = () => strip.scrollWidth / 2;
+const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет', 'Даня, 9 лет', 'Вера, 12 лет'];
+const row = document.getElementById('row'), strip = document.getElementById('strip');
+const CARDS = NM.map((t, i) => `<div class="pc"><img src="media/konkurs/g${i + 1}.webp" alt="" draggable="false"><span>${t}</span></div>`).join('');
+strip.innerHTML = CARDS + CARDS; // две копии подряд — лента бесконечная
+let gpos = 0, ghold = 0;
+(() => { let last = performance.now(), dx = null, p0 = 0;
+  const half = () => strip.scrollWidth / 2;
+  const wrap = () => { const h = half(); if (h) { gpos %= h; if (gpos > 0) gpos -= h; } };
+  row.addEventListener('pointerdown', e => { dx = e.clientX; p0 = gpos; row.setPointerCapture(e.pointerId); row.classList.add('drag'); });
+  row.addEventListener('pointermove', e => { if (dx === null) return; gpos = p0 + (e.clientX - dx); wrap(); });
+  const up = () => { if (dx === null) return; dx = null; row.classList.remove('drag'); ghold = performance.now() + 1200; };
+  row.addEventListener('pointerup', up); row.addEventListener('pointercancel', up);
+  (function tick(t) { const dt = Math.min(40, t - last); last = t;
+    if (dx === null && t > ghold) gpos += dt * .045;
+    wrap(); strip.style.transform = `translate3d(${gpos}px,0,0)`; requestAnimationFrame(tick); })(last);
+})();
+const FR = `<div class="dash"></div><svg viewBox="0 0 200 260"><text class="pst" id="word" x="100" y="142" text-anchor="middle" transform="rotate(-8 100 130)">Загрузи</text><text class="pst" id="word2" x="104" y="196" text-anchor="middle" transform="rotate(-8 100 180)" style="font-size:34px">рисунок</text></svg><img class="ph" id="ph" alt="">`;
+const TUBE = `<img src="media/lesson/tube.webp" alt="" style="width:100%">`;
+const L = {
+  1: `<div class="ice"></div>
+      <div class="frame" id="frame" style="left:6%;top:6%;width:34%;height:62%;rotate:-7deg">${FR}</div>
+      <img class="peng" id="peng" src="media/lesson/ph_stand_hd.webp" style="left:26%;bottom:3%;height:86%" alt="">
+      <div class="frame" style="display:none"></div>
+      <div class="tube" id="tube" style="right:16%;top:24%;width:12%;rotate:18deg">${TUBE}</div>
+      <span class="poke" style="right:4%;top:14%">жмякай 👇</span>`,
+  2: `<div class="ice"></div>
+      <img class="peng" id="peng" src="media/lesson/p_happy_hd.webp" style="left:50%;translate:-50% 0;bottom:3%;height:58%" alt="">
+      <div class="frame" id="frame" style="left:50%;translate:-50% 0;top:0;width:27%;height:47%;rotate:3deg">${FR}</div>
+      <div class="tube" id="tube" style="right:8%;bottom:6%;width:11%;rotate:-70deg">${TUBE}</div>
+      <span class="poke" style="right:6%;bottom:30%">жмякай 👇</span>`,
+  3: `<i class="sh" style="left:7%;width:30%"></i><i class="sh" style="right:7%;width:40%;opacity:.8"></i>
+      <div class="glow" id="glow"></div>
+      <div class="ez"><svg viewBox="0 0 350 560" preserveAspectRatio="none"><defs>
+          <linearGradient id="wd" x1="0" x2="1"><stop offset="0" stop-color="#b7772f"/><stop offset=".5" stop-color="#e6b06a"/><stop offset="1" stop-color="#a86a28"/></linearGradient></defs>
+        <rect x="170" y="40" width="14" height="500" rx="6" fill="#8f5a22" transform="rotate(4 177 300)"/>
+        <rect x="60" y="20" width="18" height="540" rx="7" fill="url(#wd)" transform="rotate(9 69 290)"/>
+        <rect x="272" y="20" width="18" height="540" rx="7" fill="url(#wd)" transform="rotate(-9 281 290)"/>
+        <rect x="40" y="360" width="270" height="18" rx="6" fill="url(#wd)"/>
+        <rect x="34" y="350" width="282" height="12" rx="5" fill="#c98a3c"/>
+        <circle cx="80" cy="345" r="9" fill="#F772C8"/><circle cx="104" cy="347" r="8" fill="#FBE12F"/><circle cx="126" cy="346" r="8" fill="#6aa9ff"/><circle cx="148" cy="347" r="7" fill="#8be3a0"/>
+        <rect x="235" y="330" width="40" height="8" rx="4" fill="#e06b4b" transform="rotate(-12 255 334)"/><rect x="268" y="326" width="14" height="10" rx="2" fill="#555" transform="rotate(-12 255 334)"/>
+      </svg></div>
+      <div class="frame" id="frame" style="right:10%;top:3%;width:36%;height:58%;rotate:1.5deg">${FR}</div>
+      <div class="sign" id="sign">Шедевр! ⭐</div>
+      <i class="splat" style="right:40%;bottom:5%;background:#F772C8"></i><i class="splat" style="right:8%;bottom:4%;background:#6aa9ff;width:2.4%"></i><i class="splat" style="right:30%;bottom:2%;background:#FBE12F;width:2%"></i>
+      <img class="peng" id="peng" src="media/lesson/ph_stand_hd.webp" style="left:4%;bottom:3%;height:84%" alt="">
+      <span class="poke" style="left:40%;top:18%">жмякай 👇</span>`,
+};
+// в варианте 1 пингвинёнок держит рамку вместо щётки: щётку прячем за рамкой, тюбик — свой, у него в лапе
+document.getElementById('scene').innerHTML = L[v]; document.getElementById('scene').classList.add('v' + v);
+const frame = document.getElementById('frame'), tube = document.getElementById('tube'), hint = document.getElementById('hint'), peng = document.getElementById('peng');
+if (v === 1) { frame.style.zIndex = 3; tube.style.display = 'none'; document.querySelector('.poke').style.cssText = 'right:20%;top:18%'; }
+const word = document.getElementById('word'), word2 = document.getElementById('word2');
+const len = 1400; [word, word2].forEach(w => { w.style.strokeDasharray = len; w.style.strokeDashoffset = len; });
+let written = false;
+// «тюбик» в варианте 1 — тот, что у пингвинёнка в лапе: невидимая зона поверх него
+// тюбик в лапе пингвинёнка (варианты 1 и 3): невидимая зона поверх него
+if (v === 1 || v === 3) { const hot = document.createElement('div'); hot.className = 'tube'; hot.id = 'tube'; hot.style.cssText = v === 1 ? 'right:23%;top:24%;width:15%;height:44%;filter:none;z-index:4' : 'left:39%;top:29%;width:18%;height:47%;filter:none;z-index:6'; document.getElementById('scene').appendChild(hot);
+  if (v === 3) { const r = document.createElement('i'); r.className = 'ring'; r.id = 'ring'; r.style.cssText = 'left:40.5%;top:34%;width:16%;aspect-ratio:1;z-index:5'; document.getElementById('scene').appendChild(r); } }
+const T = document.querySelectorAll('#tube'); const tubeEl = T[T.length - 1];
+function squirt() {
+  if (written) return; written = true; tubeEl.classList.add('go');
+  const a = tubeEl.getBoundingClientRect(), b = frame.getBoundingClientRect();
+  const x0 = a.left + a.width * .5, y0 = a.top + a.height * (v === 2 ? .2 : .88);
+  const ring = document.getElementById('ring'); if (ring) ring.classList.add('off');
+  if (v === 3) { // лента пасты: много мелких капель одна за другой по дуге из горлышка к холсту
+    const x1 = b.left + b.width * .45, y1 = b.top + b.height * .5;
+    for (let i = 0; i < 34; i++) { const d = document.createElement('i'); d.className = 'stream'; document.body.appendChild(d);
+      d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.5)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 120 + 'px', transform: 'scale(1.3)', offset: .5 }, { left: x1 + (Math.random() - .5) * 40 + 'px', top: y1 + (Math.random() - .5) * 30 + 'px', transform: 'scale(.4)', opacity: 0 }],
+        { duration: 700, delay: i * 22, easing: 'ease-in-out', fill: 'forwards' }).onfinish = () => d.remove(); }
+  } else
+  for (let i = 0; i < 14; i++) { const d = document.createElement('i'); d.className = 'drop'; document.body.appendChild(d);
+    const x1 = b.left + b.width * (.2 + Math.random() * .6), y1 = b.top + b.height * (.45 + Math.random() * .2);
+    d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.4)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 80 + 'px', transform: 'scale(1.2)', offset: .5 }, { left: x1 + 'px', top: y1 + 'px', transform: 'scale(.6)', opacity: .9 }],
+      { duration: 650, delay: i * 35, easing: 'ease-in-out', fill: 'forwards' }).onfinish = () => d.remove(); }
+  setTimeout(() => { word.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration: 1200, easing: 'ease-out', fill: 'forwards' });
+    word2.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration: 1000, delay: 700, easing: 'ease-out', fill: 'forwards' }); }, 450);
+  setTimeout(() => { hint.textContent = 'теперь нажми на рамку и выбери фото рисунка 📸'; }, 1500);
+}
+tubeEl.onclick = squirt;
+frame.onclick = () => { if (v === 3) return; if (!written) { squirt(); return; } document.getElementById('file').click(); };
+if (v === 3) {
+  frame.style.cursor = 'default'; frame.querySelector('svg').style.display = 'none'; frame.querySelector('.dash').style.display = 'none';
+  document.querySelector('.poke').style.display = 'none'; const rg = document.getElementById('ring'); if (rg) rg.remove();
+  const cv = document.createElement('div'); cv.className = 'cv'; frame.appendChild(cv);
+  const AGE = (() => { try { return JSON.parse(localStorage.getItem('splat_ch2_proto') || '{}').age || '7-9'; } catch (e) { return '7-9'; } })();
+  const step = n => { cv.classList.remove('pop'); void cv.offsetWidth; cv.classList.add('pop');
+    cv.innerHTML = n === 1
+      ? `<p class="st">Шаг 1 из 2</p><button class="big y" id="s1"><span>🖨</span>Скачать раскраски</button><small>распечатай и раскрась</small><div class="steps2"><i class="on"></i><i></i></div>`
+      : `<p class="st">Шаг 2 из 2</p><button class="big p" id="s2"><span>📸</span>Показать мой рисунок</button><small>сфотографируй раскраску</small><div class="steps2"><i></i><i class="on"></i></div><a href="#" id="back" style="font:600 12px Jost;color:#9a93c6">скачать ещё раз</a>`;
+    hint.textContent = n === 1 ? 'раскрась слова, которые выучил, — и покажи пингвинёнку!' : 'раскрасил? сфотографируй и покажи пингвинёнку 📸';
+    if (n === 1) document.getElementById('s1').onclick = e => { e.stopPropagation(); paste(() => { download(); step(2); }); };
+    else { document.getElementById('s2').onclick = e => { e.stopPropagation(); document.getElementById('file').click(); };
+      document.getElementById('back').onclick = e => { e.preventDefault(); e.stopPropagation(); download(); }; } };
+  const download = () => { const a = document.createElement('a'); a.href = `print/v2/raskraski_${AGE}.pdf`; a.download = `Раскраски ${AGE}.pdf`; document.body.appendChild(a); a.click(); a.remove(); };
+  // паста из тюбика летит лентой на холст — просто красота, нажимать на тюбик не нужно
+  const paste = done => { const a = tubeEl.getBoundingClientRect(), b = frame.getBoundingClientRect(); tubeEl.classList.add('go');
+    const x0 = a.left + a.width * .5, y0 = a.top + a.height * .88, x1 = b.left + b.width * .5, y1 = b.top + b.height * .5;
+    for (let i = 0; i < 30; i++) { const d = document.createElement('i'); d.className = 'stream'; document.body.appendChild(d);
+      d.animate([{ left: x0 + 'px', top: y0 + 'px', transform: 'scale(.5)' }, { left: (x0 + x1) / 2 + 'px', top: Math.min(y0, y1) - 120 + 'px', transform: 'scale(1.3)', offset: .5 }, { left: x1 + (Math.random() - .5) * 60 + 'px', top: y1 + (Math.random() - .5) * 40 + 'px', transform: 'scale(.4)', opacity: 0 }],
+        { duration: 650, delay: i * 18, easing: 'ease-in-out', fill: 'forwards' }).onfinish = () => d.remove(); }
+    setTimeout(() => { tubeEl.classList.remove('go'); done(); }, 900); };
+  tubeEl.onclick = () => { const b1 = document.getElementById('s1'); if (b1) b1.click(); };
+  step(1);
+}
+document.getElementById('file').onchange = e => { const f = e.target.files[0]; if (!f) return; e.target.value = ''; put(URL.createObjectURL(f)); };
+function put(src) {
+  const ph = document.getElementById('ph'); ph.src = src; frame.classList.add('full'); peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay');
+  confetti(1300); hint.textContent = 'ура! рисунок у пингвинёнка 🎉 — и уже в галерее';
+  if (v === 3) { document.getElementById('glow').classList.add('on'); document.getElementById('sign').classList.add('on');
+    setTimeout(() => { peng.src = 'media/lesson/p_happy_hd.webp'; peng.classList.remove('yay'); void peng.offsetWidth; peng.classList.add('yay'); }, 250); }
+  setTimeout(() => { // копия рамки улетает в галерею
+    const b = frame.getBoundingClientRect(), f = document.createElement('div'); f.className = 'fly'; f.innerHTML = `<img src="${src}">`;
+    Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' }); document.body.appendChild(f);
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => { const r = row.getBoundingClientRect(); Object.assign(f.style, { left: r.left + 4 + 'px', top: r.top + 8 + 'px', width: '130px', height: '184px', opacity: .4 }); }, 450);
+    setTimeout(() => { f.remove(); const c = document.createElement('div'); c.className = 'pc me'; c.innerHTML = `<img src="${src}"><span>Это ты! ⭐</span>`; const c2 = c.cloneNode(true); strip.insertBefore(c2, strip.children[strip.children.length / 2]); strip.prepend(c); gpos = 0; ghold = performance.now() + 4000; document.getElementById('again').classList.add('on'); }, 1400);
+  }, 1500);
+}
+document.getElementById('again').onclick = () => location.reload();
+function confetti(ms) { const c = document.getElementById('conf'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const C = ['#F772C8', '#FBE12F', '#6aa9ff', '#fff', '#8be3a0']; const P = Array.from({ length: 140 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, w: 6 + Math.random() * 8, h: 8 + Math.random() * 10, vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3, r: Math.random() * 6, vr: -.2 + Math.random() * .4, c: C[Math.random() * C.length | 0] }));
+  const t0 = performance.now();
+  (function f(t) { x.clearRect(0, 0, c.width, c.height); const end = t - t0 > ms;
+    P.forEach(p => { p.y += p.vy; p.x += p.vx; p.r += p.vr; if (p.y > c.height + 20 && !end) { p.y = -20; p.x = Math.random() * c.width; }
+      x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
+    if (!end || P.some(p => p.y < c.height + 20)) requestAnimationFrame(f); else x.clearRect(0, 0, c.width, c.height); })(t0); }
+// для превью: ?demo — сразу показать с примером рисунка
+if (new URLSearchParams(location.search).has('demo')) { squirt(); setTimeout(() => put('media/konkurs/g3.webp'), 2200); }
+</script>
+<script src="blink.js"></script>
+</body>
+</html>

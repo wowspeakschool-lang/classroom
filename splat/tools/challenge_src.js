@@ -6,7 +6,7 @@
 const GIMG = new Set(GAME_FILES);
 const SITE_IMG = new Set(['map_sea', 'castle_room_night', 'castle_night', 'ice_cube', 'gift', 'teeth', 'contest_example']);
 const BIMG = /*IMG*/null/*IMG_END*/, BAUD = /*AUD*/null/*AUD_END*/;   // заполняются при сборке одним файлом (--bundle)
-const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
+const U = n => BIMG ? (BIMG[n] || '') : n.startsWith('vanna_') ? 'media/games/vanna/' + n.slice(6) + '.webp' : n.startsWith('garderob_') ? 'media/games/garderob/' + n.slice(9) + '.webp' : (GIMG.has(n) ? 'media/games/' : SITE_IMG.has(n) ? 'media/site/' : 'media/lesson/') + n + '.webp';
 const PIC = { toothbrush: 'brush', toothpaste: 'tube', cup: 'cup', tooth: 'magic_tooth', penguin: 'p_happy', shower_gel: 'shower_gel', gummy_bears: 'gummy_bears' };
 const pic = w => PIC[w] || w;
 const TXT = w => w.replace('_', ' ');
@@ -66,6 +66,8 @@ function speak(t) { say(skey(t)); }
 const KEY = 'splat_ch2_proto';
 let ST = { age: '7-9', read: true, done: {} };
 try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+// сколько сторис уже засчитано (вещей у пингвинёнка) — по возрасту, как и дни; не больше одной за пройденный день
+const STORIES = () => (ST.stories || (ST.stories = {}))[ST.age] || 0;
 function save() { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} }
 const A = () => AGES[ST.age];
 const DONE = () => ST.done[ST.age] || (ST.done[ST.age] = {});
@@ -90,7 +92,7 @@ function card(w, x, y, s = .7, opt = {}) {
 let askEl = null;
 function ask(w, text) {
   if (askEl) askEl.remove();
-  const m = MODE();
+  const m = ASK_HEAR ? 'ear' : MODE();
   askEl = el('div', 'ask');
   if (m !== 'word') { const b = el('button', 'sayb', '🔊', askEl); b.onclick = e => { e.stopPropagation(); say(w); }; later(() => say(w), 350); }
   if (m === 'cap' || m === 'word') el('b', '', text || TXT(w), askEl);
@@ -111,27 +113,76 @@ function next(fn) { return () => { clear(); fn(); }; }
 const FLOES = [null, [12, 85, 15], [29, 80, 13.5], [44, 74, 12], [55, 67, 10.5], [63, 60, 9.4], [70, 53.5, 8.4], [76, 47, 7.4]];
 const ALL = /[?&]all\b/.test(location.search);
 // на сайте ребёнку не видны переключатели возраста, «Пропустить» и кнопки проверки; ?dev — включить их (15.12.2026)
+let PAGE_BACK = null;
 const SITE = typeof siteHome === 'function', DEV = !SITE || /[?&]dev\b/.test(location.search) || !!BIMG;
+/* ---------- жизни и календарь (Анна, 14.12 и 17.12.2026, №276 «да»):
+   один день челленджа = один календарный день; пропустил день — тает одна жизнь (два подряд — две);
+   жизни кончились и снова пропуск — начинаем с 1-го дня: ванная пустеет, вещи пингвинёнка и слова остаются.
+   Даты — по часам телефона; для проверки у коллег кнопка «🌙 +1 день» сдвигает «сегодня». ---------- */
+const DAYMS = 864e5;
+const dayNo = () => Math.floor((Date.now() + (ST.off || 0) * DAYMS - new Date().getTimezoneOffset() * 6e4) / DAYMS);
+const DD = () => (ST.dd = ST.dd || {})[ST.age] || (ST.dd[ST.age] = {});
+const LIVES = () => { ST.lives = ST.lives || {}; if (ST.lives[ST.age] == null) ST.lives[ST.age] = 3; return ST.lives[ST.age]; };
+const lastDone = () => { const n = daysDone(); return n ? DD()[n] : null; };
+// следующий день открывается только завтра — кроме «все дни открыты» у коллег
+const today_ok = d => d === 1 || ALL || ST.all || !DD()[d - 1] || dayNo() > DD()[d - 1];
 const unlocked = d => d === 1 || ALL || ST.all || !!DONE()[d - 1];
+function checkLives() {
+  if (ALL || ST.all) return null;
+  const n = daysDone(), last = lastDone(); if (!n || n >= 7 || last == null) return null;
+  const missed = Math.max(0, dayNo() - last - 1); ST.lost = ST.lost || {};
+  const fresh = missed - (ST.lost[ST.age] || 0); if (fresh <= 0) return null;
+  ST.lost[ST.age] = missed; const L0 = LIVES(); ST.lives[ST.age] = L0 - fresh;
+  if (ST.lives[ST.age] < 0) { ST.done[ST.age] = {}; ST.dd[ST.age] = {}; ST.lives[ST.age] = 3; ST.lost[ST.age] = 0; save(); return 'restart'; }
+  save(); return fresh;
+}
+function livesPanel(r) {
+  const dim = el('div', 'dim'), p = el('div', 'panel', null, dim);
+  if (r === 'restart') { el('h2', '', 'Начинаем заново ❄️', p);
+    el('p', '', 'Жизни закончились, и ванная пингвинёнка опустела. Но все слова, которые ты выучил, остались с тобой, и вещи пингвинёнка тоже! Попробуем ещё раз?', p); }
+  else { el('h2', '', r > 1 ? `Ой! Ты пропустил ${r} дня 💔` : 'Ой! Ты пропустил день 💔', p);
+    const L = LIVES(); el('p', '', (r > 1 ? 'Растаяли две жизни' : 'Одна жизнь растаяла') + ` — ${L ? 'осталось ' + ['', 'одна', 'две', 'три'][L] : 'больше жизней нет, не пропускай!'}. Продолжаем с того же места: почисти зубки и поиграй!`, p); }
+  el('button', 'btn pb', r === 'restart' ? 'Начать с 1-го дня ▶' : 'Продолжить ▶', el('div', 'row', null, p)).onclick = () => dim.remove();
+}
+function tomorrowPanel() {
+  const dim = el('div', 'dim'), p = el('div', 'panel', null, dim); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  el('h2', '', 'На сегодня всё! 🌙', p);
+  el('p', '', 'Следующая льдинка откроется завтра. Почисти зубки перед сном — и до встречи!', p);
+  el('button', 'btn pb', 'Хорошо ▶', el('div', 'row', null, p)).onclick = () => dim.remove();
+}
 const gamesOf = d => A().games[d - 1].filter(g => !(g === 'letters' && MODE() === 'ear'));
 function home() {
   clear(); setBg('map_sea'); askEl = null;
   const t = el('div', 'top');
   if (SITE) el('button', 'tb', '← Домой', t).onclick = siteHome;
-  if (SITE) el('div', 'pill', '7 дней здоровой улыбки', t);
+  if (SITE) el('div', 'mapttl', '7 дней <span class="plq">здоровой</span> улыбки', t);
   if (DEV) {
-  const sw = el('div', 'agesw', null, t);
+  // переключатели для коллег — внизу слева, чтобы верхняя строка помещалась целиком (17.12.2026)
+  const dsw = el('div', 'devsw');
+  const sw = el('div', 'agesw', null, dsw);
   Object.keys(AGES).forEach(k => { const b = el('button', ST.age === k ? 'on' : '', AGES[k].title, sw); b.onclick = () => { ST.age = k; save(); home(); }; });
   // переключатель режима 7–9: слева «читаю», справа «не читаю» — видно сразу, какой включён (Анна, 14.12.2026)
-  if (ST.age === '7-9') { const rs = el('div', 'agesw', null, t); rs.title = 'Режим выбирает родитель';
+  if (ST.age === '7-9') { const rs = el('div', 'agesw', null, dsw); rs.title = 'Режим выбирает родитель';
     [[true, '📖 читаю'], [false, '👂 не читаю']].forEach(([v, txt]) => { el('button', ST.read === v ? 'on' : '', txt, rs).onclick = () => { ST.read = v; save(); home(); }; }); }
   }
-  el('div', 'pill', '❤️❤️❤️ <small>3 жизни</small>', t);
-  el('button', 'tb', '🛁 Ванная пингвинёнка', t).onclick = bathroom;
+  const lr = checkLives(), L = LIVES();
+  el('div', 'pill', '❤️'.repeat(L) + '🤍'.repeat(3 - L) + ` <small>${['нет жизней', '1 жизнь', '2 жизни', '3 жизни'][L]}</small>`, t);
+  // короткие подписи — чтобы верхняя строка помещалась на любом экране (17.12.2026)
+  el('button', 'tb', '🛁 Ванная', t).onclick = bathroom;
+  el('button', 'tb', '🧣 Комната', t).onclick = room;
   // для проверки прототипа: открыть все дни и начать заново
   if (DEV) { const dev = el('div', 'dev');
   el('button', 'tb', ST.all ? '🔓 все дни открыты' : '🔒 дни по порядку', dev).onclick = () => { ST.all = !ST.all; save(); home(); };
-  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; save(); home(); }; }
+  el('button', 'tb', '↺ Сначала', dev).onclick = () => { ST.done[ST.age] = {}; DD(); ST.dd[ST.age] = {}; LIVES(); ST.lives[ST.age] = 3; (ST.lost = ST.lost || {})[ST.age] = 0; save(); home(); };
+  // проверка жизней: «прошли сутки» — завтра откроется следующий день, а без игры два раза подряд тает жизнь
+  el('button', 'tb', '🌙 +1 день', dev).onclick = () => { ST.off = (ST.off || 0) + 1; save(); home(); }; }
+  // на главной одна кнопка «Играть», остальное — здесь, внутри челленджа (Анна, 17.12.2026)
+  if (SITE) { const sb = el('div', 'sidebtns');
+    const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
+    el('button', 'tb sun', '🎁 Бесплатный урок', sb).onclick = () => openWin('lesson');
+    el('button', 'tb', '📒 Тетрадка', sb).onclick = go(() => notebook());
+    // конкурс — на самом замке и только когда все 7 дней пройдены (Анна, 17.12.2026)
+    if (contestOpen()) { const c = el('button', 'btn sun ready castlebtn', '🏆 Конкурс'); c.style.left = '79%'; c.style.top = '24%'; c.onclick = () => openWin('contest'); } }
   let cur = 0; for (let n = 1; n <= 7; n++) if (DONE()[n]) cur = n;
   let marked = false;
   for (let n = 1; n <= 7; n++) {
@@ -141,6 +192,7 @@ function home() {
     f.innerHTML = `<img src="${U(n % 2 ? 'floe1' : 'floe2')}" alt=""><span class="n" style="font-size:calc(var(--u)*${(w / 6.5).toFixed(2)})">${done ? '⭐' : open ? n : '🔒'}</span>`;
     if (open && !done && !marked) { marked = true; f.classList.add('today'); }
     f.onclick = () => {
+      if (open && !done && !today_ok(n)) return tomorrowPanel();
       if (open) return dayPanel(n);
       re(f, 'shake'); sfx.no();
       const m = el('div', 'lockmsg', `Сначала пройди день ${n - 1} ❄️`); m.style.left = x + '%'; m.style.top = y - 4 + '%'; later(() => m.remove(), 1800);
@@ -148,6 +200,40 @@ function home() {
   }
   const [px, py, pw] = FLOES[cur || 1];
   sp(cur === 7 ? 'ph_jump' : 'ph_stand', px + pw * .2, py - pw * 1.0, pw * 1.8, 'bob').style.zIndex = 6;
+  if (SITE && !ST.onb) later(onboard, 500);
+  else if (lr) later(() => livesPanel(lr), 400);
+}
+
+/* подсказки при первом входе на карту (Анна, 17.12.2026, №258 «ок»): 5 шагов, кружок на нужном месте
+   и облачко с текстом; «Дальше» / «Пропустить». Показываются один раз. */
+function onboard() {
+  const byText = t => [...scr.querySelectorAll('.tb')].find(b => b.textContent.includes(t));
+  const S = [
+    [() => scr.querySelector('.floe.today') || scr.querySelector('.floe'), 'Каждый день — новая льдинка. Почисти зубки, отметь галочку и поиграй!'],
+    [() => byText('Ванная'), 'Здесь ванная пингвинёнка: каждая найденная вещь возвращается на своё место.'],
+    [() => byText('Комната'), 'Выложите сторис — и в коробке-сюрпризе будет вещь для пингвинёнка.'],
+    [() => null, 'Пройди все 7 дней — и на замке откроется конкурс рисунков 🏆', [79, 30]],
+    [() => scr.querySelector('.sidebtns'), 'Тетрадка для печати и бесплатный урок с преподавателем — здесь.'],
+  ];
+  let i = 0;
+  const dim = el('div', 'onb'), ring = el('div', 'onbring', null, dim), tip = el('div', 'onbtip', null, dim);
+  function show() {
+    const [get, text, at] = S[i], t = get(), R = scr.getBoundingClientRect();
+    let cx, cy, w, h;
+    if (t) { const r = t.getBoundingClientRect(); cx = (r.left + r.width / 2 - R.left) / R.width * 100; cy = (r.top + r.height / 2 - R.top) / R.height * 100; w = r.width / R.width * 100 + 2; h = r.height / R.height * 100 + 3; }
+    else { [cx, cy] = at; w = 16; h = 26; }
+    Object.assign(ring.style, { left: cx + '%', top: cy + '%', width: w + '%', height: h + '%' });
+    tip.innerHTML = `<small>${i + 1} из ${S.length}</small><p>${text}</p>`;
+    const row = el('div', 'row', null, tip);
+    if (i < S.length - 1) el('button', 'onbskip', 'Пропустить', row).onclick = end;
+    el('button', 'btn pb', i < S.length - 1 ? 'Дальше ▶' : 'Поехали! ▶', row).onclick = () => { if (++i < S.length) show(); else end(); };
+    // облачко — с той стороны от кружка, где больше места
+    tip.style.left = Math.min(70, Math.max(30, cx)) + '%';
+    tip.style.top = (cy > 50 ? cy - h / 2 - 2 : cy + h / 2 + 2) + '%';
+    tip.style.transform = `translate(-50%,${cy > 50 ? '-100%' : '0'})`;
+  }
+  function end() { ST.onb = 1; save(); dim.remove(); }
+  show();
 }
 
 /* ванная пингвинёнка = словарик: найденные вещи на местах, нажал — слово звучит и видно 2 секунды */
@@ -190,8 +276,9 @@ function dayPanel(d) {
 function startDay(d) {
   load(wordsTo(d));
   const steps = [cb => intro(d, cb)];
-  if (WARM[d]) steps.push(cb => WARMS[WARM[d]](wordsTo(d), cb));
-  gamesOf(d).forEach(g => steps.push(cb => GAMES[g](wordsTo(d), A().days[d - 1], cb)));
+  // перед каждой разминкой и игрой — окно-заставка и отсчёт 3-2-1 (Анна, 17.12.2026: «это же дети, у них истерика будет»)
+  if (WARM[d]) steps.push(cb => gameIntro(WARM[d], () => WARMS[WARM[d]](wordsTo(d), cb)));
+  gamesOf(d).forEach(g => steps.push(cb => gameIntro(g, () => GAMES[g](wordsTo(d), A().days[d - 1], cb))));
   // «Пропустить» у каждого шага — только для прототипа, чтобы смотреть игры без прохождения (Анна, 14.12.2026)
   let cur = -1;
   const run = i => { cur = i; clear(); topBar(); if (i >= steps.length) return dayDone(d);
@@ -200,8 +287,77 @@ function startDay(d) {
   run(0);
 }
 
+/* окно-заставка перед игрой (Анна, 17.12.2026): название, картинка, 1–2 строки, что делать, большая «▶ Играть»;
+   окно не озвучивается (Анна, 17.12.2026: «я же просила не озвучивать») — текст читают родители.
+   После «Играть» — 3… 2… 1… «Поехали!», и только тогда игра начинается. Второй раз — коротко: название и «Играть». */
+/* тексты окна — под каждую игру и под то, как она идёт в этом возрасте (Анна, 17.12.2026: «проверь, чтобы инструкция
+   соответствовала игре»). m — режим: pic (4–6) и ear (7–9 не читает) — слово звучит; cap (7–9 читает) — звучит и написано;
+   word (10–12) — только написано. В «Лови», «Снежках» и «Санках» слово всегда только звучит — читать на бегу тяжело. */
+/* Отсчёт 3-2-1 — только там, где надо быстро реагировать или запоминать (Анна, 17.12.2026); в спокойных играх сразу начинаем */
+const CD_GAMES = ['catch', 'moles', 'molesFast', 'sled', 'bubbles', 'cabinet', 'missing'];
+const HEAR_GAMES = ['catch', 'moles', 'molesFast', 'sled'];
+let ASK_HEAR = false;
+const SPK = 'Не расслышал — нажми 🔊.';
+const INTRO = {
+  listen: ['🔊', 'Послушай и выбери', m => m === 'word' ? 'Прочитай слово и нажми на эту вещь.' : 'Послушай слово и нажми на эту вещь. ' + SPK],
+  pairs: ['🧩', 'Найди пары', m => ['cap', 'word'].includes(m) ? 'Нажми на картинку слева, потом на её слово справа.' : 'Нажми на картинку слева, потом на её тень справа.'],
+  missing: ['🙈', 'Что пропало?', m => 'Запомни вещи и нажми «Готово». Пингвинёнок закроет глаза, и одна вещь пропадёт. Назови её и нажми на ' + (m === 'word' ? 'её слово' : 'неё') + ' внизу.'],
+  yesno: ['✔️', 'Правда или нет?', m => m === 'word' ? 'Подходит ли слово к картинке? Да — нажми ✔, нет — ✖.' : 'Послушай слово. Подходит к картинке — нажми ✔, нет — ✖. ' + SPK],
+  cabinet: ['🚪', 'Что в шкафчике?', m => 'Шкафчик откроется на пару секунд — запомни, что в нём. Потом выбери эту вещь внизу. Не успел — нажми на шкафчик, он откроется ещё раз.'],
+  places: ['🛁', 'Поставь на место', m => m === 'word' ? 'Прочитай слово внизу и нажми на место этой вещи в ванной.' : 'Послушай слово и нажми на место этой вещи в ванной. ' + SPK],
+  catch: ['🧺', 'Лови!', m => 'Послушай, что назовут, и води пальцем — пингвинёнок поймает эту вещь. Снежки и другие вещи пропускай. ' + SPK],
+  moles: ['❄️', 'Снежки', m => 'Послушай, что назовут. Когда эта вещь выглянет из сугроба — нажми на неё, и пингвинёнок кинет снежок. ' + SPK],
+  molesFast: ['❄️', 'Снежки на скорость', m => 'Послушай, что назовут. Когда эта вещь выглянет — скорее нажми на неё! Считаем время. ' + SPK],
+  diff: ['🔍', 'Найди отличия', m => 'Найди 5 отличий. Нажми на отличие сначала на левой картинке, потом на правой. Не можешь найти — нажми на лампочку.'],
+  puzzle: ['🧩', 'Собери пазл', m => 'Нажми на два кусочка — они поменяются местами. Собери картинку целиком.'],
+  hidden: ['🔎', 'Найди спрятанное', m => m === 'ear' ? 'Справа — вещи, которые спрятались. Найди каждую на картинке и нажми на неё. Не можешь найти — нажми на лампочку.' : 'Справа — список слов. Найди эти вещи на картинке и нажми на них. Не можешь найти — нажми на лампочку.'],
+  chain: ['🔗', 'Повтори цепочку', m => 'Нажми «▶ Слушать» и запомни, что назовут. Потом нажми вещи в том же порядке. Ошибся — цепочка прозвучит ещё раз.'],
+  sled: ['🛷', 'Санки', m => 'Послушай, что назовут, и собирай эту вещь. Всё остальное перепрыгивай — нажми на экран. ' + SPK],
+  letters: ['🧊', 'Ледяные буквы', m => 'Посмотри на картинку и собери слово из букв — первая уже стоит. Послушать слово — 🔊, забыл, как пишется, — лампочка.'],
+  snowman: ['⛄', 'Слепи снеговика', m => 'Посмотри на картинку и собери слово из букв — первая уже стоит. Каждое слово — новая часть снеговика. Забыл, как пишется, — нажми на лампочку.'],
+  wrong: ['🏠', 'Что не так?', m => 'В доме всё перепуталось! Найди 8 вещей не на своём месте и нажми на них. Не можешь найти — нажми на лампочку.'],
+  truefalse: ['✔️', 'True or false?', m => 'Подходит ли слово к картинке? Подходит — нажми True, нет — False.'],
+  quest: ['🗝️', 'Шифр снеговика', m => 'Каждой букве — свой значок, ключ внизу. Расшифруй слово, нажми на его картинку и получи ключик. С 4 ключиками открой двери — за одной следы снеговика!'],
+  teeth: ['🦷', 'Полезное для зубок', m => 'Дай пингвинёнку только то, что полезно для зубок. Вредное не давай!'],
+  cubes: ['🎲', 'Найди пары', m => 'Открывай кубики по два и находи одинаковые картинки. Слушай и повторяй слово.'],
+  shadows: ['👤', 'Найди тень', m => 'Перетащи каждую вещь на её тень. Слушай и повторяй слово.'],
+  drifts: ['❄️', 'Сугробы', m => 'Нажми на сугроб — что в нём спряталось? Назови вещь и слушай, как она звучит.'],
+  torch: ['🔦', 'Фонарик', m => 'Стало темно! Послушай слово, води фонариком и нажми на эту вещь. ' + SPK],
+  bubbles: ['🫧', 'Пузыри', m => 'Послушай слово и лопни пузырь с этой вещью. ' + SPK],
+};
+// окно показывается каждый раз (Анна, 17.12.2026: «инструкция должна быть всегда»)
+function gameIntro(key, start) {
+  const I = INTRO[key]; if (!I) return start();
+  const [emo, title, txt] = I, text = txt(HEAR_GAMES.includes(key) ? 'ear' : MODE());
+  const dim = el('div', 'dim gi'), p = el('div', 'panel gip', null, dim);
+  el('div', 'gipic', `<span>${emo}</span>`, p);
+  el('h2', '', title, p);
+  el('p', 'gitext', text, p);
+  el('button', 'btn pb big', '▶ Играть', el('div', 'row', null, p)).onclick = () => {
+    dim.remove(); const go = () => { ASK_HEAR = HEAR_GAMES.includes(key); start(); }; if (CD_GAMES.includes(key)) countdown(go); else go(); };
+}
+/* 3… 2… 1… «Поехали!» на плотном фоне; на «Поехали!» игра уже рисуется под ним, и фон плавно растворяется —
+   без резкого скачка картинки (Анна, 17.12.2026) */
+/* отсчёт 3-2-1 — три вида на выбор (Анна, 17.12.2026: «раньше была более приятная картинка»), ?cd=a|b|c:
+   a — как раньше: лёгкая синяя дымка поверх окна, белые цифры; b — морозное стекло со снежинками, цифры в белом круге;
+   c — розово-жёлтый: цифры в жёлтом кружке. Во всех: на «Поехали!» экран мягко заливается светом, под ним
+   рисуется игра, и свет растворяется — без резкого скачка. */
+const CDV = 'a';
+function countdown(start) {
+  const c = el('div', 'cdown cd' + CDV); const n = ['3', '2', '1', 'Поехали!']; let i = 0;
+  if (CDV === 'b') for (let k = 0; k < 14; k++) { const f = el('i', 'cdflake', '❄', c); f.style.left = Math.random() * 100 + '%'; f.style.animationDelay = -Math.random() * 3 + 's'; }
+  const tick = () => {
+    c.querySelectorAll('b').forEach(x => x.remove());
+    const d = el('b', i === n.length - 1 ? 'go' : '', n[i], c); re(d, 'pop'); sfx.pop();
+    if (++i < n.length) return later(tick, 700);
+    later(() => { c.classList.add('veil');
+      later(() => { start(); scr.appendChild(c); c.querySelectorAll('b,.cdflake').forEach(x => x.remove()); c.classList.add('out'); later(() => c.remove(), 550); }, 260); }, 420);
+  };
+  tick();
+}
+
 function dayDone(d) {
-  clear(); DONE()[d] = true; save();
+  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save();
   setBg(vanImg(d - 1));            // вчерашняя ванная…
   const pen = sp('ph_jump', 50, 70, 26, 'bob');
   const NWd = A().days[d - 1];
@@ -231,17 +387,168 @@ function dayDone(d) {
   const last = swapAt + 2600;
   later(() => tracker(d, d, panel), last);   // трекер выезжает, на сегодняшний день ставится печать (Анна, 15.12.2026)
   function panel() {
+    // запасной выход: если окно закроют, на экране остаётся «На карту» (17.12.2026)
+    if (!scr.querySelector('.close')) el('button', 'tb close', '← На карту').onclick = home;
     sfx.win(); confetti();
     const dim = el('div', 'dim'); const p = el('div', 'panel', null, dim);
     el('h2', '', d === 7 ? 'Ванная собрана! 🎉' : 'Молодец! 🎉', p);
     el('div', 'bigstar', '⭐', p);
-    el('p', '', d === 7 ? 'Пингвинёнок чистит зубки в своей ванной. Конкурс рисунков открыт! 🎨' : `Вещь «${A().days[d - 1].map(TXT).join(', ')}» вернулась в ванную пингвинёнка`, p);
+    el('p', '', d === 7 ? 'Пингвинёнок чистит зубки в своей ванной. Теперь тебя ждёт конкурс рисунков! 🎨' : `Вещь «${A().days[d - 1].map(TXT).join(', ')}» вернулась в ванную пингвинёнка`, p);
     el('div', 'moon', '🌙 Не забудь почистить зубки вечером!', p);
+    // Day 1 vs Day 7 — видео остаётся у мамы в телефоне, платформа только подсказывает (Анна, 17.12.2026)
+    if (d === 1) el('p', 'vidtip', '📱 Для родителей: снимите на телефон, как ребёнок называет первое слово, и сохраните видео. На седьмой день снимем второе — будет «было / стало».', p);
+    if (d === 7) el('p', 'vidtip', '📱 Для родителей: снимите, как ребёнок идёт в свою ванную, показывает на настоящие вещи и называет их по-английски. Выложите в сторис рядом с видео первого дня!', p);
     const row = el('div', 'row', null, p);
     el('button', 'btn pb blue', '🛁 В ванную', row).onclick = bathroom;
-    el('button', 'btn pb', 'На карту ▶', row).onclick = home;
+    el('button', 'btn pb blue', '📸 Сторис-сюрприз', row).onclick = () => { dim.remove(); storyAsk(room, panel); };
+    // после 7-го дня ясно, куда дальше: главная кнопка — конкурс (Анна, 17.12.2026: «не понимаю, куда нажимать»)
+    if (d === 7 && SITE) { el('button', 'btn pb blue', 'На карту', row).onclick = home; el('button', 'btn pb sun ready', '🏆 К конкурсу ▶', row).onclick = () => openWin('contest'); }
+    else el('button', 'btn pb', 'На карту ▶', row).onclick = home;
     if (d === 7) { pen.src = U('ph_brush'); }
   }
+}
+
+/* комната пингвинёнка с гардеробом (Анна, 16.12.2026): за каждый день — одна вещь из коробки-сюрприза.
+   Вещи надеваются цепочкой: картинка дня N = пингвинёнок во всех вещах 1…N (garderob/pN.webp), без склеек. */
+const CLOTHES = [['🦺', 'Курточка'], ['🧣', 'Шарф'], ['🧤', 'Варежки'], ['⛸️', 'Коньки'], ['🎧', 'Наушники'], ['🤓', 'Очки-звёздочки'], ['☕', 'Какао с зефирками']];
+function room() {
+  const n = STORIES(); clear(); setBg('garderob_room_closed');
+  // шкаф закрыт; нажал — открывается (Анна, 17.12.2026)
+  const wd = el('div', 'hot wdhot'); wd.style.cssText += 'left:72%;top:20%;width:23%;height:58%';
+  wd.onclick = () => { wd.remove(); sfx.magic(); const nb = el('img', 'bgx'); scr.prepend(nb); nb.src = U('garderob_room_open');
+    nb.onload = () => requestAnimationFrame(() => nb.classList.add('on')); };
+  el('button', 'tb close', '← На карту').onclick = home;
+  const pen = sp('garderob_p' + n, 50, 52, 64, 'bob'); pen.style.zIndex = 5;
+  const sh = el('div', 'wardrobe');
+  CLOTHES.forEach(([e, t], k) => {
+    const c = el('div', 'wcell' + (k < n ? ' got' : ''), k < n ? e : '🔒', sh);
+    c.title = k < n ? t : 'Сторис ' + (k + 1);
+    if (k >= n) el('small', '', '📸 ' + (k + 1), c);
+  });
+  if (n < 7) el('button', 'tb sun storybtn', '📸 Сторис-сюрприз').onclick = () => storyAsk(room);
+  // для коллег — открыть следующую коробку сразу, без окна (Анна, 17.12.2026)
+  if (n < 7 && (DEV || ALL)) el('button', 'tb blue devget', '🎁 Получить (для коллег)').onclick = () => giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); room(); });
+  hint1(n ? 'Пингвинёнок надел всё, что ты для него получил!' : 'Выложи сторис — и в коробке-сюрпризе будет вещь для пингвинёнка');
+}
+/* вещи — за сторис (Анна, 17.12.2026): проверить сторис сайт не может, поэтому верим на слово.
+   Одна вещь за один пройденный день, чтобы за вечер не «выложить» все семь. */
+function storyAsk(back, cancel) {
+  // закрыли окно, не открыв коробку, — возвращаемся туда, откуда пришли, иначе экран остаётся без кнопок (17.12.2026)
+  const n = STORIES(), dim = el('div', 'dim'), shut = () => { dim.remove(); (cancel || back)(); };
+  dim.onclick = e => { if (e.target === dim) shut(); };
+  const p = el('div', 'panel', null, dim);
+  el('button', 'x', '✕', p).onclick = shut;
+  if (n >= 7) { el('h2', '', 'Все вещи собраны! 🎉', p); el('p', '', 'Пингвинёнок одет с головы до лап.', p); return; }
+  // у коллег все дни открыты — сторис тоже без ограничения (Анна, 17.12.2026)
+  if (n >= (DEV || ALL ? 7 : daysDone())) {
+    el('h2', '', 'Сначала пройди день ❄️', p);
+    el('p', '', 'Одна сторис — одна вещь за каждый пройденный день. Пройди следующий день — и снова выкладывай!', p);
+    el('button', 'btn pb', 'На карту ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); home(); };
+    return;
+  }
+  // сторис по хештегу (Анна, 17.12.2026): мама выкладывает сторис с #wowsplat, SMM отвечает в директ и просит
+  // почту регистрации, подарок выдаётся не сразу — до выдачи ребёнок видит «Ждём ⏳». Кодовые слова больше не нужны.
+  // Выдачу по почте делает сервисная страница SMM (пока не делаем — Анна, 17.12.2026). Для коллег — «Получить» сразу.
+  const open = () => { dim.remove(); if (ST.wait) delete ST.wait[ST.age]; giftBox(n + 1, () => { ST.stories[ST.age] = n + 1; save(); back(); }); };
+  el('h2', '', 'Сторис — <span class="plq">сюрприз</span> для пингвинёнка', p);
+  // для коллег «Получить» — первым, сразу видно (Анна, 17.12.2026: «нету кнопочки Получить»)
+  if (DEV || ALL) { const d = el('div', 'devnote', '👀 Для коллег: ждать ответа не нужно — ', p);
+    el('button', 'btn pb blue', '🎁 Получить', d).onclick = open; }
+  // шаги короче и понятнее (Анна, 17.12.2026: «непонятные инструкции»)
+  el('ol', 'storysteps', `<li>Сфотографируйте, как ребёнок чистит зубы, или возьмите нашу картинку.</li><li>Выложите сторис с <span class="hashtag">${STORY_HASHTAG}</span> и отметьте ${STORY_TAGS}.</li><li>Мы напишем вам в директ — и подарок появится в комнате пингвинёнка.</li>`, p);
+  const waiting = ST.wait && ST.wait[ST.age] === n + 1;
+  if (waiting) el('p', 'hand waitnote', 'ждём ответа в директе ⏳', p);
+  const row = el('div', 'row', null, p);
+  el('button', 'btn pb blue', 'Позже', row).onclick = shut;
+  el('button', 'btn pb', '🖼 Наша картинка', row).onclick = () => storyCard(n + 1);
+  if (!waiting) el('button', 'btn pb sun', '✅ Выложили', el('div', 'row', null, p)).onclick = () => {
+    ST.wait = ST.wait || {}; ST.wait[ST.age] = n + 1; save(); toast('Ждём ответа в директе ⏳'); dim.remove(); back(); };
+  // для коллег окно такое же, как у детей, плюс пояснение и «Получить» без ожидания (Анна, 17.12.2026)
+}
+/* коробка-сюрприз после дня: три коробки, ребёнок выбирает любую — в ней следующая вещь, она надевается на пингвинёнка */
+/* готовая сторис (Анна, 17.12.2026): картинка 1080×1920 — «DAY d OF 7», ванная этого дня, слова дня,
+   логотипы и строка «пройди челлендж бесплатно». Мама сохраняет и выкладывает, ничего не придумывая.
+   Ники для отметки пока заглушка (Анна, 17.12.2026: «пока оставь с заглушкой»). */
+const STORY_TAGS = '@wowspeak_online · @splat_global';
+const STORY_HASHTAG = '#wowsplat';
+// всплывающая подсказка: в сборке её не было (toast жил только в site_base), кнопка «🔒 Конкурс» молчала (17.12.2026)
+function toast(t) { const e = el('div', 'toast', t); setTimeout(() => e.remove(), 2200); }
+const CURATOR = '@wowspeak_curator (контакт — заглушка)';
+// кодовое слово для каждой сторис по порядку (сторис 1 → курточка …); куратор присылает его после проверки
+const STORY_CODES = ['SNOWFLAKE', 'ICEBERG', 'IGLOO', 'SNOWBALL', 'BLIZZARD', 'ICICLE', 'COCOA'];
+function storyCard(d) {
+  d = Math.max(1, Math.min(7, d || daysDone() || 1));
+  const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d'), words = A().days[d - 1] || [];
+  const srcs = { bath: U(vanImg(d)), pen: U('garderob_p' + STORIES()), sk: 'brand/splat_kids_logo.png', ws: 'brand/wowspeak_logo.png' };
+  words.forEach(w => srcs['w_' + w] = U(pic(w)));
+  const imgs = {}, keys = Object.keys(srcs);
+  Promise.all(keys.map(k => new Promise(ok => { const i = new Image(); i.onload = () => { imgs[k] = i; ok(); }; i.onerror = ok; i.src = srcs[k]; })))
+  .then(() => document.fonts.ready).then(() => {
+    const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+    const fit = (im, x, y, w, h) => { if (!im) return; const k = Math.min(w / im.width, h / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); };
+    const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#9fd8ff'); bg.addColorStop(1, '#e8f6ff'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#fff'; for (let i = 0; i < 70; i++) { g.globalAlpha = .5; g.beginPath(); g.arc((i * 397) % W, (i * 811) % H, 4 + i % 7, 0, 7); g.fill(); } g.globalAlpha = 1;
+    // логотипы
+    g.fillStyle = '#fff'; rr(150, 60, 780, 170, 85); g.fill();
+    fit(imgs.sk, 200, 80, 150, 130); g.fillStyle = '#2d3a5c'; g.font = '900 64px Nunito'; g.textAlign = 'center'; g.fillText('×', 430, 170); fit(imgs.ws, 500, 80, 390, 130);
+    // день
+    g.fillStyle = '#2d3a5c'; g.font = '700 120px Fredoka'; g.fillText(`DAY ${d} OF 7`, W / 2, 380);
+    g.font = '800 48px Nunito'; g.fillStyle = '#1c7ed6'; g.fillText('7 дней здоровой улыбки', W / 2, 450);
+    // ванная и пингвинёнок
+    g.save(); rr(60, 500, 960, 540, 48); g.clip(); fit(imgs.bath, 60, 500, 960, 540); g.restore();
+    g.lineWidth = 12; g.strokeStyle = '#fff'; rr(60, 500, 960, 540, 48); g.stroke();
+    fit(imgs.pen, 690, 760, 360, 480);
+    // слова дня
+    g.fillStyle = '#fff'; rr(60, 1100, 960, 430, 48); g.fill();
+    g.fillStyle = '#2d3a5c'; g.font = '700 52px Fredoka'; g.fillText(words.length > 1 ? 'Today I learned:' : 'Today I learned the word:', W / 2, 1180);
+    const n = words.length || 1, cw = 900 / n;
+    words.forEach((w, i) => { const x = 90 + cw * i; fit(imgs['w_' + w], x + 10, 1210, cw - 20, n > 2 ? 170 : 210);
+      g.fillStyle = '#1c7ed6'; let fs = n > 2 ? 56 : 72; do { g.font = `700 ${fs}px Fredoka`; fs -= 2; } while (g.measureText(TXT(w)).width > cw - 24 && fs > 24); g.fillText(TXT(w), x + cw / 2, 1490); });
+    // призыв
+    g.fillStyle = '#ffd43b'; rr(60, 1580, 960, 260, 48); g.fill();
+    g.fillStyle = '#2d3a5c'; g.font = '900 58px Nunito'; g.fillText('Пройди челлендж бесплатно!', W / 2, 1665);
+    g.font = '600 44px Nunito'; g.fillText('classroom.wowteach.ru/splat', W / 2, 1735); g.fillText(STORY_HASHTAG + '  ' + STORY_TAGS, W / 2, 1800);
+    c.toBlob(blob => {
+      const url = URL.createObjectURL(blob), name = `splat_day${d}.png`;
+      const dim = el('div', 'dim'), p = el('div', 'panel storyp', null, dim);
+      el('button', 'x', '✕', p).onclick = () => dim.remove();
+      el('h2', '', 'Картинка для сторис 📸', p);
+      const im = el('img', 'storyimg', null, p); im.src = url;
+      const row = el('div', 'row', null, p);
+      const file = new File([blob], name, { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] }))
+        el('button', 'btn pb', '📤 Поделиться', row).onclick = () => navigator.share({ files: [file] }).catch(() => {});
+      const a = el('a', 'btn pb blue', '⬇ Сохранить', row); a.href = url; a.download = name;
+    }, 'image/png');
+  });
+}
+function giftBox(d, next) {
+  const dim = el('div', 'dim'), p = el('div', 'panel boxp', null, dim);
+  el('h2', '', 'Сюрприз для пингвинёнка! 🎁', p);
+  // одна коробка: вещи идут цепочкой, выбор из трёх был бы ненастоящим (Анна, 17.12.2026)
+  el('p', '', 'Нажми на коробку!', p);
+  const row = el('div', 'boxes', null, p);
+  let opened = false;
+  ['#ff6b6b'].forEach(col => {
+    const b = el('button', 'gbox', '🎁', row); b.style.background = col;
+    b.onclick = () => {
+      if (opened) return; opened = true; sfx.magic(); re(b, 'hop');
+      row.querySelectorAll('.gbox').forEach(o => { if (o !== b) o.classList.add('dimmed'); });
+      const [e, t] = CLOTHES[d - 1];
+      later(() => { b.textContent = e; b.classList.add('open'); sparkle(50, 45, 12, '✨'); }, 450);
+      later(() => {
+        p.innerHTML = '';
+        el('h2', '', t + '! ✨', p);
+        const st = el('div', 'dress', null, p);
+        const a = el('img', '', null, st); a.src = U('garderob_p' + (d - 1));
+        const z = el('img', 'nw', null, st); z.src = U('garderob_p' + d);
+        later(() => { z.classList.add('on'); sfx.pop(); }, 500);
+        el('p', '', 'Пингвинёнок надел обновку. Все вещи — в его комнате 🧸', p);
+        el('button', 'btn pb', 'Дальше ▶', el('div', 'row', null, p)).onclick = () => { dim.remove(); next(); };
+      }, 1700);
+    };
+  });
 }
 
 /* трекер «7 дней здоровой улыбки» живёт в ванной (Анна, 15.12.2026): после дня выезжает карточка,
@@ -265,7 +572,7 @@ function tracker(n, today, onClose) {
     const br = el('div', 'row', null, card);
     if (n >= 7) {
       card.classList.add('full'); sfx.win(); confetti(); sparkle(50, 50, 24, '⭐');
-      el('button', 'btn pb blue', '🏆 Конкурс открыт!', br).onclick = () => (SITE ? contest() : toast('Здесь на сайте откроется страница конкурса'));
+      el('button', 'btn pb sun', '🏆 К конкурсу', br).onclick = () => (SITE ? openWin('contest') : toast('Здесь на сайте откроется страница конкурса'));
     }
     el('button', 'btn pb', today ? 'Дальше ▶' : 'Закрыть', br).onclick = close;
   }
@@ -301,7 +608,7 @@ function intro(d, done) {
     requestAnimationFrame(() => requestAnimationFrame(() => { c.style.left = x + '%'; c.style.top = '34%'; c.style.scale = ws.length > 3 ? .7 : .85; c.style.opacity = 1; }));
     later(() => {
       say(w); busy = false;
-      if (i === ws.length) { h.remove(); h = hint1('Нажимай на картинки, слушай и повторяй'); bag.classList.remove('click'); btn('Дальше ▶', 50, 90, 'sun ready', done); }
+      if (i === ws.length) { h.remove(); h = hint1('Нажимай на картинки, слушай и повторяй'); bag.classList.remove('click'); btn('Дальше ▶', 87, 91, 'sun ready', done); }   // «Дальше» — в правом нижнем углу, не на рюкзаке (Анна, 17.12.2026)
     }, 650);
   };
 }
@@ -310,7 +617,7 @@ function intro(d, done) {
 const WARMS = {
   // Послушай и выбери: 4 раза по 3 картинки
   listen(W, done) {
-    hint1('Разминка: послушай и выбери'); setBg('snow_meadow');
+    setBg('snow_meadow');
     const fr = frame(4, done); let r = 0;
     function round() {
       scr.querySelectorAll('.card').forEach(c => c.remove());
@@ -323,11 +630,11 @@ const WARMS = {
   },
   // Соедини пары: картинка ↔ слово (кто читает) или картинка ↔ тень (4–6 и «пока не читаю»)
   pairs(W, done) {
-    hint1(reads() ? 'Разминка: соедини картинку и слово' : 'Разминка: соедини картинку и тень'); setBg('snow_meadow');
+    setBg('snow_meadow');
     const ws = shuffle(W).slice(0, 4), fr = frame(4, done); let sel = null;
     const R = shuffle(ws);
     ws.forEach((w, i) => {
-      const c = card(w, 28, 22 + i * 19, .5, { cap: false }); c.onclick = () => { if (c._ok) return; scr.querySelectorAll('.card.sel').forEach(x => x.classList.remove('sel')); sel = c; c.classList.add('sel'); say(w); };
+      const c = card(w, 30, 22 + i * 19, .5, { cap: false }); c.onclick = () => { if (c._ok) return; scr.querySelectorAll('.card.sel').forEach(x => x.classList.remove('sel')); sel = c; c.classList.add('sel'); say(w); };
       const w2 = R[i]; const r = reads() ? card(w2, 70, 22 + i * 19, .5, { noPic: true, cap: true, cls: 'wordonly' }) : card(w2, 70, 22 + i * 19, .5, { cap: false, cls: 'shadowc' });
       r.onclick = () => {
         if (!sel || r._ok) return;
@@ -338,7 +645,7 @@ const WARMS = {
   },
   // Чего не стало?: 4 вещи, пингвинёнок закрывает глаза, одна пропадает
   missing(W, done) {
-    hint1('Разминка: запомни вещи'); setBg('snow_meadow');
+    setBg('snow_meadow');
     const fr = frame(2, done); let r = 0;
     function round() {
       scr.querySelectorAll('.card,.sp.tmp,.btn').forEach(c => c.remove());
@@ -360,7 +667,7 @@ const WARMS = {
   },
   // Да или нет: картинка и слово — совпадают?
   yesno(W, done) {
-    hint1('Разминка: это правда? Да или нет'); setBg('snow_meadow');
+    setBg('snow_meadow');
     const fr = frame(5, done); let r = 0;
     function round() {
       scr.querySelectorAll('.card,.yn').forEach(c => c.remove());
@@ -378,30 +685,32 @@ const WARMS = {
   },
   // Что в шкафчике?: шкафчик открывается на миг — что там?
   cabinet(W, done) {
-    hint1('Разминка: смотри внимательно — что в шкафчике?'); setBg('bathroom_empty');
+    setBg('bathroom_empty');
     const fr = frame(3, done); let r = 0;
     // свой шкафчик стоит на полу по центру, крупно (Анна, 14.12.2026): закрыт → открылся на миг → закрылся
     const CX = 51.5, CH = 46, CY = 75 - CH / 2;
     const cab = sp('cabinet2_closed', CX, CY, CH); cab.style.zIndex = 5;
+    // открыт дольше (2,5 с), а закрытый шкафчик можно открыть ещё раз на 3 с (Анна, 17.12.2026: «не успела сообразить»)
+    let cur = null, busy = false;
+    const peek = (ms, after) => { busy = true; cab.src = U('cabinet2_open'); sfx.pop();
+      const it = sp(pic(cur), CX, CY - CH * .09, CH * .25, 'tmp pop glow'); it.style.zIndex = 6;
+      later(() => { it.remove(); cab.src = U('cabinet2_closed'); sfx.freeze(); busy = false; if (after) after(); }, ms); };
+    cab.classList.add('click'); cab.onclick = () => { if (!busy && cur) peek(3000); };
     function round() {
       scr.querySelectorAll('.card,.tmp').forEach(c => c.remove());
-      const w = pick(W);
-      later(() => {
-        cab.src = U('cabinet2_open'); sfx.pop(); const it = sp(pic(w), CX, CY - CH * .09, CH * .25, 'tmp pop glow'); it.style.zIndex = 6;
-        later(() => {
-          it.remove(); cab.src = U('cabinet2_closed'); sfx.freeze();
-          const opts = shuffle([w, ...shuffle(W.filter(x => x !== w)).slice(0, 2)]);
-          opts.forEach((o, i) => { const c = card(o, 30 + i * 20, 87, .42, { cap: MODE() === 'word', noPic: MODE() === 'word', cls: MODE() === 'word' ? 'wordonly' : '' }); c.style.zIndex = 20; c.onclick = () => {
-            if (o !== w) { sfx.no(); re(c, 'shake'); return; }
-            praise(30 + i * 20, 84); say(o); fr.step(); if (++r < 3) later(round, 1000); }; });
-        }, 1500);
-      }, 700);
+      const w = cur = pick(W);
+      later(() => peek(2500, () => {
+        const opts = shuffle([w, ...shuffle(W.filter(x => x !== w)).slice(0, 2)]);
+        opts.forEach((o, i) => { const c = card(o, 35 + i * 15, 86, .5, { cap: MODE() === 'word', noPic: MODE() === 'word', cls: MODE() === 'word' ? 'wordonly' : '' }); c.style.zIndex = 20; c.onclick = () => {
+          if (o !== w) { sfx.no(); re(c, 'shake'); return; }
+          cur = null; praise(35 + i * 15, 80); say(o); fr.step(); if (++r < 3) later(round, 1000); }; });
+      }), 700);
     }
     round();
   },
   // Разложи по местам: вещь — на свою тень в ванной
   places(W, done) {
-    hint1('Разминка: поставь вещь на её место'); setBg('bathroom_empty');
+    setBg('bathroom_empty');
     const ws = shuffle(W), fr = frame(ws.length, done); let k = 0;
     const sh = {};
     ws.forEach(w => { const [x, yb, h] = SLOT[w]; const s = sp(pic(w), x, yb - h / 2, h, 'click shadow'); sh[w] = s;
@@ -419,22 +728,25 @@ const GAMES = {};
 /* «Лови!» — названная вещь падает, пингвинёнок ловит; снежки и другие вещи не ловим */
 GAMES.catch = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Лови то, что назовут <small>— води пальцем</small>');
+  
   let playing = true;
   const fr = frame(5, () => { playing = false; done(); });
   const pen = sp('p_happy', 50, 80, 30); pen.style.zIndex = 8;
-  let px = 50, tx = 50, target = pick(W), items = [], spawnT = 300, since = 0;
+  let px = 50, tx = 50, target = pick(W), items = [], spawnT = 300, since = 0, caught = 0;
   ask(target);
   scr.onpointermove = scr.onpointerdown = e => { tx = Math.max(8, Math.min(92, pt(e).x)); };
   loop(dt => {
     if (!playing) return;
     px += (tx - px) * Math.min(1, dt / 120); pen.style.left = px + '%';
     spawnT -= dt;
-    if (spawnT <= 0) {
-      spawnT = ST.age === '10-12' ? 1150 : 1500; since++;
-      let w; if (since >= 3 || Math.random() < .35) { w = target; since = 0; } else w = Math.random() < .4 ? 'snowball' : pick(W.filter(x => x !== target));
+    // проще (Анна, 17.12.2026: «много всего падает, летит быстро»): на экране не больше 3 вещей, падают медленнее,
+    // скорость чуть растёт только к концу — с каждой пойманной
+    const alive = items.filter(o => !o.hit && o.y < 80).length;
+    if (spawnT <= 0 && alive < 3) {
+      spawnT = ST.age === '10-12' ? 1700 : 2100; since++;
+      let w; if (since >= 2 || Math.random() < .4) { w = target; since = 0; } else w = Math.random() < .4 ? 'snowball' : pick(W.filter(x => x !== target));
       const x = 10 + Math.random() * 80, it = sp(w === 'snowball' ? 'snowball' : pic(w), x, -10, w === 'snowball' ? 9 : 14); it.style.zIndex = 9;
-      items.push({ it, w, x, y: -10, v: (ST.age === '10-12' ? .014 : .011) + Math.random() * .004, r: (Math.random() - .5) * .05 });
+      items.push({ it, w, x, y: -10, v: ((ST.age === '10-12' ? .0095 : .0075) + Math.random() * .0015) * (1 + caught * .08), r: (Math.random() - .5) * .05 });
     }
     items.forEach(o => {
       if (o.bounce) { o.v += .00006 * dt; o.x += o.bounce * .03 * dt; o.it.style.left = o.x + '%'; }
@@ -443,7 +755,7 @@ GAMES.catch = (W, NW, done) => {
         o.hit = true;
         if (o.w === target) {
           sfx.ok(); o.it.style.transition = 'scale .3s,opacity .3s'; o.it.style.scale = .3; o.it.style.opacity = 0; sparkle(px, 66, 10); re(pen, 'hop');
-          if (fr.step() < 5) { const prev = target; target = pick(W.filter(x => x !== prev)); since = 2; later(() => ask(target), 1000); }
+          caught++; if (fr.step() < 5) { const prev = target; target = pick(W.filter(x => x !== prev)); since = 2; later(() => ask(target), 1000); }
         } else {
           sfx.no(); pen.src = U('p_surprised'); re(pen, 'dust'); later(() => { pen.src = U('p_happy'); }, 900);
           if (o.w === 'snowball') { o.it.style.opacity = 0; sfx.snow(); sparkle(px, 62, 18, '❄'); } else { o.bounce = (o.x < px ? -1 : 1); o.v = -.02; }
@@ -469,7 +781,7 @@ function throwBall(x0, y0, x1, y1, ms = 220) {
 const HOLES = [[26.6, 39, 15], [50.2, 39, 15], [73.6, 39, 15], [23.3, 55, 17], [50.2, 55, 17], [77.2, 55, 17], [17.3, 75, 20], [50.2, 75, 20], [82.8, 75, 20]];
 function moles(W, done, fast) {
   setBg('ice_field_holes');
-  hint1(fast ? 'Кроты на скорость: попади снежком в то, что назовут!' : 'Кидай снежок в то, что назовут!');
+  
   const N = fast ? 8 : 6; let playing = true, t0 = performance.now();
   const timer = fast ? el('div', 'timer', '0.0 с') : null;
   const fr = frame(N, () => { playing = false; if (timer) { const s = ((performance.now() - t0) / 1000).toFixed(1); hint1(`Твоё время: ${s} с`); } later(done, 900); });
@@ -514,12 +826,19 @@ function spots(panes, Z, onFound, lx = 94, ly = 20) {
   const zs = Z.map(z => ({ ...z, els: panes.map(pane => { const [x0, y0, x1, y1] = z.b, m = 1.2;
     const e = el('div', 'zone', null, pane); e.style.left = (x0 + x1) / 2 / IW * 100 + '%'; e.style.top = (y0 + y1) / 2 / IH * 100 + '%';
     e.style.width = (x1 - x0) / IW * 100 + m * 2 + '%'; e.style.height = (y1 - y0) / IH * 100 + m * 3 + '%'; return e; }) }));
-  zs.forEach(z => z.els.forEach(e => e.onclick = ev => { ev.stopPropagation(); if (z.found) return; z.found = true; idle = 0;
+  // «Найди отличия» (Анна, 17.12.2026, №260): у отличия своя фраза на каждой картинке (red scarf / green scarf),
+  // ребёнок нажимает сначала на левой, потом на правой — и слышит обе
+  zs.forEach(z => z.els.forEach((e, pi) => e.onclick = ev => { ev.stopPropagation(); if (z.found) return; idle = 0;
+    if (z.say) {
+      if (pi === 0) { if (!z.half) { z.half = true; e.classList.add('ring', 'half'); sfx.ok(); } say(z.say[0]); return; }
+      if (!z.half) { sfx.no(); re(e, 'shake'); toast('Сначала нажми на левой картинке 👈'); return; }
+    }
+    z.found = true;
     zs.filter(q => q !== z && q.w && q.w === z.w).forEach(q => { q.found = true; q.els.forEach(e2 => e2.classList.add('ring')); });   // одна вещь нарисована дважды — засчитываем обе
     z.els.forEach(q => { q.classList.remove('pulse'); q.classList.add('ring'); });
     sfx.ok(); const e0 = z.els[z.els.length - 1], r = e0.getBoundingClientRect(), S = scr.getBoundingClientRect();
     const tx = (r.left + r.width / 2 - S.left) / S.width * 100, ty = (r.top - S.top) / S.height * 100;
-    say(z.w || z.s); sparkle(tx, ty + 4, 10); onFound(z); }));
+    say(z.say ? z.say[1] : (z.w || z.s)); sparkle(tx, ty + 4, 10); onFound(z); }));
   panes.forEach(p => p.onclick = () => { sfx.no(); });
   const show = () => { const z = zs.find(q => !q.found); if (!z) return; z.els.forEach(q => { re(q, 'pulse'); later(() => q.classList.remove('pulse'), 2000); }); };
   const b = el('button', 'lamp', `<img src="${U('bulb')}" alt="">`); b.style.left = lx + '%'; b.style.top = ly + '%';
@@ -530,11 +849,12 @@ function spots(panes, Z, onFound, lx = 94, ly = 20) {
 /* Найди отличия (7–9, день 3): «Зимний поход», две картинки, 5 отличий (Анна, 14.12.2026) */
 GAMES.diff = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Найди 5 отличий — нажимай на любой картинке');
+  
   const P = [[1.5, 'hike_a'], [51, 'hike_b']];
   const pans = P.map(([l, img]) => { const d = el('div', 'pane'); d.style.cssText += `left:${l}%;top:22%;width:47.5%;height:47.5%`; el('img', '', null, d).src = U(img); return d; });
-  const Z = [{ b: [1320, 127, 1569, 444], w: 'towel' }, { b: [1017, 483, 1196, 632], w: 'cup' }, { b: [1263, 506, 1448, 652], w: 'soap' },
-    { b: [552, 410, 913, 704], s: 'green_scarf' }, { b: [258, 297, 455, 510], s: 'snowman' }];
+  const Z = [{ b: [1320, 127, 1569, 444], w: 'towel', say: ['towel', 'no_towel'] }, { b: [1017, 483, 1196, 632], w: 'cup', say: ['blue_cup', 'red_cup'] },
+    { b: [1263, 506, 1448, 652], w: 'soap', say: ['soap', 'no_soap'] },
+    { b: [552, 410, 913, 704], s: 'green_scarf', say: ['red_scarf', 'green_scarf'] }, { b: [258, 297, 455, 510], s: 'snowman', say: ['one_snowman', 'two_snowmen'] }];
   const fr = frame(5, done);
   spots(pans, Z, () => fr.step(), 50, 85);
 };
@@ -542,7 +862,7 @@ GAMES.diff = (W, NW, done) => {
 /* Собери пазл: картинка вещи разрезана на 9 кусочков — меняй местами два кусочка */
 GAMES.puzzle = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Собери пазл: нажми на два кусочка — они поменяются местами');
+  
   const list = [NW[0], pick(W.filter(w => w !== NW[0]))]; let r = 0;
   const fr = frame(2, done);
   sp('pb_stand', 88, 64, 42, 'bob');
@@ -574,7 +894,7 @@ GAMES.puzzle = (W, NW, done) => {
    Полотенце на картинке нарисовано дважды — засчитывается любое. */
 GAMES.hidden = (W, NW, done) => {
   setBg('hidden_scene');
-  hint1('Найди на картинке всё, что в списке');
+  
   const Z = [{ b: [70, 515, 115, 640], w: 'toothbrush' }, { b: [205, 700, 290, 805], w: 'toothpaste' }, { b: [1195, 388, 1270, 458], w: 'cup' },
     { b: [1040, 730, 1170, 800], w: 'soap' }, { b: [383, 272, 465, 412], w: 'towel' }, { b: [1538, 212, 1642, 412], w: 'towel' },
     { b: [982, 236, 1052, 302], w: 'comb' }, { b: [512, 672, 618, 748], w: 'sponge' }].filter(z => W.includes(z.w));
@@ -588,21 +908,26 @@ GAMES.hidden = (W, NW, done) => {
 /* Повтори цепочку: пингвинёнок называет 2–4 вещи — нажми их в том же порядке */
 GAMES.chain = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Слушай цепочку и нажми вещи в том же порядке');
+  
   const LEN = [2, 3, 3, 4]; let r = 0, seq = [], k = 0, lock = true;
   const fr = frame(4, done);
   // пингвинёнок стоит спокойно, радуется только за всю цепочку (Анна, 14.12.2026)
   const pen = sp('pb_stand', 12, 60, 40);
-  const ws = shuffle(W).slice(0, 6);
-  ws.forEach((w, i) => { const c = card(w, 32 + (i % 3) * 22, i < 3 ? 38 : 72, .6, { cap: false }); c.onclick = () => {
+  const ws = shuffle(W).slice(0, 6), cs = {};
+  ws.forEach((w, i) => { const c = cs[w] = card(w, 32 + (i % 3) * 22, i < 3 ? 38 : 72, .6, { cap: false }); c.onclick = () => {
     if (lock) return; say(w);
     if (w !== seq[k]) { sfx.no(); re(c, 'shake'); k = 0; lock = true; later(play, 900); return; }
     re(c, 'hop'); sparkle(32 + (i % 3) * 22, i < 3 ? 38 : 72, 6);
     if (++k === seq.length) { lock = true; praise(50, 50); pen.src = U('p_happy'); re(pen, 'hop'); later(() => pen.src = U('pb_stand'), 1100); fr.step(); if (++r < 4) later(round, 1200); }
   }; });
-  function round() { seq = []; for (let i = 0; i < LEN[r]; i++) seq.push(pick(ws.filter(w => w !== seq[i - 1]))); play(); }
-  function play() { lock = true; k = 0; seq.forEach((w, i) => later(() => say(w), 600 + i * 1100)); later(() => { lock = false; }, 600 + seq.length * 1100); }
-  sayBtn(7, 22, () => { if (!lock) play(); });
+  // цепочка звучит только по «▶ Слушать», названная вещь подсвечивается — для всех возрастов (Анна, 17.12.2026, №261)
+  let go = null, again = null;
+  function round() { seq = []; for (let i = 0; i < LEN[r]; i++) seq.push(pick(ws.filter(w => w !== seq[i - 1])));
+    if (again) again.remove(); again = null;
+    go = btn('▶ Слушать', 12, 88, 'sun ready', () => { go.remove(); go = null; play(); }); }
+  function play() { lock = true; k = 0;
+    seq.forEach((w, i) => later(() => { say(w); const c = cs[w]; c.classList.add('lit'); later(() => c.classList.remove('lit'), 850); }, 600 + i * 1100));
+    later(() => { lock = false; if (!again) again = btn('🔊 Ещё раз', 12, 88, 'blue', () => { if (!lock) play(); }); }, 600 + seq.length * 1100); }
   round();
 };
 
@@ -623,7 +948,7 @@ GAMES.sled = (W, NW, done) => {
   const g = X => 70 + 5.5 * Math.sin(X / 21) + 2.6 * Math.sin(X / 8.3 + 1.3);            // линия снега спереди
   const gb = X => 58 + 4 * Math.sin(X / 17 + 2) + 2 * Math.sin(X / 6.1);                 // дальние холмы
   const path = (fn, o) => { let d = `M0 100 L0 ${fn(o).toFixed(2)}`; for (let x = 2; x <= 100; x += 2) d += ` L${x} ${fn(o + x).toFixed(2)}`; return d + ' L100 100 Z'; };
-  hint1('Собирай то, что назовут. Всё остальное перепрыгни — нажми на экран!');
+  // подсказки на экране нет — хватает окна перед игрой (Анна, 17.12.2026)
   const N = 6; let got = 0;
   const fr = frame(N, () => { playing = false; later(done, 600); });
   const PX = 22, SIZE = 6, ZONE = 3.6, G = .000175, JV = -.07, V = .012;   // чуть быстрее (Анна, 14.12.2026)
@@ -676,7 +1001,7 @@ GAMES.sled = (W, NW, done) => {
 /* письмо по буквам (Ледяные буквы и Слепи снеговика): первая буква дана, неверная отскакивает, лампочка — слово на 1 с */
 function spell(W, done, opt) {
   setBg(opt.bg || 'snow_meadow');
-  hint1(opt.title);
+  
   const cx = opt.cx || 50;   // ось столбика: картинка → клеточки → буквы (Анна, 14.12.2026: «коряво расположено»)
   const ws = shuffle(W).slice(0, opt.n); let r = 0, w, pos, slots;
   const fr = frame(opt.n, () => later(done, opt.end || 0));
@@ -714,7 +1039,7 @@ GAMES.snowman = (W, NW, done) => {
 /* Что не так? (10–12, день 3): открытый дом, 4 комнаты, 8 вещей не на своих местах (Анна, 14.12.2026) */
 GAMES.wrong = (W, NW, done) => {
   setBg('scene_house');
-  hint1('Что не так? Найди 8 вещей не на своём месте');
+  
   const Z = [{ b: [1180, 668, 1250, 812], w: 'toothbrush' }, { b: [520, 640, 700, 720], w: 'toothpaste' }, { b: [1425, 520, 1515, 590], w: 'cup' },
     { b: [1222, 550, 1335, 670], w: 'towel' }, { b: [330, 262, 412, 368], w: 'mouthwash' }, { b: [880, 675, 975, 760], w: 'floss' },
     { b: [1205, 325, 1515, 470], s: 'bed' }, { b: [225, 650, 500, 860], s: 'bathtub' }];
@@ -751,7 +1076,7 @@ GAMES.describe = (W, NW, done) => {
 /* Правда или ложь по словам (10–12, день 6; Анна, 14.12.2026: без предложений): картинка + слово — подходит? */
 GAMES.truefalse = (W, NW, done) => {
   setBg('bathroom_empty');
-  hint1('Правда или ложь? Подходит ли слово к картинке');
+  
   const fr = frame(6, done); let r = 0;
   function round() {
     scr.querySelectorAll('.card,.tf,.tfw').forEach(e => e.remove());
@@ -784,7 +1109,7 @@ GAMES.quest = (W, NW, done) => {
   const lb = lamp(() => '', 94, 22); lb.onclick = e => { e.stopPropagation(); sfx.ding(); const L = word[pos]; if (L && keys[L]) { re(keys[L], 'pulse'); later(() => keys[L].classList.remove('pulse'), 2000); } };
   function note() {
     scr.querySelectorAll('.cnote,.card').forEach(e => e.remove());
-    hint1(r ? 'Следующая записка! Расшифруй слово' : 'Снеговик унёс вещи и запер двери. Расшифруй записки — получишь ключики!');
+    if (r) hint1(r ? 'Следующая записка! Расшифруй слово' : 'Снеговик унёс вещи и запер двери. Расшифруй записки — получишь ключики!');
     word = ws[r].toUpperCase(); pos = 0;
     const n = el('div', 'cnote'); cells = [...word].map(L => el('div', 'cc', `<b></b><span>${sym[L]}</span>`, n));
     cells[0].classList.add('cur');
@@ -844,7 +1169,7 @@ GAMES.teeth = (W, NW, done) => gTeeth(() => { clear(); topBar(); healthy(done); 
 /* Дай только полезное: пингвинёнку — полезное, сладкое — нет */
 function healthy(done) {
   setBg('snow_meadow');
-  hint1('Дай пингвинёнку только полезное для зубок');
+  
   const pen = sp('p_happy', 16, 60, 46, 'bob');
   const fr = frame(4, done); let fed = 0;
   const g = shuffle(GOOD).slice(0, 4), b = shuffle(BAD).slice(0, 4), all = shuffle([...g, ...b]);
@@ -861,7 +1186,7 @@ function healthy(done) {
 GAMES.cubes = (W, NW, done) => {
   setBg('snow_meadow');
   const pen = sp('pb_stand', 90, 62, 46, 'bob');
-  hint1('Найди пары. Слушай и повторяй');
+  
   const five = [NW[0], ...shuffle(W.filter(w => w !== NW[0])).slice(0, 4)];
   const fr = frame(5, done);
   const deck = shuffle([...five, ...five]);
@@ -883,7 +1208,7 @@ GAMES.cubes = (W, NW, done) => {
 
 GAMES.shadows = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Перетащи вещь на её тень. Слушай и повторяй');
+  
   const fr = frame(8, done);
   let round = 0;
   function play() {
@@ -913,7 +1238,7 @@ GAMES.shadows = (W, NW, done) => {
 
 GAMES.drifts = (W, NW, done) => {
   setBg('snow_meadow');
-  hint1('Что в сугробе? Назови и нажми! <small>Слушай и повторяй</small>');
+  
   const fr = frame(10, done);
   let round = 0;
   function play() {
@@ -944,7 +1269,7 @@ GAMES.torch = (W, NW, done) => {
   const paint = () => { dark.style.background = `radial-gradient(circle calc(var(--u)*11) at ${lx}% ${ly}%, rgba(8,12,35,0) 0, rgba(8,12,35,0) 60%, rgba(8,12,35,.95) 100%)`; };
   paint();
   scr.onpointermove = scr.onpointerdown = e => { const p = pt(e); lx = p.x; ly = p.y; paint(); };
-  let h = hint1('Свети фонариком и найди то, что услышишь');
+  let h = { remove() {} };
   const fr = frame(5, () => {});
   const order = shuffle(ws); let r = 0, target = order[0];
   sayBtn(7, 22, () => say(target)); later(() => say(target), 800);
@@ -961,7 +1286,7 @@ GAMES.bubbles = (W, NW, done) => {
   setBg('snow_meadow');
   const P0 = { x: 50, y: 80 };
   const pen = sp('ph_stand', P0.x, P0.y, 30); pen.style.zIndex = 12;
-  hint1('Лопни пузырь с тем, что услышишь. <small>Слушай и повторяй</small>');
+  
   let target = pick(W), playing = true, bubs = [], spawnT = 300, since = 0;
   const fr = frame(5, () => { playing = false; later(done, 600); });
   sayBtn(7, 22, () => say(target)); later(() => say(target), 700);

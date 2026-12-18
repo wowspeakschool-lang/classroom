@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>7 дней здоровой улыбки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Лендинг челленджа SPLAT Kids × WowSpeak «7 дней здоровой улыбки» — черновик (Анна, 17.12.2026: «пушка-петарда»).
+   Одна задача страницы — кнопка «Начать челлендж». Сначала телефон: мамы приходят из сторис.
+   Регистрацию и адрес кнопки подключит тот, кому Анна передаст HTML. */
+:root{--ind:#2A0CB8;--ind2:#1c0f6e;--pink:#F772C8;--yel:#FBE12F;--lil:#ECE5FD;--ink:#1b1450;--sky:#7fd0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+/* наклонная бегущая строка вылезала за края — на телефоне страница становилась шире экрана и мельчала (проверка экранов, 18.12.2026) */
+.marq{max-width:none}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+.art img,.dress .stage img,.final img{max-width:none;width:auto}
+.h{font-family:"Fira Sans Condensed";font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:.005em}
+.plq{background:var(--pink);color:#fff;border-radius:.16em;padding:0 .16em;display:inline-block;transform:rotate(-2deg)}
+.hand{font-family:Caveat;font-weight:700}
+.cta{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:700 clamp(18px,2vw,22px) Jost;text-transform:uppercase;letter-spacing:.03em;
+  color:var(--ind);background:var(--yel);border-radius:999px;padding:20px 34px;box-shadow:0 8px 0 #d6b800,0 16px 34px rgba(251,225,47,.45);transition:transform .15s,box-shadow .15s;animation:pulse 1.8s ease-in-out infinite}
+.cta:active{transform:translateY(6px);box-shadow:0 2px 0 #d6b800}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.sec{position:relative;padding:80px 18px}
+.in{max-width:1120px;margin:0 auto}
+.kick{font:700 13px Jost;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.sec h2{font-size:clamp(34px,5vw,60px);margin-top:10px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+
+/* 1. первый экран */
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 70% 30%,#6c4bff 0,#3a17d0 35%,var(--ind2) 75%);padding:110px 18px 56px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;min-height:calc(100svh - 140px)}
+.logos{position:absolute;top:22px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.logos img{height:32px}.logos b{color:#8a83b8;font-weight:600}
+.hero .tag{display:inline-block;font:700 14px Jost;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px}
+.hero h1{margin-top:18px;font-size:clamp(36px,4.8vw,70px)}
+.hero h1 .plq{white-space:nowrap;margin-top:.08em}
+.hero h1 .y{color:var(--yel)}
+.hero .lead{margin-top:18px;font-size:clamp(17px,1.7vw,21px);opacity:.92;max-width:30em}
+.hero .row{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero .free{font-size:30px;color:var(--yel);rotate:-6deg}
+.facts{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
+.facts span{font:600 15px Jost;background:rgba(255,255,255,.12);border-radius:12px;padding:8px 12px}
+.art{position:relative;height:min(78svh,640px)}
+.art .pen{position:absolute;left:0;right:0;margin:0 auto;bottom:4%;height:86%;filter:drop-shadow(0 24px 34px rgba(0,0,0,.4));animation:hop 2.2s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1,1)}10%{transform:translateY(0) scale(1.05,.95)}35%{transform:translateY(-6%) scale(.97,1.03)}60%{transform:translateY(0) scale(1.03,.97)}75%{transform:none}}
+.art .ice{position:absolute;left:50%;bottom:0;width:78%;height:12%;translate:-50% 0;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#bfe6ff 55%,rgba(150,210,255,0) 72%)}
+.art .tube{position:absolute;right:-2%;top:8%;height:46%;rotate:18deg;animation:fl 3.4s ease-in-out infinite;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
+.art .brush{position:absolute;left:0;top:14%;height:40%;rotate:-28deg;animation:fl 3s ease-in-out infinite reverse;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
+@keyframes fl{50%{transform:translateY(-16px) rotate(4deg)}}
+.art .bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,rgba(255,255,255,.15) 60%,rgba(255,255,255,.05));border:1.5px solid rgba(255,255,255,.5);animation:bub 5s linear infinite}
+@keyframes bub{from{transform:translateY(0);opacity:0}15%{opacity:1}to{transform:translateY(-60vh);opacity:0}}
+.scroll{position:absolute;left:0;right:0;margin:0 auto;width:max-content;bottom:16px;font-size:26px;color:var(--yel);animation:dn 1.4s ease-in-out infinite}
+@keyframes dn{50%{transform:translateY(8px)}}
+
+/* бегущая строка */
+.marq{background:var(--pink);color:#fff;overflow:hidden;padding:14px 0;rotate:-2deg;margin:-18px -10px 0;position:relative;z-index:3;box-shadow:0 8px 24px rgba(247,114,200,.35)}
+.marq div{display:flex;width:max-content;animation:mq 26s linear infinite}
+.marq span{font:900 28px "Fira Sans Condensed";text-transform:uppercase;padding:0 18px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* 2. как это работает */
+.how{background:var(--lil)}
+.steps{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{position:relative;background:#fff;border-radius:26px;padding:22px 22px 26px;box-shadow:0 14px 34px rgba(42,12,184,.12)}
+.step:nth-child(1){rotate:-1.5deg}.step:nth-child(2){rotate:1deg}.step:nth-child(3){rotate:-.5deg}
+.step::before{content:"";position:absolute;left:50%;top:-12px;width:80px;height:24px;translate:-50% 0;rotate:3deg;background:rgba(236,215,160,.85)}
+.step .n{position:absolute;right:16px;top:12px;font:900 64px "Fira Sans Condensed";color:var(--lil)}
+.step .pic{height:190px;border-radius:18px;overflow:hidden;background:var(--lil);display:flex;align-items:flex-end;justify-content:center}
+.step .pic img{height:100%;width:100%;object-fit:cover}
+.step .pic img.c{object-fit:contain;padding-top:10px}
+.step h3{margin-top:16px;font-size:30px}
+.step p{margin-top:8px;font-size:17px;color:#4a4380}
+
+/* 3. ванная собирается */
+.bath{background:var(--ind2);color:#fff}
+.bath{padding-bottom:70px}
+.bath .stick{display:flex;flex-direction:column;justify-content:center}
+.bath .frame{position:relative;margin:22px auto 0;width:min(1000px,100%,calc((100svh - 260px) * 1672 / 941));aspect-ratio:1672/941;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:6px solid #fff}
+.bath .frame img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.bath .frame img.bg.on{opacity:1}
+.bath .pg{position:absolute;left:0;right:0;margin:0 auto;bottom:3%;height:46%;z-index:1;filter:drop-shadow(0 10px 12px rgba(60,40,120,.35));transition:opacity .25s;transform-origin:50% 100%}
+.bath .pg.hop{animation:phop .6s cubic-bezier(.3,0,.4,1)}
+@keyframes phop{0%{transform:scale(1)}25%{transform:scale(1.06,.92)}55%{transform:translateY(-12%) scale(.96,1.05)}100%{transform:none}}
+.bath .day{position:absolute;left:14px;top:14px;z-index:2;background:var(--yel);color:var(--ind);border-radius:14px;padding:6px 14px;font:900 26px "Fira Sans Condensed";text-transform:uppercase}
+.bath .word{position:absolute;right:14px;bottom:14px;z-index:2;background:#fff;color:var(--ind);border-radius:999px;padding:8px 18px;font:700 20px Jost;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.bath .word b{color:var(--pink)}
+.bath .dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.bath .dots i{width:34px;height:8px;border-radius:9px;background:rgba(255,255,255,.28);transition:.3s}
+.bath .dots i.on{background:var(--yel)}
+.bath .dots i{cursor:pointer;height:10px}
+.bath .frame{cursor:pointer}
+.bath .nav{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px}
+.bath .nav button{width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:#fff;color:var(--ind);font:700 26px/1 Jost}
+.bath .nav .dots{margin:0}
+
+/* 4. игры */
+.games{background:#fff;overflow:hidden}
+.reelw{position:relative;margin-top:36px}
+.reel{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 30px;scrollbar-width:none;cursor:grab}
+.reel.drag{cursor:grabbing}
+.reel.drag img{pointer-events:none}
+.arr{position:absolute;top:38%;z-index:2;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--ind);color:#fff;font:700 34px/1 Jost;box-shadow:0 8px 20px rgba(42,12,184,.3);transition:opacity .2s,transform .15s}
+.arr:hover{transform:scale(1.08)}.arr:disabled{opacity:0;pointer-events:none}
+.arr.l{left:-8px}.arr.r{right:-8px}
+.reel::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(78vw,440px);background:var(--lil);border-radius:24px;padding:12px;box-shadow:0 14px 30px rgba(42,12,184,.12)}
+.card img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.card b{display:block;margin:12px 6px 2px;font:900 24px "Fira Sans Condensed";text-transform:uppercase;color:var(--ind)}
+.card span{display:block;margin:0 6px 4px;color:#4a4380}
+.hint{font-size:24px;color:var(--pink);text-align:right;margin-right:8px}
+
+/* 5. пингвинёнок наряжается */
+.dress{background:linear-gradient(180deg,#fff,var(--lil))}
+.dress .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;margin-top:20px}
+.dress .stage{position:relative;height:min(70vh,520px);display:flex;justify-content:center;align-items:flex-end}
+.dress .stage img{position:absolute;left:50%;translate:-50% 0;bottom:6%;height:90%;opacity:0;transition:opacity .45s,transform .45s;transform:scale(.96)}
+.dress .stage img.on{opacity:1;transform:none}
+.dress .stage .ice{position:absolute;bottom:0;width:70%;height:13%;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#cde9ff 55%,rgba(150,210,255,0) 72%)}
+.items{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.items span{font:600 16px Jost;padding:10px 14px;border-radius:14px;background:#fff;color:#9a93c6;box-shadow:0 6px 16px rgba(42,12,184,.08);transition:.3s}
+.items span.on{background:var(--ind);color:#fff;transform:scale(1.06)}
+.dress p.t{margin-top:16px;font-size:18px;color:#4a4380;max-width:32em}
+
+/* 6. подарки */
+.gifts .gg{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gift{position:relative;border-radius:26px;padding:22px;color:#fff;overflow:hidden;min-height:330px;display:flex;flex-direction:column}
+.gift h3{font-size:34px}.gift p{margin-top:8px;font-size:17px;opacity:.92}
+.gift.a{background:linear-gradient(160deg,#ff8cc9,#e0469a)}.gift.b{background:linear-gradient(160deg,#6aa9ff,#2a4fd0)}.gift.c{background:linear-gradient(160deg,#5b3fe0,var(--ind))}
+.gift .sheets{position:relative;margin-top:auto;height:150px}
+.gift .sheets img{position:absolute;bottom:-30px;width:42%;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:transform .3s}
+.gift .sheets img:nth-child(1){left:6%;rotate:-10deg}.gift .sheets img:nth-child(2){left:29%;rotate:2deg;z-index:2}.gift .sheets img:nth-child(3){left:52%;rotate:12deg}
+.gift:hover .sheets img{transform:translateY(-14px)}
+.gift .big{margin-top:auto;font:900 92px/1 "Fira Sans Condensed";opacity:.95}
+
+/* 7. для мамы — цифры */
+.mom{background:var(--ind);color:#fff}
+.nums{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.num{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);border-radius:22px;padding:22px}
+.num b{display:block;font:900 clamp(44px,5vw,70px)/1 "Fira Sans Condensed";color:var(--yel)}
+.num span{display:block;margin-top:8px;font-size:17px;opacity:.9}
+
+/* 8. вопросы */
+.faq details{background:var(--lil);border-radius:18px;margin-top:12px;padding:18px 22px;cursor:pointer}
+.faq summary{list-style:none;font:700 20px Jost;color:var(--ind);display:flex;justify-content:space-between;gap:10px}
+.faq summary::after{content:"+";font-size:28px;line-height:1;transition:.2s}
+.faq details[open] summary::after{rotate:45deg}
+.faq details p{margin-top:10px;font-size:17px;color:#4a4380}
+
+/* 9. финал */
+.final{background:radial-gradient(ellipse at 50% 0%,#6c4bff,var(--ind2) 70%);color:#fff;text-align:center;overflow:hidden}
+.final h2{font-size:clamp(38px,6vw,76px)}
+.final img{margin:20px auto 0;height:min(46vh,380px);animation:hop 2.2s infinite}
+.final .cta{margin-top:24px}
+.foot{background:var(--ind2);color:rgba(255,255,255,.6);text-align:center;padding:22px;font-size:14px}
+
+/* липкая кнопка на телефоне */
+/* центрирование через margin:auto, а не translate: на iPhone (Safari/Telegram) translate вместе с анимацией transform
+   сбрасывался и пингвинёнок уезжал вправо (Анна, 18.12.2026, скрин с айфона) */
+/* кнопка «Начать челлендж» всегда под рукой, после первого экрана (Анна, 17.12.2026) */
+.stickycta{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;justify-content:center;transform:translateY(160%);transition:transform .35s}
+.stickycta.on{transform:none}
+.stickycta .cta{justify-content:center;padding:16px 28px;animation:none;box-shadow:0 6px 0 #d6b800,0 14px 30px rgba(28,10,110,.35)}
+
+@media (max-width:860px){
+  .hero{padding-top:80px}
+  .hero .in{grid-template-columns:1fr;text-align:center;min-height:auto}
+  .hero .row,.facts{justify-content:center}
+  .hero .lead{margin-left:auto;margin-right:auto}
+  .art{height:34svh;order:-1;margin-top:0}
+  .hero h1 br{display:none}
+  .arr{display:none}
+  .logos{top:12px;padding:6px 10px}.logos img{height:26px}
+  .steps,.gifts .gg{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr 1fr}
+  .dress .grid{grid-template-columns:1fr}
+  .dress .stage{height:52vh}
+  .sec{padding:64px 16px}
+  .stickycta{left:12px;right:12px;bottom:12px}.stickycta .cta{width:100%}
+  .bath .frame{border-width:4px;border-radius:16px}
+  .bath .day{font-size:20px}.bath .word{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. первый экран -->
+<header class="hero" id="hero">
+  <canvas id="snow"></canvas>
+  <div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
+  <div class="in">
+    <div>
+      <span class="tag">🦷 Челлендж для детей 4–12 лет</span>
+      <h1 class="h">7 дней — <br>и ребёнок назовёт <br><span class="y">всё в ванной</span> <br><span class="plq">по-английски</span></h1>
+      <p class="lead">Чистим зубки с SPLAT Kids, 10 минут играем с пингвинёнком — и каждый день в его ванной появляется новая вещь и новое английское слово.</p>
+      <div class="row"><a class="cta" href="./">🎮 Начать челлендж</a><span class="hand free">бесплатно!</span></div>
+      <div class="facts"><span>⏱ 10 минут в день</span><span>📱 прямо в телефоне</span><span>🎁 подарки каждый день</span></div>
+    </div>
+    <div class="art">
+      <div class="ice"></div>
+      <img class="pen" src="media/lesson/ph_brush_hd.webp" alt="Пингвинёнок чистит зубки">
+      <i class="bub" style="left:6%;bottom:20%;width:26px;height:26px"></i><i class="bub" style="left:90%;bottom:30%;width:18px;height:18px;animation-delay:1.6s"></i><i class="bub" style="left:12%;bottom:8%;width:34px;height:34px;animation-delay:3s"></i>
+    </div>
+  </div>
+  <div class="scroll">⌄</div>
+</header>
+<div class="marq"><div id="mq"></div></div>
+
+<!-- 2. как это работает -->
+<section class="sec how"><div class="in">
+  <p class="kick rv">Как это работает</p>
+  <h2 class="h rv">Три шага <span class="plq">каждый вечер</span></h2>
+  <div class="steps">
+    <div class="step rv"><span class="n">1</span><div class="pic"><img class="c" src="media/lesson/ph_brush_hd.webp" alt=""></div><h3 class="h">Чистим зубки</h3><p>Ребёнок чистит зубы и ставит галочку — день засчитан.</p></div>
+    <div class="step rv"><span class="n">2</span><div class="pic"><img src="media/landing/catch.webp" alt=""></div><h3 class="h">Играем 10 минут</h3><p>Новое английское слово и весёлые игры: лови, снежки, санки, найди отличия.</p></div>
+    <div class="step rv"><span class="n">3</span><div class="pic"><img src="media/games/vanna/d7.webp" alt=""></div><h3 class="h">Собираем ванную</h3><p>Каждое слово — новая вещь в ванной пингвинёнка. За 7 дней она полная!</p></div>
+  </div>
+</div></section>
+
+<!-- 3. ванная собирается по мере прокрутки -->
+<section class="sec bath" id="bath"><div class="stick"><div class="in" style="width:100%">
+  <p class="kick">Смотрите сами</p>
+  <h2 class="h">День за днём ванная <span class="plq">оживает</span></h2>
+  <div class="frame" id="frame"><span class="day" id="dayN">День 1</span><span class="word" id="dayW"></span></div>
+  <div class="nav"><button id="bp" aria-label="Назад">‹</button><div class="dots" id="dots"></div><button id="bn" aria-label="Дальше">›</button></div>
+</div></div></section>
+
+<!-- 4. игры -->
+<section class="sec games"><div class="in">
+  <p class="kick rv">Игры</p>
+  <h2 class="h rv">Не урок, а <span class="plq">игра</span></h2>
+  <div class="reelw"><button class="arr l" id="al" aria-label="Назад">‹</button><div class="reel" id="reel"></div><button class="arr r" id="ar" aria-label="Дальше">›</button></div>
+  <p class="hand hint">листай →</p>
+</div></section>
+
+<!-- 5. пингвинёнок наряжается -->
+<section class="sec dress"><div class="in">
+  <div class="grid">
+    <div class="stage" id="dstage"><div class="ice"></div></div>
+    <div>
+      <p class="kick rv">Бонус за сторис</p>
+      <h2 class="h rv">Наряди своего <span class="plq">пингвинёнка</span></h2>
+      <p class="t rv">Выложите сторис с #wowsplat — и в коробке-сюрпризе будет новая вещь. Курточка, шарф, варежки, коньки… Соберите все семь!</p>
+      <div class="items" id="items"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6. подарки -->
+<section class="sec gifts"><div class="in">
+  <p class="kick rv">Что ещё внутри</p>
+  <h2 class="h rv">Подарки <span class="plq">для всей семьи</span></h2>
+  <div class="gg">
+    <div class="gift a rv"><h3 class="h">Тетрадка пингвинёнка</h3><p>Задания на бумаге: играем вместе, без телефона.</p>
+      <div class="sheets"><img src="print/v2/thumbs/tetrad_7-9_02.webp" alt=""><img src="print/v2/thumbs/tetrad_7-9_05.webp" alt=""><img src="print/v2/thumbs/tetrad_7-9_08.webp" alt=""></div></div>
+    <div class="gift b rv"><h3 class="h">Конкурс рисунков</h3><p>После 7-го дня — раскраски и конкурс с призами от SPLAT Kids.</p>
+      <div class="sheets"><img src="print/v2/thumbs/raskraski_7-9_01.webp" alt=""><img src="print/v2/thumbs/raskraski_4-6_02.webp" alt=""><img src="print/v2/thumbs/raskraski_10-12_03.webp" alt=""></div></div>
+    <div class="gift c rv"><h3 class="h">Бесплатный урок</h3><p>Урок-квест с преподавателем WowSpeak — с пингвинёнком.</p><div class="big">0 ₽</div></div>
+  </div>
+</div></section>
+
+<!-- 7. для мамы -->
+<section class="sec mom"><div class="in">
+  <p class="kick rv" style="color:var(--yel)">Для мамы</p>
+  <h2 class="h rv">Польза — без уговоров</h2>
+  <div class="nums">
+    <div class="num rv"><b>7</b><span>дней — и чистка зубов становится привычкой</span></div>
+    <div class="num rv"><b>10</b><span>минут в день — не больше мультика</span></div>
+    <div class="num rv"><b>4–12</b><span>лет — задания под возраст ребёнка</span></div>
+    <div class="num rv"><b>0 ₽</b><span>всё бесплатно, без подписок</span></div>
+  </div>
+</div></section>
+
+<!-- 8. вопросы -->
+<section class="sec faq"><div class="in" style="max-width:820px">
+  <p class="kick rv">Вопросы</p>
+  <h2 class="h rv">Коротко о главном</h2>
+  <details class="rv"><summary>Ребёнок не знает английский — справится?</summary><p>Да. Всё начинается с нуля: каждое слово озвучено, малышам не нужно читать, задания подстраиваются под возраст.</p></details>
+  <details class="rv"><summary>Сколько это стоит?</summary><p>Нисколько. Челлендж, тетрадка, конкурс и урок с преподавателем — бесплатно.</p></details>
+  <details class="rv"><summary>Нужно что-то устанавливать?</summary><p>Нет. Всё открывается в браузере телефона, планшета или компьютера.</p></details>
+  <details class="rv"><summary>А если пропустим день?</summary><p>У пингвинёнка есть жизни: можно пропустить день и продолжить с того же места.</p></details>
+  <details class="rv"><summary>Что будет после 7 дней?</summary><p>Ванная пингвинёнка собрана, открывается конкурс рисунков с призами от SPLAT Kids, а ещё можно записаться на бесплатный урок.</p></details>
+</div></section>
+
+<!-- 9. финал -->
+<section class="sec final"><div class="in">
+  <h2 class="h">Пингвинёнок <span style="color:var(--yel)">уже ждёт</span></h2>
+  <img src="media/lesson/p_wave_hd.webp" alt="">
+  <a class="cta" href="./">🎮 Начать челлендж</a>
+  <p class="hand" style="margin-top:14px;font-size:26px;color:var(--yel)">бесплатно, 7 дней</p>
+</div></section>
+<div class="foot">SPLAT Kids × WowSpeak · 7 дней здоровой улыбки</div>
+<div class="stickycta" id="stk"><a class="cta" href="./">🎮 Начать челлендж</a></div>
+
+<script>
+// снег на первом экране
+(() => { const c = document.getElementById('snow'), x = c.getContext('2d'); let W, H, F = [];
+  const rs = () => { W = c.width = c.offsetWidth * devicePixelRatio; H = c.height = c.offsetHeight * devicePixelRatio; };
+  rs(); addEventListener('resize', rs);
+  for (let i = 0; i < 90; i++) F.push({ x: Math.random(), y: Math.random(), r: Math.random() * 3 + 1, s: Math.random() * .0015 + .0007, d: Math.random() * 6 });
+  (function loop(t) { x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(255,255,255,.8)';
+    F.forEach(f => { f.y += f.s; if (f.y > 1) f.y = -.02; const px = (f.x + Math.sin(t / 2000 + f.d) * .01) * W;
+      x.beginPath(); x.arc(px, f.y * H, f.r * devicePixelRatio, 0, 7); x.fill(); });
+    requestAnimationFrame(loop); })(0); })();
+// бегущая строка — слова челленджа
+const WORDS = ['toothbrush', 'toothpaste', 'cup', 'soap', 'towel', 'shampoo', 'comb', 'sponge', 'floss', 'mouthwash'];
+document.getElementById('mq').innerHTML = (WORDS.map(w => `<span>${w} ✦</span>`).join('')).repeat(2);
+// ванная по дням: картинка меняется при прокрутке
+const VAN = ['d1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7'], NEW = ['toothbrush · cup · toothpaste · towel', 'floss', 'mouthwash', 'shampoo', 'tissues', 'hairbrush', 'shower gel'];
+const fr = document.getElementById('frame'), dots = document.getElementById('dots');
+const POSE = ['p_wave_hd', 'p_point', 'p_happy_hd', 'ph_brush_hd', 'p_surprised', 'p_point', 'ph_jump'];
+const pg = document.createElement('img'); pg.className = 'pg'; pg.alt = 'Пингвинёнок'; fr.appendChild(pg); POSE.forEach(n => { new Image().src = `media/lesson/${n}.webp`; });
+const ims = VAN.map((v, i) => { const im = document.createElement('img'); im.className = 'bg'; im.src = `media/games/vanna/${v}.webp`; im.alt = ''; fr.appendChild(im); dots.appendChild(document.createElement('i')); return im; });
+let cur = -1;
+function setDay(i) { if (i === cur) return; cur = i;
+  ims.forEach((im, k) => im.classList.toggle('on', k === i)); [...dots.children].forEach((d, k) => d.classList.toggle('on', k <= i));
+  pg.src = `media/lesson/${POSE[i]}.webp`; pg.classList.remove('hop'); void pg.offsetWidth; pg.classList.add('hop');
+  document.getElementById('dayN').textContent = 'День ' + (i + 1);
+  document.getElementById('dayW').innerHTML = (i ? '+ ' : '') + `<b>${NEW[i]}</b>`; }
+setDay(0);
+const bath = document.getElementById('bath');
+// Ванная листается сама, пока блок на экране (Анна, 17.12.2026: прокруткой на телефоне неудобно);
+// можно нажать на картинку, точку или стрелку — и перейти самому.
+let bathOn = false, bathT = null;
+const bathNext = (d = 1) => setDay((cur + d + 7) % 7);
+const bathRun = () => { clearInterval(bathT); bathT = setInterval(() => { if (bathOn) bathNext(); }, 1800); };
+new IntersectionObserver(es => { bathOn = es[0].isIntersecting; }, { threshold: .4 }).observe(fr);
+fr.onclick = () => { bathNext(); bathRun(); };
+document.getElementById('bp').onclick = () => { bathNext(-1); bathRun(); };
+document.getElementById('bn').onclick = () => { bathNext(); bathRun(); };
+[...dots.children].forEach((d, k) => d.onclick = () => { setDay(k); bathRun(); });
+bathRun();
+addEventListener('scroll', () => {
+  document.getElementById('stk').classList.toggle('on', scrollY > innerHeight * .6 && !finalSeen); }, { passive: true });
+// карусель игр
+const G = [['catch', 'Лови!', 'Пингвинёнок ловит то, что прозвучало'], ['sled', 'Санки', 'Собирай нужное, перепрыгивай лишнее'], ['moles', 'Снежки', 'Попади снежком в названную вещь'],
+  ['diff', 'Найди отличия', '5 отличий на зимнем привале'], ['chain', 'Повтори цепочку', 'Запомни слова и повтори по порядку'], ['hidden', 'Найди спрятанное', 'Вещи спрятались на картинке'], ['puzzle', 'Пазл', 'Собери картинку из кусочков']];
+document.getElementById('reel').innerHTML = [...G, ...G].map(([k, t, s]) => `<div class="card"><img src="media/landing/${k}.webp" alt="${t}" draggable="false"><b>${t}</b><span>${s}</span></div>`).join('');
+const reel = document.getElementById('reel'), al = document.getElementById('al'), ar = document.getElementById('ar');
+// Лента игр едет сама и бесконечно (Анна, 17.12.2026): карточки идут дважды; дошли до второй копии — тихо возвращаемся на столько же назад.
+const step = () => reel.querySelector('.card').offsetWidth + 22;
+const half = () => reel.scrollWidth / 2;
+let pos = 0, hold = 0, anim = null, last = performance.now();
+const wrap = () => { const h = half(); if (pos >= h) pos -= h; if (pos < 0) pos += h; };
+const jump = d => { anim = { from: pos, to: pos + d, t0: performance.now() }; hold = performance.now() + 2500; };
+al.onclick = () => jump(-step()); ar.onclick = () => jump(step());
+let dx = null, sl = 0;
+reel.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dx = e.clientX; sl = pos; anim = null; });
+addEventListener('pointermove', e => { if (dx === null) return; if (Math.abs(e.clientX - dx) > 4) reel.classList.add('drag'); pos = sl - (e.clientX - dx); wrap(); });
+addEventListener('pointerup', () => { if (dx === null) return; dx = null; reel.classList.remove('drag'); hold = performance.now() + 2500; });
+// палец на телефоне: пока трогают — стоим, потом едем дальше с того места
+let touch = false;
+reel.addEventListener('touchstart', () => { touch = true; anim = null; }, { passive: true });
+reel.addEventListener('touchend', () => { touch = false; pos = reel.scrollLeft; hold = performance.now() + 2500; }, { passive: true });
+reel.addEventListener('mouseenter', () => { hold = Infinity; }); reel.addEventListener('mouseleave', () => { hold = performance.now() + 600; });
+(function tick(t) { const dt = Math.min(50, t - last); last = t;
+  if (!touch && dx === null) {
+    if (anim) { const k = Math.min(1, (t - anim.t0) / 500), e = 1 - Math.pow(1 - k, 3); pos = anim.from + (anim.to - anim.from) * e; if (k >= 1) anim = null; }
+    else if (t > hold) pos += dt * 0.045;
+    wrap(); reel.scrollLeft = pos; }
+  requestAnimationFrame(tick); })(last);
+// пингвинёнок наряжается сам по кругу
+const IT = ['🧥 курточка', '🧣 шарф', '🧤 варежки', '⛸ коньки', '🎧 наушники', '🕶 очки', '☕ какао'];
+const ds = document.getElementById('dstage'), items = document.getElementById('items');
+const P = [0, 1, 2, 3, 4, 5, 6, 7].map(n => { const im = document.createElement('img'); im.src = `media/games/garderob/p${n}.webp`; im.alt = ''; ds.appendChild(im); return im; });
+items.innerHTML = IT.map(t => `<span>${t}</span>`).join('');
+let dn = 0; const tick = () => { P.forEach((im, k) => im.classList.toggle('on', k === dn)); [...items.children].forEach((s, k) => s.classList.toggle('on', k < dn)); dn = (dn + 1) % 9 > 7 ? 0 : dn + 1; };
+tick(); setInterval(tick, 1300);
+// в самом низу своя большая кнопка — липкую на это время прячем, чтобы не было двух одинаковых
+let finalSeen = false;
+new IntersectionObserver(es => { finalSeen = es[0].isIntersecting; document.getElementById('stk').classList.toggle('on', scrollY > innerHeight * .6 && !finalSeen); }).observe(document.querySelector('.final .cta'));
+// появление блоков при прокрутке
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.rv').forEach(e => io.observe(e));
+</script>
+<script src="blink.js"></script>
+</body>
+</html>
