@@ -5,7 +5,7 @@
 Только инлайн-стили и разрешённые платформой теги (img, table, div, span, b, i, h3) —
 тот же HTML идёт и в базу (блок «План урока»), и в кнопку 📋 внутри урока.
 
-render(P, thumb_base) — P = dict(title, sub, goal_chips, goal_extra, dur, level, screens,
+render(P, thumb_base) — P = dict(title, sub, pron=[(слово, транскрипция)], goal_chips, goal_extra, dur, level, screens,
     story, short, rows, vocab=[(label, chips)], bonus=[(name, text)], nav=[(key, text)], hw)
 строка: dict(n, name, what, say=[], ans=[], note='', cut='', group='', th='')
         или dict(section='Заголовок', sub='подпись')
@@ -50,6 +50,11 @@ def render(P, thumb_base):
          f'<div style="{CAP}">📖 Сюжет</div><div style="margin-top:4px">{P["story"]}</div></div>',
          f'<div style="background:#fff6d8;border-left:5px solid #f2b705;border-radius:10px;padding:10px 14px;margin:0 0 14px">'
          f'<b>⏳ Не успеваете?</b> {P["short"]}</div>']
+    if P.get('pron'):
+        cells = ''.join(f'<span style="display:inline-block;min-width:31%;margin:2px 1% 2px 0;white-space:nowrap"><b>{w}</b> '
+                        f'<span style="color:#5b6890;font-family:\'Segoe UI\',\'Lucida Sans Unicode\',Arial,sans-serif">{ip}</span></span>' for w, ip in P['pron'])
+        o.append(f'<div style="background:#fff;border:1px solid {C_LINE};border-left:5px solid #8a6cff;border-radius:10px;padding:10px 14px;margin:0 0 14px">'
+                 f'<div style="{CAP}">🔊 Проверьте произношение</div><div style="margin-top:4px">{cells}</div></div>')
     th = 'padding:8px 8px;text-align:left;font-size:12px;font-weight:700;vertical-align:bottom'
     cols = [('№', '34px'), ('Что делаем', '24%'), ('🗣 Слова учителя', '15%'), ('💬 Suggested answers', '15%'),
             ('💡 Комментарий', '14%'), ('⏳ Если мало времени', '12%'), ('👥 В группе', '12%')]
