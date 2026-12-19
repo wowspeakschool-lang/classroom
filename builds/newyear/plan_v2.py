@@ -87,3 +87,19 @@ def render(P, thumb_base):
         o.append(f'<div style="background:#eaf7ee;border-left:5px solid #2fa35a;border-radius:10px;padding:10px 14px;margin:12px 0 0">'
                  f'<b>🏠 Домашнее задание.</b> {P["hw"]}</div>')
     return '\n'.join(o)
+
+
+STORAGE = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/plan/'
+
+
+def page(P, lesson):
+    """Целая страница для кнопки 📋 внутри урока (открывается отдельным окном)."""
+    return ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>План урока — {P["title"]}</title></head>'
+            '<body style="margin:0;background:#f6f8fc;color:#1d2a50;font:15px/1.5 \'Segoe UI\',Arial,sans-serif">'
+            '<div style="max-width:1240px;margin:0 auto;padding:20px 16px">' + render(P, STORAGE + lesson + '/') + '</div></body></html>')
+
+
+def fragment(P, lesson):
+    """Тот же план для блока «План урока» на платформе."""
+    return render(P, STORAGE + lesson + '/')

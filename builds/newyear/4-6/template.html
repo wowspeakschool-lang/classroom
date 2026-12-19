@@ -604,7 +604,7 @@ function setupPairs(){document.getElementById("pairs").style.background="url("+i
   deck.forEach(k=>{const card=el("div","mem-card");card.dataset.key=k;card.style.position="relative";
     card.innerHTML='<div class="mem-face mem-back">❄️</div><div class="mem-face mem-front"><img src="'+img(k)+'"></div>';
     card.onclick=()=>{if(lock||card.classList.contains("flip")||card.classList.contains("done"))return;
-      if(k==="star_face"&&pairs<5){card.classList.add("flip");sPick();lock=true;later(()=>{card.classList.remove("flip");lock=false;},900);return;}
+      if(k==="star_face"&&pairs<4){card.classList.add("flip");sPick();lock=true;later(()=>{card.classList.remove("flip");lock=false;},900);return;}
       card.classList.add("flip");sPick();open.push(card);
       if(open.length===2){lock=true;if(open[0].dataset.key===open[1].dataset.key){sRight();later(()=>{open.forEach(c=>c.classList.add("done"));open=[];lock=false;pairs++;setDots(4,pairs);if(pairs===4)pairsWin();},500);}
         else{sWrong();later(()=>{open.forEach(c=>c.classList.remove("flip"));open=[];lock=false;},850);}}};

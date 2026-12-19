@@ -35,6 +35,13 @@ def row(sec, task, tl):
     return f'<tr><td class="pg">{sec}</td><td>{task}</td><td class="tl">{tl}</td></tr>\n'
 
 
+def plan_new(adv):
+    import sys
+    sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
+    import plan_v2, plan_data
+    return plan_v2.page(plan_data.data(adv), '13plus_' + ('advanced' if adv else 'beginners'))
+
+
 def plan(adv):
     words = ', '.join(ADVW if adv else BEG)
     r = []
@@ -98,7 +105,7 @@ if __name__ == '__main__':
         adv = lvl == 'advanced'
         s = (SRC.replace('/*LEVEL*/', lvl).replace('/*LEVELJS*/', json.dumps('adv' if adv else 'beg'))
              .replace('/*MAP*/null', MAPJ).replace('/*IMG*/', json.dumps(IMG)).replace('/*AUD*/', json.dumps(AUD))
-             .replace('/*MUSIC*/', json.dumps(MUSIC)).replace('/*PLAN*/', json.dumps(plan(adv)).replace('</', '<\\/')).replace('/*DIFF*/', DIFF))
+             .replace('/*MUSIC*/', json.dumps(MUSIC)).replace('/*PLAN*/', json.dumps(plan_new(adv)).replace('</', '<\\/')).replace('/*DIFF*/', DIFF))
         s = s.replace('<body>\n', '<body>\n' + preload([IMG[k] for k in first] + [u for k, u in IMG.items() if k not in first and k != 'h_santa_surf'] + list(AUD.values())) + '\n', 1)
         open(R + f'/lessons/newyear/13plus_{lvl}.html', 'w').write(s)
         print(lvl, len(s))

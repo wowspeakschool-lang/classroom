@@ -96,7 +96,7 @@ def data(adv):
         dict(n='49', name='Duty free', th='duty', what='Семь сувениров с ценами в настоящих валютах: нажатие открывает цену, второе — в сумку.',
              say=['How much is the lucky cat?'], ans=["It's one thousand yen."], note='В сумку — до трёх сувениров.',
              cut='Можно пропустить (Skip).', group='Каждый покупает один сувенир.'),
-        dict(n='50', name='Whose tradition is it?', th='match', what='Карта на пробковой доске: нажать страну, потом её фото — протягивается нитка.',
+        dict(n='50', name='Whose tradition is it?', th='match', what=A('Карта на пробковой доске: нажать страну, потом её традицию — протягивается нитка.', 'Карта на пробковой доске: нажать страну, потом её фото — протягивается нитка.'),
              say=['Whose tradition is it?'], ans=[A('In Spain people eat twelve grapes.', 'Spain — twelve grapes!')], cut='Соединить 3 пары.',
              group='По одной паре на ученика.'),
         dict(n='51', name='And your family?', th='cook', what='Новогодний стол: выбрать до трёх блюд своей семьи.',
@@ -117,7 +117,11 @@ def data(adv):
         dict(n='56', name='Сертификат «World Traveller 2027»', th='cert', what='Страница паспорта на каждого: имя, любимый город, штампы, ' + A('обещания', 'желания') + '. «Save» — скачать.',
              say=['You are a world traveller!', 'Happy New Year!'], ans=['Happy New Year!'], group='Переключатель «Traveller 1 / 2…» — сертификат каждого.'),
     ]
+    import json, os
+    pj = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'proiznoshenie.json')))
+    pron = pj['New Year · 13+ ' + lvl]
     return dict(
+        pron=pron,
         title=f'New Year — Around the World at Midnight (13+, {lvl})',
         sub='Урок-игра: Новый год идёт вокруг Земли, ученики ловят полночь в семи городах',
         goal_chips=phr,
