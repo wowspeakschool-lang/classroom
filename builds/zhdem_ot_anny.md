@@ -201,8 +201,6 @@
    · beginners — https://app.wowteach.ru/?show=408dcbf5-b3ca-49d7-891f-da0752c19093
    · advanced — https://app.wowteach.ru/?show=67625587-fe44-424c-aab3-49b8deec30b8
 
-🔴 **199.** New Year: исправления 1, 2, 4–10 сделаны (4–6, 7–9, 10–12, планы поправлены) — выкладываем?
-
 🔴 **190.** New Year: все возрасты готовы — когда решите, опубликовать планы и домашки (4–6, 7–9, 10–12, 13+), все сейчас черновики.
 
 🔴 **188.** New Year 13+: домашки переделаны на новогодние фразы — посмотреть и нажать «Озвучить пачкой» («Контент» → «Медиа»), 32 места. beginners — https://app.wowteach.ru/?run=71ebf357-9da8-4a48-8221-295c2df698fc&preview=1 · advanced — https://app.wowteach.ru/?run=059ec88d-a7b1-4a6f-997d-be0a26ea4bf0&preview=1
