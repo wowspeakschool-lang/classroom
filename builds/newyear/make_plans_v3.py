@@ -36,8 +36,10 @@ for n in ['Normal', 'Body Text', 'First Paragraph', 'Compact']:
     except KeyError: pass
 d0.save(W + 'ref_land.docx')
 
+ONLY = sys.argv[1:2]; VER = sys.argv[2] if len(sys.argv) > 2 else '_v3'   # напр.: 7-9_beginners _v4
+items = [it for it in items if not ONLY or it[0] in ONLY]
 for key, P in items:
-    name = 'newyear_' + key + '_v3'
+    name = 'newyear_' + key + VER
     local = 'file://' + REPO + '/media/newyear/plan/' + key + '/'
     h = plan_v2.render(P, local)                        # без кнопок скачивания
     h = re.sub(r'(<table style="width:100%;border-collapse:collapse;font-size:13px;line-height:1.4">)\n(<tr style="background:#2c6bed;color:#fff">.*?</tr>)',
