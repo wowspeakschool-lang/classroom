@@ -7,6 +7,18 @@ H = os.path.dirname(os.path.abspath(__file__))
 hw = open(R + '/lessons/halloween/4-6.html').read()
 css = re.search(r'<style>\n(.*?)</style>', hw, re.S).group(1)
 T = open(H + '/template.html').read()
+LESSON_KEY = lambda adv: '10-12_' + ('advanced' if adv else 'beginners')
+
+def plan_new(adv=None):
+    import sys, os
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path[:0] = [here, os.path.dirname(here)]
+    import importlib.util, plan_v2
+    spec = importlib.util.spec_from_file_location('plan_data_' + os.path.basename(here).replace('-', '_'), os.path.join(here, 'plan_data.py'))
+    pd = importlib.util.module_from_spec(spec); spec.loader.exec_module(pd)
+    P = pd.data() if adv is None else pd.data(adv)
+    return plan_v2.page(P, LESSON_KEY(adv))
+
 
 M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
@@ -112,7 +124,7 @@ for lvl in ['beginners', 'advanced']:
     t = t.replace('/*LEVEL*/', lvl).replace('/*LEVELJS*/', json.dumps('adv' if adv else 'beg'), 1)
     t = t.replace('/*ASSETS*/', json.dumps(A), 1).replace('/*MUSIC*/', json.dumps(MUSIC), 1).replace('/*VIDEO*/', json.dumps(VIDEO), 1)
     t = t.replace('/*WORDAUDIO*/', json.dumps(wa), 1)
-    t = t.replace('/*PLAN*/', json.dumps(plan(adv)).replace('</', '<\\/'), 1)
+    t = t.replace('/*PLAN*/', json.dumps(plan_new(adv)).replace('</', '<\\/'), 1)
     for ph in ['/*HW_CSS*/', '/*ASSETS*/', '/*PLAN*/', '<!--PRELOAD-->', '/*LEVEL', '/*VIDEO', '/*WORDAUDIO', '/*MUSIC']:
         assert ph not in t, ph
     assert 'classroom.wowteach.ru' not in t

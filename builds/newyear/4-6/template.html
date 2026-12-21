@@ -558,9 +558,11 @@ function setupMeetSanta(){const s=stageBg($("meetsantaStage"),"room");drawGifts(
   showScreen("meetsanta");markReady();}
 
 /* 12 DRAW IN TURNS — teacher draws, child guesses; then the child draws */
-let drawWho=0;
+let drawWho=0,drawSecretKey=null;
+/* one secret picture per turn: chosen when the game opens and when ✏️ changes the artist */
+function newDrawSecret(){const pool=WORDS.filter(w=>w.key!==drawSecretKey);drawSecretKey=pool[Math.floor(Math.random()*pool.length)].key;$("secretImg").src=img(drawSecretKey);}
 function setupDraw(){document.getElementById("draw").style.background="url("+img("room")+") center/cover";$("drawFrame").src=img("frame");
-  const c=$("drawCan");c.getContext("2d").clearRect(0,0,1000,714);drawWho=0;$("drawWho").textContent="✏️👩‍🏫";showScreen("draw");markReady();}
+  const c=$("drawCan");c.getContext("2d").clearRect(0,0,1000,714);drawWho=0;$("drawWho").textContent="✏️👩‍🏫";newDrawSecret();showScreen("draw");markReady();}
 (function(){const c=$("drawCan"),x=c.getContext("2d");let col="#e8403b",er=false,dn=false,lp=null;
   /* the cursor is a dot of the brush colour (a dashed ring for the eraser) — visible on white paper */
   const setCur=()=>{const r=er?20:9,sz=r*2+8;const sv=er?'<circle cx="'+sz/2+'" cy="'+sz/2+'" r="'+r+'" fill="white" fill-opacity=".5" stroke="#333" stroke-width="2" stroke-dasharray="4 3"/>'
@@ -574,8 +576,8 @@ function setupDraw(){document.getElementById("draw").style.background="url("+img
   c.addEventListener("pointerdown",e=>{dn=true;lp=p(e);c.setPointerCapture(e.pointerId);});
   c.addEventListener("pointermove",e=>{if(!dn)return;const q=p(e);x.globalCompositeOperation=er?"destination-out":"source-over";x.strokeStyle=col;x.lineWidth=er?44:12;x.lineCap="round";x.beginPath();x.moveTo(lp.x,lp.y);x.lineTo(q.x,q.y);x.stroke();lp=q;});
   c.addEventListener("pointerup",()=>dn=false);
-  $("drawWho").onclick=()=>{drawWho=1-drawWho;$("drawWho").textContent=drawWho?"✏️🧒":"✏️👩‍🏫";x.clearRect(0,0,1000,714);sPick();};
-  const sc=$("secretCard");const show=v=>{if(v)$("secretImg").src=img(WORDS[Math.floor(Math.random()*WORDS.length)].key);sc.style.display=v?"block":"none";};
+  $("drawWho").onclick=()=>{drawWho=1-drawWho;$("drawWho").textContent=drawWho?"✏️🧒":"✏️👩‍🏫";x.clearRect(0,0,1000,714);newDrawSecret();sPick();};
+  const sc=$("secretCard");const show=v=>{sc.style.display=v?"block":"none";};
   $("drawSecret").addEventListener("pointerdown",()=>show(1));["pointerup","pointerleave","pointercancel"].forEach(t=>$("drawSecret").addEventListener(t,()=>show(0)));})();
 
 /* 13 PUSH THE SLEIGH — name the word, the sleigh rides on; Santa gives a present */
@@ -597,25 +599,25 @@ $("slPush").onclick=()=>{if(!sl||sl.done)return;sl.step++;sBells();setDots(sl.n,
 
 /* 14 PAIRS — pairs of coloured stars, one star has no pair: it is our star */
 function setupPairs(){document.getElementById("pairs").style.background="url("+img("forest_night")+") center/cover";$("pairHero").style.display="none";
-  const cols=["star_pink","star_blue","star_green","star_purple","star_silver"];const deck=shuffle(cols.concat(cols).concat(["star_face"]));
-  const grid=$("pairGrid");grid.innerHTML="";grid.style.display="";let open=[],lock=false,pairs=0;setDots(5,0);
-  const rows=[4,3,4].map(()=>{const r=el("div","pair-row");grid.appendChild(r);return r;});let ci=0;
-  const rowOf=()=>{const i=ci++;return rows[i<4?0:i<7?1:2];};
+  const cols=["star_pink","star_blue","star_green","star_purple"];const deck=shuffle(cols.concat(cols).concat(["star_face"]));
+  const grid=$("pairGrid");grid.innerHTML="";grid.style.display="";let open=[],lock=false,pairs=0;setDots(4,0);
+  const rows=[3,3,3].map(()=>{const r=el("div","pair-row");grid.appendChild(r);return r;});let ci=0;
+  const rowOf=()=>{const i=ci++;return rows[i<3?0:i<6?1:2];};
   deck.forEach(k=>{const card=el("div","mem-card");card.dataset.key=k;card.style.position="relative";
     card.innerHTML='<div class="mem-face mem-back">❄️</div><div class="mem-face mem-front"><img src="'+img(k)+'"></div>';
     card.onclick=()=>{if(lock||card.classList.contains("flip")||card.classList.contains("done"))return;
-      if(k==="star_face"&&pairs<5){card.classList.add("flip");sPick();lock=true;later(()=>{card.classList.remove("flip");lock=false;},900);return;}
+      if(k==="star_face"&&pairs<4){card.classList.add("flip");sPick();lock=true;later(()=>{card.classList.remove("flip");lock=false;},900);return;}
       card.classList.add("flip");sPick();open.push(card);
-      if(open.length===2){lock=true;if(open[0].dataset.key===open[1].dataset.key){sRight();later(()=>{open.forEach(c=>c.classList.add("done"));open=[];lock=false;pairs++;setDots(5,pairs);if(pairs===5)pairsWin();},500);}
+      if(open.length===2){lock=true;if(open[0].dataset.key===open[1].dataset.key){sRight();later(()=>{open.forEach(c=>c.classList.add("done"));open=[];lock=false;pairs++;setDots(4,pairs);if(pairs===4)pairsWin();},500);}
         else{sWrong();later(()=>{open.forEach(c=>c.classList.remove("flip"));open=[];lock=false;},850);}}};
     rowOf().appendChild(card);});
   showScreen("pairs");
-  roundNext=()=>{if(pairs<5){const left=[...grid.querySelectorAll(".mem-card")].filter(c=>!c.classList.contains("done")&&c.dataset.key!=="star_face");const k=left[0].dataset.key;left.filter(c=>c.dataset.key===k).forEach(c=>c.classList.add("flip","done"));pairs++;setDots(5,pairs);if(pairs===5)pairsWin();}};}
+  roundNext=()=>{if(pairs<4){const left=[...grid.querySelectorAll(".mem-card")].filter(c=>!c.classList.contains("done")&&c.dataset.key!=="star_face");const k=left[0].dataset.key;left.filter(c=>c.dataset.key===k).forEach(c=>c.classList.add("flip","done"));pairs++;setDots(4,pairs);if(pairs===4)pairsWin();}};}
 function pairsWin(){const card=[...$("pairGrid").querySelectorAll(".mem-card")].find(c=>c.dataset.key==="star_face");card.classList.add("flip");
   markStepDone();later(()=>{$("pairGrid").style.display="none";const h=$("pairHero");h.src=img("star_face");h.style.display="";h.animate([{transform:"scale(.2)",opacity:0},{transform:"scale(1.1)",opacity:1,offset:.7},{transform:"scale(1)"}],{duration:900,easing:"cubic-bezier(.3,1.4,.5,1)"});sCheer();confetti();},900);}
 
 /* 15 FINALE — the star flies to the top of the tree, the lights switch on */
-function setupFinale(){const s=stageBg($("finaleStage"),"room");drawGifts(s,3);put(s,"dragon_winter",60,98,13.7,{cls:"hero-r"});
+function setupFinale(){const s=stageBg($("finaleStage"),"room");drawGifts(s,giftsGot);put(s,"dragon_winter",60,98,13.7,{cls:"hero-r"});
   $("finaleTitle").style.opacity=0;showScreen("finale");
   const st=put(s,"star_face",TREE_TOP.x,TREE_TOP.y+STAR_DY,STAR_W,{cls:"star-top",z:5});
   st.animate([{left:"60%",top:"70%",transform:"translate(-50%,-100%) scale(1.6)"},{left:"42%",top:"12%",transform:"translate(-50%,-100%) scale(1.3)",offset:.55},{left:TREE_TOP.x+"%",top:(TREE_TOP.y+STAR_DY)+"%",transform:"translate(-50%,-100%) scale(1)"}],{duration:2200,easing:"ease-in-out"});
@@ -764,7 +766,10 @@ $("saveBtn").onclick=()=>{const a=document.createElement("a");a.href=$("finishPh
 
 /* ---- NAV ---- */
 $("navBack").onclick=()=>{const st=steps[stepIdx];if(st&&st.id==="iftime"&&!$("iftime").classList.contains("active")){backToBonusMenu();return;}prevStep();};
-$("navFwd").onclick=()=>{const st=steps[stepIdx];if(st&&st.id==="iftime"&&!$("iftime").classList.contains("active")){backToBonusMenu();return;}nextStep();};
+$("navFwd").onclick=()=>{const st=steps[stepIdx];if(st&&st.id==="iftime"&&!$("iftime").classList.contains("active")){backToBonusMenu();return;}
+  /* skipping a game still gives its present: → goes to the present under the tree, the next → moves on */
+  if(st&&st.gift&&!st._giftShown){st._giftShown=true;stopSpot();catchStop();clearGameTimers();revealGift(st.gift,nextStep);return;}
+  nextStep();};
 $("navNextMain").onclick=()=>{
   if(giftCtx){const f=giftCtx.onContinue;giftCtx=null;f();return;}
   const st=steps[stepIdx];

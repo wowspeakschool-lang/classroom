@@ -2,6 +2,7 @@
 const MAP=/*MAP*/null;
 const LEVEL=/*LEVELJS*/;const ADV=LEVEL==="adv";
 const IMG=/*IMG*/;const AUD=/*AUD*/;const MUSIC=/*MUSIC*/;const PLAN_HTML=/*PLAN*/;const DIFF=/*DIFF*/;
+const cimg=k=>img(IMG[k+"_c"]?k+"_c":k);
 const img=k=>{const u=IMG[k];if(!u)console.warn("no img",k);return window.B?window.B(u):u;};
 const $=id=>document.getElementById(id);
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
