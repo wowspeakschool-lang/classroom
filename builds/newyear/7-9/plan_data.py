@@ -70,12 +70,12 @@ def data(adv):
         dict(n=N(), name='Окошки', th='windows',
              what='Пять домиков: red, blue, yellow, green, purple, ставни закрыты. Ученик выбирает дом, учитель нажимает на окно — '
                   + A('внутри один, два или три одинаковых предмета. Ученик говорит предложение.',
-                      'внутри картинка, ученик её называет (снег в окне — снежинка, слово то же: <i>snow</i>).') + ' 5 окон, загорается огонёк №2.',
+                      'внутри картинка (tree, star, bell или snowman), ученик её называет.') + ' 5 окон, загорается огонёк №2.',
              say=A(['Open the green house!', "What's in the window?", 'How many?'],
                    ['Which house?', 'Open the red house!', "What's in the window?"]),
              ans=A(['There is a star in the red house.', 'There are two bells in the blue house.'], ['Red!', 'A star!']),
              note='Звука нет — называет ученик. Next открывает следующее закрытое окно.'
-                  + A(' Число предметов случайное — повод для There is / There are.', ' В окнах: snow, tree, star, bell, snowman.'),
+                  + A(' Число предметов случайное — повод для There is / There are.', ' В окнах: tree, star, bell, snowman.'),
              cut='3 окна сами, остальные — Next.',
              group='Каждый выбирает свой дом и говорит, что в окне.'),
         dict(n=N(), name='Где звенит?', th='bells',

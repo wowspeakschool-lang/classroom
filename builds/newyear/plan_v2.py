@@ -98,10 +98,11 @@ STORAGE = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site
 
 PLANS = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/'
 DL_VER = '_v3'
+DL_VER_LESSON = {'7-9_beginners': '_v4'}   # 21.12: «Окошки» без snow — план перевыпущен
 
 
 def with_dl(P, lesson):
-    P = dict(P); P['dl'] = PLANS + 'newyear_' + lesson + DL_VER
+    P = dict(P); P['dl'] = PLANS + 'newyear_' + lesson + DL_VER_LESSON.get(lesson, DL_VER)
     return P
 
 
