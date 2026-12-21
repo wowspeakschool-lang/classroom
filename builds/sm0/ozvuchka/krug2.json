@@ -1,0 +1,182 @@
+{
+ "zip": [
+  {
+   "nomer": 1,
+   "napisanie": "zip.",
+   "golos": "amy",
+   "uslyshano": "Sip",
+   "ok": false
+  },
+  {
+   "nomer": 2,
+   "napisanie": "zipp.",
+   "golos": "amy",
+   "uslyshano": "S.I.P.",
+   "ok": false
+  },
+  {
+   "nomer": 3,
+   "napisanie": "zihp.",
+   "golos": "amy",
+   "uslyshano": "S.E.P.",
+   "ok": false
+  },
+  {
+   "nomer": 4,
+   "napisanie": "zip.",
+   "golos": "alba",
+   "uslyshano": "Sip.",
+   "ok": false
+  }
+ ],
+ "tube": [
+  {
+   "nomer": 1,
+   "napisanie": "tube.",
+   "golos": "alba",
+   "uslyshano": "cheap",
+   "ok": false
+  },
+  {
+   "nomer": 2,
+   "napisanie": "tube.",
+   "golos": "amy",
+   "uslyshano": "Tube",
+   "ok": true
+  },
+  {
+   "nomer": 3,
+   "napisanie": "toob.",
+   "golos": "amy",
+   "uslyshano": "tube",
+   "ok": true
+  },
+  {
+   "nomer": 4,
+   "napisanie": "tyoob.",
+   "golos": "amy",
+   "uslyshano": "Type.",
+   "ok": false
+  }
+ ],
+ "shop": [
+  {
+   "nomer": 1,
+   "napisanie": "shop.",
+   "golos": "amy",
+   "uslyshano": "SHARP",
+   "ok": false
+  },
+  {
+   "nomer": 2,
+   "napisanie": "shopp.",
+   "golos": "amy",
+   "uslyshano": "SHARP",
+   "ok": false
+  },
+  {
+   "nomer": 3,
+   "napisanie": "shawp.",
+   "golos": "amy",
+   "uslyshano": "SHOP!",
+   "ok": true
+  },
+  {
+   "nomer": 4,
+   "napisanie": "shop.",
+   "golos": "alba",
+   "uslyshano": "SHOP!",
+   "ok": true
+  }
+ ],
+ "jam": [
+  {
+   "nomer": 1,
+   "napisanie": "jam.",
+   "golos": "amy",
+   "uslyshano": "CHAM!",
+   "ok": false
+  },
+  {
+   "nomer": 2,
+   "napisanie": "jamm.",
+   "golos": "amy",
+   "uslyshano": "CHEM",
+   "ok": false
+  },
+  {
+   "nomer": 3,
+   "napisanie": "jahm.",
+   "golos": "amy",
+   "uslyshano": "Chom!",
+   "ok": false
+  },
+  {
+   "nomer": 4,
+   "napisanie": "jam.",
+   "golos": "alba",
+   "uslyshano": "John",
+   "ok": false
+  }
+ ],
+ "cube": [
+  {
+   "nomer": 1,
+   "napisanie": "cube.",
+   "golos": "alba",
+   "uslyshano": "CUBE!",
+   "ok": true
+  },
+  {
+   "nomer": 2,
+   "napisanie": "cube.",
+   "golos": "amy",
+   "uslyshano": "CUBE",
+   "ok": true
+  },
+  {
+   "nomer": 3,
+   "napisanie": "kyoob.",
+   "golos": "amy",
+   "uslyshano": "KIOP",
+   "ok": false
+  },
+  {
+   "nomer": 4,
+   "napisanie": "kewb.",
+   "golos": "amy",
+   "uslyshano": "CUBE",
+   "ok": true
+  }
+ ],
+ "sock": [
+  {
+   "nomer": 1,
+   "napisanie": "sock.",
+   "golos": "alba",
+   "uslyshano": "SOCK!",
+   "ok": true
+  },
+  {
+   "nomer": 2,
+   "napisanie": "sock.",
+   "golos": "amy",
+   "uslyshano": "Sock.",
+   "ok": true
+  },
+  {
+   "nomer": 3,
+   "napisanie": "sok.",
+   "golos": "amy",
+   "uslyshano": "Sock.",
+   "ok": true
+  },
+  {
+   "nomer": 4,
+   "napisanie": "sawk.",
+   "golos": "amy",
+   "uslyshano": "Sock.",
+   "ok": true
+  }
+ ]
+}
