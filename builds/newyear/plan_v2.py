@@ -38,6 +38,10 @@ def box(label, body):
 
 def render(P, thumb_base):
     o = [f'<h3 style="margin:0 0 2px;color:{C_BLUE};font-size:22px">📋 {P["title"]}</h3>',
+         (f'<!--dl--><div style="margin:6px 0 8px">'
+          f'<a href="{P["dl"]}.docx" download style="display:inline-block;margin:0 8px 6px 0;padding:7px 14px;border-radius:10px;background:#2c6bed;color:#fff;text-decoration:none;font-weight:700;font-size:14px">⬇ Скачать план (Word)</a>'
+          f'<a href="{P["dl"]}.pdf" download style="display:inline-block;margin:0 8px 6px 0;padding:7px 14px;border-radius:10px;background:#e8403b;color:#fff;text-decoration:none;font-weight:700;font-size:14px">⬇ Скачать план (PDF)</a>'
+          f'</div><!--/dl-->') if P.get('dl') else '',
          f'<div style="color:#7a86a8;margin:0 0 10px">{P["sub"]}</div>',
          '<table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:0 -8px 10px"><tr>',
          tile('🎯', 'Цель', ''.join(chip(c) for c in P['goal_chips'])
@@ -92,8 +96,18 @@ def render(P, thumb_base):
 STORAGE = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/newyear/plan/'
 
 
+PLANS = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/lessons/newyear/plans/'
+DL_VER = '_v3'
+
+
+def with_dl(P, lesson):
+    P = dict(P); P['dl'] = PLANS + 'newyear_' + lesson + DL_VER
+    return P
+
+
 def page(P, lesson):
     """Целая страница для кнопки 📋 внутри урока (открывается отдельным окном)."""
+    P = with_dl(P, lesson)
     return ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>План урока — {P["title"]}</title></head>'
             '<body style="margin:0;background:#f6f8fc;color:#1d2a50;font:15px/1.5 \'Segoe UI\',Arial,sans-serif">'
@@ -102,4 +116,4 @@ def page(P, lesson):
 
 def fragment(P, lesson):
     """Тот же план для блока «План урока» на платформе."""
-    return render(P, STORAGE + lesson + '/')
+    return render(with_dl(P, lesson), STORAGE + lesson + '/')
