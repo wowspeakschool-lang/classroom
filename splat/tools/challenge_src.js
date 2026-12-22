@@ -181,6 +181,8 @@ function home() {
     const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
     el('button', 'tb sun', '🎁 Урок в подарок', sb).onclick = () => openWin('lesson');
     el('button', 'tb', '📒 Тетрадка', sb).onclick = go(() => notebook());
+    // продукция SPLAT — в новой вкладке, игра не закрывается (Анна, 22.12.2026)
+    el('button', 'tb spl', '<img src="media/lesson/tube.webp" alt="">Продукция SPLAT', sb).onclick = splatShop;
     // конкурс — на самом замке и только когда все 7 дней пройдены (Анна, 17.12.2026)
     if (contestOpen()) { const c = el('button', 'btn sun ready castlebtn', '🏆 Конкурс'); c.style.left = '79%'; c.style.top = '24%'; c.onclick = () => openWin('contest'); } }
   let cur = 0; for (let n = 1; n <= 7; n++) if (DONE()[n]) cur = n;

@@ -417,6 +417,7 @@ body{font-family:var(--text);color:var(--ink)}
 .floe.today .n{animation:breathc 1.4s ease-in-out infinite}
 .tb{height:calc(var(--u)*3.7);padding:0 calc(var(--u)*1.8);font-size:calc(var(--u)*1.15);color:var(--ind);background:#fff;box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.14)}
 .tb.sun{background:var(--pink);color:#fff;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.5) rgba(247,114,200,.38)}
+.tb.spl{background:#d3202e;color:#fff;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.5) rgba(211,32,46,.32)}.tb.spl img{height:calc(var(--u)*2.6);margin-right:calc(var(--u)*.3);rotate:8deg}
 .tb:active{transform:scale(.97);box-shadow:none}
 .close.tb,.tb.close{width:calc(var(--u)*3.7);padding:0;font-size:0}
 .tb.close::before{content:'←';font-size:calc(var(--u)*1.7)}
@@ -587,7 +588,7 @@ body.paged{background:#F7F7F5}
 </div>
 <div id="page"></div>
 <div id="rotate"><div class="ph">📱</div><div>Поверните телефон —<br>играть удобнее, когда экран лежит горизонтально</div><button onclick="document.body.classList.add('anyway')">Продолжить так</button>
-  <div class="rot-links"><button onclick="lessonPage()">🎁 Урок в подарок</button><button onclick="contest()">🏆 Конкурс</button></div></div>
+  <div class="rot-links"><button onclick="lessonPage()">🎁 Урок в подарок</button><button onclick="contest()">🏆 Конкурс</button><button onclick="splatShop()">🪥 Продукция SPLAT</button></div></div>
 
 <script>
 /* звуковые эффекты синтезируются в браузере, как в уроке */
@@ -730,6 +731,7 @@ function openWin(page) {
   const w = window.open(page === 'contest' ? 'konkurs_demo.html' + (q.has('dev') ? '?dev' : '') : location.pathname + '?' + q.toString(), '_blank');
   if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
 }
+const splatShop = () => window.open('https://splatglobal.com/brands/youth', '_blank', 'noopener');
 function siteStart() {
   if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
     PAGE_BACK = () => { window.close(); siteHome(); };
@@ -1118,6 +1120,8 @@ function home() {
     const go = f => () => { PAGE_BACK = home; f(); };   // «← Назад» со страницы возвращает на карту
     el('button', 'tb sun', '🎁 Урок в подарок', sb).onclick = () => openWin('lesson');
     el('button', 'tb', '📒 Тетрадка', sb).onclick = go(() => notebook());
+    // продукция SPLAT — в новой вкладке, игра не закрывается (Анна, 22.12.2026)
+    el('button', 'tb spl', '<img src="media/lesson/tube.webp" alt="">Продукция SPLAT', sb).onclick = splatShop;
     // конкурс — на самом замке и только когда все 7 дней пройдены (Анна, 17.12.2026)
     if (contestOpen()) { const c = el('button', 'btn sun ready castlebtn', '🏆 Конкурс'); c.style.left = '79%'; c.style.top = '24%'; c.onclick = () => openWin('contest'); } }
   let cur = 0; for (let n = 1; n <= 7; n++) if (DONE()[n]) cur = n;

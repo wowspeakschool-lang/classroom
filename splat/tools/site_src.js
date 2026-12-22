@@ -47,6 +47,7 @@ function openWin(page) {
   const w = window.open(page === 'contest' ? 'konkurs_demo.html' + (q.has('dev') ? '?dev' : '') : location.pathname + '?' + q.toString(), '_blank');
   if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
 }
+const splatShop = () => window.open('https://splatglobal.com/brands/youth', '_blank', 'noopener');
 function siteStart() {
   if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
     PAGE_BACK = () => { window.close(); siteHome(); };

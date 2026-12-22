@@ -195,6 +195,7 @@ body{font-family:var(--text);color:var(--ink)}
 .floe.today .n{animation:breathc 1.4s ease-in-out infinite}
 .tb{height:calc(var(--u)*3.7);padding:0 calc(var(--u)*1.8);font-size:calc(var(--u)*1.15);color:var(--ind);background:#fff;box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.3) rgba(42,12,184,.14)}
 .tb.sun{background:var(--pink);color:#fff;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.5) rgba(247,114,200,.38)}
+.tb.spl{background:#d3202e;color:#fff;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.5) rgba(211,32,46,.32)}.tb.spl img{height:calc(var(--u)*2.6);margin-right:calc(var(--u)*.3);rotate:8deg}
 .tb:active{transform:scale(.97);box-shadow:none}
 .close.tb,.tb.close{width:calc(var(--u)*3.7);padding:0;font-size:0}
 .tb.close::before{content:'←';font-size:calc(var(--u)*1.7)}
