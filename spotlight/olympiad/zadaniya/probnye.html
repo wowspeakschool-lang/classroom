@@ -43,6 +43,10 @@ button.b{font:600 15px Jost,sans-serif;border-radius:10px;padding:8px 14px;min-h
 .note{display:block;font-size:14px;color:var(--ink2);margin-top:10px}.note textarea{display:block;width:100%;margin-top:4px;font:16px/1.4 Jost,sans-serif;border:1px solid #bdb7cc;border-radius:8px;padding:8px 10px;resize:vertical}
 textarea.fb{width:100%;height:80px;font:14px Jost,sans-serif}
 details{margin-top:10px}summary{cursor:pointer;color:var(--ind);font-weight:600}
+.kr section{border-top:1px solid var(--line);padding:14px 0;margin-top:10px}.kr h4{font:700 19px "Fira Sans Condensed",sans-serif;color:var(--ind);margin:0}.kr h4 span{background:var(--pinkbg);color:var(--pink);border-radius:999px;padding:2px 10px;font-size:15px;margin-left:6px}
+.kr p{margin:6px 0}.kr{font-size:16px}.asp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin:10px 0}.asp>div{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:15px}.asp i{font-style:normal;font-weight:600}.y{color:var(--ok)}.h{color:#8a5a00}.n{color:var(--bad)}
+.bal{margin:10px 0}.bal>div{display:flex;gap:12px;padding:4px 0;align-items:baseline}.bal b{flex:none;width:30px;text-align:center;background:var(--indbg);color:var(--ind);border-radius:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 20px}.two ul{margin:4px 0;padding-left:20px}.sn b{color:var(--bad)}.ns b{color:var(--ok)}.wh{margin-top:16px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 .scroll{overflow-x:auto}
 </style>
@@ -50,14 +54,7 @@ table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}th,td{bo
 <header class="band top"><div class="wrap">
 <h1>Сверка оценок письма</h1>
 <p class="lead">Пять пробных писем, по одному на класс. Поставьте баллы по четырём критериям, не открывая оценку ИИ. Если за что-то сняли балл, коротко напишите за что. В конце нажмите «Скопировать мои оценки» и пришлите их в чат.</p>
-<details><summary>Критерии коротко — шкала ОГЭ, задание 35 (полностью — в файле «Критерии письма»)</summary><div class="scroll"><table>
-<tr><th>Критерий</th><th>Макс.</th><th>Коротко</th></tr>
-<tr><td>К1 Решение задачи</td><td>3</td><td>аспекты: ответы на 3 вопроса, вежливость, стиль (5 кл. — только 3 вопроса). 3 — все, 1 неполный допускается; 2 — 1 не раскрыт или 2–3 неполно; 1 — 2 не раскрыты или 4 неполно; иначе 0. <b>0 по К1 — 0 за всё</b></td></tr>
-<tr><td>К2 Организация</td><td>2</td><td>логика, абзацы, связки, обращение / фраза / подпись на отдельных строках: 0–1 ошибка — 2, 2–3 — 1, 4+ — 0</td></tr>
-<tr><td>К3 Лексика и грамматика</td><td>3</td><td>0–1 ошибка — 3, 2–3 — 2, 4 — 1, 5+ — 0</td></tr>
-<tr><td>К4 Орфография и пунктуация</td><td>2</td><td>0–2 ошибки — 2, 3–4 — 1, 5+ — 0</td></tr>
-<tr><td>Объём</td><td></td><td>меньше 90 % нижней границы — 0 за всё; больше верхней границы +10 % — проверяются только первые (верхняя граница) слов</td></tr>
-</table></div><p class="meta">Итого 10 баллов; в итог олимпиады — ×3 (30 из 100).</p></details>
+<p class="lead">Перед каждым письмом стоят задание и критерии именно этого класса: за что снимаем и за что нет. Каждую ошибку снимаем один раз и только в одном критерии.</p>
 </div></header>
 <main class="band"><div class="wrap" id="view"></div></main>
 <div class="panel"><div class="wrap"><div><b>Оценено работ: <span id="n">0</span> из 5</b><div class="ok" id="ok" aria-live="polite"></div></div><button class="main" id="copy">Скопировать мои оценки</button></div></div>
@@ -68,13 +65,15 @@ const C=[['k1','К1 решение задачи',3],['k2','К2 организа�
 const KEY='olymp-letters-sverka-5';let mine={};try{mine=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(e){}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let works=[],tasks={};
+let works=[],tasks={},K={};
+const ul=(t,c,l)=>l.length?`<div class="${c}"><b>${t}</b><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
+const crit=g=>(K[g]||[]).map(r=>`<section><h4>${esc(r.name)}${r.max?` <span>${r.max}</span>`:''}</h4><p>${esc(r.intro)}</p>${r.table?`<div class="asp">${r.table.map(a=>`<div><b>${esc(a[0])}</b><p><i class="y">Раскрыто:</i> ${esc(a[1])}</p><p><i class="h">Неполно:</i> ${esc(a[2])}</p><p><i class="n">Не раскрыто:</i> ${esc(a[3])}</p></div>`).join('')}</div>`:''}${r.bal?`<div class="bal">${r.bal.map(b=>`<div><b>${b[0]}</b><span>${esc(b[1])}</span></div>`).join('')}</div>`:''}<div class="two">${ul(r.bal?'Снимаем':'Важно','sn',r.yes)}${ul('Не снимаем','ns',r.no)}</div></section>`).join('');
 const view=document.getElementById('view');
 const total=id=>{const m=mine[id]||{};if(C.some(c=>m[c[0]]===undefined||m[c[0]]===''))return null;return +m.k1===0?0:C.reduce((a,c)=>a+(+m[c[0]]),0)};
 function render(){
   view.innerHTML=works.map(w=>{const t=tasks[w.grade]||{};
     const m=mine[w.id]||{};const tt=total(w.id);
-    return `<article class="card" data-id="${w.id}"><h2>${w.grade} класс</h2><details><summary>Задание</summary><div class="task">${esc(t.instruction)}\n\n${esc(t.letter)}</div></details><div class="meta" style="margin-top:10px">Слов: ${w.words}, объём в норме</div><div class="work">${esc(w.text)}</div>
+    return `<article class="card" data-id="${w.id}"><h2>${w.grade} класс</h2><h3>Задание</h3><div class="task">${esc(t.instruction)}\n\n${esc(t.letter)}</div><details class="kr" open><summary>Критерии для ${w.grade} класса</summary>${crit(w.grade)}</details><h3 class="wh">Работа ученика</h3><div class="meta" style="margin-top:10px">Слов: ${w.words}, объём в норме</div><div class="work">${esc(w.text)}</div>
     <div class="scores">${C.map(c=>`<label>${c[1]} (0–${c[2]})<input type="number" min="0" max="${c[2]}" step="1" inputmode="numeric" data-k="${c[0]}" value="${m[c[0]]??''}"></label>`).join('')}</div>
     <div class="tot">Ваш итог: <span class="mt">${tt??'—'}</span> из 10</div>
     <label class="note">За что сняли (по желанию)<textarea data-k="note" rows="2">${esc(m.note)}</textarea></label>
@@ -95,7 +94,7 @@ document.getElementById('copy').onclick=async()=>{const ok=document.getElementBy
   const lines=works.filter(w=>total(w.id)!==null).map(w=>{const m=mine[w.id];return `${w.grade} кл., ${w.id}: ${C.map(c=>`${c[1]} ${m[c[0]]}`).join(', ')}; итого ${total(w.id)} (ИИ ${w.scores.total})${m.note?`. Сняла: ${m.note}`:''}`});
   if(!lines.length){ok.textContent='Сначала оцените хотя бы одну работу.';return}
   const t=lines.join('\n');try{await navigator.clipboard.writeText(t);ok.textContent='Скопировано — вставьте в чат.'}catch(e){ok.innerHTML='Скопируйте вручную:';const ta=document.createElement('textarea');ta.className='fb';ta.value=t;ok.appendChild(ta);ta.select()}};
-Promise.all([fetch('sverka.json').then(r=>r.json()),...[5,6,7,8,9].map(g=>fetch(`g${g}.json`).then(r=>r.json()))]).then(([p,...gs])=>{
-  works=p;gs.forEach((d,i)=>{tasks[i+5]=d.sections.find(s=>s.id==='writing').tasks[0]});render()}).catch(()=>{view.textContent='Не удалось загрузить работы.'});
+Promise.all([fetch('sverka.json').then(r=>r.json()),fetch('kriterii_klass.json').then(r=>r.json()),...[5,6,7,8,9].map(g=>fetch(`g${g}.json`).then(r=>r.json()))]).then(([p,k,...gs])=>{
+  works=p;K=k;gs.forEach((d,i)=>{tasks[i+5]=d.sections.find(s=>s.id==='writing').tasks[0]});render()}).catch(()=>{view.textContent='Не удалось загрузить работы.'});
 }
 </script>
