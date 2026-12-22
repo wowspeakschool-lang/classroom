@@ -173,7 +173,7 @@
 
 🔴 **220.** Кнопка Skip стоит в New Year 4–6, 7–9, 10–12 и во всех Halloween (12 файлов), проверена — выкладывать?
 
-🔴 **221.** Splat 7–9 advanced «Breaking News»: 17 картинок по промптам из чата (22.12). Порядок уроков (Анна 22.12): 7–9 advanced → 10–12 advanced → 7–9 beginners → 10–12 beginners; сценарии — версия 2.
+🔴 **221.** Splat 7–9 advanced «Breaking News»: 5 листов 5×2 и 8 фонов по промптам из чата (22.12, формат — builds/splat/format_promptov.md). Порядок уроков (Анна 22.12): 7–9 advanced → 10–12 advanced → 7–9 beginners → 10–12 beginners; сценарии — версия 2.
 
 ## Чат «Вычитка курсов»
 
