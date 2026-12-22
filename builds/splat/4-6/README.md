@@ -42,3 +42,10 @@ toothpaste, cup. Сюжет: микробы захватили Зубной за
   Отдан Анне на проверку, никуда не выложен. 4 записи слов (tooth, toothbrush, toothpaste, cup) — вшиты в присланный
   Анной HTML; при выкладке загрузить в classroom-media/splat/4-6/. Кнопки «План» в черновике нет: план делаем
   в plan_v2 после правок Анны (номера слайдов и миниатюры зависят от финальной версии).
+- 22.12: слайды 11 и 12 — по 3 раунда вместо 5 и 6 (Анна: «пусть будет по 2 раза, по 3 максимум»); правило для всех Splat-уроков.
+- 22.12 (вечер): по команде «Вноси правки» внесён весь журнал `pravki.md` (`pravki_22_12.py` — запись патча, дальше правим template.html).
+  План: `plan_data.py` + общий `builds/newyear/plan_v2.py`; Word/PDF — `python3.13 make_plan.py` → lessons/splat/plans/;
+  миниатюры — media/splat/plan/4-6/. Порядок сборки: make_plan.py → build.py. При выкладке загрузить в хранилище:
+  site/media/splat/4-6/, site/media/splat/plan/4-6/, site/lessons/splat/plans/, splat/4-6/*.mp3 (4 записи из присланного Анной HTML).
+- 22.12: выложено по слову Анны «Выкладывай урок»: app.wowteach.ru/lessons/splat/4-6.html (wowspeak-team gh-pages и wowspeak-platform main), картинки, звук и план — в хранилище. В базе: Holidays → юнит «Healthy Smile» (sort 3) → «Healthy Smile · 4–6» (`382b575e-381f-450c-ae07-a69bf4e66b9f`), черновик; SQL — `db.py` → `zalit_4-6.sql`. Публикует Анна.
+- 22.12: домашка «Healthy Smile Homework · 4–6» (`ce999c24-49d2-4095-bf02-1190f26ff618`, 8 блоков, черновик) — `hw.py` → `zalit_hw.sql`, картинки media/splat/4-6/hw/, звук — 4 записи урока, «Озвучить пачкой» не нужна. План перевыпущен как `_v2` (добавлена домашка).
