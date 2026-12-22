@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пингвинёнок и Дракоша — Splat Kids × WowSpeak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Урок «Пингвинёнок идёт домой». Сцена 16:9 вписывается в окно; координаты спрайтов — в % сцены,
+   размеры — от ширины сцены (--u = 1% ширины), чтобы при демонстрации экрана в Zoom всё масштабировалось. */
+:root{--pink:#4fb3ff;--pink-d:#2a86d6;--sky:#5bb8ff;--sky-d:#2f8ee0;--mint:#33c7b0;--mint-d:#1f9e8b;--sun:#ffd23f;--red:#e3262f;
+  --ink:#3b2d5c;--paper:#fffdf8;--disp:'Fredoka','Nunito',sans-serif;--text:'Nunito','Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#1d2a4a;overflow:hidden}
+body{font-family:var(--text);color:var(--ink);user-select:none;-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:min(100vw,177.78vh);height:min(56.25vw,100vh);overflow:hidden;background:#cfe8f7;--u:calc(min(100vw,177.78vh)/100)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease}
+.sp{position:absolute;transform:translate(-50%,-50%);height:auto;pointer-events:none}
+.sp.click{pointer-events:auto;cursor:pointer}
+.layer{position:absolute;inset:0;transition:opacity .5s ease}
+/* слои лежат друг на друге: сами слои клики пропускают, кликаются только кнопки, карточки и .sp.click —
+   иначе верхний слой перекрывает льдинки и сугробы в слое земли */
+.layer{pointer-events:none}.layer>:not(.sp){pointer-events:auto}.layer>.flake,.layer>.warm{pointer-events:none}
+.layer.fade{opacity:0}
+
+/* верхняя панель */
+#top{position:absolute;left:0;right:0;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:calc(var(--u)*1) calc(var(--u)*1.4);pointer-events:none}
+#top>*{pointer-events:auto}
+/* общий логотип (вариант 1, Анна 11.11.2026): плашки SPLAT KIDS и WowSpeak одной высоты --lh — как в PDF */
+.logo{--lh:calc(var(--u)*3.4);display:flex;align-items:center;gap:calc(var(--lh)*.16);font-family:'Fredoka',sans-serif;font-weight:700;line-height:1}
+.logo .sk{box-sizing:border-box;height:var(--lh);width:calc(var(--lh)*1.155);background:url(@@M@@logo_splat.webp) center/contain no-repeat;border-radius:0;padding:0;box-shadow:none;display:block;flex:0 0 auto}
+/* официальный логотип SPLAT Kids картинкой (прислан Анной 04.12.2026); текст оставлен для экранных читалок */
+.logo .sk{position:relative}.logo .sk b,.logo .sk i{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.logo .x{color:#2d3a5c;font-family:'Nunito',sans-serif;font-weight:900;font-size:calc(var(--lh)*.5);text-shadow:none}
+/* официальный логотип WowSpeak картинкой (прислан Анной 16.12.2026) */
+.logo .ws{box-sizing:border-box;display:block;flex:0 0 auto;height:calc(var(--lh)*1.1);width:calc(var(--lh)*1.1*2.194);background:url(@@M@@logo_wowspeak.webp) center/contain no-repeat;font-size:0;color:transparent;overflow:hidden}
+#germbar{display:flex;align-items:center;gap:calc(var(--u)*.5);background:rgba(255,255,255,.8);border-radius:999px;padding:calc(var(--u)*.35) calc(var(--u)*1.2);transition:opacity .5s}
+#germbar img{height:calc(var(--u)*3.2);width:auto;flex:0 0 auto;transition:.5s}
+#germbar img.boss{height:calc(var(--u)*4)}
+#germbar img.off{filter:grayscale(1);opacity:.25;transform:scale(.75)}
+.tb{border:none;background:#fff;border-radius:999px;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.1);padding:calc(var(--u)*.5) calc(var(--u)*1);cursor:pointer;color:var(--ink);box-shadow:0 2px 0 rgba(0,0,0,.12)}
+
+/* низ: навигация для учителя и номер слайда */
+#nav{position:absolute;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*1);padding:calc(var(--u)*.8);opacity:.55;transition:opacity .3s}
+#nav:hover{opacity:1}
+#pageno{position:absolute;left:calc(var(--u)*1.4);bottom:calc(var(--u)*1.2);z-index:30;background:rgba(255,255,255,.85);border-radius:999px;padding:calc(var(--u)*.3) calc(var(--u)*.9);font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*1.1)}
+
+#pageno{display:flex;align-items:center;gap:calc(var(--u)*.6)}#pageno button{border:none;background:none;font:inherit;color:inherit;cursor:pointer;padding:0 calc(var(--u)*.4)}
+
+/* общие элементы */
+.title{position:absolute;left:50%;top:22%;transform:translateX(-50%);z-index:5;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3);color:var(--ink);background:rgba(255,255,255,.88);padding:calc(var(--u)*.5) calc(var(--u)*2);border-radius:999px;white-space:nowrap;box-shadow:0 4px 0 rgba(59,45,92,.08)}
+.wordcard{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);z-index:6;background:#fff;border-radius:calc(var(--u)*2.4);padding:calc(var(--u)*1.4) calc(var(--u)*2);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*.6);box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(59,45,92,.25)}
+.wordcard img{height:calc(var(--u)*20);width:auto;max-width:calc(var(--u)*28);object-fit:contain}
+.wordcard .w{font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.6)}
+.say{border:none;background:var(--pink);color:#fff;border-radius:50%;width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);font-size:calc(var(--u)*2);cursor:pointer;box-shadow:0 calc(var(--u)*.3) 0 var(--pink-d)}
+.say:active{transform:translateY(2px);box-shadow:none}
+.card{position:absolute;transform:translate(-50%,-50%);background:#fff;border-radius:calc(var(--u)*1.8);padding:calc(var(--u)*1);cursor:pointer;box-shadow:0 calc(var(--u)*.6) calc(var(--u)*1.6) rgba(59,45,92,.2);display:flex;flex-direction:column;align-items:center;transition:transform .2s,opacity .4s}
+.card img{height:calc(var(--u)*13);width:calc(var(--u)*13);object-fit:contain}
+.card.good{outline:calc(var(--u)*.5) solid var(--mint)}
+.card.bad{outline:calc(var(--u)*.5) solid var(--pink)}
+.chip{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*7.2);height:calc(var(--u)*7.2);border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1) rgba(59,45,92,.25);border:calc(var(--u)*.35) solid #fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:7}
+.chip img{width:78%;height:78%;object-fit:contain}
+.chip.used{opacity:0;transition:all .7s ease-in}
+.btn{position:absolute;transform:translate(-50%,-50%);border:none;border-radius:999px;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2);padding:calc(var(--u)*.8) calc(var(--u)*2.2);cursor:pointer;color:#fff;background:linear-gradient(180deg,#5fe0cb,var(--mint-d));box-shadow:0 calc(var(--u)*.4) 0 #167a6b;z-index:8}
+.btn.pink{background:linear-gradient(180deg,#7cc8ff,var(--pink-d));box-shadow:0 calc(var(--u)*.4) 0 #1d6fb8}
+.btn.sun{background:linear-gradient(180deg,#ffe27a,#f2a81d);color:var(--ink);box-shadow:0 calc(var(--u)*.4) 0 #c98410}
+.btn:active{transform:translate(-50%,calc(-50% + 3px));box-shadow:none}
+.btn{white-space:nowrap}
+.btn.next.ready{animation:breath 1.2s ease-in-out infinite}
+.btn.next{font-size:calc(var(--u)*1.8);padding:calc(var(--u)*.7) calc(var(--u)*1.8)}
+.num{position:absolute;transform:translate(-50%,-50%);font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*3.2);color:#fff;background:var(--sky-d);width:calc(var(--u)*4.6);height:calc(var(--u)*4.6);border-radius:50%;display:flex;align-items:center;justify-content:center;border:calc(var(--u)*.35) solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.2);pointer-events:none;transition:.4s}
+.num.dim{background:#9bb9d8}
+.mark{position:absolute;transform:translate(-50%,-50%);font-size:calc(var(--u)*5);pointer-events:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+.glow{filter:drop-shadow(0 0 calc(var(--u)*1.2) #fff3a8) drop-shadow(0 0 calc(var(--u)*2.4) #ffe27a);animation:glow 1.6s ease-in-out infinite}
+.warm{position:absolute;width:calc(var(--u)*5);height:calc(var(--u)*5);margin:calc(var(--u)*-2.5);border-radius:50%;pointer-events:none;z-index:6;background:radial-gradient(circle,rgba(255,226,140,.95),rgba(255,190,90,.5) 50%,rgba(255,190,90,0) 72%);transition:left .85s ease-out,top .85s ease-out,scale .85s,opacity .9s ease-in}
+.flake{position:absolute;border-radius:50%;background:#fff;pointer-events:none;box-shadow:0 0 4px rgba(255,255,255,.9)}
+
+/* анимации */
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 calc(var(--u)*-1)}}
+@keyframes shake{0%,100%{rotate:0deg}25%{rotate:-8deg}75%{rotate:8deg}}
+@keyframes pop{0%{scale:.3;opacity:0}70%{scale:1.08}100%{scale:1;opacity:1}}
+@keyframes poof{0%{scale:1;opacity:1}40%{scale:1.25;opacity:1;filter:brightness(1.6)}100%{scale:0;opacity:0;rotate:200deg}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 calc(var(--u)*1) #fff3a8) drop-shadow(0 0 calc(var(--u)*2) #ffe27a)}50%{filter:drop-shadow(0 0 calc(var(--u)*2) #fff8c8) drop-shadow(0 0 calc(var(--u)*4) #ffd23f)}}
+@keyframes wiggle{0%,100%{rotate:-5deg}50%{rotate:5deg}}
+@keyframes breath{0%,100%{scale:1}50%{scale:1.12}}
+@keyframes rise{from{translate:0 calc(var(--u)*6);opacity:0}to{translate:0 0;opacity:1}}
+.bob{animation:bob 2.6s ease-in-out infinite}
+.shake{animation:shake .4s}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.poof{animation:poof .7s ease-in forwards}
+.wiggle{animation:wiggle .35s ease-in-out infinite}
+.rise{animation:rise .7s cubic-bezier(.2,1.4,.4,1) both}
+
+/* лента */
+.belt{position:absolute;left:0;right:0;top:56%;height:26%;background:linear-gradient(180deg,#e9f4ff,#cfe3f7);border-top:calc(var(--u)*.5) solid #fff;border-bottom:calc(var(--u)*.8) solid #9fc3e6;box-shadow:inset 0 0 calc(var(--u)*2) rgba(47,142,224,.25);overflow:hidden}
+.belt .frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:20%;height:112%;border:calc(var(--u)*.6) solid var(--red);background:rgba(227,38,47,.14);border-radius:calc(var(--u)*1.6);z-index:0}
+.belt .item{position:absolute;top:50%;height:78%;width:auto;transform:translate(-50%,-50%);z-index:1}
+.dots{position:absolute;left:50%;top:18%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*.8);z-index:9}
+.dots i{display:flex;align-items:center;justify-content:center;width:calc(var(--u)*5.2);height:calc(var(--u)*5.2);border-radius:50%;background:rgba(255,255,255,.75);border:calc(var(--u)*.3) solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12);transition:.4s}
+.dots i img{width:72%;height:72%;object-fit:contain;opacity:.35;filter:grayscale(1);transition:.4s}
+.dots i.got{background:#fff;border-color:var(--pink)}.dots i.got img{opacity:1;filter:none}
+/* кружочки раундов: пустые, закрашиваются синим по мере прохождения (решение Анны 21.10.2026) */
+.rounds{position:absolute;left:50%;top:14%;transform:translate(-50%,-50%);display:flex;gap:calc(var(--u)*.7);z-index:9;background:rgba(255,255,255,.7);padding:calc(var(--u)*.6) calc(var(--u)*1);border-radius:999px}
+.rounds b{width:calc(var(--u)*1.8);height:calc(var(--u)*1.8);border-radius:50%;border:calc(var(--u)*.3) solid var(--pink);background:#fff;transition:.35s}
+.rounds b.on{background:var(--pink)}
+.pshadow{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(ellipse at center,rgba(40,70,120,.38) 0,rgba(40,70,120,.18) 45%,rgba(40,70,120,0) 72%);pointer-events:none}
+.yn{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*9);height:calc(var(--u)*9);border-radius:50%;border:none;cursor:pointer;font-size:calc(var(--u)*5.2);font-weight:900;color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--disp);z-index:8}
+.yn.y{background:linear-gradient(180deg,#5fe0a0,#1f9e6b);box-shadow:0 calc(var(--u)*.5) 0 #157a50}
+.yn.n{background:linear-gradient(180deg,#ff8a8a,#e03b3b);box-shadow:0 calc(var(--u)*.5) 0 #a82424}
+.yn:active{transform:translate(-50%,calc(-50% + 4px));box-shadow:none}
+.hl{animation:hl 1.2s ease-in-out infinite}
+@keyframes hl{0%,100%{filter:drop-shadow(0 0 calc(var(--u)*.6) #ffe27a) drop-shadow(0 0 calc(var(--u)*1.2) #ffd23f)}50%{filter:drop-shadow(0 0 calc(var(--u)*1.6) #fff3a8) drop-shadow(0 0 calc(var(--u)*3) #ffd23f);scale:1.04}}
+/* плитки */
+.tiles{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);width:calc(var(--u)*30);height:calc(var(--u)*30);background:#fff;border-radius:calc(var(--u)*2);overflow:hidden;box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2) rgba(59,45,92,.2);cursor:pointer}
+.tiles img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain}
+.tiles .grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr)}
+.tiles .grid i{background:linear-gradient(135deg,#9fe3d0,#9fd3ff);border:2px solid #fff;transition:opacity .45s, transform .45s}
+.tiles .grid i.gone{opacity:0;transform:scale(.3) rotate(25deg)}
+/* бонусы */
+.card .two{width:calc(var(--u)*13);height:calc(var(--u)*14);position:relative}.card .two i{position:absolute;top:16%;left:4%;width:56%;height:66%;border-radius:calc(var(--u)*1);background:#eaf6ff;border:calc(var(--u)*.35) solid #4fb3ff;rotate:-9deg;display:flex;align-items:center;justify-content:center}.card .two i+i{left:40%;rotate:9deg}.card .two img{width:80%!important;height:auto!important}
+.card.bon{padding:calc(var(--u)*1.2)}.card.bon img{height:calc(var(--u)*14);width:calc(var(--u)*13)}.card.bon:hover{scale:1.05}
+.card.bon .mini{position:absolute;right:calc(var(--u)*.6);bottom:calc(var(--u)*.6);width:calc(var(--u)*5);height:calc(var(--u)*6.5)}
+.stain{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);border-radius:50%;background:radial-gradient(circle,rgba(150,125,40,.9),rgba(170,150,60,.75) 55%,rgba(170,150,60,0) 75%);cursor:pointer;transition:opacity .7s;z-index:4}
+.foam{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*1.7);height:calc(var(--u)*1.7);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#e9f6ff 70%);box-shadow:0 0 4px rgba(120,170,210,.6);animation:pop .3s both;pointer-events:none;z-index:6}
+.shine{position:absolute;transform:translate(-50%,-50%);color:#fff;font-size:calc(var(--u)*2.6);text-shadow:0 0 calc(var(--u)*.8) #ffe27a,0 0 4px #ffc93c;pointer-events:none;z-index:6}
+.rub{animation:rub .16s linear infinite}@keyframes rub{0%,100%{translate:-6% 38%}50%{translate:6% 36%}}
+.peek{position:absolute;transform:translate(-50%,-50%);z-index:2;cursor:pointer;transition:top .45s cubic-bezier(.3,1.5,.5,1);display:flex;flex-direction:column;align-items:center}
+.peek .g{height:calc(var(--u)*10);width:auto}.peek .chipin{width:calc(var(--u)*8);height:calc(var(--u)*8);border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(59,45,92,.25);margin-bottom:calc(var(--u)*.3)}
+.peek .chipin img{width:76%;height:76%;object-fit:contain}
+.mem{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*10.6);height:calc(var(--u)*13);perspective:900px;cursor:pointer}
+.mem .in{position:absolute;inset:0;transition:transform .45s;transform-style:preserve-3d}.mem.on .in{transform:rotateY(180deg)}
+.mem .bk,.mem .fr{position:absolute;inset:0;border-radius:calc(var(--u)*1.4);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 calc(var(--u)*.4) calc(var(--u)*1.2) rgba(59,45,92,.22)}
+.mem .bk{background:linear-gradient(160deg,#8fd3ff,#4fb3ff);border:calc(var(--u)*.4) solid #fff}.mem .bk img{width:52%}.mem .fr{background:#fff;transform:rotateY(180deg)}.mem .fr img{width:80%;height:80%;object-fit:contain}
+.mem.ok .fr{outline:calc(var(--u)*.4) solid var(--mint)}
+/* сертификат */
+.cert{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);width:72%;height:76%;background:var(--paper);border-radius:calc(var(--u)*2.4);border:calc(var(--u)*.7) solid var(--pink);box-shadow:0 0 0 calc(var(--u)*.6) #fff,0 calc(var(--u)*1) calc(var(--u)*3) rgba(59,45,92,.3);text-align:center;padding:calc(var(--u)*2) calc(var(--u)*15) calc(var(--u)*2) calc(var(--u)*15);overflow:hidden;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}
+.cert h2{font-family:var(--disp);font-size:calc(var(--u)*4.4);color:var(--pink-d);line-height:1.05}
+.cert h3{font-family:var(--disp);font-size:calc(var(--u)*2.8);color:var(--sky-d);margin-top:calc(var(--u)*.4)}
+.cert input{font-family:var(--disp);font-size:calc(var(--u)*3.2);text-align:center;border:none;border-bottom:calc(var(--u)*.3) solid var(--mint);background:transparent;outline:none;width:80%;margin-top:0;color:var(--ink)}
+.cert p{font-weight:800;font-size:calc(var(--u)*1.9);margin-top:0;line-height:1.5}
+.cert .peng{position:absolute;left:calc(var(--u)*1.2);bottom:calc(var(--u)*2);width:calc(var(--u)*15);height:auto}
+.cert .peng.dr{left:auto;right:calc(var(--u)*.6);width:calc(var(--u)*15.5)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <img class="bg" id="bg1" alt=""><img class="bg" id="bg2" alt="" style="opacity:0">
+  <div class="layer" id="ground"></div>
+  <div class="layer" id="pl"></div>
+  <div class="layer" id="slide"></div>
+  <div id="top">
+    <div class="logo"><span class="sk"><b>SPLAT</b><i>KIDS</i></span><span class="x">×</span><span class="ws">WowSpeak</span></div>
+    <div id="germbar" style="opacity:0"></div>
+    <div><button class="tb" id="bFull">⛶</button></div>
+  </div>
+  <div id="pageno"><button id="bPrev" title="назад">←</button><span></span><button id="bSkip" title="пропустить">→</button></div>
+</div>
+
+<script>
+const M = '@@M@@', A = '@@A@@';
+const IMG = /*IMG*/null, AUD = /*AUD*/null;
+const U = n => IMG ? IMG[n] : M + n + '.webp';
+const $ = (s, r = document) => r.querySelector(s);
+const stage = $('#stage');
+let layer = $('#slide'), ground = $('#ground');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+
+/* ---------- звук слов (Piper, голос как в курсах) ---------- */
+const WORDS = { tooth: 'magic_tooth', toothbrush: 'brush', toothpaste: 'tube', cup: 'cup' };
+// реальные пропорции вещей — высота в % сцены при «обычном» масштабе (правки 32, 41, 43)
+const SIZE = { brush: 17, tube: 17, cup: 10, magic_tooth: 9, boot: 13, fish: 6, icicle: 14, cake: 10, candy: 6, soda: 16 };
+const sz = (name, k = 1) => (SIZE[WORDS[name] || name] || 12) * k;
+const audio = {};
+function say(w) { const a = audio[w] || (audio[w] = new Audio(AUD ? AUD[w] : A + w + ".mp3")); a.currentTime = 0; a.play().catch(() => {}); }
+
+/* ---------- звуковые эффекты: синтез в браузере, файлов не нужно ---------- */
+let AC = null;
+function ac() { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === 'suspended') AC.resume(); return AC; }
+function tone(f, t0, dur, type = 'sine', vol = .18, f2) {
+  const c = ac(), o = c.createOscillator(), g = c.createGain(), t = c.currentTime + t0;
+  o.type = type; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .015); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+  o.connect(g).connect(c.destination); o.start(t); o.stop(t + dur + .05);
+}
+function noise(t0, dur, vol = .12, hp = 1500) {
+  const c = ac(), n = c.sampleRate * dur, b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / n);
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime + t0;
+  s.buffer = b; f.type = 'highpass'; f.frequency.value = hp; g.gain.value = vol; s.connect(f).connect(g).connect(c.destination); s.start(t);
+}
+const sfx = {
+  ok() { tone(660, 0, .14, 'triangle'); tone(880, .1, .14, 'triangle'); tone(1320, .2, .22, 'triangle', .14); },
+  no() { tone(220, 0, .22, 'square', .07, 150); tone(180, .16, .26, 'square', .06, 120); },
+  jump() { tone(300, 0, .22, 'sine', .16, 760); },
+  land() { tone(140, 0, .12, 'sine', .2, 90); },
+  pop() { tone(500, 0, .12, 'sine', .2, 1400); noise(0, .08, .06, 3000); },
+  magic() { [988, 1175, 1319, 1568, 1976].forEach((f, i) => tone(f, i * .07, .3, 'sine', .1)); },
+  snow() { noise(0, .45, .1, 2500); },
+  chest() { tone(200, 0, .18, 'triangle', .14, 260); [784, 988, 1175, 1568].forEach((f, i) => tone(f, .18 + i * .08, .35, 'sine', .1)); },
+  tick() { tone(1200, 0, .05, 'square', .05); },
+  win() { [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, i * .11, .22, 'triangle', .14)); },
+  grow() { tone(180, 0, .3, 'sawtooth', .06, 260); },
+  shrink() { tone(700, 0, .25, 'sine', .14, 300); },
+};
+
+/* ---------- конструкторы ---------- */
+function el(tag, cls, html, parent = layer) { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; parent.appendChild(e); return e; }
+// h — высота в % сцены (так предметы соразмерны), w — ширина; задаётся одно из двух
+function sp(name, x, y, size, cls = '', parent = layer, by = 'w') {
+  const i = el('img', 'sp ' + cls, null, parent); i.src = U(name); i.alt = '';
+  i.style.left = x + '%'; i.style.top = y + '%';
+  if (by === 'h') { i.style.height = size + '%'; i.style.width = 'auto'; } else i.style.width = size + '%';
+  // пока картинка не загрузилась, её ширина неизвестна и translate(-50%) сдвигает её — прячем до загрузки
+  if (!i.complete) { i.style.visibility = 'hidden'; i.addEventListener('load', () => { i.style.visibility = ''; }, { once: true }); }
+  return i;
+}
+const sph = (name, x, y, h, cls) => sp(name, x, y, h, cls, layer, 'h');
+const gsp = (name, x, y, w, cls) => sp(name, x, y, w, cls, ground);
+const gsph = (name, x, y, h, cls) => sp(name, x, y, h, cls, ground, 'h');
+function btn(text, x, y, cls, fn) { const b = el('button', 'btn ' + (cls || ''), text); b.style.left = x + '%'; b.style.top = y + '%'; b.onclick = fn; return b; }
+function title(t) { return el('div', 'title', t); }
+function wordcard(w) {
+  // подписи слова нет: дети не читают, слово говорит учитель и звучит по 🔊 (решение Анны 22.10.2026)
+  const c = el('div', 'wordcard pop', `<img src="${U(WORDS[w])}" alt=""><button class="say">🔊</button>`);
+  c.querySelector('.say').onclick = e => { e.stopPropagation(); say(w); };
+  later(() => say(w), 450);
+  return c;
+}
+function card(w, x, y) {
+  const c = el('div', 'card pop', `<img src="${U(WORDS[w] || w)}" alt="">`);
+  c.style.left = x + '%'; c.style.top = y + '%'; return c;
+}
+function roundsBar(total) {
+  const r = el('div', 'rounds', '<b></b>'.repeat(total));
+  let k = 0;
+  return { tick() { const b = r.children[k++]; if (b) b.classList.add('on'); } };
+}
+function wobble(e) { e.classList.remove('shake'); void e.offsetWidth; e.classList.add('shake'); }
+function poof(e) { e.classList.remove('bob'); e.classList.add('poof'); sfx.pop(); }
+const timers = [];
+function later(fn, ms) { const id = setTimeout(fn, ms); timers.push(id); return id; }
+function snowBurst(x, y, dir = 1, n = 26) {
+  sfx.snow();
+  for (let k = 0; k < n; k++) {
+    const f = el('div', 'flake'); const s = 5 + Math.random() * 12;
+    f.style.cssText += `left:${x + (Math.random() - .5) * 8}%;top:${y + (Math.random() - .5) * 6}%;width:${s}px;height:${s}px;opacity:1;transition:all ${.9 + Math.random() * .6}s cubic-bezier(.2,.7,.4,1)`;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      f.style.left = x + dir * (10 + Math.random() * 40) + '%'; f.style.top = y - 10 - Math.random() * 25 + '%'; f.style.opacity = 0;
+    }));
+  }
+}
+
+/* Плавный прыжок по дуге: поза «прыжок» в воздухе, «стоит» на приземлении */
+function jumpTo(s, x, y, poseAir, poseLand, ms = 650) {
+  const x0 = parseFloat(s.style.left), y0 = parseFloat(s.style.top), t0 = performance.now();
+  if (poseAir) s.src = U(poseAir);
+  sfx.jump();
+  const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+  return new Promise(res => {
+    (function f(t) {
+      const k = Math.min(1, (t - t0) / ms), e = ease(k);
+      s.style.left = x0 + (x - x0) * e + '%';
+      s.style.top = y0 + (y - y0) * e - Math.sin(Math.PI * k) * 12 + '%';
+      if (s._sh) { const h = parseFloat(s.style.height); placeShadow(s, y0 + (y - y0) * e + h / 2 - h * .03); s._sh.style.opacity = 1 - Math.sin(Math.PI * k) * .6; }
+      if (k < 1) requestAnimationFrame(f);
+      else { if (poseLand) s.src = U(poseLand); sfx.land(); s.animate([{ scale: '1.08 .9' }, { scale: '1 1' }], { duration: 220, easing: 'ease-out' }); res(); }
+    })(t0);
+  });
+}
+
+/* ---------- пингвинёнок: что у него в руках, зависит от слайда ---------- */
+// до щётки (слайд 10) — пустые руки, после — со щёткой, после пасты (слайд 15) — со щёткой и пастой
+function peng(pose, n) {
+  const map = {
+    p: { stand: 'p_wave', jump: 'p_jump', happy: 'p_happy', sad: 'p_sad', think: 'p_point', wow: 'p_surprised' },
+    pb: { stand: 'pb_stand', jump: 'pb_jump', happy: 'pb_jump', sad: 'pb_stand', think: 'pb_stand', wow: 'pb_stand', fish: 'pb_fish' },
+    ph: { stand: 'ph_stand', jump: 'ph_jump', happy: 'ph_jump', sad: 'ph_stand', think: 'ph_stand', wow: 'ph_stand', brush: 'ph_brush' },
+  };
+  const set = n < 10 ? 'p' : n < 15 ? 'pb' : 'ph';
+  return map[set][pose] || map[set].stand;
+}
+const SIDE = [10, 70, 30];        // пингвинёнок сбоку: x, y, высота в % — одинаково на всех слайдах
+/* Пингвинёнок живёт в своём слое (#pl) между фоном и слайдом. Если на следующем слайде он стоит там же,
+   он не исчезает — старая поза плавно перетекает в новую (решение Анны 21.10.2026, вариант 5).
+   Если место другое — старый плавно гаснет, новый плавно проявляется. */
+const PL = $('#pl');
+const fadeIn = e => { e.style.opacity = 0; e.style.transition = 'opacity .45s'; requestAnimationFrame(() => requestAnimationFrame(() => { e.style.opacity = 1; })); };
+const fadeOut = e => { e.dataset.gone = 1; e.style.transition = 'opacity .45s'; e.style.opacity = 0; setTimeout(() => e.remove(), 500); };
+const placeKey = e => [e.style.left, e.style.top, e.style.height].map(v => Math.round(parseFloat(v) * 10)).join('|');
+// тень под лапками: пингвинёнок стоит на земле, а не висит (правка 29)
+function placeShadow(i, groundY) {
+  const h = parseFloat(i.style.height), gy = groundY ?? parseFloat(i.style.top) + h / 2 - h * .03;
+  i._sh.style.left = i.style.left; i._sh.style.top = gy + '%';
+  i._sh.style.width = h * .42 + '%'; i._sh.style.height = h * .11 + '%';
+}
+function pengAt(name, x, y, h, cls = '', noShadow) {
+  const key = [x, y, h].map(v => Math.round(v * 10)).join('|');
+  const same = [...PL.querySelectorAll('img.peng')].find(e => e.dataset.stale && placeKey(e) === key);
+  if (same && same.dataset.name === name) { delete same.dataset.stale; same.className = 'sp peng ' + cls; if (same._sh) delete same._sh.dataset.stale; return same; }
+  const i = sp(name, x, y, h, 'peng ' + cls, PL, 'h'); i.dataset.name = name;
+  if (!noShadow) { i._sh = el('div', 'pshadow', null, PL); PL.insertBefore(i._sh, i); placeShadow(i); fadeIn(i._sh); }
+  fadeIn(i);
+  if (same) { delete same.dataset.stale; fadeOut(same); if (same._sh) { delete same._sh.dataset.stale; fadeOut(same._sh); } }
+  return i;
+}
+const sidePeng = (pose, n, cls = '') => pengAt(peng(pose, n), SIDE[0], SIDE[1], SIDE[2], cls);
+/* ---------- Дракоша: друг пингвинёнка. Живёт в том же слое и по тем же правилам ---------- */
+const drag = (pose, n) => pose === 'stand' ? (n < 15 ? 'd_wave' : 'd_hold') : 'd_' + pose;
+const DSIDE = [91, 68, 31];
+const sideDrag = (pose, n, cls = '') => pengAt(drag(pose, n), DSIDE[0], DSIDE[1], DSIDE[2], cls);
+// все герои слайда меняют позу разом: старые плавно гаснут, новые проявляются
+function repose(fn) {
+  [...PL.children].forEach(e => { if (!e.dataset.gone) e.dataset.stale = 1; }); fn();
+  [...PL.children].forEach(e => { if (e.dataset.stale) { delete e.dataset.stale; fadeOut(e); } });
+}
+/* Дракоша дует тёплым воздухом: поза «дует», золотистое облачко летит к цели, потом fn() */
+const BLOW = [10, 68, 34];
+function blowAt(x, y, fn, back = 'd_think') {
+  repose(() => pengAt('d_blow', ...BLOW));
+  noise(0, .8, .07, 500);
+  for (let k = 0; k < 5; k++) later(() => {
+    const w = el('div', 'warm'); w.style.left = '20%'; w.style.top = '60%';
+    requestAnimationFrame(() => requestAnimationFrame(() => { w.style.left = x + '%'; w.style.top = y + '%'; w.style.opacity = 0; w.style.scale = 2.4; }));
+    later(() => w.remove(), 1100);
+  }, 250 + k * 110);
+  later(fn, 950);
+  if (back) later(() => repose(() => pengAt(back, ...BLOW)), 1500);
+}
+
+/* ---------- микробы у ворот ---------- */
+const GERMS = ['germ_green', 'germ_purple', 'germ_orange', 'germ_blue'];
+const GATES = [8, 13, 18, 23];               // на этих слайдах прогоняем по одному микробу
+let killed = 0;
+function drawGermbar(bossOn = true) {
+  $('#germbar').innerHTML = GERMS.map((g, i) => `<img src="${U(g)}" class="${i < killed ? 'off' : ''}">`).join('') +
+    `<img src="${U('boss')}" class="boss ${bossOn ? '' : 'off'}">`;
+}
+const GPOS = [[35, 70], [66, 70], [29, 81], [75, 81]];   // микробы стоят на снегу перед замком
+function gateGerms() {
+  const small = GERMS.map((g, i) => i >= killed ? sph(g, GPOS[i][0], GPOS[i][1], 17, 'bob') : null);
+  const boss = sph('boss', 50, 66, 27, 'bob');
+  return { small, boss };
+}
+
+/* ---------- ход урока: шаги, завершение задания, автопереход ---------- */
+let ctx = null;
+function newCtx(n) {
+  return {
+    n, steps: [],                      // ▶ сначала выполняет шаги задания, потом листает
+    step(fn) { this.steps.push(fn); },
+    done(auto = true, ms = 3200) {     // задание выполнено: звук, ▶ «дышит», через паузу — следующий слайд
+      if (this.finished) return; this.finished = true; this.steps = [];
+      if (this.nb) this.nb.classList.add('ready');
+      if (auto) later(() => { if (ctx === this) go(this.n + 1); }, ms);
+    },
+  };
+}
+
+/* ---------- слайды ---------- */
+const S = [];
+// 1–2. Приветствие
+S[1] = { bg: 'snow_meadow', go(n) { pengAt(peng('stand', n), 50, 58, 52, 'bob'); } };
+// 2. К пингвинёнку в гости прилетает Дракоша
+S[2] = { bg: 'snow_meadow', go(n, c) {
+  pengAt(peng('happy', n), 34, 60, 48);
+  let here = false;
+  const land = () => {
+    if (here) return; here = true;
+    const f = sph('d_fly', 112, 14, 40);
+    f.style.transition = 'left 1.5s ease-out, top 1.5s ease-in-out'; sfx.magic();
+    requestAnimationFrame(() => requestAnimationFrame(() => { f.style.left = '67%'; f.style.top = '54%'; }));
+    later(() => { fadeOut(f); pengAt('d_wave', 67, 60, 46); sfx.land(); }, 1550);
+  };
+  c.step(land);
+  PL.querySelectorAll('img.peng').forEach(e => { e.classList.add('click'); e.onclick = land; });
+} };
+// 3–4. Завязка
+S[3] = { bg: 'castle_dark', go() {} };
+S[4] = { bg: 'castle_dark', go(n) { gateGerms(); sidePeng('sad', n); sideDrag('sad', n); } };
+
+// 5–7. Ледяное море: прыжки по льдинкам к сундуку и обратно
+const FLOES = [[26, 78, 'floe1'], [44, 68, 'floe2'], [62, 78, 'floe1'], [82, 66, 'floe2']];
+const SHORE = [9, 66];
+const SKY = [89, 31, 27];                                 // Дракоша летит над сундуком и показывает на него лапкой
+function drawFloes(withChest, chestOpen) {
+  pengAt('d_fly', ...SKY, 'bob', true);
+  gsp('floe2', SHORE[0], SHORE[1] + 11, 14);                    // стартовая льдинка под пингвинёнком
+  const fl = FLOES.map(([x, y, f]) => gsp(f, x, y, 15, 'click'));
+  let chest = null;
+  if (withChest) chest = gsph(chestOpen ? 'chest_open' : 'chest_closed', FLOES[3][0] + 3, FLOES[3][1] - 9, 13, 'click');
+  return { fl, chest };
+}
+// подписи 1–4 появляются по мере прыжков
+function hopper(n, path, onEnd) {
+  const p = pengAt(peng('stand', n), path.start[0], path.start[1], 22);
+  let k = 0;
+  async function hop() {
+    if (k >= path.points.length || hop.busy) return;
+    hop.busy = true;
+    const [x, y, lx, ly] = path.points[k]; k++;
+    const num = el('div', 'num pop', String(k)); num.style.left = lx + '%'; num.style.top = ly + '%';
+    await jumpTo(p, x, y, peng('jump', n), peng('stand', n));
+    hop.busy = false;
+    if (k === path.points.length) onEnd && onEnd(p);
+  }
+  return { p, hop, left: () => path.points.length - k };
+}
+S[5] = { bg: 'ice_sea', go(n, c) {
+  const { fl, chest } = drawFloes(true, false);
+  chest.classList.add('glow');
+  const h = hopper(n, { start: [SHORE[0], SHORE[1]], points: FLOES.map(([x, y]) => [x - (x === 82 ? 4 : 0), y - 11, x, y + 8]) }, () => c.done());
+  fl.forEach(f => f.onclick = () => h.hop());
+  for (let i = 0; i < 4; i++) c.step(h.hop);
+} };
+S[6] = { bg: 'ice_sea', go(n, c) {
+  drawFloes(false);
+  const p = pengAt(peng('wow', n), 78, 55, 22);
+  const chest = gsph('chest_closed', 85, 57, 13, 'click glow');
+  const open = () => {
+    if (chest.dataset.open) return; chest.dataset.open = 1;
+    chest.src = U('chest_open'); chest.classList.remove('glow'); sfx.chest();
+    const t = sph('magic_tooth', 85, 47, 7, 'rise glow');
+    later(() => { t.remove(); wordcard('tooth'); }, 1400);
+  };
+  chest.onclick = open; c.step(open);
+} };
+S[7] = { bg: 'ice_sea', go(n, c) {
+  drawFloes(false);
+  const back = [2, 1, 0].map(i => [FLOES[i][0], FLOES[i][1] - 11, FLOES[i][0], FLOES[i][1] + 8]);
+  back.push([SHORE[0], SHORE[1], SHORE[0], SHORE[1] + 16]);
+  const h = hopper(n, { start: [FLOES[3][0] - 4, FLOES[3][1] - 11], points: back }, () => c.done());
+  ground.querySelectorAll('.sp.click').forEach(f => f.onclick = () => h.hop());
+  for (let i = 0; i < 4; i++) c.step(h.hop);
+} };
+
+// Ворота: найденные вещи лежат кружками на облаке; ребёнок называет — учитель нажимает, вещь летит к микробу
+function gateSlide(words) {
+  return { bg: 'castle_dark', go(n, c) {
+    const g = gateGerms();
+    const target = g.small[killed];
+    sidePeng('stand', n); sideDrag('stand', n);
+    let named = 0;
+    const tx = GPOS[killed][0], ty = GPOS[killed][1];
+    const chips = words.map((w, i) => {
+      const ch = el('div', 'chip pop', `<img src="${U(WORDS[w])}">`);
+      const x = 50 - (words.length - 1) * 4 + i * 8; ch.style.left = x + '%'; ch.style.top = '86%';   // ряд по центру под главным микробом, над стрелками
+      ch.onclick = () => fly(ch, w);
+      return ch;
+    });
+    async function fly(ch, w) {
+      if (ch.dataset.used) return; ch.dataset.used = 1;
+      say(w); sfx.magic();
+      if (words.length === 1) ch.querySelector('img').classList.add('glow');
+      ch.style.transition = 'left .7s ease-in, top .7s ease-in, transform .7s'; ch.style.left = tx + '%'; ch.style.top = ty + '%';
+      ch.style.transform = 'translate(-50%,-50%) scale(.6)';
+      await sleep(700); wobble(target); ch.remove();
+      if (++named === words.length) {
+        await sleep(400); if (ctx !== c) return;          // учитель уже ушёл дальше — счётчик микробов не трогаем
+        poof(target); repose(() => { sidePeng('happy', n); sideDrag('happy', n); });
+        later(() => { killed++; drawGermbar(); c.done(); }, 700);
+      }
+    }
+    chips.forEach((ch, i) => c.step(() => fly(ch, words[i])));
+  } };
+}
+S[8] = gateSlide(['tooth']);
+
+// 9. Сугробы: из сугроба появляется вещь — yes or no
+S[9] = { bg: 'snow_meadow', go(n, c) {
+  const items = [['boot', 0], ['fish', 0], ['icicle', 0], ['brush', 1]];
+  const pos = [[33, 70], [49, 80], [65, 70], [82, 78]];
+  pengAt('d_think', ...BLOW);
+  let opened = 0;
+  const mounds = items.map(([it, ok], i) => {
+    const m = gsp(i % 2 ? 'mound2' : 'mound1', pos[i][0], pos[i][1], 17, 'click');
+    m.onclick = () => open(i);
+    return m;
+  });
+  function open(i) {
+    const m = mounds[i]; if (m.dataset.open) return; m.dataset.open = 1;
+    const [it, ok] = items[i];
+    blowAt(pos[i][0], pos[i][1] - 4, () => {
+      m.style.transition = 'all .8s ease-in'; m.style.opacity = 0; m.style.transform = 'translate(-50%,-20%) scale(1.05,.35)';   // сугроб тает
+      const h = sz(it, 1.6); gsph(it, pos[i][0], pos[i][1] + 6 - h / 2, h, 'rise');   // низ вещи — на снегу, где стоял сугроб
+      if (++opened === items.length) later(() => c.done(), 2600);   // оценку даёт ребёнок сам — урок не отмечает
+    }, ok ? 'd_happy' : 'd_think');
+  }
+  items.forEach((_, i) => c.step(() => open(i)));
+} };
+// 10. Toothbrush
+S[10] = { bg: 'snow_meadow', go(n) { wordcard('toothbrush'); sidePeng('stand', n); sideDrag('happy', n); } };
+// 11. Послушай и выбери — слово звучит само
+function listenGame(words, n, c) {
+  const rounds = shuffle([...words, ...words, words[0]]).slice(0, 5);
+  let r = 0;
+  btn('🔊', 50, 26, 'pink', () => say(rounds[r]));
+  sidePeng('stand', n);
+  const RD = roundsBar(rounds.length);
+  // карточки создаются один раз; между раундами меняются местами без «мигания»
+  const x0 = 50 - (words.length - 1) * 12;
+  const cards = words.map((w, i) => {
+    const cd = card(w, x0 + i * 24, 60);
+    cd.onclick = () => {
+      if (busy) return;
+      if (w === rounds[r]) { busy = true; cd.classList.add('good'); sfx.ok(); RD.tick(); r++; if (r < rounds.length) later(round, 900); else later(() => c.done(), 600); }
+      else { cd.classList.add('bad'); wobble(cd); sfx.no(); later(() => cd.classList.remove('bad'), 600); }
+    };
+    return cd;
+  });
+  let busy = false;
+  function round(first) {
+    busy = false;
+    cards.forEach(cd => cd.classList.remove('good', 'pop'));
+    if (!first) shuffle(cards.map((_, i) => i)).forEach((pos, i) => { cards[i].style.left = x0 + pos * 24 + '%'; });
+    later(() => say(rounds[r]), 500);
+  }
+  round(true);
+}
+S[11] = { bg: 'snow_meadow', go(n, c) { listenGame(['tooth', 'toothbrush'], n, c); } };
+// 12. Правда или нет: микроб называет картинку (иногда неверно)
+S[12] = { bg: 'snow_meadow', go(n, c) {
+  const words = ['tooth', 'toothbrush'];
+  const rounds = shuffle([['tooth', 'tooth'], ['toothbrush', 'tooth'], ['toothbrush', 'toothbrush'], ['tooth', 'toothbrush']]);
+  let r = 0;
+  sph('germ_purple', 84, 32, 18, 'bob');
+  sidePeng('stand', n); sideDrag('think', n);
+  const RD = roundsBar(rounds.length + words.length);
+  function show() {
+    layer.querySelectorAll('.card,.btn:not(.next),.yn,.wordcard').forEach(x => x.remove());
+    if (r >= rounds.length) return whatIs();
+    const [pic, said] = rounds[r];
+    const cd = card(pic, 50, 50);
+    btn('🔊', 50, 78, 'pink', () => say(said));
+    const y = el('button', 'yn y', '✓'); y.style.left = '31%'; y.style.top = '50%'; y.onclick = () => answer(pic === said, cd);
+    const no = el('button', 'yn n', '✗'); no.style.left = '70%'; no.style.top = '50%'; no.onclick = () => answer(pic !== said, cd);
+    later(() => say(said), 500);
+  }
+  function answer(right, cd) {
+    if (right) { cd.classList.add('good'); sfx.ok(); RD.tick(); r++; later(show, 900); } else { sfx.no(); wobble(cd); }
+  }
+  function whatIs() {
+    let i = 0; const ws = shuffle(words);
+    (function next() {
+      layer.querySelectorAll('.card,.wordcard').forEach(x => x.remove());
+      if (i >= ws.length) return c.done();
+      const cd = card(ws[i], 50, 54);
+      cd.onclick = () => { cd.remove(); wordcard(ws[i]); sfx.ok(); RD.tick(); i++; later(next, 2000); };
+    })();
+  }
+  show();
+} };
+S[13] = gateSlide(['tooth', 'toothbrush']);
+
+// 14. Рыбалка: тень плавает, «Stop!» — когда тень под крючком
+S[14] = { bg: 'ice_fishing', go(n, c) {
+  const HX = 61, HY = 73;
+  // крючок на картинке — 96 % ширины и 84 % высоты; картинку ставим так, чтобы крючок висел над лункой
+  pengAt('pb_fishing', 45, 52.5, 60, '', true);   // сидит в снегу — тень не нужна
+  const hook = { remove() {} };
+  const shadow = el('img'); shadow.src = U('fish');
+  shadow.style.cssText = `position:absolute;top:${HY + 1}%;width:9%;transform:translate(-50%,-50%);filter:brightness(2.2) saturate(0) opacity(.55) blur(1px)`;
+  let t0 = performance.now(), stopped = false;
+  (function f(t) {
+    if (stopped || !shadow.isConnected) return;
+    const x = HX + Math.sin((t - t0) / 1000) * 12; shadow.style.left = x + '%';
+    shadow.style.transform = `translate(-50%,-50%) scaleX(${Math.cos((t - t0) / 1000) > 0 ? -1 : 1})`; requestAnimationFrame(f);
+  })(t0);
+  const b = btn('✋ Stop!', 80, 26, 'pink', stop);
+  function stop() {
+    if (stopped) return;
+    const x = parseFloat(shadow.style.left);
+    if (Math.abs(x - HX) > 4) { wobble(b); sfx.no(); return; }
+    stopped = true; shadow.remove(); hook.remove(); b.remove(); sfx.ok();
+    sph('tube', HX, HY - 3, 12, 'pop glow');   // паста поймалась на крючок и висит на нём
+    later(() => c.done(), 1200);
+  }
+  c.step(stop);
+} };
+// 15. Toothpaste
+S[15] = { bg: 'ice_fishing', go(n) { wordcard('toothpaste'); sidePeng('stand', n); sideDrag('wow', n); } };
+
+// 16. Что под снежком: микроб накрывает ОДНУ вещь — какая спряталась?
+S[16] = { bg: 'snow_meadow', go(n, c) {
+  const words = ['tooth', 'toothbrush', 'toothpaste'];
+  const X = [36, 56, 76];
+  const order = shuffle([0, 1, 2]);
+  let round = 0, ball = null, cards = [];
+  pengAt('d_think', ...BLOW);
+  const RD = roundsBar(3);
+  cards = words.map((w, i) => card(w, X[i], 60));          // карточки появляются один раз и стоят все три раунда
+  function lay() {
+    layer.querySelectorAll('.snowball,.germ').forEach(x => x.remove());
+    cards.forEach(cd => cd.classList.remove('good', 'pop'));
+    later(hide, 2200);
+  }
+  async function hide() {
+    const i = order[round];
+    const g = sph('germ_purple', 50, 31, 16, 'pop germ');
+    await sleep(600);
+    g.style.transition = 'left .6s, top .6s'; g.style.left = X[i] + '%'; g.style.top = '40%';
+    await sleep(650);
+    ball = sph('snowball', X[i], 60, 30, 'click pop snowball'); sfx.snow();
+    cards[i].style.opacity = 0;
+    g.style.left = '110%'; g.style.top = '20%';
+    ball.onclick = reveal;
+  }
+  function reveal() {
+    if (!ball || ball.dataset.open) return; ball.dataset.open = 1;
+    const i = order[round];
+    const b = ball;
+    blowAt(X[i], 60, () => {
+      snowBurst(X[i], 60, 1, 14); b.style.transition = 'all .5s'; b.style.opacity = 0; b.style.scale = .5; later(() => b.remove(), 500);
+      cards[i].style.opacity = 1; cards[i].classList.add('good'); sfx.ok(); say(words[i]); RD.tick();
+      round++;
+      if (round < 3) later(lay, 2000); else later(() => c.done(), 1500);
+    }, 'd_happy');
+  }
+  c.step(reveal); c.step(reveal); c.step(reveal);
+  lay();
+} };
+// 17. Плитки: квадратики уходят сами
+S[17] = { bg: 'snow_meadow', go(n, c) {
+  const ws = shuffle(['tooth', 'toothbrush', 'toothpaste']);
+  let i = 0, tick = null;
+  sidePeng('think', n); sideDrag('think', n);
+  const RD = roundsBar(ws.length);
+  function show() {
+    layer.querySelectorAll('.tiles').forEach(x => x.remove());
+    if (i >= ws.length) return c.done();
+    const t = el('div', 'tiles pop', `<img src="${U(WORDS[ws[i]])}"><div class="grid">${'<i></i>'.repeat(16)}</div>`);
+    const tiles = shuffle([...t.querySelectorAll('i')]);
+    const openAll = () => {
+      if (t.dataset.done) return; t.dataset.done = 1; clearInterval(tick);
+      t.querySelectorAll('i').forEach(x => x.classList.add('gone')); sfx.ok(); say(ws[i]); RD.tick(); i++; later(show, 2000);
+    };
+    tick = setInterval(() => { const x = tiles.shift(); if (x) { x.classList.add('gone'); sfx.tick(); } if (!tiles.length) openAll(); }, 800);
+    timers.push(tick);
+    t.onclick = openAll;
+    c.steps = [openAll];
+  }
+  show();
+} };
+S[18] = gateSlide(['tooth', 'toothbrush', 'toothpaste']);
+
+// 19. Горка: ребёнок дует — снег сразу разлетается вправо, под ним стаканчик
+S[19] = { bg: 'ice_hill', go(n, c) {
+  pengAt('d_think', ...BLOW);
+  // стаканчик с самого начала стоит на горке, сугроб его закрывает
+  const ch = sz('cup', 1.3), top = 50;            // 50 % — плоская вершина горки
+  sph('cup', 51, top - ch / 2, ch);
+  const pile = sp('mound2', 51, top - 9, 20, 'click');
+  const blow = () => {
+    if (pile.dataset.gone) return; pile.dataset.gone = 1;
+    blowAt(51, 42, () => {
+      snowBurst(51, 42, 1, 40);
+      pile.style.transition = 'all .9s ease-out'; pile.style.opacity = 0; pile.style.transform = 'translate(-30%,-50%) scale(.5,.3)';
+      later(() => sfx.ok(), 500);
+      later(() => c.done(), 1600);
+    }, 'd_happy');
+  };
+  pile.onclick = blow; c.step(blow);
+} };
+S[20] = { bg: 'ice_hill', go(n) { wordcard('cup'); sidePeng('stand', n); sideDrag('stand', n); } };
+
+// 21. «Стоп!»: вещи въезжают по одной; когда вещь в красной рамке — ребёнок кричит «Stop!» и называет
+S[21] = { bg: 'snow_meadow', go(n, c) {
+  const words = ['tooth', 'toothbrush', 'toothpaste', 'cup'];
+  // лента бесконечная: вещи идут по кругу, ещё не пойманные — чаще (правка 52)
+  const nextWord = () => { const left = words.filter(w => !got.has(w)); return Math.random() < .65 && left.length ? left[Math.random() * left.length | 0] : words[Math.random() * words.length | 0]; };
+  const got = new Set();
+  pengAt('ph_stand', 13, 42, 29, '', true);          // стоит за лентой
+  const belt = el('div', 'belt', '<div class="frame"></div>');
+  const dots = el('div', 'dots', words.map(w => `<i data-w="${w}"><img src="${U(WORDS[w])}"></i>`).join(''));
+  const items = []; let running = true, last = performance.now(), spawnIn = 0, qi = 0;
+  (function f(t) {
+    if (!belt.isConnected) return;
+    const dt = Math.min(t - last, 50); last = t;   // вкладка была в фоне — не «перепрыгиваем» на всё пропущенное время
+    if (running) {
+      spawnIn -= dt;
+      if (spawnIn <= 0) {
+        const w = nextWord(); const im = el('img', 'item', null, belt); im.src = U(WORDS[w]); im.dataset.w = w; im.dataset.x = -8;
+        im.style.height = sz(w) / sz('toothbrush') * 82 + '%';   // на ленте — реальные пропорции
+        im.style.top = 92 - sz(w) / sz('toothbrush') * 41 + '%';   // все стоят на ленте
+        items.push(im); spawnIn = 3000;
+      }
+      items.forEach(im => { im.dataset.x = +im.dataset.x + dt * .0055; im.style.left = im.dataset.x + '%'; if (+im.dataset.x > 112) im.remove(); });
+      for (let k = items.length - 1; k >= 0; k--) if (!items[k].isConnected) items.splice(k, 1);
+    }
+    requestAnimationFrame(f);
+  })(last);
+  const b = btn('✋ Stop!', 50, 31, 'pink', toggle);
+  function toggle() {
+    if (!running) { running = true; b.textContent = '✋ Stop!'; items.forEach(im => im.style.filter = ''); return; }
+    const it = items.find(im => { const x = +im.dataset.x; return x > 41 && x < 59; });
+    if (!it) { wobble(b); sfx.no(); return; }
+    running = false; b.textContent = '▶ Go!';
+    it.style.filter = 'drop-shadow(0 0 14px #ffd23f)'; sfx.ok(); say(it.dataset.w);
+    got.add(it.dataset.w); dots.querySelector(`[data-w="${it.dataset.w}"]`).classList.add('got');
+    if (got.size === words.length) { b.remove(); c.done(true, 3600); }
+  }
+  for (let k = 0; k < 12; k++) c.step(toggle);
+} };
+// 22. Show — живая игра
+S[22] = { bg: 'snow_meadow', go(n) {
+  pengAt('ph_stand', 8, 70, 27); pengAt('d_hold', 92, 70, 27);
+  ['tooth', 'toothbrush', 'toothpaste', 'cup'].forEach((w, i) => { const cd = card(w, 23 + i * 18, 60); cd.onclick = () => { wobble(cd); say(w); }; });
+} };
+S[23] = gateSlide(['tooth', 'toothbrush', 'toothpaste', 'cup']);
+
+// 24. Главный микроб: сортировка — полезное в рюкзак пингвинёнка, сладости в мешок микроба;
+//     потом, как с остальными микробами, называем все вещи — они летят в него, он уменьшается (правки 64–65)
+S[24] = { bg: 'castle_dark', go(n, c) {
+  sidePeng('stand', n); sideDrag('stand', n);
+  const boss = sph('boss', 50, 40, 30, 'bob');
+  let scale = 1;
+  const setBoss = () => { boss.style.transition = 'height .45s'; boss.style.height = 30 * scale + '%'; };
+  const bag = sph('backpack', 28, 72, 24, 'click'), sack = sph('germ_sack', 74, 72, 24, 'click');
+  const RD = roundsBar(6);
+  const useful = new Set(['toothbrush', 'toothpaste', 'cup']);
+  const items = shuffle(['toothbrush', 'cake', 'toothpaste', 'candy', 'cup', 'soda']);
+  let cur = null, idx = 0, phase = 'sort', chips = [], named = 0;
+  function next() {
+    if (idx >= items.length) return later(attack, 600);
+    const w = items[idx++];
+    const h = sz(w, 1.1); cur = sph(WORDS[w] || w, 52, 82 - h / 2, h, 'pop hl'); cur.dataset.w = w;   // меньше рюкзака, стоит на снегу
+  }
+  function put(toBag) {
+    if (!cur || cur.dataset.busy) return;
+    const w = cur.dataset.w, ok = useful.has(w) === toBag, t = toBag ? bag : sack;
+    if (ok) {
+      const it = cur; cur = null; it.dataset.busy = 1; sfx.ok(); RD.tick(); it.classList.remove('hl');
+      it.style.transition = 'all .6s ease-in'; it.style.left = t.style.left; it.style.top = t.style.top; it.style.height = '5%'; it.style.opacity = 0;
+      wobble(t);
+      if (toBag) { scale -= .08; setBoss(); sfx.shrink(); wobble(boss); }
+      setTimeout(() => it.remove(), 650); later(next, 900);
+    } else {
+      sfx.no(); wobble(cur);
+      if (toBag) { scale = Math.min(1.3, scale + .08); setBoss(); sfx.grow(); }   // сладость в рюкзак — микроб подрастает
+    }
+  }
+  bag.onclick = () => put(true); sack.onclick = () => put(false);
+  // как у ворот: кружки со всеми вещами, ребёнок называет — вещь летит в микроба
+  function attack() {
+    phase = 'attack';
+    [bag, sack].forEach(x => { x.style.transition = 'opacity .5s'; x.style.opacity = 0; x.style.pointerEvents = 'none'; });
+    layer.querySelector('.rounds')?.remove();
+    const words = ['tooth', 'toothbrush', 'toothpaste', 'cup'];
+    chips = words.map((w, i) => {
+      const ch = el('div', 'chip pop', `<img src="${U(WORDS[w])}">`);
+      ch.style.left = 50 - (words.length - 1) * 4 + i * 8 + '%'; ch.style.top = '86%'; ch.dataset.w = w;
+      ch.onclick = () => fly(ch);
+      return ch;
+    });
+  }
+  async function fly(ch) {
+    if (ch.dataset.used) return; ch.dataset.used = 1;
+    say(ch.dataset.w); sfx.magic();
+    ch.style.transition = 'left .7s ease-in, top .7s ease-in, transform .7s'; ch.style.left = '50%'; ch.style.top = '40%';
+    ch.style.transform = 'translate(-50%,-50%) scale(.6)';
+    await sleep(700); ch.remove(); wobble(boss); scale -= .14; setBoss(); sfx.shrink();
+    if (++named === chips.length) later(() => c.done(), 700);   // маленький микроб убегает на следующем слайде
+  }
+  // «Next ▶»: каждое нажатие — одно действие (положить вещь куда надо / отправить следующую вещь в микроба)
+  const step = () => {
+    if (phase === 'sort') { if (cur && !cur.dataset.busy) put(useful.has(cur.dataset.w)); }
+    else { const ch = chips.find(x => !x.dataset.used); if (ch) fly(ch); }
+    if (!c.finished) c.steps.unshift(step);
+  };
+  c.step(step);
+  next();
+} };
+S[25] = { bg: 'castle_dark', go(n, c) {
+  sidePeng('stand', n); sideDrag('stand', n);
+  const s = sph('boss_scared', 50, 46, 12, 'pop');   // после всех вещей он совсем маленький
+  later(() => { s.style.transition = 'all 1.4s ease-in'; s.style.left = '120%'; s.style.top = '40%'; drawGermbar(false); sfx.win(); }, 900);
+  later(() => repose(() => { sidePeng('happy', n); sideDrag('happy', n); }), 1500);
+  later(() => c.done(), 2600);
+} };
+// 26–27. Финал: пингвинёнок одного размера и на одном месте на обоих слайдах
+const FIN = [37, 67, 42], FIND = [64, 67, 42];
+S[26] = { bg: 'castle_lights', go(n) { pengAt('ph_jump', ...FIN, 'bob'); pengAt('d_happy', ...FIND, 'bob'); sfx.win(); } };
+S[27] = { bg: 'castle_lights', go(n, c) {
+  const steps = [['Take a toothbrush!', 'pb_stand', 'd_wow'], ['Take some toothpaste!', 'ph_stand', 'd_hold'], ['Brush, brush, brush!', 'ph_brush', 'd_brush'], ['Smile!', 'ph_jump', 'd_happy']];
+  let k = 0;
+  const both = (a, b) => [pengAt(a, ...FIN, 'click'), pengAt(b, ...FIND, 'click')].forEach(e => { e.onclick = next; });
+  both('p_wave', 'd_think');                      // Дракоша ещё не умеет чистить зубы — думает, с чего начать
+  function next() {
+    if (k >= steps.length) return;
+    const [, img, dr] = steps[k];   // фраза на экране не показывается — её говорит учитель (решение Анны 22.10.2026)
+    // поза меняется на месте плавным перетеканием (как между слайдами), без покачивания
+    repose(() => both(img, dr));
+    k < 2 ? sfx.magic() : sfx.ok();
+    k++;
+    if (k === steps.length) c.done(true, 3600);
+  }
+  for (let i = 0; i < 4; i++) c.step(next);
+} };
+// 28. Если осталось время: три игры на выбор. Next в меню — к сертификату, в игре — следующее действие
+const BON = { teeth: false, balls: false, pairs: false };
+S[28] = { bg: 'snow_meadow', go(n, c) {
+  let run = 0;                                    // номер запуска: старые таймеры закрытой игры ничего не делают
+  const wipe = () => { run++; layer.querySelectorAll(':scope > :not(.next)').forEach(e => e.remove()); repose(() => {}); c.steps = []; c.nb.classList.remove('ready'); };
+  const guard = fn => { const r = run; return (...a) => { if (r === run) fn(...a); }; };
+  const over = id => { BON[id] = true; sfx.win(); c.steps = [menu]; later(guard(menu), 2600); };
+  const back = () => { const b = btn('← Games', 8.5, 85, 'pink', menu); b.style.fontSize = 'calc(var(--u)*1.6)'; };
+  function menu() {
+    wipe(); setBg('snow_meadow');
+    pengAt('ph_jump', 13, 68, 34); pengAt('d_happy', 88, 68, 34);
+    [['teeth', 'd_open'], ['balls', 'germ_green'], ['pairs', 'magic_tooth']].forEach(([id, im], i) => {
+      const cd = el('div', 'card bon pop' + (BON[id] ? ' good' : ''), id === 'pairs' ? `<div class="two"><i><img src="${U('cup')}" alt=""></i><i><img src="${U('cup')}" alt=""></i></div>` : `<img src="${U(im)}" alt="">` + (id === 'balls' ? `<img class="mini" src="${U('snowball')}" alt="">` : ''));
+      cd.style.left = 31 + i * 19 + '%'; cd.style.top = '48%';
+      cd.onclick = () => { ac(); wipe(); ({ teeth, balls, pairs })[id](); back(); };
+    });
+  }
+  // 1. Почисти зубки Дракоше: четыре зуба, one — four
+  function teeth() {
+    setBg('castle_lights');
+    const H = 205, IW = 1022 / 1538 * H * 9 / 16, L = 50 - IW * .492, T = 50 - H * .475;   // крупно мордочка
+    const face = sp('d_open', 50, 50, H, '', layer, 'h'); face.style.left = L + IW / 2 + '%'; face.style.top = T + H / 2 + '%';
+    const P = TEETH.map(([x, y]) => [L + IW * x, T + H * y]);
+    const G = [[-13, -9], [13, -9], [-13, 11], [13, 11]];
+    let k = 0, busy = false;
+    const spots = P.map(([x, y], i) => { const d = el('div', 'stain'); d.style.left = x + '%'; d.style.top = y + '%'; d.onclick = () => scrub(i); return d; });
+    const germs = P.map(([x, y], i) => { const g = sph(GERMS[i], x + G[i][0], y + G[i][1], 15, 'click bob'); g.onclick = () => scrub(i); return g; });
+    const br = sph('brush', 84, 60, 44); br.style.zIndex = 7; br.style.transition = 'left .5s, top .5s, rotate .4s'; br.style.transformOrigin = '50% 12%'; br.style.translate = '0 38%';
+    function scrub(i) {
+      if (busy || spots[i].dataset.ok) return; busy = true; spots[i].dataset.ok = 1;
+      const [x, y] = P[i]; br.style.left = x + '%'; br.style.top = y + '%'; br.style.rotate = i % 2 ? '-35deg' : '35deg';
+      later(guard(() => {
+        br.classList.add('rub'); [0, .22, .44].forEach(t => noise(t, .16, .09, 2600));
+        for (let q = 0; q < 9; q++) later(guard(() => { const f = el('div', 'foam'); f.style.left = x + (Math.random() - .5) * 6 + '%'; f.style.top = y + (Math.random() - .5) * 8 + '%'; later(() => f.remove(), 900); }), q * 70);
+        spots[i].style.opacity = 0;
+      }), 520);
+      later(guard(() => {
+        br.classList.remove('rub'); poof(germs[i]); k++;
+        const m = el('div', 'num pop', String(k)); m.style.left = x + G[i][0] + '%'; m.style.top = y + G[i][1] + '%';
+        const st = el('div', 'shine pop', '✦'); st.style.left = x + (i % 2 ? 1.6 : -1.6) + '%'; st.style.top = y - 2 + '%';
+        busy = false;
+        if (k === 4) { br.style.left = '84%'; br.style.top = '60%'; br.style.rotate = '0deg'; over('teeth'); }
+      }), 1350);
+    }
+    const step = () => { const i = spots.findIndex(d => !d.dataset.ok); if (i >= 0) scrub(i); c.steps.push(step); };
+    c.steps = [step];
+  }
+  // 2. Снежки в микробов: у микроба украденная вещь; ребёнок называет её — летит снежок
+  function balls() {
+    setBg('snow_meadow');
+    const X = [[30, 66], [47, 74], [64, 66], [80, 75]];
+    const RD = roundsBar(8), me = pengAt('p_jump', 11, 70, 32);
+    pengAt('d_happy', 93, 38, 22, 'bob', true);
+    const ws = [...shuffle(Object.keys(WORDS)), ...shuffle(Object.keys(WORDS))];
+    let r = 0, cur = null, lastX = -1;
+    const mounds = X.map(([x, y], i) => { const m = sp(i % 2 ? 'mound2' : 'mound1', x, y + 6, 17); m.style.zIndex = 3; return m; });
+    function up() {
+      let i; do i = Math.random() * 4 | 0; while (i === lastX); lastX = i;
+      const [x, y] = X[i], g = el('div', 'peek'); g.style.left = x + '%'; g.style.top = y + 6 + '%';
+      g.innerHTML = `<div class="chipin"><img src="${U(WORDS[ws[r]])}" alt=""></div><img class="g" src="${U(GERMS[r % 4])}" alt="">`;
+      requestAnimationFrame(() => requestAnimationFrame(() => { g.style.top = y - 16 + '%'; }));
+      sfx.pop(); g.onclick = hit; cur = { g, x, y: y - 9 };
+    }
+    function hit() {
+      if (!cur || cur.busy) return; const t = cur; t.busy = true;
+      const b = sph('snowball', 15, 62, 9); b.style.zIndex = 9; sfx.jump();
+      const x0 = 15, y0 = 62, t0 = performance.now();
+      (function f(now) {
+        const k = Math.min(1, (now - t0) / 480); b.style.left = x0 + (t.x - x0) * k + '%'; b.style.top = y0 + (t.y - y0) * k - Math.sin(Math.PI * k) * 22 + '%';
+        if (k < 1) return requestAnimationFrame(f);
+        b.remove(); if (!t.g.isConnected) return;
+        snowBurst(t.x, t.y, 1, 16); sfx.ok(); say(ws[r]); RD.tick(); t.g.classList.add('poof'); later(() => t.g.remove(), 700);
+        cur = null; r++; if (r < 8) later(guard(up), 1100); else over('balls');
+      })(t0);
+    }
+    const step = () => { hit(); c.steps.push(step); };
+    c.steps = [step]; later(guard(up), 500);
+  }
+  // 3. Найди пару: четыре вещи и два друга
+  function pairs() {
+    setBg('snow_meadow');
+    const kinds = ['tooth', 'toothbrush', 'toothpaste', 'cup', 'peng', 'drag'], pic = { peng: 'p_wave', drag: 'd_wave' };
+    const deck = shuffle([...kinds, ...kinds]); let open = [], got = 0, lock = false;
+    const cs = deck.map((w, i) => {
+      const q = el('div', 'mem', `<div class="in"><div class="bk"><img src="${U('snowball')}" alt=""></div><div class="fr"><img src="${U(pic[w] || WORDS[w])}" alt=""></div></div>`);
+      q.style.left = 20 + (i % 6) * 12 + '%'; q.style.top = (i < 6 ? 37 : 65) + '%'; q.dataset.w = w; q.onclick = () => flip(q); return q;
+    });
+    function flip(q) {
+      if (lock || q.classList.contains('on')) return;
+      q.classList.add('on'); sfx.tick(); open.push(q); if (open.length < 2) return;
+      const [a, b] = open; open = []; lock = true;
+      if (a.dataset.w === b.dataset.w) later(guard(() => { [a, b].forEach(e => e.classList.add('ok')); sfx.ok(); if (AW.has(a.dataset.w)) say(a.dataset.w); lock = false; if (++got === 6) over('pairs'); }), 500);
+      else later(guard(() => { [a, b].forEach(e => e.classList.remove('on')); lock = false; }), 1300);
+    }
+    // Next: открывает одну пару
+    const step = () => { if (!lock) { const a = open[0] || cs.find(q => !q.classList.contains('on')); const b = a && cs.find(q => q !== a && q.dataset.w === a.dataset.w); if (b) { if (!open[0]) flip(a); flip(b); } } c.steps.push(step); };
+    c.steps = [step];
+  }
+  later(menu, 0);
+} };
+const AW = new Set(Object.keys(WORDS)), TEETH = [[.447, .486], [.535, .486], [.464, .520], [.518, .520]];   // центры зубов на d_open, доли картинки
+
+// 29. Сертификат
+S[29] = { bg: 'castle_lights', go(n) {
+  const cd = el('div', 'cert pop', `<h2>Защитник Зубного замка</h2><h3>Tooth Castle Hero</h3><input placeholder="Имя героя" maxlength="22"><p>прогнал всех микробов и выучил слова<br>tooth · toothbrush · toothpaste · cup</p>`);
+  const pi = el('img', 'peng', null, cd); pi.src = U('ph_jump');
+  const di = el('img', 'peng dr', null, cd); di.src = U('d_happy');
+  const lg = el('div', 'logo', '<span class="sk"><b>SPLAT</b><i>KIDS</i></span><span class="x">×</span><span class="ws">WowSpeak</span>', cd);   // тот же общий логотип
+  lg.style.cssText = 'justify-content:center;margin-top:calc(var(--u)*1.6)';
+  sfx.win();
+} };
+
+// 29. Обратная связь: на экране только пингвинёнок — варианты, что понравилось, учитель предлагает устно
+S[30] = { bg: 'castle_lights', go(n) { pengAt('ph_stand', ...FIN); pengAt('d_hold', ...FIND); } };
+// 30. Прощание: «7 дней с пингвинёнком» и рисунок
+S[31] = { bg: 'castle_lights', go(n) {
+  pengAt('p_wave', 39, 67, 40, 'bob'); pengAt('d_wave', 62, 67, 40, 'bob');
+  const a = el('div', 'card pop', '<div style="font-size:calc(var(--u)*5)">⭐</div><b style="font-family:var(--disp);font-size:calc(var(--u)*1.8)">7 дней<br>с пингвинёнком</b>');
+  a.style.left = '18%'; a.style.top = '55%';
+  const b = el('div', 'card pop', '<div style="font-size:calc(var(--u)*5)">🖍️</div><b style="font-family:var(--disp);font-size:calc(var(--u)*1.8)">Нарисуй пингвинёнка<br>и Дракошу</b>');
+  b.style.left = '82%'; b.style.top = '55%';
+  sfx.win();
+} };
+
+/* ---------- навигация ---------- */
+const TOTAL = 31;
+const GAME = new Set([2, 28, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 21, 23, 24, 25, 27]);
+let cur = 0, bgFront = 1;
+function setBg(name) {
+  const a = $('#bg' + bgFront), b = $('#bg' + (3 - bgFront));
+  if (a.dataset.n === name) return;
+  b.src = U(name); b.dataset.n = name; b.style.opacity = 1; a.style.opacity = 0; bgFront = 3 - bgFront;
+}
+function go(n) {
+  if (n < 1 || n > TOTAL) return;
+  timers.splice(0).forEach(t => { clearTimeout(t); clearInterval(t); });
+  // плавный переход: старый слой гаснет, новый проявляется
+  const old = layer;
+  old.id = ''; old.classList.add('fade'); old.style.pointerEvents = 'none'; setTimeout(() => old.remove(), 550);
+  layer = document.createElement('div'); layer.className = 'layer fade'; layer.id = 'slide';
+  stage.insertBefore(layer, $('#top'));
+  // земля (льдинки, сугробы) — отдельный слой под пингвинёнком, чтобы он стоял на льдинке, а не за ней
+  const oldG = ground; oldG.id = ''; oldG.classList.add('fade'); setTimeout(() => oldG.remove(), 550);
+  ground = document.createElement('div'); ground.className = 'layer fade'; ground.id = 'ground';
+  stage.insertBefore(ground, PL);
+  requestAnimationFrame(() => requestAnimationFrame(() => { layer.classList.remove('fade'); ground.classList.remove('fade'); }));
+  cur = n;
+  killed = GATES.filter(g => g < n).length;     // сколько микробов уже прогнано к этому слайду
+  drawGermbar(n < 25);
+  $('#germbar').style.opacity = n < 4 || n > 25 ? 0 : 1;   // до завязки и после победы над микробами — не показываем
+  const s = S[n];
+  setBg(s.bg);
+  ctx = newCtx(n);
+  [...PL.children].forEach(e => { if (!e.dataset.gone) e.dataset.stale = 1; });
+  s.go(n, ctx);
+  [...PL.children].forEach(e => { if (e.dataset.stale) { delete e.dataset.stale; fadeOut(e); } });
+  // «Next ▶» на каждом слайде: один шаг вперёд — следующее действие задания, а если шагов нет — следующий слайд
+  // на последнем слайде Next — праздничный звук и прыжок пингвинёнка (дальше слайдов нет)
+  { const nb = btn('Next ▶', 92, 91, 'sun', n < TOTAL ? forward : () => { sfx.win(); PL.querySelectorAll('img.peng').forEach(wobble); }); nb.classList.add('next'); ctx.nb = nb; }
+  // слайд без игры: дальше можно и нажатием на пингвинёнка
+  if (!GAME.has(n) && n < TOTAL)
+    PL.querySelectorAll('img.peng').forEach(pi => { if (pi.dataset.stale) return; pi.classList.add('click'); pi.onclick = () => go(n + 1); });
+  $('#pageno span').textContent = `${n} / ${TOTAL}`;
+}
+// ▶: пока у задания есть шаги — выполняет следующий шаг; когда шагов нет — следующий слайд
+let fwdLock = 0;
+function forward() {
+  // пока идёт анимация предыдущего шага (прыжок, полёт) — повторное нажатие не съедает следующий шаг
+  const now = performance.now(); if (now < fwdLock) return;
+  ac(); const st = ctx && ctx.steps.shift();
+  if (st) { st(); fwdLock = now + 750; } else go(cur + 1);
+}
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); forward(); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(cur - 1);
+});
+stage.addEventListener('pointerdown', () => ac(), { once: true });
+$('#bPrev').onclick = () => go(cur - 1); $('#bSkip').onclick = () => go(cur + 1);
+$('#bFull').onclick = () => document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen?.();
+
+// все картинки заранее в кэш — чтобы на слайдах ничего не «доезжало» после показа
+const ALL = ['d_wave','d_happy','d_sad','d_wow','d_fly','d_blow','d_think','d_hold','d_brush','d_open','castle_dark','castle_lights','ice_sea','snow_meadow','ice_fishing','ice_hill','p_wave','p_jump','p_happy','p_sad','p_point','p_surprised','pb_stand','pb_jump','pb_fishing','ph_stand','ph_jump','ph_brush',
+  'magic_tooth','brush','tube','cup','boot','fish','icicle','cake','candy','soda','snowball','floe1','floe2','mound1','mound2','chest_closed','chest_open','germ_green','germ_purple','germ_orange','germ_blue','boss','boss_scared','backpack','germ_sack'];
+Promise.all(ALL.map(n => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = U(n); }))).then(() => go(1));
+</script>
+</body>
+</html>
