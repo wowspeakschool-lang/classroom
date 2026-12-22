@@ -165,7 +165,7 @@ COLORINGS = {
     ],
     '10-12': [
         ('Ванная в ледяном замке', os.path.join(KON, 'r6_ledyanoj_zamok.png'), None,
-         [('toothbrush', (170, 480)), ('cup', (100, 600)), ('toothpaste', (295, 445)), ('towel', (870, 680)), ('bathtub', (590, 1150))]),
+         [('toothbrush', (240, 520)), ('cup', (165, 650)), ('toothpaste', (400, 560)), ('towel', (930, 700)), ('bathtub', (560, 1150))]),
         ('Полка пингвинёнка', os.path.join(KON, 'r7_polka.png'), None,
          [('shampoo', (290, 620)), ('shower gel', (580, 620)), ('mouthwash', (860, 620)), ('tissues', (280, 980)),
           ('hairbrush', (770, 1000)), ('floss', (260, 1260)), ('toothpaste', (548, 1260))]),
