@@ -1,0 +1,59 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><base href="../">
+<!-- превью первого экрана общего лендинга: ?v=a|b|c (22.12.2026) -->
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@800;900&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ind:#2A0CB8;--ind2:#1c0f6e;--pink:#F772C8;--yel:#FBE12F;--lil:#ECE5FD}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Jost,sans-serif;overflow-x:hidden}img{display:block}
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;display:grid;padding:78px 18px 20px;
+  grid-template-areas:"t" "p" "c" "g";grid-template-rows:auto minmax(200px,1fr) auto auto;justify-items:center;text-align:center;row-gap:12px}
+.logos{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:7px 12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.logos img{height:28px}.logos b{color:#8a83b8}
+.t{grid-area:t;position:relative;z-index:2}
+h1{font:900 clamp(44px,12.6vw,54px)/.95 "Fira Sans Condensed";text-transform:uppercase}
+.plq{background:var(--pink);color:#fff;border-radius:.16em;padding:0 .16em;display:inline-block;transform:rotate(-2deg);white-space:nowrap;margin-top:.06em}
+.y{color:var(--yel)}
+.lead{margin:12px auto 0;font:500 19px/1.3 Jost;max-width:19em}
+.p{grid-area:p;position:relative;width:100%;min-height:0}
+.p .pen{position:absolute;left:0;right:0;margin:0 auto;bottom:3%;height:96%;filter:drop-shadow(0 14px 20px rgba(20,8,90,.35))}
+.ice{position:absolute;left:0;right:0;margin:auto;bottom:-3%;width:260px;height:40px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fff,#bfe6ff 55%,rgba(150,210,255,0) 72%)}
+.c{grid-area:c;position:relative;z-index:3;width:100%}
+.cta{display:flex;justify-content:center;align-items:center;width:100%;max-width:380px;margin:0 auto;height:66px;text-decoration:none;font:700 21px Jost;text-transform:uppercase;letter-spacing:.03em;color:var(--ind);background:var(--yel);border-radius:999px;box-shadow:0 7px 0 #d6b800,0 16px 34px rgba(20,8,90,.3)}
+.g{grid-area:g;position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;max-width:420px;margin-top:10px}
+.g a{position:relative;height:104px;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;font:700 17px/1.05 Jost;padding-top:10px;text-align:center}
+.g a:nth-child(1){background:linear-gradient(160deg,#ff8cc9,#e0469a)}.g a:nth-child(2){background:linear-gradient(160deg,#6aa9ff,#2a4fd0)}.g a:nth-child(3){background:linear-gradient(160deg,#7d63ff,#4a25d8)}
+.g img{position:absolute;left:0;right:0;margin:0 auto;top:38px;height:92px;border-radius:5px;box-shadow:0 6px 14px rgba(0,0,0,.25);rotate:-5deg}
+.g a:nth-child(2) img{rotate:5deg}.g a:nth-child(3) img{rotate:0deg;box-shadow:none;top:34px;height:104px}
+/* A — фирменный фиолетовый */
+.a{background:radial-gradient(ellipse at 50% 45%,#6c4bff 0,#3a17d0 40%,var(--ind2) 85%)}
+/* B — ночной замок */
+.b{background:linear-gradient(180deg,rgba(18,10,84,.95) 0,rgba(22,13,100,.86) 32%,rgba(24,14,110,.15) 52%,rgba(28,15,110,.55) 100%),url(media/site/castle_night.webp) 50% 100%/auto 100%}
+.b .ice{background:radial-gradient(ellipse at 50% 45%,#eef3ff,#a9b8f5 50%,rgba(120,130,230,0) 72%)}
+/* C — день, льдинка */
+.c1{color:var(--ind);background:linear-gradient(180deg,rgba(255,255,255,.8) 0,rgba(255,255,255,.68) 34%,rgba(255,255,255,0) 50%),url(media/site/map_sea.webp) 78% 0/auto 100%}
+.c1 .y{color:var(--ind)}.c1 .lead{color:var(--ind2);font-weight:600}
+.c1 .ice{background:url(media/lesson/floe1.webp) 50%/100% 100%;border-radius:0;width:300px;height:150px;bottom:-14%}
+.c1 .p .pen{bottom:13%;height:88%}
+@media(min-width:861px){
+ .a{background:radial-gradient(ellipse at 74% 50%,#6c4bff 0,#3a17d0 40%,var(--ind2) 85%)}
+ .hero{padding:90px max(40px,calc(50vw - 600px)) 24px;grid-template-columns:1.1fr .9fr;grid-template-areas:"t p" "c p" "g p";grid-template-rows:auto auto auto;align-content:center;justify-items:start;text-align:left;column-gap:30px;row-gap:24px}
+ .logos{top:22px;padding:8px 14px}.logos img{height:34px}
+ .t{align-self:end}h1{font-size:clamp(60px,min(7vw,12vh),96px)}.lead{font-size:24px;margin:14px 0 0;max-width:20em}
+ .p .pen{height:auto;width:min(100%,64vh);bottom:4%}.ice{width:78%;height:12%;bottom:0}
+ .cta{margin:0;width:380px;height:76px;font-size:24px}
+ .g{margin:0;max-width:540px;gap:14px;align-self:start}.g a{height:130px;font-size:21px}.g img{top:46px;height:120px}.g a:nth-child(3) img{top:40px;height:128px}
+ .b{background-size:100% 100%,cover;background-image:linear-gradient(90deg,rgba(18,10,84,.92) 0,rgba(24,14,110,.7) 45%,rgba(24,14,110,.05) 75%),url(media/site/castle_night.webp)}
+ .c1{background-size:100% 100%,cover;background-position:0 0,50% 40%;background-image:linear-gradient(90deg,rgba(255,255,255,.85) 0,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 70%),url(media/site/map_sea.webp)}
+ .c1 .ice{width:94%;height:32%;bottom:-2%}.c1 .p .pen{height:auto;width:min(88%,56vh);bottom:17%}
+}
+</style></head><body><script>
+const v=new URLSearchParams(location.search).get('v')||'a';
+const pen={a:'ph_brush2_hd',b:'ph_brush2_hd',c:'ph_stand_hd'}[v];
+document.body.innerHTML=`<header class="hero ${v==='c'?'c1':v}">
+<div class="logos"><img src="brand/splat_kids_logo.png"><b>×</b><img src="brand/wowspeak_logo.png"></div>
+<div class="t"><h1>7 дней <br><span class="${v==='c'?'':'y'}">здоровой</span> <br><span class="plq">улыбки</span></h1>
+<p class="lead">Чистим зубки, играем<br>и&nbsp;учим английский. 4–12&nbsp;лет</p></div>
+<div class="p"><div class="ice"></div><img class="pen" src="media/lesson/${pen}.webp"></div>
+<div class="c"><a class="cta" href="#">Начать челлендж</a></div>
+<nav class="g"><a>Тетрадка<img src="print/v2/thumbs/tetrad_7-9_02.webp"></a><a>Конкурс<img src="print/v2/thumbs/raskraski_7-9_01.webp"></a><a>Урок<img src="media/lesson/teacher_cut.webp"></a></nav></header>`;
+</script></body></html>
