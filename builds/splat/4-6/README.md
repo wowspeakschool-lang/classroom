@@ -48,3 +48,4 @@ toothpaste, cup. Сюжет: микробы захватили Зубной за
   миниатюры — media/splat/plan/4-6/. Порядок сборки: make_plan.py → build.py. При выкладке загрузить в хранилище:
   site/media/splat/4-6/, site/media/splat/plan/4-6/, site/lessons/splat/plans/, splat/4-6/*.mp3 (4 записи из присланного Анной HTML).
 - 22.12: выложено по слову Анны «Выкладывай урок»: app.wowteach.ru/lessons/splat/4-6.html (wowspeak-team gh-pages и wowspeak-platform main), картинки, звук и план — в хранилище. В базе: Holidays → юнит «Healthy Smile» (sort 3) → «Healthy Smile · 4–6» (`382b575e-381f-450c-ae07-a69bf4e66b9f`), черновик; SQL — `db.py` → `zalit_4-6.sql`. Публикует Анна.
+- 22.12: домашка «Healthy Smile Homework · 4–6» (`ce999c24-49d2-4095-bf02-1190f26ff618`, 8 блоков, черновик) — `hw.py` → `zalit_hw.sql`, картинки media/splat/4-6/hw/, звук — 4 записи урока, «Озвучить пачкой» не нужна. План перевыпущен как `_v2` (добавлена домашка).
