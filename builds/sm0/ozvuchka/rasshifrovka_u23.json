@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t2_b2_1",
+  "klyuch": "yak",
+  "slyshno": "Yuck!",
+  "sek": 1.32
+ },
+ {
+  "id": "t2_b2_2",
+  "klyuch": "jam",
+  "slyshno": "Gem",
+  "sek": 1.14
+ },
+ {
+  "id": "t2_b2_3",
+  "klyuch": "quiz",
+  "slyshno": "squeeze",
+  "sek": 1.2
+ },
+ {
+  "id": "t2_b2_4",
+  "klyuch": "cake",
+  "slyshno": "CAKE",
+  "sek": 1.38
+ },
+ {
+  "id": "t2_b2_5",
+  "klyuch": "bike",
+  "slyshno": "Bike",
+  "sek": 1.5
+ },
+ {
+  "id": "t2_b10_1",
+  "klyuch": "grandma",
+  "slyshno": "This is my grandma.",
+  "sek": 2.04
+ },
+ {
+  "id": "t2_b10_2",
+  "klyuch": "brother",
+  "slyshno": "This is my brother.",
+  "sek": 2.34
+ },
+ {
+  "id": "t2_b10_4",
+  "klyuch": "sister",
+  "slyshno": "This is my sister.",
+  "sek": 2.58
+ },
+ {
+  "id": "t2_b10_5",
+  "klyuch": "grandpa",
+  "slyshno": "This is my grandpa.",
+  "sek": 2.34
+ },
+ {
+  "id": "t2_b12",
+  "klyuch": "obrazec_semya",
+  "slyshno": "This is my mom. This is my dad.",
+  "sek": 3.78
+ },
+ {
+  "id": "t2_b13",
+  "klyuch": "obrazec_voprosy",
+  "slyshno": "Is this a father? Is this a sister?",
+  "sek": 4.92
+ },
+ {
+  "id": "u3_hw5_b4",
+  "klyuch": "zvuk_sh",
+  "slyshno": "Shh.",
+  "sek": 0.85
+ },
+ {
+  "id": "u3_hw6_b3",
+  "klyuch": "zvuk_ch",
+  "slyshno": "CH.",
+  "sek": 0.28
+ },
+ {
+  "id": "u3_hw5_b7",
+  "klyuch": "istoriya_track83",
+  "slyshno": "pages seventy four and seventy five the teacher one listen to the story one what's his job he's a police officer two stop it three what's her job she's a doctor four ouch oh dear now stay here five what's her job she's a gardener six ah look i've got lots of potatoes that's great seven and what's my job you're a police officer and a doctor and you're a gardener and eight a teacher",
+  "sek": 142.13
+ },
+ {
+  "id": "u3_t_b8_1",
+  "klyuch": "Yes_she_is",
+  "slyshno": "Is she a vet?",
+  "sek": 0.93
+ },
+ {
+  "id": "u3_t_b8_2",
+  "klyuch": "No_she_isnt",
+  "slyshno": "No, she isn't.",
+  "sek": 1.37
+ },
+ {
+  "id": "u3_t_b8_3",
+  "klyuch": "Yes_he_is",
+  "slyshno": "Yes, he is.",
+  "sek": 1.28
+ },
+ {
+  "id": "u3_t_b8_4",
+  "klyuch": "No_he_isnt",
+  "slyshno": "No, he isn't.",
+  "sek": 1.36
+ }
+]
