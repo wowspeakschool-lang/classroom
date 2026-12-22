@@ -92,7 +92,11 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 .rules{margin-top:44px;display:grid;gap:12px;list-style:none;counter-reset:r}
 .rules li{counter-increment:r;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;background:#fff;color:var(--ink);border-radius:20px;padding:14px;font:600 19px/1.25 Jost}
 .rules li::before{content:counter(r);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--ind);font:900 30px/1 "Fira Sans Condensed"}
-.dt{margin-top:36px;font:700 21px/1.25 Jost;color:var(--yel)}
+.cal{list-style:none;padding:0;display:grid;gap:12px;margin-top:30px}
+.cal li{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;background:var(--lil);border-radius:20px;padding:14px 16px;font:600 19px/1.25 Jost;color:var(--ink)}
+.cal b{white-space:nowrap;font:900 20px/1 "Fira Sans Condensed";text-transform:uppercase;color:var(--ind)}.cal li.y{background:var(--yel)}
+@media(max-width:359px){.cal li{grid-template-columns:1fr;gap:5px}}
+.sup{margin-top:38px;font:900 36px/1 "Fira Sans Condensed";text-transform:uppercase;color:#fff}
 .pz{display:grid;gap:12px;margin-top:16px}
 .pz div{background:rgba(255,255,255,.16);border-radius:20px;padding:18px 18px 17px;font:600 19px/1.3 Jost}
 .pz b{display:block;font:900 32px/1 "Fira Sans Condensed";text-transform:uppercase;color:var(--yel);margin-bottom:8px}.pz .top{background:var(--yel);color:var(--ink)}.pz .top b{color:var(--ind)}
@@ -135,6 +139,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   .stk{left:auto;right:24px;bottom:24px;width:320px}
 }
 @media(min-width:861px){
+  .cal{grid-template-columns:repeat(5,1fr)}.cal li{grid-template-columns:1fr;align-content:start;gap:8px;padding:20px 18px}.cal b{font-size:clamp(20px,2vw,27px)}
   .sec{padding:92px 40px}
   .hero{padding:90px max(40px,calc(50vw - 600px)) 24px;grid-template-columns:1.1fr .9fr;grid-template-areas:"t p" "c p" "g p";grid-template-rows:auto auto auto;align-content:center;justify-items:start;text-align:left;column-gap:30px;row-gap:20px;
     background:linear-gradient(90deg,rgba(18,10,84,.92) 0,rgba(24,14,110,.7) 45%,rgba(24,14,110,.05) 75%),url(media/start/castle.webp) 50% 60%/cover #120a54}
@@ -194,6 +199,10 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   <div class="fan rv"><img src="print/v2/thumbs/tetrad_7-9_09.webp" alt=""><img src="print/v2/thumbs/tetrad_7-9_03.webp" alt=""><img src="print/v2/thumbs/tetrad_4-6_05.webp" alt="Лист тетрадки: найди отличия"></div>
 </div></section>
 
+<section class="sec" id="daty" style="background:#fff"><div class="in">
+  <h2 class="rv">Важные <span class="plq">даты</span></h2>
+  <ul class="cal rv"><li class="y"><b>20 января</b>Старт челленджа</li><li><b>3 февраля</b>Последний день, чтобы начать</li><li><b>10 февраля</b>Последний день приёма рисунков</li><li><b>11–17 февраля</b>Голосуем за&nbsp;рисунки</li><li><b>18 февраля</b>Итоги и&nbsp;эфир</li></ul>
+</div></section>
 <section class="sec con" id="konkurs"><div class="in">
   <h2 class="rv">Конкурс <span class="plq">раскрасок</span></h2>
   <div class="arts rv"><img src="media/konkurs/g3.webp" alt="Раскрашенный пингвинёнок"><img src="media/konkurs/g2.webp" alt=""><img src="media/konkurs/g8.webp" alt=""><img src="media/konkurs/g4.webp" alt=""><img src="media/konkurs/g5.webp" alt=""><img src="media/konkurs/g6.webp" alt=""></div>
@@ -203,7 +212,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
     <li class="rv">Голосуй: у&nbsp;каждого 3&nbsp;сердечка</li>
   </ol>
   <!-- Состав призов уточнят позже -->
-  <p class="dt">Старт для всех: 20&nbsp;января</p>
+  <h3 class="sup">Суперпризы</h3>
   <div class="pz"><div><b>Всем</b>Подарки от SPLAT и&nbsp;WowSpeak</div><div class="top"><b>Топ-5</b>Набор продуктов SPLAT и&nbsp;суперприз от&nbsp;WowSpeak</div></div>
 </div></section>
 
