@@ -30,18 +30,19 @@ h2{font-size:clamp(33px,min(10vw,38px),38px)}h3{font-size:28px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
 
 /* 1. первый экран */
-.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;display:grid;padding:78px 18px 22px;text-align:center;justify-items:center;row-gap:12px;
-  grid-template-areas:"t" "p" "c" "g";grid-template-rows:auto minmax(200px,1fr) auto auto;
-  background:linear-gradient(180deg,rgba(18,10,84,.95) 0,rgba(22,13,100,.84) 32%,rgba(24,14,110,.12) 54%,rgba(24,14,110,0) 70%,rgba(28,15,110,.6) 100%),url(media/start/castle.webp) 50% 100%/auto 100% #120a54}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;display:grid;padding:70px 18px 18px;text-align:center;justify-items:center;row-gap:8px;
+  grid-template-areas:"t" "p" "c" "g";grid-template-rows:auto minmax(170px,1fr) auto auto;
+  background:linear-gradient(180deg,rgba(18,10,84,.95) 0,rgba(22,13,100,.88) 42%,rgba(24,14,110,.12) 60%,rgba(24,14,110,0) 70%,rgba(28,15,110,.6) 100%),url(media/start/castle.webp) 50% 100%/auto 100% #120a54}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.45}
 .logos{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:7px 12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .logos img{height:28px;max-width:none}.logos b{color:#8a83b8}
 .t{grid-area:t;position:relative;z-index:2}
-h1{font-size:clamp(44px,12.6vw,54px);line-height:.95}
+.tg{display:inline-block;white-space:nowrap;margin-bottom:15px;font:700 17px/1 Jost;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px}
+h1{font-size:clamp(38px,11.6vw,48px);line-height:.95}
 h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
-.hero p{margin-top:12px;font-size:20px;line-height:1.3}
+.hero p{margin:12px auto 0;max-width:20em;font-size:19px;line-height:1.3}.hero p b{display:block;color:var(--yel)}
 .p{grid-area:p;position:relative;width:100%;min-height:0}
-.p .pen{position:absolute;left:0;right:0;margin:0 auto;bottom:4%;height:96%;max-width:none;filter:drop-shadow(0 14px 18px rgba(20,8,90,.4));animation:hop 2.4s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
+.p .pen{position:absolute;left:0;right:0;margin:0 auto;bottom:4%;height:90%;max-width:none;filter:drop-shadow(0 14px 18px rgba(20,8,90,.4));animation:hop 2.4s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
 @keyframes hop{0%,100%{transform:none}10%{transform:scale(1.03,.97)}32%{transform:translateY(-4%) scale(.98,1.02)}56%{transform:scale(1.02,.98)}70%{transform:none}}
 .snowp{position:absolute;left:0;right:0;margin:auto;bottom:-1%;width:min(280px,78%);height:15%;border-radius:50%;background:radial-gradient(ellipse at 50% 42%,#fff,#d5dcff 48%,rgba(150,160,245,0) 72%)}
 .c{grid-area:c;position:relative;z-index:3;width:100%}.c .cta{margin:0 auto}
@@ -125,6 +126,10 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 .stk{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;transform:translateY(170%);visibility:hidden;transition:transform .35s,visibility .35s}
 .stk.on{transform:none;visibility:visible}.stk .cta{max-width:none;height:60px;font-size:20px}
 
+@media(max-width:860px) and (max-height:650px){
+  .hero{padding-top:62px;grid-template-rows:auto minmax(136px,1fr) auto auto;row-gap:6px}.logos{top:8px;padding:5px 10px}
+  .tg{margin-bottom:12px;padding:6px 12px}h1{font-size:36px}.hero p{font-size:17px;line-height:1.25;margin-top:8px}
+}
 @media(min-width:700px){
   .steps{grid-template-columns:repeat(3,1fr);gap:20px}.steps li{grid-template-columns:1fr;align-content:start;padding:14px 14px 22px}.steps .pic{height:190px}
   .arts{grid-template-columns:repeat(6,1fr);gap:18px}.arts img:nth-child(n+4){display:block}.arts img:nth-child(even){rotate:2deg;translate:0 10px}.arts img:nth-child(5){rotate:-2deg}
@@ -133,10 +138,10 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 }
 @media(min-width:861px){
   .sec{padding:92px 40px}
-  .hero{padding:90px max(40px,calc(50vw - 600px)) 24px;grid-template-columns:1.1fr .9fr;grid-template-areas:"t p" "c p" "g p";grid-template-rows:auto auto auto;align-content:center;justify-items:start;text-align:left;column-gap:30px;row-gap:24px;
+  .hero{padding:90px max(40px,calc(50vw - 600px)) 24px;grid-template-columns:1.1fr .9fr;grid-template-areas:"t p" "c p" "g p";grid-template-rows:auto auto auto;align-content:center;justify-items:start;text-align:left;column-gap:30px;row-gap:20px;
     background:linear-gradient(90deg,rgba(18,10,84,.92) 0,rgba(24,14,110,.7) 45%,rgba(24,14,110,.05) 75%),url(media/start/castle.webp) 50% 60%/cover #120a54}
   .logos{top:22px;padding:8px 14px}.logos img{height:34px}
-  h1{font-size:clamp(60px,min(7vw,12vh),96px)}.hero p{font-size:24px}
+  .tg{font-size:19px}h1{font-size:clamp(56px,min(6.4vw,10.5vh),88px)}.hero p{font-size:23px;margin:12px 0 0;max-width:22em}
   .p .pen{height:auto;width:min(100%,64vh);bottom:3%}.snowp{width:86%;height:13%;bottom:-2%}
   .c .cta{margin:0;width:380px;height:76px;font-size:24px}
   .g{margin:0;max-width:540px;gap:14px}.g a{height:130px;font-size:21px}.g img{top:46px;height:120px}.g a:nth-child(3) img{top:40px;height:128px}
@@ -156,7 +161,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 <header class="hero">
   <canvas id="snow" aria-hidden="true"></canvas>
   <div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
-  <div class="t"><h1>7 дней <br><span class="y">здоровой</span> <br><span class="plq">улыбки</span></h1><p>Чистим зубки, играем<br>и&nbsp;учим английский. 4–12&nbsp;лет</p></div>
+  <div class="t"><span class="tg">Челлендж для детей 4–12&nbsp;лет</span><h1>7 дней <br><span class="y">здоровой</span> <br><span class="plq">улыбки</span></h1><p><b>Чистить зубы&nbsp;— без уговоров!</b> Каждый день&nbsp;— новая игра с&nbsp;пингвинёнком и&nbsp;новые английские слова. Всего 10&nbsp;минут.</p></div>
   <div class="p"><div class="snowp"></div><img class="pen" src="media/start/pen_brush.webp" alt="Пингвинёнок чистит зубки"></div>
   <div class="c"><a class="cta" href="./">Начать челлендж</a></div>
   <nav class="g" aria-label="Что внутри">
@@ -264,7 +269,8 @@ day(0); run(); new IntersectionObserver(e => { see = e[0].isIntersecting; }, { t
 $('reel').innerHTML = [['hidden', 'Найди спрятанное'], ['moles', 'Снежки'], ['catch', 'Лови!'], ['diff', 'Найди отличия'], ['sled', 'Санки'], ['chain', 'Повтори цепочку'], ['puzzle', 'Пазл']]
   .map(([k, t]) => `<article class="card"><img src="media/landing/${k}.webp" alt=""><h3>${t}</h3></article>`).join('');
 // липкая кнопка: видна, пока на экране нет другой такой же
-const vis = new Set(), io2 = new IntersectionObserver(es => { es.forEach(e => vis[e.isIntersecting ? 'add' : 'delete'](e.target)); $('stk').classList.toggle('on', !vis.size); });
+const vis = new Set(), io2 = new IntersectionObserver(es => { es.forEach(e => vis[e.isIntersecting ? 'add' : 'delete'](e.target)); $('stk').classList.toggle('on', !vis.size && scrollY > 120); });
+addEventListener('scroll', () => $('stk').classList.toggle('on', !vis.size && scrollY > 120), { passive: true });
 document.querySelectorAll('.hero .cta,.final .cta').forEach(e => io2.observe(e));
 // появление блоков
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
