@@ -26,7 +26,6 @@ h2{font-size:clamp(33px,min(10vw,38px),38px)}h3{font-size:28px}
 .lead{margin-top:16px;max-width:26em;font-size:20px;color:var(--txt)}
 .cta{display:flex;justify-content:center;align-items:center;width:100%;max-width:380px;height:66px;text-decoration:none;font:700 21px Jost;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--ind);background:var(--yel);border-radius:999px;box-shadow:0 7px 0 #d6b800,0 16px 34px rgba(20,8,90,.3);transition:transform .15s,box-shadow .15s}
 .cta:active{transform:translateY(5px);box-shadow:0 2px 0 #d6b800}
-.note{display:inline-block;margin-top:22px;font:700 18px/1.25 Jost;border-radius:16px;padding:12px 18px;background:#fff;color:var(--ind)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
 
 /* 1. первый экран */
@@ -81,7 +80,6 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 .duo{display:grid;gap:30px}.duo>*{min-width:0}
 .tet{background:linear-gradient(160deg,#ff9ad0,#d83d92);color:#fff;overflow:hidden}
 .tet .plq{background:#fff;color:#c92f82}.tet .lead,.con .lead,.les .lead{color:#fff}
-.tet .note{color:#b3246f}
 .fan{position:relative;height:300px}
 .fan img{position:absolute;top:10px;left:50%;height:270px;max-width:none;border-radius:8px;box-shadow:0 14px 30px rgba(90,10,60,.35)}
 .fan img:nth-child(1){transform:translateX(-88%) rotate(-11deg)}.fan img:nth-child(2){transform:translateX(-12%) rotate(11deg)}.fan img:nth-child(3){transform:translateX(-50%) rotate(-1deg)}
@@ -106,7 +104,8 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 .shop .art img{position:absolute;max-width:none}
 .shop .tube{height:246px;top:22px;left:calc(50% - 96px);rotate:-8deg}.shop .br{height:246px;top:22px;left:calc(50% + 40px);rotate:12deg}
 .btn2{display:flex;justify-content:center;align-items:center;margin-top:24px;width:100%;max-width:380px;min-height:62px;padding:8px 22px;border-radius:999px;background:var(--ind);color:#fff;text-decoration:none;font:700 20px/1.15 Jost;text-align:center;box-shadow:0 6px 0 #180673}
-.btn2:active{transform:translateY(4px);box-shadow:0 2px 0 #180673}
+.btn2.ylw{max-width:340px;background:var(--yel);color:var(--ind);text-transform:uppercase;box-shadow:0 6px 0 #d6bb05}
+.btn2:active{transform:translateY(4px);box-shadow:0 2px 0 #180673}.btn2.ylw:active{box-shadow:0 2px 0 #d6bb05}
 
 /* 9. вопросы, финал */
 .faq{background:var(--lil)}
@@ -190,8 +189,8 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 
 <section class="sec tet" id="tetradka"><div class="in duo">
   <div class="rv"><h2>Тетрадка <span class="plq">пингвинёнка</span></h2>
-    <p class="lead">Лабиринты, отличия, наклейки. Распечатал&nbsp;— и&nbsp;играем без телефона.</p>
-    <p class="note">Ждёт внутри челленджа</p></div>
+    <p class="lead">Лабиринты, отличия, наклейки. Начните челлендж&nbsp;— и&nbsp;тетрадка&nbsp;ваша.</p>
+    <a class="btn2 ylw" href="./">Начать челлендж</a></div>
   <div class="fan rv"><img src="print/v2/thumbs/tetrad_7-9_09.webp" alt=""><img src="print/v2/thumbs/tetrad_7-9_03.webp" alt=""><img src="print/v2/thumbs/tetrad_4-6_05.webp" alt="Лист тетрадки: найди отличия"></div>
 </div></section>
 
@@ -210,8 +209,8 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 
 <section class="sec les" id="urok"><div class="in duo">
   <div class="rv tx"><h2>Индивидуальный урок <span class="plq">в подарок</span></h2>
-    <p class="lead">Урок-квест с преподавателем WowSpeak и&nbsp;пингвинёнком.</p>
-    <p class="note">Запись — внутри челленджа</p></div>
+    <p class="lead">Урок-квест с преподавателем WowSpeak и&nbsp;пингвинёнком. Запись&nbsp;— внутри челленджа.</p>
+    <a class="btn2 ylw" href="./">Начать челлендж</a></div>
   <div class="teach rv"><img class="w" src="media/lesson/teacher.webp" alt="Преподаватель WowSpeak"></div>
 </div></section>
 
@@ -267,7 +266,7 @@ $('reel').innerHTML = [['hidden', 'Найди спрятанное'], ['moles', 
 // липкая кнопка: видна, пока на экране нет другой такой же
 const vis = new Set(), io2 = new IntersectionObserver(es => { es.forEach(e => vis[e.isIntersecting ? 'add' : 'delete'](e.target)); $('stk').classList.toggle('on', !vis.size && scrollY > 120); });
 addEventListener('scroll', () => $('stk').classList.toggle('on', !vis.size && scrollY > 120), { passive: true });
-document.querySelectorAll('.hero .cta,.final .cta').forEach(e => io2.observe(e));
+document.querySelectorAll('.hero .cta,.final .cta,.ylw').forEach(e => io2.observe(e));
 // появление блоков
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.rv').forEach(e => io.observe(e));
