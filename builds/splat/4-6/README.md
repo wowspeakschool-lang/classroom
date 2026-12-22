@@ -43,3 +43,7 @@ toothpaste, cup. Сюжет: микробы захватили Зубной за
   Анной HTML; при выкладке загрузить в classroom-media/splat/4-6/. Кнопки «План» в черновике нет: план делаем
   в plan_v2 после правок Анны (номера слайдов и миниатюры зависят от финальной версии).
 - 22.12: слайды 11 и 12 — по 3 раунда вместо 5 и 6 (Анна: «пусть будет по 2 раза, по 3 максимум»); правило для всех Splat-уроков.
+- 22.12 (вечер): по команде «Вноси правки» внесён весь журнал `pravki.md` (`pravki_22_12.py` — запись патча, дальше правим template.html).
+  План: `plan_data.py` + общий `builds/newyear/plan_v2.py`; Word/PDF — `python3.13 make_plan.py` → lessons/splat/plans/;
+  миниатюры — media/splat/plan/4-6/. Порядок сборки: make_plan.py → build.py. При выкладке загрузить в хранилище:
+  site/media/splat/4-6/, site/media/splat/plan/4-6/, site/lessons/splat/plans/, splat/4-6/*.mp3 (4 записи из присланного Анной HTML).
