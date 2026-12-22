@@ -2,7 +2,7 @@
 import os,sys,json
 D=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[D+'/../../newyear',D]
 import plan_v2,plan_data
-B='https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/';F=B+'lessons/splat/plans/splat_healthy_smile_4-6_v1';URL='https://app.wowteach.ru/lessons/splat/4-6.html'
+B='https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/';F=B+'lessons/splat/plans/splat_healthy_smile_4-6_v2';URL='https://app.wowteach.ru/lessons/splat/4-6.html'
 P=plan_data.data();P['dl']=F
 how=f'''<div style="padding:16px 18px;background:#eef3fb;border-radius:14px;border:2px solid #b9cdf0">
 <h3 style="margin:0 0 6px;color:#2c4fa8">⭐ Как провести урок</h3>
@@ -10,7 +10,8 @@ how=f'''<div style="padding:16px 18px;background:#eef3fb;border-radius:14px;bord
 <p style="margin:0 0 8px">План урока — кнопка «План» вверху справа внутри урока (откроется отдельным окном) или ниже на этой странице. Скачать план: <a href="{F}.docx">Word</a> · <a href="{F}.pdf">PDF</a>.</p>
 <p style="margin:0">Если удобнее отдельной вкладкой: <a href="{URL}">открыть урок</a>.</p>
 </div>'''
-bl=[('embed','shared',{'url':URL}),('text','teacher',{'html':how}),('text','teacher',{'html':plan_v2.render(P,B+'media/splat/plan/4-6/')})]
+bl=[('embed','shared',{'url':URL}),('text','teacher',{'html':how}),('text','teacher',{'html':plan_v2.render(P,B+'media/splat/plan/4-6/')}),
+    ('text','teacher',{'html':'<h3>Домашнее задание</h3><p>Материал <b>«Healthy Smile Homework · 4–6»</b> в этом же разделе. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>'})]
 s='''do $z$ declare v_c uuid; v_u uuid; v_l uuid; begin
 select id into strict v_c from classroom_courses where slug='holidays';
 select id into v_u from classroom_units where course_id=v_c and title='Healthy Smile' order by created_at limit 1;

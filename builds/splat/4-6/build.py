@@ -6,7 +6,7 @@ B = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/'
 t = open(D + '/template.html').read()
 sys.path[:0] = [R + '/builds/newyear', D]
 import plan_v2, plan_data
-P = plan_data.data(); TH = R + '/media/splat/plan/4-6/'; FILE = 'splat_healthy_smile_4-6_v1'
+P = plan_data.data(); TH = R + '/media/splat/plan/4-6/'; FILE = 'splat_healthy_smile_4-6_v2'
 def plan_page(th, dl):
     P['dl'] = dl
     return ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
