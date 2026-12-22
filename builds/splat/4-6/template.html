@@ -494,7 +494,7 @@ S[9] = { bg: 'snow_meadow', go(n, c) {
 S[10] = { bg: 'snow_meadow', go(n) { wordcard('toothbrush'); sidePeng('stand', n); sideDrag('happy', n); } };
 // 11. Послушай и выбери — слово звучит само
 function listenGame(words, n, c) {
-  const rounds = shuffle([...words, ...words, words[0]]).slice(0, 5);
+  const rounds = [...shuffle(words), shuffle(words)[0]];   // три раунда: каждое слово и одно ещё раз (Анна 22.12.2026: 5–6 раз — долго)
   let r = 0;
   btn('🔊', 50, 26, 'pink', () => say(rounds[r]));
   sidePeng('stand', n);
@@ -523,14 +523,14 @@ S[11] = { bg: 'snow_meadow', go(n, c) { listenGame(['tooth', 'toothbrush'], n, c
 // 12. Правда или нет: микроб называет картинку (иногда неверно)
 S[12] = { bg: 'snow_meadow', go(n, c) {
   const words = ['tooth', 'toothbrush'];
-  const rounds = shuffle([['tooth', 'tooth'], ['toothbrush', 'tooth'], ['toothbrush', 'toothbrush'], ['tooth', 'toothbrush']]);
+  const w0 = shuffle(words), rounds = shuffle([[w0[0], w0[0]], [w0[1], w0[0]], [w0[0], w0[1]]]);   // три раунда: одна правда, два обмана; назвать слова — на следующем слайде у ворот
   let r = 0;
   sph('germ_purple', 84, 32, 18, 'bob');
   sidePeng('stand', n); sideDrag('think', n);
-  const RD = roundsBar(rounds.length + words.length);
+  const RD = roundsBar(rounds.length);
   function show() {
     layer.querySelectorAll('.card,.btn:not(.next),.yn,.wordcard').forEach(x => x.remove());
-    if (r >= rounds.length) return whatIs();
+    if (r >= rounds.length) return c.done(true, 1500);
     const [pic, said] = rounds[r];
     const cd = card(pic, 50, 50);
     btn('🔊', 50, 78, 'pink', () => say(said));
@@ -540,15 +540,6 @@ S[12] = { bg: 'snow_meadow', go(n, c) {
   }
   function answer(right, cd) {
     if (right) { cd.classList.add('good'); sfx.ok(); RD.tick(); r++; later(show, 900); } else { sfx.no(); wobble(cd); }
-  }
-  function whatIs() {
-    let i = 0; const ws = shuffle(words);
-    (function next() {
-      layer.querySelectorAll('.card,.wordcard').forEach(x => x.remove());
-      if (i >= ws.length) return c.done();
-      const cd = card(ws[i], 50, 54);
-      cd.onclick = () => { cd.remove(); wordcard(ws[i]); sfx.ok(); RD.tick(); i++; later(next, 2000); };
-    })();
   }
   show();
 } };
