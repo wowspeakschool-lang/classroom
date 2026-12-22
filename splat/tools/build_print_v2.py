@@ -157,7 +157,7 @@ COLORINGS = {
     ],
     '7-9': [
         ('Пингвинёнок в ванной', os.path.join(KON, 'r3_v_vannoj.png'), None,
-         [('toothbrush', (300, 720)), ('cup', (170, 1210)), ('toothpaste', (310, 1280)), ('soap', (840, 1240)), ('towel', (900, 600)), ('water', (500, 1010))]),
+         [('toothbrush', (320, 650)), ('cup', (170, 990)), ('toothpaste', (790, 1050)), ('soap', (850, 930)), ('towel', (830, 560)), ('water', (510, 950))]),
         ('Пингвинёнок причёсывается', os.path.join(KON, 'r4_prichesyvaetsya.png'), None,
          [('hairbrush', (240, 380)), ('comb', (300, 1250)), ('floss', (590, 1230)), ('toothpaste', (905, 940))]),
         ('Пингвинёнок в ванне', os.path.join(KON, 'r5_v_vanne.png'), None,
@@ -169,9 +169,9 @@ COLORINGS = {
         ('Полка пингвинёнка', os.path.join(KON, 'r7_polka.png'), None,
          [('shampoo', (290, 620)), ('shower gel', (580, 620)), ('mouthwash', (860, 620)), ('tissues', (280, 980)),
           ('hairbrush', (770, 1000)), ('floss', (260, 1260)), ('toothpaste', (548, 1260))]),
-        ('После душа', os.path.join(KON, 'r8_posle_dusha.png'), ((870, 1060, 1040, 1330), -8),
-         [('towel', (560, 1120)), ('mouthwash', (845, 770)), ('shower gel', (580, 170)), ('shampoo', (700, 170)),
-          ('tissues', (880, 180)), ('toothpaste', (970, 1145))]),
+        ('После душа', os.path.join(KON, 'r8_posle_dusha.png'), ((885, 520, 1005, 702), 0, (835, 702, 1035, 730)),
+         [('towel', (300, 1080)), ('mouthwash', (475, 1000)), ('shower gel', (580, 170)), ('shampoo', (700, 170)),
+          ('tissues', (880, 180)), ('toothpaste', (945, 610))]),
     ],
 }
 TAG = {'4-6': 50, '7-9': 42, '10-12': 37}
