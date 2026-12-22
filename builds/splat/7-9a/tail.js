@@ -1,0 +1,19 @@
+/* ---------- ход урока ---------- */
+const nextOf=n=>PK.includes(Object.keys(T).find(k=>T[k]===n))?T.map:Math.min(S.length-1,n+1);
+const LAB={hello:'1',newsroom:'2',words:'3',feed:'4',map:'5',dentist:'6',lab:'7',canteen:'8',gym:'9',blogger:'10',edit:'11',live:'12',paper:'13',bonus:'14',bye:'15'};
+const key=n=>Object.keys(T).find(k=>T[k]===n);
+function go(n){if(C)C.live=false;hush();at_=n;L.innerHTML='';L.classList.remove('quake');stage.querySelectorAll('.confetti').forEach(e=>e.remove());$('#bNext').classList.remove('ready');$('#pageno span').textContent=LAB[key(n)]+' / 15';$('#bSkip').style.visibility=n===S.length-1?'hidden':'';const c=C=ctx(n);
+ S[n](c).then(r=>{if(!c.live)return;if(r==='end'){c.auto=()=>{confetti();fx.win()};return}go(nextOf(n))}).catch(e=>{console.error('scene',key(n),e);throw e})}
+function forward(){if(C&&C.auto){const a=C.auto;a()}}
+function skip(){const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)){G.done[k]=1;return go(T.map)}if(k==='map')return go(T.edit);go(nextOf(at_))}
+function back(){const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)||k==='edit')return go(T.map);if(k==='map')return go(T.feed);go(Math.max(0,at_-1))}
+$('#bNext').onclick=forward;$('#bSkip').onclick=skip;$('#bPrev').onclick=back;
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.target.type==='text')return;if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();forward()}if(['ArrowLeft','PageUp'].includes(e.key))back()});
+$('#bFull').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});
+const PLAN=/*PLAN*/'';$('#bPlan').onclick=()=>{const w=open('','_blank');if(!w)return;w.document.write(PLAN);w.document.close()};if(!PLAN)$('#bPlan').style.display='none';
+/* загрузка: сначала всё, потом урок */
+const ALL=/*ALL*/[];
+(async()=>{let k=0;const bar=$('#load .bar i'),tick=()=>bar.style.width=(++k/ALL.length*100)+'%';
+ await Promise.all(ALL.map(n=>new Promise(r=>{const i=PIC[n]=new Image();if(!IMG)i.crossOrigin='anonymous';i.onload=i.onerror=()=>{tick();r()};i.src=U(n);setTimeout(r,20000)})));
+ VOX.forEach(q=>{const a=au[q]=new Audio();a.preload='auto';a.src=AUD?AUD[q]:A+q+'.mp3'});
+ await document.fonts.load('400 40px Anton').catch(()=>{});$('#load').style.opacity=0;setTimeout(()=>$('#load').remove(),520);const m=/[#&]s=(\w+)/.exec(location.hash);go(m&&T[m[1]]!=null?T[m[1]]:0)})();
