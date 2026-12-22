@@ -23,7 +23,7 @@ def match_pw(ws): return ("match", {"title": "Соедини картинку и
 WB = ["snow", "house", "tree", "star", "bell", "snowman"]
 QB = [("star", ["house", "star", "bell"]), ("snowman", ["snowman", "tree", "snow"]), ("bell", ["star", "snow", "bell"]),
       ("house", ["tree", "house", "snowman"]), ("snow", ["bell", "snowman", "snow"]), ("tree", ["tree", "star", "house"])]
-YN = [("bell", "bell", True), ("tree", "house", False), ("snowman", "snowman", True), ("star", "snow", False), ("house", "house", True), ("snow", "tree", False)]
+YN = [("bell", "bell", True), ("tree", "star", False), ("snowman", "snowman", True), ("star", "snow", False), ("house", "house", True), ("snow", "bell", False)]
 LET = [("snow", "sn__o__w"), ("tree", "tr__e__e"), ("star", "st__a__r"), ("bell", "b__e__ll"), ("house", "h__o__use"), ("snowman", "sn__o__wman")]
 B = [hello(", начинающие"), cards(WB),
      ("quiz", {"title": "🔊 Послушай и выбери картинку", "questions": [
