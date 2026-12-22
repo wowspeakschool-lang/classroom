@@ -42,6 +42,76 @@
   "comment": "Слабая. 40 слов — меньше порога 45 (90 % от 50): 0 за всю работу, дальше не проверяется.\nДля справки: на вопрос «что делаете вместе» ответа нет."
  },
  {
+  "id": "g5_d",
+  "grade": 5,
+  "text": "My best friend is Sonya. She is ten years old and we are in the same class. Sonya is very beautiful. She likes music and she can to play the piano. After school we go to the park and play with she dog. On saturdays we watch films at my house. She is a very good freind and we always have fun togeter.",
+  "words": 63,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 2,
+   "k4": 1,
+   "total": 8
+  },
+  "comment": "К1: внешность неполно (very beautiful). К3: can to play, with she dog. К4: saturdays, freind, togeter"
+ },
+ {
+  "id": "g5_e",
+  "grade": 5,
+  "text": "My best friend is Egor. He is eleven. He is from Tver. He has got a big house. Egor is tall and slim. He has got short brown hair. He has got big green eyes. He has got two sisters. He likes computer games. He plays tennis on Mondays. He is good at Maths. He is clever and funny. Egor is my best friend.",
+  "words": 64,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "К1: что делают вместе — не раскрыто. К2: почти нет связок — не больше 1 ошибки"
+ },
+ {
+  "id": "h5_a",
+  "grade": 5,
+  "text": "My best friend is Polina. She is eleven and we are in the same class. She is very pretty. We live in Omsk, in the same street. After school we ride our bikes and feed the cats in our yard. On Sundays we make pizza at my house and my mum help us. I am happy becouse Polina is a great frend.",
+  "words": 62,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
+  },
+  "comment": "К1 3: 1 раскрыт; 2 неполно (very pretty — оценка без признаков); 3 раскрыт.\nК2 2: ошибок нет.\nК3 3: my mum help us → helps.\nК4 2: becouse → because; frend → friend."
+ },
+ {
+  "id": "h5_b",
+  "grade": 5,
+  "text": "My best friend is Timur. He is ten years old and he live in my street. Timur is short and thin. He have got curley black hair, brown eyes and a big smile. He plays hockey very good and he goes to the swimming pool on tuesdays. He likes read books about space, too. Timur is my best freind!",
+  "words": 59,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 1,
+   "k4": 1,
+   "total": 6
+  },
+  "comment": "К1 2: 1 раскрыт; 2 раскрыт; 3 не раскрыт (только что Тимур делает один).\nК2 2: ошибок нет.\nК3 1: he live → lives; He have got → has got; very good → very well; likes read → likes reading / to read.\nК4 1: curley → curly; tuesdays → Tuesdays; freind → friend."
+ },
+ {
+  "id": "h5_c",
+  "grade": 5,
+  "text": "My best friend is my cousin Matvey. He is twelve years old and he lives in Kazan. He is good at Maths and his favourite subject is Science. Matvey is tall and strong. He has got a straight fair hair and blue eyes. He wear glasses and a red cap. His mother is doctor and his father is a driver. We play chess together and we goes fishing in summer. He is very funy!",
+  "words": 74,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 2,
+   "k4": 2,
+   "total": 8
+  },
+  "comment": "К1 2: Больше 66 слов — проверяются первые 60. 1 раскрыт; 2 раскрыт; 3 не раскрыт (ответ стоит после 60-го слова).\nК2 2: ошибок нет.\nК3 2: a straight fair hair → без артикля; He wear → wears; is doctor → is a doctor.\nК4 2: ошибок нет."
+ },
+ {
   "id": "g6_a",
   "grade": 6,
   "text": "Hello Lucy.\nMy name Dima. My family is big. Its my mum, my dad, my sister and my grandmother and grandfather. My mum is kind and my dad is clever. my sister is litle, she is 6. I am like football and computer games.\nBye Dima",
@@ -75,13 +145,83 @@
   "text": "Hi Lucy!\nThank you for you letter. I am Sasha, I am 12 years old and I learn in the 6th class. In my family are my mother, my father, my granny and me. My father is tall and he have got short hair. My mother is slim, she has got long straigt hair. My granny is old but very kind. We live in Russia.\nBye,\nSasha",
   "words": 67,
   "scores": {
-   "k1": 3,
+   "k1": 2,
    "k2": 2,
    "k3": 1,
    "k4": 2,
-   "total": 8
+   "total": 7
   },
-  "comment": "Средняя. К1 3: семья, внешность, in Russia — вопросы раскрыты; вежливость неполно (Thank you for your letter есть, надежды на контакты нет); стиль раскрыт (Hi Lucy!, Bye, Sasha) — 1 неполный аспект допускается.\nК2 2: вступление слито с ответами одним блоком — 1 ошибка.\nК3 1: you letter, learn in the 6th class, In my family are…, he have got — 4 ошибки.\nК4 2: straigt — 1 ошибка."
+  "comment": "Средняя. К1 2: семья, внешность раскрыты; где живёт — неполно (только страна); вежливость неполно (Thank you for your letter есть, надежды на контакты нет); стиль раскрыт (Hi Lucy!, Bye, Sasha) — 2 неполных аспекта.\nК2 2: вступление слито с ответами одним блоком — 1 ошибка.\nК3 1: you letter, learn in the 6th class, In my family are…, he have got — 4 ошибки.\nК4 2: straigt — 1 ошибка."
+ },
+ {
+  "id": "g6_d",
+  "grade": 6,
+  "text": "Dear Lucy,\nHow are you? My name is Timur and I am twelve years old. I live in Samara with my family. I have got a mother, a father and a brother. My mother is not tall and she has got long dark hair. My father is tall, he has got a beard. My brother have got blue eyes. We live in flat near the river. I like our city.\nBest wishes, Timur",
+  "words": 73,
+  "scores": {
+   "k1": 2,
+   "k2": 1,
+   "k3": 2,
+   "k4": 2,
+   "total": 7
+  },
+  "comment": "К1: нет ни благодарности, ни надежды на контакты. К2: вступление слито, подпись не на отдельной строке. К3: brother have got, in flat"
+ },
+ {
+  "id": "g6_e",
+  "grade": 6,
+  "text": "Hi Lucy!\nThanks for your letter. It was very interesting.\nI have got a big family: my mum, my dad, my granny, my sister Olya and me. My mum is kind and my dad is very clever. Olya is funy and a litle noisy, but I love her. My granny makes delishious cakes!\nWe live in a smal house in kazan. It is a beautiful city.\nWrite back soon,\nRuslan",
+  "words": 70,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 3,
+   "k4": 0,
+   "total": 7
+  },
+  "comment": "К1: внешность не раскрыта (характер). К4: funy, litle, delishious, smal, kazan"
+ },
+ {
+  "id": "h6_a",
+  "grade": 6,
+  "text": "Hi Lucy,\nHow are you? My name is Alisa and I'm twelve, too.\nI've got a small family: my mum, my dad, my little brother Fedya and me. My mum is slim with long red hair. My dad is tall and he's got a beard. Fedya has got big green eyes and lots of freckles!\nWe live in a flat in Pskov. It's an old town with a beautiful river.\nWrite back soon, Alisa",
+  "words": 74,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
+  },
+  "comment": "К1 3: 1–3 раскрыты; 4 неполно (нет благодарности, надежда на контакты есть); 5 раскрыт.\nК2 2: подпись на одной строке с завершающей фразой.\nК3 3: ошибок нет.\nК4 2: ошибок нет."
+ },
+ {
+  "id": "h6_b",
+  "grade": 6,
+  "text": "Hello!\nThanks for your letter. I am Gleb and I am thirteen. There is four people in my family: my mum, my dad, my sister Rita and me. My mum is short and she has got a wavy brown hair. My dad is tall and bald. Rita is seven yers old and she look like my mum. We live at Samara, in a new flat. Our city is beautifull.\nLove, Gleb",
+  "words": 71,
+  "scores": {
+   "k1": 2,
+   "k2": 1,
+   "k3": 1,
+   "k4": 2,
+   "total": 6
+  },
+  "comment": "К1 2: 1–3 раскрыты; 4 неполно (благодарность есть, надежды на контакты нет); 5 неполно (обращение без имени).\nК2 1: нет деления на абзацы: вступление слито с ответами, всё одним блоком; подпись на одной строке с завершающей фразой.\nК3 1: There is four people → There are; a wavy brown hair → без артикля; she look like → looks like; live at Samara → in Samara.\nК4 2: yers → years; beautifull → beautiful."
+ },
+ {
+  "id": "h6_c",
+  "grade": 6,
+  "text": "Dear Lucy,\nI am Diana and I am eleven. I from Murmansk. It is cold city in the nort of Russia.\nI live with my mum, my granny and two litle sisters. My mum is very kind and clever. My granny is funny and she can cooking very well. My sisters is noisy but I love they. We all like swiming and on Saturdays we go to the pool.\nBest wishes,\nDiana",
+  "words": 72,
+  "scores": {
+   "k1": 1,
+   "k2": 2,
+   "k3": 0,
+   "k4": 1,
+   "total": 4
+  },
+  "comment": "К1 1: 1 раскрыт; 2 не раскрыт (характер вместо внешности); 3 раскрыт; 4 не раскрыт (нет ни благодарности, ни надежды на контакты); 5 раскрыт.\nК2 2: ошибок нет.\nК3 0: I from Murmansk → I am from; It is cold city → a cold city; can cooking → can cook; My sisters is → are; love they → love them.\nК4 1: nort → north; litle → little; swiming → swimming."
  },
  {
   "id": "g7_a",
@@ -126,6 +266,76 @@
   "comment": "Средняя. К1 3: деревня под Тулой, quiet, river, forest; футбол, собака; кино в выходные; Thanks for your e-mail + Write soon; Hello Emma!, Write soon, Kostya — все 5 аспектов. 65 слов — в пределах 66.\nК2 2: вступление слито с ответами — 1 ошибка.\nК3 1: Is very quiet, like play, This weekend I go, look a new film — 4 ошибки.\nК4 2: beautifull — 1 ошибка."
  },
  {
+  "id": "g7_d",
+  "grade": 7,
+  "text": "Hi Emma,\nThanks for your e-mail! Your uncle's farm sounds great.\nI live in Russia. It is a very big and beautiful country. After school I like riding my bike and playing computer games with my friends, because it is fun. At weekends I usually visit my granny and help her in the garden.\nWrite back soon,\nMaxim Petrov",
+  "words": 59,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "К1: город/деревня неполно; выходные неполно (о привычном); подпись с фамилией неполно — 3 неполных аспекта"
+ },
+ {
+  "id": "g7_e",
+  "grade": 7,
+  "text": "Hello Emma!\nThank you for your e-mail. I was happy to get it.\nI live in a small village near Perm. It's quiet there, but I like it. After school I enjoy to walk with my dog and I go fishing with my dad. This weekend we going to the city becouse my sister want to buy a new coat. I cant wait!\nWrite soon\nDasha",
+  "words": 66,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 2,
+   "k4": 1,
+   "total": 8
+  },
+  "comment": "К3: enjoy to walk, we going, sister want. К4: becouse, cant, нет запятой после Write soon"
+ },
+ {
+  "id": "h7_a",
+  "grade": 7,
+  "text": "Hi Emma,\nThanks for your e-mail! I was happy to hear from you.\nI live in the country, in a village near Vologda. There are a big lake here. After school I like fishing and skating. Many childrens come to the lake in winter, and I teach small childrens to skate. At weekends I usually visit my aunt in the city.\nWrite soon,\nZakhar",
+  "words": 64,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 2,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "К1 3: 1, 2 раскрыты; 3 неполно/неточно (о привычном, а не об этих выходных); 4, 5 раскрыты.\nК2 2: ошибок нет.\nК3 2: There are a big lake → There is; childrens → children (дважды в одном слове — одна ошибка).\nК4 2: ошибок нет."
+ },
+ {
+  "id": "h7_b",
+  "grade": 7,
+  "text": "Hi Emma!\nThenk you for your e-mail. I live in a big and beatiful city called Perm. There is a lot of cinemas and cafes here. After school I like draw and walk in the park with my frends. This weekend my sister and I are making a cake for our dad, becouse he have a birthday on sunday. Bye for now, Ulyana",
+  "words": 63,
+  "scores": {
+   "k1": 3,
+   "k2": 1,
+   "k3": 2,
+   "k4": 0,
+   "total": 6
+  },
+  "comment": "К1 3: Все 5 раскрыты (Bye for now — и надежда на контакты, и завершающая фраза).\nК2 1: нет деления на абзацы: вступление слито с ответами; завершающая фраза не на отдельной строке; подпись не на отдельной строке.\nК3 2: There is a lot of cinemas → There are; like draw → like to draw / drawing; he have → he has.\nК4 0: Thenk → Thank; beatiful → beautiful; frends → friends; becouse → because; sunday → Sunday."
+ },
+ {
+  "id": "h7_c",
+  "grade": 7,
+  "text": "Hello Emma,\nThanks for your e-mail!\nI live in Rusia. After school I go to a chess club every day but I love chess. Yesterday I go to a competishion and came second. My mum cooks tasty soup. I also like listen to music and I make photos of birds. On Fridays I play the football with my neihbour.\nWrite back soon,\nRodion",
+  "words": 63,
+  "scores": {
+   "k1": 2,
+   "k2": 1,
+   "k3": 1,
+   "k4": 1,
+   "total": 5
+  },
+  "comment": "К1 2: 1 неполно (не сказано, город или деревня); 2 раскрыт; 3 не раскрыт (о выходных ничего); 4, 5 раскрыты.\nК2 1: нарушение логики: My mum cooks tasty soup — не по теме, скачок; связка противоречит смыслу: but I love chess → because.\nК3 1: Yesterday I go → went; like listen → like listening / to listen; make photos → take photos; play the football → play football.\nК4 1: Rusia → Russia; competishion → competition; neihbour → neighbour."
+ },
+ {
   "id": "g8_a",
   "grade": 8,
   "text": "Hello Emma!\nThank you for your letter. Your dress is very beautiful!\nAt the weekend I usually wear jeans and T-shirt. It is comfortable. When I go to the party I dress my black trousers and white shirt, my mum say it is classy. I don't try to keep up with fashion. I have bought new trainers last month, they are very cool.\nBest wishes,\nArtem",
@@ -168,6 +378,76 @@
   "comment": "Сильная. К1 3: casual + because; get dressed up, smart dress; no + две причины; Thanks for your email + Write back soon; Hi Emma, / подпись — все 5 аспектов. 80 слов.\nК2 2: абзацы, связки because, when, also.\nК3 3: wear smart dress — 1 ошибка.\nК4 2: comfortible — 1 ошибка."
  },
  {
+  "id": "g8_d",
+  "grade": 8,
+  "text": "Hi Emma,\nThanks for your e-mail! I was glad to hear from you.\nAt the weekend I usually wear a jeans and a T-shirt because I spend many time outside. When I go on a party, I wear a blue skirt and a white blouse. My mum always help me choose them. I don't like fashion because it's expensive and boring.\nHope to hear from you soon,\nAlina",
+  "words": 68,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 8
+  },
+  "comment": "К1: мода неполно. К3: a jeans, many time, on a party, mum help"
+ },
+ {
+  "id": "g8_e",
+  "grade": 8,
+  "text": "Hi Emma,\nThanks for your e-mail! Your dress sounds wonderful.\nAt the weekend I usually wear jeans, a hoodie and trainers because they are comfortable. When I go somewhere special, I wear a black dress and silver earrings. My favourite dress is made of silk and my aunt gave it to me for my birthday. As for fashion, I try to keep up with the latest trends. I read fashion magazines and watch videos about clothes. I often go shopping with my best friend Katya and we try on lots of things. Last week I bought a cool leather jacket.\nWrite back soon,\nMarina",
+  "words": 104,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "Больше 88 слов: проверяем первые 80 — надежда на контакты, фраза и подпись отрезаны. Стиль не раскрыт, вежливость неполно"
+ },
+ {
+  "id": "h8_a",
+  "grade": 8,
+  "text": "Hi Emma,\nThanks for your e-mail! Your new dress sounds lovely.\nAt the weekend I usually wear leggings and a long jumper. When I go to a party, I put on a silk skirt and a white blouse. I don't follow the latest fashions because I prefer comfortable clothes.\nWrite back soon,\nVarya",
+  "words": 53,
+  "scores": {
+   "k1": 0,
+   "k2": 0,
+   "k3": 0,
+   "k4": 0,
+   "total": 0
+  },
+  "comment": "К1 0: 53 слова при пороге 54 — 0 за всю работу, дальше не проверяется.\nК2 0: ошибок нет.\nК3 0: ошибок нет.\nК4 0: ошибок нет."
+ },
+ {
+  "id": "h8_b",
+  "grade": 8,
+  "text": "Hi Emma,\nThank you for your e-mail! I was really glad to get it.\nAt the weekend I usually wear ripped jeans, a loose sweatshirt and trainers. I often go skateboarding, so I need comfortabel clothes.\nWhen I go to a party or to the theatre, I put on a dark green shirt and black trousers. I always wear my grandad's leather belt with this trousers.\nI try to keep up with the latest fashions, but I don't buy many clothes. Last month I have bought a cool jacket in second-hand shop. It was realy cheap!\nWrite back soon,\nDamir",
+  "words": 100,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "К1 2: Больше 88 слов — проверяются первые 80. 1–3 раскрыты; 4 неполно (благодарность есть, надежда на контакты отрезана); 5 не раскрыт (есть только обращение, фраза и подпись отрезаны).\nК2 2: ошибок нет.\nК3 3: this trousers → these trousers.\nК4 2: comfortabel → comfortable."
+ },
+ {
+  "id": "h8_c",
+  "grade": 8,
+  "text": "Dear Emma,\nThanks for your e-mail! At the weekend I usually wear grey joggers, a T-shirt and a cap. My joggers is old but I like them. When I go somewhere special, I wear beautifull clothes. My mum allways helps me to choose them. I think fashion is boring, and fashionable clothes costs too much money. My sister has got ten pair of shoes! I must finish now because I have a Maths test tommorow and I need my computor.\nWrite soon, Arseny",
+  "words": 83,
+  "scores": {
+   "k1": 2,
+   "k2": 1,
+   "k3": 2,
+   "k4": 1,
+   "total": 6
+  },
+  "comment": "К1 2: 1 раскрыт; 2 неполно (beautiful clothes — без конкретики); 3 неполно (о моде вообще, не сказано, следит ли сам); 4, 5 раскрыты.\nК2 1: нет деления на абзацы: вступление слито с ответами, всё одним блоком; подпись на одной строке с завершающей фразой.\nК3 2: My joggers is → are; clothes costs → cost; ten pair → ten pairs.\nК4 1: beautifull → beautiful; allways → always; tommorow → tomorrow; computor → computer."
+ },
+ {
   "id": "g9_a",
   "grade": 9,
   "text": "Hi Emma,\nThank you for your letter. I am happy about you new house. I live in a block of flats in the center of Omsk. My neighbourhood is noisy because there is a lot of cars and shops, but it is comfortable, everething is near. At home I make my bed and wash the dishes every day. Yesterday I go to shop for my mum and buy bread and milk. I think it is not difficult. Thats all for now.\nBye,\nNikita",
@@ -189,11 +469,11 @@
   "scores": {
    "k1": 3,
    "k2": 2,
-   "k3": 1,
+   "k3": 2,
    "k4": 2,
-   "total": 8
+   "total": 9
   },
-  "comment": "Средняя. К1 3: small town, quiet, park, no cinema; rubbish, cat, cleaning; good neighbour must be helpful; Thanks for your letter + Write back soon; Dear Emma, / подпись — все 5 аспектов.\nК2 2: абзацы, связки and, but, so.\nК3 1: the new house, I am feeding … every evening, make cleaning, there is not cinema — 4 ошибки.\nК4 2: Its, helpfull — 2 ошибки."
+  "comment": "Средняя. К1 3: small town, quiet, park, no cinema; rubbish, cat, cleaning; good neighbour must be helpful; Thanks for your letter + Write back soon; Dear Emma, / подпись — все 5 аспектов.\nК2 2: абзацы, связки and, but, so.\nК3 2: I am feeding … every evening, make cleaning, there is not cinema — 3 ошибки (the new house — спорно, не снимаем).\nК4 2: Its, helpfull — 2 ошибки."
  },
  {
   "id": "g9_c",
@@ -208,5 +488,75 @@
    "total": 10
   },
   "comment": "Сильная. К1 3: район, дела по дому, хороший сосед + пример; Thanks for your letter + Write back soon; Dear Emma, Best wishes, Masha — все 5 аспектов. 121 слово — в пределах 132.\nК2 2: абзацы, связки as for me, so, too, but, for example.\nК3 3: good neighbour без артикля — 1 ошибка.\nК4 2: convinient — 1 ошибка."
+ },
+ {
+  "id": "g9_d",
+  "grade": 9,
+  "text": "Dear Emma, thanks for your letter! I was happy to read about your new house. I live in a big city in the south of Russia. My neighbourhood is noisy but there are a lot of cafes and shops near my house. I go to bed at ten. There is also a nice park where I walk with my friends. At home I clean my room and water the plants. I also do the shopping on Saturdays. I think a good neighbour is a person who is polite and quiet. Good neighbour helps other people when they have problems. He doesn't listen loud music at night.\nI hope to hear from you soon! Best wishes, Pavel",
+  "words": 116,
+  "scores": {
+   "k1": 3,
+   "k2": 0,
+   "k3": 2,
+   "k4": 2,
+   "total": 7
+  },
+  "comment": "К2: обращение, фраза, подпись не на своих строках, нет абзацев, скачок I go to bed at ten. К3: Good neighbour без артикля, listen loud music"
+ },
+ {
+  "id": "g9_e",
+  "grade": 9,
+  "text": "Dear Emma,\nThank you for your letter. I am glad that you have new house!\nI live in the centre of Tula. My neighbourhood is old, but it is very beautiful. There is a theatre, two museums and a long street with shops. In the evening many people walks there and listen to street musicians. It is never boring here.\nI don't have much free time, because I go to a music school four times in a week. But I always help my mum at home when she ask me.\nMy neighbours are very nice. We know each other since 2015 and sometimes we drink tea together.\nI must to finish now. Write back soon!\nYour friend,\nVera",
+  "words": 118,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 0,
+   "k4": 2,
+   "total": 6
+  },
+  "comment": "К1: дела по дому и хороший сосед — неполно. К3: new house, people walks, in a week, she ask, know since, must to"
+ },
+ {
+  "id": "h9_a",
+  "grade": 9,
+  "text": "Dear Emma,\nThank you for your letter! It was lovely to hear from you.\nI live in Kaluga, on the edge of the city. My neighbourhood is green and peaceful, with a small lake and a sports ground behind our block of flats. There aren't many shops, but the bus stop is just round the corner.\nAs for chores, I walk our dog twice a day and lay the table for dinner. I also vacuum the carpets on Saturdays, although I'm not very keen on it!\nIn my opinion, a good neighbour is someone who is polite, doesn't make noise at night and is always ready to help.\nHave you met your neighbours' children yet? Write back soon!\nBest wishes,\nNikita",
+  "words": 121,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 3,
+   "k4": 2,
+   "total": 10
+  },
+  "comment": "К1 3: Все 5 раскрыты.\nК2 2: ошибок нет.\nК3 3: ошибок нет.\nК4 2: ошибок нет."
+ },
+ {
+  "id": "h9_b",
+  "grade": 9,
+  "text": "Hi Emma,\nThanks for your letter! Congratulations on your new house!\nI live in the centre of Irkutsk. My neighbourhood is noisy because there is a busy road near our house. There is also a bakery and a small libary here. In the evening the streets is full of people, but I feel safely there.\nAt home I always help my parents when they are busy. My parents works a lot and come home late, so I think it is important.\nMy neighbours are very nice. An old man from the second floor play the acordion and tells us funny stories. Last summer he taught me to play chess.\nI have to go now.\nWrite back soon,\nStepan Orlov",
+  "words": 119,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 7
+  },
+  "comment": "К1 2: 1 раскрыт; 2 неполно (I help my parents — не сказано, что делает); 3 неполно (о своих соседях, а не что делает соседа хорошим); 4 раскрыт; 5 неполно (подпись с фамилией).\nК2 2: ошибок нет.\nК3 1: the streets is → are; feel safely → feel safe; My parents works → work; An old man from the second floor play → plays.\nК4 2: libary → library; acordion → accordion."
+ },
+ {
+  "id": "h9_c",
+  "grade": 9,
+  "text": "Dear Emma, how are you? Your new house sounds great! I live in a flat on the fifth floor. My room is small but cosy. There is a desk, a bed and a big poster on the wall. I share the room with my little sister, and she always take my pens. Our flat have got a balcony, too. At home I help my grandmather evry day. She say I am her best helper. I think good neighbours must to be polite and freindly. They shouldn't listen loud music at night becouse other people want to sleep. They should help old people, too.\nWrite soon,\nZlata",
+  "words": 106,
+  "scores": {
+   "k1": 1,
+   "k2": 1,
+   "k3": 0,
+   "k4": 1,
+   "total": 3
+  },
+  "comment": "К1 1: 1 не раскрыт (описаны квартира и комната, а не район); 2 неполно (I help my grandmother — не сказано, что делает); 3 раскрыт; 4 неполно (нет благодарности, надежда на контакты есть); 5 раскрыт.\nК2 1: обращение не на отдельной строке; нет деления на абзацы: вступление слито с ответами, всё одним блоком.\nК3 0: she always take → takes; Our flat have got → has got; She say → says; must to be → must be; listen loud music → listen to loud music.\nК4 1: grandmather → grandmother; evry → every; freindly → friendly; becouse → because."
  }
 ]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "h5_b",
+  "grade": 5,
+  "text": "My best friend is Timur. He is ten years old and he live in my street. Timur is short and thin. He have got curley black hair, brown eyes and a big smile. He plays hockey very good and he goes to the swimming pool on tuesdays. He likes read books about space, too. Timur is my best freind!",
+  "words": 59,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 1,
+   "k4": 1,
+   "total": 6
+  },
+  "comment": "К1 2: 1 раскрыт; 2 раскрыт; 3 не раскрыт (только что Тимур делает один).\nК2 2: ошибок нет.\nК3 1: he live → lives; He have got → has got; very good → very well; likes read → likes reading / to read.\nК4 1: curley → curly; tuesdays → Tuesdays; freind → friend."
+ },
+ {
+  "id": "h6_c",
+  "grade": 6,
+  "text": "Dear Lucy,\nI am Diana and I am eleven. I from Murmansk. It is cold city in the nort of Russia.\nI live with my mum, my granny and two litle sisters. My mum is very kind and clever. My granny is funny and she can cooking very well. My sisters is noisy but I love they. We all like swiming and on Saturdays we go to the pool.\nBest wishes,\nDiana",
+  "words": 72,
+  "scores": {
+   "k1": 1,
+   "k2": 2,
+   "k3": 0,
+   "k4": 1,
+   "total": 4
+  },
+  "comment": "К1 1: 1 раскрыт; 2 не раскрыт (характер вместо внешности); 3 раскрыт; 4 не раскрыт (нет ни благодарности, ни надежды на контакты); 5 раскрыт.\nК2 2: ошибок нет.\nК3 0: I from Murmansk → I am from; It is cold city → a cold city; can cooking → can cook; My sisters is → are; love they → love them.\nК4 1: nort → north; litle → little; swiming → swimming."
+ },
+ {
+  "id": "h7_a",
+  "grade": 7,
+  "text": "Hi Emma,\nThanks for your e-mail! I was happy to hear from you.\nI live in the country, in a village near Vologda. There are a big lake here. After school I like fishing and skating. Many childrens come to the lake in winter, and I teach small childrens to skate. At weekends I usually visit my aunt in the city.\nWrite soon,\nZakhar",
+  "words": 64,
+  "scores": {
+   "k1": 3,
+   "k2": 2,
+   "k3": 2,
+   "k4": 2,
+   "total": 9
+  },
+  "comment": "К1 3: 1, 2 раскрыты; 3 неполно/неточно (о привычном, а не об этих выходных); 4, 5 раскрыты.\nК2 2: ошибок нет.\nК3 2: There are a big lake → There is; childrens → children (дважды в одном слове — одна ошибка).\nК4 2: ошибок нет."
+ },
+ {
+  "id": "h8_c",
+  "grade": 8,
+  "text": "Dear Emma,\nThanks for your e-mail! At the weekend I usually wear grey joggers, a T-shirt and a cap. My joggers is old but I like them. When I go somewhere special, I wear beautifull clothes. My mum allways helps me to choose them. I think fashion is boring, and fashionable clothes costs too much money. My sister has got ten pair of shoes! I must finish now because I have a Maths test tommorow and I need my computor.\nWrite soon, Arseny",
+  "words": 83,
+  "scores": {
+   "k1": 2,
+   "k2": 1,
+   "k3": 2,
+   "k4": 1,
+   "total": 6
+  },
+  "comment": "К1 2: 1 раскрыт; 2 неполно (beautiful clothes — без конкретики); 3 неполно (о моде вообще, не сказано, следит ли сам); 4, 5 раскрыты.\nК2 1: нет деления на абзацы: вступление слито с ответами, всё одним блоком; подпись на одной строке с завершающей фразой.\nК3 2: My joggers is → are; clothes costs → cost; ten pair → ten pairs.\nК4 1: beautifull → beautiful; allways → always; tommorow → tomorrow; computor → computer."
+ },
+ {
+  "id": "h9_b",
+  "grade": 9,
+  "text": "Hi Emma,\nThanks for your letter! Congratulations on your new house!\nI live in the centre of Irkutsk. My neighbourhood is noisy because there is a busy road near our house. There is also a bakery and a small libary here. In the evening the streets is full of people, but I feel safely there.\nAt home I always help my parents when they are busy. My parents works a lot and come home late, so I think it is important.\nMy neighbours are very nice. An old man from the second floor play the acordion and tells us funny stories. Last summer he taught me to play chess.\nI have to go now.\nWrite back soon,\nStepan Orlov",
+  "words": 119,
+  "scores": {
+   "k1": 2,
+   "k2": 2,
+   "k3": 1,
+   "k4": 2,
+   "total": 7
+  },
+  "comment": "К1 2: 1 раскрыт; 2 неполно (I help my parents — не сказано, что делает); 3 неполно (о своих соседях, а не что делает соседа хорошим); 4 раскрыт; 5 неполно (подпись с фамилией).\nК2 2: ошибок нет.\nК3 1: the streets is → are; feel safely → feel safe; My parents works → work; An old man from the second floor play → plays.\nК4 2: libary → library; acordion → accordion."
+ }
+]
