@@ -150,8 +150,8 @@ COLORINGS = {
     '4-6': [
         ('Пингвинёнок чистит зубки', os.path.join(ROOT, 'media/print/coloring_v2.png'), None,
          [('toothbrush', (125, 745)), ('toothpaste', (820, 940)), ('cup', (170, 1290))]),
-        ('Пингвинёнок моет лапки', os.path.join(KON, 'r1_moet_lapki.png'), ((790, 1000, 1000, 1420), 0),
-         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (895, 1155))]),
+        ('Пингвинёнок моет лапки', os.path.join(KON, 'r1_moet_lapki.png'), ((850, 960, 1000, 1166), 0, (815, 1166, 1035, 1196)),
+         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (925, 1060))]),
         ('Пингвинёнок купает мишку', os.path.join(KON, 'r2_kupaet_mishku.png'), None,
          [('shampoo', (950, 470)), ('toothbrush', (230, 1090)), ('cup', (190, 1250)), ('toothpaste', (580, 1240)), ('comb', (930, 1270))]),
     ],
@@ -211,7 +211,14 @@ def coloring_pages(age):
         im = Image.open(path).convert('RGB')
         im = Image.eval(im, lambda v: 255 if v > 200 else v)
         if tube:
-            add_tube(im, *tube)
+            add_tube(im, *tube[:2])
+            if len(tube) > 2:  # полочка под тюбиком: паста не лежит на полу (Анна, 22.12.2026)
+                x0, y0, x1, y1 = tube[2]
+                di = ImageDraw.Draw(im)
+                di.rounded_rectangle((x0, y0, x1, y1), radius=10, fill='white', outline='black', width=7)
+                for bx in (x0 + 30, x1 - 60):
+                    di.polygon([(bx, y1), (bx + 30, y1), (bx + 30, y1 + 50)], fill='white', outline='black', width=6)
+                    di.line([(bx, y1), (bx + 30, y1 + 50)], fill='black', width=7); di.line([(bx + 30, y1), (bx + 30, y1 + 50)], fill='black', width=7)
         r = 22
         spots = []
         for _, (x, y) in words:
