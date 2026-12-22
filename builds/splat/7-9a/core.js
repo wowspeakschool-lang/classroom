@@ -9,7 +9,7 @@ const TOOTH='<svg viewBox="0 0 40 44"><defs><linearGradient id="gt" x1="0" y1="0
 /* ---------- звук ---------- */
 const VOX=['ed1','ed2','ed3','ed4','ed5','ed6','den0','den1','den2','den3','den4','sci0','sci1','sci2','sci3','co0','co1','bw','bm','bj','bj2','bl0','bl1','bl2','bl3','bl4','bl5','bl6','bl7','call'];
 const au={};let cur=null;
-function say(k){hush();const a=au[k]||(au[k]=new Audio(AUD?AUD[k]:A+k+'.mp3'));a.currentTime=0;cur=a;a.play().catch(()=>{})}
+let say=function(k){hush();const a=au[k]||(au[k]=new Audio(AUD?AUD[k]:A+k+'.mp3'));a.currentTime=0;cur=a;a.play().catch(()=>{})};
 function hush(){if(cur){cur.pause();cur=null}}
 let AC=null;function ac(){if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC}
 function tone(f,t0,d,type='sine',v=.15,f2){const c=ac(),o=c.createOscillator(),g=c.createGain(),t=c.currentTime+t0;o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d+.05)}
@@ -37,9 +37,9 @@ const photo=k=>G.photos[k]||shoot(k);
 /* ---------- конструкторы ---------- */
 function el(tag,cls,html,par=L){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;par.appendChild(e);return e}
 const at=(e,x,y)=>{e.style.left=x+'%';e.style.top=y+'%';return e};
-function sp(n,x,y,h,cls='',par=L){const i=el('img','sp '+cls,null,par);i.alt='';i.src=U(n);i.style.height=h+'%';return at(i,x,y)}
+function sp(n,x,y,h,cls='',par=L){const i=el('img','sp '+cls,null,par);i.alt='';i.src=U(n);i.dataset.n=n;if(/^(boy|girl|ed|den|sci|coach|blog)/.test(n))i.classList.add('idle');i.style.height=h+'%';return at(i,x,y)}
 function btn(t,x,y,cls,fn,par=L){const b=el('button','btn abs '+(cls||''),t,par);at(b,x,y);b.onclick=fn;return b}
-function bub(t,x,y,side,key,w){const b=el('div','bub '+(side||''),t+(key?` <button class="say">${SPK}</button>`:''));at(b,x,y);if(w)b.style.width=`calc(var(--u)*${w})`;if(key){$('.say',b).onclick=e=>{e.stopPropagation();say(key)};say(key)}return b}
+function bub(t,x,y,side,key,w){const b=el('div','bub '+(side||''),t+(key?` <button class="say">${SPK}</button>`:''));at(b,x,y);if(w)b.style.width=`calc(var(--u)*${w})`;wordify(b);if(key){$('.say',b).onclick=e=>{e.stopPropagation();say(key)};say(key)}return b}
 function lower(tag,t){L.querySelectorAll('.lower').forEach(e=>e.remove());return el('div','lower',`<b>${tag}</b><span>${t}</span>`)}
 const head=t=>{L.querySelectorAll('.head').forEach(e=>e.remove());return el('div','head',t)};
 const wob=e=>{e.classList.remove('shake');void e.offsetWidth;e.classList.add('shake')};
@@ -57,7 +57,7 @@ function ctx(n){const c={n,live:true,auto:null,
  iv(fn,ms){const t=setInterval(()=>c.live?fn():clearInterval(t),ms);return()=>clearInterval(t)},
  raf(fn){let on=1,t0=performance.now();const f=t=>{if(!on||!c.live)return;if(fn((t-t0)/1000)!==false)requestAnimationFrame(f)};requestAnimationFrame(f);return()=>{on=0}}};return c}
 let bgOn=null;
-function bg(n){if(bgOn===n)return;bgOn=n;const o=stage.querySelectorAll('.bg'),i=document.createElement('img');i.className='bg';i.src=U(n);i.style.opacity=0;stage.insertBefore(i,L);requestAnimationFrame(()=>requestAnimationFrame(()=>i.style.opacity=1));o.forEach(e=>setTimeout(()=>e.remove(),650));$('#bdrop').style.backgroundImage=`url(${U(n)})`;return i}
+function bg(n){if(bgOn===n)return;bgOn=n;const o=stage.querySelectorAll('.bg'),i=document.createElement('img');i.className='bg';i.src=U(n);i.style.opacity=0;stage.insertBefore(i,AMB);requestAnimationFrame(()=>requestAnimationFrame(()=>i.style.opacity=1));o.forEach(e=>setTimeout(()=>e.remove(),650));$('#bdrop').style.backgroundImage=`url(${U(n)})`;return i}
 /* золотой зубик: по одному на экран */
 const GT={newsroom:[96.2,33],map:[3.4,57],dentist:[21.5,65],lab:[29.5,56],canteen:[74.5,34.5],gym:[86.5,57],blogger:[68.7,3.5],edit:[58,84],live:[9.3,42]};
 function gtooth(k){if(G.teeth[k]||!GT[k])return;const t=el('div','gtooth click',TOOTH);at(t,...GT[k]);t.onclick=e=>{e.stopPropagation();if(G.teeth[k])return;G.teeth[k]=1;fx.coin();t.classList.add('got');hudTooth();setTimeout(()=>t.remove(),850)}}
@@ -70,9 +70,9 @@ function hudAir(on){const h=$('#hAir');h.classList.toggle('off',!on);$('b',h).te
 async function camera(c,k,tx,ty){const p=PH[k];lower('CAMERA',`Take a photo of ${p.w}! Say: <b style="all:unset;color:#d7263d">Now!</b>`);const v=el('div','vf click','<i></i><i></i><i></i><i></i><b>● REC</b>');let x=tx,y=ty,miss=0;
  await c.step(done=>{const a=rnd(0,6),stop=c.raf(t=>{const s=miss>1?.55:1;x=tx+Math.sin(t*1.25*s+a)*30;y=ty+Math.sin(t*.9*s+a*2)*14;at(v,x,y);v.classList.toggle('on',Math.hypot(x-tx,(y-ty))<9)});
   const snap=()=>{stop();at(v,tx,ty);done()};v.onclick=()=>{fx.shot();if(Math.hypot(x-tx,y-ty)<11)snap();else{miss++;flash();const o=bub('Oops! Try again!',50,22,'');setTimeout(()=>o.remove(),900);if(miss>3)snap()}};return()=>{fx.shot();snap()}});
- flash();v.remove();const o=el('div','pola pop',`<img src="${shoot(k)}">`);at(o,50,47);lower('PHOTO','Great photo! What can you see?');await c.step();move(o,{left:'60%',top:'4%',scale:.08},600);fx.whoosh();await c.wait(500);o.remove()}
+ iris();v.remove();const o=el('div','pola pop dev',`<img src="${shoot(k)}">`);at(o,50,47);lower('PHOTO','Great photo! What can you see?');await c.step();move(o,{left:'60%',top:'4%',scale:.08},600);fx.whoosh();await c.wait(500);o.remove()}
 // штамп на новость: FACT / MYTH
 async function verify(c,ids){for(const i of ids){L.querySelectorAll('.bub,.vfy,.shade').forEach(e=>e.remove());el('div','shade');const n=NEWS[i];lower('CHECK','Is it a fact or a myth?');const w=el('div','abs vfy pop',newsCard(i));at(w,34,47);w.style.zIndex=30;
   const v=el('div','abs vfy vs pop','<button class="stamp fact">FACT</button><button class="stamp myth">MYTH</button>');at(v,70,47);v.style.zIndex=30;
-  await c.step(done=>{const hit=k=>{if(k!==n.ok){fx.no();wob(w);lower('CHECK','Are you sure? Think again!');return}fx.stamp();quake();$('.news',w).insertAdjacentHTML('beforeend',`<span class="st stamp slam ${k}">${k.toUpperCase()}</span>`);v.remove();lower(k.toUpperCase(),n.why);done()};
-   $('.fact',v).onclick=()=>hit('fact');$('.myth',v).onclick=()=>hit('myth');return()=>hit(n.ok)});await c.step();w.remove();L.querySelectorAll('.shade').forEach(e=>e.remove())}}
+  await c.step(done=>{const hit=k=>{if(k!==n.ok){fx.no();wob(w);lower('CHECK','Are you sure? Think again!');return}fx.stamp();quake();$('.news',w).insertAdjacentHTML('beforeend',`<span class="st stamp slam ${k}">${k.toUpperCase()}</span>`);setTimeout(()=>c.live&&inkHit($('.st',w),k),200);v.remove();lower(k.toUpperCase(),n.why);done()};
+   $('.fact',v).onclick=()=>hit('fact');$('.myth',v).onclick=()=>hit('myth');return()=>hit(n.ok)});await c.step();if(n.ok==='myth'){shatter(w);await c.wait(750)}else{golden(w);move(w,{top:'-30%'},600);await c.wait(620)}w.remove();L.querySelectorAll('.shade').forEach(e=>e.remove())}}
