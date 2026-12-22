@@ -359,7 +359,7 @@
         {
           "title": "Задание 2",
           "type": "gap_bank",
-          "instruction": "Прочитай советы. Вставь в каждый пропуск (1–7) одно слово из списка. Два слова лишние.",
+          "instruction": "Прочитай советы. Вставь в каждый пропуск (1–7) одно слово из списка. Каждое слово можно использовать один раз. Два слова лишние.",
           "text": "MAKING FRIENDS AT A NEW SCHOOL\n\nStarting at a new school can be scary, especially if you are shy. Here are some tips to help you.\n\nSmile! A smile is the easiest way to (1) ... the ice. Then don't be afraid to start a (2) ... with the person sitting next to you: ask about the homework or the teachers.\n\nBe (3) ... about things. Nobody wants to spend time with someone who complains about everything all day long.\n\nKeep your promises. People want friends who are (4) ..., so if you say you will help someone, do it.\n\nGet (5) ... in school clubs or teams. It's a great way to meet people who like the same things as you.\n\nThink about other people, not only about yourself. (6) ... people rarely keep their friends for long.\n\nFinally, be (7) ... and don't hurry. It takes time to get to know people, so don't worry if you don't find a best friend in the first week.",
           "bank": [
             "advise",
@@ -498,7 +498,7 @@
               "source": "Module 1, Culture Corner 1 «Socialising in the UK» (Social Etiquette in the UK), с. 21"
             },
             {
-              "q": "Which charity opened the first charity shop in the United Kingdom?",
+              "q": "Which charity sells fair trade food and crafts in its charity shops?",
               "options": [
                 "the RSPCA",
                 "Age Concern",
@@ -508,7 +508,7 @@
               "source": "Module 2, Culture Corner 2 «Charity Begins at Home», с. 37"
             },
             {
-              "q": "Which of these banknotes does NOT exist in Britain?",
+              "q": "Which of these is NOT a Bank of England banknote?",
               "options": [
                 "£10",
                 "£50",
@@ -518,7 +518,7 @@
               "source": "Module 3, Culture Corner 3 «British Banknotes», с. 53"
             },
             {
-              "q": "Where is this traditional costume from?",
+              "q": "Where is this costume from?",
               "options": [
                 "Ireland",
                 "Scotland",
@@ -544,15 +544,15 @@
             {
               "q": "How many times a year does Tower Bridge open to let ships through?",
               "options": [
-                "about 100 times",
-                "about 215 times",
-                "about 1,000 times"
+                "about 50 times",
+                "about 200 times",
+                "more than 500 times"
               ],
               "answer": 2,
               "source": "Module 6, Culture Corner 6 «The Thames» (Liquid History), с. 101"
             },
             {
-              "q": "Which famous writers graduated from Trinity College Dublin?",
+              "q": "Which famous writers studied at Trinity College Dublin?",
               "options": [
                 "Charles Dickens and T. S. Eliot",
                 "Jonathan Swift and Oscar Wilde",
@@ -661,7 +661,6 @@
   "notes": [
     "Баланс (решение Анны 01.12.2026; пройдены модули 1–4): из 57 пунктов 49 (86 %) — на модули 1–4, 8 — на модули 5–8: use 1 (8), use 3 (1) и (4), страноведение 5–8 и 10. Все крупные тексты и письмо — на темах модулей 1–4.",
     "Письмо: e-mail другу 60–80 слов (тип и объём — 2d Ex. 9, как в спецификации), тема — одежда и мода (4b, вопросы из Ex. 2 на с. 60). Если нужен рецепт или еда (2a), тему можно вернуть.",
-    "Лексика и грамматика 2, пропуски (3) и (7): positive и patient грамматически встают в оба, разводит только контекст — посмотреть на пробном прогоне.",
-    "Страноведение 4 и 5 — нарисовать картинки по image_desc (килт; хайлендская корова). Талисманов (вопрос 8) не рисуем."
+    "Лексика и грамматика 2, пропуски (3) и (7): positive и patient грамматически встают в оба, разводит только контекст — посмотреть на пробном прогоне."
   ]
 }

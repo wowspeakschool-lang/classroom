@@ -28,11 +28,11 @@
             {
               "q": "Where did Kate and Ben go last Saturday?",
               "options": [
-                "to a go-kart track",
                 "to the Science Museum",
+                "to a go-kart track",
                 "to the park"
               ],
-              "answer": 1,
+              "answer": 0,
               "source": "Module 1, 1c Hanging out (museum, exhibition), с. 10"
             },
             {
@@ -58,11 +58,11 @@
             {
               "q": "What did Ollie watch on TV?",
               "options": [
-                "a football match",
                 "a wildlife documentary",
+                "a football match",
                 "a soap opera"
               ],
-              "answer": 1,
+              "answer": 0,
               "source": "Module 4, English in Use 4 (Deciding what to watch), с. 42"
             },
             {
@@ -150,7 +150,7 @@
           "title": "Задание 1",
           "type": "tfns",
           "instruction": "Прочитай текст. Определи, верно (True), неверно (False) или в тексте не сказано (Not stated) каждое утверждение.",
-          "text": "A Week on a Farm\n\nLast month fourteen-year-old Oliver from London took part in a TV programme called \"Swap Your Life\". For one week he lived with the Campbell family on a farm in the north of Scotland, and their son Jamie, who is also fourteen, stayed with Oliver's family in London.\n\nFor Oliver, life on the farm was very different. There was no heavy traffic and no constant noise, only peace and quiet. Every morning he got up at six o'clock to feed the animals and help with the cows. He went to school by bus, and the journey took forty minutes. \"The landscape here is lovely, but the farm is so isolated,\" he said. \"The nearest shop is ten miles away. I missed my friends and I felt a bit homesick.\"\n\nJamie loved the hustle and bustle of the big city. He travelled everywhere by tube, visited museums and went shopping in Oxford Street. But he found the crowded streets stressful, and he was surprised by the high cost of living. \"A sandwich in London costs twice as much as at home!\" he said.\n\nAt the end of the week both boys were happy to go home. Now they chat online every weekend, and Oliver is going to visit the farm again in the summer.",
+          "text": "A Week on a Farm\n\nLast month fourteen-year-old Oliver from London took part in a TV programme called \"Swap Your Life\". For one week he lived with the Campbell family on a farm in the north of Scotland, and their son Jamie, who is also fourteen, stayed with Oliver's family in London.\n\nFor Oliver, life on the farm was very different. There was no heavy traffic and no constant noise, only peace and quiet. Every morning he got up at six o'clock to feed the animals and help with the cows. He went to school by bus, and the journey took forty minutes. \"The landscape here is lovely, but the farm is so isolated,\" he said. \"The nearest shop is ten miles away. I miss my friends and I feel a bit homesick.\"\n\nJamie loved the hustle and bustle of the big city. He travelled everywhere by tube, visited museums and went shopping in Oxford Street. But he found the crowded streets stressful, and he was surprised by the high cost of living. \"A sandwich in London costs twice as much as at home!\" he said.\n\nAt the end of the week both boys were happy to go home. Now they chat online every weekend, and Oliver is going to visit the farm again in the summer.",
           "items": [
             {
               "q": "Oliver and Jamie are the same age.",
@@ -346,10 +346,10 @@
               "q": "(3)",
               "options": [
                 "who",
-                "which",
-                "whose"
+                "whose",
+                "which"
               ],
-              "answer": 1,
+              "answer": 2,
               "source": "Module 3, 3a Lead the way! (relative pronouns), с. 26–27"
             },
             {
@@ -376,10 +376,10 @@
               "q": "(6)",
               "options": [
                 "visited",
-                "is going to visit",
-                "has visited"
+                "has visited",
+                "is going to visit"
               ],
-              "answer": 1,
+              "answer": 2,
               "source": "Module 5, 5a Predictions (future forms), с. 46–47"
             },
             {
@@ -424,7 +424,8 @@
               "q": "(1)",
               "base": "FAME",
               "accept": [
-                "famous"
+                "famous",
+                "famed"
               ],
               "source": "Module 5, Across the Curriculum 5 (Simulating Reality), Word formation (-ous, -y, -al, -ful), с. 53"
             },
@@ -491,13 +492,13 @@
           "instruction": "Выбери правильный ответ.",
           "items": [
             {
-              "q": "This famous castle was built on top of an extinct volcano. Which castle is it?",
+              "q": "This castle was built on top of an extinct volcano. Which castle is it?",
               "options": [
-                "Edinburgh Castle",
                 "Conwy Castle",
+                "Edinburgh Castle",
                 "Malahide Castle"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 1, 1d Culture Corner (Landmarks of the British Isles), с. 11",
               "image_desc": "Эдинбургский замок: старая каменная крепость на вершине высокой тёмной скалы над городом, без подписей",
               "image": "img/edinburgh_castle.webp"
@@ -506,7 +507,7 @@
               "q": "Who is this character from Irish folk tales? He makes shoes and hides a crock of gold.",
               "options": [
                 "a leprechaun",
-                "a Seanachai",
+                "a seanachai",
                 "a giant"
               ],
               "answer": 0,
@@ -517,31 +518,31 @@
             {
               "q": "One theory says that the Yeoman Warders are called 'Beefeaters' because…",
               "options": [
-                "they used to be paid with meat instead of money",
                 "they sold meat at the Tower of London",
-                "they ate only meat on formal occasions"
+                "they ate only meat on formal occasions",
+                "part of their pay was meat"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 3, 3d Culture Corner (The Yeoman Warders), с. 31"
             },
             {
               "q": "In British teenage magazines you can find a lot of teen slang. What does the word 'dosh' mean?",
               "options": [
-                "money",
                 "boys",
+                "money",
                 "talk"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 4, 4d Culture Corner (Teenage Magazines), с. 41"
             },
             {
               "q": "According to a survey, how do most British teens get their high-tech gadgets?",
               "options": [
-                "as Christmas or birthday presents",
                 "with their own pocket money",
-                "with money they earn by working"
+                "with money they earn by working",
+                "as Christmas or birthday presents"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 5, 5d Culture Corner (High Tech Teens), с. 51"
             },
             {
@@ -555,23 +556,23 @@
               "source": "Module 6, 6d Culture Corner (Theme Parks), с. 61"
             },
             {
-              "q": "In 1815 this school created rules to make football less violent. Which school was it?",
+              "q": "Where did they create rules in 1815 to make football less violent?",
               "options": [
-                "Eton College",
-                "Cambridge University",
-                "University of Edinburgh"
+                "at Cambridge University",
+                "at the University of Edinburgh",
+                "at Eton College"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 7, 7d Culture Corner (The National Sport of England), с. 71"
             },
             {
               "q": "Which of Scotland's nature reserves has the highest cliffs in Britain and over 1 million seabirds, such as the bird in the picture?",
               "options": [
-                "St Kilda",
                 "Loch Lomond",
+                "St Kilda",
                 "Insh Marshes"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 8, 8d Culture Corner (Scotland's National Nature Reserves), с. 81",
               "image_desc": "тупик (puffin) — чёрно-белая морская птица с большим ярким оранжево-красным клювом, сидит на скале у моря; без подписей",
               "image": "img/puffin.webp"
@@ -591,21 +592,21 @@
             {
               "q": "Where do the Flying Doctors of the RFDSA help people?",
               "options": [
-                "in the Australian Outback",
                 "on the islands of Scotland",
+                "in the Australian Outback",
                 "in the mountains of Wales"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 10, 10d Culture Corner (RFDSA), с. 101"
             },
             {
-              "q": "Sergey from Yakutsk writes that his father plays the khomus. What is the khomus?",
+              "q": "Sergey from Yakutsk writes about the khomus. What is it?",
               "options": [
-                "a traditional Yakut musical instrument",
-                "a national drink made from mare's milk",
-                "fur boots made of deer skin"
+                "a drink made from mare's milk",
+                "fur boots made of deer skin",
+                "a Yakut musical instrument"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Spotlight on Russia, 1 Teens, с. 3"
             },
             {
@@ -613,7 +614,7 @@
               "options": [
                 "Yuri Gagarin",
                 "Aleksei Leonov",
-                "Stephen Hawking"
+                "Gherman Titov"
               ],
               "answer": 0,
               "source": "Spotlight on Russia, 5 Space Museum, с. 7 (Dmitry Dorofeyev — 1 Teens, с. 3)"

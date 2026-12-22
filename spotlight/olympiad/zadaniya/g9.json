@@ -228,7 +228,7 @@
           "title": "Текст 2",
           "type": "mc",
           "instruction": "Прочитай текст и выбери правильный ответ.",
-          "text": "What Do Your Dreams Mean?\n\nEverybody dreams, even people who say that they never do. The truth is that we forget most of our dreams soon after we wake up. Some experts believe that dreams are messages from our subconscious: they show us feelings and worries that we don't notice during the day.\n\nSixteen-year-old Emily often has the same nightmare. She is running through a dark forest, and someone is chasing her. She can never see who it is. \"I always wake up shaking like a leaf, with my heart pounding,\" she says. She looked it up in a dream dictionary and found out that being chased means you feel confused and have a lot on your mind. \"That's true,\" she admits. \"I have to choose a new school for next year, and I can't decide.\"\n\nHer friend Ben, fifteen, has a different kind of dream. Before every important test, he dreams that he arrives at the exam and realises that he can't answer a single question. \"The funny thing is that I'm usually well prepared,\" he laughs. According to the dream dictionary, an exam dream means you are stressed out because you are unprepared for something. Ben doesn't agree. He thinks that the dream simply shows that he cares about his marks.\n\nNot all dreams are unpleasant, of course. Last week Emily dreamt that she was flying over her town. \"It was amazing! I could see my house and my school from the sky,\" she says. The dream dictionary says that flying means you are feeling confident.\n\nSo should we take our dreams seriously? Many scientists doubt that a dream dictionary can tell us much. However, they agree that a nightmare which comes back over and over again can be a sign of stress. Talking to someone you trust, getting enough sleep and relaxing before bed can help. And when you wake up after a nightmare, remember: it was only a dream!",
+          "text": "What Do Your Dreams Mean?\n\nEverybody dreams, even people who say that they never do. The truth is that we forget most of our dreams soon after we wake up. Some experts believe that dreams are messages from our subconscious: they show us feelings and worries that we don't notice during the day.\n\nSixteen-year-old Emily often has the same nightmare. She is running through a dark forest, and someone is chasing her. She can never see who it is. \"I always wake up shaking like a leaf, with my heart pounding,\" she says. She looked it up in a dream dictionary and found out that being chased means you feel confused and have a lot on your mind. \"That's true,\" she admits. \"I have to choose a new school for next year, and I can't decide.\"\n\nHer friend Ben, fifteen, has a different kind of dream. Before every important test, he dreams that he arrives at the exam and realises that he can't answer a single question. \"The funny thing is that I'm usually well prepared,\" he laughs. According to the dream dictionary, an exam dream means you are stressed out because you are unprepared for something. Ben doesn't agree. He thinks that the dream simply shows that he cares about his marks.\n\nNot all dreams are unpleasant, of course. Last week Emily dreamt that she was flying over her town. \"It was fantastic! I could see my house and my school from the sky,\" she says. The dream dictionary says that flying means you are feeling confident.\n\nSo should we take our dreams seriously? Many scientists doubt that a dream dictionary can tell us much. However, they agree that a nightmare which comes back over and over again can be a sign of stress. Talking to someone you trust, getting enough sleep and relaxing before bed can help. And when you wake up after a nightmare, remember: it was only a dream!",
           "items": [
             {
               "q": "Why do some people think that they never dream?",
@@ -243,11 +243,11 @@
             {
               "q": "What happens in Emily's nightmare?",
               "options": [
-                "She gets lost in her town.",
                 "Someone chases her through a forest.",
+                "She gets lost in her town.",
                 "She is late for an exam."
               ],
-              "answer": 1,
+              "answer": 0,
               "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (being chased)"
             },
             {
@@ -263,11 +263,11 @@
             {
               "q": "What is worrying Emily at the moment?",
               "options": [
-                "choosing a new school",
                 "her marks in exams",
-                "a problem with her best friend"
+                "a problem with her best friend",
+                "choosing a new school"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45 (have a lot on one's mind, confused)"
             },
             {
@@ -284,10 +284,10 @@
               "q": "What does Ben think his dream shows?",
               "options": [
                 "that he is unprepared for the test",
-                "that he cares about his marks",
-                "that he is feeling confident"
+                "that he is feeling confident",
+                "that he cares about his marks"
               ],
-              "answer": 1,
+              "answer": 2,
               "source": "Module 3, 3b Listening & Speaking (Dreams & Nightmares, dream dictionary), с. 44–45"
             },
             {
@@ -313,7 +313,7 @@
           "title": "Задание 1",
           "type": "gap_choice",
           "instruction": "Прочитай текст. Выбери правильную форму для каждого пропуска (1)–(8).",
-          "text": "Our school's Technology Club (1) ..... robots since September, and this month we finally finished our first one — Robbie. Before that, none of us (2) ..... a robot, so at first everything went wrong. Once Robbie crashed into the classroom door because we had forgotten (3) ..... the new program on the laptop. We were ready to give up, but our teacher, Mr Harris, encouraged us (4) ..... again. In our first tests Robbie (5) ..... bump into everything, but now he can move around obstacles and pick up small objects. Last week Robbie (6) ..... by a reporter from the local newspaper, and the article will appear on Friday. We still have a lot of work to do: by the end of May we (7) ..... three new programs for him. If our club (8) ..... more money, we would build a second robot to help in the school library!",
+          "text": "Our school's Technology Club (1) ..... robots since September, and this month we finally finished our first one — Robbie. Before that, none of us (2) ..... a robot, so at first everything went wrong. Once Robbie crashed into the classroom door because we had forgotten (3) ..... the new program on the laptop. We were ready to give up, but our teacher, Mr Harris, encouraged us (4) ..... again. In our first tests Robbie (5) ..... bump into everything, but now he can move around obstacles and pick up small objects. Last week Robbie (6) ..... by a reporter from the local TV channel, and the programme will be on TV on Friday. We still have a lot of work to do: by the end of May we (7) ..... three new programs for him. If our club (8) ..... more money, we would build a second robot to help in the school library!",
           "items": [
             {
               "q": "(1)",
@@ -368,9 +368,9 @@
             {
               "q": "(6)",
               "options": [
-                "interviewed",
-                "has interviewed",
-                "was interviewed"
+                "filmed",
+                "has filmed",
+                "was filmed"
               ],
               "answer": 2,
               "source": "Module 6, 6c Grammar in Use (The Passive), с. 94–95"
@@ -544,11 +544,11 @@
           "instruction": "Выбери правильный ответ.",
           "items": [
             {
-              "q": "How does the Albuquerque Pow-Wow in New Mexico begin?",
+              "q": "What is the traditional opening of the Albuquerque Pow-Wow in New Mexico?",
               "options": [
-                "with the Grand Entry of Dancers",
-                "with prizes for the best singers",
-                "with the opening of the trader's market"
+                "the Grand Entry of Dancers",
+                "the prizes for the best singers",
+                "the traders' market"
               ],
               "answer": 0,
               "source": "Module 1, Culture Corner «Pow-Wow: The Gathering of Nations», с. 21",
@@ -578,7 +578,7 @@
               "source": "Module 3, Culture Corner «The Most Haunted Castle in Britain», с. 53"
             },
             {
-              "q": "What can one lucky viewer win in The Gadget Show competition every week?",
+              "q": "What could one lucky viewer win in The Gadget Show competition every week?",
               "options": [
                 "all the latest gadgets",
                 "a part in the show",
@@ -620,7 +620,7 @@
               "image": "img/grizzly.webp"
             },
             {
-              "q": "How many words did Helen Keller learn on the day Anne Sullivan spelled ‘W-A-T-E-R’ into her hand?",
+              "q": "How many words did Helen Keller learn on the day Anne Sullivan spelled 'W-A-T-E-R' into her hand?",
               "options": [
                 "7 words",
                 "12 words",

@@ -164,14 +164,14 @@
               "source": "Module 1, 1a Family members, с. 6 (twins)"
             },
             {
-              "q": "Sofia's grandparents visit her family every summer.",
+              "q": "Sofia's grandparents live in Britain.",
               "options": [
                 "True",
                 "False",
                 "Not stated"
               ],
               "answer": 1,
-              "source": "Module 1, 1c My country, с. 10 (Spain); 1a, с. 6 (grandparents, in their late sixties)"
+              "source": "Module 1, 1c My country, с. 10 (Britain, Spain); 1a, с. 6 (grandparents, in their late sixties)"
             },
             {
               "q": "Sofia's dad is a doctor.",
@@ -189,7 +189,7 @@
           "title": "Текст 2",
           "type": "match",
           "instruction": "Прочитай страницу школьного сайта. Подбери к каждому абзацу 1–5 заголовок A–F. Один заголовок лишний.",
-          "text": "Greenfield School Sports Day\n1. Our annual Sports Day takes place on the fifteenth of May in Green Park, next to our school. It starts at half past nine in the morning and finishes at three o'clock.\n2. This week everyone at school is very busy. The students are making the decorations and the flags, the teachers are putting up big tents in the park, and the school band is learning three new songs.\n3. There are competitions for students of every age: the hill run, the shot put and, of course, the most popular event — tug of war between the classes! A marching band plays music all day.\n4. At lunchtime there are sandwiches, pizza and toffee apples at the school café, and there is lots of lemonade and orange juice. Bring a bottle of water, too — it is sometimes hot in May!\n5. A lot of students come to school by bike. Always wear your bicycle helmet and use the bike lane. If you come on foot, cross the road at the zebra crossing and look both ways!",
+          "text": "Greenfield School Sports Day\n1. Our annual Sports Day is on the fifteenth of May in Green Park, next to our school. It starts at half past nine in the morning and finishes at three o'clock.\n2. This week everyone at school is very busy. The students are making the decorations and the flags, the teachers are putting up big tents in the park, and the school band is learning three new songs.\n3. There are competitions for students of every age: the hill run, the shot put and, of course, the most popular event — tug of war between the classes! A marching band plays music all day.\n4. At lunchtime there are sandwiches, pizza and toffee apples at the school café, and there is lots of lemonade and orange juice. Bring a bottle of water, too — it is sometimes hot in May!\n5. A lot of students come to school by bike. Always wear your bicycle helmet and use the bike lane. If you walk to school, cross the road at the zebra crossing and be careful!",
           "options": [
             "A When and where",
             "B Getting ready",
@@ -290,8 +290,8 @@
         {
           "title": "Задание 2",
           "type": "gap_choice",
-          "instruction": "Прочитай письмо. Для каждого пропуска 1–7 выбери правильный вариант.",
-          "text": "Hi Ann,\nIt's Friday evening, and everyone in our house is busy. Mum (1) a cake in the kitchen right now, and Dad is putting up the decorations in the garden. Tomorrow is our town festival! It (2) place every year (3) the first Saturday in June.\nLast year I (4) to the festival with my cousins, and we watched a wonderful fireworks display. This year the festival is even (5) than last year: there are three bands, not just one! Dad says there are still (6) tickets for the concert, so you can come with us.\nEveryone wears costumes at the festival. My sister has got a pumpkin costume. (7) is a witch costume with a big hat.\nSee you tomorrow!\nLiz",
+          "instruction": "Прочитай электронное письмо. Для каждого пропуска 1–7 выбери правильный вариант.",
+          "text": "Hi Ann,\nIt's Friday evening, and everyone in our house is busy. Mum (1) a cake in the kitchen right now, and Dad is putting up the decorations in the garden. Tomorrow is our town festival! It (2) place every year (3) the first Saturday in June.\nLast year I (4) to the festival with my cousins, and we watched a wonderful fireworks display. This year the festival is even (5) than last year: there are three bands, not just one! Dad says there are still (6) tickets for the concert, so you can come with us.\nEveryone wears costumes at the festival. My sister has got a princess costume. (7) is a pirate costume with a big hat.\nSee you tomorrow!\nLiz",
           "items": [
             {
               "q": "(1)",
@@ -390,7 +390,7 @@
               "image": "img/flag_wales.webp"
             },
             {
-              "q": "Where can you see the handprints and footprints of famous actors on the pavement?",
+              "q": "Where can you see the handprints and footprints of famous actors?",
               "options": [
                 "on Oxford Street",
                 "on Wall Street",
@@ -424,7 +424,7 @@
               "image": "img/tug_of_war.webp"
             },
             {
-              "q": "Who invented the game Monopoly?",
+              "q": "Who sold the game Monopoly to a big company in the 1930s?",
               "options": [
                 "Anthony Pratt",
                 "Alfred Butts",
@@ -434,10 +434,10 @@
               "source": "Module 6, 6d Culture Corner «Board Games», с. 61"
             },
             {
-              "q": "On which floor of the Empire State Building is the Observatory?",
+              "q": "On which floor of the Empire State Building is the main Observatory?",
               "options": [
                 "on the 86th floor",
-                "on the 80th floor",
+                "on the 50th floor",
                 "on the 103rd floor"
               ],
               "answer": 0,

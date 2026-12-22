@@ -48,11 +48,11 @@
             {
               "q": "What can Paul play?",
               "options": [
-                "the guitar",
                 "the piano",
+                "the guitar",
                 "the violin"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 4, 4a My family!, с. 56–57 (can — умение; piano, violin); Module 2, 2b, с. 38–39 (guitar)"
             },
             {
@@ -189,7 +189,7 @@
           "title": "Задание 2",
           "type": "mc",
           "instruction": "Прочитай рекламу зоопарка и выбери правильный ответ.",
-          "text": "VISIT EDINBURGH ZOO\nfor a great family day out!\nAddress: Park Road, Edinburgh\nOpening times: Tuesday – Sunday, 9:30 am – 5:00 pm\nTickets: Adult £12, Child (3–15) £8\nAnimals: lions, tigers, elephants, giraffes, monkeys, penguins, crocodiles and lots more!\nNEW! Meet Lola, our baby giraffe! She is very cute and she has got a very long neck.\nPet Corner: Come and see our rabbits, goats and guinea pigs. Children can play with them.\nZoo rules: Don't give food to the animals. Don't be noisy – the animals don't like it!",
+          "text": "VISIT PARKSIDE ZOO\nfor a great family day out!\nAddress: Park Road, Edinburgh\nOpening times: Tuesday – Sunday, 9:30 am – 5:00 pm\nTickets: Adult £12, Child (3–15) £8\nAnimals: lions, tigers, elephants, giraffes, monkeys, penguins, crocodiles and lots more!\nNEW! Meet Lola, our baby giraffe! She is very cute and she has got a very long neck.\nPet Corner: Come and see our rabbits, goats and guinea pigs. Children can play with them.\nZoo rules: Don't give food to the animals. Don't be noisy – the animals don't like it!",
           "items": [
             {
               "q": "On which day is the zoo closed?",
@@ -224,21 +224,21 @@
             {
               "q": "Who is Lola?",
               "options": [
-                "a baby giraffe",
                 "a baby elephant",
+                "a baby giraffe",
                 "a guinea pig"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 5, 5b At the zoo, с. 68–69 (giraffe, neck, cute); 5c, с. 70 (guinea pig)"
             },
             {
               "q": "What can children do at the zoo?",
               "options": [
-                "play with the rabbits",
                 "give food to the giraffes",
-                "swim with the penguins"
+                "swim with the penguins",
+                "play with the rabbits"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 5, 5c My pet, с. 70 (rabbit, goat, guinea pig); Module 4, 4b, с. 58–59 (Imperative: Don't …)"
             }
           ]
@@ -253,8 +253,8 @@
         {
           "title": "Задание 1",
           "type": "gap_bank",
-          "instruction": "Прочитай текст о новой квартире Тома. Вставь в пропуски (1)–(7) слова из списка. Два слова лишние.",
-          "text": "Tom and his family have got a new flat. It is on the fifth (1) of a big block of flats. There is a (2), so they don't walk up all the steps. In the (3) there is a new cooker and a big (4) for the food. Tom's bedroom is small but very nice. His clothes are in the (5), and his books are in the (6) next to his bed. In the living room there is a big sofa and two (7). Tom's favourite place is the balcony – the view from there is amazing!",
+          "instruction": "Прочитай текст о новой квартире Тома. Вставь в пропуски (1)–(7) слова из списка. Каждое слово можно использовать один раз. Два слова лишние.",
+          "text": "Tom and his family have got a new flat. It is on the fifth (1) of a big block of flats. There is a (2), so they don't use the stairs. In the (3) there is a new cooker and a big (4) for the food. Tom's bedroom is small but very nice. His clothes are in the (5), and his books are in the (6) next to his bed. In the living room there is a big sofa and two (7). Tom's favourite place is the balcony – the view from there is amazing!",
           "bank": [
             "floor",
             "lift",
@@ -323,21 +323,21 @@
             {
               "q": "(2)",
               "options": [
-                "is",
                 "are",
+                "is",
                 "am"
               ],
-              "answer": 0,
+              "answer": 1,
               "source": "Module 3, 3b Move in!, с. 48–49 (There is / There are); Starter, Places, с. 22 (in the garden)"
             },
             {
               "q": "(3)",
               "options": [
-                "has",
                 "have",
-                "is"
+                "is",
+                "has"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 2, 2a I'm from …, с. 36–37 (have got)"
             },
             {
@@ -373,11 +373,11 @@
             {
               "q": "(7)",
               "options": [
-                "are going to",
                 "is going to",
-                "am going to"
+                "am going to",
+                "are going to"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 10, 10b Summer fun, с. 118–119 (be going to)"
             }
           ]
@@ -419,11 +419,11 @@
             {
               "q": "This mug is a popular souvenir from the UK. The dragon on it is on the flag of …",
               "options": [
-                "Wales",
                 "Scotland",
-                "England"
+                "England",
+                "Wales"
               ],
-              "answer": 0,
+              "answer": 2,
               "image_desc": "белая кружка с красным драконом, без флагов и подписей",
               "source": "Module 2, 2d Culture Corner «UK souvenirs», с. 41 (The Welsh dragon is on the flag of Wales)",
               "image": "img/mug_dragon.webp"
@@ -441,9 +441,9 @@
               "image": "img/koala.webp"
             },
             {
-              "q": "Look at the picture. What is Big Ben?",
+              "q": "People often call this tower Big Ben. But what is the real Big Ben?",
               "options": [
-                "the clock tower",
+                "the clock on the tower",
                 "a bell inside the tower",
                 "the Houses of Parliament"
               ],
@@ -455,11 +455,11 @@
             {
               "q": "Leicester Square in London is famous for its …",
               "options": [
-                "cinemas",
                 "museums",
-                "markets"
+                "markets",
+                "cinemas"
               ],
-              "answer": 0,
+              "answer": 2,
               "source": "Module 9, 9d Culture Corner «Busy spots in London», с. 111 (The square is famous for its cinemas)"
             },
             {
@@ -475,11 +475,11 @@
             {
               "q": "Kizhi is a famous museum of old wooden buildings. Where is it?",
               "options": [
-                "on an island in Lake Onega",
                 "in the centre of Moscow",
+                "on an island in Lake Onega",
                 "near the Black Sea"
               ],
-              "answer": 0,
+              "answer": 1,
               "image_desc": "деревянная церковь с множеством куполов на берегу озера, без подписей",
               "source": "Spotlight on Russia, Homes, с. 5 (Kizhi, on a beautiful island in Lake Onega in Karelia)",
               "image": "img/kizhi.webp"
@@ -561,7 +561,6 @@
   },
   "notes": [
     "Баланс: 38 из 43 пунктов (88 %) — на модулях Starter–5; во второй половине 5 единичных пунктов (аудирование 1 (5), аудирование 2 (5), лексика 2 (7), страноведение (5), (6)). Можно добавить ещё 3–5 таких пунктов (до четверти), если нужно.",
-    "Россия (Кижи, медведь — Spotlight on Russia с. 5, 7) засчитана как пройденное. Если журнал не проходили — 84 % вместо 88 %.",
-    "Страноведение (5) Big Ben: на картинке башня, ответ — колокол (с. 81). Так по спецификации; оставить или нет — решить."
+    "Россия (Кижи, медведь — Spotlight on Russia с. 5, 7) засчитана как пройденное. Если журнал не проходили — 84 % вместо 88 %."
   ]
 }
