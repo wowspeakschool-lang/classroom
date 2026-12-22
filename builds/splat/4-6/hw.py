@@ -40,7 +40,7 @@ BL = [
      {'name': '😁 Полезно для зубов', 'items': [{'image': im(n)} for n in ('toothbrush', 'toothpaste', 'cup')]},
      {'name': '🦠 Любят микробы', 'items': [{'image': im(n)} for n in ('cake', 'candy', 'soda')]}]}),
  ('speaking', {'title': '🎤 Что ты видишь?', 'html': '<p>Нажми на запись и назови по-английски всё, что видишь на картинке.</p>', 'image': im('say_all'), 'needs_review': True}),
- ('text', {'html': f'{pic("bye")}<p>Все задания сделаны — отличная работа!</p><p>Не забывай чистить зубы утром и вечером: <b>Brush, brush, brush!</b> И улыбнись: <b>Smile!</b></p><p>Увидимся на уроке 👋</p>'}),
+ ('text', {'html': f'<p style="text-align:center"><img src="{im("bye")}" alt="" style="width:420px;max-width:100%;height:auto"></p><p><b>Молодец! Вся домашняя работа сделана.</b></p><p>Пингвинёнок и Дракоша очень рады: ты помнишь все слова, а микробы убежали!</p><p>Не забывай чистить зубки утром и вечером. Увидимся на уроке 👋</p>'}),
 ]
 # проверка перед заливкой
 for t, p in BL:
