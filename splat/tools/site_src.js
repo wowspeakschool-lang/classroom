@@ -53,5 +53,16 @@ function siteStart() {
     PAGE_BACK = () => { window.close(); siteHome(); };
     return PAGE_Q === 'lesson' ? lessonPage() : contest();
   }
-  if (ST.ageSet) siteHome(); else ageGate(false);
+  if (ST.ageSet) return siteHome();
+  // начать можно до 3 февраля включительно; кто начал — доигрывает и после (Анна, 22.12.2026)
+  if (!ALL && !/[?&]dev\b/.test(location.search) && Date.now() > new Date('2027-02-03T23:59:59+03:00')) return startClosed();
+  ageGate(false);
+}
+function startClosed() {
+  clear(); setBg('home_hero');
+  const p = el('div', 'panel', null, el('div', 'dim'));
+  el('h2', '', 'Набор в челлендж закончился', p); el('p', '', 'Начать можно было до 3 февраля. С 11 по 17 февраля голосуйте за рисунки участников!', p);
+  const row = el('div', 'row', null, p);
+  el('button', 'btn pb', '🏆 Конкурс', row).onclick = () => { try { localStorage.setItem('splat_konkurs_hi', '1'); } catch (e) {} openWin('contest'); };   // без «Ты прошёл челлендж!»
+  el('button', 'btn pb sun', '🎁 Урок в подарок', row).onclick = () => openWin('lesson');
 }

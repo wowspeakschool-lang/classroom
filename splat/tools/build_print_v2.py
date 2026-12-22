@@ -52,7 +52,7 @@ def page(age, right, title, sub=None):
     d.text((W // 2, M + 205), title, font=font('Nunito', size, 'Black'), fill=INK, anchor='mm')
     if sub:
         d.multiline_text((W // 2, M + 290), sub, font=font('Nunito', 34, 'Bold'), fill=GREY, anchor='mm', align='center', spacing=8)
-    d.text((W // 2, H - M + 20), f'Игры, конкурс и бесплатный урок: {SITE}', font=font('Nunito', 28, 'Bold'), fill=(150, 158, 178), anchor='mm')
+    d.text((W // 2, H - M + 20), f'Игры, конкурс и урок в подарок: {SITE}', font=font('Nunito', 28, 'Bold'), fill=(150, 158, 178), anchor='mm')
     return p, d
 
 

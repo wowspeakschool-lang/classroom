@@ -22,7 +22,7 @@ BLUE = (42, 134, 214)
 SKY = (234, 245, 255)
 MINT = (31, 158, 139)
 GOLD = (242, 168, 29)
-SITE = 'classroom.wowteach.ru/splat'
+SITE = 'splat.wowspeak-online.ru'
 
 
 def font(name, size, weight='Bold'):
@@ -66,7 +66,7 @@ def page(title, sub=None):
     d.text((W // 2, M + 205), title, font=font('Nunito', size, 'Black'), fill=INK, anchor='mm')
     if sub:
         d.multiline_text((W // 2, M + 290), sub, font=font('Nunito', 36, 'Bold'), fill=GREY, anchor='mm', align='center', spacing=8)
-    d.text((W // 2, H - M + 20), f'Игры, конкурс и бесплатный урок: {SITE}', font=font('Nunito', 28, 'Bold'), fill=(150, 158, 178), anchor='mm')
+    d.text((W // 2, H - M + 20), f'Игры, конкурс и урок в подарок: {SITE}', font=font('Nunito', 28, 'Bold'), fill=(150, 158, 178), anchor='mm')
     return p, d
 
 

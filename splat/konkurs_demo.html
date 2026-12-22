@@ -155,7 +155,7 @@ h1 em{font-style:normal;color:var(--yel)}
 <p class="hint" id="hint">нажми на тюбик 👆</p>
 <div class="scene" id="scene"></div>
 <button class="again" id="again">↺ ещё раз</button>
-<div class="pills"><span class="pill">🎁 [приз]</span><span class="timer" id="timer">⏳ до конца конкурса</span></div>
+<div class="pills"><span class="pill">🎁 Суперпризы от SPLAT и WowSpeak</span><span class="timer" id="timer">⏳ до конца конкурса</span></div>
 <section class="gal"><h2>Рисунки <em>участников</em></h2><div class="row" id="row"><div class="strip" id="strip"></div></div></section>
 <!-- голосование (Анна, 18.12.2026): лента как в Инсте, у каждого 3 сердечка, случайный порядок, счётчиков нет, за себя нельзя;
      открывается после конца приёма работ (END). Сейчас голоса хранятся только в браузере — серверная часть у руководителя. -->
@@ -166,6 +166,9 @@ h1 em{font-style:normal;color:var(--yel)}
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc3e3"/><stop offset=".55" stop-color="#ff6fb5"/><stop offset="1" stop-color="#e0469a"/></linearGradient></defs></svg>
 <script>
 const V = { 1: 'В лапе', 2: 'Над головой', 3: 'Мольберт' };
+// расписание (Анна, 22.12.2026): рисунки до 10.02 включительно, голосование 11–17.02, итоги 18.02; время московское
+const END = new Date('2027-02-10T23:59:59+03:00'), VEND = new Date('2027-02-17T23:59:59+03:00');
+const DEVK = /[?&]dev\b/.test(location.search), LATE = () => !DEVK && Date.now() > END;
 const v = 3; // на странице конкурса только мольберт
 for (let i = 0; i < 36; i++) { const s = document.createElement('i'); s.style.left = Math.random() * 100 + '%'; const d = 8 + Math.random() * 10; s.style.animationDuration = d + 's'; s.style.animationDelay = -Math.random() * d + 's'; document.getElementById('snow').appendChild(s); }
 const half2 = () => strip.scrollWidth / 2;
@@ -256,6 +259,8 @@ if (v === 3) {
   const cv = document.createElement('div'); cv.className = 'cv'; frame.appendChild(cv);
   const AGE = (() => { try { return JSON.parse(localStorage.getItem('splat_ch2_proto') || '{}').age || '7-9'; } catch (e) { return '7-9'; } })();
   const step = n => { cv.classList.remove('pop'); void cv.offsetWidth; cv.classList.add('pop');
+    if (LATE()) { cv.innerHTML = '<p class="st">Рисунки больше не принимаем</p><button class="big y" id="s1"><span>🖨</span>Скачать раскраски</button><small>для себя, просто так</small>';
+      hint.textContent = 'приём рисунков закончился 10 февраля'; document.getElementById('s1').onclick = e => { e.stopPropagation(); download(); }; return; }
     cv.innerHTML = n === 1
       ? `<p class="st">Шаг 1 из 2</p><button class="big y" id="s1"><span>🖨</span>Скачать раскраски</button><small>распечатай и раскрась</small><div class="steps2"><i class="on"></i><i></i></div>`
       : `<p class="st">Шаг 2 из 2</p><button class="big p" id="s2"><span>📸</span>Показать мой рисунок</button><small>сфотографируй раскраску</small><div class="steps2"><i></i><i class="on"></i></div><a href="#" id="back" style="font:600 12px Jost;color:#9a93c6">скачать ещё раз</a>`;
@@ -296,10 +301,10 @@ let MY = null; // свой рисунок (после загрузки) — в �
 let VOPEN = VQ.has('vote'); // ?vote — посмотреть голосование открытым (для коллег)
 function vote() {
   const vb = document.getElementById('vbody');
-  const open = VOPEN || Date.now() > END;
+  const now = Date.now(), open = VOPEN || (now > END && now <= VEND);
   const dev = VQ.has('dev') ? `<button class="vdev" id="vdev">для коллег: ${open ? 'показать как во время приёма работ' : 'показать открытым'}</button>` : '';
   if (!open) {
-    vb.innerHTML = `<div class="vlock"><b>🔒 Голосование откроется [дата]</b><small>когда закончится приём рисунков. Победителей выбираете вы — у каждого 3 сердечка ❤️❤️❤️</small></div>${dev}`;
+    vb.innerHTML = `<div class="vlock">${now > VEND ? '<b>Голосование закончилось</b><small>Итоги и эфир — 18 февраля</small>' : '<b>🔒 Голосование откроется 11 февраля</b><small>когда закончится приём рисунков. Победителей выбираете вы — у каждого 3 сердечка ❤️❤️❤️</small>'}</div>${dev}`;
   } else {
     let votes = []; try { votes = JSON.parse(localStorage.getItem('splat_votes') || '[]'); } catch (e) {}
     const list = NM.map((n, i) => ({ id: 'g' + (i + 1), n, src: `media/konkurs/g${i + 1}.webp` }));
@@ -336,12 +341,12 @@ function confetti(ms) { const c = document.getElementById('conf'), x = c.getCont
     if (!end || P.some(p => p.y < c.height + 20)) requestAnimationFrame(f); else x.clearRect(0, 0, c.width, c.height); })(t0); }
 // для превью: ?demo — сразу показать с примером рисунка
 if (new URLSearchParams(location.search).has('demo')) { squirt(); setTimeout(() => put('media/konkurs/g3.webp'), 2200); }
-// таймер до конца конкурса — дата-заглушка, настоящую поставит тот, кто выкладывает (см. docs/k_html.md)
-const END = new Date('2027-02-28T23:59:59+03:00');
+// таймер: до конца приёма рисунков, потом — до конца голосования
 vote();
 const tm = document.getElementById('timer');
-const tt = () => { let s = Math.max(0, (END - Date.now()) / 1000 | 0); const d = s / 86400 | 0; s -= d * 86400; const h = s / 3600 | 0; const m = (s - h * 3600) / 60 | 0;
-  tm.innerHTML = `⏳ до конца конкурса <b>${d}<small>дн</small></b><b>${String(h).padStart(2, '0')}<small>ч</small></b><b>${String(m).padStart(2, '0')}<small>мин</small></b>`; };
+const tt = () => { const n = Date.now(); if (n > VEND) { tm.textContent = '🏆 итоги и эфир — 18 февраля'; return; }
+  const to = n > END ? VEND : END; let s = Math.max(0, (to - n) / 1000 | 0); const d = s / 86400 | 0; s -= d * 86400; const h = s / 3600 | 0; const m = (s - h * 3600) / 60 | 0;
+  tm.innerHTML = `⏳ ${n > END ? 'до конца голосования' : 'до конца приёма рисунков'} <b>${d}<small>дн</small></b><b>${String(h).padStart(2, '0')}<small>ч</small></b><b>${String(m).padStart(2, '0')}<small>мин</small></b>`; };
 tt(); setInterval(tt, 20000);
 // «Ты прошёл челлендж!» — один раз, при первом входе (для коллег ?dev — каждый раз)
 const hi = document.getElementById('hi');
