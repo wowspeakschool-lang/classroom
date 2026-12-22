@@ -22,11 +22,11 @@ const fx={ok(){tone(660,0,.14,'triangle');tone(880,.1,.14,'triangle');tone(1320,
 /* ---------- состояние ---------- */
 const G={hero:'boy',name:'',bets:{},coins:0,photos:{},seen:{},teeth:{},head:0,done:{}};
 const NEWS=[
- {p:'n_hard',t:'Brush your teeth very hard! Hard is clean!',ok:'myth',au:'Mr Strong',f:'boy_wave',why:'You shouldn’t brush hard.'},
- {p:'n_change',t:'Change your toothbrush every three or four months!',ok:'fact',au:'Happy Teeth',f:'den_show',why:'You should change your toothbrush.'},
- {p:'n_cold',t:'You can’t wash your hands well in cold water!',ok:'myth',au:'Warm Hands',f:'coach',why:'Cold water is OK. Use soap!'},
+ {p:'n_hard',t:'Brush your teeth very hard! Hard is clean!',ok:'myth',au:'Mr Strong',f:'brush_old',why:'You shouldn’t brush hard.'},
+ {p:'n_change',t:'Change your toothbrush every three or four months!',ok:'fact',au:'Happy Teeth',f:'brush_new',why:'You should change your toothbrush.'},
+ {p:'n_cold',t:'You can’t wash your hands well in cold water!',ok:'myth',au:'Warm Hands',f:'hands_soap',why:'Cold water is OK. Use soap!'},
  {p:'n_floor',t:'Five seconds on the floor? The food is still clean!',ok:'myth',au:'Rocky Star',f:'blog_cool',why:'You shouldn’t eat food from the floor.'},
- {p:'n_juice',t:'No added sugar! Drink this juice all day!',ok:'myth',au:'Juicy Juice',f:'girl_wave',why:'You shouldn’t drink juice all day.'},
+ {p:'n_juice',t:'No added sugar! Drink this juice all day!',ok:'myth',au:'Juicy Juice',f:'juice',why:'You shouldn’t drink juice all day.'},
  {p:'n_twice',t:'Brush your teeth two times a day for two minutes!',ok:'fact',au:'Doctor Smile',f:'den_brush',why:'You should brush for two minutes.'}];
 const PH={dentist:{bg:'bg_dentist',sp:'den_brush',c:[.03,.08,.62],x:.72,h:.9,w:'the dentist'},lab:{bg:'bg_lab',sp:'hands_clean',c:[.2,.0,.66],x:.52,h:.5,w:'clean hands'},canteen:{bg:'bg_canteen',sp:'n_floor',c:[.2,.28,.6],x:.5,h:.78,w:'the sandwich'},gym:{bg:'bg_gym',sp:'coach_water',c:[.2,.05,.62],x:.5,h:.94,w:'the bottle of water'},blogger:{bg:'bg_blogger',sp:'blog_sorry',c:[.14,.1,.62],x:.5,h:.9,w:'the blogger'}};
 const PIC={};   // загруженные картинки

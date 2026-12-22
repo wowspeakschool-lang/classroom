@@ -5,7 +5,7 @@ const key=n=>Object.keys(T).find(k=>T[k]===n);
 let busyW=0;function go(n){if(!C||key(at_)==='map'&&PK.includes(key(n))||n===at_)return go0(n);if(busyW)return;busyW=1;C.live=false;C.auto=null;hush();wipe(()=>{busyW=0;go0(n)})}
 function go0(n){if(C)C.live=false;hush();at_=n;L.innerHTML='';L.classList.remove('quake','gl');AMBS.hot=0;stage.querySelectorAll('.confetti').forEach(e=>e.remove());$('#bNext').classList.remove('ready');$('#pageno span').textContent=LAB[key(n)]+' / 16';$('#bSkip').style.visibility=n===S.length-1?'hidden':'';const c=C=ctx(n);
  S[n](c).then(r=>{if(!c.live)return;if(r==='end'){c.auto=()=>{confetti();fx.win()};return}go(nextOf(n))}).catch(e=>{console.error('scene',key(n),e);throw e})}
-function forward(){if(C&&C.auto){const a=C.auto;a()}}
+function forward(){if(C&&C.auto){const a=C.auto;hush();a()}}
 function skip(){if(busyW)return;const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)){G.done[k]=1;return go(T.map)}if(k==='map')return go(T.edit);go(nextOf(at_))}
 function back(){if(busyW)return;const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)||k==='edit')return go(T.map);if(k==='map')return go(T.feed);go(Math.max(0,at_-1))}
 $('#bNext').onclick=forward;$('#bSkip').onclick=skip;$('#bPrev').onclick=back;
