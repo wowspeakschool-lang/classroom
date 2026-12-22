@@ -46,11 +46,8 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 @keyframes hop{0%,100%{transform:none}10%{transform:scale(1.03,.97)}32%{transform:translateY(-4%) scale(.98,1.02)}56%{transform:scale(1.02,.98)}70%{transform:none}}
 .snowp{position:absolute;left:0;right:0;margin:auto;bottom:-1%;width:min(280px,78%);height:15%;border-radius:50%;background:radial-gradient(ellipse at 50% 42%,#fff,#d5dcff 48%,rgba(150,160,245,0) 72%)}
 .c{grid-area:c;position:relative;z-index:3;width:100%}.c .cta{margin:0 auto}
-.g{grid-area:g;position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;max-width:420px;margin-top:12px}
-.g a{position:relative;height:104px;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;font:700 18px/1 Jost;padding-top:11px;text-align:center}
-.g a:nth-child(1){background:linear-gradient(160deg,#ff8cc9,#d83d92)}.g a:nth-child(2){background:linear-gradient(160deg,#5f9ff8,#2a4fd0)}.g a:nth-child(3){background:linear-gradient(160deg,#7d63ff,#4a25d8)}
-.g img{position:absolute;left:0;right:0;margin:0 auto;top:38px;height:92px;max-width:none;border-radius:5px;box-shadow:0 6px 14px rgba(0,0,0,.25);rotate:-5deg}
-.g a:nth-child(2) img{rotate:5deg}.g a:nth-child(3) img{rotate:0deg;box-shadow:none;top:34px;height:104px}
+.g{grid-area:g;position:relative;z-index:3;margin-top:8px;font:600 19px/1.2 Jost;color:#fff;text-wrap:balance}
+.g span{white-space:nowrap}.g a{display:inline-block;padding:7px 0;color:#fff;text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:5px}
 
 /* 2. три шага */
 .how{background:var(--lil)}
@@ -144,7 +141,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   .tg{font-size:19px}h1{font-size:clamp(56px,min(6.4vw,10.5vh),88px)}.hero p{font-size:23px;margin:12px 0 0;max-width:22em}
   .p .pen{height:auto;width:min(100%,64vh);bottom:3%}.snowp{width:86%;height:13%;bottom:-2%}
   .c .cta{margin:0;width:380px;height:76px;font-size:24px}
-  .g{margin:0;max-width:540px;gap:14px}.g a{height:130px;font-size:21px}.g img{top:46px;height:120px}.g a:nth-child(3) img{top:40px;height:128px}
+  .g{margin:0;font-size:22px}.g a:hover{color:var(--yel)}
   h2{font-size:clamp(46px,5.4vw,64px)}.lead{font-size:23px}
   .duo{grid-template-columns:1fr 1fr;align-items:center;gap:60px}
   .fan{height:440px}.fan img{height:400px}
@@ -164,11 +161,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   <div class="t"><span class="tg">Челлендж для детей 4–12&nbsp;лет</span><h1>7 дней <br><span class="y">здоровой</span> <br><span class="plq">улыбки</span></h1><p><b>Чистить зубы&nbsp;— без уговоров!</b> Каждый день&nbsp;— новая игра с&nbsp;пингвинёнком и&nbsp;новые английские слова. Всего 10&nbsp;минут.</p></div>
   <div class="p"><div class="snowp"></div><img class="pen" src="media/start/pen_brush.webp" alt="Пингвинёнок чистит зубки"></div>
   <div class="c"><a class="cta" href="./">Начать челлендж</a></div>
-  <nav class="g" aria-label="Что внутри">
-    <a href="#tetradka">Тетрадка<img src="print/v2/thumbs/tetrad_4-6_05.webp" alt=""></a>
-    <a href="#konkurs">Конкурс<img src="media/konkurs/g3.webp" alt=""></a>
-    <a href="#urok">Урок<img src="media/lesson/teacher_cut.webp" alt=""></a>
-  </nav>
+  <nav class="g" aria-label="Что внутри"><span>А&nbsp;ещё внутри: <a href="#tetradka">тетрадка</a>,</span> <span><a href="#konkurs">конкурс</a> и&nbsp;<a href="#urok">урок в&nbsp;подарок</a></span></nav>
 </header>
 
 <main>
