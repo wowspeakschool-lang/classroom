@@ -28,7 +28,7 @@ const NEWS=[
  {p:'n_floor',t:'Five seconds on the floor? The food is still clean!',ok:'myth',au:'Rocky Star',f:'blog_cool',why:'You shouldn’t eat food from the floor.'},
  {p:'n_juice',t:'No added sugar! Drink this juice all day!',ok:'myth',au:'Juicy Juice',f:'juice',why:'You shouldn’t drink juice all day.'},
  {p:'n_twice',t:'Brush your teeth two times a day for two minutes!',ok:'fact',au:'Doctor Smile',f:'den_brush',why:'You should brush for two minutes.'}];
-const PH={dentist:{bg:'bg_dentist',sp:'den_brush',c:[.03,.08,.62],x:.72,h:.9,w:'the dentist'},lab:{bg:'bg_lab',sp:'hands_clean',c:[.2,.0,.66],x:.52,h:.5,w:'clean hands'},canteen:{bg:'bg_canteen',sp:'n_floor',c:[.2,.28,.6],x:.5,h:.78,w:'the sandwich'},gym:{bg:'bg_gym',sp:'coach_water',c:[.2,.05,.62],x:.5,h:.94,w:'the bottle of water'},blogger:{bg:'bg_blogger',sp:'blog_sorry',c:[.14,.1,.62],x:.5,h:.9,w:'the blogger'}};
+const PH={dentist:{bg:'bg_dentist',sp:'den_brush',c:[.03,.08,.62],x:.72,h:.9,w:'the dentist'},lab:{bg:'bg_lab',sp:'hands_clean',c:[.2,.0,.66],x:.52,h:.5,w:'clean hands'},canteen:{bg:'bg_canteen',sp:'n_floor',c:[.2,.28,.6],x:.5,h:.78,w:'the sandwich'},gym:{bg:'bg_gym',sp:'coach_water',c:[.2,.05,.62],x:.5,h:.94,w:'the bottle of water'},blogger:{bg:'bg_blogger',sp:'blog_new',c:[.14,.1,.62],x:.5,h:.9,w:'the blogger'}};
 const PIC={};   // загруженные картинки
 /* фото для эфира и газеты: рисуем фон + героя на канвасе */
 function shoot(k){const p=PH[k],W=800,H=450,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),b=PIC[p.bg];
