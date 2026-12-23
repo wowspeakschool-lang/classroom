@@ -34,7 +34,8 @@ def scenes(s):
     # редакция
     s = rep(s, [("Help! Our live show starts<br>in 30 minutes!", "Help!<br>We need news!"), ("lower('LIVE SHOW','TV news in 30 minutes! Are the reporters ready?');", "lower('LIVE SHOW','30 minutes!');"),
         ("We have got <span style=\"color:#d7263d\">six news stories</span>. But some of them are myths!", "Look! <span style=\"color:#d7263d\">Four news stories!</span><br>Yes or no?"),
-        ("const pos=[[42.4,31],[50.4,31],[58.2,31],[42.4,40],[50.4,40],[58.2,40]]", "const pos=[[44.5,31],[56,31],[44.5,40],[56,40]]"),
+        ("const pos=[[43.02,30.25],[50.4,30.25],[58.15,30.25],[43.02,39.9],[50.4,39.9],[58.15,39.9]]", "const pos=[[43.02,30.25],[58.15,30.25],[43.02,39.9],[58.15,39.9]]"),
+        ("at(e,...q);return e};", "at(e,...q);return e};[[YS,30.25],[NS,39.9]].forEach(([h,y],i)=>setTimeout(()=>c.live&&scr([50.4,y],h),1250+i*150));"),
         ("G.team?'Don’t worry!<br>We can check them!':'Don’t worry!<br>I can check them!'", "G.team?'We can help!':'I can help!'"), ("Thank you!<br>You are the best!", "Thank you!<br>You are great!"),
         ("Are you ready for the news?", "Let’s go!")])
     # слова
