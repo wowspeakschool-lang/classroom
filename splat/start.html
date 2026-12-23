@@ -157,6 +157,19 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   .reel{margin:36px 0 0;padding:4px 0 26px;scroll-padding-left:0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/* запись: два шага (Анна, 23.12.2026) */
+.pop{position:fixed;inset:0;z-index:99;background:rgba(28,15,110,.76);display:none;padding:12px;overflow:auto;overscroll-behavior:contain}.pop.on{display:grid}
+.pop form{position:relative;margin:auto;width:100%;max-width:460px;background:#fff;color:var(--ind2);border-radius:28px;padding:24px 20px}
+.pop h2{font-size:34px;margin:0 44px 0 0;color:var(--ind2)}.pop p{font:500 18px/1.3 Jost;margin:10px 0 0}.pop [hidden]{display:none!important}
+.pop .x{position:absolute;right:8px;top:8px;width:48px;height:48px;border:0;background:none;font:400 36px/1 Jost;color:#7a6cb8;cursor:pointer}
+.dts{display:flex;align-items:center;gap:8px;font:600 17px Jost;color:#6f66a3;margin-top:12px}.dts b{width:34px;height:8px;border-radius:9px;background:#e0d8fb}.dts b.on{background:var(--pink)}
+.f{display:block;width:100%;height:54px;margin-top:10px;border:2px solid #cfc4f5;border-radius:16px;padding:0 16px;font:500 19px Jost;color:var(--ind2);background:#fff}.f::placeholder{color:#6f66a3;opacity:1}.f:focus-visible{outline:3px solid var(--pink);outline-offset:1px}
+.r2{display:grid;grid-template-columns:1fr 132px;gap:8px}select.f{appearance:none;-webkit-appearance:none;padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232A0CB8' stroke-width='3'/%3E%3C/svg%3E") no-repeat right 14px center}select.f.no{color:#6f66a3}
+.rd{border:0;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.rd legend{font:600 18px/1 Jost;padding:0;margin-bottom:8px}.rd label{position:relative;font:700 19px/50px Jost;text-align:center;border:2px solid #cfc4f5;border-radius:16px;color:var(--ind);cursor:pointer}.rd input{position:absolute;opacity:0;inset:0}.rd label:has(:checked){background:var(--ind);border-color:var(--ind);color:#fff}.rd label:has(:focus-visible){outline:3px solid var(--pink)}
+.ok{display:grid;grid-template-columns:26px 1fr;gap:12px;margin-top:12px;font:500 16px/1.25 Jost;cursor:pointer}.ok input{width:24px;height:24px;margin:0;accent-color:var(--ind)}.ok a{color:var(--ind)}
+.pop .cta{max-width:none;height:62px;margin-top:18px;border:0;cursor:pointer}.pop .cta:disabled{opacity:.6}.pop .b{display:block;margin:14px auto 0;padding:6px 16px;border:0;background:none;font:600 18px Jost;color:var(--ind);cursor:pointer}
+@media(max-width:360px){.pop h2{font-size:28px}.pop form{padding:20px 16px}.r2{grid-template-columns:1fr 122px}}
+.pop .er{color:#b3123f;font-weight:600}.pop .done{text-align:center}.pop .done img{height:190px;margin:0 auto 12px}.pop .dr{margin-top:16px;padding:10px 14px;border-radius:14px;background:#fff3c4;font-size:16px}
 </style>
 </head>
 <body>
@@ -248,6 +261,21 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 </div></section>
 </main>
 <div class="stk" id="stk"><a class="cta" href="./">Начать челлендж</a></div>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popT"><form id="zf" novalidate>
+  <button type="button" class="x" id="popX" aria-label="Закрыть">×</button>
+  <h2 id="popT">Старт <span class="plq">20&nbsp;января</span></h2>
+  <div class="dts" id="popD"><b class="on"></b><b></b><span>Шаг 1 из 2</span></div>
+  <div id="s1"><p>Кто будет играть с&nbsp;пингвинёнком?</p>
+    <div class="r2"><input class="f" name="child" placeholder="Имя ребёнка" aria-label="Имя ребёнка" autocomplete="off" maxlength="40"><select class="f no" name="age" aria-label="Возраст ребёнка"><option value="">Возраст</option></select></div>
+    <fieldset class="rd" id="rd" hidden><legend>Уже читает по-английски?</legend><label><input type="radio" name="read" value="1">Да</label><label><input type="radio" name="read" value="0">Пока нет</label></fieldset>
+    <p class="er" id="e1" role="alert" hidden></p><button class="cta">Дальше</button></div>
+  <div id="s2" hidden><p>Куда прислать ссылку на&nbsp;челлендж?</p>
+    <input class="f" name="parent" placeholder="Имя родителя" aria-label="Имя родителя" autocomplete="name" maxlength="60"><input class="f" name="phone" type="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" maxlength="25"><input class="f" name="email" type="email" placeholder="Почта" aria-label="Почта" autocomplete="email" maxlength="80">
+    <label class="ok"><input type="checkbox" name="pd"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/soglasie" target="_blank" rel="noopener">согласие на&nbsp;обработку своих персональных данных</a> в&nbsp;соответствии с&nbsp;<a href="https://wowspeak-online.ru/politics" target="_blank" rel="noopener">политикой конфиденциальности</a></span></label>
+    <label class="ok"><input type="checkbox" name="ads"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/mailing" target="_blank" rel="noopener">согласие на&nbsp;получение рассылок</a> об&nbsp;акциях, бонусах, подарках и&nbsp;рекламных материалах</span></label>
+    <p class="er" id="e2" role="alert" hidden></p><button class="cta" id="send">Записаться</button><button type="button" class="b" id="popB">← Назад</button></div>
+  <div class="done" id="s3" hidden><img src="media/lesson/p_happy_hd.webp" alt=""><p id="s3t"></p><p class="dr" id="dr" hidden>Черновик: заявка пока никуда не отправлена.</p><button type="button" class="cta" id="popOk">Хорошо</button></div>
+</form></div>
 
 <script>
 const $ = i => document.getElementById(i), CALM = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -279,6 +307,51 @@ document.querySelectorAll('.hero .cta,.final .cta,.ylw').forEach(e => io2.observ
 // появление блоков
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.rv').forEach(e => io.observe(e));
+/* ---------- запись (Анна, 23.12.2026) ----------
+   до 20 января кнопки — «Записаться»; с 20 января — «Начать челлендж»: кто записан в этом браузере, идёт сразу в игры,
+   остальные сначала заполняют то же окно. После 3 февраля кнопка ведёт в челлендж, там написано, что набор закончился.
+   SEND_URL — адрес, куда уходит заявка (POST, JSON). Пока пусто, заявка никуда не отправляется, и окно об этом говорит.
+   В браузере храним только имя ребёнка, возраст и «читает» — по ним челлендж открывает нужный режим. */
+const SEND_URL = '';
+const T0 = new Date('2027-01-20T00:00:00+03:00'), T1 = new Date('2027-02-03T23:59:59+03:00');
+const early = () => Date.now() < T0, late = () => Date.now() > T1;
+const kid = () => { try { return JSON.parse(localStorage.getItem('splat_kid')); } catch (e) { return null; } };
+const pop = $('pop'), zf = $('zf'), F = zf.elements; let step = 1, back = null;
+for (let a = 4; a <= 12; a++) F.age.add(new Option(a + (a === 4 ? ' года' : ' лет'), a));
+const go2 = [...document.querySelectorAll('a[href="./"]')];
+if (early()) go2.forEach(a => { a.textContent = 'Записаться'; });
+else { $('popT').innerHTML = 'Начинаем <span class="plq">челлендж</span>'; $('send').textContent = 'Начать челлендж'; }
+const mid = () => F.age.value >= 7 && F.age.value <= 9 && F.age.value !== '';
+const show = n => { step = n; [1, 2, 3].forEach(i => { $('s' + i).hidden = i !== n; }); $('popD').hidden = $('popT').hidden = n === 3;
+  $('popD').children[1].classList.toggle('on', n === 2); $('popD').children[2].textContent = `Шаг ${n} из 2`; };
+const openZ = () => { back = document.activeElement; show(1); pop.classList.add('on'); document.documentElement.style.overflow = 'hidden'; if (matchMedia('(hover:hover)').matches) F.child.focus(); };
+const closeZ = () => { pop.classList.remove('on'); document.documentElement.style.overflow = ''; if (back) back.focus({ preventScroll: true }); };
+go2.forEach(a => a.addEventListener('click', e => { if (late() || (!early() && kid())) return; e.preventDefault(); openZ(); }));
+$('popX').onclick = $('popOk').onclick = closeZ; $('popB').onclick = () => show(1);
+addEventListener('keydown', e => { if (!pop.classList.contains('on')) return; if (e.key === 'Escape') return closeZ();
+  if (e.key === 'Tab') { const l = [...zf.querySelectorAll('button,input,select,a')].filter(x => x.offsetParent), a = l[0], z = l[l.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } } });
+F.age.onchange = () => { F.age.classList.toggle('no', !F.age.value); $('rd').hidden = !mid(); };
+zf.addEventListener('input', () => { $('e1').hidden = $('e2').hidden = true; });
+const err = (n, t, f) => { const e = $('e' + n); e.hidden = !t; e.textContent = t || ''; if (f) f.focus(); return !t; };
+const ok1 = () => !F.child.value.trim() ? err(1, 'Напишите имя ребёнка', F.child) : !F.age.value ? err(1, 'Выберите возраст', F.age) : mid() && !F.read.value ? err(1, 'Отметьте, читает ли ребёнок по‑английски') : err(1);
+const ok2 = () => !F.parent.value.trim() ? err(2, 'Напишите имя родителя', F.parent) : F.phone.value.replace(/\D/g, '').length < 10 ? err(2, 'Проверьте номер телефона', F.phone)
+  : !/^\S+@\S+\.\S{2,}$/.test(F.email.value.trim()) ? err(2, 'Проверьте почту', F.email) : !F.pd.checked ? err(2, 'Без согласия на обработку данных записать не получится', F.pd) : err(2);
+zf.onsubmit = async e => { e.preventDefault();
+  if (step === 1) { if (ok1()) { show(2); if (matchMedia('(hover:hover)').matches) F.parent.focus(); } return; }
+  if (step !== 2 || !ok2()) return;
+  const age = +F.age.value, read = age > 9 || (mid() && F.read.value === '1'), child = F.child.value.trim();
+  $('send').disabled = true;
+  try {
+    if (SEND_URL) { const r = await fetch(SEND_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parent: F.parent.value.trim(), phone: F.phone.value.trim(), email: F.email.value.trim(), child, age, read, consent_data: true, consent_ads: F.ads.checked, sent_at: new Date().toISOString() }) }); if (!r.ok) throw r.status; }
+  } catch (x) { $('send').disabled = false; return err(2, 'Не получилось отправить. Проверьте интернет и нажмите ещё раз'); }
+  $('send').disabled = false;
+  try { localStorage.setItem('splat_kid', JSON.stringify({ child, age, read })); } catch (x) {}
+  if (!early() && SEND_URL) { location.href = go2[0].href; return; }
+  $('s3t').innerHTML = early() ? '<b>Вы записаны!</b><br>20 января пришлём ссылку на почту.' : '<b>Готово!</b><br>Можно начинать.'; $('dr').hidden = !!SEND_URL;
+  if (!early()) $('popOk').onclick = () => { location.href = go2[0].href; };
+  show(3); $('popOk').focus(); };
+if (location.hash === '#zapis' && !late()) openZ();
 </script>
 <script src="blink.js"></script>
 </body>

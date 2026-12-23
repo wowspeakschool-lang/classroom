@@ -7,7 +7,9 @@ function siteHome() {
   clear(); setBg('home_hero');
   const top = el('div', 'top'); logo(top);
   const r = el('div', '', null, top); r.style.cssText = 'display:flex;gap:calc(var(--u)*1);align-items:center';
-  el('button', 'tb', '👤 ' + A().title, r).onclick = () => ageGate(true);
+  const nm = (kidOf() || {}).child;
+  if (isDev()) el('button', 'tb', '👤 ' + A().title, r).onclick = () => ageGate(true);   // возраст меняют только коллеги
+  else if (nm) el('div', 'pill', '', r).textContent = '👤 ' + nm;
   el('div', 'pill', `📋 ${daysDone()}/7`, r).title = 'Печати в трекере «7 дней здоровой улыбки»';
   el('button', 'tb', '📤 Поделиться', r).onclick = share;
   // заголовок, который цепляет маму (Анна, 17.12.2026: вариант 1), ниже мельче — что дарим
@@ -48,15 +50,27 @@ function openWin(page) {
   if (!w) { PAGE_BACK = home; (page === 'lesson' ? lessonPage : contest)(); }   // окна запрещены — открываем здесь же
 }
 const splatShop = () => window.open('https://splatglobal.com/brands/youth', '_blank', 'noopener');
+/* возраст и «читает» приходят из записи на лендинге или из ссылки в письме (?age=8&read=1), сами не спрашиваем (Анна, 23.12.2026) */
+const isDev = () => ALL || /[?&]dev\b/.test(location.search);
+const kidOf = () => { try { return JSON.parse(localStorage.getItem('splat_kid')); } catch (e) { return null; } };
+function takeKid() {
+  const q = new URLSearchParams(location.search), a = +q.get('age'); let k = kidOf();
+  if (a >= 4 && a <= 12) { k = Object.assign({}, k, { age: a, read: q.get('read') === '1' }); try { localStorage.setItem('splat_kid', JSON.stringify(k)); } catch (e) {} }
+  if (!k || !(k.age >= 4 && k.age <= 12)) return false;
+  ST.age = k.age < 7 ? '4-6' : k.age < 10 ? '7-9' : '10-12'; ST.read = !!k.read; ST.ageSet = true; save(); return true;
+}
 function siteStart() {
   if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
     PAGE_BACK = () => { window.close(); siteHome(); };
     return PAGE_Q === 'lesson' ? lessonPage() : contest();
   }
-  if (ST.ageSet) return siteHome();
+  if (isDev()) return ST.ageSet ? siteHome() : ageGate(false);
+  if (Date.now() < new Date('2027-01-20T00:00:00+03:00')) return location.replace('start.html');   // игры открываются 20 января
   // начать можно до 3 февраля включительно; кто начал — доигрывает и после (Анна, 22.12.2026)
-  if (!ALL && !/[?&]dev\b/.test(location.search) && Date.now() > new Date('2027-02-03T23:59:59+03:00')) return startClosed();
-  ageGate(false);
+  const had = ST.ageSet;
+  if (!had && Date.now() > new Date('2027-02-03T23:59:59+03:00')) return startClosed();
+  if (takeKid() || had) return siteHome();
+  location.replace('start.html#zapis');
 }
 function startClosed() {
   clear(); setBg('home_hero');
