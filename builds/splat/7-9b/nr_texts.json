@@ -254,11 +254,6 @@
 "k:af_heart@0.9",
 "Choose a word! Say your news!"
 ],
-"the cat is clean.": [
-"x701ee209",
-"k:af_heart@0.9",
-"The cat is clean."
-],
 "is the teacher right?": [
 "xdbc61b4f",
 "k:af_heart@0.9",
@@ -544,11 +539,6 @@
 "k:af_heart@0.9",
 "Eats."
 ],
-"a big sandwich": [
-"x4b0554e9",
-"k:af_heart@0.9",
-"A big sandwich."
-],
 "great job! brush your teeth! goodbye!": [
 "x1fe4dbe4",
 "k:af_heart@0.9",
@@ -714,311 +704,6 @@
 "k:af_heart@0.9",
 "Let's go to the TV station!"
 ],
-"the sandwich is dirty.": [
-"x0b85bb7e",
-"k:af_heart@0.9",
-"The sandwich is dirty."
-],
-"the sandwich is new.": [
-"x7b2bad98",
-"k:af_heart@0.9",
-"The sandwich is new."
-],
-"the sandwich is old.": [
-"x06716642",
-"k:af_heart@0.9",
-"The sandwich is old."
-],
-"the sandwich is big.": [
-"xd896c8c4",
-"k:af_heart@0.9",
-"The sandwich is big."
-],
-"the sandwich is small.": [
-"x6540b24a",
-"k:af_heart@0.9",
-"The sandwich is small."
-],
-"the sandwich is green.": [
-"xd9a41711",
-"k:af_heart@0.9",
-"The sandwich is green."
-],
-"the sandwich is funny.": [
-"x614afd28",
-"k:af_heart@0.9",
-"The sandwich is funny."
-],
-"the toothbrush is clean.": [
-"x3071f22d",
-"k:af_heart@0.9",
-"The toothbrush is clean."
-],
-"the toothbrush is dirty.": [
-"x00f42c6b",
-"k:af_heart@0.9",
-"The toothbrush is dirty."
-],
-"the toothbrush is old.": [
-"x1f8d7b36",
-"k:af_heart@0.9",
-"The toothbrush is old."
-],
-"the toothbrush is big.": [
-"x979ce706",
-"k:af_heart@0.9",
-"The toothbrush is big."
-],
-"the toothbrush is small.": [
-"xc8cd47bb",
-"k:af_heart@0.9",
-"The toothbrush is small."
-],
-"the toothbrush is green.": [
-"x59dde75c",
-"k:af_heart@0.9",
-"The toothbrush is green."
-],
-"the toothbrush is funny.": [
-"x7d021637",
-"k:af_heart@0.9",
-"The toothbrush is funny."
-],
-"the juice is clean.": [
-"x53e862bd",
-"k:af_heart@0.9",
-"The juice is clean."
-],
-"the juice is dirty.": [
-"x0c5eb6c2",
-"k:af_heart@0.9",
-"The juice is dirty."
-],
-"the juice is new.": [
-"x9314447b",
-"k:af_heart@0.9",
-"The juice is new."
-],
-"the juice is old.": [
-"x903cf674",
-"k:af_heart@0.9",
-"The juice is old."
-],
-"the juice is big.": [
-"xa1519b4b",
-"k:af_heart@0.9",
-"The juice is big."
-],
-"the juice is small.": [
-"xffff4d47",
-"k:af_heart@0.9",
-"The juice is small."
-],
-"the juice is green.": [
-"x8c7f57cf",
-"k:af_heart@0.9",
-"The juice is green."
-],
-"the juice is funny.": [
-"x8cc7bbca",
-"k:af_heart@0.9",
-"The juice is funny."
-],
-"the soap is clean.": [
-"x48680bdb",
-"k:af_heart@0.9",
-"The soap is clean."
-],
-"the soap is dirty.": [
-"xe59b66f5",
-"k:af_heart@0.9",
-"The soap is dirty."
-],
-"the soap is new.": [
-"xa457d5f6",
-"k:af_heart@0.9",
-"The soap is new."
-],
-"the soap is old.": [
-"x205b55cd",
-"k:af_heart@0.9",
-"The soap is old."
-],
-"the soap is big.": [
-"x3a47083b",
-"k:af_heart@0.9",
-"The soap is big."
-],
-"the soap is small.": [
-"x5470e622",
-"k:af_heart@0.9",
-"The soap is small."
-],
-"the soap is green.": [
-"x36b6c004",
-"k:af_heart@0.9",
-"The soap is green."
-],
-"the soap is funny.": [
-"x41e5fa7c",
-"k:af_heart@0.9",
-"The soap is funny."
-],
-"rocky star is clean.": [
-"xe100c426",
-"k:af_heart@0.9",
-"Rocky Star is clean."
-],
-"rocky star is dirty.": [
-"xae9c7a5b",
-"k:af_heart@0.9",
-"Rocky Star is dirty."
-],
-"rocky star is new.": [
-"xa7b67df0",
-"k:af_heart@0.9",
-"Rocky Star is new."
-],
-"rocky star is old.": [
-"x608a21d7",
-"k:af_heart@0.9",
-"Rocky Star is old."
-],
-"rocky star is big.": [
-"x300a9da8",
-"k:af_heart@0.9",
-"Rocky Star is big."
-],
-"rocky star is small.": [
-"xf8824adb",
-"k:af_heart@0.9",
-"Rocky Star is small."
-],
-"rocky star is green.": [
-"xa2d48fab",
-"k:af_heart@0.9",
-"Rocky Star is green."
-],
-"rocky star is funny.": [
-"x5975bfd9",
-"k:af_heart@0.9",
-"Rocky Star is funny."
-],
-"the coach is clean.": [
-"xe3ed51d6",
-"k:af_heart@0.9",
-"The coach is clean."
-],
-"the coach is dirty.": [
-"x4b1618b6",
-"k:af_heart@0.9",
-"The coach is dirty."
-],
-"the coach is new.": [
-"xc1d490bc",
-"k:af_heart@0.9",
-"The coach is new."
-],
-"the coach is old.": [
-"xaf665a8e",
-"k:af_heart@0.9",
-"The coach is old."
-],
-"the coach is big.": [
-"x00cdc1a5",
-"k:af_heart@0.9",
-"The coach is big."
-],
-"the coach is small.": [
-"x0796cb41",
-"k:af_heart@0.9",
-"The coach is small."
-],
-"the coach is green.": [
-"xd542538b",
-"k:af_heart@0.9",
-"The coach is green."
-],
-"the coach is funny.": [
-"x309659b2",
-"k:af_heart@0.9",
-"The coach is funny."
-],
-"the germ is clean.": [
-"xbfcddb6c",
-"k:af_heart@0.9",
-"The germ is clean."
-],
-"the germ is dirty.": [
-"xda354fc4",
-"k:af_heart@0.9",
-"The germ is dirty."
-],
-"the germ is new.": [
-"xe56264c8",
-"k:af_heart@0.9",
-"The germ is new."
-],
-"the germ is old.": [
-"x6ec8cb16",
-"k:af_heart@0.9",
-"The germ is old."
-],
-"the germ is big.": [
-"x1d4c6969",
-"k:af_heart@0.9",
-"The germ is big."
-],
-"the germ is small.": [
-"x85b9b962",
-"k:af_heart@0.9",
-"The germ is small."
-],
-"the germ is green.": [
-"x678430cb",
-"k:af_heart@0.9",
-"The germ is green."
-],
-"the germ is funny.": [
-"xf8219ed4",
-"k:af_heart@0.9",
-"The germ is funny."
-],
-"the cat is dirty.": [
-"x4c67228e",
-"k:af_heart@0.9",
-"The cat is dirty."
-],
-"the cat is new.": [
-"xac3d5bd6",
-"k:af_heart@0.9",
-"The cat is new."
-],
-"the cat is old.": [
-"x6e9b902b",
-"k:af_heart@0.9",
-"The cat is old."
-],
-"the cat is big.": [
-"xf1dc5f3f",
-"k:af_heart@0.9",
-"The cat is big."
-],
-"the cat is small.": [
-"x41a0af7d",
-"k:af_heart@0.9",
-"The cat is small."
-],
-"the cat is green.": [
-"x444c0c8a",
-"k:af_heart@0.9",
-"The cat is green."
-],
-"the cat is funny.": [
-"xc67f4b47",
-"k:af_heart@0.9",
-"The cat is funny."
-],
 "a cat": [
 "xc140938c",
 "k:af_heart@0.9",
@@ -1028,11 +713,6 @@
 "xbddef29e",
 "k:af_heart@0.9",
 "A robot."
-],
-"rocky star": [
-"x406adb7b",
-"k:af_heart@0.9",
-"Rocky Star."
 ],
 "a dinosaur": [
 "x6af02d96",
@@ -1078,11 +758,6 @@
 "xbecc34ee",
 "k:af_heart@0.9",
 "A new sofa."
-],
-"orange juice": [
-"x3b557db1",
-"k:af_heart@0.9",
-"Orange juice."
 ],
 "a small frog": [
 "xf33ddc06",
@@ -1338,5 +1013,265 @@
 "x94dbafc3",
 "k:af_heart@0.9",
 "Dirty!"
+],
+"cold water": [
+"x7a7e159a",
+"k:af_heart@0.9",
+"Cold water."
+],
+"warm water": [
+"xac67075d",
+"k:af_heart@0.9",
+"Warm water."
+],
+"the germ": [
+"x0fea92c3",
+"k:af_heart@0.9",
+"The germ."
+],
+"the cat": [
+"x526e6fd2",
+"k:af_heart@0.9",
+"The cat."
+],
+"do you like soap?": [
+"x1c9727b3",
+"k:af_heart@0.9",
+"Do you like soap?"
+],
+"do you like juice?": [
+"x5decb1f2",
+"k:af_heart@0.9",
+"Do you like juice?"
+],
+"do you like the germ?": [
+"x8855c050",
+"k:af_heart@0.9",
+"Do you like the germ?"
+],
+"do you like the cat?": [
+"x97729058",
+"k:af_heart@0.9",
+"Do you like the cat?"
+],
+"is soap good or bad?": [
+"xd23151eb",
+"k:af_heart@0.9",
+"Is soap good or bad?"
+],
+"is juice good or bad?": [
+"xfc2ef414",
+"k:af_heart@0.9",
+"Is juice good or bad?"
+],
+"is the germ good or bad?": [
+"x0d6a2487",
+"k:af_heart@0.9",
+"Is the germ good or bad?"
+],
+"is the cat good or bad?": [
+"x44cdefb5",
+"k:af_heart@0.9",
+"Is the cat good or bad?"
+],
+"i like soap!": [
+"xb8742dd7",
+"k:af_heart@0.9",
+"I like soap!"
+],
+"i like juice!": [
+"x2b64f42b",
+"k:af_heart@0.9",
+"I like juice!"
+],
+"i like the germ!": [
+"xbb1df69d",
+"k:af_heart@0.9",
+"I like the germ!"
+],
+"i like the cat!": [
+"x1fd22dcd",
+"k:af_heart@0.9",
+"I like the cat!"
+],
+"i don't like soap!": [
+"x6eea20e3",
+"k:af_heart@0.9",
+"I don't like soap!"
+],
+"i don't like juice!": [
+"x1a930f4c",
+"k:af_heart@0.9",
+"I don't like juice!"
+],
+"i don't like the germ!": [
+"x12f1343b",
+"k:af_heart@0.9",
+"I don't like the germ!"
+],
+"i don't like the cat!": [
+"xfd3ba01d",
+"k:af_heart@0.9",
+"I don't like the cat!"
+],
+"soap is good!": [
+"x808be945",
+"k:af_heart@0.9",
+"Soap is good!"
+],
+"soap is bad!": [
+"x8f5eea1d",
+"k:af_heart@0.9",
+"Soap is bad!"
+],
+"juice is good!": [
+"x040e596e",
+"k:af_heart@0.9",
+"Juice is good!"
+],
+"juice is bad!": [
+"xfd5d2981",
+"k:af_heart@0.9",
+"Juice is bad!"
+],
+"the germ is good!": [
+"xcfd5a9c3",
+"k:af_heart@0.9",
+"The germ is good!"
+],
+"the germ is bad!": [
+"xa90bd3c4",
+"k:af_heart@0.9",
+"The germ is bad!"
+],
+"the cat is good!": [
+"x0f161ba2",
+"k:af_heart@0.9",
+"The cat is good!"
+],
+"the cat is bad!": [
+"x6c0cb8e8",
+"k:af_heart@0.9",
+"The cat is bad!"
+],
+"it is good!": [
+"xf32294f8",
+"k:af_heart@0.9",
+"It is good!"
+],
+"it is bad!": [
+"x4a499db7",
+"k:af_heart@0.9",
+"It is bad!"
+],
+"say your news!": [
+"x10dd9a00",
+"k:af_heart@0.9",
+"Say your news!"
+],
+"say: hello!": [
+"xe4fd7e97",
+"k:af_heart@0.9",
+"Say: Hello!"
+],
+"a robot eats a toothbrush!": [
+"x3198e3d6",
+"k:af_heart@0.9",
+"A robot eats a toothbrush!"
+],
+"a cat drinks juice!": [
+"x42bda832",
+"k:af_heart@0.9",
+"A cat drinks juice!"
+],
+"a dinosaur eats soap!": [
+"x03e48e5e",
+"k:af_heart@0.9",
+"A dinosaur eats soap!"
+],
+"a monkey washes a banana!": [
+"xfceb2555",
+"k:af_heart@0.9",
+"A monkey washes a banana!"
+],
+"a dog eats a pizza!": [
+"x37b5e565",
+"k:af_heart@0.9",
+"A dog eats a pizza!"
+],
+"a frog drinks milk!": [
+"xb72a4ad2",
+"k:af_heart@0.9",
+"A frog drinks milk!"
+],
+"a robot washes a cat!": [
+"x050fc04c",
+"k:af_heart@0.9",
+"A robot washes a cat!"
+],
+"an elephant brushes its teeth!": [
+"xd2527226",
+"k:af_heart@0.9",
+"An elephant brushes its teeth!"
+],
+"what can you see?": [
+"x88588fe0",
+"k:af_heart@0.9",
+"What can you see?"
+],
+"good or bad? say it fast!": [
+"x0e47f443",
+"k:af_heart@0.9",
+"Good or bad? Say it fast!"
+],
+"to the dentist": [
+"x3f41daff",
+"k:af_heart@0.9",
+"To the dentist."
+],
+"or to the dentist?": [
+"xa6c79edd",
+"k:af_heart@0.9",
+"Or to the dentist?"
+],
+"to the lab": [
+"xe3863f53",
+"k:af_heart@0.9",
+"To the lab."
+],
+"or to the lab?": [
+"x4335df8b",
+"k:af_heart@0.9",
+"Or to the lab?"
+],
+"to the canteen": [
+"xb5023cca",
+"k:af_heart@0.9",
+"To the canteen."
+],
+"or to the canteen?": [
+"xe57a1e39",
+"k:af_heart@0.9",
+"Or to the canteen?"
+],
+"to the gym": [
+"xac5728e8",
+"k:af_heart@0.9",
+"To the gym."
+],
+"or to the gym?": [
+"x13ae1ffe",
+"k:af_heart@0.9",
+"Or to the gym?"
+],
+"to the blogger's house": [
+"xd283355a",
+"k:af_heart@0.9",
+"To the blogger's house."
+],
+"or to the blogger's house?": [
+"x7a79e5cc",
+"k:af_heart@0.9",
+"Or to the blogger's house?"
 ]
 }
