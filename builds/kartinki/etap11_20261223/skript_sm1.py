@@ -232,24 +232,26 @@ def gotov(*p):
     n = [q for q in p if not os.path.exists(R + q)]
     if n: print('ждёт генератора:', *n)
     return not n
+def raw(p):
+    f = Image.open(R + p).convert('RGBA'); return f.crop(f.getbbox())   # листы Анны уже без фона
 @job
 def nazad():
     """после jobs_sm1: мальчик (профиль, лицом вправо) + стрелка влево; он же - вторая фигура плаката"""
     p = 'sm1/new/raw_boy_backwards.webp'
     if gotov(p):
-        f = vyrez(O(p)); f = f.crop(f.getbbox()); b = uv(f, 620 / f.height); W = max(b.width, 420) + 120; z = 4; c = Image.new('RGB', (W * z, 840 * z), 'white'); strelka_vbok(ImageDraw.Draw(c), W * z // 2 - 130 * z, W * z // 2 + 130 * z, 755 * z, 84 * z); c = c.resize((W, 840), Image.LANCZOS)
+        f = raw(p); b = uv(f, 620 / f.height); W = max(b.width, 420) + 120; z = 4; c = Image.new('RGB', (W * z, 840 * z), 'white'); strelka_vbok(ImageDraw.Draw(c), W * z // 2 - 130 * z, W * z // 2 + 130 * z, 755 * z, 84 * z); c = c.resize((W, 840), Image.LANCZOS)
         ten(c, W // 2 - b.width // 3, 662, W // 2 + b.width // 3, 684, 60, 6, (70, 70, 80)); c.paste(b, (W // 2 - b.width // 2, 50), b); save(c, 'sm1/u8/move_backwards_v2.webp')
-        c = O('sm1/u8/vocab_moves.webp'); d = ImageDraw.Draw(c); d.rectangle((370, 0, 672, 699), fill='white'); b = uv(f, 515 / f.height); z = 4; q = Image.new('RGB', (200 * z, 80 * z), 'white'); strelka_vbok(ImageDraw.Draw(q), 5 * z, 195 * z, 40 * z, 66 * z); c.paste(q.resize((200, 80), Image.LANCZOS), (420, 570)); c.paste(b, (520 - b.width // 2, 40), b); save(c, 'sm1/u8/vocab_moves_v2.webp')
+        c = O('sm1/u8/vocab_moves.webp'); d = ImageDraw.Draw(c); d.rectangle((300, 0, 672, 699), fill='white'); b = uv(f, 515 / f.height); z = 4; q = Image.new('RGB', (200 * z, 80 * z), 'white'); strelka_vbok(ImageDraw.Draw(q), 5 * z, 195 * z, 40 * z, 66 * z); c.paste(q.resize((200, 80), Image.LANCZOS), (365, 570)); c.paste(b, (465 - b.width // 2, 40), b); save(c, 'sm1/u8/vocab_moves_v2.webp')
     p = 'sm1/new/raw_girl_jumps_backwards.webp'
     if gotov(p):
-        f = vyrez(O(p)); f = f.crop(f.getbbox()); b = uv(f, min(480 / f.height, 560 / f.width)); z = 4; c = Image.new('RGB', (700 * z, 740 * z), 'white'); strelka_vbok(ImageDraw.Draw(c), 220 * z, 480 * z, 655 * z, 84 * z); c = c.resize((700, 740), Image.LANCZOS)
+        f = raw(p); b = uv(f, min(480 / f.height, 560 / f.width)); z = 4; c = Image.new('RGB', (700 * z, 740 * z), 'white'); strelka_vbok(ImageDraw.Draw(c), 220 * z, 480 * z, 655 * z, 84 * z); c = c.resize((700, 740), Image.LANCZOS)
         ten(c, 230, 575, 470, 595, 60, 8, (70, 70, 80)); c.paste(b, (350 - b.width // 2, 530 - b.height), b); save(c, 'sm1/u8/move_she_jumps_backwards_v2.webp')
 @job
 def mila():
     p = ['sm1/new/raw_mila_tv.webp', 'sm1/new/raw_mila_football.webp', 'sm1/new/raw_mila_reading.webp']
     if gotov(*p):
         c = Image.new('RGB', (1400, 480), 'white')
-        for i, q in enumerate(p): f = vyrez(O(q)); f = f.crop(f.getbbox()); f = uv(f, min(430 / f.width, 430 / f.height)); c.paste(f, (233 + 467 * i - f.width // 2, 455 - f.height), f)
+        for i, q in enumerate(p): f = raw(q); f = uv(f, min(430 / f.width, 430 / f.height)); c.paste(f, (233 + 467 * i - f.width // 2, 455 - f.height), f)
         save(c, 'sm1/u5/hw5_mila_pics_v2.webp')
 
 if __name__ == '__main__':

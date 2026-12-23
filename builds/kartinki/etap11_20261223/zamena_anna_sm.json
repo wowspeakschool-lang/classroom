@@ -1,0 +1,451 @@
+[
+{
+"kurs": "sm1",
+"n": 413,
+"old": "@site/media/sm1/u8/move_backwards.webp",
+"new": "@site/media/sm1/u8/move_backwards_v2.webp",
+"gde": "all",
+"chto": "и python3 skript_sm1.py nazad mila: шагает спиной назад, стрелка за спину"
+},
+{
+"kurs": "sm1",
+"n": 418,
+"old": "@site/media/sm1/u8/vocab_moves.webp",
+"new": "@site/media/sm1/u8/vocab_moves_v2.webp",
+"gde": "all",
+"chto": "и python3 skript_sm1.py nazad mila: вторая фигура - backwards"
+},
+{
+"kurs": "sm1",
+"n": 422,
+"old": "@site/media/sm1/u8/move_she_jumps_backwards.webp",
+"new": "@site/media/sm1/u8/move_she_jumps_backwards_v2.webp",
+"gde": "all",
+"chto": "и python3 skript_sm1.py nazad mila: прыгает спиной назад"
+},
+{
+"kurs": "sm1",
+"n": 275,
+"old": "@site/media/sm1/u5/hw5_mila_pics.webp",
+"new": "@site/media/sm1/u5/hw5_mila_pics_v2.webp",
+"gde": "all",
+"chto": "и python3 skript_sm1.py nazad mila: цветной ряд: телевизор, футбол, книга"
+},
+{
+"kurs": "sm1",
+"n": 365,
+"old": "@site/media/sm1/u7/emma_singing.webp",
+"new": "@site/media/sm1/u7/emma_singing_v2.webp",
+"gde": "all",
+"chto": "розовая футболка, зелёные брюки, чёрные туфли"
+},
+{
+"kurs": "sm1",
+"n": 244,
+"old": "@site/media/sm1/u7/boy_singing.webp",
+"new": "@site/media/sm1/u7/boy_singing_v2.webp",
+"gde": "all",
+"chto": "микрофон и ноты"
+},
+{
+"kurs": "sm1",
+"n": 66,
+"old": "@site/media/sm1/legacy/e41f138c52a8.webp",
+"new": "@site/media/sm1/new/u1_touch_cat.webp",
+"gde": [
+[
+"1",
+"6",
+"8"
+]
+],
+"chto": "гладит кота"
+},
+{
+"kurs": "sm1",
+"n": 265,
+"old": "@site/media/sm1/u5/hw5_emma_hide.webp",
+"new": "@site/media/sm1/u5/hw5_emma_hide_v2.webp",
+"gde": "all",
+"chto": "Эмма в полный рост"
+},
+{
+"kurs": "sm2",
+"n": 344,
+"old": "@site/media/sm2/u8/a_dancing.webp",
+"new": "@site/media/sm2/u8/a_dancing_v2.webp",
+"gde": [
+[
+"8",
+"2",
+"7"
+],
+[
+"8",
+"2",
+"10"
+],
+[
+"8",
+"2",
+"11"
+]
+],
+"chto": "Dancing is great: девочка радостно танцует балет"
+},
+{
+"kurs": "sm2",
+"n": 345,
+"old": "@site/media/sm2/u8/a_swimming.webp",
+"new": "@site/media/sm2/u8/a_swimming_v2.webp",
+"gde": [
+[
+"8",
+"2",
+"7"
+],
+[
+"8",
+"2",
+"10"
+],
+[
+"8",
+"2",
+"11"
+]
+],
+"chto": "Swimming is fun: ребёнок весело плывёт, в футболке для плавания"
+},
+{
+"kurs": "sm2",
+"n": 346,
+"old": "@site/media/sm2/u8/a_tennis.webp",
+"new": "@site/media/sm2/u8/a_tennis_v2.webp",
+"gde": [
+[
+"8",
+"2",
+"7"
+],
+[
+"8",
+"2",
+"10"
+],
+[
+"8",
+"2",
+"11"
+]
+],
+"chto": "Playing tennis is difficult: двое детей с ракетками расстроены, не получается"
+},
+{
+"kurs": "sm2",
+"n": 347,
+"old": "@site/media/sm2/u8/a_football.webp",
+"new": "@site/media/sm2/u8/a_football_v2.webp",
+"gde": [
+[
+"8",
+"2",
+"7"
+],
+[
+"8",
+"2",
+"10"
+]
+],
+"chto": "Playing football is fun: двое детей смеются и играют в футбол"
+},
+{
+"kurs": "sm2",
+"n": 348,
+"old": "@site/media/sm2/u8/a_hockey.webp",
+"new": "@site/media/sm2/u8/a_hockey_v2.webp",
+"gde": [
+[
+"8",
+"2",
+"7"
+],
+[
+"8",
+"2",
+"10"
+]
+],
+"chto": "Playing hockey is boring: двое детей в форме скучают у льда, пока третий играет. Скука должна читаться по лицам"
+},
+{
+"kurs": "sm2",
+"n": 279,
+"old": "@site/media/sm2/u6/emotions5.webp",
+"new": "@site/media/sm2/u6/emotions5_v2.webp",
+"gde": [
+[
+"6",
+"7",
+"10"
+],
+[
+"6",
+"7",
+"13"
+]
+],
+"chto": "sad: грустное облако. Пять героев собрать скриптом в 900x528 по центрам 16/25, 50/25, 84/25, 16/75, 50/75 - точки hotspot не меняются"
+},
+{
+"kurs": "sm2",
+"n": 239,
+"old": "@site/media/sm2/u6/h_your.webp",
+"new": "@site/media/sm2/u6/h_your_v2.webp",
+"gde": [
+[
+"6",
+"3",
+"10"
+]
+],
+"chto": "your: девочка в футболке без рисунка протягивает зрителю большое красное сердце и показывает на зрителя"
+},
+{
+"kurs": "sm2",
+"n": 312,
+"old": "@site/media/sm2/u7/hw5_bird.webp",
+"new": "@site/media/sm2/u7/hw5_a_boy.webp",
+"gde": [
+[
+"7",
+"5",
+"6"
+]
+],
+"chto": "a boy. Точка 3; встаёт вместо hw5_bird.webp (в старом файле с именем bird лежит мальчик)"
+},
+{
+"kurs": "sm2",
+"n": 313,
+"old": "@site/media/sm2/u7/hw5_girl.webp",
+"new": "@site/media/sm2/u7/hw5_a_girl.webp",
+"gde": [
+[
+"7",
+"5",
+"6"
+]
+],
+"chto": "a girl. Точка 4"
+},
+{
+"kurs": "sm2",
+"n": 311,
+"old": "@site/media/sm2/u7/hw5_boy.webp",
+"new": "@site/media/sm2/u7/hw5_a_bird.webp",
+"gde": [
+[
+"7",
+"5",
+"6"
+]
+],
+"chto": "a bird. Точка 2; встаёт вместо hw5_boy.webp (в старом файле с именем boy лежит птица)"
+},
+{
+"kurs": "sm2",
+"n": 315,
+"old": "@site/media/sm2/u7/hw5_flowers.webp",
+"new": "@site/media/sm2/u7/hw5_flowers_v2.webp",
+"gde": [
+[
+"7",
+"5",
+"6"
+]
+],
+"chto": "flowers: цветы в горшке, несколько цветков. Точка 6"
+},
+{
+"kurs": "sm2",
+"n": 140,
+"old": "@site/media/sm2/u4/f_lemon.webp",
+"new": "@site/media/sm2/u4/f_two_lemons.webp",
+"gde": [
+[
+"4",
+"5",
+"9"
+]
+],
+"chto": "two: ровно ДВА целых лимона, без половинок и долек; старая f_lemon остаётся в остальных местах"
+},
+{
+"kurs": "sm2",
+"n": 155,
+"old": "@site/media/sm2/u4/kids_bubbles.webp",
+"new": "@site/media/sm2/u4/dad_daughter_sandwich.webp",
+"gde": [
+[
+"4",
+"5",
+"7"
+]
+],
+"chto": "Would you like a sandwich, Sally? - папа протягивает дочке тарелку с бутербродом на кухне, без облачков"
+},
+{
+"kurs": "sm2",
+"n": 295,
+"old": "@site/media/sm2/u7/mime.webp",
+"new": "@site/media/sm2/u7/mime_v2.webp",
+"gde": [
+[
+"7",
+"3",
+"10"
+]
+],
+"chto": "Are you driving a big lorry? - Yes, I am! Девочка в кресле изображает, что крутит большой руль (в руках ничего), мальчик на полу угадывает; без облачков"
+},
+{
+"kurs": "sm2",
+"n": 51,
+"old": "@site/media/sm2/u1/photo_sundial.webp",
+"new": "@site/media/sm2/u1/photo_sundial_v2.webp",
+"gde": [
+[
+"1",
+"6",
+"4"
+]
+],
+"chto": "sundial, Roman numbers, sun, shadow: видны солнце, солнечные часы и чёткая тень от стрелки. Римские цифры I-XII по кругу - скриптом в перспективе"
+},
+{
+"kurs": "sm2",
+"n": 266,
+"old": "@site/media/sm2/u6/portraits4.webp",
+"new": "@site/media/sm2/u6/portraits4_v2.webp",
+"gde": [
+[
+"6",
+"6",
+"4"
+]
+],
+"chto": "paper and glue: портрет-аппликация из цветной бумаги, рядом клей. Нижняя левая клетка portraits4, собрать скриптом (клетка 338x229), верхние клетки не трогать"
+},
+{
+"kurs": "sm3",
+"n": 181,
+"old": "@site/media/sm3/u5/sea_seal.webp",
+"new": "@site/media/sm3/u5/sea_seal_v2.webp",
+"gde": [
+[
+"5",
+"1",
+"2"
+],
+[
+"5",
+"1",
+"3"
+],
+[
+"5",
+"1",
+"4"
+],
+[
+"5",
+"1",
+"7"
+]
+],
+"chto": "seal: серый пятнистый тюлень лежит на камне, виден целиком - ласты и хвост"
+},
+{
+"kurs": "sm3",
+"n": 173,
+"old": "@site/media/sm3/u4/prep_mouse_near_tv.webp",
+"new": "@site/media/sm3/u4/prep_mouse_near_tv_v2.webp",
+"gde": [
+[
+"4",
+"7",
+"6"
+]
+],
+"chto": "near (принимается и next to): мышь сбоку от телевизора, повёрнута к зрителю, а не к экрану - чтобы не читалось opposite и in front of"
+},
+{
+"kurs": "sm3",
+"n": 100,
+"old": "@site/media/sm3/u3/chore_tidy_up.webp",
+"new": "@site/media/sm3/u3/chore_tidy_up_v2.webp",
+"gde": [
+[
+"3",
+"1",
+"2"
+],
+[
+"3",
+"1",
+"3"
+],
+[
+"3",
+"1",
+"4"
+],
+[
+"3",
+"1",
+"6"
+]
+],
+"chto": "tidy up: ребёнок убирает игрушки в коробку, действие видно сразу"
+},
+{
+"kurs": "sm3",
+"n": 299,
+"old": "@site/media/sm3/u9/weather_foggy.webp",
+"new": "@site/media/sm3/u9/weather_foggy_v2.webp",
+"gde": [
+[
+"9",
+"1",
+"2"
+],
+[
+"9",
+"1",
+"3"
+],
+[
+"9",
+"1",
+"6"
+]
+],
+"chto": "foggy: дорога и деревья в густом тумане; ни облака, ни дождя, ни солнца"
+},
+{
+"kurs": "sm3",
+"n": 91,
+"old": "@site/media/sm3/u2/scene_i_spy.webp",
+"new": "@site/media/sm3/u2/scene_i_spy_v2.webp",
+"gde": [
+[
+"2",
+"5",
+"4"
+]
+],
+"chto": "I spy: телевизор, кролик, змей, рыбка в аквариуме, мороженое, корзина для пикника, бутерброд, велосипед, мишка, кукла. После генерации скриптом вернуть стрелки с пустыми строчками и подпись bike: текст задания на них ссылается"
+}
+]
