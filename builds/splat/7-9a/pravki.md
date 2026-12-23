@@ -43,3 +43,14 @@
   - clean hands: You should wash your hands … → before lunch / one time a year · We wash our hands with … → soap / ice cream · On clean hands there are … → not many germs / no fingers · Clean hands smell like … → flowers / fish
   - juice: There is a lot of … in juice → sugar / salt · Juice is … → sweet / blue · You can make juice from … → oranges / old shoes · You shouldn’t drink juice … → all day / with friends
   - the sandwich: There is … in the sandwich → cheese / a toothbrush · Germs jump on it in … → less than one second / one year · The sandwich can … → fly / talk · You shouldn’t eat a sandwich … → from the floor / at lunch
+- [ждёт] Прямой эфир (экран 13): режимы «All the text / Some help / No text» убрать, остаётся ОДИН — текст с пропусками (Анна: второй и третий слишком сложные, просто читать слишком легко). Слова-подсказки под суфлёром вперемешку; ученик читает и называет слово, учитель нажимает на него — встаёт в пропуск; неверное не встаёт; Next вставляет следующее. Пропуски:
+  1) Good evening! I’m Max. Here is the health [news]!
+  2) It’s a [fact]! You [should] change your [toothbrush] every three or four months.
+  3) Don’t believe this [myth]! You [shouldn’t] drink [juice] all day. You should drink water.
+  4) (суфлёр гас — «No text! Tell the news about hands!» это тот же режим без текста, убрать) помехи, текст возвращается с дырками: Cold water is OK, but you should use [soap]. It washes [germs] away!
+  5) звонок: No, you can’t! You [shouldn’t] share your [toothbrush].
+  6) Food on the [floor] isn’t clean! [Germs] jump on it in less than one [second]!
+  7) своя новость: And here is my news! … It’s a [fact / myth]!
+  8) And remember! You [should] brush your [teeth] [two] times a day for two minutes. Goodbye!
+  В план: сильному ученику — «What else would you like to add?» после каждой новости; уровни суфлёра из плана убрать.
+- [сам заметил на её скриншоте] На большом экране студии девочка с щёткой и другие картинки висят на пустом синем: подложить фон (ванная и т. п.), крупнее.
