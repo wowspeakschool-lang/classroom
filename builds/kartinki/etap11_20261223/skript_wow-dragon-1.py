@@ -57,6 +57,9 @@ def chisto(i,zazor=3):               # стереть бледные следы 
     v=(lab==lab[0,0])[1:-1,1:-1]; a[v]=255; y,x=np.where(~v); m=zazor; a=a[y.min()+m:y.max()+1-m,x.min()+m:x.max()+1-m]; return Image.fromarray(a).convert('RGBA')
 def pole_b(i,f=.08): m=round(max(i.size)*f); c=Image.new('RGBA',(i.width+2*m,i.height+2*m),'white'); c.paste(i,(m,m)); return c
 
+def blik(p):                         # розовый блик красной ягоды -> белый
+    i=op(p); a=np.array(i).astype(np.float32); r,g,b=a[...,0],a[...,1],a[...,2]; mn=np.minimum(g,b); w=np.clip((np.minimum(r-g,r-b)-3)/8,0,1)*(mn>125)*(np.abs(g-b)<45); w=cv2.GaussianBlur(w.astype(np.float32),(0,0),1.5)[...,None]
+    a[...,:3]=a[...,:3]*(1-w)+np.repeat(a[...,:3].max(2,keepdims=True),3,2)*w; save(Image.fromarray(np.clip(a,0,255).astype(np.uint8),'RGBA'),p)
 def odezhda():
     y=gladko(leg('86aaa305e7e0'))      # зелёная юбка -> фиолетовая и жёлтая
     fi=pole(krasim(y,30,62,25,[(30,(58,28,120)),(95,(112,60,190)),(125,(136,80,220)),(152,(163,107,240)),(175,(178,128,246)),(215,(215,190,252))],1,2))
@@ -125,10 +128,10 @@ def vpis(i,w,h): return scale(i,min(w/i.width,h/i.height))
 def posle():
     # ягоды: синие, жёлтые, сцены «рядом с гнездом» и «горы»
     j=nov('berries_red'); q=(4,4)
-    save(pole(krasim(j,170,8,90,[(20,(15,15,70)),(50,(22,50,140)),(85,(40,95,215)),(110,(70,130,240)),(150,(130,180,252)),(230,(225,238,255))],*q,35)),'new/berries_blue')
-    save(pole(krasim(j,170,8,90,[(20,(70,40,10)),(50,(205,135,0)),(85,(255,200,20)),(110,(255,214,60)),(150,(255,228,130)),(230,(255,248,220))],*q,35)),'new/berries_yellow')
+    save(pole(krasim(j,170,8,90,[(20,(15,15,70)),(50,(22,50,140)),(85,(40,95,215)),(110,(70,130,240)),(150,(130,180,252)),(230,(225,238,255))],*q,35)),'new/berries_blue'); blik('new/berries_blue')
+    save(pole(krasim(j,170,8,90,[(20,(70,40,10)),(50,(205,135,0)),(85,(255,200,20)),(110,(255,214,60)),(150,(255,228,130)),(230,(255,248,220))],*q,35)),'new/berries_yellow'); blik('new/berries_yellow')
     z=2; i=Image.new('RGBA',(1000*z,600*z),(255,255,255,0)); d=ImageDraw.Draw(i); d.ellipse([c*z for c in (60,430,940,575)],fill=(66,150,66,255)); d.ellipse([c*z for c in (75,436,925,552)],fill=(120,200,80,255)); i=i.resize((1000,600),L)
-    g=vpis(rez(gladko(leg('1552108d4e89'))),470,400); b=vpis(j,330,360); i.alpha_composite(g,(465,505-g.height)); i.alpha_composite(b,(110,525-b.height)); save(i,'new/berry_next_to_nest')
+    g=vpis(rez(gladko(leg('1552108d4e89'))),470,400); b=vpis(j,330,360); i.alpha_composite(g,(465,505-g.height)); i.alpha_composite(b,(110,525-b.height)); import shutil; shutil.copy(f'{R}/wow-dragon-2/new/berry_next_to_nest.webp',f'{OUT}/{W}new/berry_next_to_nest.webp')   # второй круг: одна ягода у гнезда целиком нарисована Анной
     s=op('new/mountains_scene'); d=ImageDraw.Draw(s); d.polygon([(100,530),(250,530),(262,590),(290,612),(312,700),(312,780),(100,780)],fill='white')   # старые ягоды прочь, на их месте куст
     z=4; B=Image.new('RGBA',(200*z,212*z),(0,0,0,0)); d=ImageDraw.Draw(B); C=[(48,150,40),(115,92,70),(150,160,42)]
     for rr,c in ((7,(38,30,72,255)),(0,(108,190,58,255))):
