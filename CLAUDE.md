@@ -772,7 +772,7 @@ gaps between them», дальше перечисление Left / Middle / Right
 
 | курс | стиль |
 |---|---|
-| Wow Dragon 1–2 | мультфильм с жирным чёрным контуром, плоский цвет |
+| Wow Dragon 1–2 | мягкая 2D-иллюстрация, как дракончик в уроках: **тонкая** линия более тёмного оттенка того же цвета, мягкие тени и блики. **Без толстого и чёрного контура, без плоской заливки** (решение Анны 23.12.2026: «это не стиль дракона») |
 | SM0, SM1, SM2, SM3 | 3D-рендер, как уже залито |
 | Go Getter 1–2–3 | **полуреалистичный 3D** (решение Анны 03.11.2026, вариант C) |
 
@@ -813,8 +813,10 @@ soft cinematic lighting, restrained natural colours
 ```
 3D-рендер   3D rendered cartoon illustration, soft rounded shapes, bright friendly
             colours, clean studio lighting
-мультфильм  hand-drawn 2D cartoon, thick black outlines, flat cel-shaded colours,
-            playful style for very young children
+Wow Dragon  soft 2D children's book illustration, thin delicate outline in a darker shade of
+            the object's own colour, soft shading, gentle gradients and small highlights;
+            NO thick outline, NO black outline, NOT flat vector, NOT sticker, NOT 3D render
+            + образец стиля: builds/kartinki/etap11_20261223/obrazcy/wd_list_00_stil.png
 фото        clean photograph, sharp focus, natural colours, bright daylight
 вектор      flat vector illustration, bold clean outlines, simple geometric shapes,
             limited bright palette, no gradients
