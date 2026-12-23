@@ -158,6 +158,11 @@ body{font-family:var(--text);color:var(--ink);user-select:none;-webkit-tap-highl
 .cert p{font-weight:800;font-size:calc(var(--u)*1.9);margin-top:0;line-height:1.5}
 .cert .peng{position:absolute;left:calc(var(--u)*1.2);bottom:calc(var(--u)*2);width:calc(var(--u)*15);height:auto}
 .cert .peng.dr{left:auto;right:calc(var(--u)*.6);width:calc(var(--u)*15.5)}
+/* экран преподавателя */
+#prep{position:absolute;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:none;backdrop-filter:blur(6px);transition:opacity .4s}#prep.bye{opacity:0;pointer-events:none}#prep::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#d9efff,#a9d8f5);z-index:-1}
+.pcard{background:#fff;border-radius:calc(var(--u)*2.4);padding:calc(var(--u)*2.6) calc(var(--u)*3.6) calc(var(--u)*3);width:calc(var(--u)*58);box-shadow:0 calc(var(--u)*1) calc(var(--u)*4) rgba(0,0,0,.45);font-family:var(--disp);display:flex;flex-direction:column}.pcard small{font-size:calc(var(--u)*1.4);color:#5d6985;font-weight:600}.pcard h1{font:700 calc(var(--u)*4.6)/1.15 var(--disp);color:var(--sky-d);letter-spacing:.03em;margin-bottom:calc(var(--u)*1.2)}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*2);padding:calc(var(--u)*1.25) 0;border-top:calc(var(--u)*.12) solid #e4e9f4}.prow>b{font-size:calc(var(--u)*1.9);font-weight:600}.pseg{display:flex;background:#eaeff9;border-radius:99em;padding:calc(var(--u)*.4)}.pseg button{font:600 calc(var(--u)*1.65) var(--disp);padding:.5em 1.1em;border-radius:99em;color:#5d6985;min-width:calc(var(--u)*13.5)}.pseg button.on{background:var(--sky-d);color:#fff}
+.plinks{display:flex;gap:calc(var(--u)*.8)}.plinks button,.plinks a{font:600 calc(var(--u)*1.65) var(--disp);padding:.5em 1.1em;border-radius:99em;background:#fff;color:var(--sky-d);border:calc(var(--u)*.18) solid #b9ccf0;text-decoration:none}#prep #bStart{position:static;transform:none;align-self:center;font-size:calc(var(--u)*2.2);margin-top:calc(var(--u)*1.6);padding:.5em 2em}
 </style>
 </head>
 <body>
@@ -171,7 +176,7 @@ body{font-family:var(--text);color:var(--ink);user-select:none;-webkit-tap-highl
   <div id="top">
     <div class="logo"><span class="sk"><b>SPLAT</b><i>KIDS</i></span><span class="x">×</span><span class="ws">WowSpeak</span></div>
     <div id="germbar" style="opacity:0"></div>
-    <div id="tr"><button class="tb" id="bPlan" title="План урока"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>План</button><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+    <div id="tr"><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
   </div>
   <div id="pageno"><button id="bPrev" title="назад">←</button><span></span></div>
 </div>
@@ -1023,26 +1028,36 @@ function go(n) {
 let fwdLock = 0;
 function forward() {
   // пока идёт анимация предыдущего шага (прыжок, полёт) — повторное нажатие не съедает следующий шаг
-  const now = performance.now(); if (now < fwdLock) return;
+  if ($('#prep')) return; const now = performance.now(); if (now < fwdLock) return;
   ac(); const st = ctx && ctx.steps.shift();
   if (st) { st(); fwdLock = now + 750; } else go(cur + 1);
 }
 document.addEventListener('keydown', e => {
   if (e.target.tagName === 'INPUT') return;
   if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); forward(); }
-  if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(cur - 1);
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') back1();
 });
 stage.addEventListener('pointerdown', () => ac(), { once: true });
-$('#bPrev').onclick = () => go(cur - 1); 
+const back1 = () => { if ($('#prep')) return; if (cur <= 1) prep(); else go(cur - 1); };
+$('#bPrev').onclick = back1;
 const PLAN = /*PLAN*/'';
-$('#bPlan').onclick = () => {
+function openPlan() {
   const W = Math.min(1250, screen.availWidth - 80), H = Math.min(900, screen.availHeight - 80);
   const w = window.open('', 'splat_plan', `popup=yes,width=${W},height=${H},left=${screen.availWidth - W - 20},top=30,resizable=yes,scrollbars=yes`);
   if (!w) { alert('Разрешите всплывающие окна, чтобы открыть план урока.'); return; }
   w.document.write(PLAN); w.document.close();
   // в файле для проверки план вшит целиком — отдаём его с нормальным именем
   w.document.querySelectorAll('a[href^="data:"]').forEach(x => fetch(x.href).then(r => r.blob()).then(b => { x.href = URL.createObjectURL(b); }));
-};
+}
+// экран преподавателя: до урока; вернуться — «←» с первого слайда. В самом уроке кнопки «План» нет (Анна, 23.12.2026)
+function prep() {
+  if ($('#prep')) return;
+  const o = document.createElement('div'); o.id = 'prep';
+  o.innerHTML = '<div class="pcard"><small>Экран преподавателя</small><h1>Healthy Smile</h1><div class="prow"><b>План урока</b><div class="plinks"><button id="bPlan">Открыть</button></div></div><button class="btn sun" id="bStart">Начать урок</button></div>';
+  stage.appendChild(o); $('#bPlan').onclick = openPlan;
+  new DOMParser().parseFromString(PLAN, 'text/html').querySelectorAll('a[download]').forEach(a => { const l = document.createElement('a'), h = a.getAttribute('href'); l.textContent = /docx/.test(h.slice(0, 90) + a.download) ? 'Word' : 'PDF'; l.href = h; l.download = a.download; l.target = '_blank'; $('.plinks', o).append(l); });
+  $('#bStart').onclick = () => { ac(); o.classList.add('bye'); setTimeout(() => o.remove(), 450); go(1); };
+}
 $('#bFull').onclick = () => document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen?.();
 
 // все картинки заранее в кэш — чтобы на слайдах ничего не «доезжало» после показа
@@ -1052,7 +1067,7 @@ const ALL = ['d_wave','d_happy','d_sad','d_wow','d_fly','d_blow','d_think','d_ho
   const bar = $('#load .bar i');
   Promise.all([...all.map(u => new Promise(r => { const i = new Image(), t = setTimeout(r, 20000); i.onload = i.onerror = () => { clearTimeout(t); r(); }; i.src = u; (window._keep ||= []).push(i); })),
     ...Object.keys(WORDS).map(w => new Promise(r => { const a = audio[w] = new Audio(AUD ? AUD[w] : A + w + '.mp3'); a.preload = 'auto'; a.oncanplaythrough = a.onerror = r; setTimeout(r, 6000); a.load(); }))
-  ].map(p => p.then(() => { bar.style.width = ++ok / (all.length + 4) * 100 + '%'; }))).then(() => { go(1); const l = $('#load'); l.style.opacity = 0; setTimeout(() => l.remove(), 550); }); }
+  ].map(p => p.then(() => { bar.style.width = ++ok / (all.length + 4) * 100 + '%'; })))/*go*/.then(() => { const h = /[#&]s=(\d+)/.exec(location.hash); if (h) go(+h[1]); else prep(); const l = $('#load'); l.style.opacity = 0; setTimeout(() => l.remove(), 550); }); }
 </script>
 </body>
 </html>

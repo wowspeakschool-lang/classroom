@@ -7,15 +7,15 @@ BODY = '''<body><div id="bdrop"></div><div id="stage"><div id="load"><div class=
 <div id="layer"></div>
 <div id="top"><div class="logo"><span class="sk"></span><span class="x">×</span><span class="ws"></span></div>
 <div id="hud"><span class="hud oa off" id="hAir"><i></i><b style="font-weight:400"></b></span><span class="hud off" id="hCoin"><b></b></span><span class="hud off" id="hTooth">@@TOOTH@@<b></b></span></div>
-<div id="tr"><button class="tb" id="bPlan" title="План урока"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>План</button><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>
+<div id="tr"><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>
 <div id="pageno"><button id="bPrev" title="назад">←</button><span></span></div><div id="navR"><button class="btn w" id="bSkip" title="Пропустить задание">Skip</button><button class="btn" id="bNext">Next</button></div></div>
 <script>
 '''
-js = rd('core.js') + rd('fx.js') + rd('../find.js') + rd('scenes.js') + rd('tail.js')
+js = rd('core.js') + rd('fx.js') + rd('../find.js') + rd('../prep.js') + rd('scenes.js') + rd('tail.js')
 MED = R + '/media/splat/10-12a/'; names = sorted(f[:-5] for f in os.listdir(MED) if f.endswith('.webp') and not f.startswith('logo_'))
 used = [n for n in names if re.search(r"['\"]%s['\"]" % n, js) or n.split('_')[0] in ('boy', 'girl')]
 tooth = re.search(r"const TOOTH='(.*?)';", js)[1]
-t = rd('head.html').replace('/*FIND*/', rd('../find.css')) + BODY.replace('@@TOOTH@@', tooth) + js.replace('/*ALL*/[]', json.dumps(used)) + '\n</script></body></html>\n'
+t = rd('head.html').replace('/*FIND*/', rd('../find.css') + rd('../prep.css')) + BODY.replace('@@TOOTH@@', tooth) + js.replace('/*ALL*/[]', json.dumps(used)) + '\n</script></body></html>\n'
 plan = ''
 if os.path.exists(D + '/plan_data.py'):
     sys.path[:0] = [R + '/builds/newyear', D]; import plan_v2, plan_data

@@ -13,11 +13,11 @@ BODY = '''<body><div id="bdrop"></div><div id="stage"><div id="load"><div class=
 <script>
 '''
 VT = json.dumps({k: v[0] for k, v in json.load(open(D + '/nr_texts.json')).items()}, ensure_ascii=False) if os.path.exists(D + '/nr_texts.json') else '{}'
-js = patch.core(rd('core.js')) + rd('fx.js') + rd('../find.js') + rd('../nr.js').replace('/*VT*/{}', VT) + patch.scenes(rd('scenes.js')) + patch.tail(rd('tail.js'))
+js = patch.core(rd('core.js')) + rd('fx.js') + rd('../find.js') + rd('../prep.js') + rd('../nr.js').replace('/*VT*/{}', VT) + patch.scenes(rd('scenes.js')) + patch.tail(rd('tail.js'))
 MED = R + '/media/splat/7-9a/'; names = sorted(f[:-5] for f in os.listdir(MED) if f.endswith('.webp') and not f.startswith('logo_'))
 used = [n for n in names if re.search(r"['\"]%s['\"]" % n, js) or n.split('_')[0] in ('boy', 'girl')]
 tooth = re.search(r"const TOOTH='(.*?)';", js)[1]
-t = rd('head.html').replace('/*FIND*/', rd('../find.css') + rd('../nr.css') + open(D + '/extra.css').read()) + BODY.replace('@@TOOTH@@', tooth) + js.replace('/*ALL*/[]', json.dumps(used)) + '\n</script></body></html>\n'
+t = rd('head.html').replace('/*FIND*/', rd('../find.css') + rd('../prep.css') + rd('../nr.css') + open(D + '/extra.css').read()) + BODY.replace('@@TOOTH@@', tooth) + js.replace('/*ALL*/[]', json.dumps(used)) + '\n</script></body></html>\n'
 plan = ''
 if os.path.exists(D + '/plan_data.py'):
     sys.path[:0] = [R + '/builds/newyear', D]; import plan_v2, plan_data

@@ -144,11 +144,6 @@
 "k:af_heart@0.95",
 "Say, play!"
 ],
-"look at the germs! say: stop!": [
-"xb7f99014",
-"k:af_heart@0.9",
-"Look at the germs! Say: stop!"
-],
 "the sandwich is dirty!": [
 "x0187cbec",
 "k:af_heart@0.9",
@@ -573,11 +568,6 @@
 "x1ad0c099",
 "k:af_heart@0.9",
 "Oh! A cat! What's the cat's name?"
-],
-"clean teeth, happy smile! goodbye!": [
-"xe17ab9e9",
-"k:af_heart@0.9",
-"Clean teeth, happy smile! Goodbye!"
 ],
 "well done!": [
 "x537495d0",
@@ -1024,16 +1014,6 @@
 "k:af_heart@0.9",
 "Warm water."
 ],
-"the germ": [
-"x0fea92c3",
-"k:af_heart@0.9",
-"The germ."
-],
-"the cat": [
-"x526e6fd2",
-"k:af_heart@0.9",
-"The cat."
-],
 "do you like soap?": [
 "x1c9727b3",
 "k:af_heart@0.9",
@@ -1043,16 +1023,6 @@
 "x5decb1f2",
 "k:af_heart@0.9",
 "Do you like juice?"
-],
-"do you like the germ?": [
-"x8855c050",
-"k:af_heart@0.9",
-"Do you like the germ?"
-],
-"do you like the cat?": [
-"x97729058",
-"k:af_heart@0.9",
-"Do you like the cat?"
 ],
 "is soap good or bad?": [
 "xd23151eb",
@@ -1064,16 +1034,6 @@
 "k:af_heart@0.9",
 "Is juice good or bad?"
 ],
-"is the germ good or bad?": [
-"x0d6a2487",
-"k:af_heart@0.9",
-"Is the germ good or bad?"
-],
-"is the cat good or bad?": [
-"x44cdefb5",
-"k:af_heart@0.9",
-"Is the cat good or bad?"
-],
 "i like soap!": [
 "xb8742dd7",
 "k:af_heart@0.9",
@@ -1084,16 +1044,6 @@
 "k:af_heart@0.9",
 "I like juice!"
 ],
-"i like the germ!": [
-"xbb1df69d",
-"k:af_heart@0.9",
-"I like the germ!"
-],
-"i like the cat!": [
-"x1fd22dcd",
-"k:af_heart@0.9",
-"I like the cat!"
-],
 "i don't like soap!": [
 "x6eea20e3",
 "k:af_heart@0.9",
@@ -1103,16 +1053,6 @@
 "x1a930f4c",
 "k:af_heart@0.9",
 "I don't like juice!"
-],
-"i don't like the germ!": [
-"x12f1343b",
-"k:af_heart@0.9",
-"I don't like the germ!"
-],
-"i don't like the cat!": [
-"xfd3ba01d",
-"k:af_heart@0.9",
-"I don't like the cat!"
 ],
 "soap is good!": [
 "x808be945",
@@ -1133,36 +1073,6 @@
 "xfd5d2981",
 "k:af_heart@0.9",
 "Juice is bad!"
-],
-"the germ is good!": [
-"xcfd5a9c3",
-"k:af_heart@0.9",
-"The germ is good!"
-],
-"the germ is bad!": [
-"xa90bd3c4",
-"k:af_heart@0.9",
-"The germ is bad!"
-],
-"the cat is good!": [
-"x0f161ba2",
-"k:af_heart@0.9",
-"The cat is good!"
-],
-"the cat is bad!": [
-"x6c0cb8e8",
-"k:af_heart@0.9",
-"The cat is bad!"
-],
-"it is good!": [
-"xf32294f8",
-"k:af_heart@0.9",
-"It is good!"
-],
-"it is bad!": [
-"x4a499db7",
-"k:af_heart@0.9",
-"It is bad!"
 ],
 "say your news!": [
 "x10dd9a00",
@@ -1224,54 +1134,79 @@
 "k:af_heart@0.9",
 "Good or bad? Say it fast!"
 ],
-"to the dentist": [
-"x3f41daff",
+"i like germs!": [
+"x4ed84563",
 "k:af_heart@0.9",
-"To the dentist."
+"I like germs!"
 ],
-"or to the dentist?": [
-"xa6c79edd",
+"i don't like germs!": [
+"x42d9de55",
 "k:af_heart@0.9",
-"Or to the dentist?"
+"I don't like germs!"
 ],
-"to the lab": [
-"xe3863f53",
+"germs are good!": [
+"xff65a09e",
 "k:af_heart@0.9",
-"To the lab."
+"Germs are good!"
 ],
-"or to the lab?": [
-"x4335df8b",
+"germs are bad!": [
+"x1b313cfc",
 "k:af_heart@0.9",
-"Or to the lab?"
+"Germs are bad!"
 ],
-"to the canteen": [
-"xb5023cca",
+"do you like germs?": [
+"x9a27bb9d",
 "k:af_heart@0.9",
-"To the canteen."
+"Do you like germs?"
 ],
-"or to the canteen?": [
-"xe57a1e39",
+"are germs good or bad?": [
+"x8dacae71",
 "k:af_heart@0.9",
-"Or to the canteen?"
+"Are germs good or bad?"
 ],
-"to the gym": [
-"xac5728e8",
+"i like the sandwich!": [
+"x22c6127f",
 "k:af_heart@0.9",
-"To the gym."
+"I like the sandwich!"
 ],
-"or to the gym?": [
-"x13ae1ffe",
+"i don't like the sandwich!": [
+"x2cc2b560",
 "k:af_heart@0.9",
-"Or to the gym?"
+"I don't like the sandwich!"
 ],
-"to the blogger's house": [
-"xd283355a",
+"the sandwich is good!": [
+"x55b62119",
 "k:af_heart@0.9",
-"To the blogger's house."
+"The sandwich is good!"
 ],
-"or to the blogger's house?": [
-"x7a79e5cc",
+"the sandwich is bad!": [
+"x4ff9e11a",
 "k:af_heart@0.9",
-"Or to the blogger's house?"
+"The sandwich is bad!"
+],
+"do you like the sandwich?": [
+"x37765742",
+"k:af_heart@0.9",
+"Do you like the sandwich?"
+],
+"is the sandwich good or bad?": [
+"xa6d3558c",
+"k:af_heart@0.9",
+"Is the sandwich good or bad?"
+],
+"the sandwich": [
+"x419fb5ed",
+"k:af_heart@0.9",
+"The sandwich."
+],
+"this is a toothbrush!": [
+"x1bb32d4e",
+"k:af_heart@0.9",
+"This is a toothbrush!"
+],
+"drink water! goodbye!": [
+"x3f2c35d6",
+"k:af_heart@0.9",
+"Drink water! Goodbye!"
 ]
 }

@@ -39,8 +39,7 @@ async function bHead(c){head('CRAZY HEADLINES');let dk=[];const N=G.nr,w=el('div
   lower('READ IT!','What’s the news?');await c.step();cd.innerHTML=`<img src="${U(q[3])}">`;cd.classList.add('land');fx.pop();confetti(30);lower('LOOK!',ph);await c.step()}}
 """
 def nr(s):  # режим «Не читает» (../nr.js) — только beginners (Анна, 23.12.2026: advanced читают)
-    s = rep(s, [("\n const to=await c.step(done=>{const fin=", "\n if(G.nr&&!all)nrMap(c);\n const to=await c.step(done=>{const fin="),
-        ("fx.whoosh();L.innerHTML='';b.style.transformOrigin", "fx.whoosh();L.innerHTML='';if(G.nr)sayt('Let’s go to '+(PL[to]?PL[to][0]:'the TV station')+'!');b.style.transformOrigin"),
+    s = rep(s, [("fx.whoosh();L.innerHTML='';b.style.transformOrigin", "fx.whoosh();L.innerHTML='';if(G.nr)sayt('Let’s go to '+(PL[to]?PL[to][0]:'the TV station')+'!');b.style.transformOrigin"),
         ("const seg=async(t,extra,pre='')=>{const ws=[];", "const seg=async(t,extra,pre='')=>{if(G.nr)return nrLive(c,pr,bk,t,extra,pre);const ws=[];"),
         ("rs.forEach((r,i)=>r.innerHTML=`<div>${pk[i]}</div>`);", "rs.forEach((r,i)=>r.innerHTML=`<div>${pk[i]}</div>`);if(G.nr)sayts(pk);")])
     i = s.index('async function bHead'); j = s.index('async function bBlitz')
@@ -62,7 +61,7 @@ def scenes(s):
 const wim=(n,h=19)=>`<img src="${U(n)}" style="height:calc(var(--u)*${h});max-width:86%;object-fit:contain;border-radius:calc(var(--u)*1.2)">`;
 const wpic=(q,h=19)=>q==='@germs'?`<div style="display:flex;align-items:center;gap:calc(var(--u)*.6)">${['germ_green','germ_purple','germ_orange'].map(g=>wim(g,h*(h<15?.42:.6))).join('')}</div>`:q==='@clean'||q==='@dirty'?wim('hands_'+q.slice(1),h):wim(q,h);
 const wcard=(q,w=38,h=33)=>{const cd=el('div','abs pop',q);cd.style.cssText+=`background:#fff;border-radius:calc(var(--u)*2.4);width:calc(var(--u)*${w});height:calc(var(--u)*${h});display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*1.2);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2.6) rgba(0,0,0,.45);z-index:10`;return cd};
-put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');const he=atDesk(hero('think',G.team?24:28,52,62,'pop'));el('div','desk');
+put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');const he=hero('think',G.team?19:25,61.5,61,'pop');
  for(const w of WD){const cd=at(wcard(wpic(w[0])),60,50);fx.pop();
   if(G.nr){L.querySelectorAll('.lower').forEach(e=>e.remove());const s=el('button','say bigsay',SPK,cd);s.onclick=e=>{e.stopPropagation();say('w_'+w[3])};setTimeout(()=>c.live&&cd.isConnected&&say('w_'+w[3]),450);await c.step(d=>{cd.classList.add('click');cd.onclick=()=>d();$('#bNext').classList.add('ready')});cd.remove();continue}
   lower('NEW WORD','What is it?');await c.step(d=>{cd.classList.add('click');cd.onclick=()=>d()});
@@ -117,36 +116,36 @@ put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');const
     s = cut(s, "/* 10. Монтажная */", "/* 12. Моя новость", "")
     # моя новость: The … is …
     # своё мнение: 4 картинки → нравится или нет → хорошо или плохо (Анна, 23.12.2026: описывать словами beginners сложно)
-    s = cut(s, "const MYP=[", "put('mynews'", """const MYP=[['soap','soap'],['juice','juice'],['germ_purple','the germ'],['cat','the cat']];
-const MB={soap:'bg_blogger',juice:'bg_canteen',germ_purple:'bg_lab',cat:'bg_newsroom'};
+    s = cut(s, "const MYP=[", "put('mynews'", """const MYP=[['soap','soap'],['juice','juice'],['germ_green','germs'],['sandwich','the sandwich']];
+const MB={soap:'bg_blogger',juice:'bg_canteen',germ_green:'bg_lab',sandwich:'bg_canteen'};
 const HRT=k=>`<svg class="yn hb" viewBox="0 0 44 40"><path d="M22 37C8 27 3 20 3 12.500 3 6.500 7.500 3 12 3c4.500 0 8 2.500 10 6.500C24 5.500 27.500 3 32 3c4.500 0 9 3.500 9 9.500C41 20 36 27 22 37Z" fill="${k?'#f0384f':'#b9c3d8'}"/>${k?'':'<path d="M22 9l-5 8 8 5-5 8" fill="none" stroke="#fff" stroke-width="3.500" stroke-linejoin="round"/>'}</svg>`;
 const TN=[['The germ is purple.','fact','germ_purple'],['The toothbrush is new.','myth','brush_old'],['The sandwich is clean.','myth','n_floor']];
 """)
     s = cut(s, "put('mynews'", "head('TEACHER’S NEWS')", """put('mynews',async c=>{bg('bg_newsroom');$('#hAir').classList.remove('off');$('#hAir b').textContent='LIVE SHOW IN 2:00';head('MY NEWS');lower('MY NEWS','Choose a picture!');
  const bx=el('div','abs myg my4','');at(bx,50,50);const es=MYP.map(([p,t],i)=>{const e=el('div','myc pop',`<img src="${U(p)}"><b>${t}</b>`,bx);e.style.animationDelay=i*.07+'s';return e});
- const i=await c.step(d=>{es.forEach((e,i)=>e.onclick=()=>d(i));return()=>d(Math.random()*MYP.length|0)});fx.pop();bx.remove();const [pic,t]=MYP[i],Tt=t[0].toUpperCase()+t.slice(1),hh=hero('think',G.team?22:25,62,60,'pop',9);
+ const i=await c.step(d=>{es.forEach((e,i)=>e.onclick=()=>d(i));return()=>d(Math.random()*MYP.length|0)});fx.pop();bx.remove();const [pic,t]=MYP[i],Tt=t[0].toUpperCase()+t.slice(1),be=t==='germs'?'are':'is',wd=t.replace('the ',''),hh=hero('think',G.team?22:25,62,60,'pop',9);
  const w=el('div','abs pop',`<div class="news" style="position:relative;width:calc(var(--u)*30)"><div class="im" style="height:calc(var(--u)*17)"><img src="${U(pic)}"></div><p></p></div>`);at(w,56,48);const say_=q=>{$('.news p',w).textContent=q};
  const ask=async(h1,h2)=>{const v=el('div','abs vs pop',`<button class="btn w big2">${h1}</button><button class="btn w big2">${h2}</button>`);at(v,86,48);v.style.flexDirection='column';const k=await c.step(d=>{v.children[0].onclick=()=>d(1);v.children[1].onclick=()=>d(0);return()=>d(1)});v.remove();return k};
  const X=(ic,q)=>ic+(G.nr?'':`<span>${q}</span>`);
  lower('MY NEWS',`Do you like ${t}?`);const like=await ask(X(HRT(1),'I like it!'),X(HRT(0),'I don’t like it!'));fx.ok();const A=like?`I like ${t}!`:`I don’t like ${t}!`;say_(A);{const [x,y]=cen(w);burst(x,y,{n:26,c:like?['#ff4d6d','#ff8fa3']:['#b9c3d8','#fff'],s:'heart',v:10,a:-1.57,sp:1.2,r:14,l:60})}lower('SAY IT!','Say your news!');await c.step();
- lower('MY NEWS',`Is ${t} good or bad?`);const good=await ask(X(TS(1),'good'),X(TS(0),'bad'));fx.stamp();quake();const g=good?'good':'bad';say_(`${Tt} is ${g}!`);$('.news',w).insertAdjacentHTML('beforeend',`<span class="st slam gb">${TS(good)}</span>`);G.my={t:A,p:pic,g,k:good?'fact':'myth'};pose(hh,'wave');lower('SAY IT!','Say your news!');confetti(50);await c.step();fx.whoosh();move(w,{top:'-35%'},600);await c.wait(650);w.remove();
+ lower('MY NEWS',`${be==='are'?'Are':'Is'} ${t} good or bad?`);const good=await ask(X(TS(1),'good'),X(TS(0),'bad'));fx.stamp();quake();const g=good?'good':'bad';say_(`${Tt} ${be} ${g}!`);$('.news',w).insertAdjacentHTML('beforeend',`<span class="st slam gb">${TS(good)}</span>`);G.my={t:A,p:pic,g,w:wd,b:`${Tt} ${be} ${g}!`,k:good?'fact':'myth'};pose(hh,'wave');lower('SAY IT!','Say your news!');confetti(50);await c.step();fx.whoosh();move(w,{top:'-35%'},600);await c.wait(650);w.remove();
  """)
     s = rep(s, [("lower('YOUR TURN','Fact or myth? I think it’s a …!')", "lower('YOUR TURN','Look! Yes or no?')"), ("'No! Try again!'", "'Look again!'"), ("kk==='fact'?'Wow! It’s true!':'It isn’t true!'", "kk==='fact'?'Yes, it is!':'No, it isn’t!'"), ("card(G.my.p,MB[G.my.p],G.my.k);", "card(G.my.p,MB[G.my.p]);")])
     # эфир
-    s = cut(s, " await seg(`Good evening! ${IM}", " /* сюрприз 1", """ await seg(`Hello! ${IM} <u>${N}</u>. Here is the [news]!`,['juice']);
- show(photo('dentist'),'fact');await seg('Brush your [teeth] two times a day!',['juice']);
+    s = cut(s, " await seg(`Good evening! ${IM}", " /* сюрприз 1", """ await seg(`Hello! ${IM} <u>${N}</u>. Here is the news!`,[]);
+ show(photo('dentist'),'fact');await seg('This is a [toothbrush]! Brush your teeth two times a day!',['soap']);
  show(photo('gym'),'myth');await seg('[Juice] is bad for your teeth!',['water']);
 """)
     s = rep(s, [("Oh no!<br>Some words are lost!", "Oh no!"), ("'Cold water is OK, but you should use [soap]. It washes [germs] away!',['sugar']", "'Wash your hands with [soap]!',['sandwich']"), ("'No, you can’t! You [shouldn’t] share your [toothbrush].',['should'],'<span style=\"color:#8fd0ff\">“Can I share my toothbrush with my friend?”</span><br>'", "'No! The sandwich is [dirty]!',['clean'],'<span style=\"color:#8fd0ff\">“My sandwich is on the floor. Is it clean?”</span><br>'"),
-        ("card('share');say('call')", "show(photo('canteen'));say('call')"), ("`And here is my news! ${t?`<u>${t.replace(/[[\\]]/g,'')}</u>`:'…'} It’s a [${G.my.k}]!`,[G.my.k==='fact'?'myth':'fact']", "`My news! ${t?`<u>${t.replace(/[[\\]]/g,'')}</u>`:'…'} It is [${G.my.g}]!`,[G.my.g==='good'?'bad':'good']"),
+        ("card('share');say('call')", "show(photo('canteen'));say('call')"), ("`And here is my news! ${t?`<u>${t.replace(/[[\\]]/g,'')}</u>`:'…'} It’s a [${G.my.k}]!`,[G.my.k==='fact'?'myth':'fact']", "`My news! ${esc(G.my.t).replace(G.my.w,'['+G.my.w+']')} <u>${G.my.b}</u>`,[shuffle(['soap','juice','water','sandwich','toothbrush'].filter(q=>q!==G.my.w))[0]]"),
         ("Oh! There is a cat in the studio!<br>What is the cat’s name?", "Oh! A cat!<br>What’s the cat’s name?"), ("'And remember! You [should] brush your [teeth] [two] times a day for two minutes. Goodbye!',['ten']", "'[Clean] teeth, happy smile! Goodbye!',['dirty']"), ("A viewer is calling! Say: Hello!", "Say: Hello!"),
-        ("const e=el('button','',w.toLowerCase(),bk)", "const q={news:'newspaper',juice:'juice',teeth:'teeth',water:'water',soap:'soap',sandwich:'sandwich',clean:'hands_clean',dirty:'hands_dirty'}[w.toLowerCase()],e=el('button',q?'wp':'',(q?`<img src=\"${U(q)}\">`:'')+w.toLowerCase(),bk)"), ("Are you ready? You are on TV!", "Are you ready?")])
+        ("const e=el('button','',w.toLowerCase(),bk)", "const q={news:'newspaper',juice:'juice',toothbrush:'brush_new',germs:'germ_green',water:'water',soap:'soap',sandwich:'sandwich',clean:'hands_clean',dirty:'hands_dirty'}[w.toLowerCase()],e=el('button',q?'wp':'',(q?`<img src=\"${U(q)}\">`:'')+w.toLowerCase(),bk)"), ("Are you ready? You are on TV!", "Are you ready?")])
     s = cut(s, " show(photo('canteen'),'myth');await seg('Food on the", " if(G.my&&G.my.k)", "")
     # газета
     s = cut(s, "const HD=[", "\n", "const HD=[()=>'THE SANDWICH IS DIRTY!',()=>'ROCKY STAR SAYS SORRY!',()=>'A CAT IN THE TV STUDIO!',()=>'SUPER REPORTER!'];")
     s = cut(s, "['Five seconds? It’s a myth!'", "[i],bx)", "['The sandwich is dirty!','Rocky Star says sorry!','A cat in the TV studio!','Super reporter!']")
     s = cut(s, "col('FACTS','#16803c'", "\n", "col('YES!','#16803c',60,['Brush your teeth two times a day.','Wash your hands with soap.','Drink water!']);col('NO!','#b3122a',620,['Juice is good for your teeth.','The sandwich on the floor is clean.']);")
-    s = rep(s, [("G.coins?G.coins+' coins':'FACT OR MYTH?'", "'YES OR NO?'"), ("'” It’s a '+G.my.k+'!'", "'” It is '+G.my.g+'!'")])
+    s = rep(s, [("G.coins?G.coins+' coins':'FACT OR MYTH?'", "'YES OR NO?'"), ("'” It’s a '+G.my.k+'!'", "'” '+G.my.b")])
     # газета для тех, кто не читает: только картинки и имя
     s = rep(s, [("g.fillText('HEALTH NEWS',60,212);", "if(!G.nr)g.fillText('HEALTH NEWS',60,212);"), ("g.fillText('SPECIAL PAPER',W/2,212);", "if(!G.nr)g.fillText('SPECIAL PAPER',W/2,212);"), ("g.fillText('YES OR NO?',W-60,212);", "if(!G.nr)g.fillText('YES OR NO?',W-60,212);"), ("g.fillText(hd,W/2,345);", "if(!G.nr)g.fillText(hd,W/2,345);else{const ks=['den_show','sci_show','coach','cat_news','blog_new'];for(let i=0;i<5;i++){const q=await load(U(ks[i]));if(q){const h=136,w=h*q.width/q.height;g.drawImage(q,170+i*215-w/2,240,w,h)}}}"),
         ("g.fillText(G.team?'OUR REPORTERS':'OUR REPORTER',970,772);", "if(!G.nr)g.fillText(G.team?'OUR REPORTERS':'OUR REPORTER',970,772);")])

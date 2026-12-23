@@ -6,8 +6,8 @@ const over=(b,p)=>{const o=el('div','over');o.style.backgroundImage=`url(${U(b)}
 /* герой; в команде рядом второй */
 function hero(p,x,y,h,cls='',dx){const a=sp(me(p),x,y,h,cls);a.style.zIndex=5;if(G.team){const b=sp(other()+'_'+p,x+(dx||(x>50?-h*.17:h*.17)),y+1.2,h*.97,cls);b.style.zIndex=4;a.mate=b}return a}
 const pose=(a,p)=>{a.src=U(me(p));if(a.mate)a.mate.src=U(other()+'_'+p)},gone=a=>{a.mate&&a.mate.remove();a.remove()};
-/* за столом студии: видно только то, что над столешницей */
-const atDesk=h=>{[h,h.mate].forEach((q,i)=>{if(!q)return;q.style.zIndex=4-i;const y=parseFloat(q.style.top),H=parseFloat(q.style.height);q.style.clipPath=`inset(0 -20% ${(1-(69-(y-H/2))/H)*100}% -20%)`;q.classList.remove('idle')});return h};
+/* за столом студии: видно только куртку, ног нет (Анна, 23.12.2026) */
+const atDesk=h=>{[h,h.mate].forEach((q,i)=>{if(!q)return;q.style.zIndex=4-i;const H=parseFloat(q.style.height),y=69-.6*H+H/2;q.style.top=y+'%';q.style.clipPath=`inset(0 -20% ${(1-(69-(y-H/2))/H)*100}% -20%)`;q.classList.remove('idle')});return h};
 const passHTML=()=>`<img src="${U('press')}"><div class="ph ${G.team?'two':''}"><img src="${U(me('wave'))}">${G.team?`<img src="${U(other()+'_wave')}">`:''}</div><div class="nm">${esc(nm())}<small>${G.team?'REPORTERS':'REPORTER'}</small></div>`;
 function pass(x,y,h){const p=el('div','pass');p.style.height=h+'%';p.style.aspectRatio='768/1150';p.dr=()=>{p.innerHTML=passHTML();const q=$('.nm',p);let f=h*.034;do{q.style.fontSize=`calc(var(--u)*${f})`;f*=.94}while(f>.4&&(q.offsetHeight>p.offsetHeight*.108||q.scrollWidth>q.offsetWidth+1))};p.dr();return at(p,x,y)}
 /* 0. Привет, репортёр */
@@ -28,7 +28,7 @@ put('newsroom',async c=>{bg('bg_newsroom');gtooth('newsroom');papers(c);const la
  await c.step();b.remove();L.querySelectorAll('.lower').forEach(q=>q.remove());pose(h,'cam');b=bub(G.team?'Don’t worry!<br>We can check them!':'Don’t worry!<br>I can check them!',72,25,'b');lower('SAY','What do you say?');await c.step();e.src=U('ed_happy');bub('Thank you!<br>You are the best!',50,60,'l','ed4');hudAir(1);await c.step()});
 /* 2. Слова */
 const WD=[['*fact','a fact','It is true.','Germs are very small.','sci_loupe'],['*myth','a myth','It isn’t true.','Toothbrushes can talk!','brush_new'],['@cam','a reporter','A reporter finds and tells the news.'],['@germs','germs','They are very small. They live on dirty hands.'],['soap','soap','We wash our hands with soap.'],['sugar','sugar','There is a lot of sugar in juice.'],['@wash','wash your hands','Wash your hands before lunch!'],['n_twice','brush your teeth','Brush your teeth two times a day!']];
-put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');atDesk(hero('think',G.team?24:28,52,62,'pop'));el('div','desk');
+put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');hero('think',G.team?19:25,61.5,61,'pop');
  for(const w of WD){const cd=el('div','abs pop','');at(cd,60,50);cd.style.cssText+='background:#fff;border-radius:calc(var(--u)*2.4);width:calc(var(--u)*38);height:calc(var(--u)*33);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*1.2);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2.6) rgba(0,0,0,.45);z-index:10';
   const st=w[0][0]==='*',k=st&&w[0].slice(1),im=(n,h=19)=>`<img src="${U(n)}" style="height:calc(var(--u)*${h});max-width:86%;object-fit:contain;border-radius:calc(var(--u)*1.2)">`;cd.innerHTML=st?`<span class="stamp ${k} slam" style="font-size:calc(var(--u)*12)">${k==='fact'?'✓':'✗'}</span>`:w[0]==='@germs'?`<div style="display:flex;align-items:center;gap:calc(var(--u)*.8)">${im('germ_green',11)}${im('germ_purple',13)}${im('germ_orange',11)}</div>`:im(w[0][0]==='@'?me(w[0].slice(1)):w[0]);if(st)fx.stamp();else fx.pop();
   lower('NEW WORD','What is it?');await c.step(d=>{cd.classList.add('click');cd.onclick=()=>d()});
@@ -94,12 +94,12 @@ put('canteen',async c=>{bg('bg_canteen');hudAir(1);gtooth('canteen');const sc=sp
  hb.remove();tl.style.display='none';lower('0.7 SECONDS','Less than one second!');sc.src=U('sci_loupe');b=bub('Stop! Do not eat it! Germs jump on food in less than one second!',37,25,'l','sci3',28);await c.step();b.remove();w.remove();L.querySelectorAll('.bar,.vhs').forEach(e=>e.remove());await camera(c,'canteen',55,68);await verify(c,[3]);visit('canteen');go(T.map)});
 /* 8. Спортзал: бутылка-врунья + баскетбол */
 const BENCH='evenodd,5.4% 74.3%,94.6% 74.3%,94.6% 80.6%,93.4% 80.6%,96% 95%,85% 95%,86.5% 90.6%,13.5% 90.6%,15% 95%,4% 95%,6.6% 80.6%,5.4% 80.6%,5.4% 74.3%';
-/* бросок: замах → дуга с уменьшением и вращением → сквозь кольцо (передний край и сетка поверх мяча) → отскоки от пола */
-function throwBall(c,ball,ok,slow){return new Promise(res=>{const sh=el('div','bsh'),hoop=$('.hoop'),W=.32,F=slow?2.1:.95,Y0=70.5,YH=ok?26:27,G2=150,XH=ok?50.15:53.4;let hit=0,b=0,y=0,vy=0,x=0,tl=0;fx.swish();const sm=.45;ball.fast=()=>{done=1};let done=0;
+/* бросок: замах → дуга выше щита с уменьшением и вращением → сверху в кольцо (после вершины мяч за передним краем и сеткой) → отскоки от пола */
+function throwBall(c,ball,ok,slow){return new Promise(res=>{const sh=el('div','bsh'),hoop=$('.hoop'),W=.32,F=slow?2.2:1.1,Y0=70.5,YH=ok?25.5:24.5,G2=150,XH=ok?50.15:53.4;let hit=0,b=0,y=0,vy=0,x=0,tl=0;fx.swish();const sm=.45;ball.fast=()=>{done=1};let done=0;
  c.raf(t=>{let X=50,Y=Y0,k=1;if(done){at(ball,ok?51:58,57);ball.style.scale=sm;ball.style.zIndex=4;sh.remove();res();return false}
   if(t<W){const u=Math.sin(t/W*Math.PI);Y=Y0+u*2.2;k=1+u*.05}
-  else if(t<W+F){const u=(t-W)/F,e=slow?u+.07*Math.sin(u*6.283):u;X=50+(XH-50)*e;Y=Y0+(YH-Y0)*e-4*(ok?17:15)*e*(1-e)-0;k=1+(sm-1)*Math.pow(e,.85);if(Math.random()<.5)burst(X,Y,{n:1,c:['#ffd84d','#fff'],s:'spark',v:2,l:16,r:4})}
-  else{if(!hit){hit=1;y=YH;x=XH;tl=t;vy=ok?10:-34;ball.style.zIndex=ok?4:7;if(ok){fx.swish();hoop.animate([{transform:'none'},{transform:'scale(1.05,1.22)'},{transform:'scale(.97,.92)'},{transform:'scale(1.02,1.07)'},{transform:'none'}],{duration:620});ring(50.1,28,'#ffd84d',120);burst(50.1,29,{n:slow?44:22,c:['#ffd84d','#fff','#ff8a1e'],s:'spark',v:slow?14:9,l:34})}else{fx.boing(.6);quake()}}
+  else if(t<W+F){const u=(t-W)/F,e=slow?u+.07*Math.sin(u*6.283):u;X=50+(XH-50)*e;Y=Y0+(YH-Y0)*e-(ok?125:118)*e*(1-e);if(ok&&e>.7)ball.style.zIndex=4;k=1+(sm-1)*Math.pow(e,.85);if(Math.random()<.5)burst(X,Y,{n:1,c:['#ffd84d','#fff'],s:'spark',v:2,l:16,r:4})}
+  else{if(!hit){hit=1;y=YH;x=XH;tl=t;vy=ok?58:-34;ball.style.zIndex=ok?4:7;if(ok){fx.swish();hoop.animate([{transform:'none'},{transform:'scale(1.05,1.22)'},{transform:'scale(.97,.92)'},{transform:'scale(1.02,1.07)'},{transform:'none'}],{duration:620});ring(50.1,28,'#ffd84d',120);burst(50.1,29,{n:slow?44:22,c:['#ffd84d','#fff','#ff8a1e'],s:'spark',v:slow?14:9,l:34})}else{fx.boing(.6);quake()}}
    const dt=Math.min(.04,t-tl);tl=t;const slowNet=ok&&y<36&&vy>0?.45:1;vy+=G2*dt*slowNet;y+=vy*dt*slowNet;if(!ok)x+=dt*9;else if(b)x+=dt*2.6;if(y>57){y=57;b++;fx.boing(1/b);vy=-Math.abs(vy)*.56}X=x;Y=y;k=sm;
    if(b>=(ok?3:2)){at(ball,X,Y);sh.remove();res();return false}}
   at(ball,X,Y);ball.style.scale=k;ball.style.rotate=(t<W?0:(t-W)*430)+'deg';const on=t>W+F;sh.style.opacity=on?Math.max(.15,1-(57-Y)/34):t<W?0:.0;at(sh,X,61)})})}
