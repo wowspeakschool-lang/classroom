@@ -33,83 +33,17 @@
 },
 {
 "kurs": "wow-dragon-1",
-"n": 507,
-"old": "@site/media/wow-dragon-1/legacy/92a7cd9b7083.webp",
-"new": "@site/media/wow-dragon-1/new/berries_red.webp",
-"gde": "all",
-"chto": "ягоды плоские"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 510,
-"old": "@site/media/wow-dragon-1/legacy/39138a8f35bf.webp",
-"new": "@site/media/wow-dragon-1/new/berries_blue.webp",
-"gde": "all",
-"chto": "ягоды плоские, синие"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 511,
-"old": "@site/media/wow-dragon-1/legacy/cc7396a1580e.webp",
-"new": "@site/media/wow-dragon-1/new/berries_yellow.webp",
-"gde": "all",
-"chto": "ягоды плоские, жёлтые"
-},
-{
-"kurs": "wow-dragon-1",
 "n": 509,
 "old": "@site/media/wow-dragon-1/legacy/3634ef027da5.webp",
 "new": "@site/media/wow-dragon-1/new/berry_next_to_nest.webp",
-"gde": "all",
+"gde": [
+[
+"3",
+"80",
+"9"
+]
+],
 "chto": "ягоды рядом с гнездом, плоские"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 516,
-"old": "@site/media/wow-dragon-1/new/mountains_scene.webp",
-"new": "@site/media/wow-dragon-1/new/mountains_scene_v2.webp",
-"gde": "all",
-"chto": "горы с плоскими ягодами"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 526,
-"old": "@site/media/wow-dragon-1/legacy/5572a198f077.webp",
-"new": "@site/media/wow-dragon-1/new/bike3_pink.webp",
-"gde": "all",
-"chto": "велосипед плоский"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 546,
-"old": "@site/media/wow-dragon-1/legacy/b4de6c439dbc.webp",
-"new": "@site/media/wow-dragon-1/new/bike3_green.webp",
-"gde": "all",
-"chto": "велосипед плоский, зелёный"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 547,
-"old": "@site/media/wow-dragon-1/legacy/1e254d97c974.webp",
-"new": "@site/media/wow-dragon-1/new/bike3_old.webp",
-"gde": "all",
-"chto": "велосипед плоский, старый"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 561,
-"old": "@site/media/wow-dragon-1/new/hw71_triplet.webp",
-"new": "@site/media/wow-dragon-1/new/hw71_triplet_v2.webp",
-"gde": "all",
-"chto": "велосипед плоский со значком"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 585,
-"old": "@site/media/wow-dragon-1/legacy/7c2ca990d569.webp",
-"new": "@site/media/wow-dragon-1/new/swing_flat.webp",
-"gde": "all",
-"chto": "качели плоские"
 },
 {
 "kurs": "wow-dragon-1",
@@ -142,14 +76,6 @@
 "new": "@site/media/wow-dragon-1/new/half_swing_r.webp",
 "gde": "all",
 "chto": "половинка качелей"
-},
-{
-"kurs": "wow-dragon-1",
-"n": 385,
-"old": "@site/media/wow-dragon-1/legacy/f48cc750447c.webp",
-"new": "@site/media/wow-dragon-1/new/palette.webp",
-"gde": "all",
-"chto": "палитра плоская"
 },
 {
 "kurs": "wow-dragon-1",

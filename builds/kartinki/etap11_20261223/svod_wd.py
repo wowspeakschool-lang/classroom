@@ -17,6 +17,10 @@ for x in Z:
     if x['n']==442: x['gde']=[g for g in x['gde'] if str(g[1])!='63']
     if x['n']==468: x['gde']=[g for g in x['gde'] if str(g[1])=='63']
 Z.append(dict(kurs='wow-dragon-2',n=567,old=K['wow-dragon-2'][566],new='@site/media/wow-dragon-2/new/asteroid_shadow.webp',gde='all',chto='тень астероида'))
+OST={507,510,511,516,526,546,547,561,585,385}   # старая чёткая и уже в этой же манере - не меняем
+Z=[x for x in Z if not (x['kurs']=='wow-dragon-1' and x['n'] in OST)]
+for x in Z:
+    if x['kurs']=='wow-dragon-1' and x['n']==509: x['gde']=[['3','80','9']]   # в ДЗ 65 и 68 звучит berries: там остаются три ягоды
 cur={i:dict(b,old=copy.deepcopy(b['p']),p=copy.deepcopy(b['p'])) for i,b in svod.B.items() if b['k'][0].startswith('wow-dragon')}
 used={}
 for i,b in cur.items():
