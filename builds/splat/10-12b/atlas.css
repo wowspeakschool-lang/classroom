@@ -33,3 +33,6 @@
 .stamp.slam{position:absolute;right:-6%;top:-12%}
 .sp.on{filter:drop-shadow(0 calc(var(--u)*.35) calc(var(--u)*.3) rgba(20,8,0,.45))}.sp.on.pink{filter:brightness(.92) sepia(1) hue-rotate(285deg) saturate(4.2)}
 #paper{height:82%}
+.hi{font-size:1.5em;color:#0e7480;line-height:1.3}.book .pr u{text-decoration:none;color:#c21a31;font-weight:700}.vote{position:absolute;left:12%;bottom:13%;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);color:#e08a00;border:calc(var(--u)*.3) dashed;border-radius:.6em;padding:.1em .6em;rotate:-8deg;background:rgba(255,255,255,.8)}.vid em{position:absolute;left:50%;top:34%;translate:-50% -50%;background:#fff;color:#0e7480;font-style:normal;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2.2);padding:.2em .7em;border-radius:9em;white-space:nowrap}.mypage li b{color:#e08a00}
+
+.qs.tight{padding:calc(var(--u)*.8) calc(var(--u)*1.6)}
