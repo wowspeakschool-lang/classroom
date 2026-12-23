@@ -7,7 +7,7 @@ const rnd=(a,b)=>a+Math.random()*(b-a),shuffle=a=>a.map(v=>[Math.random(),v]).so
 const SPK='<svg class="ic" viewBox="0 0 24 24"><path d="M4 9.5v5h3.6L12.5 19V5L7.6 9.5z" stroke-width="1"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.4a8 8 0 0 1 0 11.2" fill="none" stroke-width="2" stroke-linecap="round"/></svg>';
 const TOOTH='<svg viewBox="0 0 40 44"><defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#ffcf3f"/><stop offset="1" stop-color="#d9930c"/></linearGradient></defs><path d="M10 3c4-2 7 1 10 1s6-3 10-1c7 3 8 11 5 18-2 5-2 10-4 17-1 4-5 4-6-1-1-6-1-10-5-10s-4 4-5 10c-1 5-5 5-6 1-2-7-2-12-4-17C2 14 3 6 10 3z" fill="url(#gt)" stroke="#a86b00" stroke-width="1.6"/><path d="M11 8c-3 2-3 6-2 9" stroke="#fffbe0" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>';
 /* ---------- звук ---------- */
-const VOX=['bos1', 'bos2', 'bos3', 'bos4', 'bos5', 'bos6', 'bos7', 'omar1', 'omar2', 'omar3', 'omar4', 'priya1', 'pc1', 'pc2', 'pc3', 'pc4', 'priya2', 'priya3', 'yuki1', 'yuki2', 'yuki3', 'yuki4', 'elias1', 'elias2', 'elias3', 'elias4', 'lucia1', 'lucia2', 'lucia3', 'lucia4', 'lucia5', 'minho1', 'minho2', 'minho3', 'minho4', 'jack1', 'jack2', 'jc1', 'jc2', 'jc3', 'jack3', 'jack4', 'mou1', 'w_box', 'w_stick', 'w_tongue', 'w_gum', 'w_mouse', 'w_pillow', 'w_roof', 'w_tooth'];
+const VOX=['bos1', 'bos2', 'bos3', 'bos4', 'bos5', 'bos6', 'bos7', 'omar1', 'omar2', 'omar3', 'omar4', 'priya1', 'pc1', 'pc2', 'pc3', 'pc4', 'priya2', 'priya3', 'yuki1', 'yuki2', 'yuki3', 'yuki4', 'elias1', 'elias2', 'elias3', 'elias4', 'lucia1', 'lucia2', 'lucia3', 'lucia4', 'lucia5', 'minho1', 'minho2', 'minho3', 'minho4', 'jack1', 'jack2', 'jc1', 'jc2', 'jc3', 'jack3', 'jack4', 'mou1', 'h_saudi', 'h_india', 'h_japan', 'h_finland', 'h_spain', 'h_korea', 'h_australia', 'w_box', 'w_stick', 'w_tongue', 'w_gum', 'w_mouse', 'w_pillow', 'w_roof', 'w_tooth'];
 const au={};let cur=null;
 let say=function(k){hush();const a=au[k]||(au[k]=new Audio(AUD?AUD[k]:A+k+'.mp3'));a.currentTime=0;cur=a;a.play().catch(()=>{})};
 function hush(){if(cur){cur.pause();cur=null}}
@@ -20,7 +20,7 @@ const fx={ok(){tone(660,0,.14,'triangle');tone(880,.1,.14,'triangle');tone(1320,
  beep(){tone(880,0,.14,'sine',.2)},air(){tone(1320,0,.5,'sine',.2)},clap(){for(let i=0;i<34;i++)noise(rnd(0,1.6),.05,.09,1100)},splat(){noise(0,.18,.2,400);tone(160,0,.18,'sine',.25,60)},water(){noise(0,1.4,.07,1800,1)},rew(){tone(300,0,.12,'sawtooth',.03,900)},
  meow(){tone(620,0,.28,'sawtooth',.05,980);tone(980,.26,.42,'sawtooth',.05,480)},win(){[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,i*.11,.22,'triangle',.13))},swish(){noise(0,.25,.12,3000)}};
 /* ---------- состояние ---------- */
-const G={hero:'boy',name:'',done:{},teeth:{},trips:0,me:{}};
+const G={hero:'boy',name:'',done:{},teeth:{},trips:0,me:{},vote:{}};
 const PIC={};   // загруженные картинки
 /* ---------- конструкторы ---------- */
 function el(tag,cls,html,par=L){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;par.appendChild(e);return e}

@@ -3,7 +3,7 @@ Z = {
 'dir1': ('alba', "Welcome to the museum! Would you like to travel in time?"), 'dir2': ('alba', "Oh no! Somebody has stolen our treasures!"),
 'dir3': ('alba', "Look out of the window! The world is different now!"), 'dir4': ('alba', "Please, take the time machine and bring them back!"),
 'dir5': ('alba', "You are back! Let's put everything in the right order."), 'dir6': ('alba', "You are a real time traveller! Thank you!"),
-'mach1': ('alan+r', "Time machine is ready. Where would you like to go?"), 'mach2': ('alan+r', "Earlier!"), 'mach3': ('alan+r', "Later!"), 'mach4': ('alan+r', "Correct! Hold on tight!"),
+'mach1': ('alan+r', "The time machine is ready. Where would you like to go?"), 'mach2': ('alan+r', "Earlier!"), 'mach3': ('alan+r', "Later!"), 'mach4': ('alan+r', "Correct! Hold on tight!"),
 'mer1': ('k:bm_fable', "Welcome to Babylon! I have got something special. Ten coins, please!"), 'mer2': ('k:bm_fable', "Tell me about it, and I will give you a better price!"),
 'mer3': ('k:bm_fable', "You are very clever! Take it for free, my friend!"), 'mer4': ('k:bm_fable', "No! Now it is more expensive!"),
 'scr1': ('k:am_michael', "Hello! I have lost some words in my recipe. Can you help me?"), 'scr2': ('k:am_michael', "It is white. There is a lot of it in the sea."),
