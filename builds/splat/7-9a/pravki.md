@@ -34,7 +34,7 @@
   2) рядом круглая «лупа» с крупным кадром к каждой фразе, тоже до ответа: волосы · секундомер 5 с · старая щётка · сердечки фанатов · бутерброд с микробами. Щётка больше не висит в воздухе;
   3) строка внизу: «Look at the detector! Left — it’s true. Right — it isn’t true.»; в план — как играть.
 - [сам заметил на её скриншоте] Стрелка детектора крутится не от основания шкалы и падает на ручки прибора: ось поставить в центр нижнего края белой шкалы, стрелка не выходит за шкалу.
-- [ждёт, шаблоны показаны Анне 23.12] «Моя новость» (экран 12): общий Help непонятен. У каждой темы свои четыре начала фразы и слова-идеи. Нажал на начало — оно встаёт в строку «My news», на слово — дописывает; можно вписать своё. Факт или миф ученик решает сам. Шаблоны (начало → слова):
+- [шаблоны согласованы Анной 23.12 («шаблоны ок»), ждёт «вноси»] «Моя новость» (экран 12): общий Help непонятен. У каждой темы свои четыре начала фразы и слова-идеи. Нажал на начало — оно встаёт в строку «My news», на слово — дописывает; можно вписать своё. Факт или миф ученик решает сам. Шаблоны (начало → слова):
   - Doctor Smile: has got … → a giant toothbrush / a golden tooth · brushes her teeth … → two times a day / ten times a day · never eats … → sweets / soup · can … → brush a lion’s teeth / count your teeth
   - the scientist: has got … → a pet germ / a big microscope · can see … → very small germs / germs from the moon · washes his hands with … → soap / orange juice · dropped … → a sandwich / a pizza
   - the coach: drinks … every day → water / ten bottles of juice · can … → jump over a bus / play basketball · has got … → 100 balls / a flying ball · says: “You should …” → drink water / sleep in the gym
