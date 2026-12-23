@@ -270,7 +270,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
     <fieldset class="rd" id="rd" hidden><legend>Уже читает по-английски?</legend><label><input type="radio" name="read" value="1">Да</label><label><input type="radio" name="read" value="0">Пока нет</label></fieldset>
     <p class="er" id="e1" role="alert" hidden></p><button class="cta">Дальше</button></div>
   <div id="s2" hidden><p>Куда прислать ссылку на&nbsp;челлендж?</p>
-    <input class="f" name="parent" placeholder="Имя родителя" aria-label="Имя родителя" autocomplete="name" maxlength="60"><input class="f" name="phone" type="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" maxlength="25"><input class="f" name="email" type="email" placeholder="Почта" aria-label="Почта" autocomplete="email" maxlength="80">
+    <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><input class="f" name="parent" placeholder="Имя родителя" aria-label="Имя родителя" autocomplete="name" maxlength="60"><input class="f" name="phone" type="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" maxlength="25"><input class="f" name="email" type="email" placeholder="Почта" aria-label="Почта" autocomplete="email" maxlength="80">
     <label class="ok"><input type="checkbox" name="pd"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/soglasie" target="_blank" rel="noopener">согласие на&nbsp;обработку своих персональных данных</a> в&nbsp;соответствии с&nbsp;<a href="https://wowspeak-online.ru/politics" target="_blank" rel="noopener">политикой конфиденциальности</a></span></label>
     <label class="ok"><input type="checkbox" name="ads"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/mailing" target="_blank" rel="noopener">согласие на&nbsp;получение рассылок</a> об&nbsp;акциях, бонусах, подарках и&nbsp;рекламных материалах</span></label>
     <p class="er" id="e2" role="alert" hidden></p><button class="cta" id="send">Записаться</button><button type="button" class="b" id="popB">← Назад</button></div>
@@ -316,7 +316,8 @@ const SEND_URL = '';
 const T0 = new Date('2027-01-20T00:00:00+03:00'), T1 = new Date('2027-02-03T23:59:59+03:00');
 const early = () => Date.now() < T0, late = () => Date.now() > T1;
 const kid = () => { try { return JSON.parse(localStorage.getItem('splat_kid')); } catch (e) { return null; } };
-const pop = $('pop'), zf = $('zf'), F = zf.elements; let step = 1, back = null;
+const Q = new URLSearchParams(location.search), UTM = Object.fromEntries([...Q].filter(([k]) => k.startsWith('utm_')));
+const pop = $('pop'), zf = $('zf'), F = zf.elements; let step = 1, back = null, opened = 0;
 for (let a = 4; a <= 12; a++) F.age.add(new Option(a + (a === 4 ? ' года' : ' лет'), a));
 const go2 = [...document.querySelectorAll('a[href="./"]')];
 if (early()) go2.forEach(a => { a.textContent = 'Записаться'; });
@@ -324,7 +325,7 @@ else { $('popT').innerHTML = 'Начинаем <span class="plq">челленд�
 const mid = () => F.age.value >= 7 && F.age.value <= 9 && F.age.value !== '';
 const show = n => { step = n; [1, 2, 3].forEach(i => { $('s' + i).hidden = i !== n; }); $('popD').hidden = $('popT').hidden = n === 3;
   $('popD').children[1].classList.toggle('on', n === 2); $('popD').children[2].textContent = `Шаг ${n} из 2`; };
-const openZ = () => { back = document.activeElement; show(1); pop.classList.add('on'); document.documentElement.style.overflow = 'hidden'; if (matchMedia('(hover:hover)').matches) F.child.focus(); };
+const openZ = () => { opened = opened || Date.now(); back = document.activeElement; show(1); pop.classList.add('on'); document.documentElement.style.overflow = 'hidden'; if (matchMedia('(hover:hover)').matches) F.child.focus(); };
 const closeZ = () => { pop.classList.remove('on'); document.documentElement.style.overflow = ''; if (back) back.focus({ preventScroll: true }); };
 go2.forEach(a => a.addEventListener('click', e => { if (late() || (!early() && kid())) return; e.preventDefault(); openZ(); }));
 $('popX').onclick = $('popOk').onclick = closeZ; $('popB').onclick = () => show(1);
@@ -343,8 +344,8 @@ zf.onsubmit = async e => { e.preventDefault();
   const age = +F.age.value, read = age > 9 || (mid() && F.read.value === '1'), child = F.child.value.trim();
   $('send').disabled = true;
   try {
-    if (SEND_URL) { const r = await fetch(SEND_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parent: F.parent.value.trim(), phone: F.phone.value.trim(), email: F.email.value.trim(), child, age, read, consent_data: true, consent_ads: F.ads.checked, sent_at: new Date().toISOString() }) }); if (!r.ok) throw r.status; }
-  } catch (x) { $('send').disabled = false; return err(2, 'Не получилось отправить. Проверьте интернет и нажмите ещё раз'); }
+    if (SEND_URL) { const r = await fetch(SEND_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parent: F.parent.value.trim(), phone: F.phone.value.trim(), email: F.email.value.trim(), child, age, read, consent_data: true, consent_ads: F.ads.checked, openedAt: opened, website: F.website.value, src: Q.get('src') || '', utm: UTM }) }); if (!r.ok) throw r.status < 500 ? await r.json().catch(() => 0) : 0; }
+  } catch (x) { $('send').disabled = false; return err(2, (x && x.error) || 'Не получилось отправить. Проверьте интернет и нажмите ещё раз'); }
   $('send').disabled = false;
   try { localStorage.setItem('splat_kid', JSON.stringify({ child, age, read })); } catch (x) {}
   if (!early() && SEND_URL) { location.href = go2[0].href; return; }
