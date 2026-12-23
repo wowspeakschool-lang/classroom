@@ -478,7 +478,7 @@ M[8]="""12642|champion|отличный, чемпион|Юноша на верх
 12868|iceberg|айсберг|Айсберг в море, видна большая подводная часть
 12888|scenery|пейзаж|Красивая горная долина с рекой, водопадом и цветущим лугом
 12881|wilderness|дикая местность|Бескрайняя безлюдная тайга с горами, волк на скале"""
-src=open('s8_redo.py').read(); i=src.index("ppl='Для подростков"); ppl=src[i+5:src.index("')",i)]
+src=open(__file__.rsplit('/',1)[0]+'/s8_redo.py' if '/' in __file__ else 's8_redo.py').read(); i=src.index("ppl='Для подростков"); ppl=src[i+5:src.index("')",i)]
 P={m:[l.split('|') for l in t.split('\n')] for m,t in M.items()}
 def ids(A): return [int(x) for a in A for x in a[0].split(',')]
 if __name__=='__main__':

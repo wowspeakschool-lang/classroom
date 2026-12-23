@@ -301,7 +301,7 @@ M[4]="""11504|artificial|искусственный|Живая роза и ря�
 11743|component|компонент|Компьютер, разобранный на части: процессор, вентилятор, плата, диск, разложены рядом
 11775|print cartridge|картридж для принтера|Чёрный картридж, рядом принтер с открытой крышкой
 11778|refill|заправлять, наполнять снова|Девушка наполняет пустую многоразовую бутылку водой из питьевого фонтанчика"""
-src=open('s8_redo.py').read(); i=src.index("ppl='Для подростков"); ppl=src[i+5:src.index("')",i)]
+src=open(__file__.rsplit('/',1)[0]+'/s8_redo.py' if '/' in __file__ else 's8_redo.py').read(); i=src.index("ppl='Для подростков"); ppl=src[i+5:src.index("')",i)]
 def ids(A): return [int(x) for a in A for x in a[0].split(',')]
 P={m:[l.split('|') for l in t.split('\n')] for m,t in M.items()}
 if __name__=='__main__':
