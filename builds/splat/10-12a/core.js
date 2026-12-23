@@ -45,7 +45,7 @@ function ctx(n){const c={n,live:true,auto:null,
 let bgOn=null;
 function bg(n){if(bgOn===n)return;bgOn=n;const o=stage.querySelectorAll('.bg'),i=document.createElement('img');i.className='bg';i.src=U(n);i.style.opacity=0;stage.insertBefore(i,AMB);requestAnimationFrame(()=>requestAnimationFrame(()=>i.style.opacity=1));o.forEach(e=>setTimeout(()=>e.remove(),650));$('#bdrop').style.backgroundImage=`url(${U(n)})`;return i}
 /* золотой зубик: по одному на экран */
-const GT={museum:[94.8,31],console:[21.5,28],babylon:[53.3,54.5],egypt:[96.5,38],china:[79.5,30.5],england:[45.5,21.5],america:[52.6,56.5],shop:[91,56],future:[13.2,31]};
+const GT={museum:[94.8,31],console:[21.5,28],babylon:[53.3,54.5],egypt:[96.5,38],china:[79.5,30.5],england:[91.5,54],america:[52.6,56.5],shop:[91,56],future:[13.2,31]};
 function gtooth(k){if(G.teeth[k]||!GT[k])return;const t=el('div','gtooth click',TOOTH);at(t,...GT[k]);t.onclick=e=>{e.stopPropagation();if(G.teeth[k])return;G.teeth[k]=1;fx.coin();t.classList.add('got');hudTooth();setTimeout(()=>t.remove(),850)}}
 function hudTooth(){const n=Object.keys(G.teeth).length,h=$('#hTooth');h.classList.toggle('off',!n);$('b',h).textContent=n+' / '+Object.keys(GT).length}
 const allTeeth=()=>Object.keys(G.teeth).length===Object.keys(GT).length;

@@ -25,6 +25,7 @@ const AMBS={ // живые фоны
   if(p.s==='ring'){fg.lineWidth=16*(1-k)+1;fg.beginPath();fg.arc(p.x,p.y,p.r*(1-Math.pow(1-k,3))+4,0,7);fg.stroke()}else if(p.s==='rect'){fg.save();fg.translate(p.x,p.y);fg.rotate(p.q+p.t*.16);fg.fillRect(-p.r/2,-p.r/2,p.r,p.r*.7);fg.restore()}else if(p.s==='heart'){fg.save();fg.translate(p.x+Math.sin(p.t*.09+p.q)*9,p.y);heart(fg,p.r);fg.restore()}
   else if(p.s==='spark'){fg.lineWidth=p.r*.35;fg.beginPath();fg.moveTo(p.x,p.y);fg.lineTo(p.x-p.vx*2.2,p.y-p.vy*2.2);fg.stroke()}else{fg.beginPath();fg.arc(p.x,p.y,p.r*(p.s==='fire'?1-k*.8:1-k*.4),0,7);fg.fill()}return true})}
  requestAnimationFrame(tick)})(0);
+addEventListener('animationend',e=>{if(e.animationName==='pop')e.target.classList.remove('pop')});
 /* телевизионная перебивка между экранами */
 function wipe(mid){const w=el('div','wipe','<i></i><i></i><i></i><b>TIME TRAVEL</b>',stage);fx.whoosh();setTimeout(mid,330);setTimeout(()=>w.remove(),950)}
 /* карточка разлетается осколками */
@@ -42,6 +43,6 @@ Object.assign(fx,{chop(){for(let i=0;i<17;i++){noise(i*.085,.05,.16*Math.sin((i+
  warp(){for(let i=0;i<26;i++){tone(110*Math.pow(1.055,i),i*.085,.16,'sawtooth',.03,150*Math.pow(1.055,i))}noise(0,2.3,.14,350,1);for(let i=0;i<9;i++)tone(1100+(i%2)*260,.25+i*.24,.05,'square',.03)},bell(){[523,1046,1568,2093].forEach((q,i)=>tone(q,0,1.4-i*.25,'sine',.12-i*.022))},alarm(){for(let i=0;i<4;i++){tone(740,i*.4,.19,'square',.05);tone(560,i*.4+.2,.19,'square',.05)}},laugh2(){for(let i=0;i<4;i++)tone(170-i*12,i*.17,.13,'sawtooth',.05,120)},grind(){noise(0,.42,.16,700,1)},sneeze(){noise(.0,.5,.05,900,1);noise(.55,.9,.4,300);tone(200,.55,.5,'sawtooth',.12,60)},snap(){noise(0,.03,.25,2500);tone(900,0,.04,'square',.1,300)},zap(){tone(1500,0,.35,'sawtooth',.07,90);noise(0,.3,.09,2000)},oink(){tone(240,0,.12,'sawtooth',.08,330);tone(210,.16,.2,'sawtooth',.08,150)},chime(){[659,784,988,1319].forEach((q,i)=>tone(q,i*.09,.5,'sine',.09))}});
 /* рот шевелится: говорящий герой пританцовывает, пока звучит реплика */
 const WHO=[[/^dir/,'dir_'],[/^mer/,'merchant'],[/^scr/,'scribe'],[/^pha/,'pharaoh'],[/^mas/,'master'],[/^add/,'addis'],[/^sel/,'seller'],[/^thi/,'thief_s'],[/^rob1/,'robot_white'],[/^rob2/,'robot_yellow'],[/^rob3/,'robot_pink']];
-const say0=say;say=k=>{say0(k);const w=(WHO.find(x=>x[0].test(k))||[])[1];if(!w)return;const a=au[k],f=()=>L.querySelectorAll('.talk').forEach(e=>e.classList.remove('talk'));f();setTimeout(()=>{if(!a.paused)L.querySelectorAll('.sp').forEach(e=>(e.dataset.n||'').startsWith(w)&&e.classList.add('talk'))},30);a.onended=a.onpause=f};
+/* герой, когда говорит, стоит спокойно: тряска («talk») убрана по просьбе Анны 23.12.2026 */
 /* слова в реплике появляются по одному */
 function wordify(e){let i=0;const go=n=>{[...n.childNodes].forEach(q=>{if(q.nodeType===3){const f=document.createDocumentFragment();q.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='wd';s.style.animationDelay=(.12+i++*.1)+'s';s.textContent=w;f.append(s)});q.replaceWith(f)}else if(q.nodeType===1&&!q.matches('button,br'))go(q)})};go(e)}

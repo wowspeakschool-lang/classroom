@@ -1,3 +1,7 @@
+/* команда: чья очередь; нажать — следующий, после верного ответа переходит сам */
+let TM=[],ti=0;function setTeam(){TM=G.team&&G.name?G.name.split(/\s*(?:,|&|\+|\band\b|\sи\s)\s*/i).filter(Boolean):[];if(TM.length<2)TM=[];ti=0;showTurn()}
+function showTurn(){let e=$('#turn');if(!TM.length){e&&e.remove();return}if(!e){e=el('button','','',stage);e.id='turn';e.title='Чья очередь: нажмите, чтобы передать ход';e.onclick=()=>{ti++;showTurn();fx.pop()}}e.textContent=TM[ti%TM.length]+'’s turn'}
+{const ok=fx.ok;let last=0;fx.ok=(...a)=>{ok.apply(fx,a);const n=Date.now();if(TM.length&&n-last>700){last=n;setTimeout(()=>{ti++;showTurn()},1300)}}}
 /* ---------- ход урока ---------- */
 const nextOf=n=>PK.includes(Object.keys(T).find(k=>T[k]===n))?T.console:Math.min(S.length-1,n+1);
 const LAB={hello:1,robbery:2,words:3,console:4,babylon:5,egypt:6,china:7,england:8,america:9,shop:10,door:11,invent:12,order:13,diploma:14,bonus:15,bye:16};

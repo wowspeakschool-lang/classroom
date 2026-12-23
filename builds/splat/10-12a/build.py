@@ -19,7 +19,7 @@ t = rd('head.html') + BODY.replace('@@TOOTH@@', tooth) + js.replace('/*ALL*/[]',
 plan = ''
 if os.path.exists(D + '/plan_data.py'):
     sys.path[:0] = [R + '/builds/newyear', D]; import plan_v2, plan_data
-    P = plan_data.data(); TH = R + '/media/splat/plan/10-12a/'; FILE = 'splat_healthy_smile_10-12_advanced_v1'
+    P = plan_data.data(); TH = R + '/media/splat/plan/10-12a/'; FILE = 'splat_healthy_smile_10-12_advanced_v2'
     def plan_page(th, dl):
         P['dl'] = dl
         return ('<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>План урока — ' + P['title'] + '</title></head><body style="margin:0;background:#f6f8fc;color:#1d2a50;font:15px/1.5 \'Segoe UI\',Arial,sans-serif"><div style="max-width:1240px;margin:0 auto;padding:20px 16px">' + plan_v2.render(P, th) + '</div></body></html>')
