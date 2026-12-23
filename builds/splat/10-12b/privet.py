@@ -1,13 +1,14 @@
-"""Приветствия стран на родном языке: Kokoro по фонемам, голосом того же героя. Взяты: saudi_1, india_1, korea_1, australia_0 (hi2), japan_b0, spain_b0→spain_0, finland — hi.py. Кладутся в папку звука как h_<страна>.mp3. ОБЫЧНЫЙ golosa.py эти ключи не генерировать — выйдет по-английски."""
-import sys,subprocess,numpy as np;sys.path.insert(0,'/home/user/classroom/builds/splat');import golosa,soundfile as sf
+"""Приветствия на родном языке: Supertonic 3 (pip install supertonic + faster-whisper для проверки). Выход o/<страна>_<голос>.mp3; выбранный кладём в папку звука как h_<страна>.mp3."""
+import subprocess,numpy as np,soundfile as sf,os
+from supertonic import TTS
 from faster_whisper import WhisperModel
-K=golosa.kokoro('pip');m=WhisperModel('small',compute_type='int8',cpu_threads=4)
-V={'saudi':('am_echo',1.14,'ar',['mˈɑɾhɑbɑ!','mˈɑːɹhɑːbˌɑː!']),'india':('af_nova',1.0,'hi',['nəməstˈeɪ!','nˌʌməstˈeː!']),'japan':('af_sarah',1.1,'ja',['koʊnnˈiːtʃiwˌɑ!','kˌɔnːˈiːtʃiːwˌɑː!']),'finland':('bm_fable',1.14,'fi',['mˈɔɪ!','mˈɔi!']),'spain':('bf_lily',1.06,'es',['ˈolɑ!','ˈəʊlɑː!']),'korea':('am_puck',1.12,'ko',['ˈɑːnjɔŋ!','ˌɑnnjˈʌŋ!']),'australia':('am_michael',1.14,'en',['ɡədˈAɪ!','ɡədˈaɪ!','ɡədˈAt!'])}
-for k,(v,up,wl,ps) in V.items():
-    for i,p in enumerate(ps):
-        for sp in(.8,):
-            a,sr=K.create(p,voice=v,speed=sp/up,lang='en-us',is_phonemes=True);f=f'hi/{k}_{i}';sf.write(f+'.wav',a,sr)
-            subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f+'.wav','-af',f'asetrate={sr}*{up},aresample={sr},silenceremove=start_periods=1:start_threshold=-50dB,loudnorm=I=-17:TP=-1.5,aresample=24000,apad=pad_dur=0.12','-q:a','3',f+'.mp3'],check=True)
-            r=subprocess.run(['ffmpeg','-loglevel','error','-i',f+'.mp3','-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout;x=np.frombuffer(r,np.float32)
-            t=lambda l:' '.join(q.text for q in m.transcribe(x,language=l,beam_size=3)[0]).strip()
-            print(k,i,p,round(len(x)/16000,1),'→',t(wl),'|',t('en'),flush=True)
+t=TTS(auto_download=True);m=WhisperModel('small',compute_type='int8',cpu_threads=4);os.makedirs('o',exist_ok=True)
+W={'saudi':('ar','مَرْحَبًا!','M'),'india':('hi','नमस्ते!','F'),'japan':('ja','こんにちは！','F'),'finland':('fi','Moi!','M'),'spain':('es','¡Hola!','F'),'korea':('ko','안녕!','M')}
+for k,(l,tx,g) in W.items():
+    for i in range(1,6):
+        up=1.12 if g=='F' else 1.2
+        a,_=t.synthesize(tx,voice_style=t.get_voice_style(voice_name=f'{g}{i}'),lang=l,total_steps=16,speed=.95/up)
+        f=f'o/{k}_{i}';sf.write(f+'.wav',a[0],44100)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f+'.wav','-af',f'asetrate={int(44100*up)},aresample=44100,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-17:TP=-1.5,aresample=24000,adelay=60,apad=pad_dur=0.15','-q:a','3',f+'.mp3'],check=True)
+        x=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f+'.mp3','-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32)
+        print(k,i,round(len(x)/16000,2),''.join(q.text for q in m.transcribe(x,language=l,beam_size=3)[0]).strip(),flush=True)
