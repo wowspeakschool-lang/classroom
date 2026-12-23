@@ -19,7 +19,7 @@ BYE = ("text", {"html": f'<p><img src="{im("g_lanterns")}" alt="" style="width:4
 
 # ---------- beginners: 8 новогодних действий (решение Анны 18.12, «182») ----------
 PB = [("decorate the tree", "украшать ёлку", "act_decorate"), ("open presents", "открывать подарки", "act_open_presents"),
-      ("watch fireworks", "смотреть салют", "act_watch_fireworks"), ("ring a bell", "звонить в колокольчик", "act_ring_bell"),
+      ("watch fireworks", "смотреть салют", "act_watch_fireworks_v2"), ("ring a bell", "звонить в колокольчик", "act_ring_bell"),
       ("jump", "прыгать", "j_boy_air"), ("eat grapes", "есть виноград", "act_eat_grapes"),
       ("make a wish", "загадывать желание", "act_make_wish"), ("count down", "считать обратно: 10, 9, 8…", "act_count_down")]
 QB = [("act_open_presents", "open presents", ["open presents", "eat grapes", "ring a bell"]),
@@ -27,13 +27,13 @@ QB = [("act_open_presents", "open presents", ["open presents", "eat grapes", "ri
       ("act_eat_grapes", "eat grapes", ["watch fireworks", "count down", "eat grapes"]),
       ("act_make_wish", "make a wish", ["make a wish", "decorate the tree", "open presents"]),
       ("act_count_down", "count down", ["jump", "count down", "ring a bell"]),
-      ("act_watch_fireworks", "watch fireworks", ["eat grapes", "make a wish", "watch fireworks"])]
+      ("act_watch_fireworks_v2", "watch fireworks", ["eat grapes", "make a wish", "watch fireworks"])]
 GB = ("On New Year’s Eve we __decorate__ the tree.\nIn the morning I __open__ presents.\nAt midnight we __watch__ fireworks.\n"
-      "In Japan people __ring__ a big bell.\nIn Spain people __eat__ twelve grapes.\nI close my eyes and __make__ a wish.")
+      "In Japan people __ring__ a bell.\nIn Spain people __eat__ twelve grapes.\nI close my eyes and __make__ a wish.")
 GB_CH = [["decorate", "open", "eat"], ["open", "ring", "watch"], ["watch", "eat", "make"],
          ["ring", "decorate", "open"], ["eat", "watch", "ring"], ["make", "eat", "ring"]]
-GB_IMG = ["act_decorate", "act_open_presents", "act_watch_fireworks", "act_ring_bell", "act_eat_grapes", "act_make_wish"]
-ORDB = [("I decorate the tree.", "act_decorate"), ("We watch fireworks.", "act_watch_fireworks"),
+GB_IMG = ["act_decorate", "act_open_presents", "act_watch_fireworks_v2", "act_ring_bell", "act_eat_grapes", "act_make_wish"]
+ORDB = [("I decorate the tree.", "act_decorate"), ("We watch fireworks.", "act_watch_fireworks_v2"),
         ("We count down.", "act_count_down"), ("I make a wish.", "act_make_wish")]
 B = [hello(", начинающие"),
      ("flashcards", {"title": "Новогодние действия. Нажми на карточку — услышишь фразу и увидишь перевод. Повтори фразу вслух.",
@@ -52,7 +52,7 @@ B = [hello(", начинающие"),
      BYE]
 
 # ---------- advanced: 8 выражений ----------
-PA = [("stay up until midnight", "не ложиться спать до полуночи", "act_stay_up"),
+PA = [("stay up until midnight", "не ложиться спать до полуночи", "act_stay_up_v2"),
       ("count down to midnight", "считать секунды до полуночи", "act_count_down"),
       ("set off fireworks", "запускать салют", "w_fireworks"), ("make a wish", "загадывать желание", "act_make_wish"),
       ("make a New Year’s resolution", "дать себе обещание на новый год", "a_notebook"),
@@ -63,13 +63,13 @@ GA = ("We always __stay up__ until midnight.\nThe whole family __counts down__ t
       "We usually __celebrate__ with family.\nThis year we’re going to __see__ in the New Year with our friends.")
 GA_CH = [["stay up", "set off", "bring"], ["counts down", "stays up", "brings"], ["set off", "make", "bring"],
          ["bring", "set off", "celebrate"], ["make", "bring", "see"], ["celebrate", "stay up", "count down"], ["see", "make", "bring"]]
-GA_IMG = ["act_stay_up", "act_count_down", "w_fireworks", "a_clover", "a_notebook", "u_dinner_v2", "u_friends_v2"]
+GA_IMG = ["act_stay_up_v2", "act_count_down", "w_fireworks", "a_clover", "a_notebook", "u_dinner_v2", "u_friends_v2"]
 QA = [("You don’t go to bed before twelve o’clock.", "stay up until midnight", ["bring good luck", "stay up until midnight", "see in the New Year"]),
       ("You promise yourself to do something better next year.", "make a New Year’s resolution", ["make a New Year’s resolution", "make a wish", "celebrate with family"]),
       ("You say: “Ten, nine, eight … one!”", "count down to midnight", ["set off fireworks", "stay up until midnight", "count down to midnight"]),
       ("You send rockets into the night sky.", "set off fireworks", ["set off fireworks", "count down to midnight", "make a wish"]),
       ("Something helps you to be lucky next year.", "bring good luck", ["see in the New Year", "bring good luck", "celebrate with family"])]
-ORDA = [("We stay up until midnight.", "act_stay_up"), ("Twelve grapes bring good luck.", "act_eat_grapes"),
+ORDA = [("We stay up until midnight.", "act_stay_up_v2"), ("Twelve grapes bring good luck.", "act_eat_grapes"),
         ("I make a wish at midnight.", "act_make_wish")]
 A = [hello(", продолжающие"),
      ("flashcards", {"title": "Новогодние выражения. Нажми на карточку — услышишь выражение и увидишь перевод. Повтори его вслух.",
