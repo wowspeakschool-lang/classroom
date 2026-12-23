@@ -1,0 +1,130 @@
+"""7–9 beginners «Breaking News» = урок advanced (../7-9a) + упрощения отсюда (Анна, 23.12.2026: тот же сюжет, проще слова и задания; вместо fact / myth — Yes / No).
+Правка механики в 7-9a приходит сюда сама; замены проверяются: не нашлась строка — сборка падает."""
+import re
+YN = "const YN=x=>({fact:'YES',myth:'NO'}[x]||String(x).toUpperCase());\n"
+def rep(s, rs):
+    for a, b, *n in rs:
+        c = s.count(a); assert c == (n[0] if n else 1), (c, a[:120]); s = s.replace(a, b)
+    return s
+def cut(s, a, b, new):  # от a до b (b остаётся)
+    assert s.count(a) == 1, (s.count(a), a); i = s.index(a); j = s.index(b, i); return s[:i] + new + s[j:]
+def yn(s):
+    s = re.sub(r"\b(G\.my\.k|n\.ok|kk|st|k|v)\.toUpperCase\(\)", r"YN(\1)", s)
+    return s.replace('>FACT<', '>YES<').replace('>MYTH<', '>NO<')
+
+def core(s):
+    s = cut(s, "const VOX=[", ";", "const VOX=" + repr(__import__('importlib').import_module('zvuk_b').KEYS))
+    s = cut(s, "const NEWS=[", "const PH=", """const NEWS=[
+ {p:'n_twice',t:'Brush your teeth two times a day.',ok:'fact',au:'Doctor Smile',f:'den_brush',why:'Yes! Two times a day!'},
+ {p:'n_juice',t:'Juice is good for your teeth.',ok:'myth',au:'Juicy Juice',f:'juice',why:'No! There is sugar in juice!'},
+ {p:'n_floor',t:'The sandwich on the floor is clean.',ok:'myth',au:'Rocky Star',f:'blog_cool',why:'No! It’s dirty!'},
+ {p:'hands_soap',t:'Wash your hands with soap.',ok:'fact',au:'Happy Hands',f:'soap',why:'Yes! Soap is great!'}];
+""")
+    s = rep(s, [("live:[9.3,42]", "live:[9.3,42]"), ("edit:[58,84],", ""), ("lower('CHECK','Is it a fact or a myth?');", "lower('CHECK','Yes or no?');say('n'+i);"),
+        ("lower('CHECK','Are you sure? Think again!')", "lower('CHECK','Look again!')"), ("{p:'n_twice'", YN and "{p:'n_twice'"),
+        ("w:'the bottle of water'", "w:'the coach'"), ("w:'the blogger'", "w:'Rocky Star'")])
+    return YN + yn(s)
+
+def tail(s):
+    s = cut(s, "const LAB={", "\n", "const LAB={hello:1,newsroom:2,words:3,feed:4,map:5,dentist:6,lab:7,canteen:8,gym:9,blogger:10,mynews:11,live:12,paper:13,bonus:14,bye:15};")
+    return rep(s, [("' / 16'", "' / 15'"), ("||k==='edit')return go(T.map)", "||k==='mynews')return go(T.map)"), ("go(T.edit)", "go(T.mynews)")])
+
+TX = "font-family:var(--disp);font-weight:700"
+def scenes(s):
+    # редакция
+    s = rep(s, [("Help! Our live show starts<br>in 30 minutes!", "Help!<br>We need news!"), ("lower('LIVE SHOW','TV news in 30 minutes! Are the reporters ready?');", "lower('LIVE SHOW','30 minutes!');"),
+        ("We have got <span style=\"color:#d7263d\">six news stories</span>. But some of them are myths!", "Look! <span style=\"color:#d7263d\">Four news stories!</span><br>Yes or no?"),
+        ("const pos=[[42.4,31],[50.4,31],[58.2,31],[42.4,40],[50.4,40],[58.2,40]]", "const pos=[[44.5,31],[56,31],[44.5,40],[56,40]]"),
+        ("G.team?'Don’t worry!<br>We can check them!':'Don’t worry!<br>I can check them!'", "G.team?'We can help!':'I can help!'"), ("Thank you!<br>You are the best!", "Thank you!<br>You are great!"),
+        ("Are you ready for the news?", "Let’s go!")])
+    # слова
+    s = cut(s, "const WD=[", "/* 3. Лента", """const WD=[['@germs','germs','They are very small.','germs'],['soap','soap','Wash your hands with soap!','soap'],['water','water','Drink water!','water'],['juice','juice','Yum! Orange juice!','juice'],['brush_new','a toothbrush','Brush your teeth!','toothbrush'],['sandwich','a sandwich','I’m hungry!','sandwich'],['@clean','clean','The hands are clean.','clean'],['@dirty','dirty','The hands are dirty.','dirty']];
+const wim=(n,h=19)=>`<img src="${U(n)}" style="height:calc(var(--u)*${h});max-width:86%;object-fit:contain;border-radius:calc(var(--u)*1.2)">`;
+const wpic=(q,h=19)=>q==='@germs'?`<div style="display:flex;align-items:center;gap:calc(var(--u)*.6)">${['germ_green','germ_purple','germ_orange'].map(g=>wim(g,h*(h<15?.42:.6))).join('')}</div>`:q==='@clean'||q==='@dirty'?wim('hands_'+q.slice(1),h):wim(q,h);
+const wcard=(q,w=38,h=33)=>{const cd=el('div','abs pop',q);cd.style.cssText+=`background:#fff;border-radius:calc(var(--u)*2.4);width:calc(var(--u)*${w});height:calc(var(--u)*${h});display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*1.2);box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2.6) rgba(0,0,0,.45);z-index:10`;return cd};
+put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');const he=atDesk(hero('think',G.team?24:28,52,62,'pop'));el('div','desk');
+ for(const w of WD){const cd=at(wcard(wpic(w[0])),60,50);fx.pop();lower('NEW WORD','What is it?');await c.step(d=>{cd.classList.add('click');cd.onclick=()=>d()});
+  cd.insertAdjacentHTML('beforeend',`<b class="pop" style="font-family:var(--disp);font-size:calc(var(--u)*4);line-height:1">${w[1]} <button class="say">${SPK}</button></b>`);$('.say',cd).onclick=e=>{e.stopPropagation();say('w_'+w[3])};cd.animate([{transform:'translate(-50%,-50%) perspective(900px) rotateY(0)'},{transform:'translate(-50%,-50%) perspective(900px) rotateY(360deg)'}],{duration:650,easing:'cubic-bezier(.3,.8,.3,1)'});fx.swish();lower(w[1].toUpperCase(),w[2]);await c.step(d=>{cd.onclick=()=>d()});cd.remove()}
+ /* услышал — нашёл */
+ gone(he);L.querySelectorAll('.desk').forEach(e=>e.remove());const qs=shuffle([0,1,2,3,4,5,6,7]);head('LISTEN AND FIND!');
+ for(const [n,i] of qs.slice(0,3).entries()){const oth=shuffle(qs.filter(j=>j!==i)).slice(0,3),four=shuffle([i,...oth]),es=four.map((j,x)=>at(wcard(wpic(WD[j][0],12),20,20),17+x*22,48));const b=btn(SPK+' Listen',50,78,'y',()=>say('w_'+WD[i][3]));lower('LISTEN','Touch the picture!');setTimeout(()=>c.live&&say('w_'+WD[i][3]),500);
+  await c.step(d=>{const hit=x=>{if(four[x]!==i){fx.no();wob(es[x]);say('w_'+WD[i][3]);return}fx.ok();golden(es[x]);lower('YES!','It’s '+WD[i][1]+'!');if(WD[i][1]==='germs')lower('YES!','Germs!');if(i>5||i===1||i===2||i===3)lower('YES!',WD[i][1][0].toUpperCase()+WD[i][1].slice(1)+'!');b.remove();es.forEach((e,y)=>y!==x&&move(e,{opacity:.25},300));d()};es.forEach((e,x)=>{e.classList.add('click');e.onclick=()=>hit(x)});return()=>hit(four.indexOf(i))});await c.step();es.forEach(e=>e.remove())}
+ /* чисто — грязно */
+ head('CLEAN OR DIRTY?');for(const [p,k] of [[()=>me('dirty'),0],[()=>'soap',1],[()=>'n_floor',0],[()=>me('clean'),1]]){const cd=at(wcard(wim(p(),25),34,32),40,48),v=el('div','abs vs pop','<button class="btn g">clean</button><button class="btn r">dirty</button>');at(v,76,48);v.style.flexDirection='column';lower('SAY','Is it clean? Is it dirty?');
+  await c.step(d=>{const hit=q=>{if(q!==k){fx.no();wob(cd);return}fx.ok();golden(cd);v.remove();lower(k?'YES!':'OH!',k?'It’s clean!':'It’s dirty!');d()};v.children[0].onclick=()=>hit(1);v.children[1].onclick=()=>hit(0);return()=>hit(k)});await c.step();cd.remove()}});
+""")
+    # лента: только Yes / No
+    s = rep(s, [("Guess now!<br>We will check later!", "Yes or no?"), ("lower('YOUR IDEA','Read the news. Fact or myth? What do you think?')", "lower('NEWS','Listen! Say: yes or no!')"), ("<em>6</em> new stories", "<em>4</em> new stories"),
+        ("for(let i=0;i<6;i++){const n=NEWS[i],p=el('div','post'", "for(let i=0;i<4;i++){const n=NEWS[i],p=el('div','post'"), ("<p>${n.t}</p><div class=\"li\">", "<p>${n.t} <button class=\"say\">${SPK}</button></p><div class=\"li\">"),
+        (",scr);swipe(p);", ",scr);swipe(p);$('.say',p).onclick=()=>say('n'+i);setTimeout(()=>c.live&&p.isConnected&&say('n'+i),650);"),
+        ("<h3>Fact or myth? Are you sure?</h3><div class=\"coins\">${[1,2,3].map(j=>`<img data-j=\"${j}\" src=\"${U('coin')}\">`).join('')}</div>", "<h3>Yes or no?</h3>"),
+        ("lower('YOUR IDEA','I think it’s a fact / a myth!')", "lower('YOUR IDEA','Say: yes! / no!')"), ("burst(78,40,{n:10*k", "burst(78,40,{n:18"), ("lower('SAVED!','We will check it later!')", "lower('OK!','Let’s check!')"),
+        ("<h3>Now let’s check them all!</h3>", "<h3>Let’s check!</h3>"), ("All the news is checked! Let’s go back to the TV station!", "Great! Let’s go to the TV station!"), ("fin(all?'edit':", "fin(all?'mynews':"), ("all?fin('edit')", "all?fin('mynews')")])
+    # стоматолог
+    s = rep(s, [("Hello! I am Doctor Smile.<br>Ask me a question!", "Hello!<br>I am Doctor Smile!"), ("Ask the expert! Choose a question.", "Ask the dentist!"),
+        ("[['Should we brush hard?','den1','No, you shouldn’t! Brush softly. Hard brushing is bad for your teeth.'],['Should we change our toothbrushes?','den2','Yes, you should! Change your toothbrush every three or four months.'],['Should we share a toothbrush?','den3','No, you shouldn’t! There are germs on your toothbrush.']];let leftQ=3;",
+         "[['Hard?','den1','No! Brush softly!','n_hard'],['One toothbrush for two?','den3','No! It is your toothbrush!','share']];let leftQ=2;"),
+        ("QS.map((q,i)=>{const e=el('button','btn w',q[0],box);return e})", "QS.map((q,i)=>{const e=el('button','btn w',`<img src=\"${U(q[3])}\" style=\"height:calc(var(--u)*7);vertical-align:middle;margin-right:calc(var(--u)*1)\">${q[0]}`,box);return e})"),
+        ("lower('INTERVIEW','What does the expert say? You should / shouldn’t …')", "lower('SAY','Brush softly!')"), ("Now try it! Brush softly.", "Brush softly!"), ("Ouch! Too hard!", "Ouch!"), ("await verify(c,[0,1])", "await verify(c,[0])")])
+    # лаборатория: два опыта
+    s = rep(s, [("Welcome to my lab!<br>Let’s test dirty hands!", "Hello! Look!<br>Dirty hands!"), ("lower('LOOK!','What’s the matter? The hands are dirty!')", "lower('LOOK!','Are the hands clean? No! They’re dirty!')"), ("['MICROSCOPE','Look! How many germs can you see?']", "['GERMS','How many germs?']"),
+        ("[['cold water','#7cc8ff',0],['warm water','#ff9d6b',0],['cold water + soap','#7cc8ff',1],['warm water + soap','#ff9d6b',1]]", "[['water','#7cc8ff',0],['water + soap','#ffb3d9',1]]"), ("let n=4;\n while(n){const k=kid()", "let n=2;\n while(n){const k=kid()"),
+        ("lower('TEST','Dirty hands! Choose the water!')", "lower('TEST','Wash your hands! Choose!')"), ("o[2]?'Wash, wash, wash with soap!':'Only water. No soap.'", "o[2]?'Wash, wash, wash!':'Wash your hands!'"), ("'Are the hands clean? Let’s look!'", "'Clean? Let’s look!'"),
+        ("o[2]?'Only one germ! The hands are clean.':'The hands look clean, but there are a lot of germs!'", "o[2]?'One germ! The hands are clean!':'Oh no! Germs! The hands are dirty!'"),
+        ("Cold water is OK. But you should use soap!", "Wash your hands<br>with soap!"), ("lower('RESULT','Cold or warm? It doesn’t matter! Use soap!')", "lower('SAY','Wash your hands with soap!')"), ("await verify(c,[2]);visit('lab')", "await verify(c,[3]);visit('lab')")])
+    # столовая
+    s = rep(s, [("Oh no! My sandwich!<br>Let’s watch the video.", "Oh no!<br>My sandwich!"), ("'When do the germs jump? Go back! Forward! Stop!'", "'Look at the germs! Say: stop!'"), ("btn('Here!',50,72,'r')", "btn('Stop!',50,72,'r')"), ("'Too early! Go forward!':'Too late! Go back!'", "'Go! Go! →':'← Go back!'"),
+        ("lower('0.7 SECONDS','Less than one second!')", "lower('ONE SECOND!','The sandwich is dirty!')"), ("Stop! Do not eat it! Germs jump on food in less than one second!", "Stop!<br>It is dirty!"), ("await verify(c,[3]);visit('canteen')", "await verify(c,[2]);visit('canteen')")])
+    # спортзал: good / bad
+    s = rep(s, [("Hi! One of my bottles is lying. Which one?", "Listen!<br>One bottle is wrong!"), ("'I have got no sugar!'],['milk'", "'I am good for your teeth!'],['milk'"), ("'I have got no added sugar! Drink me all day!'", "'I have got no sugar!'"), ("'Touch a bottle and listen!'", "'Listen to the bottles!'"),
+        ("lower('SAY','I think the … is lying!')", "lower('WHO IS WRONG?','Water? Milk? Juice?')"), ("No! It’s true!", "No! I’m good!"), ("Oops! Yes, I have got a lot of sugar. Sorry!", "Oops! I have got a lot of sugar. Sorry!"), ("lower('LOTS OF SUGAR!','You shouldn’t drink juice all day.')", "lower('OH NO!','Juice has got a lot of sugar!')"),
+        ("lower('COACH','What does the coach say?')", "lower('BASKETBALL','Good or bad for your teeth?')"), ("Good job! You should drink water. Let’s play!", "Good job!<br>Let’s play!"),
+        ("for(const [t,k] of [['drink water after sport','should'],['drink juice all day','shouldn’t'],['eat candy before bed','shouldn’t'],['wash your hands after sport','should']]){lower('BASKETBALL',`You … ${t}.`);", "for(const [t,k,pc] of [['Water','good','water'],['Sugar','bad','sugar'],['Milk','good','milk'],['Juice','bad','juice']]){lower('BASKETBALL',`${t}: good or bad for your teeth?`);const pi=at(wcard(wim(pc,13),18,19),73.5,54);pi.style.zIndex=7;"),
+        ("<button class=\"btn g\">should</button><button class=\"btn r\">shouldn’t</button>');at(v,50,84)", "<button class=\"btn g\">good</button><button class=\"btn r\">bad</button>');at(v,50,84)"), ("lower('YES!',`You ${k} ${t}!`)", "lower('YES!',`${t} is ${k} for your teeth!`)"), ("lower('SCORE '+score,`You ${k} ${t}!`);v.remove();d()", "lower('SCORE '+score,`${t} is ${k} for your teeth!`);v.remove();d()"),
+        ("lower('OOPS!',`Try again! You … ${t}.`)", "lower('OOPS!','Try again!')"), ("hit('should');v.children[1].onclick=()=>hit('shouldn’t');return()=>hit(k)});await c.step()}", "hit('good');v.children[1].onclick=()=>hit('bad');return()=>hit(k)});await c.step();pi.remove()}"), ("await verify(c,[4])", "await verify(c,[1])")])
+    # блогер
+    s = rep(s, [("Hi, guys! I am Rocky Star, the best blogger in the world!", "Hi!<br>I am Rocky Star!"), ('<text x="36.5" y="53.5">TRUE</text><text x="63.6" y="50">NOT</text><text x="63.6" y="54.6">TRUE</text>', '<text x="37" y="53">YES</text><text x="63.6" y="53" style="font-size:5.2px">NO</text>'), ("Look at the detector! Left — it’s true. Right — it isn’t true.", "Look! Green — yes. Red — no."),
+        ("I love my blue hair!", "My hair is blue!"), ("Yes! His hair is blue!", "Yes! It’s blue!"), ("It isn’t! Look! His toothbrush is old.", "No! It’s old!"), ("I can eat food from the floor. It is clean for five seconds!", "This sandwich is clean!"), ("It isn’t! Germs jump on food in less than one second!", "No! It’s dirty!"),
+        ("lower('LISTEN','What does Rocky say?')", "lower('LISTEN','Yes or no?')"), ("Look! Is it true? Yes, it is! / No, it isn’t!", "Look! Yes or no?"), ("<button class=\"btn g\">It’s true!</button><button class=\"btn r\">It isn’t true!</button>", "<button class=\"btn g\">Yes!</button><button class=\"btn r\">No!</button>"), ("Look at the detector and the picture!", "Look at the picture!"), ("lower(k?'TRUE':'NOT TRUE',q[3])", "lower(k?'YES':'NO',q[3])"),
+        ("OK, OK! I am sorry!<br>What should I do?", "Oh no!<br>I am sorry!"), ("lower('HELP ROCKY','You should … / You shouldn’t …')", "lower('HELP ROCKY','Say it to Rocky!')"), ("Thank you! I will make a new video!", "Thank you!"), ("await verify(c,[5]);", "")])
+    s = cut(s, "['I brush my teeth for five seconds.", "['My toothbrush is new!'", ""); s = cut(s, "['I have got a lot of fans!'", "['This sandwich is clean!'", "")
+    s = cut(s, "const ad=['brush for two minutes'", " await c.step();bx.remove();b.remove();p.src=U('blog_new')", """const ad=['Brush your teeth!','Wash your hands!','Drink water!'],kk=['n_twice','hands_soap','water'];
+ for(let i=0;i<3;i++){const e=el('button','btn w',`<img src="${U(kk[i])}" style="height:calc(var(--u)*6);vertical-align:middle;margin-right:calc(var(--u)*1)">${ad[i]}`,bx);await c.step(d=>{e.onclick=()=>d();e.classList.add('pop')});e.onclick=null;e.style.outline='calc(var(--u)*.35) solid #34c86b';fx.ok()}
+""")
+    # монтажной нет
+    s = cut(s, "/* 10. Монтажная */", "/* 12. Моя новость", "")
+    # моя новость: The … is …
+    AD = "'clean','dirty','new','old','big','small','green','funny'"
+    s = cut(s, "const MYP=[", "put('mynews'", "const MYP=[['sandwich','the sandwich'],['brush_new','the toothbrush'],['juice','the juice'],['soap','the soap'],['blog_cool','Rocky Star'],['coach','the coach'],['germ_purple','the germ'],['cat','the cat']];\n"
+        "const MT=MYP.map(([p,t])=>[[(t[0].toUpperCase()+t.slice(1))+' is …'," + AD + "]]);\nconst MB={sandwich:'bg_canteen',brush_new:'bg_blogger',juice:'bg_canteen',soap:'bg_blogger',blog_cool:'bg_blogger',coach:'bg_gym',germ_purple:'bg_lab',cat:'bg_newsroom'};\n"
+        "const TN=[['The germ is purple.','fact','germ_purple'],['The toothbrush is new.','myth','brush_old'],['The sandwich is clean.','myth','n_floor']];\n")
+    s = rep(s, [("MT[i].forEach(([t,x,y])=>{", "MT[i].forEach(([t,...ws])=>{"), ("shuffle([x,y])", "ws"), ("What is your news about? Choose!", "Choose a picture!"), ("lower('TOP SECRET','Make your news! Fact or myth? Don’t tell me!')", "lower('MY NEWS','Choose a word! Say your news!')"), ("Choose an idea or make your own news!", "Choose a word!"), ("Hm … I think it’s a …", "Hm … Yes or no?"),
+        ("lower('REPORTER','Is the teacher right?')", "lower('REPORTER','Is the teacher right?')"), ("setCoins(5);fx.coin();confetti(60)", "fx.win();confetti(60)"), ("You win! 5 coins for you!", "You win!"), ("lower('YOUR TURN','Fact or myth? I think it’s a …!')", "lower('YOUR TURN','Look! Yes or no?')"), ("'No! Try again!'", "'Look again!'"), ("kk==='fact'?'Wow! It’s true!':'It isn’t true!'", "kk==='fact'?'Yes, it is!':'No, it isn’t!'"), ("<b>Ideas</b>", "<b>Choose!</b>")])
+    # эфир
+    s = cut(s, " await seg(`Good evening! ${IM}", " /* сюрприз 1", """ await seg(`Hello! ${IM} <u>${N}</u>. Here is the [news]!`,['juice']);
+ show(photo('dentist'),'fact');await seg('Brush your [teeth] two times a day!',['juice']);
+ show(photo('gym'),'myth');await seg('[Juice] is bad for your teeth!',['water']);
+""")
+    s = rep(s, [("Oh no!<br>Some words are lost!", "Oh no!"), ("'Cold water is OK, but you should use [soap]. It washes [germs] away!',['sugar']", "'Wash your hands with [soap]!',['sandwich']"), ("'No, you can’t! You [shouldn’t] share your [toothbrush].',['should'],'<span style=\"color:#8fd0ff\">“Can I share my toothbrush with my friend?”</span><br>'", "'No! The sandwich is [dirty]!',['clean'],'<span style=\"color:#8fd0ff\">“My sandwich is on the floor. Is it clean?”</span><br>'"),
+        ("card('share');say('call')", "show(photo('canteen'));say('call')"), ("`And here is my news! ${t?`<u>${t.replace(/[[\\]]/g,'')}</u>`:'…'} It’s a [${G.my.k}]!`,[G.my.k==='fact'?'myth':'fact']", "`My news! ${t?`<u>${t.replace(/[[\\]]/g,'')}</u>`:'…'} [${G.my.k==='fact'?'Yes':'No'}]!`,[G.my.k==='fact'?'no':'yes']"),
+        ("Oh! There is a cat in the studio!<br>What is the cat’s name?", "Oh! A cat!<br>What’s the cat’s name?"), ("'And remember! You [should] brush your [teeth] [two] times a day for two minutes. Goodbye!',['ten']", "'[Clean] teeth, happy smile! Goodbye!',['dirty']"), ("A viewer is calling! Say: Hello!", "Say: Hello!"),
+        ("const e=el('button','',w.toLowerCase(),bk)", "const q={news:'newspaper',juice:'juice',teeth:'n_twice',water:'water',soap:'soap',sandwich:'sandwich',clean:'hands_clean',dirty:'hands_dirty'}[w.toLowerCase()],e=el('button',q?'wp':'',(q?`<img src=\"${U(q)}\">`:'')+w.toLowerCase(),bk)"), ("Are you ready? You are on TV!", "Are you ready?")])
+    s = cut(s, " show(photo('canteen'),'myth');await seg('Food on the", " if(G.my&&G.my.k)", "")
+    # газета
+    s = cut(s, "const HD=[", "\n", "const HD=[()=>'THE SANDWICH IS DIRTY!',()=>'ROCKY STAR SAYS SORRY!',()=>'A CAT IN THE TV STUDIO!',()=>'SUPER REPORTER!'];")
+    s = cut(s, "['Five seconds? It’s a myth!'", "[i],bx)", "['The sandwich is dirty!','Rocky Star says sorry!','A cat in the TV studio!','Super reporter!']")
+    s = cut(s, "col('FACTS','#16803c'", "\n", "col('YES!','#16803c',60,['Brush your teeth two times a day.','Wash your hands with soap.','Drink water!']);col('NO!','#b3122a',620,['Juice is good for your teeth.','The sandwich on the floor is clean.']);")
+    s = rep(s, [("G.coins?G.coins+' coins':'FACT OR MYTH?'", "'YES OR NO?'"), ("'” It’s a '+G.my.k+'!'", "'” '+YN(G.my.k)+'!'")])
+    # бонусы
+    s = rep(s, [("'should or shouldn’t?'", "'clean or dirty?'"), ("Have you got time? Choose a game!", "Choose a game!"), ("Is it a fact or a myth? Where? When? Why?", "Yes or no?")])
+    s = cut(s, "const HL=[", "\n", "const HL=[['A cat','My teacher','A robot','Rocky Star','A green germ','The dentist','A dinosaur'],['washes','eats','likes','has got','finds','kisses','drinks'],['a toothbrush','a big sandwich','purple soap','a new sofa','orange juice','a pizza','a small frog']];")
+    s = cut(s, "const Q=shuffle([['brush for two minutes'", ";let t=60", "const Q=shuffle([['',1,'hands_clean'],['',1,'soap'],['',1,'brush_new'],['',1,'water'],['',1,'sandwich'],['',1,me('clean')],['',0,'hands_dirty'],['',0,'sandwich_fallen'],['',0,'brush_old'],['',0,'n_floor'],['',0,me('dirty')],['',0,'germ_green']])")
+    s = rep(s, [("Say it fast! You should … / You shouldn’t …", "Clean or dirty? Say it fast!"), ("<button class=\"btn g\">should</button><button class=\"btn r\">shouldn’t</button>');at(v,50,79)", "<button class=\"btn g\">clean</button><button class=\"btn r\">dirty</button>');at(v,50,79)"), ("<p>You … ${q[0]}.</p>", "")])
+    for a, b in [("There is a fish in the sink!", "A fish!"), ("There is a pizza on the chair!", "A pizza!"), ("There is a banana! Where is the lamp?", "A banana!"), ("There is a duck on the shelf!", "A duck!"), ("There is a red boot on the floor!", "A red boot!"), ("The plant is a toothbrush!", "A toothbrush!"),
+                 ("There is a football with the fruit!", "A ball!"), ("There is soap on the plate!", "Soap!"), ("There is a penguin on the bench!", "A penguin!"), ("There is an umbrella in the canteen!", "An umbrella!"), ("There is a toothbrush in the juice!", "A toothbrush!"), ("There is a bicycle in the canteen!", "A bike!"),
+                 ("There is an elephant in the sky!", "An elephant!"), ("The lamp is wearing a hat!", "A hat!"), ("There are fish on the desk!", "Fish!"), ("There is a watermelon on the chair!", "A watermelon!"), ("There is a bath on the floor!", "A bath!"), ("There is a carrot with the pencils!", "A carrot!")]: s = rep(s, [(a, b)])
+    s = rep(s, [("Find six funny mistakes! There is … / There are …", "Find six funny things! What is it?"), ("Great job! Brush, check and think!", "Great job! Brush your teeth! Goodbye!"), ("Meow! Cats have got 30 teeth. It’s a fact!", "Meow! I have got 30 teeth!")])
+    s = yn(s)
+    bad = re.findall(r"[^'`>]*(?:[Ff]act|[Mm]yth|should)[^'`<]*(?=['`<])", re.sub(r"'fact'|'myth'|stamp fact|stamp myth|\.fact|\.myth", '', s))
+    if bad: print('ОСТАЛОСЬ:', bad)
+    return s
