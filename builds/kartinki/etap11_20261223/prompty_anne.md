@@ -118,7 +118,7 @@ Wide empty gaps between the pictures, every picture complete, nothing touching a
 
 ```
 I attach pictures from the same course. Use them only for the style, draw other children.
-One image, landscape 3:2: five separate pictures, three in a row, two (three pictures above, two below) rows.
+One image, landscape 3:2: five separate pictures, three above and two below.
 1. A girl with dark skin and two hair buns in a pink ballet dress leaps in a dance, arms spread wide, very happy.
 2. A laughing boy with dark red hair in a blue long-sleeved swim shirt swims in a patch of clear blue pool water, splashes around him, he has fun.
 3. A girl with two dark braids and a boy with short dark hair, both in white T-shirts and white shorts, stand tired and upset: sad mouths, drooping shoulders, each holds one tennis racket pointing down, one yellow ball on the ground. Exactly two children, two rackets.
@@ -131,7 +131,7 @@ Wide empty gaps between the pictures, every picture complete, nothing touching a
 **Промпт 11. SM2, эмоции** (без образца)
 
 ```
-One image, landscape 3:2: five separate pictures, three in a row, two (three pictures above, two below) rows.
+One image, landscape 3:2: five separate pictures, three above and two below.
 1. A fluffy light blue cloud with a face, very sad: mouth turned down, one tear, two raindrops falling below. No arms, no legs.
 2. A small round green tree with a face on the trunk, very happy: wide smile, two branches raised like arms.
 3. A small orange and red flame with a face, angry: eyebrows pulled down, clenched teeth, tiny fists on the hips. Funny, not scary.
@@ -206,7 +206,7 @@ Redraw the attached picture cleanly in the same drawing style and in the same la
 
 ```
 I attach a reference sheet. The number of a cell is the number of the picture below: draw the same character or thing in the same style. Do not copy the cell numbers or the frames.
-One image, landscape 3:2: five separate pictures, three in a row, two (three pictures above, two below) rows.
+One image, landscape 3:2: five separate pictures, three above and two below.
 1. A TV interview: the same girl, in a yellow jumper and jeans, sits on a blue armchair. Opposite her an adult man in a smart blue jacket sits in another blue armchair, holds one microphone and asks her a question. A big television camera on a stand in the front. No laptop.
 2. Two adult women about forty, two mothers who are best friends, stand with arms around each other's shoulders and laugh. One has brown hair and a green cardigan, the other short blond hair, glasses and a red jumper. Clearly grown-up, not girls.
 3. The same boy wears the same green puffer jacket, and it is several sizes too big: the sleeves hang far below his hands so the hands are hidden, the jacket reaches almost to his knees. He looks at the long sleeves and laughs. Full body, no backpack.
