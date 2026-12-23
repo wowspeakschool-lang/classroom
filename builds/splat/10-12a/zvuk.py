@@ -5,7 +5,7 @@ Z = {
 'dir5': ('alba', "You are back! Let's put everything in the right order."), 'dir6': ('alba', "You are a real time traveller! Thank you!"),
 'mach1': ('alan+r', "Time machine is ready. Where would you like to go?"), 'mach2': ('alan+r', "Earlier!"), 'mach3': ('alan+r', "Later!"), 'mach4': ('alan+r', "Correct! Hold on tight!"),
 'mer1': ('k:bm_fable', "Welcome to Babylon! I have got something special. Ten coins, please!"), 'mer2': ('k:bm_fable', "Tell me about it, and I will give you a better price!"),
-'mer3': ('k:bm_fable', "You are very clever! Take it for free, my friend!"), 'mer4': ('k:bm_fable', "Hm, no! Now it is more expensive!"),
+'mer3': ('k:bm_fable', "You are very clever! Take it for free, my friend!"), 'mer4': ('k:bm_fable', "No! Now it is more expensive!"),
 'scr1': ('k:am_michael', "Hello! I have lost some words in my recipe. Can you help me?"), 'scr2': ('k:am_michael', "It is white. There is a lot of it in the sea."),
 'scr3': ('k:am_michael', "It is a green plant. It smells fresh."), 'scr4': ('k:am_michael', "It is a dry purple flower."), 'scr5': ('k:am_michael', "It is black and very hot. It can make you sneeze!"),
 'scr6': ('k:am_michael', "Perfect! Now mix it! My friend is an actor. He wants to try it."), 'pha1': ('k:bm_george', "Ah, ah, ah-choo! Too much pepper! And I am the pharaoh in a show tonight!"),
