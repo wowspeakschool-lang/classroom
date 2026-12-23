@@ -1,10 +1,10 @@
 # Splat beginners: тот же сюжет, проще язык (идея Анны 23.12.2026)
-«Для beginners оставить всё то же самое, только придумать, как облегчить: задания, слова». Прежние сценарии beginners («Агенты: Город микробов», «Атлас улыбок») этим заменены. Новых картинок почти не нужно. **Предложение показано Анне 23.12, ждёт «ок».**
+«Для beginners оставить всё то же самое, только придумать, как облегчить: задания, слова». Прежние сценарии beginners («Агенты: Город микробов», «Атлас улыбок») этим заменены. Новых картинок почти не нужно. **Согласовано Анной 23.12: «Все остальное ок, делаем»; вместо It’s true! / It isn’t true! — просто Yes / No.**
 
 Общие правила: фраза на экране — до 5–6 слов и всегда со звуком; у каждого слова картинка; отвечаем одной моделью; 12–13 экранов, около 40 минут; вместо чтения — слушаем, показываем, называем.
 
 ## 7–9 beginners — Breaking News
-Слова (8): germs, soap, water, juice, a toothbrush, a sandwich, clean, dirty. Фразы: It’s true! / It isn’t true! · It’s clean. / It’s dirty. · Wash your hands! · Brush your teeth!
+Слова (8): germs, soap, water, juice, a toothbrush, a sandwich, clean, dirty. Фразы: Yes! / No! · It’s clean. / It’s dirty. · Wash your hands! · Brush your teeth!
 Убрано: fact / myth, should / shouldn’t, ставки, монтажная, доказательства «почему».
 - новостей четыре: Brush your teeth two times a day (да) · Juice is good for your teeth (нет) · The sandwich on the floor is clean (нет) · Wash your hands with soap (да);
 - стоматолог: чистим мягко, «Stop!»; лаборатория: два опыта (вода / вода и мыло), считаем микробов, «Dirty!» «Clean!»; столовая: «Stop!» — ловим миг, когда прыгают микробы; спортзал: какая бутылка врёт — «The juice!», броски «good / bad»; блогер: три короткие фразы, детектор и лупа;
