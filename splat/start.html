@@ -310,9 +310,9 @@ document.querySelectorAll('.rv').forEach(e => io.observe(e));
 /* ---------- запись (Анна, 23.12.2026) ----------
    до 20 января кнопки — «Записаться»; с 20 января — «Начать челлендж»: кто записан в этом браузере, идёт сразу в игры,
    остальные сначала заполняют то же окно. После 3 февраля кнопка ведёт в челлендж, там написано, что набор закончился.
-   SEND_URL — адрес, куда уходит заявка (POST, JSON). Пока пусто, заявка никуда не отправляется, и окно об этом говорит.
+   SEND_URL — адрес, куда уходит заявка (POST, JSON). Принимает кабинет школы (wowspeak: src/app/api/splat/register).
    В браузере храним только имя ребёнка, возраст и «читает» — по ним челлендж открывает нужный режим. */
-const SEND_URL = '';
+const SEND_URL = 'https://app.wowspeak-online.ru/api/splat/register';
 const T0 = new Date('2027-01-20T00:00:00+03:00'), T1 = new Date('2027-02-03T23:59:59+03:00');
 const early = () => Date.now() < T0, late = () => Date.now() > T1;
 const kid = () => { try { return JSON.parse(localStorage.getItem('splat_kid')); } catch (e) { return null; } };

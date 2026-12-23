@@ -784,14 +784,14 @@ function pageModal(title, text) {
 }
 
 /* страница бесплатного урока (Анна, 17.12.2026): открывается в новом окне, фирменный стиль WowSpeak, мало текста.
-   Запись пока никуда не ведёт — «в разработке». Возраст 4–12, без описания под 4–6 (Анна, 16.12.2026) */
+   Кнопка ведёт на обычную запись на вводный с меткой splat (Анна, 23.12.2026). Возраст 4–12, без описания под 4–6 (Анна, 16.12.2026) */
 function lessonPage() {
   openPage(`
     <div class="bp-hero"><span class="bp-tag">4–12 лет · в подарок</span>
       <h1>Урок-квест <span class="plq">с пингвинёнком</span></h1>
       <p class="bp-lead">20 минут онлайн с преподавателем WowSpeak. Можно с нуля.</p>
       <img class="bp-pen" src="${U('ph_stand')}" alt="">
-      <button class="bp-cta" data-dev>Записаться на урок</button></div>
+      <a class="bp-cta" href="https://app.wowspeak-online.ru/embed/booking?src=splat" target="_blank" rel="noopener">Записаться на урок</a></div>
     <div class="bp-cards">
       <div class="bp-card c1"><b>🎲</b><h3>Игра, а не зубрёжка</h3><p>Ребёнок помогает пингвинёнку пройти задания</p></div>
       <div class="bp-card c2"><b>🗣️</b><h3>Говорит сам</h3><p>С первых минут называет слова по-английски</p></div>
