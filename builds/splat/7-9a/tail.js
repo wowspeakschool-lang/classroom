@@ -16,12 +16,8 @@ $('#bNext').onclick=forward;$('#bSkip').onclick=skip;$('#bPrev').onclick=back;
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.target.type==='text')return;if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();forward()}if(['ArrowLeft','PageUp'].includes(e.key))back()});
 $('#bFull').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});
 const PLAN=/*PLAN*/'';
-/* экран преподавателя: до урока; вернуться — «←» с первого экрана (Анна, 23.12.2026: в самом уроке ни плана, ни режима) */
+const PREP_T='BREAKING NEWS';
 const PREP=[['Сколько учеников?',[['Один ученик',0],['Команда',1]],()=>G.team,v=>{G.team=v;G.name=''}]];
-function prep(){if($('#prep'))return;hush();const o=el('div','','',stage);o.id='prep';const w=el('div','pcard',`<small>Экран преподавателя</small><h1>BREAKING NEWS</h1>`,o);
- PREP.forEach(([t,os,get,set])=>{const r=el('div','prow',`<b>${t}</b>`,w),g=el('div','pseg','',r);os.forEach(([n,v])=>{const b=el('button',get()===v?'on':'',n,g);b.onclick=()=>{set(v);g.querySelectorAll('button').forEach(q=>q.classList.toggle('on',q===b));fx.pop()}})});
- if(PLAN){const r=el('div','prow','<b>План урока</b>',w),g=el('div','plinks','',r),b=el('button','','Открыть',g);b.id='bPlan';b.onclick=()=>{const w=open('','_blank');if(!w)return;w.document.write(PLAN);w.document.close()};new DOMParser().parseFromString(PLAN,'text/html').querySelectorAll('a[download]').forEach(a=>{const l=el('a','',/docx/.test(a.getAttribute('href').slice(0,90)+a.download)?'Word':'PDF',g);l.href=a.getAttribute('href');l.download=a.download;l.target='_blank'})}
- const s=el('button','btn','Начать урок',w);s.id='bStart';s.onclick=()=>{fx.ok();o.classList.add('bye');setTimeout(()=>o.remove(),450);if(C)go0(0);else go(0)}}
 /* загрузка: сначала всё, потом урок */
 const ALL=/*ALL*/[];
 (async()=>{let k=0;const bar=$('#load .bar i'),tick=()=>bar.style.width=(++k/ALL.length*100)+'%';
