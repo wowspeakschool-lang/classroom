@@ -26,3 +26,5 @@
 **Фильтр ChatGPT отбил промпт про восьмерых героев (23.12.2026, «преследование, дискриминация»)** — ложное срабатывание. В промптах про людей не пишем: «distorted faces», «do not copy these mistakes», национальность рядом с внешностью («Chinese craftsman», «Egyptian»), «frightened». Описываем роль, костюм и действие: «a toothbrush maker in a blue robe», начинаем с «friendly characters from an educational children's cartoon». Листы — отдельными промптами: отказ на одном не блокирует второй.
 
 **«Сходство с контентом третьих лиц» (23.12.2026, тюбик пасты)** — тоже ложный отказ: нарисованное вышло похожим на чью-то марку. Лечение: не прикладывать образец, не называть товар («toothpaste tube» → «a plain metal tube with white cream»), прямо сказать «completely plain, no label, invented for a cartoon».
+
+Второй лист героев отбит так же («сходство с контентом третьих лиц»): «3D animated film style» и прежние фигуры-образцы тянут к чужим мультгероям. Лечение: «original characters, invented for my lesson», без «film style»; образцом — уже принятый лист (stil_geroev), а не старые фигуры; по две фигуры на промпт.
