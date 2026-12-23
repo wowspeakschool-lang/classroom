@@ -1055,7 +1055,7 @@ function prep() {
   const o = document.createElement('div'); o.id = 'prep';
   o.innerHTML = '<div class="pcard"><small>Экран преподавателя</small><h1>Healthy Smile</h1><div class="prow"><b>План урока</b><div class="plinks"><button id="bPlan">Открыть</button></div></div><button class="btn sun" id="bStart">Начать урок</button></div>';
   stage.appendChild(o); $('#bPlan').onclick = openPlan;
-  new DOMParser().parseFromString(PLAN, 'text/html').querySelectorAll('a[download]').forEach(a => { const l = document.createElement('a'), h = a.getAttribute('href'); l.textContent = /docx/.test(h.slice(0, 90) + a.download) ? 'Word' : 'PDF'; l.href = h; l.download = a.download; l.target = '_blank'; $('.plinks', o).append(l); });
+  new DOMParser().parseFromString(PLAN, 'text/html').querySelectorAll('a[download]').forEach(a => { const l = document.createElement('a'), h = a.getAttribute('href'); l.textContent = /docx/.test(h.slice(0, 300) + a.download) ? 'Word' : 'PDF'; l.href = h; l.download = a.download; l.target = '_blank'; $('.plinks', o).append(l); });
   $('#bStart').onclick = () => { ac(); o.classList.add('bye'); setTimeout(() => o.remove(), 450); go(1); };
 }
 $('#bFull').onclick = () => document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen?.();
