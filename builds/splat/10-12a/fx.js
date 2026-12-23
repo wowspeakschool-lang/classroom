@@ -46,3 +46,5 @@ const WHO=[[/^dir/,'dir_'],[/^mer/,'merchant'],[/^scr/,'scribe'],[/^pha/,'pharao
 /* герой, когда говорит, стоит спокойно: тряска («talk») убрана по просьбе Анны 23.12.2026 */
 /* слова в реплике появляются по одному */
 function wordify(e){let i=0;const go=n=>{[...n.childNodes].forEach(q=>{if(q.nodeType===3){const f=document.createDocumentFragment();q.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='wd';s.style.animationDelay=(.12+i++*.1)+'s';s.textContent=w;f.append(s)});q.replaceWith(f)}else if(q.nodeType===1&&!q.matches('button,br'))go(q)})};go(e)}
+
+fx.marker=()=>{noise(0,.42,.14,2600,1);tone(300,0,.4,'sawtooth',.012,420)};

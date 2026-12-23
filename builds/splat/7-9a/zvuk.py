@@ -1,6 +1,6 @@
 """Реплики урока Breaking News (Piper). Запуск: venv/python zvuk.py <папка с моделями> <куда>. Ключ → (голос, текст)."""
 Z = {
-'ed1': ('alan', "Help! We are on air in thirty minutes!"), 'ed2': ('alan', "Oh no! My coffee!"),
+'ed1': ('alan', "Help! Our live show starts in thirty minutes!"), 'ed2': ('alan', "Oh no! My coffee!"),
 'ed3': ('alan', "We have got six news stories. But some of them are myths!"), 'ed4': ('alan', "Thank you! You are the best!"),
 'ed5': ('alan', "You are back! Show me your news!"), 'ed6': ('alan', "Fantastic! What a show!"),
 'den0': ('amy', "Hello! I am Doctor Smile. Ask me a question!"),
@@ -28,5 +28,5 @@ if __name__ == '__main__':
         subprocess.run([m + '/v/bin/piper', '-m', f'{m}/{v.strip("+")}.onnx', '-f', w], input=t.encode(), check=True, capture_output=True)
         f = ['-af', 'asetrate=22050*1.22,aresample=22050,atempo=0.88'] if v.endswith('+') else []
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, *f, '-codec:a', 'libmp3lame', '-q:a', '4', f'{o}/{k}.mp3'], check=True); os.remove(w)
-    with T(4) as e: list(e.map(g, Z))
+    with T(4) as e: list(e.map(g, sys.argv[3:] or Z))
     print(len(Z), 'готово')
