@@ -10,17 +10,18 @@ def rank(u):
     for i,k in enumerate(('/fixes/','/thematic/','/spotlight','/prepare','/db/','/hw/')):
         if k in u: return i if i<5 else 9
     return 4
-old=collections.OrderedDict(); pool=collections.defaultdict(dict)
-for i,t,tr,u,g in rows:
-    if '/word-images/' in u: old.setdefault(u,[]).append((i,t,tr,g))
-    elif not re.search('/media/(spotlight9|spotlight9g|spotlight10g|spotlight11g)/',u): pool[nt(t)].setdefault(u,set()).update(rt(tr))
-C={}
-for u,ws in old.items():
-    r=set().union(*(rt(w[2]) for w in ws)); c=[]
-    for t in {nt(w[1]) for w in ws}: c+=[x for x,q in pool[t].items() if q&r]
-    C[u]=sorted(set(c),key=rank)[:4]
-need={x for u in C for x in [u]+C[u]}; miss=[u for u in need if not os.path.exists(path(u))]
-def dl(u): subprocess.run(['curl','-s','-m','30','-o',path(u),u])
-with ThreadPoolExecutor(24) as ex: list(ex.map(dl,miss))
-json.dump([[u,old[u],C[u]] for u in old],open('cand.json','w'),ensure_ascii=False)
-print('старых',len(old),'слов',sum(map(len,old.values())),'с кандидатами',sum(1 for u in C if C[u]),'докачано',len(miss),collections.Counter(rank(C[u][0]) for u in C if C[u]))
+if __name__=="__main__":
+    old=collections.OrderedDict(); pool=collections.defaultdict(dict)
+    for i,t,tr,u,g in rows:
+        if '/word-images/' in u: old.setdefault(u,[]).append((i,t,tr,g))
+        elif not re.search('/media/(spotlight9|spotlight9g|spotlight10g|spotlight11g)/',u): pool[nt(t)].setdefault(u,set()).update(rt(tr))
+    C={}
+    for u,ws in old.items():
+        r=set().union(*(rt(w[2]) for w in ws)); c=[]
+        for t in {nt(w[1]) for w in ws}: c+=[x for x,q in pool[t].items() if q&r]
+        C[u]=sorted(set(c),key=rank)[:4]
+    need={x for u in C for x in [u]+C[u]}; miss=[u for u in need if not os.path.exists(path(u))]
+    def dl(u): subprocess.run(['curl','-s','-m','30','-o',path(u),u])
+    with ThreadPoolExecutor(24) as ex: list(ex.map(dl,miss))
+    json.dump([[u,old[u],C[u]] for u in old],open('cand.json','w'),ensure_ascii=False)
+    print('старых',len(old),'слов',sum(map(len,old.values())),'с кандидатами',sum(1 for u in C if C[u]),'докачано',len(miss),collections.Counter(rank(C[u][0]) for u in C if C[u]))

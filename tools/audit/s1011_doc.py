@@ -98,6 +98,7 @@ T11=[([19265],'jump','прыгать','Девочка в футболке и б�
 ([18296],'honest','честный','Мальчик отдаёт прохожему выпавший у него кошелёк'),
 ([18423],'have lunch','обедать','Мальчик сидит за столом и ест суп, рядом тарелка со вторым и компот')]
 B.append(('Т-Д','Тематические колоды · Переделки',[a[1:] for a in T11],[a[0] for a in T11]))
+S1=json.load(open('../quality/work66.json')); B.append(('С-1','Самые старые картинки · Замена',[a[:3] for a in S1],[a[3] for a in S1]))
 D=Document(); st=D.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(10.5); st.element.rPr.rFonts.set(qn('w:eastAsia'),'Calibri'); st.paragraph_format.space_after=Pt(4)
 for s in D.sections: s.left_margin=s.right_margin=Cm(2); s.top_margin=s.bottom_margin=Cm(1.8); s.page_width=Cm(21); s.page_height=Cm(29.7)
 for k,z in(('Title',24),('Heading 1',17),('Heading 2',14)):
@@ -128,7 +129,7 @@ cur=''
 for n,(code,name,L,I) in enumerate(B,1):
     g=name.split(' · ')[0]; p=D.add_paragraph(style='Heading 1'); p.paragraph_format.page_break_before=True; p.add_run(f'{code}.  {name}'); mark(p,f'p{n}',n)
     tx,N=prompt(L)
-    if code=='Т-Д': tx=tx.replace('Для подростков 14–16 лет: герои выглядят как подростки и взрослые, а не малыши;','Для детей 7–12 лет: герои — дети и взрослые;'); D.add_paragraph(f'Листов: {N}, картинок: {len(L)}').runs[0].italic=True
+    if code in('Т-Д','С-1'): tx=tx.replace('Для подростков 14–16 лет: герои выглядят как подростки и взрослые, а не малыши;','Для детей 7–12 лет: герои — дети и взрослые;'); D.add_paragraph(f'Листов: {N}, картинок: {len(L)}').runs[0].italic=True
     a=D.add_paragraph('▼ КОПИРОВАТЬ ОТСЮДА'); a.runs[0].bold=True; shade(a,'D9EAD3')
     for line in tx.split('\n'):
         if not line.strip(): continue

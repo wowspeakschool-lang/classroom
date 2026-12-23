@@ -1,6 +1,6 @@
 import json,re,collections,os,subprocess
 from concurrent.futures import ThreadPoolExecutor
-exec(open('cand.py').read().split('old=collections')[0]); D=json.load(open('draw.json'))
+exec(open('cand.py').read().split('if __name__')[0]); D=json.load(open('draw.json'))
 stop={'a','an','the','to','your','my','up','for','of','in','on','go','get','have','eat','do','with','be','lot','take','at'}
 def st(w):
     w=w.lower(); w=re.sub(r'(ies)$','y',w); w=re.sub(r'(oes)$','o',w); w=re.sub(r'(ing|ed|s)$','',w) if len(w)>4 else w; return w[:6]
