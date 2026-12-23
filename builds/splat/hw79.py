@@ -78,7 +78,7 @@ A = [hello('Привет, репортёр! Редактор снова ждёт
      cards([('fact', 'факт, правда'), ('myth', 'миф, неправда'), ('reporter', 'репортёр'), ('germs', 'микробы'), ('soap', 'мыло'), ('sugar', 'сахар'), ('wash', 'мыть руки'), ('brush', 'чистить зубы')]),
      match(['sugar', 'wash', 'myth', 'germs', 'reporter', 'brush', 'fact', 'soap']),
      ('quiz', {'title': 'Прочитай новость и реши: это факт или миф?', 'questions': [fm('Brush your teeth very hard!', 'n_hard', 0), fm('Brush your teeth for two minutes.', 'brush', 1), fm('You can’t wash your hands well in cold water.', 'n_cold', 0), fm('Food on the floor is clean for five seconds.', 'n_floor', 0), fm('You should change your toothbrush every three or four months.', 'n_change', 1), fm('Drink juice all day! It is good for your teeth.', 'n_juice', 0)]}),
-     ('gaps', {'title': 'Вечерние новости: прочитай и поставь слова на места', 'mode': 'drag', 'text': GAPS, 'bank': ['reporter', 'soap', 'germs', 'myth', 'sugar', 'fact', 'sandwich', 'cat']}),
+     ('gaps', {'title': 'Вечерние новости: прочитай и поставь слова на места', 'mode': 'drag', 'text': GAPS, 'bank': ['reporter', 'soap', 'germs', 'myth', 'sugar', 'fact']}),
      ('speaking', {'title': '🎤 Ты — репортёр! Расскажи две новости', 'html': '<p>Посмотри на картинки и придумай две новости: один факт и один миф. Нажми на запись и расскажи их по-английски.</p><p><i>Good evening! I am … You should … It’s a fact! You shouldn’t … Germs are …</i></p>', 'image': im('news_a'), 'needs_review': True}),
      bye('Редактор доволен: все новости проверены!')]
 def check(bl):

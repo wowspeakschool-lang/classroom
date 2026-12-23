@@ -4,4 +4,5 @@ delete from classroom_blocks where lesson_id=v and type='order' and payload->>'t
 get diagnostics n = row_count; if n<>1 then raise exception 'удалено %', n; end if;
 update classroom_blocks set sort_order=sort_order+1000 where lesson_id=v and sort_order>3;
 update classroom_blocks set sort_order=sort_order-1001 where lesson_id=v and sort_order>=1000;
+update classroom_blocks set payload=jsonb_set(payload,'{bank}','["reporter","soap","germs","myth","sugar","fact"]') where lesson_id=v and type='gaps';
 end $z$;
