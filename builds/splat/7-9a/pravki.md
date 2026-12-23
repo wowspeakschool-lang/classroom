@@ -26,3 +26,20 @@
 Внесено всё из журнала. Общая игра «найди лишнее» — `../find.js` + `../find.css` (7–9 и 10–12). Картинки — `kartinki/kartinki_23dek.py`.
 Повороты у картинок пишем `rotate(…) translate(-50%,-50%)`: точка поворота у .sp/.abs — их центр (transform-origin 0 0), иначе картинка улетает из правого нижнего угла.
 Остаётся: голоса ElevenLabs, домашка, выкладка — после «да» Анны.
+
+## Правки к черновику 5 (Анна, 23.12) — ждут «вноси»
+- [нужны картинки, промпт в чате 23.12] Слова: `soap` и `sugar` ужасные. Soap был вырезан из сцены столовой (виден фон и стол), sugar — куча соли из 10–12. Нужны свои: кусок мыла с пеной; сахарница с кубиками и ложка сахара. Лист 2×1, прозрачный фон, без подписей.
+- [ждёт] Блогер, детектор лжи (экран 10): ученику не на что опереться. Нужны подсказки ДО ответа (Анна: стрелка влево — правда, вправо — врёт):
+  1) шкала с двумя полями и подписями: слева зелёное TRUE, справа красное NOT TRUE (как лампочки на приборе); пока Рокки говорит, стрелка дрожит посередине, договорил — уходит в свою сторону и подрагивает там; лампочка своей стороны мигает. После ответа — полный ход, сирена как сейчас;
+  2) рядом круглая «лупа» с крупным кадром к каждой фразе, тоже до ответа: волосы · секундомер 5 с · старая щётка · сердечки фанатов · бутерброд с микробами. Щётка больше не висит в воздухе;
+  3) строка внизу: «Look at the detector! Left — it’s true. Right — it isn’t true.»; в план — как играть.
+- [сам заметил на её скриншоте] Стрелка детектора крутится не от основания шкалы и падает на ручки прибора: ось поставить в центр нижнего края белой шкалы, стрелка не выходит за шкалу.
+- [шаблоны согласованы Анной 23.12 («шаблоны ок»), ждёт «вноси»] «Моя новость» (экран 12): общий Help непонятен. У каждой темы свои четыре начала фразы и слова-идеи. Нажал на начало — оно встаёт в строку «My news», на слово — дописывает; можно вписать своё. Факт или миф ученик решает сам. Шаблоны (начало → слова):
+  - Doctor Smile: has got … → a giant toothbrush / a golden tooth · brushes her teeth … → two times a day / ten times a day · never eats … → sweets / soup · can … → brush a lion’s teeth / count your teeth
+  - the scientist: has got … → a pet germ / a big microscope · can see … → very small germs / germs from the moon · washes his hands with … → soap / orange juice · dropped … → a sandwich / a pizza
+  - the coach: drinks … every day → water / ten bottles of juice · can … → jump over a bus / play basketball · has got … → 100 balls / a flying ball · says: “You should …” → drink water / sleep in the gym
+  - Rocky Star: has got … → blue hair / a golden toothbrush · brushes his teeth for … → five seconds / two minutes · likes … → dancing / washing his socks · doesn’t like … → soap / Mondays
+  - toothbrushes: can … → clean your teeth / sing · are made of … → plastic / chocolate · live in … → the bathroom / the fridge · You should change your toothbrush every … → three or four months / ten years
+  - clean hands: You should wash your hands … → before lunch / one time a year · We wash our hands with … → soap / ice cream · On clean hands there are … → not many germs / no fingers · Clean hands smell like … → flowers / fish
+  - juice: There is a lot of … in juice → sugar / salt · Juice is … → sweet / blue · You can make juice from … → oranges / old shoes · You shouldn’t drink juice … → all day / with friends
+  - the sandwich: There is … in the sandwich → cheese / a toothbrush · Germs jump on it in … → less than one second / one year · The sandwich can … → fly / talk · You shouldn’t eat a sandwich … → from the floor / at lunch
