@@ -1,0 +1,737 @@
+[
+{
+"kurs": "wow-dragon-1",
+"n": 157,
+"old": "@site/media/wow-dragon-1/legacy/41aaf00ac81f.webp",
+"new": "@site/media/wow-dragon-1/new/dog_growl.webp",
+"gde": "all",
+"chto": "собака рычит"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 471,
+"old": "@site/media/wow-dragon-1/legacy/2a59311c4d30.webp",
+"new": "@site/media/wow-dragon-1/new/house_strange.webp",
+"gde": "all",
+"chto": "странный дом"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 136,
+"old": "@site/media/wow-dragon-1/new/doll_running.webp",
+"new": "@site/media/wow-dragon-1/new/doll_running_v2.webp",
+"gde": "all",
+"chto": "бежит та же кукла"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 196,
+"old": "@site/media/wow-dragon-1/new/dragon_learn.webp",
+"new": "@site/media/wow-dragon-1/new/dragon_learn_v2.webp",
+"gde": "all",
+"chto": "дракон учится: пишет, доска ABC"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 507,
+"old": "@site/media/wow-dragon-1/legacy/92a7cd9b7083.webp",
+"new": "@site/media/wow-dragon-1/new/berries_red.webp",
+"gde": "all",
+"chto": "ягоды плоские"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 510,
+"old": "@site/media/wow-dragon-1/legacy/39138a8f35bf.webp",
+"new": "@site/media/wow-dragon-1/new/berries_blue.webp",
+"gde": "all",
+"chto": "ягоды плоские, синие"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 511,
+"old": "@site/media/wow-dragon-1/legacy/cc7396a1580e.webp",
+"new": "@site/media/wow-dragon-1/new/berries_yellow.webp",
+"gde": "all",
+"chto": "ягоды плоские, жёлтые"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 509,
+"old": "@site/media/wow-dragon-1/legacy/3634ef027da5.webp",
+"new": "@site/media/wow-dragon-1/new/berry_next_to_nest.webp",
+"gde": "all",
+"chto": "ягоды рядом с гнездом, плоские"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 516,
+"old": "@site/media/wow-dragon-1/new/mountains_scene.webp",
+"new": "@site/media/wow-dragon-1/new/mountains_scene_v2.webp",
+"gde": "all",
+"chto": "горы с плоскими ягодами"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 526,
+"old": "@site/media/wow-dragon-1/legacy/5572a198f077.webp",
+"new": "@site/media/wow-dragon-1/new/bike3_pink.webp",
+"gde": "all",
+"chto": "велосипед плоский"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 546,
+"old": "@site/media/wow-dragon-1/legacy/b4de6c439dbc.webp",
+"new": "@site/media/wow-dragon-1/new/bike3_green.webp",
+"gde": "all",
+"chto": "велосипед плоский, зелёный"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 547,
+"old": "@site/media/wow-dragon-1/legacy/1e254d97c974.webp",
+"new": "@site/media/wow-dragon-1/new/bike3_old.webp",
+"gde": "all",
+"chto": "велосипед плоский, старый"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 561,
+"old": "@site/media/wow-dragon-1/new/hw71_triplet.webp",
+"new": "@site/media/wow-dragon-1/new/hw71_triplet_v2.webp",
+"gde": "all",
+"chto": "велосипед плоский со значком"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 585,
+"old": "@site/media/wow-dragon-1/legacy/7c2ca990d569.webp",
+"new": "@site/media/wow-dragon-1/new/swing_flat.webp",
+"gde": "all",
+"chto": "качели плоские"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 591,
+"old": "@site/media/wow-dragon-1/legacy/b28ab5cecb81.webp",
+"new": "@site/media/wow-dragon-1/new/swings_2.webp",
+"gde": "all",
+"chto": "двое качелей"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 592,
+"old": "@site/media/wow-dragon-1/legacy/54190fcb6e00.webp",
+"new": "@site/media/wow-dragon-1/new/swings_3.webp",
+"gde": "all",
+"chto": "трое качелей"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 611,
+"old": "@site/media/wow-dragon-1/legacy/f88d4a9d9074.webp",
+"new": "@site/media/wow-dragon-1/new/half_swing_l.webp",
+"gde": "all",
+"chto": "половинка качелей"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 612,
+"old": "@site/media/wow-dragon-1/legacy/aaae7d559703.webp",
+"new": "@site/media/wow-dragon-1/new/half_swing_r.webp",
+"gde": "all",
+"chto": "половинка качелей"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 385,
+"old": "@site/media/wow-dragon-1/legacy/f48cc750447c.webp",
+"new": "@site/media/wow-dragon-1/new/palette.webp",
+"gde": "all",
+"chto": "палитра плоская"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 98,
+"old": "@site/media/wow-dragon-1/legacy/30f787178c40.webp",
+"new": "@site/media/wow-dragon-1/new/dragon_cant_see.webp",
+"gde": [
+[
+"3",
+"73",
+"3"
+],
+[
+"3",
+"73",
+"5"
+],
+[
+"3",
+"73",
+"9"
+]
+],
+"chto": "«I can't see»: на ощупь в темноте"
+},
+{
+"kurs": "wow-dragon-1",
+"n": 275,
+"old": "@site/media/wow-dragon-1/legacy/e45121db0057.webp",
+"new": "@site/media/wow-dragon-1/new/pizza_slice.webp",
+"gde": [
+[
+"2",
+"46",
+"4"
+]
+],
+"chto": "кусок пиццы - треугольник"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 508,
+"old": "@site/media/wow-dragon-2/legacy/de0e7f5e6b11.webp",
+"new": "@site/media/wow-dragon-2/new/dragon_rocket_window.webp",
+"gde": [
+[
+"300",
+"70",
+"3"
+],
+[
+"300",
+"70",
+"9"
+],
+[
+"300",
+"70",
+"10"
+],
+[
+"300",
+"76",
+"3"
+],
+[
+"300",
+"76",
+"7"
+],
+[
+"300",
+"76",
+"9"
+],
+[
+"300",
+"78",
+"3"
+],
+[
+"300",
+"78",
+"7"
+],
+[
+"300",
+"78",
+"8"
+],
+[
+"300",
+"78",
+"10"
+],
+[
+"300",
+"80",
+"3"
+]
+],
+"chto": "дракон машет из круглого иллюминатора ракеты, корпус чистый"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 437,
+"old": "@site/media/wow-dragon-2/new/strip_hw56_chasti_rakety.webp",
+"new": "@site/media/wow-dragon-2/new/dragon_put_together.webp",
+"gde": [
+[
+"300",
+"58",
+"2"
+]
+],
+"chto": "дракон СОЕДИНЯЕТ корпус ракеты с двигателем: видны обе части и действие"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 227,
+"old": "@site/media/wow-dragon-2/new/granny_sewing.webp",
+"new": "@site/media/wow-dragon-2/new/granny_tie.webp",
+"gde": [
+[
+"100",
+"25",
+"2"
+],
+[
+"100",
+"25",
+"5"
+]
+],
+"chto": "бабушка-дракон ЗАВЯЗЫВАЕТ ленточку бантом на набитом голубом полосатом носке; иголки и нитки нет"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 183,
+"old": "@site/media/wow-dragon-2/legacy/e0642936852e.webp",
+"new": "@site/media/wow-dragon-2/new/girl_flying.webp",
+"gde": [
+[
+"100",
+"14",
+"6"
+],
+[
+"100",
+"14",
+"9"
+],
+[
+"100",
+"22",
+"2"
+],
+[
+"100",
+"22",
+"4"
+],
+[
+"100",
+"22",
+"5"
+],
+[
+"100",
+"24",
+"6"
+],
+[
+"100",
+"28",
+"5"
+]
+],
+"chto": "та же летящая девочка, вытянутая рука и кулак целиком, ничего не срезано"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 442,
+"old": "@site/media/wow-dragon-2/legacy/41d90fed9189.webp",
+"new": "@site/media/wow-dragon-2/new/train_dumbbells.webp",
+"gde": [
+[
+"300",
+"68",
+"2"
+],
+[
+"300",
+"69",
+"6"
+]
+],
+"chto": "ребёнок поднимает две гантели; не бежит, дорожки нет"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 468,
+"old": "@site/media/wow-dragon-2/legacy/c7a21688b22f.webp",
+"new": "@site/media/wow-dragon-2/new/train_dumbbells.webp",
+"gde": [
+[
+"300",
+"63",
+"2"
+]
+],
+"chto": "ребёнок поднимает две гантели; не бежит, дорожки нет"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 172,
+"old": "@site/media/wow-dragon-2/legacy/956fa4ff8afe.webp",
+"new": "@site/media/wow-dragon-2/new/monster_six_arms.webp",
+"gde": [
+[
+"100",
+"12",
+"7"
+],
+[
+"100",
+"13",
+"7"
+],
+[
+"100",
+"16",
+"7"
+],
+[
+"100",
+"17",
+"7"
+]
+],
+"chto": "тот же монстр: ОДИН глаз, ШЕСТЬ рук, ЧЕТЫРЕ ноги; хохолок целый"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 222,
+"old": "@site/media/wow-dragon-2/legacy/b2c9fd033035.webp",
+"new": "@site/media/wow-dragon-2/new/pterosaur.webp",
+"gde": [
+[
+"100",
+"24",
+"2"
+],
+[
+"100",
+"24",
+"3"
+],
+[
+"100",
+"24",
+"4"
+],
+[
+"100",
+"24",
+"6"
+],
+[
+"100",
+"24",
+"8"
+],
+[
+"100",
+"24",
+"9"
+],
+[
+"100",
+"27",
+"2"
+],
+[
+"100",
+"27",
+"4"
+],
+[
+"100",
+"27",
+"5"
+],
+[
+"100",
+"28",
+"8"
+]
+],
+"chto": "тот же птерозавр, оба крыла целиком"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 225,
+"old": "@site/media/wow-dragon-2/legacy/d3da0f780cfc.webp",
+"new": "@site/media/wow-dragon-2/new/sock_blue_striped.webp",
+"gde": [
+[
+"100",
+"25",
+"2"
+],
+[
+"100",
+"25",
+"3"
+],
+[
+"100",
+"25",
+"4"
+],
+[
+"100",
+"25",
+"7"
+],
+[
+"100",
+"25",
+"8"
+],
+[
+"100",
+"25",
+"9"
+],
+[
+"100",
+"26",
+"7"
+],
+[
+"300",
+"74",
+"4"
+]
+],
+"chto": "ОДИН плоский голубой полосатый носок, как у бабушки"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 113,
+"old": "@site/media/wow-dragon-2/legacy/dfa7bbca47e0.webp",
+"new": "@site/media/wow-dragon-2/new/genes.webp",
+"gde": [
+[
+"100",
+"7",
+"2"
+]
+],
+"chto": "цветная спираль ДНК, ничего больше"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 249,
+"old": "@site/media/wow-dragon-2/legacy/11200c4b36d3.webp",
+"new": "@site/media/wow-dragon-2/new/route.webp",
+"gde": [
+[
+"200",
+"35",
+"2"
+],
+[
+"200",
+"35",
+"3"
+],
+[
+"200",
+"35",
+"8"
+],
+[
+"200",
+"36",
+"2"
+],
+[
+"200",
+"36",
+"4"
+]
+],
+"chto": "пунктирная дорожка от точки до красного флажка; не сложенная карта"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 242,
+"old": "@site/media/wow-dragon-2/legacy/a71020dc5aff.webp",
+"new": "@site/media/wow-dragon-2/new/capital.webp",
+"gde": [
+[
+"200",
+"32",
+"2"
+]
+],
+"chto": "карта страны, на ней один главный город с большой звездой; остальные городки маленькие"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 320,
+"old": "@site/media/wow-dragon-2/legacy/2026acf18fe8.webp",
+"new": "@site/media/wow-dragon-2/new/astronomy_book.webp",
+"gde": [
+[
+"300",
+"54",
+"2"
+],
+[
+"300",
+"54",
+"3"
+],
+[
+"300",
+"54",
+"5"
+],
+[
+"300",
+"54",
+"6"
+],
+[
+"300",
+"54",
+"7"
+],
+[
+"300",
+"54",
+"8"
+]
+],
+"chto": "та же синяя книга, на обложке планета с кольцом и звёзды"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 304,
+"old": "@site/media/wow-dragon-2/legacy/36aa268195b6.webp",
+"new": "@site/media/wow-dragon-2/new/blog.webp",
+"gde": [
+[
+"200",
+"36",
+"2"
+]
+],
+"chto": "ноутбук, на экране фото, сердечки и значок «плей»; букв нет; не смартфон"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 500,
+"old": "@site/media/wow-dragon-2/legacy/3d6a1c371d67.webp",
+"new": "@site/media/wow-dragon-2/new/asteroid.webp",
+"gde": [
+[
+"300",
+"68",
+"6"
+],
+[
+"300",
+"72",
+"2"
+],
+[
+"300",
+"72",
+"3"
+],
+[
+"300",
+"72",
+"6"
+],
+[
+"300",
+"73",
+"3"
+],
+[
+"300",
+"73",
+"7"
+],
+[
+"300",
+"79",
+"3"
+]
+],
+"chto": "неровная каменная глыба с кратерами, не круглая; потом собрать тень: skript_wow-dragon-2.py --ten asteroid (ДЗ 79 б3, #567)"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 70,
+"old": "@site/media/wow-dragon-2/legacy/3634ef027da5.webp",
+"new": "@site/media/wow-dragon-2/new/berry_next_to_nest.webp",
+"gde": [
+[
+"0",
+"3",
+"7"
+]
+],
+"chto": "ягода РЯДОМ с пустым гнездом, не внутри («The berry is next to the nest»)"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 414,
+"old": "@site/media/wow-dragon-2/legacy/1be4aa6c4276.webp",
+"new": "@site/media/wow-dragon-2/new/solar_system.webp",
+"gde": [
+[
+"300",
+"54",
+"2"
+],
+[
+"300",
+"54",
+"3"
+],
+[
+"300",
+"54",
+"4"
+],
+[
+"300",
+"54",
+"6"
+],
+[
+"300",
+"54",
+"8"
+]
+],
+"chto": "солнце в центре, вокруг орбиты и планеты на них (Земля и планета с кольцом узнаются)"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 273,
+"old": "@site/media/wow-dragon-2/legacy/359f59359a1b.webp",
+"new": "@site/media/wow-dragon-2/new/crowded_street.webp",
+"gde": [
+[
+"200",
+"32",
+"2"
+],
+[
+"200",
+"32",
+"8"
+]
+],
+"chto": "улица, тесно забитая людьми, головы до краёв кадра"
+},
+{
+"kurs": "wow-dragon-2",
+"n": 567,
+"old": "@site/media/wow-dragon-2/legacy/d428bb0b3e43.webp",
+"new": "@site/media/wow-dragon-2/new/asteroid_shadow.webp",
+"gde": "all",
+"chto": "тень астероида"
+}
+]
