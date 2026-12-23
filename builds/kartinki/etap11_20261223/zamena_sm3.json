@@ -1,0 +1,162 @@
+[
+ {
+  "kurs": "sm3",
+  "n": 162,
+  "old": "@site/media/sm3/u4/song_lost_in_town.webp",
+  "new": "@site/media/sm3/u4/song_lost_in_town_v2.webp",
+  "gde": "all",
+  "chto": "стёрт напечатанный ответ Opposite, черта оставлена"
+ },
+ {
+  "kurs": "sm3",
+  "n": 120,
+  "old": "@site/media/sm3/u3/scene_astronaut_day.webp",
+  "new": "@site/media/sm3/u3/scene_astronaut_day_v2.webp",
+  "gde": "all",
+  "chto": "стёрты пустая чёрная рамка и линия к ней; размер кадра и точки прежние"
+ },
+ {
+  "kurs": "sm3",
+  "n": 318,
+  "old": "@site/media/sm3/u9/example_holiday_diary.webp",
+  "new": "@site/media/sm3/u9/example_holiday_diary_v2.webp",
+  "gde": "all",
+  "chto": "стёрты обрывки над первой карточкой и точки внизу"
+ },
+ {
+  "kurs": "sm3",
+  "n": 170,
+  "old": "@site/media/sm3/u4/prep_ball_above_table.webp",
+  "new": "@site/media/sm3/u4/prep_ball_above_table_v2.webp",
+  "gde": "all",
+  "chto": "над мячом дописан фон, мяч больше не упирается в край"
+ },
+ {
+  "kurs": "sm3",
+  "n": 146,
+  "old": "@site/media/sm3/u4/town_market.webp",
+  "new": "@site/media/sm3/u4/town_market_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 147,
+  "old": "@site/media/sm3/u4/town_supermarket.webp",
+  "new": "@site/media/sm3/u4/town_supermarket_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 148,
+  "old": "@site/media/sm3/u4/town_bus_station.webp",
+  "new": "@site/media/sm3/u4/town_bus_station_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 150,
+  "old": "@site/media/sm3/u4/town_car_park.webp",
+  "new": "@site/media/sm3/u4/town_car_park_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 145,
+  "old": "@site/media/sm3/u4/town_library.webp",
+  "new": "@site/media/sm3/u4/town_library_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 155,
+  "old": "@site/media/sm3/u4/prep_cat_under_sofa.webp",
+  "new": "@site/media/sm3/u4/prep_cat_under_sofa_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 156,
+  "old": "@site/media/sm3/u4/prep_cat_dog_opposite.webp",
+  "new": "@site/media/sm3/u4/prep_cat_dog_opposite_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 160,
+  "old": "@site/media/sm3/u4/prep_monkey_behind_tree.webp",
+  "new": "@site/media/sm3/u4/prep_monkey_behind_tree_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 144,
+  "old": "@site/media/sm3/u4/town_map.webp",
+  "new": "@site/media/sm3/u4/town_map_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 153,
+  "old": "@site/media/sm3/u4/arrow_left.webp",
+  "new": "@site/media/sm3/u4/arrow_left_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 154,
+  "old": "@site/media/sm3/u4/arrow_right.webp",
+  "new": "@site/media/sm3/u4/arrow_right_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 289,
+  "old": "@site/media/sm3/u8/wonder_victoria_falls.webp",
+  "new": "@site/media/sm3/u8/wonder_victoria_falls_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 288,
+  "old": "@site/media/sm3/u8/wonder_reef.webp",
+  "new": "@site/media/sm3/u8/wonder_reef_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 290,
+  "old": "@site/media/sm3/u8/wonder_rio.webp",
+  "new": "@site/media/sm3/u8/wonder_rio_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 126,
+  "old": "@site/media/sm3/u3/table_family_chores.webp",
+  "new": "@site/media/sm3/u3/table_family_chores_v2.webp",
+  "gde": "all",
+  "chto": "срезаны полосы по краям"
+ },
+ {
+  "kurs": "sm3",
+  "n": 259,
+  "old": "@site/media/sm3/u7/story_tom_pic2.webp",
+  "new": "@site/media/sm3/u7/story_tom_pic2_v2.webp",
+  "gde": "all",
+  "chto": "срезана тень корешка и пустота сверху"
+ }
+]

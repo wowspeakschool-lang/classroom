@@ -1,0 +1,34 @@
+[
+ {
+  "kurs": "holidays",
+  "n": 149,
+  "old": "@site/media/splat/7-9a/hw/reporter.webp",
+  "new": "@site/media/splat/7-9a/hw/reporter_v2.webp",
+  "gde": "all",
+  "chto": "репортёр с микрофоном вместо фотоаппарата"
+ },
+ {
+  "kurs": "holidays",
+  "n": 43,
+  "old": "@site/media/halloween/13/hw_scene_b.webp",
+  "new": "@site/media/halloween/13/hw_scene_b_v2.webp",
+  "gde": "all",
+  "chto": "срезана светлая линия слева"
+ },
+ {
+  "kurs": "holidays",
+  "n": 36,
+  "old": "@site/media/halloween/10-12/hw_suspect.webp",
+  "new": "@site/media/halloween/10-12/hw_suspect_v2.webp",
+  "gde": "all",
+  "chto": "срезана светлая линия сверху"
+ },
+ {
+  "kurs": "holidays",
+  "n": 152,
+  "old": "@site/media/splat/7-9a/hw/n_cold.webp",
+  "new": "@site/media/splat/7-9a/hw/n_cold_v2.webp",
+  "gde": "all",
+  "chto": "рукава уходят за край картинки, а не обрываются посреди поля"
+ }
+]

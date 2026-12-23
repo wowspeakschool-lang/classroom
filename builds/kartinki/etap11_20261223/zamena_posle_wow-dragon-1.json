@@ -1,0 +1,213 @@
+[
+ {
+  "kurs": "wow-dragon-1",
+  "n": 157,
+  "old": "@site/media/wow-dragon-1/legacy/41aaf00ac81f.webp",
+  "new": "@site/media/wow-dragon-1/new/dog_growl.webp",
+  "gde": "all",
+  "chto": "собака рычит",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 471,
+  "old": "@site/media/wow-dragon-1/legacy/2a59311c4d30.webp",
+  "new": "@site/media/wow-dragon-1/new/house_strange.webp",
+  "gde": "all",
+  "chto": "странный дом",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 136,
+  "old": "@site/media/wow-dragon-1/new/doll_running.webp",
+  "new": "@site/media/wow-dragon-1/new/doll_running_v2.webp",
+  "gde": "all",
+  "chto": "бежит та же кукла",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 196,
+  "old": "@site/media/wow-dragon-1/new/dragon_learn.webp",
+  "new": "@site/media/wow-dragon-1/new/dragon_learn_v2.webp",
+  "gde": "all",
+  "chto": "дракон учится: пишет, доска ABC",
+  "mesta": 5
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 507,
+  "old": "@site/media/wow-dragon-1/legacy/92a7cd9b7083.webp",
+  "new": "@site/media/wow-dragon-1/new/berries_red.webp",
+  "gde": "all",
+  "chto": "ягоды плоские",
+  "mesta": 5
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 510,
+  "old": "@site/media/wow-dragon-1/legacy/39138a8f35bf.webp",
+  "new": "@site/media/wow-dragon-1/new/berries_blue.webp",
+  "gde": "all",
+  "chto": "ягоды плоские, синие",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 511,
+  "old": "@site/media/wow-dragon-1/legacy/cc7396a1580e.webp",
+  "new": "@site/media/wow-dragon-1/new/berries_yellow.webp",
+  "gde": "all",
+  "chto": "ягоды плоские, жёлтые",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 509,
+  "old": "@site/media/wow-dragon-1/legacy/3634ef027da5.webp",
+  "new": "@site/media/wow-dragon-1/new/berry_next_to_nest.webp",
+  "gde": "all",
+  "chto": "ягоды рядом с гнездом, плоские",
+  "mesta": 3
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 516,
+  "old": "@site/media/wow-dragon-1/new/mountains_scene.webp",
+  "new": "@site/media/wow-dragon-1/new/mountains_scene_v2.webp",
+  "gde": "all",
+  "chto": "горы с плоскими ягодами",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 526,
+  "old": "@site/media/wow-dragon-1/legacy/5572a198f077.webp",
+  "new": "@site/media/wow-dragon-1/new/bike3_pink.webp",
+  "gde": "all",
+  "chto": "велосипед плоский",
+  "mesta": 16
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 546,
+  "old": "@site/media/wow-dragon-1/legacy/b4de6c439dbc.webp",
+  "new": "@site/media/wow-dragon-1/new/bike3_green.webp",
+  "gde": "all",
+  "chto": "велосипед плоский, зелёный",
+  "mesta": 6
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 547,
+  "old": "@site/media/wow-dragon-1/legacy/1e254d97c974.webp",
+  "new": "@site/media/wow-dragon-1/new/bike3_old.webp",
+  "gde": "all",
+  "chto": "велосипед плоский, старый",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 561,
+  "old": "@site/media/wow-dragon-1/new/hw71_triplet.webp",
+  "new": "@site/media/wow-dragon-1/new/hw71_triplet_v2.webp",
+  "gde": "all",
+  "chto": "велосипед плоский со значком",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 585,
+  "old": "@site/media/wow-dragon-1/legacy/7c2ca990d569.webp",
+  "new": "@site/media/wow-dragon-1/new/swing_flat.webp",
+  "gde": "all",
+  "chto": "качели плоские",
+  "mesta": 14
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 591,
+  "old": "@site/media/wow-dragon-1/legacy/b28ab5cecb81.webp",
+  "new": "@site/media/wow-dragon-1/new/swings_2.webp",
+  "gde": "all",
+  "chto": "двое качелей",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 592,
+  "old": "@site/media/wow-dragon-1/legacy/54190fcb6e00.webp",
+  "new": "@site/media/wow-dragon-1/new/swings_3.webp",
+  "gde": "all",
+  "chto": "трое качелей",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 611,
+  "old": "@site/media/wow-dragon-1/legacy/f88d4a9d9074.webp",
+  "new": "@site/media/wow-dragon-1/new/half_swing_l.webp",
+  "gde": "all",
+  "chto": "половинка качелей",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 612,
+  "old": "@site/media/wow-dragon-1/legacy/aaae7d559703.webp",
+  "new": "@site/media/wow-dragon-1/new/half_swing_r.webp",
+  "gde": "all",
+  "chto": "половинка качелей",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 385,
+  "old": "@site/media/wow-dragon-1/legacy/f48cc750447c.webp",
+  "new": "@site/media/wow-dragon-1/new/palette.webp",
+  "gde": "all",
+  "chto": "палитра плоская",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 98,
+  "old": "@site/media/wow-dragon-1/legacy/30f787178c40.webp",
+  "new": "@site/media/wow-dragon-1/new/dragon_cant_see.webp",
+  "gde": [
+   [
+    "3",
+    "73",
+    "3"
+   ],
+   [
+    "3",
+    "73",
+    "5"
+   ],
+   [
+    "3",
+    "73",
+    "9"
+   ]
+  ],
+  "chto": "«I can't see»: на ощупь в темноте",
+  "mesta": 3
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 275,
+  "old": "@site/media/wow-dragon-1/legacy/e45121db0057.webp",
+  "new": "@site/media/wow-dragon-1/new/pizza_slice.webp",
+  "gde": [
+   [
+    "2",
+    "46",
+    "4"
+   ]
+  ],
+  "chto": "кусок пиццы - треугольник",
+  "mesta": 1
+ }
+]

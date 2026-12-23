@@ -1,0 +1,365 @@
+[
+ {
+  "kurs": "sm1",
+  "n": 62,
+  "old": "@site/media/sm1/legacy/9dace9a4a412.webp",
+  "new": "@site/media/sm1/new/u1_smell.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки надписи и рамок, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 70,
+  "old": "@site/media/sm1/old/u1_smell.webp",
+  "new": "@site/media/sm1/new/u1_smell.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки надписи и рамок, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 64,
+  "old": "@site/media/sm1/legacy/6fbc9faae947.webp",
+  "new": "@site/media/sm1/new/u1_look.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки, локоть не срезан, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 68,
+  "old": "@site/media/sm1/old/u1_look.webp",
+  "new": "@site/media/sm1/new/u1_look.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки, локоть не срезан, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 76,
+  "old": "@site/media/sm1/legacy/4602f4f5b22d.webp",
+  "new": "@site/media/sm1/new/u1_look.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки, локоть не срезан, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 63,
+  "old": "@site/media/sm1/legacy/b73a1825b0e6.webp",
+  "new": "@site/media/sm1/new/u1_listen.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки соседних рисунков, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 67,
+  "old": "@site/media/sm1/old/u1_listen.webp",
+  "new": "@site/media/sm1/new/u1_listen.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки соседних рисунков, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 75,
+  "old": "@site/media/sm1/legacy/7bda92627271.webp",
+  "new": "@site/media/sm1/new/u1_listen.webp",
+  "gde": "all",
+  "chto": "стёрты обрезки соседних рисунков, поле по кругу"
+ },
+ {
+  "kurs": "sm1",
+  "n": 237,
+  "old": "@site/media/sm1/u5/act_ride_bike.webp",
+  "new": "@site/media/sm1/u5/act_ride_bike_v2.webp",
+  "gde": "all",
+  "chto": "стёрты куски соседней картинки, поле"
+ },
+ {
+  "kurs": "sm1",
+  "n": 250,
+  "old": "@site/media/sm1/legacy/42c98ee56e4e.webp",
+  "new": "@site/media/sm1/new/u5_girl_hello.webp",
+  "gde": [
+   [
+    "5",
+    "3",
+    "10"
+   ]
+  ],
+  "chto": "стёрт кусок пустого облачка, поле"
+ },
+ {
+  "kurs": "sm1",
+  "n": 163,
+  "old": "@site/media/sm1/u7/pic_rabbit.webp",
+  "new": "@site/media/sm1/u7/pic_rabbit_v2.webp",
+  "gde": [
+   [
+    "3",
+    "6",
+    "5"
+   ]
+  ],
+  "chto": "поле вокруг кролика"
+ },
+ {
+  "kurs": "sm1",
+  "n": 164,
+  "old": "@site/media/gg1/u5/coll_ride_horse.webp",
+  "new": "@site/media/sm1/u3/horse_v2.webp",
+  "gde": [
+   [
+    "3",
+    "6",
+    "5"
+   ]
+  ],
+  "chto": "поле вокруг лошади"
+ },
+ {
+  "kurs": "sm1",
+  "n": 165,
+  "old": "@site/media/sm1/old/u3_hw2_snake.webp",
+  "new": "@site/media/sm1/new/u3_snake.webp",
+  "gde": [
+   [
+    "3",
+    "6",
+    "5"
+   ]
+  ],
+  "chto": "поле вокруг змеи"
+ },
+ {
+  "kurs": "sm1",
+  "n": 23,
+  "old": "@site/media/sm1/old/color_green.webp",
+  "new": "@site/media/sm1/u1/school_bag_green.webp",
+  "gde": [
+   [
+    "0",
+    "3",
+    "8"
+   ],
+   [
+    "0",
+    "3",
+    "9"
+   ]
+  ],
+  "chto": "зелёная сумка вместо шарика"
+ },
+ {
+  "kurs": "sm1",
+  "n": 22,
+  "old": "@site/media/sm1/old/color_blue.webp",
+  "new": "@site/media/sm1/u1/school_bag.webp",
+  "gde": [
+   [
+    "0",
+    "3",
+    "8"
+   ]
+  ],
+  "chto": "синяя сумка вместо шарика"
+ },
+ {
+  "kurs": "sm1",
+  "n": 21,
+  "old": "@site/media/sm1/old/color_purple.webp",
+  "new": "@site/media/sm1/u1/school_bag_purple.webp",
+  "gde": [
+   [
+    "0",
+    "3",
+    "8"
+   ]
+  ],
+  "chto": "фиолетовая сумка вместо шарика"
+ },
+ {
+  "kurs": "sm1",
+  "n": 19,
+  "old": "@site/media/sm1/old/color_red.webp",
+  "new": "@site/media/sm1/u1/school_bag_red.webp",
+  "gde": [
+   [
+    "0",
+    "3",
+    "8"
+   ]
+  ],
+  "chto": "красная сумка вместо шарика"
+ },
+ {
+  "kurs": "sm1",
+  "n": 381,
+  "old": "@site/media/sm1/u8/body_toes.webp",
+  "new": "@site/media/sm1/u8/body_toes_v2.webp",
+  "gde": "all",
+  "chto": "стрелки на пять пальцев ноги"
+ },
+ {
+  "kurs": "sm1",
+  "n": 374,
+  "old": "@site/media/sm1/u7/kids_thumbs_up.webp",
+  "new": "@site/media/sm1/u7/kids_full_length.webp",
+  "gde": [
+   [
+    "7",
+    "7",
+    "9"
+   ]
+  ],
+  "chto": "дети в полный рост: видно брюки и обувь"
+ },
+ {
+  "kurs": "sm1",
+  "n": 371,
+  "old": "@site/media/sm1/u7/hw6_three_girls.webp",
+  "new": "@site/media/sm1/u7/hw6_three_girls_v2.webp",
+  "gde": [
+   [
+    "7",
+    "6",
+    "4"
+   ]
+  ],
+  "chto": "подписаны имена Anna, Lily, Kate"
+ },
+ {
+  "kurs": "sm1",
+  "n": 361,
+  "old": "@site/media/sm1/u7/party_scene_names.webp",
+  "new": "@site/media/sm1/u7/party_scene_names_v2.webp",
+  "gde": "all",
+  "chto": "подписаны имена Emma, Ken, Paul"
+ },
+ {
+  "kurs": "sm1",
+  "n": 469,
+  "old": "@site/media/sm1/u9/hw5_beach_objects.webp",
+  "new": "@site/media/sm1/u9/hw5_beach_objects_v2.webp",
+  "gde": "all",
+  "chto": "у зонта стоит сумка (вопрос Where’s the bag?)"
+ },
+ {
+  "kurs": "sm1",
+  "n": 455,
+  "old": "@site/media/sm1/u9/hw3_house.webp",
+  "new": "@site/media/sm1/u9/hw3_house_v2.webp",
+  "gde": [
+   [
+    "9",
+    "3",
+    "10"
+   ]
+  ],
+  "chto": "на кровати одна зелёная ящерица"
+ },
+ {
+  "kurs": "sm1",
+  "n": 152,
+  "old": "@site/media/sm1/u3/hw5_spider_under_book.webp",
+  "new": "@site/media/sm1/u3/hw5_spider_under_book_v2.webp",
+  "gde": [
+   [
+    "3",
+    "5",
+    "3"
+   ]
+  ],
+  "chto": "убрано жёлтое пятно, поле"
+ },
+ {
+  "kurs": "sm1",
+  "n": 153,
+  "old": "@site/media/sm1/u3/hw5_spider_in_bag.webp",
+  "new": "@site/media/sm1/u3/hw5_spider_in_bag_v2.webp",
+  "gde": [
+   [
+    "3",
+    "5",
+    "3"
+   ]
+  ],
+  "chto": "убраны точки у края, поле"
+ },
+ {
+  "kurs": "sm1",
+  "n": 214,
+  "old": "@site/media/sm1/legacy/ed52ad6ee4e2.webp",
+  "new": "@site/media/sm1/new/u4_count_food.webp",
+  "gde": [
+   [
+    "4",
+    "5",
+    "7"
+   ]
+  ],
+  "chto": "кексы целые, было срезано справа; размер и точки прежние"
+ },
+ {
+  "kurs": "sm1",
+  "n": 124,
+  "old": "@site/media/sm1/legacy/9af32a8d5825.webp",
+  "new": "@site/media/sm1/new/u2_small_red_ball.webp",
+  "gde": [
+   [
+    "2",
+    "7",
+    "3"
+   ]
+  ],
+  "chto": "маленький красный мяч"
+ },
+ {
+  "kurs": "sm1",
+  "n": 138,
+  "old": "@site/media/sm1/legacy/5291743309c3.webp",
+  "new": "@site/media/sm1/new/u3_car_animals.webp",
+  "gde": [
+   [
+    "3",
+    "2",
+    "7"
+   ]
+  ],
+  "chto": "звери и машина чётко: паук на машине, слон под машиной"
+ },
+ {
+  "kurs": "sm1",
+  "n": 199,
+  "old": "@site/media/sm1/legacy/efb615233514.webp",
+  "new": "@site/media/sm1/new/u4_fridge_food.webp",
+  "gde": "all",
+  "chto": "холодильник крупно и чётко: торт, бананы, морковь, стейк; пиццы, гороха и курицы нет"
+ },
+ {
+  "kurs": "sm1",
+  "n": 470,
+  "old": "@site/media/sm1/u9/flag_usa.webp",
+  "new": "@site/media/sm1/u9/flag_usa_v2.webp",
+  "gde": "all",
+  "chto": "флаг США целиком: 13 полос, 50 звёзд"
+ },
+ {
+  "kurs": "sm1",
+  "n": 471,
+  "old": "@site/media/sm1/u9/flag_sa.webp",
+  "new": "@site/media/sm1/u9/flag_sa_v2.webp",
+  "gde": "all",
+  "chto": "флаг ЮАР целиком"
+ },
+ {
+  "kurs": "sm1",
+  "n": 480,
+  "old": "@site/media/sm1/u9/place_lake.webp",
+  "new": "@site/media/sm1/u9/place_lake_boat.webp",
+  "gde": [
+   [
+    "9",
+    "6",
+    "7"
+   ]
+  ],
+  "chto": "на озере лодка (Go on a boat)"
+ }
+]

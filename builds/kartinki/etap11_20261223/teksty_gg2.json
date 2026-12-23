@@ -1,0 +1,189 @@
+[
+ {
+  "block_id": "bc5ee64c-59dc-40b4-91f0-4da7855bf8c4",
+  "kurs": "gg2",
+  "gde": [
+   "1",
+   "5",
+   "2"
+  ],
+  "chto": "СТАВИТЬ ТОЛЬКО ПОСЛЕ картинки: hall - перевод «коридор» -> «актовый зал» и новая картинка gg2/u1/hall_v2.webp (задание генератору gg2_hall). Пока файла нет, блок не трогать",
+  "payload": {
+   "cards": [
+    {
+     "text": "canteen",
+     "audio": "@uploads/1794585162758_tts_1794585162758.mp3",
+     "image": "@site/media/gg2/u1/canteen.webp",
+     "audio_tts": {
+      "text": "canteen.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "столовая"
+    },
+    {
+     "text": "classroom",
+     "audio": "@uploads/1794585164996_tts_1794585164996.mp3",
+     "image": "@site/media/gg2/u1/classroom.webp",
+     "audio_tts": {
+      "text": "classroom.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "класс"
+    },
+    {
+     "text": "computer room",
+     "audio": "@uploads/1794585167258_tts_1794585167258.mp3",
+     "image": "@site/media/gg2/u1/computer_room.webp",
+     "audio_tts": {
+      "text": "computer room.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "компьютерный зал"
+    },
+    {
+     "text": "gym",
+     "audio": "@uploads/1794585169520_tts_1794585169520.mp3",
+     "image": "@site/media/gg2/u1/gym.webp",
+     "audio_tts": {
+      "text": "gym.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "спортивный зал"
+    },
+    {
+     "text": "hall",
+     "audio": "@uploads/1794585171949_tts_1794585171949.mp3",
+     "image": "@site/media/gg2/u1/hall_v2.webp",
+     "audio_tts": {
+      "text": "hall.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "актовый зал"
+    },
+    {
+     "text": "library",
+     "audio": "@uploads/1794585174541_tts_1794585174541.mp3",
+     "image": "@site/media/gg2/u1/library.webp",
+     "audio_tts": {
+      "text": "library.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "библиотека"
+    },
+    {
+     "text": "playground",
+     "audio": "@uploads/1794585177129_tts_1794585177129.mp3",
+     "image": "@site/media/gg2/u1/playground.webp",
+     "audio_tts": {
+      "text": "playground.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "игровая площадка"
+    },
+    {
+     "text": "staff room",
+     "audio": "@uploads/1794585179808_tts_1794585179808.mp3",
+     "image": "@site/media/gg2/u1/staff_room.webp",
+     "audio_tts": {
+      "text": "staff room.",
+      "voice": "en_GB-alba"
+     },
+     "translation": "учительская"
+    }
+   ]
+  }
+ },
+ {
+  "block_id": "f939cd7f-044f-492c-893e-ed43497f15bb",
+  "kurs": "gg2",
+  "gde": [
+   "5",
+   "1",
+   "6"
+  ],
+  "chto": "дома в два ряда: новая картинка и пересчитанные точки, ставить вместе",
+  "payload": {
+   "mode": "label",
+   "image": "@site/media/gg2/u5/book_street_v2.webp",
+   "title": "Посмотри на картинку и подпиши здания",
+   "extras": [],
+   "points": [
+    {
+     "x": 9.6,
+     "y": 9.1,
+     "text": "restaurant",
+     "audio": "@uploads/1794585322936_tts_1794585322936.mp3",
+     "audio_tts": {
+      "text": "restaurant.",
+      "voice": "en_GB-alba"
+     }
+    },
+    {
+     "x": 46.3,
+     "y": 9.6,
+     "text": "cinema",
+     "audio": "@uploads/1794585325142_tts_1794585325142.mp3",
+     "audio_tts": {
+      "text": "cinema.",
+      "voice": "en_GB-alba"
+     }
+    },
+    {
+     "x": 73.6,
+     "y": 9.9,
+     "text": "supermarket",
+     "audio": "@uploads/1794585327724_tts_1794585327724.mp3",
+     "audio_tts": {
+      "text": "supermarket.",
+      "voice": "en_GB-alba"
+     }
+    },
+    {
+     "x": 18.7,
+     "y": 60.2,
+     "text": "hotel",
+     "audio": "@uploads/1794585330026_tts_1794585330026.mp3",
+     "audio_tts": {
+      "text": "hotel.",
+      "voice": "en_GB-alba"
+     }
+    },
+    {
+     "x": 46.1,
+     "y": 60.5,
+     "text": "café",
+     "audio": "@uploads/1794585332339_tts_1794585332339.mp3",
+     "audio_tts": {
+      "text": "cafe.",
+      "voice": "en_GB-alba"
+     }
+    },
+    {
+     "x": 63.8,
+     "y": 60.8,
+     "text": "hospital",
+     "audio": "@uploads/1794585335066_tts_1794585335066.mp3",
+     "audio_tts": {
+      "text": "hospital.",
+      "voice": "en_GB-alba"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "block_id": "88df3033-519f-433a-a902-8a9c80c80325",
+  "kurs": "gg2",
+  "gde": [
+   "4",
+   "7",
+   "10"
+  ],
+  "chto": "крупные объявления; строка «Даты выхода игр (на картинке мелко)» снята - даты теперь читаются на картинке",
+  "payload": {
+   "html": "<p><img src=\"@site/media/gg2/u4/book_game_ads_v2.webp\" alt=\"\" style=\"width:100%;max-width:520px;border-radius:12px\"></p><ol><li>What’s the shark doing?</li><li>What’s the girl doing?</li><li>Which game is the most expensive?</li><li>Is Desert Adventure more difficult than Volcano Disaster?</li><li>Which is the newest game?</li></ol>",
+   "title": "Прочитай объявления и ответь на вопросы",
+   "needs_review": true
+  }
+ }
+]

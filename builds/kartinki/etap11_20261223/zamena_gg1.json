@@ -1,0 +1,262 @@
+[
+ {
+  "kurs": "gg1",
+  "n": 165,
+  "old": "@site/media/gg1/u3/prep_on.webp",
+  "new": "@site/media/gg1/u3/prep_on_v2.webp",
+  "gde": "all",
+  "chto": "один набор: та же коробка и тот же мяч, мяч на коробке"
+ },
+ {
+  "kurs": "gg1",
+  "n": 166,
+  "old": "@site/media/gg1/u3/prep_under.webp",
+  "new": "@site/media/gg1/u3/prep_under_v2.webp",
+  "gde": "all",
+  "chto": "один набор: коробка на двух опорах, мяч под ней"
+ },
+ {
+  "kurs": "gg1",
+  "n": 167,
+  "old": "@site/media/gg1/u3/prep_in.webp",
+  "new": "@site/media/gg1/u3/prep_in_v2.webp",
+  "gde": "all",
+  "chto": "один набор: мяч в открытой коробке"
+ },
+ {
+  "kurs": "gg1",
+  "n": 168,
+  "old": "@site/media/gg1/u3/prep_behind.webp",
+  "new": "@site/media/gg1/u3/prep_behind_v2.webp",
+  "gde": "all",
+  "chto": "один набор: мяч выглядывает сбоку из-за коробки"
+ },
+ {
+  "kurs": "gg1",
+  "n": 169,
+  "old": "@site/media/gg1/u3/prep_next_to.webp",
+  "new": "@site/media/gg1/u3/prep_next_to_v2.webp",
+  "gde": "all",
+  "chto": "один набор: мяч рядом, с зазором"
+ },
+ {
+  "kurs": "gg1",
+  "n": 170,
+  "old": "@site/media/gg1/u3/prep_in_front_of.webp",
+  "new": "@site/media/gg1/u3/prep_in_front_of_v2.webp",
+  "gde": "all",
+  "chto": "один набор: мяч ровно перед коробкой"
+ },
+ {
+  "kurs": "gg1",
+  "n": 260,
+  "old": "@site/media/gg1/u5/oliver_sarah.webp",
+  "new": "@site/media/gg1/u5/oliver_sarah_v2.webp",
+  "gde": [
+   [
+    "5",
+    "2",
+    "5"
+   ]
+  ],
+  "chto": "собрана заново: крупные значки, ✓ и ✗ по ключам, дудочка убрана"
+ },
+ {
+  "kurs": "gg1",
+  "n": 385,
+  "old": "@site/media/gg1/u8/life_bed_early.webp",
+  "new": "@site/media/gg1/u8/life_bed_early_v2.webp",
+  "gde": "all",
+  "chto": "на будильнике 9:00"
+ },
+ {
+  "kurs": "gg1",
+  "n": 275,
+  "old": "@site/media/gg1/u6/da_get_up.webp",
+  "new": "@site/media/gg1/u6/da_get_up_v2.webp",
+  "gde": "all",
+  "chto": "на будильнике 7:00, стена дорисована"
+ },
+ {
+  "kurs": "gg1",
+  "n": 288,
+  "old": "@site/media/gg1/u6/routine_icons.webp",
+  "new": "@site/media/gg1/u6/routine_icons_v2.webp",
+  "gde": "all",
+  "chto": "обновлены кадры «встаю» и «ложусь»"
+ },
+ {
+  "kurs": "gg1",
+  "n": 225,
+  "old": "@site/media/gg1/u4/body_toes.webp",
+  "new": "@site/media/gg1/u4/body_toes_v2.webp",
+  "gde": "all",
+  "chto": "стрелка на каждый палец, дужки убраны"
+ },
+ {
+  "kurs": "gg1",
+  "n": 273,
+  "old": "@site/media/gg1/u5/coll_play_football.webp",
+  "new": "@site/media/gg1/u8/sport_football.webp",
+  "gde": "all",
+  "chto": "готовая картинка курса: мяч и ворота с красными штангами"
+ },
+ {
+  "kurs": "gg1",
+  "n": 390,
+  "old": "@site/media/gg1/u8/weather_snowy.webp",
+  "new": "@site/media/gg1/u8/weather_snowy_v2.webp",
+  "gde": "all",
+  "chto": "тёмная туча, голубые снежинки, сугроб"
+ },
+ {
+  "kurs": "gg1",
+  "n": 118,
+  "old": "@site/media/gg1/u2/adj_new.webp",
+  "new": "@site/media/gg1/u2/adj_new_v2.webp",
+  "gde": "all",
+  "chto": "кеды целиком, стрелка на новый"
+ },
+ {
+  "kurs": "gg1",
+  "n": 119,
+  "old": "@site/media/gg1/u2/adj_old.webp",
+  "new": "@site/media/gg1/u2/adj_old_v2.webp",
+  "gde": "all",
+  "chto": "кеды целиком, стрелка на старый"
+ },
+ {
+  "kurs": "gg1",
+  "n": 175,
+  "old": "@site/media/gg1/u3/kids_room_two_beds.webp",
+  "new": "@site/media/gg1/u3/kids_room_two_beds_v2.webp",
+  "gde": "all",
+  "chto": "рамка слайда обрезана"
+ },
+ {
+  "kurs": "gg1",
+  "n": 259,
+  "old": "@site/media/gg1/u5/verbs_objects.webp",
+  "new": "@site/media/gg1/u5/verbs_objects_v2.webp",
+  "gde": "all",
+  "chto": "курсор-ладошка стёрт"
+ },
+ {
+  "kurs": "gg1",
+  "n": 263,
+  "old": "@site/media/gg1/u5/suggestion_scenes.webp",
+  "new": "@site/media/gg1/u5/suggestion_scenes_v2.webp",
+  "gde": "all",
+  "chto": "три сценки с номерами вместо скана"
+ },
+ {
+  "kurs": "gg1",
+  "n": 59,
+  "old": "@site/media/gg1/u1/tree_mark.webp",
+  "new": "@site/media/gg1/u1/tree_mark_v2.webp",
+  "gde": [
+   [
+    "1",
+    "1",
+    "11"
+   ]
+  ],
+  "chto": "древо нарисовано заново, родство то же"
+ },
+ {
+  "kurs": "gg1",
+  "n": 253,
+  "old": "@site/media/gg1/u5/verb_run.webp",
+  "new": "@site/media/gg1/u5/verb_run_v2.webp",
+  "gde": "all",
+  "chto": "серый фон убран"
+ },
+ {
+  "kurs": "gg1",
+  "n": 287,
+  "old": "@site/media/gg1/u6/da_go_to_bed.webp",
+  "new": "@site/media/gg1/u6/da_go_to_bed_v2.webp",
+  "gde": "all",
+  "chto": "стена дорисована"
+ },
+ {
+  "kurs": "gg1",
+  "n": 63,
+  "old": "@site/media/gg1/u4/girl_jumping.webp",
+  "new": "@site/media/gg1/u4/girl_jumping_v2.webp",
+  "gde": "all",
+  "chto": "серый мазок убран, фигура по центру"
+ },
+ {
+  "kurs": "gg1",
+  "n": 177,
+  "old": "@site/media/gg1/u3/two_living_rooms.webp",
+  "new": "@site/media/gg1/u3/two_living_rooms_v2.webp",
+  "gde": "all",
+  "chto": "обрывки сверху обрезаны"
+ },
+ {
+  "kurs": "gg1",
+  "n": 178,
+  "old": "@site/media/gg1/u3/bedroom_rocket.webp",
+  "new": "@site/media/gg1/u3/bedroom_rocket_v2.webp",
+  "gde": "all",
+  "chto": "чёрная полоса снизу обрезана"
+ },
+ {
+  "kurs": "gg1",
+  "n": 187,
+  "old": "@site/media/gg1/u3/furn_lamp.webp",
+  "new": "@site/media/gg1/u3/furn_lamp_v2.webp",
+  "gde": "all",
+  "chto": "пятна сверху стёрты, лампа крупнее"
+ },
+ {
+  "kurs": "gg1",
+  "n": 244,
+  "old": "@site/media/gg1/u5/verb_climb.webp",
+  "new": "@site/media/gg1/u5/verb_climb_v2.webp",
+  "gde": "all",
+  "chto": "мазок справа стёрт"
+ },
+ {
+  "kurs": "gg1",
+  "n": 318,
+  "old": "@site/media/gg1/u6/obj_late_clock.webp",
+  "new": "@site/media/gg1/u6/obj_late_clock_v2.webp",
+  "gde": "all",
+  "chto": "на циферблате «12» вместо «2»"
+ },
+ {
+  "kurs": "gg1",
+  "n": 229,
+  "old": "@site/media/gg1/u4/venn_have_got.webp",
+  "new": "@site/media/gg1/u4/venn_have_got_v2.webp",
+  "gde": "all",
+  "chto": "подростки и круги с предметами, без кислотного слайда"
+ },
+ {
+  "kurs": "gg1",
+  "n": 191,
+  "old": "@site/media/gg1/u3/plane_house.webp",
+  "new": "@site/media/gg1/u3/plane_house_v2.webp",
+  "gde": "all",
+  "chto": "адрес сайта с борта стёрт"
+ },
+ {
+  "kurs": "gg1",
+  "n": 171,
+  "old": "@site/media/gg1/u3/prepositions_living_room.webp",
+  "new": "@site/media/gg1/u3/prepositions_living_room_v2.webp",
+  "gde": "all",
+  "chto": "логотип и английский заголовок убраны"
+ },
+ {
+  "kurs": "gg1",
+  "n": 79,
+  "old": "@site/media/gg1/u1/comic_jill_1.webp",
+  "new": "@site/media/gg1/u1/comic_jill_1_v2.webp",
+  "gde": "all",
+  "chto": "напечатанный ответ «b» стёрт"
+ }
+]
