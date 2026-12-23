@@ -19,6 +19,7 @@ for src, dst in PAGES.items():
             s = s.replace(old, new)
     s = s.replace('href="./"', 'href="igra.html"').replace("href='./'", "href='igra.html'")
     s = s.replace("location.replace('start.html", "location.replace('./")
+    s = s.replace("location.href = 'start.html", "location.href = './")
     s = s.replace('https://classroom.wowteach.ru/splat/', f'https://{HOST}/').replace('classroom.wowteach.ru/splat', HOST)
     s = s.replace('location.origin + location.pathname', "location.origin + '/'")   # «Поделиться» ведёт на лендинг
     assert 'classroom.wowteach.ru' not in s and 'start.html' not in s and not re.search(r'(tetradka|konkurs|landing)_demo', s), src

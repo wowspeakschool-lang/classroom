@@ -170,6 +170,7 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
 .pop .cta{max-width:none;height:62px;margin-top:18px;border:0;cursor:pointer}.pop .cta:disabled{opacity:.6}.pop .b{display:block;margin:14px auto 0;padding:6px 16px;border:0;background:none;font:600 18px Jost;color:var(--ind);cursor:pointer}
 @media(max-width:360px){.pop h2{font-size:28px}.pop form{padding:20px 16px}.r2{grid-template-columns:1fr 122px}}
 .pop .er{color:#b3123f;font-weight:600}.pop .done{text-align:center}.pop .done img{height:190px;margin:0 auto 12px}.pop .dr{margin-top:16px;padding:10px 14px;border-radius:14px;background:#fff3c4;font-size:16px}
+.pop .nb{margin:14px 0 8px!important;font-size:16px!important}.bots{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bots a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;background:var(--lil);color:var(--ind);font-weight:600;font-size:16px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -268,13 +269,13 @@ h1 .y{color:var(--yel)}h1 .plq{margin-top:.06em}
   <div id="s1"><p>Кто будет играть с&nbsp;пингвинёнком?</p>
     <div class="r2"><input class="f" name="child" placeholder="Имя ребёнка" aria-label="Имя ребёнка" autocomplete="off" maxlength="40"><select class="f no" name="age" aria-label="Возраст ребёнка"><option value="">Возраст</option></select></div>
     <fieldset class="rd" id="rd" hidden><legend>Уже читает по-английски?</legend><label><input type="radio" name="read" value="1">Да</label><label><input type="radio" name="read" value="0">Пока нет</label></fieldset>
-    <p class="er" id="e1" role="alert" hidden></p><button class="cta">Дальше</button></div>
+    <p class="er" id="e1" role="alert" hidden></p><button class="cta" id="next">Дальше</button></div>
   <div id="s2" hidden><p>Куда прислать ссылку на&nbsp;челлендж?</p>
     <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><input class="f" name="parent" placeholder="Имя родителя" aria-label="Имя родителя" autocomplete="name" maxlength="60"><input class="f" name="phone" type="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" maxlength="25"><input class="f" name="email" type="email" placeholder="Почта" aria-label="Почта" autocomplete="email" maxlength="80">
     <label class="ok"><input type="checkbox" name="pd"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/soglasie" target="_blank" rel="noopener">согласие на&nbsp;обработку своих персональных данных</a> в&nbsp;соответствии с&nbsp;<a href="https://wowspeak-online.ru/politics" target="_blank" rel="noopener">политикой конфиденциальности</a></span></label>
     <label class="ok"><input type="checkbox" name="ads"><span>Я&nbsp;даю <a href="https://wowspeak-online.ru/mailing" target="_blank" rel="noopener">согласие на&nbsp;получение рассылок</a> об&nbsp;акциях, бонусах, подарках и&nbsp;рекламных материалах</span></label>
     <p class="er" id="e2" role="alert" hidden></p><button class="cta" id="send">Записаться</button><button type="button" class="b" id="popB">← Назад</button></div>
-  <div class="done" id="s3" hidden><img src="media/lesson/p_happy_hd.webp" alt=""><p id="s3t"></p><p class="dr" id="dr" hidden>Черновик: заявка пока никуда не отправлена.</p><button type="button" class="cta" id="popOk">Хорошо</button></div>
+  <div class="done" id="s3" hidden><img src="media/lesson/p_happy_hd.webp" alt=""><p id="s3t"></p><div id="more" hidden><p class="nb">Напоминать в&nbsp;18:00, что пора поиграть?</p><div class="bots"><a id="tg" target="_blank" rel="noopener">Telegram</a><a id="mx" target="_blank" rel="noopener">MAX</a></div><button type="button" class="b" id="addk">+ Добавить ещё ребёнка</button></div><button type="button" class="cta" id="popOk">Хорошо</button></div>
 </form></div>
 
 <script>
@@ -338,21 +339,27 @@ const err = (n, t, f) => { const e = $('e' + n); e.hidden = !t; e.textContent = 
 const ok1 = () => !F.child.value.trim() ? err(1, 'Напишите имя ребёнка', F.child) : !F.age.value ? err(1, 'Выберите возраст', F.age) : mid() && !F.read.value ? err(1, 'Отметьте, читает ли ребёнок по‑английски') : err(1);
 const ok2 = () => !F.parent.value.trim() ? err(2, 'Напишите имя родителя', F.parent) : F.phone.value.replace(/\D/g, '').length < 10 ? err(2, 'Проверьте номер телефона', F.phone)
   : !/^\S+@\S+\.\S{2,}$/.test(F.email.value.trim()) ? err(2, 'Проверьте почту', F.email) : !F.pd.checked ? err(2, 'Без согласия на обработку данных записать не получится', F.pd) : err(2);
-zf.onsubmit = async e => { e.preventDefault();
-  if (step === 1) { if (ok1()) { show(2); if (matchMedia('(hover:hover)').matches) F.parent.focus(); } return; }
-  if (step !== 2 || !ok2()) return;
-  const age = +F.age.value, read = age > 9 || (mid() && F.read.value === '1'), child = F.child.value.trim();
-  $('send').disabled = true;
-  try {
-    if (SEND_URL) { const r = await fetch(SEND_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ parent: F.parent.value.trim(), phone: F.phone.value.trim(), email: F.email.value.trim(), child, age, read, consent_data: true, consent_ads: F.ads.checked, openedAt: opened, website: F.website.value, src: Q.get('src') || '', utm: UTM }) }); if (!r.ok) throw r.status < 500 ? await r.json().catch(() => 0) : 0; }
-  } catch (x) { $('send').disabled = false; return err(2, (x && x.error) || 'Не получилось отправить. Проверьте интернет и нажмите ещё раз'); }
-  $('send').disabled = false;
-  try { localStorage.setItem('splat_kid', JSON.stringify({ child, age, read })); } catch (x) {}
-  if (!early() && SEND_URL) { location.href = go2[0].href; return; }
-  $('s3t').innerHTML = early() ? '<b>Вы записаны!</b><br>20 января пришлём ссылку на почту.' : '<b>Готово!</b><br>Можно начинать.'; $('dr').hidden = !!SEND_URL;
-  if (!early()) $('popOk').onclick = () => { location.href = go2[0].href; };
+// дети этого устройства: тот же формат, что в челлендже (tools/site_src.js) — n, имя, возраст, читает ли, личный код k
+const putKid = v => { try { let a = JSON.parse(localStorage.getItem('splat_kids')) || []; const o = kid(); if (!a.length && o) a = [Object.assign({ n: 0 }, o)];
+  let i = a.findIndex(x => (v.k && x.k === v.k) || (x.child || '').toLowerCase() === v.child.toLowerCase()); if (i < 0) i = a.push({ n: a.length ? Math.max(...a.map(x => x.n)) + 1 : 0 }) - 1;
+  Object.assign(a[i], v); localStorage.setItem('splat_kids', JSON.stringify(a)); localStorage.setItem('splat_kid', JSON.stringify(a[i])); } catch (x) {} };
+let fam = null, busy = false;   // fam — личный код семьи: второй ребёнок записывается без повторного ввода контактов
+const post = async b => { const r = await fetch(SEND_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ tz: Intl.DateTimeFormat().resolvedOptions().timeZone }, b)) }); if (!r.ok) throw r.status < 500 ? await r.json().catch(() => 0) : 0; return r.json(); };
+zf.onsubmit = async e => { e.preventDefault(); if (busy) return;
+  if (step === 1) { if (!ok1()) return; if (!fam) { show(2); if (matchMedia('(hover:hover)').matches) F.parent.focus(); return; } }
+  else if (step !== 2 || !ok2()) return;
+  const age = +F.age.value, read = age > 9 || (mid() && F.read.value === '1'), child = F.child.value.trim(), at = step;
+  busy = $('send').disabled = $('next').disabled = true; let j;
+  try { j = await post(fam ? { sibling: fam, child, age, read } : { parent: F.parent.value.trim(), phone: F.phone.value.trim(), email: F.email.value.trim(), child, age, read, consent_data: true, consent_ads: F.ads.checked, openedAt: opened, website: F.website.value, src: Q.get('src') || '', utm: UTM });
+  } catch (x) { return err(at, (x && x.error) || 'Не получилось отправить. Проверьте интернет и нажмите ещё раз'); }
+  finally { busy = $('send').disabled = $('next').disabled = false; }
+  putKid(Object.assign({ child, age, read }, j.k ? { k: j.k } : {}));
+  if (!early()) { location.href = go2[0].href; return; }
+  $('s3t').innerHTML = '<b>Вы записаны!</b><br>20 января пришлём ссылку на почту.';
+  $('more').hidden = !j.k; if (j.k) { fam = j.k; $('tg').href = 'https://t.me/wowspeakschool_clients_bot?start=spl_' + j.k; $('mx').href = 'https://max.ru/id503012208764_2_bot?start=spl_' + j.k; }
   show(3); $('popOk').focus(); };
-if (location.hash === '#zapis' && !late()) openZ();
+$('addk').onclick = () => { F.child.value = ''; F.age.value = ''; F.age.onchange(); document.querySelectorAll('[name=read]').forEach(x => { x.checked = false; }); $('next').textContent = 'Записать'; show(1); $('popD').hidden = true; F.child.focus(); };
+if (location.hash === "#zapis" && !late()) openZ();
 </script>
 <script src="blink.js"></script>
 </body>

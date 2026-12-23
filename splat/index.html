@@ -578,6 +578,15 @@ body.paged{background:#F7F7F5}
 /* подпись — внутри карточки под картинкой, а не «пузырём» поверх края (Анна, 17.12.2026: «криво») */
 .card:has(> .cap):not(.wordonly){flex-direction:column;gap:calc(var(--u)*.4);padding:calc(var(--u)*1) calc(var(--u)*1) calc(var(--u)*.8)}
 .card:not(.wordonly) > .cap{position:static;transform:none;box-shadow:none;background:none;padding:0;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*2.1);line-height:1.1;color:var(--ind);white-space:nowrap}
+/* «Кто играет?», «Добавить ребёнка», «Напоминания» (Анна, 23.12.2026) */
+.kidb{max-width:calc(var(--u)*18);overflow:hidden;text-overflow:ellipsis}
+.kp{max-height:94%;overflow:auto;box-sizing:border-box}
+.kp h2{font-size:max(calc(var(--u)*2.8),21px)}.panel.kp p.np{font-size:max(calc(var(--u)*1.7),14px);line-height:1.4;text-align:center;max-width:23em;margin:0}
+.nv{display:flex;flex-direction:column;gap:9px;width:max(calc(var(--u)*34),290px)}
+.nv .btn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;text-decoration:none;min-height:42px;font-size:max(calc(var(--u)*1.6),15px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nv .btn.w{background:#ECE5FD;color:#2A0CB8;box-shadow:none}.nv .btn.p{background:#F772C8;box-shadow:none}
+.kf{width:100%;box-sizing:border-box;height:44px;border:2px solid #D9CFF7;border-radius:14px;padding:0 14px;font:500 16px Jost;color:#1c0f6e;background:#fff}.kf[hidden]{display:none}
+.panel p.ker{color:#C4186E;font-size:14px;margin:0;text-align:center}.panel p.ker:empty{display:none}
 </style>
 </head>
 <body>
@@ -693,14 +702,16 @@ function siteHome() {
   const r = el('div', '', null, top); r.style.cssText = 'display:flex;gap:calc(var(--u)*1);align-items:center';
   const nm = (kidOf() || {}).child;
   if (isDev()) el('button', 'tb', '👤 ' + A().title, r).onclick = () => ageGate(true);   // возраст меняют только коллеги
-  else if (nm) el('div', 'pill', '', r).textContent = '👤 ' + nm;
+  else if (kidOf()) { const b = el('button', 'tb kidb', null, r); b.textContent = `👤 ${nm || 'Кто играет'} ▾`; b.onclick = kidMenu; }
   el('div', 'pill', `📋 ${daysDone()}/7`, r).title = 'Печати в трекере «7 дней здоровой улыбки»';
+  if (kidOf()) el('button', 'tb', '🔔 Напоминания', r).onclick = botPanel;   // бот WowSpeak (Анна, 23.12.2026)
   el('button', 'tb', '📤 Поделиться', r).onclick = share;
   // заголовок, который цепляет маму (Анна, 17.12.2026: вариант 1), ниже мельче — что дарим
   // заголовок-стикер в стиле WowSpeak: розовая плашка (жёлтый овал убран — Анна, 17.12.2026: «обведено криво»), ярлык возраста (Анна, 17.12.2026, превью v2)
   el('div', 'headline', '<span class="agetag">4–12 лет</span><b class="hbig">Через 7 дней ребёнок сам покажет вам ванную —<br>и назовёт всё <span class="plq">по-английски</span></b>Индивидуальный урок в подарок от WowSpeak и SPLAT Kids + неделя весёлых заданий&nbsp;🎁');
   // одна главная кнопка «Играть»; урок, тетрадка и конкурс — внутри челленджа, на карте (Анна, 17.12.2026)
   btn('🎮 Играть', 50, 91, 'big ready playmain', home);   // внизу, с отступом от края — закрывает только лапки (Анна, 17.12.2026)
+  ping();
 }
 /* выбор возраста вместо регистрации: 4–6, 7–9, 10+; для 7–9 — читает ли ребёнок (режим игр) */
 function ageGate(canClose) {
@@ -736,12 +747,76 @@ function openWin(page) {
 const splatShop = () => window.open('https://splatglobal.com/brands/youth', '_blank', 'noopener');
 /* возраст и «читает» приходят из записи на лендинге или из ссылки в письме (?age=8&read=1), сами не спрашиваем (Анна, 23.12.2026) */
 const isDev = () => ALL || /[?&]dev\b/.test(location.search);
-const kidOf = () => { try { return JSON.parse(localStorage.getItem('splat_kid')); } catch (e) { return null; } };
+const LS = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } };
+const kidOf = () => LS('splat_kid');
+/* несколько детей на одном устройстве (Анна, 23.12.2026): splat_kids — все, splat_kid — кто играет сейчас.
+   n — номер ребёнка (от него зависит, где лежит прогресс), k — личный код из письма (для бота и второго ребёнка) */
+const kidsOf = () => { const a = LS('splat_kids'), k = kidOf(); return a && a.length ? a : k ? [Object.assign({ n: 0 }, k)] : []; };
+function putKid(kid) { const a = kidsOf(), i = a.findIndex(x => x.n === kid.n); if (i < 0) a.push(kid); else a[i] = kid; LS('splat_kids', a); LS('splat_kid', kid); }
+const newN = a => a.length ? Math.max(...a.map(x => x.n)) + 1 : 0;
+const API = 'https://app.wowspeak-online.ru/api/splat/';
+const api = (path, body) => fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ tz: Intl.DateTimeFormat().resolvedOptions().timeZone }, body)) }).then(r => r.json());
+const closedForNew = () => Date.now() > new Date('2027-02-03T23:59:59+03:00');
+// сколько дней пройдено и играл ли сегодня — чтобы бот не напоминал зря; в ответ — имя и подключён ли бот
+function ping() {
+  const kid = kidOf(); if (isDev() || !kid || !kid.k) return;
+  const n = daysDone();
+  api('progress', { k: kid.k, days: n, today: !!n && DD()[n] === dayNo() }).then(j => {
+    const now = kidOf(); if (!j.ok || !now || now.k !== kid.k) return;
+    putKid(Object.assign(now, { bot: j.bot, child: now.child || j.child }));
+    const b = document.querySelector('.kidb'); if (b) b.textContent = `👤 ${now.child} ▾`;
+  }).catch(() => {});
+}
 function takeKid() {
-  const q = new URLSearchParams(location.search), a = +q.get('age'); let k = kidOf();
-  if (a >= 4 && a <= 12) { k = Object.assign({}, k, { age: a, read: q.get('read') === '1' }); try { localStorage.setItem('splat_kid', JSON.stringify(k)); } catch (e) {} }
-  if (!k || !(k.age >= 4 && k.age <= 12)) return false;
-  ST.age = k.age < 7 ? '4-6' : k.age < 10 ? '7-9' : '10-12'; ST.read = !!k.read; ST.ageSet = true; save(); return true;
+  const q = new URLSearchParams(location.search), a = +q.get('age'), k = q.get('k'); let kid = kidOf();
+  if (a >= 4 && a <= 12) {
+    const read = q.get('read') === '1', all = kidsOf(), same = x => x.age === a && !!x.read === read;
+    const old = all.find(x => k && x.k === k) || all.find(x => same(x) && (!k || !x.k));
+    const was = kid ? kid.n || 0 : 0; kid = Object.assign({ n: newN(all) }, old, { age: a, read }, k ? { k } : {}); putKid(kid);
+    history.replaceState(null, '', location.pathname);   // личный код не остаётся в адресе
+    if (kid.n !== was) { location.reload(); return null; }   // прогресс другого ребёнка читается при загрузке
+  }
+  if (!kid || !(kid.age >= 4 && kid.age <= 12)) return false;
+  ST.age = kid.age < 7 ? '4-6' : kid.age < 10 ? '7-9' : '10-12'; ST.read = !!kid.read; ST.ageSet = true; save(); return true;
+}
+const YRS = n => n + (n === 4 ? ' года' : ' лет');
+const kidDays = x => { const s = LS('splat_ch2_proto' + (x.n ? '_' + x.n : '')) || {}, d = (s.done || {})[x.age < 7 ? '4-6' : x.age < 10 ? '7-9' : '10-12'] || {}; let n = 0; while (n < 7 && d[n + 1]) n++; return n; };
+function sitePanel(title) {
+  const dim = el('div', 'dim'), p = el('div', 'panel kp', null, dim); dim.onclick = e => { if (e.target === dim) dim.remove(); };
+  const x = el('button', 'x', '✕', p); x.setAttribute('aria-label', 'Закрыть'); x.onclick = () => dim.remove(); el('h2', '', title, p); return p;
+}
+function kidMenu() {
+  const p = sitePanel('Кто играет?'), box = el('div', 'nv', null, p), cur = kidOf().n || 0;
+  kidsOf().forEach(x => { const b = el('button', 'btn pb' + (x.n === cur ? '' : ' w'), null, box); b.textContent = `${x.child || 'Ребёнок'}, ${YRS(x.age)} · ${kidDays(x)}/7`;
+    b.onclick = () => { if (x.n === cur) return p.parentNode.remove(); LS('splat_kids', kidsOf()); LS('splat_kid', x); location.reload(); }; });
+  if (!closedForNew()) el('button', 'btn pb p', '+ Добавить ребёнка', box).onclick = () => { p.parentNode.remove(); addKid(); };
+}
+function addKid() {
+  const fam = kidsOf().find(x => x.k); if (!fam) return location.href = 'start.html#zapis';   // кода семьи нет — обычная запись
+  const p = sitePanel('Добавить ребёнка'), f = el('form', 'nv', null, p);
+  const nm = el('input', 'kf', null, f); nm.placeholder = 'Имя ребёнка'; nm.maxLength = 40; nm.autocomplete = 'off'; nm.setAttribute('aria-label', 'Имя ребёнка');
+  const ag = el('select', 'kf', '<option value="">Возраст</option>' + [4, 5, 6, 7, 8, 9, 10, 11, 12].map(n => `<option value="${n}">${YRS(n)}</option>`).join(''), f); ag.setAttribute('aria-label', 'Возраст ребёнка');
+  const rd = el('select', 'kf', '<option value="">Уже читает по-английски?</option><option value="1">Да, читает</option><option value="0">Пока не читает</option>', f); rd.setAttribute('aria-label', 'Уже читает по-английски?'); rd.hidden = true;
+  const mid = () => ag.value >= 7 && ag.value <= 9 && ag.value !== ''; ag.onchange = () => { rd.hidden = !mid(); };
+  const er = el('p', 'ker', '', f); er.setAttribute('role', 'alert'); const go = el('button', 'btn pb p', 'Добавить', f); f.noValidate = true;
+  f.oninput = () => { er.textContent = ''; };
+  f.onsubmit = async e => { e.preventDefault(); const child = nm.value.trim(), age = +ag.value;
+    if (child.length < 2) { er.textContent = 'Напишите имя ребёнка'; return nm.focus(); } if (!age) { er.textContent = 'Выберите возраст'; return ag.focus(); }
+    if (mid() && !rd.value) { er.textContent = 'Отметьте, читает ли ребёнок'; return rd.focus(); }
+    const read = age > 9 || (mid() && rd.value === '1'); go.disabled = true;
+    try { const j = await api('register', { sibling: fam.k, child, age, read }); if (!j.ok) throw j;
+      const all = kidsOf(), old = all.find(x => x.k === j.k); LS('splat_kids', all); putKid(Object.assign({ n: newN(all) }, old, { child, age, read, k: j.k })); location.reload();
+    } catch (x) { go.disabled = false; er.textContent = (x && x.error) || 'Не получилось. Проверьте интернет и нажмите ещё раз'; } };
+}
+/* напоминания в боте WowSpeak — подключает родитель (Анна, 23.12.2026) */
+const botLink = (app, k) => (app === 'tg' ? 'https://t.me/wowspeakschool_clients_bot' : 'https://max.ru/id503012208764_2_bot') + '?start=spl_' + k;
+function botPanel() {
+  const kid = kidOf(), p = sitePanel(kid.bot ? 'Напоминания включены' : 'Напомнить поиграть?'), t = el('p', 'np', null, p);
+  if (!kid.k) { t.textContent = 'Откройте челлендж по ссылке из письма WowSpeak — тогда бот узнает, кому напоминать.'; return; }
+  t.textContent = kid.bot ? 'Бот WowSpeak пишет каждый день в 18:00, если ребёнок ещё не играл. Отключить — команда /stop в боте.'
+    : `Бот WowSpeak напишет родителю каждый день в 18:00, если сегодня ещё не играли. Участник: ${kid.child || 'ваш ребёнок'}`;
+  const box = el('div', 'nv', null, p); if (kid.bot) return el('button', 'btn pb', 'Хорошо', box).onclick = () => p.parentNode.remove();
+  [['tg', 'Telegram', ''], ['max', 'MAX', ' p']].forEach(([a, n, c]) => { const l = el('a', 'btn pb' + c, n, box); l.href = botLink(a, kid.k); l.target = '_blank'; l.rel = 'noopener'; l.onclick = () => p.parentNode.remove(); });
 }
 function siteStart() {
   if (PAGE_Q === 'lesson' || PAGE_Q === 'contest') {
@@ -751,9 +826,10 @@ function siteStart() {
   if (isDev()) return ST.ageSet ? siteHome() : ageGate(false);
   if (Date.now() < new Date('2027-01-20T00:00:00+03:00')) return location.replace('start.html');   // игры открываются 20 января
   // начать можно до 3 февраля включительно; кто начал — доигрывает и после (Анна, 22.12.2026)
-  const had = ST.ageSet;
+  const had = ST.ageSet || kidsOf().some(x => kidDays(x));
   if (!had && Date.now() > new Date('2027-02-03T23:59:59+03:00')) return startClosed();
-  if (takeKid() || had) return siteHome();
+  const took = takeKid(); if (took === null) return;
+  if (took || had) return siteHome();
   location.replace('start.html#zapis');
 }
 function startClosed() {
@@ -1027,7 +1103,7 @@ function speak(t) { say(skey(t)); }
 ['pointerdown', 'touchend', 'click'].forEach(t => document.addEventListener(t, () => { ac(); load([...HYG, ...GOOD, ...BAD]); }, { passive: true }));
 
 /* ---------- состояние прототипа ---------- */
-const KEY = 'splat_ch2_proto';
+const KEY = 'splat_ch2_proto' + (typeof kidOf === 'function' && kidOf() && kidOf().n ? '_' + kidOf().n : '');   // у каждого ребёнка свой прогресс
 let ST = { age: '7-9', read: true, done: {} };
 try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 // сколько сторис уже засчитано (вещей у пингвинёнка) — по возрасту, как и дни; не больше одной за пройденный день
@@ -1382,7 +1458,7 @@ function countdown(start) {
 }
 
 function dayDone(d) {
-  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save();
+  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save(); if (typeof ping === 'function') ping();
   setBg(vanImg(d - 1));            // вчерашняя ванная…
   const pen = sp('ph_jump', 50, 70, 26, 'bob');
   const NWd = A().days[d - 1];

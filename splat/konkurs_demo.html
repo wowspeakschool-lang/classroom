@@ -257,7 +257,7 @@ if (v === 3) {
   frame.style.cursor = 'default'; frame.querySelector('svg').style.display = 'none'; frame.querySelector('.dash').style.display = 'none';
   document.querySelector('.poke').style.display = 'none'; const rg = document.getElementById('ring'); if (rg) rg.remove();
   const cv = document.createElement('div'); cv.className = 'cv'; frame.appendChild(cv);
-  const AGE = (() => { try { return JSON.parse(localStorage.getItem('splat_ch2_proto') || '{}').age || '7-9'; } catch (e) { return '7-9'; } })();
+  const AGE = (() => { try { const n = (JSON.parse(localStorage.getItem('splat_kid') || '{}') || {}).n; return JSON.parse(localStorage.getItem('splat_ch2_proto' + (n ? '_' + n : '')) || '{}').age || '7-9'; } catch (e) { return '7-9'; } })();
   const step = n => { cv.classList.remove('pop'); void cv.offsetWidth; cv.classList.add('pop');
     if (LATE()) { cv.innerHTML = '<p class="st">Рисунки больше не принимаем</p><button class="big y" id="s1"><span>🖨</span>Скачать раскраски</button><small>для себя, просто так</small>';
       hint.textContent = 'приём рисунков закончился 10 февраля'; document.getElementById('s1').onclick = e => { e.stopPropagation(); download(); }; return; }

@@ -356,6 +356,15 @@ body.paged{background:#F7F7F5}
 /* подпись — внутри карточки под картинкой, а не «пузырём» поверх края (Анна, 17.12.2026: «криво») */
 .card:has(> .cap):not(.wordonly){flex-direction:column;gap:calc(var(--u)*.4);padding:calc(var(--u)*1) calc(var(--u)*1) calc(var(--u)*.8)}
 .card:not(.wordonly) > .cap{position:static;transform:none;box-shadow:none;background:none;padding:0;font-family:var(--disp);font-weight:600;font-size:calc(var(--u)*2.1);line-height:1.1;color:var(--ind);white-space:nowrap}
+/* «Кто играет?», «Добавить ребёнка», «Напоминания» (Анна, 23.12.2026) */
+.kidb{max-width:calc(var(--u)*18);overflow:hidden;text-overflow:ellipsis}
+.kp{max-height:94%;overflow:auto;box-sizing:border-box}
+.kp h2{font-size:max(calc(var(--u)*2.8),21px)}.panel.kp p.np{font-size:max(calc(var(--u)*1.7),14px);line-height:1.4;text-align:center;max-width:23em;margin:0}
+.nv{display:flex;flex-direction:column;gap:9px;width:max(calc(var(--u)*34),290px)}
+.nv .btn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;text-decoration:none;min-height:42px;font-size:max(calc(var(--u)*1.6),15px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nv .btn.w{background:#ECE5FD;color:#2A0CB8;box-shadow:none}.nv .btn.p{background:#F772C8;box-shadow:none}
+.kf{width:100%;box-sizing:border-box;height:44px;border:2px solid #D9CFF7;border-radius:14px;padding:0 14px;font:500 16px Jost;color:#1c0f6e;background:#fff}.kf[hidden]{display:none}
+.panel p.ker{color:#C4186E;font-size:14px;margin:0;text-align:center}.panel p.ker:empty{display:none}
 """
 
 BODY = """</style>

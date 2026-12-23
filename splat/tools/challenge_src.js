@@ -63,7 +63,7 @@ function speak(t) { say(skey(t)); }
 ['pointerdown', 'touchend', 'click'].forEach(t => document.addEventListener(t, () => { ac(); load([...HYG, ...GOOD, ...BAD]); }, { passive: true }));
 
 /* ---------- состояние прототипа ---------- */
-const KEY = 'splat_ch2_proto';
+const KEY = 'splat_ch2_proto' + (typeof kidOf === 'function' && kidOf() && kidOf().n ? '_' + kidOf().n : '');   // у каждого ребёнка свой прогресс
 let ST = { age: '7-9', read: true, done: {} };
 try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 // сколько сторис уже засчитано (вещей у пингвинёнка) — по возрасту, как и дни; не больше одной за пройденный день
@@ -418,7 +418,7 @@ function countdown(start) {
 }
 
 function dayDone(d) {
-  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save();
+  clear(); if (!DONE()[d]) { DD()[d] = dayNo(); (ST.lost = ST.lost || {})[ST.age] = 0; } DONE()[d] = true; save(); if (typeof ping === 'function') ping();
   setBg(vanImg(d - 1));            // вчерашняя ванная…
   const pen = sp('ph_jump', 50, 70, 26, 'bob');
   const NWd = A().days[d - 1];
