@@ -39,6 +39,13 @@ for i,b in B.items():
         if f'§{q}§' in j: used[n]=used.get(n,0)+1
         j=j.replace(f'§{q}§',nw)
     assert '§' not in j; b['p']=json.loads(j)
+AU=S+'etap11/'
+def obr(c,u,h,n,f,text):
+    b=[b for b in B.values() if b['k']==(c,u,h,n)][0]; b['p']['sample']=AU+f+'.mp3'; b['p']['sample_tts']['text']=text; return b['p']
+obr('sm2',8,'5',8,'sm2_u8_hw5_b8_obrazec','He is playing tennis.')
+obr('sm2',4,'1',10,'sm2_u4_hw1_b10_obrazec','In my basket there is some bread and some milk.')
+obr('sm1',3,'3',10,'sm1_u3_hw3_b10_obrazec',"I like frogs. I don't like snakes. What about you?")
+p=obr('sm1',3,'7',10,'sm1_u3_hw7_b10_obrazec','The lizard is in the bag.'); assert 'The frog is on the books.' in p['html']; p['html']=p['html'].replace('The frog is on the books.','The lizard is in the bag.')
 ed=[(i,b) for i,b in B.items() if b['p']!=b['old']]
 if __name__=='__main__':
     from collections import Counter
@@ -54,4 +61,5 @@ if __name__=='__main__':
     ids=','.join(f"'{i}'" for i,_ in ed)
     o=[f"create table classroom_backup_vychitka_e11b_20261223 as select * from classroom_blocks where id in ({ids});","do $q$ declare n int; begin"]
     for i,b in ed: o.append(f"update classroom_blocks set payload={J(b['p'])} where id='{i}' and md5(payload::text)=(select md5({J(b['old'])}::text)); get diagnostics n=row_count; if n<>1 then raise exception 'izmenilsya {i}'; end if;")
-    o.append("end $q$;"); open('partB.sql','w').write('\n'.join(o)+'\n'); print(os.path.getsize('partB.sql'))
+    body=o[2:]; h=len(body)//3+1
+    for t in range(3): open(f'partB{t+1}.sql','w').write('\n'.join(([o[0]] if t==0 else [])+[o[1]]+body[t*h:t*h+h]+['end $q$;'])+'\n'); print(os.path.getsize(f'partB{t+1}.sql'))
