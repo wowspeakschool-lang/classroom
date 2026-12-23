@@ -1,4 +1,4 @@
-"""Splat 10–12 advanced: копия конвейера New Year. План в Word и PDF → lessons/splat/plans/. Запуск: python3.13 make_plan.py
+"""Splat 10–12 beginners: копия конвейера New Year. План в Word и PDF → lessons/splat/plans/. Запуск: python3.13 make_plan.py
 Планы уроков New Year (новый вид, plan_v2) в Word и PDF → lessons/newyear/plans/newyear_<урок>_v3.{docx,pdf}.
 Кнопки «Скачать план» в плане ведут на эти файлы в хранилище (site/lessons/newyear/plans/).
 Картинки экранов берутся из media/newyear/plan/ локально. Запуск: python3.13 builds/newyear/make_plans_v3.py"""
@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 H = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(H + '/../../..')
 sys.path[:0] = [REPO + '/builds/newyear', H]
 import plan_v2
-OUT = REPO + '/lessons/splat/plans/'; W = '/tmp/claude-0/s/974123487972/scratchpad/plans_splat1012/'
+OUT = REPO + '/lessons/splat/plans/'; W = '/tmp/claude-0/s/974123487972/scratchpad/plans_splat1012b/'
 os.makedirs(OUT, exist_ok=True); os.makedirs(W, exist_ok=True)
 
 
@@ -30,7 +30,7 @@ for n in ['Normal', 'Body Text', 'First Paragraph', 'Compact']:
 d0.save(W + 'ref_land.docx')
 
 for key, P in items:
-    name = 'splat_healthy_smile_10-12_beginners_v1'
+    name = 'splat_healthy_smile_10-12_beginners_v2'
     local = 'file://' + REPO + '/media/splat/plan/' + key + '/'
     h = plan_v2.render(P, local)                        # без кнопок скачивания
     h = re.sub(r'(<table style="width:100%;border-collapse:collapse;font-size:13px;line-height:1.4">)\n(<tr style="background:#2c6bed;color:#fff">.*?</tr>)',

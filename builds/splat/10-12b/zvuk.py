@@ -1,14 +1,15 @@
-"""Реплики «The Time Machine» 10–12 beginners. Озвучка — ../golosa.py."""
+"""Реплики «The Atlas of Smiles» 10–12 beginners. Озвучка — ../golosa.py (Kokoro). Один герой — один голос."""
+B, OM, PR, YU, EL, LU, MI, JA, W, MO = 'k:af_bella', 'k:am_echo^1.14', 'k:af_nova@1.0', 'k:af_sarah^1.1', 'k:bm_fable^1.14', 'k:bf_lily^1.06', 'k:am_puck^1.12', 'k:am_michael^1.14', 'k:af_heart@0.9', 'k:am_puck@0.9^1.32'
 Z = {
-'dir1': ('alba', "Hello! Welcome to the museum!"), 'dir2': ('alba', "Oh no! It is a thief!"), 'dir3': ('alba', "Look out of the window!"), 'dir4': ('alba', "Please, help us!"), 'dir5': ('alba', "You are back!"), 'dir6': ('alba', "Thank you! You are great!"),
-'mach1': ('alan+r', "Hello! Where do you want to go?"), 'mach4': ('alan+r', "OK! Let's go!"),
-'mer1': ('k:bm_fable', "Hello! A stick! Ten coins, please!"), 'mer2': ('k:bm_fable', "OK, OK! Five coins?"), 'mer3': ('k:bm_fable', "OK! One coin?"), 'mer4': ('k:bm_fable', "Thank you, my friend!"),
-'scr1': ('k:am_michael', "Hello! Can you help me?"), 'scr2': ('k:am_michael', "Salt, please!"), 'scr3': ('k:am_michael', "Mint, please!"), 'scr4': ('k:am_michael', "A flower, please!"), 'scr5': ('k:am_michael', "Pepper, please!"), 'scr6': ('k:am_michael', "Great! Now mix it!"),
-'pha1': ('k:bm_george', "Ah, ah, ah-choo! Too much pepper!"),
-'mas1': ('ryan', "Hello! I want a new brush. Help me, please!"), 'mas2': ('ryan', "Wow! A new toothbrush! Thank you!"),
-'add1': ('alan', "Hello! I am William. A spoon? A candle? A bone?"), 'add2': ('alan', "Yes! A bone! Thank you!"),
-'sel1': ('ryan', "Hello! This is an old shop. But I can see new things!"), 'sel2': ('ryan', "Thank you! Look! This is toothpaste!"),
-'thi1': ('ryan', "Hello. I am sorry!"), 'thi2': ('ryan', "I love old toothbrushes!"), 'thi3': ('ryan', "Take them! Can you make a new toothbrush for me?"),
-'rob1': ('alan+r', "Wow! I love it!"), 'rob2': ('alan+r', "It is great!"), 'rob3': ('amy+r', "Wonderful!"),
-'w_stick': ('k:af_bella@0.85', "A stick!"), 'w_toothbrush': ('k:af_bella@0.85', "A toothbrush!"), 'w_bone': ('k:af_bella@0.85', "A bone!"), 'w_pig': ('k:af_bella@0.85', "A pig!"), 'w_horse': ('k:af_bella@0.85', "A horse!"), 'w_salt': ('alba', "salt."), 'w_old': ('alba', "old."), 'w_new': ('k:af_bella@0.85', "new."),
+'bos1': (B, "Welcome to the lab! Are you ready?"), 'bos2': (B, "Look! Seven boxes! They are from seven countries."), 'bos3': (B, "Read this letter! One story is not true. Can you find it?"),
+'bos4': (B, "Seven stories! But one is not true. Which one?"), 'bos5': (B, "No! This story is true!"), 'bos6': (B, "Yes! You are right! Good job!"), 'bos7': (B, "Fantastic! The atlas is ready! Thank you!"),
+'omar1': (OM, "Hello! I am Omar. I am from Saudi Arabia."), 'omar2': (OM, "This is a stick. I brush my teeth with it!"), 'omar3': (OM, "Wow! Clean teeth!"), 'omar4': (OM, "What do you brush your teeth with?"),
+'priya1': (PR, "Hi! I am Priya. I am from India."), 'pc1': (PR, "It is for my hair."), 'pc2': (PR, "It is for soup."), 'pc3': (PR, "It is for the door."), 'pc4': (PR, "It is for my tongue!"), 'priya2': (PR, "I clean my tongue every morning!"), 'priya3': (PR, "Do you clean your tongue?"),
+'yuki1': (YU, "Hello! I am Yuki. I am from Japan."), 'yuki2': (YU, "Look at my day! First, I go to school. Then, I write. Then, I have lunch. After lunch, I brush my teeth!"), 'yuki3': (YU, "Yes! We brush our teeth at school!"), 'yuki4': (YU, "Do you brush your teeth after lunch?"),
+'elias1': (EL, "Hi! I am Elias. I am from Finland."), 'elias2': (EL, "White gum has got no sugar. It is good for my teeth!"), 'elias3': (EL, "Great! But gum is not a toothbrush!"), 'elias4': (EL, "Do you brush your teeth two times a day?"),
+'lucia1': (LU, "Hi! I am Lucia. I am from Spain."), 'lucia2': (LU, "My tooth is under the pillow. A little mouse takes it at night!"), 'lucia3': (LU, "Who is it?"), 'lucia4': (LU, "Look! A present! Thank you, little mouse!"), 'lucia5': (LU, "Where is your toothbrush?"),
+'minho1': (MI, "Hi! I am Minho. I am from South Korea."), 'minho2': (MI, "This is my old tooth. I throw it on the roof!"), 'minho3': (MI, "Magpie, magpie! Take my old tooth! Give me a new tooth!"), 'minho4': (MI, "What colour is your toothbrush?"),
+'jack1': (JA, "Hello! I am Jack. I am from Australia."), 'jack2': (JA, "A kangaroo takes my old tooth. It gives me a new toothbrush!"), 'jc1': (JA, "It can brush its teeth!"), 'jc2': (JA, "It sleeps in my bed!"), 'jc3': (JA, "It has got a phone!"), 'jack3': (JA, "Ha ha ha! It is a joke! Sorry!"), 'jack4': (JA, "The Tooth Fairy takes my tooth. She gives me a coin!"),
+'mou1': (MO, "Oh! A tooth! Thank you!"),
+'w_box': (W, "A box."), 'w_stick': (W, "A stick."), 'w_tongue': (W, "A tongue."), 'w_gum': (W, "Gum."), 'w_mouse': (W, "A mouse."), 'w_pillow': (W, "A pillow."), 'w_roof': (W, "A roof."), 'w_tooth': (W, "A tooth."),
 }
