@@ -8,7 +8,7 @@ BODY = '''<body><div id="bdrop"></div><div id="stage"><div id="load"><div class=
 <div id="layer"></div>
 <div id="top"><div class="logo"><span class="sk"></span><span class="x">×</span><span class="ws"></span></div>
 <div id="hud"><span class="hud oa off" id="hAir"><i></i><b style="font-weight:400"></b></span><span class="hud off" id="hCoin"><img src="@@COIN@@" alt=""><b>0</b></span><span class="hud off" id="hTooth">@@TOOTH@@<b></b></span></div>
-<div id="tr"><button class="tb" id="bPlan" title="План урока"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>План</button><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>
+<div id="tr"><button class="tb" id="bFull" title="На весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>
 <div id="pageno"><button id="bPrev" title="назад">←</button><span></span></div><div id="navR"><button class="btn w" id="bSkip" title="Пропустить задание">Skip</button><button class="btn" id="bNext">Next</button></div></div>
 <script>
 '''

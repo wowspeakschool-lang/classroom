@@ -9,39 +9,46 @@ async function sayts(a){hush();let id=sq;for(const t of a){if(t===null){await ne
 const sayt=t=>{const k=vt(t);k&&say(k)};
 const YS='<svg class="yn" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#18a34c"/><path d="M10 21l7 7 13-15" fill="none" stroke="#fff" stroke-width="5.500" stroke-linecap="round" stroke-linejoin="round"/></svg>',
  NS='<svg class="yn" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#d7263d"/><path d="M12 12l16 16M28 12L12 28" fill="none" stroke="#fff" stroke-width="5.500" stroke-linecap="round"/></svg>',
- TS=s=>`<svg class="yn" viewBox="0 0 40 42"><path d="M10 3c4-2 7 1 10 1s6-3 10-1c7 3 8 11 5 18-2 5-2 10-4 16-1 4-5 4-6-1-1-5-1-8-5-8s-4 3-5 8c-1 5-5 5-6 1-2-6-2-11-4-16C2 14 3 6 10 3z" fill="${s?'#fff':'#e8cf86'}" stroke="#24345c" stroke-width="1.600"/><circle cx="14.500" cy="13" r="1.900" fill="#24345c"/><circle cx="25.500" cy="13" r="1.900" fill="#24345c"/><path d="${s?'M13 18q7 7 14 0':'M13 23q7-7 14 0'}" fill="none" stroke="#24345c" stroke-width="2" stroke-linecap="round"/></svg>`;
+ TS=s=>`<img class="yn" src="${U(s?'thumb_up':'thumb_down')}" alt="">`;
 const pc=n=>/^brush_/.test(n)?`<i class="nri nrb"><img src="${U(n)}" alt=""></i>`:`<img class="nri" src="${U(n)}" alt="">`;
 const VS={'should':YS,"shouldn't":NS,'good':TS(1),'bad':TS(0),'clean':pc('hands_clean'),'dirty':pc('hands_dirty'),"it's true!":YS,"it isn't true!":NS,'yes!':YS,'no!':NS};
 const PBW=[[/brush hard/,'n_hard'],[/change our/,'n_change'],[/share/,'share'],[/two minutes/,'n_twice'],[/new toothbrush/,'brush_new'],[/the floor/,'n_floor'],[/five seconds|sandwich/,'n_floor'],[/rocky/,'blog_sorry'],[/cat runs|a cat/,'cat_news'],[/super reporter/,'check']];
-const BKP={fact:YS,myth:NS,should:YS,"shouldn't":NS,yes:YS,no:NS,toothbrush:'brush_new',soap:'soap',germs:'germ_green',sugar:'sugar',teeth:'n_twice',news:'newspaper',juice:'juice'};
-const IDP={clean:'hands_clean',dirty:'hands_dirty',new:'brush_new',old:'brush_old',water:'water',soap:'soap','very small germs':'germ_green','a pet germ':'germ_purple','a sandwich':'sandwich',sugar:'sugar','orange juice':'juice','ten bottles of juice':'juice','play basketball':'ball','a golden toothbrush':'brush_new','blue hair':'blog_cool'};
-const dot=(c,s)=>`<i class="nrd" style="background:${c};width:${s}em;height:${s}em"></i>`;
-const IDS={big:dot('#4d92ff',1.7),small:dot('#4d92ff',.6),green:dot('#34c86b',1.3),funny:'<svg class="nri" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#ffd34d" stroke="#c58508" stroke-width="2"/><path d="M10 15l6 3-6 3M30 15l-6 3 6 3" fill="none" stroke="#5a3b00" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 25h18q-2 9-9 9t-9-9z" fill="#5a3b00"/></svg>'};
+/* «Не читает» — значит без слов: надпись прячем, остаются картинка и динамик (Анна, 23.12.2026) */
+const hide=e=>[...e.childNodes].forEach(n=>{if(n.nodeType===3&&n.textContent.trim()){const s=document.createElement('span');s.className='nrt';n.replaceWith(s);s.append(n)}else if(n.nodeType===1&&/^(U|BR|SPAN|B)$/.test(n.tagName)&&!/gap|nrt/.test(n.className))n.classList.add('nrt')});
+const TH=w=>`<svg class="thm" viewBox="0 0 60 100"><rect x="8" y="6" width="20" height="68" rx="10" fill="#fff" stroke="#24345c" stroke-width="3"/><circle cx="18" cy="80" r="15" fill="${w?'#f0483e':'#3d8bff'}" stroke="#24345c" stroke-width="3"/><rect x="13.500" y="${w?18:58}" width="9" height="${w?60:22}" rx="4" fill="${w?'#f0483e':'#3d8bff'}"/>${w?'<g stroke="#ff9d1e" stroke-width="3.500" stroke-linecap="round"><circle cx="45" cy="28" r="7" fill="#ffc93c" stroke="none"/><path d="M45 14v-4M45 42v4M31 28h-1M59 28h0M36 19l-2-2M54 19l2-2M36 37l-2 2M54 37l2 2"/></g>':'<g stroke="#3d8bff" stroke-width="3.500" stroke-linecap="round"><path d="M45 14v28M33 21l24 14M57 21L33 35"/></g>'}</svg>`;
+const OPP={'cold water':()=>pc('water')+TH(0),'warm water':()=>pc('water')+TH(1),'water + soap':()=>pc('water')+'<b class="plus">+</b>'+pc('soap')};
+const BKP={water:'water',juice:'juice',soap:'soap',teeth:'teeth',news:'newspaper',sandwich:'sandwich',clean:'hands_clean',dirty:'hands_dirty'};
 const txt=e=>{const q=e.cloneNode(true);q.querySelectorAll('.nrs,.say,.li,small').forEach(x=>x.remove());q.querySelectorAll('br').forEach(x=>x.replaceWith(' '));return q.textContent};
 const spk=(e,t)=>{if(!vt(t))return 0;e.insertAdjacentHTML('beforeend',' <i class="nrs" title="Послушать">'+SPK+'</i>');e.lastElementChild.dataset.v=t;return 1};
 const each=(s,f)=>L.querySelectorAll(s).forEach(e=>{if(!e.querySelector('.nrs,.say,.nri,.yn'))f(e)});
+const HAND='<svg class="yn" viewBox="0 0 40 40"><path d="M13 2h14l11 11v14L27 38H13L2 27V13z" fill="#d7263d" stroke="#fff" stroke-width="2.500"/><path d="M12 21v-7m5 6v-10m5 10v-10m5 12v-8M12 20c0 8 3 11 8 11s7-3 7-10" fill="none" stroke="#fff" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/></svg>',PLAY_='<svg class="yn" viewBox="0 0 40 40"><path d="M11 6l24 14-24 14z" fill="currentColor"/></svg>',BULB='<svg class="yn" viewBox="0 0 40 40"><path d="M20 4a12 12 0 0 0-7 21.700c1.500 1.200 2 2.300 2 4.300h10c0-2 .5-3.100 2-4.300A12 12 0 0 0 20 4z" fill="#fff" stroke="#1b2440" stroke-width="2.600"/><path d="M15.500 34h9M17.500 37.500h5" stroke="#1b2440" stroke-width="2.600" stroke-linecap="round"/></svg>',SAVE_='<svg class="yn" viewBox="0 0 40 40"><path d="M20 5v20M11 17l9 9 9-9M6 34h28" fill="none" stroke="currentColor" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+/* надписи на кнопках и табличках → значки */
+const ICB=[[/^stop!|^here!/,HAND],[/^go!|^secret/,PLAY_],[/^help/,BULB],[/^save/,SAVE_],[/^listen/,'<span class="yn">'+SPK+'</span>'],[/^← games/,'<svg class="yn" viewBox="0 0 40 40"><path d="M24 8L12 20l12 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>']];
 const AUTO=/^(BASKETBALL|SCORE|FACT|MYTH|YES|NO$|TRUE|NOT TRUE|\d+ \/ \d)/;
 function deco(){if(!G.nr||!C)return;const k=key(at_);
- each('.vs button',e=>{const q=e.classList.contains('stamp')?(e.classList.contains('fact')?YS:NS):VS[norm(e.textContent)];if(q)e.insertAdjacentHTML('afterbegin',q)});
- each('.news p,.post p',e=>{const t=txt(e);if(spk(e,t))setTimeout(()=>e.isConnected&&sayt(t),350)});
- each('.lower span',e=>{const t=txt(e);if(spk(e,t)&&k!=='words'&&AUTO.test(e.previousElementSibling.textContent))setTimeout(()=>e.isConnected&&sayt(t),250)});
- each('.btn.w',e=>{const t=txt(e);if(!spk(e,t))return;const p=PBW.find(q=>q[0].test(norm(t)));if(p)e.insertAdjacentHTML('afterbegin',pc(p[1]));if(k==='paper')e.addEventListener('click',()=>sayt(t));if(k==='blogger'&&!/…/.test(t))sayt(t)});
- each('.opt',e=>{const t=txt(e);if(!spk(e,t))return;if(/soap/.test(t))e.lastElementChild.insertAdjacentHTML('beforebegin',pc('soap'))});
- each('.pin,.bcard b',e=>{spk(e,txt(e))});
- each('.prompt>div',e=>{const t=txt(e);if(spk(e,t))sayt(t)});
- each('.bank button',e=>{const p=!e.querySelector('img')&&BKP[e.dataset.w];if(p)e.insertAdjacentHTML('afterbegin',p[0]==='<'?p:pc(p))});
- each('.idea .w',e=>{const t=e.textContent;e.innerHTML=(IDS[t]||(IDP[t]?pc(IDP[t]):''))+t+' <i class="nrv nri">'+SPK+'</i>'});
+ L.querySelectorAll('.btn').forEach(e=>{if(e.querySelector('.yn,.nrs,.nri,img'))return;const p=ICB.find(q=>q[0].test(norm(e.textContent)));if(p){hide(e);[...e.children].forEach(q=>q.classList.add('nrt'));e.insertAdjacentHTML('afterbegin',p[1]);e.classList.add('ico')}});
+ L.querySelectorAll('span.stamp').forEach(e=>{if(!e.querySelector('.yn')&&/[a-z]/i.test(e.textContent)){hide(e);e.insertAdjacentHTML('afterbegin',e.classList.contains('fact')?YS:NS);e.classList.add('icst')}});
+ {const t=L.querySelector('.tv');if(t&&/^BREAKING/.test(t.textContent.trim()))t.innerHTML=`<img class="pop tvp" src="${U('newspaper')}">`}
+ each('.vs button',e=>{const q=e.classList.contains('stamp')?(e.classList.contains('fact')?YS:NS):VS[norm(e.textContent)];if(q){e.insertAdjacentHTML('afterbegin',q);hide(e)}});
+ each('.news p,.post p',e=>{const t=txt(e);if(spk(e,t)){hide(e);setTimeout(()=>e.isConnected&&sayt(t),350)}});
+ L.querySelectorAll('.post p .say').forEach(b=>b.parentNode.querySelector('.nrt')||hide(b.parentNode));
+ each('.lower>span',e=>{const t=txt(e);hide(e);if(!vt(t)){e.parentNode.classList.add('nrt');return}if(spk(e,t)&&k!=='words'&&AUTO.test(e.previousElementSibling.textContent))setTimeout(()=>e.isConnected&&sayt(t),250)});
+ each('.btn.w',e=>{const t=txt(e);if(e.classList.contains('back')||!spk(e,t))return;hide(e);const p=!e.querySelector('img')&&PBW.find(q=>q[0].test(norm(t)));if(p)e.insertAdjacentHTML('afterbegin',pc(p[1]));if(k==='paper')e.addEventListener('click',()=>sayt(t));if(k==='blogger'&&!/…/.test(t))sayt(t)});
+ each('.opt',e=>{const t=txt(e);if(!spk(e,t))return;const p=OPP[norm(t)];if(p){e.querySelector('em').remove();hide(e);e.classList.add('pic');e.insertAdjacentHTML('afterbegin',p())}});
+ each('.pin,.bcard b,.myc b',e=>{const d=e.classList.contains('done');if(spk(e,txt(e))){hide(e);if(d)e.insertAdjacentHTML('afterbegin',YS)}});
+ each('.prompt>div',e=>{const t=txt(e);if(spk(e,t)){hide(e);sayt(t)}});
+ L.querySelectorAll('.prompt').forEach(e=>{const n=e.firstChild;if(n&&n.nodeType===3){const t=e.textContent;hide(e);if(spk(e,t))sayt(t)}});
  if(k==='words')each('.abs>b',e=>{const t=txt(e);if(spk(e,t)&&!e.classList.contains('pop'))sayt(t)})}
 new MutationObserver(deco).observe(L,{childList:true,subtree:true});
-{const b=bub;bub=(t,x,y,s,key_,w)=>{const e=b(t,x,y,s,key_,w);if(G.nr&&!key_&&spk(e,t))sayt(t);return e}}
+{const b=bub;bub=(t,x,y,s,key_,w)=>{const e=b(t,x,y,s,key_,w);if(!G.nr)return e;if(!key_&&spk(e,t))sayt(t);[...e.children].forEach(q=>/say|nrs/.test(q.className)||q.classList.add('nrt'));hide(e);e.style.width='';return e}}
 stage.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.nrs');if(!b)return;e.stopPropagation();e.preventDefault();b.seq?sayts(b.seq):sayt(b.dataset.v)},true);
-/* суфлёр: фраза целиком звучит, ученик выбирает картинку пропущенного слова и повторяет */
-const NL=[["It’s a [fact]!","It’s a [fact]! Change your [toothbrush]!",['soap']],["Don’t believe","It’s a [myth]! There is a lot of sugar in [juice]!",['soap']],["Cold water","Wash your hands with [soap]!",['sugar']],["No, you can’t","No! Don’t share your [toothbrush]!",['soap']],["Food on","There are [germs] on the sandwich!",['juice']],["And remember","Brush your [teeth] two times a day! Goodbye!",['soap']]];
-const nrLine=(t,x)=>{const q=NL.find(q=>t.startsWith(q[0]));return q?[q[1],q[2]]:[t,x]};
-function nrSeg(pr,t,pre){const s=t.replace(/[[\]]/g,'').split(/<u>|<\/u>/).map((q,i)=>i%2?(VT[norm(q)]?q:null):q.replace(/^[.\s]+/,'')).filter(q=>q===null||norm(q));if(pre)s.unshift({k:'call'});pr.firstChild.insertAdjacentHTML('beforeend',' <i class="nrs" title="Послушать">'+SPK+'</i>');pr.querySelector('.nrs').seq=s;sayts(s)}
-/* переключатель: на первом экране и всегда в верхней строке */
-const EYE='<svg viewBox="0 0 24 24"><path d="M12 6C10 4.500 7 4 3 4v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg>',EAR='<svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.600L12.500 19V5L7.600 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.400a8 8 0 0 1 0 11.200"/></svg>';
-function setRead(nr,re){G.nr=nr;stage.classList.toggle('nr',!!nr);$('#bRead').innerHTML=(nr?EAR:EYE)+(nr?'Не читает':'Читает');L.querySelectorAll('.rdsw button').forEach((b,i)=>b.classList.toggle('on',i===nr));if(re&&C&&key(at_)!=='hello')go0(at_)}
-function rdsw(){const w=el('div','rdsw abs pop',`<small>Ученик</small><button>${EYE}Читает</button><button>${EAR}Не читает</button>`);[...w.querySelectorAll('button')].forEach((b,i)=>b.onclick=()=>{fx.pop();setRead(i)});return w}
-{const b=document.createElement('button');b.className='tb';b.id='bRead';b.title='Ученик читает или не читает: меняет задания на слух и картинки. Текущий экран начнётся сначала';$('#tr').prepend(b);b.onclick=()=>{b.blur();if(!busyW)setRead(G.nr?0:1,1)}}
-setRead(0);
+/* эфир: текста нет. Фраза звучит, под ней две картинки; нажать ту, что услышал, вторая не звучит (Анна, 23.12.2026) */
+const LV=[['[Clean] teeth','Clean [teeth], happy smile! Goodbye!','juice']];
+async function nrLive(c,pr,bk,t,extra,pre){const q=LV.find(q=>t.startsWith(q[0]));let wr=extra[0].toLowerCase();if(q){t=q[1];wr=q[2]}let w=/\[(.+?)\]/.exec(t)[1].toLowerCase();if(/^My news/.test(t)){w=G.my.p;wr=shuffle(MYP.map(m=>m[0]).filter(m=>m!==w))[0]}
+ const s=t.replace(/[[\]]/g,'').split(/<u>|<\/u>/).map((q,i)=>i%2?(VT[norm(q)]?q:null):q.replace(/^[.\s]+/,'')).filter(q=>q===null||norm(q));if(pre)s.unshift({k:'call'});
+ const im=k=>{const p=BKP[k]||k;return p[0]==='<'?p:`<img src="${U(p)}" alt="">`};bk.innerHTML='';pr.classList.remove('dead');pr.innerHTML='<div class="nlv"><i class="nrs">'+SPK+'</i></div>';pr.querySelector('.nrs').seq=s;const es=shuffle([w,wr]).map(k=>{const e=el('button','lc pop',im(k),pr.firstChild);e.dataset.k=k;return e});sayts(s);
+ await c.step(d=>{const hit=e=>{if(e.dataset.k!==w){fx.no();wob(e);sayts(s);return}fx.ok();e.classList.add('ok');const [x,y]=cen(e);burst(x,y,{n:22,c:['#ffd84d','#fff'],s:'spark',v:9,l:26});es.forEach(o=>{o.onclick=null;if(o!==e)o.classList.add('off')});d()};es.forEach(e=>e.onclick=()=>hit(e));return()=>hit(es.find(e=>e.dataset.k===w))});await c.step()}
+/* карта: маркер обводит два места, голос спрашивает «To the dentist or to the lab?» — ребёнок отвечает, учитель нажимает */
+function nrMap(c){const q=shuffle(PK.filter(k=>!G.done[k])).slice(0,2);setTimeout(()=>{if(!c.live)return;q.forEach((k,i)=>setTimeout(()=>{if(!c.live)return;const e=inkRing(PL[k][1],PL[k][2]+2,11,17);e.style.pointerEvents='none';fx.marker()},i*700));const b=L.querySelector('.lower .nrs'),s=q[1]?['To '+PL[q[0]][0],'or to '+PL[q[1]][0]+'?']:['Let’s go to '+PL[q[0]][0]+'!'];if(b)b.seq=s;sayts(s)},700)}
+/* режим выбирают на экране преподавателя, до урока */
+function setRead(nr){G.nr=nr;stage.classList.toggle('nr',!!nr)}
