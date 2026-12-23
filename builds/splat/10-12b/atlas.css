@@ -38,3 +38,4 @@
 .qs.tight{padding:calc(var(--u)*.8) calc(var(--u)*1.6)}
 
 .gtag{z-index:20;background:#fff8e6;color:#c21a31;font-family:var(--disp);font-weight:700;font-size:calc(var(--u)*2);padding:.45em .9em .45em 1.7em;border-radius:.35em 1em 1em .35em;clip-path:polygon(0 50%,14% 0,100% 0,100% 100%,14% 100%);rotate:8deg}
+.mouth{width:calc(var(--u)*46);height:calc(var(--u)*37.95);border-radius:calc(var(--u)*2);border:calc(var(--u)*.5) solid #fff;box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2.4) rgba(0,0,0,.45);overflow:hidden;z-index:20;touch-action:none}.mouth img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.mouth .shine{position:absolute;inset:0;background:radial-gradient(ellipse 12% 20% at 45% 66%,rgba(255,255,255,.55),transparent 70%);opacity:0;transition:opacity .5s}.mouth.ok .shine{opacity:1}.vid.show img{height:104%;bottom:-12%}
