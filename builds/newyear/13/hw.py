@@ -56,14 +56,14 @@ PA = [("stay up until midnight", "не ложиться спать до полу
       ("count down to midnight", "считать секунды до полуночи", "act_count_down"),
       ("set off fireworks", "запускать салют", "w_fireworks"), ("make a wish", "загадывать желание", "act_make_wish"),
       ("make a New Year’s resolution", "дать себе обещание на новый год", "a_notebook"),
-      ("bring good luck", "приносить удачу", "a_clover"), ("celebrate with family", "праздновать с семьёй", "u_dinner_v2"),
+      ("bring good luck", "приносить удачу", "a_clover"), ("celebrate with family", "праздновать с семьёй", "family_dinner_v1"),
       ("see in the New Year", "встречать Новый год", "u_friends_v2")]
 GA = ("We always __stay up__ until midnight.\nThe whole family __counts down__ to midnight.\nAt twelve o’clock people __set off__ fireworks.\n"
       "In Spain twelve grapes __bring__ good luck.\nI __make__ a New Year’s resolution: I’m going to read more.\n"
       "We usually __celebrate__ with family.\nThis year we’re going to __see__ in the New Year with our friends.")
 GA_CH = [["stay up", "set off", "bring"], ["counts down", "stays up", "brings"], ["set off", "make", "bring"],
          ["bring", "set off", "celebrate"], ["make", "bring", "see"], ["celebrate", "stay up", "count down"], ["see", "make", "bring"]]
-GA_IMG = ["act_stay_up_v2", "act_count_down", "w_fireworks", "a_clover", "a_notebook", "u_dinner_v2", "u_friends_v2"]
+GA_IMG = ["act_stay_up_v2", "act_count_down", "w_fireworks", "a_clover", "a_notebook", "family_dinner_v1", "u_friends_v2"]
 QA = [("You don’t go to bed before twelve o’clock.", "stay up until midnight", ["bring good luck", "stay up until midnight", "see in the New Year"]),
       ("You promise yourself to do something better next year.", "make a New Year’s resolution", ["make a New Year’s resolution", "make a wish", "celebrate with family"]),
       ("You say: “Ten, nine, eight … one!”", "count down to midnight", ["set off fireworks", "stay up until midnight", "count down to midnight"]),
