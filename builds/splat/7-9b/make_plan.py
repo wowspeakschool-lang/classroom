@@ -30,7 +30,7 @@ for n in ['Normal', 'Body Text', 'First Paragraph', 'Compact']:
 d0.save(W + 'ref_land.docx')
 
 for key, P in items:
-    name = 'splat_healthy_smile_7-9_beginners_v2'
+    name = 'splat_healthy_smile_7-9_beginners_v3'
     local = 'file://' + REPO + '/media/splat/plan/' + key + '/'
     h = plan_v2.render(P, local)                        # без кнопок скачивания
     h = re.sub(r'(<table style="width:100%;border-collapse:collapse;font-size:13px;line-height:1.4">)\n(<tr style="background:#2c6bed;color:#fff">.*?</tr>)',

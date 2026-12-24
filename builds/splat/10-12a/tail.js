@@ -12,7 +12,7 @@ let busyW=0;function go(n){if(!C||PK.includes(key(at_))||PK.includes(key(n))||n=
 function go0(n){if(C&&n!==at_&&!isB)HIST.push(at_);isB=0;if(C)C.live=false;hush();at_=n;L.innerHTML='';L.classList.remove('quake','gl');AMBS.hot=0;stage.querySelectorAll('.confetti').forEach(e=>e.remove());$('#bNext').classList.remove('ready');$('#pageno span').textContent=LAB[key(n)]+' / 16';$('#bSkip').style.visibility=n===S.length-1?'hidden':'';const c=C=ctx(n);
  S[n](c).then(r=>{if(!c.live)return;if(r==='end'){c.auto=()=>{confetti();fx.win()};return}go(nextOf(n))}).catch(e=>{console.error('scene',key(n),e);throw e})}
 function forward(){if($('#prep'))return;if(C&&C.auto){const a=C.auto;hush();a()}}
-function skip(){if(busyW||$('#prep'))return;const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)){visit(k);return go(T.console)}if(k==='console')return go(T.door);go(nextOf(at_))}
+function skip(){if(busyW||$('#prep'))return;const k=key(at_);if(k==='bonus'&&C.game)return go(T.bonus);if(PK.includes(k)){visit(k);return go(T.console)}if(k==='console')return go(T[PK.find(q=>!G.done[q])||'door']);go(nextOf(at_))}
 function back(){if(busyW||$('#prep'))return;const k=key(at_);if(k==='hello'){HIST=[];return prep()}if(k==='bonus'&&C.game)return go(T.bonus);let n=Math.max(0,at_-1);while(HIST.length){const p=HIST.pop();if(p===at_)continue;if(key(p)==='console'&&G.skip){G.done={...G.skip};G.skip=null}n=p;break}isB=1;go(n)}
 $('#bNext').onclick=forward;$('#bSkip').onclick=skip;$('#bPrev').onclick=back;
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.target.type==='text')return;if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();forward()}if(['ArrowLeft','PageUp'].includes(e.key))back()});

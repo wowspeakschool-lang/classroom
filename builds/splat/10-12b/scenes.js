@@ -77,9 +77,9 @@ put('globe',async c=>{bg('bg_lab');hudN();hudT('');gtooth('globe');const all=PK.
  const pins=PK.map(k=>{const q=CO[k],e=el('button','gpin'+(q[4]<0?' lf':'')+(G.done[k]?' done':''),`<i></i><b>${q[0]}</b>`,w);return e});
  o.on=()=>pins.forEach((e,i)=>{const [x,y,z]=o.xy(CO[PK[i]][2],CO[PK[i]][3]);e.style.left=x+'%';e.style.top=y+'%';e.style.opacity=z>.12?1:0;e.style.pointerEvents=z>.12?'':'none'});
  cv.style.cursor='grab';cv.onpointerdown=e=>{o.drag=[e.clientX,e.clientY,o.lon,o.lat];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!o.drag)return;const f=180/cv.getBoundingClientRect().width;o.lon=o.drag[2]-(e.clientX-o.drag[0])*f;o.lat=Math.max(-50,Math.min(60,o.drag[3]+(e.clientY-o.drag[1])*f))};cv.onpointerup=cv.onpointercancel=()=>{o.drag=null;o.spin=3};w.onpointerenter=()=>o.spin=2.5;
- lower('THE GLOBE','Spin the globe! Where do you want to go? Let’s go to …!');
+ lower('THE GLOBE','Spin the globe! Where do you want to go? Let’s go to …!');finBtn('find the joke',T.fake,()=>{G.skip={...G.done};PK.forEach(visit)});
  const k=await c.step(d=>{pins.forEach((e,i)=>e.onclick=()=>{if(!G.done[PK[i]])d(PK[i]);else wob(e.firstChild)});return()=>d(PK.find(q=>!G.done[q]))});
- pins.forEach((e,i)=>PK[i]!==k&&(e.style.display='none'));o.hold=1;fx.whoosh();lower('LET’S GO!','Let’s go to '+CO[k][0]+'!');const s=[o.lon,o.lat];let dl=((CO[k][2]-s[0]+540)%360+360)%360-180;const t0=performance.now();
+ $('#fin')&&$('#fin').remove();pins.forEach((e,i)=>PK[i]!==k&&(e.style.display='none'));o.hold=1;fx.whoosh();lower('LET’S GO!','Let’s go to '+CO[k][0]+'!');const s=[o.lon,o.lat];let dl=((CO[k][2]-s[0]+540)%360+360)%360-180;const t0=performance.now();
  c.raf(()=>{const u=Math.min(1,(performance.now()-t0)/1500),e=u*u*(3-2*u);o.lon=s[0]+dl*e;o.lat=s[1]+(CO[k][3]-s[1])*e;return u<1});await c.wait(1550);const [px,py]=cen(pins[PK.indexOf(k)].firstChild);ring(px,py,'#ffd84d',260);fx.bell();burst(px,py,{n:40,c:['#ffd84d','#fff','#ff6b8a'],v:11,l:46});await c.wait(500);
  G.trips++;await box(c,k);if(!c.live)return;WT=CO[k][0].toUpperCase();go(T[k])});
 

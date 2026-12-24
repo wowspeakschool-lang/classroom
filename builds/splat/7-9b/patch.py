@@ -28,7 +28,7 @@ def core(s):
 def tail(s):
     s = rep(s, [("()=>G.team,v=>{G.team=v;G.name=''}]];", "()=>G.team,v=>{G.team=v;G.name=''}],['Как с чтением?',[['Читает',0],['Не читает',1]],()=>G.nr,setRead]];")])
     s = cut(s, "const LAB={", "\n", "const LAB={hello:1,newsroom:2,words:3,feed:4,map:5,dentist:6,lab:7,canteen:8,gym:9,blogger:10,mynews:11,live:12,paper:13,bonus:14,bye:15};")
-    return rep(s, [("' / 16'", "' / 15'"), ("||k==='edit')return go(T.map)", "||k==='mynews')return go(T.map)"), ("go(T.edit)", "go(T.mynews)")])
+    return rep(s, [("' / 16'", "' / 15'"), ("||k==='edit')return go(T.map)", "||k==='mynews')return go(T.map)"), ("||'edit'])", "||'mynews'])")])
 
 # машина заголовков: восемь готовых смешных новостей, у каждой картинка (Анна, 23.12.2026)
 BHEAD = """const CH=[['A robot','eats','a toothbrush','cr_robot'],['A cat','drinks','juice','cr_cat'],['A dinosaur','eats','soap','cr_dino'],['A monkey','washes','a banana','cr_monkey'],['A dog','eats','a pizza','cr_dog'],['A frog','drinks','milk','cr_frog'],['A robot','washes','a cat','cr_bath'],['An elephant','brushes','its teeth','cr_elephant']];
@@ -80,7 +80,7 @@ put('words',async c=>{bg('bg_studio');hudAir(1);head('REPORTER’S WORDS');const
         (",scr);swipe(p);", ",scr);swipe(p);$('.say',p).onclick=()=>say('n'+i);setTimeout(()=>c.live&&p.isConnected&&say('n'+i),650);"),
         ("<h3>Fact or myth? Are you sure?</h3><div class=\"coins\">${[1,2,3].map(j=>`<img data-j=\"${j}\" src=\"${U('coin')}\">`).join('')}</div>", "<h3>Yes or no?</h3>"),
         ("lower('YOUR IDEA','I think it’s a fact / a myth!')", "lower('YOUR IDEA','Say: yes! / no!')"), ("burst(78,40,{n:10*k", "burst(78,40,{n:18"), ("lower('SAVED!','We will check it later!')", "lower('OK!','Let’s check!')"),
-        ("<h3>Now let’s check them all!</h3>", "<h3>Let’s check!</h3>"), ("All the news is checked! Let’s go back to the TV station!", "Great! Let’s go to the TV station!"), ("fin(all?'edit':", "fin(all?'mynews':"), ("all?fin('edit')", "all?fin('mynews')")])
+        ("<h3>Now let’s check them all!</h3>", "<h3>Let’s check!</h3>"), ("All the news is checked! Let’s go back to the TV station!", "Great! Let’s go to the TV station!"), ("fin(all?'edit':", "fin(all?'mynews':"), ("all?fin('edit')", "all?fin('mynews')"), ("'the TV station',T.edit)", "'the TV station',T.mynews)")])
     # стоматолог
     s = rep(s, [("Hello! I am Doctor Smile.<br>Ask me a question!", "Hello!<br>I am Doctor Smile!"), ("Ask the expert! Choose a question.", "Ask the dentist!"),
         ("[['Should we brush hard?','den1','No, you shouldn’t! Brush softly. Hard brushing is bad for your teeth.'],['Should we change our toothbrushes?','den2','Yes, you should! Change your toothbrush every three or four months.'],['Should we share a toothbrush?','den3','No, you shouldn’t! There are germs on your toothbrush.']];let leftQ=3;",
