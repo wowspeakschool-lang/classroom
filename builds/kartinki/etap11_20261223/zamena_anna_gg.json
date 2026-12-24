@@ -1,0 +1,579 @@
+[
+{
+"kurs": "gg1",
+"n": 129,
+"old": "@site/media/gg1/u2/nancy_show.webp",
+"new": "@site/media/gg1/u2/nancy_show_v2.webp",
+"gde": [
+[
+"2",
+"4",
+"6"
+]
+],
+"chto": "телестудия: ведущий-мужчина с микрофоном задаёт вопросы девочке лет 11, видна телекамера; картин и галереи нет, надписей нет"
+},
+{
+"kurs": "gg1",
+"n": 87,
+"old": "@site/media/gg1/u2/best_friends_girls.webp",
+"new": "@site/media/gg1/u1/mums_best_friends.webp",
+"gde": [
+[
+"1",
+"6",
+"2"
+]
+],
+"chto": "две ВЗРОСЛЫЕ женщины-подруги (мамы Роба и Виктора), не девочки; по две руки, лица взрослые"
+},
+{
+"kurs": "gg1",
+"n": 122,
+"old": "@site/media/gg1/u2/adj_too_big.webp",
+"new": "@site/media/gg1/u2/adj_too_big_v2.webp",
+"gde": [
+[
+"2",
+"2",
+"2"
+],
+[
+"2",
+"7",
+"3"
+]
+],
+"chto": "«too big»: куртка явно велика, рукава закрывают кисти, подросток виден в полный рост"
+},
+{
+"kurs": "gg1",
+"n": 370,
+"old": "@site/media/gg1/u8/sport_windsurfing.webp",
+"new": "@site/media/gg1/u8/sport_windsurfing_v2.webp",
+"gde": [
+[
+"8",
+"1",
+"2"
+],
+[
+"8",
+"1",
+"6"
+],
+[
+"8",
+"1",
+"7"
+],
+[
+"8",
+"1",
+"8"
+]
+],
+"chto": "один человек стоит на ОДНОЙ доске и держит парус руками; не лодка (рядом sailing); парус без надписей"
+},
+{
+"kurs": "gg1",
+"n": 232,
+"old": "@site/media/gg1/u4/broken_cup.webp",
+"new": "@site/media/gg1/u4/broken_cup_v2.webp",
+"gde": [
+[
+"4",
+"4",
+"5"
+]
+],
+"chto": "разбитая чашка (одна, осколки на полу) хорошо видна; один подросток извиняется, второй огорчён"
+},
+{
+"kurs": "gg1",
+"n": 341,
+"old": "@site/media/gg1/u7/animal_iguana.webp",
+"new": "@site/media/gg1/u7/animal_iguana_v2.webp",
+"gde": [
+[
+"7",
+"2",
+"2"
+]
+],
+"chto": "игуана целиком: морда и хвост не срезаны, гребень на спине, четыре лапы"
+},
+{
+"kurs": "gg1",
+"n": 201,
+"old": "@site/media/gg1/u4/body_nose.webp",
+"new": "@site/media/gg1/u4/body_nose_v2.webp",
+"gde": [
+[
+"4",
+"1",
+"2"
+],
+[
+"4",
+"1",
+"4"
+],
+[
+"4",
+"1",
+"5"
+]
+],
+"chto": "нос крупно, один, две ноздри; ни глаз, ни рта. Потом запустить «skript_gg1.py senses» - соберёт senses_icons_v2 (5 ДЗ5, 2)"
+},
+{
+"kurs": "gg1",
+"n": 206,
+"old": "@site/media/gg1/u4/body_teeth.webp",
+"new": "@site/media/gg1/u4/body_teeth_v2.webp",
+"gde": [
+[
+"4",
+"1",
+"2"
+],
+[
+"4",
+"1",
+"4"
+],
+[
+"4",
+"1",
+"5"
+]
+],
+"chto": "зубы - главное на картинке, два ровных ряда; не спутать с mouth; носа и глаз нет"
+},
+{
+"kurs": "gg2",
+"n": 14,
+"old": "@site/media/gg2/u1/dictionary.webp",
+"new": "@site/media/gg2/u1/dictionary_v2.webp",
+"gde": [
+[
+"1",
+"1",
+"8"
+],
+[
+"1",
+"1",
+"9"
+],
+[
+"1",
+"1",
+"11"
+]
+],
+"chto": "dictionary: толстый словарь с вырубкой-лесенкой по обрезу, без стола, не раскрытая книга"
+},
+{
+"kurs": "gg2",
+"n": 18,
+"old": "@site/media/gg2/u1/pencil_case.webp",
+"new": "@site/media/gg2/u1/pencil_case_v2.webp",
+"gde": [
+[
+"1",
+"1",
+"8"
+],
+[
+"1",
+"1",
+"10"
+],
+[
+"1",
+"1",
+"11"
+]
+],
+"chto": "pencil case: длинный пенал, из него торчат карандаши; не похож на косметичку"
+},
+{
+"kurs": "gg2",
+"n": 13,
+"old": "@site/media/gg2/u1/calculator.webp",
+"new": "@site/media/gg2/u1/calculator_v2.webp",
+"gde": [
+[
+"1",
+"1",
+"8"
+],
+[
+"1",
+"1",
+"9"
+],
+[
+"1",
+"1",
+"11"
+]
+],
+"chto": "calculator: один чёрный калькулятор"
+},
+{
+"kurs": "gg2",
+"n": 20,
+"old": "@site/media/gg2/u1/ruler.webp",
+"new": "@site/media/gg2/u1/ruler_v2.webp",
+"gde": [
+[
+"1",
+"1",
+"8"
+],
+[
+"1",
+"1",
+"10"
+],
+[
+"1",
+"1",
+"11"
+]
+],
+"chto": "ruler: одна деревянная линейка с делениями, без цифр"
+},
+{
+"kurs": "gg2",
+"n": 51,
+"old": "@site/media/gg2/u1/walk_to_school.webp",
+"new": "@site/media/gg2/u1/daisy_walks_to_school.webp",
+"gde": [
+[
+"1",
+"6",
+"6"
+]
+],
+"chto": "блог девочки Дейзи: девочка-подросток с рюкзаком идёт к школе. Только в U1 ДЗ6 б6; в U1 ДЗ7 б7 (He sometimes walks to school) остаётся прежняя"
+},
+{
+"kurs": "gg2",
+"n": 126,
+"old": "@site/media/gg2/u3/bunny_dancing.webp",
+"new": "@site/media/gg2/u3/friends_dancing.webp",
+"gde": [
+[
+"3",
+"2",
+"8"
+]
+],
+"chto": "We are dancing now: танцуют двое-трое вместе, не один"
+},
+{
+"kurs": "gg2",
+"n": 153,
+"old": "@site/media/gg2/u3/book_boy_selfie.webp",
+"new": "@site/media/gg2/u3/teen_take_selfie.webp",
+"gde": [
+[
+"3",
+"7",
+"3"
+]
+],
+"chto": "take a selfie: телефон экраном к лицу мальчика, рука вытянута"
+},
+{
+"kurs": "gg2",
+"n": 151,
+"old": "@site/media/gg2/u3/book_dad_phone.webp",
+"new": "@site/media/gg2/u3/dad_on_phone.webp",
+"gde": [
+[
+"3",
+"7",
+"3"
+]
+],
+"chto": "Dad's talking on the phone: взрослый папа весело говорит по телефону, трубка у уха"
+},
+{
+"kurs": "gg2",
+"n": 152,
+"old": "@site/media/gg2/u3/book_text_hi.webp",
+"new": "@site/media/gg2/u3/teen_text_friend.webp",
+"gde": [
+[
+"3",
+"7",
+"3"
+]
+],
+"chto": "text a friend: девочка набирает сообщение, рядом два пустых пузыря"
+},
+{
+"kurs": "gg2",
+"n": 154,
+"old": "@site/media/gg2/u3/book_pets_site.webp",
+"new": "@site/media/gg2/u3/teen_surf_internet.webp",
+"gde": [
+[
+"3",
+"7",
+"3"
+]
+],
+"chto": "surf the Internet: подросток за ноутбуком, на экране страница с картинками"
+},
+{
+"kurs": "gg2",
+"n": 155,
+"old": "@site/media/gg2/u3/book_video_chat.webp",
+"new": "@site/media/gg2/u3/teen_video_chat.webp",
+"gde": [
+[
+"3",
+"7",
+"3"
+]
+],
+"chto": "chat online: видеозвонок, на экране лицо друга, экран виден зрителю"
+},
+{
+"kurs": "gg2",
+"n": 190,
+"old": "@site/media/gg2/u4/book_giraffe_hippo_elephant.webp",
+"new": "@site/media/gg2/u4/giraffe_hippo_elephant.webp",
+"gde": [
+[
+"4",
+"4",
+"10"
+]
+],
+"chto": "жираф самый высокий, бегемотик самый маленький, слон самый смешной - стоит на цирковом мяче"
+},
+{
+"kurs": "gg2",
+"n": 191,
+"old": "@site/media/gg2/u4/book_lion_dog_monkey.webp",
+"new": "@site/media/gg2/u4/lion_dog_monkey.webp",
+"gde": [
+[
+"4",
+"4",
+"11"
+]
+],
+"chto": "лев рычит - самый опасный, собака улыбается - самая дружелюбная, обезьяна в очках читает - самая умная. Одна манера с #190"
+},
+{
+"kurs": "gg2",
+"n": 287,
+"old": "@site/media/gg2/u7/take_bus.webp",
+"new": "@site/media/gg2/u7/take_bus_v2.webp",
+"gde": [
+[
+"7",
+"1",
+"4"
+],
+[
+"7",
+"1",
+"10"
+]
+],
+"chto": "take (a bus) - ехать: подросток уже сидит в автобусе у окна, за окном улица; ничего похожего на посадку (get on)"
+},
+{
+"kurs": "gg2",
+"n": 41,
+"old": "@site/media/gg2/u1/hall.webp",
+"new": "@site/media/gg2/u1/hall_v2.webp",
+"gde": [
+[
+"1",
+"5",
+"2"
+],
+[
+"1",
+"5",
+"3"
+]
+],
+"chto": "hall - школьный актовый зал: сцена с занавесом и ряды стульев. Ставить вместе с переводом «актовый зал» (teksty_gg2.json)"
+},
+{
+"kurs": "gg2",
+"n": 314,
+"old": "@site/media/gg2/u8/concert.webp",
+"new": "@site/media/gg2/u8/concert_v2.webp",
+"gde": [
+[
+"8",
+"1",
+"2"
+],
+[
+"8",
+"1",
+"6"
+],
+[
+"8",
+"1",
+"10"
+],
+[
+"8",
+"7",
+"7"
+]
+],
+"chto": "concert: группа играет на сцене, впереди силуэты зрителей"
+},
+{
+"kurs": "gg2",
+"n": 221,
+"old": "@site/media/gg2/u5/book_dog_2.webp",
+"new": "@site/media/gg2/u5/book_dog_2_v2.webp",
+"gde": [
+[
+"5",
+"1",
+"8"
+]
+],
+"chto": "opposite: собака и будка друг напротив друга через дорожку, морда собаки и вход будки навстречу; не рядом (next to) и не перед входом (in front of)"
+},
+{
+"kurs": "gg3",
+"n": 19,
+"old": "@site/media/gg3/u1/fam_bed.webp",
+"new": "@site/media/gg3/u1/fam_bed_v2.webp",
+"gde": [
+[
+"1",
+"2",
+"3"
+]
+],
+"chto": "Peter is listening to music - Неверно: Питер стоит у кровати и застилает её, наушников и телефона нет"
+},
+{
+"kurs": "gg3",
+"n": 20,
+"old": "@site/media/gg3/u1/fam_dishes.webp",
+"new": "@site/media/gg3/u1/fam_dishes_v2.webp",
+"gde": [
+[
+"1",
+"2",
+"3"
+]
+],
+"chto": "Dad is washing the dishes - Верно: губка, пена, вода из крана, тарелка в руках"
+},
+{
+"kurs": "gg3",
+"n": 21,
+"old": "@site/media/gg3/u1/fam_cat.webp",
+"new": "@site/media/gg3/u1/fam_cat_v2.webp",
+"gde": [
+[
+"1",
+"2",
+"3"
+]
+],
+"chto": "Peter's brothers are feeding the cat - Верно: двое братьев сыплют корм в миску, кот ест"
+},
+{
+"kurs": "gg3",
+"n": 91,
+"old": "@site/media/gg3/u6/chop_wb.webp",
+"new": "@site/media/gg3/u6/chop_wb_v2.webp",
+"gde": [
+[
+"6",
+"1",
+"2"
+]
+],
+"chto": "chop - нарезать кубиками: на доске горка мелких кубиков, ни одного кружочка (кружочки - это slice, #92)"
+},
+{
+"kurs": "gg3",
+"n": 81,
+"old": "@site/media/gg3/u5/a_runny_nose.webp",
+"new": "@site/media/gg3/u5/a_runny_nose_v2.webp",
+"gde": [
+[
+"5",
+"1",
+"2"
+]
+],
+"chto": "a runny nose - насморк: красный нос, капля под носом, платок у носа, без шарфа (шарф и платок уже у a cold, #77)"
+},
+{
+"kurs": "gg3",
+"n": 80,
+"old": "@site/media/gg3/u5/a_blocked_nose.webp",
+"new": "@site/media/gg3/u5/a_blocked_nose_v2.webp",
+"gde": [
+[
+"5",
+"1",
+"2"
+]
+],
+"chto": "a blocked nose - заложенный нос: рот открыт, палец показывает на нос, рядом капли для носа; не головная боль"
+},
+{
+"kurs": "gg3",
+"n": 52,
+"old": "@site/media/gg3/u3/go_snorkelling.webp",
+"new": "@site/media/gg3/u3/go_snorkelling_v2.webp",
+"gde": [
+[
+"3",
+"1",
+"2"
+]
+],
+"chto": "go snorkelling: плывёт у поверхности, маска на лице, трубка во рту, внизу рыбки; одет в футболку и шорты"
+},
+{
+"kurs": "gg1",
+"n": 0,
+"old": "@site/media/gg1/u5/can_oliver.webp",
+"new": "@site/media/gg1/u5/can_oliver_v2.webp",
+"gde": "all",
+"chto": "настоящие роллерблейды"
+},
+{
+"kurs": "gg1",
+"n": 0,
+"old": "@site/media/gg1/u5/oliver_sarah_v2.webp",
+"new": "@site/media/gg1/u5/oliver_sarah_v3.webp",
+"gde": "all",
+"chto": "настоящие роллерблейды"
+},
+{
+"kurs": "gg1",
+"n": 0,
+"old": "@site/media/gg1/u5/senses_icons.webp",
+"new": "@site/media/gg1/u5/senses_icons_v3.webp",
+"gde": "all",
+"chto": "нос без текста, той же манеры"
+}
+]

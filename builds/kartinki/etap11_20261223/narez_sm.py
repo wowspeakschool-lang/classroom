@@ -65,7 +65,7 @@ def spy():
         dug(a,b,c); d.rounded_rectangle((x*z,y*z,(x+185)*z,(y+54)*z),10*z,fill='white',outline=(150,160,170,255),width=2*z); d.line((( x+16)*z,(y+44)*z,(x+169)*z,(y+44)*z),fill=(40,40,60,255),width=3*z)
         if t: d.text(((x+92)*z,(y+41)*z),t,font=F,fill=(30,40,130,255),anchor='mb')
     o=o.resize(i.size,LZ); i.paste(o,(0,0),o); rgb(i,J['sm3_i_spy']['kuda'])
-if __name__=='__main__':
+if __name__=="__main__":
     nazvat()
     for n,i in P.items():
         if n.startswith('sm2_emo') or n=='sm3_mouse_near_tv': continue

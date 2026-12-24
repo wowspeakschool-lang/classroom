@@ -141,7 +141,7 @@ def panel(name):
         for (p,ok),(x,y) in zip(I,pos): znak(d,k,20+x*cw+cw/2,20+y*ch+ch-52,ok,31)
     return ss(S,g,3)
 def oliver():
-    a,b=panel('Oliver'),panel('Sarah'); save(a,'gg1/u5/can_oliver.webp'); save(b,'gg1/u5/can_sarah.webp'); S=Image.new('RGB',(860,1300),'white'); S.paste(a,(0,0)); S.paste(b,(0,660)); save(S,'gg1/u5/oliver_sarah_v2.webp')
+    a,b=panel('Oliver'),panel('Sarah'); save(a,'gg1/u5/can_oliver_v2.webp'); S=Image.new('RGB',(860,1300),'white'); S.paste(a,(0,0)); S.paste(b,(0,660)); save(S,'gg1/u5/oliver_sarah_v3.webp')
 def venn():
     W,H=1200,760; cy=390; r=322; A,B=(440,cy),(760,cy); S=Image.new('RGB',(W,H),'white')
     for c,col in ((A,(214,230,252)),(B,(253,224,234))):
@@ -179,7 +179,7 @@ def senses():
     if not os.path.exists(M+p): print('senses: ждёт',p); return
     S=Image.new('RGB',(620,1200),'white'); P=['gg1/u4/body_eyes.webp','gg1/u4/body_ears.webp',p]
     for i,q in enumerate(P): put(S,fit(trim(op(q)),440,340),380,200+i*400)
-    save(ss(S,lambda d,k:[d.text((70*k,(200+i*400)*k),str(i+1),font=F(64*k),fill=DARK,anchor='mm') for i in range(3)],2),'gg1/u5/senses_icons_v2.webp')
+    save(ss(S,lambda d,k:[d.text((70*k,(200+i*400)*k),str(i+1),font=F(64*k),fill=DARK,anchor='mm') for i in range(3)],2),'gg1/u5/senses_icons_v3.webp')
 VSE=[bed_early,get_up,go_to_bed,routine,late_clock,toes,shoes,crops,run,scenes,plane,living,icons,tree,venn,snow,predlogi,drum,oliver,senses]
 if __name__=='__main__':
     want=sys.argv[1:]
