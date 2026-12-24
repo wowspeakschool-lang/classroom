@@ -170,12 +170,15 @@ async function play(my) {
     tone([660, 880], 0, .16, .1); state = 'talk'; t0 = performance.now();
     if (own) { clip(own); own.onended = () => { if (ok()) finish(); }; return; } // свой ролик: играем целиком, со своим звуком
     clip('hello'); await W8(.25); say('hello'); await W8(3.1);
-    clip('show'); say('show'); await W8(1.6); await new Promise((r, j) => { const b = $('ready'); b.classList.add('on'); let n = 0;
-      const iv = setInterval(() => { if (!ok()) { clearInterval(iv); j('stop'); } else if (++n % 32 === 0) { clip('show'); say('show'); } }, 250);
-      b.onclick = () => { clearInterval(iv); b.classList.remove('on'); r(); }; });
+    // пингвинёнок показывает — ребёнок повторяет и жмёт кнопку (Анна, 24.12.2026: «сделал пару раз, и пауза, как со щёткой»)
+    const btn = (text, every, auto) => new Promise((r, j) => { const b = $('ready'); b.textContent = text; b.classList.add('on'); const s0 = performance.now(); let said = s0;
+      const end = f => { clearInterval(iv); b.classList.remove('on'); b.onclick = null; f('stop'); };
+      const iv = setInterval(() => { const n = performance.now(); if (!ok()) end(j); else if (auto && n - s0 > auto * 1000) end(r); else if (every && n - said > every * 1000) { said = n; clip('show'); say('show'); } }, 200);
+      b.onclick = () => end(r); });
+    clip('show'); say('show'); await W8(1.6); await btn('🪥 Щётка у меня!', 8);
     clip('show'); say('lets'); await W8(2.7);
-    clip('updown'); for (let i = 0; i < 3; i++) { say('up'); await W8(3.6); }
-    clip('round'); for (let i = 0; i < 3; i++) { say('rnd'); await W8(4); }
+    clip('updown'); say('up'); await W8(3.2); await btn('✓ Готово!', 0, 10); // руки заняты щёткой — через 10 секунд идём дальше сами
+    clip('round'); say('rnd'); await W8(3.8); await btn('✓ Готово!', 0, 10);
     clip('great'); say('great'); await W8(2.6);
     clip('five'); say('five'); await W8(3);
     clip('hello'); say('bye'); await W8(2);
