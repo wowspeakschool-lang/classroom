@@ -76,3 +76,4 @@
 - 24.12: Module 7 Spotlight 9 в тренажёре (105 картинок, words_backup_20261224_s9m7), sting — в 9-Б. Ждём 9-Б, 9-5, 9-8, 10-*, 11-*, 10-Д, Т-Д.
 - 24.12: Module 5 Spotlight 9 в тренажёре (134 картинки, words_backup_20261224_s9m5) и 9 переделок 9-Б. В 9-Б остались overdue, wander, hood, sting, significant, action-packed, kidnapper, low-budget. Ждём 9-Б, 9-8, 10-*, 11-*, 10-Д, Т-Д.
 - 24.12: Module 8 Spotlight 9 в тренажёре (112 картинок, words_backup_20261224_s9m8); raise money и deaf-blind — в 9-Б (теперь 10 картинок). От Spotlight 9 остался только 9-Б.
+- **24.12: 9-Б пришёл, Spotlight 9 закрыт** (10 картинок, 12 слов, копия `words_backup_20261224_s9b3`).
