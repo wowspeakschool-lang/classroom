@@ -606,3 +606,5 @@ SM1: этап 11, картинки домашек. Просмотрены все
 ## Картинки Анны: Wow Dragon и Super Minds поставлены 23.12.2026
 
 58 новых картинок, 121 задание (Wow Dragon - 83, Super Minds - 38). Карты замен: `zamena_anna_wd.json`, `zamena_anna_sm.json`. Копии: `classroom_backup_e11_anna_wd_20261223`, `classroom_backup_e11_anna_sm_20261223`. Осталось: Go Getter (промпт 3).
+
+**24.12.2026 поставлены картинки Go Getter по листам Анны:** 35 картинок, 38 заданий в 24 домашках GG1-GG3, у hall перевод «актовый зал». Копия - `classroom_backup_e11_anna_gg_20261224`, нарезка - `narez_gg.py`, карта - `zamena_anna_gg.json`. Перерисовка этапа 11 закончена.
