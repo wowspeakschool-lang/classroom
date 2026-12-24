@@ -49,7 +49,7 @@ D=collections.OrderedDict()
 for u,h,z,p in L: D.setdefault((int(u),'Homework '+h),[]).append((z,p))
 short={k for k,v in N.items() if v<6}
 assert set(D)==short,(set(D)^short); assert all(N[k]+len(v)==6 for k,v in D.items())
-o=[f'# Go Getter 3: что добавить в короткие домашки (24.12.2026)','',f'Домашек {len(D)}, новых заданий {len(L)}. После этого в каждой по шесть. Ждёт «ок» Анны, в уроках ничего не менялось.','']
+o=[f'# Go Getter 3: что добавить в короткие домашки (24.12.2026)','',f'Домашек {len(D)}, новых заданий {len(L)}. После этого в каждой по шесть. Поставлено 24.12.2026, копия до правки - classroom_backup_gg3_dobor_20261224.','']
 cur=0
 for (u,h),v in D.items():
     if u!=cur: o+=['',f'## {U[(u,h)][1]}','']; cur=u
