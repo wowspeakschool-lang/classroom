@@ -113,7 +113,7 @@ function cover(im, iw, ih, x, y, w, h, mir, fy = .5) { const k = Math.max(w / iw
 // последний готовый кадр пингвинёнка: при смене сцены и на стыке повтора ролик на миг «пустой», показываем этот кадр
 const keep = document.createElement('canvas'); keep.width = W; keep.height = 640; const kg = keep.getContext('2d'); let good = false;
 function top_(t) {
-  if (state === 'talk') { if (cur && cur.readyState >= 2 && !cur.seeking && cur.videoWidth) { const k = Math.max(W / cur.videoWidth, 640 / cur.videoHeight), w = cur.videoWidth * k, h = cur.videoHeight * k; kg.drawImage(cur, (W - w) / 2, (640 - h) / 2, w, h); good = true; }
+  if (state === 'talk') { if (cur && cur.readyState >= 2 && !cur.seeking && cur.videoWidth) { const k = Math.max(W / cur.videoWidth, 640 / cur.videoHeight), w = cur.videoWidth * k, h = cur.videoHeight * k; kg.drawImage(cur, (W - w) / 2, (640 - h) * .45, w, h); /* чуть выше середины: у вертикальных роликов не срезаем макушки */ good = true; }
     if (good) { g.drawImage(keep, 0, 0); pill(t); return; } }
   const gr = g.createRadialGradient(360, 280, 40, 360, 300, 560); gr.addColorStop(0, '#6c4bff'); gr.addColorStop(1, '#2A0CB8'); g.fillStyle = gr; g.fillRect(0, 0, W, 640);
   if (state === 'ring') for (let i = 0; i < 3; i++) { const k = (t / 1.8 + i / 3) % 1; g.beginPath(); g.arc(360, 262, 150 + k * 130, 0, 7); g.strokeStyle = `rgba(255,255,255,${.5 * (1 - k)})`; g.lineWidth = 5; g.stroke(); }
