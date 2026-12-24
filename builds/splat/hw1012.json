@@ -185,12 +185,12 @@
   [
    "quiz",
    {
-    "title": "🔊 Послушай. Кто это говорит? Выбери фотографию",
+    "title": "🔊 Послушай, как зовут этого ребёнка, и выбери фотографию",
     "questions": [
      {
       "q": "",
       "type": "single",
-      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/omar2.mp3",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/omar1.mp3",
       "correct": [
        1
       ],
@@ -204,15 +204,15 @@
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_saudi.webp"
        },
        {
-        "text": "Elias",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_finland.webp"
+        "text": "Lucia",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_spain.webp"
        }
       ]
      },
      {
       "q": "",
       "type": "single",
-      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/lucia2.mp3",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/lucia1.mp3",
       "correct": [
        0
       ],
@@ -226,15 +226,15 @@
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_japan.webp"
        },
        {
-        "text": "Priya",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_india.webp"
+        "text": "Elias",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_finland.webp"
        }
       ]
      },
      {
       "q": "",
       "type": "single",
-      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/minho2.mp3",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/minho1.mp3",
       "correct": [
        2
       ],
@@ -244,8 +244,8 @@
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_finland.webp"
        },
        {
-        "text": "Omar",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_saudi.webp"
+        "text": "Priya",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_india.webp"
        },
        {
         "text": "Minho",
@@ -256,7 +256,7 @@
      {
       "q": "",
       "type": "single",
-      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/priya2.mp3",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/priya1.mp3",
       "correct": [
        1
       ],
@@ -270,15 +270,15 @@
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_india.webp"
        },
        {
-        "text": "Lucia",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_spain.webp"
+        "text": "Omar",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_saudi.webp"
        }
       ]
      },
      {
       "q": "",
       "type": "single",
-      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/elias2.mp3",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/splat/10-12b/elias1.mp3",
       "correct": [
        0
       ],
@@ -292,8 +292,8 @@
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_korea.webp"
        },
        {
-        "text": "Omar",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_saudi.webp"
+        "text": "Priya",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/k_india.webp"
        }
       ]
      }
@@ -324,90 +324,42 @@
   [
    "quiz",
    {
-    "title": "Прочитай и реши: это правда или шутка?",
+    "title": "Посмотри на картинку и ответь на вопрос",
     "questions": [
      {
-      "q": "In Japan, children brush their teeth at school.",
+      "q": "Is it a mouse?",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/d_brush.webp",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/mouse.webp",
       "correct": [
        0
       ],
       "options": [
        {
-        "text": "It’s true!"
+        "text": "Yes, it is!"
        },
        {
-        "text": "It’s a joke!"
+        "text": "No, it isn’t!"
        }
       ]
      },
      {
-      "q": "A kangaroo gives Jack a new toothbrush.",
+      "q": "Is it a box?",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/kang.webp",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/tooth.webp",
       "correct": [
        1
       ],
       "options": [
        {
-        "text": "It’s true!"
+        "text": "Yes, it is!"
        },
        {
-        "text": "It’s a joke!"
+        "text": "No, it isn’t!"
        }
       ]
      },
      {
-      "q": "Omar brushes his teeth with a key.",
-      "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/key.webp",
-      "correct": [
-       1
-      ],
-      "options": [
-       {
-        "text": "It’s true!"
-       },
-       {
-        "text": "It’s a joke!"
-       }
-      ]
-     },
-     {
-      "q": "In Spain, children put a tooth under the pillow.",
-      "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/pillow.webp",
-      "correct": [
-       0
-      ],
-      "options": [
-       {
-        "text": "It’s true!"
-       },
-       {
-        "text": "It’s a joke!"
-       }
-      ]
-     },
-     {
-      "q": "Sugar is good for your teeth.",
-      "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/sugar.webp",
-      "correct": [
-       1
-      ],
-      "options": [
-       {
-        "text": "It’s true!"
-       },
-       {
-        "text": "It’s a joke!"
-       }
-      ]
-     },
-     {
-      "q": "In South Korea, children throw a tooth on the roof.",
+      "q": "Is it a roof?",
       "type": "single",
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/roof.webp",
       "correct": [
@@ -415,10 +367,58 @@
       ],
       "options": [
        {
-        "text": "It’s true!"
+        "text": "Yes, it is!"
        },
        {
-        "text": "It’s a joke!"
+        "text": "No, it isn’t!"
+       }
+      ]
+     },
+     {
+      "q": "Is it a pillow?",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/tongue.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Yes, it is!"
+       },
+       {
+        "text": "No, it isn’t!"
+       }
+      ]
+     },
+     {
+      "q": "Is it gum?",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/gum.webp",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Yes, it is!"
+       },
+       {
+        "text": "No, it isn’t!"
+       }
+      ]
+     },
+     {
+      "q": "Is it a tooth?",
+      "type": "single",
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/stick.webp",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Yes, it is!"
+       },
+       {
+        "text": "No, it isn’t!"
        }
       ]
      }
@@ -426,26 +426,10 @@
    }
   ],
   [
-   "gaps",
-   {
-    "title": "Прочитай страницу атласа и поставь слова на места",
-    "mode": "drag",
-    "text": "Omar brushes his teeth with a __stick__.\nPriya cleans her __tongue__ every morning.\nElias likes white __gum__ with no sugar.\nLucia’s tooth is under the __pillow__.\nA little __mouse__ takes it at night!\nMinho throws his tooth on the __roof__.",
-    "bank": [
-     "stick",
-     "tongue",
-     "gum",
-     "pillow",
-     "mouse",
-     "roof"
-    ]
-   }
-  ],
-  [
    "speaking",
    {
     "title": "🎤 Расскажи о своей зубной щётке для атласа",
-    "html": "<p>Какого цвета твоя щётка? Где она стоит? Когда ты чистишь зубы? Нажми на запись и расскажи по-английски.</p><p><i>My toothbrush is … It is in … I brush my teeth …</i></p>",
+    "html": "<p>Какого цвета твоя щётка? Где она стоит? Нажми на запись и закончи предложения по-английски.</p><p><i>My toothbrush is … It is in …</i></p>",
     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12b/hw/brush.webp",
     "needs_review": true
    }
@@ -674,7 +658,7 @@
       ]
      },
      {
-      "q": "It is dry and soft. People in Egypt cleaned their teeth with it.",
+      "q": "It is dry and soft. It can be white, like sugar.",
       "type": "single",
       "correct": [
        0
@@ -769,7 +753,8 @@
   [
    "sequence",
    {
-    "title": "Помоги музею: расставь экспонаты от самого старого к самому новому",
+    "title": "Прочитай текст и расставь экспонаты: сначала самый старый, в конце самый новый",
+    "material": "<h3>The museum of toothbrushes</h3><p><b>250 years ago</b><br>William Addis lived in England. He made his toothbrush from a bone.</p><p><b>5,500 years ago</b><br>People in Babylon had no toothbrushes. They chewed sticks!</p><p><b>About 90 years ago</b><br>People made the first nylon toothbrush. The bristles were not pig hair: they were nylon.</p><p><b>1,700 years ago</b><br>People in Egypt cleaned their teeth with white powder. There was salt and mint in it.</p><p><b>130 years ago</b><br>You could buy toothpaste in a metal tube.</p><p><b>600 years ago</b><br>People in China made a brush with bristles. The bristles were made of pig hair.</p>",
     "items": [
      {
       "text": "People chewed sticks.",
@@ -801,101 +786,96 @@
   [
    "quiz",
    {
-    "title": "Прочитай и реши: это факт или миф?",
+    "title": "Прочитай текст ещё раз. Верно или неверно?",
+    "material": "<h3>The museum of toothbrushes</h3><p><b>250 years ago</b><br>William Addis lived in England. He made his toothbrush from a bone.</p><p><b>5,500 years ago</b><br>People in Babylon had no toothbrushes. They chewed sticks!</p><p><b>About 90 years ago</b><br>People made the first nylon toothbrush. The bristles were not pig hair: they were nylon.</p><p><b>1,700 years ago</b><br>People in Egypt cleaned their teeth with white powder. There was salt and mint in it.</p><p><b>130 years ago</b><br>You could buy toothpaste in a metal tube.</p><p><b>600 years ago</b><br>People in China made a brush with bristles. The bristles were made of pig hair.</p>",
     "questions": [
      {
-      "q": "George Washington’s teeth were made of wood.",
+      "q": "People in Babylon chewed sticks.",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/dentures.webp",
-      "correct": [
-       1
-      ],
-      "options": [
-       {
-        "text": "It’s a fact!"
-       },
-       {
-        "text": "It’s a myth!"
-       }
-      ]
-     },
-     {
-      "q": "The first brush with bristles was made in China.",
-      "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/china.webp",
       "correct": [
        0
       ],
       "options": [
        {
-        "text": "It’s a fact!"
+        "text": "Верно"
        },
        {
-        "text": "It’s a myth!"
+        "text": "Неверно"
        }
       ]
      },
      {
-      "q": "William Addis made his toothbrush from a candle.",
+      "q": "The white powder was from China.",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/candle.webp",
       "correct": [
        1
       ],
       "options": [
        {
-        "text": "It’s a fact!"
+        "text": "Верно"
        },
        {
-        "text": "It’s a myth!"
+        "text": "Неверно"
        }
       ]
      },
      {
-      "q": "Many people use chewing sticks today.",
+      "q": "The Chinese brush had pig hair bristles.",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/stick.webp",
       "correct": [
        0
       ],
       "options": [
        {
-        "text": "It’s a fact!"
+        "text": "Верно"
        },
        {
-        "text": "It’s a myth!"
+        "text": "Неверно"
        }
       ]
      },
      {
-      "q": "People in Babylon had toothpaste in a tube.",
+      "q": "William Addis made his toothbrush from a stick.",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/tube.webp",
       "correct": [
        1
       ],
       "options": [
        {
-        "text": "It’s a fact!"
+        "text": "Верно"
        },
        {
-        "text": "It’s a myth!"
+        "text": "Неверно"
        }
       ]
      },
      {
-      "q": "The first nylon toothbrush was made in 1938.",
+      "q": "The bone toothbrush is older than the tube.",
       "type": "single",
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/nylon.webp",
       "correct": [
        0
       ],
       "options": [
        {
-        "text": "It’s a fact!"
+        "text": "Верно"
        },
        {
-        "text": "It’s a myth!"
+        "text": "Неверно"
+       }
+      ]
+     },
+     {
+      "q": "The nylon toothbrush is 600 years old.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Верно"
+       },
+       {
+        "text": "Неверно"
        }
       ]
      }
@@ -905,15 +885,15 @@
   [
    "gaps",
    {
-    "title": "Вор написал письмо в музей. Прочитай и поставь слова на места",
+    "title": "Вор вернул экспонаты и написал письмо. Прочитай и поставь слова на места",
     "mode": "drag",
-    "text": "I am sorry! I know it is wrong to __steal__. Here are your treasures.\nPeople in Babylon chewed the end of this __stick__.\nThis white __powder__ is from Egypt. There is salt and mint in it.\nThe Chinese brush has got __bristles__ made of pig hair.\nWilliam Addis made his toothbrush from a __bone__.\nThe toothpaste from the old shop is in a __tube__.\nNow I want to __invent__ a toothbrush of the future!",
+    "text": "I am sorry! I know it is wrong to __steal__.\nHere is your __stick__. It is a part of a tree.\nMy dog loves this old __bone__, but it is yours!\nHold the brush by its __handle__, please.\nThe __bristles__ on this brush are made of pig hair.\nThere is some toothpaste in the __tube__.\nNow I want to __invent__ something new!",
     "bank": [
      "steal",
      "stick",
-     "powder",
-     "bristles",
      "bone",
+     "handle",
+     "bristles",
      "tube",
      "invent"
     ]
@@ -923,7 +903,7 @@
    "speaking",
    {
     "title": "🎤 Придумай зубную щётку будущего и расскажи о ней",
-    "html": "<p>Посмотри на щётки из урока и придумай свою. Из чего она сделана? Как она работает? Что она умеет? Почему она понравится людям? Нажми на запись и расскажи по-английски.</p><p><i>It is made of … It works with … It can … People will love it because …</i></p>",
+    "html": "<p>Посмотри на щётки на картинке и придумай свою. Из чего она сделана? Как она работает? Что она умеет? Почему она понравится людям? Нажми на запись и расскажи по-английски.</p><p><i>It is made of … It works with … It can … People will love it because …</i></p>",
     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/splat/10-12a/hw/future.webp",
     "needs_review": true
    }
