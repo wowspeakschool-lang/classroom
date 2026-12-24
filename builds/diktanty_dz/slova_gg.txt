@@ -1,0 +1,166 @@
+# q - послушай и выбери написание (первое верное); e - ошибка в предложении|верное слово; p - картинка; s - на слух; g - пропуск; v - картинка и выбор написания
+@gg1.0
+3s green; blue; yellow; black; white
+@gg1.1
+2q daughter|doughter|dauther; cousin|cosin|cuzin; parents|perents|parants; grandmother|granmother|grandmather; father|fahter|fathar
+3e My muther is a teacher.|mother; Her ount is from Spain.|aunt; My uncel is very funny.|uncle; Their sone is ten.|son; My granfather is seventy.|grandfather
+4p aunt; uncle; daughter; son; grandparents
+5s cousin; grandmother; granny; mother; parents
+6g My mum's sister is my __aunt__.; My dad's brother is my __uncle__.; My uncle's son is my __cousin__.; My mum and dad are my __parents__.; My mum's mum is my __grandmother|granny|grandma__.
+7p father; grandmother; daughter; cousin; uncle
+@gg1.2
+2q jacket|jaket|jackit; trainers|traners|trayners; gloves|glovs|gluves; dress|dres|driss; shorts|shotrs|shorst
+3e These trousars are new.|trousers; Those are my old jeens.|jeans; Is this your cout?|coat; This is my favourite hudie.|hoodie; Her bootes are red.|boots
+4p coat; scarf; cap; shoes; gloves
+5s skirt; jumper; T-shirt; shirt; trainers
+6g My hands are cold. Where are my __gloves__?; These __trainers__ are for P.E.; It's sunny. Where is my baseball __cap__?; This __scarf__ is long and warm.; Her party __dress__ is long and pink.
+7= fda305ae-d583-4a88-9724-410bf93eaf14
+@gg1.3
+2q kitchen|kichen|kitchin; bathroom|bathrom|batroom; window|windou|windaw; fridge|frige|fridje; garden|gaden|gardan
+3e There is a wardrob in my bedroom.|wardrobe; There are two chears in the kitchen.|chairs; The armcher is next to the sofa.|armchair; Is there a car in the garrage?|garage; There is a picture on the woll.|wall
+4p sofa; wardrobe; armchair; bath; wall
+5s window; living room; floor; door; table
+6g Dad's car is in the __garage__.; The milk is in the __fridge__.; My clothes are in the __wardrobe__.; The TV and the sofa are in the __living room__.; There are trees and flowers in the __garden__.
+7= 462c779b-7db6-41a6-9aa7-4471d9756ae7
+@gg1.4
+2q straight hair|strait hair|straigt hair; curly hair|curley hair|curly har; mouth|mauth|mouht; teeth|teath|theeth; ears|eers|iars
+3e He's got curli hair.|curly; She's got blue ayes.|eyes; My dog has got a big noze.|nose; I've got a pen in my hend.|hand; The baby has got two small teef.|teeth
+4p foot; hand; wavy hair; spiky hair; blond hair
+5s dark hair; nose; red hair; eyes; curly hair
+6g You see with your __eyes__.; You listen with your __ears__.; Her hair isn't curly. It's __straight__.; I've got five fingers on my __hand__.; Brush your __teeth__ after breakfast.
+7p mouth; teeth; straight hair; red hair; foot
+@gg1.5
+2q climb|clime|climp; draw|drow|drav; skateboard|skatebord|skeitboard; jump|jamp|gump; dive|daiv|dyve
+3e Can you raid a horse?|ride; My brother can't swimm.|swim; I can rite my name in English.|write; Can your sister singg a song?|sing; Dad can ficks my bike.|fix
+4p fix; ride; cook; read; act
+5s run; sing; swim; fly; climb
+6g Fish can __swim__, but they can't walk.; I can __cook__ pizza and pancakes.; Birds can __fly__.; My dad can __fix__ my old computer.; She can __draw__ cats and dogs very well.
+7= e31248bd-b815-4a3f-81ae-c8029900d927
+@gg1.6
+2q have breakfast|have brekfast|have breakfest; have a shower|have a shauer|have a showar; listen to music|lisen to music|listen to musik; tidy my room|taidy my room|tidi my room; do my homework|do my homwork|do my houmework
+3e We have lunsh at one o'clock.|lunch; I go to scool by bus.|school; They wach TV in the evening.|watch; She always goes to bedd at nine.|bed; We have dinnar at seven.|dinner
+4p get up; have a shower; watch TV; listen to music; go to bed
+5s have lunch; go to school; get up; have breakfast; have dinner
+6g I get up and have __breakfast__ at seven.; We have six __lessons__ on Monday.; I'm dirty. I want to have a __shower__.; There are books and clothes on the floor. __Tidy__ your room, please!; On Saturday I hang out with my __friends__.
+7p tidy my room; have dinner; do my homework; go to school; hang out with my friends
+@gg1.7
+2q crocodile|crocodyle|krocodile; butterfly|buterfly|butterflay; elephant|elefant|elephent; monkey|monky|mankey; tiger|taiger|tigar
+3e Girafes eat leaves.|giraffes; The snaik is very long.|snake; A kangaro can jump very high.|kangaroo; A whail is a very big animal.|whale; Froggs are green.|frogs
+4p whale; giraffe; frog; bird; kangaroo
+5s lion; spider; fish; elephant; tiger
+6g A __spider__ has got eight legs.; A __giraffe__ has got a very long neck.; A __snake__ hasn't got any legs.; __Monkeys__ love bananas.; This big grey animal has got a very long nose. It's an __elephant__.
+7p butterfly; snake; crocodile; tiger; monkey
+@gg1.8
+2q volleyball|voleyball|volleybal; basketball|basketbal|baskitball; badminton|badmington|bedminton; swimming|swiming|swimmin; hockey|hocky|hokey
+3e He plays futball after school.|football; I love skeing in winter.|skiing; Do you like table tenis?|tennis; My friends love skatebording.|skateboarding; Sayling is her favourite sport.|sailing
+4p football; table tennis; ice-skating; windsurfing; badminton
+5s tennis; cycling; basketball; skiing; volleyball
+6g You need a bike for __cycling__.; You need snow for __skiing__.; There are eleven players in a __football__ team.; I swim every day. __Swimming__ is great!; You play __tennis__ with a small yellow ball.
+7= dcfdca24-7871-4129-8c66-36b2837f8d3a
+@gg2.1
+2q dictionary|dictionery|dictionnary; calculator|calculater|calkulator; scissors|sissors|scisors; Geography|Geografy|Jeography; Science|Sience|Scinece
+3e I always forget my pencel case.|pencil; We learn about kings and queens in Histery.|History; Can I use your ruller?|ruler; She often plays the piano in the Musick room.|Music; Frensh is my favourite subject.|French
+4p rubber; ruler; laptop; paints; map
+5s pencil case; History; English; Music; dictionary
+6g We draw pictures in our __Art__ lessons.; I need my __trainers__ for P.E.; I don't understand this word. Where's my __dictionary__?; We need __scissors__ to cut the paper.; We use numbers in our __Maths|Math__ lessons.
+7p calculator; scissors; dictionary; trainers; pencil case
+@gg2.2
+2q biscuits|biskits|bisquits; vegetables|vegetabels|vegtables; sandwich|sandwitch|sanwich; chicken|chiken|chickin; orange juice|orange jouice|orenge juice
+3e There isn't any chease in the fridge.|cheese; Would you like some apple jiuce?|juice; I have sereal for breakfast.|cereal; How many sosages are there?|sausages; We need some tomatos for the salad.|tomatoes
+4p bread; cheese; potato; ham; yoghurt
+5s salad; water; rice; fruit; sandwich
+6g Apples and bananas are __fruit__.; I'm hungry. Can you make me a cheese __sandwich__?; I'm thirsty. Can I have some __water__?; __Tuna__ is a big sea fish. We put it in salads.; Carrots and potatoes are __vegetables__.
+7p vegetables; sausage; biscuits; tomato; chicken
+@gg2.3
+2q headphones|hedphones|headfones; keyboard|kyeboard|keybord; camera|kamera|camara; speakers|speekers|spikers; tablet|teblet|tablit
+3e My computar is very slow.|computer; Turn off the skreen, please.|screen; I often tekst a friend after school.|text; She's downloding a song now.|downloading; The prinnter isn't working.|printer
+4p mouse; printer; laptop; mobile phone; camera
+5s screen; computer; keyboard; send an email; mobile phone
+6g I listen to music with my __headphones__.; You type words on a __keyboard__.; The __printer__ hasn't got any paper.; Let's take a __selfie__ in front of the castle!; I __surf__ the Internet every evening.
+7p headphones; speakers; keyboard; tablet; chat online
+@gg2.4
+2q island|iland|islend; volcano|vulcano|volkano; waterfall|waterfoll|watterfall; mountain|mountin|mauntain; forest|forrest|forist
+3e The beatch is busier in summer.|beach; The Nile is the longest rivver in Africa.|river; London is a bigger sity than Oxford.|city; This is the deepest laik in Europe.|lake; It's hotter in the dezert than in the forest.|desert
+4p river; town; lake; forest; beach
+5s city; island; volcano; lake; beach
+6g There is water all around an __island__.; It's very hot and dry in the __desert__.; There are a lot of trees in a __forest__.; Everest is the highest __mountain__ in the world.; We swim in the __sea__ in summer.
+7p waterfall; volcano; island; mountain; desert
+@gg2.5
+2q restaurant|restarant|resturant; library|libary|librery; museum|muzeum|museam; stadium|stadum|stadiam; supermarket|supermaket|supemarket
+3e We were at the sinema yesterday.|cinema; The hotell was very old.|hotel; My gran was in hospitle last week.|hospital; The parck was full of people.|park; The theater near my house was closed.|theatre
+4p café; bank; park; hotel; library
+5s stadium; cinema; hospital; museum; restaurant
+6g Doctors and nurses work in a __hospital__.; You can borrow books from a __library__.; There's a new film at the __cinema__.; There were dinosaurs at the __museum__.; You can keep your money in a __bank__.
+7v stadium|stadum|stadion; cinema|cinima|sinema; hospital|hospitel|hospitall; hotel|hotal|hotell; theatre|theatr|teatre
+8p theatre; museum; restaurant; supermarket; hospital
+@gg2.6
+2q builder|bilder|buider; artist|artest|artisst; police officer|polise officer|police oficer; footballer|futballer|footbaler; pilot|pylot|pilat
+3e The docter gave me some medicine.|doctor; The nerse was very kind.|nurse; Our bus drivar was late yesterday.|driver; The shop asistant helped my mum.|assistant; The shef cooked a great dinner.|chef
+4p teacher; farmer; pilot; vet; builder
+5s doctor; footballer; teacher; shop assistant; artist
+6g A __vet__ helps sick animals.; A __pilot__ flies planes.; A __chef|cook__ makes food in a restaurant.; A __nurse__ works with doctors in a hospital.; My favourite __singer__ sang three songs last night.
+7v singer|singar|singger; nurse|nerse|nurs; office worker|ofice worker|office worcer; shop assistant|shop asistant|shop assistent; doctor|docter|doktor
+8p chef; nurse; artist; bus driver; police officer
+@gg2.7
+2q motorbike|motobike|motorbyke; underground|undeground|undergraund; arrive|arive|arrife; boat|bote|boart; taxi|taxy|teksi
+3e Did you go to Spain by plaen?|plane; The trane was very slow.|train; What time did the bus ariv?|arrive; He went to work by moterbike.|motorbike; We went to the park by trem.|tram
+4p boat; tram; plane; underground; bike
+5s bus; taxi; motorbike; get on; car
+6g You can travel under the city by __underground__.; This is our stop. Let's __get off__ the bus!; Hurry up! The train __leaves__ in five minutes.; You can fly to Spain by __plane__.; How do you get to school? - I __take__ the bus.
+7p motorbike; underground; get on; taxi; arrive
+@gg2.8
+2q concert|concirt|consert; birthday party|birtday party|birthday parti; talent competition|talent compitition|tallent competition; fancy dress party|fansy dress party|fancy dres party; get presents|get presants|get prezents
+3e We're going to watch a football mach.|match; She's going to get a lot of presants.|presents; They're going to have a piknic on Sunday.|picnic; Are you going to come to my birtday party?|birthday; He's going to ware a costume.|wear
+4p picnic; concert; birthday party; football match; barbecue
+5s get presents; concert; cook food; talent competition; football match
+6g We slept on the floor at Tina's __sleepover__.; Our teacher is going to play the guitar in a rock __concert__.; I can sing, so I'm going to take part in a __talent__ competition.; We cooked sausages in the garden. It was a great __barbecue|barbeque__.; We watched a funny __play__ at the theatre.
+7p sleepover; talent competition; fancy dress party; play; get presents
+@gg3.1
+2q vacuum the living room|vaccum the living room|vacum the living room; empty the dishwasher|emty the dishwasher|empty the dishwosher; take out the rubbish|take out the rubish|teak out the rubbish; load the washing machine|load the washing mashine|lode the washing machine; water the plants|watter the plants|water the plents
+3e Can you iorn my T-shirt, please?|iron; I'm setting the tabel for dinner.|table; Who is loading the dishwosher?|dishwasher; My brother never puts away his clotes.|clothes; Dad is cooking luntch now.|lunch
+4p make the bed; water the plants; feed my pet; set the table; iron my T-shirt
+5s wash the dishes; tidy my room; cook lunch; clear the table; feed my pet
+6g The plants are dry. I need to __water__ them.; The plates are clean now. Can you __empty__ the dishwasher?; The carpet is dirty. I need to __vacuum__ the living room.; After dinner we __clear__ the table.; The bin is full. Take out the __rubbish__, please.
+7p vacuum the living room; take out the rubbish; load the washing machine; put away my clothes; clear the table
+@gg3.3
+2q go sightseeing|go siteseeing|go sightseing; explore the area|explor the area|explore the aria; go on a guided tour|go on a gided tour|go on a guided toor; go cycling|go cicling|go cycleing; try the local food|try the locale food|trie the local food
+3e We went campping last summer.|camping; They explord the area on Monday.|explored; The film was long and I got borred.|bored; We went on a boat tripp.|trip; Did you go to the beatch yesterday?|beach
+4p go camping; go hiking; go to the beach; go cycling; go on a boat trip
+5s go on a day trip; get bored; go hiking; go sightseeing; explore the area
+6g We went __camping__ and slept in a tent.; In Rome we tried the __local__ food. The pizza was great!; A guide showed us the castle. It was a guided __tour__.; We had nothing to do and got __bored__.; I saw a lot of fish when I went __snorkelling|snorkeling__.
+7p go snorkelling; go sightseeing; try the local food; go on a guided tour; get bored
+@gg3.4
+2q microwave oven|mikrowave oven|microwave ofen; portable charger|portable charjer|portabel charger; battery|batery|battary; toaster|toster|toastar; ringtone|ringtoun|ringtown
+3e I was looking for the remote controll.|control; She was drying her hair with a hairdraier.|hairdryer; Dad was making juice in the blendar.|blender; He was downloading a new ap.|app; I was brushing my teeth with my electric toothbrash.|toothbrush
+4p games console; toaster; hairdryer; touch screen; USB stick
+5s smart TV; blender; remote control; electric toothbrush; DVD player
+6g My phone is dead. Have you got a portable __charger__?; I save my photos on a USB __stick__.; This __app__ helps me to learn English on my phone.; Your phone is ringing! I love your new __ringtone__.; Touch the __screen__ to open the photo.
+7= eaa0b9d6-6231-4feb-a878-d0c9f84297ad
+@gg3.5
+2q a temperature|a temprature|a temperachure; a sore throat|a sore throut|a soar throat; a headache|a hedache|a headake; a stomachache|a stomackache|a stomachake; to sneeze|to sneaze|to snieze
+3e I've got a runy nose.|runny; She's got a terrible couph.|cough; He has to see a dentist. He's got toothake.|toothache; You should drink warm tea. Your throte is sore.|throat; I've got a kold. I have to stay at home.|cold
+4p a cold; a cough; earache; toothache; a blocked nose
+5s a headache; the flu; a runny nose; to sneeze; a temperature
+6g I always __sneeze__ when I'm near a cat.; My ear hurts. I've got __earache__.; I ate too many sweets. Now I've got a __stomachache__.; I'm very hot. I think I've got a __temperature__.; My nose is __blocked__, so I can't smell the flowers.
+7p a sore throat; a stomachache; a headache; a temperature; the flu
+@gg3.6
+2q a frying pan|a friing pan|a fryeing pan; roast|rost|roust; boil|boyl|bouil; slice|slise|slyce; beat|beet|biat
+3e I've peald the potatoes.|peeled; Have you chopt the onion?|chopped; Put the pasta in a pott of hot water.|pot; Mum has bakked a chocolate cake.|baked; Mix the eggs and sugar in a boal.|bowl
+4p a pot; a bowl; a frying pan; a cake tin; peel
+5s boil; fry; slice; a frying pan; chop
+6g __Boil__ the water and put the pasta in it.; __Peel__ the banana before you eat it.; __Bake__ the cake in the oven for thirty minutes.; __Add__ some salt to the soup.; __Slice__ the bread for the sandwiches.
+7p bake; roast; fry; mix; a bowl
+@gg3.7
+2q village|villige|vilage; a balcony|a balkony|a balcany; a cottage|a cotage|a cottige; a detached house|a detatched house|a detashed house; an attic|an atic|an attik
+3e We're moving to a new flatt next week.|flat; They live on a small ilend.|island; The lyft isn't working, so use the stairs.|lift; Our house is in the contry.|country; There are a lot of cars in the sity.|city
+4p stairs; a balcony; a lift; island; a cottage
+5s city; the country; a flat; a block of flats; stairs
+6g We keep old toys in the __attic__, right under the roof.; The lift isn't working. We have to use the __stairs__.; There are only twenty houses in our __village__.; There is water all around an __island__.; I'm watering the plants on the __balcony__.
+7p village; an attic; a terraced house; a semi-detached house; a detached house
+@gg3.8
+2q learn a foreign language|learn a forein language|learn a foreign langwage; be an astronaut|be an astronout|be an astranaut; be famous|be famouse|be faimous; have my own business|have my own bussiness|have my own busines; have good health|have good helth|have good heath
+3e I will live abrod one day.|abroad; She will be a famos singer.|famous; He'll have a big famaly.|family; I'll have an intresting job.|interesting; They won't be ritch.|rich
+4p be a doctor; learn to drive; have a big family; be rich; be an astronaut
+5s learn to drive; be famous; have a big family; live on my own; be a doctor
+6g I want to live __abroad__, maybe in Spain.; He wants to learn a __foreign__ language, for example French.; My biggest __ambition__ is to be a doctor.; She does sport and eats a lot of fruit, so she has good __health__.; My aunt has her own __business__. She sells cakes.
+7p live abroad; learn a foreign language; be famous; have good health; have an interesting job
