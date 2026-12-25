@@ -63,7 +63,7 @@ def blok(c,u,h,k,L,posl):
         it=[]
         for s in L:
             p,w=s.split('|'); assert not re.search(r'\b'+re.escape(w)+r'\b',p,re.I),s; it.append({'prompt':p.replace("'",'’'),'accept':acc(w)[:2] and [w,w[0].upper()+w[1:]]})
-        return 'exact_input',{'title':T+'Найди в каждом предложении слово с ошибкой и напиши его правильно','items':it}
+        return 'exact_input',{'title':T+'Найди в каждом предложении слово с ошибкой и напиши только это слово, но правильно','items':it}
     if k=='p':
         it=[]
         for w in L:
