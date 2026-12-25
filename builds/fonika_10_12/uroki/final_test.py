@@ -13,8 +13,8 @@ LISTEN = ['Sam and Dan go to the shop.', 'Sam gets fish and chips.', 'Dan has no
           'Pat is at the park. Pat has a red kite.', 'Then Pat gets a green kite. The red kite is in a tree!',
           'At noon Sam, Dan and Pat meet in the park.']
 READ = ['Sam and Dan go to the Code Club.', 'The club is in a big hut in the park.', 'Agent X has a box.',
-        'In the box is a code: «Meet at the tree at noon!»', 'Sam and Dan run to the tree.', 'A sheep is at the tree!',
-        'The sheep has a card: «You did it!»']
+        'In the box is a code: “Meet at the tree at noon!”', 'Sam and Dan run to the tree.', 'A sheep is at the tree!',
+        'The sheep has a card: “You did it!”']
 
 def blocks():
     B = []
@@ -37,17 +37,17 @@ def blocks():
       'questions': [{'q': '', 'type': 'single', 'image': img(PIC[w]), 'correct': [o.index(w)], 'options': [{'text': x} for x in o]} for w, o in Q]}))
     B.append(('sort', {'title': 'Прочитай слова. Настоящее слово или выдуманное? Разложи.', 'skill': 'reading',
       'groups': [{'name': '✅ настоящее'}, {'name': '❌ выдуманное'}],
-      'items': [{'text': w, 'group': 0} for w in ['ship', 'cake', 'park', 'kite']] + [{'text': w, 'group': 1} for w in ['chup', 'moop', 'thab', 'veep']]}))
+      'items': [{'text': w, 'group': 0} for w in ['ship', 'cake', 'park', 'kite']] + [{'text': w, 'group': 1} for w in ['chup', 'moop', 'thab', 'zeep']]}))
     B.append(('truefalse', {'title': 'Прочитай текст и ответь: верно или неверно?', 'skill': 'reading',
       'material': '<p style="font-size:1.25em;line-height:1.6">' + '<br>'.join(READ) + '</p>',
       'statements': [{'text': t, 'correct': y} for t, y in [('Sam and Dan go to the Code Club.', True), ('The club is in a big van.', False),
-                                                             ('The code is: «Meet at the tree at noon!»', True), ('A cat is at the tree.', False)]]}))
+                                                             ('The code is: “Meet at the tree at noon!”', True), ('A cat is at the tree.', False)]]}))
     nb = len(B) + 1  # номер блока как в редакторе
-    B.append(('quiz', {'title': 'LISTENING 🎧 Послушай рассказ и закончи строку.', 'skill': 'listening', 'audio': '',
+    B.append(('quiz', {'title': 'LISTENING 🎧 Послушай рассказ и закончи строку.', 'skill': 'listening', 'audio': 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/reading10_final_b9.mp3',
       'questions': [{'q': q, 'type': 'single', 'correct': [o.index(a)], 'options': [{'text': x} for x in o]} for q, a, o in [
         ('Sam gets …', 'fish and chips', ['a cake', 'fish and chips', 'a kite']),
         ('Dan gets …', 'a cake', ['chips', 'a kite', 'a cake']),
-        ('The red kite is …', 'in a tree', ['in a tree', 'in the shop', 'in the park']),
+        ('The red kite is …', 'in a tree', ['in a tree', 'in the shop', 'with Dan']),
         ('At noon Sam, Dan and Pat meet …', 'in the park', ['at the shop', 'in a tree', 'in the park'])]]}))
     SAY = 'ship · cake · moon · fox · park · chips · tree · bike'
     B.append(('speaking', {'title': 'SPEAKING 🎤 Прочитай вслух и запиши себя', 'skill': 'speaking', 'needs_review': True,
@@ -83,7 +83,7 @@ def check(B):
         if p.get('skill') == 'listening':
             assert 'audio_tts' not in json.dumps(p)
             for q in p['questions']:
-                for o in q['options']: assert re.sub(r'^(a|in a|in the|at the) ', '', o['text'].lower()) in lis, o
+                for o in q['options']: assert re.sub(r'^(a|in a|in the|at the|with) ', '', o['text'].lower()) in lis, o
 
 if __name__ == '__main__':
     B, nb = blocks(); check(B)
