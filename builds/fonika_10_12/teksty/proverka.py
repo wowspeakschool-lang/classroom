@@ -5,7 +5,7 @@ LET = {1: 'satpi', 2: 'nmdog', 3: 'ckeur', 4: 'hbflj', 5: 'vwxyzq'}
 TR = {1: ['i'], 2: ['the', 'a'], 3: ['said', 'are', 'you'], 4: ['is', 'he', 'she', 'to'], 5: ['was', 'my', 'go', 'no'], 7: ['have', 'one'], 8: ['do', 'some', 'come'], 9: ['your', 'who']}
 NAMES = {'sam', 'dan'}
 BAD = ['ai', 'ay', 'ea', 'oa', 'ow', 'ou', 'igh', 'or', 'ur', 'er', 'ir', 'oi', 'oy', 'ew', 'aw', 'ph', 'wh', 'wr', 'kn']
-PRINYATO = {'we', 'agent', 'agents'}  # we — как he/she; agent — имя героя с урока 1, agents в уроке 10 — вопрос 60 Анне
+PRINYATO = {'we', 'agent'}  # we — как he/she; agent — имя героя с урока 1
 def letters(n): return set(''.join(v for k, v in LET.items() if k <= n))
 def tricky(n): return {w for k, v in TR.items() if k <= n for w in v}
 def check(n, w):

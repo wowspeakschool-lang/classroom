@@ -380,9 +380,9 @@
 - «You did it!» she said.
 - «You can crack my code. Come to the club!»
 - Sam and Dan get a card: «Code Club».
-- Sam and Dan are agents!
+- Sam and Dan are in the club!
 
-**Верно или неверно:** Agent X is the teen in the green car. — верно · Sam and Dan get a bike. — неверно · Sam and Dan are agents. — верно
+**Верно или неверно:** Agent X is the teen in the green car. — верно · Sam and Dan get a bike. — неверно · Sam and Dan are in the club. — верно
 
 **Чант:** From A to Z, from sh to ar — / we can crack it! Yes, we can!
 

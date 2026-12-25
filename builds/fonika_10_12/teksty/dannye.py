@@ -180,8 +180,8 @@ L[10] = dict(
  read_tricky=['Who are you?', 'Come to the club!', 'You did it!'],
  dict=['fish', 'bike', 'tree', 'box'], dict_plus='Come to the club!',
  phrases=['a cute fox in a box', 'fish and chips at the shop', 'Meet at the park at noon!'],
- story=['The teen in the green car is Agent X!', '“You did it!” she said.', '“You can crack my code. Come to the club!”', 'Sam and Dan get a card: “Code Club”.', 'Sam and Dan are agents!'],
- tf=[('Agent X is the teen in the green car.', 1), ('Sam and Dan get a bike.', 0), ('Sam and Dan are agents.', 1)],
+ story=['The teen in the green car is Agent X!', '“You did it!” she said.', '“You can crack my code. Come to the club!”', 'Sam and Dan get a card: “Code Club”.', 'Sam and Dan are in the club!'],
+ tf=[('Agent X is the teen in the green car.', 1), ('Sam and Dan get a bike.', 0), ('Sam and Dan are in the club.', 1)],
  chant='From A to Z, from sh to ar — / we can crack it! Yes, we can!',
  note='Урок 10: повторение по группам (5 букв → 5 букв → «волшебная e» → сочетания), итоговый текст, итоговый тест (отдельным уроком с kind=test, по навыкам), сертификат дешифровщика.',
 )
