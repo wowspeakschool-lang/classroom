@@ -4097,3 +4097,15 @@ where b.type='truefalse' and s->>'text' ~ '<[a-z]';
 - **chop — кубики, slice — ломтики:** в тесте юнита 6 у «нарезать кубиками» лежала морковь кружочками.
 - **Варианты `quiz` платформа перемешивает сама** (`shuffle` по id блока, проверено по `origin/main` 25.12.2026), кроме
   «Да / Нет»: верный ответ на первом месте в payload — не дефект.
+
+### Выбор произношения Анны 25.12.2026: SM0 и Go Getter 3
+
+Поставлены **сами выбранные файлы**, «Озвучить пачкой» не нужно (43 блока, копия - `classroom_backup_proiznoshenie_20261225`):
+
+- `jam`, `jet`, `sip`, `yak`, `vet`, `cube`, `sock` - `classroom-media/sm0/varianty/` (все `en_US-amy`), в SM0 и Reading 7-9;
+  `vet` ещё в GG2 и SM3. `zip` - запись голосом Анны (`uploads/1789066640263_rec_…webm`), синтез забракован весь.
+- `cashier` (`casheer.`, alba), `queue` (alba), `card`, `app`, `peel`, `bake`, `a bowl`, `toothache` (`tooth ache.`) (amy) -
+  `classroom-media/gg3/zvuki/`; `toothache` ещё в SM3. `a cold`, `add`, `mix`, `a pot` Анна оставила как были,
+  хотя распознаватель слышал в них другое слово: **решает её ухо, а не распознаватель**.
+- `earache` - ни один вариант не подошёл, второй круг проб у Анны (285).
+- Картинка `gg3/u5/a_temperature_v4.webp` - градусник в руке, «283 ок».
