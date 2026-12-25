@@ -4107,5 +4107,7 @@ where b.type='truefalse' and s->>'text' ~ '<[a-z]';
 - `cashier` (`casheer.`, alba), `queue` (alba), `card`, `app`, `peel`, `bake`, `a bowl`, `toothache` (`tooth ache.`) (amy) -
   `classroom-media/gg3/zvuki/`; `toothache` ещё в SM3. `a cold`, `add`, `mix`, `a pot` Анна оставила как были,
   хотя распознаватель слышал в них другое слово: **решает её ухо, а не распознаватель**.
-- `earache` - ни один вариант не подошёл, второй круг проб у Анны (285).
+- `earache` - два круга не подошли: «ear» и «ache» звучали раздельно, а нужно слитно, через связующее «r» («иэрэйк»).
+  Написанием это не лечится: `ear ache`, `ear ake` как раз и рвут слово. **Piper понимает звуки напрямую:**
+  `[[ˈɪəɹˌeɪk]].` вместо слова, скорость - `length_scale` (`builds/gg3/vychitka_20261225/ear4.py`). Третий круг у Анны (285).
 - Картинка `gg3/u5/a_temperature_v4.webp` - градусник в руке, «283 ок».
