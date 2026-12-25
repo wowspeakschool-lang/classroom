@@ -1,0 +1,204 @@
+# l - впиши буквы, звук; k - впиши буквы, картинка; o - собери из букв, картинка; d - перетащи слово, картинка; n - перетащи без картинки
+@sm1.0
+3q three|thre|threa; eight|eigt|aight; seven|sevn|sevan; four|foure|foor; five|fiv|faiv
+4l gr[ee]n; y[e]llow; p[ur]ple; r[e]d; bl[ue]
+@sm1.1
+2= 4b677a03-dc93-46d8-9012-5559f735a812
+3l p[e]n; d[e]sk; b[a]g; b[oo]k; r[u]ler
+4o rubber; paper; pencil; ruler; desk
+5v notebook|notebok|notbook; pencil case|pensil case|pencil cace; paper|peper|papar; rubber|ruber|rabber; book|buk|boock
+6d Open your __book__.; Give me a __pencil__, please.; Put the books in your __bag__.; Sit at your __desk__.; Is this your __ruler__?
+7k n[o]teb[oo]k; p[e]nc[i]l; r[u]bb[e]r; d[e]sk; p[a]per
+@sm1.2
+2q train|trane|trein; monster|monstar|munster; kite|kyte|kait; plane|plein|plaine; doll|dol|dool
+3l b[a]ll; c[ar]; b[i]ke; d[o]ll; k[i]te
+4o train; plane; monster; kite; ball
+5v computer game|komputer game|computer geme; go-kart|go-kort|gou-kart; bike|bice|baik; car|kar|carr; ball|boll|bal
+6d My favourite toy is my __doll__.; Let's fly the __kite__!; I like my new __bike__.; Look at the long __train__!; Can I play with your __ball__?
+7k tr[ai]n; pl[a]ne; m[o]nst[e]r; k[i]te; c[o]mputer g[a]me
+@sm1.3
+2q elephant|elefant|elephent; lizard|lizerd|lisard; spider|spyder|spidar; donkey|donky|dankey; duck|duk|dack
+3l c[a]t; d[o]g; fr[o]g; d[u]ck; r[a]t
+4o frog; lizard; duck; spider; donkey
+5v frog|frogg|flog; rat|ratt|raet; lizard|lisard|lizzard; elephant|elefant|eliphant; dog|dogg|dok
+6d The __frog__ is green.; The __elephant__ is very big.; The __duck__ is in the water.; I've got a __cat__.; The __spider__ is small.
+7k l[i]z[ar]d; sp[i]d[e]r; d[o]nk[e]y; el[e]ph[a]nt; d[u]ck
+@sm1.4
+2q banana|bannana|banena; apple|appel|aple; sausage|sosage|sausige; chicken|chiken|chickin; carrots|carots|karrots
+3l c[a]ke; f[i]sh; p[ea]s; p[i]zza; st[ea]k
+4o apple; banana; chicken; pizza; fish
+5v cheese sandwich|chease sandwich|cheese sandwish; cake|ceik|kake; peas|peaz|pias; pizza|piza|pitza; steak|steack|steik
+6d I've got a __banana__ in my bag.; Have we got any __carrots__?; I like __chicken__.; I don't like __fish__.; My favourite food is __pizza__.
+7k c[a]rr[o]ts; s[au]s[a]ge; b[a]n[a]na; appl[e]; ch[i]ck[e]n
+@sm1.5
+2q Wednesday|Wensday|Wednsday; Thursday|Thersday|Thurzday; Tuesday|Tusday|Teusday; Saturday|Saterday|Satuday; Friday|Fryday|Fraiday
+3l M[o]nday; S[u]nday; Fr[i]day; S[a]turday; T[ue]sday
+4o Monday; Friday; Sunday; Tuesday; Thursday
+5s Monday; Friday; Sunday; Saturday; Tuesday
+6n Monday, __Tuesday__, Wednesday; Wednesday, __Thursday__, Friday; Friday, __Saturday__, Sunday; Saturday, __Sunday__, Monday; Tuesday, __Wednesday__, Thursday
+7= b3842260-da0e-4d00-b0f3-b35ff7d0950b
+@sm1.6
+2q kitchen|kichen|kitchin; bathroom|bathrom|batroom; stairs|steirs|stears; cellar|celar|celler; dining room|dinning room|dineing room
+3l h[a]ll; b[e]droom; l[i]ving room; k[i]tchen; st[ai]rs
+4o hall; kitchen; stairs; cellar; bedroom
+5= 79fc55f0-92e5-4ab9-b713-c80e8763b7d4
+6d Dad is in the __kitchen__.; My bed is in the __bedroom__.; The TV is in the __living room__.; My coat is in the __hall__.; There's a monster in the __cellar__!
+7p bathroom; dining room; stairs; living room; kitchen
+@sm1.7
+2q jacket|jaket|jackit; trousers|trousars|trauzers; sweater|swetter|sweatar; shoes|shooes|shuse; socks|soks|sockes
+3l sk[ir]t; s[o]cks; j[ea]ns; sh[or]ts; sw[ea]ter
+4o jacket; skirt; socks; shoes; jeans
+5s shorts; skirt; jacket; T-shirt; sweater
+6d Do you like this __skirt__?; Do you like these __shoes__?; Put on your __jacket__.; I'm wearing __jeans__.; Where are my __socks__?
+7= a91b104d-21cb-4812-a29c-fb6b362cf610
+@sm1.8
+2q fingers|fingars|fingrs; head|hed|heed; knee|nee|kne; toes|touse|toose; hand|hend|handd
+3l h[a]nd; l[e]g; f[oo]t; h[ea]d; t[o]es
+4o leg; foot; hand; knee; fingers
+5s head; knee; arm; hand; foot
+6d Touch your __head__.; Touch your __toes__.; This is my __arm__.; Clap your hands and touch your __knee__.; Stand on one __leg__.
+7= f58dff09-c5a1-402e-9eae-08d34b2a34da
+@sm1.9
+2q catch a fish|cach a fish|katch a fish; take a photo|take a foto|teke a photo; eat ice cream|eat ice crem|eat ise cream; play the guitar|play the gitar|play the gutar; paint a picture|paint a pikture|peint a picture
+3l r[ea]d a book; c[a]tch a fish; l[oo]k for shells; m[a]ke a sandcastle; l[i]sten to music
+4v read a book|red a book|read a buk; make a sandcastle|make a sandcasle|meke a sandcastle; look for shells|look for shels|luk for shells; listen to music|lisen to music|listen to musik; take a photo|take a photto|tacke a photo
+5l p[ai]nt a picture; eat [i]ce cream; pl[ay] the guitar; t[a]ke a photo; read a b[oo]k
+6d Let's __read a book__.; Let's __paint a picture__.; Let's __make a sandcastle__.; Let's __take a photo__.; Let's __play the guitar__.
+7p read a book; catch a fish; eat ice cream; take a photo; paint a picture
+@sm2.0
+2q window|windou|windaw; cupboard|cubboard|cupbord; crayon|crayn|krayon; bookcase|bookcaise|bookase; board|bord|boord
+3l cl[o]ck; ch[ai]r; w[a]ll; d[oo]r; fl[oo]r
+4p clock; cupboard; bookcase; wall; board
+5s door; floor; clock; window; crayon
+@sm2.1
+2q get dressed|get dresed|get drest; have breakfast|have brekfast|have breakfest; brush your teeth|brush your teath|brash your teeth; go to school|go to scool|go to shool; have dinner|have diner|have dinnar
+3l g[e]t up; have l[u]nch; go to b[e]d; play in the p[ar]k; have d[i]nner
+4p get up; have lunch; go to bed; brush your teeth; get dressed
+5s go to school; have breakfast; play in the park; have dinner; get up
+6g I get __up__ at seven o'clock.; I brush my __teeth__ after breakfast.; We have __lunch__ at school.; We play in the __park__ after school.; I go to __bed__ at nine o'clock.
+7= 7664b029-04e1-47dc-9c15-deaffe621531
+@sm2.2
+2q crocodile|crocodyle|krocodile; monkey|monky|mankey; zebra|zibra|zebre; parrot|parot|parrat; tiger|tigar|taiger
+3l h[i]ppo; sn[a]ke; b[ea]r; t[i]ger; p[o]lar bear
+4p zebra; hippo; snake; bear; parrot
+5s tiger; crocodile; zebra; monkey; parrot
+6g A __zebra__ is black and white.; A __snake__ hasn't got any legs.; A __monkey__ likes bananas.; A __parrot__ can fly and talk.; A polar __bear__ is big and white.
+7p crocodile; hippo; tiger; polar bear; zebra
+@sm2.3
+2q hospital|hospitel|hospitall; cinema|cinima|sinema; playground|plaground|playgraund; street|streat|stret; swimming pool|swiming pool|swimming pol
+3l p[ar]k; sh[o]p; b[u]s stop; str[ee]t; c[a]fe
+4p hospital; cafe; street; train station; bus stop
+5= 4a0d6e62-b68a-4992-9c74-e63e84746385
+6g You can watch a film at the __cinema__.; The doctor is at the __hospital__.; You can swim in the swimming __pool__.; The train is at the train __station__.; Children play in the __playground__.
+7p playground; hospital; street; shop; train station
+@sm2.4
+2q tomato|tomatto|tomata; potato|pottato|patato; watermelon|watermellon|wotermelon; lemon|lemmon|limon; bread|braed|breat
+3l k[i]wi; b[ea]ns; gr[a]pes; m[a]ngo; gr[ee]ns
+4p egg; watermelon; beans; bread; tomato
+5s lemon; mango; potato; grapes; kiwi
+6g A __lemon__ is yellow. We can put it in tea.; A __watermelon__ is big. It's green and red.; A __tomato__ is red. We can put it in a salad.; I'd like some __bread__ and cheese.; A __kiwi__ is small. It's brown and green.
+7= 016dd7d9-f2b3-4286-9f13-1355c75383e8
+@sm2.5
+2q wardrobe|wardrob|wordrobe; mirror|miror|mirrer; armchair|armcher|armchare; poster|postar|poaster; table|tabel|teble
+3l l[a]mp; b[e]d; r[u]g; s[o]fa; t[a]ble
+4p rug; mirror; lamp; poster; bed
+5v sofa|soffa|sofar; lamp|lampp|lemp; bed|bedd|bett; rug|rugg|rugh; mirror|mirrar|mirorr
+6g My clothes are in the __wardrobe__.; I sleep in my __bed__.; I can see my face in the __mirror__.; It's dark. Where is the __lamp__?; The __rug__ is on the floor.
+7= 5c36a01d-7f8f-441e-86e3-84211ef123a7
+@sm2.6
+2q glasses|glases|glassis; cheeks|cheaks|chiks; tears|teers|tiars; mouth|mauth|mouht; face|fase|fais
+3l n[o]se; ch[i]n; e[a]rs; h[ai]r; f[a]ce
+4p glasses; nose; mouth; eyes; chin
+5s hair; face; nose; ears; cheeks
+6g I can see with my __eyes__.; I can hear with my __ears__.; Grandpa can't read without his __glasses__.; I eat with my __mouth__.; She is sad. There are __tears__ on her cheeks.
+7p tears; cheeks; ears; glasses; hair
+@sm2.7
+2q helicopter|helikopter|helicoptar; lorry|lorri|lory; scooter|skooter|scuter; skateboard|skatebord|skeitboard; motorbike|motobike|motorbyke
+3l b[oa]t; sh[i]p; t[a]xi; b[u]s; sc[oo]ter
+4p ship; boat; bus; helicopter; lorry
+5s taxi; scooter; motorbike; skateboard; bus
+6g A __helicopter__ can fly.; A __ship__ is a very big boat.; I go to school by __bus__.; A __lorry__ is bigger than a car.; Let's go to the airport by __taxi__.
+7= 18daf419-3ec4-4dd1-b458-a0e06cadae09
+@sm2.8
+2q badminton|badmington|bedminton; volleyball|voleyball|volleybal; athletics|atletics|athletiks; basketball|basketbal|baskitball; swimming|swiming|swimmin
+3l t[e]nnis; h[o]ckey; f[oo]tball; b[a]seball; sw[i]mming
+4p football; tennis; hockey; basketball; table tennis
+5s tennis; baseball; hockey; volleyball; badminton
+6g We play __football__ with our feet.; I need a swimsuit for __swimming__.; We play table __tennis__ with a small white ball.; Running and jumping are __athletics__.; We play __hockey__ on the ice in winter.
+7= 05dfc1e6-c0f8-4668-bcf5-9b07ae276b2d
+@sm2.9
+2q go camping|go kamping|go campping; build a tree house|bild a tree house|build a tree haus; learn to swim|lern to swim|learn to swimm; go hiking|go hikeing|go haiking; visit cousins|visit cosins|vizit cousins
+3l read a c[o]mic; help in the g[ar]den; go c[a]mping; learn to sw[i]m; go h[i]king
+4p go camping; read a comic; learn to swim; help in the garden; go hiking
+5+ 60b1ee92-37c0-4f1d-a985-ce48ab03d146
+6g We sleep in a tent when we go __camping__.; I help my mum in the __garden__.; I want to build a tree __house__.; I like reading. I read a __comic__ every day.; I can't swim. I want to __learn__ to swim.
+7p visit cousins; build a tree house; keep a scrapbook; take riding lessons; read a comic
+@sm3.0
+2e The kitchen is downstears.|downstairs; My bedroom is upsteirs.|upstairs; There are old boxes in the sellar.|cellar; My mum is fourty years old.|forty; There are eigty children in the hall.|eighty
+3P house_upstairs=наверху=upstairs; house_downstairs=внизу=downstairs; house_cellar=подвал=cellar; num_47=напиши число словами=forty-seven|forty seven; num_82=напиши число словами=eighty-two|eighty two
+4g My room is __upstairs__. I go up the stairs to get there.; The kitchen is __downstairs__. I go down the stairs to get there.; The __cellar__ is under the house.; Twenty and twenty is __forty__.; Fifty and thirty is __eighty__.
+@sm3.1
+2q Geography|Geografy|Jeography; Science|Sience|Scinece; History|Histery|Histori; Music|Musik|Muzic; English|Inglish|Englich
+3e We paint pictures in our Arrt lesson.|Art; I like numbers, so I like Mathes.|Maths; We sing songs in our Musick lesson.|Music; We learn about plants and animals in Sciense.|Science; We learn new words in our Englesh lesson.|English
+4p Art; Music; P.E.; Maths; Geography
+5s History; English; Art; Geography; Science
+6g We learn about countries and maps in __Geography__.; We learn about kings and queens in __History__.; We play the piano and sing in __Music__.; We work with numbers in __Maths|Math__.; We draw and paint in __Art__.
+7p Science; History; English; I.T.; Geography
+@sm3.2
+2q vegetables|vegetabels|vegtables; lemonade|lemonaid|lemonad; apple juice|aple juice|apple juise; salad|saled|sallad; cheese|chease|chese
+3e I'd like some tomato soop, please.|soup; Can I have a glass of wotter?|water; I'd like two rols with cheese.|rolls; Shall we make a salat?|salad; Let's have some apple jiuce.|juice
+4p soup; water; cheese; rolls; lemonade
+5s salad; soup; water; lemonade; apple juice
+6g Carrots and peas are __vegetables__.; This __soup__ is very hot! Eat it with a spoon.; We make apple __juice__ from apples.; We put tomatoes in a __salad__.; I'm thirsty. Can I have some cold __water__?
+7p apple juice; vegetables; salad; cheese; rolls
+@sm3.3
+2q do the shopping|do the shoping|do the shoppin; tidy up|taidy up|tidi up; feed the dog|fead the dog|feed the dogg; dry the dishes|drie the dishes|dry the dishis; take the dog for a walk|take the dog for a wolk|teke the dog for a walk
+3e My dad can cuk very well.|cook; I always sweap the floor.|sweep; We wosh up after dinner.|wash; I never tydy up my room.|tidy; Mum does the shopin on Saturday.|shopping
+4p cook; sweep; tidy up; feed the dog; wash up
+5s tidy up; dry the dishes; do the shopping; take the dog for a walk; sweep
+6g We haven't got any food. Let's do the __shopping__.; The dog is hungry. __Feed__ the dog, please.; The plates are wet. Can you __dry__ them?; The kitchen floor is dirty. Please __sweep__ it.; I take the dog for a __walk__ every morning.
+7p take the dog for a walk; do the shopping; dry the dishes; cook; sweep
+@sm3.4
+2q library|libary|librery; tower|towar|tauer; supermarket|supermaket|supemarket; funfair|funfare|fanfair; market square|market skware|markit square
+3e The benk is opposite the library.|bank; Go strait and then turn left.|straight; Look at the mapp.|map; There's a big touwer in the square.|tower; Turn rihgt at the bank.|right
+4p map; tower; bank; car park; library
+5s turn left; turn right; go straight; bus station; supermarket
+6g You can play tennis at the sports __centre|center__.; You can read books in the __library__.; You can get money from the __bank__.; Dad's car is in the car __park__.; We had a lot of fun at the __funfair__.
+7p funfair; market square; sports centre; supermarket; bus station
+@sm3.5
+2q octopus|octapus|oktopus; dolphin|dolfin|dolphen; anchor|ankor|anchar; turtle|turtel|tertle; jellyfish|jelyfish|jellifish
+3e There was a seel on the beach.|seal; The seahors is very small.|seahorse; I found a beautiful shel on the beach.|shell; The starfich has got five arms.|starfish; I can dyve under the water.|dive
+4p shell; starfish; octopus; seal; turtle
+5s dolphin; turtle; octopus; dive
+6g An __octopus__ has got eight arms.; A __dolphin__ is very clever and can jump out of the water.; A __turtle__ is slow. It has got a hard shell.; Don't touch the __jellyfish__! It can hurt you.; The ship can't move. The __anchor__ is in the sea.
+7v seahorse|seahorce|seehorse; starfish|starfich|starrfish; seal|seel|sael; shell|shel|schell; dolphin|dolfin|dolphine
+8p anchor; jellyfish; seahorse; dolphin; octopus
+@sm3.6
+2q torch|torsh|tortch; tablet|teblet|tablit; laptop|leptop|laptob; walkie-talkie|wolkie-talkie|walkie-tolkie; electric fan|electrik fan|elektric fan
+3e My mobil phone is more expensive.|mobile; The electric toothbrash is new.|toothbrush; Let's go up in the lyft.|lift; It's dark. Where's my tourch?|torch; His games consol is great.|console
+4p torch; lift; laptop; mobile phone; tablet
+5s games console; tablet; torch; mobile phone; electric fan
+6g It's dark in the cellar. Take a __torch__.; I clean my teeth with an electric __toothbrush__.; We live on the tenth floor, so we take the __lift__.; It's very hot. Turn on the electric __fan__.; I play on my games __console__ after school.
+7v games console|games consol|gams console; electric toothbrush|electric toothbrash|electrik toothbrush; lift|lyft|lifft; mobile phone|mobil phone|mobile fone; laptop|leptop|laptob
+8p electric fan; walkie-talkie; games console; torch; electric toothbrush
+@sm3.7
+2q headache|hedache|headake; toothache|toothake|tuthache; stomachache|stomackache|stomachake; cough|couf|cogh; nurse|nerse|nurs
+3e I've got a terrible hedache.|headache; The docter says I must stay in bed.|doctor; She's got an erache.|earache; He's got a cald and can't go to school.|cold; The nirse is very kind.|nurse
+4p cold; nurse; headache; cough; doctor
+5s doctor; nurse; headache; cold; stomachache
+6g I ate too much ice cream. I've got a __stomachache__.; My tooth hurts. I've got __toothache__.; My ear hurts. I've got an __earache__.; The __doctor__ gave me some medicine.; My head hurts. I've got a __headache__.
+7p toothache; stomachache; earache; nurse; cough
+@sm3.8
+2q Australia|Austrelia|Australya; Argentina|Argentyna|Argentena; Egypt|Egipt|Eygpt; Mexico|Meksico|Mexiko; China|Chaina|Chine
+3e The Pyramids are in Egypet.|Egypt; We went to Spane last summer.|Spain; Kangaroos live in Australlia.|Australia; The Great Wall is in Chyna.|China; There are a lot of tigers in Indiya.|India
+4p Spain; India; Brazil; China; Turkey
+5s India; Mexico; China; Argentina; Egypt
+6g People in __Brazil__ love football and carnivals.; The Pyramids are in __Egypt__.; You can see the Great Wall in __China__.; Madrid is in __Spain__.; Kangaroos live in __Australia__.
+7p Egypt; Australia; Argentina; Mexico; Chile
+@sm3.9
+2q thunderstorm|thanderstorm|thunderstom; umbrella|umbrela|ambrella; lightning|litning|lightnig; raincoat|raincote|reincoat; cloudy|claudy|clowdy
+3e It's very windi today.|windy; Put on your bootes, it's wet.|boots; It was foggi in the morning.|foggy; Take your umbrela with you.|umbrella; It's reiny today. Let's stay at home.|rainy
+4p umbrella; rainy; boots; windy; cloudy
+5s windy; boots; umbrella; lightning; thunderstorm
+6g It's raining. Take your __umbrella__.; I can't see the houses. It's very __foggy__ today.; My kite is flying high, because it's __windy__.; There is no sun today. It's __cloudy__.; First we see the __lightning__, then we hear the thunder.
+7p thunderstorm; lightning; raincoat; foggy; umbrella
