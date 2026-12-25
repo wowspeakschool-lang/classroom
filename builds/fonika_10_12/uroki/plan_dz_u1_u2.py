@@ -27,7 +27,8 @@ C = {
    phr=['I sat.', 'TAP IT!', 'Pat it.', 'I SIT.', 'I tap.'], story_title='Записка Агента X',
    snd_order='tsipa',
    lc=[('sit', ['sit', 'sat', 'sip']), ('tap', ['tip', 'tap', 'pat']), ('pit', ['pat', 'tip', 'pit']), ('sip', ['sat', 'sip', 'tip']), ('pat', ['pit', 'tap', 'pat'])],
-   drag=['I __tap__ it.', 'I __sit__.', 'I __sip__ it.', 'Pat __sat__.'], bank=['tap', 'sit', 'sip', 'sat', 'tip']),
+   drag=['I __tap__ it.', 'I __sit__.', 'I __sip__ it.', 'I __pat__ it.'], bank=['tap', 'sit', 'sip', 'pat', 'pit'],
+   drag_img=['sceny/u1_story', 'geroi/sam_sit', 'geroi/sam_sip', 'u3t/dog']),
  2: dict(title='Dig in the Pit', learned='satpinmdog', old='satpi', tricky={'i', 'the', 'a'},
    hello=('sam_peek', 'Агент, ключ пополнился!', 'Сегодня ты открыл пять новых символов: <b>n m d o g</b>. Потренируйся, пока не пришло новое сообщение от Агента X.'),
    bye=('geroi/dan_top', 'Новое сообщение Агента X придёт на следующем уроке. До встречи, агент!'),
@@ -63,12 +64,14 @@ def homework(n):
           'items': [{'prompt': '', 'audio': Z + l + '.mp3', 'accept': [l, l.upper()]} for l in c['snd_order']]}))
         HW.append(('quiz', {'title': 'Послушай слово и выбери, как оно пишется.',
           'questions': [{'q': '', 'type': 'single', 'audio': '', 'audio_tts': tts(w), 'correct': [o.index(w)], 'options': [{'text': x} for x in o]} for w, o in c['lc']]}))
-        HW.append(('gaps', {'title': 'Прочитай и вставь слово. Перетащи его в пропуск.', 'mode': 'drag', 'bank': c['bank'],
+        HW.append(('gaps', {'title': 'Посмотри на картинку и вставь слово. Перетащи его в пропуск.', 'mode': 'drag', 'bank': c['bank'],
+          'line_image': [img(x) for x in c['drag_img']],
           'text': '\n'.join(c['drag'])}))
         HW.append(('speaking', {'title': 'Прочитай слова вслух и запиши себя 🎤',
           'html': '<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">' + ' · '.join(c['readw']) + '</p>',
           'sample': '', 'sample_tts': tts(', '.join(w.lower() for w in c['readw'])), 'needs_review': True}))
-        HW.append(('sequence', {'title': 'Записка Агента X рассыпалась. Расставь строки по порядку.',
+        HW.append(('sequence', {'title': 'Послушай записку Агента X и расставь строки по порядку.',
+          'audio': 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/uploads/1797230898821_tts_1797230898821.mp3',
           'items': [{'text': s} for s in d['story']]}))
         HW.append(('truefalse', {'title': 'Прочитай записку Агента X и ответь: верно или неверно?', 'material': STORY,
           'statements': [{'text': q, 'correct': bool(y)} for q, y in d['tf']]}))
@@ -225,7 +228,7 @@ def plan(n):
        '<h3 style="margin:0 0 6px;color:#0A5C86">🔐 Как провести урок</h3>'
        '<p style="margin:0 0 8px">«Планы уроков» → этот урок → <b>«▶ Показ»</b>: урок откроется на весь экран. Демонстрируйте в Zoom <b>эту вкладку</b>. На экране ученика — только короткие инструкции по-английски: историю, задания и объяснения даёт учитель по этому плану.</p>'
        '<p style="margin:0 0 8px">Вверху справа выберите <b>30</b> или <b>40</b> минут — в режиме 40 появятся дополнительные экраны (розовые точки внизу). '
-       '<b>⭐ Extra</b> — игры «If time», если осталось время: ' + {1: 'Memory, Secret word, Real or fake?', 2: 'Find the rhymes, Spot the mistake, Word chain'}[n] + '. Листать можно стрелками на клавиатуре.</p>'
+       '<b>⭐ Extra</b> — игры «If time», если осталось время: ' + {1: 'Memory, Secret word, Real or fake', 2: 'Find the rhymes, Spot the mistake, Word chain'}[n] + '. Листать можно стрелками на клавиатуре.</p>'
        '<p style="margin:0">Ученику к уроку нужны <b>тетрадь и ручка</b> — напомните заранее. Звуки букв играют по нажатию; слова можно произносить самому.</p></div>'}),
      ('text', {'html': f'<h3>План урока · Lesson {n} · {T}</h3>'
        '<div style="background:#fff;border:1px solid #CFE6F4;border-radius:12px;padding:12px 16px;margin:10px 0">'

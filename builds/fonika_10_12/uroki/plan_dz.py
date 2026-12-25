@@ -35,7 +35,7 @@ C = {
    pq=[('hat', ['hat', 'hen', 'bus']), ('bus', ['bed', 'bus', 'bag']), ('jam', ['jet', 'leg', 'jam']), ('leg', ['leg', 'log', 'hug']), ('hen', ['hat', 'hen', 'pen'])],
    dict=['bus', 'hat', 'leg', 'jam', 'bed', 'fun'],
    readw=['hat', 'BUS', 'fun', 'LEG', 'jam', 'BED', 'hen', 'LOG', 'bag', 'HUG', 'fin', 'BUN'],
-   gch=[('a big red __bus__', ['bed', 'bun']), ('a hen in a __hat__', ['hut', 'hit']), ('He is on the __bus__.', ['bun', 'bag']), ('Run to the __bus__ stop!', ['bat', 'bug']), ('a bag on a __bed__', ['bad', 'bud'])]),
+   gch=[('The big red __bus__ is at the stop.', ['bed', 'bun']), ('a hen in a __hat__', ['hit', 'hop']), ('He gets off the __bus__.', ['bun', 'bag']), ('Run to the __bus__ stop!', ['bat', 'bug']), ('a bag on a __bed__', ['bad', 'bud'])]),
  5: dict(hello=('geroi/dan_bike', 'Агент, ключ почти собран!', 'Сегодня ты открыл шесть новых символов: <b>v w x y z qu</b>. В коробке оказался весь алфавит — скоро узнаем, зачем он нам.'),
    bye=('geroi/sam_paper', 'Теперь у тебя весь ключ от A до Z. На следующем уроке — мастер-ключ. До встречи, агент!'),
    lm=[('v', 'van'), ('w', 'web'), ('x', 'box'), ('z', 'zip')],
@@ -58,8 +58,8 @@ C = {
    ss=(['tap', 'pin', 'hop', 'cub', 'kit', 'not'], ['tape', 'pine', 'hope', 'cube', 'kite', 'note']),
    pq=[('cake', ['cake', 'bike', 'cube']), ('kite', ['kit', 'kite', 'cute']), ('bone', ['bone', 'home', 'bike']), ('tape', ['tap', 'tape', 'take']), ('cube', ['cub', 'cute', 'cube'])],
    ei=['bike', 'cake', 'home', 'cube', 'kite'],
-   gch=[('I like my __bike__.', ['bit', 'bake']), ('Take the __kite__!', ['kit', 'cute']), ('Sam is at __home__.', ['hop', 'hope']), ('a cute __cube__', ['cub', 'cut']), ('Dan rides to the big __pine__.', ['pin', 'pan'])],
-   sq=[('Sam and Dan have one …', 'bike', ['bike', 'kite', 'cake']), ('Dan rides it to the big …', 'pine', ['pin', 'pine', 'home']), ('Sam hides the code in a …', 'hole', ['hole', 'box', 'bag']), ('«At nine — at the …!»', 'pine', ['bike', 'home', 'pine'])],
+   gch=[('I like my __bike__.', ['bit', 'bake']), ('Take the __kite__!', ['cute', 'hide']), ('Sam is at __home__.', ['hop', 'hope']), ('a cute __cube__', ['cut', 'cute']), ('Dan rides to the big __pine__.', ['pin', 'pan'])],
+   sq=[('Sam and Dan have one …', 'bike', ['bike', 'kite', 'cake']), ('Dan rides it to the big …', 'pine', ['pin', 'pine', 'home']), ('Sam hides the code in a …', 'hole', ['hole', 'box', 'bag']), ('“At nine — at the …!”', 'pine', ['bike', 'home', 'pine'])],
    readw=['tape', 'BIKE', 'home', 'CUBE', 'nine', 'CAKE', 'kite', 'BONE', 'ride', 'HOPE', 'time', 'NOTE']),
 }
 
@@ -418,7 +418,7 @@ GOAL.update({8: 'читает сочетания sh, ch, th (два звука t
 ROW67.update({
  (10, 'Code review'): ('Code review', '2', 'Весь шифр по миссиям: 8 карточек — буквы уроков 1–5, волшебная e, sh ch th, ee oo ar.', '"Tap a mission. Say the sounds!"', '"/s/, /æ/, /t/, /p/, /ɪ/!"',
      'Ученик сначала называет звуки сам, потом нажимает на карточку — под значками появляются буквы и звучат их звуки (у волшебной e — имена гласных). Ошибся — вернуть к уроку этой миссии в ДЗ.', 1),
- (10, 'Real or fake?'): ('Real or fake?', '1,5', 'Настоящее слово или выдуманное — слово приходит шифром.', '"Read the code. Real or fake?"', '"Chup — fake!"', 'Слова на весь курс: ship, cake, park, kite — настоящие; chup, moop, thab, veep — выдуманные. Ученик читает вслух и только потом решает.', 1),
+ (10, 'Real or fake?'): ('Real or fake?', '1,5', 'Настоящее слово или выдуманное — слово приходит шифром.', '"Read the code. Real or fake?"', '"Chup — fake!"', 'Слова на весь курс: ship, cake, park, kite — настоящие; chup, moop, thab, zeep — выдуманные. Ученик читает вслух и только потом решает.', 1),
  (10, 'Word ladder'): ('Word ladder', '2', 'Лестница слов: меняется один значок (двойной код — один значок), hat → hate — добавляется волшебная e.', '"Tap the pink code. Read the new word!"', '"cat — hat — hate — gate…"',
      'Слева растёт лестница из прочитанных слов. Значок, который сейчас поменяется, мигает розовым; нажатие — новый значок со звуком, потом звучит слово. same → shame: s становится sh — один значок. hat → hate: справа появляется «+», нажатие ставит e — она молчит, а a говорит своё имя.', 1),
  (10, 'Word building'): ('Word building', '2', 'Собрать слово по картинке; двойной код — один магнит.', '"Look. Make the word."', '"sh-ee-p — sheep!"', 'Механика урока 9: sheep, cake, fox, chips. Лишние магниты — сочетания и буквы, которых в слове нет.', 1),
@@ -432,14 +432,19 @@ GOAL[10] = 'читает слова на весь шифр — буквы от a
 
 def plan(n):
     d, m = L[n], S.META[n]; T = m['title']; new = d['new']
-    ST = [('1 · Mission', '1', 'Мотивация: новое сообщение, часть значков ещё не знаем.', '"A new message! Look — some code is new."', '"We can\'t read it!"',
-           'Сюжет по-русски: ' + d['plot'] + ' Старые буквы в сообщении уже вписаны, новые — серые. Прочитаем в конце урока.'),
+    # Уроки 6–10: все буквы уже известны, на экране сообщение целиком в шифре (вычитка 25.12.2026)
+    M1 = (('1 · Mission', '1', 'Мотивация: новое сообщение, часть значков ещё не знаем.', '"A new message! Look — some code is new."', '"We can\'t read it!"',
+           'Сюжет по-русски: ' + d['plot'] + ' Старые буквы в сообщении уже вписаны, новые — серые. Прочитаем в конце урока.') if n < 6 else
+          ('1 · Mission', '1', 'Мотивация: новое сообщение — целиком в шифре.', '"A new message! It is all in code. Can you crack it?"', '"Yes!" / "Not yet!"',
+           ('Сюжет по-русски: ' + d['plot'] if n < 10 else 'Сюжет по-русски: сообщение из зелёной машины, разгадка совсем близко. Кто такой Агент X, пока не говорите — это экран 15.')
+           + ' Сообщение показано одними значками' + (', двойные коды — в рамке' if n in (8, 9) else '') + '. Прочитаем его в конце урока.'))
+    ST = [M1,
           ('2 · Agent check', '1,5', 'Минутная проверка: ученик называет звуки всех значков в ключе.', '"Say the sounds! Go!"', '/s/, /æ/, /t/…',
            'Нажатие — зелёная рамка и звук. Ошибся — нажмите ещё раз: рамка станет красной. Красные — повторить в уроке и отметить для себя.'),
           ('3 · Tricky words', '0,5', 'Повтор слов-исключений.', '"Read the tricky words."', '"' + ', '.join(d['tricky_old']) + '"', 'Читаются целиком, по звукам не разбираем.'),
           ('4 · Chant', '0,5', f'Скороговорка {PREV[n][0]}.', '"Read slowly… now fast!"', '"' + d['chant_old'].replace(' / ', ' ') + '"', f'Строки 3–4 скороговорки {PREV[n][0]}. Ученик читает сам: сначала медленно, потом быстро. Подсветки слов нет.'),
           ('+ Speed run', '+3', 'Беглость: 18 слов на время.', '"Read fast! Go!"', PREV[n][2], 'Рекорд сохраняется. Сравниваем только с собой. По финишу «↺ Again» — отдельная кнопка ниже карточки.'),
-          ('5 · HW check', '1', 'Ошибки ДЗ.', '"Read this word. Sound by sound."', '"b-e-d — bed."', '1–2 слова из «Журнала ДЗ».')]
+          ('5 · HW check', '1', 'Ошибки ДЗ.', '"Read this word. Sound by sound."', '"r-e-d — red."' if n == 4 else '"b-e-d — bed."', '1–2 слова из «Журнала ДЗ».')]
     k = 6
     if n >= 6: pass  # новых букв нет: вместо New code — экраны урока (ROW67)
     else:
@@ -474,11 +479,11 @@ def plan(n):
             s('Blending', '3', b[0], b[1], b[3] if len(b) > 3 else f'"{"-".join(w)}… {w}!"', b[2])
         else:
             s(*TRAIN_ROWS[t](d))
-    s('Decode', '1', 'Расшифровка: старые буквы вписаны, новые открывает ученик.', '"Tap the new code. Read the message!"', f'"{d["message"]}"', 'Слова-исключения стоят в сообщении целиком.')
+    s('Decode', '1', 'Расшифровка: старые буквы вписаны, новые открывает ученик.' if n < 6 else 'Расшифровка: ученик открывает значки по одному и читает.', '"Tap the new code. Read the message!"' if n < 6 else '"Tap the code. Read the message!"', f'"{d["message"]}"', 'Слова-исключения стоят в сообщении целиком.')
     if n == 10:
         s('Agent X', '1', 'Раскрытие: кто такой Агент X.', '"Who is Agent X? Tap!"', '"I am Agent X!"',
           'Впервые за курс Агент X показан лицом. До нажатия — тёмный силуэт со знаком «?», нажатие — силуэт оживает и звучит «I am Agent X!». По-русски: «Вспомните зелёную машину и книгу со знаком X — кто это был?»')
-    s('Story', '2', 'Чтение текста.', '"Read the story."', f'(читает {len(d["story"])} строк)',
+    s('Story', '2', 'Чтение текста.', '"Read the story."', f'(читает {len(d["story"])} {"строки" if len(d["story"]) < 5 else "строк"})',
       {4: 'Перед чтением по-русски: ребята прочитали подсказку и садятся в автобус — кто там сидит наверху?',
        5: 'Перед чтением по-русски: у Дэна сумка человека в шляпе, а у остановки фургон — что в нём?',
        6: 'Перед чтением по-русски: в коробке был список — весь алфавит. Сэм и Дэн диктуют свои имена по буквам.',
@@ -488,7 +493,7 @@ def plan(n):
        9: 'Перед чтением по-русски: встреча в парке в полдень, у зелёной машины. Кто в машине?'}[n])
     s('True or false?', '1', 'Понимание. История — слева на экране.', '"True or false?"', '"True!" / "False!"')
     s('Chant', '0,5', f'Скороговорка урока {n}: строки 1–2.', '"Read slowly… now fast!"', '"' + ' '.join(d['chant'].split(' / ')[:2]) + '"',
-      'Строки 3–4 прочитаем в начале следующего урока; целиком скороговорка — в ДЗ. Подсветки слов нет: ученик читает сам.')
+      'Строки 3–4 прочитаем в начале следующего урока; целиком скороговорка — в ДЗ. Подсветки слов нет: ученик читает сам.' if n < 10 else 'В этой скороговорке всего две строки. Подсветки слов нет: ученик читает сам.')
     s('Now I can', '1', 'Итог (I CAN).', '"What can you do now?"', {6: '"I can spell: S-A-M!"', 7: '"I can read tape, bike, home!"', 8: '"I can read ship, chips, thin, this!"', 9: '"I can read tree, moon, book, car!"', 10: '"I can read all the code!"'}.get(n, f'"I can read {", ".join(new.split())}!"'), 'Ученик отмечает галочки; счётчик слов. По-русски: что получилось сегодня.')
     if n == 10:
         s('Certificate', '1', 'Сертификат дешифровщика.', '"Write your name. You are a decoder!"', '(пишет имя)',
@@ -524,11 +529,11 @@ def plan(n):
        '<h3 style="margin:0 0 6px;color:#0A5C86">🔐 Как провести урок</h3>'
        '<p style="margin:0 0 8px">«Планы уроков» → этот урок → <b>«▶ Показ»</b>: урок откроется на весь экран. Демонстрируйте в Zoom <b>эту вкладку</b>. На экране ученика — только короткие инструкции по-английски: историю, задания и объяснения даёт учитель по этому плану.</p>'
        '<p style="margin:0 0 8px">Вверху справа выберите <b>30</b> или <b>40</b> минут — в режиме 40 появятся дополнительные экраны (розовые точки внизу). '
-       '<b>⭐ Extra</b> — игры «If time», если осталось время: ' + ', '.join(m['extra']) + '. Листать можно стрелками на клавиатуре.</p>'
+       '<b>⭐ Extra</b> — игры «If time», если осталось время: ' + ', '.join({'Rhyme pairs': 'Find the rhymes'}.get(x, x).rstrip('?') for x in m['extra']) + '. Листать можно стрелками на клавиатуре.</p>'
        '<p style="margin:0">Ученику к уроку нужны <b>тетрадь и ручка</b> — напомните заранее. Звуки букв играют по нажатию; слова можно произносить самому.</p></div>'}),
      ('text', {'html': f'<h3>План урока · Lesson {n} · {T}</h3>'
        '<div style="background:#fff;border:1px solid #CFE6F4;border-radius:12px;padding:12px 16px;margin:10px 0">'
-       f'<b>Пройдено:</b> {old}{" · sh ch th" if n >= 9 else ""}{" · ee oo ar" if n >= 10 else ""}{" · волшебная e" if n >= 8 else ""} · {", ".join(d["tricky_old"])}. &nbsp; <b>Новое:</b> {new}{" · " + ", ".join(d["tricky"]) if d["tricky"] else ""}. &nbsp; '
+       f'<b>Пройдено:</b> {old}{" · sh ch th" if n >= 9 else ""}{" · ee oo ar" if n >= 10 else ""}{" · волшебная e" if n >= 8 else ""} · {", ".join(d["tricky_old"])}. &nbsp; <b>Новое:</b> {new}{" · " + ", ".join(d["tricky"]) if [x for x in d["tricky"] if x.strip(" ·")] else ""}. &nbsp; '
        f'<b>Длительность:</b> 30 мин (40 — с экранами «+»). &nbsp; <b>История:</b> {d["plot"]} Сообщение: «{d["message"]}» &nbsp; <b>К концу урока ученик:</b> {GOAL[n]} &nbsp; <b>Материалы:</b> тетрадь и ручка у ученика.</div>'
        + PRIEMY +
        f'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th {th}>Этап</th><th {th}>Что делаем</th><th {th}>Teacher\'s language</th><th {th}>Student\'s language</th><th {th}>Примечания</th></tr>{rows}</table>'
