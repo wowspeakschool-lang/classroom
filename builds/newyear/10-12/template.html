@@ -333,11 +333,11 @@ body{background:#0e1a3a}
 .vid-q{padding:10px 26px;font-size:clamp(18px,2.8vh,28px);text-align:center;position:static;line-height:1.35}
 .vid-fb{font:700 clamp(14px,2vh,18px)/1 var(--disp),sans-serif;color:#fff;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.5);border-radius:999px;padding:8px 18px;cursor:pointer}
 /* the message */
-.sms{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:20;width:min(420px,40vh);aspect-ratio:9/16;border-radius:44px;background:#151827;border:8px solid #2b2f45;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 3px #444a66;padding:34px 20px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box}
-.sms .top{color:#9aa3c7;font:600 clamp(12px,1.8vh,16px)/1 Arial,sans-serif;text-align:center}
-.sms .bub{box-sizing:border-box;width:100%;background:#2f3550;color:#fff;border-radius:18px 18px 18px 4px;padding:12px 14px;font:600 clamp(15px,2.4vh,22px)/1.35 var(--disp),sans-serif}
+.sms{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:20;width:min(600px,50vh);min-height:66vh;border-radius:44px;background:#151827;border:8px solid #2b2f45;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 3px #444a66;padding:34px 20px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box}
+.sms .top{color:#9aa3c7;font:600 clamp(15px,2.3vh,24px)/1 Arial,sans-serif;text-align:center}
+.sms .bub{box-sizing:border-box;width:100%;background:#2f3550;color:#fff;border-radius:18px 18px 18px 4px;padding:12px 14px;font:600 clamp(19px,3.3vh,34px)/1.3 var(--disp),sans-serif}
 .sms .bub.me{width:auto;background:#2c6bed;border-radius:18px 18px 4px 18px;align-self:flex-end}
-.sms .who{display:flex;gap:8px;align-items:center;color:#ffb0b0;font:700 clamp(13px,1.9vh,17px)/1 Arial,sans-serif}
+.sms .who{display:flex;gap:8px;align-items:center;color:#ffb0b0;font:700 clamp(17px,2.7vh,28px)/1 Arial,sans-serif}
 .sms .pics{display:flex;justify-content:center;gap:6px}.sms .pics img{height:clamp(70px,13vh,130px)}
 /* flashlight */
 .veil{position:absolute;inset:0;z-index:6;pointer-events:none;--x:50%;--y:50%;
@@ -362,13 +362,11 @@ body{background:#0e1a3a}
 .basket-boy{position:absolute;transform:translate(-50%,-100%);z-index:5;pointer-events:none;filter:drop-shadow(0 10px 10px rgba(0,0,0,.45))}
 .in-basket{position:absolute;transform:translate(-50%,-50%);z-index:6;pointer-events:none}
 /* traps */
-.trap-spot{position:absolute;transform:translate(-50%,-50%);width:4.4%;aspect-ratio:1;border-radius:50%;border:3px dashed rgba(255,230,140,.85);background:rgba(255,230,140,.12);z-index:4;animation:gpulse 1.6s ease-in-out infinite;pointer-events:none}
-.trap-spot.used{display:none}
 .trap-it{position:absolute;transform:translate(-50%,-50%);z-index:5;cursor:grab;touch-action:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45))}
-.trap-tray{position:absolute;right:2vw;top:50%;transform:translateY(-50%);z-index:20;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:12px}
-.trap-slot{width:clamp(62px,10vh,100px);height:clamp(62px,10vh,100px);border-radius:16px;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none}
+.trap-tray{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:20;display:flex;gap:8px;padding:8px 10px}
+.trap-slot{width:clamp(50px,min(9.4vh,6.6vw),92px);height:clamp(50px,min(9.4vh,6.6vw),92px);border-radius:16px;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none}
 .trap-slot img{max-width:84%;max-height:84%;pointer-events:none}.trap-slot.used{opacity:.25;pointer-events:none}
-.gt-plate{left:50%;bottom:max(12%,92px);transform:translateX(-50%);padding:10px 24px;font-size:clamp(18px,3vh,30px);white-space:nowrap}
+.gt-plate{left:50%;bottom:max(7.4%,64px);transform:translateX(-50%);padding:10px 24px;font-size:clamp(18px,3vh,30px);white-space:nowrap}
 .gt-plate .chips{display:inline-flex;gap:8px;margin-left:8px}.gt-plate .chips span{background:rgba(255,216,77,.25);border:2px solid #ffd84d;border-radius:999px;padding:0 12px;color:#ffd84d}
 /* lights in the windows */
 .lit-win{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .9s}
@@ -403,7 +401,9 @@ body{background:#0e1a3a}
 @keyframes siren{0%,100%{background:radial-gradient(circle at 20% 0,rgba(255,40,40,.45),transparent 60%)}50%{background:radial-gradient(circle at 80% 0,rgba(40,90,255,.45),transparent 60%)}}
 .say-line{left:50%;bottom:max(12%,92px);transform:translateX(-50%);padding:10px 26px;font-size:clamp(20px,3.4vh,34px);white-space:nowrap}
 /* report: two pictures */
-.pc-pics{display:flex;flex-direction:column;gap:1.4vh;width:40vw}
+.pc-pics{display:flex;flex-direction:column;gap:1.4vh;width:29vw;flex:none}
+.pc-wrap{gap:2vw!important;padding:64px 2vw 84px!important}.pc-card{font-size:clamp(20px,min(4.3vh,2.15vw),44px)!important;line-height:1.62!important;max-width:62vw!important;padding:2.6vh 2.4vw!important}
+.pc-chips{max-width:62vw;gap:1.4vh 12px!important}.pc-chip{font:700 clamp(19px,min(3.5vh,1.75vw),36px)/1.25 var(--disp),sans-serif!important;padding:.25em .8em!important}.pc-check{font-size:clamp(20px,min(3.6vh,1.8vw),38px)!important}
 .pc-pics img{width:100%;max-height:34vh;object-fit:cover;border-radius:14px;border:5px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.35)}
 /* bonus: differences */
 .diff-wrap{position:absolute;inset:0;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:2vw;padding:max(9vh,76px) 2vw max(11vh,86px);z-index:10}
@@ -543,13 +543,25 @@ const SHOP_LIST=["bucket","feathers","rug","toy","net"];
 const LIST_TXT={bucket:"a bucket",feathers:"feathers",rug:"a rug",toy:"toys",net:"a net"};
 /* the traps and the places for them in the house (% of the picture) */
 const TRAPS=["t_feathers","w_bell","t_rug","t_balloons","t_garland","t_squeaky","t_snowballs"];
-const TRAP_SPOTS=[[18.6,54],[19.2,63],[21.5,84],[23,75],[33,64],[55.5,79],[39.5,35],[80,79.5]];
-const TRAP_DEF={t_feathers:0,w_bell:1,t_rug:2,t_balloons:3,t_garland:4,t_squeaky:5,t_snowballs:6};   /* over the door, on the door, on the floor by the door, next to the door, on the stairs, under the tree, next to the window, under the table */
+/* the traps go anywhere in the house (25.12.2026); this is only where Next or a tap puts them */
+const TRAP_AT={t_feathers:[18.4,51.5],w_bell:[19.2,63],t_rug:[21.5,85],t_balloons:[31.8,42.5],t_garland:[32.8,72],t_squeaky:[55.4,78],t_snowballs:[38.4,33]};
 const TRAP_W={t_feathers:5,w_bell:3.2,t_rug:6.5,t_balloons:4.6,t_garland:6,t_squeaky:5.2,t_snowballs:5.2};
 const TRAP_TXT={t_feathers:"bucket of feathers",w_bell:"bell",t_rug:"sticky rug",t_balloons:"balloons",t_garland:"net of lights",t_squeaky:"squeaky toys",t_snowballs:"snowballs"};
-const PREPS=["on","under","behind","next to","over"];
-/* for every place: the prepositions that fit and the thing it is near */
-const SPOT_TXT=[[["over"],"door"],[["on"],"door"],[["on"],"floor"],[["next to"],"door"],[["on"],"stairs"],[["under"],"tree"],[["next to"],"window"],[["under"],"table"]];
+const PREPS=["on","in","under","over","next to","behind"];
+/* the things in the house, % of the picture: name, left, top, right, bottom, what "inside the box" means */
+const THINGS=[["door",16,55,20.6,80],["window",31,26,36.6,39.5],["window",47.4,26,53.6,38.5],["window",80.8,26,84.2,39.5],["window",13.2,57,15.2,72.5],["window",21,58,22.7,70.5],["window",60.6,56,65,70],["window",75.4,56,80,67.5],
+  ["bed",19,34,30,47.5,"bed"],["bath",47.4,39,55.4,46.5,"in"],["table",21.6,71,26.2,80,"table"],["table",75.4,71,84,84,"table"],["stairs",24,52,28.5,60],["stairs",28.5,56,32.6,68],["stairs",30,66,35,85],
+  ["tree",51.4,53,59.2,79.5,"tree"],["fireplace",44.6,68,49,77.5,"in"],["fireplace",42.4,60,50.4,78.5],["sofa",36,69,43.2,82],["armchair",61,69,66.6,81.5],["lamp",32.8,20.5,35,25.5],["lamp",50,20.5,52.6,25.5],["lamp",72.4,20.5,75,25.5],["lamp",76.8,52,79.2,57],["lamp",16.8,34.5,18.8,41.5]];
+const room=(x,y)=>y<50.5?(x<43.3?1:x<63?2:3):(x<35.5?4:x<67.3?5:6);   /* the walls: a trap in one room is never “next to” a thing in another */
+const inHouse=(x,y)=>(x>=13&&x<=88&&y>=9&&y<=89.5)||(x>=10.5&&x<=90.5&&y>=20&&y<=89.5);
+/* where the trap is now → [[right prepositions],thing] */
+function whereIs(x,y){const IN=THINGS.filter(t=>x>=t[1]&&x<=t[3]&&y>=t[2]&&y<=t[4]).sort((a,b)=>(a[3]-a[1])*(a[4]-a[2])-(b[3]-b[1])*(b[4]-b[2]))[0];
+  if(IN){const q=(y-IN[2])/(IN[4]-IN[2]),m=IN[5];return[m==="in"?["in"]:m==="table"?(q<.3?["on"]:q<.45?["on","under"]:["under"]):m==="bed"?(q>.85?["under","on"]:["on"]):m==="tree"?(q>.8?["under","on"]:["on"]):["on"],IN[0]];}
+  if(y<19)return[["on"],"roof"];
+  if((y>=78.6&&x>11)||(y>=44&&y<=50.5))return[["on"],"floor"];
+  let b=null,bd=1e9;THINGS.forEach(t=>{if(room((t[1]+t[3])/2,(t[2]+t[4])/2)!==room(x,y))return;const dx=Math.max(t[1]-x,0,x-t[3]),dy=Math.max(t[2]-y,0,y-t[4])*.43,d=Math.hypot(dx,dy);if(d<bd){bd=d;b=[t,dx,dy];}});
+  if(!b||bd>6)return[["on"],"wall"];
+  const v=y<b[0][2]?"over":"under";return[b[1]===0?[v]:b[2]===0||b[1]>=b[2]?["next to"]:b[1]<1.2?[v,"next to"]:["next to"],b[0][0]];}
 const LIGHT_WORDS=ADV?["bucket","feathers","rug","toy","net","stairs","police","burglar"]:["bell","balloon","snowball","phone","lamp","house","door"];
 const CATCH_WORDS=ADV?["bucket","feathers","rug","toy","net","police"]:["bell","balloon","snowball","phone","lamp","house"];
 const SHADOW_WORDS=WORDS.slice();
@@ -851,28 +863,25 @@ function receipt(s,bought){const r=el("div","receipt");let h="<h4>🧾 TRAP SHOP
   [0,1].forEach(k=>later(()=>tone(k?1568:1175,.18,"triangle",.09),k*120));   /* the till */
   const q=el("div","plate receipt-q");q.innerHTML=ADV?'How much is the <span class="gold">'+(bought.find(w=>["bucket","rug","net"].includes(w))||"bucket")+'</span>? <span class="gold">How much is it all?</span>':'How many coins? 🪙 <span class="gold">One, two, three…</span>';s.parentNode.appendChild(q);stopper.push(()=>q.remove());
   s.parentNode.querySelectorAll(".plate.top").forEach(e=>e.style.display="none");}
-/* 6 SET THE TRAPS — the house in section; drag the traps where you like and say where */
+/* 6 SET THE TRAPS — the house in section; drag the traps ANYWHERE in the house (Anna, 25.12.2026) and say where: the right preposition is worked out from the place */
 SETUP.traps=()=>{const s=stageBg($("trapStage"),"s2_house_lit");showScreen("traps");const tray=$("trapTray");tray.innerHTML="";let placed=0;
-  TRAP_SPOTS.forEach(p=>{const d=el("div","trap-spot");d.style.left=p[0]+"%";d.style.top=p[1]+"%";s.appendChild(d);});
   const toPct=(cx,cy)=>{const r=s.getBoundingClientRect();return[(cx-r.left)/r.width*100,(cy-r.top)/r.height*100];};
-  const near=(fx,fy)=>{let b=-1,bd=1e9;TRAP_SPOTS.forEach((p,k)=>{const dd=Math.hypot(p[0]-fx,(p[1]-fy)*.43);if(dd<bd){bd=dd;b=k;}});return bd<9?b:-1;};
-  const spotEls=()=>[...s.querySelectorAll(".trap-spot")];
   let pl=null,pending=null;   /* advanced: the trap whose preposition is not chosen yet — it does not count until it is */
   const done=()=>{if(placed>=TRAPS.length&&!pending&&!stepComplete){sCheer();confetti();markStepDone();}};
   const nudge=()=>{if(pl){pl.animate([{transform:"translateX(-50%) scale(1)"},{transform:"translateX(-50%) scale(1.08)"},{transform:"translateX(-50%) scale(1)"}],{duration:400});}sWrong();};
-  const sentence=(k,spot,e)=>{if(!pl)return;pending=e;const sp=SPOT_TXT[spot];pl.innerHTML='I’m going to put the <span class="what">'+TRAP_TXT[k]+'</span> <span class="chips">'+PREPS.map(x=>"<span>"+x+"</span>").join("")+'</span> the <span class="what">'+sp[1]+'</span>.';
-    pl.querySelectorAll(".chips span").forEach(c=>c.onclick=()=>{if(pending!==e)return;if(c.textContent===sp[0][0]){pl.querySelectorAll(".chips span").forEach(x=>x.style.display=x===c?"":"none");c.classList.add("on");e.dataset.prep=c.textContent;pending=null;sRight();done();}else{c.classList.remove("no");void c.offsetWidth;c.classList.add("no");sWrong();}});};
+  const sentence=(k,e)=>{if(!pl)return;pending=e;const sp=whereIs(e.at[0],e.at[1]);pl.innerHTML='I’m going to put the <span class="what">'+TRAP_TXT[k]+'</span> <span class="chips">'+PREPS.map(x=>"<span>"+x+"</span>").join("")+'</span> the <span class="what">'+sp[1]+'</span>.';
+    pl.querySelectorAll(".chips span").forEach(c=>c.onclick=()=>{if(pending!==e)return;if(sp[0].includes(c.textContent)){pl.querySelectorAll(".chips span").forEach(x=>x.style.display=x===c?"":"none");c.classList.add("on");e.dataset.prep=c.textContent;pending=null;sRight();done();}else{c.classList.remove("no");void c.offsetWidth;c.classList.add("no");sWrong();}});};
   const PL0='I’m going to put the … <span class="chips">'+PREPS.map(x=>"<span>"+x+"</span>").join("")+'</span> the …';
   if(ADV){pl=el("div","plate gt-plate");pl.innerHTML=PL0;s.parentNode.appendChild(pl);stopper.push(()=>pl.remove());}
-  const place=(k,slot,spot)=>{const sp=TRAP_SPOTS[spot];const e=pic(k,"trap-it");e.style.width=TRAP_W[k]+"%";e.style.left=sp[0]+"%";e.style.top=sp[1]+"%";e.dataset.spot=spot;s.appendChild(e);
-    spotEls()[spot].classList.add("used");slot.classList.add("used");placed++;sPop();
-    e.animate([{transform:"translate(-50%,-50%) scale(1.5)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:320});later(()=>alive(e,k),330);sentence(k,spot,e);
+  const put=(e,x,y)=>{e.at=[x,y];e.style.left=x+"%";e.style.top=y+"%";};
+  const place=(k,slot,x,y)=>{const e=pic(k,"trap-it");e.style.width=TRAP_W[k]+"%";put(e,x,y);s.appendChild(e);
+    slot.classList.add("used");placed++;sPop();
+    e.animate([{transform:"translate(-50%,-50%) scale(1.5)"},{transform:"translate(-50%,-50%) scale(1)"}],{duration:320});later(()=>alive(e,k),330);sentence(k,e);
     e.onpointerdown=ev=>{ev.preventDefault();if(pending&&pending!==e){nudge();return;}const sx=ev.clientX,sy=ev.clientY;let moved=false,p=null;
       const mv=m=>{if(Math.hypot(m.clientX-sx,m.clientY-sy)>5)moved=true;if(!moved)return;p=toPct(m.clientX,m.clientY);e.style.left=p[0]+"%";e.style.top=p[1]+"%";};
       const up=()=>{document.removeEventListener("pointermove",mv);document.removeEventListener("pointerup",up);if(!moved)return;
-        const old=+e.dataset.spot;const nb=p?near(p[0],p[1]):-1;
-        if(nb>=0&&(nb===old||!spotEls()[nb].classList.contains("used"))){spotEls()[old].classList.remove("used");spotEls()[nb].classList.add("used");e.dataset.spot=nb;e.style.left=TRAP_SPOTS[nb][0]+"%";e.style.top=TRAP_SPOTS[nb][1]+"%";tone(600,.06,"triangle",.08);alive(e,k);if(nb!==old||pending===e)sentence(k,nb,e);}
-        else{spotEls()[old].classList.remove("used");slot.classList.remove("used");e.remove();placed--;sPop();if(pending===e){pending=null;pl.innerHTML=PL0;}}};
+        if(p&&inHouse(p[0],p[1])){const was=whereIs(e.at[0],e.at[1]).join();put(e,p[0],p[1]);tone(600,.06,"triangle",.08);alive(e,k);if(pending===e||whereIs(p[0],p[1]).join()!==was)sentence(k,e);}
+        else{slot.classList.remove("used");e.remove();placed--;sPop();if(pending===e){pending=null;pl.innerHTML=PL0;}}};
       document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);};
     done();};
   TRAPS.forEach(k=>{const c=el("div","trap-slot");c.appendChild(pic(k));tray.appendChild(c);
@@ -880,13 +889,11 @@ SETUP.traps=()=>{const s=stageBg($("trapStage"),"s2_house_lit");showScreen("trap
       let x=e.clientX,y=e.clientY,moved=false;const sx=x,sy=y;const draw=()=>g.style.transform="translate("+(x-sz/2)+"px,"+(y-sz/2)+"px)";draw();sPick();
       const mv=ev=>{x=ev.clientX;y=ev.clientY;if(Math.hypot(x-sx,y-sy)>6)moved=true;draw();};
       const up=()=>{document.removeEventListener("pointermove",mv);document.removeEventListener("pointerup",up);g.remove();
-        let spot;if(!moved){spot=TRAP_DEF[k];if(spotEls()[spot].classList.contains("used"))spot=spotEls().findIndex(d=>!d.classList.contains("used"));}
-        else{const [fx,fy]=toPct(x,y);spot=near(fx,fy);if(spot>=0&&spotEls()[spot].classList.contains("used"))spot=-1;}
-        if(spot>=0)place(k,c,spot);else sWrong();};
+        const [fx,fy]=moved?toPct(x,y):TRAP_AT[k];if(inHouse(fx,fy))place(k,c,fx,fy);else sWrong();};
       document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);});});
   /* Next: finishes the open sentence with the right preposition, or puts the next trap and says where it is */
-  const pickPrep=()=>{if(!pending||!pl)return;const sp=SPOT_TXT[+pending.dataset.spot];const c=[...pl.querySelectorAll(".chips span")].find(x=>x.textContent===sp[0][0]);if(c)c.click();};
-  roundNext=()=>{if(pending){pickPrep();return;}const k=TRAPS.find((t,j)=>!tray.children[j].classList.contains("used"));if(!k)return;const j=TRAPS.indexOf(k);let spot=TRAP_DEF[k];if(spotEls()[spot].classList.contains("used"))spot=spotEls().findIndex(d=>!d.classList.contains("used"));if(spot>=0){place(k,tray.children[j],spot);pickPrep();}};};
+  const pickPrep=()=>{if(!pending||!pl)return;const sp=whereIs(pending.at[0],pending.at[1]);const c=[...pl.querySelectorAll(".chips span")].find(x=>x.textContent===sp[0][0]);if(c)c.click();};
+  roundNext=()=>{if(pending){pickPrep();return;}const k=TRAPS.find((t,j)=>!tray.children[j].classList.contains("used"));if(!k)return;const j=TRAPS.indexOf(k);place(k,tray.children[j],...TRAP_AT[k]);pickPrep();};};
 
 /* a placed trap shows what it does: the bell rings, the balloons bob, the toys squeak… */
 function alive(e,k){e.getAnimations().forEach(a=>a.cancel());const T="translate(-50%,-50%) ";const A=(f,o)=>e.animate(f,o);

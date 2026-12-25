@@ -6,6 +6,14 @@ ADV_W = ['burglar', 'bucket', 'feathers', 'rug', 'toy', 'net', 'stairs', 'police
 
 
 def data(adv):
+    """Skip или прежняя стрелка «→» — как собран сам урок (SKIP=1, см. build.py)."""
+    import os
+    sw = lambda x: (x.replace('← и Skip возвращают', '← и → возвращают').replace('<b>Skip</b>', '<b>→</b>') if isinstance(x, str) else
+                    tuple(('→' if y == 'Skip' else sw(y)) for y in x) if isinstance(x, tuple) else [sw(y) for y in x] if isinstance(x, list) else {k: sw(v) for k, v in x.items()} if isinstance(x, dict) else x)
+    return _data(adv) if os.environ.get('SKIP') else sw(_data(adv))
+
+
+def _data(adv):
     lvl = 'advanced' if adv else 'beginners'
     A = lambda a, b: a if adv else b
     words = ADV_W if adv else BEG_W
@@ -84,12 +92,12 @@ def data(adv):
              ans=A(['A bucket!', "It's two coins.", "It's ten coins."], ['A bell!', 'Here it is!', 'Ten coins!']),
              note='Чек со всеми покупками: считаем монетки вслух.', cut='Next покупает вещь за ученика; чек можно не обсуждать.',
              group='Каждый покупает одну вещь.'),
-        dict(n='10', name='Расставь ловушки', th='traps',
-             what='Дом в разрезе, внизу семь ловушек: ведро с перьями, колокольчик, липкий коврик, шары, гирлянда-сеть, пищащие игрушки, снежки. '
-                  'Перетащить в мигающий кружок (нажатие — ловушка встаёт на своё место). Поставленная ловушка оживает со звуком; её можно передвинуть или вытащить. '
-                  + A('Внизу фраза <i>I’m going to put the … … the …</i> — выбрать предлог: у места один верный (over / on / next to / under). Пока предлог не выбран, следующую ловушку не взять.', 'Ученик называет ловушку.'),
+        dict(n='10', name='Расставь ловушки', th='traps_v2',
+             what='Дом в разрезе, вверху семь ловушек: ведро с перьями, колокольчик, липкий коврик, шары, гирлянда-сеть, пищащие игрушки, снежки. '
+                  'Перетащить в любое место дома, куда захочет ученик, даже на крышу (нажатие — ловушка встаёт сама). Поставленная ловушка оживает со звуком; её можно передвинуть, а если унести за дом — вернётся наверх. '
+                  + A('Внизу фраза <i>I’m going to put the … … the …</i> — выбрать предлог. Предмет в фразе подставляется сам — тот, рядом с которым стоит ловушка; верный предлог зависит от места (on / in / under / over / next to). Пока предлог не выбран, следующую ловушку не взять.', 'Ученик называет ловушку.'),
              say=['Where do we put the bell?'] + A(['Make a sentence: I\'m going to…'], ['What is it?']),
-             ans=A(["I'm going to put the bell on the door.", "I'm going to put the bucket of feathers over the door."], ['A bell! On the door!', 'Balloons!']),
+             ans=A(["I'm going to put the bell on the door.", "I'm going to put the balloons in the bath."], ['A bell! On the door!', 'Balloons!']),
              note=A('Ловушка засчитывается только с выбранным предлогом: задание готово, когда стоят все семь и у каждой выбран предлог. Передвинул ловушку на другое место — предлог выбирается заново.', 'Куда что ставить, ученик решает сам.'),
              cut=A('Next ставит ловушку за ученика сразу с верным предлогом, по одной (если предлог не выбран — выбирает его).', 'Next ставит ловушку за ученика, по одной.'), group='Каждый ставит одну ловушку и говорит, куда.'),
         dict(n='11', name='Свет и музыка', th='lights',

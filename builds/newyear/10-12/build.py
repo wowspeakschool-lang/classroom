@@ -7,6 +7,10 @@ H = os.path.dirname(os.path.abspath(__file__))
 hw = open(R + '/lessons/halloween/4-6.html').read()
 css = re.search(r'<style>\n(.*?)</style>', hw, re.S).group(1)
 T = open(H + '/template.html').read()
+# кнопка Skip в New Year ждёт отдельного слова Анны (23.12.2026 «пока не надо»): без SKIP=1 собираем с прежней стрелкой
+SKIP = os.environ.get('SKIP')
+if not SKIP:
+    a = '<button class="nav-skip" id="navFwd" title="Пропустить задание">Skip</button>'; assert T.count(a) == 1; T = T.replace(a, '<button class="nav-arrow" id="navFwd" title="skip">&#8594;</button>')
 LESSON_KEY = lambda adv: '10-12_' + ('advanced' if adv else 'beginners')
 
 def plan_new(adv=None):
