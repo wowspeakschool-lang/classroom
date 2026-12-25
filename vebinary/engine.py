@@ -176,6 +176,16 @@ class Lesson:
             kind = 'fade' if k % 2 else 'appear'
             click(s, (kind, card), (kind, p), (kind, lb))
 
+    def talk(self):
+        """«Talk about it»: личные вопросы на лексику, по одному на клик."""
+        s = self.head('Talk about it')
+        for k, q in enumerate(self.sp['talk']):
+            n0 = mark(s)
+            text(s, 1.3, 1.65 + k * 1.18, 10.7, 1.0, [(f'{k+1}  ', PINK)] + mk(q), size=26, fill=WHITE, line=[TEAL, PINK][k % 2], lw=2.5, align='l')
+            if k:
+                show(s, since(s, n0))
+        chat(s, 'Type your answer!')
+
     def game(self):
         g = self.sp['game']; t = g['type']; lex = self.sp['lexis']
         if t == 'missing':
@@ -203,7 +213,7 @@ class Lesson:
                 chat(s, 'Type the missing word!')
         elif t == 'peek':
             for rnd, (im, cap) in enumerate(g['items'], 1):
-                s = self.head('What is it? Guess!')
+                s = self.head(g.get('title', 'What is it? Guess!'))
                 text(s, 3.4, 1.55, 6.5, 4.0, '', fill=WHITE, line=TEAL, lw=2.5)
                 pic(s, self.P(im), 3.6, 1.65, 6.1, 3.8)
                 tiles = []
@@ -251,10 +261,10 @@ class Lesson:
             if im:
                 pic(s, self.P(im), x + 0.12, y + 0.08, 1.3 if two else 1.0, h - 0.16)
             tx = x + (1.5 if im else 0.2)
-            text(s, tx, y, w - (1.6 if im else 0.3), h, mk(t), size=24 if two else 24, align='l')
+            text(s, tx, y, w - (1.6 if im else 0.3), h, mk(t), size=D.get('size', 24), align='l')
             if k:
                 show(s, since(s, n0))
-        q = text(s, 2.0, 5.85, 9.3, 0.72, mk(D['q']), size=24, fill='FFF3E6', line=ORANGE, lw=2.5)
+        q = text(s, 2.0, 5.85, 9.3, 0.72, mk(D['q']), size=D.get('size', 24), fill='FFF3E6', line=ORANGE, lw=2.5)
         click(s, ('appear', q))
 
     def rule(self):
@@ -337,7 +347,7 @@ class Lesson:
                 x = x0 + k * (w + 0.15)
                 text(s, x, 1.5, w, 2.15, '', fill=WHITE, line=TEAL)
                 pic(s, self.P(im), x + 0.1, 1.57, w - 0.2, 1.5)
-                text(s, x, 3.08, w, 0.52, mk(cap), size=15 if len(cap) > 14 else 17, color=INK)
+                text(s, x, 3.08, w, 0.52, mk(cap), size=11 if len(cap) > 18 and n > 5 else 12.5 if len(cap) >= 16 and n > 5 else 15 if len(cap) >= 14 else 17, color=INK)
             y = 3.95
         else:
             y = 1.9
@@ -370,6 +380,8 @@ class Lesson:
         S('Lead-in'); self.leadin(); self.end()
         S('Тема урока'); self.today(); self.end()
         S('Лексика'); self.lexis(); self.end()
+        if self.sp.get('talk'):
+            S('Talk about it'); self.talk(); self.end()
         S('Игра на слова'); self.game(); self.end()
         S('Guided discovery'); self.discovery(); self.end()
         S('Правило'); self.rule(); self.end()
@@ -447,11 +459,15 @@ def selfstudy(sp, path):
                 if not ans:
                     n_ = len(chips); w = min(1.9, 11.8 / n_ - 0.12)
                     x0 = (13.33 - n_ * (w + 0.12) + 0.12) / 2
+                    wide = max(map(len, chips)) > 16   # длинные карточки — в два ряда по три
                     for k, c in enumerate(chips):
+                        if wide:
+                            text(s, 1.17 + (k % 3) * 3.72, 2.22 + (k // 3) * 0.6, 3.6, 0.52, c, size=17, color=INK, fill=WHITE, line=TEAL)
+                            continue
                         text(s, x0 + k * (w + 0.12), 2.35, w, 0.75, c, size=17 if len(c) > 10 else 19, color=INK, fill=WHITE, line=TEAL)
                 for j, (h, items) in enumerate(ex['groups']):
                     c = [TEAL2, PINK][j]
-                    yy = 2.35 if ans else 3.4
+                    yy = 2.35 if ans else 3.6 if max(map(len, chips)) > 16 else 3.4
                     text(s, 1.6 + j * 5.3, yy, 4.8, 0.65, h, size=22, color=WHITE, fill=c)
                     text(s, 1.6 + j * 5.3, yy + 0.7, 4.8, 2.4 if ans else 2.2,
                          [[(t_, GREEN, 21)] for t_ in items] if ans else '', fill=GREENBG if ans else WHITE,
@@ -508,7 +524,7 @@ def plan(L, path):
         e.set(qn('w:val'), 'clear'); e.set(qn('w:color'), 'auto'); e.set(qn('w:fill'), h); tcPr.append(e)
 
     para(doc, [(f'WOW Speak   •   {sp["topic"]}   •   {sp["theme"]}', HEADC, True, False, 15)])
-    para(doc, [(f'Группа {sp["group"]} · 30 минут · Zoom, дети пишут в чат · вебинар {sp["date"]}', GREY, False, False)])
+    para(doc, [(f'Группа {sp["group"]} · 30 минут · Zoom, дети пишут в чат{"" if sp.get("nodate") else " · вебинар " + sp["date"]}', GREY, False, False)])
     para(doc, [('Лексика (6): ', HEADC, True, False), (', '.join(plain(c) for _, c in sp['lexis']), GREY, False, False)])
     para(doc, [('Грамматика: ', HEADC, True, False), (sp['plan']['grammar'], GREY, False, False)])
     para(doc, [('Речь учителя', GREENC, False, True),
@@ -527,7 +543,7 @@ def plan(L, path):
             c.width = widths[j]; c.paragraphs[0]._element.getparent().remove(c.paragraphs[0]._element)
             if i % 2: shade(c, 'F7F3FF')
         para(cells[0], [(name, HEADC, True, False)])
-        para(cells[1], [(TIME[name], GREY, False, False)])
+        para(cells[1], [({**TIME, **sp.get('time', {})}[name], GREY, False, False)])
         para(cells[2], [(P['goal'].get(name, ''), GREY, False, False)])
         sl = f'Слайд {a}.' if a == b else f'Слайды {a}–{b}.'
         para(cells[3], [(sl, GREY, True, False), (' ' + P['task'].get(name, ''), GREY, False, False)])
@@ -536,7 +552,7 @@ def plan(L, path):
         com = P['com'].get(name, '')
         ks = L.keys.get(KEYMAP.get(name, ''), [])
         if ks:
-            com = (com + ' ' if com else '') + 'Ключ: ' + ' · '.join(ks) + '.'
+            com = (com + ' ' if com else '') + 'Ключ: ' + (lambda k: k if k[-1] in '.?!' else k + '.')(' · '.join(ks))
         para(cells[4], [(com, GREY, False, False)])
     for k, gc in enumerate(t._tbl.tblGrid.findall(qn('w:gridCol'))):
         gc.set(qn('w:w'), str(int(widths[k].twips)))
@@ -563,7 +579,10 @@ def build_all(sp, outdir):
 def drill_order(sp):
     """Порядок форматов дриллинга меняется от темы к теме (PRAVILA: «Разнообразие»):
     середина (2–7) сдвигается на (день % 6), первое и последнее задание на месте."""
-    d = sp['drills']; r = int(sp['date'][:2]) % 6; mid = d[1:7]
+    d = sp['drills']
+    if sp.get('order'):   # порядок закреплён: правки не должны переставлять задания
+        return [d[k] for k in sp['order']]
+    r = int(sp['date'][:2]) % 6; mid = d[1:7]
     rest = mid[r:] + mid[:r]
     out = [d[0]]
     while rest:   # одинаковое задание не ставим два раза подряд, если есть другое
@@ -579,7 +598,7 @@ def fill_plan(sp):
     young = sp['group'] == '7–9'
     lex = ', '.join(plain(c) for _, c in sp['lexis'])
     g = sp['game']['type']
-    gtask = {'missing': '«Remember the pictures» (15 секунд), затем два раунда «Write the missing word».',
+    gtask = {'missing': '«Remember the pictures» (15 секунд), затем ' + ('два раунда' if len(sp['game'].get('gone', [])) == 2 else 'один раунд') + ' «Write the missing word».',
              'peek': 'Картинка под четырьмя плитками: каждый клик убирает плитку, дети угадывают; последний клик — ответ.',
              'letters': 'Картинка и слово с пропущенными буквами, пункты по одному.'}[g]
     goal = {'Блок школы': 'Познакомиться, настроить на урок.',
@@ -587,6 +606,7 @@ def fill_plan(sp):
             'Lead-in': f'Ввести лексическую тему: {sp["theme_ru"]}.',
             'Тема урока': 'Назвать цель урока: слова и грамматика.',
             'Лексика': f'Ввести 6 слов: {lex}.',
+            'Talk about it': 'Использовать новые слова в разговоре о себе.',
             'Игра на слова': 'Запомнить слова, узнавать их по картинке.',
             'Guided discovery': 'Дети сами замечают форму и формулируют правило.',
             'Правило': 'Закрепить вывод детей.',
@@ -598,10 +618,11 @@ def fill_plan(sp):
             'Feedback': 'Подвести итог, получить оценку, выдать домашнее задание.'}
     drills = ' · '.join(plain(d['title']) for d in drill_order(sp))
     task = {'Блок школы': 'Приветствие, рассказ о школе WOW Speak.',
-            'Warm-up': f'{sp["warmup"]["title"]}. Пункты по одному: пункт → клик ответ → клик следующий.',
+            'Warm-up': f'{sp["warmup"]["title"]}{"" if sp["warmup"]["title"][-1] in "?!" else "."} Пункты по одному: пункт → клик ответ → клик следующий.',
             'Lead-in': f'{sp["leadin"]["title"]}: {plain(sp["leadin"].get("q", ""))}',
             'Тема урока': 'Today we will learn — два пункта по клику.',
             'Лексика': 'Слова появляются по одному по клику (появление и выцветание чередуются).',
+            'Talk about it': 'Вопросы по одному по клику: ' + ' · '.join(sp.get('talk', [])),
             'Игра на слова': gtask,
             'Guided discovery': 'Look and read: предложения по одному по клику, форма выделена цветом; '
                                 'последний клик — вопрос к детям.',
@@ -633,6 +654,7 @@ def fill_plan(sp):
                'Feedback': ['Send ✅ for every “I can”. Rate the lesson!']}
     com = {'Блок школы': 'Пока дети подключаются — здороваемся по именам из чата.',
            'Лексика': 'Называем слова целиком, как на карточке; дети повторяют вслух.',
+           'Talk about it': 'Свободные ответы: читаем вслух 2–3 на каждый вопрос.',
            'Guided discovery': 'Правило не говорим сами — ждём, пока дети его сформулируют.',
            '⭐ If time': 'Делаем, только если на дриллинге отвечали легко; иначе — сразу к freer practice.',
            'Freer practice 1': 'Читаем вслух 4–5 ответов, хвалим; ошибку исправляем мягко, повтором верной формы.',
