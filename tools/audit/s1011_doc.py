@@ -100,6 +100,8 @@ T11=[([19265],'jump','прыгать','Девочка в футболке и б�
 B.append(('Т-Д','Тематические колоды · Переделки',[a[1:] for a in T11],[a[0] for a in T11]))
 S1=json.load(open('../quality/work66.json')); B.append(('С-1','Самые старые картинки · Замена',[a[:3] for a in S1],[a[3] for a in S1]))
 S2=json.load(open('../quality/work_c2.json')); B.append(('С-2','Реалистичные картинки · Замена рисунками',[a[:3] for a in S2],[a[3] for a in S2]))
+DONE={'10-1А'}   # листы пришли и выложены
+B=[b for b in B if b[0] not in DONE]
 D=Document(); st=D.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(10.5); st.element.rPr.rFonts.set(qn('w:eastAsia'),'Calibri'); st.paragraph_format.space_after=Pt(4)
 for s in D.sections: s.left_margin=s.right_margin=Cm(2); s.top_margin=s.bottom_margin=Cm(1.8); s.page_width=Cm(21); s.page_height=Cm(29.7)
 for k,z in(('Title',24),('Heading 1',17),('Heading 2',14)):
