@@ -177,7 +177,7 @@
 - Sam and Dan get off the bus. Dan has the bag.
 - A van is at the stop.
 - «Quick! The box is in the van!» said Sam.
-- The box was big. It has a zip.
+- The box is big. It has a zip.
 - Dan unzips it.
 - In the box is a big list: A, B, C … Z!
 
@@ -384,7 +384,7 @@
 
 **Верно или неверно:** Agent X is the teen in the green car. — верно · Sam and Dan get a bike. — неверно · Sam and Dan are agents. — верно
 
-**Чант:** From A to Z, from sh to ar — / we can crack it! Yes, we are!
+**Чант:** From A to Z, from sh to ar — / we can crack it! Yes, we can!
 
 ---
 

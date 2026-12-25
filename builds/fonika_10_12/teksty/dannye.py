@@ -79,7 +79,7 @@ L[5] = dict(
  read_tricky=['My van.', 'Go, go, go!', 'It was in the box.'],
  dict=['van', 'box', 'wet', 'zip'], dict_plus='a fox in a box',
  phrases=['a fox in a box', 'my wet dog', 'Yes! Go, go, go!'],
- story=['Sam and Dan get off the bus. Dan has the bag.', 'A van is at the stop.', '“Quick! The box is in the van!” said Sam.', 'The box was big. It has a zip.', 'Dan unzips it.', 'In the box is a big list: A, B, C … Z!'],
+ story=['Sam and Dan get off the bus. Dan has the bag.', 'A van is at the stop.', '“Quick! The box is in the van!” said Sam.', 'The box is big. It has a zip.', 'Dan unzips it.', 'In the box is a big list: A, B, C … Z!'],
  tf=[('The van is at the stop.', 1), ('The box is on the bus.', 0), ('The box has a zip.', 1)],
  chant='Zip, zap, zip, zap — zip up the box! / A fox in a box — yes, yes, yes! / A van, a vet, a wet red web — / Quick, quick, quick! Go, go, go!',
 )
@@ -182,6 +182,6 @@ L[10] = dict(
  phrases=['a cute fox in a box', 'fish and chips at the shop', 'Meet at the park at noon!'],
  story=['The teen in the green car is Agent X!', '“You did it!” she said.', '“You can crack my code. Come to the club!”', 'Sam and Dan get a card: “Code Club”.', 'Sam and Dan are agents!'],
  tf=[('Agent X is the teen in the green car.', 1), ('Sam and Dan get a bike.', 0), ('Sam and Dan are agents.', 1)],
- chant='From A to Z, from sh to ar — / we can crack it! Yes, we are!',
+ chant='From A to Z, from sh to ar — / we can crack it! Yes, we can!',
  note='Урок 10: повторение по группам (5 букв → 5 букв → «волшебная e» → сочетания), итоговый текст, итоговый тест (отдельным уроком с kind=test, по навыкам), сертификат дешифровщика.',
 )

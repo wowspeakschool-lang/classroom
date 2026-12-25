@@ -5,6 +5,7 @@ LET = {1: 'satpi', 2: 'nmdog', 3: 'ckeur', 4: 'hbflj', 5: 'vwxyzq'}
 TR = {1: ['i'], 2: ['the', 'a'], 3: ['said', 'are', 'you'], 4: ['is', 'he', 'she', 'to'], 5: ['was', 'my', 'go', 'no'], 7: ['have', 'one'], 8: ['do', 'some', 'come'], 9: ['your', 'who']}
 NAMES = {'sam', 'dan'}
 BAD = ['ai', 'ay', 'ea', 'oa', 'ow', 'ou', 'igh', 'or', 'ur', 'er', 'ir', 'oi', 'oy', 'ew', 'aw', 'ph', 'wh', 'wr', 'kn']
+PRINYATO = {'we', 'agent', 'agents'}  # we — как he/she; agent — имя героя с урока 1, agents в уроке 10 — вопрос 60 Анне
 def letters(n): return set(''.join(v for k, v in LET.items() if k <= n))
 def tricky(n): return {w for k, v in TR.items() if k <= n for w in v}
 def check(n, w):
@@ -15,6 +16,8 @@ def check(n, w):
     if n < 9 and any(d in w0 for d in ('ee', 'oo', 'ar')): return 'сочетание (урок 9)'
     if n < 7 and re.search(r'[aiou][^aeiou]e$', w0): return 'волшебная e (урок 7)'
     if n >= 3 and n < 6 and w0.endswith('y') and w0 not in ('my',) and len(w0) > 1: return 'y на конце'
+    # открытый слог (we, me, be) и agent по правилам курса не читаются (вычитка 25.12.2026)
+    if (re.fullmatch(r'[^aeiou]+e', w0) or w0.startswith('agent')) and w0 not in PRINYATO: return 'не по правилам курса'
     for b in BAD:
         if b in w0 and not (b == 'er' and n >= 1 and False): return f'не изучаем: {b}'
     return None

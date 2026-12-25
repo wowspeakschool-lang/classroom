@@ -315,5 +315,5 @@
 ## Чат «Reading Club 10+» (фоника 10–12 лет)
 
 🔴 **54.** Вычитать уроки, планы, домашки и итоговый тест (технически вычитано 25.12.2026).
-🔴 **58.** Урок 10, скороговорка: «we can crack it! Yes, we are!» — «Yes, we are» не отвечает на «we can». Предложено «Are we agents? Yes, we are!».
-🔴 **59.** Урок 5, история: «The box was big. It has a zip.» — предложено «The box is big. It has a zip.».
+🔴 **60.** Урок 10, история: agents не читается по пройденным правилам. Предложено «Sam and Dan are in the club!» вместо «Sam and Dan are agents!».
+🔴 **61.** Homework 5: «Озвучить» образец в блоке 10 — фраза стала «The box is big».
