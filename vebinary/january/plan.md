@@ -67,3 +67,5 @@
 | 10+ | 22.01 | odd | question | missing | Where does never go? · Find the mistake · Choose · Match the halves · Choose the right sentence · Rewrite with seldom · Choose · Correct the sentence |
 | 10+ | 26.01 | scramble | guess | peek | Advice or deduction? · Advice or deduction? · Choose · Choose · Match the halves · Find the mistake · Make a deduction · Correct the sentence |
 | 10+ | 29.01 | quiz | poll | letters | Choose · Choose · Choose · Match the halves · Find the mistake · Say it with the · Choose the right sentence · Correct the sentence |
+
+**26.12.2026 — январь принят Анной («Январь ок»):** 17 тем после правок вычитки (коммит b2613b04).
