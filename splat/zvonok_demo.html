@@ -78,14 +78,15 @@ p{font-size:clamp(17px,2.4vh,21px);line-height:1.35;max-width:24em}
 <div id="vids"></div>
 <script>
 const $ = id => document.getElementById(id), show = s => { document.body.dataset.s = s; };
-const W = 720, H = 1280, M = 'media/zvonok/', cv = $('cv'), g = cv.getContext('2d');
-// клипы пингвинёнка: сейчас временные (tools/build_zvonok.py), настоящие ролики кладём под теми же именами
-const CLIPS = ['hello', 'show', 'updown', 'round', 'great', 'five'], SAY = ['hello', 'show', 'lets', 'up', 'rnd', 'great', 'five', 'bye'];
+const W = 720, H = 1280, M = 'media/zvonok/v2/', cv = $('cv'), g = cv.getContext('2d');
+// сцены нарезаны из одного ролика генератора: tools/cut_zvonok.py; в конце каждой — спокойный кусочек, пока ребёнок повторяет
+const CLIPS = ['hello', 'show', 'up', 'rnd', 'great', 'bye'], SAY = CLIPS;
 const V = {}, raw = {}, buf = {};
 CLIPS.forEach(n => { const v = V[n] = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
   v.innerHTML = `<source src="${M}${n}.mp4" type="video/mp4"><source src="${M}${n}.webm" type="video/webm">`; $('vids').appendChild(v); });
 SAY.forEach(n => { raw[n] = fetch(M + n + '.mp3').then(r => r.arrayBuffer()).catch(() => null); });
 const ava = new Image(); ava.src = 'media/lesson/p_wave_hd.webp';
+const logo = new Image(); logo.src = 'brand/splat_kids_logo.png';
 
 let ac, master, dest, cam = null, camV = null, rec = null, chunks = [], cur = null, state = 'idle', t0 = 0, tok = 0, own = null, blob = null, lock = null, srcs = [];
 
@@ -107,6 +108,9 @@ const wait = s => new Promise(r => setTimeout(r, s * 1000));
 
 function clip(n) { const v = typeof n === 'string' ? V[n] : n, old = cur; try { v.currentTime = 0; } catch (e) {} const p = v.play(); if (p) p.catch(() => {}); cur = v; if (old && old !== v) old.pause(); }
 
+// голос и клюв вместе: звук стартует, когда ролик реально пошёл
+function act(n) { clip(n); const v = V[n], my = tok; let done = false; const go = () => { if (done || my !== tok) return; done = true; say(n); }; v.onplaying = go; setTimeout(go, 400); }
+
 /* ---------- рисуем кадр: сверху пингвинёнок, снизу ребёнок ---------- */
 function cover(im, iw, ih, x, y, w, h, mir, fy = .5) { const k = Math.max(w / iw, h / ih), sw = w / k, sh = h / k, sx = (iw - sw) / 2, sy = (ih - sh) * fy;
   g.save(); if (mir) { g.translate(2 * x + w, 0); g.scale(-1, 1); } g.drawImage(im, sx, sy, sw, sh, x, y, w, h); g.restore(); }
@@ -122,8 +126,10 @@ function top_(t) {
   g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = '900 64px "Fira Sans Condensed",sans-serif'; g.fillText('PENGUIN', 360, 512);
   g.font = '500 34px Jost,sans-serif'; g.fillText(state === 'ring' ? 'Calling' + '.'.repeat(1 + Math.floor(t * 2) % 3) : state === 'bye' ? 'Bye-bye!' : '', 360, 566);
 }
-function pill(t) { const s = Math.max(0, Math.floor(t)), tx = 'Penguin  ' + String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
-  g.font = '600 26px Jost,sans-serif'; const w = g.measureText(tx).width + 44; g.fillStyle = 'rgba(28,15,110,.62)'; g.beginPath(); if (g.roundRect) g.roundRect(360 - w / 2, 22, w, 46, 23); else g.rect(360 - w / 2, 22, w, 46); g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.fillText(tx, 360, 54); }
+function pill(t) { const s = Math.max(0, Math.floor(t)), tx = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+  const box = (x, y, w, h, r) => { g.beginPath(); if (g.roundRect) g.roundRect(x, y, w, h, r); else g.rect(x, y, w, h); };
+  g.font = '600 26px Jost,sans-serif'; g.fillStyle = 'rgba(28,15,110,.62)'; box(W - 24 - 104, 24, 104, 46, 23); g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.fillText(tx, W - 24 - 52, 56);
+  if (logo.complete && logo.naturalWidth) { g.save(); box(24, 24, 118, 102, 14); g.clip(); g.drawImage(logo, 24, 24, 118, 102); g.restore(); } }
 function bottom() {
   if (camV && camV.readyState >= 2 && camV.videoWidth) cover(camV, camV.videoWidth, camV.videoHeight, 0, 640, W, 640, true, .4);
   else { g.fillStyle = '#ECE5FD'; g.fillRect(0, 640, W, 640); g.fillStyle = '#b9a9ee'; g.beginPath(); g.arc(360, 880, 82, 0, 7); g.fill(); g.beginPath(); g.ellipse(360, 1100, 165, 120, 0, Math.PI, 0); g.fill(); }
@@ -169,19 +175,17 @@ async function play(my) {
     master.gain.value = 1; tone([425], .3, 1); tone([425], 2.4, 1); await W8(4);
     tone([660, 880], 0, .16, .1); state = 'talk'; t0 = performance.now();
     if (own) { clip(own); own.onended = () => { if (ok()) finish(); }; return; } // свой ролик: играем целиком, со своим звуком
-    clip('hello'); await W8(.25); say('hello'); await W8(3.1);
+    act('hello'); await W8(2.8);
     // пингвинёнок показывает — ребёнок повторяет и жмёт кнопку (Анна, 24.12.2026: «сделал пару раз, и пауза, как со щёткой»)
     const btn = (text, every, auto) => new Promise((r, j) => { const b = $('ready'); b.textContent = text; b.classList.add('on'); const s0 = performance.now(); let said = s0;
       const end = f => { clearInterval(iv); b.classList.remove('on'); b.onclick = null; f('stop'); };
-      const iv = setInterval(() => { const n = performance.now(); if (!ok()) end(j); else if (auto && n - s0 > auto * 1000) end(r); else if (every && n - said > every * 1000) { said = n; clip('show'); say('show'); } }, 200);
+      const iv = setInterval(() => { const n = performance.now(); if (!ok()) end(j); else if (auto && n - s0 > auto * 1000) end(r); else if (every && n - said > every * 1000) { said = n; act('show'); } }, 200);
       b.onclick = () => end(r); });
-    clip('show'); say('show'); await W8(1.6); await btn('🪥 Щётка у меня!', 8);
-    clip('show'); say('lets'); await W8(2.7);
-    clip('updown'); say('up'); await W8(3.2); await btn('✓ Готово!', 0, 10); // руки заняты щёткой — через 10 секунд идём дальше сами
-    clip('round'); say('rnd'); await W8(3.8); await btn('✓ Готово!', 0, 10);
-    clip('great'); say('great'); await W8(2.6);
-    clip('five'); say('five'); await W8(3);
-    clip('hello'); say('bye'); await W8(2);
+    act('show'); await W8(2); await btn('🪥 Щётка у меня!', 8);
+    act('up'); await W8(3.3); await btn('✓ Готово!', 0, 10); // руки заняты щёткой — через 10 секунд идём дальше сами
+    act('rnd'); await W8(4); await btn('✓ Готово!', 0, 10);
+    act('great'); await W8(1.75);
+    act('bye'); await W8(2);
     finish();
   } catch (e) { if (e !== 'stop') console.error(e); }
 }
