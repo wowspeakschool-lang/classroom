@@ -69,3 +69,5 @@
 | 10+ | 29.01 | quiz | poll | letters | Choose · Choose · Choose · Match the halves · Find the mistake · Say it with the · Choose the right sentence · Correct the sentence |
 
 **26.12.2026 — январь принят Анной («Январь ок»):** 17 тем после правок вычитки (коммит b2613b04).
+
+**27.12.2026 — 15.01: британский вариант, crisps (ответ Анны «21 вернуть британский»).** В уроке везде crisps; chips осталось только именем файла картинки, ученикам не видно.
