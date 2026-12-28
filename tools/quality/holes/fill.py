@@ -2,7 +2,7 @@
 import json,hashlib,os,numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
-from scipy.ndimage import label,binary_dilation,distance_transform_edt
+from scipy.ndimage import label,binary_dilation,distance_transform_edt,find_objects
 from sheet import C,D
 from find import pockets,M
 SEL='''1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 19 20 21 23 24 25 27 29 30 31 33 34 35 36 37 42 48 50 51 59 61 62 87 94 102 115 119 125 132 133 138 143 146 148 149
@@ -16,13 +16,24 @@ SEL='''1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 19 20 21 23 24 25 27 29 30 31 33 3
 BIG='32 46 128 185'; REST='47 52 189'
 W={int(n):'A' for n in SEL.split()}|{int(n):'B' for n in BIG.split()}|{int(n):'R' for n in REST.split()}
 FULL={7,9,10,16,23,30,309,528,686,1393,148,1088,1092,717,481,482,12,20,178,181,465,501,505,537}   # закрасить всё внутри контура, просветов там нет
-O=D+'hf/'; nm=lambda f:'f_'+hashlib.md5(f.encode()).hexdigest()[:16]+'.webp'
+SNOW={232,87,119,143,182,225,435,568,611,848,1154,1038}   # снег у края: закрыть и широкие щели
+O=D+'hf/'; nm=lambda f:'g_'+hashlib.md5(f.encode()).hexdigest()[:16]+'.webp'
 def do(n):
     f=C[n-1][0]; a=np.array(Image.open(M+f).convert('RGBA')); al=a[...,3].astype(float); k,_=pockets(al); l,_=label(k); s=np.bincount(l.ravel()); s[0]=0; b=l==s.argmax()
     k=k if W[n]=='A' else b if W[n]=='B' else k&~b
+    if n in SNOW:
+        G=34; t0=np.pad(al<90,60,constant_values=True); d0=distance_transform_edt(t0); q,_=label(d0>G); out=distance_transform_edt(~(q==q[0,0]))<=G+1
+        k=(al<250)&~out[60:-60,60:-60]
     if n in FULL:
         t0=np.pad(al<90,1,constant_values=True); d0=distance_transform_edt(t0); q,_=label(d0>5); out=(q==q[0,0]); near=(distance_transform_edt(~out)<=6.5)[1:-1,1:-1]
         k=(al<250)&~(near&(al<90)); k&=distance_transform_edt(~(near&(al<90)))>3
+    # мелкие крапинки: замкнутые и со всех сторон окружены светлым
+    sm=(al<200)&~k; l4,m4=label(sm); R=a[...,:3].astype(int); lt=(R.min(2)>188)&(al>200)|k
+    for i,o in enumerate(find_objects(l4),1):
+        o2=tuple(slice(max(0,q.start-6),q.stop+6) for q in o); w4=l4[o2]==i; n4=w4.sum()
+        if n4<6 or n4>.004*al.size or o2[0].start==0 or o2[1].start==0: continue
+        rg=binary_dilation(w4,iterations=5)&~binary_dilation(w4,iterations=2)
+        if rg.any() and lt[o2][rg].mean()>.8: k[o2]|=w4
     z=binary_dilation(k,iterations=3)&((al>=90)|k); t=al[...,None]/255; w=(a[...,:3]*t+255*(1-t)).round().astype('uint8'); a[...,:3][z]=w[z]; a[...,3][z]=255
     Image.fromarray(a).save(O+nm(f),quality=90,method=4); return n
 if __name__=='__main__':
