@@ -148,6 +148,9 @@ T(9,4,6,'Напиши вопросы одноклассникам об их ка
 b=k.b(9,1,5)['bank']; k.b(9,1,5)['bank']=[x for x in b if x not in ('game','hear','treasure')]+['windy','sunny']; T(9,1,5,'Прочитай текст и перетащи слова в пропуски')
 T(9,2,8,'Напиши о своих планах на неделю ✍️'); k.rep(9,2,8,('3–4 предложения о том','Напиши 3–4 предложения о том'))
 DR(9,7,4,['crowded','swimming boots','picnic basket','cart','puppet show','donkey rides','steam train','sunglasses'],title='Прочитай письмо и перетащи слова в пропуски')
-k.rep(9,7,12,('What are you going to do after school?','Are you going to fly a kite this weekend?'),('Are you going to visit your grandparents this weekend?','What are you going to eat for dinner?')); T(9,7,12,'Ответь на вопросы 🎤')
+k.rep(9,7,12,('3. Are you going to visit your grandparents this weekend?','3. Are you going to fly a kite this weekend?'),('5. What are you going to do this weekend?','5. What are you going to eat for dinner?')); T(9,7,12,'Ответь на вопросы 🎤')
+x=k.b(9,4,4)['pairs']; assert x[0]['right']=='No, I’m not.' and x[1]['right']=='Yes, I am.'; x[0]['right'],x[1]['right']=x[1]['right'],x[0]['right']   # по ролику: climb trees — Yes, sweets — No
+i=k.b(9,4,5)['items'][0]; i.update(words=['Are','you','going','to','swim','in','the sea?'],sentence='Are you going to swim in the sea?')
+p=k.b(8,7,8); p['pairs'].append({**p['pairs'][0],'left':'The beach was cold so','right':'I didn’t stay for long!'}); p['title']='Послушай песню Грега и соедини начало и конец фраз'; p['material']='<p><b>Видео к заданию</b></p><p><video controls preload="metadata" src="'+k.b(8,2,4)['url']+'"></video></p>'
 if __name__=='__main__':
     s,n=sql([k],'vych28_sm3_20261228'); open('sm3.sql','w').write(s); print(n,len(SINT),*[t for t,_ in SINT.values()],sep='\n')
