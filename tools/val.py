@@ -94,6 +94,8 @@ for fn in FILES:
         elif t == 'sort':
             if len(p['groups']) < 2:
                 print(f'  !! меньше двух групп {so}'); bad += 1
+            if 'cards' in p or 'items' in p or not all(g.get('items') for g in p['groups']):
+                print(f'  !! карточки sort должны лежать в groups[i].items {so}'); bad += 1
         elif t == 'sequence':
             if len(p.get('items', [])) < 2:
                 print(f'  !! sequence с одним элементом {so}'); bad += 1
