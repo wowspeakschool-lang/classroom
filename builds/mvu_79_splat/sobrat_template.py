@@ -6,9 +6,9 @@ core = '\n'.join(src[:212]); tail = '\n'.join(src[528:])
 def R(s, a, b, n=1):
     assert s.count(a) == n, (s.count(a), a[:60]); return s.replace(a, b)
 core = R(core, '<title>Wow Dragon — Treasure Quest</title>', '<title>Treasure Hunt — 7–9</title>')
-core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79'")
-core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79')")
-core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu79')")
+core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79s'")
+core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79s')")
+core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu79s')")
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, done: {}, comment: '', repEdit: null, rating: null, coins: 0, at: 'start'")
 core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const CLUES = () => [['castle', CLUEIMG.town], ['town', CLUEIMG.forest], ['forest', CLUEIMG.wizard], ['wizard', CLUEIMG.river]];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
@@ -112,8 +112,8 @@ REP = r'''function report() {
 }'''
 tail = re.sub(r'function report\(\) \{.*?\n\}', lambda m: REP, tail, count=1, flags=re.S)
 tail = R(tail, "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }", "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); ((D.autowhere || {})[t] || []).forEach(sid => { if (!r.some(x => x.id === sid)) r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }")
-tail = R(tail, "'wowspeak_mvu46'", "'wowspeak_mvu79'")
-tail = R(tail, "'wowspeak_mvu46_plan'", "'wowspeak_mvu79_plan'")
+tail = R(tail, "'wowspeak_mvu46'", "'wowspeak_mvu79s'")
+tail = R(tail, "'wowspeak_mvu46_plan'", "'wowspeak_mvu79s_plan'")
 open(os.path.join(H, 'template.html'), 'w').write(core + '\n' + scenes + '\n' + tail)
 man = open(os.path.join(H, '..', 'mvu_46', 'manager.html')).read()
 man = R(man, 'Чек-лист — Wow Dragon 4–6', 'Чек-лист — Treasure 7–9')

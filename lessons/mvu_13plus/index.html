@@ -228,7 +228,7 @@ function save() { if (RESETTING) return; try { localStorage.setItem('mvu13', JSO
 // полный сброс: старое окно чек-листа закрываем, иначе оно держит прежние баллы и записывает их обратно (замечание 70)
 let RESETTING = false;
 function hardReset() { RESETTING = true; try { localStorage.removeItem('mvu13'); } catch (e) {} try { if (MW.w && !MW.w.closed) MW.w.close(); } catch (e) {} location.reload(); }
-function load() { try { const s = JSON.parse(localStorage.getItem('mvu13')); if (s && s.digits) Object.assign(S, s); } catch (e) {} S.hint = false; }
+function load() { try { const s = JSON.parse(localStorage.getItem('mvu13')); if (s && s.digits) { Object.assign(S, s); RESUME = true; } } catch (e) {} S.hint = false; }
 
 /* ───────── оценка ───────── */
 function autoMark(topics, ok) { (Array.isArray(topics) ? topics : [topics]).forEach(t => { const a = S.auto[t] || (S.auto[t] = { ok: 0, n: 0 }); a.n++; if (ok) a.ok++; }); save(); MW.refresh(); }
@@ -791,13 +791,30 @@ function where(id) {
 /* ───────── загрузка ───────── */
 const IMGCACHE = [];
 function preload(urls, done) { let k = 0; if (!urls.length) return done(); urls.forEach(u => { const i = new Image(); IMGCACHE.push(i); const fin = () => { k++; $('#lbar').style.width = (k / urls.length * 100) + '%'; if (k === urls.length) done(); }; i.onload = () => (i.decode ? i.decode().catch(() => {}) : Promise.resolve()).then(fin); i.onerror = fin; i.src = u; }); }
+
+/* Новый ученик или продолжить — спрашиваем, если в браузере остался прошлый урок (замечание МВУ 28.12) */
+let RESUME = false;
+function askResume() {
+  if (!RESUME) return;
+  const o = document.createElement('div');
+  o.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(30,20,60,.6);display:flex;align-items:center;justify-content:center;font-family:inherit';
+  o.innerHTML = '<div style="background:#fff;border-radius:18px;padding:28px 34px;max-width:560px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.35);color:#2b2150">'
+    + '<div style="font-size:24px;font-weight:800;margin-bottom:8px">В уроке остались ответы прошлого ученика</div>'
+    + '<div style="font-size:16px;margin-bottom:22px;color:#5b5080">Если это новый ученик — начните заново: ответы и чек-лист сбросятся.</div>'
+    + '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'
+    + '<button data-a="new" style="font:inherit;font-size:18px;font-weight:800;border:0;border-radius:14px;padding:12px 20px;background:linear-gradient(180deg,#ffe07a,#f5b400);color:#2b2150;cursor:pointer;box-shadow:0 3px 0 #c98d00">👋 Новый ученик — начать заново</button>'
+    + '<button data-a="go" style="font:inherit;font-size:18px;font-weight:800;border:2px solid #8b5cf6;border-radius:14px;padding:12px 20px;background:#fff;color:#2b2150;cursor:pointer">▶ Продолжить с того же места</button>'
+    + '</div></div>';
+  o.addEventListener('click', e => { const a = e.target.closest('button') && e.target.closest('button').dataset.a; if (a === 'new') hardReset(); else if (a === 'go') o.remove(); });
+  document.body.append(o);
+}
 load();
 document.fonts && document.fonts.load('700 40px Caveat');
 preload(D.preload.map(img), async () => {
   try { await Promise.race([document.fonts.load('700 200px Caveat'), new Promise(r => setTimeout(r, 2500))]); } catch (e) {}
   [1, 2, 3].forEach(makeNote);
   buildScreens(); show(0, false);
-  $('#loader').style.display = 'none';
+  $('#loader').style.display = 'none'; askResume();
 });
 </script>
 </body>

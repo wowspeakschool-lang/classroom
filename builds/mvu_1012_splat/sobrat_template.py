@@ -6,9 +6,9 @@ core = '\n'.join(src[:212]); tail = '\n'.join(src[528:])
 def R(s, a, b, n=1):
     assert s.count(a) == n, (s.count(a), a[:60]); return s.replace(a, b)
 core = R(core, '<title>Wow Dragon — Treasure Quest</title>', '<title>Mystery — 10–12</title>')
-core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu1012'")
-core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu1012')")
-core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu1012')")
+core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu1012s'")
+core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu1012s')")
+core = R(core, "localStorage.removeItem('mvu46')", "localStorage.removeItem('mvu1012s')")
 core = R(core, "keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start'", "keys: {}, ev: {}, code: [], comment: '', repEdit: null, rating: null, at: 'start'")
 core = R(core, "const KEYS = ['red', 'blue', 'green', 'yellow'];", "const EVID = ['key', 'gloves', 'mask', 'glasses', 'cap', 'candy'];")
 core = R(core, "KEYS.forEach(c => k.append(el('span', { cls: S.keys[c] ? 'got' : '' }, S.keys[c] ? el('img', { src: img('obj/key_' + c) }) : null)));",
@@ -123,8 +123,8 @@ REP = r'''function report() {
 }'''
 tail = re.sub(r'function report\(\) \{.*?\n\}', lambda m: REP, tail, count=1, flags=re.S)
 tail = R(tail, "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }", "r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); ((D.autowhere || {})[t] || []).forEach(sid => { if (!r.some(x => x.id === sid)) r.push({ id: sid, name: D.screen_ru[sid] || sid }); }); return r; }")
-tail = R(tail, "'wowspeak_mvu46'", "'wowspeak_mvu1012'")
-tail = R(tail, "'wowspeak_mvu46_plan'", "'wowspeak_mvu1012_plan'")
+tail = R(tail, "'wowspeak_mvu46'", "'wowspeak_mvu1012s'")
+tail = R(tail, "'wowspeak_mvu46_plan'", "'wowspeak_mvu1012s_plan'")
 out = core + '\n' + scenes + '\n' + tail
 # Splat: парный знак «Splat Kids × WowSpeak» маленький на каждом экране, справа вверху (замечания 1 и 27);
 # на «Привет» вверху справа кнопки преподавателя — знак встаёт под них. Кнопка Listen не прыгает (замечание 17).

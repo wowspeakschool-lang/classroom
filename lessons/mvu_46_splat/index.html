@@ -125,9 +125,9 @@ const KEYS = ['red', 'blue', 'green', 'yellow'];
 const S0 = () => ({ student: { name: '', gender: 'm', age: '' }, auto: {}, oral: {}, override: {}, keys: {}, visited: {}, stars: 5 + Math.floor(Math.random() * 4), comment: '', repEdit: null, at: 'start' });
 let S = S0();
 let RESETTING = false;
-function save() { if (RESETTING) return; try { localStorage.setItem('mvu46', JSON.stringify(S)); } catch (e) {} }
-function load() { try { const s = JSON.parse(localStorage.getItem('mvu46')); if (s && s.student) Object.assign(S, s); } catch (e) {} }
-function hardReset() { RESETTING = true; try { localStorage.removeItem('mvu46'); } catch (e) {} try { if (MW.w && !MW.w.closed) MW.w.close(); } catch (e) {} location.reload(); }
+function save() { if (RESETTING) return; try { localStorage.setItem('mvu46s', JSON.stringify(S)); } catch (e) {} }
+function load() { try { const s = JSON.parse(localStorage.getItem('mvu46s')); if (s && s.student) { Object.assign(S, s); RESUME = true; } } catch (e) {} }
+function hardReset() { RESETTING = true; try { localStorage.removeItem('mvu46s'); } catch (e) {} try { if (MW.w && !MW.w.closed) MW.w.close(); } catch (e) {} location.reload(); }
 
 /* ───────── оценка ───────── */
 function autoMark(t, ok) { const a = S.auto[t] || (S.auto[t] = { ok: 0, n: 0 }); a.n++; if (ok) a.ok++; save(); MW.refresh(); }
@@ -546,7 +546,7 @@ const MW = {
   w: null,
   open(go) {
     const W = Math.min(1100, screen.availWidth - 80), H = Math.min(900, screen.availHeight - 80);
-    const w = window.open('', 'wowspeak_mvu46', `popup=yes,width=${W},height=${H},left=${screen.availWidth - W - 20},top=30,resizable=yes,scrollbars=yes`);
+    const w = window.open('', 'wowspeak_mvu46s', `popup=yes,width=${W},height=${H},left=${screen.availWidth - W - 20},top=30,resizable=yes,scrollbars=yes`);
     if (!w) { alert('Разрешите всплывающие окна, чтобы открыть чек-лист и план.'); return; }
     this.w = w;
     w.APP = { S, D, topicScore, img, oralMark, save, report, where, go: id => { show(id); w.focus(); }, screen: () => SCREENS[cur], setOverride: (t, v) => { if (v === null) delete S.override[t]; else S.override[t] = v; save(); MW.refresh(); }, reset: hardReset };
@@ -559,7 +559,7 @@ $('#logo').src = img(LOGO);
 $('#checkBtn').onclick = () => MW.open();
 $('#planBtn').onclick = () => {
   const W = Math.min(1100, screen.availWidth - 80), H = Math.min(900, screen.availHeight - 80);
-  const w = window.open('', 'wowspeak_mvu46_plan', `popup=yes,width=${W},height=${H},left=30,top=30,resizable=yes,scrollbars=yes`);
+  const w = window.open('', 'wowspeak_mvu46s_plan', `popup=yes,width=${W},height=${H},left=30,top=30,resizable=yes,scrollbars=yes`);
   if (!w) { alert('Разрешите всплывающие окна, чтобы открыть план урока.'); return; }
   w.document.open(); w.document.write(D.plan_html); w.document.close();
 };
@@ -585,8 +585,25 @@ function report() {
 /* ───────── загрузка ───────── */
 const CACHE = [];
 function preload(urls, done) { let k = 0; if (!urls.length) return done(); urls.forEach(u => { const i = new Image(); CACHE.push(i); const fin = () => { k++; $('#lbar').style.width = (k / urls.length * 100) + '%'; if (k === urls.length) done(); }; i.onload = fin; i.onerror = fin; i.src = u; }); }
+
+/* Новый ученик или продолжить — спрашиваем, если в браузере остался прошлый урок (замечание МВУ 28.12) */
+let RESUME = false;
+function askResume() {
+  if (!RESUME) return;
+  const o = document.createElement('div');
+  o.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(30,20,60,.6);display:flex;align-items:center;justify-content:center;font-family:inherit';
+  o.innerHTML = '<div style="background:#fff;border-radius:18px;padding:28px 34px;max-width:560px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.35);color:#2b2150">'
+    + '<div style="font-size:24px;font-weight:800;margin-bottom:8px">В уроке остались ответы прошлого ученика</div>'
+    + '<div style="font-size:16px;margin-bottom:22px;color:#5b5080">Если это новый ученик — начните заново: ответы и чек-лист сбросятся.</div>'
+    + '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'
+    + '<button data-a="new" style="font:inherit;font-size:18px;font-weight:800;border:0;border-radius:14px;padding:12px 20px;background:linear-gradient(180deg,#ffe07a,#f5b400);color:#2b2150;cursor:pointer;box-shadow:0 3px 0 #c98d00">👋 Новый ученик — начать заново</button>'
+    + '<button data-a="go" style="font:inherit;font-size:18px;font-weight:800;border:2px solid #8b5cf6;border-radius:14px;padding:12px 20px;background:#fff;color:#2b2150;cursor:pointer">▶ Продолжить с того же места</button>'
+    + '</div></div>';
+  o.addEventListener('click', e => { const a = e.target.closest('button') && e.target.closest('button').dataset.a; if (a === 'new') hardReset(); else if (a === 'go') o.remove(); });
+  document.body.append(o);
+}
 load();
-preload(D.preload.map(img), () => { build(); show(0, false); $('#loader').style.display = 'none'; });
+preload(D.preload.map(img), () => { build(); show(0, false); $('#loader').style.display = 'none'; askResume(); });
 </script>
 </body>
 </html>
