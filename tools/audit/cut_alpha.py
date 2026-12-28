@@ -8,7 +8,7 @@ sys.path.insert(0,'../../vocab-images'); from lib import fname
 I='/tmp/claude-0/-home-user-classroom/d4a2a0a4-519c-5b81-af84-18451bfcf9dd/images/'
 P=json.load(open(sys.argv[1])); T=P['terms']; pre=sys.argv[2]
 def one(s):
-    a=np.array(Image.open(f"{I}{P['order'][str(s)]}.webp").convert('RGBA')); H,W=a.shape[:2]; al=a[...,3]; rgb=a[...,:3].astype(int)
+    a=np.array(Image.open(P['order'][str(s)] if str(P['order'][str(s)]).startswith('/') else f"{I}{P['order'][str(s)]}.webp").convert('RGBA')); H,W=a.shape[:2]; al=a[...,3]; rgb=a[...,:3].astype(int)
     fg=al>70; col=fg&((rgb.max(2)-rgb.min(2))>40); ts=T[(s-1)*10:s*10]; h=(len(ts)+1)//2; out=[]
     for i,(t,tr) in enumerate(ts):
         n=h if i<h else len(ts)-h; r=0 if i<h else 1; c=i if i<h else i-h; y0,y1=H*r//2,H*(r+1)//2
