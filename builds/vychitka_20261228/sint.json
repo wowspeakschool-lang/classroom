@@ -1,0 +1,366 @@
+{
+ "vych28/teddy_bear_is_happy_cfbf.mp3": [
+  "Teddy bear is happy.",
+  "en_US-amy"
+ ],
+ "vych28/red_8e81.mp3": [
+  "Red.",
+  "en_US-amy"
+ ],
+ "vych28/a_small_dog_0ec4.mp3": [
+  "a small dog.",
+  "en_US-amy"
+ ],
+ "vych28/a_big_dog_4fc0.mp3": [
+  "a big dog.",
+  "en_US-amy"
+ ],
+ "vych28/a_big_doll_464d.mp3": [
+  "a big doll.",
+  "en_US-amy"
+ ],
+ "vych28/it_is_a_toy_fish_it_s_small_a5be.mp3": [
+  "It is a toy fish. It's small.",
+  "en_US-amy"
+ ],
+ "vych28/it_is_a_cute_cat_0a0d.mp3": [
+  "It is a cute cat.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_pizza_cake_f0eb.mp3": [
+  "It's a pizza cake.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_broccoli_ice_cream_c9db.mp3": [
+  "It's a broccoli ice cream.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_fish_cake_4ec8.mp3": [
+  "It's a fish cake.",
+  "en_US-amy"
+ ],
+ "vych28/they_are_jeans_i_like_jeans_bbdd.mp3": [
+  "They are jeans. I like jeans.",
+  "en_US-amy"
+ ],
+ "vych28/i_have_a_pencil_3fb2_gb.mp3": [
+  "I have a pencil.",
+  "en_GB-alba"
+ ],
+ "vych28/a_book_3ad4_gb.mp3": [
+  "A book.",
+  "en_GB-alba"
+ ],
+ "vych28/i_have_a_t_shirt_i_don_t_have_a_skirt_7900_gb.mp3": [
+  "I have a T-shirt. I don't have a skirt.",
+  "en_GB-alba"
+ ],
+ "vych28/it_s_a_green_square_d11f.mp3": [
+  "It's a green square.",
+  "en_US-amy"
+ ],
+ "vych28/a_dog_can_run_a_dog_can_t_fly_b35f_gb.mp3": [
+  "A dog can run. A dog can't fly.",
+  "en_GB-alba"
+ ],
+ "vych28/two_red_squares_476b.mp3": [
+  "Two red squares.",
+  "en_US-amy"
+ ],
+ "vych28/a_blue_square_73af.mp3": [
+  "A blue square.",
+  "en_US-amy"
+ ],
+ "vych28/clean_teddy_bear_e4d3.mp3": [
+  "clean teddy bear.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_bed_feef.mp3": [
+  "It's a bed.",
+  "en_US-amy"
+ ],
+ "vych28/we_need_a_jacket_fa21.mp3": [
+  "We need a jacket.",
+  "en_US-amy"
+ ],
+ "vych28/a_tree_c5d9.mp3": [
+  "a tree.",
+  "en_US-amy"
+ ],
+ "vych28/i_like_the_river_i_don_t_like_the_jungle_de7d.mp3": [
+  "I like the river. I don't like the jungle.",
+  "en_US-amy"
+ ],
+ "vych28/i_have_a_triplet_it_s_green_with_orange_wheels_f698.mp3": [
+  "I have a triplet. It's green with orange wheels.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_red_car_with_green_wheels_a35e.mp3": [
+  "It's a red car with green wheels.",
+  "en_US-amy"
+ ],
+ "vych28/we_need_a_bottle_of_water_we_don_t_need_a_book_d52e.mp3": [
+  "We need a bottle of water. We don't need a book.",
+  "en_US-amy"
+ ],
+ "vych28/i_like_red_glasses_6746.mp3": [
+  "I like red glasses.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_a_prize_it_s_small_and_pink_4adb.mp3": [
+  "It's a prize. It's small and pink.",
+  "en_US-amy"
+ ],
+ "vych28/cut_glue_colour_540f.mp3": [
+  "Cut, glue, colour.",
+  "en_US-amy"
+ ],
+ "vych28/i_like_my_kitchen_6688.mp3": [
+  "I like my kitchen.",
+  "en_US-amy"
+ ],
+ "vych28/i_like_dogs_i_don_t_like_bats_cb51.mp3": [
+  "I like dogs. I don't like bats.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_kitchen_i_have_a_fridge_and_a_table_fd85.mp3": [
+  "This is my kitchen. I have a fridge and a table.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_family_this_is_my_mother_fb81.mp3": [
+  "This is my family. This is my mother.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_a_house_c97d.mp3": [
+  "This is a house.",
+  "en_US-amy"
+ ],
+ "vych28/she_is_looking_at_the_dog_bc7e.mp3": [
+  "She is looking at the dog.",
+  "en_US-amy"
+ ],
+ "vych28/give_her_the_teapot_5915.mp3": [
+  "Give her the teapot.",
+  "en_US-amy"
+ ],
+ "vych28/i_have_a_doll_we_should_play_with_a_doll_b9aa.mp3": [
+  "I have a doll. We should play with a doll!",
+  "en_US-amy"
+ ],
+ "vych28/i_have_a_red_t_rex_it_is_big_afbb.mp3": [
+  "I have a red T-Rex. It is big.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_doll_it_is_cute_c77c.mp3": [
+  "This is my doll. It is cute!",
+  "en_US-amy"
+ ],
+ "vych28/i_have_a_t_rex_it_can_roar_850c.mp3": [
+  "I have a T-Rex. It can roar!",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_doll_it_can_dance_d65f.mp3": [
+  "This is my doll. It can dance.",
+  "en_US-amy"
+ ],
+ "vych28/the_t_rex_can_fly_acba.mp3": [
+  "The T-Rex can fly.",
+  "en_US-amy"
+ ],
+ "vych28/i_want_to_buy_a_ticket_for_a_train_36bc_gb.mp3": [
+  "I want to buy a ticket for a train.",
+  "en_GB-alba"
+ ],
+ "vych28/i_go_hiking_i_have_a_backpack_0205_gb.mp3": [
+  "I go hiking. I have a backpack.",
+  "en_GB-alba"
+ ],
+ "vych28/can_i_have_a_pizza_please_i_ll_take_a_lemonade_43f9_gb.mp3": [
+  "Can I have a pizza, please? I'll take a lemonade.",
+  "en_GB-alba"
+ ],
+ "vych28/i_want_to_go_to_london_i_want_to_buy_stickers_ac30.mp3": [
+  "I want to go to London. I want to buy stickers.",
+  "en_US-amy"
+ ],
+ "vych28/a_banana_045e_gb.mp3": [
+  "A banana.",
+  "en_GB-alba"
+ ],
+ "vych28/look_at_the_dinosaur_it_is_beautiful_76b5_gb.mp3": [
+  "Look at the dinosaur! It is beautiful!",
+  "en_GB-alba"
+ ],
+ "vych28/i_have_a_map_6501_gb.mp3": [
+  "I have a map.",
+  "en_GB-alba"
+ ],
+ "vych28/a_shoe_a_shirt_and_socks_1416.mp3": [
+  "A shoe, a shirt and socks.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_science_project_it_s_a_rocket_ca1d_gb.mp3": [
+  "This is my science project. It's a rocket.",
+  "en_GB-alba"
+ ],
+ "vych28/i_want_to_take_an_apple_yummy_e909.mp3": [
+  "I want to take an apple. Yummy!",
+  "en_US-amy"
+ ],
+ "vych28/i_am_going_to_ride_on_a_merry_go_round_i_want_to_f_fe18_gb.mp3": [
+  "I am going to ride on a merry-go-round. I want to fly.",
+  "en_GB-alba"
+ ],
+ "vych28/this_is_space_food_it_is_an_apple_it_is_yummy_ed3d.mp3": [
+  "This is space food. It is an apple. It is yummy!",
+  "en_US-amy"
+ ],
+ "vych28/the_sun_is_big_09b8_gb.mp3": [
+  "The sun is big.",
+  "en_GB-alba"
+ ],
+ "vych28/a_canape_juice_and_a_cupcake_4b3f.mp3": [
+  "A canape, juice and a cupcake.",
+  "en_US-amy"
+ ],
+ "vych28/seven_8173.mp3": [
+  "Seven.",
+  "en_US-amy"
+ ],
+ "vych28/four_0142.mp3": [
+  "Four.",
+  "en_US-amy"
+ ],
+ "vych28/two_2f56.mp3": [
+  "Two.",
+  "en_US-amy"
+ ],
+ "vych28/my_head_2dc1.mp3": [
+  "My head.",
+  "en_US-amy"
+ ],
+ "vych28/this_is_my_brother_252a.mp3": [
+  "This is my brother.",
+  "en_US-amy"
+ ],
+ "vych28/run_829b_gb.mp3": [
+  "Run.",
+  "en_GB-alba"
+ ],
+ "vych28/i_ve_got_two_arms_i_ve_got_three_eyes_2269.mp3": [
+  "I've got two arms. I've got three eyes.",
+  "en_US-amy"
+ ],
+ "vych28/she_is_a_teacher_he_is_a_doctor_a261.mp3": [
+  "She is a teacher. He is a doctor.",
+  "en_US-amy"
+ ],
+ "vych28/are_you_swimming_are_you_running_9930.mp3": [
+  "Are you swimming? Are you running?",
+  "en_US-amy"
+ ],
+ "vych28/is_it_a_desk_66ca.mp3": [
+  "Is it a desk?",
+  "en_US-amy"
+ ],
+ "vych28/i_like_frogs_i_don_t_like_rats_what_about_you_7286.mp3": [
+  "I like frogs. I don't like rats. What about you?",
+  "en_US-amy"
+ ],
+ "vych28/the_frog_is_in_the_bag_d0be.mp3": [
+  "The frog is in the bag.",
+  "en_US-amy"
+ ],
+ "vych28/yes_i_like_spiders_2987.mp3": [
+  "Yes, I like spiders.",
+  "en_US-amy"
+ ],
+ "vych28/pizza_please_ok_sausages_and_peas_please_thank_you_123a.mp3": [
+  "Pizza, please. OK. Sausages and peas, please. Thank you. We've got pizza. We've got bananas.",
+  "en_US-amy"
+ ],
+ "vych28/the_carrots_are_in_the_soil_the_carrots_are_in_a_s_a0e8.mp3": [
+  "The carrots are in the soil. The carrots are in a shop.",
+  "en_US-amy"
+ ],
+ "vych28/it_s_big_and_green_i_like_climbing_i_don_t_like_su_0f55.mp3": [
+  "It's big and green. I like climbing. I don't like surfing.",
+  "en_US-amy"
+ ],
+ "vych28/do_you_play_tennis_on_mondays_35e1.mp3": [
+  "Do you play tennis on Mondays?",
+  "en_US-amy"
+ ],
+ "vych28/i_play_tennis_on_mondays_1354.mp3": [
+  "I play tennis on Mondays.",
+  "en_US-amy"
+ ],
+ "vych28/i_m_wearing_a_red_cap_and_blue_jeans_9ab5.mp3": [
+  "I'm wearing a red cap and blue jeans.",
+  "en_US-amy"
+ ],
+ "vych28/is_kate_wearing_a_white_skirt_1ff0.mp3": [
+  "Is Kate wearing a white skirt?",
+  "en_US-amy"
+ ],
+ "vych28/a_race_yes_let_s_go_cbb8.mp3": [
+  "A race? Yes, let's go!",
+  "en_US-amy"
+ ],
+ "vych28/the_cat_is_under_the_umbrella_f55c.mp3": [
+  "The cat is under the umbrella.",
+  "en_US-amy"
+ ],
+ "vych28/i_like_the_city_i_can_go_to_the_shops_here_3ba9.mp3": [
+  "I like the city. I can go to the shops here.",
+  "en_US-amy"
+ ],
+ "vych28/the_dog_is_next_to_the_house_a930_gb.mp3": [
+  "The dog is next to the house.",
+  "en_GB-alba"
+ ],
+ "vych28/flash_has_got_two_apples_for_everyone_c71d_gb.mp3": [
+  "Flash has got two apples for everyone.",
+  "en_GB-alba"
+ ],
+ "vych28/this_is_anna_she_has_got_green_eyes_and_brown_hair_70b3_gb.mp3": [
+  "This is Anna. She has got green eyes and brown hair. She is happy.",
+  "en_GB-alba"
+ ],
+ "vych28/this_is_a_car_it_goes_on_land_e27e_gb.mp3": [
+  "This is a car. It goes on land.",
+  "en_GB-alba"
+ ],
+ "vych28/flash_wants_to_join_the_football_team_she_doesn_t__11c3_gb.mp3": [
+  "Flash wants to join the football team. She doesn't like playing table tennis.",
+  "en_GB-alba"
+ ],
+ "vych28/i_like_playing_football_i_don_t_like_playing_hocke_57d6_gb.mp3": [
+  "I like playing football. I don't like playing hockey. So do I.",
+  "en_GB-alba"
+ ],
+ "vych28/reading_is_great_5911_gb.mp3": [
+  "Reading is great.",
+  "en_GB-alba"
+ ],
+ "vych28/i_want_to_go_camping_i_don_t_want_to_help_in_the_g_f4dd_gb.mp3": [
+  "I want to go camping. I don't want to help in the garden.",
+  "en_GB-alba"
+ ],
+ "vych28/don_t_drop_rubbish_2cb9_gb.mp3": [
+  "Don't drop rubbish.",
+  "en_GB-alba"
+ ],
+ "vych28/take_a_selfie_take_a_photo_e19e_gb.mp3": [
+  "Take a selfie. Take a photo.",
+  "en_GB-alba"
+ ],
+ "vych28/i_think_you_should_see_the_dentist_761c_gb.mp3": [
+  "I think you should see the dentist.",
+  "en_GB-alba"
+ ],
+ "vych28/a_basement_f1a1_gb.mp3": [
+  "a basement.",
+  "en_GB-alba"
+ ]
+}
