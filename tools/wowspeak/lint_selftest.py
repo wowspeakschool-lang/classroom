@@ -84,6 +84,29 @@ case('вид и род в одном наборе картинок',
 case('вид и род в наборе 13+',
      lambda: run_hyp({'w1012':[],'w13':['clothes','scarf','ticket','mug']}))
 
+def run_odd(S):
+    out=[]; L.check_odd(S,out.append); return out
+ODD_BASE=dict(rot=40, adv1012=[('waste','x'),('recycle','x'),('reuse','x')],
+              adv13=[('single-use','x'),('cut down on','x'),('greenwashing','x')],
+              odd_rounds_1012=[(['waste','recycle','reuse','bowl'],3)],
+              odd_rounds_13=[(['single-use','cut down on','greenwashing','vet'],3)])
+case('в раунде слово чужой деки', lambda: run_odd(dict(ODD_BASE)))
+case('раунды на оба уровня одним списком',
+     lambda: run_odd({'rot':40,'adv1012':[('waste','x')],'adv13':[('litter','x')],
+                      'odd_rounds':[(['waste','recycle','reuse','litter'],3)]}))
+
+def run_off(S):
+    out=[]; L.check_offline(S,out.append); return out
+case('ремарка для офлайна',
+     lambda: run_off({'mini_frame':'Walk around and ask - find a name for every line.'}))
+case('ремарка для офлайна в лид-ине',
+     lambda: run_off({'lead':[('Point at the line - how is your day?','x')]}))
+
+def run_mood(S):
+    out=[]; L.check_mood(S,out.append); return out
+case('шкала 1-5, а на слайде рожицы',
+     lambda: run_mood({'rot':35,'moods_beg':[('😄','Great'),('🙂','Fine')],'moods_adv':[]}))
+
 print('эталон: безупречный реквизит и шаблон')
 clean = run_prop({'kind':'week','people':['A','B','C'],
                   'busy':{'A':['Mon','Wed','Fri'],'B':['Tue','Wed','Sat'],
@@ -100,7 +123,14 @@ clean = run_prop({'kind':'week','people':['A','B','C'],
       + run_pre(dict(BASE, lead=[('What do you wear when it is cold?','x')],
                      moods_beg=[('🙂','Fine')])) \
       + run_art({'w1012':['hat','gloves'],'w13':['thermos']}) \
-      + run_hyp({'w1012':['red planet','rocket','Earth','oxygen'],'w13':['scarf','mug']})
+      + run_hyp({'w1012':['red planet','rocket','Earth','oxygen'],'w13':['scarf','mug']}) \
+      + run_odd({'rot':40,'adv1012':[('waste','x'),('recycle','x'),('reuse','x')],
+                 'adv13':[('single-use','x'),('cut down on','x'),('greenwashing','x')],
+                 'odd_everyday':['bin'],
+                 'odd_rounds_1012':[(['waste','recycle','reuse','bin'],3)],
+                 'odd_rounds_13':[(['single-use','cut down on','greenwashing','bin'],3)]}) \
+      + run_off({'mini_frame':'Ask the group one by one - find a name for every line.'}) \
+      + run_mood({'rot':35,'moods_beg':[('1️⃣','Rough'),('5️⃣','Great')],'moods_adv':[]})
 print('  на исправном:', '; '.join(clean) if clean else 'замечаний нет')
 
 caught=0

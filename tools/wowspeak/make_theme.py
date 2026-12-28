@@ -310,9 +310,14 @@ def notes(url,s5,s6,s9,red=None,games=(),mood='emoji',lead='questions',video='af
         {'label':'SLIDES {SERVICE}:','text':NOTE_SERVICE}]
     return n
 
-def game_specs(names,s,vocab,board):
+def game_specs(names,s,vocab,board,age=None):
     """Пара игр деки -> spec'и для билдера. Контент для odd и taboo считается
-    из самого словаря, отдельно писать его в теме не нужно."""
+    из самого словаря, отдельно писать его в теме не нужно.
+
+    age ('1012' или '13') нужен «лишнему слову»: раунды у двух уровней свои.
+    Аня, 28.12.2026: «есть задания к словам, которые не презентовали в общем
+    начале». Один общий список раундов на обе деки Advanced и означал ровно
+    это - в раундах стояли слова другого уровня."""
     out=[]
     for i,t in enumerate(names):
         bg=[s.get('g1','D4ECFF'),s.get('g2','FFE6D0'),s.get('g3','D4F5E6')][i%3]
@@ -329,8 +334,9 @@ def game_specs(names,s,vocab,board):
         elif t=='odd':
             # у функциональных тем словарь - это целые фразы, автораунды из них
             # не читаются: тема может задать свои короткие раунды.
+            rounds=(s.get('odd_rounds_'+age) if age else None) or s.get('odd_rounds')
             out.append({'type':'odd','bg':bg,
-                        'rounds':s.get('odd_rounds') or
+                        'rounds':rounds or
                                  odd_rounds([w for w,_ in vocab],s.get('odd_foreign',FOREIGN))})
         elif t=='taboo':
             out.append({'type':'taboo','bg':bg,
@@ -400,16 +406,16 @@ def run(s,outdir):
                 'items':s.get('it13_mini') or s['it13']}
     versions=[
       ('10-12 Beginners',beg('Speaking Club · 10-12 Beginners',s['w1012'],s['it1012'],'1012',
-       game_specs(gb1,s,[(w,None) for w in s['w1012']],None),None,
+       game_specs(gb1,s,[(w,None) for w in s['w1012']],None,'1012'),None,
        _prop(s,'beg1012',ICO,'1012')),S5_BEG,S6_BEG,s['s9_beg'],gb1),
       ('10-12 Advanced',adv('Speaking Club · 10-12 Advanced',s['adv1012'],s['disc1012'],s['board1012'],
-       game_specs(ga1,s,s['adv1012'],s['board1012']),
+       game_specs(ga1,s,s['adv1012'],s['board1012'],'1012'),
        _prop(s,'adv1012',ICO,'1012')),S5_ADV,S6_ADV,s['s9_adv1012'],ga1),
       ('13+ Beginners',beg('Speaking Club · 13+ Beginners',s['w13'],s['it13'],'13',
-       game_specs(gb2,s,[(w,None) for w in s['w13']],None),mini13,
+       game_specs(gb2,s,[(w,None) for w in s['w13']],None,'13'),mini13,
        _prop(s,'beg13',ICO,'13')),S5_BEG,S6_BEG,s['s9_beg'],gb2),
       ('13+ Advanced',adv('Speaking Club · 13+ Advanced',s['adv13'],s['disc13'],s['board13'],
-       game_specs(ga2,s,s['adv13'],s['board13']),
+       game_specs(ga2,s,s['adv13'],s['board13'],'13'),
        _prop(s,'adv13',ICO,'13')),S5_ADV,S6_ADV,s['s9_adv13'],ga2),
     ]
     # Тема может идти не на все группы: «Dream gadgets» только у Advanced,

@@ -11,10 +11,14 @@ S={
  'bg':'E8E4FA','g1':'D4ECFF','g2':'FFE6D0','g3':'D4F5E6',
  'vocab_title':'💻 New words! 🏫',
  # Целевых слов в лид-ине и разминке нет.
- 'mood_beg':'Point at the line — how awake are you right now?',
- 'mood_adv':'Point at the line — how awake are you right now?',
- 'moods_beg':[('⚡','Wide awake'),('🙂','Fine'),('😐','Half here'),('🥱','Sleepy'),('😴','Gone')],
- 'moods_adv':[('⚡','Wide awake'),('🙂','Fine'),('😐','Half here'),('🤔','Thinking'),('😴','Gone')],
+ # Чек-ин «шкала»: плашка просит цифру от 1 до 5, значит и варианты
+ # должны быть цифрами. Раньше плашка говорила «rate 1 to 5»,
+ # заметка преподавателю - «назови число», а на слайде стояли
+ # рожицы, и никакой шкалы не было вовсе. Аня, 28.12.2026.
+ 'mood_beg':'Give yourself a number from 1 to 5 — how awake are you? Say why.',
+ 'mood_adv':'Give yourself a number from 1 to 5 — how awake are you? Say why.',
+ 'moods_beg':[('1️⃣','Gone'),('2️⃣','Sleepy'),('3️⃣','Half here'),('4️⃣','Fine'),('5️⃣','Wide awake')],
+ 'moods_adv':[('1️⃣','Gone'),('2️⃣','Sleepy'),('3️⃣','Half here'),('4️⃣','Fine'),('5️⃣','Wide awake')],
  'lead':[('How do you get to school in the morning?','🚌'),
          ('What is the best moment of a school day?','🌟'),
          ('Where in your home can you work quietly?','🤫'),
@@ -32,7 +36,9 @@ S={
        ('Now watch: were you right?','✅')],
  'w1012':['laptop','webcam','desk at home','school desk','classmates','headphones'],
  'w13':['laptop','webcam','desk at home','school desk','mute','headphones'],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ # Клубы идут в зуме: ходить по классу некуда. Аня, 28.12.2026:
+ # «задание поспрашивать у людей вокруг - это норм в онлайне?»
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…learns better at home.','🏠'),
            ('…falls asleep in front of a screen.','😴'),
            ('…misses friends more than lessons.','🧑‍🤝‍🧑'),
@@ -63,10 +69,14 @@ S={
           ('miss out','to be left out of what happened while you were elsewhere'),
           ('self-discipline','doing the work when nobody will notice if you do not'),
           ('screen time','the hours a day your eyes spend on a bright rectangle')],
- 'odd_rounds':[(['laptop','webcam','headphones','classmates'],3),  # три вещи, одно люди
-               (['focus','miss out','drift off','daydream'],0),    # три когда теряешь нить, одно наоборот
-               (['break','lunch','playground','homework'],3),      # три отдых, одно работа
-               (['at home','in your room','at the kitchen table','in class'],3)],
+ 'odd_rounds_1012':[(['focus','miss out','at home','break'],2),      # три про ход урока, одно про место
+                    (['at home','on mute','break','advantages'],3),  # три можно показать, одно только объяснить
+                    (['advantages','focus','miss out','on mute'],3), # три про тебя на уроке, одно про кнопку
+                    (['focus','break','at home','on mute'],0)],      # три вокруг урока, одно в голове
+ 'odd_rounds_13':[(['advantages','focus','self-discipline','screen time'],0),  # три можно измерить в себе, одно это довод
+                  (['advantages','drawbacks','miss out','self-discipline'],3), # три это доводы, одно это чего не хватает
+                  (['miss out','drawbacks','screen time','advantages'],3),     # три про плохую сторону, одно про хорошую
+                  (['self-discipline','focus','advantages','screen time'],2)], # три про тебя, одно про спор
  'disc1012':{'headline':'Which school wins? 🏫','statement':'🏫 "Learning at home is better than going to school." Agree or disagree?',
    'options':['At home ✅','At school ❌','A bit of both 🤔'],
    'tasks':['Pick a side and give one reason - use focus, advantages, miss out.',

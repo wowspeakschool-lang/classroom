@@ -63,10 +63,17 @@ S={
           ('time-saving','it really does give you minutes back, not just feel fast'),
           ('gimmick','a feature that sells the thing and is never used again'),
           ('catch on','to be taken up by enough people to stay around')],
- 'odd_rounds':[(['remote','tablet','smart watch','battery'],3),    # три устройства, одно часть
-               (['invent','design','build','break'],3),            # три создают, одно ломает
-               (['useful','time-saving','handy','pointless'],3),
-               (['charger','battery','plug','touchscreen'],3)],    # три про питание, одно про экран
+ # Бытовые слова, на которые опираются раунды «лишнего»: уровень их
+ # не проходил, но знает. Объявляем явно, чтобы было видно, на что
+ # опирается игра, и чтобы сюда не просочились слова чужой деки.
+ 'odd_everyday':['break'],
+ 'odd_rounds_1012':[(['gadget','invent','charge','save time'],0),     # три это действия, одно это сам прибор
+                    (['gadget','battery','invent','useful'],2),       # три про прибор, одно что делает человек
+                    (['save time','gadget','battery','charge'],0),    # три про железо и питание, одно про пользу
+                    (['invent','charge','save time','break'],3)],     # три делают прибор лучше, одно его ломает
+ 'odd_rounds_13':[(['pointless','gimmick','time-saving','battery life'],3),   # три это оценка, одно это цифра
+                  (['battery life','time-saving','gimmick','come up with'],3),  # три описывают прибор, одно делает человек
+                  (['catch on','pointless','gimmick','time-saving'],0)],      # три это оценка, одно это что случилось
  'disc1012':{'headline':'Pitch your gadget 💡','statement':'💡 Pitch your invention to the class — make us want one.',
    'options':['My pitch 📣','I would buy it ✅','No thanks ❌'],
    'tasks':['Pitch it in three sentences - use gadget, invent, save time.',

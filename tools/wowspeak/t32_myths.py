@@ -38,7 +38,7 @@ S={
                (['hero','king','curse','creature'],2),         # три персонажа, одно событие
                (['brave','strong','magic','kind'],2),          # три про человека, одно про силу
                (['believe','prove','curse','check'],2)],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…knows a story about a dragon.','🐉'),('…would fight a giant.','💪'),
            ('…was in a castle once.','🏰'),('…is afraid of one monster.','👹'),
            ('…knows a hero from their country.','🦸'),('…likes to make up stories.','✍️')],

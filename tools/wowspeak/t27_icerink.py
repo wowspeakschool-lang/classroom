@@ -34,7 +34,7 @@ S={
        ('Use your three words in one sentence each.','🗣️')],
  'w1012':['skates','helmet','size','ticket','locker','ice rink'],
  'w13':['skates','helmet','size','ticket','locker','gloves'],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…can skate backwards.','⛸️'),('…has their own skates.','🎿'),
            ('…has never been to an ice rink.','🚫'),('…always wears a helmet.','🪖'),
            ('…fell over last winter.','💥'),('…knows their skate size.','🔢')],

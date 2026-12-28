@@ -397,11 +397,22 @@ def build(cfg,out):
         fresh=[sl for sl in prs.slides if sl.slide_id not in was and sl.slide_id not in hid_now]
         # полная инструкция на первом экране игры, дальше короткая пометка:
         # семь одинаковых абзацев подряд преподаватель просто перестаёт читать
+        def _counter(sl):
+            """Счётчик «3/6» с самого слайда. Считать раунды по числу новых
+            слайдов нельзя: у игры есть ещё финальный экран, и заметка писала
+            «round 2 of 7» там, где на экране стояло 2/6."""
+            for sh in sl.shapes:
+                if not sh.has_text_frame: continue
+                m=re.fullmatch(r'(\d+)/(\d+)',sh.text_frame.text.strip())
+                if m: return int(m.group(1)),int(m.group(2))
+            return None
         for k,sl in enumerate(fresh):
             if k==0: speaker(sl,note)
             else:
                 head=re.split(r'[.?]',(note or 'GAME').split('\n')[0])[0].strip()
-                speaker(sl,f'{head} — round {k+1} of {len(fresh)}. Same rules.')
+                c=_counter(sl)
+                if c: speaker(sl,f'{head} — round {c[0]} of {c[1]}. Same rules.')
+                else: speaker(sl,f'{head} — last screen of the game.')
     hid={sl.slide_id for sl in helpers}
     game_slides=[sl for sl in prs.slides if sl.slide_id not in before and sl.slide_id not in hid]
 

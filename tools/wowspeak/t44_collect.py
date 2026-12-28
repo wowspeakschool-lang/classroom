@@ -32,7 +32,9 @@ S={
        ('Now watch: were you right?','✅')],
  'w1012':['badge','sticker','coin','collection','album','box'],
  'w13':['display case','postcard','coin','shelf','album','keyring'],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ # Клубы идут в зуме: ходить по классу некуда. Аня, 28.12.2026:
+ # «задание поспрашивать у людей вокруг - это норм в онлайне?»
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…keeps something in a box under the bed.','📦'),
            ('…collected something when they were little.','🧸'),
            ('…swaps things with friends.','🔁'),
@@ -63,10 +65,18 @@ S={
           ('worth something','somebody else would pay real money for it'),
           ('obsessed','it has stopped being a hobby and started running you'),
           ('part with','to let go of something you did not plan to lose')],
- 'odd_rounds':[(['badge','sticker','coin','album'],3),        # три собираешь, одно хранилище
-               (['collect','swap','buy','lose'],3),           # три прибавляют, одно убавляет
-               (['rare','common','hard to find','one of a kind'],1),
-               (['box','shelf','display case','keyring'],3)],
+ # Бытовые слова, на которые опираются раунды «лишнего»: уровень их
+ # не проходил, но знает. Объявляем явно, чтобы было видно, на что
+ # опирается игра, и чтобы сюда не просочились слова чужой деки.
+ 'odd_everyday':['buy','throw away','forget'],
+ 'odd_rounds_1012':[(['rare','collect','swap','look after'],0),     # три что ты делаешь, одно какой предмет
+                    (['complete','display','buy','rare'],2),        # три про твою коллекцию, одно про магазин
+                    (['collect','throw away','swap','display'],1),  # три оставляют вещь у тебя, одно её убирает
+                    (['forget','look after','collect','complete'],0)],  # три про внимание, одно наоборот
+ 'odd_rounds_13':[(['swap','rare','worth something','obsessed'],0),     # три описывают, одно это действие
+                  (['swap','track down','part with','rare'],3),         # три что делаешь с предметом, одно какой он
+                  (['rare','worth something','obsessed','track down'],2),  # три про предмет, одно про тебя
+                  (['part with','swap','track down','obsessed'],3)],    # три что ты делаешь, одно какой ты
  'disc1012':{'headline':'Hot seat 🔥','statement':'🔥 One person sits in the hot seat. The rest ask about their collection.',
    'options':['I am in the seat 🪑','I am asking 🙋','Swap 🔁'],
    'tasks':['Hot seat: say what you collect - use collect, swap, rare.',

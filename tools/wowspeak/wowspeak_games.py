@@ -421,20 +421,45 @@ def _win(prs,bg,final='🏆 Well done!'):
     return s
 
 # ------------------------------------------------- картинка -> другой вид
-def silhouette(path,col='4A3B6E'):
-    """Тень предмета: цвет убираем, форму и внутренние грани оставляем.
-    Плоская заливка превращала карту, чемодан и снеки в три одинаковых пятна -
-    задание становилось угадайкой. Яркость пикселя переходит в оттенок одного
-    цвета: сгибы и колёса видно, а цвет не подсказывает."""
+def _rgb_and_body(path):
+    """Картинка на белом и маска самого предмета.
+
+    Иконки бывают двух пород. Старые - рисунок на белом фоне: предмет
+    приходится искать заливкой от углов. Новые - PNG с прозрачностью: там
+    предмет уже отмечен альфа-каналом, и искать ничего не надо.
+
+    Пока этой развилки не было, обе игры открывали файл через convert('RGB'),
+    а он молча выбрасывает альфу. У прозрачной иконки под ней лежит почти
+    белое, поэтому «краской» оказывались одни контуры: тень двери выходила
+    ПУСТЫМ белым слайдом, тень щётки - горсткой щетинок. Аня, 28.12.2026:
+    «у бегиннеров в заданиях с тенями вообще плохо тени видно и непонятно»."""
     from PIL import Image, ImageDraw
     import numpy as np
-    im=Image.open(path).convert('RGB'); a=np.asarray(im).astype(float)
+    src=Image.open(path)
+    if src.mode in ('RGBA','LA') or (src.mode=='P' and 'transparency' in src.info):
+        src=src.convert('RGBA')
+        arr=np.asarray(src).astype(float)
+        alpha=arr[:,:,3]/255.0
+        if alpha.min()<0.98:                      # прозрачность действительно есть
+            rgb=arr[:,:,:3]*alpha[...,None]+255.0*(1-alpha[...,None])
+            return rgb, alpha>0.45
+    im=src.convert('RGB'); a=np.asarray(im).astype(float)
     ink=(np.abs(a-255).sum(axis=2)>40)
     flat=Image.fromarray(np.where(ink,0,255).astype('uint8'),'L').copy()
     # .copy() обязателен: у картинки на буфере floodfill молча ничего не делает
     for xy in ((0,0),(im.width-1,0),(0,im.height-1),(im.width-1,im.height-1)):
         ImageDraw.floodfill(flat,xy,128)
-    body=(np.asarray(flat)!=128)                  # объект вместе с дырками внутри
+    return a, (np.asarray(flat)!=128)             # предмет вместе с дырками внутри
+
+
+def silhouette(path,col='4A3B6E'):
+    """Тень предмета: цвет убираем, форму и внутренние грани оставляем.
+    Плоская заливка превращала карту, чемодан и снеки в три одинаковых пятна -
+    задание становилось угадайкой. Яркость пикселя переходит в оттенок одного
+    цвета: сгибы и колёса видно, а цвет не подсказывает."""
+    from PIL import Image
+    import numpy as np
+    a,body=_rgb_and_body(path)
     base=np.array([int(col[i:i+2],16) for i in (0,2,4)],dtype=float)
     k=(0.55+0.45*(a.mean(axis=2)/255.0))[...,None]
     out=np.full(a.shape,255.0)
@@ -453,11 +478,12 @@ def zoom(path,frac=0.45,bias=0.45):
     показываем почти целиком: узнаваем силуэт, а не выдуманная деталь."""
     from PIL import Image
     import numpy as np
-    im=Image.open(path).convert('RGB'); a=np.asarray(im).astype(float)
+    a,body=_rgb_and_body(path)
+    im=Image.fromarray(a.astype('uint8'),'RGB')
     bb=_ink_box(a.astype(int))
     if bb is None: return path
     x0,y0,x1,y1=bb
-    ink=(np.abs(a-255).sum(axis=2)>40)
+    ink=body
     m=a.mean(axis=2)
     grad=np.abs(np.diff(m,axis=0,prepend=m[:1]))+np.abs(np.diff(m,axis=1,prepend=m[:,:1]))
     fr=0.9 if float(ink[y0:y1,x0:x1].mean())<0.25 else frac

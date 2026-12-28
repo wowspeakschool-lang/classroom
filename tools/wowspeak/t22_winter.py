@@ -36,7 +36,7 @@ S={
                (['warm up','layer up','stay dry','freezing'],3),  # три действия, одно состояние
                (['scarf','hack','trick','tip'],0),                # три идеи, одно вещь
                (['slippery','icy','keep warm','wet'],2)],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…wears a hat every day.','🎩'),('…hates gloves.','🧤'),
            ('…drinks hot tea at school.','☕'),('…sleeps under two blankets.','🛏️'),
            ('…likes snow.','❄️'),('…is never cold.','🔥')],

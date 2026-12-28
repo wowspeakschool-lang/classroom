@@ -14,10 +14,14 @@ S={
  'bg':'E4F7E8','g1':'D4F5E6','g2':'FFE4F0','g3':'FFF7D4',
  'vocab_title':'🍀 New words! 🐈‍⬛',
  # Целевых слов в лид-ине и разминке нет: открываются на слайде слов.
- 'mood_beg':'Point at the line — how is your day going?',
- 'mood_adv':'Point at the line — how is your day going?',
- 'moods_beg':[('😄','Great'),('🙂','Fine'),('😐','So-so'),('🥱','Slow'),('😣','Rough')],
- 'moods_adv':[('😄','Great'),('🙂','Fine'),('😐','So-so'),('🤔','Odd'),('😣','Rough')],
+ # Чек-ин «шкала»: плашка просит цифру от 1 до 5, значит и варианты
+ # должны быть цифрами. Раньше плашка говорила «rate 1 to 5»,
+ # заметка преподавателю - «назови число», а на слайде стояли
+ # рожицы, и никакой шкалы не было вовсе. Аня, 28.12.2026.
+ 'mood_beg':'Give your day a number from 1 to 5 — and say why.',
+ 'mood_adv':'Give your day a number from 1 to 5 — and say why.',
+ 'moods_beg':[('1️⃣','Rough'),('2️⃣','Slow'),('3️⃣','So-so'),('4️⃣','Fine'),('5️⃣','Great')],
+ 'moods_adv':[('1️⃣','Rough'),('2️⃣','Slow'),('3️⃣','So-so'),('4️⃣','Fine'),('5️⃣','Great')],
  'lead':[('Some days just go well from the start.','🌤️'),
          ('I have a favourite number.','🔢'),
          ('Spilling salt means nothing at all.','🧂'),
@@ -66,10 +70,15 @@ S={
           ('pass on','to give a rule or a story to the people after you'),
           ('make it up','to invent it and tell it as if it were true'),
           ('sign','a small thing that is supposed to tell you what is coming')],
- 'odd_rounds':[(['black cat','clover','horseshoe','lucky coin'],0),   # три на удачу, одно на беду
-               (['mirror','umbrella','clover','ladder'],2),           # три к несчастью, одно к удаче
-               (['cross your fingers','touch wood','make a wish','break a mirror'],3),
-               (['Friday','number 13','black cat','broken mirror'],0)], # три приметы, одно просто день
+ # Раунды только из слов СВОЕГО уровня: 10-12 Advanced и 13+ Advanced видят
+ # разные словари, общий список раундов спрашивал бы чужие слова.
+ 'odd_rounds_1012':[(['lucky','bring luck','touch wood','unlucky'],3),   # три про удачу, одно про беду
+                    (['cross your fingers','touch wood','believe','bring luck'],2),  # три делаешь руками, одно в голове
+                    (['believe','lucky','unlucky','bring luck'],0)],     # три про саму удачу, одно про то, что ты думаешь
+ 'odd_rounds_13':[(['make it up','superstition','sign','bring bad luck'],0),  # три существуют сами, одно выдумано
+                  (['believe in','pass on','make it up','sign'],3),           # три что люди делают, одно что замечают
+                  (['superstition','bring bad luck','pass on','sign'],2),     # три про саму примету, одно что с ней делают
+                  (['sign','believe in','superstition','bring bad luck'],1)], # три это вещи, одно это что ты делаешь
  'disc1012':{'headline':'Do you believe it? 🍀','statement':'🍀 "Lucky things really work." Agree or disagree?',
    'options':['They work ✅','They do nothing ❌','Only sometimes 🤔'],
    'tasks':['Pick a side and give one example - use lucky, unlucky, believe.',

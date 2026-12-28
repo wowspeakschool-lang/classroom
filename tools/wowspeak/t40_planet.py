@@ -61,10 +61,14 @@ S={
           ('make a difference','to change the outcome, not only how you feel'),
           ('greenwashing','looking green in the advert and nowhere else'),
           ('throwaway culture','a habit of replacing instead of repairing')],
- 'odd_rounds':[(['bottle','tote bag','paper straw','tap'],3),       # три носишь с собой, одно дома
-               (['recycle','reuse','repair','throw away'],3),       # три продлевают жизнь вещи, одно кончает
-               (['light switch','tap','heating','bike'],3),         # три про дом, одно про дорогу
-               (['waste','litter','single-use','save energy'],3)],
+ 'odd_rounds_1012':[(['waste','recycle','reuse','save energy'],0),   # три помогают, одно это сама беда
+                    (['turn off','litter','save energy','recycle'],1),  # три делаешь нарочно, одно выходит само
+                    (['recycle','reuse','litter','turn off'],3),     # три про вещи, одно про электричество
+                    (['save energy','turn off','reuse','waste'],3)], # три что делаешь, одно что будет, если не делать
+ 'odd_rounds_13':[(['cut down on','single-use','throwaway culture','greenwashing'],0),  # три это беда, одно что ты делаешь
+                  (['carbon footprint','single-use','throwaway culture','make a difference'],3),  # три про урон, одно про перемену
+                  (['make a difference','cut down on','greenwashing','carbon footprint'],2),      # три честные, одно притворство
+                  (['throwaway culture','greenwashing','carbon footprint','cut down on'],3)],     # три ругают, одно делают
  'disc1012':{'headline':'Pitch your change 🌍','statement':'🌍 Pitch one small change to the class — make us want to do it too.',
    'options':['My pitch 📣','I would join ✅','Not for me ❌'],
    'tasks':['Pitch one change in three sentences - use waste, recycle, save energy.',

@@ -45,22 +45,26 @@ S={
            'My third guest is ___ .','I would ask them about ___ .',
            'I would cook ___ .'],
  'bye':'🍽️ See you next time! 💗',
- 'adv1012':[('invite','to ask somebody to come, and mean it'),
-            ('guest','the person who comes because you asked them'),
-            ('inspire','to make somebody want to try something themselves'),
-            ('would like to meet','how you name the person before you explain why'),
-            ('in person','face to face, not on a screen or in a book'),
-            ('seating plan','who sits next to whom, decided before they arrive')],
- 'adv13':[('invite','to ask somebody in, knowing they might say no'),
-          ('guest','somebody whose evening you are now responsible for'),
-          ('inspire','to change what another person thinks is possible'),
-          ('bring together','to put people in one room who would never meet'),
-          ('in person','close enough to see them get it wrong'),
-          ('awkward','the silence nobody at the table knows how to end')],
- 'odd_rounds':[(['invitation','place card','menu','guest'],3),    # три бумага, одно человек
-               (['invite','ask','welcome','refuse'],3),           # три зовёшь, одно отказ
-               (['dinner table','empty chair','seating plan','autograph'],3),
-               (['inspire','admire','look up to','forget'],3)],
+ 'adv1012':[('invite','to ask somebody to come'),
+            ('guest','the person who comes because you asked'),
+            ('inspire','to make somebody want to try it too'),
+            ('would like to meet','how you name the person you want to see'),
+            ('in person','face to face, not on a screen'),
+            ('seating plan','who sits next to whom at the table')],
+ 'adv13':[('invite','to ask somebody, knowing they may say no'),
+          ('guest','the person you are looking after tonight'),
+          ('inspire','to change what somebody thinks is possible'),
+          ('bring together','to put people in one room who never meet'),
+          ('in person','face to face, not on a screen'),
+          ('awkward','uncomfortable, when nobody knows what to say')],
+ 'odd_rounds_1012':[(['invite','would like to meet','inspire','guest'],3),    # три что ты делаешь, одно кто приходит
+                    (['guest','seating plan','invite','in person'],2),        # три про сам вечер, одно что делаешь до
+                    (['inspire','in person','would like to meet','seating plan'],3),  # три про человека, одно про стол
+                    (['in person','invite','guest','inspire'],0)],            # три про людей, одно про способ встречи
+ 'odd_rounds_13':[(['invite','bring together','inspire','awkward'],3),   # три что делает хозяин, одно как ощущается
+                  (['guest','in person','awkward','invite'],3),          # три про сам вечер, одно что делаешь заранее
+                  (['inspire','bring together','guest','invite'],2),     # три что ты делаешь, одно кто приходит
+                  (['in person','awkward','invite','guest'],1)],         # три про ужин, одно про чувство
  'disc1012':{'headline':'Press conference 📣','statement':'📣 One of you is the famous guest. The rest are the press.',
    'options':['I am the guest 🌟','I am the press 🎤','Swap 🔁'],
    'tasks':['Press: ask three questions - use invite, inspire, in person.',

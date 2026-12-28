@@ -6,6 +6,11 @@ from make_theme import run
 S={
  'rot':41,
  'useful_kind':'role-play','icons':'doctor','adv_unit':'phrase',
+ # У функциональной темы словарь Advanced - это целые фразы.
+ # «Лишнее слово» и «табу» на фразах не играются: в раунде четыре
+ # предложения, а описать фразу, не называя её слов, нельзя. Поэтому
+ # здесь свой набор игр из тех трёх, что фразы выдерживают.
+ 'games_adv':('quiz','board','twotruths'),
  'theme':"At the doctor's",
  'theme_beg':"At the doctor's",
  'theme_adv':"At the doctor's: describing symptoms",
@@ -54,18 +59,18 @@ S={
            'It started ___ .','It hurts when I ___ .',
            'Thank you, doctor.'],
  'bye':'🩺 See you next time! 💚',
- 'adv1012':[("I've got a sore throat.",'how you name the problem in one line'),
-            ('It hurts here.','what you say while you point at the place'),
-            ('How long have you had it?','what the doctor asks about time'),
-            ('Since Monday.','how you answer that question'),
-            ('Take this twice a day.','the instruction you must repeat back'),
-            ('Can I go to school?','the question every patient really wants answered')],
- 'adv13':[("I've had a sore throat since Monday and it's getting worse.",'a full opening: what, how long, which way it is going'),
-          ('It hurts when I swallow, not all the time.','how you make the symptom precise'),
-          ('How long have you had it?','the question you should have the answer ready for'),
-          ('Are you allergic to anything?','the question people forget to prepare'),
-          ('Take this twice a day, after food.','an instruction worth repeating back to be sure'),
-          ('Should I come back if it does not go?','the question that ends the visit well')],
+ 'adv1012':[("I've got a sore throat.",'You say this first: what is wrong.'),
+            ('It hurts here.','You say it while you point at the spot.'),
+            ('How long have you had it?','The doctor asks when it started.'),
+            ('Since Monday.','Your answer: the day it started.'),
+            ('Take this twice a day.','How often to take the medicine.'),
+            ('Can I go to school?','You ask what you are allowed to do.')],
+ 'adv13':[("I've had a sore throat since Monday.",'What is wrong, and since when.'),
+          ('It hurts when I swallow, not all the time.','You say exactly when it hurts.'),
+          ('How long have you had it?','The doctor asks when it started.'),
+          ('Are you allergic to anything?','Asked before any medicine is given.'),
+          ('Take this twice a day, after food.','How often, and with what.'),
+          ('Should I come back if it does not go?','You ask what to do if it stays.')],
  'odd_rounds':[(['headache','sore throat','cough','medicine'],3),   # три что болит, одно чем лечат
                (['doctor','nurse','chemist','prescription'],3),     # три люди, одно бумага
                (['rest','drink water','sleep','swim'],3),           # три помогают, одно нет
@@ -77,7 +82,7 @@ S={
             'Swap and do it again with a different problem.']},
  'disc13':{'headline':'At the surgery 🩺','statement':'🩺 Role-play abroad: you are ill, the doctor has five minutes and no notes about you.',
    'options':['I am the patient 🤒','I am the doctor 👩‍⚕️','Swap 🔁'],
-   'tasks':['Patient: open with what, how long and which way it is going.',
+   'tasks':['Patient: open with what is wrong, since when, and which way it is going.',
             'Doctor: ask about allergies and about what the patient has already tried.',
             'Swap. The second patient must disagree politely with the first advice.']},
  'board1012':['When did you last see a doctor?','What do you do for a headache?',

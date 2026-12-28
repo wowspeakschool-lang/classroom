@@ -32,7 +32,9 @@ S={
        ('Now watch: were you right?','✅')],
  'w1012':['cat','dog','food','lead','brush','toy'],
  'w13':['cat','dog','bowl','lead','vet','collar'],
- 'mini_title':'🔎 Find someone who','mini_frame':'Walk around and ask — find a name for every line.',
+ # Клубы идут в зуме: ходить по классу некуда. Аня, 28.12.2026:
+ # «задание поспрашивать у людей вокруг - это норм в онлайне?»
+ 'mini_title':'🔎 Find someone who','mini_frame':'Ask the group one by one — find a name for every line.',
  'it1012':[('…lives with an animal right now.','🏠'),
            ('…walks one every morning.','🌅'),
            ('…is a bit afraid of big ones.','😨'),
@@ -63,10 +65,18 @@ S={
           ('train','to teach it a habit until it does it without being asked'),
           ('take care of','to carry the whole job, not only the nice parts'),
           ('a dog person','somebody whose answer was decided years ago')],
- 'odd_rounds':[(['lead','collar','brush','vet'],3),      # три вещи, одно человек
-               (['loyal','gentle','independent','train'],3), # три какой он, одно что делаешь
-               (['feed','walk','wash','ignore'],3),      # три ухода, одно наоборот
-               (['bowl','food','water','toy'],3)],
+ # Бытовые слова, на которые опираются раунды «лишнего»: уровень их
+ # не проходил, но знает. Объявляем явно, чтобы было видно, на что
+ # опирается игра, и чтобы сюда не просочились слова чужой деки.
+ 'odd_everyday':['feed'],
+ 'odd_rounds_1012':[(['loyal','gentle','independent','train'],3),      # три какой он, одно что делаешь ты
+                    (['train','take care of','prefer','gentle'],3),    # три что делает человек, одно какой зверь
+                    (['loyal','gentle','prefer','independent'],2),     # три про зверя, одно про твой выбор
+                    (['gentle','loyal','independent','feed'],3)],      # три какой он, одно что делаешь каждый день
+ 'odd_rounds_13':[(['loyal','independent','low-maintenance','train'],3),      # три какой зверь, одно что делаешь ты
+                  (['train','take care of','a dog person','low-maintenance'],2),  # три про уход, одно про человека
+                  (['a dog person','loyal','independent','low-maintenance'],0),   # три про зверя, одно про хозяина
+                  (['low-maintenance','loyal','take care of','independent'],2)],  # три какой зверь, одно что делаешь ты
  'disc1012':{'headline':'Which one wins? 🐾','statement':'🐾 "Dogs are better pets than cats." Agree or disagree?',
    'options':['Dogs ✅','Cats ❌','It depends 🤔'],
    'tasks':['Pick a side and give one reason - use loyal, independent, take care of.',

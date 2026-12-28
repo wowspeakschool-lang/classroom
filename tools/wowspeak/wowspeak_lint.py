@@ -278,11 +278,103 @@ def check_hypernym(S, bad):
 # одним называемым отличием.
 
 def check_odd(S, bad):
-    from make_theme import plan
+    """Раунды должны быть свои у каждого уровня и только из его слов.
+
+    Аня, 28.12.2026: «есть задания к словам, которые не презентовали в общем
+    начале». Раунды были одним списком на обе деки Advanced, и в них стояли
+    картиночные слова Beginners - bowl, collar, vet, brush. Для 13+ Advanced
+    это слова из чужой деки: их никто не показывал. По всем девяти январским
+    темам таких слов оказалось от 11 до 16 из 16.
+
+    Теперь раунды задаются отдельно (`odd_rounds_1012`, `odd_rounds_13`), и
+    каждое слово раунда обязано быть либо из словаря этого уровня, либо из
+    `odd_everyday` - списка бытовых слов, который тема объявляет сама. Второе
+    нужно затем, чтобы «лишнее» могло отличаться по называемому признаку, и
+    видно, на какие слова тема опирается.
+    """
+    from make_theme import plan, LEGACY_UNTIL
     games = S.get('games_adv') or plan(S['rot'])['adv']
-    if 'odd' in games and not S.get('odd_rounds'):
-        bad('игра «лишнее слово» без своих odd_rounds - автонабор ставит '
-            'постороннее слово, выбрать можно не думая')
+    if 'odd' not in games: return
+    if int(S['rot']) <= LEGACY_UNTIL:
+        # Декабрьские и более ранние темы уже отданы; требуем от них только
+        # то, что требовали тогда - раунды, написанные руками.
+        if not S.get('odd_rounds'):
+            bad('игра «лишнее слово» без своих раундов - автонабор ставит '
+                'постороннее слово, выбрать можно не думая')
+        return
+    everyday = {w.lower() for w in (S.get('odd_everyday') or [])}
+    for age, key in (('10-12','1012'), ('13+','13')):
+        rounds = S.get('odd_rounds_'+key) or S.get('odd_rounds')
+        if not rounds:
+            bad(f'{age}: игра «лишнее слово» без своих раундов - автонабор '
+                f'ставит постороннее слово, выбрать можно не думая')
+            continue
+        mine = {w.lower() for w, _ in (S.get('adv'+key) or [])}
+        for words, idx in rounds:
+            if not 0 <= idx < len(words):
+                bad(f'{age}: в раунде {words} номер лишнего {idx} вне набора')
+            for w in words:
+                if w.lower() not in mine and w.lower() not in everyday:
+                    bad(f'{age}: «{w}» в раунде «лишнее слово», но этот уровень '
+                        f'его не проходил - либо слово своего словаря, либо '
+                        f'внеси в odd_everyday')
+
+# ------------------------------------------------ 2д. ремарки для офлайна
+# Аня, 28.12.2026: «задание поспрашивать у людей вокруг - это норм в онлайне?»
+# Клубы идут в зуме. Я писал режиссёрские ремарки для класса: «walk around»,
+# «point at the line». Ходить некуда, линии на слайде нет. Само задание при
+# этом живое - менять надо подводку, а не задание.
+
+OFFLINE = [
+    (r'\bwalk around\b',          'ходить по классу негде'),
+    (r'\bstand up\b',             'вставать в зуме незачем'),
+    (r'\baround the room\b',      'комнаты одной на всех нет'),
+    (r'\bcome to the board\b',    'доски у них нет'),
+    (r'\bpoint at the (line|board|wall)\b', 'показывать пальцем не на что'),
+    (r'\bpass (the|it|them) (paper|sheet|card|round)\b', 'передать из рук в руки нельзя'),
+    (r'\bswap seats\b',           'местами в зуме не меняются'),
+    (r'\bsit next to\b.*\bpartner\b', 'рядом никто не сидит'),
+]
+
+def check_offline(S, bad):
+    fields = []
+    for k in ('mood_beg','mood_adv','mini_frame','mini_frame13','frame_hint',
+              'lead_hint','flip_prompt','speak_note_en','prop_note_en'):
+        if S.get(k): fields.append((k, S[k]))
+    for k in ('lead','lead_adv','it1012','it13','it13_mini','vq'):
+        for item in (S.get(k) or []):
+            if isinstance(item,(list,tuple)) and item: fields.append((k, str(item[0])))
+    for k in ('board1012','board13'):
+        for t in (S.get(k) or []): fields.append((k, t))
+    for k in ('disc1012','disc13'):
+        d = S.get(k) or {}
+        for t in (d.get('tasks') or []): fields.append((k, t))
+        if d.get('statement'): fields.append((k, d['statement']))
+    for name, text in fields:
+        for rx, why in OFFLINE:
+            if re.search(rx, text, re.I):
+                bad(f'{name}: «{text[:60]}» - ремарка для офлайна, {why}')
+
+# --------------------------------- 2е. чек-ин: плашка против того, что видно
+# Аня, 28.12.2026: «в некоторых чекинах есть rate 1-5 и тут же эмоции».
+# Вариант «шкала» писал на плашке «Rate your day: 1 to 5», в заметке
+# преподавателю «назови число», а на слайде стояли рожицы. Ученик слышит одно,
+# видит другое. Проверяем, что варианты чек-ина отвечают своей плашке.
+
+DIGITS = {'1️⃣','2️⃣','3️⃣','4️⃣','5️⃣','6️⃣','7️⃣','8️⃣','9️⃣','🔟'}
+
+def check_mood(S, bad):
+    from make_theme import plan
+    kind = plan(S['rot'])['mood']
+    for key, who in (('moods_beg','Beginners'), ('moods_adv','Advanced')):
+        opts = S.get(key) or []
+        if not opts: continue
+        marks = [m for m, _ in opts]
+        if kind == 'scale' and not all(m in DIGITS for m in marks):
+            bad(f'{who}: чек-ин «шкала» просит цифру от 1 до 5, а в вариантах '
+                f'{" ".join(marks)} - либо цифры в вариантах, либо другой чек-ин')
+        if kind != 'scale' and all(m in DIGITS for m in marks):
+            bad(f'{who}: в вариантах чек-ина цифры, а плашка про них не говорит')
 
 # ----------------------------------------------------------- 3. повтор темы
 def words_of(S):
@@ -374,6 +466,8 @@ def main(paths):
         check_before_vocab(S,bad)
         check_articles(S,bad)
         check_hypernym(S,bad)
+        check_offline(S,bad)
+        check_mood(S,bad)
         check_odd(S,bad)
         if found:
             print(f'=== {name}')
