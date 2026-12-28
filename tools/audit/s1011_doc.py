@@ -100,7 +100,8 @@ T11=[([19265],'jump','прыгать','Девочка в футболке и б�
 B.append(('Т-Д','Тематические колоды · Переделки',[a[1:] for a in T11],[a[0] for a in T11]))
 S1=json.load(open('../quality/work66.json')); B.append(('С-1','Самые старые картинки · Замена',[a[:3] for a in S1],[a[3] for a in S1]))
 S2=json.load(open('../quality/work_c2.json')); B.append(('С-2','Реалистичные картинки · Замена рисунками',[a[:3] for a in S2],[a[3] for a in S2]))
-DONE={'10-1А','10-1Б'}   # листы пришли и выложены
+S3=json.load(open('redo28_prompt.json')); B.append(('Д-1','Переделки после проверки 28 декабря',[a[:3] for a in S3],[a[3] for a in S3]))
+DONE={b[0] for b in B}-{'Д-1'}   # листы пришли и выложены
 B=[b for b in B if b[0] not in DONE]
 D=Document(); st=D.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(10.5); st.element.rPr.rFonts.set(qn('w:eastAsia'),'Calibri'); st.paragraph_format.space_after=Pt(4)
 for s in D.sections: s.left_margin=s.right_margin=Cm(2); s.top_margin=s.bottom_margin=Cm(1.8); s.page_width=Cm(21); s.page_height=Cm(29.7)
@@ -114,7 +115,7 @@ def link(p,text,name):
     h=OxmlElement('w:hyperlink'); h.set(qn('w:anchor'),name); r=p.add_run(text); r.font.color.rgb=RGBColor(0x1F,0x5F,0xBF); r.font.underline=True; h.append(r._r); p._p.append(h)
 tot=sum(len(b[2]) for b in B); shp=sum((len(b[2])+9)//10 for b in B)
 D.add_paragraph('Промпты для картинок тренажёра',style='Title')
-D.add_paragraph(f'Spotlight 10, Spotlight 11 и замены в остальных программах. Всего {len(B)} промптов, {shp} листов, {tot} картинок.')
+D.add_paragraph(f'Осталось перерисовать последние картинки. Всего {len(B)} промптов, {shp} листов, {tot} картинок.')
 D.add_heading('Как работать',2)
 for t in ('Один промпт — одно сообщение в новом чате ChatGPT. Можно запускать несколько чатов сразу.','Копируйте всё от строки «▼ КОПИРОВАТЬ ОТСЮДА» до строки «▲ ДО СЮДА», сами эти строки не нужны.','Листы присылайте с кодом промпта из таблицы, например «10-1А». Порядок любой.','Если ChatGPT отказался рисовать лист, пришлите код и номер листа: описание перепишем.','Готовое отмечайте в последнем столбце.'): D.add_paragraph(t,style='List Number')
 D.add_heading('Список промптов',2)
