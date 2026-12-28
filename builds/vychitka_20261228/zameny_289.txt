@@ -1,0 +1,47 @@
+# новый файл · папка в media · какие адреса заменить (или один блок). Ставить только после «ок» Анны.
+# hotspot: book_street_v3 точки (7,8.5)(37,8.5)(68,8.5)(7,51)(38,54)(68,54); dreams_v3 точки 1 Canada (7,44) 2 lorry (57.5,44) 3 boat (32,95)
+# SM1 ю2 тест б4: ответ seven, поэтому торт с семью свечами; в ДЗ 2 - eight
+cheetah_fast_v3 wow-dragon-1/new wow-dragon-1/new/cheetah_fast
+snail_slow_v3 wow-dragon-1/new wow-dragon-1/new/snail_slow
+wheel_v3 wow-dragon-1/new wow-dragon-1/new/wheel
+water_bottle_v3 wow-dragon-1/new wow-dragon-1/new/water_bottle
+car_pink_v3 wow-dragon-1/new wow-dragon-1/new/car_pink
+space_food_v3 wow-dragon-2/new wow-dragon-2/legacy/26eaa8b0ceac
+triplet_v3 wow-dragon-1/new wow-dragon-1/legacy/5572a198f077 wow-dragon-2/legacy/5572a198f077
+triplet_old_v3 wow-dragon-1/new wow-dragon-1/legacy/1e254d97c974 wow-dragon-2/legacy/1e254d97c974
+shoes_v3 wow-dragon-2/new wow-dragon-2/legacy/aed3dbaa7377 wow-dragon-1/new/shoes_purple_flat
+kiwi_v3 wow-dragon-2/new wow-dragon-2/legacy/1624260a7909
+subway_v3 wow-dragon-2/new wow-dragon-2/legacy/ee6b82d12858
+wallet_v3 wow-dragon-2/new wow-dragon-2/legacy/a03eb0399eb7
+hook_v3 wow-dragon-2/new wow-dragon-2/legacy/270e4debc8a2
+mints_v3 wow-dragon-2/new wow-dragon-2/legacy/76bbf6f8984f
+bill_v3 wow-dragon-2/new wow-dragon-2/legacy/2c8f53139cbf
+canape_v3 wow-dragon-2/new wow-dragon-2/new/skewer
+juice_v3 wow-dragon-2/new wow-dragon-2/legacy/c7949ac1a18b
+strip_monstriki_v3 wow-dragon-2/new wow-dragon-2/new/strip_hw76_monstriki
+strip_odezhda_v3 wow-dragon-2/new wow-dragon-2/new/strip_hw75_odezhda
+strip_kanikuly_v3 wow-dragon-2/new wow-dragon-2/new/strip_hw52_kanikuly
+buy_v3 wow-dragon-2/new БЛОК:wow-dragon-2/Homework_37/3/buy
+t_girl_eight sm1/u2 БЛОК:sm1/ю2/Homework_2/14
+t_girl_seven_v3 sm1/u2 БЛОК:sm1/ю2/Unit_2_Test/4
+move_sideways_v3 sm1/u8 sm1/u8/move_sideways
+move_he_runs_sideways_v3 sm1/u8 sm1/u8/move_he_runs_sideways
+body_arm_v3 sm1/u8 sm1/u8/body_arms
+to_dive_v3 sm3/u5 sm3/u5/sea_diving_gear
+f_chin_v3 sm2/u6 sm2/u6/f_chin
+town_bus_station_v3 sm3/u4 sm3/u4/town_bus_station_v2
+pair_tv_watch_v3 sm3/u6 sm3/u6/pair_tv_watch
+objects_set_v3 sm0/new sm0/new/objects_set
+dreams_v3 sm2/u7 sm2/u7/dreams
+hair_wavy_v3 gg1/u4 gg1/u4/hair_wavy
+tf_girl_ten_v3 gg1/u1 gg1/u1/tf_girl_ten
+body_eyes_v3 gg1/u4 gg1/u4/body_eyes
+body_mouth_v3 gg1/u4 gg1/u4/body_mouth
+body_teeth_v3 gg1/u4 gg1/u4/body_teeth_v2
+photo_space_camp_v3 gg2/u3 gg2/u3/photo_space_camp_v2
+book_game_ads_v3 gg2/u4 gg2/u4/book_game_ads_v2
+hotel_v3 gg2/u5 gg2/u5/hotel_v2
+book_street_v3 gg2/u5 gg2/u5/book_street_v2
+jazz_v3 gg2/u8 gg2/u8/jazz_v2
+rock_v3 gg2/u8 gg2/u8/rock_v2
+basement_v3 gg3/u7 gg3/u7/basement
