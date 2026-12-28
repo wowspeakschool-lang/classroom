@@ -98,6 +98,19 @@ button{font-family:inherit;cursor:pointer}
 @keyframes holeglow{50%{filter:brightness(1.15);transform:translate(-50%,-50%) scale(1.06)}}
 @keyframes twinkle{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
 .hl{outline:.25em solid var(--gold);border-radius:1em}
+
+/* Плеер записи в нижней строке и окно Zoom (замечания МВУ 28.12) */
+.ap{position:absolute;left:8.6%;bottom:2.4%;z-index:60;display:flex;align-items:center;gap:.4em;font-size:1.05em;padding:.2em .7em .2em .3em;opacity:.95;cursor:pointer}
+.ap.off{padding:.25em .8em}
+.ap .pb{width:1.7em;height:1.7em;border-radius:50%;border:0;background:#7c3aed;color:#fff;font-size:.85em;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.ap input{width:9em;height:.35em;accent-color:#7c3aed;cursor:pointer}
+.ap .tm{font:700 .75em system-ui;min-width:2.6em;font-variant-numeric:tabular-nums;color:#4b3a7a}
+.zov{position:absolute;inset:0;z-index:200;background:rgba(30,20,60,.6);display:flex;align-items:center;justify-content:center}
+.zcard{position:relative;background:#fff;border-radius:1em;padding:1em 1.2em 1.1em;width:84%;max-height:92%;overflow:auto;box-shadow:0 .5em 2em rgba(0,0,0,.35);font:600 1em system-ui;color:#2b2150}
+.zcard img{width:100%;display:block;border-radius:.6em}
+.zcard .cap{display:flex;gap:1.5em;margin-top:.7em;font-size:1.05em;line-height:1.35}
+.zcard .cap>div{flex:1}
+.zx{position:absolute;right:.4em;top:.2em;font-size:1.5em;border:0;background:none;cursor:pointer;color:#555}
 </style>
 </head>
 <body>
@@ -105,7 +118,7 @@ button{font-family:inherit;cursor:pointer}
 <div id="app"><div id="stage">
   <div id="screens"></div>
   <div id="keys"></div>
-  <div id="topbar"><button class="tb" id="checkBtn" title="Чек-лист (для преподавателя)">✅</button><button class="tb" id="planBtn" title="План урока (для преподавателя)">📋</button></div>
+  <div id="topbar"><button class="tb" id="zoomBtn" style="font-size:1.1em" title="Как рисовать в Zoom — показать ученику">💻 Zoom</button><button class="tb" id="checkBtn" title="Чек-лист (для преподавателя)">✅</button><button class="tb" id="planBtn" title="План урока (для преподавателя)">📋</button></div>
   <button class="btn ghost" id="mapBtn">🗺 Map</button><button class="btn ghost" id="skipBtn" title="Пропустить этот экран (в чек-лист не идёт)">⏭ Skip</button>
   <div id="nav"><button class="btn ghost" id="restartBtn" title="Начать урок заново">↻</button><button class="btn ghost" id="backBtn">←</button><button class="btn" id="nextBtn">Next ➜</button></div>
   <canvas id="fx"></canvas>
@@ -149,10 +162,47 @@ function say(name) { const a = new Audio(D.audio[name]); a.play().catch(() => {}
 const SCREENS = [], SID = {};
 let cur = 0, hist = [];
 function add(s) { s.idx = SCREENS.length; SCREENS.push(s); SID[s.id] = s.idx; return s; }
+
+/* Плеер записи: учитель включает сам, есть пауза и перемотка (замечание МВУ 28.12) */
+let AP = null;
+const SVG_PAUSE = '<svg viewBox="0 0 10 10" width="0.9em" height="0.9em"><rect x="2" y="1.5" width="2.2" height="7" fill="#fff"/><rect x="5.8" y="1.5" width="2.2" height="7" fill="#fff"/></svg>';
+const SVG_PLAY = '<svg viewBox="0 0 10 10" width="0.9em" height="0.9em"><path d="M3 1.5 L8.5 5 L3 8.5 Z" fill="#fff"/></svg>';
+function aplayer(src, onStart) {
+  const a = new Audio(src); a.preload = 'auto';
+  const w = document.createElement('div'); w.className = 'btn ghost ap off'; w.textContent = '🔊 Listen';
+  const pb = document.createElement('button'); pb.className = 'pb';
+  const rg = document.createElement('input'); rg.type = 'range'; rg.min = 0; rg.max = 1000; rg.value = 0;
+  const tm = document.createElement('span'); tm.className = 'tm'; tm.textContent = '0:00';
+  const fmt = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  const icon = () => { pb.innerHTML = a.paused ? SVG_PLAY : SVG_PAUSE; };
+  let open = false;
+  function start() {
+    if (!open) { open = true; w.classList.remove('off'); w.textContent = ''; w.append(pb, rg, tm); }
+    if (a.ended) a.currentTime = 0;
+    a.play().catch(() => {}); icon(); if (onStart) onStart();
+  }
+  w.onclick = e => { if (!open) start(); e.stopPropagation(); };
+  pb.onclick = e => { e.stopPropagation(); if (a.paused) start(); else { a.pause(); icon(); } };
+  rg.oninput = e => { e.stopPropagation(); if (a.duration) a.currentTime = rg.value / 1000 * a.duration; };
+  rg.onclick = e => e.stopPropagation();
+  a.ontimeupdate = () => { if (a.duration) rg.value = a.currentTime / a.duration * 1000; tm.textContent = fmt(a.currentTime); };
+  a.onpause = a.onplay = a.onended = icon;
+  w.play = start; w.pause = () => a.pause();
+  AP = w; return w;
+}
+/* Окно «Как рисовать в Zoom» — открыть можно на любом экране */
+function zoomHelp() {
+  const o = document.createElement('div'); o.className = 'zov';
+  o.innerHTML = '<div class="zcard"><button class="zx" title="Закрыть">✕</button><img src="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_shared/zoom_help_v2.webp" alt=""><div class="cap"><div><b>💻 Компьютер:</b> нажми на карандаш внизу слева — появятся инструменты, можно рисовать на экране.</div><div><b>📱 Телефон или планшет:</b> тоже карандаш внизу слева. Мелко видно — раздвинь экран двумя пальцами.</div></div></div>';
+  o.onclick = e => { if (e.target === o || e.target.classList.contains('zx')) o.remove(); };
+  $('#nav').parentElement.append(o);
+}
+
 function show(i, push = true) {
   if (typeof i === 'string') i = SID[i];
   if (push && cur !== i) hist.push(cur);
   cur = i; const s = SCREENS[i];
+  if (AP) { AP.pause(); AP = null; }
   const box = $('#screens'); box.innerHTML = '';
   const node = el('div', { cls: 'screen' }); box.append(node);
   if (s.bg) node.append(el('img', { cls: 'bg', src: img(s.bg) }));
@@ -160,7 +210,7 @@ function show(i, push = true) {
   $('#nextBtn').style.display = (s.next || s.step) ? '' : 'none';
   $('#mapBtn').style.display = s.mapBtn ? '' : 'none';
   $('#skipBtn').style.display = (s.id === 'hello' || s.id === 'bye') ? 'none' : 'inline-block';
-  $('#topbar').style.display = s.id === 'hello' ? '' : 'none';   // кнопки преподавателя — только на первом экране (решение Анны 02.12)
+  $('#checkBtn').style.display = $('#planBtn').style.display = s.id === 'hello' ? '' : 'none';   // ✅ и 📋 — только на первом экране (решение Анны 02.12), 💻 Zoom — на всех   // кнопки преподавателя — только на первом экране (решение Анны 02.12)
   renderKeys(); MW.refresh();
 }
 // Next сначала делает следующий шаг сцены (прыжок, ключ, следующий предмет), и только когда шагов нет — ведёт дальше
@@ -170,6 +220,7 @@ $('#backBtn').onclick = () => { if (hist.length) show(hist.pop(), false); };
 $('#mapBtn').onclick = () => show('map');
 // Skip (решение Анны 10.12): пропускает текущий экран целиком, чек-лист не трогает; награда экрана выдаётся
 $('#skipBtn').onclick = () => { const s = SCREENS[cur]; if (s.onSkip) s.onSkip(); const t = s.skip || (typeof s.next === 'function' ? s.next() : s.next); if (t) show(t); else if (s.step) s.step(); };
+$('#zoomBtn').onclick = zoomHelp;
 $('#restartBtn').onclick = () => { if (confirm('Начать урок заново? Ключи и баллы чек-листа будут сброшены. Окно чек-листа закроется — откройте его снова кнопкой ✅.')) hardReset(); };
 document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') $('#backBtn').click(); if (/^[cCсС]$/.test(e.key)) MW.open(); if (/^[pPзЗ]$/.test(e.key)) $('#planBtn').click(); });
 

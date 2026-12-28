@@ -142,10 +142,8 @@ function build() {
   // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
   add({ id: 'tom', bg: 'bg/town_v2', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
     title(n, 'Find Tom!');
-    const hear = el('button', { cls: 'btn pur hear' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
-    const play = () => { heard = true; say('tom'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
-    hear.onclick = play;
+    n.append(aplayer(D.audio['tom'], () => { heard = true; }));  // учитель включает сам, автозапуска нет
     const xs = shuffle([13, 35.5, 64.5]);
     const boys = ['tom', 'boy_green_hat', 'boy_blue_jacket'].map((b, i) => { const d = put(n, 'obj/' + b + '_v3', xs[i], 99.5, 23, 'glow', () => pick(d, b === 'tom')); return d; });
     function pick(d, ok, auto) {
@@ -153,8 +151,7 @@ function build() {
       if (!ok) { first = false; d.classList.add('shake'); SND.bad(); setTimeout(() => d.classList.remove('shake'), 500); return; }
       found = true; if (!auto) autoMark('hasgot', first); SND.ok(); confetti(); boys.forEach(b => b.classList.remove('glow')); d.classList.add('bounce');
     }
-    setTimeout(() => { if (SCREENS[cur].id === 'tom') play(); }, 600);
-    SCREENS[cur].step = () => { if (!heard) { play(); return true; } if (!found) { pick(boys[0], true, true); return true; } return false; };
+    SCREENS[cur].step = () => { if (!found) { pick(boys[0], true, true); return true; } return false; };
   } });
   clueScreen('clue_tree', 'bg/town_v2', 'obj/clue_tree_v2', 'town');
 

@@ -2,7 +2,9 @@
 import os, re
 H = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(H, '..', 'mvu_46', 'template.html')).read().split('\n')
-core = '\n'.join(src[:212]); tail = '\n'.join(src[528:])
+_c = next(i for i, l in enumerate(src) if l.startswith('const title = (node')) + 1  # конец ядра — по метке, а не по номеру строки
+_t = next(i for i, l in enumerate(src) if l.startswith('/* ───────── окно преподавателя')) - 1
+core = '\n'.join(src[:_c]); tail = '\n'.join(src[_t:])
 def R(s, a, b, n=1):
     assert s.count(a) == n, (s.count(a), a[:60]); return s.replace(a, b)
 core = R(core, '<title>Wow Dragon — Treasure Quest</title>', '<title>Mystery — 10–12</title>')
@@ -129,7 +131,7 @@ out = core + '\n' + scenes + '\n' + tail
 # Splat: парный знак «Splat Kids × WowSpeak» маленький на каждом экране, справа вверху (замечания 1 и 27);
 # на «Привет» вверху справа кнопки преподавателя — знак встаёт под них. Кнопка Listen не прыгает (замечание 17).
 out = R(out, '<div id="topbar">', '<img id="brandLogo" alt="Splat Kids × WowSpeak"><div id="topbar">')
-out = R(out, "$('#topbar').style.display = s.id === 'hello' ? '' : 'none';", "$('#topbar').style.display = s.id === 'hello' ? '' : 'none'; $('#brandLogo').classList.toggle('low', s.id === 'hello');")
+out = R(out, "$('#checkBtn').style.display = $('#planBtn').style.display = s.id === 'hello' ? '' : 'none';", "$('#checkBtn').style.display = $('#planBtn').style.display = s.id === 'hello' ? '' : 'none'; $('#brandLogo').classList.add('low');")  # 💻 Zoom в углу на всех экранах — логотип всегда ниже
 out = R(out, "function build() {", "function build() {\n  $('#brandLogo').src = img('obj/logo_pair');")
 out = R(out, '.hl{outline', """#brandLogo{position:absolute;right:1%;top:1.5%;height:5.2%;z-index:58;background:rgba(255,255,255,.88);border-radius:.6em;padding:.3em .55em;box-shadow:0 .15em .5em rgba(0,0,0,.25);pointer-events:none}
 #brandLogo.low{top:10%}

@@ -187,12 +187,25 @@ h2{font-weight:800;font-size:3.6vh;margin:.2em 0 .5em;color:var(--gold2)}
 .tbg{position:absolute;inset:0;z-index:39;background:rgba(8,6,14,.82);display:none}
 #loader{position:fixed;inset:0;z-index:999;background:#0d0b12;color:var(--gold2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;font-weight:800;font-size:3vh}
 #loader .b{width:40vw;height:1.2vh;background:#2a2238;border-radius:1vh;overflow:hidden}#loader .b i{display:block;height:100%;width:0;background:var(--gold)}
+
+/* Плеер записи в нижней строке и окно Zoom (замечания МВУ 28.12) */
+.ap{position:absolute;left:8.6%;bottom:2.4%;z-index:60;display:flex;align-items:center;gap:.4em;font-size:1.05em;padding:.2em .7em .2em .3em;opacity:.95;cursor:pointer}
+.ap.off{padding:.25em .8em}
+.ap .pb{width:1.7em;height:1.7em;border-radius:50%;border:0;background:#7c3aed;color:#fff;font-size:.85em;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.ap input{width:9em;height:.35em;accent-color:#7c3aed;cursor:pointer}
+.ap .tm{font:700 .75em system-ui;min-width:2.6em;font-variant-numeric:tabular-nums;color:#4b3a7a}
+.zov{position:absolute;inset:0;z-index:200;background:rgba(30,20,60,.6);display:flex;align-items:center;justify-content:center}
+.zcard{position:relative;background:#fff;border-radius:1em;padding:1em 1.2em 1.1em;width:84%;max-height:92%;overflow:auto;box-shadow:0 .5em 2em rgba(0,0,0,.35);font:600 1em system-ui;color:#2b2150}
+.zcard img{width:100%;display:block;border-radius:.6em}
+.zcard .cap{display:flex;gap:1.5em;margin-top:.7em;font-size:1.05em;line-height:1.35}
+.zcard .cap>div{flex:1}
+.zx{position:absolute;right:.4em;top:.2em;font-size:1.5em;border:0;background:none;cursor:pointer;color:#555}
 </style>
 </head>
 <body>
 <div id="loader"><div>Loading…</div><div class="b"><i id="lbar"></i></div></div>
 <div id="app"><div id="stage">
-  <div id="topbar"><button class="tb plan" id="checkBtn" title="Чек-лист (для менеджера)">✅</button><button class="tb plan" id="planBtn" title="План урока (для менеджера)">📋</button><button class="tb" id="finBtn" title="Открыть замок и закончить">🚪</button></div>
+  <div id="topbar"><button class="tb" id="zoomBtn" title="Как рисовать в Zoom — показать ученику">💻 Zoom</button><button class="tb plan" id="checkBtn" title="Чек-лист (для менеджера)">✅</button><button class="tb plan" id="planBtn" title="План урока (для менеджера)">📋</button><button class="tb" id="finBtn" title="Открыть замок и закончить">🚪</button></div>
   <div id="parts"></div>
   <div id="screens"></div>
   <div id="env"></div>
@@ -254,9 +267,46 @@ function topicScore(t) {
 const SCREENS = []; // {id, part, render(el), topics:[], oral:[{key,label,topics,expect}], title, kind}
 let cur = 0, history = [];
 function addScreen(s) { s.idx = SCREENS.length; SCREENS.push(s); return s; }
+
+/* Плеер записи: учитель включает сам, есть пауза и перемотка (замечание МВУ 28.12) */
+let AP = null;
+const SVG_PAUSE = '<svg viewBox="0 0 10 10" width="0.9em" height="0.9em"><rect x="2" y="1.5" width="2.2" height="7" fill="#fff"/><rect x="5.8" y="1.5" width="2.2" height="7" fill="#fff"/></svg>';
+const SVG_PLAY = '<svg viewBox="0 0 10 10" width="0.9em" height="0.9em"><path d="M3 1.5 L8.5 5 L3 8.5 Z" fill="#fff"/></svg>';
+function aplayer(src, onStart) {
+  const a = new Audio(src); a.preload = 'auto';
+  const w = document.createElement('div'); w.className = 'btn ghost ap off'; w.textContent = '🔊 Listen';
+  const pb = document.createElement('button'); pb.className = 'pb';
+  const rg = document.createElement('input'); rg.type = 'range'; rg.min = 0; rg.max = 1000; rg.value = 0;
+  const tm = document.createElement('span'); tm.className = 'tm'; tm.textContent = '0:00';
+  const fmt = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  const icon = () => { pb.innerHTML = a.paused ? SVG_PLAY : SVG_PAUSE; };
+  let open = false;
+  function start() {
+    if (!open) { open = true; w.classList.remove('off'); w.textContent = ''; w.append(pb, rg, tm); }
+    if (a.ended) a.currentTime = 0;
+    a.play().catch(() => {}); icon(); if (onStart) onStart();
+  }
+  w.onclick = e => { if (!open) start(); e.stopPropagation(); };
+  pb.onclick = e => { e.stopPropagation(); if (a.paused) start(); else { a.pause(); icon(); } };
+  rg.oninput = e => { e.stopPropagation(); if (a.duration) a.currentTime = rg.value / 1000 * a.duration; };
+  rg.onclick = e => e.stopPropagation();
+  a.ontimeupdate = () => { if (a.duration) rg.value = a.currentTime / a.duration * 1000; tm.textContent = fmt(a.currentTime); };
+  a.onpause = a.onplay = a.onended = icon;
+  w.play = start; w.pause = () => a.pause();
+  AP = w; return w;
+}
+/* Окно «Как рисовать в Zoom» — открыть можно на любом экране */
+function zoomHelp() {
+  const o = document.createElement('div'); o.className = 'zov';
+  o.innerHTML = '<div class="zcard"><button class="zx" title="Закрыть">✕</button><img src="https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_shared/zoom_help_v2.webp" alt=""><div class="cap"><div><b>💻 Компьютер:</b> нажми на карандаш внизу слева — появятся инструменты, можно рисовать на экране.</div><div><b>📱 Телефон или планшет:</b> тоже карандаш внизу слева. Мелко видно — раздвинь экран двумя пальцами.</div></div></div>';
+  o.onclick = e => { if (e.target === o || e.target.classList.contains('zx')) o.remove(); };
+  $('#nav').parentElement.append(o);
+}
+
 function show(i, push = true) {
   if (push && cur !== i) history.push(cur);
   cur = i; const s = SCREENS[i];
+  if (AP) { AP.pause(); AP = null; }
   const box = $('#screens'); box.innerHTML = '';
   const node = el('div', { cls: 'screen on ' + (s.cls || '') });
   window.onresize = null;
@@ -289,6 +339,7 @@ function skip() {
   if (cur < SCREENS.length - 1) show(cur + 1);
 }
 $('#skipBtn').onclick = () => skip();
+$('#zoomBtn').onclick = zoomHelp;
 $('#restartBtn').onclick = () => { if (!confirm('Начать урок заново? Пройденные предметы, обрывки записки и баллы чек-листа будут сброшены. Окно чек-листа закроется — откройте его снова кнопкой ✅.')) return; hardReset(); };
 $('#backBtn').onclick = () => { if (TOAST.then) return closeToast(); const s = SCREENS[cur]; if (s.cards && s.ci > 0) { s.ci--; return show(cur, false); } if (s.step && s.step.i > 0) { s.step.i--; return show(cur, false); } if (history.length) show(history.pop(), false); };
 document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') $('#backBtn').click(); });

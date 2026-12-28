@@ -2,7 +2,9 @@
 import os, re
 H = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(H, '..', 'mvu_46', 'template.html')).read().split('\n')
-core = '\n'.join(src[:212]); tail = '\n'.join(src[528:])
+_c = next(i for i, l in enumerate(src) if l.startswith('const title = (node')) + 1  # конец ядра — по метке, а не по номеру строки
+_t = next(i for i, l in enumerate(src) if l.startswith('/* ───────── окно преподавателя')) - 1
+core = '\n'.join(src[:_c]); tail = '\n'.join(src[_t:])
 def R(s, a, b, n=1):
     assert s.count(a) == n, (s.count(a), a[:60]); return s.replace(a, b)
 core = R(core, '<title>Wow Dragon — Treasure Quest</title>', '<title>Treasure Hunt — 7–9</title>')

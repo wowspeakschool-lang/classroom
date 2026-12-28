@@ -186,10 +186,8 @@ function build() {
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
   add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
     title(n, 'Who is the criminal?', 'top:1%');
-    const hear = el('button', { cls: 'btn pur hear', style: 'top:auto;bottom:3%;left:15%' }, '🔊 Listen'); n.append(hear);
     let heard = false, found = false, first = true;
-    const play = () => { heard = true; say('criminal'); hear.classList.remove('hp'); void hear.offsetWidth; hear.classList.add('hp'); };
-    hear.onclick = play;
+    n.append(aplayer(D.audio['criminal'], () => { heard = true; }));  // учитель включает сам, автозапуска нет
     MEN.forEach(([x, , p]) => put(n, p, x, 93, 74, ''));
     const zones = MEN.map(([x, id]) => { const z = el('button', { cls: 'man', style: `left:${x}%` }); z.onclick = () => pick(z, id === 'crim'); n.append(z); return z; });
     function pick(z, ok, auto) {
@@ -197,7 +195,7 @@ function build() {
       if (!ok) { first = false; z.classList.remove('no'); void z.offsetWidth; z.classList.add('no'); SND.bad(); return; }
       found = true; if (!auto) autoMark('appearance', first); z.classList.add('yes'); z.append(el('span', { cls: 'gotit' }, 'Got him!')); SND.ok(); confetti();
     }
-    SCREENS[cur].step = () => { if (!heard) { play(); return true; } if (!found) { pick(zones[2], true, true); return true; } return false; };
+    SCREENS[cur].step = () => { if (!found) { pick(zones[2], true, true); return true; } return false; };
   } });
   // 9. Психологический портрет — только сильным (Skip): вопросы по одному, ребёнок отвечает за преступника
   add({ id: 'portrait', bg: 'bg/interrogation_v2', keysBar: true, next: 'formula', render(n) {
