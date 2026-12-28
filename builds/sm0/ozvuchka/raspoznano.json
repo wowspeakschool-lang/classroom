@@ -1,0 +1,337 @@
+[
+ {
+  "slovo": "arms",
+  "uslyshano": "Arms",
+  "sovpalo": true
+ },
+ {
+  "slovo": "bath",
+  "uslyshano": "Bath.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "bike",
+  "uslyshano": "Bike",
+  "sovpalo": true
+ },
+ {
+  "slovo": "brother",
+  "uslyshano": "Brother",
+  "sovpalo": true
+ },
+ {
+  "slovo": "cake",
+  "uslyshano": "Cake.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "car",
+  "uslyshano": "Car.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "chin",
+  "uslyshano": "Chen",
+  "sovpalo": false
+ },
+ {
+  "slovo": "chip",
+  "uslyshano": "CHIP",
+  "sovpalo": true
+ },
+ {
+  "slovo": "cube",
+  "uslyshano": "Hu-",
+  "sovpalo": false
+ },
+ {
+  "slovo": "dad",
+  "uslyshano": "DAD",
+  "sovpalo": true
+ },
+ {
+  "slovo": "dance",
+  "uslyshano": "DUNCE",
+  "sovpalo": false
+ },
+ {
+  "slovo": "day",
+  "uslyshano": "Day",
+  "sovpalo": true
+ },
+ {
+  "slovo": "doctor",
+  "uslyshano": "Doctor",
+  "sovpalo": true
+ },
+ {
+  "slovo": "duck",
+  "uslyshano": "Duck.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "ears",
+  "uslyshano": "Ears",
+  "sovpalo": true
+ },
+ {
+  "slovo": "eat",
+  "uslyshano": "Eat",
+  "sovpalo": true
+ },
+ {
+  "slovo": "eyes",
+  "uslyshano": "Eyes",
+  "sovpalo": true
+ },
+ {
+  "slovo": "fish",
+  "uslyshano": "Fish.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "five",
+  "uslyshano": "Bye!",
+  "sovpalo": false
+ },
+ {
+  "slovo": "gardener",
+  "uslyshano": "Gardiner",
+  "sovpalo": false
+ },
+ {
+  "slovo": "grandma",
+  "uslyshano": "Grandma",
+  "sovpalo": true
+ },
+ {
+  "slovo": "green",
+  "uslyshano": "Green.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "head",
+  "uslyshano": "Head",
+  "sovpalo": true
+ },
+ {
+  "slovo": "home",
+  "uslyshano": "Home.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "jam",
+  "uslyshano": "Gem.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "jet",
+  "uslyshano": "Chat.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "jug",
+  "uslyshano": "Jug.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "June",
+  "uslyshano": "June.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "kick",
+  "uslyshano": "cake.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "king",
+  "uslyshano": "King.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "kite",
+  "uslyshano": "Kite.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "legs",
+  "uslyshano": "Legs",
+  "sovpalo": true
+ },
+ {
+  "slovo": "lunch",
+  "uslyshano": "Lunch",
+  "sovpalo": true
+ },
+ {
+  "slovo": "mouth",
+  "uslyshano": "MOUTH",
+  "sovpalo": true
+ },
+ {
+  "slovo": "nine",
+  "uslyshano": "9",
+  "sovpalo": false
+ },
+ {
+  "slovo": "nose",
+  "uslyshano": "nose.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "park",
+  "uslyshano": "Hark!",
+  "sovpalo": false
+ },
+ {
+  "slovo": "play",
+  "uslyshano": "Play.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "quilt",
+  "uslyshano": "Quilt",
+  "sovpalo": true
+ },
+ {
+  "slovo": "quit",
+  "uslyshano": "Quit.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "quiz",
+  "uslyshano": "Quiz.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "rain",
+  "uslyshano": "RAIN",
+  "sovpalo": true
+ },
+ {
+  "slovo": "read",
+  "uslyshano": "Read.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "ring",
+  "uslyshano": "RAIN",
+  "sovpalo": false
+ },
+ {
+  "slovo": "rose",
+  "uslyshano": "Rose",
+  "sovpalo": true
+ },
+ {
+  "slovo": "run",
+  "uslyshano": "Run.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "say",
+  "uslyshano": "Say",
+  "sovpalo": true
+ },
+ {
+  "slovo": "sea",
+  "uslyshano": "C",
+  "sovpalo": false
+ },
+ {
+  "slovo": "see",
+  "uslyshano": "See",
+  "sovpalo": true
+ },
+ {
+  "slovo": "she",
+  "uslyshano": "See you next time!  Bye!",
+  "sovpalo": false
+ },
+ {
+  "slovo": "ship",
+  "uslyshano": "SHIV",
+  "sovpalo": false
+ },
+ {
+  "slovo": "shop",
+  "uslyshano": "Ciao!",
+  "sovpalo": false
+ },
+ {
+  "slovo": "sing",
+  "uslyshano": "SIN",
+  "sovpalo": false
+ },
+ {
+  "slovo": "sister",
+  "uslyshano": "Sister",
+  "sovpalo": true
+ },
+ {
+  "slovo": "sock",
+  "uslyshano": "Suck.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "star",
+  "uslyshano": "Star",
+  "sovpalo": true
+ },
+ {
+  "slovo": "swim",
+  "uslyshano": "Swim.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "tail",
+  "uslyshano": "tail.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "tea",
+  "uslyshano": "tea.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "teacher",
+  "uslyshano": "Teacher",
+  "sovpalo": true
+ },
+ {
+  "slovo": "this",
+  "uslyshano": "this.",
+  "sovpalo": true
+ },
+ {
+  "slovo": "three",
+  "uslyshano": "3.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "train",
+  "uslyshano": "train",
+  "sovpalo": true
+ },
+ {
+  "slovo": "tree",
+  "uslyshano": "three",
+  "sovpalo": false
+ },
+ {
+  "slovo": "tube",
+  "uslyshano": "Cheep.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "vet",
+  "uslyshano": "That.",
+  "sovpalo": false
+ },
+ {
+  "slovo": "zip",
+  "uslyshano": "said.",
+  "sovpalo": false
+ }
+]

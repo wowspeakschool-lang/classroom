@@ -1,0 +1,72 @@
+[
+ {
+  "kurs": "sm1",
+  "n": 413,
+  "old": "@site/media/sm1/u8/move_backwards.webp",
+  "new": "@site/media/sm1/u8/move_backwards_v2.webp",
+  "gde": "all",
+  "chto": "после генерации и python3 skript_sm1.py nazad mila: шагает спиной назад, стрелка за спину"
+ },
+ {
+  "kurs": "sm1",
+  "n": 418,
+  "old": "@site/media/sm1/u8/vocab_moves.webp",
+  "new": "@site/media/sm1/u8/vocab_moves_v2.webp",
+  "gde": "all",
+  "chto": "после генерации и python3 skript_sm1.py nazad mila: вторая фигура - backwards"
+ },
+ {
+  "kurs": "sm1",
+  "n": 422,
+  "old": "@site/media/sm1/u8/move_she_jumps_backwards.webp",
+  "new": "@site/media/sm1/u8/move_she_jumps_backwards_v2.webp",
+  "gde": "all",
+  "chto": "после генерации и python3 skript_sm1.py nazad mila: прыгает спиной назад"
+ },
+ {
+  "kurs": "sm1",
+  "n": 275,
+  "old": "@site/media/sm1/u5/hw5_mila_pics.webp",
+  "new": "@site/media/sm1/u5/hw5_mila_pics_v2.webp",
+  "gde": "all",
+  "chto": "после генерации и python3 skript_sm1.py nazad mila: цветной ряд: телевизор, футбол, книга"
+ },
+ {
+  "kurs": "sm1",
+  "n": 365,
+  "old": "@site/media/sm1/u7/emma_singing.webp",
+  "new": "@site/media/sm1/u7/emma_singing_v2.webp",
+  "gde": "all",
+  "chto": "после генерации: розовая футболка, зелёные брюки, чёрные туфли"
+ },
+ {
+  "kurs": "sm1",
+  "n": 244,
+  "old": "@site/media/sm1/u7/boy_singing.webp",
+  "new": "@site/media/sm1/u7/boy_singing_v2.webp",
+  "gde": "all",
+  "chto": "после генерации: микрофон и ноты"
+ },
+ {
+  "kurs": "sm1",
+  "n": 66,
+  "old": "@site/media/sm1/legacy/e41f138c52a8.webp",
+  "new": "@site/media/sm1/new/u1_touch_cat.webp",
+  "gde": [
+   [
+    "1",
+    "6",
+    "8"
+   ]
+  ],
+  "chto": "после генерации: гладит кота"
+ },
+ {
+  "kurs": "sm1",
+  "n": 265,
+  "old": "@site/media/sm1/u5/hw5_emma_hide.webp",
+  "new": "@site/media/sm1/u5/hw5_emma_hide_v2.webp",
+  "gde": "all",
+  "chto": "после генерации: Эмма в полный рост"
+ }
+]

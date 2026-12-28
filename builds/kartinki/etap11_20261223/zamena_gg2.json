@@ -1,0 +1,1074 @@
+[
+ {
+  "kurs": "gg2",
+  "n": 114,
+  "old": "@site/media/gg2/u3/download_song.webp",
+  "new": "@site/media/gg2/u3/download_song_v2.webp",
+  "gde": "all",
+  "chto": "стёрта чужая полоска у края, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 3,
+  "old": "@site/media/gg2/u1/subj_computer.webp",
+  "new": "@site/media/gg2/u1/subj_computer_v2.webp",
+  "gde": "all",
+  "chto": "стёрта чёрточка от соседней картинки, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 203,
+  "old": "@site/media/gg2/u4/fishing.webp",
+  "new": "@site/media/gg2/u4/fishing_v2.webp",
+  "gde": "all",
+  "chto": "стёрта чёрточка от соседней картинки, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 277,
+  "old": "@site/media/gg2/u7/motorbike.webp",
+  "new": "@site/media/gg2/u7/motorbike_v2.webp",
+  "gde": "all",
+  "chto": "стёрта чёрточка от соседней картинки, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 296,
+  "old": "@site/media/gg2/u7/suitcase.webp",
+  "new": "@site/media/gg2/u7/suitcase_v2.webp",
+  "gde": "all",
+  "chto": "убраны обрезанные стойки ручки у края, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 298,
+  "old": "@site/media/gg2/u7/passport.webp",
+  "new": "@site/media/gg2/u7/passport_v2.webp",
+  "gde": "all",
+  "chto": "на обложке ровный золотой глобус вместо каракулей"
+ },
+ {
+  "kurs": "gg2",
+  "n": 344,
+  "old": "@site/media/gg2/u8/book_tickets.webp",
+  "new": "@site/media/gg2/u8/book_tickets_v2.webp",
+  "gde": "all",
+  "chto": "стёрты учебниковые квадратики для галочек, поле по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 219,
+  "old": "@site/media/gg2/u5/book_street.webp",
+  "new": "@site/media/gg2/u5/book_street_v2.webp",
+  "gde": "all",
+  "chto": "дома в два ряда, вдвое крупнее; точки пересчитаны (teksty_gg2.json)"
+ },
+ {
+  "kurs": "gg2",
+  "n": 205,
+  "old": "@site/media/gg2/u4/book_game_ads.webp",
+  "new": "@site/media/gg2/u4/book_game_ads_v2.webp",
+  "gde": "all",
+  "chto": "три объявления столбиком, крупный текст, даты читаются (HTML в teksty_gg2.json)"
+ },
+ {
+  "kurs": "gg2",
+  "n": 231,
+  "old": "@site/media/gg2/u5/book_map_hospital.webp",
+  "new": "@site/media/gg2/u5/book_map_hospital_v2.webp",
+  "gde": "all",
+  "chto": "схема начерчена заново, чёткие надпись и значки"
+ },
+ {
+  "kurs": "gg2",
+  "n": 156,
+  "old": "@site/media/gg2/u3/book_download_song.webp",
+  "new": "@site/media/gg2/u3/book_download_song_v2.webp",
+  "gde": "all",
+  "chto": "на экране телефона нота и стрелка загрузки вместо пустого белого"
+ },
+ {
+  "kurs": "gg2",
+  "n": 150,
+  "old": "@site/media/gg2/u3/photo_space_camp.webp",
+  "new": "@site/media/gg2/u3/photo_space_camp_v2.webp",
+  "gde": "all",
+  "chto": "стёрты каракули вместо букв на скафандре и кресле"
+ },
+ {
+  "kurs": "gg2",
+  "n": 28,
+  "old": "@site/media/gg2/u1/book_football_question.webp",
+  "new": "@site/media/gg2/u1/book_football_question_v2.webp",
+  "gde": "all",
+  "chto": "вырезана без рамок соседних рисунков, вдвое чётче"
+ },
+ {
+  "kurs": "gg2",
+  "n": 25,
+  "old": "@site/media/gg2/u1/book_after_school.webp",
+  "new": "@site/media/gg2/u1/book_after_school_v2.webp",
+  "gde": "all",
+  "chto": "срезаны обрывки соседнего упражнения, вдвое чётче"
+ },
+ {
+  "kurs": "gg2",
+  "n": 134,
+  "old": "@site/media/gg2/u3/book_carla_big_al.webp",
+  "new": "@site/media/gg2/u3/book_carla_big_al_v2.webp",
+  "gde": "all",
+  "chto": "две фигуры стоят рядом, без цветных плашек страницы, чётче"
+ },
+ {
+  "kurs": "gg2",
+  "n": 88,
+  "old": "@site/media/gg2/u2/book_bake_perfect.webp",
+  "new": "@site/media/gg2/u2/book_bake_perfect_v2.webp",
+  "gde": "all",
+  "chto": "срезан обрывок страницы снизу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 227,
+  "old": "@site/media/gg2/u5/book_hammy_boat.webp",
+  "new": "@site/media/gg2/u5/book_hammy_boat_v2.webp",
+  "gde": "all",
+  "chto": "чёткий кадр из мультфильма, рук и планшета нет"
+ },
+ {
+  "kurs": "gg2",
+  "n": 2,
+  "old": "@site/media/gg2/u1/subj_art.webp",
+  "new": "@site/media/gg2/u1/subj_art_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 4,
+  "old": "@site/media/gg2/u1/subj_english.webp",
+  "new": "@site/media/gg2/u1/subj_english_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 5,
+  "old": "@site/media/gg2/u1/subj_french.webp",
+  "new": "@site/media/gg2/u1/subj_french_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 6,
+  "old": "@site/media/gg2/u1/subj_geography.webp",
+  "new": "@site/media/gg2/u1/subj_geography_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 8,
+  "old": "@site/media/gg2/u1/subj_maths.webp",
+  "new": "@site/media/gg2/u1/subj_maths_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 9,
+  "old": "@site/media/gg2/u1/subj_music.webp",
+  "new": "@site/media/gg2/u1/subj_music_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 11,
+  "old": "@site/media/gg2/u1/subj_science.webp",
+  "new": "@site/media/gg2/u1/subj_science_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 15,
+  "old": "@site/media/gg2/u1/laptop.webp",
+  "new": "@site/media/gg2/u1/laptop_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 17,
+  "old": "@site/media/gg2/u1/paints.webp",
+  "new": "@site/media/gg2/u1/paints_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 19,
+  "old": "@site/media/gg2/u1/rubber.webp",
+  "new": "@site/media/gg2/u1/rubber_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 22,
+  "old": "@site/media/gg2/u1/trainers.webp",
+  "new": "@site/media/gg2/u1/trainers_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 54,
+  "old": "@site/media/gg2/u1/lunch_box.webp",
+  "new": "@site/media/gg2/u1/lunch_box_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 55,
+  "old": "@site/media/gg2/u2/apple.webp",
+  "new": "@site/media/gg2/u2/apple_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 57,
+  "old": "@site/media/gg2/u2/bread.webp",
+  "new": "@site/media/gg2/u2/bread_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 58,
+  "old": "@site/media/gg2/u2/cereal.webp",
+  "new": "@site/media/gg2/u2/cereal_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 60,
+  "old": "@site/media/gg2/u2/chicken.webp",
+  "new": "@site/media/gg2/u2/chicken_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 61,
+  "old": "@site/media/gg2/u2/chips.webp",
+  "new": "@site/media/gg2/u2/chips_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 62,
+  "old": "@site/media/gg2/u2/fish.webp",
+  "new": "@site/media/gg2/u2/fish_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 63,
+  "old": "@site/media/gg2/u2/fruit.webp",
+  "new": "@site/media/gg2/u2/fruit_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 64,
+  "old": "@site/media/gg2/u2/ham.webp",
+  "new": "@site/media/gg2/u2/ham_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 66,
+  "old": "@site/media/gg2/u2/orange_juice.webp",
+  "new": "@site/media/gg2/u2/orange_juice_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 69,
+  "old": "@site/media/gg2/u2/potato.webp",
+  "new": "@site/media/gg2/u2/potato_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 70,
+  "old": "@site/media/gg2/u2/rice.webp",
+  "new": "@site/media/gg2/u2/rice_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 71,
+  "old": "@site/media/gg2/u2/salad.webp",
+  "new": "@site/media/gg2/u2/salad_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 72,
+  "old": "@site/media/gg2/u2/sandwich.webp",
+  "new": "@site/media/gg2/u2/sandwich_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 73,
+  "old": "@site/media/gg2/u2/sausage.webp",
+  "new": "@site/media/gg2/u2/sausage_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 74,
+  "old": "@site/media/gg2/u2/tomato.webp",
+  "new": "@site/media/gg2/u2/tomato_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 75,
+  "old": "@site/media/gg2/u2/tuna.webp",
+  "new": "@site/media/gg2/u2/tuna_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 76,
+  "old": "@site/media/gg2/u2/vegetables.webp",
+  "new": "@site/media/gg2/u2/vegetables_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 77,
+  "old": "@site/media/gg2/u2/water.webp",
+  "new": "@site/media/gg2/u2/water_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 78,
+  "old": "@site/media/gg2/u2/yoghurt.webp",
+  "new": "@site/media/gg2/u2/yoghurt_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 80,
+  "old": "@site/media/gg2/u2/butter.webp",
+  "new": "@site/media/gg2/u2/butter_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 81,
+  "old": "@site/media/gg2/u2/chocolate.webp",
+  "new": "@site/media/gg2/u2/chocolate_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 83,
+  "old": "@site/media/gg2/u2/flour.webp",
+  "new": "@site/media/gg2/u2/flour_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 85,
+  "old": "@site/media/gg2/u2/milk.webp",
+  "new": "@site/media/gg2/u2/milk_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 86,
+  "old": "@site/media/gg2/u2/strawberry.webp",
+  "new": "@site/media/gg2/u2/strawberry_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 87,
+  "old": "@site/media/gg2/u2/sugar.webp",
+  "new": "@site/media/gg2/u2/sugar_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 98,
+  "old": "@site/media/gg2/u2/packet_of_biscuits.webp",
+  "new": "@site/media/gg2/u2/packet_of_biscuits_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 102,
+  "old": "@site/media/gg2/u3/computer.webp",
+  "new": "@site/media/gg2/u3/computer_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 103,
+  "old": "@site/media/gg2/u3/laptop.webp",
+  "new": "@site/media/gg2/u3/laptop_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 109,
+  "old": "@site/media/gg2/u3/mouse.webp",
+  "new": "@site/media/gg2/u3/mouse_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 113,
+  "old": "@site/media/gg2/u3/chat_online.webp",
+  "new": "@site/media/gg2/u3/chat_online_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 115,
+  "old": "@site/media/gg2/u3/send_email.webp",
+  "new": "@site/media/gg2/u3/send_email_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 120,
+  "old": "@site/media/gg2/u3/jack.webp",
+  "new": "@site/media/gg2/u3/jack_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 122,
+  "old": "@site/media/gg2/u3/cat_sitting.webp",
+  "new": "@site/media/gg2/u3/cat_sitting_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 123,
+  "old": "@site/media/gg2/u3/fox_running.webp",
+  "new": "@site/media/gg2/u3/fox_running_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 124,
+  "old": "@site/media/gg2/u3/animals_eating.webp",
+  "new": "@site/media/gg2/u3/animals_eating_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 127,
+  "old": "@site/media/gg2/u3/dog_not_jumping.webp",
+  "new": "@site/media/gg2/u3/dog_not_jumping_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 128,
+  "old": "@site/media/gg2/u3/kittens_crying.webp",
+  "new": "@site/media/gg2/u3/kittens_crying_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 129,
+  "old": "@site/media/gg2/u3/bear_panda_walking.webp",
+  "new": "@site/media/gg2/u3/bear_panda_walking_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 130,
+  "old": "@site/media/gg2/u3/pandas_not_cleaning.webp",
+  "new": "@site/media/gg2/u3/pandas_not_cleaning_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 143,
+  "old": "@site/media/gg2/u3/cat_tired.webp",
+  "new": "@site/media/gg2/u3/cat_tired_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 171,
+  "old": "@site/media/gg2/u4/cheap.webp",
+  "new": "@site/media/gg2/u4/cheap_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 172,
+  "old": "@site/media/gg2/u4/dangerous.webp",
+  "new": "@site/media/gg2/u4/dangerous_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 176,
+  "old": "@site/media/gg2/u4/expensive.webp",
+  "new": "@site/media/gg2/u4/expensive_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 177,
+  "old": "@site/media/gg2/u4/high.webp",
+  "new": "@site/media/gg2/u4/high_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 178,
+  "old": "@site/media/gg2/u4/low.webp",
+  "new": "@site/media/gg2/u4/low_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 179,
+  "old": "@site/media/gg2/u4/safe.webp",
+  "new": "@site/media/gg2/u4/safe_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 183,
+  "old": "@site/media/gg2/u4/fast.webp",
+  "new": "@site/media/gg2/u4/fast_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 185,
+  "old": "@site/media/gg2/u4/funny.webp",
+  "new": "@site/media/gg2/u4/funny_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 186,
+  "old": "@site/media/gg2/u4/intelligent.webp",
+  "new": "@site/media/gg2/u4/intelligent_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 187,
+  "old": "@site/media/gg2/u4/kind.webp",
+  "new": "@site/media/gg2/u4/kind_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 192,
+  "old": "@site/media/gg2/u4/tiger.webp",
+  "new": "@site/media/gg2/u4/tiger_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 199,
+  "old": "@site/media/gg2/u4/kayaking.webp",
+  "new": "@site/media/gg2/u4/kayaking_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 200,
+  "old": "@site/media/gg2/u4/climbing.webp",
+  "new": "@site/media/gg2/u4/climbing_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 202,
+  "old": "@site/media/gg2/u4/sailing.webp",
+  "new": "@site/media/gg2/u4/sailing_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 206,
+  "old": "@site/media/gg2/u5/bank.webp",
+  "new": "@site/media/gg2/u5/bank_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 207,
+  "old": "@site/media/gg2/u5/cafe.webp",
+  "new": "@site/media/gg2/u5/cafe_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 208,
+  "old": "@site/media/gg2/u5/cinema.webp",
+  "new": "@site/media/gg2/u5/cinema_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 209,
+  "old": "@site/media/gg2/u5/hotel.webp",
+  "new": "@site/media/gg2/u5/hotel_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по бокам и снизу (верх срезан в исходнике)"
+ },
+ {
+  "kurs": "gg2",
+  "n": 210,
+  "old": "@site/media/gg2/u5/hospital.webp",
+  "new": "@site/media/gg2/u5/hospital_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 211,
+  "old": "@site/media/gg2/u5/library.webp",
+  "new": "@site/media/gg2/u5/library_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 212,
+  "old": "@site/media/gg2/u5/park.webp",
+  "new": "@site/media/gg2/u5/park_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 213,
+  "old": "@site/media/gg2/u5/museum.webp",
+  "new": "@site/media/gg2/u5/museum_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 214,
+  "old": "@site/media/gg2/u5/restaurant.webp",
+  "new": "@site/media/gg2/u5/restaurant_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 216,
+  "old": "@site/media/gg2/u5/clothes_shop.webp",
+  "new": "@site/media/gg2/u5/clothes_shop_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 217,
+  "old": "@site/media/gg2/u5/stadium.webp",
+  "new": "@site/media/gg2/u5/stadium_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 218,
+  "old": "@site/media/gg2/u5/theatre.webp",
+  "new": "@site/media/gg2/u5/theatre_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 234,
+  "old": "@site/media/gg2/u5/sports_centre.webp",
+  "new": "@site/media/gg2/u5/sports_centre_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 235,
+  "old": "@site/media/gg2/u5/film_studio.webp",
+  "new": "@site/media/gg2/u5/film_studio_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 236,
+  "old": "@site/media/gg2/u5/theme_park.webp",
+  "new": "@site/media/gg2/u5/theme_park_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 238,
+  "old": "@site/media/gg2/u5/police_station.webp",
+  "new": "@site/media/gg2/u5/police_station_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 239,
+  "old": "@site/media/gg2/u5/post_office.webp",
+  "new": "@site/media/gg2/u5/post_office_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 244,
+  "old": "@site/media/gg2/u5/small_house.webp",
+  "new": "@site/media/gg2/u5/small_house_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 255,
+  "old": "@site/media/gg2/u6/artist.webp",
+  "new": "@site/media/gg2/u6/artist_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 261,
+  "old": "@site/media/gg2/u6/footballer.webp",
+  "new": "@site/media/gg2/u6/footballer_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 263,
+  "old": "@site/media/gg2/u6/office_worker.webp",
+  "new": "@site/media/gg2/u6/office_worker_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 273,
+  "old": "@site/media/gg2/u7/car.webp",
+  "new": "@site/media/gg2/u7/car_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 274,
+  "old": "@site/media/gg2/u7/boat.webp",
+  "new": "@site/media/gg2/u7/boat_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 275,
+  "old": "@site/media/gg2/u7/bike.webp",
+  "new": "@site/media/gg2/u7/bike_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 278,
+  "old": "@site/media/gg2/u7/plane.webp",
+  "new": "@site/media/gg2/u7/plane_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 280,
+  "old": "@site/media/gg2/u7/train.webp",
+  "new": "@site/media/gg2/u7/train_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 281,
+  "old": "@site/media/gg2/u7/tram.webp",
+  "new": "@site/media/gg2/u7/tram_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 294,
+  "old": "@site/media/gg2/u7/guidebook.webp",
+  "new": "@site/media/gg2/u7/guidebook_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 297,
+  "old": "@site/media/gg2/u7/socks.webp",
+  "new": "@site/media/gg2/u7/socks_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 327,
+  "old": "@site/media/gg2/u8/wear_costume.webp",
+  "new": "@site/media/gg2/u8/wear_costume_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 338,
+  "old": "@site/media/gg2/u8/rock.webp",
+  "new": "@site/media/gg2/u8/rock_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по бокам и снизу (верх срезан в исходнике)"
+ },
+ {
+  "kurs": "gg2",
+  "n": 339,
+  "old": "@site/media/gg2/u8/pop.webp",
+  "new": "@site/media/gg2/u8/pop_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 340,
+  "old": "@site/media/gg2/u8/classical.webp",
+  "new": "@site/media/gg2/u8/classical_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 341,
+  "old": "@site/media/gg2/u8/rap.webp",
+  "new": "@site/media/gg2/u8/rap_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 342,
+  "old": "@site/media/gg2/u8/jazz.webp",
+  "new": "@site/media/gg2/u8/jazz_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по бокам и снизу (верх срезан в исходнике)"
+ },
+ {
+  "kurs": "gg2",
+  "n": 343,
+  "old": "@site/media/gg2/u8/country.webp",
+  "new": "@site/media/gg2/u8/country_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по кругу"
+ },
+ {
+  "kurs": "gg2",
+  "n": 89,
+  "old": "@site/media/gg2/u2/anya_pancakes.webp",
+  "new": "@site/media/gg2/u2/anya_pancakes_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 % по бокам"
+ },
+ {
+  "kurs": "gg2",
+  "n": 116,
+  "old": "@site/media/gg2/u3/surf_internet.webp",
+  "new": "@site/media/gg2/u3/surf_internet_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 117,
+  "old": "@site/media/gg2/u3/take_selfie.webp",
+  "new": "@site/media/gg2/u3/take_selfie_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 118,
+  "old": "@site/media/gg2/u3/talk_phone.webp",
+  "new": "@site/media/gg2/u3/talk_phone_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 119,
+  "old": "@site/media/gg2/u3/text_friend.webp",
+  "new": "@site/media/gg2/u3/text_friend_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 137,
+  "old": "@site/media/gg2/u3/angry.webp",
+  "new": "@site/media/gg2/u3/angry_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 138,
+  "old": "@site/media/gg2/u3/happy.webp",
+  "new": "@site/media/gg2/u3/happy_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 182,
+  "old": "@site/media/gg2/u4/beautiful.webp",
+  "new": "@site/media/gg2/u4/beautiful_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 188,
+  "old": "@site/media/gg2/u4/strong.webp",
+  "new": "@site/media/gg2/u4/strong_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 262,
+  "old": "@site/media/gg2/u6/nurse.webp",
+  "new": "@site/media/gg2/u6/nurse_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 260,
+  "old": "@site/media/gg2/u6/farmer.webp",
+  "new": "@site/media/gg2/u6/farmer_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 264,
+  "old": "@site/media/gg2/u6/pilot.webp",
+  "new": "@site/media/gg2/u6/pilot_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 265,
+  "old": "@site/media/gg2/u6/police_officer.webp",
+  "new": "@site/media/gg2/u6/police_officer_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 267,
+  "old": "@site/media/gg2/u6/singer.webp",
+  "new": "@site/media/gg2/u6/singer_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ },
+ {
+  "kurs": "gg2",
+  "n": 303,
+  "old": "@site/media/gg2/u7/take_photos.webp",
+  "new": "@site/media/gg2/u7/take_photos_v2.webp",
+  "gde": "all",
+  "chto": "белое поле 8 %, низ остался у края"
+ }
+]

@@ -7,6 +7,22 @@ H = os.path.dirname(os.path.abspath(__file__))
 hw = open(R + '/lessons/halloween/4-6.html').read()
 css = re.search(r'<style>\n(.*?)</style>', hw, re.S).group(1)
 T = open(H + '/template.html').read()
+# кнопка Skip в New Year ждёт отдельного слова Анны (23.12.2026 «пока не надо»): без SKIP=1 собираем с прежней стрелкой
+SKIP = os.environ.get('SKIP')
+if not SKIP:
+    a = '<button class="nav-skip" id="navFwd" title="Пропустить задание">Skip</button>'; assert T.count(a) == 1; T = T.replace(a, '<button class="nav-arrow" id="navFwd" title="skip">&#8594;</button>')
+LESSON_KEY = lambda adv: '10-12_' + ('advanced' if adv else 'beginners')
+
+def plan_new(adv=None):
+    import sys, os
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path[:0] = [here, os.path.dirname(here)]
+    import importlib.util, plan_v2
+    spec = importlib.util.spec_from_file_location('plan_data_' + os.path.basename(here).replace('-', '_'), os.path.join(here, 'plan_data.py'))
+    pd = importlib.util.module_from_spec(spec); spec.loader.exec_module(pd)
+    P = pd.data() if adv is None else pd.data(adv)
+    return plan_v2.page(P, LESSON_KEY(adv))
+
 
 M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 ST = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/newyear/'
@@ -46,9 +62,9 @@ def plan(adv):
              ' Следующая комната — Next или нажатие на картинку.', '"What room is it?" "What can you see in the kitchen?" "I can see a ..."')); p += 1
     r.append(row(p, '<b>Decorate the tree.</b> Гостиная, посередине голая ёлка в корзине. Справа украшения: звезда, колокольчики (красный, золотой, синий, серебряный), гирлянда. '
              + ('Задание на экране: <i>Put two red bells on it!</i> Ученик перетаскивает украшения на ёлку и говорит, что вешает.' if adv else 'Учитель говорит, что повесить, ученик перетаскивает украшение на ёлку.') +
-             ' Звезда встаёт на макушку сама. Когда есть звезда и два украшения, ёлка начинает светиться. Next вешает одно украшение за ученика.', '"Put the star on the top!" "Put a red bell on the tree."')); p += 1
+             ' Звезда встаёт на макушку сама. Когда есть звезда и два украшения, ёлка начинает светиться. Next вешает одно украшение за ученика.', '"Put the star on top of the tree!" "Put a red bell on the tree."')); p += 1
     r.append(row(p, '<b>What\'s on the tree?</b> Ёлка, которую нарядил ученик. '
-             + ('Утверждения про ёлку — <i>True</i> или <i>False</i>: <i>There are two red bells on the tree.</i> Ученик читает и проверяет по своей ёлке.' if adv else 'Учитель задаёт четыре вопроса, на экране подсказка-картинка: <i>What\'s on the top of the tree? How many bells are there? What colour are the bells? Are there lights on the tree?</i>') +
+             + ('Утверждения про ёлку — <i>True</i> или <i>False</i>: <i>There are two red bells on the tree.</i> Ученик читает и проверяет по своей ёлке.' if adv else 'Учитель задаёт четыре вопроса, на экране подсказка-картинка: <i>What\'s at the top of the tree? How many bells are there? What colour are the bells? Are there lights on the tree?</i>') +
              '', '"How many bells are there?" "There are three bells."')); p += 1
     r.append(row(p, '<b>Сообщение.</b> Вечер, тёмный дом. На телефон приходит сообщение: <i>' + ('We know you are home alone. We are going to come to your house at 9 o\'clock!' if adv else 'We are coming to your house at 9 o\'clock!') + '</i> и фото двух воров. В углу появляются часы — 8:00. Учитель: <i>«До девяти час. Готовим дом!»</i>', '"Look! A message!" "Who are they?" "Burglars!" "Oh no!"')); p += 1
     r.append(row(p, '<b>Обход дома с фонариком — новые слова.</b> Дом тёмный. Водите мышкой (пальцем) — фонарик светит, где указатель. В луче видны огоньки: нажмите на огонёк — карточка, урок произносит слово, ученик повторяет, а комната, где нашли вещь, загорается. Нажатие на карточку её закрывает. Нашли всё — светится весь дом.' + C + D, '"What\'s this?" "It\'s a ' + ('bucket' if adv else 'bell') + '!" "Say it!"')); p += 1
@@ -112,7 +128,7 @@ for lvl in ['beginners', 'advanced']:
     t = t.replace('/*LEVEL*/', lvl).replace('/*LEVELJS*/', json.dumps('adv' if adv else 'beg'), 1)
     t = t.replace('/*ASSETS*/', json.dumps(A), 1).replace('/*MUSIC*/', json.dumps(MUSIC), 1).replace('/*VIDEO*/', json.dumps(VIDEO), 1)
     t = t.replace('/*WORDAUDIO*/', json.dumps(wa), 1)
-    t = t.replace('/*PLAN*/', json.dumps(plan(adv)).replace('</', '<\\/'), 1)
+    t = t.replace('/*PLAN*/', json.dumps(plan_new(adv)).replace('</', '<\\/'), 1)
     for ph in ['/*HW_CSS*/', '/*ASSETS*/', '/*PLAN*/', '<!--PRELOAD-->', '/*LEVEL', '/*VIDEO', '/*WORDAUDIO', '/*MUSIC']:
         assert ph not in t, ph
     assert 'classroom.wowteach.ru' not in t

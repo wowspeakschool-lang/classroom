@@ -1,0 +1,440 @@
+[
+ {
+  "kurs": "wow-dragon-1",
+  "n": 304,
+  "old": "@site/media/wow-dragon-1/legacy/c7fa6f00b265.webp",
+  "new": "@site/media/wow-dragon-1/legacy/2942926f93f8.webp",
+  "gde": "all",
+  "chto": "джинсы: объёмные -> плоские, как соседи (готовый файл #480)",
+  "mesta": 29
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 310,
+  "old": "@site/media/wow-dragon-1/legacy/a7aaad30331d.webp",
+  "new": "@site/media/wow-dragon-1/new/shoes_purple_flat.webp",
+  "gde": "all",
+  "chto": "фиолетовые кеды плоские, с полем, край ровный",
+  "mesta": 23
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 486,
+  "old": "@site/media/wow-dragon-1/legacy/36a41a65e3a1.webp",
+  "new": "@site/media/wow-dragon-1/new/shoes_purple_flat.webp",
+  "gde": "all",
+  "chto": "фиолетовые кеды плоские, с полем, край ровный",
+  "mesta": 3
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 316,
+  "old": "@site/media/wow-dragon-1/legacy/f91ea8f7e69f.webp",
+  "new": "@site/media/wow-dragon-1/new/shoes_yellow_flat.webp",
+  "gde": "all",
+  "chto": "жёлтые кеды плоские: перекрашены из #486",
+  "mesta": 14
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 305,
+  "old": "@site/media/wow-dragon-1/legacy/0099c0ea54f7.webp",
+  "new": "@site/media/wow-dragon-1/new/skirt_purple_flat.webp",
+  "gde": "all",
+  "chto": "фиолетовая юбка плоская: перекрашена из зелёной #314",
+  "mesta": 13
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 307,
+  "old": "@site/media/wow-dragon-1/legacy/c5b5fa0f3242.webp",
+  "new": "@site/media/wow-dragon-1/new/skirt_yellow_flat.webp",
+  "gde": "all",
+  "chto": "жёлтая юбка плоская: перекрашена из зелёной #314",
+  "mesta": 21
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 312,
+  "old": "@site/media/wow-dragon-1/legacy/1f510c5a2aeb.webp",
+  "new": "@site/media/wow-dragon-1/new/shadow_skirt_flat.webp",
+  "gde": "all",
+  "chto": "тень новой юбки",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 341,
+  "old": "@site/media/wow-dragon-1/legacy/1c849f33f572.webp",
+  "new": "@site/media/wow-dragon-1/new/shadow_skirt_flat.webp",
+  "gde": "all",
+  "chto": "тень новой юбки",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 313,
+  "old": "@site/media/wow-dragon-1/legacy/962291dbe099.webp",
+  "new": "@site/media/wow-dragon-1/new/shadow_jeans_flat.webp",
+  "gde": "all",
+  "chto": "тень плоских джинсов",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 340,
+  "old": "@site/media/wow-dragon-1/legacy/05819031b952.webp",
+  "new": "@site/media/wow-dragon-1/new/shadow_shoes_flat.webp",
+  "gde": "all",
+  "chto": "тень плоских кед",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 357,
+  "old": "@site/media/wow-dragon-1/legacy/823ba47ef7eb.webp",
+  "new": "@site/media/wow-dragon-1/legacy/9ec75d9495d9.webp",
+  "gde": "all",
+  "chto": "кукла: объёмная -> плоская (готовый файл #94)",
+  "mesta": 11
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 359,
+  "old": "@site/media/wow-dragon-1/legacy/628242b26e52.webp",
+  "new": "@site/media/wow-dragon-1/new/shadow_doll_flat.webp",
+  "gde": "all",
+  "chto": "тень плоской куклы",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 400,
+  "old": "@site/media/wow-dragon-1/legacy/3f8ad76c2ab6.webp",
+  "new": "@site/media/wow-dragon-1/new/coins_1.webp",
+  "gde": "all",
+  "chto": "монетки одного размера и вида: 1",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 403,
+  "old": "@site/media/wow-dragon-1/legacy/ece64c3974a9.webp",
+  "new": "@site/media/wow-dragon-1/new/coins_2.webp",
+  "gde": "all",
+  "chto": "монетки одного размера и вида: 2",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 401,
+  "old": "@site/media/wow-dragon-1/legacy/a3145e149924.webp",
+  "new": "@site/media/wow-dragon-1/new/coins_3.webp",
+  "gde": "all",
+  "chto": "монетки одного размера и вида: 3",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 402,
+  "old": "@site/media/wow-dragon-1/legacy/30deee8397c1.webp",
+  "new": "@site/media/wow-dragon-1/new/coins_5.webp",
+  "gde": "all",
+  "chto": "монетки одного размера и вида: 5",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 404,
+  "old": "@site/media/wow-dragon-1/new/strip_hw48_monetki.webp",
+  "new": "@site/media/wow-dragon-1/new/coins_4.webp",
+  "gde": [
+   [
+    "2",
+    "48",
+    "7"
+   ]
+  ],
+  "chto": "четыре монетки того же размера, что в остальных вариантах",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 597,
+  "old": "@site/media/wow-dragon-1/new/lc_s.webp",
+  "new": "@site/media/wow-dragon-1/new/s_small_flat.webp",
+  "gde": "all",
+  "chto": "маленькая s тем же шрифтом и цветом, что остальные буквы",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 407,
+  "old": "@site/media/wow-dragon-1/new/u_small_flat.webp",
+  "new": "@site/media/wow-dragon-1/new/u_small_flat_v2.webp",
+  "gde": "all",
+  "chto": "поле вокруг буквы u",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 470,
+  "old": "@site/media/wow-dragon-1/new/cat_next_to_bed.webp",
+  "new": "@site/media/wow-dragon-1/new/cat_next_to_bed_v2.webp",
+  "gde": "all",
+  "chto": "кровать целиком, кот рядом",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 502,
+  "old": "@site/media/wow-dragon-1/new/forest_scene.webp",
+  "new": "@site/media/wow-dragon-1/new/forest_scene_v2.webp",
+  "gde": "all",
+  "chto": "верхушка дерева целая, поле сверху",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 187,
+  "old": "@site/media/wow-dragon-1/new/dog_white.webp",
+  "new": "@site/media/wow-dragon-1/new/dog_white_v2.webp",
+  "gde": "all",
+  "chto": "ухо и контур головы целые, следы стёрты",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 619,
+  "old": "@site/media/wow-dragon-1/legacy/d39f5b901ef7.webp",
+  "new": "@site/media/wow-dragon-1/new/half_microphone_l.webp",
+  "gde": "all",
+  "chto": "половинка прямого микрофона, без провода",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 620,
+  "old": "@site/media/wow-dragon-1/legacy/31db9307fc8c.webp",
+  "new": "@site/media/wow-dragon-1/new/half_microphone_r.webp",
+  "gde": "all",
+  "chto": "половинка прямого микрофона, без провода",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 564,
+  "old": "@site/media/wow-dragon-1/legacy/bcb220b2e401.webp",
+  "new": "@site/media/wow-dragon-1/new/weather_snowy.webp",
+  "gde": "all",
+  "chto": "снег внизу целый, край ровный",
+  "mesta": 11
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 67,
+  "old": "@site/media/wow-dragon-1/new/fish_yellow_3.webp",
+  "new": "@site/media/wow-dragon-1/new/fish_yellow_3_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 188,
+  "old": "@site/media/wow-dragon-1/new/cat_red.webp",
+  "new": "@site/media/wow-dragon-1/new/cat_red_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 190,
+  "old": "@site/media/wow-dragon-1/new/cat_grey.webp",
+  "new": "@site/media/wow-dragon-1/new/cat_grey_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 247,
+  "old": "@site/media/wow-dragon-1/new/dragon_dont_have.webp",
+  "new": "@site/media/wow-dragon-1/new/dragon_dont_have_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 4
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 350,
+  "old": "@site/media/wow-dragon-1/new/dragon_on_time.webp",
+  "new": "@site/media/wow-dragon-1/new/dragon_on_time_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 5
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 504,
+  "old": "@site/media/wow-dragon-1/new/mountain.webp",
+  "new": "@site/media/wow-dragon-1/new/mountain_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 590,
+  "old": "@site/media/wow-dragon-1/new/swing_slow.webp",
+  "new": "@site/media/wow-dragon-1/new/swing_slow_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 5
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 607,
+  "old": "@site/media/wow-dragon-1/new/rubber_band.webp",
+  "new": "@site/media/wow-dragon-1/new/rubber_band_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 185,
+  "old": "@site/media/wow-dragon-1/new/dog_black.webp",
+  "new": "@site/media/wow-dragon-1/new/dog_black_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 186,
+  "old": "@site/media/wow-dragon-1/new/dog_brown.webp",
+  "new": "@site/media/wow-dragon-1/new/dog_brown_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 189,
+  "old": "@site/media/wow-dragon-1/new/cat_orange.webp",
+  "new": "@site/media/wow-dragon-1/new/cat_orange_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 346,
+  "old": "@site/media/wow-dragon-1/new/dragon_colour.webp",
+  "new": "@site/media/wow-dragon-1/new/dragon_colour_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 589,
+  "old": "@site/media/wow-dragon-1/new/car_fast.webp",
+  "new": "@site/media/wow-dragon-1/new/car_fast_v2.webp",
+  "gde": "all",
+  "chto": "стёрты бледные следы у края, поле ровное",
+  "mesta": 5
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 140,
+  "old": "@site/media/wow-dragon-1/legacy/0f1443c8387f.webp",
+  "new": "@site/media/wow-dragon-1/new/count_cake_1.webp",
+  "gde": "all",
+  "chto": "плоский торт из этой же домашки, 1 (без свечей, чтобы не считали их)",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 141,
+  "old": "@site/media/wow-dragon-1/legacy/7fffc526df4e.webp",
+  "new": "@site/media/wow-dragon-1/new/count_pizza_2.webp",
+  "gde": "all",
+  "chto": "плоская пицца из этой же домашки, 2",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 142,
+  "old": "@site/media/wow-dragon-1/legacy/be54adde645b.webp",
+  "new": "@site/media/wow-dragon-1/new/count_ice_cream_3.webp",
+  "gde": "all",
+  "chto": "плоское мороженое из этой же домашки, 3",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 522,
+  "old": "@site/media/wow-dragon-1/legacy/bcdd7348842c.webp",
+  "new": "@site/media/wow-dragon-1/new/boat_red_flat.webp",
+  "gde": "all",
+  "chto": "красная лодка плоская: перекрашена из синей #518",
+  "mesta": 4
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 583,
+  "old": "@site/media/wow-dragon-1/new/sunglasses.webp",
+  "new": "@site/media/wow-dragon-1/new/glasses_purple_flat.webp",
+  "gde": "all",
+  "chto": "фиолетовые очки той же формы, что оранжевые и синие",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 413,
+  "old": "@site/media/wow-dragon-1/legacy/86466d361dc9.webp",
+  "new": "@site/media/wow-dragon-1/new/shapes_robot_parts.webp",
+  "gde": "all",
+  "chto": "те же четыре фигуры, плоские с контуром",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 609,
+  "old": "@site/media/wow-dragon-1/legacy/005475a05920.webp",
+  "new": "@site/media/wow-dragon-1/new/half_bus_l.webp",
+  "gde": "all",
+  "chto": "половинка плоского автобуса #584",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 610,
+  "old": "@site/media/wow-dragon-1/legacy/3a88394e72fa.webp",
+  "new": "@site/media/wow-dragon-1/new/half_bus_r.webp",
+  "gde": "all",
+  "chto": "половинка плоского автобуса #584",
+  "mesta": 2
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 613,
+  "old": "@site/media/wow-dragon-1/legacy/8221aa0ede83.webp",
+  "new": "@site/media/wow-dragon-1/new/half_boat_l.webp",
+  "gde": "all",
+  "chto": "половинка плоской лодки #518",
+  "mesta": 1
+ },
+ {
+  "kurs": "wow-dragon-1",
+  "n": 614,
+  "old": "@site/media/wow-dragon-1/legacy/39b21efb5a5e.webp",
+  "new": "@site/media/wow-dragon-1/new/half_boat_r.webp",
+  "gde": "all",
+  "chto": "половинка плоской лодки #518",
+  "mesta": 1
+ }
+]

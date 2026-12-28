@@ -1,0 +1,1212 @@
+{
+"where do you want to go? let's go to …!": [
+"xcc052180",
+"k:af_heart@0.9",
+"Where do you want to go?"
+],
+"the dentist": [
+"x3657f62e",
+"k:af_heart@0.9",
+"The dentist."
+],
+"the lab": [
+"xda8fd508",
+"k:af_heart@0.9",
+"The lab."
+],
+"the canteen": [
+"xe82cc51a",
+"k:af_heart@0.9",
+"The canteen."
+],
+"the gym": [
+"x56e11b24",
+"k:af_heart@0.9",
+"The gym."
+],
+"the blogger's house": [
+"x1f6bc41e",
+"k:af_heart@0.9",
+"The blogger's house."
+],
+"the tv station": [
+"x69fffe23",
+"k:af_heart@0.9",
+"The TV station."
+],
+"let's go to the dentist!": [
+"x45a15518",
+"k:af_heart@0.9",
+"Let's go to the dentist!"
+],
+"ask the dentist!": [
+"xdf7f73af",
+"k:af_heart@0.9",
+"Ask the dentist!"
+],
+"hard?": [
+"x1a0d4d87",
+"k:af_heart@0.9",
+"Hard?"
+],
+"one toothbrush for two?": [
+"x87319c9c",
+"k:af_heart@0.9",
+"One toothbrush for two?"
+],
+"one reporter or a team?": [
+"x5183dd79",
+"k:af_heart@0.9",
+"One reporter or a team?"
+],
+"who are you? choose!": [
+"xae81a01d",
+"k:af_heart@0.9",
+"Who are you? Choose!"
+],
+"what's your name?": [
+"x3f025714",
+"k:af_heart@0.9",
+"What's your name?"
+],
+"30 minutes!": [
+"x05a0d578",
+"k:af_heart@0.9",
+"30 minutes!"
+],
+"i can help!": [
+"x614733b1",
+"k:af_heart@0.9",
+"I can help!"
+],
+"what do you say?": [
+"x66d4155a",
+"k:af_heart@0.9",
+"What do you say?"
+],
+"what is it?": [
+"x2a15ffb3",
+"k:af_heart@0.9",
+"What is it?"
+],
+"listen! say: yes or no!": [
+"x25ef854a",
+"k:af_heart@0.9",
+"Listen! Say: yes or no!"
+],
+"say: yes! / no!": [
+"xa78d4f7c",
+"k:af_heart@0.9",
+"Say yes, or no!"
+],
+"let's check!": [
+"x62fd4d6b",
+"k:af_heart@0.9",
+"Let's check!"
+],
+"brush softly!": [
+"xbba461a9",
+"k:af_heart@0.9",
+"Brush softly!"
+],
+"brush softly! say stop! in the green zone.": [
+"x58cc436a",
+"k:af_heart@0.9",
+"Brush softly! Say Stop! in the green zone."
+],
+"take a photo of the dentist! say: now!": [
+"x48f92558",
+"k:af_heart@0.9",
+"Take a photo of the dentist! Say: Now!"
+],
+"great photo! what can you see?": [
+"xbeeff689",
+"k:af_heart@0.9",
+"Great photo! What can you see?"
+],
+"brush your teeth two times a day.": [
+"n0",
+"",
+""
+],
+"yes or no?": [
+"xe9bbb862",
+"k:af_heart@0.9",
+"Yes or no?"
+],
+"yes! two times a day!": [
+"xaf101e8d",
+"k:af_heart@0.9",
+"Yes! Two times a day!"
+],
+"say: play!": [
+"xab8cefeb",
+"k:af_heart@0.95",
+"Say, play!"
+],
+"the sandwich is dirty!": [
+"x0187cbec",
+"k:af_heart@0.9",
+"The sandwich is dirty!"
+],
+"take a photo of the sandwich! say: now!": [
+"x727f7bb8",
+"k:af_heart@0.9",
+"Take a photo of the sandwich! Say: Now!"
+],
+"the sandwich on the floor is clean.": [
+"n2",
+"",
+""
+],
+"no! it's dirty!": [
+"x580ede4a",
+"k:af_heart@0.9",
+"No! It's dirty!"
+],
+"are the hands clean? no! they're dirty!": [
+"x03f6d666",
+"k:af_heart@0.9",
+"Are the hands clean? No! They're dirty!"
+],
+"how many germs?": [
+"xcfd79e65",
+"k:af_heart@0.9",
+"How many germs?"
+],
+"wash your hands! choose!": [
+"x07b73447",
+"k:af_heart@0.9",
+"Wash your hands! Choose!"
+],
+"water": [
+"w_water",
+"",
+""
+],
+"water + soap": [
+"x4ecee661",
+"k:af_heart@0.9",
+"Water and soap."
+],
+"wash your hands!": [
+"x490bfcc8",
+"k:af_heart@0.9",
+"Wash your hands!"
+],
+"clean? let's look!": [
+"x28c85d97",
+"k:af_heart@0.9",
+"Clean? Let's look!"
+],
+"oh no! germs! the hands are dirty!": [
+"x85431d22",
+"k:af_heart@0.9",
+"Oh no! Germs! The hands are dirty!"
+],
+"wash, wash, wash!": [
+"xfafde4d1",
+"k:af_heart@0.9",
+"Wash, wash, wash!"
+],
+"soap is coming!": [
+"xa9650c56",
+"k:af_heart@0.9",
+"Soap is coming!"
+],
+"one germ! the hands are clean!": [
+"xb450d8db",
+"k:af_heart@0.9",
+"One germ! The hands are clean!"
+],
+"wash your hands with soap!": [
+"x46998a3f",
+"k:af_heart@0.9",
+"Wash your hands with soap!"
+],
+"take a photo of clean hands! say: now!": [
+"xa8e6aa88",
+"k:af_heart@0.9",
+"Take a photo of clean hands! Say: Now!"
+],
+"wash your hands with soap.": [
+"n3",
+"",
+""
+],
+"yes! soap is great!": [
+"x906ab18a",
+"k:af_heart@0.9",
+"Yes! Soap is great!"
+],
+"choose a picture!": [
+"x2e93ff5c",
+"k:af_heart@0.9",
+"Choose a picture!"
+],
+"choose a word! say your news!": [
+"x6659ab6e",
+"k:af_heart@0.9",
+"Choose a word! Say your news!"
+],
+"is the teacher right?": [
+"xdbc61b4f",
+"k:af_heart@0.9",
+"Is the teacher right?"
+],
+"the teacher is right!": [
+"xdd5c1454",
+"k:af_heart@0.9",
+"The teacher is right!"
+],
+"the germ is purple.": [
+"x862a8dd9",
+"k:af_heart@0.9",
+"The germ is purple."
+],
+"look! yes or no?": [
+"xc1f376a3",
+"k:af_heart@0.9",
+"Look! Yes or no?"
+],
+"yes, it is!": [
+"x6db1d2d1",
+"k:af_heart@0.9",
+"Yes, it is!"
+],
+"the toothbrush is new.": [
+"xe0577a82",
+"k:af_heart@0.9",
+"The toothbrush is new."
+],
+"no, it isn't!": [
+"x74585e92",
+"k:af_heart@0.9",
+"No, it isn't!"
+],
+"the sandwich is clean.": [
+"x93077c18",
+"k:af_heart@0.9",
+"The sandwich is clean."
+],
+"are you ready?": [
+"xa4c3b1c8",
+"k:af_heart@0.9",
+"Are you ready?"
+],
+"choose the headline! read it!": [
+"x596c12e8",
+"k:af_heart@0.9",
+"Choose the headline! Read it!"
+],
+"rocky star says sorry!": [
+"x68563717",
+"k:af_heart@0.9",
+"Rocky Star says sorry!"
+],
+"a cat in the tv studio!": [
+"x64f509f8",
+"k:af_heart@0.9",
+"A cat in the TV studio!"
+],
+"super reporter!": [
+"x03d16ff0",
+"k:af_heart@0.9",
+"Super reporter!"
+],
+"choose a game!": [
+"x1db88841",
+"k:af_heart@1.0",
+"Choose a game."
+],
+"crazy headlines": [
+"x3ed88d70",
+"k:af_heart@0.9",
+"Crazy headlines."
+],
+"60 seconds": [
+"x4873e223",
+"k:af_heart@0.9",
+"60 seconds."
+],
+"oops! bloopers": [
+"x46dba5ea",
+"k:af_heart@0.9",
+"Oops! Bloopers."
+],
+"they are very small.": [
+"xaf1984a7",
+"k:af_heart@0.9",
+"They are very small."
+],
+"drink water!": [
+"x9a0ba4cf",
+"k:af_heart@0.9",
+"Drink water!"
+],
+"yum! orange juice!": [
+"x2c828d70",
+"k:af_heart@0.9",
+"Yum! Orange juice!"
+],
+"brush your teeth!": [
+"x5fb2eb0c",
+"k:af_heart@0.9",
+"Brush your teeth!"
+],
+"i'm hungry!": [
+"xf80bbba7",
+"k:af_heart@0.9",
+"I'm hungry!"
+],
+"the hands are clean.": [
+"x1db27063",
+"k:af_heart@0.9",
+"The hands are clean."
+],
+"the hands are dirty.": [
+"x44643472",
+"k:af_heart@0.9",
+"The hands are dirty."
+],
+"touch the picture!": [
+"x62d3e0c0",
+"k:af_heart@0.9",
+"Touch the picture!"
+],
+"water!": [
+"x31a7d069",
+"k:af_heart@0.9",
+"Water!"
+],
+"soap!": [
+"x88d96a2e",
+"k:af_heart@0.9",
+"Soap!"
+],
+"it's a toothbrush!": [
+"x15636cf6",
+"k:af_heart@0.9",
+"It's a toothbrush!"
+],
+"is it clean? is it dirty?": [
+"x3472bb7d",
+"k:af_heart@0.9",
+"Is it clean? Is it dirty?"
+],
+"it's dirty!": [
+"x7e124bdd",
+"k:af_heart@0.9",
+"It's dirty!"
+],
+"it's clean!": [
+"x9d947fe1",
+"k:af_heart@0.9",
+"It's clean!"
+],
+"listen to the bottles!": [
+"xb3f8690e",
+"k:af_heart@0.9",
+"Listen to the bottles!"
+],
+"water? milk? juice?": [
+"xa9a8c0cf",
+"k:af_heart@0.9",
+"Water? Milk? Juice?"
+],
+"juice has got a lot of sugar!": [
+"xd6971011",
+"k:af_heart@0.9",
+"Juice has got a lot of sugar!"
+],
+"good or bad for your teeth?": [
+"x7ab7e252",
+"k:af_heart@0.9",
+"Good or bad for your teeth?"
+],
+"water: good or bad for your teeth?": [
+"x8c28b3e4",
+"k:af_heart@0.9",
+"Water: good or bad for your teeth?"
+],
+"water is good for your teeth!": [
+"x39f03197",
+"k:af_heart@0.9",
+"Water is good for your teeth!"
+],
+"sugar: good or bad for your teeth?": [
+"xc7ca3ffe",
+"k:af_heart@0.9",
+"Sugar: good or bad for your teeth?"
+],
+"sugar is bad for your teeth!": [
+"xa2c6fcfb",
+"k:af_heart@0.9",
+"Sugar is bad for your teeth!"
+],
+"milk: good or bad for your teeth?": [
+"x79217617",
+"k:af_heart@0.9",
+"Milk: good or bad for your teeth?"
+],
+"milk is good for your teeth!": [
+"xbb1ba006",
+"k:af_heart@0.9",
+"Milk is good for your teeth!"
+],
+"juice: good or bad for your teeth?": [
+"x92c0b710",
+"k:af_heart@0.9",
+"Juice: good or bad for your teeth?"
+],
+"juice is bad for your teeth!": [
+"xf20217c8",
+"k:af_heart@0.9",
+"Juice is bad for your teeth!"
+],
+"take a photo of the coach! say: now!": [
+"x54d490e0",
+"k:af_heart@0.9",
+"Take a photo of the coach! Say: Now!"
+],
+"juice is good for your teeth.": [
+"n1",
+"",
+""
+],
+"no! there is sugar in juice!": [
+"xc3f31258",
+"k:af_heart@0.9",
+"No! There is sugar in juice!"
+],
+"look! green — yes. red — no.": [
+"xa946e43a",
+"k:af_heart@0.9",
+"Look! Green, yes. Red, no."
+],
+"yes! it's blue!": [
+"x86b35925",
+"k:af_heart@0.9",
+"Yes! It's blue!"
+],
+"no! it's old!": [
+"x10eb6f7a",
+"k:af_heart@1.0",
+"No. It's old!"
+],
+"say it to rocky!": [
+"x5dd55d5f",
+"k:af_heart@0.9",
+"Say it to Rocky!"
+],
+"take a photo of rocky star! say: now!": [
+"x4ad51e76",
+"k:af_heart@0.9",
+"Take a photo of Rocky Star! Say: Now!"
+],
+"say: go!": [
+"x4b3bd0a1",
+"k:af_heart@0.9",
+"Say: Go!"
+],
+"a green germ": [
+"xa2f45054",
+"k:af_heart@0.9",
+"A green germ."
+],
+"drinks": [
+"xb682374c",
+"k:af_heart@0.9",
+"Drinks."
+],
+"a pizza": [
+"x82d9442a",
+"k:af_heart@0.9",
+"A pizza."
+],
+"my teacher": [
+"x81808414",
+"k:af_heart@0.9",
+"My teacher."
+],
+"eats": [
+"x67451852",
+"k:af_heart@0.9",
+"Eats."
+],
+"great job! brush your teeth! goodbye!": [
+"x1fe4dbe4",
+"k:af_heart@0.9",
+"Great job! Brush your teeth! Goodbye!"
+],
+"hello! i'm": [
+"x1ea283fc",
+"k:af_heart@0.9",
+"Hello! I'm."
+],
+"brush your teeth two times a day!": [
+"x96415235",
+"k:af_heart@0.9",
+"Brush your teeth two times a day!"
+],
+"oh no!": [
+"x83399aa2",
+"k:af_heart@0.9",
+"Oh no!"
+],
+"no! the sandwich is dirty!": [
+"x48812058",
+"k:af_heart@0.9",
+"No! The sandwich is dirty!"
+],
+"my news!": [
+"x532c2883",
+"k:af_heart@1.0",
+"My news."
+],
+"oh! a cat! what's the cat's name?": [
+"x1ad0c099",
+"k:af_heart@0.9",
+"Oh! A cat! What's the cat's name?"
+],
+"well done!": [
+"x537495d0",
+"k:af_heart@0.9",
+"Well done!"
+],
+"clean or dirty? say it fast!": [
+"xb74b1b0c",
+"k:af_heart@0.9",
+"Clean or dirty? Say it fast!"
+],
+"find six funny things! what is it?": [
+"x046e6e9e",
+"k:af_heart@0.9",
+"Find six funny things! What is it?"
+],
+"a fish!": [
+"x89a1f719",
+"k:af_heart@1.0",
+"It's a fish!"
+],
+"a pizza!": [
+"x2ccef82f",
+"k:af_heart@0.9",
+"A pizza!"
+],
+"a banana!": [
+"x3e3fec0d",
+"k:af_heart@0.9",
+"A banana!"
+],
+"a duck!": [
+"x93751432",
+"k:af_heart@1.0",
+"A duck."
+],
+"a red boot!": [
+"x4ede8c76",
+"k:af_heart@0.9",
+"A red boot!"
+],
+"a toothbrush!": [
+"xb9de6c14",
+"k:af_heart@0.9",
+"A toothbrush!"
+],
+"can you say all six?": [
+"x036be80d",
+"k:af_heart@0.9",
+"Can you say all six?"
+],
+"a ball!": [
+"xfb7ed68b",
+"k:af_heart@0.9",
+"A ball!"
+],
+"a penguin!": [
+"xe66a9f97",
+"k:af_heart@0.9",
+"A penguin!"
+],
+"an umbrella!": [
+"xdb996bfb",
+"k:af_heart@0.9",
+"An umbrella!"
+],
+"a bike!": [
+"x4bf6eedf",
+"k:af_heart@0.9",
+"A bike!"
+],
+"an elephant!": [
+"xd546da76",
+"k:af_heart@0.9",
+"An elephant!"
+],
+"a hat!": [
+"x1e18e811",
+"k:af_heart@0.9",
+"A hat!"
+],
+"fish!": [
+"x02190806",
+"k:af_heart@1.0",
+"It's a fish!"
+],
+"a watermelon!": [
+"xa947f20a",
+"k:af_heart@0.9",
+"A watermelon!"
+],
+"a bath!": [
+"xe1f0bd38",
+"k:af_heart@0.9",
+"A bath!"
+],
+"a carrot!": [
+"xb6abfed7",
+"k:af_heart@0.9",
+"A carrot!"
+],
+"let's go to the lab!": [
+"x2866a0ed",
+"k:af_heart@0.9",
+"Let's go to the lab!"
+],
+"let's go to the canteen!": [
+"xe9214a48",
+"k:af_heart@0.9",
+"Let's go to the canteen!"
+],
+"let's go to the gym!": [
+"x438a8b9d",
+"k:af_heart@0.9",
+"Let's go to the gym!"
+],
+"let's go to the blogger's house!": [
+"xc2b48291",
+"k:af_heart@0.9",
+"Let's go to the blogger's house!"
+],
+"let's go to the tv station!": [
+"xb40a01fe",
+"k:af_heart@0.9",
+"Let's go to the TV station!"
+],
+"a cat": [
+"xc140938c",
+"k:af_heart@0.9",
+"A cat."
+],
+"a robot": [
+"xbddef29e",
+"k:af_heart@0.9",
+"A robot."
+],
+"a dinosaur": [
+"x6af02d96",
+"k:af_heart@0.9",
+"A dinosaur."
+],
+"washes": [
+"xc899b5c4",
+"k:af_heart@0.9",
+"Washes."
+],
+"likes": [
+"xcc5cf7f2",
+"k:af_heart@0.9",
+"Likes."
+],
+"has got": [
+"x5101decb",
+"k:af_heart@0.9",
+"Has got."
+],
+"finds": [
+"x63f80d90",
+"k:af_heart@0.9",
+"Finds."
+],
+"kisses": [
+"xe77e2570",
+"k:af_heart@0.9",
+"Kisses."
+],
+"a toothbrush": [
+"w_toothbrush",
+"",
+""
+],
+"purple soap": [
+"xa5be949b",
+"k:af_heart@0.9",
+"Purple soap."
+],
+"a new sofa": [
+"xbecc34ee",
+"k:af_heart@0.9",
+"A new sofa."
+],
+"a small frog": [
+"xf33ddc06",
+"k:af_heart@0.9",
+"A small frog."
+],
+"germs": [
+"w_germs",
+"",
+""
+],
+"soap": [
+"w_soap",
+"",
+""
+],
+"juice": [
+"w_juice",
+"",
+""
+],
+"a sandwich": [
+"w_sandwich",
+"",
+""
+],
+"clean": [
+"w_clean",
+"",
+""
+],
+"dirty": [
+"w_dirty",
+"",
+""
+],
+"oops! try again!": [
+"xdf810d3d",
+"k:af_heart@0.9",
+"Oops! Try again!"
+],
+"no! try again!": [
+"x0beea033",
+"k:af_heart@0.9",
+"No! Try again!"
+],
+"try again!": [
+"x67561f53",
+"k:af_heart@0.9",
+"Try again!"
+],
+"look again!": [
+"xc795ef61",
+"k:af_heart@0.9",
+"Look again!"
+],
+"are you sure? think again!": [
+"x618dfc5d",
+"k:af_heart@0.9",
+"Are you sure? Think again!"
+],
+"too early! go forward!": [
+"x37db9131",
+"k:af_heart@0.9",
+"Too early! Go forward!"
+],
+"too late! go back!": [
+"x92bdf06d",
+"k:af_heart@0.9",
+"Too late! Go back!"
+],
+"go! go! →": [
+"xd98040be",
+"k:af_heart@0.9",
+"Go! Go!"
+],
+"← go back!": [
+"x450a2746",
+"k:af_heart@0.9",
+"Go back!"
+],
+"no! it's true!": [
+"x580d54f2",
+"k:af_heart@0.9",
+"No! It's true!"
+],
+"no! i'm good!": [
+"xcd97b15c",
+"k:af_heart@0.85",
+"No, I'm good!"
+],
+"look at the detector and the picture!": [
+"xd64a900c",
+"k:af_heart@0.9",
+"Look at the detector and the picture!"
+],
+"look at the picture!": [
+"x78833cf1",
+"k:af_heart@0.9",
+"Look at the picture!"
+],
+"choose an idea or make your own news!": [
+"xe52bf284",
+"k:af_heart@0.9",
+"Choose an idea or make your own news!"
+],
+"choose a word!": [
+"xe5b5dba3",
+"k:af_heart@0.9",
+"Choose a word!"
+],
+"you win! 5 coins for you!": [
+"xa81c2e30",
+"k:af_heart@0.9",
+"You win! 5 coins for you!"
+],
+"you win!": [
+"x7ac6e8f8",
+"k:af_heart@0.9",
+"You win!"
+],
+"what are your names? / what's your team's name?": [
+"x11e3804b",
+"k:af_heart@0.9",
+"What are your names?"
+],
+"don't worry! we can check them!": [
+"xf3adb5b4",
+"k:af_heart@0.9",
+"Don't worry! We can check them!"
+],
+"we can help!": [
+"x95744428",
+"k:af_heart@0.9",
+"We can help!"
+],
+"ouch!": [
+"xbfbac1a8",
+"k:af_heart@0.9",
+"Ouch!"
+],
+"ouch! too hard!": [
+"x3794a558",
+"k:af_heart@0.9",
+"Ouch! Too hard!"
+],
+"meow! cats have got 30 teeth. it's a fact!": [
+"x237c08b6",
+"k:af_heart@0.9",
+"Meow! Cats have got 30 teeth. It's a fact!"
+],
+"meow! i have got 30 teeth!": [
+"xbf85ea92",
+"k:af_heart@0.9",
+"Meow! I have got 30 teeth!"
+],
+"all the news is checked! let's go back to the tv station!": [
+"x576c5634",
+"k:af_heart@0.9",
+"All the news is checked! Let's go back to the TV station!"
+],
+"great! let's go to the tv station!": [
+"xe0a21aa9",
+"k:af_heart@0.9",
+"Great! Let's go to the TV station!"
+],
+"good evening! we're": [
+"x06c01975",
+"k:af_heart@1.0",
+"Good evening! We are."
+],
+"hello! we're": [
+"x545da9c3",
+"k:af_heart@0.9",
+"Hello! We're."
+],
+"here is the health news!": [
+"xa22902f1",
+"k:af_heart@0.9",
+"Here is the health news!"
+],
+"here is the news!": [
+"xb3f8eaf6",
+"k:af_heart@0.9",
+"Here is the news!"
+],
+"and here is my news!": [
+"xf89b2dc6",
+"k:af_heart@0.9",
+"And here is my news!"
+],
+"it's a fact!": [
+"x128e05b8",
+"k:af_heart@0.9",
+"It's a fact!"
+],
+"it's a myth!": [
+"xe11b3260",
+"k:af_heart@0.9",
+"It's a myth!"
+],
+"yes!": [
+"x458e0aee",
+"k:af_heart@0.9",
+"Yes!"
+],
+"no!": [
+"x35980295",
+"k:af_heart@0.9",
+"No!"
+],
+"try again! you … drink water after sport.": [
+"x868ba694",
+"k:af_heart@0.9",
+"Try again! You drink water after sport."
+],
+"try again! you … drink juice all day.": [
+"x18884296",
+"k:af_heart@0.9",
+"Try again! You drink juice all day."
+],
+"try again! you … eat candy before bed.": [
+"xfcd095d0",
+"k:af_heart@0.9",
+"Try again! You eat candy before bed."
+],
+"try again! you … wash your hands after sport.": [
+"xb58ce87b",
+"k:af_heart@0.9",
+"Try again! You wash your hands after sport."
+],
+"it's a sandwich!": [
+"xfd6ac249",
+"k:af_heart@0.9",
+"It's a sandwich!"
+],
+"juice!": [
+"xeb964ffb",
+"k:af_heart@0.9",
+"Juice!"
+],
+"germs!": [
+"xb14ef87f",
+"k:af_heart@1.0",
+"Germs."
+],
+"clean!": [
+"xe004d350",
+"k:af_heart@0.9",
+"Clean!"
+],
+"dirty!": [
+"x94dbafc3",
+"k:af_heart@0.9",
+"Dirty!"
+],
+"cold water": [
+"x7a7e159a",
+"k:af_heart@0.9",
+"Cold water."
+],
+"warm water": [
+"xac67075d",
+"k:af_heart@0.9",
+"Warm water."
+],
+"do you like soap?": [
+"x1c9727b3",
+"k:af_heart@0.9",
+"Do you like soap?"
+],
+"do you like juice?": [
+"x5decb1f2",
+"k:af_heart@0.9",
+"Do you like juice?"
+],
+"is soap good or bad?": [
+"xd23151eb",
+"k:af_heart@0.9",
+"Is soap good or bad?"
+],
+"is juice good or bad?": [
+"xfc2ef414",
+"k:af_heart@0.9",
+"Is juice good or bad?"
+],
+"i like soap!": [
+"xb8742dd7",
+"k:af_heart@0.9",
+"I like soap!"
+],
+"i like juice!": [
+"x2b64f42b",
+"k:af_heart@0.9",
+"I like juice!"
+],
+"i don't like soap!": [
+"x6eea20e3",
+"k:af_heart@0.9",
+"I don't like soap!"
+],
+"i don't like juice!": [
+"x1a930f4c",
+"k:af_heart@0.9",
+"I don't like juice!"
+],
+"soap is good!": [
+"x808be945",
+"k:af_heart@0.9",
+"Soap is good!"
+],
+"soap is bad!": [
+"x8f5eea1d",
+"k:af_heart@0.9",
+"Soap is bad!"
+],
+"juice is good!": [
+"x040e596e",
+"k:af_heart@0.9",
+"Juice is good!"
+],
+"juice is bad!": [
+"xfd5d2981",
+"k:af_heart@0.9",
+"Juice is bad!"
+],
+"say your news!": [
+"x10dd9a00",
+"k:af_heart@0.9",
+"Say your news!"
+],
+"say: hello!": [
+"xe4fd7e97",
+"k:af_heart@0.9",
+"Say: Hello!"
+],
+"a robot eats a toothbrush!": [
+"x3198e3d6",
+"k:af_heart@0.9",
+"A robot eats a toothbrush!"
+],
+"a cat drinks juice!": [
+"x42bda832",
+"k:af_heart@0.9",
+"A cat drinks juice!"
+],
+"a dinosaur eats soap!": [
+"x03e48e5e",
+"k:af_heart@0.9",
+"A dinosaur eats soap!"
+],
+"a monkey washes a banana!": [
+"xfceb2555",
+"k:af_heart@0.9",
+"A monkey washes a banana!"
+],
+"a dog eats a pizza!": [
+"x37b5e565",
+"k:af_heart@0.9",
+"A dog eats a pizza!"
+],
+"a frog drinks milk!": [
+"xb72a4ad2",
+"k:af_heart@0.9",
+"A frog drinks milk!"
+],
+"a robot washes a cat!": [
+"x050fc04c",
+"k:af_heart@0.9",
+"A robot washes a cat!"
+],
+"an elephant brushes its teeth!": [
+"xd2527226",
+"k:af_heart@0.9",
+"An elephant brushes its teeth!"
+],
+"what can you see?": [
+"x88588fe0",
+"k:af_heart@0.9",
+"What can you see?"
+],
+"good or bad? say it fast!": [
+"x0e47f443",
+"k:af_heart@0.9",
+"Good or bad? Say it fast!"
+],
+"i like germs!": [
+"x4ed84563",
+"k:af_heart@0.9",
+"I like germs!"
+],
+"i don't like germs!": [
+"x42d9de55",
+"k:af_heart@0.9",
+"I don't like germs!"
+],
+"germs are good!": [
+"xff65a09e",
+"k:af_heart@0.9",
+"Germs are good!"
+],
+"germs are bad!": [
+"x1b313cfc",
+"k:af_heart@0.9",
+"Germs are bad!"
+],
+"do you like germs?": [
+"x9a27bb9d",
+"k:af_heart@0.9",
+"Do you like germs?"
+],
+"are germs good or bad?": [
+"x8dacae71",
+"k:af_heart@0.9",
+"Are germs good or bad?"
+],
+"i like the sandwich!": [
+"x22c6127f",
+"k:af_heart@0.9",
+"I like the sandwich!"
+],
+"i don't like the sandwich!": [
+"x2cc2b560",
+"k:af_heart@0.9",
+"I don't like the sandwich!"
+],
+"the sandwich is good!": [
+"x55b62119",
+"k:af_heart@0.9",
+"The sandwich is good!"
+],
+"the sandwich is bad!": [
+"x4ff9e11a",
+"k:af_heart@0.9",
+"The sandwich is bad!"
+],
+"do you like the sandwich?": [
+"x37765742",
+"k:af_heart@0.9",
+"Do you like the sandwich?"
+],
+"is the sandwich good or bad?": [
+"xa6d3558c",
+"k:af_heart@0.9",
+"Is the sandwich good or bad?"
+],
+"the sandwich": [
+"x419fb5ed",
+"k:af_heart@0.9",
+"The sandwich."
+],
+"this is a toothbrush!": [
+"x1bb32d4e",
+"k:af_heart@0.9",
+"This is a toothbrush!"
+],
+"drink water! goodbye!": [
+"x3f2c35d6",
+"k:af_heart@0.9",
+"Drink water! Goodbye!"
+]
+}

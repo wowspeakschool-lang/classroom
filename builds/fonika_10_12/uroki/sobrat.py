@@ -23,7 +23,7 @@ for w in ('ship chips bath thumb chin fish tree sheep moon book food car'.split(
 
 META = {
  4: dict(title='The Big Red Bus', scene_msg='sceny/u4_msg', scene_story='sceny/u4_story',
-         msg_from='📍 At the bus stop', words='70+', next='🗺️ Next mission: what is in the bag?',
+         msg_from='📍 At the bus stop', words='90+', next='🗺️ Next mission: what is in the bag?',
          read=[['He is on the bus.', 'sceny/u4_story'], ['She is at the bus stop.', 'sceny/u4_msg'], ['Run to the bus!', 'geroi/man_run']],
          can=['read hat, bus, jam…', 'read he, she, is, to'],
          train=['Hear it', 'write', 'Word building', 'Blending', 'Sound sort', 'tricky', 'Sentence builder', 'dict'],
@@ -48,7 +48,7 @@ META = {
  # Урок 6 — алфавит: новых звуков нет, вместо New code — «Имя и звук» по группам букв, порядок букв, гласные.
  # Сообщение и Decode — целиком шифром: ключ уже собран, ученик читает всё сам (мастер-ключ).
  6: dict(title='From A to Z', scene_msg='sceny/u5_story', scene_story='sceny/u6_story',
-         msg_from='📦 From the box', words='100+', next='🗺️ Next mission: the magic e!', new='', glyphs='aeiou',
+         msg_from='📦 From the box', words='130+', next='🗺️ Next mission: the magic e!', new='', glyphs='aeiou',
          read=[],
          can=['say the names of the letters', 'spell a word: S-A-M', 'find the vowels: a, e, i, o, u'],
          train=['Name and sound', 'ABC order', 'Vowels', 'Listen & choose', 'Copy', 'Blending', 'Word building', 'Real or fake?', 'Spell dictation'],
@@ -157,8 +157,8 @@ CSS = B.CSS + r'''
 .tli.on{color:var(--ink);border-color:var(--pur)}
 .tli.nm{color:var(--red);border-color:var(--red);background:var(--red-s)}
 .tli.te{opacity:0;transform:scale(.3);width:0;margin-left:-12px;border-width:0}
-.tl.mag .tli.te{opacity:1;transform:none;width:104px;margin-left:0;border-width:3px;color:var(--pur);border-color:var(--pur);background:var(--pur-s)}
-.tl.mag .tli.te.dim{opacity:.22}
+.tl.mge .tli.te{opacity:1;transform:none;width:104px;margin-left:0;border-width:3px;color:var(--pur);border-color:var(--pur);background:var(--pur-s)}
+.tl.mge .tli.te.dim{opacity:.22}
 '''
 
 CSS += r'''
@@ -261,7 +261,7 @@ const TR = {
    nextBtn('sfn', W, draw); } }),
  // Bingo «по шифру»: слово приходит значками шифра — ученик расшифровывает и находит его в сетке
  'Bingo': () => add({ t: 'Bingo', html: () => `${lab('Bingo')}<h1>${D.bingoPic ? 'Look at the picture. Find the word. Bingo!' : 'Read the code. Find it. Bingo!'}</h1>
-  <div class="row" style="gap:34px;align-items:center"><div id="bg" style="display:grid;grid-template-columns:repeat(3,160px);gap:12px">${D.bingo.map(w => `<button class="chip" data-w="${w}" style="height:96px;font-size:40px">${w}</button>`).join('')}</div>
+  <div class="row" style="gap:34px;align-items:center"><div id="bg" style="display:grid;grid-template-columns:repeat(3,160px);gap:12px">${D.bingo.map(w => `<button class="chip" data-w="${w}" style="height:96px;font-size:40px;padding:0">${w}</button>`).join('')}</div>
   <div style="width:290px;text-align:center"><div id="bgx" style="min-height:96px;display:grid;place-items:center"></div><button class="btn" id="bgc" data-step="r" style="font-size:22px;padding:12px 24px">${D.bingoPic ? '🖼 New picture' : '🔐 New code'}</button><div class="fb" id="bgf" style="margin-top:12px;min-height:60px"></div></div></div>`,
   after: () => { const g = document.getElementById('bg'), f = document.getElementById('bgf'), c = document.getElementById('bgc'); const order = [...D.bingo].sort(() => Math.random() - .5); let k = -1, bingo = false;
    const cell = w => g.querySelector(`[data-w="${w}"]`);
@@ -356,7 +356,7 @@ if (D.n === 7) TR.Blending = () => add({ t: 'Blending', html: () => `${lab('Blen
   b.onclick = () => { const [s, l] = W[cur], T = el.querySelectorAll('.tli:not(.te)'), f = document.getElementById('tlc');
    if (ph === 0) { T[k].classList.add('on'); sound(s[k]); if (++k === T.length) { ph = 1; b.textContent = '🔊 Read'; } keep(b); return; }
    if (ph === 1) { say(s); ph = 2; b.textContent = '✨ + e'; f.innerHTML = `<span class="good">${s}</span>`; keep(b); return; }
-   if (ph === 2) { el.classList.add('mag'); const v = [...s].findIndex(c => 'aeiou'.includes(c)); T[v].classList.add('nm'); T[v].textContent = s[v].toUpperCase(); nm(s[v]); setTimeout(() => el.querySelector('.te').classList.add('dim'), 800); ph = 3; b.textContent = '🔊 Read'; keep(b); return; }
+   if (ph === 2) { el.classList.add('mge'); const v = [...s].findIndex(c => 'aeiou'.includes(c)); T[v].classList.add('nm'); T[v].textContent = s[v].toUpperCase(); nm(s[v]); setTimeout(() => el.querySelector('.te').classList.add('dim'), 800); ph = 3; b.textContent = '🔊 Read'; keep(b); return; }
    if (ph === 3) { T.forEach(x => x.textContent = x.textContent.toLowerCase()); say(l); ph = 4; b.textContent = '✔ ' + l; f.innerHTML = `<span class="good">${s} → ${l}</span>`; } };
   nextBtn('tln', W, show); } });
 function htAns(t, w, y) { say(w); if (t.classList.contains('hit')) return; if (y) { t.classList.add('hit'); t.style.borderColor = 'var(--ok)'; t.style.background = 'var(--ok-s)'; t.querySelector('.mk').textContent = '✔'; } else { t.querySelector('.mk').textContent = '✘'; t.style.borderColor = 'var(--red)'; setTimeout(() => { t.style.borderColor = ''; t.querySelector('.mk').textContent = ''; }, 800); }
@@ -364,8 +364,8 @@ function htAns(t, w, y) { say(w); if (t.classList.contains('hit')) return; if (y
 
 // ===== Урок 10: ключ по миссиям, Blending «штамп», лестница слов, фразы с исключениями =====
 if (D.n === 10) {
- TR['Code review'] = () => add({ t: 'Code review', html: () => `${lab('Code review')}<h1>The whole code! Tap a mission. Say the sounds.</h1>
-  <div class="crg">${D.groups.map(([m, g], k) => `<button class="tile crc" data-step data-k="${k}"><div class="crm">Mission ${m}</div><div class="row" style="gap:4px;flex-wrap:nowrap">${g.split(' ').map(u => u.includes('_') ? `<span class="crl">${u}</span>` : u.length > 1 && u !== 'qu' ? `<span class="dg">${[...u].map(c => glyph(c, 34)).join('')}</span>` : glyph(u[0], 34)).join('')}</div><div class="crt">${g.split(' ').map(u => `<b>${u}</b>`).join(' ')}</div></button>`).join('')}</div>`,
+ TR['Code review'] = () => add({ t: 'Code review', html: () => `${lab('Code review')}<h1>Tap a mission. Say the sounds!</h1>
+  <div class="crg">${D.groups.map(([m, g], k) => `<button class="tile crc" data-step data-k="${k}"><div class="crm">Mission ${m}</div><div class="row" style="gap:4px;flex-wrap:nowrap">${g.split(' ').map(u => u.includes('_') ? `<span class="crl">${u}</span>` : u.length > 1 && u !== 'qu' ? `<span class="dg">${[...u].map(c => glyph(c, 34)).join('')}</span>` : glyph(u[0], 34)).join('')}</div><div class="crt">${g.split(' ').map(u => `<b>${({ a_e: 'cake', i_e: 'bike', o_e: 'home', u_e: 'cube' })[u] || u}</b>`).join(' ')}</div></button>`).join('')}</div>`,
   after: () => document.querySelectorAll('.crc').forEach(c => c.onclick = () => { c.classList.add('open'); const U = D.groups[+c.dataset.k][1].split(' ');
    U.forEach((u, j) => setTimeout(() => u.includes('_') ? nm(u[0]) : sound(u === 'th' ? 'th_thin' : u === 'oo' ? 'oo_moon' : u), j * 750)); }) });
  // Blending «штамп»: каждое нажатие ставит печать — звук; у слова с волшебной e буква e серая с самого начала, гласная звучит именем
@@ -379,7 +379,7 @@ if (D.n === 10) {
     if (!el.classList.contains('read')) { el.classList.add('read'); say(W[cur]); b.textContent = '✔ ' + W[cur]; } };
    nextBtn('spn', W, show); } });
  // Word ladder: слово меняется на один значок (сочетание — один значок), hat → hate — добавляется e; пройденные слова — ступеньки слева
- TR['Word ladder'] = () => add({ t: 'Word ladder', html: () => `${lab('Word ladder')}<h1>Climb up! Tap the pink code. Read the new word!</h1>
+ TR['Word ladder'] = () => add({ t: 'Word ladder', html: () => `${lab('Word ladder')}<h1>Tap the pink code. Read the new word!</h1>
   <div class="row" style="gap:36px;align-items:center;flex-wrap:nowrap"><div class="ldr" id="ldr"></div><div class="tile" style="padding:24px 30px;min-width:470px"><div class="row" id="wl" style="gap:10px;min-height:110px"></div><div class="fb" id="wlf"></div>
   <div class="row"><button class="btn soft" id="wln" data-step="r">Next →</button></div></div></div>`,
   after: () => { const CH = D.chain, el = document.getElementById('wl');
@@ -410,7 +410,7 @@ const XT = {
    pairGame('rh', c.sort(() => Math.random() - .5), d => { document.getElementById('rhf').innerHTML = `<span class="good">${d} / ${D.rhyme.length}</span>`; }); } }),
  // Bingo на слух (в Extra урока 4): учитель или 🔊 называет слово
  'Bingo': () => X.push({ t: 'Bingo', html: () => `${lab('⭐ Extra', 'x')}<h1>Listen. Find it. Bingo!</h1>
-  <div class="row" style="gap:34px;align-items:center"><div id="bg" style="display:grid;grid-template-columns:repeat(3,160px);gap:12px">${D.bingo.map(w => `<button class="chip" data-w="${w}" style="height:96px;font-size:40px">${w}</button>`).join('')}</div>
+  <div class="row" style="gap:34px;align-items:center"><div id="bg" style="display:grid;grid-template-columns:repeat(3,160px);gap:12px">${D.bingo.map(w => `<button class="chip" data-w="${w}" style="height:96px;font-size:40px;padding:0">${w}</button>`).join('')}</div>
   <div style="width:250px;text-align:center"><button class="btn" id="bgc" data-step="r" style="font-size:24px;padding:14px 26px">🔊 Call</button><div class="row" style="margin-top:10px"><button class="btn soft" id="bgr">🔁 Again</button></div><div class="fb" id="bgf" style="margin-top:14px;min-height:70px"></div></div></div>`,
   after: () => { const g = document.getElementById('bg'), f = document.getElementById('bgf'), c = document.getElementById('bgc'); const order = [...D.bingo].sort(() => Math.random() - .5); let k = -1, bingo = false;
    const cell = w => g.querySelector(`[data-w="${w}"]`);
@@ -423,7 +423,7 @@ const XT = {
   after: () => { const c = []; D.memory.forEach(w => { c.push({ key: w, w, html: `<span style="font:800 40px Lexend">${w}</span>` }); c.push({ key: w, w: '', html: img(PIC[w], 'max-width:130px;max-height:130px') }); });
    pairGame('mm', c.sort(() => Math.random() - .5), d => { document.getElementById('mmf').innerHTML = `<span class="good">${d} / ${D.memory.length}</span>`; }); } }),
  'Spot the mistake': () => X.push({ t: 'Spot the mistake', html: () => `${lab('⭐ Extra', 'x')}<h1>Spot the mistake! Tap the wrong letter.</h1><div class="row" style="gap:14px;max-width:1100px;margin:0 auto">
-  ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:200px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:5px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 6px;font-size:36px" onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` }),
+  ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:208px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:4px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 4px;font-size:32px" onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` }),
  'Word search': () => X.push({ t: 'Word search', html: () => `${lab('⭐ Extra', 'x')}<h1>Find ${D.ws.w.length} words!</h1><div class="row" style="gap:30px"><div class="ws" id="ws"></div><div class="word" style="font-size:28px;line-height:1.5" id="wsl">${D.ws.w.join('<br>')}</div></div><div class="fb" id="wsf"></div>`, after: () => wsInit() }),
  // уроки 6–7
  'Secret word': () => X.push({ t: 'Secret word', html: () => `${lab('⭐ Extra', 'x')}<h1>Secret word! Tap. ${D.n >= 8 ? 'Say the sounds.' : ''} Read.</h1>
@@ -507,7 +507,7 @@ if (D.n === 8) TR['Listen & choose'] = () => add({ t: 'Listen & choose', html: (
  <div style="max-width:820px;margin:0 auto">${D.lc.map(([w, o], k) => `<div class="tf" style="grid-template-columns:auto 1fr"><button class="btn soft" data-step="${2 * k + 1}" onclick="say('${w}')">🔊 ${k + 1}</button><span class="row" style="justify-content:flex-start;gap:12px">${o.map(x => `<button class="chip" ${x === w ? `data-step="${2 * k + 2}"` : ''} onclick="lcAns(this,'${x}','${w}')">${x}</button>`).join('')}</span></div>`).join('')}</div>` });
 // Spot the mistake в тренировке урока 8: ошибка — в сочетании (thip → ship, thips → chips)
 if (D.n === 8) TR['Spot the mistake'] = () => add({ t: 'Spot the mistake', html: () => `${lab('Spot the mistake')}<h1>Look at the picture. Tap the wrong letter!</h1><div class="row" style="gap:14px;max-width:1100px;margin:0 auto">
- ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:200px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:5px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 6px;font-size:36px" ${w[k] !== l ? 'data-step' : ''} onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` });
+ ${D.fix.map(([w, bad]) => `<div class="tile tf" style="display:block;width:208px;padding:10px 6px;margin:0"><div style="height:120px;display:grid;place-items:center">${img(PIC[w], 'max-height:116px;max-width:170px')}</div><span class="row" style="gap:4px;margin-top:8px;flex-wrap:nowrap">${[...bad].map((l, k) => `<button class="sbtn" style="height:58px;min-width:34px;padding:0 4px;font-size:32px" ${w[k] !== l ? 'data-step' : ''} onclick="fixAns(this,${k},'${w}','${bad}')">${l}</button>`).join('')}</span><div class="fb" style="min-height:34px;margin:4px 0 0"></div></div>`).join('')}</div>` });
 // Blending урока 8 — «магнит»: две буквы сочетания стоят порознь и по нажатию слипаются в одну плитку
 if (D.n === 8) TR.Blending = () => add({ t: 'Blending', html: () => `${lab('Blending')}<h1>Magnet! Two letters stick — one sound.</h1>
  <div class="tile" style="max-width:900px;margin:0 auto;padding:26px 30px"><div class="row mg" id="mg" style="gap:26px;min-height:140px"></div>
@@ -578,7 +578,7 @@ if (D.n === 9) TR['Speed run'] = () => add({ t: 'Speed run 🚀', html: () => `$
   cs.forEach(x => x.onclick = () => { if (+x.dataset.k !== n) { x.classList.add('miss'); setTimeout(() => x.classList.remove('miss'), 400); return; }
    if (n === 0) { t0 = Date.now(); window._tm = setInterval(() => document.getElementById('rkt').textContent = ((Date.now() - t0) / 1000).toFixed(1) + ' s', 100); }
    x.classList.add('hit'); n++; r.style.bottom = Math.round(130 * n / W.length) + 'px'; if (cs[n]) cs[n].dataset.step = '';
-   if (n === W.length) { clearInterval(window._tm); const sec = (Date.now() - t0) / 1000; r.textContent = '🚀✨';
+   if (n === W.length) { clearInterval(window._tm); const sec = Math.round((Date.now() - t0) / 100) / 10; document.getElementById('rkt').textContent = sec.toFixed(1) + ' s'; r.textContent = '🚀';
     if (!best || sec < best) { best = sec; try { localStorage.setItem(KEY, sec); } catch (e) {} f.innerHTML = `<span class="good">🏆 New record: ${sec.toFixed(1)} s!</span>`; } else f.textContent = `${sec.toFixed(1)} s · best ${best.toFixed(1)} s`; ag.style.display = ''; } });
   ag.onclick = () => { n = 0; cs.forEach(x => x.classList.remove('hit')); r.style.bottom = '0px'; r.textContent = '🚀'; document.getElementById('rkt').textContent = '0.0 s'; ag.style.display = 'none'; }; } });
 '''
@@ -633,7 +633,7 @@ def js(n=0):
     rep = [("`New code · ${n + 1} / 5`", "`New code · ${n + 1} / ${NEW.length}`"),
            ("<div class=\"nc-big\">${l.toUpperCase()}<span>${l}</span></div>", "<div class=\"nc-big\">${UP(l)}<span>${LO(l)}</span></div>"),
            ("Big <b>${l.toUpperCase()}</b>, small <b>${l}</b>.", "Big <b>${UP(l)}</b>, small <b>${LO(l)}</b>."),
-           ("<span style=\"color:var(--red)\">${ANCHOR[l][0][0]}</span>${ANCHOR[l][0].slice(1)}", "<span style=\"color:var(--red)\">${ANCHOR[l][0].slice(0, LO(l).length)}</span>${ANCHOR[l][0].slice(LO(l).length)}"),
+           ("<span style=\"color:var(--red)\">${ANCHOR[l][0][0]}</span>${ANCHOR[l][0].slice(1)}", "${(p => `${ANCHOR[l][0].slice(0, p)}<span style=\"color:var(--red)\">${ANCHOR[l][0].slice(p, p + LO(l).length)}</span>${ANCHOR[l][0].slice(p + LO(l).length)}`)(Math.max(0, ANCHOR[l][0].indexOf(LO(l))))}"),
            # картинки во фразах Read — у всех или ни у одной (Анна 09.12.2026)
            ("${img(im, 'max-width:170px;max-height:220px')}", "${D.read.every(r => r[1]) ? img(im, 'max-width:200px;max-height:200px') : ''}")]
     for a, b in rep:

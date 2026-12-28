@@ -40,7 +40,7 @@ def plan(beg):
       B('"Show me tall! Show me short!" "Is the thief tall or short?" "What colour is the scarf?" "Where is the thief?"', '"Read the owl\'s story. What time was it? What was the person wearing? Where did they go?"'),
       B('(показывает руками) "Tall!" "Red!" "The park!"', '"It was quarter past nine." "A long black coat." "They went to the park."')),
      ('<b>Шифровка.</b> Записка из символов, внизу — алфавит-ключ. Ученик находит символ в ключе и называет букву, учитель нажимает на символ в записке — появляется буква. ' + B('Послание: I LOVE CANDIES.', 'Послание: SEE YOU AT THE CAFE.') + CLUE,
-      '"What letter is this?" "Find the symbol in the key." "What does the note say?"', B('"I… L-O-V-E… I love candies!"', '"S-E-E… See you at the cafe! The thief went to the cafe."')),
+      '"What letter is this?" "Find the symbol in the key." "What does the note say?"', B('"I… L-O-V-E… I love sweets!"', '"S-E-E… See you at the cafe! The thief went to the cafe."')),
      ('<b>Следы.</b> Карта городка. ' + B('Пунктиром мигают следы следующего шага, ученик говорит направление: up / down / left / right.', '<b>Подсказок на карте нет</b>: ученик читает указание справа и говорит направление; следы появляются только после верной стрелки.') + ' Учитель нажимает стрелку — кошка идёт. 5 шагов, в конце — старая башня.' + CLUE,
       B('"Where are the footprints? Up or down?"', '"Read the next step. Where do we go?"'),
       B('"Left!" "Up!" "Right!"', '"Go left to the park." "Turn right and go to the cafe."')),
@@ -81,7 +81,7 @@ def plan(beg):
     ]
     rows = [(i + 1,) + r for i, r in enumerate(rows)]
     title = 'Halloween 10–12 — ' + B('beginners', 'advanced') + ': «The Golden Pumpkin Mystery»'
-    voc = B('<b>Новые слова:</b> witch, vampire, mummy, werewolf, skeleton, ghost. <b>С подсказками на экране:</b> watch, scarf, glasses, boots, candies, ticket, tall, short, park, cafe, church, cinema • Have you got…? Yes, I have / No, I haven\'t • Do you like…? Yes, I do / No, I don\'t • up, down, left, right • colours. <b>Только Present Simple и to be — без прошедшего времени.</b>',
+    voc = B('<b>Новые слова:</b> witch, vampire, mummy, werewolf, skeleton, ghost. <b>С подсказками на экране:</b> watch, scarf, glasses, boots, sweets, ticket, tall, short, park, cafe, church, cinema • Have you got…? Yes, I have / No, I haven\'t • Do you like…? Yes, I do / No, I don\'t • up, down, left, right • colours. <b>Только Present Simple и to be — без прошедшего времени.</b>',
             'Past Simple: Did you…? Yes, I did / No, I didn\'t • was / were, was wearing • Where were you at…? • time: quarter past nine • go past, turn left / right • because')
     h = f'<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>План урока — {title}</title><style>{CSS}</style></head><body><h1>🔍 План урока: {title}</h1>'
     h += '<div class="meta"><b>Длительность:</b> 40 мин. &nbsp; <b>Мотивация:</b> детектив — ученик ищет улики, получает эликсир правды, допрашивает подозреваемых и находит вора Золотой тыквы. Вор каждый раз случайный.</div>'

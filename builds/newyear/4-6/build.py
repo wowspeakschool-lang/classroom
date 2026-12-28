@@ -7,6 +7,18 @@ H = os.path.dirname(__file__)
 hw = open(R + '/lessons/halloween/4-6.html').read()
 css = re.search(r'<style>\n(.*?)</style>', hw, re.S).group(1)
 t = open(H + '/template.html').read()
+LESSON_KEY = lambda adv: '4-6'
+
+def plan_new(adv=None):
+    import sys, os
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path[:0] = [here, os.path.dirname(here)]
+    import importlib.util, plan_v2
+    spec = importlib.util.spec_from_file_location('plan_data_' + os.path.basename(here).replace('-', '_'), os.path.join(here, 'plan_data.py'))
+    pd = importlib.util.module_from_spec(spec); spec.loader.exec_module(pd)
+    P = pd.data() if adv is None else pd.data(adv)
+    return plan_v2.page(P, LESSON_KEY(adv))
+
 
 M = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/'
 NY = M + 'newyear/4-6/'
@@ -108,7 +120,7 @@ pre_html = ('<div id="hwPre" style="position:fixed;inset:0;z-index:99999;backgro
 t = t.replace('/*HW_CSS*/', css, 1).replace('<!--PRELOAD-->', pre_html, 1)
 t = t.replace('/*ASSETS*/', json.dumps(A), 1).replace('/*MUSIC*/', json.dumps(MUSIC), 1)
 t = t.replace('/*SFX*/', json.dumps(SFX), 1).replace('/*WORDAUDIO*/', json.dumps(WORD_AUDIO), 1)
-t = t.replace('/*PLAN*/', json.dumps(plan).replace('</', '<\\/'), 1)
+t = t.replace('/*PLAN*/', json.dumps(plan_new()).replace('</', '<\\/'), 1)
 t = t.replace('/*PARTS*/', open(H + '/parts.js').read().strip(), 1)
 assert '/*' not in re.sub(r'/\*[^*]*?\*/', lambda m: '' if not re.match(r'/\*[A-Z_]+\*/', m.group(0)) else m.group(0), t) or True
 for ph in ['/*HW_CSS*/', '/*ASSETS*/', '/*PLAN*/', '/*PARTS*/', '<!--PRELOAD-->']:

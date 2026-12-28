@@ -150,14 +150,14 @@ COLORINGS = {
     '4-6': [
         ('Пингвинёнок чистит зубки', os.path.join(ROOT, 'media/print/coloring_v2.png'), None,
          [('toothbrush', (125, 745)), ('toothpaste', (820, 940)), ('cup', (170, 1290))]),
-        ('Пингвинёнок моет лапки', os.path.join(KON, 'r1_moet_lapki.png'), ((790, 1000, 1000, 1420), 0),
-         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (895, 1155))]),
+        ('Пингвинёнок моет лапки', os.path.join(KON, 'r1_moet_lapki.png'), ((850, 960, 1000, 1166), 0, (815, 1166, 1035, 1196)),
+         [('soap', (190, 850)), ('water', (330, 800)), ('towel', (970, 600)), ('toothpaste', (925, 1060))]),
         ('Пингвинёнок купает мишку', os.path.join(KON, 'r2_kupaet_mishku.png'), None,
          [('shampoo', (950, 470)), ('toothbrush', (230, 1090)), ('cup', (190, 1250)), ('toothpaste', (580, 1240)), ('comb', (930, 1270))]),
     ],
     '7-9': [
         ('Пингвинёнок в ванной', os.path.join(KON, 'r3_v_vannoj.png'), None,
-         [('toothbrush', (300, 720)), ('cup', (170, 1210)), ('toothpaste', (310, 1280)), ('soap', (840, 1240)), ('towel', (900, 600)), ('water', (500, 1010))]),
+         [('toothbrush', (320, 650)), ('cup', (170, 990)), ('toothpaste', (790, 1050)), ('soap', (850, 930)), ('towel', (830, 560)), ('water', (510, 950))]),
         ('Пингвинёнок причёсывается', os.path.join(KON, 'r4_prichesyvaetsya.png'), None,
          [('hairbrush', (240, 380)), ('comb', (300, 1250)), ('floss', (590, 1230)), ('toothpaste', (905, 940))]),
         ('Пингвинёнок в ванне', os.path.join(KON, 'r5_v_vanne.png'), None,
@@ -165,13 +165,13 @@ COLORINGS = {
     ],
     '10-12': [
         ('Ванная в ледяном замке', os.path.join(KON, 'r6_ledyanoj_zamok.png'), None,
-         [('toothbrush', (170, 480)), ('cup', (100, 600)), ('toothpaste', (295, 445)), ('towel', (870, 680)), ('bathtub', (590, 1150))]),
+         [('toothbrush', (240, 520)), ('cup', (165, 650)), ('toothpaste', (400, 560)), ('towel', (930, 700)), ('bathtub', (560, 1150))]),
         ('Полка пингвинёнка', os.path.join(KON, 'r7_polka.png'), None,
          [('shampoo', (290, 620)), ('shower gel', (580, 620)), ('mouthwash', (860, 620)), ('tissues', (280, 980)),
           ('hairbrush', (770, 1000)), ('floss', (260, 1260)), ('toothpaste', (548, 1260))]),
-        ('После душа', os.path.join(KON, 'r8_posle_dusha.png'), ((870, 1060, 1040, 1330), -8),
-         [('towel', (560, 1120)), ('mouthwash', (845, 770)), ('shower gel', (580, 170)), ('shampoo', (700, 170)),
-          ('tissues', (880, 180)), ('toothpaste', (970, 1145))]),
+        ('После душа', os.path.join(KON, 'r8_posle_dusha.png'), ((885, 520, 1005, 702), 0, (835, 702, 1035, 730)),
+         [('towel', (300, 1080)), ('mouthwash', (475, 1000)), ('shower gel', (580, 170)), ('shampoo', (700, 170)),
+          ('tissues', (880, 180)), ('toothpaste', (945, 610))]),
     ],
 }
 TAG = {'4-6': 50, '7-9': 42, '10-12': 37}
@@ -211,7 +211,14 @@ def coloring_pages(age):
         im = Image.open(path).convert('RGB')
         im = Image.eval(im, lambda v: 255 if v > 200 else v)
         if tube:
-            add_tube(im, *tube)
+            add_tube(im, *tube[:2])
+            if len(tube) > 2:  # полочка под тюбиком: паста не лежит на полу (Анна, 22.12.2026)
+                x0, y0, x1, y1 = tube[2]
+                di = ImageDraw.Draw(im)
+                di.rounded_rectangle((x0, y0, x1, y1), radius=10, fill='white', outline='black', width=7)
+                for bx in (x0 + 30, x1 - 60):
+                    di.polygon([(bx, y1), (bx + 30, y1), (bx + 30, y1 + 50)], fill='white', outline='black', width=6)
+                    di.line([(bx, y1), (bx + 30, y1 + 50)], fill='black', width=7); di.line([(bx + 30, y1), (bx + 30, y1 + 50)], fill='black', width=7)
         r = 22
         spots = []
         for _, (x, y) in words:

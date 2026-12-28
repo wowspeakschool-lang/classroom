@@ -1,0 +1,24 @@
+wow-dragon-1/new/strip_hw8_babochki.webp|wow-dragon-1/new/strip_hw8_babochki_v2.webp|Бабочки, WD1 и WD2
+wow-dragon-1/new/strip_hw30_predmety.webp|wow-dragon-1/new/strip_hw30_predmety_v2.webp|Предметы, WD1 ДЗ 30
+wow-dragon-1/new/strip_hw34_est_u_drakoshi.webp|wow-dragon-1/new/strip_hw34_est_u_drakoshi_v2.webp|У Дракоши, WD1 ДЗ 33, 34, 52
+wow-dragon-1/new/scissors_glue_pencils.webp|wow-dragon-1/new/strip_hw35_podelka_v2.webp|Для поделки, WD1 ДЗ 35
+wow-dragon-1/new/wardrobe_hw37.webp|wow-dragon-1/legacy/826402346d72.webp|Шкаф, WD1 ДЗ 37
+wow-dragon-1/new/strip_hw41_odezhda.webp|wow-dragon-1/new/strip_hw41_odezhda_v2.webp|Одежда, WD1 ДЗ 41, 42, 52
+wow-dragon-1/new/strip_hw46_figury.webp|wow-dragon-1/new/strip_hw46_figury_v2.webp|Фигуры, WD1 ДЗ 46, 47, 50
+wow-dragon-1/new/strip_hw50_figury4.webp|wow-dragon-1/new/strip_hw50_figury4_v2.webp|Четыре фигуры, WD1 ДЗ 50
+wow-dragon-1/new/box.webp|wow-dragon-2/legacy/5ccd9dd8e971.webp|Коробка, WD1 ДЗ 62-72
+wow-dragon-1/new/dragon_friendly.webp|wow-dragon-1/new/dragon_friendly_v2.webp|Дракоша: убраны штрихи у ног
+wow-dragon-2/legacy/40e8aad2a6d0.webp|wow-dragon-2/new/oranges_1.webp|Апельсин, WD2 ДЗ 17
+wow-dragon-2/legacy/2b97f270263d.webp|wow-dragon-2/new/oranges_2.webp|Два апельсина, WD2 ДЗ 17
+wow-dragon-2/legacy/941b864c7a95.webp|wow-dragon-2/new/oranges_3.webp|Три апельсина, WD2 ДЗ 17
+wow-dragon-2/new/strip_hw56_chasti_rakety.webp|wow-dragon-2/new/strip_hw56_chasti_rakety_v2.webp|Ракета, WD2 ДЗ 56, 61, 78, 79
+wow-dragon-2/new/strip_hw63_plany.webp|wow-dragon-2/new/strip_hw63_plany_v2.webp|Планы, WD2 ДЗ 63, 69
+wow-dragon-2/new/strip_hw65_eda_v_kosmose.webp|wow-dragon-2/new/strip_hw65_eda_v_kosmose_v2.webp|Еда в космосе, WD2 ДЗ 65, 69, 77
+sm2/u1/sundial.webp|sm2/u1/photo_sundial_v2.webp|Солнечные часы, SM2 ю1 ДЗ 6
+sm3/u0/act_painting.webp|sm3/u0/act_painting_v2.webp|Художник: убран обрывок, SM3 ю0
+gg1/u4/body_foot.webp|gg1/u4/body_foot_v2.webp|Стопа: убрана полоса, GG1 ю4
+gg1/u4/body_feet.webp|gg1/u4/body_feet_v2.webp|Стопы: убрана полоса, GG1 ю4
+gg1/u8/dug_autograph.webp|gg1/u8/dug_autograph_v2.webp|Автограф: ровный край, GG1 ю8
+sm1/legacy/6e398e647694.webp|sm1/new/count_teens_v2.webp|Счёт: поле под кружки, SM1 ю4 ДЗ 5
+sm2/u6/f_cheeks.webp|sm2/u6/f_cheeks_v2.webp|Щёки со стрелками, SM2 ю6
+sm1/new/u2_small_red_ball.webp|sm1/new/u2_small_red_ball_v2.webp|Маленький мяч, SM1 ю2 ДЗ 7

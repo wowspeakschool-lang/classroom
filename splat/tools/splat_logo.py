@@ -6,6 +6,7 @@ from PIL import Image, ImageFont
 
 FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
 RED, INK = (227, 38, 47), (45, 58, 92)
+WS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'brand', 'wowspeak_logo.png')
 LOGO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'brand', 'splat_kids_logo.png')
 
 
@@ -28,8 +29,9 @@ def draw_logo(d, x, y, h=92):
     x += w
     d.text((x + h * .3, y + h / 2), '×', font=_font('Nunito', int(h * .5), 'Black'), fill=INK, anchor='mm')
     x += int(h * .6)
-    f = _font('Fredoka', int(h * .44))
-    w = int(d.textlength('WowSpeak', font=f) + h * .6)
-    d.rounded_rectangle((x, y, x + w, y + h), r, outline=INK, width=max(3, h // 22), fill='white')
-    d.text((x + w / 2, y + h / 2), 'WowSpeak', font=f, fill=INK, anchor='mm')
+    # официальный логотип WowSpeak картинкой (прислан Анной 16.12.2026), чуть выше плашки SPLAT — у него воздух сверху
+    ws = Image.open(WS).convert('RGBA')
+    hh = int(h * 1.1)
+    w = int(hh * ws.width / ws.height)
+    d._image.paste(ws.resize((w, hh), Image.LANCZOS), (int(x), int(y - (hh - h) / 2)), ws.resize((w, hh), Image.LANCZOS))
     return x + w

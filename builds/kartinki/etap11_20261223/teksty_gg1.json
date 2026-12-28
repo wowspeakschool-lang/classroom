@@ -1,0 +1,221 @@
+[
+ {
+  "block_id": "c60de575-7b3d-41ff-b19a-2c7e0076d192",
+  "kurs": "gg1",
+  "gde": [
+   "2",
+   "6",
+   "2"
+  ],
+  "chto": "сетка 3x2 вместо вытянутой картинки, точки под предметами пересчитаны",
+  "payload": {
+   "mode": "label",
+   "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u2/icons_favourite_things_v2.webp",
+   "title": "Подпиши названия предметов на картинке",
+   "extras": [],
+   "points": [
+    {
+     "x": 16.7,
+     "y": 41.1,
+     "text": "trainers"
+    },
+    {
+     "x": 50.0,
+     "y": 41.1,
+     "text": "backpack"
+    },
+    {
+     "x": 83.3,
+     "y": 41.1,
+     "text": "mountain bike"
+    },
+    {
+     "x": 16.7,
+     "y": 91.1,
+     "text": "hoodie"
+    },
+    {
+     "x": 50.0,
+     "y": 91.1,
+     "text": "mobile phone"
+    },
+    {
+     "x": 83.3,
+     "y": 91.1,
+     "text": "games console"
+    }
+   ]
+  }
+ },
+ {
+  "block_id": "383c9d2b-9c5f-4f37-9ddd-707360830674",
+  "kurs": "gg1",
+  "gde": [
+   "1",
+   "7",
+   "3"
+  ],
+  "chto": "новое древо, точки стоят над именами и их не закрывают",
+  "payload": {
+   "mode": "label",
+   "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u1/tree_mark_v2.webp",
+   "title": "Это семейное древо Марка. Кто они для Марка?",
+   "extras": [
+    {
+     "text": "brother"
+    },
+    {
+     "text": "son"
+    }
+   ],
+   "points": [
+    {
+     "x": 41.2,
+     "y": 72.8,
+     "text": "grandfather"
+    },
+    {
+     "x": 58.8,
+     "y": 72.8,
+     "text": "grandmother"
+    },
+    {
+     "x": 27.3,
+     "y": 39.1,
+     "text": "father"
+    },
+    {
+     "x": 9.3,
+     "y": 39.1,
+     "text": "mother"
+    },
+    {
+     "x": 50,
+     "y": 39.1,
+     "text": "uncle"
+    },
+    {
+     "x": 72.7,
+     "y": 39.1,
+     "text": "aunt"
+    },
+    {
+     "x": 73.3,
+     "y": 8.6,
+     "text": "cousin"
+    }
+   ]
+  }
+ },
+ {
+  "block_id": "a18a0f65-4ece-4af1-9746-ec6485d19340",
+  "kurs": "gg1",
+  "gde": [
+   "5",
+   "2",
+   "4"
+  ],
+  "chto": "в вопросе про Оливера - только его половина картинки, про Сару - её: значки крупнее",
+  "payload": {
+   "title": "Посмотри на картинку с Оливером и Сарой. Верно или неверно?",
+   "questions": [
+    {
+     "q": "Oliver can play the drums.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_oliver.webp",
+     "correct": [
+      0
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    },
+    {
+     "q": "Oliver can skateboard.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_oliver.webp",
+     "correct": [
+      1
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    },
+    {
+     "q": "Oliver can rollerblade.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_oliver.webp",
+     "correct": [
+      0
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    },
+    {
+     "q": "Sarah can swim.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_sarah.webp",
+     "correct": [
+      0
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    },
+    {
+     "q": "Sarah can ride a bike.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_sarah.webp",
+     "correct": [
+      1
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    },
+    {
+     "q": "Oliver can play video games.",
+     "type": "single",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg1/u5/can_oliver.webp",
+     "correct": [
+      0
+     ],
+     "options": [
+      {
+       "text": "Верно"
+      },
+      {
+       "text": "Неверно"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

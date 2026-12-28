@@ -1,0 +1,146 @@
+[
+ {
+  "kurs": "sm0",
+  "n": 30,
+  "old": "@site/media/sm0/u0/story_1.webp",
+  "new": "@site/media/sm0/u0/story_1_v2.webp",
+  "gde": "all",
+  "chto": "срезана полоса с заплаткой сверху"
+ },
+ {
+  "kurs": "sm0",
+  "n": 31,
+  "old": "@site/media/sm0/u0/story_3.webp",
+  "new": "@site/media/sm0/u0/story_3_v2.webp",
+  "gde": "all",
+  "chto": "срезана полоса с заплаткой сверху"
+ },
+ {
+  "kurs": "sm0",
+  "n": 32,
+  "old": "@site/media/sm0/u0/story_5.webp",
+  "new": "@site/media/sm0/u0/story_5_v2.webp",
+  "gde": "all",
+  "chto": "срезана полоса с заплаткой сверху"
+ },
+ {
+  "kurs": "sm0",
+  "n": 94,
+  "old": "@site/media/sm0/u2/story_1.webp",
+  "new": "@site/media/sm0/u2/story_1_v2.webp",
+  "gde": "all",
+  "chto": "убрана розовая полоска снизу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 95,
+  "old": "@site/media/sm0/u2/story_3.webp",
+  "new": "@site/media/sm0/u2/story_3_v2.webp",
+  "gde": "all",
+  "chto": "убрана розовая полоска снизу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 96,
+  "old": "@site/media/sm0/u2/story_4.webp",
+  "new": "@site/media/sm0/u2/story_4_v2.webp",
+  "gde": "all",
+  "chto": "убрана розовая полоска снизу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 97,
+  "old": "@site/media/sm0/u2/story_8.webp",
+  "new": "@site/media/sm0/u2/story_8_v2.webp",
+  "gde": "all",
+  "chto": "затёрта заплатка в углу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 105,
+  "old": "@site/media/sm0/u3/story_1.webp",
+  "new": "@site/media/sm0/u3/story_1_v2.webp",
+  "gde": "all",
+  "chto": "затёрта заплатка в углу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 107,
+  "old": "@site/media/sm0/u3/story_6.webp",
+  "new": "@site/media/sm0/u3/story_6_v2.webp",
+  "gde": "all",
+  "chto": "затёрта заплатка в углу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 108,
+  "old": "@site/media/sm0/u3/story_8.webp",
+  "new": "@site/media/sm0/u3/story_8_v2.webp",
+  "gde": "all",
+  "chto": "убрана розовая полоска снизу"
+ },
+ {
+  "kurs": "sm0",
+  "n": 115,
+  "old": "@site/media/sm0/u4/story_b.webp",
+  "new": "@site/media/sm0/u4/story_b_v2.webp",
+  "gde": "all",
+  "chto": "срезан край соседнего кадра справа"
+ },
+ {
+  "kurs": "sm0",
+  "n": 116,
+  "old": "@site/media/sm0/u4/story_a.webp",
+  "new": "@site/media/sm0/u4/story_a_v2.webp",
+  "gde": "all",
+  "chto": "срезан край соседнего кадра справа"
+ },
+ {
+  "kurs": "sm0",
+  "n": 117,
+  "old": "@site/media/sm0/u4/story_c.webp",
+  "new": "@site/media/sm0/u4/story_c_v2.webp",
+  "gde": "all",
+  "chto": "срезан край соседнего кадра справа"
+ },
+ {
+  "kurs": "sm0",
+  "n": 11,
+  "old": "@uploads/1788460439722________1.png",
+  "new": "@site/media/sm0/u0/propisi_p_t.webp",
+  "gde": "all",
+  "chto": "поле вокруг прописи, рамка не упирается в край"
+ },
+ {
+  "kurs": "sm0",
+  "n": 24,
+  "old": "@uploads/1788806260911________1.png",
+  "new": "@site/media/sm0/u0/propisi_i_n.webp",
+  "gde": "all",
+  "chto": "поле вокруг прописи, рамка не упирается в край"
+ },
+ {
+  "kurs": "sm0",
+  "n": 61,
+  "old": "@uploads/1788895403833________6.png",
+  "new": "@site/media/sm0/u1/propisi_c_w.webp",
+  "gde": "all",
+  "chto": "поле вокруг прописи, рамка не упирается в край"
+ },
+ {
+  "kurs": "sm0",
+  "n": 2,
+  "old": "@site/media/sm0/u0/propisi_s_a.webp",
+  "new": "@site/media/sm0/u0/propisi_s_a_v2.webp",
+  "gde": "all",
+  "chto": "убрана чёрная линия склейки"
+ },
+ {
+  "kurs": "reading-sm0",
+  "n": 1,
+  "old": "@site/media/sm0/u0/propisi_s_a.webp",
+  "new": "@site/media/sm0/u0/propisi_s_a_v2.webp",
+  "gde": "all",
+  "chto": "убрана чёрная линия склейки"
+ }
+]

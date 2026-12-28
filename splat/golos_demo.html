@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Голосование — варианты</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Превью вариантов голосования за рисунки конкурса (Анна, 18.12.2026: «как Тиндер, как в Инсте, 3–4 разных»).
+   Только для выбора: голоса никуда не отправляются. Рисунки — примеры из галереи конкурса. */
+:root{--ind:#2A0CB8;--pink:#F772C8;--yel:#FBE12F}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Jost,sans-serif;background:linear-gradient(180deg,#3a1fd6,#1e0890);color:#fff;min-height:100vh;-webkit-tap-highlight-color:transparent}
+.top{max-width:900px;margin:0 auto;padding:18px 16px 6px;text-align:center}
+.top h1{font:900 clamp(28px,6vw,44px)/1 "Fira Sans Condensed";text-transform:uppercase}
+.top h1 em{font-style:normal;background:var(--pink);padding:0 .2em;border-radius:10px;display:inline-block;rotate:-2deg}
+.top p{opacity:.85;margin-top:8px;font-size:15px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 8px}
+.tabs button{font:600 15px Jost;border:0;border-radius:999px;padding:9px 16px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer}
+.tabs button.on{background:var(--yel);color:var(--ind)}
+.mode{display:inline-flex;background:rgba(0,0,0,.25);border-radius:999px;padding:4px;margin-top:4px}
+.mode button{font:600 13px Jost;border:0;border-radius:999px;padding:7px 12px;background:none;color:#fff;cursor:pointer;opacity:.8}
+.mode button.on{background:#fff;color:var(--ind);opacity:1}
+.why{max-width:440px;margin:10px auto 0;padding:0 16px;font-size:14px;opacity:.9;text-align:center;min-height:40px}
+.stage{max-width:440px;margin:12px auto 40px;padding:0 16px;position:relative}
+.lock{background:#fff;color:var(--ind);border-radius:20px;padding:14px 16px;text-align:center;margin-bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.lock b{display:block;font:800 20px "Fira Sans Condensed";text-transform:uppercase}
+.lock small{font-size:14px;opacity:.8}
+.locked .vote{opacity:.35;pointer-events:none}
+.name{font:600 15px Jost;margin-top:8px;text-align:center}
+/* 1. Тиндер */
+.deck{position:relative;height:min(118vw,520px)}
+.card{position:absolute;inset:0;background:#fff;border-radius:24px;padding:12px;box-shadow:0 16px 40px rgba(0,0,0,.3);touch-action:none;transition:transform .35s,opacity .35s;color:var(--ind)}
+.card img{width:100%;height:calc(100% - 34px);object-fit:contain;border-radius:14px;background:#f6f4ff;pointer-events:none}
+.card .stamp{position:absolute;top:26px;font:900 34px "Fira Sans Condensed";padding:2px 12px;border:4px solid;border-radius:12px;opacity:0;rotate:-14deg}
+.card .yes{left:24px;color:#e0469a}.card .no{right:24px;color:#8a83b8;rotate:14deg}
+.btns{display:flex;justify-content:center;gap:26px;margin-top:16px}
+.rb{width:68px;height:68px;border-radius:50%;border:0;font-size:30px;cursor:pointer;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.rb.h{background:var(--pink)}
+/* 2. Лента */
+.feed .post{background:#fff;color:var(--ind);border-radius:22px;padding:10px;margin-bottom:16px}
+.feed .post img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#f6f4ff;border-radius:14px;display:block}
+.feed .bar{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 2px}
+.heart{border:0;background:none;font-size:30px;cursor:pointer;line-height:1;transition:transform .2s}
+.heart.on{transform:scale(1.2)}
+.big{position:absolute;font-size:90px;left:50%;top:40%;translate:-50% -50%;pointer-events:none;animation:bh .8s forwards}
+@keyframes bh{0%{opacity:0;scale:.3}30%{opacity:1;scale:1.1}100%{opacity:0;scale:1}}
+.post .pic{position:relative}
+/* 3. Дуэль */
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duel .side{background:#fff;color:var(--ind);border-radius:20px;padding:8px;cursor:pointer;border:0;font:inherit;transition:transform .25s,box-shadow .25s}
+.duel .side img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#f6f4ff;border-radius:12px;display:block}
+.duel .side:hover{transform:translateY(-4px)}
+.duel .side.win{box-shadow:0 0 0 5px var(--yel);transform:scale(1.04)}
+.duel .side.lose{opacity:.3}
+.vs{text-align:center;font:900 26px "Fira Sans Condensed";margin:4px 0 12px}
+.prog{text-align:center;margin-top:14px;font-size:15px;opacity:.9}
+/* 4. Три сердечка */
+.hearts3{display:flex;justify-content:center;gap:8px;font-size:34px;margin-bottom:12px}
+.hearts3 i{font-style:normal;transition:opacity .3s,scale .3s}
+.hearts3 i.used{opacity:.25;scale:.8}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid .t{background:#fff;color:var(--ind);border-radius:18px;padding:8px;position:relative}
+.grid .t img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#f6f4ff;border-radius:12px;display:block}
+.grid .t .heart{position:absolute;right:12px;bottom:40px;background:#fff;border-radius:50%;width:46px;height:46px;font-size:24px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.grid .t .nm{font:600 13px Jost;text-align:center;margin-top:6px}
+.done{text-align:center;background:#fff;color:var(--ind);border-radius:22px;padding:26px 16px}
+.done img{height:140px}
+.done b{display:block;font:800 24px "Fira Sans Condensed";text-transform:uppercase;margin-top:6px}
+.note{font-family:Caveat;font-size:22px;color:var(--yel);text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Голосование <em>за рисунки</em></h1>
+  <p>Превью вариантов — выберите, какой нравится</p>
+  <div class="tabs" id="tabs">
+    <button data-v="1" class="on">1 · Как Тиндер</button><button data-v="2">2 · Лента как в Инсте</button><button data-v="3">3 · Дуэль</button><button data-v="4">4 · Три сердечка</button>
+  </div>
+  <div class="mode" id="mode"><button data-m="lock">Идёт приём работ</button><button data-m="open" class="on">Голосование открыто</button></div>
+</div>
+<p class="why" id="why"></p>
+<div class="stage" id="stage"></div>
+
+<script>
+const NM = ['Маша, 6 лет', 'Артём, 8 лет', 'Соня, 5 лет', 'Лиза, 10 лет', 'Тимур, 7 лет', 'Ева, 11 лет', 'Даня, 9 лет', 'Вера, 12 лет'];
+const ALL = NM.map((n, i) => ({ n, src: `media/konkurs/g${i + 1}.webp` }));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const WHY = {
+  1: 'Один рисунок на экран. Вправо или ❤️ — нравится, влево или ✕ — дальше. Порядок у каждого свой, случайный: все рисунки видят одинаково часто.',
+  2: 'Лента, листаешь вниз. ❤️ — кнопкой или двойным нажатием на рисунок. Порядок у каждого свой, а число лайков скрыто до конца голосования, чтобы не голосовали «за лидера».',
+  3: 'Моя идея. Два рисунка рядом — нажми на тот, что больше нравится. Ребёнку легко выбрать, а каждый рисунок попадает в пары одинаково часто — так честнее всего.',
+  4: 'Моя идея. У каждого всего 3 сердечка — подари их самым любимым рисункам. Голос становится ценным, накрутить сложнее.'
+};
+let V = '1', M = 'open', GEN = 0; // GEN: после переключения вкладки старые таймеры не рисуют
+const stage = document.getElementById('stage'), why = document.getElementById('why');
+const lockBox = () => M === 'lock' ? `<div class="lock"><b>🔒 Голосование откроется [дата]</b><small>когда закончится приём рисунков — чтобы у первых работ не было форы</small></div>` : '';
+const doneBox = (t, s) => `<div class="done"><img src="media/lesson/p_happy_hd.webp" alt=""><b>${t}</b><p>${s}</p></div>`;
+
+function render() {
+  GEN++;
+  why.textContent = WHY[V];
+  stage.className = 'stage' + (M === 'lock' ? ' locked' : '');
+  ({ 1: tinder, 2: feed, 3: duel, 4: three })[V]();
+}
+
+/* 1. Тиндер */
+function tinder() {
+  const list = shuffle(ALL); let k = 0, liked = 0;
+  stage.innerHTML = lockBox() + `<div class="deck" id="deck"></div><div class="btns vote"><button class="rb" id="no">✕</button><button class="rb h" id="yes">❤️</button></div><p class="prog" id="pg"></p>`;
+  const deck = document.getElementById('deck'), pg = document.getElementById('pg');
+  const draw = () => {
+    deck.innerHTML = '';
+    if (k >= list.length) { deck.outerHTML = doneBox('Ты посмотрел все рисунки!', `Понравилось: ${liked} ❤️`); document.querySelector('.btns').remove(); pg.remove(); return; }
+    for (let i = Math.min(k + 1, list.length - 1); i >= k; i--) {
+      const c = document.createElement('div'); c.className = 'card';
+      if (i > k) c.style.transform = 'scale(.94) translateY(14px)';
+      c.innerHTML = `<img src="${list[i].src}" alt=""><div class="name">${list[i].n}</div><span class="stamp yes">❤ LIKE</span><span class="stamp no">✕</span>`;
+      deck.appendChild(c);
+    }
+    pg.textContent = `${k + 1} из ${list.length}`;
+    const top = deck.lastChild; if (M === 'open') drag(top);
+  };
+  const go = (dir) => {
+    if (M === 'lock') return;
+    const top = deck.lastChild; if (!top || !top.classList.contains('card')) return;
+    if (dir > 0) liked++;
+    top.style.transform = `translateX(${dir * 140}%) rotate(${dir * 22}deg)`; top.style.opacity = 0;
+    top.querySelector(dir > 0 ? '.yes' : '.no').style.opacity = 1;
+    k++; const g = GEN; setTimeout(() => g === GEN && draw(), 320);
+  };
+  const drag = c => {
+    let x0 = null, dx = 0;
+    c.onpointerdown = e => { x0 = e.clientX; c.setPointerCapture(e.pointerId); c.style.transition = 'none'; };
+    c.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; c.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+      c.querySelector('.yes').style.opacity = Math.max(0, dx / 100); c.querySelector('.no').style.opacity = Math.max(0, -dx / 100); };
+    c.onpointerup = c.onpointercancel = () => { if (x0 === null) return; x0 = null; c.style.transition = '';
+      if (Math.abs(dx) > 90) go(Math.sign(dx)); else { c.style.transform = ''; c.querySelectorAll('.stamp').forEach(s => s.style.opacity = 0); } dx = 0; };
+  };
+  document.getElementById('no').onclick = () => go(-1);
+  document.getElementById('yes').onclick = () => go(1);
+  draw();
+}
+
+/* 2. Лента */
+function feed() {
+  stage.innerHTML = lockBox() + `<div class="feed">${shuffle(ALL).map(d => `<div class="post"><div class="pic"><img src="${d.src}" alt=""></div>
+    <div class="bar"><span class="name" style="margin:0">${d.n}</span><button class="heart vote">🤍</button></div></div>`).join('')}</div>
+    <p class="note">число лайков покажем, когда голосование закончится</p>`;
+  stage.querySelectorAll('.post').forEach(p => {
+    const h = p.querySelector('.heart'), pic = p.querySelector('.pic');
+    const like = (force) => { if (M === 'lock') return; const on = force || !h.classList.contains('on'); h.classList.toggle('on', on); h.textContent = on ? '❤️' : '🤍';
+      if (on) { const b = document.createElement('span'); b.className = 'big'; b.textContent = '❤️'; pic.appendChild(b); setTimeout(() => b.remove(), 800); } };
+    h.onclick = () => like();
+    pic.ondblclick = () => like(true);
+    let t = 0; pic.addEventListener('touchend', () => { const n = Date.now(); if (n - t < 300) like(true); t = n; });
+  });
+}
+
+/* 3. Дуэль */
+function duel() {
+  const list = shuffle(ALL), pairs = []; for (let i = 0; i + 1 < list.length; i += 2) pairs.push([list[i], list[i + 1]]);
+  pairs.push(...shuffle(pairs.flat()).reduce((a, d, i, s) => (i % 2 ? a : a.concat([[d, s[i + 1] || s[0]]])), []));
+  let k = 0;
+  const draw = () => {
+    if (k >= pairs.length) { stage.innerHTML = doneBox('Спасибо, ты помог жюри!', 'Ты выбрал любимые рисунки в ' + pairs.length + ' парах'); return; }
+    const [a, b] = pairs[k];
+    stage.innerHTML = lockBox() + `<p class="vs">Какой рисунок тебе больше нравится?</p>
+      <div class="duel vote"><button class="side" data-i="0"><img src="${a.src}" alt=""><div class="name">${a.n}</div></button>
+      <button class="side" data-i="1"><img src="${b.src}" alt=""><div class="name">${b.n}</div></button></div>
+      <p class="prog">пара ${k + 1} из ${pairs.length}</p>`;
+    stage.querySelectorAll('.side').forEach(s => s.onclick = () => {
+      if (M === 'lock') return;
+      stage.querySelectorAll('.side').forEach(o => o.classList.add(o === s ? 'win' : 'lose'));
+      k++; const g = GEN; setTimeout(() => g === GEN && draw(), 650);
+    });
+  };
+  draw();
+}
+
+/* 4. Три сердечка */
+function three() {
+  let left = 3;
+  stage.innerHTML = lockBox() + `<div class="hearts3" id="h3"><i>❤️</i><i>❤️</i><i>❤️</i></div><p class="prog" id="pg" style="margin:-4px 0 12px">подари 3 сердечка самым любимым рисункам</p>
+    <div class="grid">${shuffle(ALL).map(d => `<div class="t"><img src="${d.src}" alt=""><button class="heart vote">🤍</button><div class="nm">${d.n}</div></div>`).join('')}</div>`;
+  const h3 = [...document.querySelectorAll('#h3 i')], pg = document.getElementById('pg');
+  const upd = () => { h3.forEach((h, i) => h.classList.toggle('used', i >= left)); pg.textContent = left ? `осталось сердечек: ${left}` : 'Все сердечки подарены! Можно забрать одно и подарить другому'; };
+  stage.querySelectorAll('.t .heart').forEach(h => h.onclick = () => {
+    if (M === 'lock') return;
+    if (h.classList.contains('on')) { h.classList.remove('on'); h.textContent = '🤍'; left++; }
+    else if (left) { h.classList.add('on'); h.textContent = '❤️'; left--; }
+    upd();
+  });
+}
+
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { V = b.dataset.v; document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b)); render(); });
+document.querySelectorAll('#mode button').forEach(b => b.onclick = () => { M = b.dataset.m; document.querySelectorAll('#mode button').forEach(x => x.classList.toggle('on', x === b)); render(); });
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+[
+ {
+  "kurs": "gg3",
+  "n": 31,
+  "old": "@site/media/gg3/u2/shopping_list.webp",
+  "new": "@site/media/gg3/u2/shopping_list_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 32,
+  "old": "@site/media/gg3/u2/shopping_trolley.webp",
+  "new": "@site/media/gg3/u2/shopping_trolley_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 33,
+  "old": "@site/media/gg3/u2/shopping_basket.webp",
+  "new": "@site/media/gg3/u2/shopping_basket_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 34,
+  "old": "@site/media/gg3/u2/shopping_bag.webp",
+  "new": "@site/media/gg3/u2/shopping_bag_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 35,
+  "old": "@site/media/gg3/u2/card.webp",
+  "new": "@site/media/gg3/u2/card_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 36,
+  "old": "@site/media/gg3/u2/cash.webp",
+  "new": "@site/media/gg3/u2/cash_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 37,
+  "old": "@site/media/gg3/u2/change.webp",
+  "new": "@site/media/gg3/u2/change_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 38,
+  "old": "@site/media/gg3/u2/receipt.webp",
+  "new": "@site/media/gg3/u2/receipt_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру; бумага темнее, контур и строки видны"
+ },
+ {
+  "kurs": "gg3",
+  "n": 41,
+  "old": "@site/media/gg3/u2/bakers.webp",
+  "new": "@site/media/gg3/u2/bakers_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 42,
+  "old": "@site/media/gg3/u2/bookshop.webp",
+  "new": "@site/media/gg3/u2/bookshop_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 43,
+  "old": "@site/media/gg3/u2/chemists_wb.webp",
+  "new": "@site/media/gg3/u2/chemists_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 44,
+  "old": "@site/media/gg3/u2/clothes_shop.webp",
+  "new": "@site/media/gg3/u2/clothes_shop_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 45,
+  "old": "@site/media/gg3/u2/department_store_wb.webp",
+  "new": "@site/media/gg3/u2/department_store_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 46,
+  "old": "@site/media/gg3/u2/greengrocers_wb.webp",
+  "new": "@site/media/gg3/u2/greengrocers_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 47,
+  "old": "@site/media/gg3/u2/newsagents.webp",
+  "new": "@site/media/gg3/u2/newsagents_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 48,
+  "old": "@site/media/gg3/u2/shoe_shop.webp",
+  "new": "@site/media/gg3/u2/shoe_shop_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 49,
+  "old": "@site/media/gg3/u2/sports_shop.webp",
+  "new": "@site/media/gg3/u2/sports_shop_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 50,
+  "old": "@site/media/gg3/u3/go_to_the_beach_v2.webp",
+  "new": "@site/media/gg3/u3/go_to_the_beach_v3.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 62,
+  "old": "@site/media/gg3/u4/smart_tv_wb.webp",
+  "new": "@site/media/gg3/u4/smart_tv_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 63,
+  "old": "@site/media/gg3/u4/remote_control.webp",
+  "new": "@site/media/gg3/u4/remote_control_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 64,
+  "old": "@site/media/gg3/u4/games_console_wb.webp",
+  "new": "@site/media/gg3/u4/games_console_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 65,
+  "old": "@site/media/gg3/u4/dvd_player.webp",
+  "new": "@site/media/gg3/u4/dvd_player_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 66,
+  "old": "@site/media/gg3/u4/microwave_oven.webp",
+  "new": "@site/media/gg3/u4/microwave_oven_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 67,
+  "old": "@site/media/gg3/u4/electric_toothbrush.webp",
+  "new": "@site/media/gg3/u4/electric_toothbrush_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 68,
+  "old": "@site/media/gg3/u4/hairdryer_wb.webp",
+  "new": "@site/media/gg3/u4/hairdryer_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 69,
+  "old": "@site/media/gg3/u4/blender_wb.webp",
+  "new": "@site/media/gg3/u4/blender_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 70,
+  "old": "@site/media/gg3/u4/toaster_wb.webp",
+  "new": "@site/media/gg3/u4/toaster_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 71,
+  "old": "@site/media/gg3/u4/usb_stick_wb.webp",
+  "new": "@site/media/gg3/u4/usb_stick_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 73,
+  "old": "@site/media/gg3/u4/portable_charger.webp",
+  "new": "@site/media/gg3/u4/portable_charger_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 74,
+  "old": "@site/media/gg3/u4/battery.webp",
+  "new": "@site/media/gg3/u4/battery_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 75,
+  "old": "@site/media/gg3/u4/app.webp",
+  "new": "@site/media/gg3/u4/app_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 76,
+  "old": "@site/media/gg3/u4/ringtone.webp",
+  "new": "@site/media/gg3/u4/ringtone_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 84,
+  "old": "@site/media/gg3/u5/a_temperature_v2.webp",
+  "new": "@site/media/gg3/u5/a_temperature_v3.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 100,
+  "old": "@site/media/gg3/u6/pot_wb.webp",
+  "new": "@site/media/gg3/u6/pot_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 101,
+  "old": "@site/media/gg3/u6/frying_pan.webp",
+  "new": "@site/media/gg3/u6/frying_pan_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 102,
+  "old": "@site/media/gg3/u6/cake_tin_wb.webp",
+  "new": "@site/media/gg3/u6/cake_tin_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 103,
+  "old": "@site/media/gg3/u6/bowl_wb.webp",
+  "new": "@site/media/gg3/u6/bowl_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 109,
+  "old": "@site/media/gg3/u7/cottage_wb.webp",
+  "new": "@site/media/gg3/u7/cottage_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 110,
+  "old": "@site/media/gg3/u7/detached_house.webp",
+  "new": "@site/media/gg3/u7/detached_house_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 111,
+  "old": "@site/media/gg3/u7/semi_detached_house.webp",
+  "new": "@site/media/gg3/u7/semi_detached_house_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 112,
+  "old": "@site/media/gg3/u7/terraced_house.webp",
+  "new": "@site/media/gg3/u7/terraced_house_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 113,
+  "old": "@site/media/gg3/u7/block_of_flats_wb.webp",
+  "new": "@site/media/gg3/u7/block_of_flats_wb_v2.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ },
+ {
+  "kurs": "gg3",
+  "n": 128,
+  "old": "@site/media/gg3/u8/learn_to_drive_v2.webp",
+  "new": "@site/media/gg3/u8/learn_to_drive_v3.webp",
+  "gde": "all",
+  "chto": "лишнее пустое поле срезано, предмет крупнее и по центру"
+ }
+]

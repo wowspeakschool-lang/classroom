@@ -1,0 +1,102 @@
+[
+ {
+  "kurs": "sm2",
+  "n": 43,
+  "old": "@site/media/sm2/u1/story_frames_1.webp",
+  "new": "@site/media/sm2/u1/story_frames_1_v2.webp",
+  "gde": "all",
+  "chto": "часы видны во всех кадрах: 7:00, 8:00, 3:00, 4:00, 4:00, 6:00"
+ },
+ {
+  "kurs": "sm2",
+  "n": 80,
+  "old": "@site/media/sm2/u2/story_frames_2.webp",
+  "new": "@site/media/sm2/u2/story_frames_2_v2.webp",
+  "gde": "all",
+  "chto": "срезаны чёрные полосы сверху и снизу"
+ },
+ {
+  "kurs": "sm2",
+  "n": 195,
+  "old": "@site/media/sm2/u5/story_2.webp",
+  "new": "@site/media/sm2/u5/story_2_v2.webp",
+  "gde": "all",
+  "chto": "срезаны чёрные полосы сверху и снизу"
+ },
+ {
+  "kurs": "sm2",
+  "n": 196,
+  "old": "@site/media/sm2/u5/family.webp",
+  "new": "@site/media/sm2/u5/family_v2.webp",
+  "gde": "all",
+  "chto": "убраны пять пустых белых плашек"
+ },
+ {
+  "kurs": "sm2",
+  "n": 109,
+  "old": "@site/media/sm2/u3/map_town_quiz.webp",
+  "new": "@site/media/sm2/u3/map_town_quiz_v2.webp",
+  "gde": "all",
+  "chto": "надписи стоят на вывесках, а не поверх крыш"
+ },
+ {
+  "kurs": "sm2",
+  "n": 335,
+  "old": "@site/media/sm2/u8/s_hockey.webp",
+  "new": "@site/media/sm2/u8/s_hockey_v2.webp",
+  "gde": "all",
+  "chto": "стёрты каракули на шлеме"
+ },
+ {
+  "kurs": "sm2",
+  "n": 327,
+  "old": "@site/media/sm2/u8/s_tabletennis.webp",
+  "new": "@site/media/sm2/u8/s_tabletennis_v2.webp",
+  "gde": "all",
+  "chto": "стёрты каракули на футболке"
+ },
+ {
+  "kurs": "sm2",
+  "n": 357,
+  "old": "@site/media/sm2/u8/sports6.webp",
+  "new": "@site/media/sm2/u8/sports6_v2.webp",
+  "gde": "all",
+  "chto": "вместо коллажа фотографий с рекламой - пять картинок курса: athletics, baseball, volleyball, hockey, badminton"
+ },
+ {
+  "kurs": "sm2",
+  "n": 314,
+  "old": "@site/media/sm2/u7/hw5_lizard.webp",
+  "new": "@site/media/sm2/u2/lizard.webp",
+  "gde": [
+   [
+    "7",
+    "5",
+    "6"
+   ]
+  ],
+  "chto": "хамелеон -> ящерица из юнита 2"
+ },
+ {
+  "kurs": "sm2",
+  "n": 310,
+  "old": "@site/media/sm2/u7/hw5_boat.webp",
+  "new": "@site/media/sm2/u7/t_boat.webp",
+  "gde": [
+   [
+    "7",
+    "5",
+    "6"
+   ]
+  ],
+  "chto": "плоская лодка -> 3D-лодка юнита 7"
+ },
+ {
+  "kurs": "sm2",
+  "n": 218,
+  "old": "@site/media/sm2/u6/f_ears.webp",
+  "new": "@site/media/sm2/u6/f_ears_v2.webp",
+  "gde": "all",
+  "chto": "вместо отдельного уха - лицо со стрелками к обоим ушам"
+ }
+]

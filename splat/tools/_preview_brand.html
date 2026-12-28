@@ -1,0 +1,140 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700;800;900&family=Jost:wght@400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ind:#2A0CB8;--ind-d:#1C0785;--pink:#F772C8;--yel:#FBE12F;--vio:#9E7EF5;--ink:#3B3B44;--line:#E6E3EC;--lil:#ECE5FD;--sky:#CFE8FA;--sun:#F8EDA2;--rose:#F9C7E8}
+*{box-sizing:border-box;margin:0}
+body{background:#ddd;font-family:Jost,sans-serif;color:var(--ink)}
+.s{position:relative;width:1200px;height:675px;overflow:hidden;background-size:cover;background-position:center}
+.H{font-family:'Fira Sans Condensed',sans-serif;font-weight:800;text-transform:uppercase;color:var(--ind);line-height:1.02;letter-spacing:-.01em}
+.plq{position:relative;display:inline-block;background:var(--pink);color:#fff;padding:0 .22em;border-radius:6px;transform:rotate(-2deg)}
+.plq:before,.plq:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--pink);top:-9px}
+.plq:before{left:-6px}.plq:after{right:-6px}
+.oval{position:relative;display:inline-block}
+.oval svg{position:absolute;left:-14px;top:-10px;width:calc(100% + 28px);height:calc(100% + 20px);pointer-events:none}
+.hand{font-family:Caveat,cursive;font-weight:700;color:var(--pink)}
+.btn{display:inline-flex;align-items:center;gap:12px;border:none;border-radius:999px;font-family:Jost;font-weight:600;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;height:56px;padding:0 40px;font-size:18px}
+.btn.main{background:var(--ind);color:#fff;box-shadow:0 12px 28px rgba(42,12,184,.32)}
+.btn.sec{background:var(--pink);color:#fff;box-shadow:0 10px 22px rgba(247,114,200,.35)}
+.btn.wh{background:#fff;color:var(--ind);box-shadow:0 6px 16px rgba(42,12,184,.14)}
+.btn.big{height:72px;font-size:24px;padding:0 56px}
+.btn.sm{height:44px;font-size:14px;padding:0 22px}
+.round{width:56px;height:56px;border-radius:50%;border:none;background:#fff;color:var(--ind);font-size:24px;box-shadow:0 6px 16px rgba(42,12,184,.14)}
+.top{position:absolute;left:24px;right:24px;top:20px;height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.chip{height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.75);backdrop-filter:blur(6px);font-weight:600;font-size:15px;color:var(--ind);border:2px dashed rgba(42,12,184,.25)}
+.logos{display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;height:48px;padding:0 18px}
+.logos img{height:34px}
+.sticker{position:absolute;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(42,12,184,.18)}
+.tape{position:absolute;top:-14px;left:50%;width:120px;height:28px;margin-left:-60px;background:rgba(214,192,150,.85);transform:rotate(-3deg);clip-path:polygon(3% 0,97% 6%,100% 50%,96% 100%,2% 94%,0 50%)}
+.spark{position:absolute;color:var(--yel);font-size:26px;text-shadow:0 0 0 #000}
+.lbl{position:absolute;left:0;top:0;background:#111;color:#fff;font:600 13px Jost;padding:4px 10px;border-bottom-right-radius:10px;z-index:99}
+.steps{display:flex;flex-direction:column;gap:10px;font-size:17px}
+.steps div{display:flex;gap:12px;align-items:center}
+.steps b{flex:0 0 32px;height:32px;border-radius:50%;background:var(--lil);color:var(--ind);display:flex;align-items:center;justify-content:center;font:800 17px 'Fira Sans Condensed'}
+.dim{position:absolute;inset:0;background:rgba(28,7,133,.35)}
+</style></head><body>
+
+<!-- 1. Главная -->
+<div class="s" id="s1" style="background-image:url(../media/lesson/home_hero.webp)">
+  <div class="top">
+    <div class="logos"><img src="../brand/splat_kids_logo.png"><span class="H" style="font-size:20px">×</span><img src="../brand/wowspeak_logo.png"></div>
+    <div style="display:flex;gap:10px"><span class="chip">👤 7–9 лет</span><span class="chip">📋 2 из 7</span><button class="btn wh sm">📤 Поделиться</button></div>
+  </div>
+  <div class="sticker" style="left:150px;right:150px;top:84px;padding:20px 30px 16px;text-align:center;transform:rotate(-.8deg)">
+    <div class="tape"></div>
+    <div class="H" style="font-size:31px">Через <span class="oval">7 дней<svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M6 22C8 6 88 2 95 17c5 12-30 20-58 19C14 35 2 28 9 14" fill="none" stroke="#FBE12F" stroke-width="3.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> ребёнок сам покажет вам ванную —<br>и назовёт всё <span class="plq">по-английски</span></div>
+    <div style="margin-top:10px;font-size:16px;font-weight:500">Бесплатный урок от WowSpeak и SPLAT Kids + неделя весёлых заданий 🎁</div>
+    <div style="position:absolute;left:-24px;top:-16px;background:var(--pink);color:#fff;font:600 15px Jost;text-transform:uppercase;letter-spacing:.04em;padding:7px 16px;border-radius:999px;transform:rotate(-8deg);box-shadow:0 6px 14px rgba(247,114,200,.4)">4–12 лет</div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:40px;text-align:center"><button class="btn main big">▶ Играть</button></div>
+  <div class="hand" style="position:absolute;left:770px;bottom:60px;font-size:32px;transform:rotate(-6deg)">это бесплатно!</div>
+  <svg style="position:absolute;left:722px;bottom:56px;width:60px;height:40px" viewBox="0 0 60 40"><path d="M56 10C40 4 22 10 10 26M10 26l2-12M10 26l12-2" fill="none" stroke="#F772C8" stroke-width="3" stroke-linecap="round"/></svg>
+  <span class="spark" style="left:180px;top:150px">✦</span><span class="spark" style="right:170px;top:230px;font-size:20px">✦</span><span class="spark" style="left:205px;top:205px;font-size:16px">✦</span>
+</div>
+
+<!-- 2. Карта -->
+<div class="s" id="s2" style="background-image:url(../media/site/map_sea.webp)">
+  <div class="top">
+    <button class="round">←</button>
+    <div class="H" style="font-size:30px;color:#fff;text-shadow:0 3px 0 var(--ind),0 6px 18px rgba(28,7,133,.45)">7 дней <span class="plq" style="text-shadow:none">улыбки</span></div>
+    <div style="display:flex;gap:10px;align-items:center"><span class="chip">❤️❤️❤️</span><button class="btn wh sm">🛁 Ванная</button><button class="btn wh sm">🧣 Комната</button></div>
+  </div>
+  <div style="position:absolute;left:12%;top:85%;width:15%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe1.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:48.0px;height:48.0px;border-radius:50%;background:#fff;color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 27.0px 'Fira Sans Condensed'">⭐</span></div><div style="position:absolute;left:29%;top:80%;width:13.5%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe2.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:43.2px;height:43.2px;border-radius:50%;background:#fff;color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 24.3px 'Fira Sans Condensed'">⭐</span></div><div style="position:absolute;left:44%;top:74%;width:12%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe1.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:38.400000000000006px;height:38.400000000000006px;border-radius:50%;background:#2A0CB8;color:#fff;display:flex;align-items:center;justify-content:center;font:800 21.6px 'Fira Sans Condensed'">3</span></div><div style="position:absolute;left:55%;top:67%;width:10.5%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe2.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:33.6px;height:33.6px;border-radius:50%;background:rgba(255,255,255,.8);color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 18.900000000000002px 'Fira Sans Condensed'">🔒</span></div><div style="position:absolute;left:63%;top:60%;width:9.4%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe1.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:30.080000000000002px;height:30.080000000000002px;border-radius:50%;background:rgba(255,255,255,.8);color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 16.92px 'Fira Sans Condensed'">🔒</span></div><div style="position:absolute;left:70%;top:53.5%;width:8.4%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe2.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:26.880000000000003px;height:26.880000000000003px;border-radius:50%;background:rgba(255,255,255,.8);color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 15.120000000000001px 'Fira Sans Condensed'">🔒</span></div><div style="position:absolute;left:76%;top:47%;width:7.4%;transform:translate(-50%,-50%)"><img src="../media/lesson/floe1.webp" style="width:100%;display:block"><span style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:23.680000000000003px;height:23.680000000000003px;border-radius:50%;background:rgba(255,255,255,.8);color:#2A0CB8;display:flex;align-items:center;justify-content:center;font:800 13.32px 'Fira Sans Condensed'">🔒</span></div><img src="../media/lesson/ph_stand.webp" style="position:absolute;left:300px;top:345px;height:170px">
+  <div style="position:absolute;left:845px;top:222px;text-align:center">
+    <button class="btn sec sm" style="box-shadow:0 0 0 8px rgba(251,225,47,.55),0 10px 22px rgba(247,114,200,.35)">🏆 Конкурс</button>
+    <div class="hand" style="font-size:22px;color:var(--ind);background:rgba(255,255,255,.85);border-radius:12px;padding:0 10px;margin-top:4px;transform:rotate(-3deg);white-space:nowrap">откроется на 7-й день</div>
+  </div>
+  <div style="position:absolute;right:24px;bottom:24px;display:flex;flex-direction:column;gap:10px;align-items:stretch">
+    <button class="btn sec">🎁 Бесплатный урок</button>
+    <button class="btn wh">📒 Тетрадка</button>
+  </div>
+</div>
+
+<!-- 3. Окно перед игрой -->
+<div class="s" id="s3" style="background-image:url(../media/games/bathroom_empty.webp)">
+  <div class="dim"></div>
+  <div class="sticker" style="left:250px;right:250px;top:50%;transform:translateY(-50%) rotate(-.6deg);padding:34px 40px">
+    <div class="tape"></div>
+    <div style="display:flex;gap:26px;align-items:center">
+      <div style="flex:0 0 210px;height:210px;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;background:var(--lil);display:flex;align-items:center;justify-content:center"><img src="../media/games/cabinet_open.webp" style="width:170px"></div>
+      <div>
+        <div class="H" style="font-size:38px">Что <span class="plq">в шкафчике?</span></div>
+        <div class="steps" style="margin-top:16px">
+          <div><b>1</b>Запомни, что лежит в шкафчике</div>
+          <div><b>2</b>Дверцы закроются — выбери эти вещи</div>
+        </div>
+      </div>
+    </div>
+    <div class="hand" style="font-size:28px;margin:18px 0 0 6px;transform:rotate(-2deg)">Забыл? Нажми на шкафчик — он откроется ещё раз 👆</div>
+    <div style="display:flex;gap:16px;justify-content:center;align-items:center;margin-top:22px">
+      <button class="round" title="Послушать ещё раз">🔊</button>
+      <button class="btn main big">▶ Играть</button>
+    </div>
+  </div>
+</div>
+
+<!-- 4. 3-2-1 -->
+<div class="s" id="s4" style="background-image:url(../media/games/bathroom_empty.webp)">
+  <div class="top">
+    <button class="round">✕</button>
+    <div class="chip" style="background:#fff;border:none;height:48px;font-size:17px">Что в шкафчике?</div>
+    <span class="chip" style="height:48px">❄️ ❄️ ❄️ ⚪ ⚪</span>
+  </div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+    <div style="width:260px;height:260px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(251,225,47,.6),0 20px 50px rgba(42,12,184,.3)">
+      <span class="H" style="font-size:170px">3</span></div>
+  </div>
+  <div class="hand" style="position:absolute;left:0;right:0;bottom:70px;text-align:center;font-size:40px;color:#fff;text-shadow:0 2px 8px rgba(28,7,133,.6)">приготовься…</div>
+</div>
+
+<!-- 5. Сторис -->
+<div class="s" id="s5" style="background-image:url(../media/games/garderob/room_closed.webp)">
+  <div class="dim"></div>
+  <div class="sticker" style="left:230px;right:230px;top:50%;transform:translateY(-50%) rotate(.5deg);padding:32px 40px">
+    <div class="tape"></div>
+    <button class="round" style="position:absolute;right:18px;top:18px;width:44px;height:44px;font-size:18px">✕</button>
+    <div class="H" style="font-size:36px;text-align:center">Сторис — <span class="plq">сюрприз</span> для пингвинёнка</div>
+    <div class="steps" style="margin-top:22px">
+      <div><b>1</b>Сохраните готовую картинку или фото, как ребёнок чистит зубы</div>
+      <div><b>2</b>Выложите сторис с хештегом <span style="background:var(--sun);padding:2px 10px;border-radius:999px;font-weight:600;color:var(--ind)">#7днейулыбки_splat_wowspeak</span></div>
+      <div><b>3</b>Мы ответим в директ и попросим почту, с которой вы зарегистрированы</div>
+    </div>
+    <div class="hand" style="font-size:28px;margin-top:14px;text-align:center">подарок появится в комнате ⏳</div>
+    <div style="display:flex;gap:16px;justify-content:center;margin-top:20px">
+      <button class="btn wh">Позже</button>
+      <button class="btn main">🖼 Картинка для сторис</button>
+    </div>
+  </div>
+</div>
+
+<!-- 6. Кнопки — система -->
+<div class="s" id="s6" style="background:#F7F7F5">
+  <div class="H" style="position:absolute;left:60px;top:50px;font-size:44px">Кнопки — <span class="plq">одна система</span></div>
+  <div style="position:absolute;left:60px;top:150px;display:flex;flex-direction:column;gap:26px;font-size:16px">
+    <div style="display:flex;gap:20px;align-items:center"><button class="btn main big">▶ Играть</button><span>главная — индиго, на экране одна</span></div>
+    <div style="display:flex;gap:20px;align-items:center"><button class="btn main">Дальше ▶</button><button class="btn sec">🎁 Бесплатный урок</button><button class="btn wh">Позже</button><span>обычные: индиго / розовая / белая — одна высота</span></div>
+    <div style="display:flex;gap:20px;align-items:center"><button class="btn wh sm">🛁 Ванная</button><button class="btn wh sm">🧣 Комната</button><span class="chip">❤️❤️❤️</span><span>в меню: кнопки белые, счётчики — пунктиром (не нажимаются)</span></div>
+    <div style="display:flex;gap:20px;align-items:center"><input style="height:56px;border-radius:999px;border:1.5px solid var(--line);padding:0 24px;font:500 18px Jost;width:260px" placeholder="Введите слово"><button class="btn main">Проверить</button><span>поле той же высоты, что кнопка рядом</span></div>
+    <div style="display:flex;gap:20px;align-items:center"><button class="round">🔊</button><button class="round">✕</button><span>круглые — звук, закрыть</span></div>
+  </div>
+</div>
+</body></html>

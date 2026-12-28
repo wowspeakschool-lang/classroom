@@ -37,7 +37,7 @@ QB = [("lamp", ["bell", "lamp", "phone"]), ("door", ["door", "window", "house"])
 EMO = [("I'm happy!", "boy", ["happy", "sad", "angry"]), ("I'm angry!", "girl", ["sad", "angry", "happy"]), ("I'm sad.", "boy", ["angry", "happy", "sad"]),
        ("I'm sad.", "girl", ["sad", "happy", "angry"]), ("I'm angry!", "boy", ["happy", "angry", "sad"]), ("I'm happy!", "girl", ["angry", "sad", "happy"])]
 LET = [("door", "d__oo__r"), ("lamp", "l__a__mp"), ("bell", "b__e__ll"), ("phone", "ph__o__ne"), ("house", "h__ou__se"), ("window", "w__i__nd__o__w")]
-YN = [("bell", "bell"), ("lamp", "phone"), ("window", "window"), ("door", "house"), ("balloon", "balloon"), ("snowball", "bell")]
+YN = [("bell", "bell"), ("lamp", "phone"), ("window", "window"), ("door", "lamp"), ("balloon", "balloon"), ("snowball", "bell")]
 B = [hello(", начинающие"), cards(WB),
      ("quiz", {"title": "🔊 Послушай слово и выбери картинку", "questions": [
          {"q": "", "type": "single", "audio": "", "audio_tts": tts(a), "correct": [o.index(a)], "options": [{"text": w, "image": im(PIC[w])} for w in o]} for a, o in QB]}),
@@ -64,7 +64,7 @@ PREP = ("I’m going to put the toy __on__ the stairs.\nI’m going to put the b
         "I’m going to put the snowball __under__ the window.")
 PREP_IMG = ["p_on_stairs", "p_nextto_lamp", "p_under_window"]
 PREP_CH = [["on", "next to", "under"], ["next to", "on", "under"], ["under", "on", "next to"]]
-ORD = [("I’m going to put the net on the stairs.", "s9_comic_net"), ("The burglars are going to come at nine.", "s3_front_dark"),
+ORD = [("I’m going to put the net on the stairs.", "net_on_stairs"), ("The burglars are going to come at nine.", "s3_front_dark"),
        ("The police are going to take the burglars away.", "s11_police")]
 WR = [("bucket", "ведро"), ("feathers", "перья"), ("net", "сетка"), ("stairs", "лестница"), ("burglar", "грабитель"), ("police", "полиция")]
 A = [hello(", продолжающие"), cards(WA),

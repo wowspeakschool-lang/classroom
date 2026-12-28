@@ -1,0 +1,1401 @@
+[
+ {
+  "kurs": "wow-dragon-2",
+  "n": 506,
+  "old": "@site/media/wow-dragon-2/legacy/465ec5011e37.webp",
+  "new": "@site/media/wow-dragon-2/new/dragon_start_engine.webp",
+  "gde": "all",
+  "chto": "стёрты оранжевые штрихи на щитке и точка под ним, кончик крыла",
+  "_vse": [
+   [
+    "300",
+    "70",
+    "2"
+   ],
+   [
+    "300",
+    "70",
+    "3"
+   ],
+   [
+    "300",
+    "70",
+    "4"
+   ],
+   [
+    "300",
+    "70",
+    "8"
+   ],
+   [
+    "300",
+    "70",
+    "9"
+   ],
+   [
+    "300",
+    "76",
+    "2"
+   ],
+   [
+    "300",
+    "76",
+    "3"
+   ],
+   [
+    "300",
+    "76",
+    "4"
+   ],
+   [
+    "300",
+    "76",
+    "7"
+   ],
+   [
+    "300",
+    "78",
+    "3"
+   ],
+   [
+    "300",
+    "78",
+    "4"
+   ],
+   [
+    "300",
+    "78",
+    "7"
+   ],
+   [
+    "300",
+    "80",
+    "3"
+   ],
+   [
+    "300",
+    "80",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 505,
+  "old": "@site/media/wow-dragon-2/legacy/87a62edbb0f6.webp",
+  "new": "@site/media/wow-dragon-2/new/dragon_check_everything.webp",
+  "gde": "all",
+  "chto": "стёрт оранжевый обрывок у рычага",
+  "_vse": [
+   [
+    "300",
+    "70",
+    "2"
+   ],
+   [
+    "300",
+    "70",
+    "3"
+   ],
+   [
+    "300",
+    "70",
+    "4"
+   ],
+   [
+    "300",
+    "70",
+    "9"
+   ],
+   [
+    "300",
+    "76",
+    "2"
+   ],
+   [
+    "300",
+    "76",
+    "3"
+   ],
+   [
+    "300",
+    "76",
+    "7"
+   ],
+   [
+    "300",
+    "78",
+    "3"
+   ],
+   [
+    "300",
+    "78",
+    "4"
+   ],
+   [
+    "300",
+    "78",
+    "7"
+   ],
+   [
+    "300",
+    "80",
+    "3"
+   ],
+   [
+    "300",
+    "80",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 218,
+  "old": "@site/media/wow-dragon-2/legacy/c675794469d9.webp",
+  "new": "@site/media/wow-dragon-2/new/trex_roar.webp",
+  "gde": "all",
+  "chto": "стёрт обрывок чужого крыла слева",
+  "_vse": [
+   [
+    "100",
+    "23",
+    "2"
+   ],
+   [
+    "100",
+    "23",
+    "3"
+   ],
+   [
+    "100",
+    "23",
+    "4"
+   ],
+   [
+    "100",
+    "23",
+    "5"
+   ],
+   [
+    "100",
+    "23",
+    "7"
+   ],
+   [
+    "100",
+    "23",
+    "8"
+   ],
+   [
+    "100",
+    "23",
+    "9"
+   ],
+   [
+    "100",
+    "24",
+    "2"
+   ],
+   [
+    "100",
+    "24",
+    "5"
+   ],
+   [
+    "100",
+    "24",
+    "6"
+   ],
+   [
+    "100",
+    "24",
+    "7"
+   ],
+   [
+    "100",
+    "24",
+    "9"
+   ],
+   [
+    "100",
+    "26",
+    "2"
+   ],
+   [
+    "100",
+    "26",
+    "3"
+   ],
+   [
+    "100",
+    "26",
+    "7"
+   ],
+   [
+    "100",
+    "27",
+    "3"
+   ],
+   [
+    "100",
+    "27",
+    "4"
+   ],
+   [
+    "100",
+    "27",
+    "6"
+   ],
+   [
+    "100",
+    "28",
+    "8"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 182,
+  "old": "@site/media/wow-dragon-2/legacy/74676951d714.webp",
+  "new": "@site/media/wow-dragon-2/new/boy_drawing.webp",
+  "gde": "all",
+  "chto": "стёрт обрывок чужой руки слева",
+  "_vse": [
+   [
+    "100",
+    "14",
+    "6"
+   ],
+   [
+    "100",
+    "14",
+    "7"
+   ],
+   [
+    "100",
+    "14",
+    "8"
+   ],
+   [
+    "100",
+    "14",
+    "9"
+   ],
+   [
+    "100",
+    "20",
+    "5"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 113,
+  "old": "@site/media/wow-dragon-2/legacy/dfa7bbca47e0.webp",
+  "new": "@site/media/wow-dragon-2/new/family_tree.webp",
+  "gde": [
+   [
+    "100",
+    "5",
+    "11"
+   ],
+   [
+    "100",
+    "7",
+    "10"
+   ],
+   [
+    "100",
+    "8",
+    "2"
+   ],
+   [
+    "100",
+    "8",
+    "5"
+   ],
+   [
+    "100",
+    "8",
+    "9"
+   ],
+   [
+    "100",
+    "12",
+    "3"
+   ],
+   [
+    "100",
+    "12",
+    "11"
+   ],
+   [
+    "100",
+    "25",
+    "8"
+   ]
+  ],
+  "chto": "стёрт цветной обрывок под деревом",
+  "_vse": [
+   [
+    "100",
+    "5",
+    "11"
+   ],
+   [
+    "100",
+    "7",
+    "2"
+   ],
+   [
+    "100",
+    "7",
+    "10"
+   ],
+   [
+    "100",
+    "8",
+    "2"
+   ],
+   [
+    "100",
+    "8",
+    "5"
+   ],
+   [
+    "100",
+    "8",
+    "9"
+   ],
+   [
+    "100",
+    "12",
+    "3"
+   ],
+   [
+    "100",
+    "12",
+    "11"
+   ],
+   [
+    "100",
+    "25",
+    "8"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 470,
+  "old": "@site/media/wow-dragon-2/legacy/b91499ddf418.webp",
+  "new": "@site/media/wow-dragon-2/new/girl_somersault.webp",
+  "gde": "all",
+  "chto": "стёрта россыпь точек",
+  "_vse": [
+   [
+    "300",
+    "63",
+    "3"
+   ],
+   [
+    "300",
+    "63",
+    "6"
+   ],
+   [
+    "300",
+    "64",
+    "2"
+   ],
+   [
+    "300",
+    "64",
+    "3"
+   ],
+   [
+    "300",
+    "64",
+    "4"
+   ],
+   [
+    "300",
+    "64",
+    "8"
+   ],
+   [
+    "300",
+    "68",
+    "3"
+   ],
+   [
+    "300",
+    "68",
+    "4"
+   ],
+   [
+    "300",
+    "68",
+    "6"
+   ],
+   [
+    "300",
+    "69",
+    "5"
+   ],
+   [
+    "300",
+    "76",
+    "5"
+   ],
+   [
+    "300",
+    "79",
+    "5"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 233,
+  "old": "@site/media/wow-dragon-2/new/granny_teddy.webp",
+  "new": "@site/media/wow-dragon-2/new/granny_teddy_v2.webp",
+  "gde": "all",
+  "chto": "стёрта бледная рамка",
+  "_vse": [
+   [
+    "100",
+    "25",
+    "5"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 440,
+  "old": "@site/media/wow-dragon-1/legacy/03073aaae67a.webp",
+  "new": "@site/media/wow-dragon-2/new/dragon_cold.webp",
+  "gde": "all",
+  "chto": "линии дрожи нарисованы заново вместо обрывков",
+  "_vse": [
+   [
+    "300",
+    "57",
+    "2"
+   ],
+   [
+    "300",
+    "57",
+    "4"
+   ],
+   [
+    "300",
+    "57",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 517,
+  "old": "@site/media/wow-dragon-2/legacy/41da55a5f43d.webp",
+  "new": "@site/media/wow-dragon-2/new/rocket_shakes.webp",
+  "gde": "all",
+  "chto": "линии тряски нарисованы заново («The rocket shakes!»)",
+  "_vse": [
+   [
+    "300",
+    "71",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 468,
+  "old": "@site/media/wow-dragon-2/legacy/c7a21688b22f.webp",
+  "new": "@site/media/wow-dragon-2/new/arm_strong.webp",
+  "gde": [
+   [
+    "300",
+    "67",
+    "3"
+   ],
+   [
+    "300",
+    "68",
+    "3"
+   ],
+   [
+    "300",
+    "68",
+    "8"
+   ]
+  ],
+  "chto": "стёрты обрывки штрихов",
+  "_vse": [
+   [
+    "300",
+    "63",
+    "2"
+   ],
+   [
+    "300",
+    "67",
+    "3"
+   ],
+   [
+    "300",
+    "68",
+    "3"
+   ],
+   [
+    "300",
+    "68",
+    "8"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 280,
+  "old": "@site/media/wow-dragon-2/legacy/88664e19782a.webp",
+  "new": "@site/media/wow-dragon-2/new/origami_cat.webp",
+  "gde": "all",
+  "chto": "убраны оторванные концы усов",
+  "_vse": [
+   [
+    "200",
+    "33",
+    "3"
+   ],
+   [
+    "200",
+    "33",
+    "6"
+   ],
+   [
+    "200",
+    "33",
+    "7"
+   ],
+   [
+    "200",
+    "33",
+    "8"
+   ],
+   [
+    "200",
+    "33",
+    "9"
+   ],
+   [
+    "200",
+    "37",
+    "5"
+   ],
+   [
+    "200",
+    "38",
+    "5"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 503,
+  "old": "@site/media/wow-dragon-2/legacy/6ffc46f9bf89.webp",
+  "new": "@site/media/wow-dragon-2/new/snake.webp",
+  "gde": "all",
+  "chto": "язык нарисован заново",
+  "_vse": [
+   [
+    "300",
+    "69",
+    "6"
+   ],
+   [
+    "300",
+    "71",
+    "5"
+   ],
+   [
+    "300",
+    "79",
+    "2"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 551,
+  "old": "@site/media/wow-dragon-2/legacy/13ee44e36cd1.webp",
+  "new": "@site/media/wow-dragon-2/new/dragon_crystal.webp",
+  "gde": "all",
+  "chto": "стёрта крошка у звёзд",
+  "_vse": [
+   [
+    "300",
+    "74",
+    "9"
+   ],
+   [
+    "300",
+    "75",
+    "10"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 507,
+  "old": "@site/media/wow-dragon-2/legacy/a85adbf06ebb.webp",
+  "new": "@site/media/wow-dragon-2/new/dragon_map_route.webp",
+  "gde": "all",
+  "chto": "стёрта крошка у локтя",
+  "_vse": [
+   [
+    "300",
+    "70",
+    "2"
+   ],
+   [
+    "300",
+    "70",
+    "3"
+   ],
+   [
+    "300",
+    "70",
+    "4"
+   ],
+   [
+    "300",
+    "70",
+    "8"
+   ],
+   [
+    "300",
+    "70",
+    "9"
+   ],
+   [
+    "300",
+    "75",
+    "10"
+   ],
+   [
+    "300",
+    "76",
+    "2"
+   ],
+   [
+    "300",
+    "76",
+    "3"
+   ],
+   [
+    "300",
+    "76",
+    "4"
+   ],
+   [
+    "300",
+    "76",
+    "7"
+   ],
+   [
+    "300",
+    "78",
+    "4"
+   ],
+   [
+    "300",
+    "78",
+    "7"
+   ],
+   [
+    "300",
+    "80",
+    "3"
+   ],
+   [
+    "300",
+    "80",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 407,
+  "old": "@site/media/wow-dragon-2/legacy/73620ec1f5a9.webp",
+  "new": "@site/media/wow-dragon-2/new/skewer_shadow.webp",
+  "gde": "all",
+  "chto": "тень собрана из самого канапе",
+  "_vse": [
+   [
+    "200",
+    "51",
+    "4"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 450,
+  "old": "@site/media/wow-dragon-2/legacy/be161dc61faf.webp",
+  "new": "@site/media/wow-dragon-2/new/unicorn_horn.webp",
+  "gde": [
+   [
+    "300",
+    "67",
+    "2"
+   ],
+   [
+    "300",
+    "67",
+    "3"
+   ],
+   [
+    "300",
+    "67",
+    "5"
+   ]
+  ],
+  "chto": "красная стрелка на рог",
+  "_vse": [
+   [
+    "300",
+    "59",
+    "5"
+   ],
+   [
+    "300",
+    "59",
+    "6"
+   ],
+   [
+    "300",
+    "67",
+    "2"
+   ],
+   [
+    "300",
+    "67",
+    "3"
+   ],
+   [
+    "300",
+    "67",
+    "5"
+   ],
+   [
+    "300",
+    "67",
+    "11"
+   ],
+   [
+    "300",
+    "68",
+    "4"
+   ],
+   [
+    "300",
+    "68",
+    "5"
+   ],
+   [
+    "300",
+    "76",
+    "5"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 323,
+  "old": "@site/media/wow-dragon-2/new/scene_hw39_blizko_daleko.webp",
+  "new": "@site/media/wow-dragon-2/new/scene_hw39_blizko_daleko_v2.webp",
+  "gde": "all",
+  "chto": "дальние вещи вдвое крупнее",
+  "_vse": [
+   [
+    "200",
+    "39",
+    "9"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 545,
+  "old": "@site/media/wow-dragon-2/legacy/cb88c9c962ee.webp",
+  "new": "@site/media/wow-dragon-2/new/crystal_pink.webp",
+  "gde": "all",
+  "chto": "плоский розовый кристалл вместо объёмного",
+  "_vse": [
+   [
+    "300",
+    "74",
+    "3"
+   ],
+   [
+    "300",
+    "74",
+    "6"
+   ],
+   [
+    "300",
+    "74",
+    "8"
+   ],
+   [
+    "300",
+    "79",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 2,
+  "old": "@site/media/wow-dragon-2/legacy/85f522fcd1a7.webp",
+  "new": "@site/media/wow-dragon-2/new/coin_silver.webp",
+  "gde": "all",
+  "chto": "плоская серебряная монета вместо объёмной",
+  "_vse": [
+   [
+    "0",
+    "1",
+    "2"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 3,
+  "old": "@site/media/wow-dragon-2/legacy/08f50699c06f.webp",
+  "new": "@site/media/wow-dragon-2/new/coin_golden.webp",
+  "gde": "all",
+  "chto": "плоская золотая монета вместо объёмной",
+  "_vse": [
+   [
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "0",
+    "1",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 354,
+  "old": "@site/media/wow-dragon-2/legacy/8b19b7a5e9c7.webp",
+  "new": "@site/media/wow-dragon-2/new/v_dorogu_chemodan_foto_karta.webp",
+  "gde": "all",
+  "chto": "чемодан, фотоаппарат и карта вместо единорога с дельфином",
+  "_vse": [
+   [
+    "200",
+    "45",
+    "9"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 123,
+  "old": "@site/media/wow-dragon-2/new/pair_same.webp",
+  "new": "@site/media/wow-dragon-2/new/pair_same_v2.webp",
+  "gde": "all",
+  "chto": "два одинаковых дракончика",
+  "_vse": [
+   [
+    "100",
+    "7",
+    "2"
+   ],
+   [
+    "100",
+    "7",
+    "4"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 74,
+  "old": "@site/media/wow-dragon-2/legacy/bcb220b2e401.webp",
+  "new": "@site/media/wow-dragon-2/new/weather_snowy.webp",
+  "gde": "all",
+  "chto": "снег внизу дорисован, рамка целая",
+  "_vse": [
+   [
+    "0",
+    "3",
+    "8"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 330,
+  "old": "@site/media/wow-dragon-2/legacy/e7f936353c49.webp",
+  "new": "@site/media/wow-dragon-2/new/ryad_uzel_bant.webp",
+  "gde": "all",
+  "chto": "ряд пересобран: 1200 точек вместо 400",
+  "_vse": [
+   [
+    "200",
+    "40",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 380,
+  "old": "@site/media/wow-dragon-2/legacy/a3a0652eacc7.webp",
+  "new": "@site/media/wow-dragon-2/new/ryad_strelki.webp",
+  "gde": "all",
+  "chto": "ряд пересобран: 1200 точек вместо 400",
+  "_vse": [
+   [
+    "200",
+    "48",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 427,
+  "old": "@site/media/wow-dragon-2/legacy/bac3308bcafe.webp",
+  "new": "@site/media/wow-dragon-2/new/ryad_planety.webp",
+  "gde": "all",
+  "chto": "ряд пересобран: 1200 точек вместо 400, планеты те же, что в вариантах",
+  "_vse": [
+   [
+    "300",
+    "55",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 474,
+  "old": "@site/media/wow-dragon-2/legacy/d0b42c79078e.webp",
+  "new": "@site/media/wow-dragon-2/new/ryad_raketa_kosmonavt.webp",
+  "gde": "all",
+  "chto": "ряд пересобран: 1200 точек вместо 400, ракета та же, что в вариантах",
+  "_vse": [
+   [
+    "300",
+    "64",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 525,
+  "old": "@site/media/wow-dragon-2/legacy/27adea84becb.webp",
+  "new": "@site/media/wow-dragon-2/new/ryad_kedy_noski.webp",
+  "gde": "all",
+  "chto": "ряд пересобран: 1200 точек вместо 400",
+  "_vse": [
+   [
+    "300",
+    "72",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 410,
+  "old": "@site/media/wow-dragon-2/legacy/cd7ee09f4a61.webp",
+  "new": "@site/media/wow-dragon-2/new/strip_verevka_uzel_kompas.webp",
+  "gde": "all",
+  "chto": "пересобрано: 1200 точек вместо 400",
+  "_vse": [
+   [
+    "200",
+    "52",
+    "8"
+   ],
+   [
+    "200",
+    "53",
+    "6"
+   ],
+   [
+    "200",
+    "53",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 565,
+  "old": "@site/media/wow-dragon-2/legacy/cd3ab0e92780.webp",
+  "new": "@site/media/wow-dragon-2/new/strip_solntse_lozhka_zvezda.webp",
+  "gde": "all",
+  "chto": "пересобрано: 1200 точек вместо 400",
+  "_vse": [
+   [
+    "300",
+    "75",
+    "11"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 369,
+  "old": "@site/media/wow-dragon-2/legacy/49f9d0cf056e.webp",
+  "new": "@site/media/wow-dragon-2/new/count_postcards_1.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "200",
+    "47",
+    "7"
+   ],
+   [
+    "200",
+    "53",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 370,
+  "old": "@site/media/wow-dragon-2/legacy/133dc7b19748.webp",
+  "new": "@site/media/wow-dragon-2/new/count_postcards_2.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "200",
+    "47",
+    "7"
+   ],
+   [
+    "200",
+    "53",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 371,
+  "old": "@site/media/wow-dragon-2/legacy/b3db71debed8.webp",
+  "new": "@site/media/wow-dragon-2/new/count_postcards_3.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "200",
+    "47",
+    "7"
+   ],
+   [
+    "200",
+    "53",
+    "6"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 480,
+  "old": "@site/media/wow-dragon-2/legacy/365586842013.webp",
+  "new": "@site/media/wow-dragon-2/new/count_tubes_1.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "65",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 481,
+  "old": "@site/media/wow-dragon-2/legacy/e2e03218ec58.webp",
+  "new": "@site/media/wow-dragon-2/new/count_tubes_2.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "65",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 482,
+  "old": "@site/media/wow-dragon-2/legacy/b89fc466b4e5.webp",
+  "new": "@site/media/wow-dragon-2/new/count_tubes_3.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "65",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 547,
+  "old": "@site/media/wow-dragon-2/legacy/ac6d42611e88.webp",
+  "new": "@site/media/wow-dragon-2/new/count_crystals_1.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "74",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 548,
+  "old": "@site/media/wow-dragon-2/legacy/026922afee3a.webp",
+  "new": "@site/media/wow-dragon-2/new/count_crystals_2.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "74",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 549,
+  "old": "@site/media/wow-dragon-2/legacy/7449d9ef2d99.webp",
+  "new": "@site/media/wow-dragon-2/new/count_crystals_3.webp",
+  "gde": "all",
+  "chto": "предметы крупнее, пустоты нет",
+  "_vse": [
+   [
+    "300",
+    "74",
+    "7"
+   ]
+  ]
+ },
+ {
+  "kurs": "wow-dragon-2",
+  "n": 301,
+  "old": "@site/media/wow-dragon-2/legacy/aeccdef06700.webp",
+  "new": "@site/media/wow-dragon-2/new/ticket_1.webp",
+  "gde": [
+   [
+    "200",
+    "39",
+    "2"
+   ],
+   [
+    "200",
+    "39",
+    "3"
+   ],
+   [
+    "200",
+    "39",
+    "4"
+   ],
+   [
+    "200",
+    "39",
+    "5"
+   ],
+   [
+    "200",
+    "39",
+    "8"
+   ],
+   [
+    "200",
+    "45",
+    "2"
+   ],
+   [
+    "300",
+    "80",
+    "4"
+   ]
+  ],
+  "chto": "один билет вместо двух («a ticket»); новый файл ticket_1 ждёт ответа методиста",
+  "_vse": [
+   [
+    "200",
+    "35",
+    "3"
+   ],
+   [
+    "200",
+    "36",
+    "3"
+   ],
+   [
+    "200",
+    "36",
+    "4"
+   ],
+   [
+    "200",
+    "36",
+    "5"
+   ],
+   [
+    "200",
+    "36",
+    "6"
+   ],
+   [
+    "200",
+    "37",
+    "2"
+   ],
+   [
+    "200",
+    "37",
+    "3"
+   ],
+   [
+    "200",
+    "37",
+    "4"
+   ],
+   [
+    "200",
+    "37",
+    "8"
+   ],
+   [
+    "200",
+    "37",
+    "9"
+   ],
+   [
+    "200",
+    "38",
+    "4"
+   ],
+   [
+    "200",
+    "38",
+    "6"
+   ],
+   [
+    "200",
+    "38",
+    "7"
+   ],
+   [
+    "200",
+    "39",
+    "2"
+   ],
+   [
+    "200",
+    "39",
+    "3"
+   ],
+   [
+    "200",
+    "39",
+    "4"
+   ],
+   [
+    "200",
+    "39",
+    "5"
+   ],
+   [
+    "200",
+    "39",
+    "8"
+   ],
+   [
+    "200",
+    "41",
+    "5"
+   ],
+   [
+    "200",
+    "43",
+    "8"
+   ],
+   [
+    "200",
+    "44",
+    "2"
+   ],
+   [
+    "200",
+    "44",
+    "3"
+   ],
+   [
+    "200",
+    "44",
+    "4"
+   ],
+   [
+    "200",
+    "44",
+    "5"
+   ],
+   [
+    "200",
+    "44",
+    "8"
+   ],
+   [
+    "200",
+    "45",
+    "2"
+   ],
+   [
+    "200",
+    "45",
+    "5"
+   ],
+   [
+    "200",
+    "47",
+    "6"
+   ],
+   [
+    "300",
+    "80",
+    "4"
+   ]
+  ]
+ }
+]
