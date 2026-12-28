@@ -26,6 +26,17 @@ BLK = '$' + 'blk' + '$'
 MIG = '$' + 'mig' + '$'
 
 
+def v_gruppy(p):
+    """sort: карточки из плоского cards кладём внутрь групп, иначе платформа их не различает (28.12.2026)."""
+    if 'cards' not in p or 'groups' not in p:
+        return p
+    q = {k: v for k, v in p.items() if k != 'cards'}
+    q['groups'] = [dict(g, items=[{k: v for k, v in c.items() if k != 'group'}
+                                  for c in p['cards'] if c['group'] == n])
+                   for n, g in enumerate(p['groups'])]
+    return q
+
+
 def privet(x):
     return 'text', {'title': 'Привет! 👋', 'html':
                     '<p>Сегодня читаем: <b>%s</b>. Слушай задание, читай сам '
@@ -113,7 +124,7 @@ begin
   values (v_les, '{t}', {B}{j}{B}::jsonb, {i})
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;""".format(
-                t=t, B=BLK, j=json.dumps(p, ensure_ascii=False), i=i))
+                t=t, B=BLK, j=json.dumps(v_gruppy(p), ensure_ascii=False), i=i))
     out.append("""
   raise notice 'уроков: %, блоков: %',
     (select count(*) from classroom_lessons l
