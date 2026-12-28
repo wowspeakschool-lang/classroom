@@ -530,3 +530,6 @@ def _balance(S):
 
 
 _balance(S)
+
+from pravila_jan import apply   # правила урока и домашки, перевод слов (пожелания Анны 28.12)
+apply(S)

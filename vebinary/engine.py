@@ -270,9 +270,16 @@ class Lesson:
     def rule(self):
         s = self.head('The rule')
         cols = [(TEAL, 'E6F9FC'), (PINK, 'FDE8F2'), (ORANGE, 'FFF3E6')]
+        cols.append((GREEN, 'EEF8EF'))
+        rem = self.sp.get('remember'); n = len(self.sp['rule'])
+        step = (4.85 if rem else 4.95) / n   # блоки делят высоту; «Запомни» — отдельной полосой внизу
         for k, (a, b) in enumerate(self.sp['rule']):
             ln, bg = cols[k]
-            c = text(s, 1.3, 1.55 + k * 1.62, 10.7, 1.42, [mk(a, INK, 21), mk(b, '555555', 19)], fill=bg, line=ln, lw=2.5)
+            z = 21 if len(plain(a)) < 72 else 18 if len(plain(a)) < 86 else 16
+            c = text(s, 1.3 if n < 4 else 0.9, 1.5 + k * step, 10.7 if n < 4 else 11.5, step - 0.14, [mk(a, INK, z), mk(b, '555555', 18)], fill=bg, line=ln, lw=2.5)
+            click(s, ('appear', c))
+        if rem:
+            c = text(s, 1.3 if n < 4 else 0.9, 6.42, 10.7 if n < 4 else 11.5, 0.72, [('❗ Запомни:  ', 'B26A00')] + mk(rem), size=19, fill='FFF6CC', line=GOLD, lw=3)
             click(s, ('appear', c))
 
     def ccq(self):
@@ -421,15 +428,40 @@ def selfstudy(sp, path):
     text(s, 1, 5.6, 11.3, 0.5, 'WOW Speak', size=18, color=PINK)
     s = thead('Our words  📚', '', 'Повтори слова урока вслух.')
     for k, (im, cap) in enumerate(sp['lexis']):
-        x = 1.2 + (k % 3) * 3.75; y = 2.2 + (k // 3) * 2.15
-        text(s, x, y, 3.3, 2.0, '', fill=WHITE, line=TEAL)
-        pic(s, L.P(im), x + 0.2, y + 0.1, 2.9, 1.35)
-        text(s, x, y + 1.48, 3.3, 0.48, mk(cap), size=19 if len(cap) < 18 else 16, color=INK)
-    s = thead('Правило  📐', '', '')
-    cols = [(TEAL, 'E6F9FC'), (PINK, 'FDE8F2'), (ORANGE, 'FFF3E6')]
-    for k, (a, b) in enumerate(sp.get('self_rule', sp['rule'])):
-        ln, bg = cols[k]
-        text(s, 1.3, 1.6 + k * 1.62, 10.7, 1.42, [mk(a, INK, 21), mk(b, '555555', 19)], fill=bg, line=ln, lw=2.5)
+        x = 1.2 + (k % 3) * 3.75; y = 2.2 + (k // 3) * (2.5 if sp.get('lex_ru') else 2.15)
+        text(s, x, y, 3.3, 2.38 if sp.get('lex_ru') else 2.0, '', fill=WHITE, line=TEAL)
+        ru = sp.get('lex_ru')
+        if ru:   # перевод на карточке — под английским словом
+            pic(s, L.P(im), x + 0.2, y + 0.08, 2.9, 1.42)
+            text(s, x, y + 1.51, 3.3, 0.42, mk(cap), size=19 if len(cap) < 18 else 16, color=INK)
+            text(s, x, y + 1.9, 3.3, 0.4, ru[k], size=16, color=TEAL2, bold=False)
+        else:
+            pic(s, L.P(im), x + 0.2, y + 0.1, 2.9, 1.35)
+            text(s, x, y + 1.48, 3.3, 0.48, mk(cap), size=19 if len(cap) < 18 else 16, color=INK)
+    cols = [(TEAL, 'E6F9FC'), (PINK, 'FDE8F2'), (ORANGE, 'FFF3E6'), (GREEN, 'EEF8EF')]
+    H = sp.get('hw_rule')
+    if H:   # подробное правило на два слайда: что это и формы → четыре блока и «Запомни»
+        s = thead('Правило: что это?  💡', '', '')
+        text(s, 0.9, 1.5, 11.5, 1.35, mk(H['what'], INK), size=18, bold=False, fill='F1EAFB', line='9B7FD1', lw=2.5, align='l')
+        text(s, 0.9, 2.95, 11.5, 0.5, H['forms_title'], size=20, color=HEAD)
+        n = len(H['forms']); nc = 2 if n == 4 else 3; cw = 11.5 / nc
+        for k, (en, ru) in enumerate(H['forms']):
+            text(s, 0.9 + (k % nc) * cw + 0.08, 3.55 + (k // nc) * 1.7, cw - 0.16, 1.5,
+                 [mk(en, INK, 22 if len(plain(en)) < 24 else 18), [(ru, '555555', 17)]], fill=WHITE, line=TEAL, lw=2)
+        s = thead('Правило: как говорить?  📐', '', '')
+        for k, (h, ex_, prs) in enumerate(H['blocks']):
+            ln, bg = cols[k]
+            z = (20, 16.5, 20, 16) if len(prs) == 1 else (18, 15, 17, 14.5)
+            ps = [mk(h, HEAD, z[0]), [(ex_, '555555', z[1])]]
+            for en, ru in prs:
+                ps += [mk(en, INK, z[2]), [(ru, TEAL2, z[3])]]
+            text(s, 0.6 + (k % 2) * 6.12, 1.45 + (k // 2) * 2.45, 6.0, 2.33, ps, fill=bg, line=ln, lw=2.5, align='l')
+        text(s, 0.6, 6.4, 12.12, 0.8, [('❗ Запомни:  ', 'B26A00')] + mk(H['remember']), size=16, fill='FFF6CC', line=GOLD, lw=3)
+    else:
+        s = thead('Правило  📐', '', '')
+        for k, (a, b) in enumerate(sp.get('self_rule', sp['rule'])):
+            ln, bg = cols[k]
+            text(s, 1.3, 1.6 + k * 1.62, 10.7, 1.42, [mk(a, INK, 21), mk(b, '555555', 19)], fill=bg, line=ln, lw=2.5)
 
     for n, ex in enumerate(st['ex'], 1):
         emo = ['✍️', '🧩', '🔎'][n - 1]
@@ -626,7 +658,7 @@ def fill_plan(sp):
             'Игра на слова': gtask,
             'Guided discovery': 'Look and read: предложения по одному по клику, форма выделена цветом; '
                                 'последний клик — вопрос к детям.',
-            'Правило': 'Три пункта по клику.',
+            'Правило': f'{len(sp["rule"])} блока по клику' + (', последний клик — «Запомни».' if sp.get('remember') else '.'),
             'Проверка понимания': 'Вопрос → клик ответ → клик следующий вопрос.',
             'Controlled practice': 'Одно предложение на слайд. Клик 1 — полоса «подумай» (10 с), клик 2 — ответ. '
                                    f'Задания: {drills}.',
