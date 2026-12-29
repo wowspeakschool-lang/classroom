@@ -1,0 +1,11343 @@
+[
+{
+"obe": true,
+"no": 1,
+"text": "bed.",
+"golos": "en_GB-alba",
+"novaya": "novye/001.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Bitch",
+"Bitch.",
+"Bitch.",
+"Bitch.",
+"Bitch."
+],
+"files": [
+"uploads/1794862941564_tts_1794862941564.mp3",
+"uploads/1794584286151_tts_1794584286151.mp3",
+"uploads/1794505426220_tts_1794505426220.mp3",
+"uploads/1794581885920_tts_1794581885920.mp3",
+"uploads/1794862795853_tts_1794862795853.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+8,
+"match",
+"right_audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 3",
+"25cfbd2e-2e83-4a97-a566-4447f013b1f0",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 2,
+"text": "bed.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794462752680_tts_1794462752680.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bad"
+],
+"files": [
+"uploads/1794506743359_tts_1794506743359.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 79",
+"e45847f8-3c6b-490a-b078-5e03f5020bda",
+6,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 3,
+"text": "horn.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794507938006_tts_1794507938006.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Porn."
+],
+"files": [
+"uploads/1794507736128_tts_1794507736128.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 67",
+"fd2d9236-b2b4-4e95-84eb-3f17bfa8f555",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 4,
+"text": "a terraced house.",
+"golos": "en_GB-alba",
+"novaya": "novye/004.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"A terrorist house."
+],
+"files": [
+"uploads/1796065126909_tts_1796065126909.mp3"
+],
+"mesta": [
+[
+"GG3",
+7,
+"Homework 1",
+"0bc9508b-1977-4e3b-ac70-191935591895",
+2,
+"flashcards",
+"audio",
+false
+]
+]
+},
+{
+"obe": true,
+"no": 5,
+"text": "a can of cola.",
+"golos": "en_GB-alba",
+"novaya": "novye/005.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"I can't have cooler.",
+"I can have cooler."
+],
+"files": [
+"uploads/1794584421904_tts_1794584421904.mp3",
+"uploads/1794585002081_tts_1794585002081.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 4",
+"edb04172-9975-4411-bda8-74f5592a7a13",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"GG2",
+2,
+"Homework 4",
+"edb04172-9975-4411-bda8-74f5592a7a13",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 6,
+"text": "Are you running?",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1789154266407_tts_1789154266407.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Are you crying?",
+"Are you crying?"
+],
+"files": [
+"uploads/1789151932262_tts_1789151932262.mp3",
+"uploads/1789153302386_tts_1789153302386.mp3"
+],
+"mesta": [
+[
+"SM0",
+4,
+"Homework 4",
+"e534fe4a-ade2-4185-a7c8-ab6bf8f6ff0b",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+4,
+"Test",
+"3599388e-e71f-4a18-932a-c1902464083c",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 7,
+"text": "ring.",
+"golos": "en_US-amy",
+"novaya": "novye/007.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Rain.",
+"Rain.",
+"Rain."
+],
+"files": [
+"uploads/1797929862553_tts_1797929862553.mp3",
+"uploads/1797930500293_tts_1797930500293.mp3",
+"uploads/1797930610098_tts_1797930610098.mp3"
+],
+"mesta": [
+[
+"SM0",
+4,
+"Test",
+"3599388e-e71f-4a18-932a-c1902464083c",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+4,
+"Homework 3",
+"784e069e-0331-4796-a339-4ef3b0387f85",
+7,
+"gaps",
+"line_audio",
+true
+],
+[
+"SM0",
+4,
+"Test",
+"3599388e-e71f-4a18-932a-c1902464083c",
+3,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 8,
+"text": "Mike.",
+"golos": "en_GB-alba",
+"novaya": "novye/008.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"make."
+],
+"files": [
+"uploads/1794852307817_tts_1794852307817.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 4",
+"a3baf17a-9b4a-4405-85e8-0d647997ea09",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 9,
+"text": "Luke.",
+"golos": "en_GB-alba",
+"novaya": "novye/009.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"like"
+],
+"files": [
+"uploads/1794862854040_tts_1794862854040.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 4",
+"96b150e7-7474-4231-8bf5-84a55a7f6965",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 10,
+"text": "take riding lessons.",
+"golos": "en_GB-alba",
+"novaya": "novye/010.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Take writing lessons.",
+"Take writing lessons."
+],
+"files": [
+"uploads/1794866406035_tts_1794866406035.mp3",
+"uploads/1794866358086_tts_1794866358086.mp3"
+],
+"mesta": [
+[
+"SM2",
+9,
+"Homework 1",
+"b0b38268-3a74-4f14-8d62-eca5315ea410",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+9,
+"Homework 1",
+"b0b38268-3a74-4f14-8d62-eca5315ea410",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 11,
+"text": "We can train.",
+"golos": "en_GB-alba",
+"novaya": "novye/011.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"We can dream."
+],
+"files": [
+"uploads/1794508582907_tts_1794508582907.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 69",
+"1832cde0-86be-4dc1-af74-29e5d6f286f1",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 12,
+"text": "roll a ball.",
+"golos": "en_GB-alba",
+"novaya": "novye/012.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Rule a bowl.",
+"Rule a bull."
+],
+"files": [
+"uploads/1794507158479_tts_1794507158479.mp3",
+"uploads/1794508015331_tts_1794508015331.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 66",
+"8ed62300-23a8-4dda-beb0-5e572c2aa61a",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 66",
+"8ed62300-23a8-4dda-beb0-5e572c2aa61a",
+5,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 13,
+"text": "book.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794507910499_tts_1794507910499.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"BIC!",
+"BICK",
+"BIC!",
+"BIC!",
+"BIC",
+"BIC",
+"BICK"
+],
+"files": [
+"uploads/1794468196039_tts_1794468196039.mp3",
+"uploads/1794468458879_tts_1794468458879.mp3",
+"uploads/1794469178851_tts_1794469178851.mp3",
+"uploads/1794468364156_tts_1794468364156.mp3",
+"uploads/1794505505720_tts_1794505505720.mp3",
+"uploads/1794468784938_tts_1794468784938.mp3",
+"uploads/1794862919489_tts_1794862919489.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 31",
+"c70bde27-5f09-45a7-8918-7b8adb8fc2ae",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 32",
+"a9fcad40-699f-4e66-9d81-c26baead106d",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 34",
+"4907477e-26aa-4e2e-8624-eb0aabfbb959",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 37",
+"1f7f4445-829f-4887-9382-925dbedd91f1",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 39",
+"db4926f9-f741-4c58-bf43-d8e984dfabee",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 35",
+"ddecbb82-80a6-4eb3-b97b-1518fc4c3ef3",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 4",
+"ffc7b4c1-4dda-47a9-8c25-68e3a3adbea2",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 14,
+"text": "bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/014.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"Bye!",
+"Ike.",
+"Bye.",
+"Bye!",
+"Bye!",
+"Bye!",
+"Bye!",
+"Bye!",
+"Bye!"
+],
+"files": [
+"uploads/1794467831185_tts_1794467831185.mp3",
+"uploads/1794505468212_tts_1794505468212.mp3",
+"uploads/1794468461147_tts_1794468461147.mp3",
+"uploads/1794469174219_tts_1794469174219.mp3",
+"uploads/1794468401739_tts_1794468401739.mp3",
+"uploads/1794468368797_tts_1794468368797.mp3",
+"uploads/1794420582120_tts_1794420582120.mp3",
+"uploads/1794468782712_tts_1794468782712.mp3",
+"uploads/1794505481118_tts_1794505481118.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 31",
+"c70bde27-5f09-45a7-8918-7b8adb8fc2ae",
+10,
+"match",
+"right_audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 35",
+"ddecbb82-80a6-4eb3-b97b-1518fc4c3ef3",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 15,
+"text": "bag.",
+"golos": "en_US-amy",
+"novaya": "novye/015.mp3",
+"smena": false,
+"gr": 2,
+"slyshno": [
+"Back.",
+"Bye!",
+"Back",
+"Back.",
+"Back."
+],
+"files": [
+"uploads/1794462754670_tts_1794462754670.mp3",
+"uploads/1794588427614_tts_1794588427614.mp3",
+"uploads/1794469319294_tts_1794469319294.mp3",
+"uploads/1794467297334_tts_1794467297334.mp3",
+"uploads/1794588172505_tts_1794588172505.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 59",
+"542bf203-1d98-4060-991d-d6952f9b8955",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"SM1",
+1,
+"Homework 1",
+"ea3aaa0b-76af-494b-968a-19632ec6c483",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 53",
+"465d0b66-3291-4450-ac16-76d09610fd8f",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 57",
+"a592c9ff-e0a4-4a1f-b1be-a7bd40e463ce",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"SM1",
+1,
+"Homework 1",
+"ea3aaa0b-76af-494b-968a-19632ec6c483",
+7,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 16,
+"text": "It's a bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/016.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's a buck.",
+"It's a back.",
+"It's a buck."
+],
+"files": [
+"uploads/1794467982133_tts_1794467982133.mp3",
+"uploads/1794469013629_tts_1794469013629.mp3",
+"uploads/1794508346259_tts_1794508346259.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+11,
+"speaking",
+"sample",
+true
+],
+[
+"WD1",
+2,
+"Homework 30",
+"f434e815-bc6c-470e-a1a4-491cdc6a6316",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 37",
+"1f7f4445-829f-4887-9382-925dbedd91f1",
+10,
+"speaking",
+"sample",
+true
+],
+[
+"WD2",
+200,
+"Homework 41",
+"32803f41-1e4e-47c2-bfeb-5c28fde8cbce",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 17,
+"text": "cat.",
+"golos": "en_US-amy",
+"novaya": "novye/017.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"TAT",
+"Hat.",
+"Hat",
+"Hat."
+],
+"files": [
+"uploads/1794470428640_tts_1794470428640.mp3",
+"uploads/1794471435341_tts_1794471435341.mp3",
+"uploads/1794469130124_tts_1794469130124.mp3",
+"uploads/1794506762774_tts_1794506762774.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 5",
+"5d526313-4e32-4e3e-b40e-0f6bcd6e07ce",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+1,
+"Homework 14",
+"137fb86c-0224-46de-9af6-4ddc60e8d178",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 49",
+"db54ca91-2892-4616-a0b1-bef04fd87d67",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+1,
+"Homework 5",
+"5d526313-4e32-4e3e-b40e-0f6bcd6e07ce",
+4,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 18,
+"text": "Cat.",
+"golos": "en_US-amy",
+"novaya": "novye/018.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Hat."
+],
+"files": [
+"uploads/1794471824511_tts_1794471824511.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 7",
+"fe584e1d-c16c-4fe5-a99c-15756b018591",
+12,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 19,
+"text": "chair.",
+"golos": "en_GB-alba",
+"novaya": "novye/019.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Cheer!",
+"Cheer!",
+"Cheer!",
+"Cheer!",
+"Cheer!",
+"Cheer!",
+"Cheer!",
+"Cheer!"
+],
+"files": [
+"uploads/1795197830632_tts_1795197830632.mp3",
+"uploads/1794584310446_tts_1794584310446.mp3",
+"uploads/1794584288481_tts_1794584288481.mp3",
+"uploads/1794583983899_tts_1794583983898.mp3",
+"uploads/1794852347171_tts_1794852347171.mp3",
+"uploads/1794584043277_tts_1794584043277.mp3",
+"uploads/1794507915352_tts_1794507915352.mp3",
+"uploads/1794852492976_tts_1794852492976.mp3"
+],
+"mesta": [
+[
+"GG1",
+0,
+"Homework 3",
+"d18a2af5-1b71-4095-b44c-8bb00e5dc575",
+4,
+"match",
+"left_audio",
+true
+],
+[
+"GG1",
+0,
+"Homework 3",
+"d18a2af5-1b71-4095-b44c-8bb00e5dc575",
+7,
+"hotspot",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 3",
+"4350a2fd-4de9-4b24-a7cc-df18b4ba1188",
+2,
+"gaps",
+"line_audio",
+true
+],
+[
+"GG1",
+0,
+"Homework 3",
+"d18a2af5-1b71-4095-b44c-8bb00e5dc575",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 71",
+"55f230f7-b171-417b-a0c9-e4eaee8e4fd6",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 72",
+"f0aecc5d-48b4-4684-8380-c4822bac6616",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 73",
+"7faaeb79-20c0-4e0a-9d82-0e3f5fd75a14",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 75",
+"6be7a768-5401-4f46-aa64-e14f0b817a9a",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 20,
+"text": "sofa.",
+"golos": "en_GB-alba",
+"novaya": "novye/020.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"So far.",
+"So far.",
+"So far.",
+"So far.",
+"So far."
+],
+"files": [
+"uploads/1794862936807_tts_1794862936807.mp3",
+"uploads/1795197886862_tts_1795197886862.mp3",
+"uploads/1794584299450_tts_1794584299450.mp3",
+"uploads/1794583997267_tts_1794583997267.mp3",
+"uploads/1794862790935_tts_1794862790935.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+14,
+"match",
+"left_audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 3",
+"25cfbd2e-2e83-4a97-a566-4447f013b1f0",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 21,
+"text": "shoes.",
+"golos": "en_US-amy",
+"novaya": "novye/021.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Cheers!",
+"Choose.",
+"Cheers!",
+"Tschüss",
+"Cheers!",
+"Cheers!",
+"Choose!",
+"Tschüss!",
+"Choose."
+],
+"files": [
+"uploads/1794928766757_tts_1794928766757.mp3",
+"uploads/1794463347582_tts_1794463347582.mp3",
+"uploads/1794928781779_tts_1794928781779.mp3",
+"uploads/1794483660875_tts_1794483660875.mp3",
+"uploads/1794848283917_tts_1794848283917.mp3",
+"uploads/1794483682691_tts_1794483682691.mp3",
+"uploads/1794483690113_tts_1794483690113.mp3",
+"uploads/1794928841770_tts_1794928841770.mp3",
+"uploads/1794825146533_tts_1794825146533.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 39",
+"db4926f9-f741-4c58-bf43-d8e984dfabee",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 3",
+"3fcd2165-0d8f-44c3-a094-a8235a058a4b",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 2",
+"fc526288-3dfb-4a66-9e9a-6275cd3cb7a0",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM1",
+7,
+"Homework 1",
+"4bba3feb-e27c-4855-add7-150b185e28e2",
+4,
+"match",
+"left_audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 2",
+"fc526288-3dfb-4a66-9e9a-6275cd3cb7a0",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 2",
+"fc526288-3dfb-4a66-9e9a-6275cd3cb7a0",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 72",
+"f0aecc5d-48b4-4684-8380-c4822bac6616",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 75",
+"6be7a768-5401-4f46-aa64-e14f0b817a9a",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 22,
+"text": "shoes.",
+"golos": "en_GB-alba",
+"novaya": "novye/022.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Tschüss!"
+],
+"files": [
+"uploads/1795197912400_tts_1795197912400.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 23,
+"text": "bear.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794429986782_tts_1794429986781.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"There.",
+"There.",
+"There."
+],
+"files": [
+"uploads/1794463047006_tts_1794463047006.mp3",
+"uploads/1794430351013_tts_1794430351013.mp3",
+"uploads/1794430056441_tts_1794430056441.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+6,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 69",
+"ac74686e-f719-45fb-8efa-dc0d4cc4bc58",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 64",
+"f0ec2f02-aa31-4e5e-b967-de52fbf8af34",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 24,
+"text": "bear.",
+"golos": "en_GB-alba",
+"novaya": "novye/024.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Dear.",
+"beer."
+],
+"files": [
+"uploads/1794852407299_tts_1794852407299.mp3",
+"uploads/1794852374309_tts_1794852374309.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 3",
+"e2d5b177-7e0c-4641-a189-4e1c9cc3e6b2",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 25,
+"text": "kite.",
+"golos": "en_US-amy",
+"novaya": "novye/025.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"height."
+],
+"files": [
+"uploads/1794678482316_tts_1794678482316.mp3"
+],
+"mesta": [
+[
+"SM1",
+2,
+"Homework 2",
+"c7c3c872-b83b-437a-8b93-c0994333c71c",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+2,
+"Homework 1",
+"46f00a36-3fad-4ce0-9912-1a7a4896b8f8",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM1",
+2,
+"Homework 3",
+"16a136ff-8db9-4059-bcc8-2883e7d375d3",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 26,
+"text": "tent.",
+"golos": "en_US-amy",
+"novaya": "novye/026.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"10.",
+"10.",
+"10.",
+"intent.",
+"10th",
+"10.",
+"10th.",
+"10.",
+"10.",
+"10."
+],
+"files": [
+"uploads/1794467498008_tts_1794467498008.mp3",
+"uploads/1794462748293_tts_1794462748293.mp3",
+"uploads/1794462872844_tts_1794462872844.mp3",
+"uploads/1794463345489_tts_1794463345489.mp3",
+"uploads/1794467391301_tts_1794467391301.mp3",
+"uploads/1794463173852_tts_1794463173852.mp3",
+"uploads/1794467506180_tts_1794467506180.mp3",
+"uploads/1794430419897_tts_1794430419897.mp3",
+"uploads/1794430528794_tts_1794430528794.mp3",
+"uploads/1794431061087_tts_1794431061087.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+6,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 67",
+"c18c8b09-f36f-452f-905c-612e626c0b13",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 67",
+"c18c8b09-f36f-452f-905c-612e626c0b13",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 67",
+"c18c8b09-f36f-452f-905c-612e626c0b13",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 69",
+"ac74686e-f719-45fb-8efa-dc0d4cc4bc58",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 71",
+"64a8e4dc-7db9-455a-b625-3a0fea2b97ef",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 80",
+"8e805c09-1a29-4f12-8b23-04d026b66561",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 27,
+"text": "Tent.",
+"golos": "en_US-amy",
+"novaya": "novye/027.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"10."
+],
+"files": [
+"uploads/1794463492284_tts_1794463492284.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 80",
+"8e805c09-1a29-4f12-8b23-04d026b66561",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 28,
+"text": "ship.",
+"golos": "en_GB-alba",
+"novaya": "novye/028.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Check",
+"Chet."
+],
+"files": [
+"uploads/1794862736391_tts_1794862736391.mp3",
+"uploads/1794862870343_tts_1794862870343.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 1",
+"3f573a3d-ab85-46d5-9e9d-af23fd256710",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+7,
+"Homework 1",
+"3f573a3d-ab85-46d5-9e9d-af23fd256710",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+7,
+"Homework 3",
+"a69261e4-c07e-4f84-baf6-52c0564302c5",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 29,
+"text": "cafe.",
+"golos": "en_GB-alba",
+"novaya": "novye/029.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Kathy.",
+"Kathy.",
+"Kathy.",
+"Cathy",
+"Kathy.",
+"Kathy",
+"Kathy"
+],
+"files": [
+"uploads/1794852476124_tts_1794852476124.mp3",
+"uploads/1794852445256_tts_1794852445256.mp3",
+"uploads/1794584320128_tts_1794584320128.mp3",
+"uploads/1795715959723_tts_1795715959723.mp3",
+"uploads/1794496143228_tts_1794496143228.mp3",
+"uploads/1794495918796_tts_1794495918796.mp3",
+"uploads/1794585332339_tts_1794585332339.mp3"
+],
+"mesta": [
+[
+"SM2",
+3,
+"Homework 1",
+"620b0a78-ca07-4c00-8b36-b696b49aa83f",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+3,
+"Homework 1",
+"620b0a78-ca07-4c00-8b36-b696b49aa83f",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+3,
+"Homework 3",
+"60f219de-473c-4fa9-9a69-d92788c72ce6",
+2,
+"gaps",
+"line_audio",
+true
+],
+[
+"GG2",
+5,
+"Homework 8",
+"402aa393-a920-4c72-a869-7a2016473f75",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"GG2",
+5,
+"Homework 1",
+"d5060bff-9824-4cf0-8ea2-6b73832f6747",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+3,
+"Homework 1",
+"620b0a78-ca07-4c00-8b36-b696b49aa83f",
+6,
+"match",
+"left_audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 51",
+"86e19022-edc3-433a-9d09-86609a491983",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 54",
+"2e03f671-59b7-48bf-8967-8c4c220ba543",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 53",
+"cfb4e461-6f96-4fc9-91a2-773709a1b01b",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"GG2",
+5,
+"Homework 1",
+"d5060bff-9824-4cf0-8ea2-6b73832f6747",
+6,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 30,
+"text": "bread.",
+"golos": "en_GB-alba",
+"novaya": "novye/030.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Great.",
+"Great.",
+"Great.",
+"Brit"
+],
+"files": [
+"uploads/1794584645902_tts_1794584645902.mp3",
+"uploads/1794585041543_tts_1794585041543.mp3",
+"uploads/1794862977821_tts_1794862977821.mp3",
+"uploads/1794862826511_tts_1794862826511.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 2",
+"5a94763b-71b5-4165-b17f-8d4942a95b01",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 1",
+"0cbff46e-9c93-4560-9ca5-714ac27fb989",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 1",
+"0cbff46e-9c93-4560-9ca5-714ac27fb989",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 31,
+"text": "tomato.",
+"golos": "en_GB-alba",
+"novaya": "novye/031.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"tomorrow.",
+"Tomorrow, too.",
+"tomorrow!",
+"De Marto."
+],
+"files": [
+"uploads/1794584860172_tts_1794584860172.mp3",
+"uploads/1794585063126_tts_1794585063126.mp3",
+"uploads/1794862963212_tts_1794862963212.mp3",
+"uploads/1794862810945_tts_1794862810945.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 2",
+"5a94763b-71b5-4165-b17f-8d4942a95b01",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 1",
+"0cbff46e-9c93-4560-9ca5-714ac27fb989",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+4,
+"Homework 1",
+"0cbff46e-9c93-4560-9ca5-714ac27fb989",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 32,
+"text": "tree.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1796416294950_tts_1796416294950.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"3",
+"3",
+"3"
+],
+"files": [
+"uploads/1794429984763_tts_1794429984763.mp3",
+"uploads/1794467274840_tts_1794467274840.mp3",
+"uploads/1794430054215_tts_1794430054215.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 64",
+"f0ec2f02-aa31-4e5e-b967-de52fbf8af34",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 64",
+"f0ec2f02-aa31-4e5e-b967-de52fbf8af34",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 33,
+"text": "mint.",
+"golos": "en_US-amy",
+"novaya": "novye/033.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"meant",
+"meant",
+"meant",
+"meant",
+"meant"
+],
+"files": [
+"uploads/1794489760853_tts_1794489760853.mp3",
+"uploads/1794484646060_tts_1794484646060.mp3",
+"uploads/1794490374271_tts_1794490374271.mp3",
+"uploads/1794490414112_tts_1794490414112.mp3",
+"uploads/1794492043691_tts_1794492043691.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 17",
+"348dc82f-837b-45f2-97a3-7db1a26aabd9",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 17",
+"348dc82f-837b-45f2-97a3-7db1a26aabd9",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 18",
+"e7bbbdac-3731-4665-ada9-84ea2604fa08",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 19",
+"068f9562-0b1f-4297-9682-fded68b0f596",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 21",
+"d75dd98e-baed-41f4-bd09-d7ce80fc2fbf",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 17",
+"348dc82f-837b-45f2-97a3-7db1a26aabd9",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 17",
+"348dc82f-837b-45f2-97a3-7db1a26aabd9",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 20",
+"3b6e781c-2873-4f70-8fbe-694faabe1b2f",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 34,
+"text": "carrots.",
+"golos": "en_US-amy",
+"novaya": "novye/034.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Parrots",
+"Parrots.",
+"Parrots."
+],
+"files": [
+"uploads/1794678564328_tts_1794678564328.mp3",
+"uploads/1794678444558_tts_1794678444558.mp3",
+"uploads/1794678696693_tts_1794678696693.mp3"
+],
+"mesta": [
+[
+"SM1",
+4,
+"Homework 1",
+"4895aef2-0d9a-41fe-8cb9-c9cd45d0ce92",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+4,
+"Homework 6",
+"0f2fffe5-f844-4bda-b577-110e7d799377",
+4,
+"sort",
+"audio",
+true
+],
+[
+"SM1",
+4,
+"Homework 2",
+"c919e163-44eb-452e-90b0-699d43d200ef",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 35,
+"text": "windy.",
+"golos": "en_US-amy",
+"novaya": "novye/035.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Wendy",
+"WENDY",
+"Wendy",
+"Wendy",
+"Wendy",
+"Wendy",
+"Wendy",
+"Wendy"
+],
+"files": [
+"uploads/1794430728121_tts_1794430728121.mp3",
+"uploads/1794430555691_tts_1794430555691.mp3",
+"uploads/1794430540993_tts_1794430540993.mp3",
+"uploads/1794505575440_tts_1794505575440.mp3",
+"uploads/1794462892433_tts_1794462892433.mp3",
+"uploads/1794505675382_tts_1794505675382.mp3",
+"uploads/1794483741777_tts_1794483741777.mp3",
+"uploads/1794505608661_tts_1794505608661.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 73",
+"4c50ce55-8082-4f8c-98b1-5ef809bdbacf",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 76",
+"5c750124-894a-4a22-b0a8-b5c09bcb8f40",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 78",
+"fa39ab04-71a0-42d7-825a-b7c67e5d419f",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+10,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 76",
+"5c750124-894a-4a22-b0a8-b5c09bcb8f40",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 76",
+"5c750124-894a-4a22-b0a8-b5c09bcb8f40",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 80",
+"8e805c09-1a29-4f12-8b23-04d026b66561",
+9,
+"match",
+"right_audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 3",
+"3fcd2165-0d8f-44c3-a094-a8235a058a4b",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 36,
+"text": "dance.",
+"golos": "en_GB-alba",
+"novaya": "novye/036.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"DUNCE",
+"Don't s-",
+"DUNCE"
+],
+"files": [
+"uploads/1797930526485_tts_1797930526485.mp3",
+"uploads/1794469334513_tts_1794469334513.mp3",
+"uploads/1794468866397_tts_1794468866397.mp3"
+],
+"mesta": [
+[
+"SM0",
+4,
+"Homework 2",
+"bfa1de34-a091-4007-9d3a-cd9c446d1b7e",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"SM0",
+4,
+"Homework 3",
+"784e069e-0331-4796-a339-4ef3b0387f85",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+4,
+"Homework 5",
+"d361c0b0-57b3-4899-ab7c-ddfdcd289fa5",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+4,
+"Homework 6",
+"5f0f82fb-8ceb-45d1-815c-f50c78ce5962",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+5,
+"Homework 1",
+"25841318-0958-43f6-ad30-81124533bb15",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+5,
+"Homework 2",
+"a8ef9c2a-ace6-49b7-a370-3356942b7320",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 28",
+"0206c6e7-7bea-420a-9439-a8207dff2755",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 45",
+"5082b9be-7d98-49a9-be56-884ab53e1d80",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 37,
+"text": "nest.",
+"golos": "en_US-amy",
+"novaya": "novye/037.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Nast",
+"Nast.",
+"Nast.",
+"Nast"
+],
+"files": [
+"uploads/1794462736850_tts_1794462736850.mp3",
+"uploads/1794467411736_tts_1794467411736.mp3",
+"uploads/1794430630548_tts_1794430630548.mp3",
+"uploads/1794508621410_tts_1794508621410.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 66",
+"4b612a18-4950-486e-a99f-e000ba1b1b41",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 67",
+"c18c8b09-f36f-452f-905c-612e626c0b13",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 71",
+"64a8e4dc-7db9-455a-b625-3a0fea2b97ef",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 70",
+"56e480e1-296e-4315-9f44-0c0544325667",
+11,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+0,
+"Homework 3",
+"3fcd2165-0d8f-44c3-a094-a8235a058a4b",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 38,
+"text": "seasick.",
+"golos": "en_GB-alba",
+"novaya": "novye/038.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"See you soon.",
+"See sick.",
+"See you next time.",
+"See you soon."
+],
+"files": [
+"uploads/1794508205553_tts_1794508205553.mp3",
+"uploads/1794507945050_tts_1794507945050.mp3",
+"uploads/1794507738048_tts_1794507738048.mp3",
+"uploads/1794507221639_tts_1794507221639.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 62",
+"df29a51d-e5ac-4bf9-9470-eb515fc72eb2",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 63",
+"d532e5b1-be7e-41b8-9794-95039a28fd6a",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 64",
+"8fe9c10e-11a6-4d22-adc6-ab8ef04dc28f",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 65",
+"70843d10-aa72-40ff-9311-58af0590f41e",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 67",
+"fd2d9236-b2b4-4e95-84eb-3f17bfa8f555",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 67",
+"fd2d9236-b2b4-4e95-84eb-3f17bfa8f555",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 77",
+"8d2a8f81-e76c-45cf-a8c7-61f0430b50fc",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 39,
+"text": "four.",
+"golos": "en_US-amy",
+"novaya": "готовая: vych28_four_0142.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Far",
+"Far",
+"Far",
+"Far.",
+"Far."
+],
+"files": [
+"uploads/1794588211197_tts_1794588211197.mp3",
+"uploads/1794588312012_tts_1794588312012.mp3",
+"uploads/1794588456642_tts_1794588456642.mp3",
+"uploads/1794469254521_tts_1794469254521.mp3",
+"uploads/1794463103219_tts_1794463103219.mp3"
+],
+"mesta": [
+[
+"SM1",
+0,
+"Homework 2",
+"9ad9086c-a2c7-4af7-8a01-92119918e456",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM1",
+0,
+"Homework 3",
+"a56bc2b0-cd78-466e-9dcb-da787da7d949",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+0,
+"Homework 2",
+"9ad9086c-a2c7-4af7-8a01-92119918e456",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+0,
+"Homework 2",
+"9ad9086c-a2c7-4af7-8a01-92119918e456",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 53",
+"465d0b66-3291-4450-ac16-76d09610fd8f",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 80",
+"8e805c09-1a29-4f12-8b23-04d026b66561",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 40,
+"text": "armchair.",
+"golos": "en_GB-alba",
+"novaya": "novye/040.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Aren't you?",
+"Aren't you?",
+"Aren't you?",
+"Aren't you?",
+"Aren't you?"
+],
+"files": [
+"uploads/1794862934311_tts_1794862934311.mp3",
+"uploads/1795197902176_tts_1795197902176.mp3",
+"uploads/1794584281031_tts_1794584281031.mp3",
+"uploads/1794580641683_tts_1794580641683.mp3",
+"uploads/1794862788416_tts_1794862788416.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+14,
+"match",
+"left_audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 2",
+"89315786-10c1-420d-90f0-bda1e277d02e",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 41,
+"text": "bird.",
+"golos": "en_GB-alba",
+"novaya": "novye/041.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Burt.",
+"Burt.",
+"Burt"
+],
+"files": [
+"uploads/1794495778352_tts_1794495778352.mp3",
+"uploads/1794496045652_tts_1794496045652.mp3",
+"uploads/1795199737955_tts_1795199737955.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 33",
+"f84909d4-f27d-4cfa-a41e-96c4d3c1d376",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 34",
+"7b4622b7-baf6-42b9-b7b8-c20882ad9fb6",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 35",
+"3b48a327-4bef-468f-8fb2-2266f3b67c9c",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 36",
+"3986f58d-eecd-4242-a925-5a28aa6f6eb9",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 37",
+"64480e94-69e8-4517-9707-292f6b199784",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 42,
+"text": "do yoga.",
+"golos": "en_GB-alba",
+"novaya": "novye/042.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Do yoogre.",
+"Do you care?",
+"Do yogurt."
+],
+"files": [
+"uploads/1794508574976_tts_1794508574976.mp3",
+"uploads/1794507268449_tts_1794507268449.mp3",
+"uploads/1794508148191_tts_1794508148191.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 63",
+"d532e5b1-be7e-41b8-9794-95039a28fd6a",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 68",
+"2cca74c6-2116-4e91-8689-87fdfd62ed0f",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 76",
+"55a41f7c-69dd-4d14-b114-194292ccc5f7",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 77",
+"8d2a8f81-e76c-45cf-a8c7-61f0430b50fc",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 69",
+"1832cde0-86be-4dc1-af74-29e5d6f286f1",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 70",
+"70a3d434-41e3-4c89-afad-6d6d111f1618",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 43,
+"text": "canape.",
+"golos": "en_GB-alba",
+"novaya": "novye/043.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"Canopy",
+"Canopy",
+"Canopy",
+"Canopy"
+],
+"files": [
+"uploads/1794496609873_tts_1794496609873.mp3",
+"uploads/1794495893355_tts_1794495893355.mp3",
+"uploads/1794495825540_tts_1794495825540.mp3",
+"uploads/1794495921163_tts_1794495921163.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 54",
+"2e03f671-59b7-48bf-8967-8c4c220ba543",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 55",
+"4bf8f31a-0372-4f2e-8555-feb552ded6b2",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 53",
+"cfb4e461-6f96-4fc9-91a2-773709a1b01b",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 44,
+"text": "glue stick.",
+"golos": "en_US-amy",
+"novaya": "novye/044.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Clue Stick",
+"Clue stick."
+],
+"files": [
+"uploads/1794470663324_tts_1794470663324.mp3",
+"uploads/1794495686059_tts_1794495686059.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 9",
+"b099aea0-b8eb-442c-8c7c-78bd5371d3fb",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+1,
+"Homework 10",
+"3107ceb8-af8b-4c9e-ab37-c77c82a6f64e",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+1,
+"Homework 12",
+"0ce8f7ee-8260-49b3-aef6-84b49f2e156e",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 78",
+"fa39ab04-71a0-42d7-825a-b7c67e5d419f",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 8",
+"bbef7635-25cb-4931-9b68-382a28357528",
+8,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 45,
+"text": "dog.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1796906088178_tts_1796906088178.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"DUCK",
+"Duck."
+],
+"files": [
+"uploads/1794468859911_tts_1794468859911.mp3",
+"uploads/1794468495920_tts_1794468495920.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 45",
+"5082b9be-7d98-49a9-be56-884ab53e1d80",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 46",
+"8379c252-2716-4f52-8291-b7a38746a4f8",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 47",
+"d7ef7019-242b-43cf-b12a-395a004175c9",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 52",
+"3cd17654-7ffc-4b1a-a58c-8037a64efd7a",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 53",
+"465d0b66-3291-4450-ac16-76d09610fd8f",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 46,
+"text": "laptop.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1796906002064_tts_1796906002064.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Let's hope.",
+"Let's hope.",
+"Lots up.",
+"Lots up."
+],
+"files": [
+"uploads/1794567335522_tts_1794567335522.mp3",
+"uploads/1794584535130_tts_1794584535130.mp3",
+"uploads/1794584439260_tts_1794584439260.mp3",
+"uploads/1794584353709_tts_1794584353709.mp3"
+],
+"mesta": [
+[
+"SM3",
+6,
+"Homework 1",
+"0cb66dfa-d862-4a5c-a017-8de1801d053f",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+6,
+"Homework 2",
+"cf4b0d3f-5a4c-4f62-af3a-85dbda0ef4dd",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"GG2",
+1,
+"Homework 1",
+"852fc4ee-b710-458f-8957-3a446e9dc234",
+8,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 47,
+"text": "berry.",
+"golos": "en_US-amy",
+"novaya": "novye/047.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Barry.",
+"Barry.",
+"Barry"
+],
+"files": [
+"uploads/1794462738776_tts_1794462738776.mp3",
+"uploads/1794467414325_tts_1794467414325.mp3",
+"uploads/1794506776462_tts_1794506776462.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 66",
+"4b612a18-4950-486e-a99f-e000ba1b1b41",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 67",
+"c18c8b09-f36f-452f-905c-612e626c0b13",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 65",
+"e3136f53-096a-4760-9206-361199d318ac",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 68",
+"cc387694-5e5e-43f1-ab08-239f0ff95d76",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 48,
+"text": "wall.",
+"golos": "en_GB-alba",
+"novaya": "novye/048.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Well,",
+"Well,",
+"Well,",
+"Well,"
+],
+"files": [
+"uploads/1794584256174_tts_1794584256174.mp3",
+"uploads/1794852359166_tts_1794852359166.mp3",
+"uploads/1794584028947_tts_1794584028947.mp3",
+"uploads/1794852506387_tts_1794852506387.mp3"
+],
+"mesta": [
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 3",
+"4350a2fd-4de9-4b24-a7cc-df18b4ba1188",
+2,
+"gaps",
+"line_audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 49,
+"text": "snake.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794580108857_tts_1794580108857.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Sneak.",
+"Sneak.",
+"Sneak."
+],
+"files": [
+"uploads/1794852425389_tts_1794852425389.mp3",
+"uploads/1794585095806_tts_1794585095806.mp3",
+"uploads/1794852400734_tts_1794852400734.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 3",
+"e2d5b177-7e0c-4641-a189-4e1c9cc3e6b2",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 50,
+"text": "True.",
+"golos": "en_US-amy",
+"novaya": "novye/050.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Drew.",
+"Drew.",
+"Drew.",
+"Drew."
+],
+"files": [
+"uploads/1794495353451_tts_1794495353451.mp3",
+"uploads/1794495359455_tts_1794495359455.mp3",
+"uploads/1794491937477_tts_1794491937477.mp3",
+"uploads/1794490073640_tts_1794490073640.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 27",
+"d5e0b703-fe12-4343-a5bb-9f03ed1730f4",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 27",
+"d5e0b703-fe12-4343-a5bb-9f03ed1730f4",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 12",
+"8a7da6be-0fc1-4334-8763-b27825dacf4d",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 14",
+"56bde8f3-69be-4206-8306-2df79879f8e9",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 51,
+"text": "footballer.",
+"golos": "en_GB-alba",
+"novaya": "novye/051.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"FUTBOLER",
+"FUTBOLO"
+],
+"files": [
+"uploads/1794584392455_tts_1794584392455.mp3",
+"uploads/1794584477520_tts_1794584477520.mp3"
+],
+"mesta": [
+[
+"GG2",
+6,
+"Homework 2",
+"2c2e193f-d67c-467f-88da-c30a5cf592cb",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"GG2",
+6,
+"Homework 5",
+"d7074b31-2c22-41b2-bf17-5bc1f9ed3493",
+2,
+"exact_input",
+"audio",
+true
+],
+[
+"GG2",
+6,
+"Homework 1",
+"85ef828e-836a-42f1-b2c5-01c960fc0b2e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+6,
+"Homework 1",
+"85ef828e-836a-42f1-b2c5-01c960fc0b2e",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 52,
+"text": "win.",
+"golos": "en_US-amy",
+"novaya": "novye/052.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"When",
+"When"
+],
+"files": [
+"uploads/1794430693127_tts_1794430693127.mp3",
+"uploads/1794430701124_tts_1794430701124.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 71",
+"64a8e4dc-7db9-455a-b625-3a0fea2b97ef",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 78",
+"fa39ab04-71a0-42d7-825a-b7c67e5d419f",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 71",
+"64a8e4dc-7db9-455a-b625-3a0fea2b97ef",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 53,
+"text": "Maths.",
+"golos": "en_GB-alba",
+"novaya": "novye/053.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Maas.",
+"MASS.",
+"MASS.",
+"MASS."
+],
+"files": [
+"uploads/1794584609794_tts_1794584609794.mp3",
+"uploads/1795719043532_tts_1795719043532.mp3",
+"uploads/1794584517982_tts_1794584517982.mp3",
+"uploads/1794567396661_tts_1794567396661.mp3"
+],
+"mesta": [
+[
+"GG2",
+1,
+"Homework 1",
+"852fc4ee-b710-458f-8957-3a446e9dc234",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM3",
+1,
+"Homework 1",
+"41b2d213-ebe6-49ec-97f2-2e63ac235e7d",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"GG2",
+1,
+"Homework 1",
+"852fc4ee-b710-458f-8957-3a446e9dc234",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+1,
+"Homework 1",
+"41b2d213-ebe6-49ec-97f2-2e63ac235e7d",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 54,
+"text": "football.",
+"golos": "en_GB-alba",
+"novaya": "novye/054.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"FITBALL",
+"FITBALL",
+"FITBALL"
+],
+"files": [
+"uploads/1794580534454_tts_1794580534454.mp3",
+"uploads/1794866377017_tts_1794866377016.mp3",
+"uploads/1795715992617_tts_1795715992617.mp3"
+],
+"mesta": [
+[
+"GG1",
+8,
+"Homework 1",
+"53d3365b-4c05-4707-80e1-f02701c79acf",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+8,
+"Homework 1",
+"5c2ad1f4-ab13-4c5f-872e-e4f44833d7cf",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+8,
+"Homework 3",
+"3cde1b1f-0d39-424c-9ccc-3abd4f1816a5",
+2,
+"gaps",
+"line_audio",
+true
+],
+[
+"SM2",
+8,
+"Homework 1",
+"5c2ad1f4-ab13-4c5f-872e-e4f44833d7cf",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 55,
+"text": "compass.",
+"golos": "en_GB-alba",
+"novaya": "novye/055.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Campus.",
+"Campus.",
+"Campus.",
+"campus."
+],
+"files": [
+"uploads/1794496296029_tts_1794496296029.mp3",
+"uploads/1794496195947_tts_1794496195947.mp3",
+"uploads/1794496451025_tts_1794496451025.mp3",
+"uploads/1794495827684_tts_1794495827684.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 47",
+"ff81fcf7-5258-46a4-84ea-2e6d896bc853",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 56,
+"text": "I have a book.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794467804328_tts_1794467804328.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I have a bic.",
+"I have a bic.",
+"I have a BIC."
+],
+"files": [
+"uploads/1794467806729_tts_1794467806729.mp3",
+"uploads/1794468933166_tts_1794468933166.mp3",
+"uploads/1794468505083_tts_1794468505083.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 52",
+"3cd17654-7ffc-4b1a-a58c-8037a64efd7a",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+12,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 57,
+"text": "castle.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794467254127_tts_1794467254127.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Kessel",
+"Kessel",
+"TASL"
+],
+"files": [
+"uploads/1794463693878_tts_1794463693878.mp3",
+"uploads/1794463076455_tts_1794463076455.mp3",
+"uploads/1794462822285_tts_1794462822285.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 56",
+"b37ea584-a019-4bca-8534-fbffc444891b",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 79",
+"e45847f8-3c6b-490a-b078-5e03f5020bda",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 55",
+"183ce80f-f08d-4323-95dd-c906311586ff",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 58,
+"text": "lose.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794430704534_tts_1794430704534.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Luz"
+],
+"files": [
+"uploads/1794430695074_tts_1794430695074.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 71",
+"64a8e4dc-7db9-455a-b625-3a0fea2b97ef",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 72",
+"3ac4fb74-7eb8-429b-9ec3-a81d45dfb323",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 76",
+"5c750124-894a-4a22-b0a8-b5c09bcb8f40",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 59,
+"text": "napkin.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794463506653_tts_1794463506653.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Nappin"
+],
+"files": [
+"uploads/1794512032882_tts_1794512032882.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 79",
+"e45847f8-3c6b-490a-b078-5e03f5020bda",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 80",
+"8e805c09-1a29-4f12-8b23-04d026b66561",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 78",
+"fa39ab04-71a0-42d7-825a-b7c67e5d419f",
+4,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 60,
+"text": "boat.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794585387973_tts_1794585387973.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"But",
+"But..."
+],
+"files": [
+"uploads/1794862875654_tts_1794862875654.mp3",
+"uploads/1794496335320_tts_1794496335320.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 1",
+"3f573a3d-ab85-46d5-9e9d-af23fd256710",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+7,
+"Homework 3",
+"a69261e4-c07e-4f84-baf6-52c0564302c5",
+2,
+"gaps",
+"line_audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 29",
+"a59b884c-ef63-482e-906b-32487ac192c5",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 61,
+"text": "tiger.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794585102075_tts_1794585102075.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Tycho"
+],
+"files": [
+"uploads/1794852393201_tts_1794852393201.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 2",
+"02a0325d-373f-4362-a741-998d9d7a2615",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 3",
+"e2d5b177-7e0c-4641-a189-4e1c9cc3e6b2",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 62,
+"text": "camera.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794584441594_tts_1794584441594.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Tamara",
+"Tamara"
+],
+"files": [
+"uploads/1794496651592_tts_1794496651592.mp3",
+"uploads/1794495948168_tts_1794495948168.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 36",
+"3986f58d-eecd-4242-a925-5a28aa6f6eb9",
+4,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 42",
+"860ac950-c2c4-4796-84e8-e34eaede6573",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 43",
+"faf45785-458a-4d80-8b01-e7924af0f992",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 63,
+"text": "fins.",
+"golos": "en_GB-alba",
+"novaya": "novye/063.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Finns.",
+"Fence.",
+"Fence."
+],
+"files": [
+"uploads/1794507329860_tts_1794507329860.mp3",
+"uploads/1794508604214_tts_1794508604214.mp3",
+"uploads/1794507591194_tts_1794507591194.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 59",
+"8729d632-0660-4d33-9c04-c1795b49fa96",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 60",
+"b830940e-4084-4eed-ad65-99e4083883f1",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 77",
+"8d2a8f81-e76c-45cf-a8c7-61f0430b50fc",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 64,
+"text": "polar bear.",
+"golos": "en_GB-alba",
+"novaya": "novye/064.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Puller Beer",
+"Cooler beer"
+],
+"files": [
+"uploads/1794852404952_tts_1794852404952.mp3",
+"uploads/1794852366568_tts_1794852366568.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 3",
+"e2d5b177-7e0c-4641-a189-4e1c9cc3e6b2",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 65,
+"text": "anchor.",
+"golos": "en_GB-alba",
+"novaya": "novye/065.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Aika."
+],
+"files": [
+"uploads/1794567504002_tts_1794567504002.mp3"
+],
+"mesta": [
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 2",
+"02366503-f12f-4c46-aa21-90368f92774d",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 66,
+"text": "lorry.",
+"golos": "en_GB-alba",
+"novaya": "novye/066.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Laurie.",
+"Laurie."
+],
+"files": [
+"uploads/1794862738767_tts_1794862738767.mp3",
+"uploads/1794862872632_tts_1794862872632.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 1",
+"3f573a3d-ab85-46d5-9e9d-af23fd256710",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+7,
+"Homework 1",
+"3f573a3d-ab85-46d5-9e9d-af23fd256710",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+7,
+"Homework 2",
+"d718e3f3-11af-4e97-87f1-88ac550f6c6d",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 67,
+"text": "sweep.",
+"golos": "en_GB-alba",
+"novaya": "novye/067.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"TWEEP!",
+"Sleep."
+],
+"files": [
+"uploads/1794567564439_tts_1794567564439.mp3",
+"uploads/1795719077526_tts_1795719077526.mp3"
+],
+"mesta": [
+[
+"SM3",
+3,
+"Homework 1",
+"fdeda925-dd50-4612-ae71-1d944d361a87",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+3,
+"Homework 5",
+"ddd40b67-e775-41c5-b362-005fa2a61661",
+2,
+"exact_input",
+"audio",
+true
+],
+[
+"SM3",
+3,
+"Homework 1",
+"fdeda925-dd50-4612-ae71-1d944d361a87",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 68,
+"text": "singer.",
+"golos": "en_GB-alba",
+"novaya": "novye/068.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Sinner",
+"Sinner"
+],
+"files": [
+"uploads/1794584409001_tts_1794584409001.mp3",
+"uploads/1794584492228_tts_1794584492228.mp3"
+],
+"mesta": [
+[
+"GG2",
+6,
+"Homework 8",
+"7f262be3-d93f-4c40-a522-020fdd653405",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"GG2",
+6,
+"Homework 1",
+"85ef828e-836a-42f1-b2c5-01c960fc0b2e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+6,
+"Homework 1",
+"85ef828e-836a-42f1-b2c5-01c960fc0b2e",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 69,
+"text": "bill.",
+"golos": "en_GB-alba",
+"novaya": "novye/069.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bell."
+],
+"files": [
+"uploads/1794496151455_tts_1794496151455.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 51",
+"86e19022-edc3-433a-9d09-86609a491983",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+2,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 53",
+"cfb4e461-6f96-4fc9-91a2-773709a1b01b",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 70,
+"text": "hippo.",
+"golos": "en_GB-alba",
+"novaya": "novye/070.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Heppu.",
+"Heppu."
+],
+"files": [
+"uploads/1794852414818_tts_1794852414818.mp3",
+"uploads/1794852390300_tts_1794852390300.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 1",
+"2442b277-0720-4172-8c72-6a99b78ec1c4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+2,
+"Homework 3",
+"e2d5b177-7e0c-4641-a189-4e1c9cc3e6b2",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 71,
+"text": "mirror.",
+"golos": "en_GB-alba",
+"novaya": "novye/071.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Mera.",
+"There-a."
+],
+"files": [
+"uploads/1794862939210_tts_1794862939210.mp3",
+"uploads/1794862793328_tts_1794862793328.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 2",
+"89315786-10c1-420d-90f0-bda1e277d02e",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 72,
+"text": "rug.",
+"golos": "en_GB-alba",
+"novaya": "novye/072.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Reich.",
+"Rike."
+],
+"files": [
+"uploads/1794862943922_tts_1794862943922.mp3",
+"uploads/1794862798254_tts_1794862798254.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 1",
+"7a60cb85-9509-4982-9db5-c9b4f7a1d98e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+5,
+"Homework 3",
+"25cfbd2e-2e83-4a97-a566-4447f013b1f0",
+2,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 73,
+"text": "toes.",
+"golos": "en_GB-alba",
+"novaya": "novye/073.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Tschüss!",
+"Tschüss!",
+"Tschüss!"
+],
+"files": [
+"uploads/1794580252964_tts_1794580252964.mp3",
+"uploads/1794580630305_tts_1794580630305.mp3",
+"uploads/1794580314826_tts_1794580314826.mp3"
+],
+"mesta": [
+[
+"GG1",
+4,
+"Homework 2",
+"9b2e4d99-39e5-4f9a-b6eb-6c2f6f8cb419",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+4,
+"Homework 2",
+"9b2e4d99-39e5-4f9a-b6eb-6c2f6f8cb419",
+7,
+"exact_input",
+"audio",
+true
+],
+[
+"GG1",
+4,
+"Homework 2",
+"9b2e4d99-39e5-4f9a-b6eb-6c2f6f8cb419",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 74,
+"text": "funfair.",
+"golos": "en_GB-alba",
+"novaya": "novye/074.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Fun Fear."
+],
+"files": [
+"uploads/1794567149317_tts_1794567149317.mp3"
+],
+"mesta": [
+[
+"SM3",
+4,
+"Homework 1",
+"e7cc7054-85a4-403e-a5ab-7300bf7c7f68",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"SM3",
+4,
+"Homework 1",
+"e7cc7054-85a4-403e-a5ab-7300bf7c7f68",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+4,
+"Homework 2",
+"af162bdc-78bf-4b14-9ac2-4da788c25610",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 75,
+"text": "ball.",
+"golos": "en_GB-alba",
+"novaya": "novye/075.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"BULL.",
+"BULL.",
+"BULL."
+],
+"files": [
+"uploads/1794469172217_tts_1794469172217.mp3",
+"uploads/1794505428380_tts_1794505428380.mp3",
+"uploads/1794496511074_tts_1794496511074.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 33",
+"7fab825d-70a8-49f6-8a25-4b6205b67c8a",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+2,
+"Homework 36",
+"017d1cea-0c7e-4232-9346-c1f8f9cf092d",
+8,
+"match",
+"right_audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 35",
+"3b48a327-4bef-468f-8fb2-2266f3b67c9c",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 76,
+"text": "South.",
+"golos": "en_GB-alba",
+"novaya": "novye/076.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Seif!",
+"Sife.",
+"safe"
+],
+"files": [
+"uploads/1794496201858_tts_1794496201858.mp3",
+"uploads/1794496444964_tts_1794496444964.mp3",
+"uploads/1794508223722_tts_1794508223722.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 77,
+"text": "tents.",
+"golos": "en_US-amy",
+"novaya": "novye/077.mp3",
+"smena": false,
+"gr": 2,
+"slyshno": [
+"Tense.",
+"Tense.",
+"Tense."
+],
+"files": [
+"uploads/1794463647025_tts_1794463647025.mp3",
+"uploads/1794463656556_tts_1794463656556.mp3",
+"uploads/1794463665458_tts_1794463665458.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 63",
+"510ef085-7f4b-4104-854b-3e1c1093e41e",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 78,
+"text": "Is she a police officer?",
+"golos": "en_GB-alba",
+"novaya": "novye/078.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"A sheep are police officer.",
+"issued a police officer."
+],
+"files": [
+"uploads/1789071221324_tts_1789071221323.mp3",
+"uploads/1789072190534_tts_1789072190533.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 4",
+"6c74c55d-a0c2-4488-b5fa-8fd1c124fa9b",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"SM0",
+3,
+"Homework 6",
+"fe63c15b-b504-456d-a1c1-845d108ad921",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 79,
+"text": "garridge.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1795197123258_tts_1795197123258.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"They're each.",
+"average."
+],
+"files": [
+"uploads/1795197897516_tts_1795197897516.mp3",
+"uploads/1795197115730_tts_1795197115730.mp3"
+],
+"mesta": [
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+14,
+"match",
+"left_audio",
+true
+],
+[
+"GG1",
+3,
+"Homework 1",
+"401e0481-e1e1-4781-857d-360d26b39835",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 80,
+"text": "bath.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794462758548_tts_1794462758548.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Beth",
+"Beth"
+],
+"files": [
+"uploads/1797930465426_tts_1797930465426.mp3",
+"uploads/1794463366126_tts_1794463366126.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Test",
+"35090a8a-a923-46d6-8368-1c51a59fc538",
+4,
+"order",
+"audio",
+true
+],
+[
+"WD1",
+3,
+"Homework 79",
+"e45847f8-3c6b-490a-b078-5e03f5020bda",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 81,
+"text": "jeans.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794468412134_tts_1794468412134.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"teens.",
+"teens."
+],
+"files": [
+"uploads/1794505476433_tts_1794505476433.mp3",
+"uploads/1795197909348_tts_1795197909348.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 37",
+"1f7f4445-829f-4887-9382-925dbedd91f1",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 82,
+"text": "pink.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794505435435_tts_1794505435435.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Thank you.",
+"Thank you."
+],
+"files": [
+"uploads/1794469288973_tts_1794469288973.mp3",
+"uploads/1794507231002_tts_1794507231002.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 50",
+"b8103a18-258e-423a-ae3a-a755b067ccd0",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 74",
+"7c6e4b3c-8682-4219-b403-0e2d5e9ab3cf",
+7,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 83,
+"text": "Scizors, a glue stick and coloured pencils.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794468215169_tts_1794468215169.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Scissors are glue stick and coloured pencils.",
+"Scissors are glue stick and coloured pencils."
+],
+"files": [
+"uploads/1794468540891_tts_1794468540891.mp3",
+"uploads/1794496007692_tts_1794496007692.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 51",
+"18f122ea-1587-4c97-a5d7-90ecff0d0c11",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 41",
+"32803f41-1e4e-47c2-bfeb-5c28fde8cbce",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 84,
+"text": "map.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794860429976_tts_1794860429976.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Math",
+"Math"
+],
+"files": [
+"uploads/1794467104048_tts_1794467104048.mp3",
+"uploads/1794861186160_tts_1794861186160.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 55",
+"183ce80f-f08d-4323-95dd-c906311586ff",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 48",
+"2d921c64-af00-4d6b-ab1a-f89056916a60",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 85,
+"text": "shy.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794495505939_tts_1794495505939.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Ciao!",
+"Chai!"
+],
+"files": [
+"uploads/1794495511851_tts_1794495511851.mp3",
+"uploads/1794495517378_tts_1794495517378.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 11",
+"db5c8da0-05e0-4331-a4f6-b24a67df901c",
+7,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 11",
+"db5c8da0-05e0-4331-a4f6-b24a67df901c",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 86,
+"text": "red.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1797930524357_tts_1797930524357.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Rate.",
+"Great."
+],
+"files": [
+"uploads/1794584229876_tts_1794584229876.mp3",
+"uploads/1794496566407_tts_1794496566407.mp3"
+],
+"mesta": [
+[
+"GG1",
+0,
+"Homework 2",
+"a1647404-6ecf-4151-94ee-c2891aeea64a",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 87,
+"text": "rat.",
+"golos": "en_US-amy",
+"novaya": "novye/087.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"ROT",
+"ROT"
+],
+"files": [
+"uploads/1794678828622_tts_1794678828622.mp3",
+"uploads/1794678801447_tts_1794678801447.mp3"
+],
+"mesta": [
+[
+"SM1",
+3,
+"Homework 2",
+"5965d94d-9279-42fe-a70c-66d70268a340",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+3,
+"Homework 1",
+"364038a5-b711-4f8d-8c0e-a791b60692e7",
+8,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 88,
+"text": "plane.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794505569270_tts_1794505569270.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Pling.",
+"Thank you for watching, and I will see you in the next video. Bye!"
+],
+"files": [
+"uploads/1794496333387_tts_1794496333387.mp3",
+"uploads/1794496597302_tts_1794496597302.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 29",
+"a59b884c-ef63-482e-906b-32487ac192c5",
+5,
+"match",
+"right_audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 45",
+"6c14ab11-061e-4fca-aa59-ed7efb0522a0",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 89,
+"text": "smartphone.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794495931622_tts_1794495931622.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Smart one.",
+"Smart one."
+],
+"files": [
+"uploads/1794496283395_tts_1794496283395.mp3",
+"uploads/1794495877098_tts_1794495877098.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 38",
+"5dcdb1f3-23b8-474f-ae63-2190c63790d4",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 38",
+"5dcdb1f3-23b8-474f-ae63-2190c63790d4",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 90,
+"text": "hook.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794495937584_tts_1794495937584.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Hwick",
+"Hoot!"
+],
+"files": [
+"uploads/1794495882724_tts_1794495882724.mp3",
+"uploads/1794496472685_tts_1794496472685.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 38",
+"5dcdb1f3-23b8-474f-ae63-2190c63790d4",
+10,
+"sequence",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 43",
+"faf45785-458a-4d80-8b01-e7924af0f992",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 91,
+"text": "roller skating.",
+"golos": "en_GB-alba",
+"novaya": "novye/091.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Rollei Skating",
+"Ruler Skating"
+],
+"files": [
+"uploads/1794580542686_tts_1794580542686.mp3",
+"uploads/1794580434337_tts_1794580434337.mp3"
+],
+"mesta": [
+[
+"GG1",
+8,
+"Homework 1",
+"53d3365b-4c05-4707-80e1-f02701c79acf",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+8,
+"Homework 1",
+"53d3365b-4c05-4707-80e1-f02701c79acf",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 92,
+"text": "countryside.",
+"golos": "en_US-amy",
+"novaya": "novye/092.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Hunter side.",
+"Hunterside."
+],
+"files": [
+"uploads/1794848195561_tts_1794848195561.mp3",
+"uploads/1795673583797_tts_1795673583797.mp3"
+],
+"mesta": [
+[
+"SM1",
+9,
+"Homework 6",
+"d81256ee-163f-412c-9455-177536962eca",
+4,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+9,
+"Homework 6",
+"d81256ee-163f-412c-9455-177536962eca",
+6,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 93,
+"text": "a rocket.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794507653173_tts_1794507653173.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I rock it.",
+"I rock it."
+],
+"files": [
+"uploads/1794507502725_tts_1794507502725.mp3",
+"uploads/1794507392378_tts_1794507392378.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 60",
+"b830940e-4084-4eed-ad65-99e4083883f1",
+6,
+"match",
+"right_audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 73",
+"7faaeb79-20c0-4e0a-9d82-0e3f5fd75a14",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 94,
+"text": "I can do somersaults.",
+"golos": "en_GB-alba",
+"novaya": "novye/094.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I can do some assaults."
+],
+"files": [
+"uploads/1792133034251_tts_1792133034250.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 68",
+"2cca74c6-2116-4e91-8689-87fdfd62ed0f",
+5,
+"match",
+"left_audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 76",
+"55a41f7c-69dd-4d14-b114-194292ccc5f7",
+6,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 95,
+"text": "baseball cap.",
+"golos": "en_US-amy",
+"novaya": "novye/095.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Base wall cap",
+"6.Baseball cap"
+],
+"files": [
+"uploads/1794848562886_tts_1794848562886.mp3",
+"uploads/1794848413637_tts_1794848413637.mp3"
+],
+"mesta": [
+[
+"SM1",
+7,
+"Homework 1",
+"4bba3feb-e27c-4855-add7-150b185e28e2",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+7,
+"Homework 1",
+"4bba3feb-e27c-4855-add7-150b185e28e2",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 96,
+"text": "shell.",
+"golos": "en_GB-alba",
+"novaya": "novye/096.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Ciao."
+],
+"files": [
+"uploads/1794567509616_tts_1794567509616.mp3"
+],
+"mesta": [
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 97,
+"text": "seahorse.",
+"golos": "en_GB-alba",
+"novaya": "novye/097.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"See you next time!"
+],
+"files": [
+"uploads/1794567515490_tts_1794567515490.mp3"
+],
+"mesta": [
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 98,
+"text": "starfish.",
+"golos": "en_GB-alba",
+"novaya": "novye/098.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Dafish."
+],
+"files": [
+"uploads/1794567518605_tts_1794567518605.mp3"
+],
+"mesta": [
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+3,
+"match",
+"left_audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 99,
+"text": "giraffe.",
+"golos": "en_GB-alba",
+"novaya": "novye/099.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Cheer off.",
+"you're off."
+],
+"files": [
+"uploads/1794585086378_tts_1794585086378.mp3",
+"uploads/1795199758580_tts_1795199758580.mp3"
+],
+"mesta": [
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 100,
+"text": "go-kart.",
+"golos": "en_US-amy",
+"novaya": "novye/100.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Dokart",
+"The Cart"
+],
+"files": [
+"uploads/1794678314212_tts_1794678314212.mp3",
+"uploads/1794678496389_tts_1794678496389.mp3"
+],
+"mesta": [
+[
+"SM1",
+2,
+"Homework 1",
+"46f00a36-3fad-4ce0-9912-1a7a4896b8f8",
+3,
+"quiz",
+"audio",
+true
+],
+[
+"SM1",
+2,
+"Homework 1",
+"46f00a36-3fad-4ce0-9912-1a7a4896b8f8",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 101,
+"text": "three arms.",
+"golos": "en_US-amy",
+"novaya": "novye/101.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Treat Arms",
+"Treat Arms"
+],
+"files": [
+"uploads/1794490887303_tts_1794490887303.mp3",
+"uploads/1794490896488_tts_1794490896488.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 13",
+"2513264b-fa11-4786-afe0-084a7da8a0cc",
+5,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+100,
+"Homework 13",
+"2513264b-fa11-4786-afe0-084a7da8a0cc",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 102,
+"text": "bookcase.",
+"golos": "en_GB-alba",
+"novaya": "novye/102.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"bookies."
+],
+"files": [
+"uploads/1794852339241_tts_1794852339241.mp3"
+],
+"mesta": [
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 2",
+"562d9282-8310-4cda-813e-490e1172facc",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 103,
+"text": "cupboard.",
+"golos": "en_GB-alba",
+"novaya": "novye/103.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Calpert"
+],
+"files": [
+"uploads/1794852349656_tts_1794852349656.mp3"
+],
+"mesta": [
+[
+"SM2",
+0,
+"Homework 1",
+"c4a0cce7-1b2f-43f4-bf54-eab304bf4dd0",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+0,
+"Homework 2",
+"562d9282-8310-4cda-813e-490e1172facc",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 104,
+"text": "raincoat.",
+"golos": "en_GB-alba",
+"novaya": "novye/104.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Ring coat."
+],
+"files": [
+"uploads/1794567250505_tts_1794567250505.mp3"
+],
+"mesta": [
+[
+"SM3",
+9,
+"Homework 1",
+"356d0541-8ad9-4c2c-a262-d95d32624bf4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+9,
+"Homework 2",
+"ad9697f1-a008-4c60-82c7-cf313a9173f8",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 105,
+"text": "jellyfish.",
+"golos": "en_GB-alba",
+"novaya": "novye/105.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Jilla Fish"
+],
+"files": [
+"uploads/1794567521260_tts_1794567521260.mp3"
+],
+"mesta": [
+[
+"SM3",
+5,
+"Homework 1",
+"9dc10e36-0a32-45ea-893e-19fed1dabb7e",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+5,
+"Homework 2",
+"02366503-f12f-4c46-aa21-90368f92774d",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 106,
+"text": "cold.",
+"golos": "en_GB-alba",
+"novaya": "novye/106.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Cooled.",
+"Cooled."
+],
+"files": [
+"uploads/1794507345875_tts_1794507345875.mp3",
+"uploads/1794507413254_tts_1794507413254.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 57",
+"1cd1d80b-d6fb-4a1d-b196-248d2032c3b0",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 57",
+"1cd1d80b-d6fb-4a1d-b196-248d2032c3b0",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 107,
+"text": "printer.",
+"golos": "en_GB-alba",
+"novaya": "novye/107.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Quinter.",
+"Grinter"
+],
+"files": [
+"uploads/1794584455271_tts_1794584455271.mp3",
+"uploads/1794584370154_tts_1794584370154.mp3"
+],
+"mesta": [
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 108,
+"text": "dance show.",
+"golos": "en_GB-alba",
+"novaya": "novye/108.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Danshu",
+"Dan's shoe"
+],
+"files": [
+"uploads/1795198059900_tts_1795198059900.mp3",
+"uploads/1794585436525_tts_1794585436525.mp3"
+],
+"mesta": [
+[
+"GG2",
+8,
+"Homework 1",
+"72754fc3-1be7-4950-952d-b09eeb9747bc",
+6,
+"match",
+"left_audio",
+true
+],
+[
+"GG2",
+8,
+"Homework 1",
+"72754fc3-1be7-4950-952d-b09eeb9747bc",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 109,
+"text": "frog.",
+"golos": "en_GB-alba",
+"novaya": "novye/109.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Fruc",
+"Froik."
+],
+"files": [
+"uploads/1794585083004_tts_1794585083004.mp3",
+"uploads/1795199755889_tts_1795199755889.mp3"
+],
+"mesta": [
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 110,
+"text": "whale.",
+"golos": "en_GB-alba",
+"novaya": "novye/110.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Will.",
+"will"
+],
+"files": [
+"uploads/1794585104119_tts_1794585104119.mp3",
+"uploads/1794580118506_tts_1794580118506.mp3"
+],
+"mesta": [
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 111,
+"text": "brown.",
+"golos": "en_GB-alba",
+"novaya": "novye/111.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Brine.",
+"Run."
+],
+"files": [
+"uploads/1795197869108_tts_1795197869108.mp3",
+"uploads/1794584145752_tts_1794584145752.mp3"
+],
+"mesta": [
+[
+"GG1",
+0,
+"Homework 2",
+"a1647404-6ecf-4151-94ee-c2891aeea64a",
+4,
+"match",
+"left_audio",
+true
+],
+[
+"GG1",
+0,
+"Homework 2",
+"a1647404-6ecf-4151-94ee-c2891aeea64a",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 112,
+"text": "cloudy.",
+"golos": "en_GB-alba",
+"novaya": "novye/112.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Clouty"
+],
+"files": [
+"uploads/1794567217054_tts_1794567217054.mp3"
+],
+"mesta": [
+[
+"SM3",
+9,
+"Homework 1",
+"356d0541-8ad9-4c2c-a262-d95d32624bf4",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+9,
+"Homework 2",
+"ad9697f1-a008-4c60-82c7-cf313a9173f8",
+2,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 113,
+"text": "pasta.",
+"golos": "en_GB-alba",
+"novaya": "novye/113.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Posture",
+"Posture"
+],
+"files": [
+"uploads/1794584844836_tts_1794584844836.mp3",
+"uploads/1794585055217_tts_1794585055217.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 114,
+"text": "bow.",
+"golos": "en_GB-alba",
+"novaya": "novye/114.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Boo.",
+"Boo."
+],
+"files": [
+"uploads/1794495914419_tts_1794495914419.mp3",
+"uploads/1794496457416_tts_1794496457416.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 40",
+"fde78085-0a88-4563-bcb3-9b3340b4cd13",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 40",
+"fde78085-0a88-4563-bcb3-9b3340b4cd13",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 115,
+"text": "sad.",
+"golos": "en_GB-alba",
+"novaya": "novye/115.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Thaat.",
+"Tsach"
+],
+"files": [
+"uploads/1794862840477_tts_1794862840477.mp3",
+"uploads/1794862906051_tts_1794862906051.mp3"
+],
+"mesta": [
+[
+"SM2",
+6,
+"Homework 2",
+"1d5dd679-f2ee-4fdb-be4b-81ce737fca4b",
+3,
+"flashcards",
+"audio",
+true
+],
+[
+"SM2",
+6,
+"Homework 2",
+"1d5dd679-f2ee-4fdb-be4b-81ce737fca4b",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 116,
+"text": "air.",
+"golos": "en_GB-alba",
+"novaya": "novye/116.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Ear.",
+"Ear."
+],
+"files": [
+"uploads/1794507343824_tts_1794507343824.mp3",
+"uploads/1794507963220_tts_1794507963220.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 57",
+"1cd1d80b-d6fb-4a1d-b196-248d2032c3b0",
+8,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 57",
+"1cd1d80b-d6fb-4a1d-b196-248d2032c3b0",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 117,
+"text": "Thursday.",
+"golos": "en_GB-alba",
+"novaya": "novye/117.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Firsty",
+"First day."
+],
+"files": [
+"uploads/1794567381211_tts_1794567381211.mp3",
+"uploads/1794567287334_tts_1794567287334.mp3"
+],
+"mesta": [
+[
+"SM3",
+3,
+"Homework 4",
+"a5fac56a-36fc-40f8-a3d9-aead95864fa3",
+8,
+"flashcards",
+"audio",
+true
+],
+[
+"SM3",
+3,
+"Homework 4",
+"a5fac56a-36fc-40f8-a3d9-aead95864fa3",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 118,
+"text": "I can do yoga.",
+"golos": "en_GB-alba",
+"novaya": "novye/118.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"I can do yogurt."
+],
+"files": [
+"uploads/1792133029705_tts_1792133029705.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 68",
+"2cca74c6-2116-4e91-8689-87fdfd62ed0f",
+5,
+"match",
+"left_audio",
+true
+],
+[
+"WD2",
+300,
+"Homework 76",
+"55a41f7c-69dd-4d14-b114-194292ccc5f7",
+6,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 119,
+"text": "mouse.",
+"golos": "en_GB-alba",
+"novaya": "novye/119.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Mice.",
+"Mais!"
+],
+"files": [
+"uploads/1794584453054_tts_1794584453054.mp3",
+"uploads/1794584367813_tts_1794584367813.mp3"
+],
+"mesta": [
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+2,
+"flashcards",
+"audio",
+true
+],
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 120,
+"text": "Can I have a canape, a juice and a cupcake, please?",
+"golos": "en_GB-alba",
+"novaya": "novye/120.mp3",
+"smena": false,
+"gr": 2,
+"slyshno": [
+"Can I have a canopy, a juice and a cupcake, please?",
+"Can I have a canopy, a juice and a cupcake please?"
+],
+"files": [
+"uploads/1794496338067_tts_1794496338067.mp3",
+"uploads/1794508259904_tts_1794508259904.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 51",
+"86e19022-edc3-433a-9d09-86609a491983",
+9,
+"quiz",
+"audio",
+true
+],
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 121,
+"text": "arm.",
+"golos": "en_US-amy",
+"novaya": "novye/121.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Um."
+],
+"files": [
+"uploads/1794848313409_tts_1794848313409.mp3"
+],
+"mesta": [
+[
+"SM1",
+8,
+"Homework 1",
+"02318779-4bc2-41c6-8e83-5b29f345063d",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 122,
+"text": "shop.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794928803118_tts_1794928803118.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Good job."
+],
+"files": [
+"uploads/1797929830371_tts_1797929830371.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 5",
+"5b060880-cdcd-47c1-879f-586f02a898bd",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 123,
+"text": "grandma.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1797930622448_tts_1797930622448.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Brand maw"
+],
+"files": [
+"uploads/1797930670122_tts_1797930670122.mp3"
+],
+"mesta": [
+[
+"SM0",
+5,
+"Homework 1",
+"25841318-0958-43f6-ad30-81124533bb15",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 124,
+"text": "fast.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794462979164_tts_1794462979164.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Thust."
+],
+"files": [
+"uploads/1794467136344_tts_1794467136344.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 74",
+"c6c361cc-e211-4dcb-9abd-609469f76feb",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 125,
+"text": "can.",
+"golos": "en_US-amy",
+"novaya": "novye/125.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"10"
+],
+"files": [
+"uploads/1794495460120_tts_1794495460120.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 28",
+"54f42238-7537-42ae-a830-2c3f66a65851",
+6,
+"sort",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 126,
+"text": "Is he a gardener?",
+"golos": "en_GB-alba",
+"novaya": "novye/126.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I see a gardener."
+],
+"files": [
+"uploads/1789072637753_tts_1789072637753.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Test",
+"35090a8a-a923-46d6-8368-1c51a59fc538",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 127,
+"text": "jacket.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794848401607_tts_1794848401607.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Check it."
+],
+"files": [
+"uploads/1794848554868_tts_1794848554868.mp3"
+],
+"mesta": [
+[
+"SM1",
+7,
+"Homework 1",
+"4bba3feb-e27c-4855-add7-150b185e28e2",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 128,
+"text": "fingers.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794580249874_tts_1794580249874.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Finkers."
+],
+"files": [
+"uploads/1794580310359_tts_1794580310359.mp3"
+],
+"mesta": [
+[
+"GG1",
+4,
+"Homework 2",
+"9b2e4d99-39e5-4f9a-b6eb-6c2f6f8cb419",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 129,
+"text": "play.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794469343229_tts_1794469343229.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Please."
+],
+"files": [
+"uploads/1794468429836_tts_1794468429836.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 28",
+"0206c6e7-7bea-420a-9439-a8207dff2755",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 130,
+"text": "kangaroo.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794580100172_tts_1794580100172.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"TANGAROO"
+],
+"files": [
+"uploads/1794585088426_tts_1794585088426.mp3"
+],
+"mesta": [
+[
+"GG1",
+7,
+"Homework 1",
+"f06dbd79-1825-48aa-9d7e-579549288df5",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 131,
+"text": "pen.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794468463337_tts_1794468463337.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"HEN"
+],
+"files": [
+"uploads/1794505562236_tts_1794505562235.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 32",
+"a9fcad40-699f-4e66-9d81-c26baead106d",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 132,
+"text": "I have a pen, a book and a bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/132.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I have a pen, a book and a bike."
+],
+"files": [
+"uploads/1794469231649_tts_1794469231649.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 34",
+"4907477e-26aa-4e2e-8624-eb0aabfbb959",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 133,
+"text": "low.",
+"golos": "en_GB-alba",
+"novaya": "novye/133.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Lower."
+],
+"files": [
+"uploads/1794585270523_tts_1794585270523.mp3"
+],
+"mesta": [
+[
+"GG2",
+4,
+"Homework 2",
+"fc4092e5-0444-469a-8841-6630676c8358",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 134,
+"text": "I'm Misty.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1792431265006_tts_1792431265006.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I'm Esty."
+],
+"files": [
+"uploads/1792431245433_tts_1792431245433.mp3"
+],
+"mesta": [
+[
+"SM0",
+0,
+"Homework 1",
+"6d709300-3d56-4d80-87af-fc1a4a68a709",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 135,
+"text": "walk.",
+"golos": "en_US-amy",
+"novaya": "готовая: uploads_1794429924507_tts_1794429924507.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Lock."
+],
+"files": [
+"uploads/1794429946066_tts_1794429946066.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 73",
+"4c50ce55-8082-4f8c-98b1-5ef809bdbacf",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 136,
+"text": "sock.",
+"golos": "en_US-amy",
+"novaya": "готовая: sm0_varianty_sock_2.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Suck."
+],
+"files": [
+"uploads/1794489995824_tts_1794489995824.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 25",
+"dfc44d0d-86a6-4a0b-81cb-878a75e9a313",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 137,
+"text": "rubber.",
+"golos": "en_GB-alba",
+"novaya": "novye/137.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"RAPPA"
+],
+"files": [
+"uploads/1794584543681_tts_1794584543681.mp3"
+],
+"mesta": [
+[
+"GG2",
+1,
+"Homework 1",
+"852fc4ee-b710-458f-8957-3a446e9dc234",
+8,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 138,
+"text": "trainers.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794584131981_tts_1794584131981.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"between us."
+],
+"files": [
+"uploads/1794584550757_tts_1794584550757.mp3"
+],
+"mesta": [
+[
+"GG2",
+1,
+"Homework 1",
+"852fc4ee-b710-458f-8957-3a446e9dc234",
+8,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 139,
+"text": "travel.",
+"golos": "en_GB-alba",
+"novaya": "novye/139.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Trouble"
+],
+"files": [
+"uploads/1794496052376_tts_1794496052376.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 29",
+"a59b884c-ef63-482e-906b-32487ac192c5",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 140,
+"text": "wash up.",
+"golos": "en_GB-alba",
+"novaya": "novye/140.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Worship."
+],
+"files": [
+"uploads/1794567561968_tts_1794567561968.mp3"
+],
+"mesta": [
+[
+"SM3",
+3,
+"Homework 1",
+"fdeda925-dd50-4612-ae71-1d944d361a87",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 141,
+"text": "wear a costume.",
+"golos": "en_GB-alba",
+"novaya": "novye/141.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Wear costume."
+],
+"files": [
+"uploads/1794585465383_tts_1794585465383.mp3"
+],
+"mesta": [
+[
+"GG2",
+8,
+"Homework 1",
+"72754fc3-1be7-4950-952d-b09eeb9747bc",
+4,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 142,
+"text": "yoghurt.",
+"golos": "en_GB-alba",
+"novaya": "novye/142.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Yuck it."
+],
+"files": [
+"uploads/1794584870168_tts_1794584870168.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 143,
+"text": "rice.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794584850610_tts_1794584850610.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bryce."
+],
+"files": [
+"uploads/1794585058081_tts_1794585058081.mp3"
+],
+"mesta": [
+[
+"GG2",
+2,
+"Homework 1",
+"abf66c3b-2936-433e-adbf-e516a4552c8b",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 144,
+"text": "park.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794495802775_tts_1794495802775.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Pike"
+],
+"files": [
+"uploads/1794508313619_tts_1794508313619.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 31",
+"6dbc089a-e1cb-4284-9469-dce063d4f907",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 145,
+"text": "have lessons.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794580376399_tts_1794580376399.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"of lessons."
+],
+"files": [
+"uploads/1794580449999_tts_1794580449999.mp3"
+],
+"mesta": [
+[
+"GG1",
+6,
+"Homework 1",
+"fed6704a-de12-49a2-8797-63d8234ad561",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 146,
+"text": "bike.",
+"golos": "en_GB-alba",
+"novaya": "novye/146.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bye!"
+],
+"files": [
+"uploads/1794508385657_tts_1794508385657.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 32",
+"bcc37707-4481-474f-beec-4d5049ef4d4d",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 147,
+"text": "subway.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794508503330_tts_1794508503330.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"C'est pouille."
+],
+"files": [
+"uploads/1794496498550_tts_1794496498550.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 35",
+"3b48a327-4bef-468f-8fb2-2266f3b67c9c",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 148,
+"text": "table tennis.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794866363468_tts_1794866363468.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Tipel Tennis"
+],
+"files": [
+"uploads/1794580556407_tts_1794580556407.mp3"
+],
+"mesta": [
+[
+"GG1",
+8,
+"Homework 1",
+"53d3365b-4c05-4707-80e1-f02701c79acf",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 149,
+"text": "badminton.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794866361138_tts_1794866361138.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Edmonton."
+],
+"files": [
+"uploads/1794580419394_tts_1794580419394.mp3"
+],
+"mesta": [
+[
+"GG1",
+8,
+"Homework 1",
+"53d3365b-4c05-4707-80e1-f02701c79acf",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 150,
+"text": "a smartphone.",
+"golos": "en_GB-alba",
+"novaya": "novye/150.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"A smart tune."
+],
+"files": [
+"uploads/1794495847385_tts_1794495847385.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 43",
+"faf45785-458a-4d80-8b01-e7924af0f992",
+7,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 151,
+"text": "postcard.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794496293973_tts_1794496293973.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Coast Guard"
+],
+"files": [
+"uploads/1794496016025_tts_1794496016025.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 47",
+"ff81fcf7-5258-46a4-84ea-2e6d896bc853",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 152,
+"text": "clouds.",
+"golos": "en_US-amy",
+"novaya": "novye/152.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Ploughts"
+],
+"files": [
+"uploads/1794495529089_tts_1794495529089.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 6",
+"16b75def-db1c-4a40-ae65-6ec0e6d116d8",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 153,
+"text": "moon.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1797230974504_tts_1797230974504.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Boon!"
+],
+"files": [
+"uploads/1794862922689_tts_1794862922689.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 4",
+"ffc7b4c1-4dda-47a9-8c25-68e3a3adbea2",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 154,
+"text": "angry.",
+"golos": "en_GB-alba",
+"novaya": "novye/154.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Andri."
+],
+"files": [
+"uploads/1794862911095_tts_1794862911095.mp3"
+],
+"mesta": [
+[
+"SM2",
+6,
+"Homework 2",
+"1d5dd679-f2ee-4fdb-be4b-81ce737fca4b",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 155,
+"text": "Mercury.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794508681267_tts_1794508681267.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"But Curie."
+],
+"files": [
+"uploads/1794507851381_tts_1794507851381.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 55",
+"4bf8f31a-0372-4f2e-8555-feb552ded6b2",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 156,
+"text": "Venus.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794507665321_tts_1794507665321.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bines!"
+],
+"files": [
+"uploads/1794507853632_tts_1794507853632.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 55",
+"4bf8f31a-0372-4f2e-8555-feb552ded6b2",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 157,
+"text": "gravity.",
+"golos": "en_GB-alba",
+"novaya": "novye/157.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"GRAFFITY"
+],
+"files": [
+"uploads/1794507960964_tts_1794507960964.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 57",
+"1cd1d80b-d6fb-4a1d-b196-248d2032c3b0",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 158,
+"text": "pencil.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794468465631_tts_1794468465631.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"and soul."
+],
+"files": [
+"uploads/1794508727852_tts_1794508727852.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 58",
+"0a408a56-0b20-4d83-858d-d6d958f42c53",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 159,
+"text": "body.",
+"golos": "en_GB-alba",
+"novaya": "novye/159.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Oddy."
+],
+"files": [
+"uploads/1794508600132_tts_1794508600132.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 60",
+"b830940e-4084-4eed-ad65-99e4083883f1",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 160,
+"text": "ride on a merry-go-round.",
+"golos": "en_GB-alba",
+"novaya": "novye/160.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"right on a merry-go-round."
+],
+"files": [
+"uploads/1794508580291_tts_1794508580291.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 63",
+"d532e5b1-be7e-41b8-9794-95039a28fd6a",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 161,
+"text": "do somersaults.",
+"golos": "en_GB-alba",
+"novaya": "novye/161.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Do some assaults."
+],
+"files": [
+"uploads/1794508006446_tts_1794508006446.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 64",
+"8fe9c10e-11a6-4d22-adc6-ab8ef04dc28f",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 162,
+"text": "magic minerals.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794507514989_tts_1794507514989.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Machik Minerals."
+],
+"files": [
+"uploads/1794508078435_tts_1794508078435.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 75",
+"6be7a768-5401-4f46-aa64-e14f0b817a9a",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 163,
+"text": "skateboard.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794862880792_tts_1794862880792.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Skidboard!"
+],
+"files": [
+"uploads/1795197959782_tts_1795197959782.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 5",
+"2a7cb126-65b8-4bb8-8570-58bfdcd10d5d",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 164,
+"text": "backpack.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794495939514_tts_1794495939514.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Back, back."
+],
+"files": [
+"uploads/1795197971581_tts_1795197971581.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 5",
+"2a7cb126-65b8-4bb8-8570-58bfdcd10d5d",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 165,
+"text": "headphones.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794584448440_tts_1794584448440.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Hetunes"
+],
+"files": [
+"uploads/1794584363327_tts_1794584363327.mp3"
+],
+"mesta": [
+[
+"GG2",
+3,
+"Homework 1",
+"149f447c-a63d-44ef-a8ac-798113021221",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 166,
+"text": "grapes.",
+"golos": "en_GB-alba",
+"novaya": "novye/166.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Grips!"
+],
+"files": [
+"uploads/1794862831982_tts_1794862831982.mp3"
+],
+"mesta": [
+[
+"SM2",
+4,
+"Homework 1",
+"0cbff46e-9c93-4560-9ca5-714ac27fb989",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 167,
+"text": "three.",
+"golos": "en_GB-alba",
+"novaya": "готовая: uploads_1794468450872_tts_1794468450872.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"free."
+],
+"files": [
+"uploads/1797930838535_tts_1797930838535.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 4",
+"6c74c55d-a0c2-4488-b5fa-8fd1c124fa9b",
+4,
+"gaps",
+"line_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 168,
+"text": "net.",
+"golos": "en_US-amy",
+"novaya": "novye/168.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"NAT"
+],
+"files": [
+"uploads/1797230829112_tts_1797230829112.mp3"
+],
+"mesta": [
+[
+"SM0",
+0,
+"Homework 4",
+"c2eb1628-783f-45fe-8577-5f78f7654c3b",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 169,
+"text": "hobby.",
+"golos": "en_GB-alba",
+"novaya": "novye/169.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Happy."
+],
+"files": [
+"uploads/1794580601098_tts_1794580601098.mp3"
+],
+"mesta": [
+[
+"GG1",
+0,
+"Homework 1",
+"d9c4ef5b-41b0-4483-b039-33e0fa88438f",
+3,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 170,
+"text": "gardener.",
+"golos": "en_US-amy",
+"novaya": "novye/170.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bar dinner."
+],
+"files": [
+"uploads/1797929847837_tts_1797929847837.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 1",
+"5f356c5e-1514-4dba-a240-e4d70ea083b9",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 171,
+"text": "He is riding a bike. She is reading a book.",
+"golos": "en_GB-alba",
+"novaya": "novye/171.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"He is riding a bike. Sheeb is reading a book."
+],
+"files": [
+"uploads/1794386801717_tts_1794386801717.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 7",
+"72a38e72-1a2d-4c2d-a553-6c4279428076",
+6,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 172,
+"text": "Is he a fire fighter?",
+"golos": "en_GB-alba",
+"novaya": "novye/172.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Is he the firefighter?"
+],
+"files": [
+"uploads/1789071197284_tts_1789071197284.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 4",
+"6c74c55d-a0c2-4488-b5fa-8fd1c124fa9b",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 173,
+"text": "she.",
+"golos": "en_GB-alba",
+"novaya": "novye/173.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Chih!"
+],
+"files": [
+"uploads/1797929832414_tts_1797929832414.mp3"
+],
+"mesta": [
+[
+"SM0",
+3,
+"Homework 5",
+"5b060880-cdcd-47c1-879f-586f02a898bd",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 174,
+"text": "play football.",
+"golos": "en_GB-alba",
+"novaya": "novye/174.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"and play football."
+],
+"files": [
+"uploads/1797930587219_tts_1797930587219.mp3"
+],
+"mesta": [
+[
+"SM0",
+4,
+"Homework 1",
+"0caed5dc-f4d8-45f1-8c38-35ad3f595dc5",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 175,
+"text": "can't.",
+"golos": "en_US-amy",
+"novaya": "novye/175.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"HAND"
+],
+"files": [
+"uploads/1794495462263_tts_1794495462263.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 28",
+"54f42238-7537-42ae-a830-2c3f66a65851",
+6,
+"sort",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 176,
+"text": "uncle.",
+"golos": "en_GB-alba",
+"novaya": "novye/176.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"On call."
+],
+"files": [
+"uploads/1794580169026_tts_1794580169026.mp3"
+],
+"mesta": [
+[
+"GG1",
+1,
+"Homework 1",
+"edcb6354-bd71-4b69-9ed2-f3b7ad23906f",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 177,
+"text": "I get up at seven o'clock. My town has got a cinema. I'd like a watermelon. I am sitting at my desk. I can ride a bike.",
+"golos": "en_GB-alba",
+"novaya": "novye/177.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I get up at seven o'clock. My town has got a cinema. I'd like a watermelon. I'm sitting at my desk. I can ride a bike."
+],
+"files": [
+"uploads/1794390842652_tts_1794390842652.mp3"
+],
+"mesta": [
+[
+"SM2",
+10,
+"Final Test",
+"ef008b49-fec2-4309-8948-66795bdb77c8",
+13,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 178,
+"text": "pat.",
+"golos": "en_US-amy",
+"novaya": "novye/178.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Hat"
+],
+"files": [
+"uploads/1797230845156_tts_1797230845156.mp3"
+],
+"mesta": [
+[
+"SM0",
+0,
+"Homework 2",
+"19687a45-bf9d-4af5-97c4-85c53a43c6cb",
+6,
+"order",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 179,
+"text": "Ice cream. Yummy!",
+"golos": "en_US-amy",
+"novaya": "novye/179.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Ice cream. Yelly."
+],
+"files": [
+"uploads/1794470474399_tts_1794470474399.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 23",
+"b461c57b-aef6-4f72-8223-ee20e6cdf6a1",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 180,
+"text": "three.",
+"golos": "en_US-amy",
+"novaya": "novye/180.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"free."
+],
+"files": [
+"uploads/1794470643352_tts_1794470643352.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 25",
+"c7894a98-44e1-4e50-9b6f-3df8ed0be209",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 181,
+"text": "cap.",
+"golos": "en_GB-alba",
+"novaya": "novye/181.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"CATH"
+],
+"files": [
+"uploads/1794584098054_tts_1794584098054.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 182,
+"text": "tracksuit.",
+"golos": "en_GB-alba",
+"novaya": "novye/182.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Trek suit"
+],
+"files": [
+"uploads/1794584118582_tts_1794584118582.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 183,
+"text": "hand.",
+"golos": "en_GB-alba",
+"novaya": "novye/183.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"and"
+],
+"files": [
+"uploads/1794580194340_tts_1794580194340.mp3"
+],
+"mesta": [
+[
+"GG1",
+4,
+"Homework 1",
+"11bfee5d-28bd-42b8-841d-139834270d2f",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 184,
+"text": "Claire gets up at six o'clock.",
+"golos": "en_GB-alba",
+"novaya": "novye/184.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Clear gets up at 6 o'clock."
+],
+"files": [
+"uploads/1794392751772_tts_1794392751772.mp3"
+],
+"mesta": [
+[
+"SM2",
+1,
+"Unit 1 Test",
+"7a11a444-507f-4a71-817a-ea7285e2285b",
+7,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 185,
+"text": "Take your bag!",
+"golos": "en_GB-alba",
+"novaya": "novye/185.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Take your back."
+],
+"files": [
+"uploads/1794467984707_tts_1794467984707.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 186,
+"text": "It's a purple bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/186.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's a purple bike."
+],
+"files": [
+"uploads/1794468877846_tts_1794468877846.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 187,
+"text": "It's a red bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/187.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's a red bike."
+],
+"files": [
+"uploads/1794468882579_tts_1794468882579.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 188,
+"text": "Two bags.",
+"golos": "en_GB-alba",
+"novaya": "novye/188.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Two Bikes."
+],
+"files": [
+"uploads/1794469349122_tts_1794469349122.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 29",
+"0d1339b7-debb-47cf-b561-2b2b51bf54fa",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 189,
+"text": "the eighth.",
+"golos": "en_US-amy",
+"novaya": "novye/189.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"these eighths."
+],
+"files": [
+"uploads/1795550761351_tts_1795550761351.mp3"
+],
+"mesta": [
+[
+"GG2",
+8,
+"Homework 1",
+"72754fc3-1be7-4950-952d-b09eeb9747bc",
+13,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 190,
+"text": "get off.",
+"golos": "en_GB-alba",
+"novaya": "novye/190.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Bit off."
+],
+"files": [
+"uploads/1794585473462_tts_1794585473462.mp3"
+],
+"mesta": [
+[
+"GG2",
+7,
+"Homework 1",
+"e9d79c97-5cc6-43e3-bacf-09544382a1b5",
+4,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 191,
+"text": "take your bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/191.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Take your bike."
+],
+"files": [
+"uploads/1794467726857_tts_1794467726857.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 30",
+"f434e815-bc6c-470e-a1a4-491cdc6a6316",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 192,
+"text": "Take the scizors. Cut! Glue! The bag is ready!",
+"golos": "en_GB-alba",
+"novaya": "novye/192.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Take the scissors. Cut. Blue. The back is ready."
+],
+"files": [
+"uploads/1794468384788_tts_1794468384788.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 35",
+"ddecbb82-80a6-4eb3-b97b-1518fc4c3ef3",
+6,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 193,
+"text": "the bag is ready.",
+"golos": "en_GB-alba",
+"novaya": "novye/193.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"The back is ready."
+],
+"files": [
+"uploads/1794468382218_tts_1794468382218.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 35",
+"ddecbb82-80a6-4eb3-b97b-1518fc4c3ef3",
+6,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 194,
+"text": "jacket.",
+"golos": "en_GB-alba",
+"novaya": "novye/194.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Check it!"
+],
+"files": [
+"uploads/1794468123308_tts_1794468123308.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 38",
+"c91ce0a8-0321-4b61-8959-bbb392bc4b0a",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 195,
+"text": "colour.",
+"golos": "en_GB-alba",
+"novaya": "novye/195.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"TALA"
+],
+"files": [
+"uploads/1794505516057_tts_1794505516057.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 43",
+"661cb650-62b5-486f-a878-f66a8cf8c753",
+7,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 196,
+"text": "It's a fish. Yummy!",
+"golos": "en_US-amy",
+"novaya": "novye/196.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's a fish. Yowie."
+],
+"files": [
+"uploads/1794471712509_tts_1794471712509.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 22",
+"3a15df24-c3ac-4ca9-a230-52472ee2f55c",
+9,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 197,
+"text": "doll.",
+"golos": "en_GB-alba",
+"novaya": "novye/197.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"dull."
+],
+"files": [
+"uploads/1794468861928_tts_1794468861928.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 45",
+"5082b9be-7d98-49a9-be56-884ab53e1d80",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 198,
+"text": "live abroad.",
+"golos": "en_GB-alba",
+"novaya": "novye/198.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Life Abroad"
+],
+"files": [
+"uploads/1796065022484_tts_1796065022484.mp3"
+],
+"mesta": [
+[
+"GG3",
+8,
+"Homework 1",
+"da4a8843-48bd-4afb-bae3-36d95f94c66e",
+2,
+"flashcards",
+"audio",
+false
+]
+]
+},
+{
+"obe": true,
+"no": 199,
+"text": "It's two.",
+"golos": "en_GB-alba",
+"novaya": "novye/199.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"at 2."
+],
+"files": [
+"uploads/1794468342957_tts_1794468342957.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 48",
+"4695aa9f-8234-45a8-88e5-e880a0192683",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 200,
+"text": "A pen, a book and a bag.",
+"golos": "en_GB-alba",
+"novaya": "novye/200.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"A pen, a book and a bike."
+],
+"files": [
+"uploads/1794469214243_tts_1794469214243.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 52",
+"3cd17654-7ffc-4b1a-a58c-8037a64efd7a",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 201,
+"text": "rug.",
+"golos": "en_US-amy",
+"novaya": "novye/201.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Work"
+],
+"files": [
+"uploads/1794463715847_tts_1794463715847.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 59",
+"542bf203-1d98-4060-991d-d6952f9b8955",
+4,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 202,
+"text": "B for bag.",
+"golos": "en_US-amy",
+"novaya": "novye/202.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Be for back."
+],
+"files": [
+"uploads/1794467363949_tts_1794467363949.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 59",
+"542bf203-1d98-4060-991d-d6952f9b8955",
+11,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 203,
+"text": "river.",
+"golos": "en_US-amy",
+"novaya": "novye/203.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Grapher"
+],
+"files": [
+"uploads/1794505632744_tts_1794505632744.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 69",
+"ac74686e-f719-45fb-8efa-dc0d4cc4bc58",
+8,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 204,
+"text": "green wheel.",
+"golos": "en_US-amy",
+"novaya": "novye/204.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Breen Wheel"
+],
+"files": [
+"uploads/1794506792268_tts_1794506792268.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 70",
+"56e480e1-296e-4315-9f44-0c0544325667",
+10,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 205,
+"text": "Hooray! Hooray!",
+"golos": "en_US-amy",
+"novaya": "novye/205.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Poorie, poorie."
+],
+"files": [
+"uploads/1794429966350_tts_1794429966350.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 75",
+"f53f73bb-af7d-4ac6-ab98-3807abf450c9",
+11,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 206,
+"text": "Kim.",
+"golos": "en_GB-alba",
+"novaya": "novye/206.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"KEME"
+],
+"files": [
+"uploads/1794866320438_tts_1794866320438.mp3"
+],
+"mesta": [
+[
+"SM2",
+10,
+"Final Test",
+"ef008b49-fec2-4309-8948-66795bdb77c8",
+11,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 207,
+"text": "Nick.",
+"golos": "en_GB-alba",
+"novaya": "novye/207.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"neck."
+],
+"files": [
+"uploads/1794866324910_tts_1794866324910.mp3"
+],
+"mesta": [
+[
+"SM2",
+10,
+"Final Test",
+"ef008b49-fec2-4309-8948-66795bdb77c8",
+11,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 208,
+"text": "Jane.",
+"golos": "en_GB-alba",
+"novaya": "novye/208.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Ching."
+],
+"files": [
+"uploads/1794866327505_tts_1794866327505.mp3"
+],
+"mesta": [
+[
+"SM2",
+10,
+"Final Test",
+"ef008b49-fec2-4309-8948-66795bdb77c8",
+11,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 209,
+"text": "Sally.",
+"golos": "en_GB-alba",
+"novaya": "novye/209.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Sully"
+],
+"files": [
+"uploads/1794866335690_tts_1794866335690.mp3"
+],
+"mesta": [
+[
+"SM2",
+10,
+"Final Test",
+"ef008b49-fec2-4309-8948-66795bdb77c8",
+11,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 210,
+"text": "he is a brother.",
+"golos": "en_US-amy",
+"novaya": "novye/210.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Heat is a brother."
+],
+"files": [
+"uploads/1794490711668_tts_1794490711668.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 13",
+"2513264b-fa11-4786-afe0-084a7da8a0cc",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 211,
+"text": "It's my bedroom! Look! Look! A bed, a bookshelf, a bag, a book!",
+"golos": "en_US-amy",
+"novaya": "novye/211.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's my bedroom, look, look, a bed, a bushelf, a bag, a buck."
+],
+"files": [
+"uploads/1794462708461_tts_1794462708461.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 57",
+"a592c9ff-e0a4-4a1f-b1be-a7bd40e463ce",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 212,
+"text": "My bag!",
+"golos": "en_US-amy",
+"novaya": "novye/212.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"My back."
+],
+"files": [
+"uploads/1794588023324_tts_1794588023324.mp3"
+],
+"mesta": [
+[
+"SM1",
+1,
+"Homework 4",
+"58470770-2b34-4271-96b2-cfa1fa05f1e5",
+8,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 213,
+"text": "A stegosaurus, a triceratops, a pterosaur and a big T-Rex!",
+"golos": "en_US-amy",
+"novaya": "novye/213.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"a stegosaurus, a driceratops, a pterosaur, and a big T. rex."
+],
+"files": [
+"uploads/1794492007954_tts_1794492007954.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 24",
+"d548f097-f4c3-4a3e-a46c-0ab32fafb483",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 214,
+"text": "Dance, read, draw.",
+"golos": "en_GB-alba",
+"novaya": "novye/214.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Dance Withdraw."
+],
+"files": [
+"uploads/1794469135458_tts_1794469135458.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 28",
+"0206c6e7-7bea-420a-9439-a8207dff2755",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 215,
+"text": "rainy.",
+"golos": "en_GB-alba",
+"novaya": "novye/215.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Rini."
+],
+"files": [
+"uploads/1794567213959_tts_1794567213959.mp3"
+],
+"mesta": [
+[
+"SM3",
+9,
+"Homework 1",
+"356d0541-8ad9-4c2c-a262-d95d32624bf4",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 216,
+"text": "It's a train.",
+"golos": "en_GB-alba",
+"novaya": "novye/216.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's a dream."
+],
+"files": [
+"uploads/1794495855975_tts_1794495855975.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 29",
+"a59b884c-ef63-482e-906b-32487ac192c5",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 217,
+"text": "cat. unicorn.",
+"golos": "en_US-amy",
+"novaya": "novye/217.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Pat Unicorn"
+],
+"files": [
+"uploads/1794471177912_tts_1794471177912.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 5",
+"5d526313-4e32-4e3e-b40e-0f6bcd6e07ce",
+5,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 218,
+"text": "desert.",
+"golos": "en_GB-alba",
+"novaya": "novye/218.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"does it."
+],
+"files": [
+"uploads/1794584877680_tts_1794584877680.mp3"
+],
+"mesta": [
+[
+"GG2",
+4,
+"Homework 1",
+"53da9bd3-957e-452b-aa34-e2c3e6a9e86a",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 219,
+"text": "crowded.",
+"golos": "en_GB-alba",
+"novaya": "novye/219.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Pro did."
+],
+"files": [
+"uploads/1794508499896_tts_1794508499896.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 32",
+"bcc37707-4481-474f-beec-4d5049ef4d4d",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 220,
+"text": "Spain.",
+"golos": "en_GB-alba",
+"novaya": "novye/220.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Spinn."
+],
+"files": [
+"uploads/1794567190599_tts_1794567190599.mp3"
+],
+"mesta": [
+[
+"SM3",
+8,
+"Homework 1",
+"75a939bb-4b94-414d-bd4e-110d1bdb16aa",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 221,
+"text": "A banana.",
+"golos": "en_GB-alba",
+"novaya": "novye/221.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Apanana"
+],
+"files": [
+"vych28/a_banana_045e_gb.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+9,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 222,
+"text": "cook.",
+"golos": "en_GB-alba",
+"novaya": "novye/222.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Kick"
+],
+"files": [
+"uploads/1795719079699_tts_1795719079699.mp3"
+],
+"mesta": [
+[
+"SM3",
+3,
+"Homework 1",
+"fdeda925-dd50-4612-ae71-1d944d361a87",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 223,
+"text": "Jane",
+"golos": "en_GB-alba",
+"novaya": "novye/223.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Jean."
+],
+"files": [
+"uploads/1794393367219_tts_1794393367219.mp3"
+],
+"mesta": [
+[
+"SM3",
+10,
+"Final Test",
+"c14c128d-fcfc-461a-9854-b6014237565f",
+6,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 224,
+"text": "Fred",
+"golos": "en_GB-alba",
+"novaya": "novye/224.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"for it."
+],
+"files": [
+"uploads/1794393369920_tts_1794393369920.mp3"
+],
+"mesta": [
+[
+"SM3",
+10,
+"Final Test",
+"c14c128d-fcfc-461a-9854-b6014237565f",
+6,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 225,
+"text": "We need tickets, a suitcase and a camera.",
+"golos": "en_GB-alba",
+"novaya": "novye/225.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"We need tickets, a silk geese and a camera."
+],
+"files": [
+"uploads/1794495759600_tts_1794495759600.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 44",
+"de58db8b-d3e1-4cbd-ab2c-25bd75301300",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 226,
+"text": "Ben.",
+"golos": "en_US-amy",
+"novaya": "novye/226.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Done"
+],
+"files": [
+"uploads/1794678887349_tts_1794678887349.mp3"
+],
+"mesta": [
+[
+"SM1",
+2,
+"Unit 2 Test",
+"f60f5037-8c14-4387-a8a9-b335540500d2",
+7,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 227,
+"text": "Got you!",
+"golos": "en_GB-alba",
+"novaya": "novye/227.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Got to you."
+],
+"files": [
+"uploads/1794390565074_tts_1794390565074.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 4",
+"a3baf17a-9b4a-4405-85e8-0d647997ea09",
+8,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 228,
+"text": "Don't throw them!",
+"golos": "en_GB-alba",
+"novaya": "novye/228.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Don't draw them."
+],
+"files": [
+"uploads/1794390572841_tts_1794390572841.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Homework 4",
+"a3baf17a-9b4a-4405-85e8-0d647997ea09",
+8,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 229,
+"text": "A plane, a suitcase and tickets.",
+"golos": "en_GB-alba",
+"novaya": "novye/229.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"A plane, a sick geese and tickets."
+],
+"files": [
+"uploads/1794495830138_tts_1794495830138.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 45",
+"6c14ab11-061e-4fca-aa59-ed7efb0522a0",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 230,
+"text": "two postcards.",
+"golos": "en_GB-alba",
+"novaya": "novye/230.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Two postcodes."
+],
+"files": [
+"uploads/1794496623077_tts_1794496623077.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 47",
+"ff81fcf7-5258-46a4-84ea-2e6d896bc853",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 231,
+"text": "picnic.",
+"golos": "en_GB-alba",
+"novaya": "novye/231.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Technic."
+],
+"files": [
+"uploads/1794496620555_tts_1794496620555.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 232,
+"text": "napkin.",
+"golos": "en_GB-alba",
+"novaya": "novye/232.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Nutkin"
+],
+"files": [
+"uploads/1794495897180_tts_1794495897180.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 233,
+"text": "a statue.",
+"golos": "en_GB-alba",
+"novaya": "novye/233.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I start you."
+],
+"files": [
+"uploads/1794499514359_tts_1794499514359.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 50",
+"79d4fd15-cf8b-4894-b153-7f4cbd12f08b",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 234,
+"text": "moon.",
+"golos": "en_US-amy",
+"novaya": "novye/234.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Men."
+],
+"files": [
+"uploads/1794495525287_tts_1794495525287.mp3"
+],
+"mesta": [
+[
+"WD2",
+100,
+"Homework 6",
+"16b75def-db1c-4a40-ae65-6ec0e6d116d8",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 235,
+"text": "a mango.",
+"golos": "en_GB-alba",
+"novaya": "novye/235.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Amangu."
+],
+"files": [
+"uploads/1794863002487_tts_1794863002487.mp3"
+],
+"mesta": [
+[
+"SM2",
+4,
+"Homework 6",
+"c27acc36-7f22-4823-a676-2216fc232d60",
+7,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 236,
+"text": "wood.",
+"golos": "en_GB-alba",
+"novaya": "novye/236.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Wait."
+],
+"files": [
+"uploads/1795716064997_tts_1795716064997.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 6",
+"e238c4d8-f28b-48e3-9b77-6e30690d9048",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 237,
+"text": "the cafe.",
+"golos": "en_GB-alba",
+"novaya": "novye/237.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"The Caffee"
+],
+"files": [
+"uploads/1794495872364_tts_1794495872364.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 52",
+"6914055d-c363-46f1-9e3e-90b8e5e56364",
+10,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 238,
+"text": "I have got brown hair and green eyes. Today I am happy. My birthday is in June.",
+"golos": "en_GB-alba",
+"novaya": "novye/238.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"I've got brown hair and green eyes. Today I am happy. My birthday is in June."
+],
+"files": [
+"uploads/1794392727098_tts_1794392727098.mp3"
+],
+"mesta": [
+[
+"SM2",
+6,
+"Homework 7",
+"f8c475be-1c33-46a5-98cc-55762daa2e66",
+15,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 239,
+"text": "bat.",
+"golos": "en_GB-alba",
+"novaya": "novye/239.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"but"
+],
+"files": [
+"uploads/1795716021475_tts_1795716021475.mp3"
+],
+"mesta": [
+[
+"SM2",
+8,
+"Homework 6",
+"4f5df1cd-3ad3-44c7-bdc4-8401eb408b95",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 240,
+"text": "goggles.",
+"golos": "en_GB-alba",
+"novaya": "novye/240.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Buckles."
+],
+"files": [
+"uploads/1795716026591_tts_1795716026591.mp3"
+],
+"mesta": [
+[
+"SM2",
+8,
+"Homework 6",
+"4f5df1cd-3ad3-44c7-bdc4-8401eb408b95",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 241,
+"text": "racket.",
+"golos": "en_GB-alba",
+"novaya": "novye/241.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Wreck-It!"
+],
+"files": [
+"uploads/1795716035388_tts_1795716035388.mp3"
+],
+"mesta": [
+[
+"SM2",
+8,
+"Homework 6",
+"4f5df1cd-3ad3-44c7-bdc4-8401eb408b95",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 242,
+"text": "Neptune.",
+"golos": "en_GB-alba",
+"novaya": "novye/242.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"NetChin"
+],
+"files": [
+"uploads/1794507868166_tts_1794507868166.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 55",
+"4bf8f31a-0372-4f2e-8555-feb552ded6b2",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 243,
+"text": "fan comes on.",
+"golos": "en_GB-alba",
+"novaya": "novye/243.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Fun comes on."
+],
+"files": [
+"uploads/1794567322096_tts_1794567322096.mp3"
+],
+"mesta": [
+[
+"SM3",
+6,
+"Homework 3",
+"7c6997bc-8897-4bf4-8ec5-4c75ca41c490",
+4,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 244,
+"text": "telescope.",
+"golos": "en_GB-alba",
+"novaya": "novye/244.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Tascoup"
+],
+"files": [
+"uploads/1794507598454_tts_1794507598454.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 60",
+"b830940e-4084-4eed-ad65-99e4083883f1",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 245,
+"text": "It's Unicorn. He is afraid of heights!",
+"golos": "en_GB-alba",
+"novaya": "novye/245.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"is unicorn. He is afraid of heights."
+],
+"files": [
+"uploads/1794507741301_tts_1794507741301.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 62",
+"df29a51d-e5ac-4bf9-9470-eb515fc72eb2",
+12,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 246,
+"text": "train.",
+"golos": "en_GB-alba",
+"novaya": "novye/246.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Thanks for watching!"
+],
+"files": [
+"uploads/1794507532736_tts_1794507532736.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 63",
+"d532e5b1-be7e-41b8-9794-95039a28fd6a",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 247,
+"text": "Three tubes.",
+"golos": "en_US-amy",
+"novaya": "novye/247.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"free tubes."
+],
+"files": [
+"uploads/1794914750932_tts_1794914750932.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 65",
+"70843d10-aa72-40ff-9311-58af0590f41e",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 248,
+"text": "put the planets in a row.",
+"golos": "en_GB-alba",
+"novaya": "novye/248.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"the planets in a room."
+],
+"files": [
+"uploads/1794508017779_tts_1794508017779.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 66",
+"8ed62300-23a8-4dda-beb0-5e572c2aa61a",
+5,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 249,
+"text": "It's a model!",
+"golos": "en_GB-alba",
+"novaya": "novye/249.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It's immortal."
+],
+"files": [
+"uploads/1794508020653_tts_1794508020653.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 66",
+"8ed62300-23a8-4dda-beb0-5e572c2aa61a",
+5,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 250,
+"text": "Plasticine, a model and the Sun.",
+"golos": "en_GB-alba",
+"novaya": "novye/250.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"plasticine, a mortal and the sun."
+],
+"files": [
+"uploads/1794508626527_tts_1794508626527.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 66",
+"8ed62300-23a8-4dda-beb0-5e572c2aa61a",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 251,
+"text": "It's space food.",
+"golos": "en_GB-alba",
+"novaya": "novye/251.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"at Space Food."
+],
+"files": [
+"uploads/1794508587543_tts_1794508587543.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 69",
+"1832cde0-86be-4dc1-af74-29e5d6f286f1",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 252,
+"text": "It is cold.",
+"golos": "en_GB-alba",
+"novaya": "novye/252.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"It is cooled."
+],
+"files": [
+"uploads/1794508123032_tts_1794508123032.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 73",
+"7faaeb79-20c0-4e0a-9d82-0e3f5fd75a14",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 253,
+"text": "He is crying.",
+"golos": "en_GB-alba",
+"novaya": "novye/253.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Heat is crying."
+],
+"files": [
+"uploads/1794508366086_tts_1794508366086.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 80",
+"706baa62-ad59-4f44-aa23-630cfc068ced",
+6,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 254,
+"text": "He is smiling.",
+"golos": "en_GB-alba",
+"novaya": "novye/254.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Heath is smiling"
+],
+"files": [
+"uploads/1794507143898_tts_1794507143898.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 80",
+"706baa62-ad59-4f44-aa23-630cfc068ced",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 255,
+"text": "poster.",
+"golos": "en_GB-alba",
+"novaya": "novye/255.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Coaster"
+],
+"files": [
+"uploads/1794580361585_tts_1794580361585.mp3"
+],
+"mesta": [
+[
+"GG1",
+3,
+"Homework 5",
+"1baf57ca-7450-4ccb-9fe1-a0aa06606053",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 256,
+"text": "October.",
+"golos": "en_GB-alba",
+"novaya": "novye/256.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Puketuber."
+],
+"files": [
+"uploads/1794862777994_tts_1794862777994.mp3"
+],
+"mesta": [
+[
+"SM2",
+6,
+"Homework 7",
+"f8c475be-1c33-46a5-98cc-55762daa2e66",
+13,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 257,
+"text": "shopkeeper.",
+"golos": "en_GB-alba",
+"novaya": "novye/257.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"ShotKeeper"
+],
+"files": [
+"uploads/1794567492111_tts_1794567492111.mp3"
+],
+"mesta": [
+[
+"SM3",
+3,
+"Homework 7",
+"0ac82813-a627-4825-89f2-6c48ecda389e",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 258,
+"text": "river.",
+"golos": "en_GB-alba",
+"novaya": "novye/258.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Riffa"
+],
+"files": [
+"uploads/1794584963692_tts_1794584963692.mp3"
+],
+"mesta": [
+[
+"GG2",
+4,
+"Homework 1",
+"53da9bd3-957e-452b-aa34-e2c3e6a9e86a",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 259,
+"text": "Woah!",
+"golos": "en_US-amy",
+"novaya": "novye/259.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Well,"
+],
+"files": [
+"uploads/1791397296355_tts_1791397296355.mp3"
+],
+"mesta": [
+[
+"SM1",
+2,
+"Homework 4",
+"33b5871b-e8db-4fd4-8345-a62675ba0f0f",
+9,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 260,
+"text": "laptop computer.",
+"golos": "en_GB-alba",
+"novaya": "novye/260.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Let's up computer."
+],
+"files": [
+"uploads/1795197963151_tts_1795197963151.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 5",
+"2a7cb126-65b8-4bb8-8570-58bfdcd10d5d",
+3,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 261,
+"text": "Paul gets up.",
+"golos": "en_GB-alba",
+"novaya": "novye/261.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Cole gets up."
+],
+"files": [
+"uploads/1794390499523_tts_1794390499523.mp3"
+],
+"mesta": [
+[
+"SM2",
+1,
+"Homework 5",
+"e4ae4815-b883-4f05-b6dc-7e32cf91ba0e",
+6,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 262,
+"text": "Paul walks home.",
+"golos": "en_GB-alba",
+"novaya": "novye/262.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Coldwalk's home."
+],
+"files": [
+"uploads/1794390504184_tts_1794390504184.mp3"
+],
+"mesta": [
+[
+"SM2",
+1,
+"Homework 5",
+"e4ae4815-b883-4f05-b6dc-7e32cf91ba0e",
+6,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 263,
+"text": "Hello, it's Whisper. Can Flash come to the park?",
+"golos": "en_GB-alba",
+"novaya": "novye/263.mp3",
+"smena": false,
+"gr": 1,
+"slyshno": [
+"Aloe, it's whisper, can flash come to the park."
+],
+"files": [
+"uploads/1794391013789_tts_1794391013789.mp3"
+],
+"mesta": [
+[
+"SM2",
+5,
+"Homework 4",
+"ffc7b4c1-4dda-47a9-8c25-68e3a3adbea2",
+7,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 264,
+"text": "a lift.",
+"golos": "en_GB-alba",
+"novaya": "novye/264.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"are left."
+],
+"files": [
+"uploads/1796065139735_tts_1796065139735.mp3"
+],
+"mesta": [
+[
+"GG3",
+7,
+"Homework 1",
+"0bc9508b-1977-4e3b-ac70-191935591895",
+2,
+"flashcards",
+"audio",
+false
+]
+]
+},
+{
+"obe": true,
+"no": 265,
+"text": "rolls.",
+"golos": "en_GB-alba",
+"novaya": "novye/265.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"rules."
+],
+"files": [
+"uploads/1794567452293_tts_1794567452293.mp3"
+],
+"mesta": [
+[
+"SM3",
+2,
+"Homework 1",
+"0f485790-6d6f-4abb-8072-adbb4a49cb20",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 266,
+"text": "hoodie.",
+"golos": "en_GB-alba",
+"novaya": "novye/266.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Hootie."
+],
+"files": [
+"uploads/1794584105345_tts_1794584105345.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 267,
+"text": "scarf.",
+"golos": "en_GB-alba",
+"novaya": "novye/267.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Scuff."
+],
+"files": [
+"uploads/1794584126118_tts_1794584126118.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 1",
+"2e158d9d-d5f6-46b7-a30a-513b249e0416",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 268,
+"text": "leave.",
+"golos": "en_GB-alba",
+"novaya": "novye/268.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Leaf."
+],
+"files": [
+"uploads/1794585475557_tts_1794585475557.mp3"
+],
+"mesta": [
+[
+"GG2",
+7,
+"Homework 1",
+"e9d79c97-5cc6-43e3-bacf-09544382a1b5",
+4,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 269,
+"text": "Three cakes.",
+"golos": "en_GB-alba",
+"novaya": "novye/269.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"3 Kicks"
+],
+"files": [
+"uploads/1794468096905_tts_1794468096905.mp3"
+],
+"mesta": [
+[
+"WD1",
+2,
+"Homework 34",
+"4907477e-26aa-4e2e-8624-eb0aabfbb959",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 270,
+"text": "grey.",
+"golos": "en_GB-alba",
+"novaya": "novye/270.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"3"
+],
+"files": [
+"uploads/1795197874785_tts_1795197874785.mp3"
+],
+"mesta": [
+[
+"GG1",
+0,
+"Homework 2",
+"a1647404-6ecf-4151-94ee-c2891aeea64a",
+4,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 271,
+"text": "Map, race, treasure, fun, find the castle, everyone!",
+"golos": "en_US-amy",
+"novaya": "novye/271.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Map, race, treasure, fun, find the castle, ever won."
+],
+"files": [
+"uploads/1794463272962_tts_1794463272962.mp3"
+],
+"mesta": [
+[
+"WD1",
+3,
+"Homework 55",
+"183ce80f-f08d-4323-95dd-c906311586ff",
+9,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 272,
+"text": "thirty-nine",
+"golos": "en_GB-alba",
+"novaya": "novye/272.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Fertinine."
+],
+"files": [
+"uploads/1794392736824_tts_1794392736824.mp3"
+],
+"mesta": [
+[
+"SM3",
+0,
+"Test",
+"3fee5793-968e-4196-b878-65eab514da46",
+9,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 273,
+"text": "dad.",
+"golos": "en_GB-alba",
+"novaya": "novye/273.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"."
+],
+"files": [
+"uploads/1794580132428_tts_1794580132428.mp3"
+],
+"mesta": [
+[
+"GG1",
+1,
+"Homework 1",
+"edcb6354-bd71-4b69-9ed2-f3b7ad23906f",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 274,
+"text": "big.",
+"golos": "en_GB-alba",
+"novaya": "novye/274.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Bake."
+],
+"files": [
+"uploads/1794580499678_tts_1794580499678.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 2",
+"07801dea-7cf2-46df-acdb-92ba854b2e45",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 275,
+"text": "Anya likes orange juice.",
+"golos": "en_GB-alba",
+"novaya": "novye/275.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"and it likes orange juice."
+],
+"files": [
+"uploads/1794390601472_tts_1794390601472.mp3"
+],
+"mesta": [
+[
+"SM2",
+2,
+"Unit 2 Test",
+"491e5b1d-7932-44c5-906c-5e1c87deda89",
+9,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 276,
+"text": "lift.",
+"golos": "en_GB-alba",
+"novaya": "novye/276.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Left."
+],
+"files": [
+"uploads/1794567343334_tts_1794567343334.mp3"
+],
+"mesta": [
+[
+"SM3",
+6,
+"Homework 1",
+"0cb66dfa-d862-4a5c-a017-8de1801d053f",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 277,
+"text": "These.",
+"golos": "en_GB-alba",
+"novaya": "novye/277.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Peace!"
+],
+"files": [
+"uploads/1795197924759_tts_1795197924759.mp3"
+],
+"mesta": [
+[
+"GG1",
+2,
+"Homework 2",
+"07801dea-7cf2-46df-acdb-92ba854b2e45",
+11,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 278,
+"text": "foggy.",
+"golos": "en_GB-alba",
+"novaya": "novye/278.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Forky."
+],
+"files": [
+"uploads/1794567274699_tts_1794567274699.mp3"
+],
+"mesta": [
+[
+"SM3",
+9,
+"Homework 1",
+"356d0541-8ad9-4c2c-a262-d95d32624bf4",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 279,
+"text": "blog.",
+"golos": "en_GB-alba",
+"novaya": "novye/279.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Block."
+],
+"files": [
+"uploads/1794495808905_tts_1794495808905.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 36",
+"3986f58d-eecd-4242-a925-5a28aa6f6eb9",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 280,
+"text": "Chile.",
+"golos": "en_GB-alba",
+"novaya": "novye/280.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Chili."
+],
+"files": [
+"uploads/1794567181417_tts_1794567181417.mp3"
+],
+"mesta": [
+[
+"SM3",
+8,
+"Homework 1",
+"75a939bb-4b94-414d-bd4e-110d1bdb16aa",
+2,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 281,
+"text": "shop.",
+"golos": "en_GB-alba",
+"novaya": "novye/281.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"CHOP!"
+],
+"files": [
+"uploads/1795715975251_tts_1795715975251.mp3"
+],
+"mesta": [
+[
+"SM2",
+3,
+"Homework 1",
+"620b0a78-ca07-4c00-8b36-b696b49aa83f",
+6,
+"match",
+"left_audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 282,
+"text": "a grape.",
+"golos": "en_GB-alba",
+"novaya": "novye/282.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"a creep."
+],
+"files": [
+"uploads/1794862988971_tts_1794862988971.mp3"
+],
+"mesta": [
+[
+"SM2",
+4,
+"Homework 6",
+"c27acc36-7f22-4823-a676-2216fc232d60",
+7,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 283,
+"text": "No, I am not riding a bike. No, my friend isn't walking. Yes, I am learning English.",
+"golos": "en_GB-alba",
+"novaya": "novye/283.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"No, I am not riding a bike. No, my friend isn't working. Yes, I'm learning English."
+],
+"files": [
+"uploads/1794390496044_tts_1794390496044.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 3",
+"a69261e4-c07e-4f84-baf6-52c0564302c5",
+13,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 284,
+"text": "plays a song.",
+"golos": "en_GB-alba",
+"novaya": "novye/284.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Place a sun."
+],
+"files": [
+"uploads/1794567319002_tts_1794567319002.mp3"
+],
+"mesta": [
+[
+"SM3",
+6,
+"Homework 3",
+"7c6997bc-8897-4bf4-8ec5-4c75ca41c490",
+4,
+"hotspot",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 285,
+"text": "do sport.",
+"golos": "en_GB-alba",
+"novaya": "novye/285.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"Dysport."
+],
+"files": [
+"uploads/1794507530466_tts_1794507530466.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 63",
+"d532e5b1-be7e-41b8-9794-95039a28fd6a",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 286,
+"text": "This is my grandpa.",
+"golos": "en_GB-alba",
+"novaya": "novye/286.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"This is my gunpar."
+],
+"files": [
+"uploads/1794508475181_tts_1794508475181.mp3"
+],
+"mesta": [
+[
+"WD2",
+300,
+"Homework 80",
+"706baa62-ad59-4f44-aa23-630cfc068ced",
+3,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 287,
+"text": "May.",
+"golos": "en_GB-alba",
+"novaya": "novye/287.mp3",
+"smena": true,
+"gr": 1,
+"slyshno": [
+"me."
+],
+"files": [
+"uploads/1794862765935_tts_1794862765935.mp3"
+],
+"mesta": [
+[
+"SM2",
+6,
+"Homework 7",
+"f8c475be-1c33-46a5-98cc-55762daa2e66",
+13,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 288,
+"text": "kat.",
+"golos": "en_US-amy",
+"novaya": "novye/288.mp3",
+"smena": false,
+"gr": 2,
+"slyshno": [
+"TAT"
+],
+"files": [
+"uploads/1794472129705_tts_1794472129705.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 7",
+"fe584e1d-c16c-4fe5-a99c-15756b018591",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 289,
+"text": "toy.",
+"golos": "en_US-amy",
+"novaya": "novye/289.mp3",
+"smena": false,
+"gr": 2,
+"slyshno": [
+"Bye."
+],
+"files": [
+"uploads/1794471508377_tts_1794471508377.mp3"
+],
+"mesta": [
+[
+"WD1",
+1,
+"Homework 11",
+"2f008ca7-4618-49ed-ba5c-ffd11b3ef8b0",
+7,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 290,
+"text": "leg.",
+"golos": "en_GB-alba",
+"novaya": "novye/290.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"Like."
+],
+"files": [
+"uploads/1794580304800_tts_1794580304800.mp3"
+],
+"mesta": [
+[
+"GG1",
+4,
+"Homework 2",
+"9b2e4d99-39e5-4f9a-b6eb-6c2f6f8cb419",
+4,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": true,
+"no": 291,
+"text": "hall.",
+"golos": "en_GB-alba",
+"novaya": "novye/291.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"whole."
+],
+"files": [
+"uploads/1794585171949_tts_1794585171949.mp3"
+],
+"mesta": [
+[
+"GG2",
+1,
+"Homework 5",
+"3894f232-5143-4498-aa0c-c575e0760cc1",
+3,
+"flashcards",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 292,
+"text": "It's my canape!",
+"golos": "en_GB-alba",
+"novaya": "novye/292.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"It's my canopy."
+],
+"files": [
+"uploads/1794499427979_tts_1794499427979.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+5,
+"sequence",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 293,
+"text": "It's a canape.",
+"golos": "en_GB-alba",
+"novaya": "novye/293.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"It's a canopy."
+],
+"files": [
+"uploads/1794508520816_tts_1794508520816.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+8,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 294,
+"text": "It's my canape! I have a kiwi and an apple.",
+"golos": "en_GB-alba",
+"novaya": "novye/294.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"It's my canopy. I have a kiwi and an apple."
+],
+"files": [
+"uploads/1794496176154_tts_1794496176154.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 49",
+"0c2fdec0-66bb-4a3f-a627-4d2809b0e880",
+10,
+"speaking",
+"sample",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 295,
+"text": "a canape.",
+"golos": "en_GB-alba",
+"novaya": "novye/295.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"a canopy."
+],
+"files": [
+"uploads/1794496075460_tts_1794496075460.mp3"
+],
+"mesta": [
+[
+"WD2",
+200,
+"Homework 51",
+"86e19022-edc3-433a-9d09-86609a491983",
+5,
+"match",
+"right_audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 296,
+"text": "zoo.",
+"golos": "en_GB-alba",
+"novaya": "novye/296.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"See ya."
+],
+"files": [
+"uploads/1794862864118_tts_1794862864118.mp3"
+],
+"mesta": [
+[
+"SM2",
+7,
+"Homework 4",
+"96b150e7-7474-4231-8bf5-84a55a7f6965",
+10,
+"quiz",
+"audio",
+true
+]
+]
+},
+{
+"obe": false,
+"no": 297,
+"text": "café.",
+"golos": "en_GB-alba",
+"novaya": "novye/297.mp3",
+"smena": true,
+"gr": 2,
+"slyshno": [
+"Cuffee"
+],
+"files": [
+"uploads/1794585222104_tts_1794585222104.mp3"
+],
+"mesta": [
+[
+"GG2",
+5,
+"Homework 1",
+"d5060bff-9824-4cf0-8ea2-6b73832f6747",
+3,
+"quiz",
+"audio",
+true
+]
+]
+}
+]

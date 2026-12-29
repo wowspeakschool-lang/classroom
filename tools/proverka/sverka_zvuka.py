@@ -1,7 +1,7 @@
 # сверка: что слышно / что должно звучать. python sverka.py <jsonl…>
 import json,re,sys,collections
 rows=json.load(open('rows.json')); got={}
-for f in sys.argv[1:]:
+for f in (sys.argv[1:] if __name__=="__main__" else []):
     for l in open(f): x=json.loads(l); got[x[0]]=x
 NUM={'0':'zero','1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'ten','11':'eleven','12':'twelve','13':'thirteen','14':'fourteen','15':'fifteen','16':'sixteen','17':'seventeen','18':'eighteen','19':'nineteen','20':'twenty'}
 OMO=[{'sea','see','c'},{'tea','t','tee'},{'eye','i'},{'two','to','too'},{'four','for'},{'ate','eight'},{'red','read'},{'right','write'},{'mum','mom'},{'mummy','mommy'},{'grey','gray'},{'be','bee','b'},{'tail','tale'},{'son','sun'},{'aunt','ant'},{'blew','blue'},{'pear','pair'},{'hair','hare'},{'flower','flour'},{'meet','meat'},{'colour','color'},{'favourite','favorite'},{'rose','rows'},{'nose','knows'},{'sail','sale'},{'their','there',"they're"},{'its',"it's"},{'whose',"who's"},{'week','weak'},{'our','hour'},{'where','wear'},{'one','won'},{'no','know'},{'by','buy','bye'},{'hi','high'},{'plane','plain'},{'wood','would'},{'jeans','genes'},{'bear','bare'},{'yoghurt','yogurt'},{'pyjamas','pajamas'},{'theatre','theater'},{'centre','center'},{'okay','ok'},{'tyre','tire'},{'scizors','scizzors','scissors'},{'mountin','mountain'},{'kuhk','cook'},{'trauzers','trousers'},{'garridge','garage'},{'casheer','cashier'}]
