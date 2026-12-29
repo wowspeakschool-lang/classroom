@@ -2,8 +2,8 @@
 
 Начато 29.12.2026. 29.12.2026 Анна сказала «вноси правки».
 
-**Сделано 29.12:** 3, 4, 7, 8, 9, имена говорящих из 2 (копии - `classroom_backup_gg3_pravki_20261229`, `classroom_backup_order_predlogi_20261229`).
-**Ждёт Анну:** 5 - таблички собраны (`builds/gg3/tablichki/v3.py`), нужен «ставь»; 1, 6 и комиксы из 2 - картинки по `builds/gg3/novye_slova/PROMPT.txt`.
+**Сделано 29.12:** 3, 4, 5 (таблички, копия - `classroom_backup_gg3_tablichki_v3_20261229`), 7, 8, 9, имена говорящих из 2 (копии - `classroom_backup_gg3_pravki_20261229`, `classroom_backup_order_predlogi_20261229`).
+**Ждёт Анну:** 1, 6 и комиксы из 2 - картинки по `builds/gg3/novye_slova/PROMPT.txt`.
 
 | № | где | замечание | что сделать |
 |---|---|---|---|
