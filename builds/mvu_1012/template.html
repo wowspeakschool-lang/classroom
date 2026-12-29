@@ -345,7 +345,7 @@ function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width 
 // шаги сцены для кнопки Next: список функций, каждая — один шаг; кончились — Next ведёт дальше
 // шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
 function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
-const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
+const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st + (keep ? '' : ';display:none') }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
 /* ───────── сцены ВУ 10–12 · Mystery ───────── */
 const EVIMG = { key: 'obj/key_v3', gloves: 'obj/gloves_v2', mask: 'obj/mask_v2', glasses: 'obj/glasses_v2', cap: 'obj/cap_v2', candy: 'obj/candy_v2', formula: 'obj/formula_v2' }; const evImg = k => EVIMG[k] || 'obj/' + k;
 const textOn = (n, t, x, y, cls, st = '') => { const d = el('div', { cls, style: `left:${x}%;top:${y}%;${st}` }, t); n.append(d); return d; };
