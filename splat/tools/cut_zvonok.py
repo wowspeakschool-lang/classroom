@@ -1,16 +1,19 @@
 """Сцены пробного звонка (zvonok_demo.html) из двух роликов: media/zvonok/src/razgovor_vdvoem.mp4 и chistka_drakoshe.mp4.
-python3 tools/cut_zvonok.py  → media/zvonok/v4/{hello,show,up,rnd,great,bye}.mp4/.webm/.mp3 (кадр 720×640 — ровно верхнее окно звонка)
+python3 tools/cut_zvonok.py  → media/zvonok/v5/{hello,show,up,rnd,great,bye}.mp4/.webm/.mp3 (кадр 1080×960 — ровно верхнее окно звонка)
 Чистка повторяется по кругу, пока ребёнок не нажмёт «Готово!», и показана крупнее. Номера кадров — под эти ролики.
 """
 import os, subprocess, sys
 import numpy as np, cv2
 from concurrent.futures import ThreadPoolExecutor
 
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); OUT = os.path.join(R, 'media/zvonok/v4'); os.makedirs(OUT, exist_ok=True)
-FPS, S = 24, 720
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); OUT = os.path.join(R, 'media/zvonok/v5'); os.makedirs(OUT, exist_ok=True)
+FPS, S = 24, 1440  # кадры 1440×1440 готовит tools/chetkost_zvonok.py; папка с A2.npy и B2.npy — в переменной SR_DIR
 SRC = {'a': f'{R}/media/zvonok/src/razgovor_vdvoem.mp4', 'b': f'{R}/media/zvonok/src/chistka_drakoshe.mp4'}
-def load(p): return np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', p, '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, S, S, 3)
-A, B = load(SRC['a']), load(SRC['b']); NA = len(A); F = np.concatenate([A, B]); b = lambda i: NA + i  # кадры чистки идут следом за разговором
+A, B = (np.load(f"{os.environ['SR_DIR']}/{n}2.npy", mmap_mode='r') for n in 'AB'); NA = len(A); b = lambda i: NA + i  # кадры чистки идут следом за разговором
+class Fr:
+    def __len__(s): return NA + len(B)
+    def __getitem__(s, i): return np.asarray(A[i] if i < NA else B[i - NA])
+F = Fr()
 dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); g = lambda f: cv2.cvtColor(f, cv2.COLOR_RGB2GRAY)
 YY, XX = np.mgrid[0:S, 0:S].astype(np.float32); C = {}
 
@@ -37,12 +40,12 @@ def loop(i, j, sec, n=4):  # кусок i..j по кругу, стык мягк�
     return (one * 20)[:int(sec * FPS)]
 
 
-FULL, NEAR = np.array([0., 20, 720, 640]), np.array([140., 48, 580, 515.6])  # окно: x, y, ширина, высота
+FULL, NEAR = np.array([0., 40, 1440, 1280]), np.array([280., 96, 1160, 1031.2])  # окно: x, y, ширина, высота
 def crop(fr, w0, w1, t0=0., t1=.01):  # окно плавно переходит от w0 к w1 между секундами t0 и t1
     o = []
     for i, f in enumerate(fr):
-        k = min(1, max(0, (i / FPS - t0) / (t1 - t0))); k = k * k * (3 - 2 * k); x, y, w, _ = w0 + (w1 - w0) * k; z = 720 / w
-        o.append(f[20:660] if w > 719.9 else cv2.warpAffine(f, np.float32([[z, 0, -x * z], [0, z, -y * z]]), (720, 640), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE))
+        k = min(1, max(0, (i / FPS - t0) / (t1 - t0))); k = k * k * (3 - 2 * k); x, y, w, _ = w0 + (w1 - w0) * k; z = 1080 / w
+        o.append(cv2.warpAffine(f, np.float32([[z, 0, -x * z], [0, z, -y * z]]), (1080, 960), flags=cv2.INTER_LINEAR if z > .9 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE) if w < 1439.9 else cv2.resize(f[40:1320], (1080, 960), interpolation=cv2.INTER_AREA))
     return o
 
 
@@ -67,8 +70,8 @@ def snd(src, parts, name):  # parts: (с, по) в секундах ролика
 
 def vid(fr, name):
     raw = b''.join(np.ascontiguousarray(f).tobytes() for f in fr)
-    for ext, c in (('mp4', ['-c:v', 'libx264', '-crf', '21', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']), ('webm', ['-c:v', 'libvpx-vp9', '-crf', '33', '-b:v', '0', '-deadline', 'realtime', '-cpu-used', '5', '-row-mt', '1', '-pix_fmt', 'yuv420p'])):
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '720x640', '-r', str(FPS), '-i', '-', *c, f'{OUT}/{name}.{ext}'], input=raw, check=True)
+    for ext, c in (('mp4', ['-c:v', 'libx264', '-crf', '20', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']), ('webm', ['-c:v', 'libvpx-vp9', '-crf', '30', '-b:v', '0', '-deadline', 'realtime', '-cpu-used', '5', '-row-mt', '1', '-pix_fmt', 'yuv420p'])):
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x960', '-r', str(FPS), '-i', '-', *c, f'{OUT}/{name}.{ext}'], input=raw, check=True)
     print(name, round(len(fr) / FPS, 2), 'с')
 
 
