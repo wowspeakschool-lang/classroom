@@ -2,12 +2,12 @@
 HEAD=("TRANSPARENT BACKGROUND — no background at all. Every object is cut out cleanly: "
  "no background scenery, no floor, no table surface, no backdrop, no coloured panel behind "
  "the objects, NO drop shadow and no shadow cast onto the background.\n"
- "Six separate objects on one sheet, laid out in two rows of three, far apart from each other. "
+ "{LAY} "
  "Each is one compact object. The drawings must never touch, overlap or be connected — leave "
  "empty space at least the width of a whole drawing between neighbours.\n"
  "No frames, no boxes, no borders, no dividing lines, no panels.\n"
  "ABSOLUTELY NO text, letters, captions or labels anywhere{EXC}.\n"
- "The six objects are: {OBJ}.\n")
+ "The {COUNT} objects are: {OBJ}.\n")
 S1012=("Style: friendly 2D educational cartoon illustration for children aged 10-12 — clean "
  "confident dark outlines around every shape, bright but not acid colours, simple readable forms, "
  "flat colour with light soft shading inside the outline. Modern and tidy, never babyish. "
@@ -77,12 +77,42 @@ NAMES={
 26:('buildings/13',['office block','roof','tower','balcony','bridge','dome']),
 }
 
-def render():
-    out=[]
-    for i,(name,age,exc,objs) in enumerate(SHEETS,1):
-        body=HEAD.replace('{EXC}',exc).replace('{OBJ}','; '.join(f'{k+1}) {o}' for k,o in enumerate(objs)))
-        out.append((i,name,body+(S1012 if age=='1012' else S13)))
-    return out
+# Доделки к январю: предметы, у которых запрет на текст стёр признак, по
+# которому слово узнаётся (пустая нашивка вместо лого, пустая табличка вместо
+# номера места), и «пустой стул», у которого в кадре оказался ещё и стол.
+FIX_SHEETS=[
+("Доделка к январю — стиль 10-12","1012"," except the digits named below",
+ ["an oval clothing logo patch sewn on fabric, with a simple abstract embroidered mark in the middle of it - a curved swoosh shape, no letters",
+  "a railway departure board: a dark board with a lit canopy over it and five rows, each row showing only a clock time such as 06:40, 07:15, 08:05, 09:30, 10:20 and nothing else"]),
+("Доделка к январю — стиль 13+","13"," except the digits named below",
+ ["an oval clothing logo patch sewn on fabric, with a simple abstract embroidered mark in the middle of it - a curved swoosh shape, no letters",
+  "a train seat seen from the front, with a small metal plate on the headrest carrying the large number 14 and nothing else",
+  "a single dining chair standing completely alone, seen from the side, with nothing else in the picture - no table, no plate, no cloth",
+  "a railway departure board: a dark board with a lit canopy over it and five rows, each row showing only a clock time such as 06:40, 07:15, 08:05, 09:30, 10:20 and nothing else"]),
+]
+FIX_NAMES={0:[('trainers/1012','logo'),('train/1012','timetable')],
+           1:[('trainers/13','logo'),('train/13','seat number'),
+              ('dinner/13','empty chair'),('train/13','timetable')]}
+
+WORDS={1:'one',2:'two',3:'three',4:'four',5:'five',6:'six'}
+LAYOUT={1:'One object on a sheet of its own, complete and not touching the edge.',
+        2:'Two separate objects on one sheet, side by side, far apart from each other.',
+        3:'Three separate objects on one sheet, in a row, far apart from each other.',
+        4:'Four separate objects on one sheet, laid out in two rows of two, far apart from each other.',
+        5:'Five separate objects on one sheet, spread out, far apart from each other.',
+        6:'Six separate objects on one sheet, laid out in two rows of three, far apart from each other.'}
+
+def one(name,age,exc,objs):
+    body=(HEAD.replace('{EXC}',exc)
+              .replace('{LAY}',LAYOUT[len(objs)])
+              .replace('{COUNT}',WORDS[len(objs)])
+              .replace('{OBJ}','; '.join(f'{k+1}) {o}' for k,o in enumerate(objs))))
+    return name, body+(S1012 if age=='1012' else S13)
+
+def render(sheets=None):
+    return [(i,)+one(*sh) for i,sh in enumerate(sheets or SHEETS,1)]
 if __name__=='__main__':
-    for i,name,txt in render():
+    import sys
+    sheets=FIX_SHEETS if '--fix' in sys.argv else None
+    for i,name,txt in render(sheets):
         print(f'### {i}. {name}'); print(txt); print()
