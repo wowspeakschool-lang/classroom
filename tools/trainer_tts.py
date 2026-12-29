@@ -1,4 +1,5 @@
-"""Озвучка слов тренажёра голосом Альба (Piper en_GB-alba-medium), после каждого слова точка — как в домашках.
+"""Озвучка слов тренажёра: Эмма (Kokoro bf_emma, Apache 2.0, выбор Анны 29.12.2026), после каждого слова точка — как в домашках.
+Папка голоса с kokoro.onnx и voices.bin — Эмма; иначе — Piper en_GB-alba-medium (отвергнут: неразборчив на одиночных словах).
 python trainer_tts.py main.json <папка голоса> <куда> [часть/всего] → <slug>.mp3; двойное чтение — <slug>--<метка>.mp3.
 Правила VARIANTS повторены в платформе, src/features/trainer/speech.ts: меняете здесь — меняйте там."""
 import json,re,sys,os,subprocess,unicodedata,numpy as np
@@ -33,14 +34,24 @@ def jobs(M):
         J.setdefault(k,x)
         for _,tag,p in VARIANTS.get(t,[]): J[f'{k}--{tag}']=f'[[{p}]].'
     return J
-def main():
+def engine(voice,speed=1.1):
+    if os.path.exists(f'{voice}/kokoro.onnx'):
+        from kokoro_onnx import Kokoro
+        k=Kokoro(f'{voice}/kokoro.onnx',f'{voice}/voices.bin'); ph=lambda s: k.tokenizer.phonemize(s,'en-gb') if s.strip() else ''
+        def say(x):
+            if '[[' not in x: return k.create(x,voice='bf_emma',speed=speed,lang='en-gb')[0]
+            o=[p if i%2 else ph(p.strip()) if re.search(r'\w',p) else p.strip() for i,p in enumerate(re.split(r'\[\[(.*?)\]\]',x))]
+            return k.create(re.sub(r' +([.,!?])',r'\1',' '.join(q for q in o if q)),voice='bf_emma',speed=speed,lang='en-gb',is_phonemes=True)[0]
+        return say,24000
     from piper_tts import PiperVoice
+    t=PiperVoice.load(f'{voice}/en_GB-alba-medium.onnx'); return (lambda x:np.concatenate([c.audio_float_array for c in t.synthesize(x)])),t.config.sample_rate
+def main():
     M,voice,dst=json.load(open(sys.argv[1])),sys.argv[2],sys.argv[3]; a,b=(int(x) for x in (sys.argv[4] if len(sys.argv)>4 else '1/1').split('/')); os.makedirs(dst,exist_ok=True)
-    t=PiperVoice.load(f'{voice}/en_GB-alba-medium.onnx'); sr=t.config.sample_rate; J=sorted(jobs(M).items())[a-1::b]; bad=[]
+    say,sr=engine(voice); J=sorted(jobs(M).items())[a-1::b]; bad=[]
     for k,x in J:
         p=f'{dst}/{k}.mp3'
         if os.path.exists(p): continue
-        w=np.concatenate([c.audio_float_array for c in t.synthesize(x)]); m=np.abs(w).max()
+        w=say(x); m=np.abs(w).max()
         i=np.where(np.abs(w)>.015*m)[0]; w=w[max(0,i[0]-int(.04*sr)):i[-1]+int(.08*sr)]/m*.85; n=int(.02*sr); w[-n:]*=np.linspace(1,0,n)
         d=len(w)/sr
         if d<.25 or d>1.2+.13*len(x): bad.append((k,round(d,2)))
