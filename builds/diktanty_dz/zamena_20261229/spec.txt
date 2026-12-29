@@ -1,0 +1,115 @@
+@gg1.1
+3l m[o]th[e]r; a[u]nt; c[ou]s[i]n; d[au]ght[e]r; gr[a]ndf[a]th[e]r
+4o aunt; uncle; daughter; son; parents
+@gg1.2
+3d These __trousers__ are long.; My __jeans__ are blue.; Where is your __coat__?; This is my favourite __hoodie__.; Her __boots__ are red.
+4k c[oa]t; sc[ar]f; sh[oe]s; gl[o]v[e]s; j[a]ck[e]t
+@gg1.3
+3o wardrobe; chair; armchair; garage; wall
+4k s[o]f[a]; w[i]nd[ow]; fr[i]dg[e]; k[i]tch[e]n; g[ar]d[e]n
+@gg1.4
+3l c[ur]ly hair; e[ye]s; n[o]s[e]; h[a]nd; t[ee]th
+4o foot; hand; mouth; nose; ears
+@gg1.5
+3d Can you __ride__ a horse?; I can __swim__ in the sea.; I can __write__ my name in English.; We can __sing__ this song.; Dad can __fix__ my bike.
+4k cl[i]mb; sk[a]teb[oar]d; dr[aw]; j[u]mp; r[ea]d
+@gg1.6
+3f go to __school__; watch __TV__; have a __shower__; listen to __music__; tidy my __room__
+4k have l[u]nch; go to b[e]d; get [u]p; have d[i]nn[e]r; do my h[o]mew[or]k
+@gg1.7
+3l g[i]r[a]ffe; sn[a]k[e]; k[a]ng[a]r[oo]; wh[a]l[e]; cr[o]c[o]d[i]le
+4o whale; giraffe; frog; bird; monkey
+@gg1.8
+3d We play __table tennis__ at school.; They go __skiing__ in winter.; I love __swimming__ in the sea.; She goes __cycling__ in the park.; My dad plays __basketball__.
+4k f[oo]tb[a]ll; t[e]nn[i]s; h[o]ck[ey]; b[a]dm[i]nt[o]n; s[ai]l[i]ng
+@gg2.1
+3l p[e]nc[i]l c[a]se; r[u]l[e]r; l[a]pt[o]p; d[i]ct[io]nary; c[a]lc[u]l[a]tor
+4o rubber; ruler; laptop; paints; map
+@gg2.2
+3d I'd like a sandwich with __cheese__.; I have __cereal__ for breakfast.; Can I have some __water__, please?; We need a __tomato__ for the salad.; Would you like some __pasta__?
+4k br[ea]d; p[o]t[a]to; s[au]s[a]ge; ch[i]ck[e]n; b[i]sc[ui]ts
+@gg2.3
+3o computer; screen; printer; camera; mouse
+4k l[a]pt[o]p; t[a]bl[e]t; k[ey]b[oar]d; h[ea]dph[o]nes; sp[ea]k[er]s
+@gg2.4
+3l b[ea]ch; r[i]v[e]r; c[i]ty; l[a]k[e]; d[e]s[er]t
+4o river; town; forest; island; mountain
+@gg2.5
+3d We saw a film at the __cinema__.; Our __hotel__ was near the sea.; The nurse works in a __hospital__.; We played football in the __park__.; There are a lot of books in the __library__.
+4k b[a]nk; m[u]s[eu]m; th[ea]tr[e]; st[a]d[iu]m; r[e]st[au]r[a]nt
+@gg2.6
+3o doctor; nurse; chef; farmer; teacher
+4k p[i]l[o]t; s[i]ng[e]r; b[ui]ld[e]r; a[r]t[i]st; b[u]s dr[i]v[e]r
+@gg2.7
+3l pl[a]n[e]; tr[ai]n; a[rr]iv[e]; m[o]t[or]b[i]ke; tr[a]m
+4o boat; tram; plane; train; taxi
+@gg2.8
+3d We watched a __football match__ on TV.; We can have a __picnic__ in the park.; Come to my __birthday party__ on Saturday!; The singer has got a __concert__ today.; Dad is cooking meat for the __barbecue__.
+4k c[o]nc[er]t; p[i]cn[i]c; b[ar]b[e]cue; sl[ee]p[o]ver; d[a]nce sh[ow]
+@gg3.1
+3l s[e]t the t[a]bl[e]; f[ee]d my p[e]t; ir[o]n my T-sh[ir]t; l[oa]d the d[i]shw[a]sher; w[a]ter the pl[a]nts
+4f make the __bed__; water the __plants__; set the __table__; cook __lunch__; wash the __dishes__
+@gg3.2
+3d The __cashier__ was very nice.; My mum always has a __shopping list__.; Have you got the __receipt__?; There was a long __queue__ in the shop.; I can pay by card. I haven't got any __cash__.
+4k c[ar]d; c[a]sh; ch[a]ng[e]; r[e]c[ei]pt; sh[o]pping b[a]sk[e]t
+@gg3.3
+3f go on a boat __trip__; explore the __area__; go to the __beach__; try the local __food__; go on a guided __tour__
+4k go c[a]mp[i]ng; go h[i]k[i]ng; go c[y]cl[i]ng; get b[o]r[e]d; go s[igh]ts[ee]ing
+@gg3.4
+3l r[e]m[o]te c[o]ntrol; bl[e]nd[e]r; b[a]tt[er]y; h[air]dry[er]; t[oa]st[er]
+4o toaster; blender; hairdryer; battery; ringtone
+@gg3.5
+3d I ate too many sweets. I've got __a stomachache__.; You are very hot. You've got __a temperature__.; I can't talk. I've got __a sore throat__.; The music is too loud. I've got __a headache__.; I must see a dentist. I've got __toothache__.
+4k a c[o]ld; a c[ou]gh; e[ar]ach[e]; t[oo]th[a]che; a bl[o]ck[e]d n[o]se
+@gg3.6
+3o peel; chop; slice; bake; roast
+4k a p[o]t; a b[ow]l; a fr[y]ing p[a]n; a c[a]ke t[i]n; b[oi]l
+@gg3.7
+3l v[i]ll[a]ge; i[s]l[a]nd; a c[o]tt[a]ge; a b[a]lc[o]ny; the c[ou]ntry
+4o stairs; island; town; city; village
+@gg3.8
+3d I want to help sick people and __be a doctor__.; I want to buy a car and __learn to drive__.; I love children. I want to __have a big family__.; I don't want to live in my country. I want to __live abroad__.; I sing very well. I want to __be famous__.
+4k be r[i]ch; be an a[s]tr[o]n[au]t; have g[oo]d h[ea]lth; l[ea]rn a f[or]eign l[a]nguage; l[i]ve on my [ow]n
+@sm3.0
+2o upstairs=наверху; downstairs=внизу; cellar=подвал; forty=сорок; eighty=восемьдесят
+@sm3.1
+3l A[r]t; M[a]ths; M[u]s[i]c; Sc[ie]nc[e]; Engl[i]sh
+4o Geography; History; Maths; Music; Science
+@sm3.2
+3d I'd like some hot __soup__, please.; Can I have a glass of __water__?; I'd like two __rolls__ and some juice.; Shall we make a __salad__ with tomatoes?; My cat likes milk, but this mouse likes __cheese__.
+4k l[e]m[o]n[a]de; v[e]g[e]t[a]bles; r[o]lls; ch[ee]s[e]; a[pp]le j[ui]ce
+@sm3.3
+3f feed the __dog__; dry the __dishes__; do the __shopping__; take the dog for a __walk__; wash __up__
+4k sw[ee]p; t[i]dy [u]p; c[oo]k; w[a]sh [u]p; f[ee]d the d[o]g
+@sm3.4
+3l b[a]nk; l[i]br[a]ry; t[ow]er; f[u]nf[air]; s[u]p[er]m[ar]ket
+4o map; bank; tower; library; funfair
+@sm3.5
+3d The __octopus__ has got eight arms.; The __turtle__ is very slow.; There is a beautiful __shell__ on the beach.; A __starfish__ has got five arms.; The __dolphin__ can jump out of the water.
+4k s[ea]l; s[ea]h[or]se; a[n]ch[o]r; j[e]llyf[i]sh; t[ur]tl[e]
+@sm3.6
+3d It's dark. Where's my __torch__?; Let's take the __lift__. I don't like the stairs.; I play games on my __games console__.; I brush my teeth with my __electric toothbrush__.; It's very hot. Turn on the __electric fan__.
+4k t[a]bl[e]t; l[a]pt[o]p; m[o]b[i]le ph[o]ne; t[or]ch; l[i]ft
+@sm3.7
+3l h[ea]d[a]che; d[o]ct[or]; n[ur]s[e]; c[o]ld; t[oo]th[a]che
+4o cold; nurse; headache; cough; doctor
+@sm3.8
+3d The Pyramids are in __Egypt__.; Kangaroos live in __Australia__.; The Great Wall is in __China__.; You can see tigers in __India__.; My friend lives in __Mexico__.
+4k Sp[ai]n; Br[a]z[i]l; T[ur]k[ey]; Arg[e]nt[i]na; Ch[i]l[e]
+@sm3.9
+3o windy; foggy; rainy; cloudy; umbrella
+4k b[oo]ts; r[ai]nc[oa]t; l[igh]tn[i]ng; th[u]nd[er]st[or]m; u[m]br[e]lla
+@sm2.0
+4o clock; cupboard; bookcase; wall; board
+@sm2.1
+4f get __dressed__; have __lunch__; brush your __teeth__; go to __bed__; play in the __park__
+@sm2.2
+4o zebra; hippo; snake; parrot; tiger
+@sm2.3
+4o hospital; cafe; street; cinema; park
+@sm2.4
+4o lemon; tomato; bread; beans; mango
+@sm2.6
+4o glasses; nose; mouth; eyes; chin
+@sm2.9
+4f go __camping__; read a __comic__; learn to __swim__; help in the __garden__; build a tree __house__
