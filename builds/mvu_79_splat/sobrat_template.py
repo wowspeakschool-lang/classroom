@@ -7,6 +7,7 @@ _t = next(i for i, l in enumerate(src) if l.startswith('/* ───────
 core = '\n'.join(src[:_c]); tail = '\n'.join(src[_t:])
 def R(s, a, b, n=1):
     assert s.count(a) == n, (s.count(a), a[:60]); return s.replace(a, b)
+core = R(core, "node.append(el('div', { cls: 'title', style: st + (keep ? '' : ';display:none') }, t));", "node.append(el('div', { cls: 'title', style: st }, t));")  # в 7–9 и 10–12 инструкции на экране остаются; прячем их только в 4–6 (Анна 29.12)
 core = R(core, '<title>Wow Dragon — Treasure Quest</title>', '<title>Treasure Hunt — 7–9</title>')
 core = R(core, "localStorage.setItem('mvu46'", "localStorage.setItem('mvu79s'")
 core = R(core, "localStorage.getItem('mvu46')", "localStorage.getItem('mvu79s')")

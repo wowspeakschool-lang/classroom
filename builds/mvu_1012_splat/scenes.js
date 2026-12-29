@@ -19,6 +19,7 @@ function build() {
   add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { put(n, 'hero/p_sad_n', 82, 92, 42, ''); } });   // фразу говорит учитель (замечание 13)
   // 2. Детектив находит ключ — ключ улетает в строку улик
   add({ id: 'key', bg: 'bg/key_street', keysBar: true, onSkip: () => gotEv(['key']), next: 'diff', render(n) {
+    title(n, 'A clue!', 'left:40%');
     put(n, 'hero/pd_point', 15, 97, 42, '');   // показывает на ключ
     const k = put(n, evImg('key'), 30, 91, 10, 'glow bounce', () => {
       if (S.ev.key) return; SND.key(); confetti();
@@ -36,7 +37,7 @@ function build() {
   const PW = 49.2, PT = 15, PH = 64, VW = PW * 16 / (PH * 9) / (16 / 9) * 100, X0 = 52.5 - VW / 2; // окно картинки: X0…X0+VW % ширины
   const px = x => (x - X0) / VW * 100;
   add({ id: 'diff', bg: 'bg/lab_night', keysBar: true, onSkip: () => gotEv(['gloves', 'mask', 'glasses', 'cap', 'candy']), next: 'interrogation', render(n) {
-    n.append(el('div', { cls: 'dim' })); 
+    n.append(el('div', { cls: 'dim' }));  title(n, 'Find 6 differences!');
     const panel = (x, t, cls) => { const d = el('div', { cls: 'labpic', style: `left:${x}%;top:${PT}%;width:${PW}%;height:${PH}%` }, el('img', { src: img('bg/lab_day'), style: `position:absolute;top:0;height:100%;width:${10000 / VW}%;left:${-X0 / VW * 100}%;max-width:none` }), el('div', { cls: 'whentag ' + cls }, t)); n.append(d); return d; };
     const PB = panel(.5, 'BEFORE', 'bef'), PN = panel(100 - PW - .5, 'NOW', '');
     [PB, PN].forEach(P => COMMON.forEach(([src, x, y, h]) => put(P, src, px(x), y, h, '')));
@@ -54,7 +55,7 @@ function build() {
   } });
   // 4. Комната допроса: «Complete the questions!» — пропуск и три варианта (решение Анны 14.12); ‹ › — вернуться к решённым и разобрать
   add({ id: 'interrogation', bg: 'bg/interrogation_v2', keysBar: true, skip: 'answers', next: 'answers', render(n) {
-    n.append(el('div', { cls: 'dim' })); 
+    n.append(el('div', { cls: 'dim' }));  title(n, 'Complete the questions!');
     const card = el('div', { cls: 'qcard', style: 'top:64%' }); n.append(card);
     const U = D.unjumble, res = U.map(() => null);   // res[i] — какой вариант выбран верным (после ответа)
     let q = 0, done = false, first = true, busy = false;
@@ -94,7 +95,7 @@ function build() {
   } });
   // 5. Компьютер: ответы подозреваемого — вопрос и картинка, ребёнок отвечает за него
   add({ id: 'answers', bg: 'bg/office', keysBar: true, next: 'safe', render(n) {
-    n.append(el('div', { cls: 'dim' })); 
+    n.append(el('div', { cls: 'dim' }));  title(n, 'Answer for the suspect!');
     const scr = el('div', { cls: 'mscreen' }); n.append(scr);
     let k = -1;
     const showK = () => {
@@ -112,7 +113,7 @@ function build() {
   } });
   // 6. Сейф: код из цифр — верный ответ даёт цифру, цифра летит в ячейку
   add({ id: 'safe', bg: 'bg/office', keysBar: true, onSkip: () => { S.code = D.quiz.map(q => q.digit); save(); }, skip: 'password', next: 'password', render(n) {
-    n.append(el('div', { cls: 'dim' })); 
+    n.append(el('div', { cls: 'dim' }));  title(n, 'Crack the code!');
     const cells = el('div', { cls: 'code' }); n.append(cells);
     D.quiz.forEach(() => cells.append(el('span', {})));
     S.code = S.code || [];
@@ -162,6 +163,7 @@ function build() {
   } });
   // 7. «Enter a password» — код набирается на клавиатуре сейфа, замок отлетает, сейф открывается
   add({ id: 'password', bg: 'bg/lab_night', keysBar: true, next: 'lineup', render(n) {
+    title(n, 'Enter a password');
     const sf = put(n, 'obj/safe_v2', 33, 96, 64, '');
     const CODE = D.quiz.map(q => q.digit).join('');
     let typed = '', open = false;
@@ -185,6 +187,7 @@ function build() {
   // 8. Кто преступник? — описание на слух, трое у ростомера (верный — справа, в очках и красной куртке)
   const MEN = [[20.5, 'm1', 'obj/sus1'], [50, 'm2', 'obj/sus2'], [80, 'crim', 'obj/sus3']];
   add({ id: 'lineup', bg: 'bg/lineup_v2', keysBar: true, next: 'formula', render(n) {
+    title(n, 'Who is the criminal?', 'top:1%');
     let heard = false, found = false, first = true;
     n.append(aplayer(D.audio['criminal'], () => { heard = true; }));  // учитель включает сам, автозапуска нет
     MEN.forEach(([x, , p]) => put(n, p, x, 93, 74, ''));
@@ -198,7 +201,7 @@ function build() {
   } });
   // 9. Психологический портрет — только сильным (Skip): вопросы по одному, ребёнок отвечает за преступника
   add({ id: 'portrait', bg: 'bg/interrogation_v2', keysBar: true, next: 'formula', render(n) {
-    n.append(el('div', { cls: 'dim' })); 
+    n.append(el('div', { cls: 'dim' }));  title(n, 'Secret file! Answer for the criminal!', 'max-width:60%;font-size:2.6em');
     const b = el('div', { cls: 'bubble' }); n.append(b);
     let k = 0;
     const showK = () => { b.innerHTML = ''; b.append(el('div', { cls: 'qn' }, `${k + 1} / ${D.portrait.length}`), el('div', { cls: 'bq popin' }, D.portrait[k])); SND.pop(); };
@@ -221,6 +224,7 @@ function build() {
   } });
   // 11. Финал
   add({ id: 'bye', bg: 'bg/bye', render(n) {
+    title(n, 'Case closed! Well done, detective!', 'top:16%;left:25%;max-width:46%;font-size:3.2em');
     put(n, 'hero/pd_jump', 22, 97, 42, 'sway');
     confetti();
   } });

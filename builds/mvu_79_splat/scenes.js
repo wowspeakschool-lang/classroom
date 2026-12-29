@@ -59,6 +59,7 @@ function build() {
   // 2. Карта: считаем домики
   const BLUE = [[31, 28.5], [33.8, 27.5], [37.3, 29], [31.5, 33.5], [39, 34]], YEL = [[62.5, 50], [65.5, 47.5], [70.5, 45.5], [69.5, 53], [75.5, 49]];   // Splat-карта: 5 синих домиков и 5 домиков в деревне
   add({ id: 'count', bg: 'bg/map', next: 'map', render(n) {
+    title(n, 'How many houses?');
     peng(n, 'hero/p_point2', 9, 90, 28, 'sway');
     const mk = (arr, cls) => { let c = 0; return arr.map(([x, y]) => { const b = el('button', { cls: 'cnt ' + cls, style: `left:${x}%;top:${y}%` }); b.onclick = () => { if (b.dataset.n) return; b.dataset.n = ++c; b.textContent = c; b.classList.add('on'); SND.pop(); }; n.append(b); return b; }); };
     const bs = [...mk(BLUE, 'blue'), ...mk(YEL, 'yel')];
@@ -103,6 +104,7 @@ function build() {
                [1012, 310, 1125, 470], [1175, 310, 1287, 470], [1330, 310, 1447, 470], [1068, 537, 1200, 710], [1275, 537, 1405, 710]];
   const cx = c => (c[0] + c[2]) / 2 / 16.72, ch = c => (c[3] - c[1]) / 9.41, cy = (c, f) => (c[1] + (c[3] - c[1]) * f) / 9.41;
   add({ id: 'library', bg: 'bg/library_books', keysBar: true, mapBtn: true, skip: 'clue_house', next: 'clue_house', render(n) {
+    title(n, 'The castle library');
     peng(n, 'hero/p_happy', 94.5, 86, 20, 'sway');
     let round = -1, sel = null, books = [];
     const words = LIB.flat();
@@ -135,7 +137,7 @@ function build() {
   } });
   // подсказка: большая картинка, «A clue! What is it?»; Next — место пройдено, на карту
   const clueScreen = (id, bg, pic, place, px = 82, cx = 50) => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
-    n.append(el('div', { cls: 'dim' }));
+    n.append(el('div', { cls: 'dim' })); title(n, 'A clue!');
     put(n, pic, cx, 90, 46, 'glow bounce');
     peng(n, 'hero/p_happy', px, 92, 34, 'sway');
   } });
@@ -143,6 +145,7 @@ function build() {
 
   // 5. Город (town_v2): сначала весь город (преподаватель сам обводит предметы в Zoom и спрашивает); Next — бутылка на крыше → «Find Tom!» → сразу «Где Том?» (замечание Анны 04.12)
   add({ id: 'town', bg: 'bg/town_v3', keysBar: true, mapBtn: true, next: 'tom', render(n) {
+    title(n, 'The town');
     peng(n, 'hero/p_point2', 64.5, 99, 20, 'sway');
     let shown = false;
     const bot = bottle(n, 72, 20, 7.5, el('div', { cls: 'nbig' }, '🔍'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
@@ -152,6 +155,7 @@ function build() {
   } });
   // Где Том? Описание на слух, три мальчика — у других те же цвета в другом сочетании
   add({ id: 'tom', bg: 'bg/town_v3', keysBar: true, mapBtn: true, skip: 'clue_tree', next: 'clue_tree', render(n) {
+    title(n, 'Find Tom!');
     peng(n, 'hero/p_happy', 89, 86, 22, 'sway');
     let heard = false, found = false, first = true;
     n.append(aplayer(D.audio['tom'], () => { heard = true; }));  // учитель включает сам, автозапуска нет
@@ -168,6 +172,7 @@ function build() {
 
   // 6. Лес: бутылка у дерева → квиз на тропинке, за верный ответ загорается камень
   add({ id: 'forest', bg: 'bg/forest', keysBar: true, mapBtn: true, next: 'quiz', render(n) {
+    title(n, 'The forest');
     peng(n, 'hero/p_point2', 14, 90, 28, 'sway');
     const bot = bottle(n, 70.5, 72, 8, el('div', { cls: 'nbig' }, '❓'), () => next());
     SCREENS[cur].step = bot;
@@ -202,6 +207,7 @@ function build() {
   // 7. Дом волшебника: дракончик дышит огнём, мультфильм в зеркале
   const MIRROR = 'left:35.8%;top:18.9%;width:38.2%;height:38.7%';
   add({ id: 'wizard', bg: 'bg/wizard', keysBar: true, mapBtn: true, next: 'pets', render(n) {
+    title(n, 'The wizard’s house');
     let fire = false, tapped = false;   // Splat: пингвинёнок по нажатию чистит зубы
     const d = put(n, 'obj/peng_v2', 52, 97, 36, 'glow', () => { tapped = true; fire = !fire; swap(d, fire ? 'obj/peng_brush_v2' : 'obj/peng_v2'); SND.pop(); d.classList.remove('glow'); });
     const box = el('div', { cls: 'mirror', style: MIRROR },
@@ -219,6 +225,7 @@ function build() {
 
   // 8. Замёрзшая река (16.12, замечание 31): лёд целый, сундук стоит на льду, пингвинёнок катается рядом
   add({ id: 'river', bg: 'bg/river_ice', keysBar: true, mapBtn: true, next: 'bye', render(n) {
+    title(n, 'The treasure!');
     let stage = 0; const coins = [];
     const ch = put(n, 'obj/chest_closed', 50, 82, 30, 'glow', () => openChest());
     peng(n, 'hero/p_skate', 26, 90, 34, 'skate');
@@ -257,7 +264,7 @@ function build() {
   } });
   // 9. Финал
   add({ id: 'bye', bg: 'bg/map', render(n) {
-    n.append(el('div', { cls: 'dim' }));
+    n.append(el('div', { cls: 'dim' })); title(n, 'Well done! See you soon!', 'top:20%;font-size:2.8em');
     put(n, 'obj/chest_open', 42, 92, 44, 'bounce');
     peng(n, 'hero/ph_jump', 74, 94, 40, 'sway');
     confetti();
