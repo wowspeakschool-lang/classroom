@@ -4,7 +4,7 @@
 
 **Сделано 29.12:** 3, 4, 5 (таблички, копия - `classroom_backup_gg3_tablichki_v3_20261229`), 7, 8, 9, имена говорящих из 2 (копии - `classroom_backup_gg3_pravki_20261229`, `classroom_backup_order_predlogi_20261229`).
 **Карточки слов (6):** поставлены ю4 ДЗ 5 (новый блок 3), ю6 ДЗ 1 (`oven`), ю7 ДЗ 1 (три этажа), копия - `classroom_backup_gg3_kartochki_slov_20261229`. Звук 77 слов и 16 предметов уже в хранилище: `gg3/slova/<слово>.mp3`, `site/media/gg3/uN/<слово>_wb.webp`; голос каждой записи - в `novye_slova/proverka_zvuka.txt`.
-**Все девять правок внесены 29.12.2026 (311 «ок»).** Карточки новых слов стоят в 15 домашках, картинки у `special offer`, `price`, `ambition`, комиксы - в «Материале» пяти разговоров (ДЗ 4 юнитов 1, 2, 3, 4, 7). Копия - `classroom_backup_gg3_kartochki2_20261229`, сборка - `builds/gg3/novye_slova/` (`narezka.py`, `zalit.py`, `komiks_pole.py`).
+**Все девять правок внесены 29.12.2026 (311 «ок»).** Карточки новых слов стоят в 16 домашках, картинки у `special offer`, `price`, `ambition`, комиксы - в «Материале» пяти разговоров (ДЗ 4 юнитов 1, 2, 3, 4, 7). Копия - `classroom_backup_gg3_kartochki2_20261229`, сборка - `builds/gg3/novye_slova/` (`narezka.py`, `zalit.py`, `komiks_pole.py`).
 
 | № | где | замечание | что сделать |
 |---|---|---|---|
