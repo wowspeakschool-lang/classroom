@@ -1,0 +1,104 @@
+<title>Просмотр тренажёра</title>
+<meta name="claude:search" content="Страница для проверки словарного тренажёра. На ней слушают озвучку трудных слов, решают, какие маленькие колоды объединить, оценивают примеры предложений и отмечают, как работают режимы на телефоне. Чек-лист с кнопками и вкладками, отметки сохраняются.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14191c);--ink:light-dark(#16262b,#eef4f3);--soft:light-dark(#53676c,#a5b7ba);--line:light-dark(#d5dfe0,#34434a);--top:light-dark(#ffd84d,#5b4600);--topink:light-dark(#2a2100,#fff3c4);--act:light-dark(#0b6b75,#5fd0d8);--actink:light-dark(#fff,#06262a);--ok:light-dark(#1d7f45,#71d598);--bad:light-dark(#c23a22,#ff9c86);--card:light-dark(#fff,#1d262a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:920px;margin:0 auto}
+header{background:var(--top);color:var(--topink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:24px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:0 0 10px}header p{margin:0;max-width:60ch}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+nav button{flex:none;border-color:transparent;font-weight:500}nav button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+nav small{font-size:13px;opacity:.75;margin-left:5px}
+section{padding-block:24px 60px}h2{font-size:26px;line-height:1.15;margin:0 0 6px}h3{font-size:19px;margin:30px 0 4px}
+.lead{color:var(--soft);margin:0 0 14px;max-width:66ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row b{font-size:20px;font-weight:500;overflow-wrap:anywhere;display:block;line-height:1.25}.row span{color:var(--soft);font-size:15px}
+.play{width:52px;height:52px;border-radius:50%;background:var(--act);color:var(--actink);border:0;padding:0;display:grid;place-items:center}.play svg{width:22px;height:22px;fill:currentColor}
+.play.on{outline:4px solid var(--top)}
+.v{display:flex;gap:6px}.v button{white-space:nowrap}
+.v [aria-pressed=true][data-v=ok]{background:var(--ok);border-color:var(--ok);color:var(--bg)}.v [aria-pressed=true][data-v=bad]{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.deck,.ex{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:10px}
+.deck p{margin:0}.deck .p{color:var(--soft);font-size:14px}.deck b{font-weight:500}
+.to{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.to i{font-style:normal;color:var(--act);font-weight:500}
+.ex{grid-template-columns:110px minmax(0,1fr)}.ex img{width:110px;height:110px;object-fit:contain;background:#fff;border-radius:12px}
+.ex .s{font-size:19px;margin:4px 0 10px}.ex .l{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+textarea{width:100%;font:inherit;font-size:16px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:84px}
+label{display:block;font-weight:500;margin:28px 0 6px}
+summary{cursor:pointer;padding:14px 0;font-weight:500;min-height:44px}
+ol{padding-left:22px;margin:0 0 14px}li{margin:4px 0}
+#st{font-size:14px;margin-top:10px;font-weight:500}
+@media(max-width:600px){.row{grid-template-columns:52px minmax(0,1fr)}.row .v{grid-column:1/-1}.row .v button,.deck .v button{flex:1}.row.nop{grid-template-columns:minmax(0,1fr)}}
+.row.nop{grid-template-columns:minmax(0,1fr) auto}@media(max-width:600px){.row.nop{grid-template-columns:minmax(0,1fr)}.ex{grid-template-columns:84px minmax(0,1fr)}.ex img{width:84px;height:84px}}
+</style>
+<header class="band"><div class="in"><h1>Просмотр тренажёра</h1><p>Слушайте, смотрите и нажимайте кнопки. Начните с первой вкладки. Отметки сохраняются сами, можно прерваться и вернуться.</p><div id="st" role="status">Загружаю отметки…</div></div></header>
+<nav class="band"><div class="in" role="tablist" id="tabs"></div></nav>
+<main class="band"><div class="in" id="main">
+<section id="s-words"><h2>Послушайте слова</h2><p class="lead">В этих словах программа не уверена. Если слово звучит понятно, нажмите «Хорошо». Если нет, «Переписать».</p>
+<div class="bar"><button id="all">Слушать подряд</button><button id="left" aria-pressed="false">Только без отметки</button></div>
+<h3>Сначала эти, самые спорные</h3><div id="hard"></div>
+<h3>Одно слово, два чтения</h3><p class="lead">Пишется одинаково, читается по-разному. Проверьте, что чтение подходит к переводу.</p><div id="pairs"></div>
+<details><summary>Ещё слова, если есть время: <span id="mc"></span></summary><div id="more"></div></details>
+<label for="n-words">Заметки о звуке</label><textarea id="n-words" data-n="words"></textarea></section>
+<section id="s-ex" hidden><h2>Примеры в предложениях</h2><p class="lead">Проба на одной колоде: Spotlight 5, «My family! · характер». В тренажёре их пока нет. Подходит ли уровень и длина?</p><div id="ex"></div>
+<label for="n-ex">Что поменять в примерах</label><textarea id="n-ex" data-n="ex"></textarea></section>
+<section id="s-decks" hidden><h2>Маленькие колоды</h2><p class="lead">В них меньше четырёх слов, и часть игр не работает в полную силу. Предлагаю присоединить каждую к соседней. Без вашей отметки ничего не меняю.</p><div class="bar"><button id="joinall">Объединить все без отметки</button></div><div id="decks"></div>
+<label for="n-decks">Заметки о колодах</label><textarea id="n-decks" data-n="decks"></textarea></section>
+<section id="s-modes" hidden><h2>Режимы на телефоне</h2><p class="lead">Откройте любую колоду с картинками и пройдите режимы как ученик.</p>
+<ol><li>Понятно ли, что делать?</li><li>Есть ли звук и русская подпись?</li><li>Всё ли помещается на экран?</li><li>Понятно ли, что случилось после ошибки?</li></ol>
+<p><a href="https://app.wowteach.ru" target="_blank" rel="noopener" style="color:var(--act)">Открыть app.wowteach.ru</a></p><div id="modes"></div>
+<label for="n-modes">Что было не так</label><textarea id="n-modes" data-n="modes"></textarea></section>
+</div></main>
+<script>{
+const D=/*DATA*/;
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const T=[['words','Слова',[...D.hard,...D.pairs]],['ex','Примеры',D.ex],['decks','Колоды',D.decks],['modes','Режимы',D.modes]];
+const L={words:['Хорошо','Переписать'],ex:['Подходит','Переделать'],decks:['Объединить','Оставить'],modes:['Всё хорошо','Есть проблема']};
+const V={};let db=null,only=false,au={},cur=null,run=0;
+const tri='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
+const vb=(id,g)=>`<div class="v" data-id="${esc(id)}">${L[g].map((t,i)=>`<button data-v="${i?'bad':'ok'}" aria-pressed="false">${t}</button>`).join('')}</div>`;
+const pl=(k,t)=>`<button class="play" data-k="${esc(k)}" aria-label="Послушать: ${esc(t)}">${tri}</button>`;
+const row=x=>`<div class="row" data-r="${esc(x.id)}">${pl(x.k,x.t)}<div><b lang="en">${esc(x.t)}</b><span>${esc(x.r)}</span></div>${vb(x.id,'words')}</div>`;
+for(const g of['hard','pairs','more'])$('#'+g).innerHTML=D[g].map(row).join('');
+$('#mc').textContent=D.more.length;
+$('#ex').innerHTML=D.ex.map(x=>`<div class="ex"><img src="${x.im}" alt=""><div><b lang="en">${esc(x.t)}</b> <span style="color:var(--soft)">${esc(x.r)}</span><p class="s" lang="en">${esc(x.s)}</p><div class="l">${pl(x.k,x.s)}${vb(x.id,'ex')}</div></div></div>`).join('');
+$('#decks').innerHTML=D.decks.map(x=>`<div class="deck"><p class="p">${esc(x.path)}</p><p><b>${esc(x.t)}</b><br><span lang="en">${esc(x.w)}</span></p><p class="to"><i>Присоединить к</i> <span>${esc(x.to)}, станет слов: ${x.n+x.tn}</span></p>${vb(x.id,'decks')}</div>`).join('');
+$('#modes').innerHTML=D.modes.map(x=>`<div class="row nop"><div><b>${esc(x.t)}</b><span>${esc(x.r)}</span></div>${vb(x.id,'modes')}</div>`).join('');
+$('#tabs').innerHTML=T.map(([k,t],i)=>`<button role="tab" id="t-${k}" data-t="${k}" aria-selected="${!i}">${t}<small></small></button>`).join('');
+const say=t=>{$('#st').textContent=t};
+const paint=()=>{document.querySelectorAll('.v').forEach(v=>v.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',V[v.dataset.id]===b.dataset.v)));
+ for(const[k,,a]of T)$('#t-'+k+' small').textContent=a.filter(x=>V[x.id]).length+'/'+a.length;hide()};
+const hide=()=>document.querySelectorAll('[data-r]').forEach(r=>r.hidden=only&&!!V[r.dataset.r]&&!r.contains(document.activeElement));
+let q=Promise.resolve();
+const put=(p,o)=>{if(!db){say('Отметка не сохранена: нет связи с хранилищем. Обновите страницу.');return}q=q.then(()=>db.doc(p).set(o)).then(()=>say('Отметки сохранены'),()=>say('Не сохранилось. Проверьте интернет и нажмите ещё раз.'))};
+const all=[...D.hard,...D.pairs,...D.more,...D.ex,...D.decks,...D.modes],by=Object.fromEntries(all.map(x=>[x.id,x]));
+const mark=(id,v)=>{V[id]=V[id]===v?'':v;put('marks/'+id,{v:V[id],t:by[id].t});paint()};
+const stop=()=>{run++;cur?.pause();cur=null;document.querySelectorAll('.play.on').forEach(b=>b.classList.remove('on'));$('#all').textContent='Слушать подряд'};
+const play=b=>new Promise(r=>{const s=au[b.dataset.k];if(!s){say('Звук ещё загружается, подождите пару секунд.');return r()}
+ const a=cur=new Audio('data:audio/mpeg;base64,'+s);document.querySelectorAll('.play.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');const e=()=>{b.classList.remove('on');r()};a.onended=a.onerror=a.onpause=e;a.play().catch(()=>{say('Телефон не дал включить звук. Нажмите ещё раз.');e()})});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.v)return mark(b.closest('.v').dataset.id,b.dataset.v);
+ if(b.dataset.k){stop();return play(b)}
+ if(b.dataset.t){stop();for(const[k]of T){$('#s-'+k).hidden=k!==b.dataset.t;$('#t-'+k).setAttribute('aria-selected',k===b.dataset.t)}scrollTo(0,0);return}
+ if(b.id==='left'){only=!only;b.setAttribute('aria-pressed',only);b.textContent=only?'Показать все':'Только без отметки';document.activeElement.blur();return hide()}
+ if(b.id==='joinall'){D.decks.forEach(x=>{if(!V[x.id])mark(x.id,'ok')});return}
+ if(b.id==='all'){if(b.textContent==='Стоп')return stop();stop();const me=run;b.textContent='Стоп';
+  for(const p of document.querySelectorAll('#hard .play,#pairs .play')){if(run!==me)return;const r=p.closest('.row');if(r.hidden||V[r.dataset.r])continue;r.scrollIntoView({block:'center'});await play(p);if(run!==me)return;await new Promise(z=>setTimeout(z,1100))}if(run===me)stop()}
+});
+const tm={};document.querySelectorAll('textarea').forEach(t=>t.addEventListener('input',()=>{clearTimeout(tm[t.id]);tm[t.id]=setTimeout(()=>{delete tm[t.id];put('notes/'+t.dataset.n,{text:t.value})},900)}));
+paint();
+fetch('audio.json').then(r=>r.json()).then(a=>{au=Object.fromEntries(a)},()=>say('Звук не загрузился, обновите страницу.'));
+(async()=>{db=await window.claude?.use?.('db')??null;if(!db){say('Отметки здесь не сохраняются. Откройте страницу под своим аккаунтом Claude.');return}
+ const w=setTimeout(()=>say('Отметки долго загружаются. Проверьте интернет.'),10000),bad=()=>{clearTimeout(w);say('Не удалось загрузить отметки, обновите страницу.')};
+ db.collection('marks').limit(1000).onSnapshot(s=>{clearTimeout(w);s.docs.forEach(d=>{V[d.id]=d.data().v});say('Отметки сохраняются сами');paint()},bad);
+ db.collection('notes').onSnapshot(s=>s.docs.forEach(d=>{const t=$('#n-'+CSS.escape(d.id));if(t&&t!==document.activeElement&&!tm[t.id])t.value=d.data().text||''}),bad);
+})().catch(()=>say('Отметки сейчас не сохраняются, обновите страницу.'));
+}</script>
