@@ -1,16 +1,16 @@
-"""Сцены пробного звонка (zvonok_demo.html) из двух роликов генератора: media/zvonok/src/razgovor.mp4 и chistka.mp4.
-python3 tools/cut_zvonok.py  → media/zvonok/v3/{hello,show,up,rnd,great,bye}.mp4/.webm/.mp3
-Разговор — как снято; чистка — «кукла» из tools/rig_zvonok.py; паузы, пока ребёнок делает, — спокойный кусочек туда-обратно.
+"""Сцены пробного звонка (zvonok_demo.html) из двух роликов: media/zvonok/src/razgovor_vdvoem.mp4 и chistka_drakoshe.mp4.
+python3 tools/cut_zvonok.py  → media/zvonok/v4/{hello,show,up,rnd,great,bye}.mp4/.webm/.mp3 (кадр 720×640 — ровно верхнее окно звонка)
+Чистка повторяется по кругу, пока ребёнок не нажмёт «Готово!», и показана крупнее. Номера кадров — под эти ролики.
 """
 import os, subprocess, sys
 import numpy as np, cv2
 from concurrent.futures import ThreadPoolExecutor
-import rig_zvonok as rig
 
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); OUT = os.path.join(R, 'media/zvonok/v3'); os.makedirs(OUT, exist_ok=True)
-FPS, S, NA = 24, 720, len(rig.A)
-F = np.concatenate([rig.A, rig.B]); b = lambda i: NA + i  # кадры чистки идут следом за разговором
-SRC = {'a': f'{R}/media/zvonok/src/razgovor.mp4', 'b': f'{R}/media/zvonok/src/chistka.mp4'}
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); OUT = os.path.join(R, 'media/zvonok/v4'); os.makedirs(OUT, exist_ok=True)
+FPS, S = 24, 720
+SRC = {'a': f'{R}/media/zvonok/src/razgovor_vdvoem.mp4', 'b': f'{R}/media/zvonok/src/chistka_drakoshe.mp4'}
+def load(p): return np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', p, '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, S, S, 3)
+A, B = load(SRC['a']), load(SRC['b']); NA = len(A); F = np.concatenate([A, B]); b = lambda i: NA + i  # кадры чистки идут следом за разговором
 dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); g = lambda f: cv2.cvtColor(f, cv2.COLOR_RGB2GRAY)
 YY, XX = np.mgrid[0:S, 0:S].astype(np.float32); C = {}
 
@@ -31,21 +31,19 @@ def run(a, b, sp=1.):  # кадры a..b со скоростью sp
     return o
 
 
-def fade(p, q, n): return [cv2.addWeighted(p, 1 - (i + 1) / (n + 1), q, (i + 1) / (n + 1), 0) for i in range(n)]
+def loop(i, j, sec, n=4):  # кусок i..j по кругу, стык мягкий
+    one = [F[k] for k in range(i, j)]
+    for k in range(n): w = (k + 1) / (n + 1); one[-n + k] = mid(j - n + k, i - n + k, w)
+    return (one * 20)[:int(sec * FPS)]
 
 
-EY = {i: rig.eyes(i) for i in (85, 86)}; BL = [85, 86, 86, 86, 85]  # моргание
-
-
-def brush(kind, sec):  # чистка: первые полсекунды размах нарастает
+FULL, NEAR = np.array([0., 20, 720, 640]), np.array([140., 48, 580, 515.6])  # окно: x, y, ширина, высота
+def crop(fr, w0, w1, t0=0., t1=.01):  # окно плавно переходит от w0 к w1 между секундами t0 и t1
     o = []
-    for i in range(int(sec * FPS)):
-        t = i / FPS; r = min(1, t / .5); m = (rig.UP if kind == 'up' else rig.RD)(t); j = (i - 40) % 84
-        o.append(rig.frame(*(r * v for v in m), EY[BL[j]] if i >= 40 and j < len(BL) else None))
+    for i, f in enumerate(fr):
+        k = min(1, max(0, (i / FPS - t0) / (t1 - t0))); k = k * k * (3 - 2 * k); x, y, w, _ = w0 + (w1 - w0) * k; z = 720 / w
+        o.append(f[20:660] if w > 719.9 else cv2.warpAffine(f, np.float32([[z, 0, -x * z], [0, z, -y * z]]), (720, 640), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE))
     return o
-
-
-def joint(a, b, n=6): return [mid(a, b, (i + 1) / (n + 1)) for i in range(n)]
 
 
 def pend(a, b, sec, sp):  # спокойно туда-обратно
@@ -68,21 +66,20 @@ def snd(src, parts, name):  # parts: (с, по) в секундах ролика
 
 
 def vid(fr, name):
-    raw = b''.join(f.tobytes() for f in fr)
+    raw = b''.join(np.ascontiguousarray(f).tobytes() for f in fr)
     for ext, c in (('mp4', ['-c:v', 'libx264', '-crf', '21', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']), ('webm', ['-c:v', 'libvpx-vp9', '-crf', '33', '-b:v', '0', '-deadline', 'realtime', '-cpu-used', '5', '-row-mt', '1', '-pix_fmt', 'yuv420p'])):
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{S}x{S}', '-r', str(FPS), '-i', '-', *c, f'{OUT}/{name}.{ext}'], input=raw, check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '720x640', '-r', str(FPS), '-i', '-', *c, f'{OUT}/{name}.{ext}'], input=raw, check=True)
     print(name, round(len(fr) / FPS, 2), 'с')
 
 
 cv2.setNumThreads(1)
-STILL = rig.frame(0, 0, 0)
 CL = {
-    'hello': lambda: (run(0, 66), 'a', [(0, 2.7)]),
-    'show': lambda: (run(80, 138) + pend(138, 158, 8, .4), 'a', [(80 / 24, 5.75)]),
-    'up': lambda: (run(b(0), b(40)) + run(b(40), b(60), 2) + fade(F[b(60)], STILL, 4) + brush('up', 13), 'b', [(0, 1.5)]),
-    'rnd': lambda: (fade(STILL, F[b(60)], 3) + run(b(40), b(60), 3)[::-1] + run(b(29), b(40))[::-1] + fade(F[b(29)], F[b(8)], 3) + run(b(8), b(40)) + run(b(40), b(60), 2) + fade(F[b(60)], STILL, 4) + brush('rnd', 13), 'b', [0.86, (5.88, 7.4)]),
-    'great': lambda: (run(162, 206), 'a', [(162 / 24, 8.4)]),
-    'bye': lambda: (run(204, 242) + pend(239, 241, .6, .1), 'a', [(204 / 24, 10.08)]),
+    'hello': lambda: (crop(run(0, 87), FULL, FULL), 'a', [(0, 3.55)]),
+    'show': lambda: (crop(run(87, 139) + [mid(139, 172, (i + 1) / 8) for i in range(7)] + pend(172, 181, 8, .15), FULL, FULL), 'a', [(87 / FPS, 5.7)]),
+    'up': lambda: (crop(run(b(6), b(104)) + loop(b(62), b(104), 11.5), FULL, NEAR, 1.6, 2.5), 'b', [(.25, 2.05)]),  # с 6-го кадра: до него щетинок ещё нет
+    'rnd': lambda: (crop(run(b(130), b(236)) + loop(b(199), b(236), 11), NEAR, NEAR), 'b', [(130 / FPS, 7.42)]),
+    'great': lambda: (crop(run(144, 179), FULL, FULL), 'a', [(6., 7.3)]),
+    'bye': lambda: (crop(run(180, 242), FULL, FULL), 'a', [(7.5, 10.05)]),
 }
 
 
