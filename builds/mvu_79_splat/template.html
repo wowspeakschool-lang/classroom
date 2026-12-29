@@ -368,8 +368,7 @@ const peng = (n, name, x, y, h = 28, cls = '') => { const d = put(n, name, x, y,
 function popIn(d) { d.style.visibility = 'visible'; d.classList.remove('popin'); void d.offsetWidth; d.classList.add('popin'); SND.pop(); }
 
 // Картинки подсказок — ОДНО место. Ключ — место, КУДА ведёт подсказка.
-// Новые картинки (в стиле карты) ляжут под именами obj/clue_town_v4, obj/clue_forest_v4, obj/clue_castle_v4 — поменять строки ниже.
-var CLUEIMG = { town: 'obj/clue_house_v3', forest: 'obj/clue_tree_v3', wizard: 'obj/clue_wizard', river: 'obj/clue_skates' };
+var CLUEIMG = { town: 'obj/clue_town_v4', forest: 'obj/clue_forest_v4', wizard: 'obj/clue_castle_v4', river: 'obj/clue_skates' };   // подсказки в стиле карты (лист Анны 29.12)
 function build() {
   // 16.12: маленький парный знак «Splat Kids × WowSpeak» — в верхней панели справа, на всех экранах
   if (!$('#topbar .brand')) $('#topbar').prepend(el('img', { cls: 'brand', src: img('obj/logo_pair'), alt: 'Splat Kids × WowSpeak' }));
