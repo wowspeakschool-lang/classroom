@@ -109,9 +109,10 @@ function build() {
     let round = -1, sel = null, books = [];
     const words = LIB.flat();
     const pics = words.map((w, i) => { const c = COV[i]; const p = put(n, 'obj/' + w, cx(c), cy(c, .67), ch(c) * .54, 'pic', () => pick(p)); p.dataset.w = w; p.style.pointerEvents = 'auto'; return p; });
-    const bot = bottle(n, 12, 96, 10, el('div', { cls: 'nbig' }, '📚'), () => startRound());
+    const bot = bottle(n, 12, 96, 10, el('div', { cls: 'nbig' }, 'Match!'), () => startRound());
     function startRound() {
-      round++; if (round > 0) { confetti(); return; }
+      round++; if (round > 0) { $('.title').textContent = 'Well done!'; confetti(); return; }
+      $('.title').textContent = 'Match!';
       pics.forEach(p => p.classList.add('glow'));
       books = shuffle(words).map((w, i) => { const b = el('button', { cls: 'book c' + (i % 5), style: `left:${20 + (i % 5) * 11.5}%;top:${i < 5 ? 86.5 : 94.5}%` }, w); b.dataset.w = w; b.onclick = () => { if (b.dataset.done) return; books.forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); SND.pop(); }; n.append(b); return b; });
     }
@@ -148,7 +149,7 @@ function build() {
     title(n, 'The town');
     peng(n, 'hero/p_point2', 64.5, 99, 20, 'sway');
     let shown = false;
-    const bot = bottle(n, 72, 20, 7.5, el('div', { cls: 'nbig' }, '🔍'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
+    const bot = bottle(n, 72, 20, 7.5, el('div', { cls: 'nbig' }, 'Find Tom!'), () => { if (SCREENS[cur].id === 'town') show('tom'); });
     const bEl = n.lastElementChild; bEl.style.visibility = 'hidden';
     const showBottle = () => { shown = true; bEl.style.visibility = 'visible'; bEl.style.opacity = 0; bEl.style.transition = 'opacity .4s ease'; requestAnimationFrame(() => requestAnimationFrame(() => { bEl.style.opacity = 1; })); SND.pop(); };
     SCREENS[cur].step = () => { if (!shown) { showBottle(); return true; } return bot(); };
@@ -174,7 +175,7 @@ function build() {
   add({ id: 'forest', bg: 'bg/forest', keysBar: true, mapBtn: true, next: 'quiz', render(n) {
     title(n, 'The forest');
     peng(n, 'hero/p_point2', 14, 90, 28, 'sway');
-    const bot = bottle(n, 70.5, 72, 8, el('div', { cls: 'nbig' }, '❓'), () => next());
+    const bot = bottle(n, 70.5, 72, 8, el('div', { cls: 'nbig' }, 'Answer!'), () => next());
     SCREENS[cur].step = bot;
   } });
   const STONES = [[63, 86], [49, 79], [37, 70], [33, 61], [40, 53], [47, 46], [54, 41], [58, 37], [56, 34], [54, 31.5]];
