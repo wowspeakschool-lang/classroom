@@ -471,10 +471,10 @@ function build() {
     };
   } });
   // подсказка: большая картинка, «A clue! What is it?»; Next — место пройдено, на карту
-  const clueScreen = (id, bg, pic, place) => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
+  const clueScreen = (id, bg, pic, place, px = 82, cx = 50) => add({ id, bg, keysBar: true, next: () => { S.done[place] = true; save(); SND.key(); return 'map'; }, render(n) {
     n.append(el('div', { cls: 'dim' }));
-    put(n, pic, 50, 90, 46, 'glow bounce');
-    peng(n, 'hero/p_happy', 82, 92, 34, 'sway');
+    put(n, pic, cx, 90, 46, 'glow bounce');
+    peng(n, 'hero/p_happy', px, 92, 34, 'sway');
   } });
   clueScreen('clue_house', 'bg/library_books', CLUEIMG.town, 'castle');
 
@@ -501,7 +501,7 @@ function build() {
     }
     SCREENS[cur].step = () => { if (!found) { pick(boys[0], true, true); return true; } return false; };
   } });
-  clueScreen('clue_tree', 'bg/town_v3', CLUEIMG.forest, 'town');
+  clueScreen('clue_tree', 'bg/town_v3', CLUEIMG.forest, 'town', 64, 46);   // правее, не закрывает жёлтую машину (Анна 29.12)
 
   // 6. Лес: бутылка у дерева → квиз на тропинке, за верный ответ загорается камень
   add({ id: 'forest', bg: 'bg/forest', keysBar: true, mapBtn: true, next: 'quiz', render(n) {

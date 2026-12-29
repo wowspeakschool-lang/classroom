@@ -316,7 +316,7 @@ function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width 
 // шаги сцены для кнопки Next: список функций, каждая — один шаг; кончились — Next ведёт дальше
 // шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
 function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
-const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st + (keep ? '' : ';display:none') }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
+const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
 /* ───────── сцены ВУ 7–9 ───────── */
 // бутылка с запиской: светится → пробка вылетает → записка разворачивается в свиток с заданием → закрыли → after()
 function bottle(n, x, y, h, text, after) {
