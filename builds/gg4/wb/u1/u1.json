@@ -1,0 +1,2549 @@
+[
+ [
+  "Homework 1",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Who we are</h2><p>Hi! Today we’re going to talk about clothes and accessories. You’ll learn how to describe what people are wearing.</p>"
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn the words: clothes and accessories. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "belt",
+       "translation": "ремень",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/belt.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "belt.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "handbag",
+       "translation": "сумочка",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/handbag.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "handbag.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "tie",
+       "translation": "галстук",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/tie.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "tie.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "tights",
+       "translation": "колготки",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/tights.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "tights.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "bracelet",
+       "translation": "браслет",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bracelet.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "bracelet.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "earrings",
+       "translation": "серьги",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/earrings.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "earrings.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "ring",
+       "translation": "кольцо",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/ring.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "ring.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "necklace",
+       "translation": "ожерелье",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/necklace.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "necklace.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "sandals",
+       "translation": "сандалии",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/sandals.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "sandals.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "cardigan",
+       "translation": "кардиган",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/cardigan.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "cardigan.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "leggings",
+       "translation": "леггинсы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/leggings.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "leggings.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn the words: patterns and styles. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "plain",
+       "translation": "однотонный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/plain.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "plain.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "striped",
+       "translation": "в полоску",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/striped.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "striped.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "spotted",
+       "translation": "в горошек",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/spotted.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "spotted.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "checked",
+       "translation": "в клетку",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/checked.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "checked.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "floral",
+       "translation": "в цветочек",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/floral.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "floral.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "baggy",
+       "translation": "мешковатый, свободный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/baggy.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "baggy.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "tight",
+       "translation": "узкий, обтягивающий",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/tight.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "tight.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "smart",
+       "translation": "нарядный, деловой",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/smart.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "smart.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "casual",
+       "translation": "повседневный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/casual.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "casual.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "stylish",
+       "translation": "стильный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/stylish.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "stylish.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "match",
+    {
+     "title": "Match the pictures to the patterns.",
+     "pairs": [
+      {
+       "left": "",
+       "right": "floral",
+       "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/floral.webp"
+      },
+      {
+       "left": "",
+       "right": "spotted",
+       "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/spotted.webp"
+      },
+      {
+       "left": "",
+       "right": "plain",
+       "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/plain.webp"
+      },
+      {
+       "left": "",
+       "right": "striped",
+       "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/striped.webp"
+      },
+      {
+       "left": "",
+       "right": "checked",
+       "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/checked.webp"
+      }
+     ]
+    }
+   ],
+   [
+    "match",
+    {
+     "title": "Match the definitions to the accessories.",
+     "pairs": [
+      {
+       "left": "You wear this on your arm, near your hand.",
+       "right": "bracelet"
+      },
+      {
+       "left": "You wear these on your feet in the summer.",
+       "right": "sandals"
+      },
+      {
+       "left": "You wear these on your ears.",
+       "right": "earrings"
+      },
+      {
+       "left": "You wear this to keep your trousers up.",
+       "right": "belt"
+      },
+      {
+       "left": "You wear this round your neck when it’s cold.",
+       "right": "scarf"
+      },
+      {
+       "left": "You wear this on your finger.",
+       "right": "ring"
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Look at the picture and drag the words into the text.",
+     "mode": "drag",
+     "text": "These are my Aunt Margaret and Uncle Emil – they’re going to the opera and they look very smart! Aunt Margaret is wearing a black __dress__, with a red __belt__, black __tights__ and red shoes. She’s carrying a red __handbag__.\nUncle Emil is wearing a white __shirt__, a red __tie__, a grey __jacket__, grey trousers and shiny black shoes.",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/scene_margaret_emil.webp"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Look at the picture and complete the blog entry. The first and last letters are in brackets.",
+     "mode": "type",
+     "text": "Look at this photo! Dad took it last year and it’s my favourite! Grandad is wearing his gardening clothes. They’re very old and __casual__ (c…l). Look at his __checked__ (c…d) shirt, blue __cardigan__ (c…n), __baggy__ (b…y) brown trousers and old black boots!\nBut Granny looks fantastic! She’s wearing a __striped__ (s…d) top, a __spotted__ (sp…d) skirt and pink trainers. I’m wearing grey __leggings__ (l…s) and a __floral__ (f…l) top.",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/scene_grandparents.webp"
+    }
+   ],
+   [
+    "task",
+    {
+     "title": "WRITING ✍️ What do people wear at work?",
+     "needs_review": true,
+     "html": "<p>Choose two jobs. Write three sentences about each person: what they usually wear, what they also wear and what they never wear.</p><ul><li>an office worker (woman)</li><li>a farmer (man)</li><li>a police officer (woman)</li><li>a football player (man)</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different job</b></p><p style=\"margin:0 0 6px\">A chef (man) usually wears a white jacket and baggy checked trousers. He also wears a tall white hat. He never wears sandals at work.</p></div>"
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you can describe any outfit. See you next time! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 2",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Past Simple</h2><p>Hi! Today we’re going to revise the Past Simple. You’ll learn how to talk and ask about a trip or a day in the past.</p>"
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+     "questions": [
+      {
+       "q": "",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "bracelet"
+        },
+        {
+         "text": "braselet"
+        },
+        {
+         "text": "bracelett"
+        }
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "bracelet.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "q": "",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "cardigen"
+        },
+        {
+         "text": "cardigan"
+        },
+        {
+         "text": "kardigan"
+        }
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "cardigan.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "q": "",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "legings"
+        },
+        {
+         "text": "leggins"
+        },
+        {
+         "text": "leggings"
+        }
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "leggings.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "q": "",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "stylish"
+        },
+        {
+         "text": "stilish"
+        },
+        {
+         "text": "stylich"
+        }
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "stylish.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "q": "",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "neklace"
+        },
+        {
+         "text": "necklace"
+        },
+        {
+         "text": "necklase"
+        }
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "necklace.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 1 · Past Simple</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Рассказываем о том, что уже закончилось: вчера, на прошлой неделе, два дня назад.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Было</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Не было</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Правильный глагол</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I finished breakfast.</b><br><span style=\"color:#6B7280;font-size:14px\">Я закончил завтракать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I didn’t finish breakfast.</b><br><span style=\"color:#6B7280;font-size:14px\">Я не закончил завтракать.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Непра&shy;вильный глагол</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">She went to London.</b><br><span style=\"color:#6B7280;font-size:14px\">Она ездила в Лондон.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">She didn’t go to Oxford.</b><br><span style=\"color:#6B7280;font-size:14px\">Она не ездила в Оксфорд.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как получить прошедшую форму</b><br>Правильный глагол: добавляем <b style=\"white-space:nowrap\">-ed</b>, <b>finish → finished</b><br>Неправильный нужно запомнить: <b>go → went</b>, <b>find → found</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you find your bag? — Yes, I did. / No, I didn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты нашёл сумку? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">When did she come?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Когда она пришла?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После did глагол без изменений</b><br><b>did</b> и <b>didn’t</b> уже показывают прошлое, поэтому дальше <b>go</b>, <b>find</b>, <b>finish</b>.</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Слова-подсказки</p><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">yesterday</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">last week</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">last year</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">two days ago</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">the day before yesterday</span><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>She didn’t went</b> ✗ → <b>She didn’t go</b> ✓<br><b>When did she came?</b> ✗ → <b>When did she come?</b> ✓</div></div></div>"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Write the verbs in the Past Simple.",
+     "mode": "type",
+     "text": "see — __saw__\neat — __ate__\nmeet — __met__\nread — __read__\ndrink — __drank__\ncome — __came__\nfeel — __felt__\nhave — __had__\nhear — __heard__\nmake — __made__"
+    }
+   ],
+   [
+    "order",
+    {
+     "title": "Kate went on a day trip last Saturday. Read the answers and put the words in order to make the questions.",
+     "items": [
+      {
+       "words": [
+        "Where",
+        "did",
+        "Kate",
+        "go?"
+       ],
+       "sentence": "Where did Kate go?",
+       "prompt": "She went to Brighton."
+      },
+      {
+       "words": [
+        "Did",
+        "she",
+        "take",
+        "a bus?"
+       ],
+       "sentence": "Did she take a bus?",
+       "prompt": "Yes, she did. She took a bus."
+      },
+      {
+       "words": [
+        "Who",
+        "did",
+        "she",
+        "meet",
+        "there?"
+       ],
+       "sentence": "Who did she meet there?",
+       "prompt": "She met Uncle Arthur."
+      },
+      {
+       "words": [
+        "What",
+        "did",
+        "she",
+        "visit",
+        "in Brighton?"
+       ],
+       "sentence": "What did she visit in Brighton?",
+       "prompt": "She visited the Brighton Pavilion."
+      },
+      {
+       "words": [
+        "Where",
+        "did",
+        "she",
+        "have",
+        "lunch?"
+       ],
+       "sentence": "Where did she have lunch?",
+       "prompt": "She had lunch in a café."
+      },
+      {
+       "words": [
+        "Did",
+        "she",
+        "eat",
+        "a lot of",
+        "food?"
+       ],
+       "sentence": "Did she eat a lot of food?",
+       "prompt": "No, but she ate a lot of ice cream."
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the sentences about Kate’s trip. The verb you need is already there: write it in the negative form.",
+     "mode": "type",
+     "text": "Kate __didn’t go|did not go__ to Bristol. She went to Brighton.\nShe __didn’t take|did not take__ a train. She took a bus.\nShe __didn’t meet|did not meet__ Aunt Celia there. She met Uncle Arthur.\nShe __didn’t visit|did not visit__ Brighton Museum. She visited the Brighton Pavilion.\nShe __didn’t have|did not have__ lunch in a restaurant. She had lunch in a café.\nShe __didn’t eat|did not eat__ a lot of food, but she ate a lot of ice cream afterwards!"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the text about Josh. Use the Past Simple.",
+     "mode": "type",
+     "text": "Yesterday, Josh __got up__ (get up) at seven and he __put on__ (put on) his school uniform. He __left__ (leave) home at eight. He __forgot__ (forget) to take his lunch with him, so he had a sandwich at the school canteen. When school __finished__ (finish), he __took__ (take) the bus home. He was too tired to walk. In the afternoon he __did__ (do) his homework. He __found__ (find) a great recipe for pasta online, so he __cooked__ (cook) dinner for the family. He __went__ (go) upstairs to his bedroom at ten o’clock."
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the dialogue about a trip to Scotland. Write one or two words in each space.",
+     "mode": "type",
+     "text": "A: Hi, Louis. __Did__ you enjoy your trip to Scotland?\nB: Yes, __I did|we did__. It was great!\nA: What did you __do|see|visit|like|enjoy__ there?\nB: Lots of things! We went to Edinburgh and we explored the area around the castle.\nA: __Did__ you stay in a hotel?\nB: No, __we didn’t|I didn’t|we did not|I did not__. We stayed with my grandparents. They have a flat in Edinburgh.\nA: And __when|what time|what day|which day__ did you get back?\nB: The day __before__ yesterday."
+    }
+   ],
+   [
+    "speaking",
+    {
+     "title": "SPEAKING 🎤 Talk about your last weekend.",
+     "needs_review": true,
+     "html": "<p>Say what you did and what you didn’t do. Say four or five sentences. Think about: places, people, food, homework.</p>",
+     "sample": "",
+     "sample_tts": {
+      "text": "I visited my cousins on Sunday. I didn’t watch TV.",
+      "voice": "en_GB-alba"
+     }
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can talk about any day in the past. See you soon! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 3",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Past Continuous and Past Simple</h2><p>Hi! Today we’re going to put two past tenses together. You’ll learn how to say what was happening when something else happened.</p>"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Remember the words 🔤 Drag the words into the sentences.",
+     "mode": "drag",
+     "text": "My trousers are too big. I need a __belt__.\nShe’s got two silver __earrings__, one in each ear.\nIt’s hot on the beach today. Put on your __sandals__!\nIt’s cold, so Mum is wearing black __tights__ under her skirt.\nDad always wears a white shirt and a blue __tie__ to the office."
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 1 · Past Continuous и Past Simple</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Одно действие шло долго, и во время него случилось другое, короткое. Ещё <b>Past Continuous</b> нужен, когда говорим, что шло в определённый момент: <b>At 5 p.m. she was playing tennis.</b></p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Шло: Past Continuous</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Случилось: Past Simple</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>was</b> (I, he, she, it) или <b>were</b> (you, we, they) + глагол с <b style=\"white-space:nowrap\">-ing</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>saw, found</b>, правильные с <b style=\"white-space:nowrap\">-ed</b>: <b>called</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример с when</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We were cycling</b><br><span style=\"color:#6B7280;font-size:14px\">Мы ехали на велосипедах,</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">when we saw a tomb.</b><br><span style=\"color:#6B7280;font-size:14px\">когда увидели гробницу.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример с while</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">While she was dancing,</b><br><span style=\"color:#6B7280;font-size:14px\">Пока она танцевала,</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">she fell into the river.</b><br><span style=\"color:#6B7280;font-size:14px\">она упала в реку.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 when или while</b><br><b>while</b>, «пока», ставим перед долгим действием: <b>while I was reading</b><br><b>when</b>, «когда», чаще ставим перед коротким: <b>when he came in</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">They weren’t dancing.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Они не танцевали.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What were you doing? — I was talking to Ben.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что ты делал? — Разговаривал с Беном.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем</b><br><b>dance → dancing</b>: <b>e</b> на конце убираем<br><b>swim → swimming, plan → planned</b>: короткий глагол, на конце одна гласная и одна согласная, согласную удваиваем<br><b>show → showing</b>: <b>w</b> не удваиваем<br><b>travel → travelling</b>: запоминаем</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>They was waiting</b> ✗ → <b>They were waiting</b> ✓<br><b>I was read</b> ✗ → <b>I was reading</b> ✓</div></div></div>"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "What were the Clark family doing at 5 p.m. yesterday? Look at the picture and use the Past Continuous.",
+     "mode": "type",
+     "text": "Mr and Mrs Clark and their children __were enjoying__ (enjoy) the warm summer weather. Mrs Clark __was relaxing__ (relax). She __wasn’t cooking|was not cooking__ (not cook). Mr Clark __was feeling__ (feel) hot because he __was standing__ (stand) next to the barbecue. Olivia and Bruce __weren’t swimming|were not swimming__ (not swim). They __were sitting__ (sit) next to the pool. The Clarks’ dog, Spike, __was sleeping__ (sleep) and Winnie the cat __was trying__ (try) to eat a sausage.",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/scene_barbecue.webp"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the dialogue. Use the Past Continuous.",
+     "mode": "type",
+     "text": "Marge: Where were you and Mac this morning, Eva? I __was looking for__ (look for) you, but you __weren’t answering|were not answering__ (not answer) your phones.\nEva: Sorry, Marge! I __was reading__ (read) some old books about Egyptian History at the library.\nMarge: Was Mac at the library too?\nEva: No, he wasn’t. He __was helping__ (help) Pops in the garage, so he didn’t hear the phone.\nMarge: What __were they doing__ (they / do) in there?\nEva: They __were packing__ (pack) the car for our next adventure.\nMarge: How exciting! Where are you going?\nEva: I can’t tell you, Marge. It’s a secret."
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read the sentences and choose the correct form.",
+     "questions": [
+      {
+       "q": "While Pops ___ in his diary, he heard the front door open.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "wrote"
+        },
+        {
+         "text": "was writing"
+        }
+       ]
+      },
+      {
+       "q": "While Pops ___ downstairs, Eva shouted: ‘Hello, Grandad! It’s us!’",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "went"
+        },
+        {
+         "text": "was going"
+        }
+       ]
+      },
+      {
+       "q": "Mac and Eva were standing in the kitchen when Pops ___ in.",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "came"
+        },
+        {
+         "text": "was coming"
+        }
+       ]
+      },
+      {
+       "q": "While Mac ___ some sandwiches, Eva fed the dog.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "made"
+        },
+        {
+         "text": "was making"
+        }
+       ]
+      },
+      {
+       "q": "While Mac and Eva ___ their tea, their mum came home from work.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "had"
+        },
+        {
+         "text": "were having"
+        }
+       ]
+      },
+      {
+       "q": "While Mum was talking to Pops, Eva ___ her a sandwich and a cup of tea.",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "gave"
+        },
+        {
+         "text": "was giving"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Read the story and choose the correct word.",
+     "mode": "choice",
+     "text": "__While__ Pops, Eva and Mac were cycling through the desert, they saw a tomb.\nThey were trying to find a way into the tomb __when__ Pops saw a small door. They went inside.\nPops and Mac were looking at the walls of the tomb __when__ Eva found Princess Zara’s necklace.\n__While__ she was trying to put on the necklace, somebody touched her neck.\nMac was standing near Eva __when__ she screamed. Then they saw Princess Zara!\n__While__ they were running out of the tomb, they dropped the necklace.",
+     "choices": [
+      [
+       "Then"
+      ],
+      [
+       "while"
+      ],
+      [
+       "while"
+      ],
+      [
+       "Then"
+      ],
+      [
+       "while"
+      ],
+      [
+       "Then"
+      ]
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Read the story about two explorers. Use the Past Simple or the Past Continuous.",
+     "mode": "type",
+     "text": "A hundred and fifty years ago, two explorers, George Blake and Stanley Wilson, __were travelling|were traveling__ (travel) through a forest. The sun __was shining__ (shine) and it was very hot. After some time they __stopped__ (stop) because they were tired. They __were sleeping__ (sleep) when George __heard__ (hear) a strange sound. It was a beautiful bird, a bird of paradise! It __was singing__ (sing) and another bird __was watching__ (watch) it. George __was drawing__ (draw) the birds when Stanley __woke up__ (wake up). ‘What’s that noise?’ he shouted. The birds were scared and flew away. George wasn’t happy!",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/scene_paradise.webp"
+    }
+   ],
+   [
+    "task",
+    {
+     "title": "WRITING ✍️ What were you doing yesterday?",
+     "needs_review": true,
+     "html": "<p>Write what you were doing at these times yesterday: <b>8 a.m.</b>, <b>1 p.m.</b>, <b>6 p.m.</b> and <b>9 p.m.</b> Then finish this sentence: <b>While I was … , …</b></p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: another day</b></p><p style=\"margin:0 0 6px\">At ten o’clock on Sunday morning, I was sleeping. At two o’clock, my brother and I were playing basketball in the park. At seven, I was having dinner with my family.</p><p style=\"margin:0 0 6px\">While we were playing basketball, it started to rain.</p></div>"
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! You can use two past tenses in one story now. See you next time! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 4",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Telling a story</h2><p>Hi! Today we’re going to tell stories about funny and strange things. You’ll learn how to start a story and how to react when a friend tells you one.</p>"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+     "mode": "type",
+     "text": "br__a__c__e__l__e__t (браслет)\nn__e__ckl__a__c__e__ (ожерелье)\nc__a__rd__i__g__a__n (кардиган)\ns__a__nd__a__ls (сандалии)\nh__a__ndb__a__g (сумочка)",
+     "line_image": [
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bracelet.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/necklace.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/cardigan.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/sandals.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/handbag.webp"
+     ]
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 1 · Рассказываем историю и слушаем друга</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты рассказываешь</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Guess what happened on Saturday!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Угадай, что случилось в субботу!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">First, we went to Lacey’s.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сначала мы пошли в «Лейси».</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Then, we went to Bramley’s.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Потом пошли в «Брамли».</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Finally, she found a pair she liked.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Наконец она нашла пару, которая ей понравилась.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты слушаешь и хочешь узнать, что дальше</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Then what? / So, what happened next?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">И что потом? / И что было дальше?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">So what did he do?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">И что он сделал?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты слушаешь и сочувствуешь, радуешься или удивляешься</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">No way!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не может быть!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Poor Zadie!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Бедная Зэди!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Lucky him!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Везёт ему!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How funny! / How embarrassing! / How strange!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как смешно! / Как неловко! / Как странно!</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 О ком говорим</b><br>Другу говорим <b>Poor you!</b> и <b>Lucky you!</b>, о нём: <b>Poor him!</b>, о ней: <b>Poor her!</b></div></div></div>",
+     "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A02.mp3"
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read what your friend says and choose the best answer.",
+     "questions": [
+      {
+       "q": "A: I had a basketball match yesterday, but I did something silly: I left my trainers at home.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "What?"
+        },
+        {
+         "text": "So what did you do?"
+        },
+        {
+         "text": "How interesting!"
+        }
+       ]
+      },
+      {
+       "q": "A: My sister is going to be on a quiz show on TV!",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "No way!"
+        },
+        {
+         "text": "Then what?"
+        },
+        {
+         "text": "Poor her!"
+        }
+       ]
+      },
+      {
+       "q": "A: Yesterday, Dad was cooking lunch. Then he started talking to Mum and he forgot about the food in the oven.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "Poor Mum!"
+        },
+        {
+         "text": "So, what happened next?"
+        },
+        {
+         "text": "Lucky him!"
+        }
+       ]
+      },
+      {
+       "q": "A: Guess what happened this morning!",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "Then what?"
+        },
+        {
+         "text": "So what did you do?"
+        },
+        {
+         "text": "What?"
+        }
+       ]
+      },
+      {
+       "q": "A: I won first prize in the painting competition.",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "How wonderful!"
+        },
+        {
+         "text": "So, what happened next?"
+        },
+        {
+         "text": "Poor you!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "order",
+    {
+     "title": "Put the words in order to make phrases for a story.",
+     "items": [
+      {
+       "words": [
+        "Guess",
+        "what",
+        "happened",
+        "on Friday!"
+       ],
+       "sentence": "Guess what happened on Friday!",
+       "prompt": "Start your story."
+      },
+      {
+       "words": [
+        "So,",
+        "what",
+        "happened",
+        "next?"
+       ],
+       "sentence": "So, what happened next?",
+       "prompt": "Ask what happened after that."
+      },
+      {
+       "words": [
+        "So",
+        "what",
+        "did",
+        "you",
+        "do?"
+       ],
+       "sentence": "So what did you do?",
+       "prompt": "Ask your friend what he or she did."
+      },
+      {
+       "words": [
+        "Finally,",
+        "I",
+        "found",
+        "my phone."
+       ],
+       "sentence": "Finally, I found my phone.",
+       "prompt": "Say how the story ended."
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Read the dialogue and drag the words into the gaps.",
+     "mode": "drag",
+     "text": "A: Hi, Zoe. Guess what __happened__ yesterday afternoon!\nB: What?\nA: I met Fred in town. __First__, we went to a restaurant. I had a burger, but Fred had three burgers and some chips.\nB: No __way__! Then what?\nA: __Then__, we went to the cinema and Fred had some popcorn and a drink.\nB: That’s a lot of food! So, what happened __next__?\nA: In the middle of the film, Fred got up and walked out of the cinema.\nB: What did you __do__?\nA: I went outside too. Fred was in the street and he was feeling very sick, so I took him home.\nB: __Poor__ Fred!"
+    }
+   ],
+   [
+    "sequence",
+    {
+     "title": "Look at the comic and put the dialogue in the correct order.",
+     "items": [
+      {
+       "text": "Kate: Guess what happened last week!"
+      },
+      {
+       "text": "Leo: What?"
+      },
+      {
+       "text": "Kate: It was Mum’s birthday so I made her a cake. I took the cake out of the oven and put it on the kitchen table."
+      },
+      {
+       "text": "Leo: So, what happened next?"
+      },
+      {
+       "text": "Kate: Dave phoned me and we started chatting. Then I remembered the cake and ran back to the kitchen. But the cake wasn’t on the table! It was on the floor and the dogs were eating it!"
+      },
+      {
+       "text": "Leo: How awful! So what did you do? Did you make another cake?"
+      },
+      {
+       "text": "Kate: No, I didn’t. I bought another cake from a shop. It was expensive and now I haven’t got any money."
+      },
+      {
+       "text": "Leo: Poor you!"
+      }
+     ],
+     "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/komiks_cake.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+    }
+   ],
+   [
+    "speaking",
+    {
+     "title": "SPEAKING 🎤 Tell a story about something funny or strange that happened to you.",
+     "needs_review": true,
+     "html": "<p>Start like this: <b>Guess what happened …!</b> Then use <b>First, … Then, … Finally, …</b> Say four or five sentences. You can make the story up.</p>",
+     "sample": "",
+     "sample_tts": {
+      "text": "Guess what happened on Sunday! First, I went to the park with my dog.",
+      "voice": "en_GB-alba"
+     }
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your friends will love your stories. See you soon! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 5",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Gemma’s blog</h2><p>Hi! Today we’re going to read a blog about old family photos. You’ll learn how to describe a person’s hair and face.</p>"
+    }
+   ],
+   [
+    "exact_input",
+    {
+     "title": "Mini-dictation 📝 Listen and write the word.",
+     "items": [
+      {
+       "prompt": "",
+       "accept": [
+        "handbag",
+        "a handbag"
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "handbag.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "prompt": "",
+       "accept": [
+        "leggings"
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "leggings.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "prompt": "",
+       "accept": [
+        "sandals"
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "sandals.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "prompt": "",
+       "accept": [
+        "striped"
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "striped.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "prompt": "",
+       "accept": [
+        "casual"
+       ],
+       "audio": "",
+       "audio_tts": {
+        "text": "casual.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn the words: hair and face. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "bald",
+       "translation": "лысый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bald.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "bald.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "a beard",
+       "translation": "борода",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/beard.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "a beard.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "a moustache",
+       "translation": "усы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/moustache.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "a moustache.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "shaved hair",
+       "translation": "бритая голова, очень короткие волосы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/shaved_hair.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "shaved hair.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "dyed hair",
+       "translation": "крашеные волосы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/dyed_hair.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "dyed hair.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "curly hair",
+       "translation": "кудрявые волосы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/lisa.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "curly hair.",
+        "voice": "en_US-amy"
+       }
+      },
+      {
+       "text": "wavy hair",
+       "translation": "волнистые волосы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/philippa.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "wavy hair.",
+        "voice": "en_US-amy"
+       }
+      },
+      {
+       "text": "straight hair",
+       "translation": "прямые волосы",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/gloria.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "straight hair.",
+        "voice": "en_US-amy"
+       }
+      },
+      {
+       "text": "spiky hair",
+       "translation": "волосы торчком",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/spiky_hair.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "spiky hair.",
+        "voice": "en_US-amy"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "match",
+    {
+     "title": "Listen and match the words to the pictures.",
+     "pairs": [
+      {
+       "left": "🔊",
+       "right": "bald",
+       "left_audio": "",
+       "left_audio_tts": {
+        "text": "bald.",
+        "voice": "en_GB-alba"
+       },
+       "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bald.webp"
+      },
+      {
+       "left": "🔊",
+       "right": "a beard",
+       "left_audio": "",
+       "left_audio_tts": {
+        "text": "a beard.",
+        "voice": "en_GB-alba"
+       },
+       "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/beard.webp"
+      },
+      {
+       "left": "🔊",
+       "right": "a moustache",
+       "left_audio": "",
+       "left_audio_tts": {
+        "text": "a moustache.",
+        "voice": "en_GB-alba"
+       },
+       "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/moustache.webp"
+      },
+      {
+       "left": "🔊",
+       "right": "shaved hair",
+       "left_audio": "",
+       "left_audio_tts": {
+        "text": "shaved hair.",
+        "voice": "en_GB-alba"
+       },
+       "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/shaved_hair.webp"
+      },
+      {
+       "left": "🔊",
+       "right": "dyed hair",
+       "left_audio": "",
+       "left_audio_tts": {
+        "text": "dyed hair.",
+        "voice": "en_GB-alba"
+       },
+       "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/dyed_hair.webp"
+      }
+     ]
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read Gemma’s blog and choose the correct answers.",
+     "material": "<h3>Gemma’s blog</h3><p><b>Sunday, 12 September</b></p><p>I was at Granny’s house yesterday and I was looking at some old photos of Granny’s parents. I love looking at their clothes because I’m interested in fashion. One day I’m going to be a famous fashion designer – or a model!</p><p>The old black and white photos from the 1950s are the coolest. Granny’s mum had short curly hair and she was very pretty. In one photo, Granny’s parents were in the garden. Granny’s mum was wearing a beautiful spotted dress. Very smart! Granny’s dad was bald and he had a moustache. He was wearing baggy trousers, a baggy cardigan and a checked shirt. Not very smart!</p><p>I also found a photo of Granny and Grandad when they were teenagers! How cool is that?! They were dancing at someone’s birthday party. Granny was wearing a striped skirt, a belt and a top. She was also wearing socks – with sandals! Grandad was wearing a shirt, a tie, tight trousers, and white socks with black shoes. Lots of white socks in the photo!</p><p>Granny said they went to parties every weekend and everyone danced to rock and roll music. Her mum hated the clothes Granny wore and she thought rock and roll was the worst music in the world! Amazing!</p>",
+     "questions": [
+      {
+       "q": "When were the clothes in the first photo popular?",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "in the 1950s"
+        },
+        {
+         "text": "in the 1980s"
+        },
+        {
+         "text": "last year"
+        }
+       ]
+      },
+      {
+       "q": "What does Gemma want to be?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "a photographer"
+        },
+        {
+         "text": "a fashion designer or a model"
+        },
+        {
+         "text": "a dancer"
+        }
+       ]
+      },
+      {
+       "q": "Which were Gemma’s favourite photos?",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "the photos of her friends"
+        },
+        {
+         "text": "the new colour photos"
+        },
+        {
+         "text": "the old black and white photos"
+        }
+       ]
+      },
+      {
+       "q": "Were Granny’s dad’s clothes casual or smart in the first photo?",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "casual"
+        },
+        {
+         "text": "smart"
+        }
+       ]
+      },
+      {
+       "q": "How old were Granny and Grandad in the second photo?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "They were children."
+        },
+        {
+         "text": "They were teenagers."
+        },
+        {
+         "text": "They were fifty."
+        }
+       ]
+      },
+      {
+       "q": "What was Granny wearing on her feet in the second photo?",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "black shoes"
+        },
+        {
+         "text": "boots"
+        },
+        {
+         "text": "socks and sandals"
+        }
+       ]
+      },
+      {
+       "q": "Did Granny’s mum like rock and roll?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "Yes, she loved it."
+        },
+        {
+         "text": "No, she hated it."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "sort",
+    {
+     "title": "Read the blog again. Who was wearing these clothes?",
+     "material": "<h3>Gemma’s blog</h3><p><b>Sunday, 12 September</b></p><p>I was at Granny’s house yesterday and I was looking at some old photos of Granny’s parents. I love looking at their clothes because I’m interested in fashion. One day I’m going to be a famous fashion designer – or a model!</p><p>The old black and white photos from the 1950s are the coolest. Granny’s mum had short curly hair and she was very pretty. In one photo, Granny’s parents were in the garden. Granny’s mum was wearing a beautiful spotted dress. Very smart! Granny’s dad was bald and he had a moustache. He was wearing baggy trousers, a baggy cardigan and a checked shirt. Not very smart!</p><p>I also found a photo of Granny and Grandad when they were teenagers! How cool is that?! They were dancing at someone’s birthday party. Granny was wearing a striped skirt, a belt and a top. She was also wearing socks – with sandals! Grandad was wearing a shirt, a tie, tight trousers, and white socks with black shoes. Lots of white socks in the photo!</p><p>Granny said they went to parties every weekend and everyone danced to rock and roll music. Her mum hated the clothes Granny wore and she thought rock and roll was the worst music in the world! Amazing!</p>",
+     "groups": [
+      {
+       "name": "Granny’s mum",
+       "items": [
+        {
+         "text": "a spotted dress"
+        }
+       ]
+      },
+      {
+       "name": "Granny’s dad",
+       "items": [
+        {
+         "text": "a checked shirt"
+        },
+        {
+         "text": "a baggy cardigan"
+        }
+       ]
+      },
+      {
+       "name": "Granny",
+       "items": [
+        {
+         "text": "a striped skirt"
+        },
+        {
+         "text": "a belt"
+        },
+        {
+         "text": "sandals"
+        }
+       ]
+      },
+      {
+       "name": "Grandad",
+       "items": [
+        {
+         "text": "a tie"
+        },
+        {
+         "text": "tight trousers"
+        },
+        {
+         "text": "black shoes"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Look at the pictures and complete the descriptions. The first and last letters are in brackets.",
+     "mode": "type",
+     "text": "Gerry is my uncle. He’s __bald__ (b…d) and he’s got a __beard__ (b…d) and a __moustache|mustache__ (m…e).\nLee and Dave are brothers. Lee has __shaved__ (s…d) hair.\nDave has __dyed__ (d…d) __spiky__ (s…y) hair.\nLisa, Philippa and Gloria are friends. Lisa has __curly__ (c…y) red hair.\nPhilippa has __wavy__ (w…y) brown hair.\nGloria has __straight__ (s…t) blond hair.",
+     "line_image": [
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/gerry.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/lee.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/dave.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/lisa.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/philippa.webp",
+      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/gloria.webp"
+     ]
+    }
+   ],
+   [
+    "task",
+    {
+     "title": "WRITING ✍️ Describe your hair and the clothes you are wearing today.",
+     "needs_review": true,
+     "html": "<p>Write four or five sentences. Start like this: <b>I’ve got … hair. Today I’m wearing …</b></p><p>What colour are your clothes? Are they plain, striped or checked? Are they casual or smart?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person</b></p><p style=\"margin:0 0 6px\">My sister has got long wavy hair. It’s brown. Today she’s wearing a plain white T-shirt, a floral skirt and sandals. She’s also wearing a silver bracelet. Her clothes are casual, but she looks stylish!</p></div>"
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Great! Now you can describe any photo in your family album. See you next time! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 6",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · What are they like?</h2><p>Hi! Today we’re going to talk about personality. You’ll learn how to say what your friends are like and how to make negative adjectives.</p>"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Mini-dictation 📝 Complete the sentences. The first and last letters are in brackets.",
+     "mode": "type",
+     "text": "My grandad hasn’t got any hair. He’s __bald__ (b…d).\nThere are flowers on her dress. It’s a __floral__ (f…l) dress.\nHis jeans are very big for him. They’re __baggy__ (b…y).\nMum wears a gold __ring__ (r…g) on her finger.\nMy T-shirt is blue and it hasn’t got a pattern. It’s __plain__ (p…n)."
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn the words: personality. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "friendly",
+       "translation": "дружелюбный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/friendly.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "friendly.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "kind",
+       "translation": "добрый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/kind.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "kind.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "funny",
+       "translation": "смешной",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/funny.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "funny.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "generous",
+       "translation": "щедрый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/generous.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "generous.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "polite",
+       "translation": "вежливый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/polite.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "polite.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "hard-working",
+       "translation": "трудолюбивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/hard_working.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "hard-working.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "serious",
+       "translation": "серьёзный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/serious.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "serious.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "shy",
+       "translation": "застенчивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/shy.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "shy.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "talkative",
+       "translation": "разговорчивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/talkative.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "talkative.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "lazy",
+       "translation": "ленивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/lazy.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "lazy.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "selfish",
+       "translation": "эгоистичный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/selfish.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "selfish.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "rude",
+       "translation": "грубый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/rude.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "rude.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn the words with un-, dis- and im-. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "unfriendly",
+       "translation": "недружелюбный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/unfriendly.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "unfriendly.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "unkind",
+       "translation": "недобрый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/unkind.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "unkind.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "untidy",
+       "translation": "неаккуратный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/untidy.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "untidy.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "disorganised",
+       "translation": "неорганизованный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/disorganised.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "disorganised.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "impolite",
+       "translation": "невежливый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/impolite.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "impolite.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "impatient",
+       "translation": "нетерпеливый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/impatient.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "impatient.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "LISTENING 🎧 Listen to Dennis and his mum. Choose the correct picture.",
+     "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A03.mp3",
+     "skill": "listening",
+     "questions": [
+      {
+       "q": "Who is Stanley?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/boy_a.webp"
+        },
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/boy_b.webp"
+        },
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/boy_c.webp"
+        }
+       ]
+      },
+      {
+       "q": "Who is Martha?",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/girl_a.webp"
+        },
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/girl_b.webp"
+        },
+        {
+         "text": "",
+         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/girl_c.webp"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "truefalse",
+    {
+     "title": "LISTENING 🎧 Listen again. True or false?",
+     "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A03.mp3",
+     "skill": "listening",
+     "statements": [
+      {
+       "text": "Dennis met Martha and Stanley a long time ago.",
+       "correct": false
+      },
+      {
+       "text": "Dennis wants to invite them to his house tomorrow.",
+       "correct": false
+      },
+      {
+       "text": "Martha and Stanley are both in Dennis’s class.",
+       "correct": false
+      },
+      {
+       "text": "Dennis had a Science lesson today.",
+       "correct": true
+      },
+      {
+       "text": "Dennis thinks Stanley is funny.",
+       "correct": true
+      },
+      {
+       "text": "Ben has got dark spiky hair.",
+       "correct": true
+      },
+      {
+       "text": "Martha has got curly red hair.",
+       "correct": false
+      },
+      {
+       "text": "Martha is hard-working.",
+       "correct": true
+      }
+     ]
+    }
+   ],
+   [
+    "match",
+    {
+     "title": "Match the sentences to the adjectives.",
+     "pairs": [
+      {
+       "left": "He hates working. He prefers to sit on the sofa all day.",
+       "right": "lazy"
+      },
+      {
+       "left": "She likes giving people things because she wants them to be happy.",
+       "right": "generous"
+      },
+      {
+       "left": "He never stops chatting!",
+       "right": "talkative"
+      },
+      {
+       "left": "She always says ‘please’ and ‘thank you’.",
+       "right": "polite"
+      },
+      {
+       "left": "He isn’t interested in other people, only in himself!",
+       "right": "selfish"
+      },
+      {
+       "left": "She doesn’t laugh or joke a lot.",
+       "right": "serious"
+      },
+      {
+       "left": "He is nervous when he meets new people.",
+       "right": "shy"
+      },
+      {
+       "left": "She never says ‘please’ or ‘thank you’.",
+       "right": "rude"
+      }
+     ]
+    }
+   ],
+   [
+    "sort",
+    {
+     "title": "How do we make these adjectives negative? Put them into groups.",
+     "groups": [
+      {
+       "name": "un-",
+       "items": [
+        {
+         "text": "friendly"
+        },
+        {
+         "text": "tidy"
+        },
+        {
+         "text": "kind"
+        }
+       ]
+      },
+      {
+       "name": "dis-",
+       "items": [
+        {
+         "text": "organised"
+        }
+       ]
+      },
+      {
+       "name": "im-",
+       "items": [
+        {
+         "text": "polite"
+        },
+        {
+         "text": "patient"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the text about Mr Crotchett. Make the adjectives negative with un-, dis- or im-.",
+     "mode": "type",
+     "text": "Mr Crotchett was a strange man. People didn’t visit him because he was __unfriendly__ (friendly). His clothes weren’t smart – he was rather __untidy__ (tidy). He was also __disorganised|disorganized__ (organised) and he never remembered where he put things. He sometimes went shopping in town, but he was __impatient__ (patient) and he hated waiting in queues. He was also very __impolite__ (polite) and he never said ‘thank you’ to shop assistants. But Mr Crotchett was also a grandad. He loved his little granddaughter, Hilda, very much. He was never __unkind__ (kind) to her!"
+    }
+   ],
+   [
+    "speaking",
+    {
+     "title": "SPEAKING 🎤 What is your best friend like?",
+     "needs_review": true,
+     "html": "<p>Use three or four adjectives. Explain why you think so. Say four or five sentences.</p>",
+     "sample": "",
+     "sample_tts": {
+      "text": "My cousin is very generous. He always shares his sweets with me.",
+      "voice": "en_GB-alba"
+     }
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can talk about people’s personality. See you soon! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 7",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Describing a person</h2><p>Hi! Today we’re going to read about a very nice man. You’ll learn how to write a description of a person in three paragraphs.</p>"
+    }
+   ],
+   [
+    "order",
+    {
+     "title": "Remember the words 🔤 Look at the picture and put the letters in order.",
+     "items": [
+      {
+       "words": [
+        "p",
+        "o",
+        "l",
+        "i",
+        "t",
+        "e"
+       ],
+       "sentence": "polite",
+       "prompt": "вежливый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/polite.webp"
+      },
+      {
+       "words": [
+        "l",
+        "a",
+        "z",
+        "y"
+       ],
+       "sentence": "lazy",
+       "prompt": "ленивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/lazy.webp"
+      },
+      {
+       "words": [
+        "s",
+        "h",
+        "y"
+       ],
+       "sentence": "shy",
+       "prompt": "застенчивый",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/shy.webp"
+      },
+      {
+       "words": [
+        "s",
+        "e",
+        "l",
+        "f",
+        "i",
+        "s",
+        "h"
+       ],
+       "sentence": "selfish",
+       "prompt": "эгоистичный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/selfish.webp"
+      },
+      {
+       "words": [
+        "s",
+        "e",
+        "r",
+        "i",
+        "o",
+        "u",
+        "s"
+       ],
+       "sentence": "serious",
+       "prompt": "серьёзный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/serious.webp"
+      }
+     ]
+    }
+   ],
+   [
+    "flashcards",
+    {
+     "title": "Learn two more words about appearance. Tap a card to hear the word and see the translation.",
+     "cards": [
+      {
+       "text": "slim",
+       "translation": "стройный",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/slim.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "slim.",
+        "voice": "en_GB-alba"
+       }
+      },
+      {
+       "text": "well-built",
+       "translation": "крепкого телосложения",
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/well_built.webp",
+       "audio": "",
+       "audio_tts": {
+        "text": "well-built.",
+        "voice": "en_GB-alba"
+       }
+      }
+     ]
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 1 · Порядок прилагательных</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Прилагательных может быть несколько. Тогда они идут по порядку, а предмет стоит в конце.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:45%\">Что говорим</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:55%\">Примеры</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">1. наше мнение</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>stylish, smart, beautiful</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">2. размер и форма</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>big, long, short, baggy, straight</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">3. возраст</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>new, old</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">4. узор</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>plain, spotted, striped</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">5. цвет</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>red, blond, black and white</b></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Примеры</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">a short new red dress</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">короткое новое красное платье</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">long blond hair</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">длинные светлые волосы</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">big old T-shirts</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">большие старые футболки</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>a red long coat</b> ✗ → <b>a long red coat</b> ✓</div></div></div>"
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read Haley’s description of Russell and choose the correct answers.",
+     "material": "<h3>A very nice man! <span style=\"font-weight:400\">by Haley</span></h3><p><b>1</b> Russell Holmes is our neighbour. He’s rather short but well-built and he’s got wavy brown hair, brown eyes, a beard and a moustache. Russell is a vet, and when he goes to work he wears casual clothes: jeans, a checked shirt and a stylish black jacket. He always looks cool.</p><p><b>2</b> We met Russell two years ago. Mum and I were walking to town when a van arrived at the house next door. Russell got out, smiled and told us his name. We liked him straight away.</p><p><b>3</b> At the beginning, I thought Russell was serious, but he loves chatting and telling jokes. He’s interested in sport and music, and I am too. He’s kind and he sometimes helps me with my Biology homework. He’s a great neighbour!</p>",
+     "questions": [
+      {
+       "q": "Who is Russell?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "Haley’s teacher"
+        },
+        {
+         "text": "Haley’s neighbour"
+        },
+        {
+         "text": "Haley’s uncle"
+        }
+       ]
+      },
+      {
+       "q": "Is Russell a tall man?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "Yes, he is."
+        },
+        {
+         "text": "No, he isn’t."
+        }
+       ]
+      },
+      {
+       "q": "What clothes does he wear when he goes to work?",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "a white shirt and a tie"
+        },
+        {
+         "text": "a smart jacket and trousers"
+        },
+        {
+         "text": "jeans, a checked shirt and a black jacket"
+        }
+       ]
+      },
+      {
+       "q": "When did Haley meet him?",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "two years ago"
+        },
+        {
+         "text": "two weeks ago"
+        },
+        {
+         "text": "last summer"
+        }
+       ]
+      },
+      {
+       "q": "Is Russell talkative?",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "Yes, he is."
+        },
+        {
+         "text": "No, he isn’t."
+        }
+       ]
+      },
+      {
+       "q": "What are Russell and Haley interested in?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "fashion and art"
+        },
+        {
+         "text": "sport and music"
+        },
+        {
+         "text": "animals and films"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read the description again. Which paragraph is it?",
+     "material": "<h3>A very nice man! <span style=\"font-weight:400\">by Haley</span></h3><p><b>1</b> Russell Holmes is our neighbour. He’s rather short but well-built and he’s got wavy brown hair, brown eyes, a beard and a moustache. Russell is a vet, and when he goes to work he wears casual clothes: jeans, a checked shirt and a stylish black jacket. He always looks cool.</p><p><b>2</b> We met Russell two years ago. Mum and I were walking to town when a van arrived at the house next door. Russell got out, smiled and told us his name. We liked him straight away.</p><p><b>3</b> At the beginning, I thought Russell was serious, but he loves chatting and telling jokes. He’s interested in sport and music, and I am too. He’s kind and he sometimes helps me with my Biology homework. He’s a great neighbour!</p>",
+     "questions": [
+      {
+       "q": "Which paragraph describes how Haley met Russell?",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "paragraph 1"
+        },
+        {
+         "text": "paragraph 2"
+        },
+        {
+         "text": "paragraph 3"
+        }
+       ]
+      },
+      {
+       "q": "Which paragraph describes Russell’s appearance?",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "paragraph 1"
+        },
+        {
+         "text": "paragraph 2"
+        },
+        {
+         "text": "paragraph 3"
+        }
+       ]
+      },
+      {
+       "q": "Which paragraph describes Russell’s personality?",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "paragraph 1"
+        },
+        {
+         "text": "paragraph 2"
+        },
+        {
+         "text": "paragraph 3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "sort",
+    {
+     "title": "Plan your own description. Put the sentences into three paragraphs.",
+     "groups": [
+      {
+       "name": "1. Appearance",
+       "items": [
+        {
+         "text": "She’s tall and slim."
+        },
+        {
+         "text": "He’s got short dark hair."
+        },
+        {
+         "text": "She usually wears casual clothes."
+        }
+       ]
+      },
+      {
+       "name": "2. How we met",
+       "items": [
+        {
+         "text": "We met at a summer camp."
+        },
+        {
+         "text": "I was waiting for a bus when I saw him."
+        }
+       ]
+      },
+      {
+       "name": "3. Personality",
+       "items": [
+        {
+         "text": "He’s generous and funny."
+        },
+        {
+         "text": "She’s interested in music."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "order",
+    {
+     "title": "My Aunt Sophie: put the words in the correct order.",
+     "items": [
+      {
+       "words": [
+        "straight",
+        "blond",
+        "hair"
+       ],
+       "sentence": "straight blond hair",
+       "prompt": "She’s got …"
+      },
+      {
+       "words": [
+        "big",
+        "blue",
+        "eyes"
+       ],
+       "sentence": "big blue eyes",
+       "prompt": "She’s got …"
+      },
+      {
+       "words": [
+        "long",
+        "plain",
+        "black",
+        "dresses"
+       ],
+       "sentence": "long plain black dresses",
+       "prompt": "At work she usually wears …"
+      },
+      {
+       "words": [
+        "smart",
+        "black",
+        "trousers"
+       ],
+       "sentence": "smart black trousers",
+       "prompt": "She also wears …"
+      },
+      {
+       "words": [
+        "stylish",
+        "white",
+        "shirts"
+       ],
+       "sentence": "stylish white shirts",
+       "prompt": "She wears them with …"
+      },
+      {
+       "words": [
+        "baggy",
+        "old",
+        "green",
+        "cardigan"
+       ],
+       "sentence": "baggy old green cardigan",
+       "prompt": "At the weekend she prefers jeans and a …"
+      },
+      {
+       "words": [
+        "short",
+        "grey",
+        "skirt"
+       ],
+       "sentence": "short grey skirt",
+       "prompt": "At the moment she’s wearing a …"
+      },
+      {
+       "words": [
+        "spotted",
+        "black and white",
+        "top"
+       ],
+       "sentence": "spotted black and white top",
+       "prompt": "… and a …"
+      }
+     ]
+    }
+   ],
+   [
+    "task",
+    {
+     "title": "WRITING ✍️ Write about your classmate.",
+     "needs_review": true,
+     "html": "<p>Write three short paragraphs. The questions will help you.</p><p><b>1.</b> What’s your classmate’s name? Is he/she tall or short, slim or well-built? What are his/her hair and eyes like? What clothes does he/she usually wear?</p><p><b>2.</b> When did you meet? What were you doing when you met him/her?</p><p><b>3.</b> What did you think about him/her at the beginning? What is he/she like? What is he/she interested in?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person</b></p><p style=\"margin:0 0 6px\">Mr Lee is my swimming coach. He’s tall and well-built. He’s got short black hair and brown eyes. He usually wears a plain blue T-shirt and shorts.</p><p style=\"margin:0 0 6px\">I met Mr Lee three years ago. I was sitting by the pool when he came up to me and said hello.</p><p style=\"margin:0 0 6px\">At the beginning, I thought he was very serious, but he’s friendly and patient. He’s interested in sport and travelling. He’s a great coach!</p></div>"
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your description is ready. See you next time! 👋</p>"
+    }
+   ]
+  ]
+ ],
+ [
+  "Homework 8",
+  [
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 1 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: clothes, personality, past tenses and stories. You’ll see what you already know well.</p>"
+    }
+   ],
+   [
+    "exact_input",
+    {
+     "title": "Mini-dictation 📝 Look at the picture and write the word.",
+     "items": [
+      {
+       "prompt": "усы",
+       "accept": [
+        "a moustache",
+        "moustache",
+        "a mustache",
+        "mustache"
+       ],
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/moustache.webp"
+      },
+      {
+       "prompt": "борода",
+       "accept": [
+        "a beard",
+        "beard"
+       ],
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/beard.webp"
+      },
+      {
+       "prompt": "серьги",
+       "accept": [
+        "earrings"
+       ],
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/earrings.webp"
+      },
+      {
+       "prompt": "браслет",
+       "accept": [
+        "a bracelet",
+        "bracelet"
+       ],
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bracelet.webp"
+      },
+      {
+       "prompt": "разговорчивый",
+       "accept": [
+        "talkative"
+       ],
+       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/talkative.webp"
+      }
+     ]
+    }
+   ],
+   [
+    "quiz",
+    {
+     "title": "Read the sentences and choose the correct word.",
+     "questions": [
+      {
+       "q": "Joe’s got ___ hair. It’s purple!",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "shaved"
+        },
+        {
+         "text": "dyed"
+        },
+        {
+         "text": "fair"
+        }
+       ]
+      },
+      {
+       "q": "Sue doesn’t speak nicely to people. She’s very ___.",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "rude"
+        },
+        {
+         "text": "polite"
+        },
+        {
+         "text": "friendly"
+        }
+       ]
+      },
+      {
+       "q": "Mark hasn’t got straight hair. He’s got ___ hair.",
+       "type": "single",
+       "correct": [
+        0
+       ],
+       "options": [
+        {
+         "text": "wavy"
+        },
+        {
+         "text": "blond"
+        },
+        {
+         "text": "dark"
+        }
+       ]
+      },
+      {
+       "q": "Frank never thinks about other people. He’s ___.",
+       "type": "single",
+       "correct": [
+        2
+       ],
+       "options": [
+        {
+         "text": "serious"
+        },
+        {
+         "text": "generous"
+        },
+        {
+         "text": "selfish"
+        }
+       ]
+      },
+      {
+       "q": "My grandad hasn’t got any hair. He’s ___.",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "bored"
+        },
+        {
+         "text": "bald"
+        },
+        {
+         "text": "shy"
+        }
+       ]
+      },
+      {
+       "q": "Olive’s untidy and ___, so she can never find anything!",
+       "type": "single",
+       "correct": [
+        1
+       ],
+       "options": [
+        {
+         "text": "impatient"
+        },
+        {
+         "text": "disorganised"
+        },
+        {
+         "text": "unkind"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Look at Ronnie and complete the description. The first and last letters are in brackets.",
+     "mode": "type",
+     "text": "Ronnie isn’t happy because his clothes are too big for him. He’s wearing long white __socks__ (s…s) and white trainers. He’s also wearing __baggy__ (b…y) brown shorts, a long black __belt__ (b…t), a blue __cardigan__ (c…n) and a blue and white __striped__ (s…d) shirt. The red __scarf__ (s…f) round his neck is very long!",
+     "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/ronnie.webp"
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Read the story. Use the Past Simple or the Past Continuous.",
+     "mode": "type",
+     "text": "It was a warm day. The sun __was shining__ (shine) and the birds __were singing__ (sing) in the sky. Suddenly, the explorers __heard__ (hear) a strange noise in the forest. They __didn’t know|did not know__ (not know) what it was. So, what __did they do__ (they / do)? They __ran__ (run) back to the car."
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Complete the sentences. Use the Past Simple or the Past Continuous.",
+     "mode": "type",
+     "text": "I __was tidying__ (tidy) my room when I found my keys.\nWhile they __were climbing__ (climb) the mountain, they had a bad accident.\nWhat were you watching on TV when I __called__ (call) you?\nWhile we __were putting__ (put) on our coats, it started to snow.\nWhile Mum was waiting for the bus, she __saw__ (see) her best friend.\nI __wasn’t sleeping|was not sleeping__ (not sleep) when Dad arrived home from the airport."
+    }
+   ],
+   [
+    "gaps",
+    {
+     "title": "Read the dialogue and drag the words into the gaps.",
+     "mode": "drag",
+     "text": "A: __Guess__ what happened to Angie Walters yesterday?\nB: __What__?\nA: She wanted to buy a birthday present for her mother, but she didn’t want to buy her flowers again. __First__, she went to a shop with accessories. She looked at hundreds of bracelets and necklaces, but she didn’t like them.\nB: So, what happened __next__?\nA: Then, she went to a book shop. She was there for an hour, but she didn’t buy a book.\nB: Why not?\nA: She said her mother has too many books!\nB: __No__ way! Then what?\nA: She went to a flower shop and bought some flowers.\nB: __Poor__ Mrs Walters! Flowers – again."
+    }
+   ],
+   [
+    "speaking",
+    {
+     "title": "SPEAKING 🎤 Describe a person in your family.",
+     "needs_review": true,
+     "html": "<p>Say five or six sentences: hair and face, favourite clothes, personality.</p>",
+     "sample": "",
+     "sample_tts": {
+      "text": "My grandpa has got a long white beard. He’s very generous.",
+      "voice": "en_GB-alba"
+     }
+    }
+   ],
+   [
+    "text",
+    {
+     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Congratulations! You’ve finished Unit 1. Good luck with the test! 👋</p>"
+    }
+   ]
+  ]
+ ]
+]
