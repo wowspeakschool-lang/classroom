@@ -76,8 +76,6 @@
    · ДЗ 7 — https://app.wowteach.ru/?run=4ea64841-1621-4e57-800a-a451fbccf75d&preview=1
 
 
-🔴 **299.** Лист получен 29.12, картинки нарезаны (`media/gg1/u5/superdug_beach_v2.webp`, `media/gg1/u8/mandy_phone_v2.webp`), превью отправлено. Ждём «ок», потом загрузить в хранилище и заменить в GG1 ю5 ДЗ 3 б8 и ю8 ДЗ 4 б8.
-
    https://app.wowteach.ru/?run=e8e20c31-571c-4394-a478-9e7ea781a8a7&preview=1
 
 **Что за мной**
