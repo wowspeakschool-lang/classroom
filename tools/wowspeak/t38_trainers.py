@@ -33,9 +33,11 @@ S={
              ('Say three words you think of: a copy.','©️'),
              ('Say three words you think of: paying double.','💳'),
              ('Say three words you think of: last season.','🗓️')],
- 'vq':[('Watch the first minute with no sound — what is happening?','🔇'),
-       ('Guess what they are saying.','💭'),
-       ('Now watch with sound: were you close?','🔊')],
+ # Ролик без речи: формат «угадай, что говорят» в нём пустой.
+ # Вопросы переписаны под то, что в видео действительно есть.
+ 'vq':[('Before you watch — guess what it will be about.','🔮'),
+       ('Guess two things it will show.','2️⃣'),
+       ('Now watch: were you right?','✅')],
  'w1012':['trainers','logo','laces','shoebox','sole','insole'],
  'w13':['trainers','logo','laces','shoebox','sole','heel'],
  # Цепочка: после КАЖДОЙ подсказки идёт «Add one», иначе цепочка

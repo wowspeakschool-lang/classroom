@@ -107,6 +107,13 @@ def run_mood(S):
 case('шкала 1-5, а на слайде рожицы',
      lambda: run_mood({'rot':35,'moods_beg':[('😄','Great'),('🙂','Fine')],'moods_adv':[]}))
 
+def run_vid(S):
+    out=[]; L.check_video(S,out.append); return out
+case('вопрос к видео про речь, а речь не объявлена',
+     lambda: run_vid({'rot':38,'vq':[('Guess what they are saying.','x')]}))
+case('вопрос про слова на слух',
+     lambda: run_vid({'rot':38,'vq':[('Write down three words you hear.','x')]}))
+
 print('эталон: безупречный реквизит и шаблон')
 clean = run_prop({'kind':'week','people':['A','B','C'],
                   'busy':{'A':['Mon','Wed','Fri'],'B':['Tue','Wed','Sat'],
@@ -130,7 +137,9 @@ clean = run_prop({'kind':'week','people':['A','B','C'],
                  'odd_rounds_1012':[(['waste','recycle','reuse','bin'],3)],
                  'odd_rounds_13':[(['single-use','cut down on','greenwashing','bin'],3)]}) \
       + run_off({'mini_frame':'Ask the group one by one - find a name for every line.'}) \
-      + run_mood({'rot':35,'moods_beg':[('1️⃣','Rough'),('5️⃣','Great')],'moods_adv':[]})
+      + run_mood({'rot':35,'moods_beg':[('1️⃣','Rough'),('5️⃣','Great')],'moods_adv':[]}) \
+      + run_vid({'rot':38,'vq':[('Before you watch — guess what it will be about.','x')]}) \
+      + run_vid({'rot':38,'video_speech':True,'vq':[('Guess what they are saying.','x')]})
 print('  на исправном:', '; '.join(clean) if clean else 'замечаний нет')
 
 caught=0

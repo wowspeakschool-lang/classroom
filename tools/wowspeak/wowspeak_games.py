@@ -233,6 +233,7 @@ def g_quiz_series(prs,bg,items,helpers=None,title=None,mode='picture',nopt=4,
     outs=[]
     for k in range(n):
         ok=B.new_slide(prs,GREEN); bad=B.new_slide(prs,AMBER)
+        for sl in (ok,bad): sl._element.set('show','0')   # см. _feedback
         outs.append((ok,bad)); helpers+=[ok,bad]
     for k,(word,extra) in enumerate(items):
         s=qs[k]; ok,bad=outs[k]
@@ -398,6 +399,12 @@ def _feedback(prs,q,nxt,last=False,helpers=None):
     На каждом - настоящая кнопка (правило 7), слайд целиком тоже кликается."""
     helpers=[] if helpers is None else helpers
     ok=B.new_slide(prs,GREEN); bad=B.new_slide(prs,AMBER)
+    # Экраны Correct / Try again прячем из показа. Ссылки на скрытый слайд
+    # работают, а стрелка его пропускает. Аня, 29.12.2026: «если пролистать
+    # вопросы подряд и не нажать назад, уходит в технический слайд Yes,
+    # correct» - карточки игры лежат в конце файла, и сразу за последней
+    # начинался блок обратной связи соседней игры.
+    for sl in (ok,bad): sl._element.set('show','0')
     helpers+=[ok,bad]
     link_whole_slide(ok,nxt,GREEN)
     B.text(ok,1.0,1.95,11.3,1.4,[[('YES! Correct! 🎉',54,B.GOLD,True,B.TF)]],

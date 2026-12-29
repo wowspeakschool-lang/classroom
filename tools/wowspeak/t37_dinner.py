@@ -27,9 +27,11 @@ S={
              ('Hands up if you would plan every question in advance.','📝'),
              ('Hands up if the food would matter at all.','🍽️'),
              ('Hands up if you would sit down with somebody you disagree with.','⚔️')],
- 'vq':[('Say three words you expect before you watch.','3️⃣'),
-       ('Say three words you would use about the guest.','💬'),
-       ('Now watch: did your words come up?','✅')],
+ # Ролик без речи: формат «угадай, что говорят» в нём пустой.
+ # Вопросы переписаны под то, что в видео действительно есть.
+ 'vq':[('Count how many guests they talk about.','🔢'),
+       ('Count how many questions get asked.','❓'),
+       ('Watch again: which answer surprised you?','😮')],
  'w1012':['invitation','place card','dinner table','question','autograph','menu'],
  'w13':['invitation','place card','dinner table','question','autograph','empty chair'],
  'mini_title':'🤔 Guess who','mini_frame':'Describe your person without the name — the others guess.',

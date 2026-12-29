@@ -32,6 +32,13 @@ LEAD_BAND={'questions':'💬 Lead-in – let’s talk! ','truefalse':'🤔 True 
 LEAD_HINT={'questions':'Discuss with your teacher:','truefalse':'Teacher reads it - true or false? Say why:',
            'finish':'Finish every line your own way:','handsup':'Hands up - and then say why:',
            'associations':'Say the first three words you think of - and why:'}
+# Форматы видео, которые держатся на речи: без слов в ролике задание пустое.
+# Аня, 29.12.2026: «вопросы к видео: угадай, что говорят, но в видео ничего не
+# говорят особо». Расписание не знает, что внутри ролика, поэтому речь должна
+# объявить сама тема: video_speech=True. Без объявления формат заменяется на
+# безопасный - тот, что работает с любым видео.
+SPEECH_VIDEO={'nosound':'predict','threewords':'count'}
+
 VIDEO_HINT={'after':'💬 After watching, discuss:','count':'🔢 Watch and count - then tell us:',
             'predict':'🔮 Before you watch - guess the answers:',
             'threewords':'📝 Write 3 words you hear - then use them:',
@@ -273,8 +280,10 @@ def NOTE_GAMES(games):
             'Клик мимо кнопки НЕ листает слайд - дальше стрелкой → или маленькой «→» в левом нижнем '
             'углу. Подписи под картинками убраны специально: с ними задание проверяло бы чтение, '
             'а не знание слова.')
-NOTE_SERVICE=('Служебные экраны игры (Correct / Try again / вопросы доски). '
-              'Открываются сами по клику, листать их не надо.')
+NOTE_SERVICE=('Карточки и вопросы игр плюс экраны Correct / Try again. '
+              'Correct / Try again СКРЫТЫ из показа: ссылки на них работают, '
+              'а стрелка их пропускает. По карточкам и вопросам можно листать '
+              'подряд; после последней показ кончается - это нормально, Esc.')
 S5_BEG='Разбери новые слова по картинкам (единственный слайд с подписями).'
 S5_ADV='Разбери слова и определения, проси пример в предложении.'
 S6_BEG='Слайд "поговорим словами": рамка на доске, ученики говорят по ней и объясняют почему.'
@@ -393,11 +402,14 @@ def run(s,outdir):
     pl=plan(rot)
     gb1=gb2=s.get('games_beg') or pl['beg']          # одна тема - один набор игр
     ga1=ga2=s.get('games_adv') or pl['adv']          # у Advanced их три
+    vkind=pl['video']
+    if vkind in SPEECH_VIDEO and not s.get('video_speech'):
+        vkind=SPEECH_VIDEO[vkind]
     stage={'mood_band':MOOD_BAND[pl['mood']],'lead_band':LEAD_BAND[pl['lead']],
-           'lead_hint':LEAD_HINT[pl['lead']],'video_hint':VIDEO_HINT[pl['video']]}
+           'lead_hint':LEAD_HINT[pl['lead']],'video_hint':VIDEO_HINT[vkind]}
     # какие именно варианты достались теме - по ним билдер подбирает заметку
     # преподавателю на каждый слайд (wowspeak_notes)
-    kinds={k:pl[k] for k in ('mood','lead','video','mini')}
+    kinds={k:pl[k] for k in ('mood','lead','video','mini')}; kinds['video']=vkind
     for k in stage:                                   # тема может переопределить
         if s.get(k): stage[k]=s[k]
     mini13=None

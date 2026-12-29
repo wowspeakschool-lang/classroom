@@ -35,9 +35,11 @@ S={
              ('Should shops be allowed to refuse without a receipt?','📜'),
              ('Have you ever kept something only to avoid the queue?','🧍'),
              ('What makes a shop worth going back to?','🏪')],
- 'vq':[('Before you watch — what do you think they will say?','🔮'),
-       ('Guess two things that go wrong.','2️⃣'),
-       ('Now watch: were you right?','✅')],
+ # Ролик без речи: формат «угадай, что говорят» в нём пустой.
+ # Вопросы переписаны под то, что в видео действительно есть.
+ 'vq':[('Count how many different problems you see.','🔢'),
+       ('Count how many people are in the shop.','🧍'),
+       ('Watch again: what would you do there?','💭')],
  'w1012':['size','receipt','money','bag','delivery','parcel'],
  'w13':['parcel','delivery','item','receipt','exchange','queue'],
  'mini_title':'🤔 Guess who','mini_frame':'Describe the thing without naming it — the others guess.',

@@ -121,4 +121,5 @@ BYE = _j('CLOSING. Each student names one word they will use this week, and wher
          'Then one specific piece of praise per student, by name — not "well done".')
 
 SERVICE = _j('SERVICE SCREEN — part of a game, not a lesson slide.',
-             'They sit at the end on purpose. In F5 the game jumps here and back.')
+             'They sit at the end on purpose. Correct / Try again are hidden '
+             'from the show; cards and questions you may page through.')

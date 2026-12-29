@@ -39,9 +39,11 @@ S={
              ('Hands up if you have asked a stranger for directions.','🗺️'),
              ('Hands up if you would travel ten hours to save money.','💸'),
              ('Hands up if trains beat planes.','✈️')],
- 'vq':[('Watch the first minute with no sound — where is this?','🔇'),
-       ('Guess what they are asking for.','💭'),
-       ('Now watch with sound: were you close?','🔊')],
+ # Ролик без речи: формат «угадай, что говорят» в нём пустой.
+ # Вопросы переписаны под то, что в видео действительно есть.
+ 'vq':[('Before you watch — guess where this happens.','🔮'),
+       ('Guess two things they will need to ask for.','2️⃣'),
+       ('Now watch: were you right?','✅')],
  'w1012':['ticket','train','platform','station','timetable','seat'],
  'w13':['ticket','platform','station','timetable','luggage','seat number'],
  # Цепочка: после КАЖДОЙ подсказки идёт «Add one», иначе цепочка

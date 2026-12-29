@@ -376,6 +376,35 @@ def check_mood(S, bad):
         if kind != 'scale' and all(m in DIGITS for m in marks):
             bad(f'{who}: в вариантах чек-ина цифры, а плашка про них не говорит')
 
+# ------------------------------------------- 2ж. вопросы к видео и речь
+# Аня, 29.12.2026: «вопросы к видео: угадай, что говорят, но в видео ничего не
+# говорят особо». Расписание назначает формат вслепую, а что внутри ролика,
+# знает только тот, кто его смотрел. Формат, который держится на речи,
+# подставляется только при `video_speech: True`; здесь ловим сами вопросы,
+# если они просят услышать слова, а речь не объявлена.
+
+NEEDS_SPEECH = [
+    (r'what (they|he|she) (are|is) saying', 'просит угадать реплики'),
+    (r'\bwith no sound\b',                  'строит задание на выключенном звуке'),
+    (r'\bwords you hear\b',                 'просит записать услышанные слова'),
+    (r'\bwith sound\b',                     'противопоставляет звук и его отсутствие'),
+    (r'\bwhat (they|he|she) says?\b',       'просит пересказать сказанное'),
+]
+
+def check_video(S, bad):
+    from make_theme import LEGACY_UNTIL
+    if S.get('video_speech'): return
+    if int(S['rot']) <= LEGACY_UNTIL:
+        # Декабрьские темы уже идут в группах; какие ролики со словами, знает
+        # только методист. Список таких тем печатает `--legacy-video`.
+        return
+    for item in (S.get('vq') or []):
+        text = str(item[0]) if isinstance(item,(list,tuple)) else str(item)
+        for rx, why in NEEDS_SPEECH:
+            if re.search(rx, text, re.I):
+                bad(f'вопрос к видео «{text[:52]}» {why}, а речь в ролике не '
+                    f'объявлена - поставь video_speech=True или смени вопрос')
+
 # ----------------------------------------------------------- 3. повтор темы
 def words_of(S):
     out = set()
@@ -468,6 +497,7 @@ def main(paths):
         check_hypernym(S,bad)
         check_offline(S,bad)
         check_mood(S,bad)
+        check_video(S,bad)
         check_odd(S,bad)
         if found:
             print(f'=== {name}')
