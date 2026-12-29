@@ -1,6 +1,7 @@
 """Сцены пробного звонка (zvonok_demo.html) из двух роликов: media/zvonok/src/razgovor_vdvoem.mp4 и chistka_drakoshe.mp4.
-python3 tools/cut_zvonok.py  → media/zvonok/v5/{hello,show,up,rnd,great,bye}.mp4/.webm/.mp3 (кадр 1080×960 — ровно верхнее окно звонка)
+python3 tools/cut_zvonok.py  → media/zvonok/v5/{hi,ready,show,up,rnd,great,bye1,bye2}.mp4/.webm/.mp3 (кадр 1080×960 — ровно верхнее окно звонка)
 Чистка повторяется по кругу, пока ребёнок не нажмёт «Готово!», и показана крупнее. Номера кадров — под эти ролики.
+После hi, ready и bye1 герои спокойно ждут: ребёнок отвечает Hello! / Yes! / Bye-bye! (Анна, 29.12.2026).
 """
 import os, subprocess, sys
 import numpy as np, cv2
@@ -77,12 +78,14 @@ def vid(fr, name):
 
 cv2.setNumThreads(1)
 CL = {
-    'hello': lambda: (crop(run(0, 87), FULL, FULL), 'a', [(0, 3.55)]),
+    'hi': lambda: (crop(run(0, 51) + pend(51, 57, 6, .2), FULL, FULL), 'a', [(0, 2.3)]),
+    'ready': lambda: (crop(run(57, 81) + pend(81, 91, 6, .25), FULL, FULL), 'a', [(57 / FPS, 3.6)]),
     'show': lambda: (crop(run(87, 139) + [mid(139, 172, (i + 1) / 8) for i in range(7)] + pend(172, 181, 8, .15), FULL, FULL), 'a', [(87 / FPS, 5.7)]),
     'up': lambda: (crop(run(b(6), b(104)) + loop(b(62), b(104), 11.5), FULL, NEAR, 1.6, 2.5), 'b', [(.25, 2.05)]),  # с 6-го кадра: до него щетинок ещё нет
     'rnd': lambda: (crop(run(b(130), b(236)) + loop(b(199), b(236), 11), NEAR, NEAR), 'b', [(130 / FPS, 7.42)]),
     'great': lambda: (crop(run(144, 179), FULL, FULL), 'a', [(6., 7.3)]),
-    'bye': lambda: (crop(run(180, 242), FULL, FULL), 'a', [(7.5, 10.05)]),
+    'bye1': lambda: (crop(run(180, 209) + pend(209, 212, 6, .15), FULL, FULL), 'a', [(7.5, 8.82)]),
+    'bye2': lambda: (crop(run(212, 242), FULL, FULL), 'a', [(212 / FPS, 10.05)]),
 }
 
 
@@ -92,4 +95,4 @@ def make(n): fr, s, p = CL[n](); snd(s, p, n); vid(fr, n)
 if __name__ == '__main__':
     if len(sys.argv) > 1: make(sys.argv[1])
     else:  # каждая сцена — своим процессом
-        with ThreadPoolExecutor(3) as ex: list(ex.map(lambda n: subprocess.run([sys.executable, __file__, n], check=True), ('up', 'rnd', 'hello', 'show', 'great', 'bye')))
+        with ThreadPoolExecutor(3) as ex: list(ex.map(lambda n: subprocess.run([sys.executable, __file__, n], check=True), ('up', 'rnd', 'show', 'hi', 'ready', 'great', 'bye1', 'bye2')))
