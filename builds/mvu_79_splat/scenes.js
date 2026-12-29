@@ -40,7 +40,7 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
     n.append(el('div', { cls: 'dim' }));
-    title(n, 'Treasure Hunt', 'top:16%;font-size:3.6em');
+    title(n, 'Treasure Hunt', 'top:16%;font-size:3.6em', true);
     peng(n, 'hero/p_map', 76, 96, 56, 'sway');
   } });
   // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному

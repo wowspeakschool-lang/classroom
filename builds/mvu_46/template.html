@@ -260,14 +260,14 @@ function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width 
 // шаги сцены для кнопки Next: список функций, каждая — один шаг; кончились — Next ведёт дальше
 // шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
 function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
-const title = (node, t, st = '') => node.append(el('div', { cls: 'title', style: st }, t));
+const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st + (keep ? '' : ';display:none') }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
 
 /* ───────── сцены ───────── */
 function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/map', next: 'dragon', render(n) {
     n.append(el('div', { cls: 'dim' }));
-    title(n, 'Wow Dragon · Treasure Quest', 'font-size:1.8em');
+    title(n, 'Wow Dragon · Treasure Quest', 'font-size:1.8em', true);
     put(n, 'hero/dragon_wave2', 82, 95, 46, 'sway');
   } });
   // 1. Дракоша: happy / sad, свиток-карта

@@ -12,7 +12,7 @@ function starsBox(n) {
 function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/hello', next: 'theft', render(n) {
-    title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em');
+    title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em', true);
   } });
   // 1. Кража формулы
   add({ id: 'theft', bg: 'bg/theft', next: 'key', render(n) { title(n, 'The secret formula is gone!', 'left:50%;max-width:70%'); } });

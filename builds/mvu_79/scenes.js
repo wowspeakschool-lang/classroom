@@ -32,7 +32,7 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
     n.append(el('div', { cls: 'dim' }));
-    title(n, 'Treasure Hunt', 'top:36%;font-size:3.6em');
+    title(n, 'Treasure Hunt', 'top:36%;font-size:3.6em', true);
   } });
   // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному
   add({ id: 'sign', bg: 'bg/sign', next: 'count', render(n) {

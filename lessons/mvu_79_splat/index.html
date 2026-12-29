@@ -334,7 +334,7 @@ function confetti() { const c = $('#fx'); const g = c.getContext('2d'); c.width 
 // шаги сцены для кнопки Next: список функций, каждая — один шаг; кончились — Next ведёт дальше
 // шаги сцены для Next: каждый шаг сам проверяет, не сделан ли он уже кликом (тогда возвращает false и Next идёт к следующему)
 function steps(list) { SCREENS[cur].step = () => { for (const f of list) if (f() !== false) return true; return false; }; }
-const title = (node, t, st = '') => node.append(el('div', { cls: 'title', style: st }, t));
+const title = (node, t, st = '', keep = false) => node.append(el('div', { cls: 'title', style: st + (keep ? '' : ';display:none') }, t));  // на экране только название урока; вопросы и инструкции говорит учитель по плану (замечание Анны 29.12)
 /* ───────── сцены ВУ 7–9 ───────── */
 // бутылка с запиской: светится → пробка вылетает → записка разворачивается в свиток с заданием → закрыли → after()
 function bottle(n, x, y, h, text, after) {
@@ -377,7 +377,7 @@ function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/map', next: 'sign', render(n) {
     n.append(el('div', { cls: 'dim' }));
-    title(n, 'Treasure Hunt', 'top:16%;font-size:3.6em');
+    title(n, 'Treasure Hunt', 'top:16%;font-size:3.6em', true);
     peng(n, 'hero/p_map', 76, 96, 56, 'sway');
   } });
   // 1. Указатель — проверка чтения: буквы, слова, предложение появляются по одному

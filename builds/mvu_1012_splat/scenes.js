@@ -12,7 +12,7 @@ function starsBox(n) {
 function build() {
   // 0. Привет
   add({ id: 'hello', bg: 'bg/hello', next: 'theft', render(n) {
-    title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em');
+    title(n, 'Mystery', 'top:30%;left:27%;max-width:50%;font-size:5.5em', true);
     put(n, 'hero/pd_glass', 38, 97, 42, 'sway');   // пингвинёнок — помощник детектива (замечание 25)
   } });
   // 1. Кража формулы
