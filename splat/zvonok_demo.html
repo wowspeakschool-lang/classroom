@@ -21,7 +21,7 @@ body[data-s=call] #call{display:block}
 .logos{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 14px}
 .logos img{height:28px;display:block}.logos b{color:#8a83b8}
 .ava{width:min(52vw,30vh);aspect-ratio:1;border-radius:50%;background:#cfe3ff;overflow:hidden;border:6px solid #fff;box-shadow:0 18px 44px rgba(0,0,0,.35);flex:none}
-.ava img{width:112%;margin:6% 0 0 -4%;display:block}
+.ava img{width:100%;height:100%;object-fit:cover;display:block}
 h1,h2{font:900 clamp(34px,9vw,60px)/1 "Fira Sans Condensed";text-transform:uppercase}
 h2{font-size:clamp(30px,7vw,46px)}
 .plq{background:var(--pink);border-radius:.16em;padding:0 .16em;display:inline-block;rotate:-2deg}
@@ -57,7 +57,7 @@ p{font-size:clamp(17px,2.4vh,21px);line-height:1.35;max-width:24em}
 <body data-s="start">
 <section class="scr" id="start">
   <div class="logos"><img src="brand/splat_kids_logo.png" alt="SPLAT Kids"><b>×</b><img src="brand/wowspeak_logo.png" alt="WowSpeak"></div>
-  <div class="ava"><img src="media/lesson/p_wave_hd.webp" alt="Пингвинёнок машет"></div>
+  <div class="ava"><img src="media/zvonok/v4/ava.webp" alt="Пингвинёнок со щёткой и дракоша"></div>
   <h1>Позвони<br><span class="plq">пингвинёнку</span></h1>
   <p>Возьми щётку — почистим зубки вместе!</p>
   <button class="cta" id="go">📞 Позвонить</button>
@@ -78,14 +78,14 @@ p{font-size:clamp(17px,2.4vh,21px);line-height:1.35;max-width:24em}
 <div id="vids"></div>
 <script>
 const $ = id => document.getElementById(id), show = s => { document.body.dataset.s = s; };
-const W = 720, H = 1280, M = 'media/zvonok/v3/', cv = $('cv'), g = cv.getContext('2d');
+const W = 720, H = 1280, M = 'media/zvonok/v4/', cv = $('cv'), g = cv.getContext('2d');
 // сцены собраны из двух роликов генератора: tools/cut_zvonok.py; в конце каждой — спокойный кусочек, пока ребёнок повторяет
 const CLIPS = ['hello', 'show', 'up', 'rnd', 'great', 'bye'], SAY = CLIPS;
 const V = {}, raw = {}, buf = {};
 CLIPS.forEach(n => { const v = V[n] = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
   v.innerHTML = `<source src="${M}${n}.mp4" type="video/mp4"><source src="${M}${n}.webm" type="video/webm">`; $('vids').appendChild(v); });
 SAY.forEach(n => { raw[n] = fetch(M + n + '.mp3').then(r => r.arrayBuffer()).catch(() => null); });
-const ava = new Image(); ava.src = 'media/lesson/p_wave_hd.webp';
+const ava = new Image(); ava.src = 'media/zvonok/v4/ava.webp';
 const logo = new Image(); logo.src = 'brand/splat_kids_logo.png';
 
 let ac, master, dest, cam = null, camV = null, rec = null, chunks = [], cur = null, state = 'idle', t0 = 0, tok = 0, own = null, blob = null, lock = null, srcs = [];
@@ -117,26 +117,26 @@ function cover(im, iw, ih, x, y, w, h, mir, fy = .5) { const k = Math.max(w / iw
 // последний готовый кадр пингвинёнка: при смене сцены и на стыке повтора ролик на миг «пустой», показываем этот кадр
 const keep = document.createElement('canvas'); keep.width = W; keep.height = 640; const kg = keep.getContext('2d'); let good = false; const old = document.createElement('canvas'); old.width = W; old.height = 640; const og = old.getContext('2d'); let sw = 0; // прошлая сцена уходит за 0,2 с
 function top_(t) {
-  if (state === 'talk') { if (cur && cur.readyState >= 2 && !cur.seeking && cur.videoWidth) { const k = Math.max(W / cur.videoWidth, 640 / cur.videoHeight), w = cur.videoWidth * k, h = cur.videoHeight * k; kg.drawImage(cur, (W - w) / 2, (640 - h) * .45, w, h); /* чуть выше середины: у вертикальных роликов не срезаем макушки */ good = true; }
-    if (good) { g.drawImage(keep, 0, 0); const k = 1 - (performance.now() - sw) / 200; if (sw && k > 0) { g.globalAlpha = k; g.drawImage(old, 0, 0); g.globalAlpha = 1; } pill(t); return; } }
+  if (state === 'talk') { if (cur && cur.readyState >= 2 && !cur.seeking && cur.videoWidth) { const k = Math.max(W / cur.videoWidth, 640 / cur.videoHeight), w = cur.videoWidth * k, h = cur.videoHeight * k; kg.drawImage(cur, (W - w) / 2, (640 - h) * .2, w, h); /* чуть выше середины: у вертикальных роликов не срезаем макушки */ good = true; }
+    if (good) { g.drawImage(keep, 0, 0); const k = 1 - (performance.now() - sw) / 200; if (sw && k > 0) { g.globalAlpha = k; g.drawImage(old, 0, 0); g.globalAlpha = 1; } return; } }
   const gr = g.createRadialGradient(360, 280, 40, 360, 300, 560); gr.addColorStop(0, '#6c4bff'); gr.addColorStop(1, '#2A0CB8'); g.fillStyle = gr; g.fillRect(0, 0, W, 640);
   if (state === 'ring') for (let i = 0; i < 3; i++) { const k = (t / 1.8 + i / 3) % 1; g.beginPath(); g.arc(360, 262, 150 + k * 130, 0, 7); g.strokeStyle = `rgba(255,255,255,${.5 * (1 - k)})`; g.lineWidth = 5; g.stroke(); }
-  g.save(); g.beginPath(); g.arc(360, 262, 150, 0, 7); g.fillStyle = '#cfe3ff'; g.fill(); g.clip(); if (ava.complete && ava.naturalWidth) g.drawImage(ava, 190, 128, 335, 343); g.restore();
+  g.save(); g.beginPath(); g.arc(360, 262, 150, 0, 7); g.fillStyle = '#cfe3ff'; g.fill(); g.clip(); if (ava.complete && ava.naturalWidth) g.drawImage(ava, 210, 112, 300, 300); g.restore();
   g.beginPath(); g.arc(360, 262, 150, 0, 7); g.lineWidth = 9; g.strokeStyle = '#fff'; g.stroke();
   g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = '900 64px "Fira Sans Condensed",sans-serif'; g.fillText('PENGUIN', 360, 512);
   g.font = '500 34px Jost,sans-serif'; g.fillText(state === 'ring' ? 'Calling' + '.'.repeat(1 + Math.floor(t * 2) % 3) : state === 'bye' ? 'Bye-bye!' : '', 360, 566);
 }
 function pill(t) { const s = Math.max(0, Math.floor(t)), tx = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
   const box = (x, y, w, h, r) => { g.beginPath(); if (g.roundRect) g.roundRect(x, y, w, h, r); else g.rect(x, y, w, h); };
-  g.font = '600 26px Jost,sans-serif'; g.fillStyle = 'rgba(28,15,110,.62)'; box(W - 24 - 104, 24, 104, 46, 23); g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.fillText(tx, W - 24 - 52, 56);
-  if (logo.complete && logo.naturalWidth) { g.save(); box(24, 24, 118, 102, 14); g.clip(); g.drawImage(logo, 24, 24, 118, 102); g.restore(); } }
+  g.font = '600 26px Jost,sans-serif'; g.fillStyle = 'rgba(28,15,110,.62)'; box(W - 24 - 104, 664, 104, 46, 23); g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.fillText(tx, W - 24 - 52, 696); // часы — в окошке ребёнка, чтобы не закрывать гребешок дракоши
+  if (cur !== V.up && cur !== V.rnd && logo.complete && logo.naturalWidth) { g.save(); box(16, 16, 78, 67, 10); g.clip(); g.drawImage(logo, 16, 16, 78, 67); g.restore(); } } // на крупном плане SPLAT видно на щётке, логотип закрывал бы пингвинёнка
 function bottom() {
   if (camV && camV.readyState >= 2 && camV.videoWidth) cover(camV, camV.videoWidth, camV.videoHeight, 0, 640, W, 640, true, .4);
   else { g.fillStyle = '#ECE5FD'; g.fillRect(0, 640, W, 640); g.fillStyle = '#b9a9ee'; g.beginPath(); g.arc(360, 880, 82, 0, 7); g.fill(); g.beginPath(); g.ellipse(360, 1100, 165, 120, 0, Math.PI, 0); g.fill(); }
   g.fillStyle = '#fff'; g.fillRect(0, 636, W, 8);
 }
 let raf = 0;
-function frame() { raf = requestAnimationFrame(frame); const t = (performance.now() - t0) / 1000; top_(t); bottom(); }
+function frame() { raf = requestAnimationFrame(frame); const t = (performance.now() - t0) / 1000; top_(t); bottom(); if (state === 'talk') pill(t); }
 
 /* ---------- запись: сразу один ролик 9:16 без кнопок ---------- */
 function record(mic) {
@@ -175,17 +175,17 @@ async function play(my) {
     master.gain.value = 1; tone([425], .3, 1); tone([425], 2.4, 1); await W8(4);
     tone([660, 880], 0, .16, .1); state = 'talk'; t0 = performance.now();
     if (own) { clip(own); own.onended = () => { if (ok()) finish(); }; return; } // свой ролик: играем целиком, со своим звуком
-    act('hello'); await W8(2.75);
+    act('hello'); await W8(3.6);
     // пингвинёнок показывает — ребёнок повторяет и жмёт кнопку (Анна, 24.12.2026: «сделал пару раз, и пауза, как со щёткой»)
     const btn = (text, every, auto) => new Promise((r, j) => { const b = $('ready'); b.textContent = text; b.classList.add('on'); const s0 = performance.now(); let said = s0;
       const end = f => { clearInterval(iv); b.classList.remove('on'); b.onclick = null; f('stop'); };
       const iv = setInterval(() => { const n = performance.now(); if (!ok()) end(j); else if (auto && n - s0 > auto * 1000) end(r); else if (every && n - said > every * 1000) { said = n; act('show'); } }, 200);
       b.onclick = () => end(r); });
-    act('show'); await W8(2.5); await btn('🪥 Щётка у меня!', 7.5);
-    act('up'); await W8(4.5); await btn('✓ Готово!', 0, 10); // руки заняты щёткой — через 10 секунд идём дальше сами
-    act('rnd'); await W8(5); await btn('✓ Готово!', 0, 10);
-    act('great'); await W8(1.8);
-    act('bye'); await W8(2);
+    act('show'); await W8(2.4); await btn('🪥 Щётка у меня!', 7.5);
+    act('up'); await W8(4.2); await btn('✓ Готово!', 0, 10); // руки заняты щёткой — через 10 секунд идём дальше сами
+    act('rnd'); await W8(4.6); await btn('✓ Готово!', 0, 10);
+    act('great'); await W8(1.45);
+    act('bye'); await W8(2.55);
     finish();
   } catch (e) { if (e !== 'stop') console.error(e); }
 }
