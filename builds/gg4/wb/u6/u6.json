@@ -1,0 +1,3352 @@
+{
+ "uroki": [
+  [
+   "Homework 1",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Protect the planet</h2><p>Hi! Today we’re going to talk about wild animals and our planet. You’ll learn how to say what is bad for nature and how people can help.</p>"
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: wild animals. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "eagle",
+        "translation": "орёл",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "eagle.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "gorilla",
+        "translation": "горилла",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "gorilla.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "leopard",
+        "translation": "леопард",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/leopard.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "leopard.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "lizard",
+        "translation": "ящерица",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "lizard.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "panda",
+        "translation": "панда",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/panda.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "panda.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "penguin",
+        "translation": "пингвин",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/penguin.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "penguin.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "polar bear",
+        "translation": "белый медведь",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/polar_bear.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "polar bear.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "rhino",
+        "translation": "носорог",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "rhino.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "turtle",
+        "translation": "черепаха",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "turtle.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: people and the planet. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "cut down",
+        "translation": "срубать, вырубать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/cut_down.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cut down.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "throw away",
+        "translation": "выбрасывать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_take_out_the_rubbish.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "throw away.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "recycle",
+        "translation": "перерабатывать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/recycle.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "recycle.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "pollute",
+        "translation": "загрязнять",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/pollute.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "pollute.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "hunt",
+        "translation": "охотиться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/hunt.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "hunt.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "save",
+        "translation": "спасать, беречь",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/save.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "save.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "protect",
+        "translation": "защищать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/protect.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "protect.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "look after",
+        "translation": "заботиться, ухаживать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_feed_my_pet.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "look after.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the pictures to the animals.",
+      "pairs": [
+       {
+        "left": "",
+        "right": "polar bear",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/polar_bear.webp"
+       },
+       {
+        "left": "",
+        "right": "gorilla",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp"
+       },
+       {
+        "left": "",
+        "right": "lizard",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp"
+       },
+       {
+        "left": "",
+        "right": "eagle",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp"
+       },
+       {
+        "left": "",
+        "right": "leopard",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/leopard.webp"
+       },
+       {
+        "left": "",
+        "right": "turtle",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp"
+       },
+       {
+        "left": "",
+        "right": "panda",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/panda.webp"
+       },
+       {
+        "left": "",
+        "right": "rhino",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "cut down",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "cut down.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/cut_down.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "throw away",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "throw away.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_take_out_the_rubbish.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "recycle",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "recycle.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/recycle.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "pollute",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "pollute.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/pollute.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "hunt",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "hunt.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/hunt.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "protect",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "protect.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/protect.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Read the sentences and match them to the animals.",
+      "pairs": [
+       {
+        "left": "These animals live in Africa. They are very intelligent and they are bigger than people.",
+        "right": "gorillas"
+       },
+       {
+        "left": "These large animals are in danger. They live in Africa and have a horn on their heads.",
+        "right": "rhinos"
+       },
+       {
+        "left": "These birds can’t fly, but they can swim in the sea.",
+        "right": "penguins"
+       },
+       {
+        "left": "These large spotted cats are dangerous, but they are very beautiful.",
+        "right": "leopards"
+       },
+       {
+        "left": "These large animals are white. They live near the North Pole and they are very dangerous.",
+        "right": "polar bears"
+       },
+       {
+        "left": "These black and white animals live in the forests of China.",
+        "right": "pandas"
+       },
+       {
+        "left": "These large birds can fly very high.",
+        "right": "eagles"
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Put the animals into the correct group.",
+      "groups": [
+       {
+        "name": "birds",
+        "items": [
+         {
+          "text": "eagle"
+         },
+         {
+          "text": "parrot"
+         },
+         {
+          "text": "flamingo"
+         }
+        ]
+       },
+       {
+        "name": "big cats",
+        "items": [
+         {
+          "text": "leopard"
+         },
+         {
+          "text": "lion"
+         },
+         {
+          "text": "tiger"
+         }
+        ]
+       },
+       {
+        "name": "animals that live in the sea",
+        "items": [
+         {
+          "text": "turtle"
+         },
+         {
+          "text": "whale"
+         },
+         {
+          "text": "dolphin"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "The planet is in danger! Read the leaflet and choose the correct word.",
+      "mode": "choice",
+      "text": "People __cut__ down trees.\nThey __throw__ away their rubbish.\nThey __pollute__ the air and the water.\nThey __hunt__ wild animals for sport.\nWhat can YOU do? Start by joining us! Together we can …\n__Save__ the forests!\n__Recycle__ rubbish!\n__Look after__ the environment!\n__Protect__ animals in danger!",
+      "choices": [
+       [
+        "hunt"
+       ],
+       [
+        "recycle"
+       ],
+       [
+        "recycle"
+       ],
+       [
+        "save"
+       ],
+       [
+        "Hunt"
+       ],
+       [
+        "Throw away"
+       ],
+       [
+        "Pollute"
+       ],
+       [
+        "Look"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "It’s important to __look after__ (l…k a…r) our environment.\nPlastic bags __pollute__ (p…e) rivers and the sea and they kill animals.\nAfrican elephants are in danger. We have to __protect__ (p…t) them.\nWhy do people __cut__ (c…t) down trees? It’s terrible!\nDon’t __throw__ (t…w) away your old clothes! You can __recycle__ (rec…e) them."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your favourite wild animal.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say four or five sentences.</p><ul><li>What is it?</li><li>Where does it live?</li><li>What does it look like?</li><li>What can it do?</li><li>Is it in danger?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My favourite animal is the elephant. It has got very big ears.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Good work! Now you can talk about animals in danger. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 2",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · First conditional</h2><p>Hi! Today we’re going to talk about the future of our planet. You’ll learn how to say what will happen if people do something – or don’t do it.</p>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+      "questions": [
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "gorila"
+         },
+         {
+          "text": "gorilla"
+         },
+         {
+          "text": "gorrila"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "gorilla.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "leopard"
+         },
+         {
+          "text": "lepard"
+         },
+         {
+          "text": "leopart"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "leopard.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "lizzard"
+         },
+         {
+          "text": "lisard"
+         },
+         {
+          "text": "lizard"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "lizard.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "eagle"
+         },
+         {
+          "text": "eagel"
+         },
+         {
+          "text": "igle"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "eagle.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "polute"
+         },
+         {
+          "text": "pollut"
+         },
+         {
+          "text": "pollute"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "pollute.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the new words. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "a clean-up",
+        "translation": "уборка территории",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/clean_up.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "a clean-up.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "switch off the lights",
+        "translation": "выключить свет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/turn_off_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "switch off the lights.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "waste water",
+        "translation": "тратить воду впустую",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u7/tap.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "waste water.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · First conditional: если …, то …</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что произойдёт в будущем, если выполнится условие.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Условие</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Результат</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>if</b> + Present Simple</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>will</b> или <b>won’t</b> + глагол</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">If Kate finds her ticket,</b><br><span style=\"color:#6B7280;font-size:14px\">Если Кейт найдёт билет,</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">she will go to the concert.</b><br><span style=\"color:#6B7280;font-size:14px\">она пойдёт на концерт.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">If he doesn’t call,</b><br><span style=\"color:#6B7280;font-size:14px\">Если он не позвонит,</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">we won’t wait.</b><br><span style=\"color:#6B7280;font-size:14px\">мы не будем ждать.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После if нет will</b><br>По-русски в обеих частях будущее время: «найдёт», «пойдёт». По-английски после <b>if</b> стоит настоящее, <b>will</b> нужен только в результате.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Не забудь про he, she, it</b><br><b>find → finds</b>, <b>have → has</b><br>Отрицание: <b>he doesn’t call</b>, но <b>they don’t call</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What will you do if you miss the bus?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что ты будешь делать, если опоздаешь на автобус?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Запятая</b><br>Если предложение начинается с <b>if</b>, между частями ставим запятую.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>If it will rain</b> ✗ → <b>If it rains</b> ✓<br><b>If she don’t come</b> ✗ → <b>If she doesn’t come</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct form.",
+      "questions": [
+       {
+        "q": "If I ___ a poster for a big forest clean-up, I will definitely go.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "see"
+         },
+         {
+          "text": "will see"
+         }
+        ]
+       },
+       {
+        "q": "If Josh ___ his chewing gum in the bin, Adam will be angry.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "doesn’t put"
+         },
+         {
+          "text": "won’t put"
+         }
+        ]
+       },
+       {
+        "q": "If Bella has showers and not baths, she ___ water.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "saved"
+         },
+         {
+          "text": "will save"
+         }
+        ]
+       },
+       {
+        "q": "If Bella and Josh don’t get up early, they ___ at Cherwell Park on time.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "weren’t"
+         },
+         {
+          "text": "won’t be"
+         }
+        ]
+       },
+       {
+        "q": "If Adam ___ posters, people won’t know about the clean-up.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "doesn’t put up"
+         },
+         {
+          "text": "won’t put up"
+         }
+        ]
+       },
+       {
+        "q": "If people don’t know about the clean-up, they ___ and help.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "didn’t come"
+         },
+         {
+          "text": "won’t come"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in the correct order. Begin with If.",
+      "items": [
+       {
+        "words": [
+         "If Adam",
+         "makes",
+         "posters",
+         "for the forest clean-up,",
+         "a lot of volunteers",
+         "will",
+         "come."
+        ],
+        "sentence": "If Adam makes posters for the forest clean-up, a lot of volunteers will come."
+       },
+       {
+        "words": [
+         "If Bella and Josh",
+         "pick up",
+         "rubbish,",
+         "they",
+         "will",
+         "help",
+         "wildlife."
+        ],
+        "sentence": "If Bella and Josh pick up rubbish, they will help wildlife."
+       },
+       {
+        "words": [
+         "If people",
+         "recycle",
+         "their rubbish,",
+         "they",
+         "won’t",
+         "pollute",
+         "the environment."
+        ],
+        "sentence": "If people recycle their rubbish, they won’t pollute the environment."
+       },
+       {
+        "words": [
+         "If an animal",
+         "eats",
+         "a plastic bag,",
+         "it",
+         "will",
+         "get",
+         "very ill."
+        ],
+        "sentence": "If an animal eats a plastic bag, it will get very ill."
+       },
+       {
+        "words": [
+         "If you",
+         "put",
+         "your rubbish",
+         "in the bin,",
+         "your environment",
+         "will be",
+         "cleaner."
+        ],
+        "sentence": "If you put your rubbish in the bin, your environment will be cleaner."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with the correct form of the verbs.",
+      "mode": "type",
+      "text": "If we __protect__ (protect) wild animals, the world __will be__ (be) a better place.\nIf we __plant__ (plant) a lot of trees, birds __will come__ (come) to the area.\nIf he __doesn’t switch off|does not switch off__ (not switch off) the lights, he __will waste|’ll waste__ (waste) a lot of energy.\nIf she __doesn’t waste|does not waste__ (not waste) water, she __will save|’ll save__ (save) money.\nIf they __don’t have|do not have|haven’t got|have not got__ (not have) clean water, they __will get|’ll get__ (get) ill.\nIf I __have__ (have) some free time, I __will come|’ll come__ (come) to the beach clean-up."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text with the correct form of the verbs.",
+      "mode": "type",
+      "text": "If we __don’t stop|do not stop__ (not stop) polluting the air, the climate __will become__ (become) warmer and there will be more deserts. If we __continue__ (continue) to pollute the sea, we __will kill|’ll kill__ (kill) the animals in it. If we __cut down__ (cut down) the forests, we __will destroy|’ll destroy__ (destroy) the habitats of wild animals. And if we destroy the homes of the wild animals, they will die. And if we __don’t hear|do not hear__ (not hear) bird song in the morning, we __will feel|’ll feel__ (feel) very unhappy."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about a beach clean-up. Use the first conditional.",
+      "needs_review": true,
+      "html": "<p>Use these ideas and write three sentences. Then add one sentence with your own idea.</p><ul><li>people / not know / about it → they / not come and help</li><li>they / not clean up / the beach → it / be / full of rubbish</li><li>the beach / be / full of rubbish → it / be / dangerous for green turtles</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a school garden</b></p><p style=\"margin:0 0 6px\">If we don’t water the school garden, the flowers will die.</p><p style=\"margin:0 0 6px\">If the flowers die, the garden won’t look nice.</p><p style=\"margin:0 0 6px\">If we buy new flowers, the garden will be beautiful.</p><p style=\"margin:0 0 6px\">If our friends help us, we will finish the work quickly.</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your plans for the weekend.",
+      "needs_review": true,
+      "html": "<p>Answer the questions with full sentences. Start with <b>If …</b></p><ul><li>What will you do if it rains?</li><li>What will you do if the weather is good?</li><li>What will you do if your friends call you?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "If my cousin comes on Saturday, we will play chess.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great! Now you can explain what will happen if we look after nature. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 3",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Verbs with to and -ing</h2><p>Hi! Today we’re going to look for the Yeti with Eva, Mac and Pops. You’ll learn how to talk about things you want, enjoy and can’t stand doing.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Listen and write the word.",
+      "items": [
+       {
+        "prompt": "",
+        "accept": [
+         "panda",
+         "a panda"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "panda.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "penguin",
+         "a penguin"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "penguin.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "rhino",
+         "a rhino"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "rhino.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "turtle",
+         "a turtle"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "turtle.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "recycle"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "recycle.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Глагол после глагола: to или -ing</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Форма второго глагола зависит от первого.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">to + глагол</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">глагол с -ing</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">После каких глаголов</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>decide, learn, need, want, would like</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>enjoy, like, love, hate, can’t stand, don’t mind, look forward to</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I want to buy a ticket.</b><br><span style=\"color:#6B7280;font-size:14px\">Я хочу купить билет.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">She enjoys dancing.</b><br><span style=\"color:#6B7280;font-size:14px\">Ей нравится танцевать.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Что они значат</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I can’t stand waiting.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Терпеть не могу ждать.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I don’t mind helping.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не против помочь.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m looking forward to meeting you.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">С нетерпением жду встречи с тобой.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 like и would like</b><br><b>I like cooking.</b> Мне вообще нравится готовить.<br><b>I’d like to cook today.</b> Сегодня я хотел бы готовить.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем -ing</b><br><b>dance → dancing</b>: немую <b>e</b> убираем<br><b>agree → agreeing</b>: <b>ee</b> сохраняем; <b>e</b> в глаголе <b>be</b> тоже<br><b>swim → swimming</b>: короткий глагол, в конце одна гласная и одна согласная: согласную удваиваем<br><b>study → studying</b>: <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I want buying</b> ✗ → <b>I want to buy</b> ✓<br><b>looking forward to meet</b> ✗ → <b>looking forward to meeting</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Follow the rule in the table. Put the verbs into the correct group.",
+      "groups": [
+       {
+        "name": "+ to do",
+        "items": [
+         {
+          "text": "decide"
+         },
+         {
+          "text": "learn"
+         },
+         {
+          "text": "need"
+         },
+         {
+          "text": "want"
+         },
+         {
+          "text": "would like"
+         }
+        ]
+       },
+       {
+        "name": "+ doing",
+        "items": [
+         {
+          "text": "can’t stand"
+         },
+         {
+          "text": "don’t mind"
+         },
+         {
+          "text": "enjoy"
+         },
+         {
+          "text": "hate"
+         },
+         {
+          "text": "like"
+         },
+         {
+          "text": "look forward to"
+         },
+         {
+          "text": "love"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct answer.",
+      "questions": [
+       {
+        "q": "I ___ watching football.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "can’t stand"
+         },
+         {
+          "text": "want"
+         }
+        ]
+       },
+       {
+        "q": "Dad decided ___ to London by train.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "to travel"
+         },
+         {
+          "text": "travelling"
+         }
+        ]
+       },
+       {
+        "q": "I am looking forward to ___ music lessons next term.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "have"
+         },
+         {
+          "text": "having"
+         }
+        ]
+       },
+       {
+        "q": "Would you like ___ a science fiction film this weekend?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "to see"
+         },
+         {
+          "text": "seeing"
+         }
+        ]
+       },
+       {
+        "q": "We ___ staying at home all day.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "hate"
+         },
+         {
+          "text": "would like"
+         }
+        ]
+       },
+       {
+        "q": "My brother ___ to fly to Australia next month.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "wants"
+         },
+         {
+          "text": "enjoys"
+         }
+        ]
+       },
+       {
+        "q": "Do you enjoy ___ comics?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "to read"
+         },
+         {
+          "text": "reading"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with the correct form of the verbs.",
+      "mode": "type",
+      "text": "Eva loves __learning__ (learn) about the past.\nMac hates __climbing__ (climb) mountains in the snow.\nPops doesn’t mind __eating__ (eat) sausages, but he prefers burgers.\nThe Yeti enjoys __walking__ (walk) in the snow.\nEva can’t stand __carrying__ (carry) a heavy backpack.\nThe explorers are looking forward to __seeing__ (see) the Yeti."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text with the correct form of the verbs.",
+      "mode": "type",
+      "text": "The explorers heard interesting stories about the Yeti so they decided __to travel__ (travel) to the Himalayas to look for it. But first, they needed __to talk__ (talk) to Dr Young, a scientist who knows a lot about the Yeti. Pops wanted __to ask__ (ask) her to come with them. ‘I learnt __to read__ (read) foreign languages so I could learn about this mysterious animal,’ said Dr Young. ‘I would like __to come__ (come) with you, but I can’t. I hope you find it. Good luck!’"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete Eva’s diary with the correct form of the verbs.",
+      "mode": "type",
+      "text": "We are now in the Himalayas. We want __to look__ (look) for the Yeti. I love __exploring__ (explore), but I can’t stand __being__ (be) cold and hungry. Pops doesn’t mind __walking__ (walk) in the snow.\nNow it’s getting dark and Mac and I are tired. We need __to find__ (find) a place to camp. We’re looking forward to __making__ (make) a fire. Then, I’d like __to sleep__ (sleep)."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Look at the ticks and complete the sentences. ✔✔✔ = love, ✔✔ = like, ✔ = don’t mind, ✘ = can’t stand. Write two, three or four words in each space.",
+      "mode": "type",
+      "text": "Mac __loves sitting__ on the beach. (✔✔✔ sit)\nEva __doesn’t mind exploring|does not mind exploring__ caves. (✔ explore)\nPops __likes reading__ about strange places. (✔✔ read)\nEva and Mac __don’t mind shopping|do not mind shopping__. (✔ shop)\nPops __loves telling__ stories. (✔✔✔ tell)\nEva and Mac __can’t stand watching|cannot stand watching|can not stand watching__ soap operas. (✘ watch)"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about yourself.",
+      "needs_review": true,
+      "html": "<p>Finish the sentences. Then explain one of your answers.</p><ul><li>I enjoy …</li><li>I can’t stand …</li><li>I don’t mind …</li><li>I’d like …</li><li>I’m looking forward to …</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I love playing the guitar. I need to practise every day.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! You can talk about your likes, dislikes and plans now. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 4",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Persuading a friend</h2><p>Hi! Today we’re going to persuade friends to do something important or fun. You’ll learn how to ask again and how to answer when somebody persuades you.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+      "mode": "type",
+      "text": "p__e__ng__u____i__n (пингвин)\nl__e____o__p__a__rd (леопард)\ng__o__r__i__l__l__a (горилла)\nt__u____r__t__l__e (черепаха)\nl__i____z__a__r__d (ящерица)",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/penguin.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/leopard.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp"
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Уговариваем и отвечаем</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Уговариваем друга</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You really should come. / We really should go.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе правда стоит прийти. / Нам правда стоит пойти.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Come on, it’s important! / Come on, you’ll enjoy it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ну давай, это важно! / Ну давай, тебе понравится!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You won’t regret it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты не пожалеешь!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">If you come, I’ll buy you a smoothie.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Если придёшь, я куплю тебе смузи.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Отвечаем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m not sure.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не уверен.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’ll think about it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я подумаю.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I suppose so.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Пожалуй, да.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s a deal!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Договорились!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Maybe you’re right.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Может, ты и прав.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как это построено</b><br>После <b>should</b> глагол без <b>to</b>: <b>You should try.</b><br>Обещаем что-то за помощь: <b>if</b> + настоящее время, потом <b>I’ll</b>.</div></div></div>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A14.mp3"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the phrases.",
+      "pairs": [
+       {
+        "left": "I suppose",
+        "right": "so."
+       },
+       {
+        "left": "You really should",
+        "right": "come to the protest."
+       },
+       {
+        "left": "Come on,",
+        "right": "you’ll enjoy it!"
+       },
+       {
+        "left": "I’m not",
+        "right": "sure."
+       },
+       {
+        "left": "I’ll think about",
+        "right": "it."
+       },
+       {
+        "left": "You won’t",
+        "right": "regret it!"
+       },
+       {
+        "left": "It’s a",
+        "right": "deal!"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Jill and Paul are looking at a poster. It says ‘Save the lake!’ Read the dialogue and choose the correct phrases.",
+      "mode": "choice",
+      "text": "Jill: Paul, look at this poster.\nPaul: Oh, yes. There’s a protest next Saturday. They want to stop a company building a supermarket near the lake and save the wild birds. I’m going. __You really should come too.__\nJill: Mum wants to go shopping next Saturday, but __I’ll think about it.__\nPaul: You can go shopping another day. __Come on, it’s important!__\nJill: __I’m not sure.__ I have to ask Mum.\nPaul: I’m sure she won’t mind. If a lot of people protest, we’ll save the lake. And __if you come,__ you’ll meet lots of great people afterwards.\nJill: __OK, it’s a deal!__ What time is the protest?\nPaul: We’re meeting outside the town hall at four o’clock. See you there!",
+      "choices": [
+       [
+        "You won’t regret it."
+       ],
+       [
+        "I suppose so."
+       ],
+       [
+        "It’s a deal."
+       ],
+       [
+        "It’s a deal!"
+       ],
+       [
+        "maybe you’re right,"
+       ],
+       [
+        "OK, you won’t regret it."
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the two dialogues and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Dialogue 1\nA: The film club is showing a film about snow leopards tomorrow. __We really should__ watch it. Snow leopards are in danger because people hunt them.\nB: I have an important test the day after tomorrow, but I’ll __think about it__.\nA: You can study after the film.\nB: Oh, all right.\nDialogue 2\nA: Do you want to join Dan and me tomorrow?\nB: I’m not __sure__. What are you going to do?\nA: We want to walk along the river and have a picnic. You won’t __regret__ it!\nB: It sounds fun… OK. It’s a __deal__!"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Persuade your friend. Put the words in the correct order.",
+      "items": [
+       {
+        "words": [
+         "You",
+         "really",
+         "should",
+         "join",
+         "our film club."
+        ],
+        "sentence": "You really should join our film club.",
+        "prompt": "Tell your friend to join the club."
+       },
+       {
+        "words": [
+         "Come on,",
+         "you’ll",
+         "enjoy",
+         "the concert!"
+        ],
+        "sentence": "Come on, you’ll enjoy the concert!",
+        "prompt": "Say that the concert is great."
+       },
+       {
+        "words": [
+         "If you",
+         "help me,",
+         "I’ll",
+         "buy",
+         "you a pizza."
+        ],
+        "sentence": "If you help me, I’ll buy you a pizza.",
+        "prompt": "Promise your friend something nice."
+       },
+       {
+        "words": [
+         "You",
+         "won’t",
+         "regret",
+         "coming",
+         "with us."
+        ],
+        "sentence": "You won’t regret coming with us.",
+        "prompt": "Say that your friend will be happy with you."
+       }
+      ]
+     }
+    ],
+    [
+     "sequence",
+     {
+      "title": "Look at the comic and put the dialogue in the correct order.",
+      "items": [
+       {
+        "text": "Zoe: We’re going to the beach tomorrow. Do you fancy going?"
+       },
+       {
+        "text": "Dan: I’m not sure. I want to stay at home and play computer games."
+       },
+       {
+        "text": "Zoe: Come on, you can play computer games in the evening! You’ll enjoy it."
+       },
+       {
+        "text": "Dan: But it’s always cold near the sea."
+       },
+       {
+        "text": "Zoe: Not tomorrow! It will be hot and sunny. And if you come, I’ll buy you an ice cream."
+       },
+       {
+        "text": "Dan: An ice cream? OK, it’s a deal! What time are you leaving?"
+       },
+       {
+        "text": "Zoe: At nine o’clock. See you tomorrow!"
+       }
+      ],
+      "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/komiks_beach.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write a dialogue.",
+      "needs_review": true,
+      "html": "<p>You want to go to the zoo on Sunday. Your friend isn’t sure. Write a dialogue (six lines). Use four phrases from this lesson.</p><p>Think about these questions:</p><ul><li>What does your friend want to do on Sunday?</li><li>Why is the zoo interesting?</li><li>What can you promise your friend?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a rock concert</b></p><p style=\"margin:0 0 6px\">Amy: There’s a rock concert at school on Friday. We really should go.</p><p style=\"margin:0 0 6px\">Max: I’m not sure. I have to do my homework.</p><p style=\"margin:0 0 6px\">Amy: Come on, you can do it on Saturday! The band is fantastic.</p><p style=\"margin:0 0 6px\">Max: Maybe you’re right. But I don’t like loud music.</p><p style=\"margin:0 0 6px\">Amy: You won’t regret it! If you come, I’ll make you a sandwich.</p><p style=\"margin:0 0 6px\">Max: OK, it’s a deal!</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Persuade your friend.",
+      "needs_review": true,
+      "html": "<p>Your friend wants to play computer games all weekend. Persuade him or her to do some sport with you. Say four or five sentences.</p><p>Use: <b>You really should …</b>, <b>Come on, …</b>, <b>If you …, I’ll …</b>, <b>You won’t …</b></p>",
+      "sample": "",
+      "sample_tts": {
+       "text": "You really should read this book. You won’t regret it!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Nice work! Now you know how to persuade people. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 5",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · A house of plastic bottles</h2><p>Hi! Today we’re going to read about an engineer with an unusual idea. You’ll learn how old plastic bottles can become a house in the desert.</p>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Remember the words 🔤 Put the letters in the correct order.",
+      "items": [
+       {
+        "words": [
+         "p",
+         "a",
+         "n",
+         "d",
+         "a"
+        ],
+        "sentence": "panda",
+        "prompt": "панда",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/panda.webp"
+       },
+       {
+        "words": [
+         "r",
+         "h",
+         "i",
+         "n",
+         "o"
+        ],
+        "sentence": "rhino",
+        "prompt": "носорог",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp"
+       },
+       {
+        "words": [
+         "e",
+         "a",
+         "g",
+         "l",
+         "e"
+        ],
+        "sentence": "eagle",
+        "prompt": "орёл",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp"
+       },
+       {
+        "words": [
+         "p",
+         "o",
+         "l",
+         "l",
+         "u",
+         "t",
+         "e"
+        ],
+        "sentence": "pollute",
+        "prompt": "загрязнять",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/pollute.webp"
+       },
+       {
+        "words": [
+         "r",
+         "e",
+         "c",
+         "y",
+         "c",
+         "l",
+         "e"
+        ],
+        "sentence": "recycle",
+        "prompt": "перерабатывать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/recycle.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words from the article. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "produce",
+        "translation": "производить",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/produce.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "produce.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "roof",
+        "translation": "крыша",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/roof.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "roof.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "blow",
+        "translation": "дуть, сдувать; прошедшее время: blew",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/blow.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "blow.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "organisation",
+        "translation": "организация",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/organisation.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "organisation.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "sand",
+        "translation": "песок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/sand.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "sand.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "bricks",
+        "translation": "кирпичи",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/bricks.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "bricks.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "produce",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "produce.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/produce.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "roof",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "roof.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/roof.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "blow",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "blow.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/blow.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "organisation",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "organisation.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/organisation.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "sand",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "sand.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/sand.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "bricks",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "bricks.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/bricks.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the article and choose the correct answers.",
+      "material": "<p>Plastic is cheap and useful, and it’s an important part of modern life. But we throw it away and it pollutes our cities, towns, countryside, rivers, seas and oceans. We have to <b>produce</b> less plastic and stop using plastic bags. We need to recycle plastic, and we need to think of ways to clean up our environment and save the planet.</p><p>One young engineer, Tateh Lehbib Braica, has found an amazing way to recycle rubbish that people throw away. Tateh’s family lives in the Algerian desert, in a house with a metal <b>roof</b>. The metal made the house too hot, and when there were storms, the wind <b>blew</b> the roof off. So Tateh decided to build a home – with plastic bottles! People thought he was crazy, but the house was so good that Tateh got £43,000 from an <b>organisation</b> to build twenty-five more houses!</p><p>Each house needs about 6,000 plastic bottles, and four people can build one in a week. The workers fill the bottles with <b>sand</b>. Then they use them as <b>bricks</b> to make the walls. The walls are very strong, and they keep the house cool. This is important in the desert, where the temperature is often higher than 50°C.</p><p>If you want to learn about other ways to recycle plastic, you will find lots of information on the Internet.</p>",
+      "questions": [
+       {
+        "q": "What is the best title for the article?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "Keeping your house warm"
+         },
+         {
+          "text": "Pollution – a serious problem in the desert"
+         },
+         {
+          "text": "A serious problem – and an interesting solution"
+         }
+        ]
+       },
+       {
+        "q": "What do we have to stop using?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "plastic bags"
+         },
+         {
+          "text": "metal roofs"
+         },
+         {
+          "text": "the Internet"
+         }
+        ]
+       },
+       {
+        "q": "What is Tateh Lehbib Braica’s job?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "He’s a scientist."
+         },
+         {
+          "text": "He’s an engineer."
+         },
+         {
+          "text": "He’s a teacher."
+         }
+        ]
+       },
+       {
+        "q": "What kind of rubbish does he recycle?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "old clothes"
+         },
+         {
+          "text": "paper"
+         },
+         {
+          "text": "plastic bottles"
+         }
+        ]
+       },
+       {
+        "q": "What is he going to do with £43,000?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "build twenty-five more houses"
+         },
+         {
+          "text": "buy plastic bottles"
+         },
+         {
+          "text": "clean up the beach"
+         }
+        ]
+       },
+       {
+        "q": "What do the workers put inside the plastic bottles?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "water"
+         },
+         {
+          "text": "sand"
+         },
+         {
+          "text": "metal"
+         }
+        ]
+       },
+       {
+        "q": "Why are Tateh’s houses good for people who live in the desert?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "They’ve got metal roofs."
+         },
+         {
+          "text": "They are very big."
+         },
+         {
+          "text": "The walls are strong and keep the house cool."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "truefalse",
+     {
+      "title": "Read the article again. True or false?",
+      "material": "<p>Plastic is cheap and useful, and it’s an important part of modern life. But we throw it away and it pollutes our cities, towns, countryside, rivers, seas and oceans. We have to <b>produce</b> less plastic and stop using plastic bags. We need to recycle plastic, and we need to think of ways to clean up our environment and save the planet.</p><p>One young engineer, Tateh Lehbib Braica, has found an amazing way to recycle rubbish that people throw away. Tateh’s family lives in the Algerian desert, in a house with a metal <b>roof</b>. The metal made the house too hot, and when there were storms, the wind <b>blew</b> the roof off. So Tateh decided to build a home – with plastic bottles! People thought he was crazy, but the house was so good that Tateh got £43,000 from an <b>organisation</b> to build twenty-five more houses!</p><p>Each house needs about 6,000 plastic bottles, and four people can build one in a week. The workers fill the bottles with <b>sand</b>. Then they use them as <b>bricks</b> to make the walls. The walls are very strong, and they keep the house cool. This is important in the desert, where the temperature is often higher than 50°C.</p><p>If you want to learn about other ways to recycle plastic, you will find lots of information on the Internet.</p>",
+      "statements": [
+       {
+        "text": "Plastic costs a lot of money.",
+        "correct": false
+       },
+       {
+        "text": "Tateh’s family lives in the desert.",
+        "correct": true
+       },
+       {
+        "text": "The wind blew the metal roof off the house.",
+        "correct": true
+       },
+       {
+        "text": "At the beginning, everybody liked Tateh’s idea.",
+        "correct": false
+       },
+       {
+        "text": "Four people need a month to build one house.",
+        "correct": false
+       },
+       {
+        "text": "The temperature in the desert is often higher than 50°C.",
+        "correct": true
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "The wind was very strong and it __blew__ my hat off my head.\nItaly and Spain __produce__ lots of fruit.\nWe have to fix the __roof__ of our house or the rain will come inside.\nYou need thousands of __bricks__ to make a house.\nIf you go for a walk on the beach, you will get __sand__ in your shoes.\nI’ve joined an __organisation__ that is helping to save animals in danger."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Finish the sentences with your own ideas.",
+      "needs_review": true,
+      "html": "<p>Use <b>will</b> or <b>won’t</b>. The article will help you.</p><ul><li>If we clean up our environment, …</li><li>If you build a house with a metal roof, …</li><li>If you want a house like Tateh’s, …</li><li>If four people build the house, …</li><li>If you build a house with plastic bottles, …</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: other sentences</b></p><p style=\"margin:0 0 6px\">If we throw plastic bottles away, they will pollute our environment.</p><p style=\"margin:0 0 6px\">If people use old clothes again, they won’t buy so many new things.</p><p style=\"margin:0 0 6px\">If you give your old books to a friend, he or she will be happy.</p><p style=\"margin:0 0 6px\">If we plant trees near our house, the air will be cleaner.</p></div>",
+      "material": "<p>Plastic is cheap and useful, and it’s an important part of modern life. But we throw it away and it pollutes our cities, towns, countryside, rivers, seas and oceans. We have to <b>produce</b> less plastic and stop using plastic bags. We need to recycle plastic, and we need to think of ways to clean up our environment and save the planet.</p><p>One young engineer, Tateh Lehbib Braica, has found an amazing way to recycle rubbish that people throw away. Tateh’s family lives in the Algerian desert, in a house with a metal <b>roof</b>. The metal made the house too hot, and when there were storms, the wind <b>blew</b> the roof off. So Tateh decided to build a home – with plastic bottles! People thought he was crazy, but the house was so good that Tateh got £43,000 from an <b>organisation</b> to build twenty-five more houses!</p><p>Each house needs about 6,000 plastic bottles, and four people can build one in a week. The workers fill the bottles with <b>sand</b>. Then they use them as <b>bricks</b> to make the walls. The walls are very strong, and they keep the house cool. This is important in the desert, where the temperature is often higher than 50°C.</p><p>If you want to learn about other ways to recycle plastic, you will find lots of information on the Internet.</p>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about plastic in your life.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say four or five sentences.</p><ul><li>What plastic things do you use every day?</li><li>What do you do with old plastic bottles?</li><li>Do you like Tateh’s idea? Why? / Why not?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "We use a lot of paper at home. My mum puts old newspapers in a special bin.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can read and talk about recycling. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 6",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Natural disasters</h2><p>Hi! Today we’re going to talk about storms, fires and other dangerous events. You’ll learn how to stay safe in a forest fire and how to write big numbers.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "A __polar bear__ is white and it lives near the North Pole.\nMum is at work, so I have to __look after__ my little brother.\nDon’t __throw away__ this box. We can use it again!\nLions __hunt__ other animals for food.\nIf they __cut down__ these old trees, the birds will lose their homes."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: natural disasters. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "drought",
+        "translation": "засуха",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/drought.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "drought.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "earthquake",
+        "translation": "землетрясение",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/earthquake.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "earthquake.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "flood",
+        "translation": "наводнение",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/flood.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "flood.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "forest fire",
+        "translation": "лесной пожар",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/forest_fire.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "forest fire.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "thunderstorm",
+        "translation": "гроза",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/thunderstorm.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "thunderstorm.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "tornado",
+        "translation": "торнадо, смерч",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/tornado.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "tornado.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "tsunami",
+        "translation": "цунами",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/tsunami.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "tsunami.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "volcanic eruption",
+        "translation": "извержение вулкана",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/volcanic_eruption.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "volcanic eruption.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "drought",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "drought.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/drought.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "earthquake",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "earthquake.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/earthquake.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "flood",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "flood.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/flood.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "forest fire",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "forest fire.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/forest_fire.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "thunderstorm",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "thunderstorm.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/thunderstorm.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "tornado",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "tornado.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/tornado.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "tsunami",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "tsunami.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/tsunami.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "volcanic eruption",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "volcanic eruption.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/volcanic_eruption.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the definitions to the words.",
+      "pairs": [
+       {
+        "left": "a fire that burns trees in a forest",
+        "right": "forest fire"
+       },
+       {
+        "left": "a very large wave that destroys buildings and kills people",
+        "right": "tsunami"
+       },
+       {
+        "left": "a violent movement of the Earth that damages buildings",
+        "right": "earthquake"
+       },
+       {
+        "left": "a terrible wind that turns around quickly and damages buildings and trees",
+        "right": "tornado"
+       },
+       {
+        "left": "a period of time when it doesn’t rain and there isn’t enough water for plants and animals to live",
+        "right": "drought"
+       },
+       {
+        "left": "a storm with thunder and lightning",
+        "right": "thunderstorm"
+       },
+       {
+        "left": "a lot of water that covers an area which is usually dry",
+        "right": "flood"
+       }
+      ]
+     }
+    ],
+    [
+     "truefalse",
+     {
+      "title": "LISTENING 🎧 Listen to a radio programme about forest fires. True or false?",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A15.mp3",
+      "skill": "listening",
+      "statements": [
+       {
+        "text": "The woman explains how forest fires start.",
+        "correct": true
+       },
+       {
+        "text": "She says where the best place to make a campfire is.",
+        "correct": false
+       },
+       {
+        "text": "She explains how to help fire fighters.",
+        "correct": false
+       },
+       {
+        "text": "She explains what to do if you are in a forest during a fire.",
+        "correct": true
+       },
+       {
+        "text": "She talks about what clothes to wear in a forest fire.",
+        "correct": true
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "LISTENING 🎧 Listen again and choose the correct words.",
+      "mode": "choice",
+      "text": "Volcanic eruptions and __thunderstorms__ can cause natural forest fires.\nIt isn’t a good idea to make a fire on a __windy__ day.\nIt is important to listen to the __fire fighters__.\nBefore you leave your house, close your __windows and doors__.\nForest fires can travel at __20__ kilometres an hour.\nIf you are in the forest and a fire is moving towards you, try to get into the __water__.",
+      "choices": [
+       [
+        "earthquakes",
+        "tornadoes"
+       ],
+       [
+        "rainy",
+        "cold"
+       ],
+       [
+        "police officers",
+        "doctors"
+       ],
+       [
+        "garage and garden",
+        "bags and boxes"
+       ],
+       [
+        "12",
+        "60"
+       ],
+       [
+        "house",
+        "tent"
+       ]
+      ],
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A15.mp3"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the news and complete the sentences. The letters in brackets will help you.",
+      "mode": "type",
+      "text": "The __earthquake__ (e…e) (5.3 on the Richter scale) happened at 7.00 this morning. It damaged some buildings, but luckily, nobody died.\nHeavy rain has caused __floods__ (f…s) in the north and lots of farmhouses are under water.\nToday’s weather: There will be rain and some __thunderstorms__ (th…s) in the morning. It will be sunny in the afternoon.\nIt hasn’t rained for five years and it is the worst __drought__ (d…t) in the country’s history.\nThousands of animals lost their habitats after a forest __fire__ (f…e) in a national park in Borneo."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "The world in numbers. Write the numbers in figures.",
+      "mode": "type",
+      "text": "Example: Countries in the world: 195 (one hundred and ninety-five)\nTowns, cities and villages in the UK: __48,315|48315|48 315__ (forty-eight thousand, three hundred and fifteen)\nPeople in the USA: __327,000,000|327000000|327 000 000|327 million__ (three hundred and twenty-seven million)\nPeople in New Zealand: nearly __5,000,000|5000000|5 000 000|5 million__ (five million)\nPeople in London: nearly __9,000,000|9000000|9 000 000|9 million__ (nine million)\nDifferent languages in India: __1,652|1652|1 652__ (one thousand, six hundred and fifty-two)"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 What should you do in a forest fire?",
+      "needs_review": true,
+      "html": "<p>Imagine your friend is going to walk in a forest this summer. Give him or her three or four tips. Use <b>If …, …</b> and <b>Don’t …</b></p>",
+      "sample": "",
+      "sample_tts": {
+       "text": "If there is a thunderstorm, don’t stand under a tree.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Good job! Now you can understand news about natural disasters. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 7",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · A leaflet with tips</h2><p>Hi! Today we’re going to read a leaflet about saving the planet. You’ll learn how to give tips and write your own leaflet.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "This bird is black and white. It can’t fly, but it can swim. It’s a __penguin__ (p…n).\nWear a hat to __protect__ (p…t) your head from the sun.\nA __leopard__ (l…d) is a big spotted cat.\nIf you take a bus and not a car, you will __save__ (s…e) energy.\nCars __pollute__ (p…e) the air in big cities."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn two more words. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "compost",
+        "translation": "компост, удобрение из растительных отходов",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/compost.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "compost.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "unplug",
+        "translation": "вынуть вилку из розетки",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/unplug_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "unplug.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Как давать советы</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">В листовке советуем коротко: предложение начинается прямо с глагола, без <b>you</b> и без <b>to</b>.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:26%\">Что говорим</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:30%\">Как строится</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:44%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">Делай так</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">глагол</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Close the fridge.</b><br>Закрывай холодильник.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">Не делай так</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>don’t</b> + глагол</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Don’t waste food.</b><br>Не выбрасывай еду зря.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ещё три способа дать совет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You should walk to school.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе стоит ходить в школу пешком.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You can plant flowers at home.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можно сажать цветы дома.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">If you ride a bike, you will help the planet.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Если поедешь на велосипеде, поможешь планете.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Совет или запрет?</b><br>Подумай, что помогает планете. Помогает: начинаем с глагола. Вредит: начинаем с <b>don’t</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>Not waste food!</b> ✗ → <b>Don’t waste food!</b> ✓<br><b>To close the fridge.</b> ✗ → <b>Close the fridge.</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the leaflet and choose the correct answers.",
+      "material": "<h3>Five simple ways to help save the planet</h3><p>The planet is in danger and it is important to do something to save it. Here are five tips for making our planet a better place!</p><p><b>1</b> Don’t wash your clothes at 60°C. Save electricity and wash them at 30°C.</p><p><b>2</b> Use only water and soap to clean the floor of your bedroom and your desk.</p><p><b>3</b> When you help in the kitchen, use vegetable waste to make compost. Then you can use the compost to make your flowers grow.</p><p><b>4</b> Unplug the TV. If you don’t, it will still use some electricity.</p><p><b>5</b> Plant trees in your school garden to keep your school cool.</p><p>These are just five simple ideas, but you can find more on the Internet!</p>",
+      "questions": [
+       {
+        "q": "What temperature should you wash your clothes at?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "30°C"
+         },
+         {
+          "text": "60°C"
+         },
+         {
+          "text": "90°C"
+         }
+        ]
+       },
+       {
+        "q": "What do you need to clean your desk?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "compost"
+         },
+         {
+          "text": "water and soap"
+         },
+         {
+          "text": "electricity"
+         }
+        ]
+       },
+       {
+        "q": "What can you make from vegetable waste?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "paper"
+         },
+         {
+          "text": "soap"
+         },
+         {
+          "text": "compost"
+         }
+        ]
+       },
+       {
+        "q": "What will happen if you use compost?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Your flowers will grow."
+         },
+         {
+          "text": "Your clothes will be clean."
+         },
+         {
+          "text": "Your school will be cool."
+         }
+        ]
+       },
+       {
+        "q": "Why should you unplug the TV?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "It is dangerous."
+         },
+         {
+          "text": "It still uses some electricity."
+         },
+         {
+          "text": "It is too loud."
+         }
+        ]
+       },
+       {
+        "q": "Where does the leaflet tell you to plant trees?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "in the park"
+         },
+         {
+          "text": "near your house"
+         },
+         {
+          "text": "in the school garden"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Look at a plan for a leaflet about saving water. Put the sentences into the correct part.",
+      "groups": [
+       {
+        "name": "1. Introduction",
+        "items": [
+         {
+          "text": "People waste a lot of water every day."
+         },
+         {
+          "text": "Here are some tips for saving water."
+         }
+        ]
+       },
+       {
+        "name": "2. Tips",
+        "items": [
+         {
+          "text": "Don’t have a bath every day."
+         },
+         {
+          "text": "If you have a short shower, you will save water."
+         },
+         {
+          "text": "You shouldn’t wash your car every week."
+         }
+        ]
+       },
+       {
+        "name": "3. Conclusion",
+        "items": [
+         {
+          "text": "These are just a few simple ideas."
+         },
+         {
+          "text": "You can find more information on our website."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "It is very important __that__ we all do something to make our environment healthier.\nHere are some tips __for__ helping the planet.\n__Don’t__ throw away the water that you wash your vegetables in. Use it to water your plants.\n__If__ you turn off your computer at night, you will save energy.\nYou __shouldn’t__ buy water in plastic bottles that you throw away.\nDon’t throw away old clothes. You __can__ recycle them or give them to charity shops."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the tips for reducing paper waste. Write the verb or don’t + the verb.",
+      "mode": "type",
+      "text": "Example: Don’t use (use) paper cups and paper plates.\n__Think__ (think) before you print something. Do you really need to print it or is it enough to have it on your computer?\nWhen you need to print out a lot of pages, __print__ (print) on both sides.\n__Don’t write|Do not write__ (write) a few notes on a big piece of clean paper which you will throw away later.\n__Buy__ (buy) notebooks made of recycled paper."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write a leaflet about how to reduce paper waste.",
+      "needs_review": true,
+      "html": "<p><b>1. Introduction.</b> What is the problem? Why do people cut down trees? Tell the reader that you have some tips: <b>Here are … tips for …</b></p><p><b>2. Tips.</b> Write four or five tips. What should we do with paper? What shouldn’t we do? Use <b>buy, don’t print, If …, can, should</b>.</p><p><b>3. Conclusion.</b> Where can the reader find more information?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a leaflet about plastic</b></p><p style=\"margin:0 0 6px\">People throw away plastic bags every day and they pollute our seas. Here are four tips for using less plastic!</p><p style=\"margin:0 0 6px\">1. Take your own bag when you go to the supermarket.</p><p style=\"margin:0 0 6px\">2. Don’t use plastic cups at parties.</p><p style=\"margin:0 0 6px\">3. If you have an old plastic box, you can use it again.</p><p style=\"margin:0 0 6px\">4. You should put plastic bottles in the recycling bin.</p><p style=\"margin:0 0 6px\">These are just a few ideas. You can find more on the Internet!</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 How can we save energy at home?",
+      "needs_review": true,
+      "html": "<p>Give four tips. Use <b>Turn off …</b>, <b>Don’t …</b>, <b>You should …</b>, <b>If you …, you will …</b></p>",
+      "sample": "",
+      "sample_tts": {
+       "text": "Don’t throw away your old toys. You can give them to other children.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Your leaflet is ready! Now you can give clear tips in English. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 8",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: animals, natural disasters, conditionals and verbs. You’ll see what you already know well before the test.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Look at the picture and write the word.",
+      "items": [
+       {
+        "prompt": "ящерица",
+        "accept": [
+         "lizard",
+         "a lizard"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp"
+       },
+       {
+        "prompt": "белый медведь",
+        "accept": [
+         "polar bear",
+         "a polar bear"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/polar_bear.webp"
+       },
+       {
+        "prompt": "горилла",
+        "accept": [
+         "gorilla",
+         "a gorilla"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp"
+       },
+       {
+        "prompt": "орёл",
+        "accept": [
+         "eagle",
+         "an eagle"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp"
+       },
+       {
+        "prompt": "носорог",
+        "accept": [
+         "rhino",
+         "a rhino"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the words into the text.",
+      "mode": "drag",
+      "text": "Thousands of wild animals are in danger. When people cut down trees, animals lose their habitat. In Africa, people still hunt the big cats, including lions and __leopards__, for sport. They also kill __rhinos__ for the horn on their heads.\nAnimals that live in water, like fish, whales, dolphins and __turtles__, are also in trouble. People __pollute__ rivers and seas with dangerous chemicals, plastic and other rubbish. We have to protect all natural habitats if we want to __save__ wild animals."
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "What natural disasters do the people talk about? Match.",
+      "pairs": [
+       {
+        "left": "We saw the wave from the top of the hill. It destroyed all the houses near the coast.",
+        "right": "tsunami"
+       },
+       {
+        "left": "It woke me up. The house was moving and I was so scared.",
+        "right": "earthquake"
+       },
+       {
+        "left": "We could see the smoke and the red-hot lava from kilometres away.",
+        "right": "volcanic eruption"
+       },
+       {
+        "left": "It’s terrible! It hasn’t rained for months and there’s no water in the river.",
+        "right": "drought"
+       },
+       {
+        "left": "The wind was so strong! It blew the roof off our house.",
+        "right": "tornado"
+       },
+       {
+        "left": "There was water everywhere. We had to climb on our roof to keep safe!",
+        "right": "flood"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with the correct form of the verbs.",
+      "mode": "type",
+      "text": "If you __look__ (look) on the Internet, you will find a lot of information about eagles.\nIf the weather is good, we __will clean up|’ll clean up__ (clean up) the beach this weekend.\nIf the school __recycles__ (recycle) paper, it will reduce rubbish.\nIf it stops raining, I __will go|’ll go__ (go) to the zoo.\nIf she __looks after__ (look after) our dogs this weekend, Mum will pay her £20.\nIf he doesn’t leave home soon, he __will be|’ll be__ (be) late for school."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences. Use to + verb or verb + -ing.",
+      "mode": "type",
+      "text": "Harry is a vet and he enjoys __working__ (work) with animals.\nWe really need __to recycle__ (recycle) more rubbish.\nI would like __to find out__ (find out) more about penguins.\nShe is looking forward to __travelling|traveling__ (travel) to the Amazon next month.\nThey can’t stand __seeing__ (see) plastic bottles on the beach, so they’re going to clean it up.\nI’ve decided __to do__ (do) a project on volcanoes."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogue. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "Sue: Hi, what are you doing?\nTom: We’re collecting rubbish. We’re going to take it to the recycling centre tomorrow. You really __should__ (s…d) help us.\nSue: I’ll think __about__ (a…t) it. I want to go swimming today.\nTom: You can go swimming tomorrow. You really should help – it’s really __important__ (i…t).\nSue: I’m not __sure__ (s…e). Rubbish is dirty …\nTom: Yes, it is, and it’s bad for the environment! __Come__ (C…e) on! If you come, I’ll buy you an ice cream afterwards!\nSue: OK, it’s a __deal__ (d…l)! What do I have to do?"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about our planet.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>Which animals are in danger? Why?</li><li>What will happen if we don’t stop polluting the sea?</li><li>What do you do at home to help the planet?</li><li>What would you like to do for the planet this year?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I’d like to join a club at school. We want to look after the birds in our park.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished Unit 6! Look at your mistakes again and get ready for the test. Good luck! 👋</p>"
+     }
+    ]
+   ]
+  ]
+ ],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 Test</h2><p>Hi! This is your test on Unit 6, «Protect the planet». Read the tasks carefully and take your time.</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "пингвин",
+      "accept": [
+       "penguin",
+       "a penguin"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/penguin.webp"
+     },
+     {
+      "prompt": "носорог",
+      "accept": [
+       "rhino",
+       "a rhino"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp"
+     },
+     {
+      "prompt": "горилла",
+      "accept": [
+       "gorilla",
+       "a gorilla"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp"
+     },
+     {
+      "prompt": "ящерица",
+      "accept": [
+       "lizard",
+       "a lizard"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp"
+     },
+     {
+      "prompt": "орёл",
+      "accept": [
+       "eagle",
+       "an eagle"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Match the sentences to the words.",
+    "pairs": [
+     {
+      "left": "The trees are burning and the animals are running away.",
+      "right": "forest fire"
+     },
+     {
+      "left": "The plants are dying because there hasn’t been any rain since last year.",
+      "right": "drought"
+     },
+     {
+      "left": "A mountain is throwing out hot lava and smoke.",
+      "right": "volcanic eruption"
+     },
+     {
+      "left": "The streets are full of water and people are using boats.",
+      "right": "flood"
+     },
+     {
+      "left": "The ground is moving and the pictures are falling off the walls.",
+      "right": "earthquake"
+     },
+     {
+      "left": "There’s lightning in the sky and the rain is very heavy.",
+      "right": "thunderstorm"
+     },
+     {
+      "left": "A huge wave is coming towards the beach.",
+      "right": "tsunami"
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Choose the correct word.",
+    "mode": "choice",
+    "text": "Factories __pollute__ the rivers in our area.\nDon’t __throw__ away these glass bottles! We can use them again.\nThey want to __cut__ down fifty trees and build a car park.\nIn many countries, you can’t __hunt__ wild animals.\nWe __recycle__ paper and plastic at our school.\nVets help people to __look after__ their pets.",
+    "choices": [
+     [
+      "protect",
+      "recycle"
+     ],
+     [
+      "recycle",
+      "cut"
+     ],
+     [
+      "throw",
+      "hunt"
+     ],
+     [
+      "recycle",
+      "pollute"
+     ],
+     [
+      "hunt",
+      "pollute"
+     ],
+     [
+      "look",
+      "cut down"
+     ]
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read and choose the correct answer.",
+    "questions": [
+     {
+      "q": "The ___ of a house keeps the rain out.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "sand"
+       },
+       {
+        "text": "roof"
+       },
+       {
+        "text": "compost"
+       }
+      ]
+     },
+     {
+      "q": "A strong wind ___ the papers off the table.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "blew"
+       },
+       {
+        "text": "produced"
+       },
+       {
+        "text": "unplugged"
+       }
+      ]
+     },
+     {
+      "q": "This factory ___ two thousand cars a week.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "regrets"
+       },
+       {
+        "text": "blows"
+       },
+       {
+        "text": "produces"
+       }
+      ]
+     },
+     {
+      "q": "The workers need more ___ to finish the walls.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "bricks"
+       },
+       {
+        "text": "leaflets"
+       },
+       {
+        "text": "campfires"
+       }
+      ]
+     },
+     {
+      "q": "Put your vegetable waste here. It will become ___ for the garden.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "soap"
+       },
+       {
+        "text": "plastic"
+       },
+       {
+        "text": "compost"
+       }
+      ]
+     },
+     {
+      "q": "Which number is ‘six thousand, four hundred and ten’?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "60,410"
+       },
+       {
+        "text": "6,410"
+       },
+       {
+        "text": "6,401"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Drag the words into the dialogue.",
+    "mode": "drag",
+    "text": "Ann: Our school is planting trees in the park on Sunday. You really __should__ help us.\nRob: On Sunday? I’m not __sure__. I want to watch a football match.\nAnn: You can watch it later. Come __on__, it’s important!\nRob: OK, I’ll think __about__ it.\nAnn: If you help us, I’ll make you a pizza. You won’t __regret__ it!\nRob: A pizza? OK, it’s a __deal__!",
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct form.",
+    "questions": [
+     {
+      "q": "If you ___ your phone at night, you will save energy.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "turn off"
+       },
+       {
+        "text": "will turn off"
+       },
+       {
+        "text": "turned off"
+       }
+      ]
+     },
+     {
+      "q": "If Tom ___ home at eight, he will miss the bus.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "won’t leave"
+       },
+       {
+        "text": "doesn’t leave"
+       },
+       {
+        "text": "don’t leave"
+       }
+      ]
+     },
+     {
+      "q": "We ___ a picnic tomorrow if it’s sunny.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "had"
+       },
+       {
+        "text": "having"
+       },
+       {
+        "text": "will have"
+       }
+      ]
+     },
+     {
+      "q": "If they build a road here, the birds ___ their homes.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "will lose"
+       },
+       {
+        "text": "lost"
+       },
+       {
+        "text": "losing"
+       }
+      ]
+     },
+     {
+      "q": "If I see a fire, I ___ the fire fighters.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "called"
+       },
+       {
+        "text": "will call"
+       },
+       {
+        "text": "calling"
+       }
+      ]
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Put the words in the correct order. Begin with If.",
+    "items": [
+     {
+      "words": [
+       "If it",
+       "rains",
+       "on Saturday,",
+       "we",
+       "won’t",
+       "go",
+       "hiking."
+      ],
+      "sentence": "If it rains on Saturday, we won’t go hiking."
+     },
+     {
+      "words": [
+       "If she",
+       "doesn’t",
+       "hurry,",
+       "she",
+       "will",
+       "be",
+       "late."
+      ],
+      "sentence": "If she doesn’t hurry, she will be late."
+     },
+     {
+      "words": [
+       "If they",
+       "find",
+       "the turtle,",
+       "they",
+       "will",
+       "take",
+       "it to the vet."
+      ],
+      "sentence": "If they find the turtle, they will take it to the vet."
+     },
+     {
+      "words": [
+       "If you",
+       "help me,",
+       "I’ll",
+       "finish",
+       "my project",
+       "today."
+      ],
+      "sentence": "If you help me, I’ll finish my project today."
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the sentences with the correct form of the verbs. Use the first conditional.",
+    "mode": "type",
+    "text": "If Mia __sees__ (see) a plastic bag on the beach, she __will pick|’ll pick__ (pick) it up.\nIf the weather __doesn’t change|does not change__ (not change), the river __will be__ (be) dry soon.\nIf we __don’t help|do not help__ (not help) these animals, they __will disappear|’ll disappear__ (disappear).\nIf I __have__ (have) enough money, I __will buy|’ll buy__ (buy) a new bike.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the sentences. Use to + verb or verb + -ing.",
+    "mode": "type",
+    "text": "Emma enjoys __taking__ (take) photos of wild animals.\nWe decided __to join__ (join) the protest.\nWould you like __to visit__ (visit) the zoo with us?\nI can’t stand __getting up__ (get up) early at the weekend.\nMy brother doesn’t mind __cleaning__ (clean) the kitchen.\nThey’re looking forward to __swimming__ (swim) in the sea.\nDad needs __to buy__ (buy) some paint.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write a short leaflet: how to save water.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p>Write six or seven sentences. Answer these questions:</p><ul><li>Why is it important to save water?</li><li>What should we do at home? Give two or three tips.</li><li>What shouldn’t we do? Give one or two tips.</li><li>What will happen if we don’t save water?</li></ul>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the article and choose the correct answers.",
+    "material": "<h3>The turtle beach</h3><p>Every summer, big green turtles come to a quiet beach in Greece. They leave their eggs in the sand at night and go back to the sea. Two months later, the baby turtles come out and try to find the water.</p><p>Fifteen-year-old Nina lives near the beach. Last year she saw that the baby turtles were going the wrong way. They were walking to the hotels because the lights there were very bright. Nina decided to do something. She made posters and asked the hotels to switch off their lights after ten o’clock. At the beginning, only two hotels said yes. Now all seven hotels help her.</p><p>Nina has also joined an organisation that protects sea animals. Every Sunday, the volunteers pick up plastic bags because turtles often eat them and get ill. ‘If we keep the beach clean and dark, the turtles will come back every year,’ says Nina.</p>",
+    "questions": [
+     {
+      "q": "Why do the turtles come to the beach?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "to leave their eggs"
+       },
+       {
+        "text": "to find food"
+       },
+       {
+        "text": "to sleep"
+       }
+      ]
+     },
+     {
+      "q": "Why did the baby turtles go the wrong way?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "The sea was dirty."
+       },
+       {
+        "text": "The hotel lights were very bright."
+       },
+       {
+        "text": "There was a lot of plastic on the beach."
+       }
+      ]
+     },
+     {
+      "q": "What did Nina ask the hotels to do?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "pick up plastic bags"
+       },
+       {
+        "text": "put up posters"
+       },
+       {
+        "text": "switch off their lights"
+       }
+      ]
+     },
+     {
+      "q": "How many hotels help Nina now?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "two"
+       },
+       {
+        "text": "seven"
+       },
+       {
+        "text": "ten"
+       }
+      ]
+     },
+     {
+      "q": "Why are plastic bags dangerous for turtles?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Turtles eat them."
+       },
+       {
+        "text": "They are too heavy."
+       },
+       {
+        "text": "People throw them at turtles."
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Listen to an interview with the musician Mel Taylor and choose the correct answers.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A16.mp3",
+    "questions": [
+     {
+      "q": "Which musical instrument did Mel learn first?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "the guitar"
+       },
+       {
+        "text": "the drums"
+       },
+       {
+        "text": "the piano"
+       }
+      ]
+     },
+     {
+      "q": "How many musical instruments can Mel play now?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "one"
+       },
+       {
+        "text": "four"
+       },
+       {
+        "text": "six"
+       }
+      ]
+     },
+     {
+      "q": "What does Mel call her style?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "folk-rock"
+       },
+       {
+        "text": "pop"
+       },
+       {
+        "text": "classical"
+       }
+      ]
+     },
+     {
+      "q": "How long will Mel be on tour?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "four months"
+       },
+       {
+        "text": "seven months"
+       },
+       {
+        "text": "six months"
+       }
+      ]
+     },
+     {
+      "q": "What can’t Mel stand?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "giving concerts"
+       },
+       {
+        "text": "sleeping in hotels"
+       },
+       {
+        "text": "meeting fans"
+       }
+      ]
+     },
+     {
+      "q": "What does the interviewer think about Mel?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "She’s talented and hard-working."
+       },
+       {
+        "text": "She’s friendly and funny."
+       },
+       {
+        "text": "She’s shy and serious."
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Talk about our planet.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>What problems does our planet have?</li><li>What do you enjoy doing outdoors?</li><li>What will happen if people cut down all the forests?</li><li>What have you decided to do to help the planet?</li></ul>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [
+  [
+   "eagle",
+   "predmet",
+   "орёл: крупная хищная птица, коричневые перья, белая голова, жёлтый загнутый клюв и жёлтые лапы, стоит боком со слегка раскрытыми крыльями, видна целиком"
+  ],
+  [
+   "gorilla",
+   "predmet",
+   "взрослая чёрная горилла, сидит, опираясь на длинные сильные руки, спокойная морда, видна целиком"
+  ],
+  [
+   "leopard",
+   "predmet",
+   "леопард: большая жёлто-рыжая дикая кошка с чёрными ПЯТНАМИ по всему телу и длинным пятнистым хвостом, стоит боком, виден целиком"
+  ],
+  [
+   "lizard",
+   "predmet",
+   "зелёная ящерица с длинным хвостом и четырьмя короткими лапами, сидит боком на небольшом камне, крупно, видна целиком"
+  ],
+  [
+   "panda",
+   "predmet",
+   "чёрно-белая большая панда сидит и держит зелёную ветку бамбука, видна целиком"
+  ],
+  [
+   "penguin",
+   "predmet",
+   "один взрослый чёрно-белый пингвин с жёлтым пятном на шее, стоит в полный рост, крылья опущены"
+  ],
+  [
+   "polar_bear",
+   "predmet",
+   "большой белый медведь, стоит на четырёх лапах боком, белая густая шерсть, чёрный нос, виден целиком"
+  ],
+  [
+   "rhino",
+   "predmet",
+   "серый носорог, стоит боком, хорошо видны большой рог на носу и второй маленький рог, виден целиком"
+  ],
+  [
+   "turtle",
+   "predmet",
+   "морская черепаха плывёт: зелёно-коричневый узорчатый панцирь, вместо лап четыре широких ласта, видна сбоку и немного сверху, целиком, без воды вокруг"
+  ],
+  [
+   "cut_down",
+   "chelovek",
+   "рабочий в каске и оранжевом жилете пилой валит дерево: ствол наполовину спилен и НАКЛОНЯЕТСЯ, рядом три свежих пня"
+  ],
+  [
+   "recycle",
+   "chelovek",
+   "девочка-подросток раскладывает мусор по трём контейнерам РАЗНЫХ цветов: в синий кладёт стопку бумаги, рядом жёлтый с пластиковыми бутылками и зелёный со стеклянными банками; на контейнерах нет значков и надписей"
+  ],
+  [
+   "pollute",
+   "predmet",
+   "завод с двумя трубами: из труб идёт густой серый дым, а из трубы внизу в голубую реку течёт грязная коричневая вода; небольшая сценка на белом, без людей"
+  ],
+  [
+   "hunt",
+   "predmet",
+   "львица охотится: крадётся, низко пригнувшись, в высокой жёлтой траве и пристально смотрит на зебру, которая стоит дальше и ничего не замечает; без нападения и без крови"
+  ],
+  [
+   "save",
+   "chelovek",
+   "девушка-волонтёр в перчатках СПАСАЕТ морскую черепаху: осторожно снимает с неё зелёную рыбацкую сеть, черепаха наполовину освобождена"
+  ],
+  [
+   "protect",
+   "chelovek",
+   "смотритель заповедника в зелёной форме и шляпе стоит перед носорогом с детёнышем, ЗАГОРАЖИВАЕТ их собой и вытянутой рукой показывает «стоп»; оружия нет"
+  ],
+  [
+   "clean_up",
+   "chelovek",
+   "четверо подростков в РАЗНОЙ обычной одежде и перчатках собирают пластиковые бутылки и пакеты на песчаном пляже в большие зелёные мешки, один мешок уже полный"
+  ],
+  [
+   "produce",
+   "predmet",
+   "внутри фабрики: конвейерная лента, на ней ровный ряд одинаковых новых синих пластиковых бутылок, их выпускает большая машина; без людей и надписей"
+  ],
+  [
+   "roof",
+   "predmet",
+   "небольшой дом со светло-серыми бесцветными стенами и ЯРКО-КРАСНОЙ черепичной крышей; на крышу указывает крупная красная стрелка с белой обводкой"
+  ],
+  [
+   "blow",
+   "chelovek",
+   "сильный ветер срывает шляпу с головы мальчика: шляпа уже летит в воздухе, он тянется за ней, волосы, шарф и куртка развеваются в одну сторону, рядом летят листья"
+  ],
+  [
+   "organisation",
+   "chelovek",
+   "команда из шести человек разного возраста в ОДИНАКОВЫХ зелёных футболках с простым рисунком листика стоит вместе и машет, перед ними стол с пустыми листовками, сзади флаг с таким же листиком"
+  ],
+  [
+   "sand",
+   "predmet",
+   "горка жёлтого песка, рядом детское синее ведёрко, полное песка, и маленькая лопатка"
+  ],
+  [
+   "bricks",
+   "predmet",
+   "аккуратная стопка красно-оранжевых кирпичей, один кирпич лежит отдельно впереди"
+  ],
+  [
+   "drought",
+   "scena",
+   "засуха: сухая потрескавшаяся земля на месте реки, засохшие деревья без листьев, жаркое солнце, на берегу лежит старая лодка без воды"
+  ],
+  [
+   "earthquake",
+   "scena",
+   "землетрясение: улица города, на дороге большая трещина, дома наклонились, по стенам трещины, светофор и столб качаются; людей нет"
+  ],
+  [
+   "flood",
+   "scena",
+   "наводнение: улица с домами залита спокойной коричневой водой до середины окон первого этажа, видны только крыши машин, двое спасателей плывут на надувной лодке"
+  ],
+  [
+   "forest_fire",
+   "scena",
+   "лесной пожар: горит лес, высокие сосны в оранжевом огне, густой дым, вдалеке летит пожарный вертолёт с водой; людей и животных нет"
+  ],
+  [
+   "thunderstorm",
+   "scena",
+   "гроза: тёмное небо, фиолетовые тучи, две яркие молнии над полем, сильный дождь; ветер не закручивается"
+  ],
+  [
+   "tornado",
+   "scena",
+   "торнадо: огромный серый воздушный столб-воронка спускается из тучи к земле посреди поля, вокруг кружатся доски и листья, рядом маленькая ферма; молний нет"
+  ],
+  [
+   "tsunami",
+   "scena",
+   "цунами: гигантская высокая синяя волна поднимается стеной и идёт к берегу с пальмами и маленькими домиками; людей нет"
+  ],
+  [
+   "volcanic_eruption",
+   "scena",
+   "извержение вулкана: гора-вулкан, из вершины летит ярко-красная лава и чёрный дым, лава течёт по склону"
+  ],
+  [
+   "compost",
+   "predmet",
+   "деревянный садовый ящик с открытым верхом, внутри тёмная земля вперемешку с очистками овощей, яблочными огрызками и листьями; рядом горшок с цветком"
+  ],
+  [
+   "komiks_beach",
+   "komiks",
+   "постоянные герои: Зои, девочка 13 лет с длинными светлыми волосами в жёлтой футболке, и Дэн, мальчик 13 лет с короткими тёмными волосами в синей толстовке; без облачков с текстом. 1. Комната Дэна: Зои с пляжной сумкой, полотенцем и солнечными очками на голове радостно зовёт его, Дэн сидит на диване с игровым джойстиком; 2. Дэн с сомнением пожимает плечами и показывает на телевизор с простой компьютерной игрой, Зои улыбается и уговаривает; 3. Дэн обхватил себя руками, будто мёрзнет, над ним облачко-мысль: серое море, ветер и дождь; Зои показывает в окно на яркое солнце; 4. Дэн широко улыбается и жмёт Зои руку, над ними облачко-мысль с двумя рожками мороженого."
+  ]
+ ],
+ "listening": null
+}

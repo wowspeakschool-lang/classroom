@@ -1,0 +1,3350 @@
+{
+ "uroki": [
+  [
+   "Homework 1",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · That’s life</h2><p>Hi! Today we’re going to talk about friends, family and arguments. You’ll learn how to say who you get on well with and why people get angry.</p>"
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: getting on with people. Tap a card to hear the phrase and see the translation.",
+      "cards": [
+       {
+        "text": "get on well with someone",
+        "translation": "хорошо ладить с кем-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/get_on_well.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "get on well with someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be friends with someone",
+        "translation": "дружить с кем-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_friends.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be friends with someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be nice to someone",
+        "translation": "быть добрым, приветливым с кем-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_nice.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be nice to someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be in a good mood",
+        "translation": "быть в хорошем настроении",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/good_mood.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be in a good mood.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be in a bad mood",
+        "translation": "быть в плохом настроении",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/bad_mood.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be in a bad mood.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be angry with someone",
+        "translation": "злиться на кого-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_angry.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be angry with someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "be rude to someone",
+        "translation": "грубить кому-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_rude.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be rude to someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "shout at someone",
+        "translation": "кричать на кого-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "shout at someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "argue with someone",
+        "translation": "спорить, ссориться с кем-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "argue with someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "say sorry to someone",
+        "translation": "извиняться перед кем-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/say_sorry.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "say sorry to someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "forgive someone",
+        "translation": "прощать кого-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/forgive.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "forgive someone.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the phrases to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "be friends with someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be friends with someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_friends.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "be in a bad mood",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be in a bad mood.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/bad_mood.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "argue with someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "argue with someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "be nice to someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be nice to someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_nice.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "forgive someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "forgive someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/forgive.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "be in a good mood",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be in a good mood.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/good_mood.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "be angry with someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be angry with someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_angry.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "With someone or to someone? Put the phrases into two groups.",
+      "groups": [
+       {
+        "name": "with someone",
+        "items": [
+         {
+          "text": "argue"
+         },
+         {
+          "text": "be friends"
+         },
+         {
+          "text": "get on"
+         },
+         {
+          "text": "be angry"
+         }
+        ]
+       },
+       {
+        "name": "to someone",
+        "items": [
+         {
+          "text": "say sorry"
+         },
+         {
+          "text": "be rude"
+         },
+         {
+          "text": "be nice"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the first sentence. Drag the words to make a second sentence with the same meaning.",
+      "mode": "drag",
+      "text": "Elaine is not polite to people and says things that make them angry. = Elaine is __rude__ to people.\nWill Mum stop being angry with us for breaking the lamp? = Will Mum __forgive__ us for breaking the lamp?\nYou don’t have to say things so loudly! = You don’t have to __shout__!\nMack and his father often disagree angrily about things. = Mack and his father __argue__ about things.\nNancy is feeling happy this morning. = Nancy is __in a good mood__ this morning.\nWe have a good relationship with our neighbours. = We __are friends__ with our neighbours."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Look at the pictures and complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "Gordon is in a bad __mood__ (m…d).\nDoes he always __shout__ (s…t) at people?\nLynn and Chrissie __get__ (g…t) on very well!\nMr Blythe and Mrs Hackett __argue__ (a…e) a lot!\nMrs Forrester wants Jack to say __sorry__ (s…y) to the woman.\nWhy is Kevin so __rude__ (r…e) to everybody?",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/bad_mood.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/get_on_well.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/say_sorry.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_rude.webp"
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the letter to a problem page. Write one word in each space.",
+      "mode": "type",
+      "text": "Dear Debbie,\nI’m often in a bad __mood__, especially in the mornings, and then I’m rude __to__ my parents. We also argue __about|over__ silly things! I __get|am|feel|become__ angry with my sister when she borrows my things without asking me and I shout __at__ her. I don’t want to be like this. What can I do?\nAngryFace"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about the people in your life.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say four or five sentences.</p><ul><li>Who do you get on well with?</li><li>Who do you sometimes argue with? What do you argue about?</li><li>What do you do after an argument? Do you say sorry?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I get on well with my neighbour Max. We sometimes argue about football.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can talk about good and bad days with your friends and family. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 2",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · be allowed to and let</h2><p>Hi! Today we’re going to talk about rules at home, at school and in the park. You’ll learn two ways to say what people can and can’t do.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+      "mode": "type",
+      "text": "s__h__o__u__t (кричать)\nf__o__rg__i__ve (прощать)\na__r__g__u__e (спорить, ссориться)\nsay s__o__r__r__y (извиняться)\nbe fr__i____e__n__d__s (дружить)",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/forgive.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/say_sorry.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_friends.webp"
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: rules at home. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "strict",
+        "translation": "строгий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/strict.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "strict.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "stay out late",
+        "translation": "гулять допоздна",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/stay_out_late.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "stay out late.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "borrow",
+        "translation": "брать на время, одалживать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/borrow.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "borrow.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 8 · be allowed to и let</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что можно и что нельзя. Разница в том, с кого начинаем.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">be allowed to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">let</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">О ком говорим</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">кому можно</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">кто разрешает</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Можно</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’m allowed to paint here.</b><br><span style=\"color:#6B7280;font-size:14px\">Мне можно здесь рисовать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Dad lets me paint here.</b><br><span style=\"color:#6B7280;font-size:14px\">Папа разрешает мне здесь рисовать.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нельзя</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">He isn’t allowed to run.</b><br><span style=\"color:#6B7280;font-size:14px\">Ему нельзя бегать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Mum doesn’t let him run.</b><br><span style=\"color:#6B7280;font-size:14px\">Мама не разрешает ему бегать.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Are we allowed to eat here?</b><br><span style=\"color:#6B7280;font-size:14px\">Нам можно здесь есть?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Does Dad let you cook?</b><br><span style=\"color:#6B7280;font-size:14px\">Папа разрешает тебе готовить?</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Ответ</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yes, we are. / No, we aren’t.</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yes, he does. / No, he doesn’t.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строим</b><br><b>am / is / are + allowed to</b> + глагол<br><b>let / lets</b> + кому (<b>me, you, him, her, us, them</b>) + глагол <b>без to</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>She lets me to paint</b> ✗ → <b>She lets me paint</b> ✓<br><b>I allowed to paint</b> ✗ → <b>I’m allowed to paint</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the park rules and choose the correct words.",
+      "mode": "choice",
+      "text": "You __aren’t allowed to__ climb trees.\nPeople over fourteen years old __are allowed to__ swim in the lake.\nYou __are allowed to__ play football in the special area.\nYou __aren’t allowed to__ skateboard in the park.\nYou __aren’t allowed to__ feed the ducks.\nFamilies __are allowed to__ have picnics in the picnic area.\nYou __aren’t allowed to__ play loud music.\nYou __are allowed to__ sit on the grass.",
+      "choices": [
+       [
+        "are allowed to"
+       ],
+       [
+        "aren’t allowed to"
+       ],
+       [
+        "aren’t allowed to"
+       ],
+       [
+        "are allowed to"
+       ],
+       [
+        "are allowed to"
+       ],
+       [
+        "aren’t allowed to"
+       ],
+       [
+        "are allowed to"
+       ],
+       [
+        "aren’t allowed to"
+       ]
+      ],
+      "material": "<h3>Please read the rules before you enter Greenwood Park.</h3><ul><li>Don’t play loud music.</li><li>Don’t climb trees.</li><li>Don’t feed the ducks.</li><li>Don’t skateboard in the park.</li><li>You can sit on the grass.</li><li>People over fourteen years old can swim in the lake.</li><li>Families can have picnics in the picnic area.</li><li>You can play football in a special area.</li></ul>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in the correct order to make sentences and questions with let.",
+      "items": [
+       {
+        "words": [
+         "Mum",
+         "lets",
+         "me",
+         "buy",
+         "my own clothes."
+        ],
+        "sentence": "Mum lets me buy my own clothes."
+       },
+       {
+        "words": [
+         "My parents",
+         "don’t",
+         "let",
+         "me",
+         "drink cola",
+         "with my meals."
+        ],
+        "sentence": "My parents don’t let me drink cola with my meals."
+       },
+       {
+        "words": [
+         "Do",
+         "your parents",
+         "let",
+         "you",
+         "get up late",
+         "at the weekend?"
+        ],
+        "sentence": "Do your parents let you get up late at the weekend?"
+       },
+       {
+        "words": [
+         "Our teacher",
+         "lets",
+         "us",
+         "use",
+         "our dictionaries",
+         "in class."
+        ],
+        "sentence": "Our teacher lets us use our dictionaries in class."
+       },
+       {
+        "words": [
+         "Does",
+         "your sister",
+         "let",
+         "you",
+         "borrow",
+         "her things?"
+        ],
+        "sentence": "Does your sister let you borrow her things?"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with the correct form of let. Use the Present Simple. ✔ means yes, ✘ means no.",
+      "mode": "type",
+      "text": "Josh’s parents __let__ him cycle to school. ✔\nZadie’s parents __don’t let|do not let__ her eat a lot of sweets. ✘\n__Do__ Josh and Kate’s parents __let__ them hang out with their friends at the weekend?\nMy mum __lets__ me go to town alone. ✔\nI know your dad __doesn’t let|does not let__ you have a TV in your room. ✘"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogue. Use the correct form of be allowed to and the words in brackets.",
+      "mode": "type",
+      "text": "Leila: Is your mum strict, Bella?\nBella: Yes, she is! I __am not allowed to stay out|’m not allowed to stay out__ (not stay out) late, I have to be home before 9, and I __am not allowed to go|’m not allowed to go__ (not go) to concerts that finish late. Zadie is lucky. She __is allowed to stay out|’s allowed to stay out__ (stay out) till midnight at the weekend!\nLeila: What __are you allowed to do__ (you / do)?\nBella: Well, I __am allowed to sleep|’m allowed to sleep__ (sleep) at Zadie’s house sometimes.\nLeila: __Are you allowed to invite__ (you / invite) friends to your home?\nBella: Yes, I am. My mum loves seeing my friends."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the rule and complete the sentence. Use allowed or let and the verb from the rule.",
+      "mode": "type",
+      "text": "UK law: a sixteen-year-old can’t get a tattoo. = When you are sixteen, you aren’t __allowed to get__ (allowed) a tattoo.\nUK law: a sixteen-year-old can change his or her name. = When you are sixteen, you are __allowed to change__ (allowed) your name.\nMum’s rule: ‘You can use my laptop, but don’t drop it!’ = My mum __lets me use__ (let) her laptop.\nMum’s rule: ‘You can’t borrow my clothes! Wear your own!’ = She __doesn’t let me borrow|does not let me borrow__ (let) her clothes.\nMum’s rule: ‘You can bake cakes for your friends.’ = She __lets me bake__ (let) cakes for my friends."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about the rules in your home.",
+      "needs_review": true,
+      "html": "<p>Say four or five sentences. Use <b>allowed to</b> and <b>let</b>.</p><ul><li>What are you allowed to do at the weekend?</li><li>What aren’t you allowed to do?</li><li>What do your parents let you do on your own?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My cousin is allowed to have a pet. His mum doesn’t let him eat in his room.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can explain any rules in two different ways. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 3",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · Revision of tenses</h2><p>Hi! Today we’re going to put all the tenses together with Pops, Gran, Eva and Mac. You’ll learn how to choose the right tense for the present, the past and the future.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "We never agree about computer games, so we often __argue__ (a…e).\nDon’t ask Dad for money today. He’s in a bad __mood__ (m…d).\nTom broke my phone and I’m very __angry__ (a…y) with him.\nPlease be __nice__ (n…e) to your little cousin. He’s only four.\nIt’s __rude__ (r…e) to laugh at people."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn two more words from today’s stories. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "ancient",
+        "translation": "древний",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/ancient.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "ancient.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "retire",
+        "translation": "уйти на пенсию",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/retire.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "retire.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 8 · Какое время выбрать</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Сначала реши, о чём речь: о настоящем, прошлом или будущем.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:24%\">Время</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:36%\">Когда берём</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:40%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Present Simple</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">обычно, часто, каждый день</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>He always relaxes after lunch.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Present Continuous</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">сейчас<br>о встрече уже договорились</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Look! It’s raining.<br>I’m seeing Tom on Friday.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Past Simple</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">случилось и закончилось: вчера, в прошлом году</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>They got lost in Peru.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Past Continuous</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">шло в тот момент, фон для другого события</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>They were exploring when it got dark.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Present Perfect</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">важен результат сейчас (just, already, yet) или длится до сих пор</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’ve lost my key.<br>He has lived here for years.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>will</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">думаю, уверен, что так будет</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m sure it will rain.</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>be going to</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">собираюсь, есть план</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m going to buy a bike.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I have seen him yesterday</b> ✗ → <b>I saw him yesterday</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Present Simple or Present Continuous? Choose the correct words.",
+      "mode": "choice",
+      "text": "Pops and Gran usually __get up__ early in the morning, but today is different. It’s nine o’clock and Pops __is still sleeping__. He’s tired after his party!\nGran is downstairs at the moment and she __is making__ breakfast: orange juice, eggs, sausages and tea. She __makes__ breakfast every morning. She sometimes __fries__ the eggs, but today she __is boiling__ them.\nEva and Mac are also in the kitchen. They __are waiting__ for Pops to wake up because they want to have breakfast. They’re hungry!",
+      "choices": [
+       [
+        "are getting up"
+       ],
+       [
+        "still sleeps"
+       ],
+       [
+        "makes"
+       ],
+       [
+        "is making"
+       ],
+       [
+        "is frying"
+       ],
+       [
+        "boils"
+       ],
+       [
+        "wait"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogue about plans. Use the Present Continuous.",
+      "mode": "type",
+      "text": "Pops: What __are you doing__ (you / do) on Monday afternoon?\nGran: I __am meeting|’m meeting__ (meet) some friends in town. We __are going|’re going__ (go) shopping. What about you?\nPops: I __am playing|’m playing__ (play) chess with Monty. Then in the evening we __are having|’re having__ (have) dinner at the Explorers’ Club. The members __are celebrating__ (celebrate) the club’s 100th birthday!\nGran: __Are Mac and Eva going|Are Eva and Mac going__ (Mac and Eva / go) too?\nPops: Yes, they are. Why don’t you come with us?\nGran: Good idea!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete Mac’s homework. Use the Past Simple or the Past Continuous.",
+      "mode": "type",
+      "text": "Last year, Pops, Eva and I __went__ (go) to Africa to look for an ancient magic drum. When we __arrived__ (arrive) at the airport, it was early in the morning and the sun __was shining__ (shine). While we __were travelling|were traveling__ (travel) across the country, we __saw__ (see) lots of wild animals. Fantastic! At midday we __stopped__ (stop) near a lake to have lunch. Eva and I __were standing__ (stand) near the water when Pops __shouted__ (shout): ‘Look out! There’s a crocodile! Run back to the jeep – fast!’"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text. Use the Past Simple or the Present Perfect.",
+      "mode": "type",
+      "text": "It’s early morning. Pops __has just finished|’s just finished__ (just / finish) reading a book about an ancient underwater city. The book was a birthday present. He __started__ (start) reading the book after dinner last night. It was very exciting and he __didn’t sleep|did not sleep__ (not sleep) at all. He __read__ (read) all night. He __has already planned|’s already planned__ (already / plan) his next adventure: he wants to find the city! He __hasn’t told|has not told|’s not told__ (not tell) Mac and Eva about his plans yet. The children __have been__ (be) explorers for a long time and they __have had|’ve had__ (have) many exciting adventures. Pops is sure they will come with him again."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences. Use will for a prediction and be going to for a plan.",
+      "mode": "type",
+      "text": "Mac and Eva __are going to go__ (go) to the same university. (plan)\nI’m sure they __will be|’ll be__ (be) the most famous explorers in the world one day. (prediction)\nEva __is going to study|’s going to study__ (study) archaeology at university. (plan)\nMac __isn’t going to study|is not going to study|’s not going to study__ (not study) archaeology. (plan)\nHe __is going to be|’s going to be__ (be) a mountain climber. (plan)\nI’m sure Pops __won’t retire|will not retire|’ll not retire__ (not retire) for a long time. (prediction)\nI don’t think Gran __will go|’ll go__ (go) with Pops on his next adventure. (prediction)"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your Saturdays.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>What do you usually do on Saturdays?</li><li>What did you do last Saturday?</li><li>What are you going to do next Saturday?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I usually go to chess club after school. Yesterday I played with my grandad.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can move from the past to the future in one story. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 4",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · What’s the matter?</h2><p>Hi! Today we’re going to talk to friends who have good and bad news. You’ll learn how to ask what’s wrong and what to say to help.</p>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+      "questions": [
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "shout"
+         },
+         {
+          "text": "shaut"
+         },
+         {
+          "text": "showt"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "shout.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "forgeve"
+         },
+         {
+          "text": "forgive"
+         },
+         {
+          "text": "forgiv"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "forgive.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "freinds"
+         },
+         {
+          "text": "frends"
+         },
+         {
+          "text": "friends"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "friends.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "angry"
+         },
+         {
+          "text": "angrey"
+         },
+         {
+          "text": "engry"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "angry.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "argju"
+         },
+         {
+          "text": "argue"
+         },
+         {
+          "text": "arguu"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "argue.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 8 · Сочувствуем и поддерживаем</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Спрашиваем, что случилось</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What’s the matter?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">В чём дело?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What’s up? / What’s wrong?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что такое? / Что случилось?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Сочувствуем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m (so) sorry.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Мне (очень) жаль.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">That’s a pity! / That’s a shame!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как жаль!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What a pity! / What a shame!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Какая жалость!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Poor you! That’s disappointing.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Бедняга! Обидно.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Подбадриваем и хвалим</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Cheer up!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не унывай!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Well done!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Молодец!</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 shame здесь не «стыд»</b><br><b>That’s a shame!</b> говорим, когда нам жаль, что так вышло.</div></div></div>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A19.mp3"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the phrases.",
+      "pairs": [
+       {
+        "left": "Cheer",
+        "right": "up!"
+       },
+       {
+        "left": "I’m so",
+        "right": "sorry."
+       },
+       {
+        "left": "Well",
+        "right": "done!"
+       },
+       {
+        "left": "What’s the",
+        "right": "matter?"
+       },
+       {
+        "left": "That’s a",
+        "right": "shame!"
+       },
+       {
+        "left": "What",
+        "right": "a pity!"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "What do you say? Choose the best answer.",
+      "questions": [
+       {
+        "q": "A: I came first in the swimming race!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Well done!"
+         },
+         {
+          "text": "What a pity!"
+         },
+         {
+          "text": "Poor you!"
+         }
+        ]
+       },
+       {
+        "q": "A: I’ve lost my new phone.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Well done!"
+         },
+         {
+          "text": "I’m so sorry."
+         },
+         {
+          "text": "What’s the matter?"
+         }
+        ]
+       },
+       {
+        "q": "A: You look sad, Nick. ___ B: I’ve had an argument with my best friend.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "That’s a pity!"
+         },
+         {
+          "text": "Well done!"
+         },
+         {
+          "text": "What’s wrong?"
+         }
+        ]
+       },
+       {
+        "q": "A: I didn’t get a part in the school play. B: ___ You’ll get one next year!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Cheer up!"
+         },
+         {
+          "text": "What’s up?"
+         },
+         {
+          "text": "Well done!"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogues and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "1. A: Hi, Eddie. You look upset. __What’s__ up?\nB: I didn’t get a good mark in my English exam.\nA: Oh no! That’s __disappointing__.\n2. A: Hey, Robbie! What’s the __matter__?\nB: We can’t go camping tomorrow.\nA: What a __pity__!\n3. A: Hi, Karen. Olivia says you won first prize in the painting competition. Well __done__!\nB: Thanks, Alan.\n4. A: My dog is ill.\nB: I’m __so__ sorry.\nA: And our cat died last week.\nB: __Poor__ you! That’s terrible!\n5. A: What’s __the__ matter, Anne?\nB: I didn’t win the match.\nA: Cheer __up__! You’ll win next time."
+     }
+    ],
+    [
+     "sequence",
+     {
+      "title": "Look at the comic and put the dialogue in the correct order.",
+      "items": [
+       {
+        "text": "Julie: Hi, Ana. Would you like to come to the skate park this afternoon? My brother is going to teach us how to skateboard."
+       },
+       {
+        "text": "Ana: Hi, Julie. Sorry, but I can’t."
+       },
+       {
+        "text": "Julie: Why? What’s the matter?"
+       },
+       {
+        "text": "Ana: I have to revise for the Maths test. I really want to get a good mark this time!"
+       },
+       {
+        "text": "Julie: Oh, I’m so sorry. That’s a shame!"
+       },
+       {
+        "text": "Ana: I know. I’d really love to learn to skateboard!"
+       },
+       {
+        "text": "Julie: Poor you! … But cheer up! If I enjoy it, we can all go with you next week!"
+       },
+       {
+        "text": "Ana: Thanks, Julie. You’re good friends."
+       }
+      ],
+      "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/komiks_skateboard.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogues with phrases. Use the word in brackets.",
+      "mode": "type",
+      "text": "1. A: What’s up?\nB: The drama teacher didn’t choose me for the school play.\nA: __That’s a shame|What a shame|That is a shame__! (shame)\n2. A: __What’s the matter|What is the matter__? (matter)\nB: I played badly in the match and everyone was angry with me.\nA: __Poor you__! (poor)\n3. A: You look pleased!\nB: Yes, I am. I’ve passed all my exams.\nA: __Well done__! (well)\nB: What about you?\nA: I passed, but I only got 50% for Maths.\nB: __That’s disappointing|That is disappointing|How disappointing|That’s so disappointing|That’s very disappointing|That’s really disappointing__. (disappointing)"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 What do you say to your friends?",
+      "needs_review": true,
+      "html": "<p>Read the situations. Say two sentences to each friend.</p><ul><li>Your friend fell off his bike and broke it.</li><li>Your friend got the best mark in the class.</li><li>Your friend is very quiet today and you don’t know why.</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "Oh no, you missed the concert! That’s a pity.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can support a friend on a bad day and on a good day. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 5",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · Bedroom battles</h2><p>Hi! Today we’re going to read about two sisters who share a bedroom. You’ll learn how to talk about tidy and messy people.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Listen and write what you hear.",
+      "items": [
+       {
+        "prompt": "",
+        "accept": [
+         "shout"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "shout.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "say sorry"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "say sorry.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "be friends"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "be friends.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "get on well"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "get on well.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "good mood"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "good mood.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: sharing a room. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "share a bedroom",
+        "translation": "жить с кем-то в одной комнате",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/share_bedroom.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "share a bedroom.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "cheerful",
+        "translation": "весёлый, жизнерадостный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/cheerful.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cheerful.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "organised",
+        "translation": "организованный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/organised_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "organised.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "messy",
+        "translation": "неаккуратный, неряшливый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/messy_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "messy.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "a nightmare",
+        "translation": "кошмар",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/nightmare.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "a nightmare.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "feel sorry for someone",
+        "translation": "жалеть кого-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/feel_sorry.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "feel sorry for someone.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "It’s no big deal.",
+        "translation": "Ничего страшного.",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/easy_going_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "It’s no big deal.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "organised",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "organised.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/organised_wb.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "a nightmare",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "a nightmare.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/nightmare.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "messy",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "messy.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/messy_wb.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "feel sorry for someone",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "feel sorry for someone.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/feel_sorry.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "cheerful",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "cheerful.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/cheerful.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "share a bedroom",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "share a bedroom.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/share_bedroom.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read Amber’s story and choose the correct answers.",
+      "material": "<h3>Bedroom Battles, Part 2</h3><p><i>Amber talks about sharing a bedroom with her sister, Molly.</i></p><p>I love my sister Molly. She’s cheerful, she doesn’t often get angry and she’s seldom in a bad mood. But we sometimes argue and there’s a good reason for this: we share a bedroom. It’s a nightmare for me. Some parents complain that their children are messy and disorganised, and their rooms are dirty. But Molly is the opposite. She’s too tidy and too organised. You should see her half of the bedroom – it’s too clean! You could eat your dinner from the floor! Her clothes are always arranged neatly in her wardrobe: tops on the left (light colours together and dark colours together), trousers and jeans on the right. She cleans her desk every day and her books are arranged perfectly on her bookcase – in alphabetical order! I let her borrow my things, but I’m not allowed to touch hers. She says I don’t put them back in the right place! I think my parents sometimes feel sorry for me!</p><p>Me? I’m a normal teenager. Mum says I’m untidy when I leave my clothes on my bed or when I forget to take dirty glasses down to the kitchen – and Molly shouts at me. I don’t understand why. It’s no big deal. I tidy my half of the bedroom once a week. One day I’ll have my own room and I’ll keep it as messy as I like!</p>",
+      "questions": [
+       {
+        "q": "Who is tidier?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Amber"
+         },
+         {
+          "text": "Molly"
+         }
+        ]
+       },
+       {
+        "q": "Who thinks a messy bedroom is normal?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Amber"
+         },
+         {
+          "text": "Molly"
+         }
+        ]
+       },
+       {
+        "q": "Molly is usually ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "cheerful"
+         },
+         {
+          "text": "in a bad mood"
+         }
+        ]
+       },
+       {
+        "q": "Amber ___ disagrees angrily with Molly.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "sometimes"
+         },
+         {
+          "text": "never"
+         }
+        ]
+       },
+       {
+        "q": "Amber thinks Molly’s half of the bedroom ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "isn’t clean enough"
+         },
+         {
+          "text": "is too clean"
+         }
+        ]
+       },
+       {
+        "q": "___ keeps her clothes organised.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Amber"
+         },
+         {
+          "text": "Molly"
+         }
+        ]
+       },
+       {
+        "q": "Molly ___ allowed to touch Amber’s things.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "is"
+         },
+         {
+          "text": "isn’t"
+         }
+        ]
+       },
+       {
+        "q": "Molly sometimes shouts at ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "her mother"
+         },
+         {
+          "text": "Amber"
+         }
+        ]
+       },
+       {
+        "q": "Amber ___ to have her own room.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "would like"
+         },
+         {
+          "text": "wouldn’t like"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Read the story again. Who is it, Amber or Molly?",
+      "material": "<h3>Bedroom Battles, Part 2</h3><p><i>Amber talks about sharing a bedroom with her sister, Molly.</i></p><p>I love my sister Molly. She’s cheerful, she doesn’t often get angry and she’s seldom in a bad mood. But we sometimes argue and there’s a good reason for this: we share a bedroom. It’s a nightmare for me. Some parents complain that their children are messy and disorganised, and their rooms are dirty. But Molly is the opposite. She’s too tidy and too organised. You should see her half of the bedroom – it’s too clean! You could eat your dinner from the floor! Her clothes are always arranged neatly in her wardrobe: tops on the left (light colours together and dark colours together), trousers and jeans on the right. She cleans her desk every day and her books are arranged perfectly on her bookcase – in alphabetical order! I let her borrow my things, but I’m not allowed to touch hers. She says I don’t put them back in the right place! I think my parents sometimes feel sorry for me!</p><p>Me? I’m a normal teenager. Mum says I’m untidy when I leave my clothes on my bed or when I forget to take dirty glasses down to the kitchen – and Molly shouts at me. I don’t understand why. It’s no big deal. I tidy my half of the bedroom once a week. One day I’ll have my own room and I’ll keep it as messy as I like!</p>",
+      "groups": [
+       {
+        "name": "Amber",
+        "items": [
+         {
+          "text": "leaves clothes on the bed"
+         },
+         {
+          "text": "tidies her half once a week"
+         },
+         {
+          "text": "forgets to take glasses to the kitchen"
+         }
+        ]
+       },
+       {
+        "name": "Molly",
+        "items": [
+         {
+          "text": "cleans her desk every day"
+         },
+         {
+          "text": "keeps her books in alphabetical order"
+         },
+         {
+          "text": "puts light colours together"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "Please clean your bedroom. The floor is very __dirty__! There’s juice and chocolate on it.\nShe can never find her things because her room is so __messy__.\nWhy are you so upset? It’s no big __deal__!\nThe exam was a __nightmare__. I couldn’t answer any questions!\nI often argue with my parents, but that’s __normal__. Most teenagers do.\nI __feel__ sorry for James. His parents are very strict.\nMy brother is very __organised__ and he always puts things back in the right place."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about your room.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Write five or six sentences.</p><ul><li>Do you have your own room or do you share it with someone?</li><li>Are you tidy or untidy?</li><li>How often do you tidy your room?</li><li>Are you allowed to take food and drink to your room?</li><li>Do you argue with your parents about your room?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person’s room</b></p><p style=\"margin:0 0 6px\">My uncle Max shares a flat with two friends, but he has his own bedroom. It’s small and always very messy. There are books and dirty cups on the floor!</p><p style=\"margin:0 0 6px\">He tidies his room once a month. His friends are organised, so they sometimes argue with him about it. But Max is so cheerful that they always forgive him.</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your perfect room.",
+      "needs_review": true,
+      "html": "<p>Say four or five sentences.</p><ul><li>Is it big or small? What’s in it?</li><li>Is it tidy or messy?</li><li>Do you share it with anyone?</li><li>What are you allowed to do there?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My sister’s perfect room has got a big desk and hundreds of books.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can describe a room and the person who lives in it. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 6",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · How do you feel?</h2><p>Hi! Today we’re going to talk about feelings and listen to a TV programme. You’ll learn strong words like furious and exhausted.</p>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Remember the words 🔤 Look at the picture and put the letters in the correct order.",
+      "items": [
+       {
+        "words": [
+         "a",
+         "r",
+         "g",
+         "u",
+         "e"
+        ],
+        "sentence": "argue",
+        "prompt": "спорить, ссориться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp"
+       },
+       {
+        "words": [
+         "r",
+         "u",
+         "d",
+         "e"
+        ],
+        "sentence": "rude",
+        "prompt": "грубый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_rude.webp"
+       },
+       {
+        "words": [
+         "s",
+         "h",
+         "o",
+         "u",
+         "t"
+        ],
+        "sentence": "shout",
+        "prompt": "кричать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp"
+       },
+       {
+        "words": [
+         "a",
+         "n",
+         "g",
+         "r",
+         "y"
+        ],
+        "sentence": "angry",
+        "prompt": "злой, сердитый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_angry.webp"
+       },
+       {
+        "words": [
+         "f",
+         "o",
+         "r",
+         "g",
+         "i",
+         "v",
+         "e"
+        ],
+        "sentence": "forgive",
+        "prompt": "прощать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/forgive.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: feelings. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "annoyed",
+        "translation": "раздражённый, недовольный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/annoyed.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "annoyed.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "upset",
+        "translation": "расстроенный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/upset.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "upset.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "jealous",
+        "translation": "завидующий, ревнивый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/jealous.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "jealous.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "embarrassed",
+        "translation": "смущённый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/embarrassed.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "embarrassed.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "disappointed",
+        "translation": "разочарованный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/disappointed.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "disappointed.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "depressed",
+        "translation": "подавленный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/depressed.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "depressed.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "frightened",
+        "translation": "испуганный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/frightened.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "frightened.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "terrified",
+        "translation": "в ужасе",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/terrified.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "terrified.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "furious",
+        "translation": "в ярости",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/furious.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "furious.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "exhausted",
+        "translation": "измученный, без сил",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u3/get_tired_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "exhausted.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "jealous",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "jealous.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/jealous.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "exhausted",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "exhausted.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u3/get_tired_wb.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "embarrassed",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "embarrassed.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/embarrassed.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "furious",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "furious.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/furious.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "disappointed",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "disappointed.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/disappointed.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "terrified",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "terrified.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/terrified.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Choose the word that is different from the other two.",
+      "questions": [
+       {
+        "q": "Which word is the odd one out?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "angry"
+         },
+         {
+          "text": "exhausted"
+         },
+         {
+          "text": "annoyed"
+         }
+        ]
+       },
+       {
+        "q": "Which word is the odd one out?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "sad"
+         },
+         {
+          "text": "depressed"
+         },
+         {
+          "text": "furious"
+         }
+        ]
+       },
+       {
+        "q": "Which word is the odd one out?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "upset"
+         },
+         {
+          "text": "tired"
+         },
+         {
+          "text": "exhausted"
+         }
+        ]
+       },
+       {
+        "q": "Which word is the odd one out?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "scared"
+         },
+         {
+          "text": "frightened"
+         },
+         {
+          "text": "depressed"
+         }
+        ]
+       },
+       {
+        "q": "Which word is the odd one out?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "furious"
+         },
+         {
+          "text": "angry"
+         },
+         {
+          "text": "embarrassed"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the words to their meanings.",
+      "pairs": [
+       {
+        "left": "terrified",
+        "right": "very scared"
+       },
+       {
+        "left": "furious",
+        "right": "very angry"
+       },
+       {
+        "left": "exhausted",
+        "right": "very tired"
+       },
+       {
+        "left": "annoyed",
+        "right": "a little angry"
+       },
+       {
+        "left": "depressed",
+        "right": "very sad"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "LISTENING 🎧 Listen to a part of a TV programme about bullying and choose the correct answers.",
+      "material": "<p><b>a bully</b> — тот, кто обижает и травит других</p><p><b>to bully someone</b> — травить кого-то</p><p><b>He was bullied.</b> — Его травили.</p>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A20.mp3",
+      "skill": "listening",
+      "questions": [
+       {
+        "q": "Which sentence is true?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Oliver was a bully."
+         },
+         {
+          "text": "Oliver was bullied."
+         }
+        ]
+       },
+       {
+        "q": "Which sentence is true?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Claudia was a bully."
+         },
+         {
+          "text": "Claudia was bullied."
+         }
+        ]
+       },
+       {
+        "q": "What was Oliver like at school?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "He told good jokes."
+         },
+         {
+          "text": "He was a good student."
+         }
+        ]
+       },
+       {
+        "q": "When did the bullies wait for Oliver?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "after school"
+         },
+         {
+          "text": "before school"
+         }
+        ]
+       },
+       {
+        "q": "What did the bullies do?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "They hurt Oliver."
+         },
+         {
+          "text": "They shouted at Oliver."
+         }
+        ]
+       },
+       {
+        "q": "Why do people become bullies? What does Claudia think?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "because they are terrible"
+         },
+         {
+          "text": "for different reasons"
+         }
+        ]
+       },
+       {
+        "q": "Why did Claudia use social media?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "to bully a girl"
+         },
+         {
+          "text": "to make friends with a girl"
+         }
+        ]
+       },
+       {
+        "q": "How did Claudia’s mum feel when she saw the comments?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "She was very sad and cried all night."
+         },
+         {
+          "text": "She was very angry."
+         }
+        ]
+       },
+       {
+        "q": "What did Claudia do the next day?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "She said sorry to the girl."
+         },
+         {
+          "text": "She wrote to the cool girls."
+         }
+        ]
+       },
+       {
+        "q": "What should you do if someone bullies you?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Don’t tell anyone."
+         },
+         {
+          "text": "Tell your parents and teachers."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read what the people say and choose the correct word.",
+      "mode": "choice",
+      "text": "Harry invited everyone to his party, but not me. I’m __upset__.\nLeah borrowed my jacket last week, but she didn’t return it. I’m __annoyed__ with her.\nI never watch horror films alone at night. I get too __frightened__.\nI can’t speak in front of a lot of people! I’ll be too __embarrassed__.\nCharlie has a new tablet and the latest smartphone. I’m so __jealous__!\nThe coach didn’t choose me for the school basketball team. I’m __disappointed__.\nEmily fights a lot with her parents, her best friend is angry with her, and she did badly in her exams. She is really __depressed__.\nNoel took his dad’s keys and lost them. His dad is __furious__ with him.",
+      "choices": [
+       [
+        "frightened"
+       ],
+       [
+        "jealous"
+       ],
+       [
+        "embarrassed"
+       ],
+       [
+        "disappointed"
+       ],
+       [
+        "exhausted"
+       ],
+       [
+        "exhausted"
+       ],
+       [
+        "terrified"
+       ],
+       [
+        "terrified"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with strong adjectives. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "We walked for many hours. We were __exhausted__ (e…d) at the end of the day!\nMy older brother took Mum’s car without asking her and he crashed it. Mum was __furious__ (f…s).\nThe horror film was very frightening and I was __terrified__ (t…d)."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your feelings.",
+      "needs_review": true,
+      "html": "<p>Choose two questions. Say two or three sentences about each.</p><ul><li>When were you disappointed?</li><li>When were you exhausted?</li><li>What makes you annoyed?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I was embarrassed last week. I forgot my friend’s name!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can say exactly how you feel. And remember Oliver and Claudia’s advice: if someone bullies you or a friend, tell your parents or teachers. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 7",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · Giving advice</h2><p>Hi! Today we’re going to read a magazine problem page. You’ll learn how to give advice and write a reply to a letter.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "I __get on__ well with my cousins. We like the same games.\nYou broke her glasses! You should __say sorry__.\nThe sun is shining and there’s no school. I’m in a good __mood__!\nHe never says ‘please’ or ‘thank you’. He’s __rude__ to everybody.\nOur neighbour is very __nice__ to us. She often makes us pancakes."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn two more words from the problem page. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "can’t afford something",
+        "translation": "не мочь себе что-то позволить",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/cant_afford.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "can’t afford something.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "damaged",
+        "translation": "испорченный, повреждённый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/damaged.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "damaged.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the three letters and the expert’s reply. Choose the correct answers.",
+      "material": "<h3>Problem page</h3><p>My parents are very strict and I’m not allowed to do the things that my friends do. For example, I’m not allowed to stay out after nine at the weekend or use Facebook. The kids in my class laugh at me and I feel depressed. Why can’t my parents understand how unhappy I am? <b>Ben, 13</b></p><p>I borrow things from my friend and she borrows clothes, books and other things from me all the time. The problem is, when my friend gives things back to me, they are often dirty or damaged. She never says sorry. If I talk to her about this, she’ll get angry. What should I do? <b>Sharon, 13</b></p><p>My friends are from rich families and they have a lot of expensive gadgets. They also get a lot of pocket money. I’m not jealous of their things, but I can’t afford to go to expensive cafés and join them. I feel embarrassed. I don’t know what to do. <b>Tim, 15</b></p><h3>The expert’s reply</h3><p>Hi,</p><p>Thank you for your letter. Lots of people have this problem.</p><p>But first, let me ask you some questions. When you borrow things from your friend, do you remember to give them back to her? Do you give them back in a good condition? Remember: some people look after their own things, but they are not very careful about other people’s things.</p><p>You shouldn’t avoid talking to your friend about your problem. Try to explain that you look after your things. You could ask her to be careful with them and keep them clean. Finally, don’t allow your friend to borrow very valuable things – it’s a good idea to say ‘no’ sometimes! A good friend should understand.</p><p>Good luck!<br>Edith</p>",
+      "questions": [
+       {
+        "q": "Whose letter does Edith answer?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Ben’s letter"
+         },
+         {
+          "text": "Sharon’s letter"
+         },
+         {
+          "text": "Tim’s letter"
+         }
+        ]
+       },
+       {
+        "q": "Who isn’t allowed to use Facebook?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Ben"
+         },
+         {
+          "text": "Sharon"
+         },
+         {
+          "text": "Tim"
+         }
+        ]
+       },
+       {
+        "q": "Who can’t afford expensive cafés?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "Ben"
+         },
+         {
+          "text": "Sharon"
+         },
+         {
+          "text": "Tim"
+         }
+        ]
+       },
+       {
+        "q": "What is wrong with Sharon’s things when she gets them back?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "They are too old."
+         },
+         {
+          "text": "They are the wrong size."
+         },
+         {
+          "text": "They are often dirty or damaged."
+         }
+        ]
+       },
+       {
+        "q": "What should Sharon explain to her friend?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "that she looks after her things"
+         },
+         {
+          "text": "that she can’t afford new things"
+         },
+         {
+          "text": "that her parents are strict"
+         }
+        ]
+       },
+       {
+        "q": "What does Edith think about saying ‘no’ to a friend?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "It’s always rude."
+         },
+         {
+          "text": "It’s sometimes a good idea."
+         },
+         {
+          "text": "It’s a nightmare."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 8 · Даём совет</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Совет можно дать по-разному. Смотри, что стоит после каждого начала.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:28%\">Начало</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:26%\">Что дальше</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:46%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>You should<br>You shouldn’t</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">глагол без to</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>You should smile.</b><br>Тебе стоит улыбаться.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Perhaps you could</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">глагол без to</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Perhaps you could invite them home.</b><br>Может, пригласишь их домой?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Try</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">to + глагол</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Try to relax.</b><br>Постарайся расслабиться.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>It’s a good idea</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">to + глагол</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>It’s a good idea to ask questions.</b><br>Хорошая мысль — задавать вопросы.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>What about</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">глагол с -ing и знак вопроса</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>What about talking to your teacher?</b><br>Может, поговоришь с учителем?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>You should to smile</b> ✗ → <b>You should smile</b> ✓<br><b>What about talk to her?</b> ✗ → <b>What about talking to her?</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Where do these sentences go in a reply? Put them into three groups.",
+      "groups": [
+       {
+        "name": "1. Introduction",
+        "items": [
+         {
+          "text": "Thank you for your letter."
+         },
+         {
+          "text": "Don’t worry. It’s normal to feel like this."
+         }
+        ]
+       },
+       {
+        "name": "2. Giving advice",
+        "items": [
+         {
+          "text": "What about joining a sports club?"
+         },
+         {
+          "text": "You should talk to them about your feelings."
+         }
+        ]
+       },
+       {
+        "name": "3. Ending",
+        "items": [
+         {
+          "text": "Good luck!"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the advice. Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "It’s a good __idea__ to be honest with your friends.\n__Perhaps__ you could ask them to go to cheaper places with you.\nTalk to your friend about it. You __shouldn’t__ be scared!\n__Try__ to explain how you feel.\n__What__ about making a few new friends?\nTell your friends the truth. You __should__ be honest with them."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Rewrite the advice. Use the words in brackets.",
+      "mode": "type",
+      "text": "It’s a good idea to be home early at your age. = You __should be__ (be) home early at your age.\nPerhaps you could ask them to let you have Facebook. = What __about asking__ (about) them to let you have a social media account?\nTry to find a weekend job and make some money. = Perhaps __you could__ (you) find a weekend job and make some money.\nYou should speak to the kids in your class. = It’s __a good idea|a great idea|good idea__ (idea) to speak to the kids in your class.\nWhat about explaining that laughing at someone is unkind? = Try __to explain|explaining__ (explain) that laughing at someone is unkind."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write a reply to a letter.",
+      "needs_review": true,
+      "html": "<p>Choose one letter and write a reply. Write six or seven sentences.</p><p><b>Ben, 13:</b> My parents are very strict and I’m not allowed to do the things that my friends do. For example, I’m not allowed to stay out after nine at the weekend or use Facebook. The kids in my class laugh at me and I feel depressed. Why can’t my parents understand how unhappy I am?</p><p><b>Tim, 15:</b> My friends are from rich families and they have a lot of expensive gadgets. They also get a lot of pocket money. I’m not jealous of their things, but I can’t afford to go to expensive cafés and join them. I feel embarrassed. I don’t know what to do.</p><p>Use this plan:</p><p><b>1. Introduction.</b> Say thank you for the letter. Is this problem normal?</p><p><b>2. Advice.</b> What should Ben or Tim do? What shouldn’t he do? Who could he talk to? Give two or three ideas.</p><p><b>3. Ending.</b> Finish with good wishes and your name.</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a reply to Lisa, who gets terrified before exams</b></p><p style=\"margin:0 0 6px\">Hi, Lisa,</p><p style=\"margin:0 0 6px\">Thank you for your letter. Don’t worry. A lot of students feel like this before exams.</p><p style=\"margin:0 0 6px\">You shouldn’t study all night. Try to go to bed early and have a good breakfast. What about revising with a friend? It’s more fun! Perhaps you could also tell your teacher how you feel.</p><p style=\"margin:0 0 6px\">Good luck!</p><p style=\"margin:0 0 6px\">Edith</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Now you can write a kind and helpful reply to anybody. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 8",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: arguments, feelings, rules and tenses. You’ll see what you already know well.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Look at the picture and write the word or phrase.",
+      "items": [
+       {
+        "prompt": "спорить, ссориться",
+        "accept": [
+         "argue",
+         "to argue",
+         "argue with someone"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp"
+       },
+       {
+        "prompt": "кричать",
+        "accept": [
+         "shout",
+         "to shout",
+         "shout at someone"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp"
+       },
+       {
+        "prompt": "извиняться",
+        "accept": [
+         "say sorry",
+         "to say sorry",
+         "say sorry to someone"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/say_sorry.webp"
+       },
+       {
+        "prompt": "прощать",
+        "accept": [
+         "forgive",
+         "to forgive",
+         "forgive someone"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/forgive.webp"
+       },
+       {
+        "prompt": "дружить",
+        "accept": [
+         "be friends",
+         "to be friends",
+         "be friends with someone"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/be_friends.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text about teenagers. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "They’re sometimes __rude__ (r…e) and they forget to say ‘please’ and ‘thank you’. They __argue__ (a…e) with their parents about homework, chores, untidy bedrooms, the friends that their parents don’t like … When they get __angry__ (a…y), they shout and they don’t talk about things calmly. Sometimes, they don’t __get__ (g…t) on with their brothers and sisters. They are often in a bad __mood__ (m…d) – especially early in the morning! But when they’re nice, they’re very nice, so we have to __forgive__ (f…e) them!"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the questions to the answers.",
+      "pairs": [
+       {
+        "left": "Are you very angry?",
+        "right": "No, I’m not. I’m just a bit annoyed."
+       },
+       {
+        "left": "Do you like my new tablet?",
+        "right": "Yes, and I’m jealous!"
+       },
+       {
+        "left": "Is this what you wanted?",
+        "right": "No, and I feel disappointed."
+       },
+       {
+        "left": "Do you like performing in front of people?",
+        "right": "No, I don’t. I get embarrassed."
+       },
+       {
+        "left": "Have you had a fight with your friend?",
+        "right": "Yes, and I’m very upset."
+       },
+       {
+        "left": "Do you enjoy horror films?",
+        "right": "Yes, I like being frightened!"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct answer.",
+      "questions": [
+       {
+        "q": "Henry often ___ with his parents, but today he’s in a good mood.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "argue"
+         },
+         {
+          "text": "argues"
+         }
+        ]
+       },
+       {
+        "q": "We ___ our homework when Mum arrived home from work.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "are doing"
+         },
+         {
+          "text": "were doing"
+         }
+        ]
+       },
+       {
+        "q": "I ___ my best friend six years ago, in primary school.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "met"
+         },
+         {
+          "text": "have met"
+         }
+        ]
+       },
+       {
+        "q": "She ___ in that house for five years.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "is living"
+         },
+         {
+          "text": "has lived"
+         }
+        ]
+       },
+       {
+        "q": "My big brother ___ round the world when he graduates from university.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "is going to travel"
+         },
+         {
+          "text": "travels"
+         }
+        ]
+       },
+       {
+        "q": "I think my sister ___ into university. She’s very clever!",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "gets"
+         },
+         {
+          "text": "will get"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with the correct form of let or with allowed to. Use one or two words in each gap. ✔ means yes, ✘ means no.",
+      "mode": "type",
+      "text": "I am __allowed to__ invite friends to my house. ✔\nMy parents __don’t let|do not let__ me use their credit card. ✘\nIs he __allowed to__ watch TV all day?\nOur parents __let__ us meet our friends after school. ✔\nWe aren’t __allowed to__ bring mobile phones to class. ✘\nDoes your sister __let__ you wear her clothes?"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogues and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "1. A: Hi, Kate. What’s the __matter__?\nB: I failed my English test.\nA: I’m __so__ sorry!\nB: And I studied hard for it all week.\nA: __Poor__ you! That’s __a shame__.\n2. A: What’s __up__?\nB: We aren’t going to Cornwall for our holiday this year.\nA: __Cheer up__! We can hang out together all summer."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about an argument.",
+      "needs_review": true,
+      "html": "<p>Say five or six sentences. You can make the story up.</p><ul><li>Who did you argue with? What did you argue about?</li><li>How did you feel?</li><li>Who said sorry?</li><li>Do you get on well now?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "Last summer my cousins argued about a tent. Tom was furious!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>That’s the end of Unit 8. You can talk about people, feelings and rules. Good luck with the test! 👋</p>"
+     }
+    ]
+   ]
+  ]
+ ],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 8 Test</h2><p>Hi! This is your Unit 8 test: people, feelings, rules and tenses. Read every task carefully and take your time.</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "спорить, ссориться",
+      "accept": [
+       "argue",
+       "to argue",
+       "argue with someone"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/argue.webp"
+     },
+     {
+      "prompt": "кричать",
+      "accept": [
+       "shout",
+       "to shout",
+       "shout at someone"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/shout.webp"
+     },
+     {
+      "prompt": "завидующий, ревнивый",
+      "accept": [
+       "jealous"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/jealous.webp"
+     },
+     {
+      "prompt": "измученный, без сил",
+      "accept": [
+       "exhausted"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u3/get_tired_wb.webp"
+     },
+     {
+      "prompt": "неаккуратный, неряшливый",
+      "accept": [
+       "messy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/messy_wb.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the sentences and choose the correct word.",
+    "questions": [
+     {
+      "q": "Ben and his brother never argue. They ___ on very well.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "get"
+       },
+       {
+        "text": "go"
+       },
+       {
+        "text": "be"
+       }
+      ]
+     },
+     {
+      "q": "Kim broke my pen and she didn’t ___ sorry.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "tell"
+       },
+       {
+        "text": "say"
+       },
+       {
+        "text": "speak"
+       }
+      ]
+     },
+     {
+      "q": "Don’t ask Dad about the trip now. He’s in a bad ___.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "deal"
+       },
+       {
+        "text": "matter"
+       },
+       {
+        "text": "mood"
+       }
+      ]
+     },
+     {
+      "q": "Please don’t shout ___ your sister. She can hear you!",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "at"
+       },
+       {
+        "text": "with"
+       },
+       {
+        "text": "of"
+       }
+      ]
+     },
+     {
+      "q": "He laughs at our old neighbour and never helps her. He’s ___ to her.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "nice"
+       },
+       {
+        "text": "rude"
+       },
+       {
+        "text": "friends"
+       }
+      ]
+     },
+     {
+      "q": "I was angry with Zoe, but she said sorry, so I’m going to ___ her.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "argue"
+       },
+       {
+        "text": "shout"
+       },
+       {
+        "text": "forgive"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "How do the people feel? Choose the correct word.",
+    "mode": "choice",
+    "text": "Nick wanted a camera for his birthday, but he got only socks. He was very __disappointed__.\nLucy fell asleep in class and everybody looked at her. She was so __embarrassed__!\nThere was a huge spider on Eva’s bed! She was __terrified__.\nMy best friend is flying to New York tomorrow and I’m staying at home. I’m so __jealous__!\nMy brother broke my guitar and he isn’t even sorry! I’m __furious__ with him.",
+    "choices": [
+     [
+      "exhausted",
+      "frightened"
+     ],
+     [
+      "jealous",
+      "furious"
+     ],
+     [
+      "depressed",
+      "jealous"
+     ],
+     [
+      "frightened",
+      "embarrassed"
+     ],
+     [
+      "terrified",
+      "exhausted"
+     ]
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Match the words to their meanings.",
+    "pairs": [
+     {
+      "left": "cheerful",
+      "right": "happy most of the time"
+     },
+     {
+      "left": "strict",
+      "right": "with a lot of rules for other people"
+     },
+     {
+      "left": "a nightmare",
+      "right": "a very bad dream"
+     },
+     {
+      "left": "damaged",
+      "right": "broken or not in good condition"
+     },
+     {
+      "left": "organised",
+      "right": "good at planning and putting things in order"
+     },
+     {
+      "left": "share",
+      "right": "use something together with another person"
+     },
+     {
+      "left": "borrow",
+      "right": "take something and give it back later"
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Read the dialogues and choose the correct word.",
+    "mode": "choice",
+    "text": "1. A: You look sad. What’s __wrong__?\nB: I’ve lost my watch. It was a present from Grandma.\nA: __Poor__ you!\n2. A: I can’t come to the beach. I’m ill.\nB: What a __shame__!\n3. A: I’ll never learn to swim!\nB: __Cheer__ up! It takes time.\n4. A: I can’t sleep before exams. What should I do?\nB: __Try__ to relax in the evening. What about __reading__ a book in bed?",
+    "choices": [
+     [
+      "pity",
+      "sorry"
+     ],
+     [
+      "Well",
+      "Cheer"
+     ],
+     [
+      "matter",
+      "sorry"
+     ],
+     [
+      "Well",
+      "Poor"
+     ],
+     [
+      "What",
+      "Perhaps"
+     ],
+     [
+      "read",
+      "to read"
+     ]
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the second sentence so that it means the same. Use the word in brackets.",
+    "mode": "type",
+    "text": "I can use Dad’s camera. = I am __allowed to use__ (allowed) Dad’s camera.\nWe can’t run in the classroom. = We aren’t __allowed to run__ (allowed) in the classroom.\nCan Ella go to the concert? = Is Ella __allowed to go__ (allowed) to the concert?\n‘You can use calculators today,’ says our teacher. = Our teacher __lets us use|is letting us use__ (let) calculators today.\nSam’s parents say he can’t have a dog. = Sam’s parents __don’t let him have|do not let him have|won’t let him have|will not let him have__ (let) a dog.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Put the words in the correct order to make sentences and questions.",
+    "items": [
+     {
+      "words": [
+       "Are",
+       "you",
+       "allowed to",
+       "use",
+       "social media?"
+      ],
+      "sentence": "Are you allowed to use social media?"
+     },
+     {
+      "words": [
+       "My little brother",
+       "isn’t",
+       "allowed to",
+       "cook",
+       "on his own."
+      ],
+      "sentence": "My little brother isn’t allowed to cook on his own."
+     },
+     {
+      "words": [
+       "Does",
+       "your grandma",
+       "let",
+       "you",
+       "feed",
+       "her cats?"
+      ],
+      "sentence": "Does your grandma let you feed her cats?"
+     },
+     {
+      "words": [
+       "Why",
+       "doesn’t",
+       "Lily",
+       "let",
+       "me",
+       "see",
+       "her photos?"
+      ],
+      "sentence": "Why doesn’t Lily let me see her photos?"
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct form of the verb.",
+    "questions": [
+     {
+      "q": "Dad ___ dinner for us every Friday.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "cooks"
+       },
+       {
+        "text": "is cooking"
+       },
+       {
+        "text": "has cooked"
+       }
+      ]
+     },
+     {
+      "q": "‘Where’s Mum?’ ‘She’s in the garden. She ___ the flowers.’",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "waters"
+       },
+       {
+        "text": "is watering"
+       },
+       {
+        "text": "watered"
+       }
+      ]
+     },
+     {
+      "q": "The children ___ football when it started to rain.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "play"
+       },
+       {
+        "text": "have played"
+       },
+       {
+        "text": "were playing"
+       }
+      ]
+     },
+     {
+      "q": "‘What are your plans for Saturday?’ ‘I ___ my room.’",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "am going to paint"
+       },
+       {
+        "text": "paint"
+       },
+       {
+        "text": "painted"
+       }
+      ]
+     },
+     {
+      "q": "Don’t worry about tomorrow’s exam! I’m sure you ___ it.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "pass"
+       },
+       {
+        "text": "will pass"
+       },
+       {
+        "text": "passed"
+       }
+      ]
+     },
+     {
+      "q": "‘Are you hungry?’ ‘No, thanks. I ___ lunch.’",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "just have"
+       },
+       {
+        "text": "am just having"
+       },
+       {
+        "text": "have just had"
+       }
+      ]
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the story. Use the Past Simple, the Past Continuous or the Present Perfect.",
+    "mode": "type",
+    "text": "Last summer my family __went__ (go) to Scotland. One day we __were walking__ (walk) near a lake when we __saw__ (see) a strange animal. Dad __took__ (take) a photo of it, but the animal __didn’t stay|did not stay__ (not stay) there for long. My aunt is a vet and she __has already looked|’s already looked__ (already / look) at the photo three times. But she __hasn’t found|has not found|’s not found__ (not find) an answer yet!",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write a reply to Nina’s letter.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p><b>Nina, 14:</b> I had an argument with my best friend last week. Now she doesn’t answer my messages and she sits with other girls at lunch. I feel depressed. What should I do?</p><p>Write six or seven sentences. Use this plan:</p><ul><li>Say thank you for the letter. Is this problem normal?</li><li>What should Nina do? Give two or three ideas.</li><li>What shouldn’t she do?</li><li>Finish your letter and write your name.</li></ul>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the text and choose the correct answers.",
+    "material": "<h3>The Sunday box</h3><p>Leo Carter is fourteen and his sister Maya is twelve. Last winter they argued all the time. They argued about the computer, about chores and about loud music. Leo shouted at Maya, Maya was rude to Leo, and their parents were exhausted.</p><p>Then Mum had an idea. One evening, while everybody was having dinner, she put an empty box on the table. ‘From today, nobody is allowed to shout in this house,’ she said. ‘If you’re angry, write a note and put it in the box. We’ll read the notes together every Sunday.’</p><p>At first, Leo thought it was silly. But one Sunday he read Maya’s note and understood everything. She wasn’t annoyed about the music. She was upset because Leo never had time for her. Leo said sorry and Maya forgave him.</p><p>Now they get on well. Maya lets Leo use her headphones and they play basketball every Saturday. The box is still there, but it’s usually empty.</p>",
+    "questions": [
+     {
+      "q": "How did Leo and Maya’s parents feel last winter?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "jealous"
+       },
+       {
+        "text": "exhausted"
+       },
+       {
+        "text": "embarrassed"
+       }
+      ]
+     },
+     {
+      "q": "When did Mum put the box on the table?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "while the family was having dinner"
+       },
+       {
+        "text": "while Leo was listening to music"
+       },
+       {
+        "text": "after a basketball game"
+       }
+      ]
+     },
+     {
+      "q": "What should people in this family do when they are angry?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "shout"
+       },
+       {
+        "text": "go to their rooms"
+       },
+       {
+        "text": "write a note"
+       }
+      ]
+     },
+     {
+      "q": "Why was Maya upset?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Leo’s music was too loud."
+       },
+       {
+        "text": "Leo never had time for her."
+       },
+       {
+        "text": "Leo took her headphones."
+       }
+      ]
+     },
+     {
+      "q": "Which sentence is true now?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "There aren’t many notes in the box."
+       },
+       {
+        "text": "Leo isn’t allowed to use Maya’s things."
+       },
+       {
+        "text": "Leo and Maya argue every Saturday."
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Listen to Carol and Mark and choose the correct answers.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A21.mp3",
+    "questions": [
+     {
+      "q": "What does Carol argue about with her sister?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "clothes"
+       },
+       {
+        "text": "bad marks"
+       },
+       {
+        "text": "watching TV"
+       }
+      ]
+     },
+     {
+      "q": "Why wasn’t Mark at the party?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "He was in a bad mood."
+       },
+       {
+        "text": "He isn’t allowed to go out during the week."
+       },
+       {
+        "text": "He was walking his dog."
+       }
+      ]
+     },
+     {
+      "q": "What does Jackie argue about with her parents?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "going out"
+       },
+       {
+        "text": "clothes"
+       },
+       {
+        "text": "using social media"
+       }
+      ]
+     },
+     {
+      "q": "What does Tilly argue about with her parents?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "walking the dog"
+       },
+       {
+        "text": "watching TV"
+       },
+       {
+        "text": "going out"
+       }
+      ]
+     },
+     {
+      "q": "Who does Danny argue with?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "his parents"
+       },
+       {
+        "text": "his sister"
+       },
+       {
+        "text": "Carol"
+       }
+      ]
+     },
+     {
+      "q": "What does Danny argue about?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "using social media"
+       },
+       {
+        "text": "clothes"
+       },
+       {
+        "text": "bad marks"
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Talk about your family and friends.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Answer the questions. Say six or seven sentences.</p><ul><li>Who do you get on well with in your family? Why?</li><li>What do people in your family argue about?</li><li>What are you allowed to do on school days? What don’t your parents let you do?</li><li>When was the last time you were in a really good mood? What happened?</li></ul>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [
+  [
+   "argue",
+   "chelovek",
+   "сосед-мужчина с большой тёмной собакой и пожилая соседка с кошкой на руках стоят по разные стороны белого деревянного забора и СПОРЯТ: оба хмурятся, оба говорят одновременно, оба размахивают свободной рукой. Обязательно видны двое спорящих и забор между ними"
+  ],
+  [
+   "be_angry",
+   "chelovek",
+   "девочка-подросток сердится на младшего брата: руки скрещены, брови сдвинуты, рот закрыт (она НЕ кричит), смотрит на него; брат виновато стоит рядом и держит её сломанные наушники"
+  ],
+  [
+   "shout",
+   "chelovek",
+   "тренер-мужчина в спортивном костюме КРИЧИТ в мегафон на группу подростков в одинаковой спортивной форме, рот широко открыт, подростки морщатся, один закрыл уши. Обязательно виден мегафон"
+  ],
+  [
+   "be_rude",
+   "chelovek",
+   "мальчик-подросток грубо проталкивается локтями вперёд пожилого мужчины с тростью у открытой двери красного автобуса; мужчина отшатнулся и возмущён, девочка позади смотрит с неодобрением. Никто не падает"
+  ],
+  [
+   "be_nice",
+   "chelovek",
+   "мальчик-подросток под дождём держит свой зонт над незнакомой маленькой девочкой без зонта, оба улыбаются, видны капли дождя"
+  ],
+  [
+   "say_sorry",
+   "chelovek",
+   "маленький мальчик с рожком шоколадного мороженого виновато извиняется перед молодой женщиной: рука прижата к груди, глаза опущены; на светлой юбке женщины большое коричневое пятно от мороженого; позади мальчика стоит его мама и мягко подталкивает его вперёд"
+  ],
+  [
+   "forgive",
+   "chelovek",
+   "две девочки-подростка мирятся: одна протягивает другой склеенную кружку и смотрит виновато, вторая тепло улыбается, положила ей руку на плечо и машет ладонью «ничего, забудь». Видно, что обиды больше нет"
+  ],
+  [
+   "be_friends",
+   "chelovek",
+   "трое друзей-подростков, мальчик и две девочки, идут рядом, обнявшись за плечи, с рюкзаками, все весело улыбаются"
+  ],
+  [
+   "get_on_well",
+   "chelovek",
+   "две девушки, рыжая и блондинка, сидят друг напротив друга за маленьким круглым столиком кафе, держат стаканы с апельсиновым соком, увлечённо разговаривают и смеются"
+  ],
+  [
+   "good_mood",
+   "chelovek",
+   "мальчик-подросток утром только что проснулся, сидит на кровати в пижаме, широко потягивается и радостно улыбается, рядом на подушке солнечный зайчик"
+  ],
+  [
+   "bad_mood",
+   "chelovek",
+   "рыжий мальчик в жёлтой футболке и коричневых брюках сидит, сгорбившись, в большом зелёном кресле, подпёр щёку кулаком, хмурый, недовольный, ни на кого не смотрит. Рядом никого нет"
+  ],
+  [
+   "strict",
+   "chelovek",
+   "строгая женщина-учитель в очках и тёмном костюме, прямая спина, без улыбки, подняла указательный палец; перед ней мальчик послушно убирает телефон в рюкзак"
+  ],
+  [
+   "stay_out_late",
+   "chelovek",
+   "две девочки-подростка гуляют поздним вечером под горящим уличным фонарём, смеются, над ними на тёмном круглом фрагменте неба видны луна и звёзды; одна показывает на свои наручные часы. Циферблат без цифр"
+  ],
+  [
+   "borrow",
+   "chelovek",
+   "девочка протягивает мальчику свою книгу, мальчик берёт её одной рукой, а другой показывает жест «верну»: круговая стрелка в пустом облачке над ним ведёт книгу обратно к девочке"
+  ],
+  [
+   "ancient",
+   "predmet",
+   "древний каменный храм в руинах: старые потрескавшиеся колонны, часть упала, камни поросли мхом и лианами"
+  ],
+  [
+   "retire",
+   "chelovek",
+   "седой мужчина в офисном костюме радостно уходит с работы на пенсию: в одной руке коробка с вещами с рабочего стола (кружка, растение, рамка), в другой удочка; коллеги хлопают ему и держат цветы"
+  ],
+  [
+   "cheerful",
+   "chelovek",
+   "жизнерадостная девочка в ярком жёлтом свитере идёт вприпрыжку, широко улыбается и машет рукой, рядом с ней улыбается прохожая бабушка"
+  ],
+  [
+   "nightmare",
+   "chelovek",
+   "мальчик в пижаме резко проснулся от плохого сна и сел в кровати, глаза широко открыты, держится за одеяло; над головой тёмное облачко сна, в нём смешное лохматое чудище с большими глазами. Не страшно, скорее забавно"
+  ],
+  [
+   "share_bedroom",
+   "scena",
+   "комната двух сестёр-подростков, поделённая пополам: слева кровать, на ней сидит одна девочка, вокруг разбросаны вещи; справа вторая кровать, идеально заправленная, на ней сидит другая девочка с книгой, полка с ровными рядами книг. Видны обе кровати и обе девочки в одной комнате"
+  ],
+  [
+   "feel_sorry",
+   "chelovek",
+   "девочка сочувственно смотрит на мальчика с ногой в гипсе и на костылях, прижала руку к сердцу, брови грустно подняты, другой рукой несёт его рюкзак"
+  ],
+  [
+   "annoyed",
+   "chelovek",
+   "девочка пытается читать книгу за столом и недовольно закатила глаза, губы поджаты; рядом младший брат громко барабанит по кастрюле. Она раздражена, но не кричит"
+  ],
+  [
+   "upset",
+   "chelovek",
+   "расстроенная девочка сидит на ступеньке, глаза мокрые, по щеке течёт одна слеза, вытирает её рукавом; рядом на земле лежит её разбитый телефон"
+  ],
+  [
+   "jealous",
+   "chelovek",
+   "мальчик со старым маленьким самокатом завистливо, исподлобья смотрит на другого мальчика, который радостно показывает блестящий новый электросамокат"
+  ],
+  [
+   "embarrassed",
+   "chelovek",
+   "смущённый мальчик стоит с ярко-красными щеками, прикрывает лицо ладонью: на нём надеты два разных ботинка, двое одноклассников заметили это и улыбаются"
+  ],
+  [
+   "disappointed",
+   "chelovek",
+   "девочка в праздничном колпаке только что открыла подарочную коробку и достала из неё пару простых серых носков; плечи опущены, уголки рта вниз, она явно ждала другого. Без слёз"
+  ],
+  [
+   "depressed",
+   "chelovek",
+   "подавленный мальчик сидит на полу у окна, обхватив колени, взгляд пустой и грустный; за окном серый дождь; рядом верный пёс положил голову ему на ногу. Спокойная картинка, ничего пугающего"
+  ],
+  [
+   "frightened",
+   "chelovek",
+   "девочка сидит в кровати, натянула одеяло до подбородка и испуганно смотрит на тень на стене; видно, что тень отбрасывает обычная куртка на вешалке"
+  ],
+  [
+   "terrified",
+   "chelovek",
+   "мальчик в ужасе: стоит на стуле, глаза и рот широко открыты, руки прижаты к щекам, волосы взъерошены; на полу перед ней маленькая безобидная серая мышка"
+  ],
+  [
+   "furious",
+   "chelovek",
+   "мужчина в ярости: лицо красное, кулаки сжаты, рот открыт, из ушей идут струйки пара; рядом его машина с большой вмятиной на двери. Других людей нет"
+  ],
+  [
+   "cant_afford",
+   "chelovek",
+   "мальчик-подросток грустно выворачивает пустые карманы брюк, на ладони у него всего две монетки; рядом на витринной подставке дорогие блестящие наушники с пустым ценником"
+  ],
+  [
+   "damaged",
+   "predmet",
+   "испорченная книга: обложка порвана и помята, уголки загнуты, несколько страниц вырваны и торчат, на обложке пятно. Обложка без букв"
+  ],
+  [
+   "komiks_skateboard",
+   "komiks",
+   "Постоянные герои: Джули, девочка с рыжими волосами до плеч, красная кепка, синяя футболка, красные шорты; Ана, девочка с тёмной косой, жёлтый свитер, джинсы. 1. Джули стоит у открытой двери дома Аны со скейтбордом под мышкой и радостно зовёт её, показывает рукой в сторону улицы, за ней на дорожке её старший брат со скейтбордом; 2. Ана грустно качает головой и показывает на стол, где лежит высокая стопка учебников и тетрадей; 3. Ана мечтательно смотрит вверх, над ней пустое облачко, в котором она сама катится на скейтборде; Джули сочувственно слушает; 4. Джули улыбается и кладёт руку Ане на плечо, Ана тоже улыбается. Без текста в облачках"
+  ]
+ ],
+ "listening": null
+}

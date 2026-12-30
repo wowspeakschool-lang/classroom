@@ -1,0 +1,3075 @@
+{
+ "uroki": [
+  [
+   "Homework 1",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Material world</h2><p>Hi! Today we’re going to talk about the things around us. You’ll learn how to say what they are made of and what they are like.</p>"
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: materials. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "cotton",
+        "translation": "хлопок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/cotton.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cotton.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "glass",
+        "translation": "стекло",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/glass_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "glass.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "gold",
+        "translation": "золото",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/gold.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "gold.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "leather",
+        "translation": "кожа (материал)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/leather.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "leather.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "metal",
+        "translation": "металл",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/pot_wb_v2.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "metal.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "paper",
+        "translation": "бумага",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/paper.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "paper.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "plastic",
+        "translation": "пластик",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/plastic.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "plastic.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "silver",
+        "translation": "серебро",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/silver.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "silver.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "wood",
+        "translation": "дерево (материал)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "wood.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "wool",
+        "translation": "шерсть",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wool.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "wool.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: describing things. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "hard",
+        "translation": "твёрдый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/hard.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "hard.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "soft",
+        "translation": "мягкий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/soft.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "soft.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "heavy",
+        "translation": "тяжёлый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/heavy.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "heavy.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "light",
+        "translation": "лёгкий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/light.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "light.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "strong",
+        "translation": "прочный, крепкий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/strong.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "strong.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "shiny",
+        "translation": "блестящий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/shiny.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "shiny.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "transparent",
+        "translation": "прозрачный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/transparent.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "transparent.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "natural",
+        "translation": "природный, натуральный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u7/the_country.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "natural.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "man-made",
+        "translation": "созданный человеком, искусственный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u7/city.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "man-made.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the pictures to the adjectives.",
+      "pairs": [
+       {
+        "left": "",
+        "right": "light",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/light.webp"
+       },
+       {
+        "left": "",
+        "right": "transparent",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/transparent.webp"
+       },
+       {
+        "left": "",
+        "right": "hard",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/hard.webp"
+       },
+       {
+        "left": "",
+        "right": "shiny",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/shiny.webp"
+       },
+       {
+        "left": "",
+        "right": "soft",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/soft.webp"
+       },
+       {
+        "left": "",
+        "right": "heavy",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/heavy.webp"
+       },
+       {
+        "left": "",
+        "right": "strong",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/strong.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "cotton",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "cotton.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/cotton.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "plastic",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "plastic.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/plastic.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "wood",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "wood.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "leather",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "leather.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/leather.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "glass",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "glass.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/glass_wb.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "silver",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "silver.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/silver.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "paper",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "paper.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/paper.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "wool",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "wool.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wool.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the sentences.",
+      "pairs": [
+       {
+        "left": "Gold and silver …",
+        "right": "are metals."
+       },
+       {
+        "left": "Glass is …",
+        "right": "a man-made material."
+       },
+       {
+        "left": "We get wool …",
+        "right": "from sheep and other animals."
+       },
+       {
+        "left": "Paper is made of …",
+        "right": "wood."
+       },
+       {
+        "left": "Cotton is …",
+        "right": "a natural material from a plant."
+       },
+       {
+        "left": "We make leather …",
+        "right": "from the skins of animals."
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "The things we love: read and choose the correct word.",
+      "questions": [
+       {
+        "q": "Our dog loves sleeping on the sofa. It’s so ___!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "soft"
+         },
+         {
+          "text": "strong"
+         },
+         {
+          "text": "transparent"
+         }
+        ]
+       },
+       {
+        "q": "Mum loves her suitcase because it’s ___. It’s easy to carry on holiday!",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "transparent"
+         },
+         {
+          "text": "heavy"
+         },
+         {
+          "text": "light"
+         }
+        ]
+       },
+       {
+        "q": "I know they’re bad for your teeth, but I love eating ___ sweets!",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "strong"
+         },
+         {
+          "text": "hard"
+         }
+        ]
+       },
+       {
+        "q": "My sister’s favourite thing is her ___ new bike. She cleans it every day!",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "soft"
+         },
+         {
+          "text": "shiny"
+         },
+         {
+          "text": "transparent"
+         }
+        ]
+       },
+       {
+        "q": "My dad is a great cook. His favourite thing is his ___ soup pot. It weighs eight kilos!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "heavy"
+         },
+         {
+          "text": "soft"
+         },
+         {
+          "text": "light"
+         }
+        ]
+       },
+       {
+        "q": "I keep my jewellery in a pretty glass box. It’s ___, so I don’t have to open it to see what’s inside.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "shiny"
+         },
+         {
+          "text": "heavy"
+         },
+         {
+          "text": "transparent"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "What are these things usually made of? Put them into groups.",
+      "groups": [
+       {
+        "name": "metal",
+        "items": [
+         {
+          "text": "a key"
+         },
+         {
+          "text": "a coin"
+         },
+         {
+          "text": "scissors"
+         }
+        ]
+       },
+       {
+        "name": "glass",
+        "items": [
+         {
+          "text": "a mirror"
+         },
+         {
+          "text": "a jam jar"
+         }
+        ]
+       },
+       {
+        "name": "paper",
+        "items": [
+         {
+          "text": "a magazine"
+         },
+         {
+          "text": "a newspaper"
+         },
+         {
+          "text": "an envelope"
+         }
+        ]
+       },
+       {
+        "name": "cotton",
+        "items": [
+         {
+          "text": "a T-shirt"
+         },
+         {
+          "text": "jeans"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the descriptions of the objects. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "I have a small table made of glass and __metal__ (m…l) in my bedroom. It’s pretty, but the glass isn’t very __strong__ (s…g). It will break if I drop something heavy on it.\nThis ring was a present from my parents for my 15th birthday. It’s made of __gold__ (g…d). It’s __shiny__ (s…y) and it has a leaf pattern.\nThe old books with the __leather__ (l…r) covers are Grandad’s. The __paper__ (p…r) is yellow with age and it’s difficult to read the text."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ What are the things in your bedroom made of?",
+      "needs_review": true,
+      "html": "<p>Look at the things in your bedroom. Write about five things. Say what they are made of and what they are like: <b>heavy</b>, <b>light</b>, <b>soft</b>, <b>hard</b>, <b>shiny</b> …</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: things in the kitchen</b></p><p style=\"margin:0 0 6px\">Our kitchen table is made of glass. It’s very heavy. The plates are made of plastic, so they’re light. Our frying pan is made of metal. It’s old and it isn’t shiny. The bread box is made of wood. It’s strong and it looks nice.</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you know what the things around you are made of. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 2",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Present Simple Passive</h2><p>Hi! Today we’re going to find out where things come from. You’ll learn how to say what is made, grown and sold in different countries.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "This summer dress is light because it’s made of __cotton__ (c…n).\nCowboys often wear brown __leather__ (l…r) boots.\nThis lunch bag is __transparent__ (t…t). Everybody can see your sandwich!\nI can’t eat this old bread. It’s as __hard__ (h…d) as a rock!\nDad cleaned the car and now it’s really __shiny__ (s…y)."
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Present Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что делают с предметом. Кто именно это делает, неважно или неизвестно.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Обычное предложение</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Passive</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">They print the posters here.</b><br><span style=\"color:#6B7280;font-size:14px\">Они печатают плакаты здесь.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The posters are printed here.</b><br><span style=\"color:#6B7280;font-size:14px\">Плакаты печатают здесь.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">кто + глагол + что</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">предмет + <b>is / are</b> + третья форма глагола</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 is или are</b><br><b>is</b>: один предмет или то, что не считаем (<b>water, milk</b>)<br><b>are</b>: несколько предметов</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Третья форма</b><br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, <b>print → printed</b><br><b>e</b> на конце: добавляем только <b>d</b>, <b>close → closed</b><br>согласная + <b>y</b>: <b>y</b> меняем на <b>i</b>, <b>carry → carried</b><br>Неправильный нужно запомнить: <b>speak → spoken</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The word isn’t spelt correctly.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Слово написано неправильно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Is English spoken here? — Yes, it is. / No, it isn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Здесь говорят по-английски? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How are these words spelt?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как пишутся эти слова?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>It is speak here</b> ✗ → <b>It is spoken here</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the verbs to their third forms.",
+      "pairs": [
+       {
+        "left": "make",
+        "right": "made"
+       },
+       {
+        "left": "grow",
+        "right": "grown"
+       },
+       {
+        "left": "sell",
+        "right": "sold"
+       },
+       {
+        "left": "drink",
+        "right": "drunk"
+       },
+       {
+        "left": "find",
+        "right": "found"
+       },
+       {
+        "left": "write",
+        "right": "written"
+       },
+       {
+        "left": "feed",
+        "right": "fed"
+       },
+       {
+        "left": "eat",
+        "right": "eaten"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Choose is or are.",
+      "mode": "choice",
+      "text": "Cotton __is__ grown in Egypt.\nMany fashion magazines __are__ printed on shiny paper.\nWool __is__ used to make clothes such as cardigans and jackets.\nGold __is__ found in South Africa.\nMirrors __are__ made of glass.\nThese envelopes __are__ made of old newspapers.",
+      "choices": [
+       [
+        "are"
+       ],
+       [
+        "is"
+       ],
+       [
+        "are"
+       ],
+       [
+        "are"
+       ],
+       [
+        "is"
+       ],
+       [
+        "is"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete Bella’s description. Use the Present Simple Passive.",
+      "mode": "type",
+      "text": "My mum has a café. She knows a lot about coffee! The coffee that she buys comes from South America. The coffee plants __are grown__ (grow) in Brazil. The coffee beans __are picked__ (pick) when they are fat and red. Then they __are dried__ (dry) in the sun or in a machine. They __are sold__ (sell) all over the world. My mum makes an order online and the coffee __is delivered__ (deliver) to the café. She sells a lot of coffee. British people love coffee: 55 million cups of coffee __are drunk__ (drink) in the UK every day!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the second sentence. Use the Present Simple Passive.",
+      "mode": "type",
+      "text": "They clean the café every evening. → The café __is cleaned__ every evening.\nThey sell these T-shirts in online shops. → These T-shirts __are sold__ in online shops.\nWe celebrate St Andrew’s Day in Scotland. → St Andrew’s Day __is celebrated__ in Scotland.\nThey make very good cars in Germany. → Very good cars __are made__ in Germany.\nThey write a lot of emails every day. → A lot of emails __are written__ every day.\nHe feeds the animals early in the morning. → The animals __are fed__ early in the morning."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the first sentence. Then complete the negative sentence and the question in the Present Simple Passive.",
+      "mode": "type",
+      "text": "These plants are grown in warm countries.\nThey __aren’t grown|are not grown__ in cold countries. Where __are__ they __grown__?\nTigers are found in India.\nThey __aren’t found|are not found__ in Africa. __Are__ they __found__ in any other country?\nSt David’s Day is celebrated in Wales.\nIt __isn’t celebrated|is not celebrated__ in England or Scotland. When __is__ it __celebrated__?\nPaper is made of wood.\nIt __isn’t made|is not made__ of sand. How __is__ it __made__?"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the article. Then complete the same article in the Present Simple Passive.",
+      "mode": "type",
+      "text": "1. These beautiful bags __are made__ in Sri Lanka with natural materials.\n2. Chemicals __aren’t used|are not used__ to make them.\n3. Some of the bags __are decorated__ with dried flowers.\n4. The bags __aren’t sold|are not sold__ in street markets.\n5. The bags __are sold__ in shops and even online.\n6. The money __is used__ to help the local people.",
+      "material": "<h3>Beautiful bags!</h3><p>1. People make <b>these beautiful bags</b> in Sri Lanka with natural materials. 2. They don’t use <b>chemicals</b> to make them. 3. They decorate <b>some of the bags</b> with dried flowers. 4. They don’t sell <b>the bags</b> in street markets. 5. They sell <b>the bags</b> in shops and even online. 6. They use <b>the money</b> to help the local people.</p>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about two things you use every day.",
+      "needs_review": true,
+      "html": "<p>Answer these questions about each thing:</p><ul><li>What is it?</li><li>What is it made of?</li><li>Where is it made?</li><li>Where is it sold?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My jeans are made of cotton. They are made in Turkey.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can explain where things come from. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 3",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Past Simple Passive</h2><p>Hi! Today we’re going to talk about famous paintings, buildings and inventions. You’ll learn how to say when they were made and who they were made by.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "There are a lot of trees here, so all the houses are made of __wood__.\nI wrote her address on a piece of __paper__.\nThis bag is very __strong__. You can carry twenty books in it!\nMy tent is really __light__. It only weighs one kilo.\nThe winner of the race got a __gold__ medal."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: making new things. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "paint",
+        "translation": "писать красками",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/paint.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "paint.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "compose",
+        "translation": "сочинять (музыку)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/compose.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "compose.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "design",
+        "translation": "проектировать, создавать дизайн",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/design.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "design.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "invent",
+        "translation": "изобретать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/invent.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "invent.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "discover",
+        "translation": "открывать, обнаруживать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/discover.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "discover.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "produce",
+        "translation": "производить",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/produce.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "produce.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Past Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что сделали с предметом в прошлом.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Один предмет</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Несколько предметов</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>was</b> + третья форма глагола</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>were</b> + третья форма глагола</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The cup was broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашку разбили.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The cups were broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашки разбили.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The door wasn’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Дверь не закрыли.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The doors weren’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Двери не закрыли.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Was the letter sent? — Yes, it was. / No, it wasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Письмо отправили? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Why were the doors closed?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Почему двери закрыли?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Кто это сделал</b><br>Перед тем, кто это сделал, ставим <b>by</b>: <b>The vase was broken by Pops.</b> Вазу разбил Попс.<br>В вопросе <b>by</b> стоит в конце: <b>Who was the vase broken by?</b> Кто разбил вазу?</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем</b><br><b>close → closed</b>: <b>e</b> на конце, добавляем только <b>d</b><br><b>play → played</b>: перед <b>y</b> гласная, <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>The cups was broken</b> ✗ → <b>The cups were broken</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the verbs into the questions.",
+      "mode": "drag",
+      "text": "What kind of pictures does the artist __paint__?\nDoes this factory __produce__ good cars?\nWhat did the explorers __discover__ in the Himalayas?\nDid the guitarist __compose__ the music?\nWhat kind of machine did the scientist __invent__?\nDid a British architect __design__ that building?"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Read the answers and put the words in order to make the questions.",
+      "items": [
+       {
+        "words": [
+         "Were",
+         "the photos",
+         "of the pyramids",
+         "taken",
+         "in Egypt?"
+        ],
+        "sentence": "Were the photos of the pyramids taken in Egypt?",
+        "prompt": "Yes, they were. They were taken in Giza."
+       },
+       {
+        "words": [
+         "Was",
+         "the museum",
+         "designed",
+         "by a Spanish architect?"
+        ],
+        "sentence": "Was the museum designed by a Spanish architect?",
+        "prompt": "No, it wasn’t. It was designed by an American."
+       },
+       {
+        "words": [
+         "When",
+         "was",
+         "the Eiffel Tower",
+         "finished?"
+        ],
+        "sentence": "When was the Eiffel Tower finished?",
+        "prompt": "It was finished in 1889."
+       },
+       {
+        "words": [
+         "Why",
+         "were",
+         "the pharaoh’s treasures",
+         "lost?"
+        ],
+        "sentence": "Why were the pharaoh’s treasures lost?",
+        "prompt": "They were lost because thieves stole them."
+       },
+       {
+        "words": [
+         "Was",
+         "the Colosseum",
+         "built",
+         "in Italy?"
+        ],
+        "sentence": "Was the Colosseum built in Italy?",
+        "prompt": "Yes, it was. It was built in Rome."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences. Use the Past Simple Passive.",
+      "mode": "type",
+      "text": "The painting __wasn’t sold|was not sold__ (not sell) for a lot of money. It was a cheap copy!\nThese old coins __were found__ (find) in an attic!\nThe houses __weren’t damaged|were not damaged__ (not damage) in the earthquake.\nThose operas __weren’t written|were not written__ (not write) by Mozart.\nThose beautiful boxes __were made__ (make) in Japan.\nThe Queen’s art collections __were destroyed__ (destroy) in the fire."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Famous people quiz: complete the questions. Use the Past Simple Passive.",
+      "mode": "type",
+      "text": "Who __was__ Guernica __painted__ (paint) by? — Pablo Picasso.\nWho __was__ the planet Uranus __discovered__ (discover) by? — William Herschel.\nWho __were__ Ford Model T cars __produced__ (produce) by? — Henry Ford.\nWho __were__ the operas The Magic Flute and The Marriage of Figaro __composed__ (compose) by? — Mozart.\nWho __was__ the Louvre Pyramid __designed__ (design) by? — I. M. Pei."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Pops is telling Eva and Mac some interesting facts. Complete the second sentence. Use the Past Simple Passive and by.",
+      "mode": "type",
+      "text": "Frank Gehry designed these buildings. → These buildings __were designed by__ Frank Gehry.\nA Japanese artist painted that vase. → That vase __was painted by__ a Japanese artist.\nLevi Strauss and Jacob Davis produced the first pair of jeans. → The first pair of jeans __was produced by__ Levi Strauss and Jacob Davis.\nAn Italian composer wrote these operas. → These operas __were written by__ an Italian composer.\nSome local children found the treasure. → The treasure __was found by__ some local children.\nIn 1911 Vincenzo Peruggia stole (steal – stole – stolen) the Mona Lisa. → The Mona Lisa __was stolen by__ Vincenzo Peruggia in 1911."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about a famous building, painting, song or invention.",
+      "needs_review": true,
+      "html": "<p>Answer these questions:</p><ul><li>What is it?</li><li>When was it built, painted, composed or invented?</li><li>Who was it built, painted, composed or invented by?</li><li>Do you like it? Why?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "The telephone was invented by Alexander Graham Bell. It was invented in 1876.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! You can tell the story of famous things now. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 4",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Did you get that?</h2><p>Hi! Today we’re going to explain things and ask questions. You’ll learn what to say when you don’t understand something and how to check that your friend understands you.</p>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Remember the words 🔤 Put the letters in the correct order.",
+      "items": [
+       {
+        "words": [
+         "p",
+         "l",
+         "a",
+         "s",
+         "t",
+         "i",
+         "c"
+        ],
+        "sentence": "plastic",
+        "prompt": "пластик",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/plastic.webp"
+       },
+       {
+        "words": [
+         "l",
+         "e",
+         "a",
+         "t",
+         "h",
+         "e",
+         "r"
+        ],
+        "sentence": "leather",
+        "prompt": "кожа (материал)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/leather.webp"
+       },
+       {
+        "words": [
+         "s",
+         "i",
+         "l",
+         "v",
+         "e",
+         "r"
+        ],
+        "sentence": "silver",
+        "prompt": "серебро",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/silver.webp"
+       },
+       {
+        "words": [
+         "s",
+         "o",
+         "f",
+         "t"
+        ],
+        "sentence": "soft",
+        "prompt": "мягкий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/soft.webp"
+       },
+       {
+        "words": [
+         "h",
+         "e",
+         "a",
+         "v",
+         "y"
+        ],
+        "sentence": "heavy",
+        "prompt": "тяжёлый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/heavy.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Переспрашиваем и проверяем, всё ли понятно</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты не расслышал или не понял</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Sorry, can you say that again?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Извини, можешь сказать ещё раз?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Can you repeat that, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можешь повторить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Could you explain, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можешь объяснить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What do you mean?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что ты имеешь в виду?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты объясняешь и проверяешь, понял ли тебя друг</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you understand that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты это понял?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you get that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Понял? Уловил?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Are you following me?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты следишь за моей мыслью?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как вежливее</b><br><b>Could you…?</b> звучит вежливее, чем <b>Can you…?</b> Со взрослыми лучше говорить <b>Could you…?</b></div></div></div>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A17.mp3"
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "When do you say these phrases? Put them into groups.",
+      "groups": [
+       {
+        "name": "You don’t understand something",
+        "items": [
+         {
+          "text": "What do you mean?"
+         },
+         {
+          "text": "Could you explain, please?"
+         },
+         {
+          "text": "Can you repeat that, please?"
+         },
+         {
+          "text": "Sorry, can you say that again?"
+         }
+        ]
+       },
+       {
+        "name": "You want to check that your friend understands",
+        "items": [
+         {
+          "text": "Are you following me?"
+         },
+         {
+          "text": "Did you get that?"
+         },
+         {
+          "text": "Did you understand that?"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the questions.",
+      "pairs": [
+       {
+        "left": "Could",
+        "right": "you repeat that, please?"
+       },
+       {
+        "left": "Are you",
+        "right": "following me?"
+       },
+       {
+        "left": "What do",
+        "right": "you mean?"
+       },
+       {
+        "left": "Sorry, can you say",
+        "right": "that again?"
+       },
+       {
+        "left": "Can you",
+        "right": "explain, please?"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the dialogues and choose the correct answer.",
+      "questions": [
+       {
+        "q": "A: What time is the last bus home?<br>B: I think it leaves at 10.25.<br>A: ___",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "Are you following me?"
+         },
+         {
+          "text": "Did you get that?"
+         },
+         {
+          "text": "Can you repeat the time, please?"
+         }
+        ]
+       },
+       {
+        "q": "A: I can’t find my keys!<br>B: Use your phone to find them. Click on this icon and press ‘Find’. Your keyring will start ringing.<br>A: ___",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Did you get that?"
+         },
+         {
+          "text": "Sorry, can you say that again?"
+         },
+         {
+          "text": "Did you understand that?"
+         }
+        ]
+       },
+       {
+        "q": "A: How can I check my grammar on the computer?<br>B: It’s easy! Use the F7 key on your keyboard. ___",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Did you understand that?"
+         },
+         {
+          "text": "I’m not sure I understand."
+         },
+         {
+          "text": "Sorry, can you say that again?"
+         }
+        ]
+       },
+       {
+        "q": "A: Ask Dave to go with you to buy your new laptop.<br>B: ___ Don’t you think I can buy a laptop on my own?<br>A: No, sorry! You don’t know anything about laptops, but Dave knows a lot!",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Are you following me?"
+         },
+         {
+          "text": "What do you mean?"
+         },
+         {
+          "text": "Did you get that?"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in order to make questions.",
+      "items": [
+       {
+        "words": [
+         "Could",
+         "you",
+         "explain",
+         "the rules,",
+         "please?"
+        ],
+        "sentence": "Could you explain the rules, please?",
+        "prompt": "You don’t know how to play a new game."
+       },
+       {
+        "words": [
+         "Can",
+         "you",
+         "repeat",
+         "the last word,",
+         "please?"
+        ],
+        "sentence": "Can you repeat the last word, please?",
+        "prompt": "You didn’t hear the end of the sentence."
+       },
+       {
+        "words": [
+         "Did",
+         "you",
+         "understand",
+         "the instructions?"
+        ],
+        "sentence": "Did you understand the instructions?",
+        "prompt": "You want to check that your friend knows what to do."
+       },
+       {
+        "words": [
+         "What",
+         "do",
+         "you",
+         "mean",
+         "by that?"
+        ],
+        "sentence": "What do you mean by that?",
+        "prompt": "Your friend says something strange about your plan."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogues and drag the phrases into the gaps.",
+      "mode": "drag",
+      "text": "A: Press the red button, then press the blue button twice. But don’t press the black one. __Did you get__ that?\nB: No, sorry. __Can you say__ that again, please?\n\nA: This isn’t a simple job and the instructions are difficult. __Are you__ following me?\nB: Not very well. Can you __explain__, please?\n\nA: Only older people can do this job.\nB: What __do you mean__? Why can’t I do it?\nA: Because you have to drive a car to do the job – and you’re too young to drive."
+     }
+    ],
+    [
+     "sequence",
+     {
+      "title": "Look at the comic and put the dialogue in the correct order.",
+      "items": [
+       {
+        "text": "Alex: Hey, Hannah! I need to phone Robbie. It’s urgent. What’s his number?"
+       },
+       {
+        "text": "Hannah: Hi! I don’t have his number with me. You can find it in my black notebook – it’s in my bag. Did you get that?"
+       },
+       {
+        "text": "Alex: Um, yes …, but there isn’t a black notebook in your bag."
+       },
+       {
+        "text": "Hannah: Well, if you can’t find my notebook, call Steve on 17661000352. He knows Robbie’s number."
+       },
+       {
+        "text": "Alex: Can you repeat Steve’s number, please? I heard only the 176."
+       },
+       {
+        "text": "Hannah: Sure I can! It’s 17661000352."
+       },
+       {
+        "text": "Alex: Thanks. I’ll speak to you later."
+       }
+      ],
+      "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/komiks_number.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Explain how to do something on a phone or a computer.",
+      "needs_review": true,
+      "html": "<p>For example: how to send a photo, how to download an app or how to make a video. Say three or four steps. Use <b>First, … Then, … Finally, …</b></p><p>Check that your friend understands you. Use two questions from this homework.</p>",
+      "sample": "",
+      "sample_tts": {
+       "text": "First, press the green button. Then write your name. Did you get that?",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you know what to say when you don’t understand something. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 5",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Beautiful things</h2><p>Hi! Today we’re going to read about gold, silver and glass. You’ll learn how to describe an unusual object from an exhibition.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+      "mode": "type",
+      "text": "tr__a__nsp__a__r__e__nt (прозрачный)\nc__o____t__t__o__n (хлопок)\nm__e__t__a__l (металл)\np__a__p__e__r (бумага)\ns__t__r__o__ng (прочный)",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/transparent.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/cotton.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/pot_wb_v2.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/paper.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/strong.webp"
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: art and exhibitions. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "create",
+        "translation": "создавать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/create.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "create.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "an exhibition",
+        "translation": "выставка",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/exhibition.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "an exhibition.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "knit",
+        "translation": "вязать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/knit.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "knit.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "raise money",
+        "translation": "собирать деньги на что-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/raise_money.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "raise money.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "colourful",
+        "translation": "разноцветный, яркий",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/colourful.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "colourful.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "an everyday object",
+        "translation": "повседневный предмет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/mug_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "an everyday object.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "knit",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "knit.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/knit.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "an exhibition",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "an exhibition.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/exhibition.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "colourful",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "colourful.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/colourful.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "create",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "create.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/create.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "an everyday object",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "an everyday object.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/mug_wb.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "raise money",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "raise money.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/raise_money.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the text and choose the correct answers.",
+      "material": "<h3>Beautiful things!</h3><p><b>Metals</b></p><p>Many metals are used to make beautiful jewellery, but shiny yellow gold is one of the most popular. 24-carat gold has no other metal in it and it isn’t changed by time. It is soft, so it is usually mixed with other metals to make it harder. These metals also change its colour, so you get yellow, white or ‘rose’ (pink) gold.</p><p>Silver, the soft white metal, is also used in jewellery. Other beautiful things, including coins, vases, cups, knives and spoons, are made of gold and silver. In museums around the world, visitors can see wonderful gold and silver objects. Many of these were made for emperors, kings and queens.</p><p><b>Glass</b></p><p>Glass, this transparent man-made material, is used to make thousands of everyday objects such as drinking glasses, glasses for our eyes and mirrors. These simple objects are useful – and some are also beautiful. Other glass objects are not so simple, but they are very beautiful. The glassmakers of Murano in Venice, for example, are famous for making wonderful glass objects, including vases, bowls and lamps.</p><p>In the past, coloured glass was used to make fantastic stained-glass windows. Glass is still used by architects today. There are even fountains made of glass!</p>",
+      "questions": [
+       {
+        "q": "How many different metals does the text talk about?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "two"
+         },
+         {
+          "text": "three"
+         },
+         {
+          "text": "four"
+         }
+        ]
+       },
+       {
+        "q": "What does the text say about some glass objects?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "They are simple and beautiful."
+         },
+         {
+          "text": "They are simple, so they aren’t beautiful."
+         }
+        ]
+       },
+       {
+        "q": "Why is gold usually mixed with other metals?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "to make it cheaper"
+         },
+         {
+          "text": "to make it harder"
+         },
+         {
+          "text": "to make it lighter"
+         }
+        ]
+       },
+       {
+        "q": "Who were many of the gold and silver objects in museums made for?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "glassmakers"
+         },
+         {
+          "text": "visitors"
+         },
+         {
+          "text": "emperors, kings and queens"
+         }
+        ]
+       },
+       {
+        "q": "What is Murano famous for?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "its gold jewellery"
+         },
+         {
+          "text": "its glass objects"
+         },
+         {
+          "text": "its silver coins"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the text again. True, false or doesn’t say?",
+      "material": "<h3>Beautiful things!</h3><p><b>Metals</b></p><p>Many metals are used to make beautiful jewellery, but shiny yellow gold is one of the most popular. 24-carat gold has no other metal in it and it isn’t changed by time. It is soft, so it is usually mixed with other metals to make it harder. These metals also change its colour, so you get yellow, white or ‘rose’ (pink) gold.</p><p>Silver, the soft white metal, is also used in jewellery. Other beautiful things, including coins, vases, cups, knives and spoons, are made of gold and silver. In museums around the world, visitors can see wonderful gold and silver objects. Many of these were made for emperors, kings and queens.</p><p><b>Glass</b></p><p>Glass, this transparent man-made material, is used to make thousands of everyday objects such as drinking glasses, glasses for our eyes and mirrors. These simple objects are useful – and some are also beautiful. Other glass objects are not so simple, but they are very beautiful. The glassmakers of Murano in Venice, for example, are famous for making wonderful glass objects, including vases, bowls and lamps.</p><p>In the past, coloured glass was used to make fantastic stained-glass windows. Glass is still used by architects today. There are even fountains made of glass!</p>",
+      "questions": [
+       {
+        "q": "Gold and silver are the best metals for jewellery.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Time changes 24-carat gold.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "‘Rose’ gold is gold mixed with another metal.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Silver is softer than gold.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Glass is only used to make simple, everyday objects.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Architects use glass today.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "What are these things made of in the text? Put them into groups.",
+      "material": "<h3>Beautiful things!</h3><p><b>Metals</b></p><p>Many metals are used to make beautiful jewellery, but shiny yellow gold is one of the most popular. 24-carat gold has no other metal in it and it isn’t changed by time. It is soft, so it is usually mixed with other metals to make it harder. These metals also change its colour, so you get yellow, white or ‘rose’ (pink) gold.</p><p>Silver, the soft white metal, is also used in jewellery. Other beautiful things, including coins, vases, cups, knives and spoons, are made of gold and silver. In museums around the world, visitors can see wonderful gold and silver objects. Many of these were made for emperors, kings and queens.</p><p><b>Glass</b></p><p>Glass, this transparent man-made material, is used to make thousands of everyday objects such as drinking glasses, glasses for our eyes and mirrors. These simple objects are useful – and some are also beautiful. Other glass objects are not so simple, but they are very beautiful. The glassmakers of Murano in Venice, for example, are famous for making wonderful glass objects, including vases, bowls and lamps.</p><p>In the past, coloured glass was used to make fantastic stained-glass windows. Glass is still used by architects today. There are even fountains made of glass!</p>",
+      "groups": [
+       {
+        "name": "gold and silver",
+        "items": [
+         {
+          "text": "coins"
+         },
+         {
+          "text": "knives"
+         },
+         {
+          "text": "spoons"
+         }
+        ]
+       },
+       {
+        "name": "glass",
+        "items": [
+         {
+          "text": "mirrors"
+         },
+         {
+          "text": "bowls"
+         },
+         {
+          "text": "lamps"
+         },
+         {
+          "text": "fountains"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the email from Valerie, the president of the school Art Club. Drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Hi!\nI’d like to ask you all to create unusual objects for an __exhibition__ at the end of term. We hope to sell the objects and __raise__ £300 to buy equipment for the Art Club. There are some great ideas on the Internet. For example, some people use wool to __knit__ covers for __everyday__ cups and mobile phones. They even make covers for trees and cars! These covers are very __colourful__: red, yellow, blue and green! It will be great if we can think of other clever ideas like this one!\nValerie"
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about an object from the Art Club exhibition.",
+      "needs_review": true,
+      "html": "<p>Read the information about the object:</p><p><b>Object:</b> a bird<br><b>Material:</b> wool<br><b>Maker:</b> Susan Brighton, 13<br><b>Price:</b> £9.00</p><p>Write four or five sentences. Answer these questions:</p><ul><li>What is it?</li><li>What is it made of?</li><li>Who was it made by?</li><li>How much does it cost?</li><li>Do you like it? Why?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different object</b></p><p style=\"margin:0 0 6px\">This is an unusual lamp. It’s made of old plastic bottles. They are painted blue and green. The lamp was made by Peter Grant. He’s fourteen years old. It costs £12. I like it because it’s light and very colourful!</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Great! Now you can write about any object at an exhibition. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 6",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Gadgets</h2><p>Hi! Today we’re going to talk about gadgets. You’ll learn how to say what you do with your phone or computer and what your favourite gadget can do.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Listen and write the word.",
+      "items": [
+       {
+        "prompt": "",
+        "accept": [
+         "glass",
+         "a glass"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "glass.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "gold"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "gold.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "light",
+         "a light"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "light.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "wool"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "wool.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "shiny"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "shiny.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: using gadgets. Tap a card to hear the words and see the translation.",
+      "cards": [
+       {
+        "text": "charge a battery",
+        "translation": "заряжать батарею",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/charge.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "charge a battery.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "download an app",
+        "translation": "скачать приложение",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/download.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "download an app.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "upload a photo",
+        "translation": "загрузить фото в интернет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/upload.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "upload a photo.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "connect to the Internet",
+        "translation": "подключиться к интернету",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/wifi_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "connect to the Internet.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "click on an icon",
+        "translation": "нажать на значок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/click_on.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "click on an icon.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "switch on the light",
+        "translation": "включить свет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/turn_on_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "switch on the light.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "switch off the light",
+        "translation": "выключить свет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/turn_off_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "switch off the light.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "turn up the volume",
+        "translation": "сделать громче",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/turn_up.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "turn up the volume.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "turn down the volume",
+        "translation": "сделать тише",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/turn_down.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "turn down the volume.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words with up and down and two new gadgets. Tap a card to hear the words and see the translation.",
+      "cards": [
+       {
+        "text": "speed up",
+        "translation": "ускориться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/speed_up.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "speed up.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "slow down",
+        "translation": "замедлиться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/slow_down.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "slow down.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "warm up",
+        "translation": "разогреть, согреться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/boil.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "warm up.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "cool down",
+        "translation": "остыть, охладиться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/cool_down.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cool down.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "a fitness tracker",
+        "translation": "фитнес-браслет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/fitness_tracker.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "a fitness tracker.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "a robot vacuum cleaner",
+        "translation": "робот-пылесос",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/robot_vacuum.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "a robot vacuum cleaner.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Two answers are correct and one is wrong. Find the WRONG answer.",
+      "questions": [
+       {
+        "q": "Please turn down ___.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "the TV"
+         },
+         {
+          "text": "the volume"
+         },
+         {
+          "text": "the mouse"
+         }
+        ]
+       },
+       {
+        "q": "I need to charge ___. It’s dead.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "the battery"
+         },
+         {
+          "text": "this app"
+         },
+         {
+          "text": "my phone"
+         }
+        ]
+       },
+       {
+        "q": "Save electricity! Switch off ___!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "to the Internet"
+         },
+         {
+          "text": "the light"
+         },
+         {
+          "text": "the TV"
+         }
+        ]
+       },
+       {
+        "q": "Did you upload ___?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "the photographs"
+         },
+         {
+          "text": "a mouse"
+         },
+         {
+          "text": "the video"
+         }
+        ]
+       },
+       {
+        "q": "I want to download ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "my battery"
+         },
+         {
+          "text": "this app"
+         },
+         {
+          "text": "some music"
+         }
+        ]
+       },
+       {
+        "q": "Click on ___.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "the app"
+         },
+         {
+          "text": "the icon"
+         },
+         {
+          "text": "the Internet"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "LISTENING 🎧 Listen to Caitlin and Jeremy and choose the correct answers.",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A18.mp3",
+      "skill": "listening",
+      "questions": [
+       {
+        "q": "Which gadget does Caitlin talk about?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "her smartwatch"
+         },
+         {
+          "text": "her headphones"
+         },
+         {
+          "text": "her fitness tracker"
+         }
+        ]
+       },
+       {
+        "q": "Which gadget does Jeremy talk about?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "a robot vacuum cleaner"
+         },
+         {
+          "text": "a smartphone"
+         },
+         {
+          "text": "headphones"
+         }
+        ]
+       },
+       {
+        "q": "Why are Caitlin and Jeremy at Caitlin’s house?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "They’re going to watch a film."
+         },
+         {
+          "text": "They’re doing a school project."
+         },
+         {
+          "text": "They’re cleaning the living room."
+         }
+        ]
+       },
+       {
+        "q": "Who gave Caitlin her gadget?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "her uncle"
+         },
+         {
+          "text": "her parents"
+         },
+         {
+          "text": "her aunt"
+         }
+        ]
+       },
+       {
+        "q": "How often does Caitlin charge the battery?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "every day"
+         },
+         {
+          "text": "once every five days"
+         },
+         {
+          "text": "once a week"
+         }
+        ]
+       },
+       {
+        "q": "What do Caitlin’s parents think about their fitness trackers?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "They love them."
+         },
+         {
+          "text": "They think they’re boring."
+         },
+         {
+          "text": "They never use them."
+         }
+        ]
+       },
+       {
+        "q": "What does Jeremy think about his parents’ gadget?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "It’s cool."
+         },
+         {
+          "text": "It’s boring."
+         },
+         {
+          "text": "It’s expensive."
+         }
+        ]
+       },
+       {
+        "q": "What can’t the robot clean?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "the floor"
+         },
+         {
+          "text": "the carpet"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "truefalse",
+     {
+      "title": "LISTENING 🎧 Listen again. What can Caitlin’s gadget do? True or false?",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A18.mp3",
+      "skill": "listening",
+      "statements": [
+       {
+        "text": "It can connect to a computer.",
+        "correct": true
+       },
+       {
+        "text": "It can show how far someone walks.",
+        "correct": true
+       },
+       {
+        "text": "It can show how fast someone’s heart beats.",
+        "correct": true
+       },
+       {
+        "text": "It can show how much energy someone uses.",
+        "correct": true
+       },
+       {
+        "text": "It can receive text messages.",
+        "correct": false
+       },
+       {
+        "text": "It can send text messages.",
+        "correct": false
+       },
+       {
+        "text": "It can take photos.",
+        "correct": false
+       },
+       {
+        "text": "It can tell the time.",
+        "correct": true
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the verbs into the sentences.",
+      "mode": "drag",
+      "text": "He’s driving too fast! He should __slow__ down or he’ll have an accident.\nIt was very hot this morning, but it is starting to __cool__ down now.\nMum made some soup earlier. We can __warm__ it up and have it for dinner.\nPlease __turn__ down that awful music! I’ve got a headache.\nYou should __speed__ up or you’ll be late for school."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Choose up or down.",
+      "mode": "choice",
+      "text": "The baby is sleeping. Turn the TV __down__, please.\nMy hands are cold. I need to warm them __up__.\nThe bus is coming! Speed __up__ or we’ll miss it!\nMy tea is too hot. I’m waiting for it to cool __down__.\nThere’s a school on this road, so cars should slow __down__ here.\nThe actors are speaking very quietly. Can you turn __up__ the sound?",
+      "choices": [
+       [
+        "up"
+       ],
+       [
+        "down"
+       ],
+       [
+        "down"
+       ],
+       [
+        "up"
+       ],
+       [
+        "up"
+       ],
+       [
+        "down"
+       ]
+      ]
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your favourite gadget.",
+      "needs_review": true,
+      "html": "<p>Answer these questions:</p><ul><li>What is it?</li><li>What can it do? What can’t it do?</li><li>How often do you charge it?</li><li>Why do you like it?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My mum’s favourite gadget is her tablet. She downloads books and reads them on the bus.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can talk about any gadget. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 7",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · A popular product</h2><p>Hi! Today we’re going to read about T-shirts and jeans. You’ll learn how to write about the history of a popular product.</p>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+      "questions": [
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "silver"
+         },
+         {
+          "text": "silvar"
+         },
+         {
+          "text": "cilver"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "silver.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "hevy"
+         },
+         {
+          "text": "heavey"
+         },
+         {
+          "text": "heavy"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "heavy.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "mettal"
+         },
+         {
+          "text": "metal"
+         },
+         {
+          "text": "metall"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "metal.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "plastick"
+         },
+         {
+          "text": "plastik"
+         },
+         {
+          "text": "plastic"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "plastic.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "transparent"
+         },
+         {
+          "text": "transperent"
+         },
+         {
+          "text": "transparrent"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "transparent.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Рассказываем о вещи: раньше и сейчас</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Когда описываем вещь, <b>Passive</b> нужен в двух временах.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Раньше</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Сейчас</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>was / were</b> + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>is / are</b> + третья форма</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">This bridge was built in 1890.</b><br><span style=\"color:#6B7280;font-size:14px\">Этот мост построили в 1890 году.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">It is visited by a lot of tourists.</b><br><span style=\"color:#6B7280;font-size:14px\">На него приезжает много туристов.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Слова-подсказки</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>in 1890</b>, <b>a hundred years ago</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>today</b>, <b>every day</b></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Что ставим после глагола</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s made of glass.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сделано из стекла (материал).</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s made in Japan.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сделано в Японии (место).</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s used by teachers.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Этим пользуются учителя (кто).</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s used to open doors.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Этим открывают двери (для чего).</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>It was build</b> ✗ → <b>It was built</b> ✓<br><b>They was opened</b> ✗ → <b>They were opened</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "What do you know about T-shirts? Read the text and choose the correct answers.",
+      "material": "<h3>The Big T</h3><p>I love my T-shirts and I wear them all the time. So, when were they invented?</p><p>The first T-shirts were produced in 1904 as underwear. In 1905 sailors in the American Navy wore them under their uniforms. Later, farm workers started wearing them while they were doing their chores.</p><p>T-shirts only became popular in the 1950s, when they were worn by actors like Marlon Brando and James Dean in popular films. By the 1970s, everyone had one or more T-shirts. They were usually made of cotton, polyester (a man-made material), or cotton with polyester.</p><p>Today most people own T-shirts. The most popular colours are white, then black, dark blue and red. They can be plain, patterned or have an image on them. T-shirts are cheap and comfortable and that’s why they’re popular. Last year billions of T-shirts were sold worldwide!</p>",
+      "questions": [
+       {
+        "q": "The first T-shirts were produced in ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "1804"
+         },
+         {
+          "text": "1904"
+         },
+         {
+          "text": "1950"
+         }
+        ]
+       },
+       {
+        "q": "T-shirts were originally worn as underwear by ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "farmers"
+         },
+         {
+          "text": "sailors"
+         },
+         {
+          "text": "actors"
+         }
+        ]
+       },
+       {
+        "q": "T-shirts became popular because they were worn by ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "actors in popular films"
+         },
+         {
+          "text": "famous athletes"
+         },
+         {
+          "text": "farm workers"
+         }
+        ]
+       },
+       {
+        "q": "The most popular colour for T-shirts is ___.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "blue"
+         },
+         {
+          "text": "black"
+         },
+         {
+          "text": "white"
+         }
+        ]
+       },
+       {
+        "q": "___ of T-shirts are sold every year.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Millions"
+         },
+         {
+          "text": "Billions"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Plan your own text about a product. Put the questions into three parts.",
+      "groups": [
+       {
+        "name": "1. Introduction",
+        "items": [
+         {
+          "text": "What is the product that you like?"
+         },
+         {
+          "text": "How and why do you use it?"
+         }
+        ]
+       },
+       {
+        "name": "2. History",
+        "items": [
+         {
+          "text": "When was it first produced?"
+         },
+         {
+          "text": "Who was it used by in the past?"
+         },
+         {
+          "text": "When did it become popular?"
+         }
+        ]
+       },
+       {
+        "name": "3. Conclusion",
+        "items": [
+         {
+          "text": "Why is it popular today?"
+         },
+         {
+          "text": "How many items are sold every year?"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Did you know that? Read about jeans and choose the correct word.",
+      "mode": "choice",
+      "text": "When were jeans first __invented__?\nThe first jeans were __produced__ by Jacob W. Davis and Levi Strauss. They were __made__ of a material called ‘denim’ and they were __designed__ for men who worked in dirty or outdoor jobs.\nJeans __became__ popular as street fashion in the 1950s. By the 1970s, most young people had a pair.\nToday, they are __worn__ by people of all ages. More than a billion pairs of jeans are __sold__ every year.",
+      "choices": [
+       [
+        "became"
+       ],
+       [
+        "bought"
+       ],
+       [
+        "designed"
+       ],
+       [
+        "used"
+       ],
+       [
+        "been"
+       ],
+       [
+        "wear"
+       ],
+       [
+        "invented"
+       ]
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in order to make sentences and questions about products.",
+      "items": [
+       {
+        "words": [
+         "My trainers",
+         "are",
+         "made",
+         "of leather."
+        ],
+        "sentence": "My trainers are made of leather."
+       },
+       {
+        "words": [
+         "This gadget",
+         "is used",
+         "to take",
+         "photos."
+        ],
+        "sentence": "This gadget is used to take photos."
+       },
+       {
+        "words": [
+         "When",
+         "was",
+         "the skateboard",
+         "invented?"
+        ],
+        "sentence": "When was the skateboard invented?"
+       },
+       {
+        "words": [
+         "These watches",
+         "are",
+         "sold",
+         "all over the world."
+        ],
+        "sentence": "These watches are sold all over the world."
+       },
+       {
+        "words": [
+         "What",
+         "is",
+         "your phone",
+         "used for?"
+        ],
+        "sentence": "What is your phone used for?"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text about Lego. Use the Present Simple Passive or the Past Simple Passive.",
+      "mode": "type",
+      "text": "I’ve got hundreds of Lego bricks and I love building things with them. So, where do they come from?\nThe first plastic bricks __were produced__ (produce) in Denmark in 1949. Before that, the company’s toys __were made__ (make) of wood.\nToday the bricks __are made__ (make) of strong plastic. They __are sold__ (sell) all over the world and they __are used__ (use) by children and adults. Every year new models __are designed__ (design) and thousands of people buy them!"
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about a popular product.",
+      "needs_review": true,
+      "html": "<p>Choose something you like or use: trainers, a bicycle, a mobile phone, chocolate, a skateboard … Write three short paragraphs. The questions will help you.</p><p><b>1.</b> What is the product? How and why do you use it? Ask a question you are going to answer later.</p><p><b>2.</b> When was it produced? Why was it used? Who was it used by? What was it made of? When did it become popular?</p><p><b>3.</b> Do many people use it today? Why is it popular?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: the ballpoint pen</b></p><p style=\"margin:0 0 6px\">I write with a ballpoint pen every day at school. So, who was it invented by?</p><p style=\"margin:0 0 6px\">The ballpoint pen was invented by László Bíró in the 1930s. In the 1940s it was used by British pilots. It became popular in the 1950s, when cheap plastic pens were produced.</p><p style=\"margin:0 0 6px\">Today ballpoint pens are used all over the world. They’re cheap, light and easy to carry. That’s why millions of pens are sold every year!</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your text about a product is ready. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 8",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 7 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: materials, gadgets, the passive and useful questions. You’ll see what you already know well.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Look at the picture and write the word.",
+      "items": [
+       {
+        "prompt": "стекло",
+        "accept": [
+         "glass",
+         "a glass"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/glass_wb.webp"
+       },
+       {
+        "prompt": "мягкий",
+        "accept": [
+         "soft"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/soft.webp"
+       },
+       {
+        "prompt": "шерсть",
+        "accept": [
+         "wool"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wool.webp"
+       },
+       {
+        "prompt": "твёрдый",
+        "accept": [
+         "hard"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/hard.webp"
+       },
+       {
+        "prompt": "дерево (материал)",
+        "accept": [
+         "wood"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences with materials and adjectives. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "Jeans and T-shirts are usually made of __cotton__ (c…n).\nGold isn’t a hard __metal__ (m…l). It’s quite soft.\nGlass is used to make windows because it’s __transparent__ (t…t).\nAre all kinds of paper made of __wood__ (w…d)?\nLight plastic, not __heavy__ (h…y) plastic, is used to make many children’s toys.\nSilver is beautiful and __shiny__ (s…y), and it’s used to make necklaces and earrings."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the verbs into the sentences.",
+      "mode": "drag",
+      "text": "The American artist James Whistler __painted__ a famous portrait of his mother.\nThe wheel was __invented__ by the people of Mesopotamia around 3,500 BC.\nIn 1781 William Herschel __discovered__ the seventh planet, Uranus.\nI __uploaded__ my holiday photos to my blog.\nLudwig van Beethoven __composed__ lots of music, but only one opera: Fidelio.\nI couldn’t hear what the actors were saying on TV, so I __turned up__ the volume."
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Choose the correct short answer.",
+      "questions": [
+       {
+        "q": "A: Was the museum designed by a Spanish architect?<br>B: ___ It was designed by an American.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "No, it didn’t."
+         },
+         {
+          "text": "No, it wasn’t."
+         },
+         {
+          "text": "No, it isn’t."
+         }
+        ]
+       },
+       {
+        "q": "A: Were the photos of the pyramids taken in Egypt?<br>B: ___ They were taken in Giza.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Yes, they were."
+         },
+         {
+          "text": "Yes, they did."
+         },
+         {
+          "text": "Yes, they are."
+         }
+        ]
+       },
+       {
+        "q": "A: Was the Colosseum built in Italy?<br>B: ___ It was built in Rome.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "Yes, it did."
+         },
+         {
+          "text": "Yes, it is."
+         },
+         {
+          "text": "Yes, it was."
+         }
+        ]
+       },
+       {
+        "q": "A: Are tigers found in Africa?<br>B: ___ They are found in India.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "No, they don’t."
+         },
+         {
+          "text": "No, they aren’t."
+         },
+         {
+          "text": "No, they weren’t."
+         }
+        ]
+       },
+       {
+        "q": "A: Is St Andrew’s Day celebrated in Scotland?<br>B: ___ It’s celebrated in November.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Yes, it is."
+         },
+         {
+          "text": "Yes, it does."
+         },
+         {
+          "text": "Yes, it was."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences and questions. Use the Present Simple Passive.",
+      "mode": "type",
+      "text": "Rivers __are polluted__ (pollute) by dangerous chemicals.\nCoffee __is grown__ (grow) in Brazil.\nThese uniforms __aren’t worn|are not worn__ (not wear) by police officers.\n__Is Halloween celebrated__ (Halloween / celebrate) all over the world?\nNewspapers and magazines __are sold__ (sell) at the newsagent’s.\nWhere __are spider monkeys found__ (spider monkeys / find)?"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the second sentence. Use the Past Simple Passive and by.",
+      "mode": "type",
+      "text": "A French chef cooked the meal. → The meal __was cooked by__ a French chef.\nA rich woman bought the necklace. → The necklace __was bought by__ a rich woman.\nThe fire destroyed some valuable objects. → Some valuable objects __were destroyed by__ the fire.\nThe boy didn’t break the window. → The window __wasn’t broken by|was not broken by__ the boy.\nThe earthquake damaged the buildings. → The buildings __were damaged by__ the earthquake.\nA Japanese emperor didn’t own the vase. → The vase __wasn’t owned by|was not owned by__ a Japanese emperor."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogues. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "A: The password is mwwv653417.\nB: __Sorry__ (S…y), can you say that again?\nA: It’s mwwv653417. Did you __get__ (g…t) that?\nB: Yes, I did, thanks!\n\nA: Click on the app and then download it.\nB: What do you __mean__ (m…n)? Could you __explain__ (e…n), please?\nA: Sorry, that’s not right. First you download the app and then you can click on it.\n\nA: Are you __following__ (f…g) me? This is very important!\nB: No, sorry. Can you __repeat__ (r…t) that, please?\nA: Yes, of course! Why don’t you write it down?"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 What is it? Describe an object, but don’t say its name.",
+      "needs_review": true,
+      "html": "<p>Choose something from your school bag or your room. Say four or five sentences. Your teacher will guess what it is!</p><ul><li>What is it made of?</li><li>What is it like? (heavy, light, hard, soft, shiny …)</li><li>What is it used for?</li><li>Where can you buy it?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "It’s made of metal and plastic. It’s used to cut paper.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Congratulations! You’ve finished Unit 7. Good luck with the test! 👋</p>"
+     }
+    ]
+   ]
+  ]
+ ],
+ "test": null,
+ "kartinki": [
+  [
+   "cotton",
+   "predmet",
+   "веточка хлопка с пятью раскрытыми белыми пушистыми коробочками, крупно; рядом свёрнутый белый хлопковый лоскут ткани"
+  ],
+  [
+   "paper",
+   "predmet",
+   "бумажный кораблик-оригами из зелёной бумаги, под ним стопка чистых белых листов бумаги; видно, что это бумага: сгибы, уголки"
+  ],
+  [
+   "hard",
+   "chelovek",
+   "ТВЁРДЫЙ: мальчик-подросток пробует раскусить большой круглый полосатый леденец и морщится, держась за щёку; леденец целый, на нём ни трещинки, от зубов отлетают чёрточки удара"
+  ],
+  [
+   "soft",
+   "chelovek",
+   "МЯГКИЙ: девочка-подросток с довольной улыбкой прижимается щекой к огромной пушистой подушке, щека и руки глубоко утопают в ней"
+  ],
+  [
+   "heavy",
+   "chelovek",
+   "ТЯЖЁЛЫЙ: мальчик-подросток в жёлтой футболке двумя руками еле отрывает от земли большой синий чемодан, согнулся, лицо напряжено, капли пота. Пара к картинке light: тот же мальчик и тот же чемодан"
+  ],
+  [
+   "light",
+   "chelovek",
+   "ЛЁГКИЙ: тот же мальчик в жёлтой футболке легко держит тот же большой синий чемодан над головой на одном пальце, стоит прямо и улыбается, рядом парит пёрышко"
+  ],
+  [
+   "strong",
+   "chelovek",
+   "ПРОЧНЫЙ: на одном небольшом деревянном стуле стоят сразу трое смеющихся подростков, обнявшись, стул совершенно целый, ножки не гнутся"
+  ],
+  [
+   "shiny",
+   "predmet",
+   "БЛЕСТЯЩИЙ: новый красный велосипед, начищенный до зеркального блеска, на раме и руле яркие блики-звёздочки, рядом тряпочка для полировки"
+  ],
+  [
+   "transparent",
+   "chelovek",
+   "ПРОЗРАЧНЫЙ: девочка-подросток стоит под полностью прозрачным зонтом-куполом, сквозь него ясно видно её лицо и волосы, по зонту стекают капли дождя"
+  ],
+  [
+   "compose",
+   "chelovek",
+   "СОЧИНЯТЬ МУЗЫКУ: девушка сидит за пианино, одна рука на клавишах, другой пишет ноты карандашом на нотном листе, над головой несколько нот"
+  ],
+  [
+   "design",
+   "chelovek",
+   "ПРОЕКТИРОВАТЬ: женщина-архитектор за столом рисует карандашом и линейкой чертёж дома, рядом на столе маленький белый макет этого же дома"
+  ],
+  [
+   "discover",
+   "chelovek",
+   "ОТКРЫВАТЬ, ОБНАРУЖИВАТЬ: исследователь в шляпе с фонариком в руке раздвинул лианы и с восторгом видит за ними древний каменный храм"
+  ],
+  [
+   "invent",
+   "chelovek",
+   "ИЗОБРЕТАТЬ: учёный в белом халате и защитных очках радостно показывает необычную машину собственной сборки с шестерёнками, пружинами и лампочками, в руке отвёртка"
+  ],
+  [
+   "paint",
+   "chelovek",
+   "ПИСАТЬ КРАСКАМИ: юноша-художник с кистью и палитрой в руках пишет на мольберте картину с горами и озером"
+  ],
+  [
+   "produce",
+   "predmet",
+   "ПРОИЗВОДИТЬ: заводской конвейер, по нему едут три одинаковых красных автомобиля, два робота-манипулятора собирают их; без людей"
+  ],
+  [
+   "create",
+   "chelovek",
+   "СОЗДАВАТЬ: мальчик-подросток лепит руками из глины необычную вазу в форме рыбы, на столе инструменты и комок глины, руки испачканы глиной"
+  ],
+  [
+   "exhibition",
+   "chelovek",
+   "ВЫСТАВКА: зал с тремя белыми подставками, на них необычные поделки (ваза, вязаная птица, лампа), двое подростков и взрослая женщина стоят и рассматривают их"
+  ],
+  [
+   "knit",
+   "chelovek",
+   "ВЯЗАТЬ: девочка-подросток сидит и вяжет спицами длинный оранжевый шарф, на коленях клубок; обе спицы и петли хорошо видны"
+  ],
+  [
+   "raise_money",
+   "chelovek",
+   "СОБИРАТЬ ДЕНЬГИ НА ДОБРОЕ ДЕЛО: двое подростков за столиком с домашними кексами и поделками, перед ними прозрачная банка, полная монет и купюр, женщина опускает в неё монету; на банке нарисовано сердечко, надписей нет"
+  ],
+  [
+   "colourful",
+   "predmet",
+   "РАЗНОЦВЕТНЫЙ: вязаный свитер в яркие полосы всех цветов радуги, разложен ровно, без человека"
+  ],
+  [
+   "charge",
+   "predmet",
+   "ЗАРЯЖАТЬ: смартфон подключён кабелем к розетке, на экране крупный значок батареи, заполненной зелёным наполовину, и маленькая молния; цифр нет"
+  ],
+  [
+   "download",
+   "predmet",
+   "СКАЧАТЬ: вверху голубое облако, внизу смартфон; из облака в смартфон идёт большая зелёная стрелка ВНИЗ, на стрелке яркий квадратный значок приложения с рисунком звёздочки. Пара к картинке upload"
+  ],
+  [
+   "upload",
+   "predmet",
+   "ЗАГРУЗИТЬ В ИНТЕРНЕТ: внизу тот же смартфон, вверху то же облако; из смартфона в облако идёт большая оранжевая стрелка ВВЕРХ, на стрелке фотография с пляжем в белой рамке"
+  ],
+  [
+   "click_on",
+   "predmet",
+   "НАЖАТЬ НА ЗНАЧОК: монитор компьютера с тремя крупными цветными значками без букв (облако, нота, конверт), белая стрелка-курсор стоит на ноте, вокруг неё чёрточки щелчка; перед монитором рука на компьютерной мыши"
+  ],
+  [
+   "turn_up",
+   "predmet",
+   "СДЕЛАТЬ ГРОМЧЕ: рука крутит круглую ручку громкости на чёрной колонке, из колонки идут большие широкие звуковые волны, рядом крупная красная стрелка ВВЕРХ. Пара к картинке turn_down"
+  ],
+  [
+   "turn_down",
+   "predmet",
+   "СДЕЛАТЬ ТИШЕ: та же рука крутит ту же ручку на той же чёрной колонке, из колонки идёт одна маленькая слабая волна, рядом крупная синяя стрелка ВНИЗ"
+  ],
+  [
+   "fitness_tracker",
+   "predmet",
+   "фитнес-браслет: узкий красный силиконовый ремешок с маленьким тонким экраном, на экране только значок сердца; НЕ умные часы с большим экраном, без цифр"
+  ],
+  [
+   "robot_vacuum",
+   "predmet",
+   "робот-пылесос: плоский круглый чёрный диск на светлом деревянном полу, за ним чистая дорожка, перед ним крошки"
+  ],
+  [
+   "speed_up",
+   "chelovek",
+   "УСКОРИТЬСЯ: мальчик в шлеме на синем велосипеде мчится очень быстро, наклонился вперёд, за ним длинные линии скорости, волосы и куртка развеваются. Пара к картинке slow_down"
+  ],
+  [
+   "slow_down",
+   "chelovek",
+   "ЗАМЕДЛИТЬСЯ: тот же мальчик в шлеме на том же синем велосипеде едет медленно, сидит прямо и нажимает на тормоз, перед ним по дорожке идут утка и три утёнка; линий скорости нет"
+  ],
+  [
+   "cool_down",
+   "chelovek",
+   "ОСТЫТЬ, ОХЛАДИТЬСЯ: раскрасневшаяся девочка в спортивной одежде сидит перед вентилятором, волосы развеваются, в руке стакан воды со льдом, на шее полотенце, ей приятно и прохладно"
+  ],
+  [
+   "komiks_number",
+   "komiks",
+   "Герои во всех кадрах одни и те же: мальчик 13 лет, каштановые волосы, голубой свитер, он ДОМА; Ханна, девочка 14 лет, рыжий хвост, жёлтая кофта, она НА УЛИЦЕ. Они говорят по телефону. 1. мальчик в гостиной, взволнован, звонит по телефону, рядом на полу закрытая оранжевая сумка; 2. Ханна на шумной улице у жёлтого такси, прижимает телефон к одному уху, другое ухо закрывает рукой, рассказывает; 3. мальчик вытряхнул всё из оранжевой сумки, на ковре лежат шарф, книга с синей обложкой, карандаш, чёрного блокнота нет, он растерянно разводит рукой с телефоном у уха; 4. мальчик держит телефон у уха и записывает на листок, облегчённо улыбается; на листке только закорючки, без цифр"
+  ]
+ ],
+ "listening": null
+}

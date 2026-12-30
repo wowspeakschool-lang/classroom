@@ -1,0 +1,3584 @@
+{
+ "uroki": [
+  [
+   "Homework 1",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · A good story</h2><p>Hi! Today we’re going to talk about films and books. You’ll learn how to say what types you like and what type a story is.</p>"
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: types of films. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "action film",
+        "translation": "боевик",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/action_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "action film.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "adventure film",
+        "translation": "приключенческий фильм",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/adventure_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "adventure film.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "animation",
+        "translation": "анимация, мультфильм",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/animation.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "animation.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "comedy",
+        "translation": "комедия",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/comedy.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "comedy.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "fantasy film",
+        "translation": "фэнтези (фильм)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/fantasy_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "fantasy film.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "historical film",
+        "translation": "исторический фильм",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/historical_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "historical film.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "horror film",
+        "translation": "фильм ужасов",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/horror_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "horror film.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "musical",
+        "translation": "мюзикл",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/musical.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "musical.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "science fiction film",
+        "translation": "научно-фантастический фильм",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/science_fiction_film.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "science fiction film.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: types of books. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "novel",
+        "translation": "роман",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/novel.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "novel.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "romance",
+        "translation": "любовный роман",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/romance.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "romance.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "autobiography",
+        "translation": "автобиография",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/autobiography.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "autobiography.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "cookbook",
+        "translation": "кулинарная книга",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cookbook.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the pictures to the types of films.",
+      "pairs": [
+       {
+        "left": "",
+        "right": "comedy",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/comedy.webp"
+       },
+       {
+        "left": "",
+        "right": "action film",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/action_film.webp"
+       },
+       {
+        "left": "",
+        "right": "fantasy film",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/fantasy_film.webp"
+       },
+       {
+        "left": "",
+        "right": "science fiction film",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/science_fiction_film.webp"
+       },
+       {
+        "left": "",
+        "right": "animation",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/animation.webp"
+       },
+       {
+        "left": "",
+        "right": "historical film",
+        "left_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/historical_film.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "horror film",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "horror film.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/horror_film.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "romance",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "romance.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/romance.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "adventure film",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "adventure film.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/adventure_film.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "cookbook",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "cookbook.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "musical",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "musical.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/musical.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "autobiography",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "autobiography.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/autobiography.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the comments and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Most __action__ films have fast cars and lots of accidents in them and this one was the same.\nIt was a wonderful __musical__. I loved the songs and the story was very funny too.\nI hate watching __horror__ films at night. They’re too scary and then I don’t want to go to bed!\nLast weekend we saw an __adventure__ film. Some explorers got lost in the jungle.\nThis __historical__ film is about a queen. She lived four hundred years ago."
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the definitions to the types of books.",
+      "pairs": [
+       {
+        "left": "a story about people who have an adventure",
+        "right": "adventure novel"
+       },
+       {
+        "left": "a book about the writer’s own life",
+        "right": "autobiography"
+       },
+       {
+        "left": "a book with recipes",
+        "right": "cookbook"
+       },
+       {
+        "left": "a story about things like monsters, dragons and magical places",
+        "right": "fantasy novel"
+       },
+       {
+        "left": "a story about things that happened in the past",
+        "right": "historical novel"
+       },
+       {
+        "left": "a story about the love between two people",
+        "right": "romance"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the webpage of an online bookshop. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "Are you looking for a present? Then buy a book!\n‘Future World’ is a __science fiction__ (s…e f…n) novel. The year is 2100. People don’t get ill – ever!\n‘The Story of my Life’ is, of course, the wonderful __autobiography__ (a…y) of Helen Keller.\nAre you interested in food? Then ‘The Italian __Cookbook|Cook book__’ (C…k) is for you, with 400 great recipes!\n‘Gold and Silver’ is a __historical__ (h…l) novel. The year is 1665 and a young girl goes to live with her uncle in London. But London is not a safe place …\n‘Jane Eyre’ is a classic __romance__ (r…e). Jane Eyre and Mr Rochester fall in love, but life is not easy …"
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ What types of films and books do you like?",
+      "needs_review": true,
+      "html": "<p>Write two sentences about each person:</p><ul><li>you</li><li>your best friend</li><li>one person in your family</li></ul><p>What types of films does each person like? What types of books? What type doesn’t he or she like?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: other people</b></p><p style=\"margin:0 0 6px\">My neighbour Tom loves horror films, but he doesn’t like musicals. He reads science fiction novels every evening.</p><p style=\"margin:0 0 6px\">My teacher likes comedies and historical films. She has a lot of cookbooks at home.</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you can tell your friends what type of film or book to choose. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 2",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · Present Perfect with for and since</h2><p>Hi! Today we’re going to talk about things that started in the past and are still true. You’ll learn how to use for and since.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Listen and write the word.",
+      "items": [
+       {
+        "prompt": "",
+        "accept": [
+         "comedy",
+         "a comedy"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "comedy.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "horror"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "horror.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "musical",
+         "a musical"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "musical.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "action"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "action.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "novel",
+         "a novel"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "novel.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect с for и since</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Что-то началось раньше и продолжается сейчас. По-русски здесь настоящее время: «я <b>болею</b> три дня».</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">for</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">since</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">О чём говорит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Сколько времени это длится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">С какого момента это длится</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve felt ill for three days.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую три дня.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I’ve felt ill since Monday.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую с понедельника.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что стоит дальше</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>two hours, six weeks, half a year</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>2018, last summer, he was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строится</b><br><b>have</b> (I, you, we, they) или <b>has</b> (he, she, it) + третья форма глагола<br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>want → wanted, use → used</b><br>Неправильный запоминаем: <b>be → been, have → had, know → known, spend → spent</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She hasn’t eaten meat since last summer.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она не ест мясо с прошлого лета.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How long has he worn glasses?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сколько времени он носит очки?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I feel ill for three days</b> ✗ → <b>I’ve felt ill for three days</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "for or since? Put the phrases into groups.",
+      "groups": [
+       {
+        "name": "for",
+        "items": [
+         {
+          "text": "a minute"
+         },
+         {
+          "text": "a week"
+         },
+         {
+          "text": "a long time"
+         },
+         {
+          "text": "ten years"
+         },
+         {
+          "text": "ages"
+         }
+        ]
+       },
+       {
+        "name": "since",
+        "items": [
+         {
+          "text": "February"
+         },
+         {
+          "text": "she was eight years old"
+         },
+         {
+          "text": "last weekend"
+         },
+         {
+          "text": "half past three"
+         },
+         {
+          "text": "Wednesday"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the sentences and choose for or since.",
+      "mode": "choice",
+      "text": "Josh has known Adam __since__ they were twelve.\nZadie has had her guitar __for__ a long time.\nJosh and his family have lived in this street __since__ 2016.\nBella hasn’t been to Italy __for__ almost a year.\nAdam hasn’t known Bella __for__ a very long time.\nBella’s mum has had the café __since__ Bella was a baby.\nAdam hasn’t watched TV __for__ a week. He’s been too busy.",
+      "choices": [
+       [
+        "for"
+       ],
+       [
+        "since"
+       ],
+       [
+        "for"
+       ],
+       [
+        "since"
+       ],
+       [
+        "since"
+       ],
+       [
+        "for"
+       ],
+       [
+        "since"
+       ]
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "You want to know more. Put the words in order to make the questions.",
+      "items": [
+       {
+        "words": [
+         "How long",
+         "have",
+         "you",
+         "known",
+         "your neighbours?"
+        ],
+        "sentence": "How long have you known your neighbours?",
+        "prompt": "Ask a friend about his or her neighbours."
+       },
+       {
+        "words": [
+         "How long",
+         "has",
+         "your brother",
+         "had",
+         "a motorbike?"
+        ],
+        "sentence": "How long has your brother had a motorbike?",
+        "prompt": "Ask a friend about his or her brother’s motorbike."
+       },
+       {
+        "words": [
+         "How long",
+         "have",
+         "you",
+         "lived",
+         "here?"
+        ],
+        "sentence": "How long have you lived here?",
+        "prompt": "Ask a friend about his or her home."
+       },
+       {
+        "words": [
+         "How long",
+         "has",
+         "Jennifer Lawrence",
+         "been",
+         "an actress?"
+        ],
+        "sentence": "How long has Jennifer Lawrence been an actress?",
+        "prompt": "Ask about a famous actress."
+       },
+       {
+        "words": [
+         "How long",
+         "have",
+         "you",
+         "been",
+         "vegetarian?"
+        ],
+        "sentence": "How long have you been vegetarian?",
+        "prompt": "Your friend doesn’t eat meat. Ask about it."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the first sentence and complete the second one. The meaning is the same. Use the Present Perfect and for or since.",
+      "mode": "type",
+      "text": "I started playing tennis three months ago. I __have played|’ve played__ (play) tennis __for__ three months.\nI met you a long time ago. I __have known|’ve known__ (know) you __for__ a long time.\nHarry got his new tablet at Christmas. Harry __has had|’s had__ (have) his new tablet __since__ Christmas.\nSandra arrived in Hollywood two weeks ago. Sandra __has been|’s been__ (be) in Hollywood __for__ two weeks.\nOur grandparents moved to another town in 2017. Our grandparents __have lived|’ve lived__ (live) in another town __since__ 2017.\nThey started working at the bookshop when they were eighteen. They __have worked|’ve worked__ (work) at the bookshop __since__ they were eighteen."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the article ‘Two young British actresses’. Use the Present Perfect and for or since.",
+      "mode": "type",
+      "text": "Henrietta Marshall and Carrie Saunders __have been|’ve been__ (be) friends __since__ they were in primary school. They also studied acting together, but now they live in two different countries.\nHenrietta __has lived|’s lived__ (live) in California __for__ five years.\nCarrie is visiting Henrietta next week. She __has loved|’s loved__ (love) travelling __since__ she was little.\nShe and Henrietta __have spent|’ve spent__ (spend) their holidays together __for__ many years and they always have a great time."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the answers. Use the Present Perfect and for or since.",
+      "mode": "type",
+      "text": "A: How long has your brother had a motorbike?\nB: He __has had|’s had__ (have) it __since__ he was nineteen.\nA: How long have you lived here?\nB: We __have lived|’ve lived__ (live) here __for__ six months.\nA: How long has Jennifer Lawrence been an actress?\nB: She __has been|’s been__ (be) an actress __since__ she was fourteen.\nA: How long have you been vegetarian?\nB: I __have been|’ve been__ (be) vegetarian __for__ many years."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 How long have you …?",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Use <b>for</b> or <b>since</b>.</p><ul><li>How long have you lived in your town?</li><li>How long have you known your best friend?</li><li>How long have you had your phone?</li><li>How long have you been at your school?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I’ve played the guitar since I was ten.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can say how long things last. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 3",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · Present Perfect and Past Simple</h2><p>Hi! Today we’re going to compare two tenses. You’ll learn how to talk about your experiences and say when they happened.</p>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+      "questions": [
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "autobiografy"
+         },
+         {
+          "text": "autobiography"
+         },
+         {
+          "text": "autobyography"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "autobiography.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "adventure"
+         },
+         {
+          "text": "advencher"
+         },
+         {
+          "text": "adventur"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "adventure.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "kookbook"
+         },
+         {
+          "text": "cookbock"
+         },
+         {
+          "text": "cookbook"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "cookbook.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "historical"
+         },
+         {
+          "text": "historicle"
+         },
+         {
+          "text": "istorical"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "historical.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "animasion"
+         },
+         {
+          "text": "animation"
+         },
+         {
+          "text": "annimation"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "animation.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect и Past Simple</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Главный вопрос: сказано ли, <b>когда</b>?</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Present Perfect</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Past Simple</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Когда берём</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Это было, ещё не было или длится до сих пор. Когда было, не говорим.</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">Говорим или спрашиваем, когда это было.</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve flown in a helicopter.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I flew in a helicopter in 2020.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте в 2020 году.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>have</b> или <b>has</b> + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">вторая форма; <b>didn’t</b> и <b>did</b> + глагол без изменений</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Слова-подсказки</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>ever, never, just, already, yet, for, since</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>yesterday, last week, two days ago, in 2020, when I was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Три формы</b><br>Правильные: <b>help – helped – helped</b>; после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>use – used – used</b><br>Неправильные: <b>be – was / were – been, see – saw – seen, do – did – done, go – went – gone, write – wrote – written, come – came – come, make – made – made, find – found – found</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 В разговоре</b><br><b>Have you ever flown…? — Yes, I have. — When did you fly…?</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’ve flown there last year</b> ✗ → <b>I flew there last year</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct form.",
+      "questions": [
+       {
+        "q": "I ___ a dinosaur bone in my life, but I hope to see one today.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "never saw"
+         },
+         {
+          "text": "have never seen"
+         }
+        ]
+       },
+       {
+        "q": "Pops, Mac and Eva ___ to the Amazon two months ago.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "travelled"
+         },
+         {
+          "text": "have travelled"
+         }
+        ]
+       },
+       {
+        "q": "Mac ___. He’s in the garden!",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "just left"
+         },
+         {
+          "text": "has just left"
+         }
+        ]
+       },
+       {
+        "q": "I ___ my homework yet. I’ve been busy.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "didn’t do"
+         },
+         {
+          "text": "haven’t done"
+         }
+        ]
+       },
+       {
+        "q": "Pops ___ an exciting discovery in 1997.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "made"
+         },
+         {
+          "text": "has made"
+         }
+        ]
+       },
+       {
+        "q": "I ___ to be a scientist when I was young.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "wanted"
+         },
+         {
+          "text": "have wanted"
+         }
+        ]
+       },
+       {
+        "q": "Eva ___ interested in exploring since she was little.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "was"
+         },
+         {
+          "text": "has been"
+         }
+        ]
+       },
+       {
+        "q": "Pops ___ Mac and Eva yesterday.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "didn’t see"
+         },
+         {
+          "text": "hasn’t seen"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Read the answers and put the words in order to make the questions.",
+      "items": [
+       {
+        "words": [
+         "Have",
+         "you",
+         "ever",
+         "met",
+         "a famous writer?"
+        ],
+        "sentence": "Have you ever met a famous writer?",
+        "prompt": "Yes, I have. I met one at a book festival."
+       },
+       {
+        "words": [
+         "When",
+         "did",
+         "Eva",
+         "read",
+         "that book?"
+        ],
+        "sentence": "When did Eva read that book?",
+        "prompt": "She read it last month."
+       },
+       {
+        "words": [
+         "Has",
+         "Pops",
+         "finished",
+         "his autobiography",
+         "yet?"
+        ],
+        "sentence": "Has Pops finished his autobiography yet?",
+        "prompt": "No, he hasn’t. He’s still writing it."
+       },
+       {
+        "words": [
+         "Where",
+         "did",
+         "they",
+         "stay",
+         "in the jungle?"
+        ],
+        "sentence": "Where did they stay in the jungle?",
+        "prompt": "They stayed in a tent."
+       },
+       {
+        "words": [
+         "Did",
+         "Mac",
+         "like",
+         "the film?"
+        ],
+        "sentence": "Did Mac like the film?",
+        "prompt": "Yes, he did. He loved the dinosaurs!"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogues. Use the Present Perfect or the Past Simple.",
+      "mode": "type",
+      "text": "A: __Have you ever crossed__ (you / ever / cross) the desert in a jeep?\nB: Yes, __I have|we have__.\nA: When __did you cross__ (you / cross) it?\nB: I __crossed__ (cross) it last year.\nA: __Have Eva and Mac ever seen__ (Eva and Mac / ever / see) a crocodile?\nB: Yes, __they have__.\nA: Where __did they see__ (they / see) it?\nB: They __saw__ (see) it in Egypt.\nA: __Has Mac ever climbed__ (Mac / ever / climb) a high mountain?\nB: Yes, __he has__.\nA: When __did he climb__ (he / climb) it?\nB: He __climbed__ (climb) it last month."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the text about Pops. Use the Present Perfect or the Past Simple.",
+      "mode": "type",
+      "text": "Pops __decided__ (decide) to write his autobiography a week ago. He __started__ (start) writing it last night and he wrote fifty pages. He __has written|’s written__ (write) another fifty pages since this morning!\nPops __has done|’s done__ (do) a lot of things in his life, so his autobiography is going to be interesting. When he was young, he __made__ (make) some great discoveries and __climbed__ (climb) K2 too. He __hasn’t climbed|has not climbed|’s not climbed__ (not climb) Mount Everest yet, but he would like to one day.\nLast year, he __found__ (find) an ancient skeleton – it was 10,000 years old! He __hasn’t found|has not found|’s not found__ (not find) any treasure yet, but he __found__ (find) a bracelet under the sofa yesterday!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the interview with a cowboy. Use the Present Perfect or the Past Simple.",
+      "mode": "type",
+      "text": "Interviewer: Hi, Duncan. Tell me a bit about your life. How long __have you worked__ (you / work) as a cowboy on your parents’ farm?\nDuncan: I __have been|’ve been__ (be) a cowboy since I was nineteen.\nInterviewer: __Have you ever lived__ (you / ever / live) in a city?\nDuncan: Yes, I __have__. I lived in Denver, Colorado many years ago. I __went__ (go) to school there.\nInterviewer: __Have you wanted__ (you / want) to be a cowboy since you were little?\nDuncan: Not really. When I was a kid, I __wanted__ (want) to be an astronaut! But I missed the farm, so I __came__ (come) back here a year ago. It’s the best place in the world!"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your experiences.",
+      "needs_review": true,
+      "html": "<p>What interesting things have you done in your life? Name two or three things. For each one, answer the questions: When did you do it? Where were you? Did you like it?</p>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I’ve ridden a camel. I rode it in Egypt two years ago. It was fun!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! You can talk about your life in two tenses now. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 4",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · Making and accepting an apology</h2><p>Hi! Today we’re going to talk about mistakes and accidents. You’ll learn how to say sorry and how to answer when a friend says sorry to you.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "There are dragons and magical places in this __fantasy__ (f…y) novel.\nHe loves her and she loves him. This book is a classic __romance__ (r…e).\nShe has written a __novel__ (n…l). It’s a long story about two sisters.\nThe film is about people on another planet. It’s a __science__ (s…e) fiction film.\nThe actors drive fast cars and have a lot of accidents in this __action__ (a…n) film."
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Извиняемся и принимаем извинения</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты извиняешься</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Sorry! / Oh dear, I’m really sorry.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Прости! / Ох, мне очень жаль.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s all my fault.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Это всё моя вина.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m sorry, I didn’t mean to.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Прости, я не нарочно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Don’t be mad at me.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не сердись на меня.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m sorry, I made a mistake.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Прости, я ошибся.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты прощаешь</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Never mind.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ничего страшного.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It doesn’t matter.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Это не важно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Don’t worry about it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не переживай из-за этого.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Forget about it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Забудь об этом.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s OK. It wasn’t your fault.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Всё в порядке. Ты не виноват.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It was an accident.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Это вышло случайно.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Что именно не нарочно</b><br>После <b>I didn’t mean to</b> можно добавить глагол: <b>I didn’t mean to wake you up.</b> Я не хотел тебя разбудить.</div></div></div>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A09.mp3"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the beginnings and endings of the phrases.",
+      "pairs": [
+       {
+        "left": "Don’t worry",
+        "right": "about it."
+       },
+       {
+        "left": "I’m sorry, I didn’t mean",
+        "right": "to drop that."
+       },
+       {
+        "left": "It doesn’t",
+        "right": "matter."
+       },
+       {
+        "left": "I’m sorry, I made",
+        "right": "a mistake."
+       },
+       {
+        "left": "It’s all my",
+        "right": "fault."
+       },
+       {
+        "left": "It’s OK. It was an",
+        "right": "accident."
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read what your friend says and choose the best answer.",
+      "questions": [
+       {
+        "q": "A: I’m really sorry I broke your window.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "I didn’t mean to."
+         },
+         {
+          "text": "Don’t be mad."
+         },
+         {
+          "text": "It’s OK. It was an accident."
+         }
+        ]
+       },
+       {
+        "q": "A: I’m sorry, I didn’t mean to sit on your glasses.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "It’s all your fault."
+         },
+         {
+          "text": "Forget about it."
+         },
+         {
+          "text": "I made a mistake."
+         }
+        ]
+       },
+       {
+        "q": "A: Don’t be mad at me, but I forgot to return your book to the library.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Relax. It doesn’t matter."
+         },
+         {
+          "text": "It was an accident."
+         },
+         {
+          "text": "Oh dear. I’m really sorry."
+         }
+        ]
+       },
+       {
+        "q": "A: We’re going to be late for the film! It’s all my fault.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "It’s a mistake."
+         },
+         {
+          "text": "No, you didn’t."
+         },
+         {
+          "text": "Don’t worry about it."
+         }
+        ]
+       },
+       {
+        "q": "A: I’m sorry, I made a mistake and I told you the wrong time.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "Never mind."
+         },
+         {
+          "text": "Yes, it was."
+         },
+         {
+          "text": "Don’t be mad at me."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "It’s Saturday and Rob and Sue are painting Sue’s bedroom. Read the dialogue and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Rob: There. That looks good.\nSue: Rob! Your paint! Look at my hair!\nRob: Sorry, Sue. I didn’t __mean__ to get it on your hair!\nSue: Oh, it’s OK. It was an __accident__.\nMum: Sue! Look at the paint on the floor!\nSue: Oh __dear__. I’m really sorry, Mum.\nMum: Never __mind__. We can clean the floor later.\nRob: Mum, don’t be __mad__ at me, but I forgot to lock Felix in the kitchen.\nMum: Oh well. Don’t __worry__ about it. This room is a mess, anyway."
+     }
+    ],
+    [
+     "sequence",
+     {
+      "title": "Look at the comic and put the dialogue in the correct order.",
+      "items": [
+       {
+        "text": "Tom: Hi, Lily. Don’t be mad at me, but I’ve got some bad news."
+       },
+       {
+        "text": "Lily: Oh no! What’s happened?"
+       },
+       {
+        "text": "Tom: I was cooking dinner and I dropped your cookbook in the soup. Look at it!"
+       },
+       {
+        "text": "Lily: In the soup? How did you do that?"
+       },
+       {
+        "text": "Tom: My phone rang and I wasn’t careful. It’s all my fault. I’m really sorry!"
+       },
+       {
+        "text": "Lily: Never mind. It was an accident. And look, I’ve got another cookbook!"
+       },
+       {
+        "text": "Tom: Great! Shall we make a cake from it?"
+       },
+       {
+        "text": "Lily: Good idea! But this time, I’m going to hold the book!"
+       }
+      ],
+      "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/komiks_cookbook.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogues. Use the words in brackets and phrases for apologies.",
+      "mode": "type",
+      "text": "The waiter has brought the wrong soup.\nWaiter: Oh dear, I’m really sorry.\nCustomer: __Don’t worry|Do not worry__ (worry) about it.\nThe boy hasn’t tidied his room.\nBoy: __Don’t be mad|Do not be mad|Please don’t be mad|Don’t get mad__ (mad) at me, but I haven’t tidied my room.\nDad: __Never mind|I don’t mind|I do not mind__ (mind). You can do it later.\nThe girl has broken her brother’s model plane.\nGirl: Oh dear, __I’m sorry|I’m really sorry|I’m so sorry|I’m very sorry|I am sorry|I am really sorry|I am so sorry|I am very sorry__ (sorry). I didn’t mean to break your model plane.\nBoy: __Forget about it|Forget it__ (forget). It was very old.\nYou got off the bus at the wrong stop, so you arrived at the theatre late.\nYou: I’m sorry, I __made a mistake|’ve made a mistake|have made a mistake__ (make / mistake) and I got off at the wrong stop.\nYour friend: It __doesn’t matter|does not matter__ (matter)."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Say sorry to your friends.",
+      "needs_review": true,
+      "html": "<p>Read the two situations. Say sorry, explain what happened and say what you are going to do. Say two or three sentences for each situation.</p><ul><li>You’ve lost your friend’s umbrella.</li><li>You forgot about your friend’s birthday.</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "Oh dear, I’m really sorry! I didn’t mean to break your cup. I’m going to buy you a new one.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you know how to say sorry and stay friends. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 5",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · Ransom Riggs</h2><p>Hi! Today we’re going to read about a famous American author. You’ll learn how to tell the story of a person’s life.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "I can’t sleep after a __horror__ film. I think there’s a monster under my bed!\nThis is an __adventure__ novel about five friends who look for treasure on an island.\nThe writer tells us about her own life in her __autobiography__.\nIt’s a __historical__ film. The story happens in London in 1850.\nThe actors sing and dance a lot. It’s a __musical__."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: a person’s life. Tap a card to hear the phrase and see the translation.",
+      "cards": [
+       {
+        "text": "be born",
+        "translation": "родиться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/be_born.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "be born.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "grow up",
+        "translation": "расти, вырасти",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/grow_up.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "grow up.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "go to university",
+        "translation": "поступить в университет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/go_to_university.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "go to university.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "graduate",
+        "translation": "окончить университет",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/graduate.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "graduate.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "fall in love",
+        "translation": "влюбиться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/fall_in_love.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "fall in love.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "get married",
+        "translation": "пожениться",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/get_married.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "get married.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "have children",
+        "translation": "иметь детей",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/have_children.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "have children.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "retire",
+        "translation": "выйти на пенсию",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/retire.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "retire.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the phrases to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "graduate",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "graduate.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/graduate.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "fall in love",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "fall in love.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/fall_in_love.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "be born",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "be born.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/be_born.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "retire",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "retire.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/retire.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "have children",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "have children.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/have_children.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "grow up",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "grow up.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/grow_up.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "go to university",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "go to university.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/go_to_university.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "get married",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "get married.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/get_married.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the article about Ransom Riggs and choose the correct answers.",
+      "material": "<h3>Ransom Riggs</h3><p>Ransom Riggs is an American author. He was born in 1979 and he grew up first on a farm in Maryland, USA, and then in Florida. He started writing stories when he was young. He also loved making silly films with his friends.</p><p>Ransom went to a special school for clever children. At college he studied English Literature. After that, he studied film at the University of Southern California.</p><p>After he graduated, Ransom got a job as a writer for an online magazine. Then he wrote his first book, <i>The Sherlock Holmes Handbook</i>, about the famous detective from Arthur Conan Doyle’s stories.</p><p>Ransom doesn’t only write books. He loves scuba diving and making films. He also enjoys finding old and unusual photos. In fact, he got the idea for his most famous book, <i>Miss Peregrine’s Home for Peculiar Children</i>, from a collection of photographs. This book is about a boy called Jacob. Jacob’s grandfather tells him stories about his past life, about monsters and a home for peculiar children with no parents, but Jacob doesn’t believe him. When Jacob’s grandfather dies, Jacob discovers that the monsters and strange children are real. Teenagers loved this book, which was also a huge success as a fantasy film.</p><p>In 2012, Ransom fell in love with the author Tahereh Mafi and they got married in 2013. They have a daughter and they live in California.</p>",
+      "questions": [
+       {
+        "q": "What is the title of Ransom Riggs’s first book?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Miss Peregrine’s Home for Peculiar Children"
+         },
+         {
+          "text": "The Sherlock Holmes Handbook"
+         },
+         {
+          "text": "Shatter Me"
+         }
+        ]
+       },
+       {
+        "q": "Which of his books is also a film?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "The Sherlock Holmes Handbook"
+         },
+         {
+          "text": "Miss Peregrine’s Home for Peculiar Children"
+         }
+        ]
+       },
+       {
+        "q": "What did Ransom do after he graduated?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "He worked for an online magazine."
+         },
+         {
+          "text": "He went to a special school."
+         },
+         {
+          "text": "He moved to a farm."
+         }
+        ]
+       },
+       {
+        "q": "Where did he get the idea for his most famous book?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "from his grandfather’s stories"
+         },
+         {
+          "text": "from a fantasy film"
+         },
+         {
+          "text": "from a collection of photographs"
+         }
+        ]
+       },
+       {
+        "q": "Who does Ransom live with in California?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "with his friends"
+         },
+         {
+          "text": "with his wife and daughter"
+         },
+         {
+          "text": "with his grandfather"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the article again. True, false or doesn’t say?",
+      "material": "<h3>Ransom Riggs</h3><p>Ransom Riggs is an American author. He was born in 1979 and he grew up first on a farm in Maryland, USA, and then in Florida. He started writing stories when he was young. He also loved making silly films with his friends.</p><p>Ransom went to a special school for clever children. At college he studied English Literature. After that, he studied film at the University of Southern California.</p><p>After he graduated, Ransom got a job as a writer for an online magazine. Then he wrote his first book, <i>The Sherlock Holmes Handbook</i>, about the famous detective from Arthur Conan Doyle’s stories.</p><p>Ransom doesn’t only write books. He loves scuba diving and making films. He also enjoys finding old and unusual photos. In fact, he got the idea for his most famous book, <i>Miss Peregrine’s Home for Peculiar Children</i>, from a collection of photographs. This book is about a boy called Jacob. Jacob’s grandfather tells him stories about his past life, about monsters and a home for peculiar children with no parents, but Jacob doesn’t believe him. When Jacob’s grandfather dies, Jacob discovers that the monsters and strange children are real. Teenagers loved this book, which was also a huge success as a fantasy film.</p><p>In 2012, Ransom fell in love with the author Tahereh Mafi and they got married in 2013. They have a daughter and they live in California.</p>",
+      "questions": [
+       {
+        "q": "Ransom Riggs grew up in two different parts of the USA.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "When he was young, he made short films about books.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "He studied film in California.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "His first book was about a detective.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Miss Peregrine was a woman in a photo.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "At first, Jacob believes his grandfather.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       },
+       {
+        "q": "Ransom got married in 2012.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "True"
+         },
+         {
+          "text": "False"
+         },
+         {
+          "text": "Doesn’t say"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read about Ransom’s wife, Tahereh Mafi. Drag the verbs into the text.",
+      "mode": "drag",
+      "text": "Tahereh Mafi was __born__ in Connecticut in 1988. Her parents are from Iran, but she __grew__ up in the USA. She __went__ to school in California. After school, she went to college and __graduated__ from Soka University of America.\nShe is an author and her first book was ‘Shatter Me’. Tahereh met Ransom Riggs and they __fell__ in love. In 2013 Tahereh and Ransom __got__ married. In 2017 they __had__ a daughter. They live in Santa Monica, California."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text about Alec’s life. Write one word in each gap.",
+      "mode": "type",
+      "text": "Alec was __born__ in 1946. He grew __up__ in Scotland. In 1964 he went to the University of Edinburgh and studied medicine.\nAfter he __graduated__ (g…d) from university, he went to New Zealand and worked there as a doctor in a big hospital.\nIn 1976, he met Barbara and fell __in__ love with her. Barbara was also from Scotland. They got __married__ (m…d) in 1977 and two years later, they __had__ (h…d) a daughter, Julie.\nWhen Alec was sixty-five, he __retired__ (r…d) and then they both returned to Scotland. They now live in Edinburgh, but they visit New Zealand once a year to see their daughter and grandchildren."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Tell the story of a person’s life.",
+      "needs_review": true,
+      "html": "<p>Write about someone in your family. Write five or six sentences. The questions will help you.</p><ul><li>When and where was he/she born?</li><li>Where did he/she grow up?</li><li>Where did he/she study or work?</li><li>When did he/she get married?</li><li>Has he/she got any children?</li><li>Where does he/she live now?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a neighbour</b></p><p style=\"margin:0 0 6px\">Mrs Green is our neighbour. She was born in Bristol in 1955 and she grew up near the sea.</p><p style=\"margin:0 0 6px\">She went to university in London and studied History. After she graduated, she worked at a museum. She got married in 1980 and had two sons.</p><p style=\"margin:0 0 6px\">She retired five years ago. She has lived in our street for thirty years and everybody loves her!</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about Ransom Riggs’s books.",
+      "needs_review": true,
+      "html": "<p>Answer the questions:</p><ul><li>Are Ransom Riggs’s books popular in your country?</li><li>Have you read any of his books? Have you seen the film?</li><li>Which of his books would you like to read? Why?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My brother has read all the Harry Potter books. He loves stories about magic.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Great! Now you can tell the story of any person’s life. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 6",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · People who make films</h2><p>Hi! Today we’re going to meet people who work in films. You’ll learn how to talk about their jobs and which prepositions to use with verbs.</p>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Remember the words 🔤 Put the letters in the correct order.",
+      "items": [
+       {
+        "words": [
+         "c",
+         "o",
+         "m",
+         "e",
+         "d",
+         "y"
+        ],
+        "sentence": "comedy",
+        "prompt": "комедия",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/comedy.webp"
+       },
+       {
+        "words": [
+         "r",
+         "o",
+         "m",
+         "a",
+         "n",
+         "c",
+         "e"
+        ],
+        "sentence": "romance",
+        "prompt": "любовный роман",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/romance.webp"
+       },
+       {
+        "words": [
+         "f",
+         "a",
+         "n",
+         "t",
+         "a",
+         "s",
+         "y"
+        ],
+        "sentence": "fantasy",
+        "prompt": "фэнтези",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/fantasy_film.webp"
+       },
+       {
+        "words": [
+         "c",
+         "o",
+         "o",
+         "k",
+         "b",
+         "o",
+         "o",
+         "k"
+        ],
+        "sentence": "cookbook",
+        "prompt": "кулинарная книга",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
+       },
+       {
+        "words": [
+         "a",
+         "n",
+         "i",
+         "m",
+         "a",
+         "t",
+         "i",
+         "o",
+         "n"
+        ],
+        "sentence": "animation",
+        "prompt": "анимация, мультфильм",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/animation.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: jobs in films. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "actress",
+        "translation": "актриса",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/actress.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "actress.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "cameraman",
+        "translation": "оператор",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cameraman.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cameraman.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "costume designer",
+        "translation": "художник по костюмам",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/costume_designer.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "costume designer.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "director",
+        "translation": "режиссёр",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/director.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "director.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "extra",
+        "translation": "актёр массовки",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/extra.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "extra.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "make-up artist",
+        "translation": "гримёр, визажист",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/make_up_artist.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "make-up artist.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "scriptwriter",
+        "translation": "сценарист",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/scriptwriter.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "scriptwriter.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "stuntwoman",
+        "translation": "каскадёр (женщина)",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/stuntwoman.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "stuntwoman.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "These people are working on a new film. Read the sentences and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Diana’s one of the main characters in the film. She’s an __actress__.\nDavina’s a __stuntwoman__ and she replaces Diana in dangerous scenes.\nDouglas is the __cameraman__. He’s always behind his camera!\nDuncan is the make-up __artist__.\nDave’s an __extra__. He works in films, but only in crowd scenes.\nDerek’s very important. He’s the film __director__. He tells the actors what to do.\nDella is the __scriptwriter__. She wrote the story and dialogues for the film.\nDolores is the __costume__ designer. She designed all the clothes for the film."
+     }
+    ],
+    [
+     "truefalse",
+     {
+      "title": "LISTENING 🎧 Listen to an interview with Erica, a make-up artist. What does she talk about? True or false?",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A10.mp3",
+      "skill": "listening",
+      "statements": [
+       {
+        "text": "She talks about drawings of costumes.",
+        "correct": true
+       },
+       {
+        "text": "She talks about her make-up and brushes.",
+        "correct": true
+       },
+       {
+        "text": "She talks about an actor with a lion’s face.",
+        "correct": false
+       },
+       {
+        "text": "She talks about working with a cameraman.",
+        "correct": true
+       },
+       {
+        "text": "She talks about putting make-up on an actor.",
+        "correct": true
+       },
+       {
+        "text": "She talks about writing a script.",
+        "correct": false
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "LISTENING 🎧 Listen again and choose the correct answers.",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A10.mp3",
+      "skill": "listening",
+      "questions": [
+       {
+        "q": "How long has Erica been a make-up artist?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "for almost three years"
+         },
+         {
+          "text": "for almost thirteen years"
+         },
+         {
+          "text": "for almost thirty years"
+         }
+        ]
+       },
+       {
+        "q": "Where did she study make-up?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "at college"
+         },
+         {
+          "text": "at a museum"
+         },
+         {
+          "text": "at a film studio"
+         }
+        ]
+       },
+       {
+        "q": "What was her first job?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "an extra"
+         },
+         {
+          "text": "a costume designer"
+         },
+         {
+          "text": "an assistant to a make-up artist"
+         }
+        ]
+       },
+       {
+        "q": "What time does she start work?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "at five o’clock"
+         },
+         {
+          "text": "at seven o’clock"
+         },
+         {
+          "text": "at nine o’clock"
+         }
+        ]
+       },
+       {
+        "q": "What type of film is she working on at the moment?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "a horror film"
+         },
+         {
+          "text": "a historical film"
+         },
+         {
+          "text": "a science fiction film"
+         }
+        ]
+       },
+       {
+        "q": "What other types of films has she worked on?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "action films and animations"
+         },
+         {
+          "text": "fantasy films and romances"
+         },
+         {
+          "text": "musicals and comedies"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Глагол и его предлог</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">У многих глаголов свой предлог. По-русски он часто другой, поэтому учим их вместе.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:24%\">Предлог</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:76%\">Глаголы</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>at</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>laugh at</b> смеяться над<br><b>smile at</b> улыбаться кому-то<br><b>shout at</b> кричать на</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>about</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>complain about</b> жаловаться на<br><b>worry about</b> беспокоиться о<br><b>dream about</b> или <b>dream of</b> мечтать о</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>for</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>apply for</b> подавать заявление на<br><b>revise for</b> готовиться к (экзамену)<br><b>prepare for</b> готовиться к<br><b>wait for</b> ждать кого-то или что-то</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Примеры</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">He’s waiting for a bus.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Он ждёт автобус.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Don’t shout at your brother!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не кричи на брата!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She dreams of living by the sea.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она мечтает жить у моря.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После предлога</b><br>Если дальше глагол, он получает <b style=\"white-space:nowrap\">-ing</b>: <b>dream of living</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’m waiting the bus</b> ✗ → <b>I’m waiting for the bus</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct preposition.",
+      "questions": [
+       {
+        "q": "The director didn’t like the scene and shouted ___ the actors.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "about"
+         }
+        ]
+       },
+       {
+        "q": "The make-up artist complained ___ the long hours at the studio.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "about"
+         }
+        ]
+       },
+       {
+        "q": "Helen applied ___ a job as an extra.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "about"
+         }
+        ]
+       },
+       {
+        "q": "It was a very funny comedy and we laughed ___ all the jokes.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "in"
+         }
+        ]
+       },
+       {
+        "q": "Did you revise ___ your make-up exam?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "in"
+         }
+        ]
+       },
+       {
+        "q": "The actor smiled ___ his fans and walked into the studio.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "for"
+         },
+         {
+          "text": "at"
+         },
+         {
+          "text": "about"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read Ricky’s film blog. Write one word in each gap.",
+      "mode": "type",
+      "text": "When I was young, my parents worried __about__ me. I was a lazy student and my teachers complained __about__ me. But then I changed.\nI dreamed __of|about__ becoming a costume designer and I knew I had to go to college first. So I studied, revised __for__ my final school exams and passed them all.\nWhen I graduated from college, I applied __for__ a job as a costume designer’s assistant. I waited __for__ a reply for a month and finally I got an email. I got the job!\nOn my first day at work, I arrived early. The costume designer said ‘hello’ and smiled __at__ me.\n‘Welcome,’ she said. ‘Now let’s begin. We have to prepare __for__ a new film.’"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Which film job would you like to do?",
+      "needs_review": true,
+      "html": "<p>Choose one job. Answer the questions:</p><ul><li>What does this person do?</li><li>Why would you like to do this job?</li><li>What is difficult about it?</li><li>Which film job wouldn’t you like to do? Why?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My sister would like to be an extra. She loves old costumes, but she hates waiting!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you know who makes our favourite films. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 7",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · A film review</h2><p>Hi! Today we’re going to read a review of a film. You’ll learn how to write a review in four paragraphs and say what you think of a film.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+      "mode": "type",
+      "text": "a__d__v__e__nt__u__re (приключение)\nh__i__st__o__r__i__cal (исторический)\nm__u__s__i__c__a__l (мюзикл)\naut__o__bi__o__gr__a__phy (автобиография)\ns__c__i__e__nce f__i__ct__i__on (научная фантастика)",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/adventure_film.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/historical_film.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/musical.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/autobiography.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/science_fiction_film.webp"
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn two more words about films. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "special effects",
+        "translation": "спецэффекты",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/special_effects.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "special effects.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "character",
+        "translation": "персонаж, герой",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/character.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "character.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Отзыв о фильме</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Не повторяй одно прилагательное. Бери разные, и отзыв станет интереснее.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:34%\">Мнение</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:66%\">Прилагательные</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👍 понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>great, cool, brilliant, interesting, funny, colourful</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👎 не понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>awful, terrible, sad, long, slow</b></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Сравни</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are great and the costumes are great.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">«Отличные» два раза: скучно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are brilliant and the costumes are cool.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Блестящие актёры и классные костюмы: так лучше.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как связать мысли</b><br><b>However,</b> = «однако». Начинает новое предложение, потом запятая: <b>I like the actors. However, the film is slow.</b><br><b>All in all,</b> = «в целом». Начинает вывод.<br><b>because</b> = «потому что»</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Советуешь или нет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I would recommend this film.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы посоветовал этот фильм.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I wouldn’t recommend it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы его не советовал.</td></tr></table></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the review of the film ‘Wedding Days’ and choose the correct answers.",
+      "material": "<h3>Wedding Days</h3><p><b>A</b> <i>Wedding Days</i> is a musical comedy. I watched it on TV last night, but I didn’t really enjoy it.</p><p><b>B</b> The film is about two people, Jenny Day and Max Beaton. Jenny helps people organise their wedding days and Max plays the piano for the weddings. The first time they meet, Jenny thinks Max is unfriendly, but then they fall in love. At the end of the film, they get married and have a party. Max plays the piano with his new band at the party.</p><p><b>C</b> The film has some good moments and the costumes are colourful. However, it’s very long. I only like one song.</p><p><b>D</b> All in all, <i>Wedding Days</i> is for fans of musicals. I wouldn’t recommend it because the story isn’t very interesting.</p>",
+      "questions": [
+       {
+        "q": "Is the review positive or negative?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "positive"
+         },
+         {
+          "text": "negative"
+         }
+        ]
+       },
+       {
+        "q": "What does Max do?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "He plays the piano."
+         },
+         {
+          "text": "He organises weddings."
+         },
+         {
+          "text": "He designs costumes."
+         }
+        ]
+       },
+       {
+        "q": "What does Jenny think about Max at the beginning?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "He’s funny."
+         },
+         {
+          "text": "He’s lazy."
+         },
+         {
+          "text": "He’s unfriendly."
+         }
+        ]
+       },
+       {
+        "q": "What does the writer like about the film?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "the story"
+         },
+         {
+          "text": "the colourful costumes"
+         },
+         {
+          "text": "all the songs"
+         }
+        ]
+       },
+       {
+        "q": "Does the writer recommend the film to everybody?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Yes, it’s an interesting film."
+         },
+         {
+          "text": "No, it’s only for fans of musicals."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the review again. Which paragraph is it?",
+      "material": "<h3>Wedding Days</h3><p><b>A</b> <i>Wedding Days</i> is a musical comedy. I watched it on TV last night, but I didn’t really enjoy it.</p><p><b>B</b> The film is about two people, Jenny Day and Max Beaton. Jenny helps people organise their wedding days and Max plays the piano for the weddings. The first time they meet, Jenny thinks Max is unfriendly, but then they fall in love. At the end of the film, they get married and have a party. Max plays the piano with his new band at the party.</p><p><b>C</b> The film has some good moments and the costumes are colourful. However, it’s very long. I only like one song.</p><p><b>D</b> All in all, <i>Wedding Days</i> is for fans of musicals. I wouldn’t recommend it because the story isn’t very interesting.</p>",
+      "questions": [
+       {
+        "q": "What I like / don’t like about the film",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "paragraph A"
+         },
+         {
+          "text": "paragraph B"
+         },
+         {
+          "text": "paragraph C"
+         },
+         {
+          "text": "paragraph D"
+         }
+        ]
+       },
+       {
+        "q": "Description of the story",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "paragraph A"
+         },
+         {
+          "text": "paragraph B"
+         },
+         {
+          "text": "paragraph C"
+         },
+         {
+          "text": "paragraph D"
+         }
+        ]
+       },
+       {
+        "q": "My recommendation",
+        "type": "single",
+        "correct": [
+         3
+        ],
+        "options": [
+         {
+          "text": "paragraph A"
+         },
+         {
+          "text": "paragraph B"
+         },
+         {
+          "text": "paragraph C"
+         },
+         {
+          "text": "paragraph D"
+         }
+        ]
+       },
+       {
+        "q": "Title and type of film",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "paragraph A"
+         },
+         {
+          "text": "paragraph B"
+         },
+         {
+          "text": "paragraph C"
+         },
+         {
+          "text": "paragraph D"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct adjective.",
+      "questions": [
+       {
+        "q": "The story was ___ and we want to see the film again.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "exciting"
+         },
+         {
+          "text": "boring"
+         }
+        ]
+       },
+       {
+        "q": "You must see this film. The special effects are ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "amazing"
+         },
+         {
+          "text": "silly"
+         }
+        ]
+       },
+       {
+        "q": "I don’t recommend that film. It’s long and ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "interesting"
+         },
+         {
+          "text": "boring"
+         }
+        ]
+       },
+       {
+        "q": "The story is ___. I didn’t like it.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "fantastic"
+         },
+         {
+          "text": "silly"
+         }
+        ]
+       },
+       {
+        "q": "The music is ___. I want to download it now!",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "wonderful"
+         },
+         {
+          "text": "funny"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the sentences and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "‘Blade Runner’ is an __exciting__ film. I think it’s one of the __best__ sci-fi films of all time.\nIn ‘Toy Story’, the main __characters__ are two toys, Woody and Buzz Lightyear.\n‘Duck Soup’ is very funny. __However__, a lot of people don’t like old black and white films.\nThe __story__ is very sad, but the special effects are __fantastic__.\nTo __sum__ up, I would recommend seeing ‘It’ __because__ it’s a great horror film."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write a review of a film you didn’t like.",
+      "needs_review": true,
+      "html": "<p>Write four short paragraphs. The questions will help you.</p><p><b>1.</b> What’s the title? What type of film is it? Did you enjoy it?</p><p><b>2.</b> What is the film about? Who are the main characters?</p><p><b>3.</b> Do you like anything about the film? Write about the actors, the costumes, the special effects, the music.</p><p><b>4.</b> Would you recommend it? Why? / Why not?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: another film</b></p><p style=\"margin:0 0 6px\"><i>The Last Robot</i> is a science fiction film. I watched it with my dad last Sunday, but I didn’t enjoy it.</p><p style=\"margin:0 0 6px\">The film is about a girl called Zoe and her robot, Rex. They live on another planet and they want to go home. In the end, they find an old spaceship and fly to Earth.</p><p style=\"margin:0 0 6px\">The special effects are brilliant and Rex is a funny character. However, the film is very slow and the music is awful.</p><p style=\"margin:0 0 6px\">All in all, <i>The Last Robot</i> is for fans of robots. I wouldn’t recommend it because the story is too simple.</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your review is ready. Maybe one day you’ll write for a film magazine. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 8",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: films and books, life stories, two tenses and apologies. You’ll see what you already know well.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Look at the picture and write the word.",
+      "items": [
+       {
+        "prompt": "фильм ужасов",
+        "accept": [
+         "a horror film",
+         "horror film"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/horror_film.webp"
+       },
+       {
+        "prompt": "мюзикл",
+        "accept": [
+         "a musical",
+         "musical"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/musical.webp"
+       },
+       {
+        "prompt": "кулинарная книга",
+        "accept": [
+         "a cookbook",
+         "cookbook",
+         "a cook book",
+         "cook book"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
+       },
+       {
+        "prompt": "комедия",
+        "accept": [
+         "a comedy",
+         "comedy"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/comedy.webp"
+       },
+       {
+        "prompt": "автобиография",
+        "accept": [
+         "an autobiography",
+         "autobiography"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/autobiography.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the reviews with types of films and books. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "10.30 p.m. ‘The Shining’. Don’t watch this __horror__ (h…r) film alone. It’s really scary!\n‘My Life in Films’. This is film star Earl Cliff’s __autobiography__ (a…y). What an amazing life. Read it!\n‘Horse Feathers’. Don’t miss this classic __comedy__ (c…y) at the Rex Cinema tonight. It’s one of the funniest films ever made!\n‘Love under the Stars’. Are you looking for a great __romance__ (r…e) to read? Then this love story is for you.\n6.30 p.m. ‘Toy Story 2’. This great __animation__ (a…n) is all children’s favourite – young and old!\n‘Dragon Heart’. Young readers are going to love this __fantasy__ (f…y) novel about a kind dragon and a brave princess."
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the sentences and choose the correct answer.",
+      "questions": [
+       {
+        "q": "The film ___ told the actors what to do.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "designer"
+         },
+         {
+          "text": "director"
+         },
+         {
+          "text": "stuntwoman"
+         }
+        ]
+       },
+       {
+        "q": "Karen and Bob met at a party and fell ___ love.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "in"
+         },
+         {
+          "text": "to"
+         },
+         {
+          "text": "into"
+         }
+        ]
+       },
+       {
+        "q": "She ___ from college in 1995.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "went"
+         },
+         {
+          "text": "graduated"
+         },
+         {
+          "text": "finished"
+         }
+        ]
+       },
+       {
+        "q": "Roger and Betty want to ___ married next June.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "grow"
+         },
+         {
+          "text": "have"
+         },
+         {
+          "text": "get"
+         }
+        ]
+       },
+       {
+        "q": "Julia works as ___ in crowd scenes.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "a stuntwoman"
+         },
+         {
+          "text": "a designer"
+         },
+         {
+          "text": "an extra"
+         }
+        ]
+       },
+       {
+        "q": "The scriptwriter grew ___ in the UK.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "up"
+         },
+         {
+          "text": "down"
+         },
+         {
+          "text": "about"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogue. Write one word in each gap.",
+      "mode": "type",
+      "text": "Jo: __Has__ Luke been an actor for a long time?\nSam: No, he __hasn’t__. This is his first film, but he’s had acting lessons __for__ years.\nJo: How __long__ has Sid been a scriptwriter?\nSam: He’s been a scriptwriter __since__ he was twenty-five.\nJo: Oh! Look at Luke! He __hasn’t__ taken off his costume. He’s still wearing it!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the text. Use the Present Perfect or the Past Simple.",
+      "mode": "type",
+      "text": "Lucy __has lived|’s lived__ (live) in London since she was born. She __has never been|’s never been__ (never / be) to the USA, but she wants to go there one day and become a famous scriptwriter.\nShe __finished__ (finish) a script for an action film three months ago and __sent__ (send) it to a famous film director. He __hasn’t replied|has not replied|’s not replied__ (not reply) yet.\nShe __has already started|’s already started__ (already / start) writing a script for an adventure film. She’s sure she’ll be successful one day."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Kim is a costume designer and Sue is her assistant. Drag the phrases into the dialogue.",
+      "mode": "drag",
+      "text": "Kim: Be careful! That’s a very expensive costume!\nSue: __Oh dear__, I’m really sorry, __I didn’t mean to__ get make-up on it.\nKim: Never mind. __It was an accident__ and we can clean it.\nSue: Kim, __don’t be mad at me__, but there’s coffee on your drawings for the new costumes.\nKim: __Forget__ about it. I’ve got copies of the drawings.\nSue: No, no. It was __all my fault__. I’m so silly!"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your favourite film.",
+      "needs_review": true,
+      "html": "<p>Say five or six sentences. The questions will help you.</p><ul><li>What is the title? What type of film is it?</li><li>Who are the main characters?</li><li>When did you see it for the first time? How many times have you watched it?</li><li>What do you like about it?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My brother’s favourite film is a comedy about two cooks. He’s watched it five times!",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Congratulations! You’ve finished Unit 4. Good luck with the test! 👋</p>"
+     }
+    ]
+   ]
+  ]
+ ],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 4 Test</h2><p>Hi! This is your Unit 4 test: films and books, life stories, the Present Perfect and the Past Simple, apologies. Read each task carefully. Good luck!</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "анимация",
+      "accept": [
+       "animation",
+       "an animation"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/animation.webp"
+     },
+     {
+      "prompt": "любовный роман",
+      "accept": [
+       "romance",
+       "a romance"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/romance.webp"
+     },
+     {
+      "prompt": "оператор",
+      "accept": [
+       "cameraman",
+       "a cameraman",
+       "camera man",
+       "a camera man"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cameraman.webp"
+     },
+     {
+      "prompt": "комедия",
+      "accept": [
+       "comedy",
+       "a comedy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/comedy.webp"
+     },
+     {
+      "prompt": "кулинарная книга",
+      "accept": [
+       "cookbook",
+       "a cookbook",
+       "cook book",
+       "a cook book"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read and choose the correct type of film or book.",
+    "questions": [
+     {
+      "q": "The actors sing half of their words in this film.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "a musical"
+       },
+       {
+        "text": "a horror film"
+       },
+       {
+        "text": "an action film"
+       }
+      ]
+     },
+     {
+      "q": "An old football player tells us about his own life in this book.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a romance"
+       },
+       {
+        "text": "an autobiography"
+       },
+       {
+        "text": "a fantasy novel"
+       }
+      ]
+     },
+     {
+      "q": "I was so scared that I closed my eyes.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "a cookbook"
+       },
+       {
+        "text": "a comedy"
+       },
+       {
+        "text": "a horror film"
+       }
+      ]
+     },
+     {
+      "q": "In this film, people travel to another planet in the year 2300.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a historical film"
+       },
+       {
+        "text": "a science fiction film"
+       },
+       {
+        "text": "a musical"
+       }
+      ]
+     },
+     {
+      "q": "A boy finds a dragon’s egg and learns magic in this book.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "a fantasy novel"
+       },
+       {
+        "text": "a historical novel"
+       },
+       {
+        "text": "a cookbook"
+       }
+      ]
+     },
+     {
+      "q": "In this film, a king loses his crown in 1520.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a science fiction film"
+       },
+       {
+        "text": "a historical film"
+       },
+       {
+        "text": "an autobiography"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Match the descriptions to the jobs in films.",
+    "pairs": [
+     {
+      "left": "He films the actors.",
+      "right": "cameraman"
+     },
+     {
+      "left": "She writes the words for the actors.",
+      "right": "scriptwriter"
+     },
+     {
+      "left": "He draws clothes for the actors.",
+      "right": "costume designer"
+     },
+     {
+      "left": "She jumps from a high building because it’s too dangerous for the actress.",
+      "right": "stuntwoman"
+     },
+     {
+      "left": "You can see him in a crowd, but he never speaks.",
+      "right": "extra"
+     },
+     {
+      "left": "She changes people’s faces with brushes and creams.",
+      "right": "make-up artist"
+     },
+     {
+      "left": "Everybody at the studio listens to him: it’s his film.",
+      "right": "director"
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Read the text and drag the verbs into the gaps.",
+    "mode": "drag",
+    "text": "My grandfather was __born__ in Wales in 1950. He __grew__ up on a farm. He __went__ to university in Cardiff and three years later he __graduated__ from it.\nThen he met my grandmother and they __fell__ in love. They __got__ married in 1975 and __had__ three children. He worked as a teacher for forty years and __retired__ when he was sixty-five.",
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Choose the correct preposition.",
+    "mode": "choice",
+    "text": "Everyone laughed __at__ the funny hat.\nDon’t worry __about__ your test tomorrow.\nMy cousin has applied __for__ a job at the theatre.\nOur neighbours complained __about__ the noise.\nI have to revise __for__ my History exam.\nWhen I came in, she smiled __at__ me.",
+    "choices": [
+     [
+      "for",
+      "in"
+     ],
+     [
+      "at",
+      "in"
+     ],
+     [
+      "at",
+      "about"
+     ],
+     [
+      "for",
+      "in"
+     ],
+     [
+      "at",
+      "in"
+     ],
+     [
+      "about",
+      "in"
+     ]
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the dialogues and choose the best answer.",
+    "questions": [
+     {
+      "q": "A: Oh no! I’ve broken your pencil. I’m really sorry.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "It doesn’t matter. I’ve got another one."
+       },
+       {
+        "text": "Yes, it was."
+       },
+       {
+        "text": "I didn’t mean to do it."
+       }
+      ]
+     },
+     {
+      "q": "A: I’m sorry I’m late.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "It’s all my fault."
+       },
+       {
+        "text": "I made a mistake."
+       },
+       {
+        "text": "Never mind. The film hasn’t started yet."
+       }
+      ]
+     },
+     {
+      "q": "A: Who left the door open? The dog is in the street!",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "It wasn’t your fault."
+       },
+       {
+        "text": "Oh dear, I’m really sorry. It’s all my fault."
+       },
+       {
+        "text": "Yes, they did."
+       }
+      ]
+     },
+     {
+      "q": "A: ___ I’ve lost your pen. B: It’s OK.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Never mind, but"
+       },
+       {
+        "text": "Don’t be mad at me, but"
+       },
+       {
+        "text": "It doesn’t matter, but"
+       }
+      ]
+     },
+     {
+      "q": "A: I’m sorry I got juice on your bag. B: Don’t worry about it. It was ___.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "an accident"
+       },
+       {
+        "text": "a fault"
+       },
+       {
+        "text": "a matter"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Choose for or since.",
+    "mode": "choice",
+    "text": "My aunt has worked at the theatre __since__ 2019.\nWe’ve had our dog __for__ six years.\nI haven’t eaten anything __since__ breakfast.\nTom has been in bed __for__ three hours.\nThe twins have loved animations __since__ they were four.\nI haven’t seen Lucy __for__ two months.",
+    "choices": [
+     [
+      "for"
+     ],
+     [
+      "since"
+     ],
+     [
+      "for"
+     ],
+     [
+      "since"
+     ],
+     [
+      "for"
+     ],
+     [
+      "since"
+     ]
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Read the answers and put the words in order to make the questions.",
+    "items": [
+     {
+      "words": [
+       "How long",
+       "has",
+       "your sister",
+       "played",
+       "the piano?"
+      ],
+      "sentence": "How long has your sister played the piano?",
+      "prompt": "For five years. She’s very good now!"
+     },
+     {
+      "words": [
+       "Have",
+       "you",
+       "ever",
+       "been",
+       "in a film?"
+      ],
+      "sentence": "Have you ever been in a film?",
+      "prompt": "No, never. But I’d like to be an extra!"
+     },
+     {
+      "words": [
+       "When",
+       "did",
+       "your parents",
+       "get",
+       "married?"
+      ],
+      "sentence": "When did your parents get married?",
+      "prompt": "In 2004, in a small town in Italy."
+     },
+     {
+      "words": [
+       "Has",
+       "Ben",
+       "read",
+       "this novel",
+       "yet?"
+      ],
+      "sentence": "Has Ben read this novel yet?",
+      "prompt": "Yes, he has. He finished it last night."
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Read about Oscar. Use the Present Perfect or the Past Simple.",
+    "mode": "type",
+    "text": "Oscar Reed is a cameraman. He __has worked|’s worked__ (work) in films since 2012. He __got__ (get) his first job when he was twenty.\nLast year he __went__ (go) to Iceland with a film director. He __didn’t like|did not like__ (not like) the cold weather there!\nOscar __has never been|’s never been__ (never / be) in front of the camera, but he’d like to try.\nHe’s going to make a new film. It __hasn’t started|has not started|’s not started__ (not start) yet.\nHow long __has he had__ (he / have) his favourite camera? Since he was ten! His grandad __bought__ (buy) it for him.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write a review of a film you like.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p>Write six or seven sentences. Answer the questions:</p><ol><li>What’s the title? What type of film is it?</li><li>Who are the main characters? What is the story about?</li><li>When did you watch it? How long have you liked it?</li><li>What do you like about it: the actors, the costumes, the special effects, the music?</li><li>Who would you recommend it to? Why?</li></ol>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the article and choose the correct answers.",
+    "material": "<h3>From extra to director</h3><p>Nadia Cole is a film director. She was born in Leeds and grew up in a small village near the sea. When she was nine, her uncle gave her an old camera and she has loved making films since then.</p><p>When she was sixteen, Nadia got a job as an extra in a historical film. She only walked down a street in a long dress, but she talked to everybody: the cameraman, the make-up artist and the director.</p><p>After she graduated from film school, Nadia made a comedy about a lazy dog. Not many people watched it. However, her second film, <i>The Night Train</i>, was a great success. It’s an adventure film and people still love it.</p><p>Nadia has lived in London for ten years. She has made six films, but she has never made a musical. ‘I can’t sing,’ she says, ‘but I’d like to try one day!’</p>",
+    "questions": [
+     {
+      "q": "How long has Nadia loved making films?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "since she was nine"
+       },
+       {
+        "text": "since she was sixteen"
+       },
+       {
+        "text": "for ten years"
+       }
+      ]
+     },
+     {
+      "q": "What did Nadia do in her first job in films?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "She worked as a cameraman."
+       },
+       {
+        "text": "She did the make-up."
+       },
+       {
+        "text": "She walked down a street in a long dress."
+       }
+      ]
+     },
+     {
+      "q": "What type of film was her first big success?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a historical film"
+       },
+       {
+        "text": "an adventure film"
+       },
+       {
+        "text": "a comedy"
+       }
+      ]
+     },
+     {
+      "q": "Where does Nadia live now?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "in Leeds"
+       },
+       {
+        "text": "in a village near the sea"
+       },
+       {
+        "text": "in London"
+       }
+      ]
+     },
+     {
+      "q": "What type of film hasn’t she made yet?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "a musical"
+       },
+       {
+        "text": "a comedy"
+       },
+       {
+        "text": "an adventure film"
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Chrissy and Joe meet in the street. Listen to their conversation and choose the correct answers.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A11.mp3",
+    "questions": [
+     {
+      "q": "What do we learn about Chrissy?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "She is learning to rollerblade."
+       },
+       {
+        "text": "She can’t rollerblade."
+       },
+       {
+        "text": "She is a fantastic rollerblade teacher."
+       }
+      ]
+     },
+     {
+      "q": "How long has there been a rollerblade club in the town?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "for three months"
+       },
+       {
+        "text": "since March"
+       },
+       {
+        "text": "since May"
+       }
+      ]
+     },
+     {
+      "q": "How many people are in the rollerblade club?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "about ten"
+       },
+       {
+        "text": "about twenty"
+       },
+       {
+        "text": "about thirty"
+       }
+      ]
+     },
+     {
+      "q": "How much will Joe have to pay a month to join the club on Tuesdays?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "ten pounds"
+       },
+       {
+        "text": "five pounds"
+       },
+       {
+        "text": "two pounds fifty"
+       }
+      ]
+     },
+     {
+      "q": "What else does Joe do on Tuesdays?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "He goes to a scuba-diving club."
+       },
+       {
+        "text": "He has a rollerblading party."
+       },
+       {
+        "text": "He teaches swimming."
+       }
+      ]
+     },
+     {
+      "q": "What scuba-diving equipment has Joe bought?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "a mask"
+       },
+       {
+        "text": "goggles"
+       },
+       {
+        "text": "He hasn’t bought any equipment."
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Talk about a person in your family.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Answer the questions:</p><ol><li>Who is this person? Where was he/she born and where did he/she grow up?</li><li>What was he/she interested in when he/she was young?</li><li>What does he/she do now? How long has he/she done it?</li><li>What interesting thing has he/she done in his/her life?</li></ol>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [
+  [
+   "action_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: жёлтая спортивная машина на огромной скорости мчится по улице большого города, за ней гонится синяя машина, из-под колёс дым. Только машины, без оружия."
+  ],
+  [
+   "adventure_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: двое исследователей в шляпах и с рюкзаками идут по подвесному мосту над рекой в джунглях, один держит развёрнутую карту сокровищ, вдали виден древний храм."
+  ],
+  [
+   "animation",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: явно НАРИСОВАННЫЙ мультфильм, плоский 2D с яркими цветами: весёлая жёлтая собака в тёмных очках едет в розовой машинке с глазами и улыбкой. Сам телевизор объёмный, а кадр внутри рисованный."
+  ],
+  [
+   "comedy",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: смешная сцена: двое поваров в белых колпаках, один поскользнулся и угодил лицом в большой торт, второй хохочет, держась за живот."
+  ],
+  [
+   "fantasy_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: девушка-эльф с острыми ушами, длинными светлыми волосами и волшебным светящимся посохом стоит в сказочном лесу, рядом сидит большой зелёный дракон."
+  ],
+  [
+   "historical_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: королева четырёхсотлетней давности: рыжие волосы, высокий белый кружевной воротник, тяжёлое платье с жемчугом, рядом придворный в старинном камзоле, вокруг зал дворца при свечах."
+  ],
+  [
+   "horror_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: тёмный старый дом на холме ночью, полная луна, летучие мыши, в одном окне светится силуэт привидения. Перед телевизором на полу сидит подросток, закрывший глаза ладонями. Жутковато, но без крови и чудовищ."
+  ],
+  [
+   "musical",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: три человека в ярких костюмах поют и танцуют в одну линию на улице, рты открыты, руки подняты, над ними в воздухе разноцветные музыкальные ноты."
+  ],
+  [
+   "science_fiction_film",
+   "predmet",
+   "Плоский чёрный телевизор без подставки и логотипов, на его экране кадр фильма: астронавт в белом скафандре стоит у круглого окна космического корабля и смотрит на планеты и звёзды, рядом с ним робот."
+  ],
+  [
+   "novel",
+   "predmet",
+   "Одна толстая книга в твёрдой синей обложке, стоит чуть раскрытая, видно, что страниц очень много, из них свисает красная ленточка-закладка. На обложке простой рисунок: дом на холме. Без надписей."
+  ],
+  [
+   "romance",
+   "predmet",
+   "Одна книга в мягкой розовой обложке, на обложке крупно рисунок: юноша и девушка держатся за руки и смотрят друг на друга, над ними большое красное сердце. Без надписей."
+  ],
+  [
+   "autobiography",
+   "chelovek",
+   "Пожилой седой мужчина в очках сидит за столом и пишет ручкой в толстой тетради историю своей жизни. Над ним три облачка-воспоминания, в них он же в разном возрасте: он малыш, он школьник, он молодой в форме лётчика. На столе лежит книга, на обложке его собственный портрет."
+  ],
+  [
+   "cookbook",
+   "predmet",
+   "Раскрытая большая книга рецептов: на левой странице рисунок пирога, на правой рисунки продуктов (яйца, мука, яблоки), рядом с книгой деревянная ложка и венчик. Строчки текста показаны только серыми полосками, без букв."
+  ],
+  [
+   "be_born",
+   "chelovek",
+   "Новорождённый младенец в белом одеяльце и шапочке лежит один в прозрачной больничной кроватке, у него глаза закрыты. Взрослых на картинке НЕТ."
+  ],
+  [
+   "grow_up",
+   "chelovek",
+   "Четыре фигуры одного и того же рыжего мальчика в ряд, слева направо, каждая выше предыдущей: малыш, школьник лет семи, подросток, взрослый молодой мужчина. Над ними стрелка, которая поднимается слева направо."
+  ],
+  [
+   "go_to_university",
+   "chelovek",
+   "Девушка 18 лет с рюкзаком и книгами в руках радостно входит в старинное здание университета с колоннами и широкой лестницей, рядом идут ещё два студента. Без мантий и шапочек."
+  ],
+  [
+   "graduate",
+   "chelovek",
+   "Девушка в чёрной мантии и квадратной шапочке выпускника с кисточкой, радостно поднимает вверх свёрнутый диплом с красной лентой."
+  ],
+  [
+   "fall_in_love",
+   "chelovek",
+   "Юноша и девушка в обычной одежде сидят на скамейке, смотрят друг другу в глаза и смущённо улыбаются, у обоих румянец, между ними в воздухе красные сердечки. Без свадебной одежды."
+  ],
+  [
+   "get_married",
+   "chelovek",
+   "Жених в сером костюме надевает кольцо на палец невесте в белом платье с фатой, она держит букет, вокруг летят лепестки."
+  ],
+  [
+   "have_children",
+   "chelovek",
+   "Счастливые мама и папа, папа держит на плечах дочку лет трёх, мама держит за руку сына лет шести. Все четверо стоят рядом в полный рост."
+  ],
+  [
+   "retire",
+   "chelovek",
+   "Седой мужчина лет шестидесяти пяти в пиджаке в последний раз уходит с работы: в одной руке коробка с его вещами (кружка, цветок, рамка с фото), в другой букет, трое коллег помоложе улыбаются и аплодируют ему."
+  ],
+  [
+   "actress",
+   "chelovek",
+   "Молодая женщина в длинном синем старинном платье играет сцену: эмоциональный жест, рука у сердца. На неё светит прожектор, сбоку виден край кинокамеры и хлопушка. Человека за камерой не видно, в центре внимания только она."
+  ],
+  [
+   "cameraman",
+   "chelovek",
+   "Мужчина в кепке смотрит в глазок большой профессиональной кинокамеры на штативе и поворачивает её. Он и камера крупно, актёров нет."
+  ],
+  [
+   "costume_designer",
+   "chelovek",
+   "Женщина с сантиметровой лентой на шее прикалывает булавкой ткань к старинному платью на манекене, на столе рядом рисунки платьев и катушки ниток."
+  ],
+  [
+   "director",
+   "chelovek",
+   "Мужчина с бородой сидит на складном режиссёрском стуле, в одной руке рупор, другой рукой показывает двум актёрам в костюмах, куда встать, актёры его слушают. На стуле лежит хлопушка."
+  ],
+  [
+   "extra",
+   "chelovek",
+   "Съёмка сцены с толпой: семь человек в одинаковых простых старинных костюмах стоят группой, у них нет главной роли. На одного мальчика-подростка в глубине толпы показывает большая красная стрелка с белой обводкой."
+  ],
+  [
+   "make_up_artist",
+   "chelovek",
+   "Женщина в фартуке с кистями в карманах кисточкой наносит грим на лицо актёра, который сидит в кресле перед зеркалом с лампочками, на столике открытый чемоданчик с косметикой."
+  ],
+  [
+   "scriptwriter",
+   "chelovek",
+   "Девушка в очках сидит за ноутбуком и сочиняет историю, вокруг стопки исписанных листов, над головой облачко мысли с картинкой: двое актёров разговаривают. Строчки на листах просто серые полоски, экран ноутбука не виден."
+  ],
+  [
+   "stuntwoman",
+   "chelovek",
+   "Женщина в спортивном чёрном костюме, наколенниках и на страховочном тросе прыгает с крыши невысокого здания на большую синюю надувную подушку, рядом стоит кинокамера. Лицо уверенное, не испуганное."
+  ],
+  [
+   "special_effects",
+   "chelovek",
+   "Две картинки рядом, как «до» и «после». Слева актёр в костюме супергероя висит на тросе перед пустым зелёным экраном в студии. Справа тот же актёр в той же позе уже летит в фильме над городом среди облаков и ярких молний. Между ними стрелка слева направо."
+  ],
+  [
+   "character",
+   "chelovek",
+   "Раскрытая книга, над которой стоят вышедшие из неё маленькие герои сказок: пират с повязкой на глазу и попугаем, принцесса в короне и робот. Героев видно хорошо, книга внизу. Без оружия."
+  ],
+  [
+   "komiks_cookbook",
+   "komiks",
+   "Герои во всех кадрах одни и те же: Том, мальчик 13 лет, тёмные кудрявые волосы, зелёная толстовка; Лили, девочка 13 лет, светлая коса, красный свитер. 1. Лили открыла дверь своей квартиры, на пороге виноватый Том, он прячет за спиной книгу, Лили удивлена; 2. Том показывает большую поваренную книгу: она мокрая, в оранжевом супе, со страниц капает, Лили прижала ладони к щекам; 3. Лили улыбается и снимает с полки ДРУГУЮ, чистую поваренную книгу, Том обрадовался; 4. оба на кухне пекут торт: Том мешает тесто в миске, Лили крепко держит книгу обеими руками высоко над столом, оба смеются."
+  ]
+ ],
+ "listening": null
+}
