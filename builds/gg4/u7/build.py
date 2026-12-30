@@ -80,7 +80,7 @@ BLOKI = [
 
  para('Match the verb and the noun.', 'vocabulary',
       [('charge', 'a battery'), ('download', 'an app'), ('connect to', 'the Internet'),
-       ('switch off', 'the TV'), ('turn up', 'the volume'), ('click on', 'a mouse')]),
+       ('switch off', 'the TV'), ('turn up', 'the volume'), ('click on', 'an icon')]),
 
  gaps('Complete the sentences with up or down.', 'vocabulary',
       [('1. Don’t ride your bike so fast. Slow __down__!', ['up']),
@@ -108,7 +108,7 @@ BLOKI = [
        ('5. Spiders __are eaten__ (eat) in Cambodia.', None),
        ('6. America __was discovered__ (discover) in 1492.', None),
        ('7. Rice __isn’t grown|isn\'t grown|is not grown__ (not grow) in the UK.', None),
-       ('8. The first toaster __was invented__ (invent) in Scotland in 1893.', None)], 'type'),
+       ('8. The first electric toaster __was invented__ (invent) in England in 1893.', None)], 'type'),
 
  ('order', {'title': 'Make the questions.', 'skill': 'grammar',
             # слова — в ВЕРНОМ порядке: платформа перемешивает их сама,

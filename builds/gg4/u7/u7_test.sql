@@ -51,7 +51,7 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
   insert into classroom_blocks (lesson_id, type, payload, sort_order)
-  values (v_lesson, 'match', $blk${"title": "Match the verb and the noun.", "skill": "vocabulary", "pairs": [{"left": "charge", "right": "a battery"}, {"left": "download", "right": "an app"}, {"left": "connect to", "right": "the Internet"}, {"left": "switch off", "right": "the TV"}, {"left": "turn up", "right": "the volume"}, {"left": "click on", "right": "a mouse"}]}$blk$::jsonb, 6)
+  values (v_lesson, 'match', $blk${"title": "Match the verb and the noun.", "skill": "vocabulary", "pairs": [{"left": "charge", "right": "a battery"}, {"left": "download", "right": "an app"}, {"left": "connect to", "right": "the Internet"}, {"left": "switch off", "right": "the TV"}, {"left": "turn up", "right": "the volume"}, {"left": "click on", "right": "an icon"}]}$blk$::jsonb, 6)
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
   insert into classroom_blocks (lesson_id, type, payload, sort_order)
@@ -63,7 +63,7 @@ begin
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
   insert into classroom_blocks (lesson_id, type, payload, sort_order)
-  values (v_lesson, 'gaps', $blk${"title": "Write the verb in the Present Simple passive or the Past Simple passive.", "skill": "grammar", "mode": "type", "text": "1. Cotton __is grown__ (grow) in China and India.\n2. The vase __was made__ (make) in China 700 years ago.\n3. Glass __is made__ (make) from sand.\n4. The photo __was taken__ (take) by Mac yesterday.\n5. Spiders __are eaten__ (eat) in Cambodia.\n6. America __was discovered__ (discover) in 1492.\n7. Rice __isn’t grown|isn't grown|is not grown__ (not grow) in the UK.\n8. The first toaster __was invented__ (invent) in Scotland in 1893."}$blk$::jsonb, 9)
+  values (v_lesson, 'gaps', $blk${"title": "Write the verb in the Present Simple passive or the Past Simple passive.", "skill": "grammar", "mode": "type", "text": "1. Cotton __is grown__ (grow) in China and India.\n2. The vase __was made__ (make) in China 700 years ago.\n3. Glass __is made__ (make) from sand.\n4. The photo __was taken__ (take) by Mac yesterday.\n5. Spiders __are eaten__ (eat) in Cambodia.\n6. America __was discovered__ (discover) in 1492.\n7. Rice __isn’t grown|isn't grown|is not grown__ (not grow) in the UK.\n8. The first electric toaster __was invented__ (invent) in England in 1893."}$blk$::jsonb, 9)
   on conflict (lesson_id, sort_order) do update
      set type = excluded.type, payload = excluded.payload;
   insert into classroom_blocks (lesson_id, type, payload, sort_order)
