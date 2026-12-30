@@ -381,3 +381,13 @@ chop → shop → ship → chip → chin → thin → then → them.
 **Правки Анны 25.12.2026 («58», «59»):** скороговорка урока 10 кончается «Yes, we can!», в истории урока 5 «The box is big.».
 Новую фразу сверяем с пройденными буквами и словами-исключениями до того, как предлагать: предложенное agents по правилам
 курса не читалось. `proverka.py` теперь ловит открытый слог (we, me) и agent. («60»: в истории урока 10 «Sam and Dan are in the club!» вместо «are agents!».)
+
+## Версия 2 (30.12.2026): уроки пересобраны по замечаниям Анны 1–19
+
+Источник правды теперь `builds/fonika_10_12/v2/` (правила, порядок экранов, как собирать и проверять — `README.md` там же),
+план разнообразия — `builds/fonika_10_12/uroki/raznoobrazie.py`. Прежние сборщики `uroki/sobrat*.py` и разделы выше про состав экранов — история.
+- Страница: `v2/uroki/uN.js` → `sobrat.py` → `lessons/reading10/v2/uN.html` → копия в `lessons/reading10/uN.html` → выкладка в три места.
+- План: `v2/plany/pN.py` → `plany/sobrat_planov.py` → `plany.sql`. Копия прежних планов — `classroom_backup_reading10_plany_20261230`.
+- Слова: `classroom-media/reading10/slova/amy/<слово>.mp3` (Piper Amy), каждое проверено распознаванием. `zip` — запись Анны, `shh` — её звук sh,
+  `zap` — голос alba: у Amy z в начале слова слышится как s.
+- Картинки из списка «ждём картинки» (`sobrat.py` печатает) подхватываются сами после пересборки; в уроке 8 `frazy/fish_chips` вписать в `read` руками.
