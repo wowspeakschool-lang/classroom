@@ -902,5 +902,82 @@
   "kart": [
    "u8/komiks_skateboard"
   ]
+ },
+ {
+  "arh": "6_Переделать_пять_картинок",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u1/impolite",
+   "u3/famous_person",
+   "u2/hairdresser"
+  ]
+ },
+ {
+  "arh": "6_Переделать_пять_картинок",
+  "list": 2,
+  "vid": "scena",
+  "setka": [
+   2,
+   1
+  ],
+  "kart": [
+   "u1/scene_margaret_emil",
+   "u1/scene_paradise"
+  ]
+ },
+ {
+  "arh": "7_Переделать_17_картинок",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/graduate",
+   "u4/autobiography",
+   "u5/jazz",
+   "u5/pop",
+   "u5/heavy_metal",
+   "u5/latin",
+   "u5/folk",
+   "u5/good_looks"
+  ]
+ },
+ {
+  "arh": "7_Переделать_17_картинок",
+  "list": 2,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u5/techno",
+   "u5/autographs",
+   "u5/talent",
+   "u8/borrow",
+   "u5/world_tour",
+   "u5/join_band",
+   "u8/depressed",
+   "u5/hip_hop"
+  ]
+ },
+ {
+  "arh": "7_Переделать_17_картинок",
+  "list": 3,
+  "vid": "predmet",
+  "setka": [
+   1,
+   1
+  ],
+  "kart": [
+   "u5/robbery"
+  ]
  }
 ]
