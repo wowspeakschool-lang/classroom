@@ -42,7 +42,9 @@ def one(a,first,last,rep,lev=1):   # один кусок речи без пау�
                     h=int(.4*n); g=np.concatenate([np.ones(h),np.linspace(1,0,n-h)**1.3]); b=b[:st+n].copy(); b[st:]*=g0*g
                     rep.append(f'выдох {L}→{min(L,ms)}'); return b
     n=min(len(b),e*H+int(.05*SR)); b=b[:n].copy(); q=int(.07*SR); b[-q:]*=np.linspace(1,0,q)**1.5; return b
-def clean(a,text,rep=None,lev=1):
+GLUH=re.compile(r'([tp]|ck|k)e?$')
+def clean(a,text,rep=None,lev=None):   # lev=None — глухому концу мягко (3), звонкому сильно (1)
+    if lev is None: lev=3 if GLUH.search(re.sub(r'[^a-z]+$','',text.lower())) else 1
     rep=rep if rep is not None else []; a=sosfilt(_hp,a).astype(np.float32); d=env(a); G=groups(d)
     # отбросить тихие посторонние куски, стоящие отдельно
     K=[]

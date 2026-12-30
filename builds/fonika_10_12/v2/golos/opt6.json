@@ -1,0 +1,69 @@
+{
+"dog": [
+"jenny 1.3 [[dˈɒːɡ]].",
+"amy 1.3 Dog.",
+"lessac 1.3 Dog.",
+"hfc 1.3 Dog."
+],
+"log": [
+"jenny 1.3 [[lˈɒɡ]].",
+"lessac 1.55 Log."
+],
+"hug": [
+"lessac 1.3 Hug.",
+"hfc 1.55 Hug.",
+"amy 1.3 Hug."
+],
+"bug": [
+"amy 1.3 Bug.",
+"hfc 1.3 [[bˈʌːɡ]].",
+"lessac 1.55 Bug."
+],
+"wig": [
+"hfc 1.55 Wig.",
+"lessac 1.3 Wig.",
+"john0",
+"amy 1.55 [[wˈɪːɡ]]."
+],
+"bed": [
+"amy 1.55 Bed.",
+"lessac 1.3 [[bˈɛd]].",
+"hfc 1.55 Bed.",
+"john1"
+],
+"did": [
+"hfc 1.55 [[dˈɪd]].",
+"amy 1.55 Did.",
+"lessac 1.3 Did.",
+"alba 1.55 Did."
+],
+"said": [
+"lessac 1.55 Said.",
+"amy 1.55 Said.",
+"hfc 1.55 Said."
+],
+"kid": [
+"amy 1.55 Kid.",
+"lessac 1.3 Kid.",
+"jenny 1.3 Kid."
+],
+"code": [
+"amy 1.55 Code.",
+"hfc 1.55 Code.",
+"lj 1.55 [[kˈəʊd]].",
+"jenny 1.55 Code."
+],
+"hide": [
+"hfc 1.55 Hide.",
+"amy 1.55 [[hˈaɪd]].",
+"lessac 1.55 Hide.",
+"cori 1.3 Hide."
+],
+"cub": [
+"lessac 1.3 Cub."
+],
+"cube": [
+"jenny 1.55 Cube.",
+"amy 1.55 Cube."
+]
+}
