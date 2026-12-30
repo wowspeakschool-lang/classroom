@@ -4,14 +4,13 @@
 на уроке с картинкой и звуком; ничего на понимание текста; слово всегда звучит. Образец — два слова или одна строка.
 Собрать: python3 dz.py → dz.json, audio.json (что озвучить), dz.sql"""
 import json,re,hashlib,os
-import os as _o; Z2=set(json.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'zapis_2.json'))))  # перезаписано по замечаниям 30.12.2026
-ST='https://api.wowteach.ru/storage/v1/object/public/classroom-media/'; M=ST+'site/media/reading10/'; Z=ST+'reading10/zvuki_v2/'; A=ST+'reading10/dz/'
+ST='https://api.wowteach.ru/storage/v1/object/public/classroom-media/'; M=ST+'site/media/reading10/'; Z=ST+'reading10/zvuki_v2/'; A=ST+'reading10/dz_v2/'
 L={1:'5a4878b3-b211-45dd-8c4e-6fd812957beb',2:'29500ff6-98c2-42f5-9f49-8997cdd58e17',3:'919029d8-a070-4260-80f8-51bc76d9db9c',4:'44aa01a3-d2df-4eb3-97bd-b0f7ccc4cee3',5:'ec89bac1-e132-4400-a4e9-bfd2aa1b22d2',6:'f0d7b126-b0d9-4b79-8859-8d9d1cf3b084',7:'2c145953-2965-4990-ad3e-279097528958',8:'d0e0d4a8-e41b-4e41-9588-6fa280596088',9:'8c470816-fe5b-4cce-8f43-66fd8afd4d94','T':'33e6b6fe-c1af-45de-8763-2d013251d378'}
 AU={}  # файл → что в нём звучит
 slug=lambda t:re.sub(r'[^a-z0-9]+','_',t.lower()).strip('_')
 def au(kind,*t):   # w — слово дважды; f — фраза; l — несколько слов подряд; n — слово по именам букв; i — имя буквы
     f=f'{kind}_{slug(" ".join(t))[:60]}'; f=f if len(slug(' '.join(t)))<=60 else f+hashlib.md5(' '.join(t).encode()).hexdigest()[:4]
-    AU[f]=[kind,*t]; return A+f+('_2' if f in Z2 else '')+'.mp3'
+    AU[f]=[kind,*t]; return A+f+'.mp3'
 mark=lambda t:{'text':t if t[-1] in '.!?' else t+'.','voice':'en_GB-alba'}
 w=lambda x:{'audio':au('w',x),'audio_tts':mark(x)}
 f=lambda x:{'audio':au('f',x),'audio_tts':mark(x)}
