@@ -4,6 +4,7 @@
 Не взято: 1.6 упр. 1 «найди слова в змейке» - проверяет зоркость, а не язык."""
 import sys; sys.path.insert(0, 'builds/gg4/wb')
 from common import *
+N = 1
 U = 'gg4/u1/'
 F = {  # слово: (перевод, картинка)
  'belt': ('ремень', U+'belt'), 'handbag': ('сумочка', U+'handbag'), 'tie': ('галстук', U+'tie'),
@@ -172,6 +173,97 @@ UROKI = [
  govorenie('Describe a person in your family.','<p>Say five or six sentences: hair and face, favourite clothes, personality.</p>','My grandpa has got a long white beard. He’s very generous.'),
  poka(1,'Congratulations! You’ve finished Unit 1. Good luck with the test!')]),
 ]
-if __name__ == '__main__':
-    import json; json.dump(UROKI, open('builds/gg4/wb/u1/u1.json','w'), ensure_ascii=False, indent=1)
-    print({n: len(b) for n, b in UROKI}, sum(len(b) for _, b in UROKI))
+
+READ1 = chitay('The school photo', [
+ 'Every June our school has a photo day. This year Mr Grant, the photographer, arrived at nine o’clock. He’s a tall, well-built man with a grey moustache, and he’s very patient. He needs to be!',
+ 'First, the teachers sat down in front. Miss Long, our Art teacher, was wearing a floral dress and a big necklace. She looked fantastic. Then the students stood behind them. Everyone was wearing smart clothes, but not Freddie. He forgot about photo day, so he was wearing baggy old trousers and a spotted T-shirt.',
+ 'Mr Grant was counting ‘one, two …’ when a dog ran into the garden. It was Miss Long’s little dog, Coco! While everyone was laughing, Coco jumped into Freddie’s arms – and Mr Grant took the photo.',
+ 'It isn’t a very serious picture, but the head teacher says it’s the best school photo ever. Now it’s on the wall next to her office.'])
+LISTENING = '''Last Saturday Anna’s family had a party for her grandmother’s birthday. Her cousins Rita, Paul and Oscar were there too.
+Rita is seventeen. She usually wears jeans, but at the party she was wearing a striped dress. Her mum was wearing a floral dress. Rita’s hair was brown last year. Then she dyed it pink. Now it’s blue!
+Oscar is very shy. When the party started, he was reading a book in the kitchen. Paul was telling jokes and Rita was helping with the food.
+Everybody brought a present. Rita gave Grandma a necklace, Paul gave her a handbag and Oscar gave her a bracelet. He made it himself!
+Anna was dancing and Paul was taking photos. Then Grandma started to cut the cake. While she was cutting it, the lights went out! Nobody was scared. They all sang ‘Happy Birthday’ in the dark.'''
+TEST = [
+ test_privet(1,'Unit 1 Test','Hi! This test is about clothes, appearance, personality and stories in the past. Read every task carefully. Good luck!'),
+ diktant([('ожерелье',['necklace','a necklace'],F['necklace'][1]),('галстук',['tie','a tie'],F['tie'][1]),('сандалии',['sandals'],F['sandals'][1]),('сумочка',['handbag','a handbag'],F['handbag'][1]),('лысый',['bald'],F['bald'][1])]),
+ S('vocabulary',kviz('Choose the correct word.',[('There are big red roses on this skirt. It’s a ___ skirt.',['floral','plain','checked'],0),('A zebra is black and white and ___.',['spotted','striped','plain'],1),('I can’t sit down in these jeans. They’re too ___!',['baggy','tight','casual'],1),('My uncle is going to the opera. He’s wearing a suit and a tie, so he looks very ___.',['untidy','casual','smart'],2),('Her hair isn’t straight, but it isn’t very curly. It’s ___.',['wavy','bald','shaved'],0),('Dad’s trousers are falling down! He needs a ___.',['bracelet','ring','belt'],2)])),
+ S('vocabulary',pary('Match the people to the adjectives.',[('Tim always gives half of his sandwich to his friend.','generous'),('Ann never shares her things with anybody.','selfish'),('Kate studies for three hours every day.','hard-working'),('Lily goes red when she talks to new people.','shy'),('Max talks all the time, even in the library.','talkative'),('Rob is fifteen, but his mum still tidies his room and makes his bed.','lazy')])),
+ S('vocabulary',propuski('Complete the sentences. Make the adjectives negative with un-, dis- or im-.','It’s __impolite__ (polite) to use your phone at dinner.\nOur neighbour never says hello. She’s very __unfriendly__ (friendly).\nHe’s so __disorganised|disorganized__ (organised) that he loses his keys every day.\nSue is __impatient__ (patient). She hates waiting.\nDon’t laugh at him! That’s __unkind__ (kind).')),
+ S('vocabulary',propuski('Read the dialogue and choose the correct phrases.','Amy: __Guess what happened__ this morning!\nDan: What?\nAmy: I was running to school when I fell over.\nDan: __Poor you!__ Then what?\nAmy: A man stopped his car and helped me. It was my favourite singer!\nDan: __No way!__ Did you talk to him?\nAmy: Yes, I did. He gave me two tickets for his concert.\nDan: __Lucky you!__ Can I come with you?','choice',choices=[['So, what happened next','Then what happened'],['Lucky you!','Guess what!'],['Poor him!','Guess what!'],['Poor you!','How awful!']])),
+ S('grammar',propuski('Complete the text. Write the verbs in the Past Simple.','Last Sunday Ella __went__ (go) to a street market with her dad. She __found__ (find) a stylish old jacket. It __didn’t have|did not have__ (not have) a belt, but the woman at the market __gave__ (give) her a red one for free! On Monday Ella __wore__ (wear) the jacket to school. Her friends __loved__ (love) it.')),
+ S('grammar',kviz('Choose the correct form.',[('It ___ when we left the house, so we took an umbrella.',['is raining','was raining','rains'],1),('I was having a shower when the phone ___.',['rang','was ringing','rings'],0),('While they ___ in the forest, they saw a wolf.',['walk','are walking','were walking'],2),('The boys ___ when the teacher asked the question.',['weren’t listening','wasn’t listening','aren’t listening'],0),('She ___ her old boots because they were too small.',['didn’t wore','didn’t wear','wasn’t wear'],1)])),
+ S('grammar',sostav('Put the words in order to make questions.',[('In a shop near my school.','Where|did|you|buy|that necklace?'),('A black cardigan and leggings.','What|was|he|wearing|yesterday?'),('Yes, they did. They were in the same class.','Did|your parents|meet|at school?'),('No, they weren’t. They were waiting for a bus.','Were|they|waiting|for a taxi?')])),
+ test_pismo('Write about a person you know.','<p>Write five or six sentences. Answer these questions:</p><ol><li>Who is this person?</li><li>What are his or her hair and eyes like?</li><li>What clothes does he or she usually wear?</li><li>What is he or she like? Use two or three adjectives.</li></ol>'),
+ S('reading',kviz('Read the text and answer the questions.',[('What is Mr Grant like?',['impatient','patient','shy'],1),('What was Miss Long wearing?',['a spotted T-shirt','a smart jacket','a floral dress'],2),('Why wasn’t Freddie wearing smart clothes?',['He forgot about photo day.','He doesn’t like smart clothes.','His smart clothes were too tight.'],0),('What was Mr Grant doing when the dog ran into the garden?',['He was laughing.','He was counting.','He was sitting in front.'],1),('What is the school photo like?',['serious','sad','funny'],2)],material=READ1)),
+ S('listening',kviz('LISTENING 🎧 Listen and choose the correct answers. You can listen more than once.',[('What was Rita wearing at the party?',['jeans','a striped dress','a floral dress'],1),('What colour is Rita’s hair now?',['brown','pink','blue'],2),('Who was reading when the party started?',['Rita','Paul','Oscar'],2),('What did Paul give Grandma?',['a necklace','a handbag','a bracelet'],1),('What was Grandma doing when the lights went out?',['cutting the cake','dancing','taking photos'],0)],audio='')),
+ test_govorenie('Tell a story about something funny or strange that happened to you.','<p>You can make the story up. Say five or six sentences. Answer these questions:</p><ol><li>Where were you and what were you doing?</li><li>What happened?</li><li>What did you do?</li><li>How did the story end?</li></ol>'),
+ test_poka(1)]
+KARTINKI = [
+ ('belt', 'predmet', 'коричневый кожаный ремень с пряжкой, свёрнут кольцом'),
+ ('handbag', 'predmet', 'маленькая красная женская сумочка с короткой ручкой'),
+ ('tie', 'predmet', 'синий галстук, завязан узлом, лежит прямо'),
+ ('bracelet', 'predmet', 'золотой браслет с голубыми камушками, круглый, крупно'),
+ ('earrings', 'predmet', 'пара серебряных серёжек-подвесок, крупно'),
+ ('ring', 'predmet', 'одно золотое кольцо с маленьким прозрачным камнем, крупно'),
+ ('necklace', 'predmet', 'ожерелье из крупных разноцветных бусин на цепочке, лежит полукругом'),
+ ('sandals', 'predmet', 'пара летних открытых кожаных сандалий'),
+ ('tights', 'predmet', 'тёмно-синие плотные колготки со ступнями, разложены ровно, без человека'),
+ ('plain', 'predmet', 'простая футболка, однотонная жёлтая, без узора'),
+ ('striped', 'predmet', 'такая же по форме футболка в широкую бело-синюю горизонтальную полоску'),
+ ('spotted', 'predmet', 'такая же по форме футболка красная в крупный белый горошек'),
+ ('checked', 'predmet', 'такая же по форме футболка в красно-синюю клетку, как у рубашек'),
+ ('floral', 'predmet', 'такая же по форме футболка белая с крупными цветами'),
+ ('cardigan', 'predmet', 'вязаный зелёный кардиган на пуговицах, расстёгнут'),
+ ('leggings', 'predmet', 'серые леггинсы без ступней, до щиколотки'),
+ ('baggy', 'predmet', 'очень широкие мешковатые синие джинсы'),
+ ('tight', 'predmet', 'очень узкие обтягивающие чёрные брюки'),
+ ('smart', 'chelovek', 'мальчик в нарядном тёмном костюме, белой рубашке и галстуке, причёсан'),
+ ('casual', 'chelovek', 'девочка в повседневной одежде: простая серая толстовка, джинсы, кроссовки'),
+ ('stylish', 'chelovek', 'модная девочка, стильный образ: короткая яркая куртка, шарф, тёмные очки, уверенная поза'),
+ ('slim', 'chelovek', 'стройный высокий молодой мужчина в простой футболке и джинсах'),
+ ('well_built', 'chelovek', 'крепкий широкоплечий молодой мужчина с сильными руками в такой же простой футболке и джинсах'),
+ ('ronnie', 'chelovek', 'грустный рыжий мальчик в одежде, которая ему СЛИШКОМ велика: длинные белые носки, белые кроссовки, мешковатые коричневые шорты, длинный чёрный ремень, большой синий расстёгнутый кардиган, под ним рубашка в сине-белую полоску, на шее очень длинный красный шарф до самого пола. Все эти вещи хорошо видны'),
+ ('bald', 'portret', 'полностью лысый мужчина, без бороды и усов'),
+ ('beard', 'portret', 'мужчина с густой бородой и обычными волосами'),
+ ('moustache', 'portret', 'мужчина с пышными усами, БЕЗ бороды, с обычными волосами'),
+ ('shaved_hair', 'portret', 'юноша с бритой головой: волосы сострижены почти под ноль, но короткий тёмный ёжик виден'),
+ ('dyed_hair', 'portret', 'девушка с прямыми волосами, крашенными в ярко-бирюзовый цвет'),
+ ('spiky_hair', 'portret', 'юноша с тёмными волосами, уложенными торчком вверх острыми прядями'),
+ ('generous', 'chelovek', 'щедрая девочка делит свои конфеты и протягивает их двум друзьям'),
+ ('polite', 'chelovek', 'вежливый мальчик придерживает дверь, пропускает женщину с сумками, она благодарно улыбается'),
+ ('rude', 'chelovek', 'грубый мальчик показывает язык пожилому мужчине, тот возмущён'),
+ ('selfish', 'chelovek', 'эгоистичный мальчик прижимает к себе всю большую коробку пиццы и отворачивается, рядом голодная девочка смотрит на пиццу'),
+ ('serious', 'chelovek', 'серьёзная девочка без улыбки, в очках, руки сложены, рядом друг смеётся'),
+ ('shy', 'chelovek', 'застенчивый мальчик стоит, опустив глаза, щёки красные, трогает рукав, девочка машет ему рукой'),
+ ('talkative', 'chelovek', 'разговорчивая девочка без остановки говорит по телефону, машет рукой, над ней три пустых облачка речи, мальчик рядом устало подпёр щёку'),
+ ('lazy', 'chelovek', 'ленивый мальчик лежит на диване с чипсами, вокруг немытая посуда'),
+ ('hard_working', 'chelovek', 'трудолюбивая девочка пишет за столом, рядом высокая стопка книг и тетрадей, она сосредоточена'),
+ ('unfriendly', 'chelovek', 'недружелюбный мальчик хмурится и отворачивается, скрестив руки, девочка протягивает ему руку для знакомства'),
+ ('unkind', 'chelovek', 'недобрая девочка смеётся и показывает пальцем на мальчика, который уронил тетради и расстроен'),
+ ('untidy', 'chelovek', 'неаккуратный мальчик: рубашка мятая и в пятнах, волосы растрёпаны, шнурки развязаны, вокруг разбросаны вещи'),
+ ('disorganised', 'chelovek', 'неорганизованная девочка роется в переполненном рюкзаке, из него всё высыпается, она растеряна, в руке один кроссовок'),
+ ('impolite', 'chelovek', 'невежливый мальчик разговаривает с полным ртом за столом, локти на столе, мама рядом недовольна'),
+ ('impatient', 'chelovek', 'нетерпеливый мальчик в очереди топает ногой и смотрит на наручные часы без цифр, перед ним спокойно стоят двое'),
+ ('friendly', 'chelovek', 'дружелюбная девочка широко улыбается и протягивает руку новенькому мальчику с рюкзаком, он рад'),
+ ('kind', 'chelovek', 'добрый мальчик заклеивает пластырем коленку маленькой девочке, она улыбается'),
+ ('funny', 'chelovek', 'смешной мальчик корчит рожицу с двумя карандашами за ушами, рядом две девочки хохочут'),
+ ('gerry', 'portret', 'взрослый мужчина, полностью лысый, с густой коричневой бородой И усами'),
+ ('lee', 'portret', 'юноша с бритой головой, короткий светлый ёжик, без бороды'),
+ ('dave', 'portret', 'юноша с торчащими вверх волосами, крашенными в ярко-розовый цвет'),
+ ('lisa', 'portret', 'девушка с короткими КУДРЯВЫМИ рыжими волосами'),
+ ('philippa', 'portret', 'девушка с длинными ВОЛНИСТЫМИ каштановыми волосами'),
+ ('gloria', 'portret', 'девушка с длинными совершенно ПРЯМЫМИ светлыми волосами'),
+ ('boy_a', 'portret', 'мальчик со светло-русыми короткими волосами в зелёной куртке с капюшоном'),
+ ('boy_b', 'portret', 'мальчик со СВЕТЛЫМИ волосами в КЛЕТЧАТОЙ бело-голубой рубашке, с рюкзаком'),
+ ('boy_c', 'portret', 'мальчик с ТЁМНЫМИ короткими волосами в клетчатой зелёной рубашке'),
+ ('girl_a', 'portret', 'девочка с КУДРЯВЫМИ РЫЖИМИ волосами в полосатой чёрно-белой кофте'),
+ ('girl_b', 'portret', 'девочка с прямыми СВЕТЛЫМИ волосами в очках и клетчатой рубашке'),
+ ('girl_c', 'portret', 'девочка с ПРЯМЫМИ ТЁМНЫМИ волосами в полосатой чёрно-белой кофте, серьёзная'),
+ ('scene_margaret_emil', 'scena', 'Пара у входа в оперный театр, вечер, видны целиком. Женщина, светлые волосы собраны в пучок: чёрное платье, красный ремень, чёрные колготки, красные туфли, в руке красная сумочка. Мужчина с тёмными волосами: белая рубашка, красный галстук, серый пиджак, серые брюки, блестящие чёрные туфли'),
+ ('scene_grandparents', 'scena', 'Трое в саду, видны целиком. Дедушка с лопатой: старая клетчатая рубашка, поверх синий кардиган, мешковатые коричневые брюки, старые чёрные сапоги. Бабушка: кофта в полоску, юбка в горошек, розовые кроссовки, весело улыбается. Девочка-подросток: серые леггинсы и кофта в цветочек'),
+ ('scene_barbecue', 'scena', 'Семья во дворе, солнечный летний вечер. Мама отдыхает за столом с соком, НЕ готовит. Папа в фартуке стоит у дымящегося гриля с сосисками, ему жарко, он вытирает лоб. Сын и дочь-подростки сидят на краю бассейна, ноги в воде, НЕ плавают, оба в футболках и шортах. Рыжая собака спит на траве. Серый кот тянется лапой к сосиске на столе'),
+ ('scene_paradise', 'scena', 'Тропический лес 150 лет назад, жарко, солнце. Один исследователь сидит и рисует в блокноте двух ярких райских птиц на ветке: одна птица поёт, другая смотрит на неё. Второй исследователь рядом только что проснулся и удивлён'),
+ ('komiks_cake', 'komiks', 'Героиня во всех кадрах одна: девочка 13 лет, каштановый хвост, жёлтый свитер. 1. девочка на кухне ставит на стол красивый торт, только что из духовки; 2. девочка в другой комнате болтает по телефону и смеётся; 3. девочка вбежала на кухню и в ужасе: торт на полу, две собаки его едят, стол пустой; 4. девочка в кондитерской покупает другой торт, грустно смотрит в пустой кошелёк'),
+]
+if __name__ == '__main__': sohranit(globals())

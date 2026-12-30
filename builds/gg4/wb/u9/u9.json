@@ -1,0 +1,757 @@
+{
+ "uroki": [],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Go Getter 4 · Final Test</h2><p>Hi! This is the last test of the course. It’s about everything you’ve learned this year. Take your time and read every task carefully. Good luck!</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "браслет",
+      "accept": [
+       "bracelet",
+       "a bracelet"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u1/bracelet.webp"
+     },
+     {
+      "prompt": "парикмахер",
+      "accept": [
+       "hairdresser",
+       "a hairdresser"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hairdresser.webp"
+     },
+     {
+      "prompt": "шлем",
+      "accept": [
+       "helmet",
+       "a helmet"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/helmet.webp"
+     },
+     {
+      "prompt": "клавишные, синтезатор",
+      "accept": [
+       "keyboards",
+       "the keyboards",
+       "keyboard",
+       "a keyboard"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/keyboards.webp"
+     },
+     {
+      "prompt": "морская черепаха",
+      "accept": [
+       "turtle",
+       "a turtle",
+       "sea turtle",
+       "a sea turtle"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp"
+     },
+     {
+      "prompt": "кожа (материал)",
+      "accept": [
+       "leather"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/leather.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Drag the words into the sentences.",
+    "mode": "drag",
+    "text": "My sister wants to be an __architect__ and design modern buildings.\nI’ve got a tennis ball, but I haven’t got a __racket__.\nI love __fantasy__ novels about dragons and magic.\nTwo __witnesses__ saw the thieves and called the police.\nOld cars and factories __pollute__ the air.\nThis chair is very strong because it’s made of __metal__.\nMy brother and I often __argue__ about the computer.\nMy grandad hasn’t got any hair. He’s __bald__.",
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct word.",
+    "questions": [
+     {
+      "q": "I can’t hear this song. Can you ___ the volume, please?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "turn up"
+       },
+       {
+        "text": "turn down"
+       },
+       {
+        "text": "switch off"
+       }
+      ]
+     },
+     {
+      "q": "Alexander Graham Bell ___ the telephone.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "discovered"
+       },
+       {
+        "text": "composed"
+       },
+       {
+        "text": "invented"
+       }
+      ]
+     },
+     {
+      "q": "We ___ paper, glass and plastic at our school.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "recycle"
+       },
+       {
+        "text": "pollute"
+       },
+       {
+        "text": "hunt"
+       }
+      ]
+     },
+     {
+      "q": "Firefighters have a very ___ job.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "easy"
+       },
+       {
+        "text": "dangerous"
+       },
+       {
+        "text": "lazy"
+       }
+      ]
+     },
+     {
+      "q": "Sam never stops chatting. He’s very ___.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "talkative"
+       },
+       {
+        "text": "shy"
+       },
+       {
+        "text": "serious"
+       }
+      ]
+     },
+     {
+      "q": "I said sorry and my friend decided to ___ me.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "argue"
+       },
+       {
+        "text": "forgive"
+       },
+       {
+        "text": "complain"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "What do you say? Match the situations to the phrases.",
+    "pairs": [
+     {
+      "left": "Your friend tells you a surprising story.",
+      "right": "No way!"
+     },
+     {
+      "left": "You didn’t hear what your teacher said.",
+      "right": "Can you repeat that, please?"
+     },
+     {
+      "left": "You broke your friend’s phone.",
+      "right": "I didn’t mean to do it. It was an accident."
+     },
+     {
+      "left": "Your friend is sad because his team didn’t win.",
+      "right": "Cheer up!"
+     },
+     {
+      "left": "Your friend has a problem and asks for your advice.",
+      "right": "Why don’t you talk to your parents?"
+     },
+     {
+      "left": "Your friend got the best mark in the class.",
+      "right": "Well done!"
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct answer.",
+    "questions": [
+     {
+      "q": "We were having dinner when the lights ___ out.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "go"
+       },
+       {
+        "text": "went"
+       },
+       {
+        "text": "are going"
+       }
+      ]
+     },
+     {
+      "q": "You ___ use your phone in the exam. It’s against the rules.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "mustn’t"
+       },
+       {
+        "text": "don’t have to"
+       },
+       {
+        "text": "must"
+       }
+      ]
+     },
+     {
+      "q": "My grandad ___ swim when he was four.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "can"
+       },
+       {
+        "text": "could"
+       },
+       {
+        "text": "has to"
+       }
+      ]
+     },
+     {
+      "q": "Have you ever ___ a famous person?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "meet"
+       },
+       {
+        "text": "meeting"
+       },
+       {
+        "text": "met"
+       }
+      ]
+     },
+     {
+      "q": "Eva has lived in this town ___ 2015.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "for"
+       },
+       {
+        "text": "since"
+       },
+       {
+        "text": "ago"
+       }
+      ]
+     },
+     {
+      "q": "That’s the girl ___ won the race.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "who"
+       },
+       {
+        "text": "which"
+       },
+       {
+        "text": "where"
+       }
+      ]
+     },
+     {
+      "q": "If it ___ tomorrow, we’ll stay at home.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "will rain"
+       },
+       {
+        "text": "rained"
+       },
+       {
+        "text": "rains"
+       }
+      ]
+     },
+     {
+      "q": "I really enjoy ___ in the sea.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "to swim"
+       },
+       {
+        "text": "swimming"
+       },
+       {
+        "text": "swim"
+       }
+      ]
+     },
+     {
+      "q": "This bridge ___ in 1890.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "built"
+       },
+       {
+        "text": "is built"
+       },
+       {
+        "text": "was built"
+       }
+      ]
+     },
+     {
+      "q": "My parents don’t let me ___ computer games at night.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "play"
+       },
+       {
+        "text": "to play"
+       },
+       {
+        "text": "playing"
+       }
+      ]
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the email with the correct form of the verbs.",
+    "mode": "type",
+    "text": "Hi Tom,\nI __have been|’ve been__ (be) in London for three days and I love it! Yesterday we __visited__ (visit) a big museum.\nWhile we __were walking__ (walk) back to the hotel, we __saw__ (see) a famous actor!\nI __haven’t bought|have not bought__ (not buy) any presents yet.\nIf we have time tomorrow, we __will go|’ll go__ (go) to a street market.\nSee you soon,\nLena",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Put the words in order.",
+    "items": [
+     {
+      "words": [
+       "Where",
+       "are",
+       "these phones",
+       "made?"
+      ],
+      "sentence": "Where are these phones made?",
+      "prompt": "In China."
+     },
+     {
+      "words": [
+       "How long",
+       "have",
+       "you",
+       "lived",
+       "here?"
+      ],
+      "sentence": "How long have you lived here?",
+      "prompt": "For ten years."
+     },
+     {
+      "words": [
+       "Do",
+       "I",
+       "have to",
+       "wear",
+       "a uniform?"
+      ],
+      "sentence": "Do I have to wear a uniform?",
+      "prompt": "No, you can wear jeans."
+     },
+     {
+      "words": [
+       "This song",
+       "was",
+       "written",
+       "by a teenager."
+      ],
+      "sentence": "This song was written by a teenager.",
+      "prompt": "It’s number one now!"
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write an email to a friend about your year.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p>Write six or seven sentences. Answer these questions:</p><ol><li>What was the best day of the year? What happened?</li><li>What new things have you learned or tried this year?</li><li>What are you going to do in the summer?</li><li>What will you do if the weather is bad?</li></ol>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the article and choose the correct answers.",
+    "material": "<h3>A dream job</h3><p>Neil Jones’ job is his dream job! He’s a diving instructor. He lives in Australia near a beautiful beach where he teaches people to dive and he also helps in a dive shop. ‘I love diving and I enjoy travelling and meeting people, so it’s my ideal job,’ he told me. He’s already worked in more than ten different countries.</p><p>I asked Neil how he became a diving instructor. ‘It happened by accident really,’ he said. ‘I did well at school and then I went to university. I joined a university scuba diving club and started to have lessons in my free time.’ Neil loved the lessons. After six months he took some scuba diving exams, so he could teach. He told me, ‘While most of my friends were watching TV at home in the summer holidays, I was teaching interesting people how to dive in beautiful blue water in foreign countries!’ When he graduated, he applied for a six-month diving job in a holiday town in the Caribbean. Three years later, he was still there. He laughed, ‘My parents wanted me to be an engineer, but I knew teaching scuba diving was my dream job.’</p><p>But it isn’t always easy. Neil told me, ‘Most students I teach are really nice, but sometimes people are impolite. That’s challenging.’ He added, ‘My work isn’t badly paid, but I’d like more money sometimes. Money isn’t the most important thing in my life, but it helps!’</p>",
+    "questions": [
+     {
+      "q": "How did Neil become a diving instructor?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "He didn’t do well at school, so he learned to teach people to dive."
+       },
+       {
+        "text": "He studied scuba diving at university."
+       },
+       {
+        "text": "He joined a diving club at university and took some exams."
+       }
+      ]
+     },
+     {
+      "q": "What does he say about his university summer holidays?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Most of his friends didn’t do anything exciting."
+       },
+       {
+        "text": "He had to study a lot."
+       },
+       {
+        "text": "He taught his friends how to dive."
+       }
+      ]
+     },
+     {
+      "q": "What did Neil do when he finished university?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "He got a job as an engineer in the Caribbean."
+       },
+       {
+        "text": "He got a diving job in the Caribbean."
+       },
+       {
+        "text": "He went to the Caribbean on holiday."
+       }
+      ]
+     },
+     {
+      "q": "What does Neil say about his students?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "They are always very nice."
+       },
+       {
+        "text": "All of them are challenging."
+       },
+       {
+        "text": "Some students are rude."
+       }
+      ]
+     },
+     {
+      "q": "How does Neil feel about money?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "He doesn’t need any money."
+       },
+       {
+        "text": "Other things are more important than money."
+       },
+       {
+        "text": "He thinks money is the most important thing."
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Listen to a radio interview with Ellen and choose the correct answers. You can listen more than once.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A22.mp3",
+    "questions": [
+     {
+      "q": "How long has Ellen been a tour guide?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "for four years"
+       },
+       {
+        "text": "for five years"
+       },
+       {
+        "text": "for six years"
+       }
+      ]
+     },
+     {
+      "q": "Which countries has Ellen been to?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "only Australia"
+       },
+       {
+        "text": "Australia, Mexico and other countries"
+       },
+       {
+        "text": "only Australia and Mexico"
+       }
+      ]
+     },
+     {
+      "q": "Which languages could Ellen speak when she was at school?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "English"
+       },
+       {
+        "text": "English and French"
+       },
+       {
+        "text": "English, Spanish and French"
+       }
+      ]
+     },
+     {
+      "q": "What does Ellen like most about her work?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "She has to wear a uniform."
+       },
+       {
+        "text": "It isn’t boring."
+       },
+       {
+        "text": "It’s well-paid."
+       }
+      ]
+     },
+     {
+      "q": "What did a man do when Ellen was trying to help him?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "He shouted at her."
+       },
+       {
+        "text": "He laughed at her."
+       },
+       {
+        "text": "He thanked her."
+       }
+      ]
+     },
+     {
+      "q": "What are Ellen’s ambitions?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "to marry her boyfriend"
+       },
+       {
+        "text": "to learn another language"
+       },
+       {
+        "text": "to get married and have a family"
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "LISTENING 🎧 Listen to Sarah and Jack. What is each person going to do on Saturday afternoon? Match.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A23.mp3",
+    "pairs": [
+     {
+      "left": "Jack",
+      "right": "stay at home with Mum"
+     },
+     {
+      "left": "Fiona",
+      "right": "tidy her room"
+     },
+     {
+      "left": "Frankie",
+      "right": "go on a forest clean-up"
+     },
+     {
+      "left": "Patty",
+      "right": "have an audition"
+     },
+     {
+      "left": "Beth",
+      "right": "go to a gold museum"
+     },
+     {
+      "left": "Danny",
+      "right": "play computer games"
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Talk about your future.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Say six or seven sentences. Answer these questions:</p><ol><li>What job would you like to do? Why?</li><li>What have you already learned that will help you?</li><li>What do you have to do to get this job?</li><li>Where will you live? What will your life be like?</li></ol>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [],
+ "listening": null
+}

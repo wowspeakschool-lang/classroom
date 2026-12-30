@@ -32,7 +32,7 @@ def kviz(title, qs, material=None, audio=None, skill=None):
     return 'quiz', _p(title=title, material=material, audio=audio, skill=skill, questions=out)
 def verno(title, st, audio=None, material=None, skill=None):
     return 'truefalse', _p(title=title, audio=audio, material=material, skill=skill, statements=[{'text': t, 'correct': k} for t, k in st])
-def pary(title, p):
+def pary(title, p, audio=None):
     """p: (левое, правое); левое 'img:путь' - картинка, 'tts:слово' - звук, правое (ключ, путь) - картинка"""
     out = []
     for l, r in p:
@@ -41,7 +41,7 @@ def pary(title, p):
         if l.startswith('tts:'): d.update(left='🔊', left_audio='', left_audio_tts=tts(l[4:]))
         if isinstance(r, tuple): d.update(right=r[0], right_image=im(r[1]))
         out.append(d)
-    return 'match', {'title': title, 'pairs': out}
+    return 'match', _p(title=title, audio=audio, pairs=out)
 def propuski(title, text, mode='type', choices=None, material=None, image=None, line_image=None, audio=None):
     return 'gaps', _p(title=title, mode=mode, text=text, choices=choices, material=material, audio=audio,
                       image=image and im(image), line_image=line_image and [im(x) for x in line_image])
@@ -89,3 +89,23 @@ def fr(*l): return _n['stroki_fraz'](list(l), ST)
 def z(t): return f'<p style="margin:14px 0 4px;font-weight:700;color:{ST}">{t}</p>'
 def sov(zag, *l): return _n['podskazka'](_n['SIN'], _n['SIN_F'], '💡', zag, '<br>'.join(l))
 def mk(*w): return z('Слова-подсказки') + _n['chipy'](list(w), _n['SIN_CH'], ST)
+
+# ── тесты ──
+def S(skill, blok):
+    """раздел трекера: grammar vocabulary speaking listening reading writing"""
+    blok[1]['skill'] = skill; return blok
+def test_privet(n, zag, t): return privet(n, zag, t)
+def test_poka(n): return 'text', {'html': _kart(POKA, n, '<p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>')}
+def diktant(items):
+    """items: (русское слово, [ответы], картинка); звука нет, буквы не прячем"""
+    return S('writing', vpisat('DICTATION ✍️ Look at the picture and write the word in English.', [dict(ru=r, ok=o, im=i) for r, o, i in items]))
+def test_govorenie(title, html):
+    return 'speaking', {'title': 'SPEAKING 🎤 ' + title, 'needs_review': True, 'skill': 'speaking', 'html': html}
+def test_pismo(title, html):
+    return 'task', {'title': 'WRITING ✍️ ' + title, 'needs_review': True, 'skill': 'writing', 'html': html}
+def chitay(title, t): return f'<h3>{title}</h3>' + ''.join(f'<p>{x}</p>' for x in t)
+def sohranit(m):
+    import json, os
+    n = m['N']; d = f'builds/gg4/wb/u{n}/'
+    json.dump({'uroki': m['UROKI'], 'test': m.get('TEST'), 'kartinki': m.get('KARTINKI', []), 'listening': m.get('LISTENING')}, open(d + f'u{n}.json', 'w'), ensure_ascii=False, indent=1)
+    print({a: len(b) for a, b in m['UROKI']}, 'тест', len(m.get('TEST') or []), 'картинок', len(m.get('KARTINKI', [])))

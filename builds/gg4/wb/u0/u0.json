@@ -1,0 +1,616 @@
+{
+ "uroki": [],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 0 Test · Get started!</h2><p>Hi! This test will show what you remember from last year. Read every task carefully. Good luck!</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "облачно",
+      "accept": [
+       "cloudy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u0/cloudy.webp"
+     },
+     {
+      "prompt": "дождливо",
+      "accept": [
+       "rainy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u0/rainy.webp"
+     },
+     {
+      "prompt": "ветрено",
+      "accept": [
+       "windy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u0/windy.webp"
+     },
+     {
+      "prompt": "снежно",
+      "accept": [
+       "snowy"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u0/snowy.webp"
+     },
+     {
+      "prompt": "солнечно",
+      "accept": [
+       "sunny"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u0/sunny.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "match",
+   {
+    "title": "Match the opposites.",
+    "pairs": [
+     {
+      "left": "slow",
+      "right": "fast"
+     },
+     {
+      "left": "cold",
+      "right": "hot"
+     },
+     {
+      "left": "boring",
+      "right": "exciting"
+     },
+     {
+      "left": "difficult",
+      "right": "easy"
+     },
+     {
+      "left": "cheap",
+      "right": "expensive"
+     },
+     {
+      "left": "awful",
+      "right": "delicious"
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Drag the words into the sentences.",
+    "mode": "drag",
+    "text": "An __archaeologist__ studies very old things and places.\nMy uncle is a mountain __climber__. He goes to the Alps every year.\nMy grandfather and his __wife__ live in a small house by the sea.\nThe explorers found some __treasure__ in the old tomb: gold rings and necklaces.\nWhich is the biggest country in the __world__?\nMy favourite books are about exciting __adventures__ in the jungle.",
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Read the dialogue and choose the correct phrases.",
+    "mode": "choice",
+    "text": "Tom: Hi, Nina! __What are you doing__ this evening?\nNina: I’m busy. __I’m studying__ for a History test.\nTom: Oh. __Are you free__ on Sunday?\nNina: Yes, I am. Why?\nTom: __Do you want to__ come to the beach with us?\nNina: Good idea! __See you__ on Sunday!",
+    "choices": [
+     [
+      "What do you do",
+      "What you doing"
+     ],
+     [
+      "I study",
+      "I studying"
+     ],
+     [
+      "Do you free",
+      "Are you freeing"
+     ],
+     [
+      "Are you want to",
+      "Do you want"
+     ],
+     [
+      "I see",
+      "You see"
+     ]
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct form of the verb.",
+    "questions": [
+     {
+      "q": "Leo usually ___ to school with his sister.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "walks"
+       },
+       {
+        "text": "is walking"
+       },
+       {
+        "text": "walk"
+       }
+      ]
+     },
+     {
+      "q": "Be quiet, please! The baby ___.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "sleeps"
+       },
+       {
+        "text": "is sleeping"
+       },
+       {
+        "text": "sleep"
+       }
+      ]
+     },
+     {
+      "q": "I ___ this exercise. Can you help me?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "’m not understanding"
+       },
+       {
+        "text": "doesn’t understand"
+       },
+       {
+        "text": "don’t understand"
+       }
+      ]
+     },
+     {
+      "q": "Where’s Dad? — He ___ the car in front of the house.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "’s washing"
+       },
+       {
+        "text": "washes"
+       },
+       {
+        "text": "wash"
+       }
+      ]
+     },
+     {
+      "q": "What time ___ your lessons usually start?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "are"
+       },
+       {
+        "text": "do"
+       },
+       {
+        "text": "does"
+       }
+      ]
+     },
+     {
+      "q": "She ___ a new phone for her birthday.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "’s wanting"
+       },
+       {
+        "text": "want"
+       },
+       {
+        "text": "wants"
+       }
+      ]
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the dialogue about plans. Use the Present Continuous.",
+    "mode": "type",
+    "text": "Mia: What __are you doing__ (you / do) tomorrow, Kim?\nKim: Jack and I __are meeting__ (meet) at four o’clock. Then we __are going|’re going__ (go) to the cinema.\nMia: __Is Lucy coming__ (Lucy / come) with you?\nKim: No, she __isn’t coming|is not coming|’s not coming__ (not come). She __is helping|’s helping__ (help) her dad in the garden.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the sentences. Write the correct form of the adjectives.",
+    "mode": "type",
+    "text": "My new phone is __bigger__ (big) than my old one.\nThis is the __most boring__ (boring) film in the world!\nIs the train __more expensive__ (expensive) than the bus?\nOur dog is as __friendly__ (friendly) as our cat.\nDana is the __best__ (good) singer in our class.\nMaths is __easier__ (easy) than Physics for me.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Choose a, an, the or no article.",
+    "mode": "choice",
+    "text": "I’ve got __a__ cat and two dogs. __The__ cat is called Smoky.\nMy aunt is __an__ engineer. She works in __(no article)__ France.\nWe’ve got a small garden. I love sitting in __the__ garden in the evening.\nMy brother wants to be __a__ vet.",
+    "choices": [
+     [
+      "an",
+      "(no article)"
+     ],
+     [
+      "A",
+      "(no article)"
+     ],
+     [
+      "the",
+      "(no article)"
+     ],
+     [
+      "a",
+      "the"
+     ],
+     [
+      "a",
+      "(no article)"
+     ],
+     [
+      "the",
+      "(no article)"
+     ]
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Put the words in order.",
+    "items": [
+     {
+      "words": [
+       "Was",
+       "your holiday",
+       "fun?"
+      ],
+      "sentence": "Was your holiday fun?",
+      "prompt": "Yes, it was great!"
+     },
+     {
+      "words": [
+       "There",
+       "weren’t",
+       "any people",
+       "at the beach."
+      ],
+      "sentence": "There weren’t any people at the beach.",
+      "prompt": "We were alone."
+     },
+     {
+      "words": [
+       "Were",
+       "your friends",
+       "at the party",
+       "yesterday?"
+      ],
+      "sentence": "Were your friends at the party yesterday?",
+      "prompt": "No, they weren’t. They were at home."
+     },
+     {
+      "words": [
+       "The weather",
+       "wasn’t",
+       "very good",
+       "last week."
+      ],
+      "sentence": "The weather wasn’t very good last week.",
+      "prompt": "It was cold and rainy."
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write about yourself.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p>Write five or six sentences. Answer these questions:</p><ol><li>What do you usually do at the weekend?</li><li>What are you doing this weekend?</li><li>Who is the funniest person in your family?</li><li>Where were you last summer? What was the weather like?</li></ol>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the text and answer the questions.",
+    "material": "<h3>Hello from Norway!</h3><p>Hi, I’m Olga and I live in Norway with my parents and my twin brother, Erik. Winter here is long, cold and snowy, but we love it! Dad usually drives us to school in the morning, and at the weekend we often go skiing.</p><p>Erik and I are twins, but we’re very different. I’m taller than him and I’m better at sport. He’s the best student in our class and he wants to be an archaeologist one day. At the moment he’s reading a book about Egypt – it’s his third book this week!</p><p>Last year we were in Greece. The weather was hot and sunny, and the food was delicious. There weren’t many tourists because it was September.</p><p>This summer we’re staying at home, but in winter our cousins from Spain are visiting us. It’s their first trip to Norway and they want to see a lot of snow!</p>",
+    "questions": [
+     {
+      "q": "How does Olga usually get to school?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "by car"
+       },
+       {
+        "text": "by bus"
+       },
+       {
+        "text": "on skis"
+       }
+      ]
+     },
+     {
+      "q": "What is Erik doing at the moment?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "He’s skiing."
+       },
+       {
+        "text": "He’s reading."
+       },
+       {
+        "text": "He’s visiting Egypt."
+       }
+      ]
+     },
+     {
+      "q": "Which sentence is true?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Erik is taller than Olga."
+       },
+       {
+        "text": "Olga is better at sport than Erik."
+       },
+       {
+        "text": "Olga is the best student in the class."
+       }
+      ]
+     },
+     {
+      "q": "What was the weather like in Greece?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "cloudy and windy"
+       },
+       {
+        "text": "cold and snowy"
+       },
+       {
+        "text": "hot and sunny"
+       }
+      ]
+     },
+     {
+      "q": "Why weren’t there many tourists in Greece?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Because it was September."
+       },
+       {
+        "text": "Because it was very hot."
+       },
+       {
+        "text": "Because it was expensive."
+       }
+      ]
+     },
+     {
+      "q": "What are Olga’s cousins going to do?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "stay at home this summer"
+       },
+       {
+        "text": "visit Norway in winter"
+       },
+       {
+        "text": "go to Greece"
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Listen and choose the correct answers. You can listen more than once.",
+    "audio": "",
+    "questions": [
+     {
+      "q": "What weather does Carla like best?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "rainy"
+       },
+       {
+        "text": "snowy"
+       },
+       {
+        "text": "sunny"
+       }
+      ]
+     },
+     {
+      "q": "What is Ben doing this Saturday?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "visiting his grandparents"
+       },
+       {
+        "text": "helping in a café"
+       },
+       {
+        "text": "playing football"
+       }
+      ]
+     },
+     {
+      "q": "What is Max doing this Saturday?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "visiting his grandparents"
+       },
+       {
+        "text": "going to a concert"
+       },
+       {
+        "text": "playing football"
+       }
+      ]
+     },
+     {
+      "q": "What are the friends doing on Sunday?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "going to the cinema"
+       },
+       {
+        "text": "having a picnic"
+       },
+       {
+        "text": "going swimming"
+       }
+      ]
+     },
+     {
+      "q": "Who is bringing the cake?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "Ben"
+       },
+       {
+        "text": "Carla"
+       },
+       {
+        "text": "Max"
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Talk about the weather and your plans.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Say five or six sentences. Answer these questions:</p><ol><li>What’s the weather like today?</li><li>What weather do you like best? Why?</li><li>What do you do when it’s rainy?</li><li>What are you doing after school this week?</li></ol>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [
+  [
+   "cloudy",
+   "predmet",
+   "символ погоды «облачно»: два больших пышных серо-белых облака, без солнца и без дождя"
+  ],
+  [
+   "rainy",
+   "predmet",
+   "символ погоды «дождливо»: тёмно-серое облако, из него льют крупные синие капли дождя"
+  ],
+  [
+   "windy",
+   "predmet",
+   "символ погоды «ветрено»: молодое деревце сильно согнуто ветром в одну сторону, листья и чей-то красный шарф летят по воздуху"
+  ],
+  [
+   "snowy",
+   "predmet",
+   "символ погоды «снежно»: облако, из него падают крупные белые снежинки с голубым контуром, под ним ёлка под толстой шапкой снега"
+  ],
+  [
+   "sunny",
+   "predmet",
+   "символ погоды «солнечно»: большое яркое жёлтое солнце с лучами, без лица и без облаков"
+  ]
+ ],
+ "listening": "Ben, Carla and Max are friends. Ben loves rainy days because he can stay at home and play computer games. Carla hates the rain. She thinks snowy weather is the best because she loves skiing. Max likes it when it’s sunny.\nThis Saturday the three friends are busy. Ben was at his grandparents’ house last weekend, but this Saturday he’s playing football. Carla is helping her mum in the café. Max wanted to go to a concert, but the tickets were too expensive, so he’s visiting his grandparents.\nOn Sunday they’re all free! Ben wants to go to the cinema and Max wants to go swimming, but Carla has got a better idea. They’re having a picnic in the park. Carla is making the sandwiches, Max is bringing the drinks and Ben is bringing the biggest chocolate cake in the world!"
+}
