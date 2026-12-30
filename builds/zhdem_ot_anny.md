@@ -23,9 +23,7 @@
 
 🔴 **294.** Поправить таблички, найденные вычиткой (GG1 ю0, ю2, ю6; GG2 ю4, ю5; SM1 ю4 - фоника), показать превью. Добавлено 29.12: GG2 ю4 ДЗ 2 б11 (удвоение спорит с примером lower), GG2 ю3 ДЗ 2 б7 (когда удваивать), GG2 ю2 ДЗ 2 б6 (some в просьбе), GG3 ю7 ДЗ 2 б3 (at the weekend как маркер будущего).
 
-🔴 **323.** (ждём от Анны) «Ок» на 87 картинок Go Getter 4 с превью № 207-293 (архивы 3 и 5). После «ок» загрузить в хранилище `media/gg4/u4`, `u5`, `u8`. Из архивов 1, 2 и 4 загружена 201 картинка 30.12.2026.
-
-🔴 **324.** (ждём от Анны) Перерисовать 17 картинок GG4 (15 из архива 3, 2 из архива 5): промпт - `builds/gg4/wb/prompty/7_Переделать_17_картинок.txt`. Порядок листов: 1 - graduate, autobiography, jazz, pop, heavy_metal, latin, folk, good_looks; 2 - techno, autographs, talent, u8/borrow, world_tour, join_band, u8/depressed, hip_hop; 3 - robbery.
+🔴 **324.** (ждём от Анны; из 310 картинок GG4 в хранилище уже 288, загружены 30.12.2026, осталось 17 здесь и 5 в п. 322) Перерисовать 17 картинок GG4 (15 из архива 3, 2 из архива 5): промпт - `builds/gg4/wb/prompty/7_Переделать_17_картинок.txt`. Порядок листов: 1 - graduate, autobiography, jazz, pop, heavy_metal, latin, folk, good_looks; 2 - techno, autographs, talent, u8/borrow, world_tour, join_band, u8/depressed, hip_hop; 3 - robbery.
 
 🔴 **313.** (ждём от Анны) Students Book Go Getter 4: без него не видно новых слов вне первого урока.
 
