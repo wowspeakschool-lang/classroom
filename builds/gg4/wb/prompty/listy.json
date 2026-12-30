@@ -1,0 +1,204 @@
+[
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u0/cloudy",
+   "u0/rainy",
+   "u0/windy",
+   "u0/snowy",
+   "u0/sunny",
+   "u1/belt",
+   "u1/handbag",
+   "u1/tie"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 2,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u1/bracelet",
+   "u1/earrings",
+   "u1/ring",
+   "u1/necklace",
+   "u1/sandals",
+   "u1/tights",
+   "u1/plain",
+   "u1/striped"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 3,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u1/spotted",
+   "u1/checked",
+   "u1/floral",
+   "u1/cardigan",
+   "u1/leggings",
+   "u1/baggy",
+   "u1/tight"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 4,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u1/smart",
+   "u1/casual",
+   "u1/stylish",
+   "u1/slim",
+   "u1/well_built",
+   "u1/ronnie",
+   "u1/generous",
+   "u1/polite"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 5,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u1/rude",
+   "u1/selfish",
+   "u1/serious",
+   "u1/shy",
+   "u1/talkative",
+   "u1/lazy",
+   "u1/hard_working",
+   "u1/unfriendly"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 6,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u1/unkind",
+   "u1/untidy",
+   "u1/disorganised",
+   "u1/impolite",
+   "u1/impatient",
+   "u1/friendly",
+   "u1/kind",
+   "u1/funny"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 7,
+  "vid": "portret",
+  "setka": [
+   3,
+   2
+  ],
+  "kart": [
+   "u1/bald",
+   "u1/beard",
+   "u1/moustache",
+   "u1/shaved_hair",
+   "u1/dyed_hair",
+   "u1/spiky_hair"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 8,
+  "vid": "portret",
+  "setka": [
+   3,
+   2
+  ],
+  "kart": [
+   "u1/gerry",
+   "u1/lee",
+   "u1/dave",
+   "u1/lisa",
+   "u1/philippa",
+   "u1/gloria"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 9,
+  "vid": "portret",
+  "setka": [
+   3,
+   2
+  ],
+  "kart": [
+   "u1/boy_a",
+   "u1/boy_b",
+   "u1/boy_c",
+   "u1/girl_a",
+   "u1/girl_b",
+   "u1/girl_c"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 10,
+  "vid": "scena",
+  "setka": [
+   2,
+   1
+  ],
+  "kart": [
+   "u1/scene_margaret_emil",
+   "u1/scene_grandparents"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 11,
+  "vid": "scena",
+  "setka": [
+   2,
+   1
+  ],
+  "kart": [
+   "u1/scene_barbecue",
+   "u1/scene_paradise"
+  ]
+ },
+ {
+  "arh": "1_Go_Getter_4_юниты_0_1",
+  "list": 12,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u1/komiks_cake"
+  ]
+ }
+]
