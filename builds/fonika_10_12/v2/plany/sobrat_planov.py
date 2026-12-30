@@ -38,12 +38,28 @@ def plan(n):
      + PR + f'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr>' + ''.join(f'<th {TH}>{h}</th>' for h in ('Этап', 'Что делаем', "Teacher's language", "Student's language", 'Примечания')) + f'</tr>{rows}</table>'
      f'<div {BOX}><b>⭐ Extra, если осталось время</b>' + ''.join(f'<p style="margin:6px 0"><b>{e(a)}.</b> {e(b)}</p>' for a, b in P['extra']) + '</div>')
     return i, how, body
+DZ = {  # что в домашке на самом деле (сверено с dz/dz.json 30.12.2026) — меняешь домашку, меняй и здесь
+ 1: ('карточки со звуком, «послушай звук и напиши букву»', '«послушай и выбери, как пишется», «послушай и собери из букв», то же слово большими буквами', 'вставь услышанное слово, слова вслух, записка вслух, скороговорка вслух'),
+ 2: ('карточки со звуком и словами', 'пропущенная буква на слух, сортировка по звуку o / a, расшифруй слово по ключу', 'собери фразу на слух, «какая строка звучит», слова, история и скороговорка вслух'),
+ 3: ('карточки, большая и маленькая, «послушай звук и выбери букву»', '«послушай и найди слово», сортировка по звуку e / u, собери слово из букв, впиши букву', 'слова и фразы вслух, вставь услышанное слово в строку истории, история и скороговорка вслух'),
+ 4: ('карточки со звуком и словами, первый звук слова на слух (h, b, l)', 'расставь слова в том порядке, в каком звучат, «послушай и напиши»', 'выбери услышанное слово, слова вслух, история вслух в двух частях, скороговорка вслух'),
+ 5: ('карточки со звуком, «какой новый код слышишь в слове»', '«послушай и выбери, как пишется», расшифруй слово по ключу', 'впиши услышанное слово, собери фразу на слух, слова вслух, история вслух в двух частях, скороговорка вслух'),
+ 6: ('карточки с именами гласных, буквы по алфавиту, гласные и согласные', 'слово, которое диктуют по буквам, пропущенная гласная на слух', 'слова вслух, продиктуй своё имя по буквам, история и скороговорка вслух'),
+ 7: ('карточки волшебной e, пропущенные буквы алфавита', '«послушай и найди слово» (tap или tape), собери слово из букв, «послушай и напиши»', 'вставь услышанное слово, слова, история и скороговорка вслух'),
+ 8: ('карточки sh, ch, th со звуком, буквы по алфавиту', 'разложи слова на слух по звуку, выбери двойной код, «послушай и напиши»', 'собери фразу на слух, слова вслух, история вслух в двух частях, скороговорка вслух'),
+ 9: ('карточки ee, oo, ar со звуком, «послушай имя буквы и напиши её»', 'слово и картинка, oo длинное или короткое, «послушай и выбери, как пишется», впиши двойной код', 'слова вслух, история вслух в двух частях, скороговорка вслух')}
+def dz(n):
+    a, b, c = (e(x) for x in DZ[n]); T = META[n - 1][1]
+    return (f'<h3>Домашнее задание</h3><p>Материал <b>«Homework {n} · {e(T)}»</b> в этом же юните. От простого к сложному: <b>{"звуки" if n > 6 else "буквы"}</b> ({a}) → <b>слова</b> ({b}) → <b>фразы и чтение вслух</b> ({c}).</p>'
+     '<p>Все слова звучат, значение слов не спрашиваем: проверяем только чтение. Вам на проверку приходят записи голоса, остальное платформа проверяет сама. «Материалы» → «Задать ДЗ» → ученик → отметить.</p>')
 Q = lambda s: '$p$' + s + '$p$'
-sql = ["create table if not exists classroom_backup_reading10_plany_20261230b as select b.* from classroom_blocks b join classroom_lessons l on l.id=b.lesson_id where l.unit_id='20fab441-430d-432f-b515-cb3575d424b0' and l.kind='lesson';", 'alter table classroom_backup_reading10_plany_20261230b enable row level security;']
+sql = ["create table if not exists classroom_backup_reading10_plany_20261230c as select b.* from classroom_blocks b join classroom_lessons l on l.id=b.lesson_id where l.unit_id='20fab441-430d-432f-b515-cb3575d424b0' and l.kind='lesson';", 'alter table classroom_backup_reading10_plany_20261230c enable row level security;']
 pv = ''
 for n in range(1, 11):
     i, a, b = plan(n); assert '$p$' not in a + b
     for so, h in ((1, a), (2, b)): sql.append(f"update classroom_blocks set payload=jsonb_set(payload,'{{html}}',to_jsonb({Q(h)}::text)) where lesson_id='{i}' and sort_order={so} and type='text';")
-    pv += a + b + '<hr>'
+    c = dz(n) if n < 10 else ''
+    if c: sql.append(f"update classroom_blocks set payload=jsonb_set(payload,'{{html}}',to_jsonb({Q(c)}::text)) where lesson_id='{i}' and sort_order=3 and type='text';")
+    pv += a + b + c + '<hr>'
 open(H + '/plany.sql', 'w', encoding='utf-8').write('\n'.join(sql) + '\n'); open(H + '/preview.html', 'w', encoding='utf-8').write('<meta charset=utf-8><body style="max-width:1000px;margin:20px auto;font-family:sans-serif">' + pv)
 print(len('\n'.join(sql)) // 1024, 'КБ')
