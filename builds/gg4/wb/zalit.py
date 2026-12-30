@@ -29,7 +29,7 @@ for n, yu in enumerate(YU):
     U.append(('Final Test', 'test', 0, test) if n == 9 else (f'Unit {n} Test', 'test', 0 if n == 0 else 10, test))
     if n in RASS:
         p = test[RASS[n] - 1][1]; assert p.get('audio') == '', n
-        p['audio'] = A + f'u{n}/gg4_u{n}_test_b{RASS[n]}.mp3'
+        p['audio'] = A + f'u{n}/gg4_u{n}_test_b{RASS[n]}_v2.mp3'
     zvuk([b for u in U for b in u[3]])
     R.append(dict(t=yu, y=n, u=[dict(t=t, k=k, s=s, b=[dict(t=a, p=p) for a, p in b]) for t, k, s, b in U])); n_b += sum(len(u[3]) for u in U)
 s = json.dumps(R, ensure_ascii=False, separators=(',', ':')); assert '$gg4$' not in s and 'classroom.wowteach.ru' not in s and 'supabase.co' not in s and 'data:' not in s

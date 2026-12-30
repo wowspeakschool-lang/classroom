@@ -1,28 +1,19 @@
-import json,wave,re,subprocess,sys,numpy as np,difflib
-from piper import PiperVoice, SynthesisConfig
+"""Рассказ теста голосом Kokoro (Piper длинные тексты читает как робот - Анна, 30.12.2026).
+pip install kokoro-onnx; модель и голоса - huggingface onnx-community/Kokoro-82M-v1.0-ONNX (onnx/model.onnx, voices/bf_emma.bin ...).
+python k.py <юнит> bf_emma 0.88 2 : абзац целиком, между абзацами 0,75 с, проверка двумя моделями whisper."""
+import sys,json,re,subprocess,numpy as np,time,difflib,os
+from kokoro_onnx import Kokoro
 from faster_whisper import WhisperModel
-n=int(sys.argv[1]); b={0:13,1:12,3:13,5:13}[n]
-V=PiperVoice.load('../zvuk/alba.onnx'); M=[WhisperModel(m,compute_type='int8',cpu_threads=1) for m in('base.en','small.en')]
-W=lambda t:re.sub(r"[^a-z0-9 ]",'',t.lower().replace('’','').replace("'",'').replace('seventeen','17').replace('é','e').replace('practises','practices')).split()
-def rd(f): return np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32)
-def sr_(s,h): return difflib.SequenceMatcher(None,''.join(W(s)),''.join(W(h))).ratio()
-T=json.load(open(f'/home/user/classroom/builds/gg4/wb/u{n}/u{n}.json'))['listening']; A=[]; plo=[]
-for ab in T.split('\n'):
-    if not ab.strip(): continue
-    for s in re.split(r'(?<=[.!?])\s+',ab.strip()):
-        best=None
-        for d,ls in enumerate((1.18,1.18,1.25,1.12,1.3)):
-            w=f'rass/t{n}.wav'
-            with wave.open(w,'wb') as o: V.synthesize_wav(s,o,syn_config=SynthesisConfig(length_scale=ls))
-            with wave.open(w) as o: sr=o.getframerate(); a=np.frombuffer(o.readframes(o.getnframes()),np.int16)
-            x=rd(w); h=[' '.join(q.text for q in m.transcribe(x,beam_size=5,language='en')[0]).strip() for m in M]; k=sum(sr_(s,y) for y in h)
-            if best is None or k>best[0]: best=(k,a,h)
-            if k>1.96: break
-        A+=[best[1],np.zeros(int(.45*sr),np.int16)]
-        if best[0]<1.96: plo.append((s,best[2],round(best[0],2)))
-    A.append(np.zeros(int(.7*sr),np.int16))
-x=np.concatenate([np.zeros(int(.4*sr),np.int16)]+A); f=f'rass/gg4_u{n}_test_b{b}'
-with wave.open(f+'.wav','wb') as o: o.setnchannels(1); o.setsampwidth(2); o.setframerate(sr); o.writeframes(x.tobytes())
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f+'.wav','-af','loudnorm=I=-17:TP=-1.5','-ar','44100','-codec:a','libmp3lame','-q:a','3',f+'.mp3'],check=True)
-print(n,round(len(x)/sr),'с, неясных',len(plo))
-for q in plo: print('  ',q)
+n,v,sp=int(sys.argv[1]),sys.argv[2],float(sys.argv[3])
+if not os.path.exists('voices.npz'): np.savez('voices.npz',**{x:np.fromfile(x+'.bin',np.float32).reshape(-1,1,256) for x in('bf_emma','bf_isabella','bm_george','bm_fable')})
+K=Kokoro('model.onnx','voices.npz')
+T=json.load(open(f'/home/user/classroom/builds/gg4/wb/u{n}/u{n}.json'))['listening']; A=[]; t0=time.time()
+for ab in [x.strip() for x in T.split('\n') if x.strip()]:
+    a,sr=K.create(ab,voice=v,speed=sp,lang='en-gb'); A+=[a,np.zeros(int(.75*sr),np.float32)]
+x=np.concatenate([np.zeros(int(.3*sr),np.float32)]+A); f=f'u{n}_{v}'
+subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af','loudnorm=I=-17:TP=-1.5','-ar','44100','-codec:a','libmp3lame','-q:a','2',f+'.mp3'],input=x.astype(np.float32).tobytes(),check=True)
+a=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f+'.mp3','-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32)
+W=lambda t:re.sub(r"[^a-z0-9 ]",'',t.lower().replace('’','').replace("'",'').replace('\n',' ').replace('practises','practices').replace('é','e')).split()
+for m in('base.en','small.en')[:int(sys.argv[4])]:
+    h=' '.join(s.text for s in WhisperModel(m,compute_type='int8',cpu_threads=2).transcribe(a,beam_size=5,language='en')[0]); p,q=W(T),W(h)
+    print(n,v,m,round(len(x)/sr),'с',[(' '.join(p[i:j]),' '.join(q[k:l])) for o,i,j,k,l in difflib.SequenceMatcher(None,p,q).get_opcodes() if o!='equal'],flush=True)
