@@ -154,3 +154,8 @@
    «Who is Agent X?» (четыре строки текста) и строка «The key is at the bottom. Every mission — new letters!».
 2. Урок 1, Write it «Look. Write.»: прописи очень мелкие, показывать по одной букве (не пять карточек в ряд).
    Экран общий — тот же дефект проверить во всех уроках с новыми буквами.
+3. Blending раньше чтения слов: сначала показать, как слово складывается и читается, потом читать и писать слова.
+   Проверено по урокам — до Blending стоят задания, где слова уже надо читать: 1 — Listen & choose, Copy; 2 — Odd one out,
+   Word building; 3 — Copy; 4 — Word building; 5 — Odd one out, Word chain; 6 — Listen & choose, Copy;
+   7 — Hear it (Long or short); 8 — Listen & choose; 9 — Sound sort. Урок 10 — порядок верный.
+   Новый порядок: буквы → Hear it на слух → Write it (буквы) → Blending → чтение слов → запись слов. Планы — следом.
