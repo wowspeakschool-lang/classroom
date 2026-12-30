@@ -24,7 +24,7 @@ M['e or not']({ items: ['tape', 'pin', 'cube', 'hop', 'cake', 'kit'] });
 C.decode();
 C.story();
 M['magic hunt']({ plus: true });
-M['lie detector']({ items: [['Sam and Dan have one bike.', 1, 0], ['Sam rides the bike.', 0, 0], ['The code is in a hole.', 1, 1], ['Dan hides the code.', 0, 1]] });
+M['lie detector']({ items: [['Sam and Dan have one bike.', 'Sam and Dan have one bike.'], ['Dan rides the bike.', 'Sam rides the bike.'], ['The code is in a hole.', 'The code is in a hole.'], ['Sam hides the code.', 'Dan hides the code.']] });
 C.chant('Tap — tape! Pin — pine!<br>Hop — hope! Cub — cube!', 'gaps', 'New chant');
 C.nowICan();
 C.homework();

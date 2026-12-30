@@ -1,0 +1,648 @@
+{
+ "w_sit": [
+  "w",
+  "sit"
+ ],
+ "w_tap": [
+  "w",
+  "tap"
+ ],
+ "w_pit": [
+  "w",
+  "pit"
+ ],
+ "w_sat": [
+  "w",
+  "sat"
+ ],
+ "w_tip": [
+  "w",
+  "tip"
+ ],
+ "f_i_tap_it": [
+  "f",
+  "I tap it."
+ ],
+ "f_i_sit": [
+  "f",
+  "I sit."
+ ],
+ "f_i_pat_it": [
+  "f",
+  "I pat it."
+ ],
+ "f_i_tip_it": [
+  "f",
+  "I tip it."
+ ],
+ "l_sat_tap": [
+  "l",
+  "sat",
+  "tap"
+ ],
+ "f_tap_tap_tap_i_tap_it": [
+  "f",
+  "Tap, tap, tap! I tap it."
+ ],
+ "f_tap_tap_tap": [
+  "f",
+  "Tap, tap, tap!"
+ ],
+ "w_dog": [
+  "w",
+  "dog"
+ ],
+ "w_map": [
+  "w",
+  "map"
+ ],
+ "w_pin": [
+  "w",
+  "pin"
+ ],
+ "w_pot": [
+  "w",
+  "pot"
+ ],
+ "w_man": [
+  "w",
+  "man"
+ ],
+ "f_a_pig_in_a_pit": [
+  "f",
+  "a pig in a pit"
+ ],
+ "f_dig_in_the_pit": [
+  "f",
+  "Dig in the pit!"
+ ],
+ "f_the_man_and_the_dog": [
+  "f",
+  "the man and the dog"
+ ],
+ "f_dan_spins_it": [
+  "f",
+  "Dan spins it."
+ ],
+ "f_it_is_a_map": [
+  "f",
+  "It is a map."
+ ],
+ "l_dog_man": [
+  "l",
+  "dog",
+  "man"
+ ],
+ "f_sam_and_dan_dig_in_the_pit": [
+  "f",
+  "Sam and Dan dig in the pit."
+ ],
+ "f_sam_and_dan_sam_and_dan": [
+  "f",
+  "Sam and Dan, Sam and Dan!"
+ ],
+ "w_cat": [
+  "w",
+  "cat"
+ ],
+ "w_sun": [
+  "w",
+  "sun"
+ ],
+ "w_pen": [
+  "w",
+  "pen"
+ ],
+ "w_red": [
+  "w",
+  "red"
+ ],
+ "w_kid": [
+  "w",
+  "kid"
+ ],
+ "w_ten": [
+  "w",
+  "ten"
+ ],
+ "w_cup": [
+  "w",
+  "cup"
+ ],
+ "l_cat_kid": [
+  "l",
+  "cat",
+  "kid"
+ ],
+ "f_a_red_cup": [
+  "f",
+  "a red cup"
+ ],
+ "f_get_the_red_cup": [
+  "f",
+  "Get the red cup!"
+ ],
+ "f_the_cup_sits_on_a_mat": [
+  "f",
+  "The cup sits on a mat."
+ ],
+ "f_in_the_cup_a_map": [
+  "f",
+  "In the cup — a map!"
+ ],
+ "f_sam_and_dan_run": [
+  "f",
+  "Sam and Dan run."
+ ],
+ "f_run_get_the_red_cup_said_sam": [
+  "f",
+  "“Run! Get the red cup!” said Sam."
+ ],
+ "f_run_run_run_in_the_sun": [
+  "f",
+  "Run, run, run in the sun!"
+ ],
+ "w_hat": [
+  "w",
+  "hat"
+ ],
+ "w_hen": [
+  "w",
+  "hen"
+ ],
+ "w_hug": [
+  "w",
+  "hug"
+ ],
+ "w_bed": [
+  "w",
+  "bed"
+ ],
+ "w_bag": [
+  "w",
+  "bag"
+ ],
+ "w_bus": [
+  "w",
+  "bus"
+ ],
+ "w_leg": [
+  "w",
+  "leg"
+ ],
+ "w_lap": [
+  "w",
+  "lap"
+ ],
+ "l_hat_bus_jam_leg_fun": [
+  "l",
+  "hat",
+  "bus",
+  "jam",
+  "leg",
+  "fun"
+ ],
+ "w_jam": [
+  "w",
+  "jam"
+ ],
+ "f_a_big_red_bus": [
+  "f",
+  "a big red bus"
+ ],
+ "f_a_hen_in_a_hat": [
+  "f",
+  "a hen in a hat"
+ ],
+ "f_a_bag_on_a_bed": [
+  "f",
+  "a bag on a bed"
+ ],
+ "f_run_to_the_bus": [
+  "f",
+  "Run to the bus!"
+ ],
+ "l_hat_bus": [
+  "l",
+  "hat",
+  "bus"
+ ],
+ "f_sam_and_dan_run_to_the_bus_stop": [
+  "f",
+  "Sam and Dan run to the bus stop."
+ ],
+ "f_a_man_in_a_big_hat_sits_at_the_top_and_his_bag_is_on_his_lap": [
+  "f",
+  "A man in a big hat sits at the top, and his bag is on his lap."
+ ],
+ "f_hop_hop_hop_on_the_big_red_bus": [
+  "f",
+  "Hop, hop, hop on the big red bus!"
+ ],
+ "w_van": [
+  "w",
+  "van"
+ ],
+ "w_wet": [
+  "w",
+  "wet"
+ ],
+ "w_box": [
+  "w",
+  "box"
+ ],
+ "w_zip": [
+  "w",
+  "zip"
+ ],
+ "w_yes": [
+  "w",
+  "yes"
+ ],
+ "w_quiz": [
+  "w",
+  "quiz"
+ ],
+ "w_fox": [
+  "w",
+  "fox"
+ ],
+ "f_the_fox_is_in_the_box": [
+  "f",
+  "The fox is in the box."
+ ],
+ "f_zip_up_the_box": [
+  "f",
+  "Zip up the box!"
+ ],
+ "f_a_van_is_at_the_stop": [
+  "f",
+  "A van is at the stop."
+ ],
+ "f_my_dog_is_wet": [
+  "f",
+  "My dog is wet."
+ ],
+ "f_a_fox_in_a_box": [
+  "f",
+  "a fox in a box"
+ ],
+ "f_my_van_is_big": [
+  "f",
+  "My van is big."
+ ],
+ "l_van_wet": [
+  "l",
+  "van",
+  "wet"
+ ],
+ "f_sam_and_dan_get_off_the_bus_dan_has_the_bag": [
+  "f",
+  "Sam and Dan get off the bus. Dan has the bag."
+ ],
+ "f_the_box_is_big_it_has_a_zip": [
+  "f",
+  "The box is big. It has a zip."
+ ],
+ "f_zip_zap_zip_zap_zip_up_the_box": [
+  "f",
+  "Zip, zap, zip, zap — zip up the box!"
+ ],
+ "n_dog": [
+  "n",
+  "dog"
+ ],
+ "n_bus": [
+  "n",
+  "bus"
+ ],
+ "n_fox": [
+  "n",
+  "fox"
+ ],
+ "n_jet": [
+  "n",
+  "jet"
+ ],
+ "n_web": [
+  "n",
+  "web"
+ ],
+ "l_van_jet": [
+  "l",
+  "van",
+  "jet"
+ ],
+ "n_sam": [
+  "n",
+  "Sam"
+ ],
+ "f_sam_spells_it_s_a_m": [
+  "f",
+  "Sam spells it: S-A-M."
+ ],
+ "f_a_b_c_d_from_a_to_z": [
+  "f",
+  "A, B, C, D — from A to Z!"
+ ],
+ "w_tape": [
+  "w",
+  "tape"
+ ],
+ "w_pine": [
+  "w",
+  "pine"
+ ],
+ "w_hop": [
+  "w",
+  "hop"
+ ],
+ "w_hope": [
+  "w",
+  "hope"
+ ],
+ "w_cub": [
+  "w",
+  "cub"
+ ],
+ "w_cube": [
+  "w",
+  "cube"
+ ],
+ "w_bike": [
+  "w",
+  "bike"
+ ],
+ "w_cake": [
+  "w",
+  "cake"
+ ],
+ "w_home": [
+  "w",
+  "home"
+ ],
+ "w_nine": [
+  "w",
+  "nine"
+ ],
+ "f_sam_and_dan_have_one_bike": [
+  "f",
+  "Sam and Dan have one bike."
+ ],
+ "f_dan_rides_it_to_the_big_pine": [
+  "f",
+  "Dan rides it to the big pine."
+ ],
+ "f_sam_hides_the_code_in_a_hole": [
+  "f",
+  "Sam hides the code in a hole."
+ ],
+ "f_at_nine_at_the_pine": [
+  "f",
+  "At nine — at the pine!"
+ ],
+ "l_tape_bike": [
+  "l",
+  "tape",
+  "bike"
+ ],
+ "f_tap_tape_pin_pine": [
+  "f",
+  "Tap — tape! Pin — pine!"
+ ],
+ "w_ship": [
+  "w",
+  "ship"
+ ],
+ "w_fish": [
+  "w",
+  "fish"
+ ],
+ "w_shop": [
+  "w",
+  "shop"
+ ],
+ "w_chin": [
+  "w",
+  "chin"
+ ],
+ "w_chips": [
+  "w",
+  "chips"
+ ],
+ "w_much": [
+  "w",
+  "much"
+ ],
+ "w_thin": [
+  "w",
+  "thin"
+ ],
+ "w_bath": [
+  "w",
+  "bath"
+ ],
+ "f_fish_and_chips": [
+  "f",
+  "fish and chips"
+ ],
+ "f_a_big_red_ship": [
+  "f",
+  "a big red ship"
+ ],
+ "f_come_to_the_shop": [
+  "f",
+  "Come to the shop!"
+ ],
+ "l_ship_chip": [
+  "l",
+  "ship",
+  "chip"
+ ],
+ "f_a_man_in_a_big_hat_sits_with_fish_and_chips": [
+  "f",
+  "A man in a big hat sits with fish and chips."
+ ],
+ "f_he_chats_with_a_man_in_a_cap": [
+  "f",
+  "He chats with a man in a cap."
+ ],
+ "f_thin_and_thick_this_and_that": [
+  "f",
+  "Thin and thick, this and that."
+ ],
+ "i_e": [
+  "i",
+  "e"
+ ],
+ "i_g": [
+  "i",
+  "g"
+ ],
+ "i_r": [
+  "i",
+  "r"
+ ],
+ "i_j": [
+  "i",
+  "j"
+ ],
+ "i_y": [
+  "i",
+  "y"
+ ],
+ "i_w": [
+  "i",
+  "w"
+ ],
+ "w_moon": [
+  "w",
+  "moon"
+ ],
+ "w_tree": [
+  "w",
+  "tree"
+ ],
+ "w_park": [
+  "w",
+  "park"
+ ],
+ "w_green": [
+  "w",
+  "green"
+ ],
+ "w_book": [
+  "w",
+  "book"
+ ],
+ "w_car": [
+  "w",
+  "car"
+ ],
+ "w_sheep": [
+  "w",
+  "sheep"
+ ],
+ "w_food": [
+  "w",
+  "food"
+ ],
+ "l_tree_moon": [
+  "l",
+  "tree",
+  "moon"
+ ],
+ "f_sam_and_dan_get_to_the_park_at_noon": [
+  "f",
+  "Sam and Dan get to the park at noon."
+ ],
+ "f_sam_looks_in_in_the_car_is_a_teen_with_a_book": [
+  "f",
+  "Sam looks in. In the car is a teen with a book."
+ ],
+ "f_look_look_look_at_the_moon": [
+  "f",
+  "Look, look, look at the moon!"
+ ],
+ "w_web": [
+  "w",
+  "web"
+ ],
+ "w_kite": [
+  "w",
+  "kite"
+ ],
+ "w_bone": [
+  "w",
+  "bone"
+ ],
+ "f_the_club_is_in_the_park": [
+  "f",
+  "The club is in the park."
+ ],
+ "f_agent_x_has_a_box": [
+  "f",
+  "Agent X has a box."
+ ],
+ "f_meet_at_the_tree_at_noon": [
+  "f",
+  "Meet at the tree at noon!"
+ ],
+ "f_a_sheep_is_at_the_tree": [
+  "f",
+  "A sheep is at the tree."
+ ],
+ "l_ship_cake": [
+  "l",
+  "ship",
+  "cake"
+ ],
+ "w_nut": [
+  "w",
+  "nut"
+ ],
+ "w_drone": [
+  "w",
+  "drone"
+ ],
+ "w_octopus": [
+  "w",
+  "octopus"
+ ],
+ "w_guitar": [
+  "w",
+  "guitar"
+ ],
+ "w_key": [
+  "w",
+  "key"
+ ],
+ "w_egg": [
+  "w",
+  "egg"
+ ],
+ "w_umbrella": [
+  "w",
+  "umbrella"
+ ],
+ "w_rocket": [
+  "w",
+  "rocket"
+ ],
+ "w_headphones": [
+  "w",
+  "headphones"
+ ],
+ "w_basketball": [
+  "w",
+  "basketball"
+ ],
+ "w_fire": [
+  "w",
+  "fire"
+ ],
+ "w_laptop": [
+  "w",
+  "laptop"
+ ],
+ "w_jeans": [
+  "w",
+  "jeans"
+ ],
+ "i_a": [
+  "i",
+  "a"
+ ],
+ "i_i": [
+  "i",
+  "i"
+ ],
+ "i_o": [
+  "i",
+  "o"
+ ],
+ "i_u": [
+  "i",
+  "u"
+ ]
+}

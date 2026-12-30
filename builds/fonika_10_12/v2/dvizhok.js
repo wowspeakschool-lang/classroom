@@ -21,7 +21,7 @@ function go(n) {
  clearInterval(window._tm); clearInterval(window._bt); document.querySelectorAll('.flyc').forEach(x => x.remove());
  const L = list(); i = Math.max(0, Math.min(L.length - 1, n)); const s = L[i];
  opened = new Set(OLD); const si = S.indexOf(s); if (extra) NEW.forEach(l => opened.add(l)); else S.forEach((x, k) => { if (x.newl && k < si) opened.add(x.newl); });
- const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = `<div id="fit">${s.html()}</div>` + (s.t === 'Mission' ? '<div class="stamp top">TOP SECRET</div>' : ''); if (s.after) s.after(); fit();
+ const sc = document.getElementById('scr'); sc.style.animation = 'none'; sc.offsetHeight; sc.style.animation = ''; sc.innerHTML = `<div id="fit">${s.html()}</div>` + (s.t === 'Mission' ? '<div class="stamp top">TOP SECRET</div>' : ''); caption(s.t); if (s.after) s.after(); fit();
  document.getElementById('dots').innerHTML = L.map((x, k) => `<i onclick="go(${k})" class="${k === i ? 'on' : ''} ${x.plus ? 'p' : ''}" title="${x.t}"></i>`).join('');
  document.getElementById('prev').style.visibility = i ? 'visible' : 'hidden';
  document.getElementById('next').textContent = i === L.length - 1 ? (extra ? '← Back' : '🏁 Finish') : 'Next';

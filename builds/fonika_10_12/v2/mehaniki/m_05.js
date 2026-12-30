@@ -46,9 +46,10 @@ M['ear crossword'] = (c) => { vo(c.items.map(r => r[0])); const G = {}; const at
   const put = (a, b) => { if (a.dataset.u !== b.dataset.u) return false; b.textContent = a.dataset.u; b.classList.add('full', 'stepped'); a.style.visibility = 'hidden'; sound(a.dataset.u, b); if (!cells().length) { setTimeout(() => say(w), 700); fin5(box, done); } };
   dnd(src, cells, put); cells().forEach((q, j) => auto5(q, () => { const a = src().find(x => x.dataset.u === q.dataset.u); if (a) put(a, q); }, 2 + j)); } }); };
 // после истории: что где лежит — карточка едет к своему месту, потом открывается целая фраза
-M['where is it'] = (c) => { vo(c.items.map(r => r[2])); seq({ t: 'Where is it?', plus: c.plus, ins: ['read', 'drag'], items: c.items,
+M['where is it'] = (c) => { vo(c.items.map(r => r[2])); seq({ t: 'Where is it?', plus: c.plus, ins: ['read', 'ear', 'drag'], items: c.items,
  view: ([w]) => `<div class="m5-col" style="gap:14px"><button class="ltr" id="wh5" style="font-size:54px;height:86px;padding:0 40px"><span>${tw(w)}</span></button><div class="row" style="gap:30px;flex-wrap:nowrap">${c.places.map((p, j) => `<div class="pcard m5-pl" data-j="${j}">${img(p, 'height:136px;max-width:230px;aspect-ratio:auto')}</div>`).join('')}</div><button class="midw" id="wt5" style="font-size:40px;height:58px;padding:0 24px;border-radius:16px;visibility:hidden"></button></div>`,
  on: ([w, j, s], box, k, done) => { let ok = 0; const T = [...box.querySelectorAll('.m5-pl')], put = (a, t) => { if (ok) return; if (+t.dataset.j !== j) { no5(t); return false; } ok = 1; hit(t); t.append(a); a.classList.add('in'); const f = $('wt5'); f.innerHTML = tw(s); f.style.visibility = ''; f.onclick = () => say(s, f); say(s, f); fin5(box, done); };
+  T.forEach((t, m) => t.addEventListener('click', e => { if (e.isTrusted && !ok) { const r = c.items.find(r => r[1] === m); say(r[2], t); } }));
   dnd(() => ok ? [] : [$('wh5')], () => T, put); auto5(T[j], () => put($('wh5'), T[j])); } }); };
 // игра: Memory — слово и звук: пара = написанное слово и карточка, которая его говорит
 M['memory ear'] = (c) => { vo(c.items); seq({ t: 'Memory', extra: c.extra, plus: c.plus, ins: ['tap', 'read', 'ear'], items: [c.items],

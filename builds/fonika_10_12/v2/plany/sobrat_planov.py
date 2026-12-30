@@ -39,7 +39,7 @@ def plan(n):
      f'<div {BOX}><b>⭐ Extra, если осталось время</b>' + ''.join(f'<p style="margin:6px 0"><b>{e(a)}.</b> {e(b)}</p>' for a, b in P['extra']) + '</div>')
     return i, how, body
 Q = lambda s: '$p$' + s + '$p$'
-sql = ["create table if not exists classroom_backup_reading10_plany_20261230 as select b.* from classroom_blocks b join classroom_lessons l on l.id=b.lesson_id where l.unit_id='20fab441-430d-432f-b515-cb3575d424b0' and l.kind='lesson';", 'alter table classroom_backup_reading10_plany_20261230 enable row level security;']
+sql = ["create table if not exists classroom_backup_reading10_plany_20261230b as select b.* from classroom_blocks b join classroom_lessons l on l.id=b.lesson_id where l.unit_id='20fab441-430d-432f-b515-cb3575d424b0' and l.kind='lesson';", 'alter table classroom_backup_reading10_plany_20261230b enable row level security;']
 pv = ''
 for n in range(1, 11):
     i, a, b = plan(n); assert '$p$' not in a + b

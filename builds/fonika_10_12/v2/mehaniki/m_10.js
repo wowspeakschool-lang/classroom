@@ -100,9 +100,9 @@ M['u10 agent x'] = () => { vo('Who are you?', 'I am Agent X!'); add({ t: 'Agent 
 
 // вся история курса: прочитал строку — выбрал кадр — он встал в киноплёнку; в конце плёнка целиком, ребёнок рассказывает
 M['u10 course film'] = (c) => { vo(c.items.map(r => r[1])); const F = c.items.map(r => r[0]); let got = 0;
- seq({ t: 'Our story', ins: ['read', 'tap', 'order'], items: c.items,
- view: ([p, s, ...o], k) => { got = k; return `<div style="display:grid;gap:20px;place-items:center"><button class="tile midw" id="fls" style="padding:14px 36px;font-size:46px">${tw(s)}</button><div class="row" style="gap:22px;flex-wrap:nowrap">${shuf([p, ...o], k + 11).map(x => `<button class="flp10" data-p="${x}" ${x === p ? 'data-step' : ''}>${img(x)}</button>`).join('')}</div><div class="flm10">${F.map((x, j) => `<i>${j < k ? img(x) : `<b>${j + 1}</b>`}</i>`).join('')}</div></div>`; },
- on: ([p, s], box, k, done) => { let ok = false; $('fls').onclick = () => ok && say(s, $('fls'));
+ seq({ t: 'Our story', ins: ['read', 'ear', 'tap'], items: c.items,
+ view: ([p, s, ...o], k) => { got = k; return `<div style="display:grid;gap:20px;place-items:center"><button class="tile midw" id="fls" data-step="0" style="padding:14px 36px;font-size:46px">${tw(s)} <span style="display:inline-block;width:44px;color:var(--pur);vertical-align:-8px">${svg('snd')}</span></button><div class="row" style="gap:22px;flex-wrap:nowrap">${shuf([p, ...o], k + 11).map(x => `<button class="flp10" data-p="${x}" ${x === p ? 'data-step' : ''}>${img(x)}</button>`).join('')}</div><div class="flm10">${F.map((x, j) => `<i>${j < k ? img(x) : `<b>${j + 1}</b>`}</i>`).join('')}</div></div>`; },
+ on: ([p, s], box, k, done) => { let ok = false; $('fls').onclick = () => say(s, $('fls'));
   box.querySelectorAll('.flp10').forEach(b => b.onclick = () => { if (ok) return; if (b.dataset.p !== p) return miss(b); ok = true; hit(b); box.querySelectorAll('.flp10').forEach(x => { if (x !== b) x.style.opacity = .25; }); box.querySelectorAll('.flm10 i')[k].innerHTML = img(p); say(s, $('fls')); done();
    if (k === F.length - 1) setTimeout(() => { if (!live10(b)) return; delete $('fit').dataset.z; box.innerHTML = `<div class="flg10">${c.items.map(([x, t], j) => `<button data-j="${j}">${img(x)}<b>${j + 1}</b></button>`).join('')}</div>`; box.querySelectorAll('.flg10 button').forEach(q => q.onclick = () => say(c.items[q.dataset.j][1], q)); }, 2600); }); } }); };
 

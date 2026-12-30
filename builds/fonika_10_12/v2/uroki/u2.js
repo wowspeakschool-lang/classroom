@@ -5,7 +5,7 @@ const D = { n: 2, title: 'Dig in the Pit', old: 'satpi', new: 'nmdog',
  pic: { dog: 'u3t/dog', map: 'u3t/map', pig: 'u3t/pig', top: 'obj/top', man: 'geroi/man_stand', pot: 'u3t/pot', pan: 'u3t/pan', sam: 'u3t/sam_stand', dan: 'u3t/dan_stand', dig: 'geroi/dan_dig' },
  read: [['the dog', 'u3t/dog'], ['a map', 'u3t/map'], ['the man and the dog', 'frazy/man_dog']],
  parts: [['sceny/u2_story', ['Sam and Dan dig in the pit.', 'Dig, dig, dig!']], ['obj/tin', ['Dan stops. A tin!', 'In the tin — a top!', 'Dan spins it: spin, spin, spin!']]],
- tf: [['Sam and Dan dig.', 1, 0], ['In the tin — a pig.', 0, 1], ['Dan spins the top.', 1, 1]],
+ tf: [['Sam and Dan dig.', 'Sam and Dan dig.'], ['In the tin — a top.', 'In the tin — a pig.'], ['Dan stops.', 'Sam stops.'], ['Dan spins it.', 'Dan spins it.']],
  can: ['I can read n, m, d, o, g', 'I can read dog, map, pig', 'I can write new words', 'I can read a message'], words: '40+' };
 //----
 C.mission();
