@@ -3,10 +3,10 @@ import sys,json,os,textwrap
 from PIL import Image,ImageDraw,ImageFont
 Z,ar,n0=sys.argv[1],sys.argv[2],int(sys.argv[3]); D=os.path.dirname(os.path.abspath(__file__)); M='/home/user/classroom/media/gg4/'
 F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',28); os.makedirs(Z,exist_ok=True)
-K=[];S=[]
+K=[];S=[]   # картинки, которых нет в media (ушли на переделку), пропускаем
 for x in json.load(open(D+'/../prompty/listy.json')):
     if x['arh'].startswith(ar+'_'): (S if x['vid'] in('komiks',) or x['vid'].startswith('scena') else K).extend(x['kart'])
-nm={}; 
+K=[k for k in K if os.path.exists(M+k+'.webp')]; S=[k for k in S if os.path.exists(M+k+'.webp')]; nm={}
 for i,k in enumerate(K+S): nm[k]=n0+i
 def list_(N,c,w,h,f):
     r=-(-len(N)//c); P=Image.new('RGB',(w*c,(h+44)*r),'white'); d=ImageDraw.Draw(P)
