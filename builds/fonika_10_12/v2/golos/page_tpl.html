@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Отметить слова Reading Club</title><style>
+body{font:16px/1.4 system-ui,sans-serif;margin:20px auto 190px;max-width:1160px;padding:0 14px;color:#2b1e12;background:#fbf7ef}h1{margin-bottom:6px}h2{margin:26px 0 10px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:8px}.w{grid-template-columns:repeat(auto-fill,minmax(min(100%,500px),1fr))}
+.r{background:#fff;border:2px solid #e6dcc8;border-radius:10px;padding:8px 10px;display:flex;align-items:center;gap:7px}.r i{color:#7d6a4b;font-style:normal;font-size:13px;width:28px;flex:none}.r b{flex:1 0 auto}.w .r b{flex:1;min-width:0}
+button{border:0;border-radius:8px;padding:8px 11px;background:#23395b;color:#fff;font:inherit;cursor:pointer;white-space:nowrap}.o{background:#eadfca;color:#5b4a33}.m{background:#fff;color:#a3341f;box-shadow:inset 0 0 0 1.5px #d9a79a;font-size:14px}.on{outline:3px solid #e8a33d}
+.r.bad{border-color:#c4442c;background:#fdeeea}.r.bad .m{background:#c4442c;color:#fff;box-shadow:none}
+#bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #e6dcc8;box-shadow:0 -6px 18px rgba(60,40,10,.12)}#bar>div{max-width:1160px;margin:auto;padding:12px 14px;display:grid;gap:8px}
+#bar .t{display:flex;gap:10px;align-items:center;flex-wrap:wrap}#bar .t b{flex:1}#bar .t button:disabled{opacity:.4;cursor:default}#cl{background:#eadfca;color:#5b4a33}
+textarea{width:100%;box-sizing:border-box;height:62px;font:15px/1.4 system-ui;padding:8px 10px;border:1.5px solid #d8c9a8;border-radius:8px;resize:vertical;color:inherit}
+@media(max-width:480px){.r{gap:5px;padding:8px 7px}.r i{width:22px}button{padding:8px 8px;font-size:15px}}</style><h1>Слова Reading Club: отметьте, что не нравится</h1><p>Нажмите «сейчас», послушайте. Плохо звучит — нажмите «плохо». Внизу сам соберётся список: скопируйте его и пришлите в чат. В домашках слово звучит дважды.</p>
+@@
+<div id="bar"><div><div class="t"><b id="c">Пока ничего не отмечено</b><button id="cl" disabled>Снять все</button><button id="cp" disabled>Скопировать список</button></div><textarea id="ls" readonly aria-label="Список отмеченных" placeholder="Здесь появятся номера и слова"></textarea></div></div>
+<script>
+const K='rc10_slova',$=x=>document.getElementById(x),rows=[...document.querySelectorAll('.r')],a=new Audio;let bad=new Set;
+try{bad=new Set(JSON.parse(localStorage.getItem(K)||'[]'))}catch(e){}
+function draw(){rows.forEach(r=>{const b=bad.has(r.dataset.n);r.classList.toggle('bad',b);r.querySelector('.m').setAttribute('aria-pressed',b)});
+ const L=rows.filter(r=>bad.has(r.dataset.n));$('ls').value=L.length?'70 не нравятся: '+L.map(r=>r.dataset.n+' '+r.dataset.w).join('; '):'';$('c').textContent=L.length?'Отмечено: '+L.length:'Пока ничего не отмечено';$('cp').disabled=$('cl').disabled=!L.length;$('cp').textContent='Скопировать список';
+ try{localStorage.setItem(K,JSON.stringify([...bad]))}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.classList.contains('m')){const n=b.closest('.r').dataset.n;bad.has(n)?bad.delete(n):bad.add(n);return draw()}
+ if(b.id==='cl'){bad.clear();return draw()}
+ if(b.id==='cp'){const t=$('ls');t.focus();t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  const done=()=>b.textContent='Скопировано ✓',no=()=>b.textContent='Выделено — нажмите Ctrl+C';if(ok)return done();if(navigator.clipboard)navigator.clipboard.writeText(t.value).then(done,no);else no();return}
+ if(b.dataset.a){document.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');a.src=b.dataset.a;a.play();a.onended=()=>b.classList.remove('on')}});
+draw();
+</script></html>
