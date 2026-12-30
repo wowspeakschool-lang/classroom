@@ -3063,7 +3063,7 @@
     "audio": "",
     "questions": [
      {
-      "q": "What was Rita wearing at the party?",
+      "q": "What was Sally wearing at the party?",
       "type": "single",
       "correct": [
        1
@@ -3081,7 +3081,7 @@
       ]
      },
      {
-      "q": "What colour is Rita’s hair now?",
+      "q": "What colour is Sally’s hair now?",
       "type": "single",
       "correct": [
        2
@@ -3106,7 +3106,7 @@
       ],
       "options": [
        {
-        "text": "Rita"
+        "text": "Sally"
        },
        {
         "text": "Paul"
@@ -3499,5 +3499,5 @@
    "Героиня во всех кадрах одна: девочка 13 лет, каштановый хвост, жёлтый свитер. 1. девочка на кухне ставит на стол красивый торт, только что из духовки; 2. девочка в другой комнате болтает по телефону и смеётся; 3. девочка вбежала на кухню и в ужасе: торт на полу, две собаки его едят, стол пустой; 4. девочка в кондитерской покупает другой торт, грустно смотрит в пустой кошелёк"
   ]
  ],
- "listening": "Last Saturday Anna’s family had a party for her grandmother’s birthday. Her cousins Rita, Paul and Oscar were there too.\nRita is seventeen. She usually wears jeans, but at the party she was wearing a striped dress. Her mum was wearing a floral dress. Rita’s hair was brown last year. Then she dyed it pink. Now it’s blue!\nOscar is very shy. When the party started, he was reading a book in the kitchen. Paul was telling jokes and Rita was helping with the food.\nEverybody brought a present. Rita gave Grandma a necklace, Paul gave her a handbag and Oscar gave her a bracelet. He made it himself!\nAnna was dancing and Paul was taking photos. Then Grandma started to cut the cake. While she was cutting it, the lights went out! Nobody was scared. They all sang ‘Happy Birthday’ in the dark."
+ "listening": "Last Saturday Anna’s family had a party for her grandmother’s birthday. Her cousins Sally, Paul and Oscar were there too.\nSally is seventeen. She usually wears jeans, but at the party she was wearing a striped dress. Her mum was wearing a floral dress. Sally’s hair was brown last year. Then she dyed it pink. Now it’s blue!\nOscar is very shy. When the party started, he was reading a book in the kitchen. Paul was telling jokes and Sally was helping with the food.\nEverybody brought a present. Sally gave Grandma a necklace, Paul gave her a handbag and Oscar gave her a bracelet. He made it himself!\nAnna was dancing and Paul was taking photos. Then Grandma started to cut the cake. While she was cutting it, the lights went out! Nobody was scared. They all sang ‘Happy Birthday’ in the dark."
 }

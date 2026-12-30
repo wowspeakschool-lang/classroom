@@ -191,13 +191,13 @@ UROKI = [
  poka(1,'Congratulations! You’ve finished Unit 3. Good luck with the test!')]),
 ]
 
-LISTENING = '''Mia, Jack and Sam are at an adventure camp in Scotland. They have already tried lots of new things.
-Mia is mad about horse riding, and she does it every morning. Her mum thinks it’s too dangerous. Mia has also been rock climbing, but she didn’t enjoy it because it was too difficult.
+LISTENING = '''Emma, Jack and Sam are at an adventure camp in Scotland. They have already tried lots of new things.
+Emma is mad about horse riding, and she does it every morning. Her mum thinks it’s too dangerous. Emma has also been rock climbing, but she didn’t enjoy it because it was too difficult.
 Jack loves scuba diving. His dream is to dive in the sea. Today he wanted to have his lesson in the swimming pool, but the water was too cold, so he had it in the lake. He has just bought a new snorkel mask.
 Sam hasn’t been scuba diving yet. He loves rock climbing, but yesterday he lost his helmet. So this morning he played tennis, and he broke his racket!
-Tomorrow there is a big swimming competition. Mia and Jack are going to compete in it. Sam isn’t a very good swimmer, so he’s going to support his friends.'''
+Tomorrow there is a big swimming competition. Emma and Jack are going to compete in it. Sam isn’t a very good swimmer, so he’s going to support his friends.'''
 SPISOK = [('What activity does Sam love?',['horse riding','rock climbing','scuba diving'],1),
- ('Why didn’t Mia enjoy rock climbing?',['It was too dangerous.','It was too cold.','It was too difficult.'],2),
+ ('Why didn’t Emma enjoy rock climbing?',['It was too dangerous.','It was too cold.','It was too difficult.'],2),
  ('Where did Jack have his lesson today?',['in the swimming pool','in the lake','in the sea'],1),
  ('What did Sam lose yesterday?',['his racket','his mask','his helmet'],2),
  ('What is Sam going to do tomorrow?',['play tennis','support his friends','compete'],1)]
