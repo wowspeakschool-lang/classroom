@@ -157,5 +157,5 @@
 3. Blending раньше чтения слов: сначала показать, как слово складывается и читается, потом читать и писать слова.
    Проверено по урокам — до Blending стоят задания, где слова уже надо читать: 1 — Listen & choose, Copy; 2 — Odd one out,
    Word building; 3 — Copy; 4 — Word building; 5 — Odd one out, Word chain; 6 — Listen & choose, Copy;
-   7 — Hear it (Long or short); 8 — Listen & choose; 9 — Sound sort. Урок 10 — порядок верный.
+   8 — Listen & choose; 9 — Sound sort. Уроки 7 и 10 — порядок верный (в уроке 7 до Blending только картинки и звук).
    Новый порядок: буквы → Hear it на слух → Write it (буквы) → Blending → чтение слов → запись слов. Планы — следом.
