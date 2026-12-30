@@ -18,9 +18,12 @@ def rezat(a,c,r,N):
     print('  клетки без картинки в списке:',{k:sum(t[1] for t in v) for k,v in cl.items() if k>=len(N)} or 'нет')
     for k,nm in enumerate(N):
         T=cl[k]; b=max(T,key=lambda t:t[1]); T=[t for t in T if t[1]>=150 or (t[2]>b[2]-40 and t[3]<b[3]+40 and t[4]>b[4]-40 and t[5]<b[5]+40)]
-        m=np.isin(lab,[t[0] for t in T]); o=(lab>0)&~m; m=nd.binary_dilation(m,iterations=4)&~o
-        y=x.copy(); y[~m,3]=0; y[y[...,3]<14,3]=0; ys,xs=np.where(y[...,3]>16)
+        m=np.isin(lab,[t[0] for t in T]); o=(lab>0)&~m; 
+        ves=np.clip(1.25-nd.distance_transform_edt(~m)/24,0,1)*np.clip(nd.distance_transform_edt(~o)/6 if o.any() else 1,0,1); ves[m]=1   # мягкая тень вместо рваного края
+        y=x.copy(); y[...,3]=(y[...,3]*ves).astype('uint8'); y[y[...,3]<6,3]=0; ys,xs=np.where(y[...,3]>20)
         kr=[xs.min()<=1,ys.min()<=1,xs.max()>=W-2,ys.max()>=H-2]
+        if nm in TAYAT:   # предмет упёрся в край листа - растворяем край
+            l,p=TAYAT[nm]; X=np.arange(W); y[...,3]=(y[...,3]*(np.clip((X-xs.min())/max(l,1),0,1) if l else 1)*(np.clip((xs.max()-X)/max(p,1),0,1) if p else 1)).astype('uint8')
         out[nm]=Image.fromarray(y).crop((xs.min(),ys.min(),xs.max()+1,ys.max()+1)); print('  ',nm,out[nm].size,'КРАЙ' if any(kr) else '')
     return out
 def kv(im,k=600,p=.08):
@@ -30,6 +33,7 @@ def yarlyk(im,x0,y0,x1,y1):
     """Затираем псевдонадпись на вороте: построчно тянем цвет от левого края к правому."""
     a=np.asarray(im).astype(float).copy(); l=a[y0:y1,x0-5:x0].mean(1); r=a[y0:y1,x1:x1+5].mean(1); t=np.linspace(0,1,x1-x0)[None,:,None]
     a[y0:y1,x0:x1]=l[:,None]*(1-t)+r[:,None]*t; return Image.fromarray(a.astype('uint8'))
+TAYAT={'u2/firefighter':(22,70),'u7/click_on':(0,14),'u7/turn_up':(0,14),'u7/turn_down':(0,14)}
 YARLYK={'u1/spotted':(290,76,311,101),'u1/floral':(289,77,314,105)}
 def polosy(v,poro,minw):
     """Участки, где не белое."""

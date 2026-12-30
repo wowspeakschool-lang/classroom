@@ -15,4 +15,4 @@ def list_(N,c,w,h,f):
         P.paste(a,(x+(w-a.width)//2,y+(h-a.height)//2)); d.rectangle([x,y,x+w-1,y+h+43],outline='#bbb'); d.text((x+12,y+h+4),f'{nm[k]}. {k.split("/")[1].replace("_"," ")}',font=F,fill='black')
     P.save(f'{Z}/{f}.jpg',quality=88); print(f,P.size,len(N))
 for j in range(0,len(K),12): list_(K[j:j+12],3,520,520,f'Архив {ar} - карточки {j//12+1}')
-if S: list_(S,2,900,760,f'Архив {ar} - сцены')
+for j in range(0,len(S),6): list_(S[j:j+6],2,900,760,f'Архив {ar} - сцены {j//6+1}')
