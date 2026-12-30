@@ -27,16 +27,16 @@ def gaps(title,mode,lines,fn,**k):
 def dictation(words,title='Послушай слово и напиши его.',**k): return ('exact_input',{'title':title,'items':[{'prompt':'','accept':[x],**w(x)} for x in words],**k})
 def read(words):
     x=[y.strip() for y in words.split(sp)]; s=x[:2]
-    return ('speaking',{'title':'Прочитай слова вслух и запиши себя 🎤','html':f'<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">{words}</p>','sample':au('l',*[y.lower() for y in s]),'sample_tts':mark(', '.join(y.lower() for y in s)),'needs_review':True})
+    return ('speaking',{'title':'Прочитай слова вслух и запиши себя\u00a0🎤','html':f'<p style="font-size:1.5em;line-height:1.7;word-spacing:.4em">{words.replace(sp,chr(160)+"· ")}</p>','sample':au('l',*[y.lower() for y in s]),'sample_tts':mark(', '.join(y.lower() for y in s)),'needs_review':True})
 def aloud(title,lines,pic=None,size='1.25em',sample=None,box=''):
-    s=sample or re.sub('<[^>]+>','',lines[0]); p=f'<p><img src="{M}{pic}.webp" alt="" style="height:auto;max-width:100%;border-radius:12px"></p>' if pic else ''
+    s=sample or re.sub('<[^>]+>','',lines[0]); p=f'<p><img src="{M}{pic}.webp" alt="" style="width:340px;height:auto;max-width:100%;border-radius:12px"></p>' if pic else ''
     return ('speaking',{'title':title,'html':f'{p}<p style="font-size:{size};line-height:1.6{box}">{"<br>".join(lines)}</p>','sample':f(s)['audio'],'sample_tts':mark(s),'needs_review':True})
-story=lambda lines,pic,part='',s=None:aloud(f'Прочитай историю вслух{part} и запиши себя 🎤',lines,pic,sample=s)
-chant=lambda *l,s=None:aloud('Прочитай вслух скороговорку и запиши себя 🎤',list(l),size='1.3em',sample=s)
+story=lambda lines,pic,part='',s=None:aloud(f'Прочитай историю вслух{part} и запиши себя\u00a0🎤',lines,pic,sample=s)
+chant=lambda *l,s=None:aloud('Прочитай вслух скороговорку и запиши себя\u00a0🎤',list(l),size='1.3em',sample=s)
 def sortw(title,groups): return ('sort',{'title':title,'groups':[{'name':'','audio':Z+s+'.mp3','items':[{'text':x} for x in ws]} for s,ws in groups]})
 def sortear(title,groups):
     n=0; G=[]; allw=[x for _,ws in groups for x in ws]; order=sorted(range(len(allw)),key=lambda i:(i*3+1)%len(allw) if len(allw)%3 else (i*5+1)%len(allw)); num={allw[i]:k+1 for k,i in enumerate(order)}
-    for s,ws in groups: G.append({'name':'','audio':Z+s+'.mp3','items':[{'text':'','image':f'{ST}site/media/shared/listen/n{num[x]}.webp',**w(x)} for x in ws]})
+    for s,ws in groups: G.append({'name':'','audio':Z+s+'.mp3','items':[{'text':str(num[x]),**w(x)} for x in ws]})
     return ('sort',{'title':title,'groups':G})
 def match_ear(title,pairs): return ('match',{'title':title,'pairs':[{'left':'🔊','left_audio':w(a)['audio'],'left_audio_tts':mark(a),'right':b} for a,b in pairs]})
 def cipher(n,words): return ('exact_input',{'title':'Расшифруй слово и напиши его буквами. Ключ — рядом.','material':f'<p><img src="{M}shifr/key_{n}.webp" alt="" style="width:100%;max-width:520px;height:auto"></p>','items':[{'prompt':'','image':f'{M}shifr/w_{n}_{k+1}.webp','accept':[x]} for k,x in enumerate(words)]})
@@ -49,7 +49,7 @@ H[1]=[K(1),K(2),K(3),
  ('match',{'title':'Найди то же слово большими буквами.','pairs':[{'left':x,'right':x.upper()} for x in ['sat','tip','pat','sit','taps','pits']]}),
  gaps('Послушай строку и вставь слово, которое услышал.','drag',['I __tap__ it.','I __sit__.','I __pat__ it.','I __tip__ it.'],f,bank=['tap','sit','pat','tip','pit']),
  read('sat · TAP · pit · SIP · tip · PAT · sit · SAP · it · AT · taps · PITS'),
- aloud('Прочитай записку вслух и запиши себя 🎤',['Tap, tap, tap! I tap it.','I tip it.','I sit.','I sat. I sip it.','<i>— Agent X</i>'],'sceny/u1_story',sample='Tap, tap, tap! I tap it.',box=';background:#FFFDF6;border:2px dashed #D9C9A8;border-radius:14px;padding:12px 16px'),
+ aloud('Прочитай записку вслух и запиши себя\u00a0🎤',['Tap, tap, tap! I tap it.','I tip it.','I sit.','I sat. I sip it.','<i>— Agent X</i>'],'sceny/u1_story',sample='Tap, tap, tap! I tap it.',box=';background:#FFFDF6;border:2px dashed #D9C9A8;border-radius:14px;padding:12px 16px'),
  chant('Tap, tap, tap!','I sit. I tap.','Pat sits. Pat taps.','Tap it, Pat! Tap it!'),K(11)]
 H[2]=[K(1),K(2),K(3),
  gaps('Послушай слово и выбери пропущенную букву.','choice',['d__o__g','m__a__p','p__i__n','p__o__t','m__a__n'],w,choices=[['a','i'],['i','o'],['a','o'],['a','i'],['i','o']]),
@@ -66,7 +66,7 @@ H[3]=[K(1),K(2),K(3),K(4),K(5),
  letters(['cat','sun','red','ten']),
  gaps('Послушай слово и впиши пропущенную букву.','type',['p__e__n','c__u__p','r__e__d','s__u__n','c__a__t'],w),
  read('cat · KID · pen · SUN · red · CUP · rat · NET · dog · MAP · sit · TAP'),
- aloud('Прочитай фразы вслух и запиши себя 🎤',['a red cup','A PET RAT','Sam and Dan','GET THE PEN!','Run, Dan, run!'],size='1.4em'),
+ aloud('Прочитай фразы вслух и запиши себя\u00a0🎤',['a red cup','A PET RAT','Sam and Dan','GET THE PEN!','Run, Dan, run!'],size='1.4em'),
  gaps('Послушай строку и вставь слово, которое услышал.','drag',['Get the red __cup__!','The cup sits on a __mat__.','In the cup — a __map__!','Sam and Dan __run__.'],f,bank=['cup','mat','map','run','pen']),
  story(['“Run! Get the red cup!” said Sam.','The red cup sits on a mat.','Dan gets it. In the cup — a map!','Sam and Dan run.'],'u3/scene_cup'),
  chant('Run, run, run in the sun!','Get a cup, get a nut!','A red cat, a red pen,','Ten red cups — run, run, run!'),K(15)]
