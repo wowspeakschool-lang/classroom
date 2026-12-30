@@ -449,7 +449,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Present Perfect: ever и never</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Что человек уже сделал или пробовал в жизни. Когда именно, не говорим.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Да</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Нет</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>have</b> (I, you, we, they) или <b>has</b> (he, she, it) + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>haven’t</b> или <b>hasn’t</b> + третья форма</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">They’ve won.</b><br><span style=\"color:#6B7280;font-size:14px\">Они победили.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">He hasn’t won.</b><br><span style=\"color:#6B7280;font-size:14px\">Он не победил.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Has he won? — Yes, he has. / No, he hasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Он победил? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Have you ever written a poem?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты когда-нибудь писал стихи?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She’s never flown in a plane.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она никогда не летала на самолёте.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Третья форма глагола</b><br>Правильный глагол, <b style=\"white-space:nowrap\">-ed</b>: <b>play → played, dance → danced, study → studied, cancel → cancelled</b><br>Неправильный запоминаем: <b>write → written</b>, <b>fly → flown</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 go → been</b><br><b>I’ve never been to Paris.</b> Я никогда не был в Париже.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>He have won</b> ✗ → <b>He has won</b> ✓<br><b>I haven’t never flown</b> ✗ → <b>I’ve never flown</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Present Perfect: ever и never</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Что человек уже сделал или пробовал в жизни. Когда именно, не говорим.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Да</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Нет</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>have</b> (I, you, we, they) или <b>has</b> (he, she, it) + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>haven’t</b> или <b>hasn’t</b> + третья форма</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">They’ve won.</b><br><span style=\"color:#6B7280;font-size:14px\">Они победили.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">He hasn’t won.</b><br><span style=\"color:#6B7280;font-size:14px\">Он не победил.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Has he won? — Yes, he has. / No, he hasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Он победил? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Have you ever written a poem?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты когда-нибудь писал стихи?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She’s never flown in a plane.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она никогда не летала на самолёте.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Третья форма глагола</b><br>Правильный глагол, <b style=\"white-space:nowrap\">-ed</b>: <b>play → played, dance → danced, study → studied, cancel → cancelled</b><br>Неправильный запоминаем: <b>write → written</b>, <b>fly → flown</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 ever и never</b><br><b>ever</b> (когда-нибудь) ставим в вопросе, <b>never</b> (никогда) в предложении без not. Оба слова стоят перед третьей формой.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 go → been или gone</b><br><b>I’ve been to Paris.</b> Я был в Париже (съездил и вернулся).<br><b>He’s gone to Paris.</b> Он уехал в Париж (его ещё нет).</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>He have won</b> ✗ → <b>He has won</b> ✓<br><b>I haven’t never flown</b> ✗ → <b>I’ve never flown</b> ✓</div></div></div>"
      }
     ],
     [
@@ -756,7 +756,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · just, already, yet</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Эти слова ставим с <b>Present Perfect</b>. Они показывают, сделано дело или ещё нет.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:38%\">Слово</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:62%\">Где стоит</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>just</b>, только что</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">между have/has и глаголом</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>already</b>, уже</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">между have/has и глаголом</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>yet</b>, ещё не</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">в конце предложения с haven’t/hasn’t</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>yet</b>, уже</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">в конце вопроса</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Примеры</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’ve just seen the weather forecast.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я только что посмотрел прогноз погоды.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Dad’s already paid for the petrol.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Папа уже заплатил за бензин.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She hasn’t opened the guide book yet.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она ещё не открыла путеводитель.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Have you called Granny yet? — Yes, I have. / No, I haven’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты уже позвонил бабушке? — Да. / Нет.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Краткая форма</b><br><b>’ve</b> — это <b>have</b>, а <b>’s</b> здесь — это <b>has</b>: <b>she’s paid = she has paid</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I haven’t called already</b> ✗ → <b>I haven’t called yet</b> ✓<br><b>He has paid just</b> ✗ → <b>He has just paid</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · just, already, yet</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Эти слова ставим с <b>Present Perfect</b>. Они показывают, сделано дело или ещё нет.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:38%\">Слово</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:62%\">Где стоит</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>just</b>, только что</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">между have/has и глаголом</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>already</b>, уже</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">между have/has и глаголом</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>yet</b>, ещё не</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">в конце предложения с haven’t/hasn’t</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>yet</b>, уже</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">в конце вопроса</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Примеры</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’ve just seen the weather forecast.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я только что посмотрел прогноз погоды.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Dad’s already paid for the petrol.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Папа уже заплатил за бензин.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She hasn’t opened the guide book yet.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она ещё не открыла путеводитель.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Has Dad called Granny yet? — Yes, he has. / No, he hasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Папа уже позвонил бабушке? — Да. / Нет.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Краткая форма</b><br><b>’ve</b> — это <b>have</b>, а <b>’s</b> здесь — это <b>has</b>: <b>she’s paid = she has paid</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I haven’t called already</b> ✗ → <b>I haven’t called yet</b> ✓<br><b>He has paid just</b> ✗ → <b>He has just paid</b> ✓</div></div></div>"
      }
     ],
     [
@@ -1061,7 +1061,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Объясняем, что и как делать</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух. Ребята собирают футбольные ворота.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Спрашиваем, как сделать</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How do I put the net on?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как мне надеть сетку?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What’s the first step?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">С чего начать?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What do I have to do next?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что мне нужно делать дальше?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Объясняем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Put this post here.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Поставь эту стойку сюда.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Next, put the goal upright.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Затем поставь ворота прямо.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Be careful.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Будь внимателен.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Don’t kick the ball too hard.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не бей по мячу слишком сильно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Try not to kick the ball too hard.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Постарайся не бить по мячу слишком сильно.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Говорим по порядку</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Before you begin, …</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Прежде чем начать, …</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">First, … Then, … Next, … Finally, …</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сначала… Потом… Затем… И наконец…</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строится</b><br>Просим что-то сделать: сразу глагол, <b>Put…</b><br>Просим не делать: <b>Don’t</b> или <b>Try not to</b> + глагол</div></div></div>",
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Объясняем, что и как делать</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух. Ребята собирают футбольные ворота.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Спрашиваем, как сделать</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How do I put the net on?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как мне надеть сетку?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What’s the first step?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Какой первый шаг?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What do I have to do next?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что мне нужно делать дальше?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Объясняем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Put this post here.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Поставь эту стойку сюда.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Next, put the goal upright.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Затем поставь ворота прямо.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Be careful.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Будь внимателен.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Don’t kick the ball too hard.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не бей по мячу слишком сильно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Try not to kick the ball too hard.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Постарайся не бить по мячу слишком сильно.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Говорим по порядку</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Before you begin, …</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Прежде чем начать, …</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">First, … Then, … Next, … Finally, …</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сначала… Потом… Затем… И наконец…</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строится</b><br>Просим что-то сделать: сразу глагол, <b>Put…</b><br>Просим не делать: <b>Don’t</b> или <b>Try not to</b> + глагол</div></div></div>",
       "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A07.mp3"
      }
     ],
@@ -1236,7 +1236,7 @@
      {
       "title": "An alien wants to use your laptop! Read the instructions and complete the dialogue. Use one to three words in each space.",
       "mode": "type",
-      "text": "Alien: How do I use this laptop?\nYou: Look at instruction 1. Before you __begin|start|use it|use the laptop__, plug the laptop in and charge it.\nAlien: OK. I’ve charged it. What do I __have|need__ to do now?\nYou: Look at instruction 2. __First|Next|Now|Then|First of all__, press the ‘On’ button and wait. __Then|Next|After that|Now__, write the password.\nAlien: But I haven’t got one!\nYou: Use mine: Fred89. Finally, __press|hit|click__ ‘ENTER’. Now you can use the laptop! But be careful and __don’t|do not|try not to|never__ spill your coffee on the laptop!",
+      "text": "Alien: How do I use this laptop?\nYou: Look at instruction 1. Before you __begin|start|use it|use the laptop|use this laptop|turn it on|switch it on|start using it__, plug the laptop in and charge it.\nAlien: OK. I’ve charged it. What do I __have|need__ to do now?\nYou: Look at instruction 2. __First|Firstly|Next|Now|Then|First of all__, press the ‘On’ button and wait. __Then|Next|After that|Now|Second|Secondly__, write the password.\nAlien: But I haven’t got one!\nYou: Use mine: Fred89. Finally, __press|hit|click|push|tap__ ‘ENTER’. Now you can use the laptop! But be careful and __don’t|do not|try not to|never__ spill your coffee on the laptop!",
       "material": "<h3>How to use a laptop</h3><p><b>1</b> Plug the laptop in and charge it for 24 hours.</p><p><b>2</b> Press the ‘On’ button. Wait. Write the password. Press ‘ENTER’.</p><p><b>3</b> Don’t spill anything on the laptop!</p>"
      }
     ],
@@ -1430,7 +1430,7 @@
        },
        {
         "text": "cross-country skiing",
-        "translation": "бег на лыжах по равнине",
+        "translation": "катание на беговых лыжах",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/cross_country_skiing.webp",
         "audio": "",
         "audio_tts": {
@@ -1481,7 +1481,7 @@
        {
         "text": "win a match",
         "translation": "выиграть матч",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/win_competition.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/win_match.webp",
         "audio": "",
         "audio_tts": {
          "text": "win a match.",
@@ -1646,10 +1646,10 @@
         "name": "Greg and Tanya",
         "items": [
          {
-          "text": "like scuba diving"
+          "text": "enjoys scuba diving"
          },
          {
-          "text": "like cross-country skiing"
+          "text": "enjoys cross-country skiing"
          }
         ]
        }
@@ -1869,7 +1869,7 @@
        },
        {
         "text": "snorkel mask",
-        "translation": "маска для плавания",
+        "translation": "маска для плавания с трубкой",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/snorkel_mask.webp",
         "audio": "",
         "audio_tts": {
@@ -2294,13 +2294,13 @@
      {
       "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
       "mode": "type",
-      "text": "My parents often go __hiking__ (h…g) in the mountains.\nEverybody knows her name. She’s a __famous__ (f…s) singer.\nThe prince lives in a big old __castle__ (c…e).\nDan wears white clothes and a belt at his __taekwondo__ (t…o) lessons.\nYou can see beautiful fish when you go __scuba__ (s…a) diving."
+      "text": "My parents often go __hiking__ (h…g) in the mountains.\nEverybody knows her name. She’s a __famous__ (f…s) singer.\nTourists can visit the old __castle__ (c…e) on the hill.\nDan wears white clothes and a belt at his __taekwondo__ (t…o) lessons.\nYou can see beautiful fish when you go __scuba__ (s…a) diving."
      }
     ],
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Письмо другу</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Другу пишем так же просто, как говорим.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:35%\">Что помогает</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:65%\">Примеры</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">краткие формы</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m writing…</b>, <b>We’ve seen…</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">живые слова</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>It’s really cool!</b>, <b>loads of</b> (много), <b>We’re off to…</b> (мы отправляемся в…)</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">начало и конец</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Hi!</b>, <b>Bye for now!</b> (пока!)</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Полезные фразы</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">So far, we’ve seen two palaces.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Пока что мы посмотрели два дворца.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Tomorrow we’re going on a boat trip.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Завтра мы едем кататься на лодке.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m looking forward to it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Жду этого с нетерпением.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Завтра</b><br>О планах, которые уже решены, говорим так: <b>we’re going</b>, <b>I’m meeting</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’m looking forward to see you</b> ✗ → <b>I’m looking forward to seeing you</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 3 · Письмо другу</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Другу пишем так же просто, как говорим.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:35%\">Что помогает</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:65%\">Примеры</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">краткие формы</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m writing…</b>, <b>We’ve seen…</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">живые слова</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>It’s really cool!</b>, <b>loads of</b> (много), <b>We’re off to…</b> (мы отправляемся в…)</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">начало и конец</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Hi!</b>, <b>Bye for now!</b> (пока!)</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Полезные фразы</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">So far, we’ve seen two palaces.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Пока что мы посмотрели два дворца.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Tomorrow we’re going on a boat trip.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Завтра мы едем кататься на лодке.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m looking forward to it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Жду этого с нетерпением.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 А учителю пишем иначе</b><br>Полные формы без сокращений: <b>I have…</b>, <b>It is…</b> Начинаем так: <b>Dear Mr… / Dear Mrs…</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Завтра</b><br>О планах, которые уже решены, говорим так: <b>we’re going</b>, <b>I’m meeting</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’m looking forward to see you</b> ✗ → <b>I’m looking forward to seeing you</b> ✓</div></div></div>"
      }
     ],
     [
@@ -2536,7 +2536,7 @@
           "text": "It is very interesting."
          },
          {
-          "text": "Goodbye, Mr Brown."
+          "text": "I am looking forward to your answer."
          }
         ]
        }
@@ -2583,8 +2583,7 @@
        {
         "words": [
          "Write",
-         "and tell",
-         "me",
+         "and tell me",
          "your news."
         ],
         "sentence": "Write and tell me your news.",
@@ -2779,12 +2778,14 @@
     "title": "DICTATION ✍️ Look at the picture and write the word in English.",
     "items": [
      {
-      "prompt": "шлем",
+      "prompt": "купальник",
       "accept": [
-       "helmet",
-       "a helmet"
+       "swimsuit",
+       "a swimsuit",
+       "swimming costume",
+       "a swimming costume"
       ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/helmet.webp"
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/swimsuit.webp"
      },
      {
       "prompt": "теннисная ракетка",
@@ -2809,13 +2810,12 @@
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/camel.webp"
      },
      {
-      "prompt": "лыжи",
+      "prompt": "лыжные ботинки",
       "accept": [
-       "skis",
-       "a pair of skis",
-       "ski"
+       "ski boots",
+       "a pair of ski boots"
       ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/skis.webp"
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/ski_boots.webp"
      },
      {
       "prompt": "замок",
@@ -2904,7 +2904,7 @@
    {
     "title": "Read the sentences and choose the correct verb.",
     "mode": "choice",
-    "text": "I’d love to __meet__ a famous singer one day.\nMy uncle is going to __do__ a parachute jump on his birthday.\nIn Egypt, my cousin learned to __ride__ a camel.\nWear comfortable boots when you __go__ hiking.\nOur hotel was full, so we had to __stay__ with friends.\nWe’ve got a great team this year. We can __win__ the competition!",
+    "text": "My aunt works at a theatre, so she can __meet__ famous actors.\nMy uncle is going to __do__ a parachute jump on his birthday.\nOn holiday, my cousin learned to __ride__ a camel.\nWear comfortable boots when you __go__ hiking.\nThe hotel was full, so we had to __stay__ with friends.\nWe’ve got a great team this year. We can __win__ the competition!",
     "choices": [
      [
       "win",
@@ -2966,7 +2966,7 @@
    {
     "title": "Read the sentences and choose the correct word.",
     "mode": "choice",
-    "text": "Don’t tell me the end of the story! I haven’t read it __yet__.\nBe careful! I’ve __just__ washed the floor and it’s still wet.\nYou don’t have to buy the tickets. Dad has __already__ bought them.\nHas Emma __ever__ met an actor?\nI’ve __never__ been to Africa, but I’d love to go there.\nHave you tidied your room __yet__?",
+    "text": "Don’t tell me the end of the story! I haven’t read it __yet__.\nBe careful! I’ve __just__ washed the floor and it’s still wet.\nWe can leave the café now. Dad has __already__ paid for our lunch.\nHas Emma __ever__ met an actor?\nI’ve __never__ been to Africa, but I’d love to go there.\nHave you tidied your room __yet__?",
     "choices": [
      [
       "just",
@@ -3007,9 +3007,9 @@
        "your brother",
        "ever",
        "won",
-       "a race?"
+       "a prize?"
       ],
-      "sentence": "Has your brother ever won a race?"
+      "sentence": "Has your brother ever won a prize?"
      },
      {
       "words": [
@@ -3208,7 +3208,7 @@
       "q": "Where did Jack have his lesson today?",
       "type": "single",
       "correct": [
-       0
+       1
       ],
       "options": [
        {
@@ -3280,6 +3280,11 @@
  ],
  "kartinki": [
   [
+   "win_match",
+   "chelovek",
+   "команда из пяти подростков в красной футбольной форме радуется и обнимается на поле, рядом мяч и ворота; поодаль грустно стоят двое соперников в синем; кубка и медалей НЕТ"
+  ],
+  [
    "parachute_jump",
    "chelovek",
    "девочка-подросток в комбинезоне, шлеме и очках висит на стропах под большим раскрытым красно-белым парашютом. Парашют виден ЦЕЛИКОМ, он крупный"
@@ -3287,7 +3292,7 @@
   [
    "scuba_diving",
    "scena",
-   "под водой, солнечные лучи, рыбы и кораллы: подросток в чёрном гидрокостюме плывёт с БАЛЛОНОМ акваланга на спине, маской, трубкой во рту и ластами; идут пузырьки"
+   "под водой, солнечные лучи, рыбы и кораллы: подросток в чёрном гидрокостюме плывёт с БАЛЛОНОМ акваланга на спине, маской и ластами, во рту загубник, от него чёрный шланг идёт к баллону; трубки для плавания НЕТ; идут пузырьки"
   ],
   [
    "learn_to_ski",
@@ -3377,7 +3382,7 @@
   [
    "lose_match",
    "chelovek",
-   "трое грустных подростков в синей футбольной форме стоят с опущенными головами, один сидит на земле рядом с мячом, позади маленькая команда в красном радуется с кубком"
+   "трое грустных подростков в синей футбольной форме стоят с опущенными головами, один сидит на земле рядом с мячом, позади маленькая команда в красном радуется, без кубка"
   ],
   [
    "tennis_racket",
@@ -3440,5 +3445,5 @@
    "героини во всех кадрах одни и те же, 13 лет: Рози с рыжим пучком, в бордовой футболке и голубых джинсах, и её подруга со светлыми волосами до плеч, в зелёной футболке и синих джинсах. 1. подруга вошла в гостиную и здоровается, Рози растерянно стоит между большой открытой пустой коробкой и новым телевизором на тумбе, экран чёрный; 2. Рози протягивает подруге листок инструкции без текста, экран чёрный; 3. Рози вставляет вилку телевизора в розетку, подруга показывает на розетку пальцем, экран чёрный; 4. подруга нажимает кнопку сбоку на телевизоре, на экране яркий пейзаж с горами, Рози радуется"
   ]
  ],
- "listening": "Mia, Jack and Sam are at an adventure camp in Scotland. They have already tried lots of new things.\nMia is mad about horses, and she rides one every morning. Her mum thinks it’s dangerous. Mia has also been rock climbing, but she didn’t enjoy it because it was too difficult.\nJack loves scuba diving. His dream is to dive in the sea. Today he wanted to dive in the lake, but the water was too cold, so he had his lesson in the swimming pool. He has just bought a new snorkel mask.\nSam hasn’t been scuba diving yet. He loves rock climbing, but yesterday he lost his helmet. So this morning he played tennis, and he broke his racket!\nTomorrow there is a big swimming competition. Mia and Jack are going to compete in it. Sam isn’t a very good swimmer, so he’s going to support his friends."
+ "listening": "Mia, Jack and Sam are at an adventure camp in Scotland. They have already tried lots of new things.\nMia is mad about horse riding, and she does it every morning. Her mum thinks it’s too dangerous. Mia has also been rock climbing, but she didn’t enjoy it because it was too difficult.\nJack loves scuba diving. His dream is to dive in the sea. Today he wanted to have his lesson in the swimming pool, but the water was too cold, so he had it in the lake. He has just bought a new snorkel mask.\nSam hasn’t been scuba diving yet. He loves rock climbing, but yesterday he lost his helmet. So this morning he played tennis, and he broke his racket!\nTomorrow there is a big swimming competition. Mia and Jack are going to compete in it. Sam isn’t a very good swimmer, so he’s going to support his friends."
 }

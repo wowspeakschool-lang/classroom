@@ -431,7 +431,7 @@
      {
       "title": "What jobs do the people do? Complete the sentences. The first and last letters are in brackets.",
       "mode": "type",
-      "text": "I write programs for computers. I’m a __computer programmer|computer programer__ (c…r p…r).\nI build roads and bridges. I’m an __engineer__ (e…r).\nI make things in a factory. I’m a __factory worker__ (f…y w…r).\nI take people around this beautiful old city and tell them about it. I’m a __tour guide__ (t…r g…e).\nI help people to keep their teeth healthy. I’m a __dentist__ (d…t).\nI answer phones and send emails. I’m a __secretary__ (s…y)."
+      "text": "I write programs for computers. I’m a __computer programmer__ (c…r p…r).\nI build roads and bridges. I’m an __engineer__ (e…r).\nI make things in a factory. I’m a __factory worker__ (f…y w…r).\nI take people around this beautiful old city and tell them about it. I’m a __tour guide__ (t…r g…e).\nI help people to keep their teeth healthy. I’m a __dentist__ (d…t).\nI answer phones and send emails. I’m a __secretary__ (s…y)."
      }
     ],
     [
@@ -439,7 +439,7 @@
      {
       "title": "WRITING ✍️ Who does these things at work?",
       "needs_review": true,
-      "html": "<p>Answer the questions. Use the jobs from this lesson or your own ideas. Write full sentences.</p><p>Who …</p><ul><li>designs things?</li><li>cleans houses and offices?</li><li>makes things but hasn’t got a well-paid job?</li><li>writes a lot in their job?</li><li>works with computers?</li><li>walks a lot in their job?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: different questions</b></p><p style=\"margin:0 0 6px\">Who works with animals? A vet works with animals. Farmers work with animals too.</p><p style=\"margin:0 0 6px\">Who cooks a lot in their job? A chef cooks a lot. It’s a challenging job.</p></div>"
+      "html": "<p>Answer the questions. Use the jobs from this lesson or your own ideas. Write full sentences.</p><p>Who …</p><ul><li>designs things?</li><li>cleans houses and offices?</li><li>makes things but hasn’t got a well-paid job?</li><li>writes a lot in their job?</li><li>works with computers?</li><li>walks a lot in their job?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: different questions</b></p><p style=\"margin:0 0 6px\">Who helps sick people? Doctors help sick people. Nurses help them too.</p><p style=\"margin:0 0 6px\">Who cooks a lot in their job? A chef cooks a lot. It’s a challenging job.</p></div>"
      }
     ],
     [
@@ -685,7 +685,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · had to и could</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим о прошлом: что пришлось сделать и что мы умели или могли.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">had to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">could</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что значит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">нужно было, пришлось</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">умел, мог, было можно</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We had to run.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам пришлось бежать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Mia could read at five.</b><br><span style=\"color:#6B7280;font-size:14px\">Мия умела читать в пять лет.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We didn’t have to wait.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам не нужно было ждать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I couldn’t open the window.</b><br><span style=\"color:#6B7280;font-size:14px\">Я не мог открыть окно.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Did they have to pay?</b><br><span style=\"color:#6B7280;font-size:14px\">Им нужно было платить?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Could you read?</b><br><span style=\"color:#6B7280;font-size:14px\">Ты умел читать?</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Ответ</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yes, they did.</b><br><b>No, they didn’t.</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yes, I could.</b><br><b>No, I couldn’t.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Одна форма для всех</b><br><b>I had to, she had to, they had to</b><br><b>I could, she could, they could</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После did говорим have to</b><br><b>did</b> и <b>didn’t</b> уже показывают прошлое, поэтому дальше <b>have to</b>, а не <b>had to</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>Did you had to pay?</b> ✗ → <b>Did you have to pay?</b> ✓<br><b>She could to read</b> ✗ → <b>She could read</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · had to и could</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим о прошлом: что пришлось сделать и что мы умели или могли.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">had to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">could</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что значит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">нужно было, пришлось</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">умел, мог, было можно; <b>couldn’t</b>: не умел, не мог, было нельзя</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We had to run.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам пришлось бежать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Mia could read at five.</b><br><span style=\"color:#6B7280;font-size:14px\">Мия умела читать в пять лет.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We didn’t have to wait.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам не нужно было ждать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I couldn’t open the window.</b><br><span style=\"color:#6B7280;font-size:14px\">Я не мог открыть окно.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Did they have to pay?</b><br><span style=\"color:#6B7280;font-size:14px\">Им нужно было платить?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Could you read?</b><br><span style=\"color:#6B7280;font-size:14px\">Ты умел читать?</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Ответ</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yes, they did.</b><br><b>No, they didn’t.</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yes, I could.</b><br><b>No, I couldn’t.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Одна форма для всех</b><br><b>I had to, she had to, they had to</b><br><b>I could, she could, they could</b><br>После них глагол без изменений: <b>had to run, could read</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После did говорим have to</b><br><b>did</b> и <b>didn’t</b> уже показывают прошлое, поэтому дальше <b>have to</b>, а не <b>had to</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>Did you had to pay?</b> ✗ → <b>Did you have to pay?</b> ✓<br><b>She could to read</b> ✗ → <b>She could read</b> ✓</div></div></div>"
      }
     ],
     [
@@ -788,7 +788,7 @@
      {
       "title": "Read the dialogue and drag the words into the gaps.",
       "mode": "drag",
-      "text": "A: How did you get lost?\nB: We went for a walk in the mountains, but it got dark and we couldn’t see. We didn’t have any food with us, so we __had__ to eat berries.\nA: What about mushrooms?\nB: We __couldn’t__ eat mushrooms! Some mushrooms are dangerous!\nA: What did you drink?\nB: There was a river. The water was clean, so we __could__ drink it.\nA: Did you __have__ to sleep under the stars?\nB: Yes, we __did__, and it was very cold at night. Then the next day, a man found us and took us to his village. Luckily, we __didn’t__ have to walk far. The village was only a kilometre away!"
+      "text": "A: How did you get lost?\nB: We went for a walk in the mountains, but it got dark and we couldn’t see. We didn’t have any food with us, so we __had__ to eat berries.\nA: What about mushrooms?\nB: No, we __couldn’t__ eat them because some mushrooms are dangerous!\nA: What did you drink?\nB: There was a river. The water was clean, so we __could__ drink it.\nA: Did you __have__ to sleep under the stars?\nB: Yes, we __did__, and it was very cold at night. Then the next day, a man found us and took us to his village. Luckily, we __didn’t__ have to walk far. The village was only a kilometre away!"
      }
     ],
     [
@@ -813,7 +813,7 @@
      {
       "title": "A reporter is talking to Pops. Complete the questions with have to and then write the short answers.",
       "mode": "type",
-      "text": "Reporter: Pops, tell me about life on your parents’ farm. __Did you have to get up__ (you / get up) early in the morning?\nPops: Yes, __I did__. School started at eight and it was five kilometres away.\nReporter: __Did your mum have to drive__ (your mum / drive) you there?\nPops: No, __she didn’t|she did not__. I went on foot.\nReporter: __Did you have to work__ (you / work) on the farm?\nPops: Yes, __I did__. We had a lot of animals.\nReporter: __Did you have to feed__ (you / feed) them before school?\nPops: No, __I didn’t|I did not__, but I had to feed them in the afternoon.\nReporter: Were you happy? Was your life hard?\nPops: Yes, it was, but it was a good life."
+      "text": "Reporter: Pops, tell me about life on your parents’ farm. __Did you have to get up__ (you / get up) early in the morning?\nPops: Yes, __I did|I had to__. School started at eight and it was five kilometres away.\nReporter: __Did your mum have to drive__ (your mum / drive) you there?\nPops: No, __she didn’t|she did not|she didn’t have to|she did not have to__. I went on foot.\nReporter: __Did you have to work__ (you / work) on the farm?\nPops: Yes, __I did|I had to|we did|we had to__. We had a lot of animals.\nReporter: __Did you have to feed__ (you / feed) them before school?\nPops: No, __I didn’t|I did not|I didn’t have to|I did not have to__, but I had to feed them in the afternoon.\nReporter: Were you happy? Was your life hard?\nPops: Yes, it was, but it was a good life."
      }
     ],
     [
@@ -821,13 +821,13 @@
      {
       "title": "WRITING ✍️ When I was eight years old …",
       "needs_review": true,
-      "html": "<p>Write about you when you were eight. Write five or six sentences. The questions will help you.</p><ul><li>What could you do well?</li><li>What couldn’t you do?</li><li>What did you have to do at home and at school?</li><li>What didn’t you have to do?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person</b></p><p style=\"margin:0 0 6px\">When my grandad was ten years old, he lived in a small village. He could ride a horse and he could swim very well. He couldn’t speak English and he couldn’t play the guitar. He had to help his parents in the garden after school. He didn’t have to go to school on Saturdays, so he played football with his friends.</p></div>"
+      "html": "<p>Write about yourself when you were eight. Write five or six sentences. The questions will help you.</p><ul><li>What could you do well?</li><li>What couldn’t you do?</li><li>What did you have to do at home and at school?</li><li>What didn’t you have to do?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person</b></p><p style=\"margin:0 0 6px\">When my grandad was ten years old, he lived in a small village. He could ride a horse and he could swim very well. He couldn’t speak English and he couldn’t play the guitar. He had to help his parents in the garden after school. He didn’t have to go to school on Saturdays, so he played football with his friends.</p></div>"
      }
     ],
     [
      "text",
      {
-      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can compare life now and life in the past. See you next time! 👋</p>"
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can say what you had to do and what you could do in the past. See you next time! 👋</p>"
      }
     ]
    ]
@@ -1094,7 +1094,7 @@
       "pairs": [
        {
         "left": "I need",
-        "right": "your advice."
+        "right": "some help with my project."
        },
        {
         "left": "What",
@@ -1253,7 +1253,7 @@
       "html": "<p>Your friends have got three problems. Say one or two sentences to each friend.</p><ol><li>“I’m always late for school.”</li><li>“I’m always tired in the morning.”</li><li>“I want to learn English faster.”</li></ol>",
       "sample": "",
       "sample_tts": {
-       "text": "You’re hungry? Why don’t you make a sandwich? You shouldn’t eat sweets before dinner.",
+       "text": "Are you hungry? Why don’t you make a sandwich? You shouldn’t eat sweets before dinner.",
        "voice": "en_GB-alba"
       }
      }
@@ -1424,6 +1424,16 @@
          "text": "check-up.",
          "voice": "en_GB-alba"
         }
+       },
+       {
+        "text": "comfortable",
+        "translation": "удобный, комфортный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/comfortable.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "comfortable.",
+         "voice": "en_GB-alba"
+        }
        }
       ]
      }
@@ -1432,7 +1442,7 @@
      "quiz",
      {
       "title": "Read the magazine article and choose the correct answers.",
-      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats. It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
+      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats (сурикаты). It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
       "questions": [
        {
         "q": "What is the best title for the article?",
@@ -1579,7 +1589,7 @@
      "quiz",
      {
       "title": "Read the article again. Who is it?",
-      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats. It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
+      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats (сурикаты). It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
       "questions": [
        {
         "q": "Who travels a lot in their job?",
@@ -1751,7 +1761,7 @@
      {
       "title": "WRITING ✍️ Write about one of these jobs.",
       "needs_review": true,
-      "html": "<p>Choose a job: <b>factory worker</b>, <b>hairdresser</b> or <b>actor</b>. Write four or five sentences. The questions will help you.</p><ul><li>What does this person do at work?</li><li>What does he or she have to do? What doesn’t he or she have to do?</li><li>Does he or she need special training or a uniform?</li><li>What is the job like? (badly-paid, well-paid, boring, exciting, challenging, dangerous)</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different job</b></p><p style=\"margin:0 0 6px\">A vet works with animals. It is a challenging and well-paid job. A vet has to do special training. He or she sometimes has to work at nights and weekends. A vet doesn’t have to wear smart clothes. I think it’s an exciting job because every day is different.</p></div>"
+      "html": "<p>Choose a job: <b>factory worker</b>, <b>hairdresser</b> or <b>actor</b>. Write four or five sentences. The questions will help you.</p><ul><li>What does this person do at work?</li><li>What does he or she have to do? What doesn’t he or she have to do?</li><li>Does he or she need special training or a uniform?</li><li>What is the job like? (badly-paid, well-paid, boring, exciting, challenging, dangerous)</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different job</b></p><p style=\"margin:0 0 6px\">A vet works with animals. It is a challenging and well-paid job. A vet has to do special training. He or she sometimes has to work at night and at weekends. A vet doesn’t have to wear smart clothes. I think it’s an exciting job because every day is different.</p></div>"
      }
     ],
     [
@@ -1814,6 +1824,16 @@
         "audio": "",
         "audio_tts": {
          "text": "revise for a test.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "do well in a test",
+        "translation": "хорошо написать контрольную",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/do_well_in_a_test.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "do well in a test.",
          "voice": "en_GB-alba"
         }
        },
@@ -2629,7 +2649,7 @@
      {
       "title": "Complete the sentences. Write must, mustn’t, don’t have to or doesn’t have to.",
       "mode": "type",
-      "text": "They __must__ get to the station quickly!\nYou __don’t have to|do not have to__ make breakfast. I can do it.\nYou __mustn’t|must not__ eat this cake! It’s for Mum.\nShe __doesn’t have to|does not have to__ water the garden. It’s raining!\nYou __must__ wash the strawberries before we eat them. They’re dirty.\nYou __mustn’t|must not__ ride a motorbike without a helmet. It’s dangerous."
+      "text": "They __must__ get to the station quickly! Their train leaves in five minutes.\nYou __don’t have to|do not have to__ make breakfast. I can do it.\nYou __mustn’t|must not__ eat this cake! It’s for Mum.\nShe __doesn’t have to|does not have to__ water the garden. It’s raining!\nYou __must__ wash the strawberries before we eat them. They’re dirty.\nYou __mustn’t|must not__ ride a motorbike without a helmet. It’s dangerous."
      }
     ],
     [
@@ -2637,7 +2657,7 @@
      {
       "title": "Complete the email. Write one word in each gap.",
       "mode": "type",
-      "text": "Hi Mike,\nI can’t come to the cinema with you tonight. I’m too tired. I had __to__ study for the History test last night. I went to bed late, but I __couldn’t|didn’t__ sleep. I also __have|had__ to work in Mum’s shop this afternoon.\nAmy is lucky. She __doesn’t|didn’t__ have to work this week.\nWhat did you think of the questions in the History test? I __couldn’t|didn’t__ answer the last one; it was too difficult. Amy says she didn’t do well in the test. I’m not surprised. She __has|needs|had|needed__ to study more!\nSee you soon,\nJames"
+      "text": "Hi Mike,\nI can’t come to the cinema with you tonight. I’m too tired. I had __to__ study for the History test last night. I went to bed late, but I __couldn’t|didn’t__ sleep. I also __have|had|need|needed|went__ to work in Mum’s shop this afternoon.\nAmy is lucky. She __doesn’t|didn’t|won’t__ have to work this week.\nWhat did you think of the questions in the History test? I __couldn’t|didn’t__ answer the last one; it was too difficult. Amy says she didn’t do well in the test. I’m not surprised. She __has|needs|had|needed|ought__ to study more!\nSee you soon,\nJames"
      }
     ],
     [
@@ -2768,7 +2788,7 @@
       ]
      },
      {
-      "q": "Rosa organises meetings and answers the phone in an office.",
+      "q": "Rosa helps the manager of a big company. She writes his letters and plans his day.",
       "type": "single",
       "correct": [
        2
@@ -2786,7 +2806,7 @@
       ]
      },
      {
-      "q": "Ted shows people the castle and tells them about its history.",
+      "q": "Ted meets groups of tourists at the museum and shows them the most interesting paintings.",
       "type": "single",
       "correct": [
        0
@@ -3426,7 +3446,7 @@
     "title": "SPEAKING 🎤 Answer the questions.",
     "needs_review": true,
     "skill": "speaking",
-    "html": "<p>Say one or two sentences about each question.</p><ol><li>What do you have to do at home every week?</li><li>What mustn’t students do at your school?</li><li>What could you do when you were six? What couldn’t you do?</li><li>Your friend has a difficult exam next week. What advice can you give him or her?</li></ol>"
+    "html": "<p>Answer each question in one or two sentences.</p><ol><li>What do you have to do at home every week?</li><li>What mustn’t students do at your school?</li><li>What could you do when you were six? What couldn’t you do?</li><li>Your friend has a difficult exam next week. What advice can you give him or her?</li></ol>"
    }
   ],
   [
@@ -3437,6 +3457,16 @@
   ]
  ],
  "kartinki": [
+  [
+   "comfortable",
+   "chelovek",
+   "девочка-подросток блаженно полулежит в большом мягком кресле с подушками, ноги на пуфике, глаза прикрыты, ей очень удобно"
+  ],
+  [
+   "do_well_in_a_test",
+   "predmet",
+   "проверенная контрольная работа: лист с десятью строчками-полосками вместо текста, рядом с КАЖДОЙ строчкой зелёная галочка, сверху блестящая золотая звезда. Без людей, без букв и цифр"
+  ],
   [
    "cleaner",
    "chelovek",

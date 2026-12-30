@@ -593,7 +593,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Present Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что делают с предметом. Кто именно это делает, неважно или неизвестно.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Обычное предложение</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Passive</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">They print the posters here.</b><br><span style=\"color:#6B7280;font-size:14px\">Они печатают плакаты здесь.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The posters are printed here.</b><br><span style=\"color:#6B7280;font-size:14px\">Плакаты печатают здесь.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">кто + глагол + что</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">предмет + <b>is / are</b> + третья форма глагола</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 is или are</b><br><b>is</b>: один предмет или то, что не считаем (<b>water, milk</b>)<br><b>are</b>: несколько предметов</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Третья форма</b><br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, <b>print → printed</b><br><b>e</b> на конце: добавляем только <b>d</b>, <b>close → closed</b><br>согласная + <b>y</b>: <b>y</b> меняем на <b>i</b>, <b>carry → carried</b><br>Неправильный нужно запомнить: <b>speak → spoken</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The word isn’t spelt correctly.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Слово написано неправильно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Is English spoken here? — Yes, it is. / No, it isn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Здесь говорят по-английски? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How are these words spelt?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как пишутся эти слова?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>It is speak here</b> ✗ → <b>It is spoken here</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Present Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что делают с предметом. Кто именно это делает, неважно или неизвестно.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Обычное предложение</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Passive</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">They print the posters here.</b><br><span style=\"color:#6B7280;font-size:14px\">Они печатают плакаты здесь.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The posters are printed here.</b><br><span style=\"color:#6B7280;font-size:14px\">Плакаты печатают здесь.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">кто + глагол + что</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">предмет + <b>is / are</b> + третья форма глагола</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 is или are</b><br><b>is</b>: один предмет или то, что не считаем (<b>water, milk, money</b>)<br><b>are</b>: несколько предметов</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Третья форма</b><br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, <b>print → printed</b><br><b>e</b> на конце: добавляем только <b>d</b>, <b>close → closed</b><br>согласная + <b>y</b>: <b>y</b> меняем на <b>i</b>, <b>carry → carried</b><br>Неправильный нужно запомнить: <b>speak → spoken</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The word isn’t spelt correctly.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Слово написано неправильно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Is English spoken here? — Yes, it is. / No, it isn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Здесь говорят по-английски? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How are these words spelt?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как пишутся эти слова?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>It is speak here</b> ✗ → <b>It is spoken here</b> ✓</div></div></div>"
      }
     ],
     [
@@ -641,7 +641,7 @@
      {
       "title": "Choose is or are.",
       "mode": "choice",
-      "text": "Cotton __is__ grown in Egypt.\nMany fashion magazines __are__ printed on shiny paper.\nWool __is__ used to make clothes such as cardigans and jackets.\nGold __is__ found in South Africa.\nMirrors __are__ made of glass.\nThese envelopes __are__ made of old newspapers.",
+      "text": "Tea __is__ grown in India.\nMany fashion magazines __are__ printed on shiny paper.\nWool __is__ used to make clothes such as cardigans and jackets.\nGold __is__ found in South Africa.\nMirrors __are__ made of glass.\nThese envelopes __are__ made of old newspapers.",
       "choices": [
        [
         "are"
@@ -806,7 +806,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Past Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что сделали с предметом в прошлом.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Один предмет</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Несколько предметов</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>was</b> + третья форма глагола</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>were</b> + третья форма глагола</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The cup was broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашку разбили.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The cups were broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашки разбили.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The door wasn’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Дверь не закрыли.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The doors weren’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Двери не закрыли.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Was the letter sent? — Yes, it was. / No, it wasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Письмо отправили? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Why were the doors closed?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Почему двери закрыли?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Кто это сделал</b><br>Перед тем, кто это сделал, ставим <b>by</b>: <b>The vase was broken by Pops.</b> Вазу разбил Попс.<br>В вопросе <b>by</b> стоит в конце: <b>Who was the vase broken by?</b> Кто разбил вазу?</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем</b><br><b>close → closed</b>: <b>e</b> на конце, добавляем только <b>d</b><br><b>play → played</b>: перед <b>y</b> гласная, <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>The cups was broken</b> ✗ → <b>The cups were broken</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Past Simple Passive</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим, что сделали с предметом в прошлом.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Один предмет</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Несколько предметов</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>was</b> + третья форма глагола</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>were</b> + третья форма глагола</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The cup was broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашку разбили.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The cups were broken.</b><br><span style=\"color:#6B7280;font-size:14px\">Чашки разбили.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">The door wasn’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Дверь не закрыли.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">The doors weren’t closed.</b><br><span style=\"color:#6B7280;font-size:14px\">Двери не закрыли.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос и ответ</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Was the letter sent? — Yes, it was. / No, it wasn’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Письмо отправили? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Why were the doors closed?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Почему двери закрыли?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Кто это сделал</b><br>Чтобы назвать, кто это сделал, ставим <b>by</b>: <b>The vase was broken by Pops.</b> Вазу разбил Попс.<br>В вопросе <b>by</b> стоит в конце: <b>Who was the vase broken by?</b> Кто разбил вазу?</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем</b><br><b>close → closed</b>: <b>e</b> на конце, добавляем только <b>d</b><br><b>play → played</b>: перед <b>y</b> гласная, <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>The cups was broken</b> ✗ → <b>The cups were broken</b> ✓</div></div></div>"
      }
     ],
     [
@@ -825,8 +825,7 @@
        {
         "words": [
          "Were",
-         "the photos",
-         "of the pyramids",
+         "the photos of the pyramids",
          "taken",
          "in Egypt?"
         ],
@@ -1005,7 +1004,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Переспрашиваем и проверяем, всё ли понятно</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты не расслышал или не понял</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Sorry, can you say that again?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Извини, можешь сказать ещё раз?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Can you repeat that, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можешь повторить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Could you explain, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можешь объяснить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What do you mean?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что ты имеешь в виду?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты объясняешь и проверяешь, понял ли тебя друг</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you understand that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты это понял?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you get that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Понял? Уловил?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Are you following me?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты следишь за моей мыслью?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как вежливее</b><br><b>Could you…?</b> звучит вежливее, чем <b>Can you…?</b> Со взрослыми лучше говорить <b>Could you…?</b></div></div></div>",
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 7 · Переспрашиваем и проверяем, всё ли понятно</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты не расслышал или не понял</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Sorry, can you say that again?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Извини, можешь сказать ещё раз?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Can you repeat that, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можешь повторить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Could you explain, please?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Не мог бы ты объяснить, пожалуйста?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What do you mean?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что ты имеешь в виду?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Ты объясняешь и проверяешь, понял ли тебя друг</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you understand that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты это понял?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Did you get that?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Понял? Уловил?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Are you following me?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты следишь за моей мыслью?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как вежливее</b><br><b>Could you…?</b> звучит вежливее, чем <b>Can you…?</b> Со взрослыми лучше говорить <b>Could you…?</b></div></div></div>",
       "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A17.mp3"
      }
     ],
@@ -2039,20 +2038,20 @@
         ]
        },
        {
-        "q": "Click on ___.",
+        "q": "I can’t connect to ___.",
         "type": "single",
         "correct": [
          2
         ],
         "options": [
          {
-          "text": "the app"
-         },
-         {
-          "text": "the icon"
-         },
-         {
           "text": "the Internet"
+         },
+         {
+          "text": "my computer"
+         },
+         {
+          "text": "the volume"
          }
         ]
        }
@@ -2265,7 +2264,7 @@
      {
       "title": "Choose up or down.",
       "mode": "choice",
-      "text": "The baby is sleeping. Turn the TV __down__, please.\nMy hands are cold. I need to warm them __up__.\nThe bus is coming! Speed __up__ or we’ll miss it!\nMy tea is too hot. I’m waiting for it to cool __down__.\nThere’s a school on this road, so cars should slow __down__ here.\nThe actors are speaking very quietly. Can you turn __up__ the sound?",
+      "text": "The baby is sleeping. Turn the TV __down__, please.\nMy hands are cold. I need to warm them __up__.\nThe bus is coming! Speed __up__ or we’ll miss it!\nWe always walk slowly after a race to cool __down__.\nThere’s a school on this road, so cars should slow __down__ here.\nThe actors are speaking very quietly. Can you turn __up__ the sound?",
       "choices": [
        [
         "up"
@@ -2676,7 +2675,7 @@
      {
       "title": "Complete the text about Lego. Use the Present Simple Passive or the Past Simple Passive.",
       "mode": "type",
-      "text": "I’ve got hundreds of Lego bricks and I love building things with them. So, where do they come from?\nThe first plastic bricks __were produced__ (produce) in Denmark in 1949. Before that, the company’s toys __were made__ (make) of wood.\nToday the bricks __are made__ (make) of strong plastic. They __are sold__ (sell) all over the world and they __are used__ (use) by children and adults. Every year new models __are designed__ (design) and thousands of people buy them!"
+      "text": "I’ve got hundreds of Lego bricks and I love building things with them. So, where do they come from?\nThe first plastic Lego bricks __were produced__ (produce) in Denmark in 1949. In the 1930s, the company’s toys __were made__ (make) of wood.\nToday the bricks __are made__ (make) of strong plastic. They __are sold__ (sell) all over the world and they __are used__ (use) by children and adults. Every year new models __are designed__ (design) and millions of people buy them!"
      }
     ],
     [
@@ -2684,7 +2683,7 @@
      {
       "title": "WRITING ✍️ Write about a popular product.",
       "needs_review": true,
-      "html": "<p>Choose something you like or use: trainers, a bicycle, a mobile phone, chocolate, a skateboard … Write three short paragraphs. The questions will help you.</p><p><b>1.</b> What is the product? How and why do you use it? Ask a question you are going to answer later.</p><p><b>2.</b> When was it produced? Why was it used? Who was it used by? What was it made of? When did it become popular?</p><p><b>3.</b> Do many people use it today? Why is it popular?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: the ballpoint pen</b></p><p style=\"margin:0 0 6px\">I write with a ballpoint pen every day at school. So, who was it invented by?</p><p style=\"margin:0 0 6px\">The ballpoint pen was invented by László Bíró in the 1930s. In the 1940s it was used by British pilots. It became popular in the 1950s, when cheap plastic pens were produced.</p><p style=\"margin:0 0 6px\">Today ballpoint pens are used all over the world. They’re cheap, light and easy to carry. That’s why millions of pens are sold every year!</p></div>"
+      "html": "<p>Choose something you like or use: trainers, headphones, chocolate, a skateboard, an umbrella … Write three short paragraphs. The questions will help you.</p><p><b>1.</b> What is the product? How and why do you use it? Ask a question you are going to answer later.</p><p><b>2.</b> When was it produced? What was it used for? Who was it used by? What was it made of? When did it become popular?</p><p><b>3.</b> Do many people use it today? Why is it popular?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: the ballpoint pen</b></p><p style=\"margin:0 0 6px\">I write with a ballpoint pen every day at school. So, who was it invented by?</p><p style=\"margin:0 0 6px\">The modern ballpoint pen was invented by László Bíró in the 1930s. In the 1940s it was used by British pilots. The first pens were made of metal. They became popular in the 1950s, when cheap plastic pens were produced.</p><p style=\"margin:0 0 6px\">Today ballpoint pens are used all over the world. They’re cheap, light and easy to carry. That’s why billions of pens are sold every year!</p></div>"
      }
     ],
     [
@@ -2753,7 +2752,7 @@
      {
       "title": "Complete the sentences with materials and adjectives. The first and last letters are in brackets.",
       "mode": "type",
-      "text": "Jeans and T-shirts are usually made of __cotton__ (c…n).\nGold isn’t a hard __metal__ (m…l). It’s quite soft.\nGlass is used to make windows because it’s __transparent__ (t…t).\nAre all kinds of paper made of __wood__ (w…d)?\nLight plastic, not __heavy__ (h…y) plastic, is used to make many children’s toys.\nSilver is beautiful and __shiny__ (s…y), and it’s used to make necklaces and earrings."
+      "text": "Jeans and T-shirts are usually made of __cotton__ (c…n).\nGold isn’t a hard __metal|material__ (m…l). It’s quite soft.\nGlass is used to make windows because it’s __transparent__ (t…t).\nAre all kinds of paper made of __wood__ (w…d)?\nLight plastic, not __heavy__ (h…y) plastic, is used to make many children’s toys.\nSilver is beautiful and __shiny__ (s…y), and it’s used to make necklaces and earrings."
      }
     ],
     [
@@ -2761,7 +2760,7 @@
      {
       "title": "Drag the verbs into the sentences.",
       "mode": "drag",
-      "text": "The American artist James Whistler __painted__ a famous portrait of his mother.\nThe wheel was __invented__ by the people of Mesopotamia around 3,500 BC.\nIn 1781 William Herschel __discovered__ the seventh planet, Uranus.\nI __uploaded__ my holiday photos to my blog.\nLudwig van Beethoven __composed__ lots of music, but only one opera: Fidelio.\nI couldn’t hear what the actors were saying on TV, so I __turned up__ the volume."
+      "text": "The American artist James Whistler __painted__ a famous portrait of his mother.\nThe wheel was __invented__ by the people of Mesopotamia around 3500 BC.\nIn 1781 William Herschel __discovered__ the seventh planet, Uranus.\nI __uploaded__ my holiday photos to my blog.\nLudwig van Beethoven __composed__ lots of music, but only one opera: Fidelio.\nI couldn’t hear what the actors were saying on TV, so I __turned up__ the volume."
      }
     ],
     [
@@ -2770,7 +2769,7 @@
       "title": "Choose the correct short answer.",
       "questions": [
        {
-        "q": "A: Was the museum designed by a Spanish architect?<br>B: ___ It was designed by an American.",
+        "q": "A: Was the bridge built by a French company?<br>B: ___ It was built by a German one.",
         "type": "single",
         "correct": [
          1
@@ -2788,7 +2787,7 @@
         ]
        },
        {
-        "q": "A: Were the photos of the pyramids taken in Egypt?<br>B: ___ They were taken in Giza.",
+        "q": "A: Were the songs composed in London?<br>B: ___ They were composed in 1965.",
         "type": "single",
         "correct": [
          0
@@ -2806,7 +2805,7 @@
         ]
        },
        {
-        "q": "A: Was the Colosseum built in Italy?<br>B: ___ It was built in Rome.",
+        "q": "A: Was the lamp made by hand?<br>B: ___ It was made by my uncle.",
         "type": "single",
         "correct": [
          2
@@ -2824,7 +2823,7 @@
         ]
        },
        {
-        "q": "A: Are tigers found in Africa?<br>B: ___ They are found in India.",
+        "q": "A: Are these bags made of leather?<br>B: ___ They are made of plastic.",
         "type": "single",
         "correct": [
          1
@@ -2842,7 +2841,7 @@
         ]
        },
        {
-        "q": "A: Is St Andrew’s Day celebrated in Scotland?<br>B: ___ It’s celebrated in November.",
+        "q": "A: Is this phone sold online?<br>B: ___ It’s sold in shops too.",
         "type": "single",
         "correct": [
          0
@@ -2883,7 +2882,7 @@
      {
       "title": "Complete the dialogues. The first and last letters are in brackets.",
       "mode": "type",
-      "text": "A: The password is mwwv653417.\nB: __Sorry__ (S…y), can you say that again?\nA: It’s mwwv653417. Did you __get__ (g…t) that?\nB: Yes, I did, thanks!\n\nA: Click on the app and then download it.\nB: What do you __mean__ (m…n)? Could you __explain__ (e…n), please?\nA: Sorry, that’s not right. First you download the app and then you can click on it.\n\nA: Are you __following__ (f…g) me? This is very important!\nB: No, sorry. Can you __repeat__ (r…t) that, please?\nA: Yes, of course! Why don’t you write it down?"
+      "text": "A: The bus leaves at 6.45 from Green Street.\nB: __Sorry__ (S…y), can you say that again?\nA: It leaves at 6.45 from Green Street. Did you __get__ (g…t) that?\nB: Yes, I did, thanks!\n\nA: Click on the app and then download it.\nB: What do you __mean__ (m…n)? Could you __explain__ (e…n), please?\nA: Sorry, that’s not right. First you download the app and then you can click on it.\n\nA: Are you __following__ (f…g) me? This is very important!\nB: No, sorry. Can you __repeat__ (r…t) that, please?\nA: Yes, of course! Why don’t you write it down?"
      }
     ],
     [
@@ -2948,7 +2947,7 @@
   [
    "light",
    "chelovek",
-   "ЛЁГКИЙ: тот же мальчик в жёлтой футболке легко держит тот же большой синий чемодан над головой на одном пальце, стоит прямо и улыбается, рядом парит пёрышко"
+   "ЛЁГКИЙ: тот же мальчик в жёлтой футболке; тот же большой синий чемодан сам висит в воздухе на трёх воздушных шариках, мальчик лишь придерживает его за ручку двумя пальцами и улыбается, рядом парит пёрышко"
   ],
   [
    "strong",

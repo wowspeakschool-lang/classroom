@@ -56,8 +56,8 @@ T2 = tablichka('Unit 5 · be going to и will',
   ('Да', pr1('We’re going to play two new songs.','Мы собираемся сыграть две новые песни.'), pr2('People will love your songs.','Людям понравятся твои песни.')),
   ('Нет', pr1('Ben isn’t going to dance.','Бен не собирается танцевать.'), pr2('They won’t be late.','Они не опоздают.')),
   ('Вопрос', pr1('Is Dad going to sing?','Папа собирается петь?'), pr2('Will Mum help us?','Мама нам поможет?'))]),
- sov('Короткий ответ','Повторяем слово, с которого начался вопрос:<br><b>Is Dad…? — Yes, he is. / No, he isn’t.</b><br><b>Will Mum…? — Yes, she will. / No, she won’t.</b><br>После <b>Yes</b> не сокращаем.'),
- mk('I think','I hope','I’m sure','I bet','maybe').replace('Слова-подсказки','Слова-подсказки для will'),
+ sov('Короткий ответ','Оставляем только <b>am / is / are</b> или <b>will</b>:<br><b>Is Dad…? — Yes, he is. / No, he isn’t.</b><br><b>Are you…? — No, I’m not.</b><br><b>Will Mum…? — Yes, she will. / No, she won’t.</b><br>После <b>Yes</b> не сокращаем.'),
+ mk('I think (думаю)','I hope (надеюсь)','I’m sure (уверен)','I bet (спорим, что)','maybe (может быть)').replace('Слова-подсказки','Слова-подсказки для will'),
  oshibka(net_da('We going to dance','We’re going to dance')))
 T3 = tablichka('Unit 5 · who, which, that, where',
  vved('Эти слова помогают объяснить, о каком человеке, предмете или месте мы говорим. По-русски это «который» и «где».'),
@@ -79,7 +79,7 @@ T4 = tablichka('Unit 5 · Говорим о планах',
 T7 = tablichka('Unit 5 · Официальное письмо',
  vved('Так пишем человеку, которого не знаем: организатору конкурса, директору лагеря.'),
  sr('Знаем фамилию','Не знаем фамилию',[
-  ('Начало','<b>Dear Mr Hall,</b> (мужчина)<br><b>Dear Mrs Hall,</b> или <b>Dear Ms Hall,</b> (женщина)','<b>Dear Sir/Madam,</b><br>или <b>Dear Sir,</b> <b>Dear Madam,</b>'),
+  ('Начало','<b>Dear Mr Hall,</b> (мужчина)<br><b>Dear Mrs Hall,</b> или <b>Dear Ms Hall,</b> (женщина; <b>Mrs</b>, если замужем, <b>Ms</b>, если не знаем)','<b>Dear Sir/Madam,</b><br>или <b>Dear Sir,</b> <b>Dear Madam,</b>'),
   ('Конец','<b>Yours sincerely,</b> и своё имя с фамилией','<b>Yours faithfully,</b> и своё имя с фамилией')]),
  z('Другу и официально'),
  tabl(['Другу','Официально'],[
@@ -161,7 +161,7 @@ UROKI = [
   ('Eva wants to find the fingerprints','that the criminals left.'),('This is the house where','the brothers lived.')]),
  propuski('Read Rosie’s music blog. Drag the words into the text.','My New Flute!\nThe music shop where I bought my new flute was in Brewster Street. The __assistant__ who worked in the shop knew a lot about music. The first __flute__ that I looked at cost £400, but the second one was cheaper: £275. When I left the shop, I was very hungry. The __café__ where I had lunch was near the music shop. Luckily, the __waiter__ that served me brought my order quickly. The __food__ which they serve there is always fresh.','drag'),
  propuski('Complete the sentences with who, which or where.','Mozart composed the music __which|that__ we heard just now.\nThat’s the club __where__ the band gave their first concert.\nShe plays a violin __which|that__ costs thousands of pounds.\nDo you know the singer __who|that__ won the competition?\nYesterday we went to the café __where__ you can have your coffee listening to classical music on the radio.\nWe met the woman __who|that__ directed the film.'),
- govorenie('Describe and don’t name.','<p>Think of <b>a person</b>, <b>a thing</b> and <b>a place</b>. Don’t say what they are! Describe each one with <b>who</b>, <b>which</b> or <b>where</b>. Your teacher will guess.</p>','This is a person who teaches children to swim.'),
+ govorenie('Describe a person, a thing and a place.','<p>Think of <b>a person</b>, <b>a thing</b> and <b>a place</b>. Don’t say what they are! Describe each one with <b>who</b>, <b>which</b> or <b>where</b>. Your teacher will guess.</p>','This is a person who teaches children to swim.'),
  poka(2,'Excellent! Now you can describe any person, thing or place. See you next time!')]),
 
 ('Homework 4', [
@@ -187,8 +187,8 @@ UROKI = [
  poka(3,'Well done! Now you can make plans with your friends in English. See you soon!')]),
 
 ('Homework 5', [
- privet(0,'Unit 5 · A musical star','Hi! Today we’re going to read about a teenager who plays jazz with famous musicians. You’ll learn how to find facts in an article and write questions for an interview.'),
- propuski('Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.','She’s nervous because she’s going to have an __audition__ (a…n) for a musical.\nThe singer signed a lot of __autographs__ (a…s) for her fans.\nThe band is going on a world __tour__ (t…r). They’ll visit twenty countries!\nWe’ve got tickets for a rock __concert__ (c…t) on Saturday.\nYou must __practise|practice__ (p…e) every day if you want to play the violin well.'),
+ privet(0,'Unit 5 · A musical star','Hi! Today we’re going to read about a teenager who is already a famous musician. You’ll learn how to find facts in an article and write questions for an interview.'),
+ propuski('Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.','She’s nervous because she’s going to have an __audition__ (a…n) for a musical.\nThe singer wrote her name for all her fans. She signed two hundred __autographs__ (a…s)!\nThe band is going on a world __tour__ (t…r). They’ll visit twenty countries!\nWe’ve got tickets for a rock __concert__ (c…t) on Saturday.\nYou must __practise|practice__ (p…e) every day if you want to play the violin well.'),
  kviz('Read the article quickly and choose the correct answers.',[
   ('What kind of music does Joey play?',['rock','jazz','classical'],1),
   ('Which heading is best for paragraph A?',['Another country','Talent is not enough!','Talented from a very early age','Performing and composing'],2),
@@ -217,7 +217,7 @@ UROKI = [
  kviz('Mini-dictation 📝 Listen and choose the correct spelling.',[('',['saxofone','saxophone','saxophon'],1,'saxophone'),('',['audition','audicion','oudition'],0,'audition'),('',['klassical','clasical','classical'],2,'classical'),('',['autografs','autographs','outographs'],1,'autographs'),('',['compose','kompose','compoze'],0,'compose')]),
  kartochki('Learn the words: what makes a star? '+T, K('talent','confidence','determination','hard work','intelligence','good looks','style')),
  pary('Read about Monica, a young singer. Match the sentences to her qualities.',[
-  ('Monica has a difficult job, but she tries and tries to do it well.','determination'),('She can learn and understand things easily.','intelligence'),
+  ('Monica has a difficult job, but she never stops trying.','determination'),('She can learn and understand things easily.','intelligence'),
   ('She practises her songs for hours every day.','hard work'),('She has never had lessons, but she can sing well.','talent'),
   ('She is sure she can do the job.','confidence'),('She is a beautiful woman.','good looks'),('People like the special way she does things.','style')]),
  kviz('LISTENING 🎧 Listen to Dan and Claudia talking about a TV talent show. Choose the correct answers.',[
@@ -268,7 +268,7 @@ UROKI = [
  vpisat('Mini-dictation 📝 Look at the picture and write the word.',[dict(ru='саксофон',ok=['saxophone','a saxophone','sax','a sax'],im=F['saxophone'][1]),dict(ru='труба',ok=['trumpet','a trumpet'],im=F['trumpet'][1]),dict(ru='электрогитара',ok=['electric guitar','an electric guitar'],im=F['electric guitar'][1]),dict(ru='виолончель',ok=['cello','a cello'],im=F['cello'][1]),dict(ru='флейта',ok=['flute','a flute'],im=F['flute'][1])]),
  pary('Match the definitions to the crime words.',[('a person who saw a crime','witness'),('a person who steals things','thief'),('a person who works for the police and asks questions','detective'),('the crime when someone takes money from a bank','robbery'),('You leave these when you walk in dirty shoes.','footprints'),('You leave these when you touch a window.','fingerprints')]),
  propuski('Drag the words into the sentences.','The detective interviewed all the __witnesses__, but she couldn’t find out any information about the criminals.\nLook! Your dirty shoes have left __footprints__ all over the carpet!\nThe __thieves__ stole two paintings and some gold coins from the museum.\nHe is very __talented__ and I think he’ll win the competition.\nShe has it all: good looks, style and __intelligence__.','drag'),
- propuski('Complete the text. The first and last letters are in brackets.','Eileen enjoys many types of music: rock, hip hop, Latin and __techno__ (t…o), but her favourite is pop. She can also play the __keyboards__ (k…s) and the guitar very well, but she doesn’t want to __join__ (j…n) a band and perform in front of an audience or __record__ (r…d) albums. She wants to __compose__ (c…e) her own music.'),
+ propuski('Complete the text. The first and last letters are in brackets.','Eileen enjoys many types of music: rock, hip hop, Latin and __techno__ (te…o), but her favourite is pop. She can also play the __keyboards__ (k…s) and the guitar very well, but she doesn’t want to __join__ (j…n) a band and perform in front of an audience or __record__ (r…d) albums. She wants to __compose|create__ (c…e) her own music.'),
  kviz('Read the sentences and choose the correct word.',[
   ('The girl ___ won the competition plays the piano.',['who','which'],0),('I loved the last song ___ they recorded.',['where','that'],1),
   ('A criminal is a person ___ commits a crime.',['which','who'],1),('I visited the city ___ Mozart was born.',['where','which'],0),
@@ -280,9 +280,9 @@ UROKI = [
 ]
 
 READ = chitay('The guitar that came home',[
- 'Nina Brooks is the singer in The Green Door, a rock band from Leeds. She is hard-working and she practises every day. Last May, the band was going to give a concert in a small club. The night before the concert, a man went into the club and took Nina’s electric guitar.',
+ 'Nina Brooks is the singer in The Green Door, a rock band from Leeds. She is hard-working and she practises every day. Last May, the band planned a concert in a small club. The night before the concert, a man went into the club and took Nina’s electric guitar.',
  'The police came quickly. A detective found some strange footprints near the back door. Luckily, there was also a witness. Mrs Hill, who lives next to the club, was walking her dog when she saw a man with a big black bag.',
- 'Two days later, the police found the guitar in a shop where people sell old instruments. The man who took it is in prison now. In June, the band gave their concert and a hundred people came. This September, Nina and her friends are going to record their first album. She thinks the best song on it will be about Mrs Hill!'])
+ 'Two days later, the police found the guitar in a shop where people sell old instruments. The man who took it is in prison now. In June, the band gave their concert and a hundred people came. Next September, Nina and her friends are going to record their first album. She thinks the best song on it will be about Mrs Hill!'])
 
 LISTENING = '''Three friends are going to take part in a talent show at their school on Saturday.
 Lily plays the violin in the school orchestra, but at the show she is going to play the flute. She loves classical music and she practises for two hours every day.
@@ -295,7 +295,7 @@ TEST = [
  test_privet(0,'Unit 5 Test','Hi! This is your test on Unit 5: music, crime, the future and plans. Read the tasks carefully and take your time.'),
  diktant([('саксофон',['saxophone','a saxophone','sax','a sax'],F['saxophone'][1]),('виолончель',['cello','a cello'],F['cello'][1]),('клавишные, синтезатор',['keyboards','keyboard','a keyboard','the keyboards'],F['keyboards'][1]),('техно',['techno','techno music'],F['techno'][1]),('отпечатки пальцев',['fingerprints','fingerprint','a fingerprint'],F['fingerprints'][1])]),
  S('vocabulary',kviz('Read the sentences and choose the correct word.',[
-  ('Ben is nervous. He has an ___ for a musical tomorrow.',['album','audition','autograph'],1),
+  ('Ben wants to be in the school play, so he has an ___ tomorrow.',['album','audition','autograph'],1),
   ('After the show, the singer ___ autographs for an hour.',['signed','composed','went'],0),
   ('Last year our favourite group ___ on tour in Europe.',['had','gave','went'],2),
   ('She ___ this song on the piano when she was eleven.',['joined','composed','signed'],1),
@@ -305,8 +305,8 @@ TEST = [
   ('Ella speaks in front of hundreds of people and she is never nervous.','confidence'),('Tim finished all the difficult puzzles in five minutes.','intelligence'),
   ('Rosa has lost three times, but she’s going to try again and again.','determination'),('Dan was four when he played Mozart on the piano. Nobody taught him.','talent'),
   ('Everyone says that this actor has a beautiful face.','good looks'),('Kim’s clothes are always cool and a little different.','style')])),
- S('vocabulary',propuski('Read the text and choose the correct word.','There was a __robbery__ in our street last night. A __thief__ went into a small shop and took a gold ring. My neighbour was a __witness__: she saw him when he was running away. The __detective__ who came in the morning asked her a lot of questions. He also found some __footprints__ of big shoes on the floor.','choice',choices=[['witness','thief'],['robbery','detective'],['robbery','footprint'],['robbery','thief'],['robberies','witnesses']])),
- S('vocabulary',propuski('Read the dialogue and choose the correct phrases.','Anna: Hi, Jack! __What are you up to__ on Sunday?\nJack: I’m going to go to the water park with my brother.\nAnna: __Lucky you__! I love water parks.\nJack: Yes, I’m really __looking forward to__ it. And you? __Have you got any plans__ for the weekend?\nAnna: Yes. My best friend is coming from Spain. I can’t wait __to see__ her!\nJack: That __sounds like__ fun!','choice',choices=[['What are you going','Have you got'],['Poor you','Lucky me'],['looking forward','waiting'],['What your plans','Are you plans'],['seeing','see'],['sounds','sound like']])),
+ S('vocabulary',propuski('Read the text and choose the correct word.','A __robbery__ happened in the city museum last night. A __thief__ broke a window and took an old gold crown. A taxi driver was a __witness__: he saw a man with a big bag. The __detective__ who came in the morning asked him a lot of questions. She also found some big, dirty __footprints__ on the floor.','choice',choices=[['witness','thief'],['robbery','detective'],['robbery','footprint'],['robbery','thief'],['robberies','witnesses']])),
+ S('vocabulary',propuski('Read the dialogue and choose the correct phrases.','Anna: Hi, Jack! __What are you up to__ on Sunday?\nJack: I’m going to go to the water park with my brother.\nAnna: __Lucky you__! I love water parks.\nJack: Yes, I’m really __looking forward to__ it. And you? __Have you got any plans__ for next week?\nAnna: Yes. My best friend is coming from Spain. I can’t wait __to show__ her our city!\nJack: That __sounds like__ fun!','choice',choices=[['What are you going','Have you got'],['Poor you','Lucky me'],['looking forward','waiting'],['What your plans','Are you plans'],['showing','show'],['sounds','sound like']])),
  S('grammar',propuski('Complete the sentences. Use the correct form of going to.','Leo __is going to buy|’s going to buy__ (buy) a new guitar next week.\nI’ve got an exam tomorrow, so I __’m not going to watch|am not going to watch__ (not watch) TV tonight.\nZoe and Jack __are going to start__ (start) a band.\n__Are you going to take__ (you / take) your camera to the festival?\nMy parents are busy, so they __aren’t going to come|are not going to come|’re not going to come__ (not come) to the show.')),
  S('grammar',propuski('Complete the predictions. Use will or won’t and the words in brackets.','I think our team __will win|’ll win__ (win) the match.\nDon’t worry! The exam __won’t be|will not be__ (not be) difficult.\nI’m sure Grandma __will love|’ll love__ (love) this present.\n__Will robots do__ (robots / do) our homework one day?\nI bet Josh __will forget|’ll forget__ (forget) the tickets. He forgets everything!')),
  S('grammar',sostav('Put the words in order to make questions.',[
@@ -322,7 +322,7 @@ TEST = [
   ('What did the detective find near the back door?',['some footprints','a black bag','an old instrument'],0),
   ('What was Mrs Hill doing when she saw the man?',['She was watching a concert.','She was sleeping.','She was walking her dog.'],2),
   ('Where did the police find the guitar?',['in the man’s house','in a shop','in the club'],1),
-  ('What are Nina and her friends going to do in September?',['record an album','give a concert','go on tour'],0)],material=READ)),
+  ('What are Nina and her friends going to do next September?',['record an album','give a concert','go on tour'],0)],material=READ)),
  S('listening',kviz('LISTENING 🎧 Listen to the story about a school talent show and choose the correct answers.',[
   ('What is Lily going to play at the show?',['the violin','the flute','the trumpet'],1),
   ('What type of music is Max going to play?',['classical','jazz','Latin'],2),

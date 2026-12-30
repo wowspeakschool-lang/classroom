@@ -96,7 +96,7 @@
        },
        {
         "text": "turtle",
-        "translation": "черепаха",
+        "translation": "морская черепаха",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp",
         "audio": "",
         "audio_tts": {
@@ -608,6 +608,16 @@
         }
        },
        {
+        "text": "habitat",
+        "translation": "среда обитания, место, где живёт животное",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/habitat.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "habitat.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
         "text": "switch off the lights",
         "translation": "выключить свет",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u4/turn_off_wb.webp",
@@ -853,7 +863,7 @@
     [
      "text",
      {
-      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Verbs with to and -ing</h2><p>Hi! Today we’re going to look for the Yeti with Eva, Mac and Pops. You’ll learn how to talk about things you want, enjoy and can’t stand doing.</p>"
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Verbs with to and -ing</h2><p>Hi! Today we’re going to look for the Yeti with Eva, Mac and Pops. You’ll learn how to talk about things you want to do, enjoy doing and can’t stand doing.</p>"
      }
     ],
     [
@@ -926,7 +936,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Глагол после глагола: to или -ing</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Форма второго глагола зависит от первого.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">to + глагол</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">глагол с -ing</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">После каких глаголов</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>decide, learn, need, want, would like</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>enjoy, like, love, hate, can’t stand, don’t mind, look forward to</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I want to buy a ticket.</b><br><span style=\"color:#6B7280;font-size:14px\">Я хочу купить билет.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">She enjoys dancing.</b><br><span style=\"color:#6B7280;font-size:14px\">Ей нравится танцевать.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Что они значат</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I can’t stand waiting.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Терпеть не могу ждать.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I don’t mind helping.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не против помочь.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m looking forward to meeting you.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">С нетерпением жду встречи с тобой.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 like и would like</b><br><b>I like cooking.</b> Мне вообще нравится готовить.<br><b>I’d like to cook today.</b> Сегодня я хотел бы готовить.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем -ing</b><br><b>dance → dancing</b>: немую <b>e</b> убираем<br><b>agree → agreeing</b>: <b>ee</b> сохраняем; <b>e</b> в глаголе <b>be</b> тоже<br><b>swim → swimming</b>: короткий глагол, в конце одна гласная и одна согласная: согласную удваиваем<br><b>study → studying</b>: <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I want buying</b> ✗ → <b>I want to buy</b> ✓<br><b>looking forward to meet</b> ✗ → <b>looking forward to meeting</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Глагол после глагола: to или -ing</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Форма второго глагола зависит от первого.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">to + глагол</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">глагол с -ing</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">После каких глаголов</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>decide, learn, need, want, would like</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>enjoy, like, love, hate, can’t stand, don’t mind, look forward to</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I want to buy a ticket.</b><br><span style=\"color:#6B7280;font-size:14px\">Я хочу купить билет.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">She enjoys dancing.</b><br><span style=\"color:#6B7280;font-size:14px\">Ей нравится танцевать.</span></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Что они значат</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I can’t stand waiting.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Терпеть не могу ждать.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I don’t mind helping.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не против помочь.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m looking forward to meeting you.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">С нетерпением жду встречи с тобой.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 like и would like</b><br><b>I like cooking.</b> Мне нравится готовить (это моё увлечение).<br><b>I’d like to cook today.</b> Сегодня я хочу что-нибудь приготовить.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как пишем -ing</b><br><b>dance → dancing</b>: немую <b>e</b> убираем<br><b>agree → agreeing</b>: <b>ee</b> сохраняем; <b>e</b> в глаголе <b>be</b> тоже<br><b>swim → swimming</b>: короткий глагол, в конце одна гласная и одна согласная: согласную удваиваем<br><b>study → studying</b>: <b>y</b> остаётся</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I want buying</b> ✗ → <b>I want to buy</b> ✓<br><b>looking forward to meet</b> ✗ → <b>looking forward to meeting</b> ✓</div></div></div>"
      }
     ],
     [
@@ -1099,7 +1109,7 @@
     [
      "gaps",
      {
-      "title": "Complete the sentences with the correct form of the verbs.",
+      "title": "Follow the rule in the table. Complete the sentences with the correct form of the verbs.",
       "mode": "type",
       "text": "Eva loves __learning__ (learn) about the past.\nMac hates __climbing__ (climb) mountains in the snow.\nPops doesn’t mind __eating__ (eat) sausages, but he prefers burgers.\nThe Yeti enjoys __walking__ (walk) in the snow.\nEva can’t stand __carrying__ (carry) a heavy backpack.\nThe explorers are looking forward to __seeing__ (see) the Yeti."
      }
@@ -1115,7 +1125,7 @@
     [
      "gaps",
      {
-      "title": "Complete Eva’s diary with the correct form of the verbs.",
+      "title": "Follow the rule in the table. Complete Eva’s diary with the correct form of the verbs.",
       "mode": "type",
       "text": "We are now in the Himalayas. We want __to look__ (look) for the Yeti. I love __exploring__ (explore), but I can’t stand __being__ (be) cold and hungry. Pops doesn’t mind __walking__ (walk) in the snow.\nNow it’s getting dark and Mac and I are tired. We need __to find__ (find) a place to camp. We’re looking forward to __making__ (make) a fire. Then, I’d like __to sleep__ (sleep)."
      }
@@ -1123,7 +1133,7 @@
     [
      "gaps",
      {
-      "title": "Look at the ticks and complete the sentences. ✔✔✔ = love, ✔✔ = like, ✔ = don’t mind, ✘ = can’t stand. Write two, three or four words in each space.",
+      "title": "Follow the rule in the table. Look at the ticks and complete the sentences. ✔✔✔ = love, ✔✔ = like, ✔ = don’t mind, ✘ = can’t stand. Write two, three or four words in each space.",
       "mode": "type",
       "text": "Mac __loves sitting__ on the beach. (✔✔✔ sit)\nEva __doesn’t mind exploring|does not mind exploring__ caves. (✔ explore)\nPops __likes reading__ about strange places. (✔✔ read)\nEva and Mac __don’t mind shopping|do not mind shopping__. (✔ shop)\nPops __loves telling__ stories. (✔✔✔ tell)\nEva and Mac __can’t stand watching|cannot stand watching|can not stand watching__ soap operas. (✘ watch)"
      }
@@ -1155,7 +1165,7 @@
     [
      "text",
      {
-      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Persuading a friend</h2><p>Hi! Today we’re going to persuade friends to do something important or fun. You’ll learn how to ask again and how to answer when somebody persuades you.</p>"
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 · Persuading a friend</h2><p>Hi! Today we’re going to persuade friends to do something important or fun. You’ll learn useful phrases for persuading people and for answering them.</p>"
      }
     ],
     [
@@ -1176,7 +1186,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Уговариваем и отвечаем</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Уговариваем друга</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You really should come. / We really should go.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе правда стоит прийти. / Нам правда стоит пойти.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Come on, it’s important! / Come on, you’ll enjoy it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ну давай, это важно! / Ну давай, тебе понравится!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You won’t regret it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты не пожалеешь!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">If you come, I’ll buy you a smoothie.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Если придёшь, я куплю тебе смузи.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Отвечаем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m not sure.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не уверен.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’ll think about it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я подумаю.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I suppose so.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Пожалуй, да.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s a deal!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Договорились!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Maybe you’re right.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Может, ты и прав.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как это построено</b><br>После <b>should</b> глагол без <b>to</b>: <b>You should try.</b><br>Обещаем что-то за помощь: <b>if</b> + настоящее время, потом <b>I’ll</b>.</div></div></div>",
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 6 · Уговариваем и отвечаем</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Уговариваем друга</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You really should come. / We really should go.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе правда стоит прийти. / Нам правда стоит пойти.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Come on, it’s important! / Come on, you’ll enjoy it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ну давай, это важно! / Ну давай, тебе понравится!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You won’t regret it!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Ты не пожалеешь!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">If you come, I’ll buy you a smoothie.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Если придёшь, я куплю тебе смузи.</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Отвечаем</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’m not sure.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я не уверен.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I’ll think about it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я подумаю.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I suppose so.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Пожалуй, да.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">It’s a deal!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Договорились!</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Maybe you’re right.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Может, ты и прав.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как это построено</b><br>После <b>should</b> глагол без <b>to</b>: <b>You should try.</b><br>Обещаем что-то взамен: <b>if</b> + настоящее время, потом <b>I’ll</b>.</div></div></div>",
       "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A14.mp3"
      }
     ],
@@ -1260,8 +1270,7 @@
        {
         "words": [
          "You",
-         "really",
-         "should",
+         "really should",
          "join",
          "our film club."
         ],
@@ -2136,7 +2145,7 @@
     [
      "flashcards",
      {
-      "title": "Learn two more words. Tap a card to hear the word and see the translation.",
+      "title": "Learn three more words. Tap a card to hear the word and see the translation.",
       "cards": [
        {
         "text": "compost",
@@ -2145,6 +2154,16 @@
         "audio": "",
         "audio_tts": {
          "text": "compost.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "reduce",
+        "translation": "сокращать, уменьшать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/reduce.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "reduce.",
          "voice": "en_GB-alba"
         }
        },
@@ -2347,7 +2366,7 @@
     [
      "task",
      {
-      "title": "WRITING ✍️ Write a leaflet about how to reduce paper waste.",
+      "title": "WRITING ✍️ Write a leaflet about how to use less paper.",
       "needs_review": true,
       "html": "<p><b>1. Introduction.</b> What is the problem? Why do people cut down trees? Tell the reader that you have some tips: <b>Here are … tips for …</b></p><p><b>2. Tips.</b> Write four or five tips. What should we do with paper? What shouldn’t we do? Use <b>buy, don’t print, If …, can, should</b>.</p><p><b>3. Conclusion.</b> Where can the reader find more information?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a leaflet about plastic</b></p><p style=\"margin:0 0 6px\">People throw away plastic bags every day and they pollute our seas. Here are four tips for using less plastic!</p><p style=\"margin:0 0 6px\">1. Take your own bag when you go to the supermarket.</p><p style=\"margin:0 0 6px\">2. Don’t use plastic cups at parties.</p><p style=\"margin:0 0 6px\">3. If you have an old plastic box, you can use it again.</p><p style=\"margin:0 0 6px\">4. You should put plastic bottles in the recycling bin.</p><p style=\"margin:0 0 6px\">These are just a few ideas. You can find more on the Internet!</p></div>"
      }
@@ -2491,7 +2510,7 @@
      {
       "title": "Complete the dialogue. The first and last letters are in brackets.",
       "mode": "type",
-      "text": "Sue: Hi, what are you doing?\nTom: We’re collecting rubbish. We’re going to take it to the recycling centre tomorrow. You really __should__ (s…d) help us.\nSue: I’ll think __about__ (a…t) it. I want to go swimming today.\nTom: You can go swimming tomorrow. You really should help – it’s really __important__ (i…t).\nSue: I’m not __sure__ (s…e). Rubbish is dirty …\nTom: Yes, it is, and it’s bad for the environment! __Come__ (C…e) on! If you come, I’ll buy you an ice cream afterwards!\nSue: OK, it’s a __deal__ (d…l)! What do I have to do?"
+      "text": "Sue: Hi, what are you doing?\nTom: We’re collecting rubbish. We’re going to take it to the recycling centre tomorrow. You really __should__ (s…d) help us.\nSue: I’ll think __about__ (a…t) it. I want to go swimming today.\nTom: You can go swimming tomorrow. You really should help – it’s __important__ (i…t).\nSue: I’m not __sure__ (s…e). Rubbish is dirty …\nTom: Yes, it is, and it’s bad for the environment! __Come__ (C…e) on! If you come, I’ll buy you an ice cream afterwards!\nSue: OK, it’s a __deal__ (d…l)! What do I have to do?"
      }
     ],
     [
@@ -2502,7 +2521,7 @@
       "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>Which animals are in danger? Why?</li><li>What will happen if we don’t stop polluting the sea?</li><li>What do you do at home to help the planet?</li><li>What would you like to do for the planet this year?</li></ul>",
       "sample": "",
       "sample_tts": {
-       "text": "I’d like to join a club at school. We want to look after the birds in our park.",
+       "text": "Last year our class cleaned the park near our school. We collected ten bags of rubbish.",
        "voice": "en_GB-alba"
       }
      }
@@ -2520,7 +2539,7 @@
   [
    "text",
    {
-    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 Test</h2><p>Hi! This is your test on Unit 6, «Protect the planet». Read the tasks carefully and take your time.</p>"
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 6 Test</h2><p>Hi! This is your test on Unit 6, ‘Protect the planet’. Read the tasks carefully and take your time.</p>"
    }
   ],
   [
@@ -2545,28 +2564,32 @@
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/rhino.webp"
      },
      {
-      "prompt": "горилла",
+      "prompt": "морская черепаха",
       "accept": [
-       "gorilla",
-       "a gorilla"
+       "turtle",
+       "a turtle",
+       "sea turtle",
+       "a sea turtle"
       ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/gorilla.webp"
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/turtle.webp"
      },
      {
-      "prompt": "ящерица",
+      "prompt": "леопард",
       "accept": [
-       "lizard",
-       "a lizard"
+       "leopard",
+       "a leopard"
       ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/lizard.webp"
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/leopard.webp"
      },
      {
-      "prompt": "орёл",
+      "prompt": "панда",
       "accept": [
-       "eagle",
-       "an eagle"
+       "panda",
+       "a panda",
+       "giant panda",
+       "a giant panda"
       ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/eagle.webp"
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/panda.webp"
      }
     ],
     "skill": "writing"
@@ -2614,7 +2637,7 @@
    {
     "title": "Choose the correct word.",
     "mode": "choice",
-    "text": "Factories __pollute__ the rivers in our area.\nDon’t __throw__ away these glass bottles! We can use them again.\nThey want to __cut__ down fifty trees and build a car park.\nIn many countries, you can’t __hunt__ wild animals.\nWe __recycle__ paper and plastic at our school.\nVets help people to __look after__ their pets.",
+    "text": "Factories __pollute__ the rivers in our area.\nWhy do you want to __throw__ away this lamp? It still works!\nThey want to __cut__ down fifty trees and build a car park.\nIn many countries, you can’t __hunt__ wild animals.\nWe __recycle__ paper and plastic at our school.\nVets help people to __look after__ their pets.",
     "choices": [
      [
       "protect",
@@ -2766,7 +2789,7 @@
    {
     "title": "Drag the words into the dialogue.",
     "mode": "drag",
-    "text": "Ann: Our school is planting trees in the park on Sunday. You really __should__ help us.\nRob: On Sunday? I’m not __sure__. I want to watch a football match.\nAnn: You can watch it later. Come __on__, it’s important!\nRob: OK, I’ll think __about__ it.\nAnn: If you help us, I’ll make you a pizza. You won’t __regret__ it!\nRob: A pizza? OK, it’s a __deal__!",
+    "text": "Ann: Our school is planting trees in the park on Sunday. You really __should__ help us.\nRob: On Sunday? I’m not __sure__. I want to watch a football match.\nAnn: You can watch it later. Come __on__, it’s important!\nRob: OK, I’ll think __about__ it.\nAnn: If you help us, I’ll take you to the cinema. You won’t __regret__ it!\nRob: The cinema? OK, it’s a __deal__!",
     "skill": "vocabulary"
    }
   ],
@@ -2776,7 +2799,7 @@
     "title": "Choose the correct form.",
     "questions": [
      {
-      "q": "If you ___ your phone at night, you will save energy.",
+      "q": "If you ___ the music, I will finish my homework.",
       "type": "single",
       "correct": [
        0
@@ -2794,20 +2817,20 @@
       ]
      },
      {
-      "q": "If Tom ___ home at eight, he will miss the bus.",
+      "q": "If Tom ___ breakfast now, he will be hungry at school.",
       "type": "single",
       "correct": [
        1
       ],
       "options": [
        {
-        "text": "won’t leave"
+        "text": "won’t eat"
        },
        {
-        "text": "doesn’t leave"
+        "text": "doesn’t eat"
        },
        {
-        "text": "don’t leave"
+        "text": "don’t eat"
        }
       ]
      },
@@ -2830,7 +2853,7 @@
       ]
      },
      {
-      "q": "If they build a road here, the birds ___ their homes.",
+      "q": "If they build a road here, we ___ our favourite park.",
       "type": "single",
       "correct": [
        0
@@ -2946,17 +2969,17 @@
   [
    "task",
    {
-    "title": "WRITING ✍️ Write a short leaflet: how to save water.",
+    "title": "WRITING ✍️ Write a short leaflet: how to keep our parks clean.",
     "needs_review": true,
     "skill": "writing",
-    "html": "<p>Write six or seven sentences. Answer these questions:</p><ul><li>Why is it important to save water?</li><li>What should we do at home? Give two or three tips.</li><li>What shouldn’t we do? Give one or two tips.</li><li>What will happen if we don’t save water?</li></ul>"
+    "html": "<p>Write six or seven sentences. Answer these questions:</p><ul><li>Why is it important to keep parks clean?</li><li>What should we do in a park? Give two or three tips.</li><li>What shouldn’t we do? Give one or two tips.</li><li>What will happen if people leave their rubbish in the park?</li></ul>"
    }
   ],
   [
    "quiz",
    {
     "title": "Read the article and choose the correct answers.",
-    "material": "<h3>The turtle beach</h3><p>Every summer, big green turtles come to a quiet beach in Greece. They leave their eggs in the sand at night and go back to the sea. Two months later, the baby turtles come out and try to find the water.</p><p>Fifteen-year-old Nina lives near the beach. Last year she saw that the baby turtles were going the wrong way. They were walking to the hotels because the lights there were very bright. Nina decided to do something. She made posters and asked the hotels to switch off their lights after ten o’clock. At the beginning, only two hotels said yes. Now all seven hotels help her.</p><p>Nina has also joined an organisation that protects sea animals. Every Sunday, the volunteers pick up plastic bags because turtles often eat them and get ill. ‘If we keep the beach clean and dark, the turtles will come back every year,’ says Nina.</p>",
+    "material": "<h3>The turtle beach</h3><p>Every summer, big sea turtles come to a quiet beach in Greece. They leave their eggs in the sand at night and go back to the sea. Two months later, the baby turtles come out and try to find the water.</p><p>Fifteen-year-old Nina lives near the beach. Last year she saw that the baby turtles were going the wrong way. They were walking to the hotels because the lights there were very bright. Nina decided to do something. She made posters and asked the hotels to switch off their lights after ten o’clock. At the beginning, only two hotels said yes. Now all seven hotels help her.</p><p>Nina has also joined an organisation that protects sea animals. Every Sunday, the volunteers pick up plastic bags because turtles often eat them and get ill. ‘If we keep the beach clean and dark, the turtles will come back every year,’ says Nina.</p>",
     "questions": [
      {
       "q": "Why do the turtles come to the beach?",
@@ -3188,6 +3211,16 @@
  ],
  "kartinki": [
   [
+   "habitat",
+   "scena",
+   "среда обитания: густой зелёный тропический лес с рекой, в нём видны его жители: оранжевый орангутан на ветке, тукан, лягушка на листе, тигр у воды; людей нет"
+  ],
+  [
+   "reduce",
+   "predmet",
+   "УМЕНЬШИТЬ количество мусора: слева большая гора мусорных мешков, справа такой же мусор, но всего один маленький мешок, между ними большая зелёная стрелка слева направо, которая сужается"
+  ],
+  [
    "waste_water",
    "chelovek",
    "ТРАТИТЬ ВОДУ ВПУСТУЮ: мальчик-подросток увлечённо смотрит в телефон и не замечает, что рядом из крана сильно льётся вода и переливается через край раковины на пол"
@@ -3350,7 +3383,7 @@
   [
    "komiks_beach",
    "komiks",
-   "постоянные герои: Зои, девочка 13 лет с длинными светлыми волосами в жёлтой футболке, и Дэн, мальчик 13 лет с короткими тёмными волосами в синей толстовке; без облачков с текстом. 1. Комната Дэна: Зои с пляжной сумкой, полотенцем и солнечными очками на голове радостно зовёт его, Дэн сидит на диване с игровым джойстиком; 2. Дэн с сомнением пожимает плечами и показывает на телевизор с простой компьютерной игрой, Зои улыбается и уговаривает; 3. Дэн обхватил себя руками, будто мёрзнет, над ним облачко-мысль: серое море, ветер и дождь; Зои показывает в окно на яркое солнце; 4. Дэн широко улыбается и жмёт Зои руку, над ними облачко-мысль с двумя рожками мороженого."
+   "постоянные герои: Зои, девочка 13 лет с длинными светлыми волосами в жёлтой футболке, и Дэн, мальчик 13 лет с короткими тёмными волосами в синей толстовке; без облачков с текстом. 1. Комната Дэна: Зои радостно показывает ему в телефоне фотографию пляжа с пальмами, Дэн сидит на диване с игровым джойстиком; 2. Дэн с сомнением пожимает плечами и показывает на телевизор с простой компьютерной игрой, Зои улыбается и уговаривает; 3. Дэн обхватил себя руками, будто мёрзнет, над ним облачко-мысль: серое море, ветер и дождь; Зои показывает в окно на яркое солнце; 4. Дэн широко улыбается и жмёт Зои руку, над ними облачко-мысль с двумя рожками мороженого."
   ]
  ],
  "listening": null

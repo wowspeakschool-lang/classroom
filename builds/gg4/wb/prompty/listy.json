@@ -210,13 +210,13 @@
    2
   ],
   "kart": [
+   "u2/do_well_in_a_test",
    "u2/report",
    "u2/beanbag",
    "u3/hot_air_balloon",
    "u3/tennis_racket",
    "u3/snorkel_mask",
-   "u3/helmet",
-   "u3/swimsuit"
+   "u3/helmet"
   ]
  },
  {
@@ -224,10 +224,11 @@
   "list": 2,
   "vid": "predmet",
   "setka": [
-   3,
+   4,
    2
   ],
   "kart": [
+   "u3/swimsuit",
    "u3/ski_boots",
    "u3/skis",
    "u3/goggles",
@@ -241,10 +242,11 @@
   "list": 3,
   "vid": "chelovek",
   "setka": [
-   4,
-   2
+   3,
+   3
   ],
   "kart": [
+   "u2/comfortable",
    "u2/cleaner",
    "u2/journalist",
    "u2/firefighter",
@@ -260,8 +262,8 @@
   "list": 4,
   "vid": "chelovek",
   "setka": [
-   4,
-   2
+   3,
+   3
   ],
   "kart": [
    "u2/tour_guide",
@@ -271,7 +273,8 @@
    "u2/well_paid",
    "u2/badly_paid",
    "u2/make_a_mess",
-   "u2/do_your_best"
+   "u2/do_your_best",
+   "u2/hotel_inspector"
   ]
  },
  {
@@ -283,14 +286,14 @@
    2
   ],
   "kart": [
-   "u2/hotel_inspector",
    "u2/zookeeper",
    "u2/co_pilot",
    "u2/staff",
    "u2/check_up",
    "u2/take_notes",
    "u2/revise_for_a_test",
-   "u2/hand_in_your_homework"
+   "u2/hand_in_your_homework",
+   "u2/copy_someones_work"
   ]
  },
  {
@@ -302,11 +305,11 @@
    2
   ],
   "kart": [
-   "u2/copy_someones_work",
    "u2/take_an_exam",
    "u2/pass_an_exam",
    "u2/fail_an_exam",
    "u2/get_a_good_mark",
+   "u3/win_match",
    "u3/parachute_jump",
    "u3/famous_person",
    "u3/camel"
@@ -611,14 +614,14 @@
    2
   ],
   "kart": [
+   "u6/reduce",
    "u6/eagle",
    "u6/gorilla",
    "u6/leopard",
    "u6/lizard",
    "u6/panda",
    "u6/penguin",
-   "u6/polar_bear",
-   "u6/rhino"
+   "u6/polar_bear"
   ]
  },
  {
@@ -630,14 +633,14 @@
    2
   ],
   "kart": [
+   "u6/rhino",
    "u6/turtle",
    "u6/pollute",
    "u6/hunt",
    "u6/produce",
    "u6/roof",
    "u6/sand",
-   "u6/bricks",
-   "u6/compost"
+   "u6/bricks"
   ]
  },
  {
@@ -649,6 +652,7 @@
    2
   ],
   "kart": [
+   "u6/compost",
    "u7/wood",
    "u7/cotton",
    "u7/paper",
@@ -741,14 +745,13 @@
   "list": 8,
   "vid": "scena",
   "setka": [
-   2,
-   2
+   3,
+   1
   ],
   "kart": [
+   "u6/habitat",
    "u6/drought",
-   "u6/earthquake",
-   "u6/flood",
-   "u6/forest_fire"
+   "u6/earthquake"
   ]
  },
  {
@@ -756,11 +759,24 @@
   "list": 9,
   "vid": "scena",
   "setka": [
-   2,
-   2
+   3,
+   1
   ],
   "kart": [
-   "u6/thunderstorm",
+   "u6/flood",
+   "u6/forest_fire",
+   "u6/thunderstorm"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 10,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
    "u6/tornado",
    "u6/tsunami",
    "u6/volcanic_eruption"
@@ -768,7 +784,7 @@
  },
  {
   "arh": "4_Go_Getter_4_юниты_6_7",
-  "list": 10,
+  "list": 11,
   "vid": "komiks",
   "setka": [
    2,
@@ -780,7 +796,7 @@
  },
  {
   "arh": "4_Go_Getter_4_юниты_6_7",
-  "list": 11,
+  "list": 12,
   "vid": "komiks",
   "setka": [
    2,

@@ -314,7 +314,7 @@
      {
       "title": "WRITING ✍️ What types of films and books do you like?",
       "needs_review": true,
-      "html": "<p>Write two sentences about each person:</p><ul><li>you</li><li>your best friend</li><li>one person in your family</li></ul><p>What types of films does each person like? What types of books? What type doesn’t he or she like?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: other people</b></p><p style=\"margin:0 0 6px\">My neighbour Tom loves horror films, but he doesn’t like musicals. He reads science fiction novels every evening.</p><p style=\"margin:0 0 6px\">My teacher likes comedies and historical films. She has a lot of cookbooks at home.</p></div>"
+      "html": "<p>Write two sentences about each person:</p><ul><li>you</li><li>your best friend</li><li>one person in your family</li></ul><p>What types of films does each person like? What types of books? What types don’t they like?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: other people</b></p><p style=\"margin:0 0 6px\">My neighbour Tom loves horror films, but he doesn’t like musicals. He reads science fiction novels every evening.</p><p style=\"margin:0 0 6px\">My teacher likes comedies and historical films. She has a lot of cookbooks at home.</p></div>"
      }
     ],
     [
@@ -403,7 +403,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect с for и since</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Что-то началось раньше и продолжается сейчас. По-русски здесь настоящее время: «я <b>болею</b> три дня».</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">for</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">since</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">О чём говорит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Сколько времени это длится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">С какого момента это длится</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve felt ill for three days.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую три дня.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I’ve felt ill since Monday.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую с понедельника.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что стоит дальше</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>two hours, six weeks, half a year</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>2018, last summer, he was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строится</b><br><b>have</b> (I, you, we, they) или <b>has</b> (he, she, it) + третья форма глагола<br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>want → wanted, use → used</b><br>Неправильный запоминаем: <b>be → been, have → had, know → known, spend → spent</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She hasn’t eaten meat since last summer.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она не ест мясо с прошлого лета.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How long has he worn glasses?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сколько времени он носит очки?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I feel ill for three days</b> ✗ → <b>I’ve felt ill for three days</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect с for и since</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Что-то началось раньше и продолжается сейчас. По-русски здесь обычно настоящее время: «я <b>болею</b> три дня».</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">for</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">since</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">О чём говорит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Сколько времени это длится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">С какого момента это длится</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve felt ill for three days.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую три дня.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I’ve felt ill since Monday.</b><br><span style=\"color:#6B7280;font-size:14px\">Я плохо себя чувствую с понедельника.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что стоит дальше</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>two hours, six weeks, half a year</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>2018, last summer, he was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как строится</b><br><b>have</b> (I, you, we, they) или <b>has</b> (he, she, it) + третья форма глагола<br>Правильный глагол: <b style=\"white-space:nowrap\">-ed</b>, после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>want → wanted, use → used</b><br>Неправильный запоминаем: <b>be → been, have → had, know → known, spend → spent</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Нет и вопрос</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">She hasn’t eaten meat since last summer.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Она не ест мясо с прошлого лета.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">How long has he worn glasses?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Сколько времени он носит очки?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I feel ill for three days</b> ✗ → <b>I’ve felt ill for three days</b> ✓</div></div></div>"
      }
     ],
     [
@@ -588,7 +588,7 @@
     [
      "text",
      {
-      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can say how long things last. See you soon! 👋</p>"
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can say how long you’ve done something. See you soon! 👋</p>"
      }
     ]
    ]
@@ -728,7 +728,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect и Past Simple</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Главный вопрос: сказано ли, <b>когда</b>?</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Present Perfect</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Past Simple</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Когда берём</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Это было, ещё не было или длится до сих пор. Когда было, не говорим.</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">Говорим или спрашиваем, когда это было.</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve flown in a helicopter.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I flew in a helicopter in 2020.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте в 2020 году.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>have</b> или <b>has</b> + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">вторая форма; <b>didn’t</b> и <b>did</b> + глагол без изменений</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Слова-подсказки</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>ever, never, just, already, yet, for, since</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>yesterday, last week, two days ago, in 2020, when I was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Три формы</b><br>Правильные: <b>help – helped – helped</b>; после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>use – used – used</b><br>Неправильные: <b>be – was / were – been, see – saw – seen, do – did – done, go – went – gone, write – wrote – written, come – came – come, make – made – made, find – found – found</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 В разговоре</b><br><b>Have you ever flown…? — Yes, I have. — When did you fly…?</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’ve flown there last year</b> ✗ → <b>I flew there last year</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Present Perfect и Past Simple</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Главный вопрос: сказано ли, <b>когда</b>?</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Present Perfect</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Past Simple</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Когда берём</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">Это было, ещё не было или длится до сих пор. Когда было, не говорим.</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">Говорим или спрашиваем, когда это было. Или уже знаем, что это было, и спрашиваем подробности: где, как, понравилось ли.</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Пример</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">I’ve flown in a helicopter.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I flew in a helicopter in 2020.</b><br><span style=\"color:#6B7280;font-size:14px\">Я летал на вертолёте в 2020 году.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>have</b> или <b>has</b> + третья форма</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">вторая форма; <b>didn’t</b> и <b>did</b> + глагол без изменений</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Слова-подсказки</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>ever, never, just, already, yet, for, since</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>yesterday, last week, two days ago, in 2020, when I was six</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Три формы</b><br>Правильные: <b>help – helped – helped</b>; после <b>e</b> только <b style=\"white-space:nowrap\">-d</b>: <b>use – used – used</b><br>Неправильные: <b>be – was / were – been, see – saw – seen, do – did – done, go – went – gone, write – wrote – written, come – came – come, make – made – made, find – found – found</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 В разговоре</b><br><b>Have you ever flown…? — Yes, I have. — When did you fly…?</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>I’ve flown there last year</b> ✗ → <b>I flew there last year</b> ✓</div></div></div>"
      }
     ],
     [
@@ -924,7 +924,7 @@
     [
      "gaps",
      {
-      "title": "Complete the dialogues. Use the Present Perfect or the Past Simple.",
+      "title": "Complete the dialogues. Use the Present Perfect or the Past Simple. After ‘Yes’, write a short answer.",
       "mode": "type",
       "text": "A: __Have you ever crossed__ (you / ever / cross) the desert in a jeep?\nB: Yes, __I have|we have__.\nA: When __did you cross__ (you / cross) it?\nB: I __crossed__ (cross) it last year.\nA: __Have Eva and Mac ever seen__ (Eva and Mac / ever / see) a crocodile?\nB: Yes, __they have__.\nA: Where __did they see__ (they / see) it?\nB: They __saw__ (see) it in Egypt.\nA: __Has Mac ever climbed__ (Mac / ever / climb) a high mountain?\nB: Yes, __he has__.\nA: When __did he climb__ (he / climb) it?\nB: He __climbed__ (climb) it last month."
      }
@@ -1123,7 +1123,7 @@
     [
      "gaps",
      {
-      "title": "It’s Saturday and Rob and Sue are painting Sue’s bedroom. Read the dialogue and drag the words into the gaps.",
+      "title": "It’s Saturday and Rob and Sue are painting Sue’s bedroom. Felix is their cat. Read the dialogue and drag the words into the gaps.",
       "mode": "drag",
       "text": "Rob: There. That looks good.\nSue: Rob! Your paint! Look at my hair!\nRob: Sorry, Sue. I didn’t __mean__ to get it on your hair!\nSue: Oh, it’s OK. It was an __accident__.\nMum: Sue! Look at the paint on the floor!\nSue: Oh __dear__. I’m really sorry, Mum.\nMum: Never __mind__. We can clean the floor later.\nRob: Mum, don’t be __mad__ at me, but I forgot to lock Felix in the kitchen.\nMum: Oh well. Don’t __worry__ about it. This room is a mess, anyway."
      }
@@ -1152,7 +1152,7 @@
         "text": "Lily: Never mind. It was an accident. And look, I’ve got another cookbook!"
        },
        {
-        "text": "Tom: Great! Shall we make a cake from it?"
+        "text": "Tom: Great! Shall we choose a recipe and make a cake?"
        },
        {
         "text": "Lily: Good idea! But this time, I’m going to hold the book!"
@@ -1166,7 +1166,7 @@
      {
       "title": "Complete the dialogues. Use the words in brackets and phrases for apologies.",
       "mode": "type",
-      "text": "The waiter has brought the wrong soup.\nWaiter: Oh dear, I’m really sorry.\nCustomer: __Don’t worry|Do not worry__ (worry) about it.\nThe boy hasn’t tidied his room.\nBoy: __Don’t be mad|Do not be mad|Please don’t be mad|Don’t get mad__ (mad) at me, but I haven’t tidied my room.\nDad: __Never mind|I don’t mind|I do not mind__ (mind). You can do it later.\nThe girl has broken her brother’s model plane.\nGirl: Oh dear, __I’m sorry|I’m really sorry|I’m so sorry|I’m very sorry|I am sorry|I am really sorry|I am so sorry|I am very sorry__ (sorry). I didn’t mean to break your model plane.\nBoy: __Forget about it|Forget it__ (forget). It was very old.\nYou got off the bus at the wrong stop, so you arrived at the theatre late.\nYou: I’m sorry, I __made a mistake|’ve made a mistake|have made a mistake__ (make / mistake) and I got off at the wrong stop.\nYour friend: It __doesn’t matter|does not matter__ (matter)."
+      "text": "The waiter has brought the wrong soup.\nWaiter: Oh dear, I’m really sorry.\nCustomer: __Don’t worry|Do not worry|Please don’t worry__ (worry) about it.\nThe boy hasn’t tidied his room.\nBoy: __Don’t be mad|Do not be mad|Please don’t be mad|Don’t get mad__ (mad) at me, but I haven’t tidied my room.\nDad: __Never mind|I don’t mind|I do not mind__ (mind). You can do it later.\nThe girl has broken her brother’s model plane.\nGirl: Oh dear, __I’m sorry|I’m really sorry|I’m so sorry|I’m very sorry|I am sorry|I am really sorry|I am so sorry|I am very sorry__ (sorry). I didn’t mean to break your model plane.\nBoy: __Forget about it|Forget it|Just forget about it|Just forget it|Please forget about it__ (forget). It was very old.\nYou got off the bus at the wrong stop, so you arrived at the theatre late.\nYou: I’m sorry, I __made a mistake|’ve made a mistake|have made a mistake__ (make / mistake) and I got off at the wrong stop.\nYour friend: It __doesn’t matter|does not matter__ (matter)."
      }
     ],
     [
@@ -1234,7 +1234,7 @@
        },
        {
         "text": "go to university",
-        "translation": "поступить в университет",
+        "translation": "поступить в университет, учиться в университете",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/go_to_university.webp",
         "audio": "",
         "audio_tts": {
@@ -1274,7 +1274,7 @@
        },
        {
         "text": "have children",
-        "translation": "иметь детей",
+        "translation": "иметь детей; родить детей",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/have_children.webp",
         "audio": "",
         "audio_tts": {
@@ -1625,7 +1625,7 @@
     [
      "gaps",
      {
-      "title": "Complete the text about Alec’s life. Write one word in each gap.",
+      "title": "Complete the text about Alec’s life. Write one word in each gap. Some words have their first and last letters in brackets.",
       "mode": "type",
       "text": "Alec was __born__ in 1946. He grew __up__ in Scotland. In 1964 he went to the University of Edinburgh and studied medicine.\nAfter he __graduated__ (g…d) from university, he went to New Zealand and worked there as a doctor in a big hospital.\nIn 1976, he met Barbara and fell __in__ love with her. Barbara was also from Scotland. They got __married__ (m…d) in 1977 and two years later, they __had__ (h…d) a daughter, Julie.\nWhen Alec was sixty-five, he __retired__ (r…d) and then they both returned to Scotland. They now live in Edinburgh, but they visit New Zealand once a year to see their daughter and grandchildren."
      }
@@ -2202,7 +2202,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Отзыв о фильме</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Не повторяй одно прилагательное. Бери разные, и отзыв станет интереснее.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:34%\">Мнение</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:66%\">Прилагательные</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👍 понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>great, cool, brilliant, interesting, funny, colourful</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👎 не понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>awful, terrible, sad, long, slow</b></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Сравни</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are great and the costumes are great.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">«Отличные» два раза: скучно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are brilliant and the costumes are cool.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Блестящие актёры и классные костюмы: так лучше.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как связать мысли</b><br><b>However,</b> = «однако». Начинает новое предложение, потом запятая: <b>I like the actors. However, the film is slow.</b><br><b>All in all,</b> = «в целом». Начинает вывод.<br><b>because</b> = «потому что»</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Советуешь или нет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I would recommend this film.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы посоветовал этот фильм.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I wouldn’t recommend it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы его не советовал.</td></tr></table></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 4 · Отзыв о фильме</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Не повторяй одно прилагательное. Бери разные, и отзыв станет интереснее.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:34%\">Мнение</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:66%\">Прилагательные</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👍 понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>great, cool, brilliant, interesting, funny, colourful</b></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">👎 не понравилось</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>awful, terrible, long, slow</b></td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Сравни</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are great and the costumes are great.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">«Отличные» два раза: скучно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">The actors are brilliant and the costumes are cool.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Блестящие актёры и классные костюмы: так лучше.</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как связать мысли</b><br><b>However,</b> = «однако». Начинает новое предложение, потом запятая: <b>I like the actors. However, the film is slow.</b><br><b>All in all,</b> = «в целом», <b>To sum up,</b> = «подводя итог». Начинают вывод.<br><b>because</b> = «потому что»</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Советуешь или нет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I would recommend this film.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы посоветовал этот фильм.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I wouldn’t recommend it.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Я бы его не советовал.</td></tr></table></div></div>"
      }
     ],
     [
@@ -2516,7 +2516,10 @@
         "prompt": "фильм ужасов",
         "accept": [
          "a horror film",
-         "horror film"
+         "horror film",
+         "horror",
+         "a horror movie",
+         "horror movie"
         ],
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/horror_film.webp"
        },
@@ -2534,7 +2537,11 @@
          "a cookbook",
          "cookbook",
          "a cook book",
-         "cook book"
+         "cook book",
+         "cookery book",
+         "a cookery book",
+         "recipe book",
+         "a recipe book"
         ],
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
        },
@@ -2686,7 +2693,7 @@
      {
       "title": "Complete the dialogue. Write one word in each gap.",
       "mode": "type",
-      "text": "Jo: __Has__ Luke been an actor for a long time?\nSam: No, he __hasn’t__. This is his first film, but he’s had acting lessons __for__ years.\nJo: How __long__ has Sid been a scriptwriter?\nSam: He’s been a scriptwriter __since__ he was twenty-five.\nJo: Oh! Look at Luke! He __hasn’t__ taken off his costume. He’s still wearing it!"
+      "text": "Jo: __Has__ Luke been an actor for a long time?\nSam: No, he __hasn’t|has not__. This is his first film, but he’s had acting lessons __for__ years.\nJo: How __long__ has Sid been a scriptwriter?\nSam: He’s been a scriptwriter __since__ he was twenty-five.\nJo: Oh! Look at Luke! He __hasn’t|has not__ taken off his costume. He’s still wearing it!"
      }
     ],
     [
@@ -2740,10 +2747,12 @@
     "title": "DICTATION ✍️ Look at the picture and write the word in English.",
     "items": [
      {
-      "prompt": "анимация",
+      "prompt": "анимация, мультфильм",
       "accept": [
        "animation",
-       "an animation"
+       "an animation",
+       "cartoon",
+       "a cartoon"
       ],
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/animation.webp"
      },
@@ -2751,7 +2760,11 @@
       "prompt": "любовный роман",
       "accept": [
        "romance",
-       "a romance"
+       "a romance",
+       "romance novel",
+       "a romance novel",
+       "love story",
+       "a love story"
       ],
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/romance.webp"
      },
@@ -2779,7 +2792,11 @@
        "cookbook",
        "a cookbook",
        "cook book",
-       "a cook book"
+       "a cook book",
+       "cookery book",
+       "a cookery book",
+       "recipe book",
+       "a recipe book"
       ],
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/cookbook.webp"
      }
@@ -2946,7 +2963,7 @@
    {
     "title": "Read the text and drag the verbs into the gaps.",
     "mode": "drag",
-    "text": "My grandfather was __born__ in Wales in 1950. He __grew__ up on a farm. He __went__ to university in Cardiff and three years later he __graduated__ from it.\nThen he met my grandmother and they __fell__ in love. They __got__ married in 1975 and __had__ three children. He worked as a teacher for forty years and __retired__ when he was sixty-five.",
+    "text": "My grandfather was __born__ in Wales in 1950. He __grew__ up on a farm. He __went__ to university in Cardiff and three years later he __graduated__ from it.\nThen he met my grandmother and they __fell__ in love. They __got__ married in 1975 and __had__ three children. He worked as a teacher for forty years and __retired__ in 2015. Now he has a lot of free time.",
     "skill": "vocabulary"
    }
   ],
@@ -3363,7 +3380,7 @@
       ]
      },
      {
-      "q": "What else does Joe do on Tuesdays?",
+      "q": "What does Joe already do on Tuesdays?",
       "type": "single",
       "correct": [
        0

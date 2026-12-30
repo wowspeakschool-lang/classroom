@@ -37,16 +37,6 @@
       "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u3/helmet.webp"
      },
      {
-      "prompt": "клавишные, синтезатор",
-      "accept": [
-       "keyboards",
-       "the keyboards",
-       "keyboard",
-       "a keyboard"
-      ],
-      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/keyboards.webp"
-     },
-     {
       "prompt": "морская черепаха",
       "accept": [
        "turtle",
@@ -72,7 +62,7 @@
    {
     "title": "Drag the words into the sentences.",
     "mode": "drag",
-    "text": "My sister wants to be an __architect__ and design modern buildings.\nI’ve got a tennis ball, but I haven’t got a __racket__.\nI love __fantasy__ novels about dragons and magic.\nTwo __witnesses__ saw the thieves and called the police.\nOld cars and factories __pollute__ the air.\nThis chair is very strong because it’s made of __metal__.\nMy brother and I often __argue__ about the computer.\nMy grandad hasn’t got any hair. He’s __bald__.",
+    "text": "My sister wants to be an __architect__ and design modern buildings.\nI’ve got a tennis ball, but I haven’t got a __racket__.\nI love __fantasy__ novels about dragons and magic.\nTwo __witnesses__ saw the thieves and called the police.\nOld cars and factories __pollute__ the air.\nThis chair is very strong because it’s made of __metal__.\nMy brother and I often __argue__ about the computer.\nMy dad had long hair when he was young, but now he’s __bald__.",
     "skill": "vocabulary"
    }
   ],
@@ -100,7 +90,7 @@
       ]
      },
      {
-      "q": "Alexander Graham Bell ___ the telephone.",
+      "q": "Tim Berners-Lee ___ the World Wide Web.",
       "type": "single",
       "correct": [
        2
@@ -154,7 +144,7 @@
       ]
      },
      {
-      "q": "Sam never stops chatting. He’s very ___.",
+      "q": "Sam talks to everybody, even to people on the bus. He’s very ___.",
       "type": "single",
       "correct": [
        0
@@ -219,7 +209,7 @@
       "right": "Why don’t you talk to your parents?"
      },
      {
-      "left": "Your friend got the best mark in the class.",
+      "left": "Your friend won first prize in a drawing competition.",
       "right": "Well done!"
      }
     ],
@@ -250,7 +240,7 @@
       ]
      },
      {
-      "q": "You ___ use your phone in the exam. It’s against the rules.",
+      "q": "You ___ swim here. It’s very dangerous!",
       "type": "single",
       "correct": [
        0
@@ -376,7 +366,7 @@
       ]
      },
      {
-      "q": "This bridge ___ in 1890.",
+      "q": "This castle ___ in 1650.",
       "type": "single",
       "correct": [
        2
@@ -420,7 +410,7 @@
    {
     "title": "Complete the email with the correct form of the verbs.",
     "mode": "type",
-    "text": "Hi Tom,\nI __have been|’ve been__ (be) in London for three days and I love it! Yesterday we __visited__ (visit) a big museum.\nWhile we __were walking__ (walk) back to the hotel, we __saw__ (see) a famous actor!\nI __haven’t bought|have not bought__ (not buy) any presents yet.\nIf we have time tomorrow, we __will go|’ll go__ (go) to a street market.\nSee you soon,\nLena",
+    "text": "Hi Tom,\nI __have been|’ve been__ (be) in London for three days and I love it! Yesterday we __visited__ (visit) a big museum.\nWhile we __were walking__ (walk) back to the hotel, we __saw__ (see) a famous actor!\nI __haven’t bought|have not bought__ (not buy) any presents yet.\nIf we have time tomorrow, we __will go|’ll go|are going to go|’re going to go__ (go) to a street market.\nSee you soon,\nLena",
     "skill": "grammar"
    }
   ],
@@ -444,11 +434,11 @@
        "How long",
        "have",
        "you",
-       "lived",
-       "here?"
+       "played",
+       "the guitar?"
       ],
-      "sentence": "How long have you lived here?",
-      "prompt": "For ten years."
+      "sentence": "How long have you played the guitar?",
+      "prompt": "Since September."
      },
      {
       "words": [
@@ -681,20 +671,20 @@
       ]
      },
      {
-      "q": "What are Ellen’s ambitions?",
+      "q": "What does Ellen want to do one day?",
       "type": "single",
       "correct": [
        2
       ],
       "options": [
        {
-        "text": "to marry her boyfriend"
+        "text": "marry her boyfriend"
        },
        {
-        "text": "to learn another language"
+        "text": "learn another language"
        },
        {
-        "text": "to get married and have a family"
+        "text": "get married and have children"
        }
       ]
      }
@@ -739,10 +729,10 @@
   [
    "speaking",
    {
-    "title": "SPEAKING 🎤 Talk about your future.",
+    "title": "SPEAKING 🎤 Talk about the job you want to do in the future.",
     "needs_review": true,
     "skill": "speaking",
-    "html": "<p>Say six or seven sentences. Answer these questions:</p><ol><li>What job would you like to do? Why?</li><li>What have you already learned that will help you?</li><li>What do you have to do to get this job?</li><li>Where will you live? What will your life be like?</li></ol>"
+    "html": "<p>Say six or seven sentences. Answer these questions:</p><ol><li>What job is it? Why would you like to do it?</li><li>What have you already learned that will help you?</li><li>What do you have to do to get this job?</li><li>Where will you work? What will a normal day at work be like?</li></ol>"
    }
   ],
   [
