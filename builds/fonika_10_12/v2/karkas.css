@@ -1,0 +1,48 @@
+/* Каркас v2 (30.12.2026): замечания Анны 1–19. Поверх baza.css */
+/* 1: вместо текста — значки действий; подпись раздела мелкая, она для учителя */
+.ins{display:flex;gap:12px;align-items:center;margin:4px 0 10px;min-height:58px}
+.ins .ic{width:58px;height:58px;border-radius:16px;background:#fff;box-shadow:0 4px 12px rgba(60,35,10,.16);display:grid;place-items:center;color:var(--pur)}
+.ins .ic svg{width:38px;height:38px}.ins .ar{font:800 26px Lexend;color:var(--mute)}
+.ins b.tx{font:800 34px Lexend;color:var(--ink);margin-left:6px}
+#fit>.ins+*{margin-top:auto}
+.lab,#fit>.lab{font-size:12px;padding:4px 10px;opacity:.85}
+/* 17: одно слово на экран */
+.sq{display:grid;place-items:center;width:100%;min-height:200px;flex:none}
+.sqn{display:flex;gap:18px;align-items:center;justify-content:center;margin-top:16px;min-height:48px;flex:none}
+#fit>*{flex-shrink:0}
+.sqc{display:flex;gap:7px}.sqc i{width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--or)}.sqc i.d{background:var(--ok);border-color:var(--ok)}.sqc i.on{background:var(--or)}
+.bigw{font:800 clamp(72px,9vw,124px)/1.1 Lexend;color:var(--ink);text-align:center}
+.midw{font:800 clamp(44px,5vw,68px)/1.2 Lexend;color:var(--ink);text-align:center}
+/* 9: звучащее слово подсвечено */
+.spk{background:#FFE9A8!important;box-shadow:0 0 0 5px #E8B93A,0 8px 22px rgba(192,138,46,.4)!important;transition:background .15s}
+/* звук: круглая кнопка */
+.snd{width:92px;height:92px;border-radius:50%;background:var(--pur);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(31,51,82,.32)}
+.snd svg{width:50px;height:50px}.snd.s{width:60px;height:60px}.snd.s svg{width:32px;height:32px}
+/* плитка буквы/кода, карточка, цель перетаскивания */
+.ltr{min-width:88px;height:100px;padding:0 14px;border-radius:20px;background:#fff;border:3px solid var(--line);display:inline-grid;place-items:center;font:800 60px Lexend;color:var(--ink);cursor:pointer;touch-action:none;user-select:none}
+.cell{min-width:88px;height:100px;border-radius:20px;border:3px dashed #BFA97C;background:rgba(255,255,255,.55);display:inline-grid;place-items:center;font:800 60px Lexend;color:var(--ink);padding:0 12px}
+.cell.full{border-style:solid;border-color:var(--ok);background:var(--ok-s)}
+.pcard{background:#fff;border:3px solid var(--line);border-radius:24px;padding:18px;display:grid;place-items:center;box-shadow:0 6px 18px rgba(60,35,10,.12);cursor:pointer}
+.hit{background:var(--ok-s)!important;border-color:var(--ok)!important}.missd{background:var(--red-s)!important;border-color:var(--red)!important;animation:shk .35s}
+@keyframes shk{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.over{outline:5px solid var(--or);outline-offset:3px}.pick{outline:5px solid var(--pur);outline-offset:3px}
+.drg{position:fixed!important;z-index:90;pointer-events:none;margin:0!important;opacity:.95}
+.ghost{opacity:.25}
+/* 13: True or false, вид D */
+.tfd{display:flex;gap:26px;align-items:center;justify-content:center;width:100%;max-width:1160px;margin:0 auto}
+.tfd .story{background:#FFFDF6;border:2px solid #EFE3C8;border-radius:18px;padding:18px 22px;flex:0 1 52%;font-size:28px;line-height:1.5}
+.tfd .q{flex:1;background:#fff;border:3px solid #E3DDF2;border-radius:22px;padding:30px 26px;box-shadow:0 5px 14px rgba(60,35,10,.12);text-align:center}
+.tfd .q .s{font:800 38px/1.25 Lexend;margin-bottom:24px}.tfd .q .btn{font-size:26px;padding:16px 34px;margin:0 6px}
+/* 14: история по кусочкам, не больше четырёх строк */
+.stp2{display:flex;gap:34px;align-items:center;justify-content:center;width:100%}
+.stp2 img{width:440px;max-width:42%;border-radius:22px;box-shadow:var(--sh)}
+.stp2 .story{font-size:36px;line-height:1.55;font-weight:700;max-width:620px}
+/* 2: прописи по одной букве */
+.w1 img{height:360px;border-radius:16px;background:#fff}
+/* место на доске: значки слева, ярлык раздела — справа в той же строке */
+.card{padding:14px 40px 12px}#fit{position:relative}#fit>.lab{position:absolute;right:0;top:12px;align-self:auto}
+.ins{margin:0 0 6px;min-height:52px}.ins .ic{width:52px;height:52px}
+.sqn{margin-top:10px;min-height:40px}#sqb{padding:8px 20px}
+.stp2 img{max-height:330px;object-fit:contain}.w1 img{height:330px}
+#fit>.lab.ok+h1{margin-top:0}
+.stamp.top{top:6px;right:150px;font-size:26px;padding:4px 14px;border-width:4px}
