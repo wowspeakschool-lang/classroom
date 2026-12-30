@@ -1,0 +1,84 @@
+# Word list Students Book Go Getter 4 (стр. 122-126 книги). V - Vocabulary (активная лексика), O - Other. Фразы Communication и Say it! не выписаны: они в табличках.
+0.2 V go cycling|go ice-skating|go shopping|go to a concert|go to a museum|go to the cinema|help your parents|play sport|stay at home|visit your grandparents
+0.3 V awful|boring|cheap|cold|delicious|difficult|easy|exciting|expensive|fast|hot|slow
+0.3 O heat up|roller coaster
+0.4 O adventurous|archaeologist|mark|mountain climber|pyramid|treasure
+0.5 V cloudy|cold|hot|rainy|snowy|sunny|warm|windy
+0.5 O helpful|jungle|penguin
+1.1 V belt|boots|bracelet|cardigan|coat|dress|earrings|handbag|hat|hoodie|jacket|leggings|ring|sandals|scarf|shirt|shorts|skirt|socks|tie|tights|top|trainers|checked|floral|plain|spotted|striped|baggy|casual|smart|tight
+1.1 O design
+1.2 O Cornish pasty|kilt|meat pie|set an alarm|surfboard|teapot|washing machine
+1.3 O awful|disappear|fall into|hieroglyphics|necklace|princess|put on|scream|tomb|trip on
+1.4 O embarrassing|football kit|security guard|try on
+1.5 V bald|beard|curly hair|dyed hair|moustache|shaved hair|spiky hair|straight hair|wavy hair
+1.5 O embarrassed|freedom|hole|hurt|leather jacket|loud|peace|safety pins|trick
+1.6 V friendly|generous|hard-working|honest|kind|lazy|organised|patient|polite|rude|selfish|serious|shy|talkative|dishonest|disorganised|impatient|impolite|unfriendly|unkind
+1.6 O admire|first impression|realise|scientist
+1.7 O straight away|secondary school
+2.1 V architect|cleaner|computer programmer|dentist|engineer|factory worker|firefighter|hairdresser|journalist|secretary|tour guide|badly-paid|boring|challenging|dangerous|easy|exciting|safe|well-paid
+2.1 O after that|bridge|customer|earn money|office|road|toy factory
+2.2 V do my homework|do the dishes|do the shopping|do your best|make a mess|make breakfast|make lunch|make dinner|make your bed
+2.2 O apron|chillies|come round|dream come true|gentleman|gloves|mix up|peppers|spicy|waitress
+2.3 O canoe|dictionary|give up|in my day|lost tribe|motorboat|out of battery|paddle|translate app
+2.4 O animal rescue centre|by the way|clean the cages|volunteer
+2.5 O bitter|circus performer|circus school|creamy|disadvantage|expert|juggle|knives|practise|score|take a look at|taste|train
+2.6 V copy someone’s work|do well|do badly|get a good mark|get a bad mark|hand in your homework|pass an exam|fail an exam|revise for a test|take an exam|take notes|take a photo|take medicine|take the bus
+2.6 O enough|successful
+2.7 O atmosphere|countryside|funfair|playground|school club|school trip|trampoline
+3.1 V do a parachute jump|go scuba diving|have a party|learn to ski|meet a famous person|ride a camel|stay in a castle|win a competition
+3.1 O go bungee jumping|look down at|probably|ride in a hot-air balloon|win a prize
+3.2 O crash|drive a go-kart|extreme sports|go-karting track|have an accident|helmet|lap|loser|skydiving|race|terrified
+3.3 O ancient treasure|break down|cave|desert|discover|fill|put up a tent|weather forecast
+3.4 O button|goal
+3.5 V compete|lose|score|support|train|win
+3.5 O at break time|however|score a goal
+3.6 V boots|gloves|goggles|helmet|hockey stick|ice skates|rollerblades|skateboard|skis|snorkel mask|swimsuit|tennis racket
+3.6 O ice rink|mention|parachute|skydive|speed
+3.7 O be off to|cable car|loads of|theme park
+4.1 V action film|adventure film|animation|comedy|fantasy film|historical film|horror film|musical|romantic comedy|science fiction film|adventure novel|autobiography|cookbook|fantasy novel|historical novel|horror story|romance|science fiction novel
+4.1 O costumes|donkey|drawing|dream of|evil|fall in love with|fight for|fight against|magic|monster|recently|rescue|soldier|special effects|story
+4.2 O for ages|have an argument|lovely|primary school|recipe|suggest|vegetarian
+4.3 O bone|dinosaur|discover|discovery|insect|jeep|memory|newspaper|page|prehistoric|silver|skeleton
+4.4 O apologise|calm down|damage|do a puzzle|fly|instead
+4.5 V be born|fall in love|get a job|get married|go to school|go to college|graduate|grow up|have children|retire
+4.5 O actually|adult|although|author|award|awesome|bully|be based on|best-selling|book review|luckily|magazine|teenager|writer
+4.6 V actor|actress|cameraman|camerawoman|costume designer|extra|film director|make-up artist|scriptwriter|apply for|complain about|dream about|laugh at|prepare for|revise for|shout at|smile at|wait for|worry about
+4.6 O appearance|film set|make-up|take care of
+4.7 O amazing|boring|character|exciting|fantastic|funny|great|joke|recommend|silly
+5.1 V classical|folk|heavy metal|hip hop|jazz|Latin|pop|punk|rock|techno|cello|drums|electric guitar|flute|keyboards|piano|saxophone|trumpet|violin|give a concert|go on tour|have an audition|join a band|practise an instrument|record an album|sign an autograph|write a song|compose a song
+5.1 O abroad
+5.2 O audience|definitely|drum kit|drummer|headache|nervous|take part|winner
+5.3 V criminal|detective|fingerprint|footprint|robbery|thief|witness
+5.3 O belong|commit a crime|escape|leave a mark|master|prison|steal
+5.4 O have a go|great-grandma
+5.5 O appear|based on|Cinderella|compose|on stage|opera|perform|piece|proud of|skipping rope|tune
+5.6 V confidence|determination|good looks|hard work|intelligence|style|talent|confident|determined|good-looking|hard-working|intelligent|stylish|talented
+5.6 O contestant|judge|recording contract|succeed|viewer|vote
+5.7 O coach|find out|grateful|whitewater rafting
+6.1 V eagle|fox|gorilla|leopard|lizard|panda|penguin|polar bear|rhino|turtle|cut down|hunt|look after|pollute|protect|recycle|save|throw away
+6.1 O fly|horn|hunter|percent|solution|spot|the North Pole|weigh
+6.2 O bin|bag|challenge|chewing gum|clean-up|complain|disgusting|energy|haircut|pick up|reuse|rucksack|waste|wildlife
+6.3 O cave|the Himalayas|sausage|run away|Yeti
+6.4 O afterwards|air pollution|make a difference|placard|protest|town hall
+6.5 O arrive|boat|empty|exactly|glue|huge|nuts|sail through|survive|tonne|voyage|wave|whale
+6.6 V drought|earthquake|flood|forest fire|thunderstorm|tornado|tsunami|volcanic eruption|hundred|thousand|million
+6.6 O damage|furniture|lightning|thunder
+6.7 O less|reduce|tap|tip|turn off
+7.1 V cotton|glass|gold|leather|metal|paper|plastic|silver|wood|wool|hard|heavy|light|shiny|soft|strong|transparent
+7.1 O company|doll’s house|phone case
+7.2 O chemicals|cocoa beans|deliver|design|download|dry|florist’s shop|machine|original|oven|parcel|sand|shooting star|spelling mistake|upload
+7.3 V compose|design|discover|invent|paint|produce
+7.3 O astronomer|copy|emperor|musician|selfie stick|take a selfie|valuable|vase
+7.4 O at the top of|camera app|connect|drone|enter|fruit bowl|introduce|password|watch out
+7.5 O all the time|charity|colourful|cover|create|exhibition|everyday|funky|glue together|knit|on wheels|raise money|street sign|tiny|unusual|village|wonderland
+7.6 V charge|click on|connect|download|switch off|switch on|turn down|turn up|upload|cool down|slow down|speed up|warm up
+7.6 O give directions|heating|volume
+7.7 O high-tech|popular|slice
+8.1 V argue about|argue with|be friends with|be in a bad mood|be in a good mood|be rude to|be nice to|forgive|get angry with|get on with|say sorry|shout at
+8.1 O borrow|household chores|relatives|strict|untidy|voice
+8.2 O change your mind|in progress|social media account|staff room|strawberries|treat
+8.3 O behave badly|downstairs|drop|explore|knock at the door|relax|secretly
+8.4 O absent|exam results
+8.5 O feel sorry for|messy|nightmare|share|study space|wardrobe
+8.6 V annoyed|depressed|disappointed|embarrassed|exhausted|furious|jealous|terrified|upset
+8.6 O bark|bully|call someone bad names

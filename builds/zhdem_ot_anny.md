@@ -25,7 +25,7 @@
 
 🔴 **324.** (ждём от Анны; из 310 картинок GG4 в хранилище уже 288, загружены 30.12.2026, осталось 17 здесь и 5 в п. 322) Перерисовать 17 картинок GG4 (15 из архива 3, 2 из архива 5): промпт - `builds/gg4/wb/prompty/7_Переделать_17_картинок.txt`. Порядок листов: 1 - graduate, autobiography, jazz, pop, heavy_metal, latin, folk, good_looks; 2 - techno, autographs, talent, u8/borrow, world_tour, join_band, u8/depressed, hip_hop; 3 - robbery.
 
-🔴 **313.** (ждём от Анны) Students Book Go Getter 4: без него не видно новых слов вне первого урока.
+🔴 **325.** Посмотреть список новых слов Go Getter 4 из учебника (122 слова, `builds/gg4/novye_slova/spisok.txt`) и сказать «делай» или что убрать.
 
 🔴 **314.** (ждём от Анны) Прочитать курс Go Getter 4 на платформе (черновики) и прислать правки. Можно после картинок.
 
