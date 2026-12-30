@@ -1,0 +1,143 @@
+@gg1.1
+2k s[o]n; p[a]r[e]nts; gr[a]ndm[o]th[e]r; f[a]th[e]r; un[c]le
+@gg1.2
+2l j[ack]et; tr[ai]n[er]s; gl[ov]es; dr[e]ss; sh[or]ts
+3o trousers; jeans; coat; hoodie; boots
+@gg1.3
+2l ki[tch]en; bathr[oo]m; wi[nd]ow; fri[dg]e; gar[de]n
+@gg1.4
+2k str[aigh]t hair; f[i]ng[er]s; t[oe]s; m[ou]th; e[ar]s
+@gg1.5
+2l cli[m]b; dr[a]w; sk[ate]board; j[um]p; d[i]v[e]
+3o ride; swim; write; sing; fix
+@gg1.6
+2l have br[ea]kf[a]st; have a sh[ow]er; l[i]st[e]n to music; t[i]dy my r[oo]m; do my h[ome]work
+3o school<go to school; shower<have a shower; music<listen to music; room<tidy my room; friends<hang out with my friends
+@gg1.7
+2k b[u]tt[er]fly; el[e]ph[a]nt; m[o]nk[ey]; t[i]g[er]; sp[i]d[er]
+@gg1.8
+2l v[o]ll[ey]b[a]ll; b[a]sk[e]tb[a]ll; sw[i]mm[i]ng; sk[ii]ng; c[y]cl[i]ng
+3o tennis<table tennis; skiing; swimming; cycling; basketball
+@gg2.1
+2k sc[i]ss[or]s; G[eo]gr[a]phy; Sc[ie]nce; tr[ai]n[er]s; l[i]br[a]ry
+@gg2.2
+2l v[e]g[e]t[a]bles; s[a]ndw[i]ch; or[a]nge j[ui]ce; p[a]nc[a]k[e]s; bi[sc]uits
+3o cheese; cereal; water; tomato; pasta
+@gg2.3
+2l head[ph]ones; key[boa]rd; c[a]m[e]ra; spea[ke]rs; ta[bl]et
+@gg2.4
+2k is[la]nd; v[o]lc[a]no; w[a]t[er]fall; m[ou]nt[ai]n; f[o]r[e]st
+@gg2.5
+2l rest[aur]ant; l[i]br[a]ry; mu[se]um; sta[di]um; s[u]p[er]m[ar]ket
+3o cinema; hotel; hospital; park; library
+7x stadium+o; cinema+u; hospital+c; hotel+w; theatre+o
+@gg2.6
+2l b[uil]der; n[ur]se; p[o]l[i]ce off[i]c[e]r; f[oo]tb[a]ll[e]r; t[ea]ch[e]r
+7x singer+o; nurse+k; builder+a; pilot+m; doctor+w
+@gg2.7
+2k un[der]gr[ou]nd; b[oa]t; t[a]xi; l[ea]ve; b[i]ke
+@gg2.8
+2l con[ce]rt; b[ir]thd[ay] p[ar]ty; t[a]l[e]nt c[o]mp[e]tition; f[a]ncy dr[e]ss party; get pr[e]s[e]nts
+3o match<football match; picnic; party<birthday party; concert; barbecue
+@gg3.1
+2k v[a]c[uu]m the living room; em[p]ty the d[i]shw[a]sher; take out the r[u]bb[i]sh; load the w[a]sh[i]ng m[a]ch[i]ne; t[i]dy my r[oo]m
+4o bed<make the bed; plants<water the plants; table<set the table; lunch<cook lunch; dishes<wash the dishes
+@gg3.2
+2l re[cei]pt; q[ueu]e; ch[an]ge; sh[o]pping tr[o]ll[ey]; sh[o]pping b[a]g
+3o cashier; list<shopping list; receipt; queue; cash
+@gg3.3
+2l go si[ght]seeing; expl[or]e the ar[e]a; go on a g[ui]ded t[ou]r; go sn[or]k[e]lling; try the l[o]c[a]l f[oo]d
+3o trip<go on a boat trip; area<explore the area; beach<go to the beach; food<try the local food; tour<go on a guided tour
+@gg3.4
+2k m[i]cr[o]w[a]ve ov[e]n; p[or]t[a]ble ch[ar]g[e]r; r[i]ngt[o]ne; h[ai]rdry[e]r; t[ou]ch scr[ee]n
+@gg3.5
+2l a t[e]mp[e]r[a]ture; a s[o]re thr[oa]t; a h[ea]d[a]che; a st[o]m[a]ch[a]che; to sn[ee]ze
+3o throat<a sore throat; headache<a headache; toothache; temperature<a temperature; nose<a runny nose
+@gg3.6
+2l r[oa]st; sl[i]ce; d[e]l[i]c[iou]s; d[i]sg[u]st[i]ng; kn[i]f[e]
+@gg3.7
+2k a d[e]t[a]ched h[ou]se; an att[i]c; a b[a]s[e]m[e]nt; a t[e]rr[a]ced house; gr[ou]nd fl[oo]r
+@gg3.8
+2l be f[a]m[ou]s; have my own b[us]in[e]ss; be a d[oc]t[o]r; l[ear]n to dr[i]ve; have an int[e]r[e]sting j[o]b
+3o doctor<be a doctor; drive<learn to drive; family<have a big family; abroad<live abroad; famous<be famous
+@sm1.0
+3o three=3 (три); eight=8 (восемь); seven=7 (семь); four=4 (четыре); five=5 (пять)
+@sm1.1
+5l note[boo]k; pen[ci]l c[a]se; pa[pe]r; ru[bb]er; p[en]cil
+6o book; notebook; bag; pen; pencil
+@sm1.2
+2k d[o]ll; t[ra]in; p[la]ne; m[on]ster; go-k[ar]t
+5l t[r]ain; pl[an]e; mon[st]er; c[o]mp[u]t[e]r game; go-[ka]rt
+6o doll; bike; car; ball; train
+@sm1.3
+2k el[eph]ant; li[za]rd; f[r]og; d[o]g; sp[id]er
+5l e[le]phant; liz[ar]d; spi[de]r; do[nk]ey; du[c]k
+6o rat; cat; dog; elephant; duck
+@sm1.4
+2k ban[an]a; a[pp]le; ch[ee]se s[a]ndwich; pi[zz]a; ca[rr]ots
+5l b[an]ana; app[l]e; saus[ag]e; chi[ck]en; car[ro]ts
+6o cake; peas; steak; sausage; carrots
+@sm1.5
+2k W[e]dn[e]sday; Th[ur]sday; Tu[es]day; S[a]t[ur]day; F[ri]day
+6s Мини-диктант 📝 Какой день пропущен? Впиши его
+@sm1.6
+2k k[i]tch[e]n; b[a]thr[oo]m; st[ai]rs; c[e]ll[a]r; d[i]n[i]ng r[oo]m
+6s
+@sm1.7
+2k j[a]ck[e]t; tr[ou]s[er]s; T-sh[ir]t; sh[oe]s; b[a]s[e]b[a]ll c[a]p
+6s
+@sm1.8
+2k f[i]ng[e]rs; kn[ee]; a[r]m; t[oe]s; h[ea]d
+6s
+@sm1.9
+2k c[at]ch a f[i]sh; t[a]ke a ph[o]to; eat ice cr[ea]m; pl[ay] the g[ui]t[a]r; p[ai]nt a p[i]ct[u]re
+4o book<read a book; sandcastle<make a sandcastle; shells<look for shells; music<listen to music; photo<take a photo
+6s
+@sm2.0
+2k w[i]nd[o]w; cupb[oar]d; cr[ay]on; b[oo]kc[a]se; b[oar]d
+@sm2.1
+2k get dr[e]ss[e]d; have br[ea]kf[a]st; br[u]sh your t[ee]th; go to sch[oo]l; have d[i]nn[e]r
+4o dressed<get dressed; lunch<have lunch; teeth<brush your teeth; school<go to school; park<play in the park
+@sm2.2
+2k cr[o]c[o]d[i]le; m[o]nk[ey]; z[e]bra; p[a]rr[o]t; t[i]g[e]r
+@sm2.3
+2k h[o]sp[i]t[a]l; c[i]n[e]ma; pl[ay]gr[ou]nd; tr[ai]n st[a]t[io]n; sw[i]mm[i]ng p[oo]l
+@sm2.4
+2k t[o]m[a]to; p[o]t[a]to; w[a]t[er]m[e]lon; l[e]m[o]n; br[ea]d
+@sm2.5
+2k w[ar]dr[o]be; m[i]rr[o]r; armch[ai]r; p[o]st[e]r; s[o]fa
+5o sofa; lamp; wardrobe; mirror; table
+@sm2.6
+2k gl[a]ss[e]s; ch[ee]ks; t[ea]rs; m[ou]th; e[ye]s
+@sm2.7
+2k h[e]l[i]c[o]pter; l[o]rry; sk[a]teb[oar]d; m[o]t[or]b[i]ke; sc[oo]t[e]r
+@sm2.8
+2k b[a]dm[i]nt[o]n; v[o]ll[ey]ball; athl[e]t[i]cs; b[a]sk[e]tball; t[a]ble t[e]nn[i]s
+@sm2.9
+2k b[ui]ld a tr[ee] h[ou]se; v[i]s[i]t c[ou]s[i]ns; k[ee]p a scr[a]pb[oo]k; t[a]ke r[i]d[i]ng l[e]ss[o]ns; l[ear]n to sw[i]m
+4o camping<go camping; comic<read a comic; swim<learn to swim; garden<help in the garden; house<build a tree house
+@sm3.1
+2k G[eo]gr[a]phy; H[i]st[o]ry; Sci[en]ce; Mu[si]c; Ma[th]s
+@sm3.2
+2l veg[eta]bles; s[ou]p; s[a]l[a]d; w[a]t[e]r; ch[ee]se
+3o soup; water; rolls; salad; cheese
+@sm3.3
+2l do the sh[o]pp[i]ng; dry the d[i]sh[e]s; take the dog for a w[al]k; c[oo]k; ti[d]y up
+3o dog<feed the dog; dishes<dry the dishes; shopping<do the shopping; walk<take the dog for a walk; wash<wash up
+@sm3.4
+2k m[ar]k[e]t sq[ua]re; sp[or]ts c[e]ntre; c[a]r p[ar]k; b[u]s st[a]t[io]n; t[ur]n l[e]ft
+@sm3.5
+2l oct[o]p[u]s; d[o]lph[i]n; an[ch]or; tu[rt]le; jel[ly]fish
+3o octopus; turtle; shell; starfish; dolphin
+7x seahorse+i; anchor+t; seal+o; jellyfish+a; shell+o
+@sm3.6
+2l to[rc]h; ta[bl]et; lap[to]p; w[al]kie-t[al]kie; el[e]ctr[i]c f[a]n
+3o torch; lift; console<games console; toothbrush<electric toothbrush; tablet
+7x phone+t<mobile phone; console+i<games console; lift+a; toothbrush+a<electric toothbrush; laptop+i
+@sm3.7
+2k h[ea]d[a]che; st[o]m[a]ch[a]che; c[ou]gh; e[a]r[a]che; n[ur]se
+@sm3.8
+2l A[u]str[a]l[i]a; Ar[ge]nt[i]na; E[gy]pt; M[e]x[i]co; Ch[i]na
+3o Egypt; Australia; China; India; Mexico
+@sm3.9
+2l thun[der]storm; cl[ou]dy; f[o]ggy; r[ai]ny; w[i]ndy
