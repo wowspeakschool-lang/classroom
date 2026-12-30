@@ -620,7 +620,7 @@
        {
         "text": "waste water",
         "translation": "тратить воду впустую",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u7/tap.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u6/waste_water.webp",
         "audio": "",
         "audio_tts": {
          "text": "waste water.",
@@ -3187,6 +3187,11 @@
   ]
  ],
  "kartinki": [
+  [
+   "waste_water",
+   "chelovek",
+   "ТРАТИТЬ ВОДУ ВПУСТУЮ: мальчик-подросток увлечённо смотрит в телефон и не замечает, что рядом из крана сильно льётся вода и переливается через край раковины на пол"
+  ],
   [
    "eagle",
    "predmet",

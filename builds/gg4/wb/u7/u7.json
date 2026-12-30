@@ -97,7 +97,7 @@
        {
         "text": "wood",
         "translation": "дерево (материал)",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wood.webp",
         "audio": "",
         "audio_tts": {
          "text": "wood.",
@@ -291,7 +291,7 @@
          "text": "wood.",
          "voice": "en_GB-alba"
         },
-        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp"
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wood.webp"
        },
        {
         "left": "🔊",
@@ -1903,7 +1903,7 @@
        {
         "text": "warm up",
         "translation": "разогреть, согреться",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/boil.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/warm_up.webp",
         "audio": "",
         "audio_tts": {
          "text": "warm up.",
@@ -2743,7 +2743,7 @@
         "accept": [
          "wood"
         ],
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u6/spoon.webp"
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u7/wood.webp"
        }
       ]
      }
@@ -2910,6 +2910,16 @@
  ],
  "test": null,
  "kartinki": [
+  [
+   "wood",
+   "predmet",
+   "дерево как МАТЕРИАЛ: три ровные светлые доски и распиленное бревно с кольцами на срезе, без живого дерева и листьев"
+  ],
+  [
+   "warm_up",
+   "chelovek",
+   "СОГРЕТЬСЯ: девочка-подросток пришла с мороза, в шапке и шарфе со снежинками, завернулась в толстый плед и греет ладони у камина с огнём, рядом кружка горячего какао с паром. Пара к картинке cool_down"
+  ],
   [
    "cotton",
    "predmet",

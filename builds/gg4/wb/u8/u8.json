@@ -542,7 +542,7 @@
        {
         "text": "retire",
         "translation": "уйти на пенсию",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u8/retire.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u4/retire.webp",
         "audio": "",
         "audio_tts": {
          "text": "retire.",
@@ -3259,11 +3259,6 @@
    "ancient",
    "predmet",
    "древний каменный храм в руинах: старые потрескавшиеся колонны, часть упала, камни поросли мхом и лианами"
-  ],
-  [
-   "retire",
-   "chelovek",
-   "седой мужчина в офисном костюме радостно уходит с работы на пенсию: в одной руке коробка с вещами с рабочего стола (кружка, растение, рамка), в другой удочка; коллеги хлопают ему и держат цветы"
   ],
   [
    "cheerful",

@@ -55,6 +55,26 @@
         }
        },
        {
+        "text": "piano",
+        "translation": "пианино, рояль",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/piano.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "piano.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "drums",
+        "translation": "барабаны",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/drums.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "drums.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
         "text": "flute",
         "translation": "флейта",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/flute.webp",
@@ -103,6 +123,16 @@
         }
        },
        {
+        "text": "jazz",
+        "translation": "джаз",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/jazz.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "jazz.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
         "text": "folk",
         "translation": "народная (музыка), фолк",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/folk.webp",
@@ -123,12 +153,42 @@
         }
        },
        {
+        "text": "pop",
+        "translation": "поп-музыка",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/pop.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "pop.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
         "text": "rock",
         "translation": "рок",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_13plus/fut_band.webp",
         "audio": "",
         "audio_tts": {
          "text": "rock.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "heavy metal",
+        "translation": "хеви-метал, тяжёлый рок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/heavy_metal.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "heavy metal.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "punk",
+        "translation": "панк-рок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/punk.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "punk.",
          "voice": "en_GB-alba"
         }
        },
@@ -653,7 +713,7 @@
      {
       "title": "Read about two brothers. Drag the verbs into the text.",
       "mode": "drag",
-      "text": "Alec and Frank are brothers and they are both musicians. Alec plays the trumpet and Frank plays the drums. They __practise__ their instruments every day.\n‘We’d love to __have__ an audition to play with a famous jazz band. We would like to __join__ the best band. That way we can __give__ concerts all over the country. We also want to __record__ an album in a big studio. Then we can __go__ on a world tour. Thousands of people will come to hear us and we can __sign__ lots of autographs. We don’t want to play other people’s music, so we’d love to __compose__ our own songs. One day, we’re going to be famous!’"
+      "text": "Alec and Frank are brothers and they are both musicians. Alec plays the trumpet and Frank plays the drums. They __practise__ their instruments every day.\n‘We’d love to __have__ an audition to play with a famous jazz band. We would like to __join__ the best band. That way we can __give__ concerts all over the country. We also want to __record__ an album in a big studio. Then we can __go__ on a world tour. Thousands of people will come to hear us and we can __sign__ lots of autographs. We don’t want to play other people’s music, so we’re learning to __compose__ our own songs. One day, we’re going to be famous!’"
      }
     ],
     [
@@ -761,7 +821,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · be going to и will</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Обе формы говорят о будущем, но смысл у них разный.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">be going to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">will</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Когда говорим</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">План: мы уже решили, что будем делать.</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">Прогноз: мы так думаем, надеемся или уверены.</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>am / is / are + going to</b> + глагол</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>will</b> + глагол, одинаково для всех</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We’re going to play two new songs.</b><br><span style=\"color:#6B7280;font-size:14px\">Мы собираемся сыграть две новые песни.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">People will love your songs.</b><br><span style=\"color:#6B7280;font-size:14px\">Людям понравятся твои песни.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Ben isn’t going to dance.</b><br><span style=\"color:#6B7280;font-size:14px\">Бен не собирается танцевать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">They won’t be late.</b><br><span style=\"color:#6B7280;font-size:14px\">Они не опоздают.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Is Dad going to sing?</b><br><span style=\"color:#6B7280;font-size:14px\">Папа собирается петь?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Will Mum help us?</b><br><span style=\"color:#6B7280;font-size:14px\">Мама нам поможет?</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Короткий ответ</b><br>Повторяем слово, с которого начался вопрос:<br><b>Is Dad…? — Yes, he is. / No, he isn’t.</b><br><b>Will Mum…? — Yes, she will. / No, she won’t.</b><br>После <b>Yes</b> форму не сокращаем.</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Слова-подсказки для will</p><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I think</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I hope</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I’m sure</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I bet</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I know</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">maybe</span><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>We going to dance</b> ✗ → <b>We’re going to dance</b> ✓<br><b>He will to help</b> ✗ → <b>He will help</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · be going to и will</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Обе формы говорят о будущем.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">be going to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">will</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Когда говорим</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">План: мы уже решили.</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">Прогноз: мы так думаем.</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Как строится</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>am / is / are + going to</b> + глагол</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>will</b> + глагол</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We’re going to play two new songs.</b><br><span style=\"color:#6B7280;font-size:14px\">Мы собираемся сыграть две новые песни.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">People will love your songs.</b><br><span style=\"color:#6B7280;font-size:14px\">Людям понравятся твои песни.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Ben isn’t going to dance.</b><br><span style=\"color:#6B7280;font-size:14px\">Бен не собирается танцевать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">They won’t be late.</b><br><span style=\"color:#6B7280;font-size:14px\">Они не опоздают.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Is Dad going to sing?</b><br><span style=\"color:#6B7280;font-size:14px\">Папа собирается петь?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Will Mum help us?</b><br><span style=\"color:#6B7280;font-size:14px\">Мама нам поможет?</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Короткий ответ</b><br>Повторяем слово, с которого начался вопрос:<br><b>Is Dad…? — Yes, he is. / No, he isn’t.</b><br><b>Will Mum…? — Yes, she will. / No, she won’t.</b><br>После <b>Yes</b> не сокращаем.</div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Слова-подсказки для will</p><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I think</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I hope</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I’m sure</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">I bet</span><span style=\"display:inline-block;background:#1F4E7A;color:#DCE9F7;border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-weight:600;font-size:14px;white-space:nowrap\">maybe</span><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>We going to dance</b> ✗ → <b>We’re going to dance</b> ✓</div></div></div>"
      }
     ],
     [
@@ -1033,7 +1093,7 @@
        {
         "text": "a robbery",
         "translation": "ограбление",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_13plus/crime_scene.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/robbery.webp",
         "audio": "",
         "audio_tts": {
          "text": "a robbery.",
@@ -1041,19 +1101,19 @@
         }
        },
        {
-        "text": "a thief (thieves)",
-        "translation": "вор (воры)",
+        "text": "a thief",
+        "translation": "вор (много воров: thieves)",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/thief.webp",
         "audio": "",
         "audio_tts": {
-         "text": "a thief (thieves).",
+         "text": "a thief.",
          "voice": "en_GB-alba"
         }
        },
        {
         "text": "a criminal",
         "translation": "преступник",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/mvu_13plus/wanted_poster.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/criminal.webp",
         "audio": "",
         "audio_tts": {
          "text": "a criminal.",
@@ -1114,7 +1174,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · who, which, that, where</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Эти слова помогают объяснить, о каком человеке, предмете или месте мы говорим. По-русски это «который» и «где».</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:26%\">О чём говорим</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:20%\">Слово</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:54%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">человек</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>who</b> или <b>that</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">The boy who plays the drums is my cousin.</b><br><span style=\"color:#6B7280;font-size:14px\">Мальчик, который играет на барабанах, мой двоюродный брат.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">предмет</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>which</b> или <b>that</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">This is the song which I wrote.</b><br><span style=\"color:#6B7280;font-size:14px\">Это песня, которую я написал.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">место, где что-то происходит</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>where</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">This is the school where my mum works.</b><br><span style=\"color:#6B7280;font-size:14px\">Это школа, где работает моя мама.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как не ошибиться</b><br>Подходит «где»? Берём <b>where</b>.<br>Подходит «который, которая, которую»? Смотрим, о ком речь: человек — <b>who</b>, предмет — <b>which</b>. Слово <b>that</b> заменяет и <b>who</b>, и <b>which</b>, но не <b>where</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Лишнее слово не добавляем</b><br><b>who</b> уже означает этого человека, поэтому <b>he</b> или <b>she</b> после него не нужны.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>the girl who she sings</b> ✗ → <b>the girl who sings</b> ✓<br><b>the book who I read</b> ✗ → <b>the book which I read</b> ✓</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · who, which, that, where</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Эти слова помогают объяснить, о каком человеке, предмете или месте мы говорим. По-русски это «который» и «где».</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:26%\">О чём говорим</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:20%\">Слово</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:54%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">человек</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>who</b> или <b>that</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">The boy who plays the drums is my cousin.</b><br><span style=\"color:#6B7280;font-size:14px\">Мальчик, который играет на барабанах, мой двоюродный брат.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">предмет</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>which</b> или <b>that</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">This is the song which I wrote.</b><br><span style=\"color:#6B7280;font-size:14px\">Это песня, которую я написал.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">место, где что-то происходит</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>where</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">This is the school where my mum works.</b><br><span style=\"color:#6B7280;font-size:14px\">Это школа, где работает моя мама.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Как не ошибиться</b><br>Подходит «где»? Берём <b>where</b>.<br>Подходит «который, которая, которую»? Смотрим, о ком речь: человек — <b>who</b>, предмет — <b>which</b>. Слово <b>that</b> заменяет и <b>who</b>, и <b>which</b>, но не <b>where</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>the girl who she sings</b> ✗ → <b>the girl who sings</b> ✓<br><b>the book who I read</b> ✗ → <b>the book which I read</b> ✓</div></div></div>"
      }
     ],
     [
@@ -1450,7 +1510,7 @@
           "text": "Yes, I’m really looking forward."
          },
          {
-          "text": "Yes, I can’t wait to."
+          "text": "Lucky you!"
          }
         ]
        }
@@ -1882,7 +1942,8 @@
        {
         "text": "He recorded Countdown."
        }
-      ]
+      ],
+      "material": "<h3>A Musical Star</h3><p>Joey Alexander <b>looks like</b> other teen boys his age. He enjoys the same kinds of things too: swimming, tennis and video games. But Joey is different: he is an amazing musician.</p><p><b>A</b> Joey was born in 2003 on the Indonesian island of Bali. He comes from a musical family: his aunt is a rock singer and his father is a jazz fan who plays the piano and the guitar. Joey was very young when he started listening to his dad’s <b>collection</b> of jazz albums and he was only six when he learnt how to play a small keyboard. His father often took him to jazz clubs and at the age of eight he was playing the piano with <b>professional</b> musicians.</p><p><b>B</b> One day, Wynton Marsalis, a famous trumpet player, saw Joey on YouTube. He thought Joey was talented and invited him to perform in a concert in New York. Joey’s parents wanted Joey to <b>develop</b> his talent, so in 2014 the family moved to New York.</p><p><b>C</b> The next year, Joey recorded his first jazz album, <i>My Favourite Things</i>, and in 2016 he recorded <i>Countdown</i>, his second album. He didn’t only play the piano on these albums; he wrote some of the songs on them as well. So, what is Joey going to do in the future? He isn’t sure. He’s still young, but he hopes he will continue to perform and compose music. Let’s wait and see.</p>"
      }
     ],
     [
@@ -2160,7 +2221,7 @@
        {
         "text": "hard work",
         "translation": "упорный труд",
-        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/practise.webp",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u5/hard_work.webp",
         "audio": "",
         "audio_tts": {
          "text": "hard work.",
@@ -2556,7 +2617,7 @@
       "html": "<ul><li>Who is your favourite singer, actor or sportsperson?</li><li>What qualities does he or she have?</li><li>Which quality is the most important for a star? Why?</li></ul>",
       "sample": "",
       "sample_tts": {
-       "text": "My favourite chef has style and confidence. He’s hard-working too: he cooks for ten hours every day.",
+       "text": "My favourite dancer has style and confidence. She’s hard-working too: she practises for five hours every day.",
        "voice": "en_GB-alba"
       }
      }
@@ -2648,7 +2709,7 @@
     [
      "text",
      {
-      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · Официальное письмо</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Так пишем человеку, которого не знаем: организатору конкурса, директору лагеря.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Знаем фамилию</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Не знаем фамилию</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Начало</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Dear Mr Hall,</b> (мужчина)<br><b>Dear Mrs Hall,</b> или <b>Dear Ms Hall,</b> (женщина)</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Dear Sir/Madam,</b><br>или одно слово: <b>Dear Sir,</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Конец</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yours sincerely,</b> и своё имя с фамилией</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yours faithfully,</b> и своё имя с фамилией</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Другу и официально</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:42%\">Другу</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:58%\">Официально</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m writing…</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I am writing…</b> (полная форма)</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Tell me about the camp.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I would like to know more about the camp.</b><br>Я хотел бы узнать больше о лагере.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Thanks!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Thank you for your help.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Если вопросов несколько</b><br><b>Firstly,</b> во-первых<br><b>Secondly,</b> во-вторых<br><b>Lastly,</b> и последнее</div></div></div>"
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 5 · Официальное письмо</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Так пишем человеку, которого не знаем: организатору конкурса, директору лагеря.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">Знаем фамилию</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">Не знаем фамилию</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Начало</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Dear Mr Hall,</b> (мужчина)<br><b>Dear Mrs Hall,</b> или <b>Dear Ms Hall,</b> (женщина)</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Dear Sir/Madam,</b><br>или <b>Dear Sir,</b> <b>Dear Madam,</b></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Конец</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yours sincerely,</b> и своё имя с фамилией</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yours faithfully,</b> и своё имя с фамилией</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Другу и официально</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:42%\">Другу</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:58%\">Официально</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I’m writing…</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I am writing…</b> (полная форма)</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Tell me about the camp.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>I would like to know more about the camp.</b><br>Я хотел бы узнать больше о лагере.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Thanks!</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>Thank you for your help.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Если вопросов несколько</b><br><b>Firstly,</b> во-первых<br><b>Secondly,</b> во-вторых<br><b>Lastly,</b> и последнее</div></div></div>"
      }
     ],
     [
@@ -2877,7 +2938,7 @@
           "text": "Hi, Sam!"
          },
          {
-          "text": "What’s up?"
+          "text": "Thanks a lot!"
          },
          {
           "text": "See you soon!"
@@ -3457,7 +3518,7 @@
    {
     "title": "Read the text and choose the correct word.",
     "mode": "choice",
-    "text": "There was a __robbery__ in our street last night. A __thief__ went into the jewellery shop and took a gold ring. My neighbour was a __witness__: she saw him when he was running away. The __detective__ who came in the morning asked her a lot of questions. He also found some __footprints__ of big shoes on the floor.",
+    "text": "There was a __robbery__ in our street last night. A __thief__ went into a small shop and took a gold ring. My neighbour was a __witness__: she saw him when he was running away. The __detective__ who came in the morning asked her a lot of questions. He also found some __footprints__ of big shoes on the floor.",
     "choices": [
      [
       "witness",
@@ -3491,7 +3552,7 @@
     "text": "Anna: Hi, Jack! __What are you up to__ on Sunday?\nJack: I’m going to go to the water park with my brother.\nAnna: __Lucky you__! I love water parks.\nJack: Yes, I’m really __looking forward to__ it. And you? __Have you got any plans__ for the weekend?\nAnna: Yes. My best friend is coming from Spain. I can’t wait __to see__ her!\nJack: That __sounds like__ fun!",
     "choices": [
      [
-      "What are your plans",
+      "What are you going",
       "Have you got"
      ],
      [
@@ -3503,8 +3564,8 @@
       "waiting"
      ],
      [
-      "What are you up to",
-      "Are your plans"
+      "What your plans",
+      "Are you plans"
      ],
      [
       "seeing",
@@ -3929,6 +3990,51 @@
  ],
  "kartinki": [
   [
+   "piano",
+   "predmet",
+   "чёрный блестящий рояль с открытой крышкой и банкеткой, клавиши хорошо видны. Совсем не похож на электронный синтезатор на складной подставке"
+  ],
+  [
+   "drums",
+   "predmet",
+   "красная барабанная установка: большой барабан, несколько малых, две золотые тарелки и палочки сверху, без людей"
+  ],
+  [
+   "jazz",
+   "chelovek",
+   "джаз: трое музыкантов в шляпах и элегантных костюмах, один играет на саксофоне, второй на контрабасе, третья поёт в старинный серебристый микрофон, фиолетовый свет"
+  ],
+  [
+   "pop",
+   "chelovek",
+   "поп-музыка: молодая певица с высоким хвостом в блестящем розовом костюме поёт в микрофон-гарнитуру и танцует, за ней двое танцоров в одинаковых ярких костюмах повторяют то же движение. Без гитар и инструментов"
+  ],
+  [
+   "punk",
+   "chelovek",
+   "панк: двое молодых музыкантов с высокими ирокезами (зелёный и красный), в кожаных куртках с заклёпками и клетчатых брюках, прыгают с электрогитарами. Лица весёлые, надписей и значков нет"
+  ],
+  [
+   "heavy_metal",
+   "chelovek",
+   "хеви-метал: трое музыкантов с очень длинными волосами, в чёрной коже с шипованными браслетами, играют на острых угловатых электрогитарах и трясут волосами, рядом столбы пламени на сцене. Без черепов и надписей"
+  ],
+  [
+   "hard_work",
+   "chelovek",
+   "упорный труд: мальчик-подросток поздним вечером сидит за столом с настольной лампой, вокруг стопки исписанных листов и книги, он устал, но продолжает писать, рукава засучены"
+  ],
+  [
+   "robbery",
+   "scena",
+   "ограбление ювелирного магазина вечером: двое смешных грабителей в чёрных масках на глазах и шапках выбегают из дверей магазина с мешками, из мешков сыплются украшения, рядом мигает полицейская машина. Без оружия, не страшно"
+  ],
+  [
+   "criminal",
+   "chelovek",
+   "преступник пойман: мужчина в полосатой кофте с опущенной головой, руки в наручниках, его ведут двое полицейских в форме, по одному с каждой стороны"
+  ],
+  [
    "cello",
    "predmet",
    "виолончель коричневая, стоит вертикально на металлическом шпиле, рядом смычок. БОЛЬШАЯ, намного крупнее скрипки, шпиль внизу хорошо виден"
@@ -4089,5 +4195,5 @@
    "Герои во всех кадрах одни и те же, 13 лет: Лиззи, девочка с длинными рыжими волосами в зелёном свитере, и Робби, мальчик с каштановыми волосами в фиолетовой толстовке. Они разговаривают в школьном дворе. Облачка мыслей только с рисунками, без текста. 1. Лиззи подходит к Робби, машет рукой и о чём-то спрашивает, облачков нет; 2. Робби рассказывает, над ним два облачка мыслей: семья ужинает за большим столом и рэпер в кепке с микрофоном на сцене; 3. теперь рассказывает Лиззи, над ней облачко: она с родителями в театре смотрит яркий мюзикл, на сцене актёры танцуют; 4. Робби с доброй завистью улыбается и разводит руками, Лиззи радостно прижала руки к груди, над ней облачко с большим колесом обозрения у реки"
   ]
  ],
- "listening": "Three friends are going to take part in a talent show at their school on Saturday.\nLily plays the violin in the school orchestra, but at the show she is going to play the flute. She loves classical music and she practises for two hours every day. Her friends say she is very hard-working.\nMax plays the trumpet. He wanted to play jazz, but his teacher didn't like the idea, so he is going to play Latin music. Max isn't nervous at all. He has lots of confidence.\nOscar can't play an instrument, but he composes songs and sings them. His new song is about a thief who stole a piano!\nThe winner of the show will record a song in a real studio. Last year, the winner got concert tickets, and the year before, the prize was an electric guitar.\nMax thinks that Lily will win, but Lily is sure that the winner will be Oscar."
+ "listening": "Three friends are going to take part in a talent show at their school on Saturday.\nLily plays the violin in the school orchestra, but at the show she is going to play the flute. She loves classical music and she practises for two hours every day.\nMax plays the trumpet. He wanted to play jazz, but his teacher didn't like the idea, so he is going to play Latin music. Max isn't nervous at all. He has lots of confidence.\nOscar can't play an instrument, but he composes songs and sings them. His new song is about a thief who stole a piano!\nThe winner of the show will record a song in a real studio. Last year, the winner got concert tickets, and the year before, the prize was an electric guitar.\nMax thinks that Lily will win, but Lily is sure that the winner will be Oscar."
 }
