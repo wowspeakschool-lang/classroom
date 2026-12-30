@@ -311,6 +311,7 @@ main{padding:2px 18px 6px}.card{padding:22px 40px 22px}
 .sqn{margin-top:10px;min-height:40px}#sqb{padding:8px 20px}
 .stp2 img{max-height:330px;object-fit:contain}.w1 img{height:330px}
 #fit>.lab.ok+h1{margin-top:0}
+.stamp.top{top:6px;right:150px;font-size:26px;padding:4px 14px;border-width:4px}
 .dark{position:relative;width:960px;height:350px;border-radius:26px;background:linear-gradient(160deg,#33466B,#1B2740);overflow:hidden;cursor:none;--x:120px;--y:320px}
 .dkw{position:absolute;font:800 84px Lexend;color:#FFF4D0;padding:0 14px;border-radius:16px}
 .dkm{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 120px at var(--x) var(--y),rgba(255,236,160,.16) 0 70%,#080D18 100%);transition:opacity .4s}
@@ -352,7 +353,7 @@ const D = { n: 2, title: 'Dig in the Pit', old: 'satpi', new: 'nmdog',
  parts: [['sceny/u2_story', ['Sam and Dan dig in the pit.', 'Dig, dig, dig!']], ['obj/tin', ['Dan stops. A tin!', 'In the tin — a top!', 'Dan spins it: spin, spin, spin!']]],
  tf: [['Sam and Dan dig.', 1, 0], ['In the tin — a pig.', 0, 1], ['Dan spins the top.', 1, 1]],
  can: ['I can read n, m, d, o, g', 'I can read dog, map, pig', 'I can write new words', 'I can read a message'], words: '40+' };
-const WAIT = ["rekv/loko"];
+const WAIT = ["rekv/loko", "rekv/phone", "rekv/tetrad"];
 // Каркас уроков Reading Club 10+, версия 2 (замечания Анны 1–19, 30.12.2026). До него — `const D = {…}` урока.
 // Описание для сборщиков — README.md рядом.
 const MED = 'https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/';
@@ -449,8 +450,8 @@ const auto = (el, f, n = 1) => { el.dataset.step = n; el.addEventListener('click
 // ---------- общие экраны урока ----------
 const C = {
  mission() { add({ t: 'Mission', html: () => `${lab('Mission ' + D.n)}${ins('look', 'read')}
-  <div class="row" style="gap:30px;align-items:center">${img(D.sceneMsg, 'width:min(500px,100%);border-radius:24px;box-shadow:var(--sh)')}
-  <div class="phone" style="width:min(${D.message.length > 44 ? 600 : D.message.length > 20 ? 480 : 340}px,100%)"><div class="bub">${coded(D.message, 'brief', D.message.length > 20 ? 34 : 42, D.n >= 6 ? [] : OLD)}</div></div></div>`,
+  <div class="row" style="gap:30px;align-items:center">${img(D.sceneMsg, 'width:430px;flex:none;border-radius:24px;box-shadow:var(--sh)')}
+  <div class="phone" style="width:min(${D.message.length > 44 ? 520 : D.message.length > 20 ? 460 : 340}px,100%)"><div class="bub">${coded(D.message, 'brief', D.message.length > 20 ? 34 : 42, D.n >= 6 ? [] : OLD)}</div></div></div>`,
   after: () => $$('#brief .gl').forEach(g => { if (!OLD.includes(g.dataset.l)) { g.classList.add('dim'); g.classList.remove('nw'); } }) }); },
  // слова-исключения прошлых уроков: по одному; нажал — звучит и подсвечено
  trickyOld(ws = D.trickyOld) { vo(ws); seq({ t: 'Tricky words', ins: ['read'], items: ws, view: w => `<button class="tile bigw" id="tk" data-step style="padding:34px 60px;color:var(--pur-d)">${w}</button>`, on: (w, b, k, done) => { $('tk').onclick = () => { say(w, $('tk')); done(); }; } }); },

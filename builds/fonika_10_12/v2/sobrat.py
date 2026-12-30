@@ -17,7 +17,7 @@ def build(n):
     use = set(re.findall(r"M\['([^']+)'\]\(", s)); miss = use - set(ms); assert not miss, f'урок {n}: нет механик {miss}'
     fs = sorted({ms[k] for k in use}); js = '\n'.join(rd('mehaniki/' + f) for f in fs)
     css = rd('baza.css') + rd('karkas.css') + '\n'.join(rd('mehaniki/' + f[:-3] + '.css') for f in fs if os.path.exists(H + '/mehaniki/' + f[:-3] + '.css'))
-    allp = set(re.findall(r"['\"]((?:geroi|sceny|obj|u3t|u3|frazy|rekv)/[a-z0-9_]+)['\"]", d + js + s))
+    allp = set(re.findall(r"['\"]((?:geroi|sceny|obj|u3t|u3|frazy|rekv)/[a-z0-9_]+)['\"]", d + js + s + rd("karkas.js")))
     wait = sorted(p for p in allp if not os.path.exists(f'{R}/media/reading10/{p}.webp'))
     title = re.search(r"title: '([^']+)'", d).group(1)
     code = d + f'const WAIT = {json.dumps(wait)};\n' + rd('karkas.js') + js + s + rd('dvizhok.js')
