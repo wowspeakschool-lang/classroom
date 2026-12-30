@@ -89,7 +89,7 @@
    {
     "title": "Drag the words into the sentences.",
     "mode": "drag",
-    "text": "An __archaeologist__ studies very old things and places.\nMy uncle is a mountain __climber__. He goes to the Alps every year.\nMy grandfather and his __wife__ live in a small house by the sea.\nThe explorers found some __treasure__ in the old tomb: gold rings and necklaces.\nWhich is the biggest country in the __world__?\nMy favourite books are about exciting __adventures__ in the jungle.",
+    "text": "An __archaeologist__ studies very old things and places.\nMy uncle is a mountain __climber__. He goes to the Alps every year.\nMr Brown and his __wife__ live in a small house by the sea.\nThe explorers found some __treasure__ in the old tomb: gold rings and necklaces.\nWhich is the biggest country in the __world__?\nMy favourite books are about exciting __adventures__ in the jungle.",
     "skill": "vocabulary"
    }
   ],
@@ -355,7 +355,7 @@
    "quiz",
    {
     "title": "Read the text and answer the questions.",
-    "material": "<h3>Hello from Norway!</h3><p>Hi, I’m Olga and I live in Norway with my parents and my twin brother, Erik. Winter here is long, cold and snowy, but we love it! Dad usually drives us to school in the morning, and at the weekend we often go skiing.</p><p>Erik and I are twins, but we’re very different. I’m taller than him and I’m better at sport. He’s the best student in our class and he wants to be an archaeologist one day. At the moment he’s reading a book about Egypt – it’s his third book this week!</p><p>Last year we were in Greece. The weather was hot and sunny, and the food was delicious. There weren’t many tourists because it was September.</p><p>This summer we’re staying at home, but in winter our cousins from Spain are visiting us. It’s their first trip to Norway and they want to see a lot of snow!</p>",
+    "material": "<h3>Hello from Norway!</h3><p>Hi, I’m Olga and I live in Norway with my parents and my twin brother, Erik. Winter here is long, cold and snowy, but we love it! Dad usually drives us to school in the morning, and at the weekend we often go skiing.</p><p>We’re twins, but we’re very different. I’m taller than him and I’m better at sport. He’s the best student in our class and he wants to be an archaeologist one day. At the moment he’s reading a book about Egypt – it’s his third book this week!</p><p>Last year we were in Greece. The weather was hot and sunny, and the food was delicious. There weren’t many tourists because it was September.</p><p>This summer we’re staying at home, but in winter our cousins from Spain are visiting us. It’s their first trip to Norway and they want to see a lot of snow!</p>",
     "questions": [
      {
       "q": "How does Olga usually get to school?",
@@ -612,5 +612,5 @@
    "символ погоды «солнечно»: большое яркое жёлтое солнце с лучами, без лица и без облаков"
   ]
  ],
- "listening": "Ben, Carla and Max are friends. Ben loves rainy days because he can stay at home and play computer games. Carla hates the rain. She thinks snowy weather is the best because she loves skiing. Max likes it when it’s sunny.\nThis Saturday the three friends are busy. Ben was at his grandparents’ house last weekend, but this Saturday he’s playing football. Carla is helping her mum in the café. Max wanted to go to a concert, but the tickets were too expensive, so he’s visiting his grandparents.\nOn Sunday they’re all free! Ben wants to go to the cinema and Max wants to go swimming, but Carla has got a better idea. They’re having a picnic in the park. Carla is making the sandwiches, Max is bringing the drinks and Ben is bringing the biggest chocolate cake in the world!"
+ "listening": "Ben, Carla and Max are friends. Ben loves rainy days because he can stay at home and play computer games. Carla hates the rain. She thinks snowy weather is the best because she loves skiing. Max likes it when it’s sunny.\nThis Saturday the three friends are busy. Ben was at his grandparents’ house last weekend, but this Saturday he’s playing football. Carla is helping in her mum’s café. Max wanted to go to a concert, but the tickets were too expensive, so he’s visiting his grandparents.\nOn Sunday they’re all free! Ben wants to go to the cinema and Max wants to go swimming, but Carla has got a better idea. They’re having a picnic in the park. Carla is making the sandwiches, Max is bringing the drinks and Ben is bringing the biggest chocolate cake in the world!"
 }

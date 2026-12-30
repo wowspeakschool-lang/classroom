@@ -1,0 +1,3632 @@
+{
+ "uroki": [
+  [
+   "Homework 1",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · Working hard</h2><p>Hi! Today we’re going to talk about jobs. You’ll learn how to say what people do at work and what their jobs are like.</p>"
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: jobs. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "cleaner",
+        "translation": "уборщик, уборщица",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/cleaner.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "cleaner.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "journalist",
+        "translation": "журналист",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/journalist.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "journalist.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "firefighter",
+        "translation": "пожарный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/firefighter.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "firefighter.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "architect",
+        "translation": "архитектор",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/architect.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "architect.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "engineer",
+        "translation": "инженер",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/engineer.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "engineer.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "hairdresser",
+        "translation": "парикмахер",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hairdresser.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "hairdresser.",
+         "voice": "en_US-amy"
+        }
+       },
+       {
+        "text": "computer programmer",
+        "translation": "программист",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/computer_programmer.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "computer programmer.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "factory worker",
+        "translation": "рабочий на фабрике",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/factory_worker.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "factory worker.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "tour guide",
+        "translation": "экскурсовод, гид",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/tour_guide.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "tour guide.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "dentist",
+        "translation": "стоматолог",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/dentist.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "dentist.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "secretary",
+        "translation": "секретарь",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/secretary.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "secretary.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words: what is the job like? Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "challenging",
+        "translation": "трудный, но интересный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/challenging.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "challenging.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "well-paid",
+        "translation": "хорошо оплачиваемый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/well_paid.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "well-paid.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "badly-paid",
+        "translation": "плохо оплачиваемый",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/badly_paid.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "badly-paid.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Listen and match the words to the pictures.",
+      "pairs": [
+       {
+        "left": "🔊",
+        "right": "cleaner",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "cleaner.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/cleaner.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "firefighter",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "firefighter.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/firefighter.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "architect",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "architect.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/architect.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "journalist",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "journalist.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/journalist.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "tour guide",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "tour guide.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/tour_guide.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "dentist",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "dentist.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/dentist.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "secretary",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "secretary.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/secretary.webp"
+       },
+       {
+        "left": "🔊",
+        "right": "factory worker",
+        "left_audio": "",
+        "left_audio_tts": {
+         "text": "factory worker.",
+         "voice": "en_GB-alba"
+        },
+        "right_image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/factory_worker.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Who needs these things at work? Match them to the jobs.",
+      "pairs": [
+       {
+        "left": "a hairdryer, scissors and a brush",
+        "right": "hairdresser"
+       },
+       {
+        "left": "a ruler, a pencil and a plan of a house",
+        "right": "architect"
+       },
+       {
+        "left": "a microphone, a notebook and a pencil",
+        "right": "journalist"
+       },
+       {
+        "left": "a lot of water to stop a fire",
+        "right": "firefighter"
+       },
+       {
+        "left": "a bucket and a brush for the floor",
+        "right": "cleaner"
+       },
+       {
+        "left": "a hard hat and a plan of a new bridge",
+        "right": "engineer"
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read about the jobs and choose the correct word.",
+      "questions": [
+       {
+        "q": "She works in a quiet office. Nothing bad can happen to her there. Her job is ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "safe"
+         },
+         {
+          "text": "dangerous"
+         },
+         {
+          "text": "exciting"
+         }
+        ]
+       },
+       {
+        "q": "He does the same thing every day and he never learns anything new. His job is ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "challenging"
+         },
+         {
+          "text": "boring"
+         },
+         {
+          "text": "exciting"
+         }
+        ]
+       },
+       {
+        "q": "She works long hours, but she doesn’t make a lot of money. Her job is ___.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "well-paid"
+         },
+         {
+          "text": "easy"
+         },
+         {
+          "text": "badly-paid"
+         }
+        ]
+       },
+       {
+        "q": "Something new and interesting happens at work every day. He loves it! His job is ___.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "boring"
+         },
+         {
+          "text": "exciting"
+         },
+         {
+          "text": "badly-paid"
+         }
+        ]
+       },
+       {
+        "q": "She has to think hard and learn new things all the time. Her job is ___.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "challenging"
+         },
+         {
+          "text": "easy"
+         },
+         {
+          "text": "boring"
+         }
+        ]
+       },
+       {
+        "q": "He sometimes has to go into a house when there’s a fire. His job is ___.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "safe"
+         },
+         {
+          "text": "easy"
+         },
+         {
+          "text": "dangerous"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogue and choose the correct words.",
+      "mode": "choice",
+      "text": "Anna: What do you want to do when you finish school?\nSarah: I want to do lots of different and interesting things, so I want an __exciting__ job. I’d like to be a firefighter, but my parents say it’s too __dangerous__. They want me to do a safe job.\nAnna: You’re good at Maths and Science. Why don’t you become an engineer?\nSarah: Well, I like designing machines, but it isn’t an easy job. It’s quite __challenging__.\nAnna: Yes, but it’s a __well-paid__ job, so you can make a lot of money.\nSarah: What about you?\nAnna: My dad’s a tour guide and he says it’s an __easy__ job, but I don’t like travelling. I’d like to be a hairdresser. I like making people look good and I’m interested in fashion.",
+      "choices": [
+       [
+        "easy"
+       ],
+       [
+        "boring"
+       ],
+       [
+        "safe"
+       ],
+       [
+        "badly-paid"
+       ],
+       [
+        "dangerous"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "What jobs do the people do? Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "I write programs for computers. I’m a __computer programmer__ (c…r p…r).\nI build roads and bridges. I’m an __engineer__ (e…r).\nI make things in a factory. I’m a __factory worker__ (f…y w…r).\nI take people around this beautiful old city and tell them about it. I’m a __tour guide__ (t…r g…e).\nI help people to keep their teeth healthy. I’m a __dentist__ (d…t).\nI answer phones and send emails. I’m a __secretary__ (s…y)."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Who does these things at work?",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Use the jobs from this lesson or your own ideas. Write full sentences.</p><p>Who …</p><ul><li>designs things?</li><li>cleans houses and offices?</li><li>makes things but hasn’t got a well-paid job?</li><li>writes a lot in their job?</li><li>works with computers?</li><li>walks a lot in their job?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: different questions</b></p><p style=\"margin:0 0 6px\">Who helps sick people? Doctors help sick people. Nurses help them too.</p><p style=\"margin:0 0 6px\">Who cooks a lot in their job? A chef cooks a lot. It’s a challenging job.</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 What job would you like to do?",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say four or five sentences.</p><ul><li>What job would you like to do when you finish school?</li><li>What do people do in this job?</li><li>What is the job like? (exciting, safe, challenging, well-paid …)</li><li>Which job wouldn’t you like to do? Why?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My brother wants to be a pilot. He thinks it’s an exciting job.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Now you can talk about lots of different jobs. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 2",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · have to, must, mustn’t</h2><p>Hi! Today we’re going to talk about rules and duties at home, at school and at work. You’ll learn how to say what is necessary, what isn’t necessary and what you can’t do.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Look at the picture and write the missing letters.",
+      "mode": "type",
+      "text": "j__o__urn__a__l__i__st (журналист)\nh__a__irdr__e__ss__e__r (парикмахер)\nar__c__h__i__t__e__ct (архитектор)\nen__g__in__e____e__r (инженер)\ns__e__cr__e__t__a__ry (секретарь)",
+      "line_image": [
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/journalist.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hairdresser.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/architect.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/engineer.webp",
+       "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/secretary.webp"
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the phrases with make and do. Tap a card to hear the phrase and see the translation.",
+      "cards": [
+       {
+        "text": "make your bed",
+        "translation": "застилать кровать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_make_the_bed.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "make your bed.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "make lunch",
+        "translation": "готовить обед",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_cook_lunch.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "make lunch.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "make a mess",
+        "translation": "устроить беспорядок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/make_a_mess.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "make a mess.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "do the dishes",
+        "translation": "мыть посуду",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u1/chore_wash_the_dishes.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "do the dishes.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "do the shopping",
+        "translation": "ходить за покупками",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg3/u2/carry_the_shopping_wb.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "do the shopping.",
+         "voice": "en_US-amy"
+        }
+       },
+       {
+        "text": "do your best",
+        "translation": "стараться изо всех сил",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/do_your_best.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "do your best.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read Clare’s blog and choose made or did.",
+      "mode": "choice",
+      "text": "Saturday was just an ordinary day. I got up and __made__ my bed.\nThen I __did__ my homework.\nMum and Dad went to the supermarket and __did__ the shopping.\nMy brother __made__ lunch for us.\nHe __did__ his best, but he cooked the pasta too long.\nHe also __made__ a terrible mess in the kitchen.\nI cleaned the mess and then I __did__ the dishes.",
+      "choices": [
+       [
+        "did"
+       ],
+       [
+        "made"
+       ],
+       [
+        "made"
+       ],
+       [
+        "did"
+       ],
+       [
+        "made"
+       ],
+       [
+        "did"
+       ],
+       [
+        "made"
+       ]
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · have to, must, mustn’t</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим о правилах и обязанностях: что нужно, что не обязательно и что запрещено.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:24%\">Форма</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:28%\">Что значит</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:48%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>have to</b><br><b>must</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">нужно, обязательно</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">I have to feed my cat.</b><br><span style=\"color:#6B7280;font-size:14px\">Мне нужно покормить кошку.</span><br><b style=\"color:#1F4E7A\">We must hurry!</b><br><span style=\"color:#6B7280;font-size:14px\">Мы должны поторопиться!</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>don’t have to</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">не обязательно, можно не делать</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">You don’t have to wait for me.</b><br><span style=\"color:#6B7280;font-size:14px\">Тебе не обязательно меня ждать.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>mustn’t</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">нельзя, запрещено</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">You mustn’t run here.</b><br><span style=\"color:#6B7280;font-size:14px\">Здесь нельзя бегать.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 he, she, it</b><br><b>He has to wait. He doesn’t have to wait.</b><br><b>must</b> и <b>mustn’t</b> не меняются: <b>He must wait.</b></div><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Вопрос с have to</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Do they have to pay? — Yes, they do. / No, they don’t.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Им нужно платить? — Да. / Нет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">When does he have to leave?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Когда ему нужно уходить?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Дальше глагол без изменений</b><br>После <b>have to</b>, <b>must</b> и <b>mustn’t</b> ставим <b>go</b>, <b>help</b>, <b>be</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>She have to go</b> ✗ → <b>She has to go</b> ✓<br><b>You must to go</b> ✗ → <b>You must go</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the school library rules and choose must or mustn’t.",
+      "mode": "choice",
+      "text": "1. You __mustn’t__ take your bags into the library. Leave them outside.\n2. You __mustn’t__ bring food or drink into the library.\n3. You __must__ be quiet.\n4. You __mustn’t__ write in the books.\n5. You __mustn’t__ bring books back late!\n6. Students __must__ leave the library at 5 p.m. Teachers can stay until 6 p.m.",
+      "choices": [
+       [
+        "must"
+       ],
+       [
+        "must"
+       ],
+       [
+        "mustn’t"
+       ],
+       [
+        "must"
+       ],
+       [
+        "must"
+       ],
+       [
+        "mustn’t"
+       ]
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the texts and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "You __have__ to be good at Science to become a good doctor, but __do__ you have to be good at Maths?\nA secretary __doesn’t__ have to clean the office, but she __must__ be organised.\nFactory workers __mustn’t__ be careless because their job can be dangerous.\nTeachers __don’t__ have to work in the summer holidays, but a lot of them do."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read about Bella’s uncle, Joe. Write have to, has to, don’t have to or doesn’t have to.",
+      "mode": "type",
+      "text": "Hi, I’m Joe. We all love cooking in our family and I’m a chef. I __have to__ get up early on most days to open my restaurant, but I __don’t have to|do not have to__ get up early on Monday. The restaurant is closed then.\nMy assistant, Maggie, __has to__ go to the market every morning to buy fish and meat. She __doesn’t have to|does not have to__ buy any vegetables – the restaurant has a vegetable garden.\nMaggie and I __have to__ start cooking at eleven o’clock. We __don’t have to|do not have to__ set the tables because the waiters do that. When the customers arrive, the waiters __have to__ serve them quickly.\nAt the end of the day, we __have to__ clean the restaurant. Then we go home. It’s late when we finish and we’re usually tired. It’s good to go home to bed!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the dialogue with the correct forms of have to. Use the words in brackets where you see them.",
+      "mode": "type",
+      "text": "Zadie: Sorry, I can’t see you on Saturday, Bella.\nBella: Oh! Why?\nZadie: I __have to help__ (help) with the housework.\nBella: __Does your brother have to help__ (your brother / help) too?\nZadie: No, he __doesn’t|does not|doesn’t have to|does not have to|doesn’t have to help|does not have to help__. He’s too young.\nBella: So, what __do you have to do__ (you / do)?\nZadie: Vacuum the carpets, water the plants, feed the dogs … And I have to cook dinner.\nBella: Why __do you have to cook__ (you / cook)?\nZadie: Because Mum has to work.\nBella: Why __does she have to work__ (she / work)?\nZadie: Because she’s a nurse, remember? She has to be at the hospital on Saturdays.\nBella: __Do nurses have to go__ (nurses / go) to work every weekend?\nZadie: No, they __don’t|do not|don’t have to|do not have to|don’t have to go|do not have to go__. Only some weekends."
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about your rules and duties.",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>What do you have to do at home?</li><li>What don’t you have to do?</li><li>What must you do at school?</li><li>What mustn’t you do at school?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My cousin has to wash the car every week. He doesn’t have to iron his clothes.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Great job! Now you can explain the rules at home and at school. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 3",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · had to, could</h2><p>Hi! Today we’re going to talk about the past: trips, farms and life when you were eight. You’ll learn how to say what you had to do and what you could do.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Complete the sentences. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "My uncle drives a big red fire engine. He’s a __firefighter__ (f…r).\nOur school is never dirty because we’ve got a very good __cleaner__ (c…r).\nIn Rome, a __tour guide__ (t…r g…e) took us around the old city.\nMy aunt makes a lot of money. She’s got a __well-paid|well paid__ (w…d) job.\nThis job isn’t easy, but it’s very interesting. It’s __challenging__ (c…g)."
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · had to и could</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Говорим о прошлом: что пришлось сделать и что мы умели или могли.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;width:21%;background:#F7F5F2\"></th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#F2F7FC;color:#1F4E7A\">had to</th><th style=\"text-align:left;padding:7px 10px;font-size:14px;font-weight:700;border-bottom:2px solid #F0ECE6;background:#FFF6EF;color:#B4530F\">could</th></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Что значит</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\">нужно было, пришлось</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\">умел, мог, было можно; <b>couldn’t</b>: не умел, не мог, было нельзя</td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Да</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We had to run.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам пришлось бежать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Mia could read at five.</b><br><span style=\"color:#6B7280;font-size:14px\">Мия умела читать в пять лет.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Нет</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">We didn’t have to wait.</b><br><span style=\"color:#6B7280;font-size:14px\">Нам не нужно было ждать.</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">I couldn’t open the window.</b><br><span style=\"color:#6B7280;font-size:14px\">Я не мог открыть окно.</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Вопрос</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b style=\"color:#1F4E7A\">Did they have to pay?</b><br><span style=\"color:#6B7280;font-size:14px\">Им нужно было платить?</span></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b style=\"color:#B4530F\">Could you read?</b><br><span style=\"color:#6B7280;font-size:14px\">Ты умел читать?</span></td></tr><tr><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F7F5F2;color:#4B5563;font-size:13px;font-weight:700\">Ответ</td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#F2F7FC\"><b>Yes, they did.</b><br><b>No, they didn’t.</b></td><td style=\"padding:8px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;background:#FFF6EF\"><b>Yes, I could.</b><br><b>No, I couldn’t.</b></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Одна форма для всех</b><br><b>I had to, she had to, they had to</b><br><b>I could, she could, they could</b><br>После них глагол без изменений: <b>had to run, could read</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 После did говорим have to</b><br><b>did</b> и <b>didn’t</b> уже показывают прошлое, поэтому дальше <b>have to</b>, а не <b>had to</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>Did you had to pay?</b> ✗ → <b>Did you have to pay?</b> ✓<br><b>She could to read</b> ✗ → <b>She could read</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "truefalse",
+     {
+      "title": "Look at the table. Are the sentences true or false?",
+      "material": "<p><b>When Greg and Lou were eight years old</b></p><table style=\"border-collapse:collapse;font-size:15px\"><tr><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\"></th><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">Greg</th><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">Lou</th></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">speak French</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">draw well</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">ride a bike</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">make biscuits</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">climb trees</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr></table>",
+      "statements": [
+       {
+        "text": "Greg could speak French when he was eight.",
+        "correct": true
+       },
+       {
+        "text": "Lou could speak French too.",
+        "correct": false
+       },
+       {
+        "text": "Greg and Lou could draw well.",
+        "correct": false
+       },
+       {
+        "text": "Lou couldn’t ride a bike.",
+        "correct": false
+       },
+       {
+        "text": "Greg couldn’t make biscuits.",
+        "correct": true
+       },
+       {
+        "text": "Greg and Lou could climb trees.",
+        "correct": true
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Ellie is asking her mum about school in the past. Read Mum’s answers and put the words in order to make Ellie’s questions.",
+      "items": [
+       {
+        "words": [
+         "Did",
+         "you",
+         "have to",
+         "wear",
+         "a uniform?"
+        ],
+        "sentence": "Did you have to wear a uniform?",
+        "prompt": "Mum: Yes, I did. It was blue and grey."
+       },
+       {
+        "words": [
+         "What time",
+         "did",
+         "you",
+         "have to",
+         "be",
+         "at school?"
+        ],
+        "sentence": "What time did you have to be at school?",
+        "prompt": "Mum: At eight o’clock."
+       },
+       {
+        "words": [
+         "Did",
+         "you",
+         "have to",
+         "make",
+         "your lunch?"
+        ],
+        "sentence": "Did you have to make your lunch?",
+        "prompt": "Mum: No, I didn’t. There was a school canteen."
+       },
+       {
+        "words": [
+         "Could",
+         "you",
+         "walk",
+         "to school?"
+        ],
+        "sentence": "Could you walk to school?",
+        "prompt": "Mum: No, I couldn’t. We lived too far away."
+       },
+       {
+        "words": [
+         "Which languages",
+         "could",
+         "you",
+         "speak?"
+        ],
+        "sentence": "Which languages could you speak?",
+        "prompt": "Mum: English and a little German."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogue and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "A: How did you get lost?\nB: We went for a walk in the mountains, but it got dark and we couldn’t see. We didn’t have any food with us, so we __had__ to eat berries.\nA: What about mushrooms?\nB: No, we __couldn’t__ eat them because some mushrooms are dangerous!\nA: What did you drink?\nB: There was a river. The water was clean, so we __could__ drink it.\nA: Did you __have__ to sleep under the stars?\nB: Yes, we __did__, and it was very cold at night. Then the next day, a man found us and took us to his village. Luckily, we __didn’t__ have to walk far. The village was only a kilometre away!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Look at the table again. Write the questions with could and the short answers.",
+      "mode": "type",
+      "text": "__Could Greg speak__ (Greg / speak) French? — Yes, __he could__.\n__Could Greg and Lou draw|Could Lou and Greg draw__ (Greg and Lou / draw) well? — No, __they couldn’t|they could not__.\n__Could Lou ride__ (Lou / ride) a bike? — Yes, __he could|she could__.\n__Could Greg make__ (Greg / make) biscuits? — No, __he couldn’t|he could not__.\n__Could Lou and Greg climb|Could Greg and Lou climb__ (Lou and Greg / climb) trees? — Yes, __they could__.",
+      "material": "<p><b>When Greg and Lou were eight years old</b></p><table style=\"border-collapse:collapse;font-size:15px\"><tr><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\"></th><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">Greg</th><th style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">Lou</th></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">speak French</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">draw well</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">ride a bike</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">make biscuits</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">❌</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr><tr><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA\">climb trees</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td><td style=\"padding:7px 12px;border-bottom:1px solid #E5E1DA;text-align:center\">✅</td></tr></table>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Pops, Eva and Mac went to the Amazon last year. Complete the sentences with had to or didn’t have to and the verbs in brackets.",
+      "mode": "type",
+      "text": "They __had to pack__ (pack) the right clothes and equipment.\nThey took a train to the airport, so they __didn’t have to go|did not have to go__ (go) by taxi.\nIn the Amazon, they __had to travel__ (travel) by canoe because there weren’t any roads.\nThey knew the area well, so they __didn’t have to take|did not have to take__ (take) a guide with them.\nThey __didn’t have to sleep|did not have to sleep__ (sleep) in tents. They slept in a cabin – a small, wooden house.\nThey __had to lock__ (lock) the door of the cabin at night because the jungle is a scary place!"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "A reporter is talking to Pops. Complete the questions with have to and then write the short answers.",
+      "mode": "type",
+      "text": "Reporter: Pops, tell me about life on your parents’ farm. __Did you have to get up__ (you / get up) early in the morning?\nPops: Yes, __I did|I had to__. School started at eight and it was five kilometres away.\nReporter: __Did your mum have to drive__ (your mum / drive) you there?\nPops: No, __she didn’t|she did not|she didn’t have to|she did not have to__. I went on foot.\nReporter: __Did you have to work__ (you / work) on the farm?\nPops: Yes, __I did|I had to|we did|we had to__. We had a lot of animals.\nReporter: __Did you have to feed__ (you / feed) them before school?\nPops: No, __I didn’t|I did not|I didn’t have to|I did not have to__, but I had to feed them in the afternoon.\nReporter: Were you happy? Was your life hard?\nPops: Yes, it was, but it was a good life."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ When I was eight years old …",
+      "needs_review": true,
+      "html": "<p>Write about yourself when you were eight. Write five or six sentences. The questions will help you.</p><ul><li>What could you do well?</li><li>What couldn’t you do?</li><li>What did you have to do at home and at school?</li><li>What didn’t you have to do?</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: about another person</b></p><p style=\"margin:0 0 6px\">When my grandad was ten years old, he lived in a small village. He could ride a horse and he could swim very well. He couldn’t speak English and he couldn’t play the guitar. He had to help his parents in the garden after school. He didn’t have to go to school on Saturdays, so he played football with his friends.</p></div>"
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_medal.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can say what you had to do and what you could do in the past. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 4",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · Asking for and giving advice</h2><p>Hi! Today we’re going to help friends with their problems. You’ll learn how to ask for advice and how to give it.</p>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Mini-dictation 📝 Listen and choose the correct spelling.",
+      "questions": [
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "secretary"
+         },
+         {
+          "text": "secretery"
+         },
+         {
+          "text": "secritary"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "secretary.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "jurnalist"
+         },
+         {
+          "text": "journalist"
+         },
+         {
+          "text": "journelist"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "journalist.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "chalenging"
+         },
+         {
+          "text": "challengeing"
+         },
+         {
+          "text": "challenging"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "challenging.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "firefighter"
+         },
+         {
+          "text": "firefiter"
+         },
+         {
+          "text": "firefigter"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "firefighter.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "q": "",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "dantist"
+         },
+         {
+          "text": "dentist"
+         },
+         {
+          "text": "dentest"
+         }
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "dentist.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · Просим и даём совет</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Послушай запись и повтори вслух.</p><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Просим совет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">I need your advice.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Мне нужен твой совет.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Can I ask your advice?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Можно попросить у тебя совета?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What should I wear?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Что мне надеть?</td></tr></table><p style=\"margin:14px 0 4px;font-weight:700;color:#1F4E7A\">Даём совет</p><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You should look smart.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе стоит выглядеть нарядно.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">You shouldn’t wear trainers.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Тебе не стоит надевать кроссовки.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">In my opinion, you shouldn’t wear trainers.</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">По-моему, тебе не стоит надевать кроссовки.</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">What about wearing a white shirt?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Как насчёт белой рубашки?</td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;width:55%\"><b style=\"color:#1F4E7A\">Why don’t you put on a tie?</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top;color:#6B7280;font-size:14px\">Почему бы тебе не надеть галстук?</td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Какой глагол дальше</b><br>После <b>should</b>, <b>shouldn’t</b> и <b>Why don’t you</b> глагол без изменений: <b>wear</b>.<br>После <b>What about</b> глагол с <b style=\"white-space:nowrap\">-ing</b>: <b>wearing</b>.</div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>You should to wear</b> ✗ → <b>You should wear</b> ✓<br><b>What about wear</b> ✗ → <b>What about wearing</b> ✓</div></div></div>",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A04.mp3"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Choose the correct words.",
+      "questions": [
+       {
+        "q": "What about ___ your friend a message?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "send"
+         },
+         {
+          "text": "sending"
+         },
+         {
+          "text": "to send"
+         }
+        ]
+       },
+       {
+        "q": "Why don’t you ___ your teacher?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "ask"
+         },
+         {
+          "text": "asking"
+         },
+         {
+          "text": "to ask"
+         }
+        ]
+       },
+       {
+        "q": "You should ___ to bed earlier.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "to go"
+         },
+         {
+          "text": "going"
+         },
+         {
+          "text": "go"
+         }
+        ]
+       },
+       {
+        "q": "Can I ___ your advice?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "need"
+         },
+         {
+          "text": "ask"
+         },
+         {
+          "text": "should"
+         }
+        ]
+       },
+       {
+        "q": "___ my opinion, you shouldn’t buy it.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "In"
+         },
+         {
+          "text": "For"
+         },
+         {
+          "text": "On"
+         }
+        ]
+       },
+       {
+        "q": "It’s cold outside. You ___ go out without a coat.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "must"
+         },
+         {
+          "text": "should"
+         },
+         {
+          "text": "shouldn’t"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the sentences.",
+      "pairs": [
+       {
+        "left": "I need",
+        "right": "some help with my project."
+       },
+       {
+        "left": "What",
+        "right": "should I do?"
+       },
+       {
+        "left": "You",
+        "right": "shouldn’t go to work late."
+       },
+       {
+        "left": "What about",
+        "right": "studying for your test tonight?"
+       },
+       {
+        "left": "In my opinion,",
+        "right": "you should see a doctor about your pain."
+       },
+       {
+        "left": "Can I ask",
+        "right": "your advice?"
+       },
+       {
+        "left": "Why don’t you",
+        "right": "go outside and play in the garden?"
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in order to make phrases with advice.",
+      "items": [
+       {
+        "words": [
+         "What about",
+         "going",
+         "for a walk?"
+        ],
+        "sentence": "What about going for a walk?",
+        "prompt": "Your friend is bored at home. Suggest a walk."
+       },
+       {
+        "words": [
+         "Why don’t",
+         "you",
+         "watch",
+         "a film",
+         "at home?"
+        ],
+        "sentence": "Why don’t you watch a film at home?",
+        "prompt": "Your friend is tired. Suggest a film."
+       },
+       {
+        "words": [
+         "In my opinion,",
+         "you",
+         "should",
+         "tell",
+         "your parents."
+        ],
+        "sentence": "In my opinion, you should tell your parents.",
+        "prompt": "Your friend broke a window. Say what you think."
+       },
+       {
+        "words": [
+         "You",
+         "shouldn’t",
+         "walk",
+         "home",
+         "alone."
+        ],
+        "sentence": "You shouldn’t walk home alone.",
+        "prompt": "Your friend wants to walk home alone at night. Say it’s a bad idea."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogue and choose the correct words.",
+      "mode": "choice",
+      "text": "Josh: Hey, Adam. I __need__ your advice. I want to buy Mum a birthday present, but I don’t know what to buy.\nAdam: __In__ my opinion, you __should__ buy her a detective story. Your mum likes books and mysteries.\nJosh: No, she’s got a lot of books.\nAdam: What __about__ giving her some flowers? And you can make her a cake.\nJosh: Good idea. What kind of cake __should__ I make?\nAdam: __Why__ don’t you make a chocolate cake? Everyone likes chocolate!\nJosh: That’s a great idea – thanks!",
+      "choices": [
+       [
+        "should",
+        "must"
+       ],
+       [
+        "About",
+        "On"
+       ],
+       [
+        "shouldn’t",
+        "about"
+       ],
+       [
+        "how",
+        "why"
+       ],
+       [
+        "about",
+        "why"
+       ],
+       [
+        "How",
+        "What"
+       ]
+      ]
+     }
+    ],
+    [
+     "sequence",
+     {
+      "title": "Look at the comic and put the dialogue in the correct order.",
+      "items": [
+       {
+        "text": "Friend: Hi, Sally. Can I ask your advice? I’m going to a party on Saturday. What should I wear?"
+       },
+       {
+        "text": "Sally: Hi. What kind of party is it?"
+       },
+       {
+        "text": "Friend: It’s my granny’s birthday and I have to look smart."
+       },
+       {
+        "text": "Sally: Well, what about wearing these black jeans? And this pink shirt is very stylish."
+       },
+       {
+        "text": "Friend: Yes, it is, but it isn’t my shirt. It’s Mum’s and I have to give it back to her."
+       },
+       {
+        "text": "Sally: Then why don’t you put on this floral top? It’s very pretty."
+       },
+       {
+        "text": "Friend: Thanks, that’s a good idea."
+       }
+      ],
+      "material": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/komiks_party.webp\" alt=\"\" style=\"width:470px;max-width:100%\"></p>"
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write two short dialogues with advice.",
+      "needs_review": true,
+      "html": "<p>Choose <b>two</b> of these situations. Write a short dialogue for each one: A has got a problem, B gives advice. Use <b>should</b>, <b>shouldn’t</b>, <b>What about …?</b> and <b>Why don’t you …?</b></p><ul><li>I forgot to do my Maths homework last night.</li><li>I broke the TV remote control.</li><li>I can’t find my house keys.</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different problem</b></p><p style=\"margin:0 0 6px\">A: There’s a mouse under my bed! What should I do?</p><p style=\"margin:0 0 6px\">B: You should give it some cheese!</p><p style=\"margin:0 0 6px\">A: No way! I’m scared of mice.</p><p style=\"margin:0 0 6px\">B: Then why don’t you ask your dad to help you? And you shouldn’t eat in your bedroom.</p><p style=\"margin:0 0 6px\">A: Good idea. Thanks!</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Give your friends some advice.",
+      "needs_review": true,
+      "html": "<p>Your friends have got three problems. Say one or two sentences to each friend.</p><ol><li>“I’m always late for school.”</li><li>“I’m always tired in the morning.”</li><li>“I want to learn English faster.”</li></ol>",
+      "sample": "",
+      "sample_tts": {
+       "text": "Are you hungry? Why don’t you make a sandwich? You shouldn’t eat sweets before dinner.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_thumb.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your friends can always ask you for advice now. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 5",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · Three unusual jobs</h2><p>Hi! Today we’re going to read about a hotel inspector, a zookeeper and a pilot. You’ll learn how to describe a job in detail.</p>"
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Remember the words 🔤 Look at the picture and put the letters in order.",
+      "items": [
+       {
+        "words": [
+         "c",
+         "l",
+         "e",
+         "a",
+         "n",
+         "e",
+         "r"
+        ],
+        "sentence": "cleaner",
+        "prompt": "уборщик, уборщица",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/cleaner.webp"
+       },
+       {
+        "words": [
+         "d",
+         "e",
+         "n",
+         "t",
+         "i",
+         "s",
+         "t"
+        ],
+        "sentence": "dentist",
+        "prompt": "стоматолог",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/dentist.webp"
+       },
+       {
+        "words": [
+         "e",
+         "n",
+         "g",
+         "i",
+         "n",
+         "e",
+         "e",
+         "r"
+        ],
+        "sentence": "engineer",
+        "prompt": "инженер",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/engineer.webp"
+       },
+       {
+        "words": [
+         "a",
+         "r",
+         "c",
+         "h",
+         "i",
+         "t",
+         "e",
+         "c",
+         "t"
+        ],
+        "sentence": "architect",
+        "prompt": "архитектор",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/architect.webp"
+       },
+       {
+        "words": [
+         "h",
+         "a",
+         "i",
+         "r",
+         "d",
+         "r",
+         "e",
+         "s",
+         "s",
+         "e",
+         "r"
+        ],
+        "sentence": "hairdresser",
+        "prompt": "парикмахер",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hairdresser.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the words from the article. Tap a card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "hotel inspector",
+        "translation": "инспектор отелей",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hotel_inspector.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "hotel inspector.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "zookeeper",
+        "translation": "смотритель зоопарка",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/zookeeper.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "zookeeper.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "co-pilot",
+        "translation": "второй пилот",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/co_pilot.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "co-pilot.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "staff",
+        "translation": "персонал, сотрудники",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/staff.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "staff.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "report",
+        "translation": "отчёт",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/report.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "report.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "check-up",
+        "translation": "медосмотр",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/check_up.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "check-up.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "comfortable",
+        "translation": "удобный, комфортный",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/comfortable.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "comfortable.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the magazine article and choose the correct answers.",
+      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats (сурикаты). It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
+      "questions": [
+       {
+        "q": "What is the best title for the article?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "My job is easy!"
+         },
+         {
+          "text": "Which job would you like?"
+         },
+         {
+          "text": "Boring jobs"
+         }
+        ]
+       },
+       {
+        "q": "How many years did the hotel inspector work in a hotel?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "five years"
+         },
+         {
+          "text": "six years"
+         },
+         {
+          "text": "twenty years"
+         }
+        ]
+       },
+       {
+        "q": "What does the hotel inspector like about the job?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "writing long reports"
+         },
+         {
+          "text": "making a lot of money"
+         },
+         {
+          "text": "seeing different places"
+         }
+        ]
+       },
+       {
+        "q": "Is the hotel inspector well-paid?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Yes, he or she is."
+         },
+         {
+          "text": "No, he or she isn’t."
+         }
+        ]
+       },
+       {
+        "q": "How often does the zookeeper have to write a report?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "every day"
+         },
+         {
+          "text": "every week"
+         },
+         {
+          "text": "every six months"
+         }
+        ]
+       },
+       {
+        "q": "Is it easy to look after the meerkats?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "Yes, it’s very easy."
+         },
+         {
+          "text": "No, it’s very challenging."
+         }
+        ]
+       },
+       {
+        "q": "How often do pilots do training?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "every week"
+         },
+         {
+          "text": "every year"
+         },
+         {
+          "text": "every six months"
+         }
+        ]
+       },
+       {
+        "q": "What happens if a pilot doesn’t pass the check-up?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "The pilot can’t fly a plane."
+         },
+         {
+          "text": "The pilot has to stay in Sydney."
+         },
+         {
+          "text": "The pilot has to work in a hotel."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read the article again. Who is it?",
+      "material": "<h3>Hotel inspector</h3><p>I had to work in a hotel for five years before I became a hotel inspector. My job is to stay in hotels all around the country and check everything. The rooms must be clean and <b>comfortable</b>. What about the bathrooms? Is the food good? Are the <b>staff</b> polite? I have to give things a score out of five and write a long report about each hotel. It isn’t a well-paid job, but I enjoy seeing different places.</p><h3>Zookeeper</h3><p>Do you want to be a zookeeper? Then you must love animals and you mustn’t be afraid of them. My job is to look after the meerkats (сурикаты). It’s very challenging! I have to prepare their food, keep them clean, make sure they’re healthy and write a <b>report</b> every day. Last week, three meerkats were sick and I had to look after them. I couldn’t go home for three days! My job isn’t easy, but I love it.</p><h3>Pilot</h3><p>I have a well-paid and exciting job. You need special training to become a pilot, and I still do training every six months and pass tests. I also have a <b>check-up</b> every year. If I don’t pass it, I can’t fly a plane! Last week my <b>co-pilot</b> and I flew to Australia – it took 20 hours! We were tired, but we had a great time in Sydney.</p>",
+      "questions": [
+       {
+        "q": "Who travels a lot in their job?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector and the pilot"
+         },
+         {
+          "text": "the hotel inspector and the zookeeper"
+         },
+         {
+          "text": "the zookeeper and the pilot"
+         }
+        ]
+       },
+       {
+        "q": "Who says they don’t make a lot of money?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector"
+         },
+         {
+          "text": "the zookeeper"
+         },
+         {
+          "text": "the pilot"
+         }
+        ]
+       },
+       {
+        "q": "Who has to see the doctor once a year?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector"
+         },
+         {
+          "text": "the zookeeper"
+         },
+         {
+          "text": "the pilot"
+         }
+        ]
+       },
+       {
+        "q": "Who makes a lot of money from their job?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector"
+         },
+         {
+          "text": "the zookeeper"
+         },
+         {
+          "text": "the pilot"
+         }
+        ]
+       },
+       {
+        "q": "Who says things have to be clean?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector and the pilot"
+         },
+         {
+          "text": "the hotel inspector and the zookeeper"
+         },
+         {
+          "text": "the zookeeper and the pilot"
+         }
+        ]
+       },
+       {
+        "q": "Who has to write a lot in their job?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "the hotel inspector and the pilot"
+         },
+         {
+          "text": "the zookeeper and the pilot"
+         },
+         {
+          "text": "the hotel inspector and the zookeeper"
+         }
+        ]
+       },
+       {
+        "q": "Who sometimes has to work long hours?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "the zookeeper and the pilot"
+         },
+         {
+          "text": "the hotel inspector and the zookeeper"
+         },
+         {
+          "text": "the hotel inspector and the pilot"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the definitions to the words from the article.",
+      "pairs": [
+       {
+        "left": "making you relaxed",
+        "right": "comfortable"
+       },
+       {
+        "left": "a medical examination",
+        "right": "check-up"
+       },
+       {
+        "left": "a description of a situation",
+        "right": "report"
+       },
+       {
+        "left": "the people who work in the same place",
+        "right": "staff"
+       },
+       {
+        "left": "someone who flies a plane with the main pilot",
+        "right": "co-pilot"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "I had a __check-up__ yesterday and the doctor said I’m healthy.\nThis sofa is so __comfortable__! I don’t want to get up.\nThe __zookeeper__ gives the elephants their food at ten o’clock.\nI have to write a __report__ about our school trip.\nThe pilot was tired, so the __co-pilot__ flew the plane for an hour.\nThe __staff__ at this hotel are very friendly and polite."
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about one of these jobs.",
+      "needs_review": true,
+      "html": "<p>Choose a job: <b>factory worker</b>, <b>hairdresser</b> or <b>actor</b>. Write four or five sentences. The questions will help you.</p><ul><li>What does this person do at work?</li><li>What does he or she have to do? What doesn’t he or she have to do?</li><li>Does he or she need special training or a uniform?</li><li>What is the job like? (badly-paid, well-paid, boring, exciting, challenging, dangerous)</li></ul><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: a different job</b></p><p style=\"margin:0 0 6px\">A vet works with animals. It is a challenging and well-paid job. A vet has to do special training. He or she sometimes has to work at night and at weekends. A vet doesn’t have to wear smart clothes. I think it’s an exciting job because every day is different.</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Which of the three jobs is the best for you?",
+      "needs_review": true,
+      "html": "<p>Hotel inspector, zookeeper or pilot? Answer the questions. Say four or five sentences.</p><ul><li>Which job would you like to do? Why?</li><li>What do you have to do in this job?</li><li>Which of the three jobs wouldn’t you like to do? Why not?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I’d like to be a chef because I love cooking. A chef has to work in the evenings.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_popper.webp\" alt=\"\" style=\"height:200px\"></p><p>Great! Now you can read and talk about unusual jobs. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 6",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_girl_laptop.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · Tests and exams</h2><p>Hi! Today we’re going to talk about school tests and exams and listen to an interview. You’ll learn how to say how you study and how you do in your tests.</p>"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Remember the words 🔤 Drag the words into the sentences.",
+      "mode": "drag",
+      "text": "My mum writes programs for phones. She’s a __computer programmer__.\nA __tour guide__ showed us the castle and told us about its history.\nMy uncle is a __factory worker__. He makes cars.\nWaiters don’t get much money. It’s often a __badly-paid__ job.\nThis engineer makes a lot of money. She has a __well-paid__ job."
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn the phrases: tests and exams. Tap a card to hear the phrase and see the translation.",
+      "cards": [
+       {
+        "text": "take notes",
+        "translation": "делать записи, конспектировать",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/take_notes.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "take notes.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "revise for a test",
+        "translation": "повторять материал к контрольной",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/revise_for_a_test.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "revise for a test.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "do well in a test",
+        "translation": "хорошо написать контрольную",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/do_well_in_a_test.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "do well in a test.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "hand in your homework",
+        "translation": "сдавать домашнюю работу",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hand_in_your_homework.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "hand in your homework.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "copy someone’s work",
+        "translation": "списывать у кого-то",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/copy_someones_work.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "copy someone’s work.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "take an exam",
+        "translation": "сдавать экзамен",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/take_an_exam.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "take an exam.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "pass an exam",
+        "translation": "сдать экзамен успешно",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/pass_an_exam.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "pass an exam.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "fail an exam",
+        "translation": "провалить экзамен",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/fail_an_exam.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "fail an exam.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "text": "get a good mark",
+        "translation": "получить хорошую оценку",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/get_a_good_mark.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "get a good mark.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "LISTENING 🎧 Listen to William talking to his aunt Celia. Choose the correct answer.",
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A05.mp3",
+      "skill": "listening",
+      "questions": [
+       {
+        "q": "What is Aunt Celia’s job?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "She’s a scientist."
+         },
+         {
+          "text": "She’s a journalist."
+         },
+         {
+          "text": "She’s a vet."
+         }
+        ]
+       },
+       {
+        "q": "What were her favourite subjects at school?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "English and German"
+         },
+         {
+          "text": "German and Biology"
+         },
+         {
+          "text": "English and Biology"
+         }
+        ]
+       },
+       {
+        "q": "What does William want to be when he leaves school?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "an architect"
+         },
+         {
+          "text": "a dentist"
+         },
+         {
+          "text": "an engineer"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "LISTENING 🎧 Listen again and choose the correct words in William’s notes.",
+      "mode": "choice",
+      "text": "When Aunt Celia was young, she wanted to be a __vet__.\nShe wasn’t good at __Maths__.\nShe took exams in two foreign languages: German and __French__.\nShe started working when she was __eighteen__.\nShe didn’t write about __exciting__ things.\nNow Aunt Celia works as a journalist for an online __newspaper__.",
+      "choices": [
+       [
+        "dentist",
+        "journalist"
+       ],
+       [
+        "English",
+        "Biology"
+       ],
+       [
+        "Spanish",
+        "Italian"
+       ],
+       [
+        "sixteen",
+        "twenty"
+       ],
+       [
+        "boring",
+        "local"
+       ],
+       [
+        "shop",
+        "magazine"
+       ]
+      ],
+      "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A05.mp3"
+     }
+    ],
+    [
+     "match",
+     {
+      "title": "Match the two parts of the sentences.",
+      "pairs": [
+       {
+        "left": "I got a good",
+        "right": "mark in the exam."
+       },
+       {
+        "left": "Good news. I’ve passed",
+        "right": "all my exams!"
+       },
+       {
+        "left": "The student did",
+        "right": "badly in the test."
+       },
+       {
+        "left": "We’re taking",
+        "right": "our final exams next month."
+       },
+       {
+        "left": "I have to revise",
+        "right": "for a Geography test tonight."
+       },
+       {
+        "left": "We must hand",
+        "right": "in our homework on time."
+       },
+       {
+        "left": "You shouldn’t copy",
+        "right": "someone’s work."
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read about two students and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Perfect Patricia is an excellent student. When her teachers explain things, she listens and takes __notes__. She hands __in__ her homework on time and she always revises __for__ tests. She is __taking__ some important exams at the end of the year. She must __pass__ them all because she wants to go to university. Her teachers are sure she will do __well__.\nLazy Lenny is different. He never listens in class and he __doesn’t__ take notes. He usually __gets__ a bad mark. Sometimes he __copies__ Patricia’s work and then he gets a good mark! He often __hands__ in his homework late. I think he’s going to __fail__ his exams because he doesn’t study enough."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "What can you take? Complete the answers. The first and last letters are in brackets.",
+      "mode": "type",
+      "text": "A: I never remember everything the teacher says in class!\nB: You should take __notes__ (n…s).\nA: I’d love to show Mum this ring in the shop window.\nB: Take a __photo__ (p…o) and send it to her.\nA: I have to get to the city centre quickly.\nB: Why don’t you take the __bus__ (b…s)?\nA: Grandad is still feeling ill.\nB: Does he take his __medicine__ (m…e) every day?"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 How do you study?",
+      "needs_review": true,
+      "html": "<p>Answer the questions. Say five or six sentences.</p><ul><li>What subjects are you good at?</li><li>Do you take notes in class?</li><li>How do you revise for tests?</li><li>What do you do when you get a bad mark?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My sister is good at Biology. She always revises with a friend.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_certificate.webp\" alt=\"\" style=\"height:200px\"></p><p>Excellent! Now you can talk about tests, marks and exams. See you soon! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 7",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_highfive.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · My ideal classroom</h2><p>Hi! Today we’re going to read about Charlie’s ideal classroom. You’ll learn how to give examples and how to describe a place you’d love to study in.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Listen and write the word.",
+      "items": [
+       {
+        "prompt": "",
+        "accept": [
+         "cleaner",
+         "a cleaner"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "cleaner.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "engineer",
+         "an engineer"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "engineer.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "journalist",
+         "a journalist"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "journalist.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "factory worker",
+         "a factory worker"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "factory worker.",
+         "voice": "en_GB-alba"
+        }
+       },
+       {
+        "prompt": "",
+        "accept": [
+         "firefighter",
+         "a firefighter"
+        ],
+        "audio": "",
+        "audio_tts": {
+         "text": "firefighter.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "flashcards",
+     {
+      "title": "Learn a new word. Tap the card to hear the word and see the translation.",
+      "cards": [
+       {
+        "text": "beanbag",
+        "translation": "кресло-мешок",
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/beanbag.webp",
+        "audio": "",
+        "audio_tts": {
+         "text": "beanbag.",
+         "voice": "en_GB-alba"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<div style=\"max-width:680px;border:1px solid #E6E0D8;border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4\"><div style=\"background:#2F6FB8;color:#fff;padding:8px 12px;font-weight:700\">Unit 2 · Приводим примеры</div><div style=\"padding:12px;background:#fff\"><p style=\"margin:0 0 10px\">Сначала называем что-то общее, потом даём примеры. Перед этими словами в тексте ставим запятую.</p><table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tr><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:24%\">Слова</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:20%\">Что значит</th><th style=\"text-align:left;padding:6px 10px;font-size:13px;color:#4B5563;background:#F7F5F2;font-weight:700;width:56%\">Пример</th></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>for example</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">например</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">We play team games, for example volleyball.</b><br><span style=\"color:#6B7280;font-size:14px\">Мы играем в командные игры, например в волейбол.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>such as</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">такие как</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">I like warm countries, such as Italy and Greece.</b><br><span style=\"color:#6B7280;font-size:14px\">Мне нравятся тёплые страны, такие как Италия и Греция.</span></td></tr><tr><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b>including</b></td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\">в том числе</td><td style=\"padding:7px 10px;border-bottom:1px solid #F0ECE6;vertical-align:top\"><b style=\"color:#1F4E7A\">I’ve got lots of pets, including two cats.</b><br><span style=\"color:#6B7280;font-size:14px\">У меня много питомцев, в том числе две кошки.</span></td></tr></table><div style=\"margin:12px 0 0;padding:9px 11px;background:#F2F7FC;border-left:4px solid #2F6FB8;border-radius:8px\"><b style=\"color:#2F6FB8\">💡 Что идёт дальше</b><br>После <b>such as</b> и <b>including</b> просто перечисляем примеры.<br>После <b>for example</b> можно сказать и целое предложение: <b>We help at home, for example I cook dinner.</b></div><div style=\"margin:12px 0 0;padding:9px 11px;background:#FDF0F4;border-left:4px solid #D94A77;border-radius:8px\"><b style=\"color:#D94A77\">⚠️ Частая ошибка</b><br><b>pets, such cats and dogs</b> ✗ → <b>pets, such as cats and dogs</b> ✓<br><b>including of my friends</b> ✗ → <b>including my friends</b> ✓</div></div></div>"
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Read Charlie’s description and choose the correct answers.",
+      "material": "<h3>My Ideal Classroom <span style=\"font-weight:400\">by Charlie White</span></h3><p><b>1</b> My ideal classroom is a large room on the ground floor of the school. You can see the sea from the windows. On the walls there are posters of animals, such as tigers and butterflies, and a map of the world. Every student has a desk and a computer. At the back of the classroom there are some beanbags and a sofa.</p><p><b>2</b> When we have a break, we don’t have to leave the classroom. We can sit on the sofa or beanbags and have fun, for example we can listen to music and play games, or just charge our mobile phones. We can also have healthy snacks and drinks, including yoghurt, sandwiches and juice from the canteen.</p><p><b>3</b> The atmosphere is great and our classroom is the best!</p>",
+      "questions": [
+       {
+        "q": "Where is Charlie’s ideal classroom?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "on the ground floor of the school"
+         },
+         {
+          "text": "at the back of the school"
+         },
+         {
+          "text": "on the top floor of the school"
+         }
+        ]
+       },
+       {
+        "q": "What can you see from the windows?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "a garden"
+         },
+         {
+          "text": "the sea"
+         },
+         {
+          "text": "a zoo"
+         }
+        ]
+       },
+       {
+        "q": "What is there on the walls of the classroom?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "photos of the students"
+         },
+         {
+          "text": "a map of the city"
+         },
+         {
+          "text": "posters of animals and a map of the world"
+         }
+        ]
+       },
+       {
+        "q": "What do all the students have?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "a desk and a computer"
+         },
+         {
+          "text": "a desk and a sofa"
+         },
+         {
+          "text": "a computer and a beanbag"
+         }
+        ]
+       },
+       {
+        "q": "Where can they sit in the break?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "in the canteen"
+         },
+         {
+          "text": "on the sofa or beanbags"
+         },
+         {
+          "text": "on the floor"
+         }
+        ]
+       },
+       {
+        "q": "What can they eat and drink?",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "pizza and cola"
+         },
+         {
+          "text": "fruit and tea"
+         },
+         {
+          "text": "yoghurt, sandwiches and juice"
+         }
+        ]
+       },
+       {
+        "q": "What is the atmosphere in the classroom like?",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "It’s boring."
+         },
+         {
+          "text": "It’s great."
+         },
+         {
+          "text": "It’s very serious."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Choose the correct word to give examples.",
+      "mode": "choice",
+      "text": "I love bright colours, __such__ as red and orange.\nThere are some great shops in the shopping centre, __including__ a bookshop, a computer shop and a shoe shop.\nI love smart accessories, for __example__ belts, ties and bracelets.\nYou have to do all your homework, __including__ Maths, English and History.\nI’d like to have a well-paid job, such __as__ a dentist, an architect or a pilot.",
+      "choices": [
+       [
+        "including",
+        "example"
+       ],
+       [
+        "such",
+        "example"
+       ],
+       [
+        "such",
+        "including"
+       ],
+       [
+        "such",
+        "example"
+       ],
+       [
+        "for",
+        "including"
+       ]
+      ]
+     }
+    ],
+    [
+     "sort",
+     {
+      "title": "Plan your own description. Put the sentences into three paragraphs.",
+      "groups": [
+       {
+        "name": "1. The classroom",
+        "items": [
+         {
+          "text": "It’s a big room on the top floor."
+         },
+         {
+          "text": "There’s a map of the world on the wall."
+         },
+         {
+          "text": "Every student has a comfortable chair."
+         }
+        ]
+       },
+       {
+        "name": "2. What we do there",
+        "items": [
+         {
+          "text": "We don’t have to sit at our desks all day."
+         },
+         {
+          "text": "In the break, we can play games."
+         },
+         {
+          "text": "We mustn’t be rude to other students."
+         }
+        ]
+       },
+       {
+        "name": "3. The atmosphere and the last sentence",
+        "items": [
+         {
+          "text": "Everyone is friendly and relaxed."
+         },
+         {
+          "text": "It’s the best classroom in the world!"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "order",
+     {
+      "title": "Put the words in order to make sentences with examples.",
+      "items": [
+       {
+        "words": [
+         "We can eat",
+         "healthy snacks,",
+         "such as",
+         "fruit and yoghurt."
+        ],
+        "sentence": "We can eat healthy snacks, such as fruit and yoghurt."
+       },
+       {
+        "words": [
+         "There are",
+         "lots of",
+         "school clubs,",
+         "including",
+         "drama and music."
+        ],
+        "sentence": "There are lots of school clubs, including drama and music."
+       },
+       {
+        "words": [
+         "We wear",
+         "casual clothes,",
+         "such as",
+         "T-shirts and jeans."
+        ],
+        "sentence": "We wear casual clothes, such as T-shirts and jeans."
+       },
+       {
+        "words": [
+         "We go",
+         "on school trips,",
+         "for example",
+         "to the beach."
+        ],
+        "sentence": "We go on school trips, for example to the beach."
+       }
+      ]
+     }
+    ],
+    [
+     "task",
+     {
+      "title": "WRITING ✍️ Write about your ideal classroom.",
+      "needs_review": true,
+      "html": "<p>Write three short paragraphs. The questions will help you. Use <b>such as</b>, <b>for example</b> and <b>including</b>.</p><p><b>1.</b> Where is your ideal classroom? What size is it? What can you see on the walls and from the window? What is in the classroom? Where do students sit?</p><p><b>2.</b> What do you have to do there? What don’t you have to do? What can you do? What mustn’t you do?</p><p><b>3.</b> What is the atmosphere like?</p><div style=\"background:#F7F5F2;border-left:4px solid #2F6FB8;border-radius:8px;padding:10px 14px;margin:12px 0\"><p style=\"margin:0 0 6px\"><b>Example: my ideal bedroom</b></p><p style=\"margin:0 0 6px\">My ideal bedroom is a big room on the top floor of our house. You can see a park from the window. There’s a very comfortable bed and a desk. On the walls there are photos of my favourite places, including Paris and New York.</p><p style=\"margin:0 0 6px\">I can do lots of things there, such as reading, drawing and dancing. I have to make my bed every morning, but I don’t have to share the room with my brother. He mustn’t take my things!</p><p style=\"margin:0 0 6px\">The atmosphere is relaxed. It’s the best place in our house!</p></div>"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 What are your favourite things about your real classroom?",
+      "needs_review": true,
+      "html": "<p>Say four or five sentences. Start like this:</p><ul><li>There is …</li><li>There are …</li><li>We can …</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "I love our school library. There are lots of comics and we can read there after lessons.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_star.webp\" alt=\"\" style=\"height:200px\"></p><p>Well done! Your description of the ideal classroom is ready. See you next time! 👋</p>"
+     }
+    ]
+   ]
+  ],
+  [
+   "Homework 8",
+   [
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_two_friends.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 · Check yourself!</h2><p>Hi! Today we’re going to revise the whole unit: jobs, exams, rules, the past and advice. You’ll see what you already know well.</p>"
+     }
+    ],
+    [
+     "exact_input",
+     {
+      "title": "Mini-dictation 📝 Look at the picture and write the word.",
+      "items": [
+       {
+        "prompt": "журналист",
+        "accept": [
+         "journalist",
+         "a journalist"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/journalist.webp"
+       },
+       {
+        "prompt": "архитектор",
+        "accept": [
+         "architect",
+         "an architect"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/architect.webp"
+       },
+       {
+        "prompt": "секретарь",
+        "accept": [
+         "secretary",
+         "a secretary"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/secretary.webp"
+       },
+       {
+        "prompt": "экскурсовод",
+        "accept": [
+         "tour guide",
+         "a tour guide",
+         "guide",
+         "a guide"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/tour_guide.webp"
+       },
+       {
+        "prompt": "программист",
+        "accept": [
+         "computer programmer",
+         "a computer programmer",
+         "programmer",
+         "a programmer"
+        ],
+        "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/computer_programmer.webp"
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the sentences and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "Computer programmers do the same thing every day. I think they have a __boring__ job.\nEngineers design machines or roads and bridges. Their job isn’t easy. It’s __challenging__.\n__Architects__ design buildings. They are usually well-paid.\n__Firefighters__ have a dangerous job.\n__Secretaries__ work in an office. They write letters, answer the phone and organise meetings.\nGood __hairdressers__ cut people’s hair well."
+     }
+    ],
+    [
+     "quiz",
+     {
+      "title": "Choose the correct answer.",
+      "questions": [
+       {
+        "q": "I always ___ the dishes after lunch.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "do"
+         },
+         {
+          "text": "have"
+         },
+         {
+          "text": "hand"
+         }
+        ]
+       },
+       {
+        "q": "Please don’t ___ a mess in the kitchen!",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "take"
+         },
+         {
+          "text": "do"
+         },
+         {
+          "text": "make"
+         }
+        ]
+       },
+       {
+        "q": "Did you ___ in your homework on time?",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "hand"
+         },
+         {
+          "text": "have"
+         },
+         {
+          "text": "get"
+         }
+        ]
+       },
+       {
+        "q": "No, you can’t watch TV. You have to ___ for your test.",
+        "type": "single",
+        "correct": [
+         1
+        ],
+        "options": [
+         {
+          "text": "copy"
+         },
+         {
+          "text": "revise"
+         },
+         {
+          "text": "take"
+         }
+        ]
+       },
+       {
+        "q": "It doesn’t matter if you don’t win the competition. Just ___ your best.",
+        "type": "single",
+        "correct": [
+         2
+        ],
+        "options": [
+         {
+          "text": "make"
+         },
+         {
+          "text": "have"
+         },
+         {
+          "text": "do"
+         }
+        ]
+       },
+       {
+        "q": "Don’t worry. You won’t ___ your exams. You’ll get good marks.",
+        "type": "single",
+        "correct": [
+         0
+        ],
+        "options": [
+         {
+          "text": "fail"
+         },
+         {
+          "text": "pass"
+         },
+         {
+          "text": "take"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the sentences. Write must, mustn’t, don’t have to or doesn’t have to.",
+      "mode": "type",
+      "text": "They __must__ get to the station quickly! Their train leaves in five minutes.\nYou __don’t have to|do not have to__ make breakfast. I can do it.\nYou __mustn’t|must not__ eat this cake! It’s for Mum.\nShe __doesn’t have to|does not have to__ water the garden. It’s raining!\nYou __must__ wash the strawberries before we eat them. They’re dirty.\nYou __mustn’t|must not__ ride a motorbike without a helmet. It’s dangerous."
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Complete the email. Write one word in each gap.",
+      "mode": "type",
+      "text": "Hi Mike,\nI can’t come to the cinema with you tonight. I’m too tired. I had __to__ study for the History test last night. I went to bed late, but I __couldn’t|didn’t__ sleep. I also __have|had|need|needed|went__ to work in Mum’s shop this afternoon.\nAmy is lucky. She __doesn’t|didn’t|won’t__ have to work this week.\nWhat did you think of the questions in the History test? I __couldn’t|didn’t__ answer the last one; it was too difficult. Amy says she didn’t do well in the test. I’m not surprised. She __has|needs|had|needed|ought__ to study more!\nSee you soon,\nJames"
+     }
+    ],
+    [
+     "gaps",
+     {
+      "title": "Read the dialogue and drag the words into the gaps.",
+      "mode": "drag",
+      "text": "A: Can I __ask__ your advice?\nB: Of course.\nA: What __should__ I wear to my job interview?\nB: In my __opinion__, you should wear smart clothes.\nA: Can I wear my favourite black trousers?\nB: No! You __shouldn’t__ wear old clothes. __What about__ borrowing some clothes from your brother? __Why don’t__ you wear his blue jacket and grey trousers?"
+     }
+    ],
+    [
+     "speaking",
+     {
+      "title": "SPEAKING 🎤 Talk about a person who works hard.",
+      "needs_review": true,
+      "html": "<p>It can be someone in your family or a person you know. Answer the questions. Say five or six sentences.</p><ul><li>What is his or her job?</li><li>What does he or she have to do at work?</li><li>What is the job like?</li><li>What advice can you give this person?</li></ul>",
+      "sample": "",
+      "sample_tts": {
+       "text": "My neighbour is a bus driver. He has to get up at five o’clock.",
+       "voice": "en_GB-alba"
+      }
+     }
+    ],
+    [
+     "text",
+     {
+      "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>Congratulations! You’ve finished Unit 2. Good luck with the test! 👋</p>"
+     }
+    ]
+   ]
+  ]
+ ],
+ "test": [
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/hello_wave_boy.webp\" alt=\"\" style=\"height:200px\"></p><h2>Unit 2 Test</h2><p>Hi! This test is about jobs, exams, rules and advice. Do all the tasks. Good luck!</p>"
+   }
+  ],
+  [
+   "exact_input",
+   {
+    "title": "DICTATION ✍️ Look at the picture and write the word in English.",
+    "items": [
+     {
+      "prompt": "стоматолог",
+      "accept": [
+       "dentist",
+       "a dentist"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/dentist.webp"
+     },
+     {
+      "prompt": "пожарный",
+      "accept": [
+       "firefighter",
+       "a firefighter"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/firefighter.webp"
+     },
+     {
+      "prompt": "инженер",
+      "accept": [
+       "engineer",
+       "an engineer"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/engineer.webp"
+     },
+     {
+      "prompt": "уборщица",
+      "accept": [
+       "cleaner",
+       "a cleaner"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/cleaner.webp"
+     },
+     {
+      "prompt": "парикмахер",
+      "accept": [
+       "hairdresser",
+       "a hairdresser"
+      ],
+      "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/gg4/u2/hairdresser.webp"
+     }
+    ],
+    "skill": "writing"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read about the people and choose their jobs.",
+    "questions": [
+     {
+      "q": "Kim writes stories for an online newspaper.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "a journalist"
+       },
+       {
+        "text": "a secretary"
+       },
+       {
+        "text": "a tour guide"
+       }
+      ]
+     },
+     {
+      "q": "Omar draws plans of new houses and schools.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a factory worker"
+       },
+       {
+        "text": "an architect"
+       },
+       {
+        "text": "a cleaner"
+       }
+      ]
+     },
+     {
+      "q": "Rosa helps the manager of a big company. She writes his letters and plans his day.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "a dentist"
+       },
+       {
+        "text": "a firefighter"
+       },
+       {
+        "text": "a secretary"
+       }
+      ]
+     },
+     {
+      "q": "Ted meets groups of tourists at the museum and shows them the most interesting paintings.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "a tour guide"
+       },
+       {
+        "text": "a journalist"
+       },
+       {
+        "text": "an architect"
+       }
+      ]
+     },
+     {
+      "q": "Nina’s programs help phones to work faster.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a hairdresser"
+       },
+       {
+        "text": "a computer programmer"
+       },
+       {
+        "text": "a cleaner"
+       }
+      ]
+     },
+     {
+      "q": "Sam and his big machine make 500 toys a day.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "a dentist"
+       },
+       {
+        "text": "a tour guide"
+       },
+       {
+        "text": "a factory worker"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct adjective.",
+    "questions": [
+     {
+      "q": "She works very hard, but she never has enough money. Her job is ___.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "badly-paid"
+       },
+       {
+        "text": "well-paid"
+       },
+       {
+        "text": "easy"
+       }
+      ]
+     },
+     {
+      "q": "He often has to climb very tall buildings. It’s a ___ job.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "safe"
+       },
+       {
+        "text": "dangerous"
+       },
+       {
+        "text": "boring"
+       }
+      ]
+     },
+     {
+      "q": "I meet famous people and visit new places. My job is so ___!",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "boring"
+       },
+       {
+        "text": "badly-paid"
+       },
+       {
+        "text": "exciting"
+       }
+      ]
+     },
+     {
+      "q": "It isn’t easy to teach thirty noisy children. It’s a ___ job.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "challenging"
+       },
+       {
+        "text": "safe"
+       },
+       {
+        "text": "boring"
+       }
+      ]
+     },
+     {
+      "q": "He has a big house and two expensive cars. His job is ___.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "badly-paid"
+       },
+       {
+        "text": "boring"
+       },
+       {
+        "text": "well-paid"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Choose the correct verb.",
+    "questions": [
+     {
+      "q": "Who ___ this mess in the living room?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "did"
+       },
+       {
+        "text": "made"
+       },
+       {
+        "text": "took"
+       }
+      ]
+     },
+     {
+      "q": "It’s your turn to ___ the dishes tonight.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "do"
+       },
+       {
+        "text": "make"
+       },
+       {
+        "text": "hand"
+       }
+      ]
+     },
+     {
+      "q": "We didn’t win the match, but we ___ our best.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "made"
+       },
+       {
+        "text": "took"
+       },
+       {
+        "text": "did"
+       }
+      ]
+     },
+     {
+      "q": "Leo didn’t study at all, so he ___ his History exam.",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "passed"
+       },
+       {
+        "text": "failed"
+       },
+       {
+        "text": "revised"
+       }
+      ]
+     },
+     {
+      "q": "Please ___ in your projects on Friday.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "hand"
+       },
+       {
+        "text": "do"
+       },
+       {
+        "text": "copy"
+       }
+      ]
+     },
+     {
+      "q": "I can’t go out tonight. I have to ___ for my French test.",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "pass"
+       },
+       {
+        "text": "copy"
+       },
+       {
+        "text": "revise"
+       }
+      ]
+     },
+     {
+      "q": "Use your own ideas! Don’t ___ your friend’s work.",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "copy"
+       },
+       {
+        "text": "hand"
+       },
+       {
+        "text": "fail"
+       }
+      ]
+     }
+    ],
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Read the dialogue and drag the words into the gaps.",
+    "mode": "drag",
+    "text": "Nick: Hi, Ella. I __need__ your advice.\nElla: Sure. What’s the problem?\nNick: My best friend is angry with me. What __should__ I do?\nElla: __Why__ don’t you call him?\nNick: He doesn’t answer his phone.\nElla: Then what __about__ writing him a message?\nNick: OK, but I don’t know what to say.\nElla: Just say sorry. In my __opinion__, you shouldn’t wait too long.",
+    "skill": "vocabulary"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Choose the correct words.",
+    "mode": "choice",
+    "text": "It’s Sunday and I can sleep until ten. I __don’t have to__ get up early.\nYou __mustn’t__ use your phone in the exam. It’s against the rules.\nYou __must__ put on your coat. It’s very cold today!\nWe’re going to a restaurant tonight, so Dad __doesn’t have to__ cook.\nThe museum is free on Mondays, so you __don’t have to__ buy a ticket.\nShh! The baby is sleeping. You __mustn’t__ make any noise.",
+    "choices": [
+     [
+      "mustn’t",
+      "doesn’t have to"
+     ],
+     [
+      "don’t have to",
+      "must"
+     ],
+     [
+      "mustn’t",
+      "don’t have to"
+     ],
+     [
+      "don’t have to",
+      "has to"
+     ],
+     [
+      "mustn’t",
+      "doesn’t have to"
+     ],
+     [
+      "don’t have to",
+      "must"
+     ]
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the sentences with the correct form of have to and the words in brackets.",
+    "mode": "type",
+    "text": "My aunt is a doctor. She sometimes __has to work__ (work) at night.\n__Do you have to tidy__ (you / tidy) your room every day? — No, only on Fridays.\nMy brother is only three, so he __doesn’t have to do|does not have to do__ (not do) any homework.\n__Does Tom have to wear__ (Tom / wear) a uniform at work? — Yes, he does.\nThere isn’t a bus to the city, so my parents __have to drive__ (drive) there.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "gaps",
+   {
+    "title": "Complete the sentences. Write had to, didn’t have to, could or couldn’t.",
+    "mode": "type",
+    "text": "We missed the last bus, so we __had to__ walk home.\nThe tickets were free, so we __didn’t have to|did not have to__ pay.\nMy cousin was a clever baby. She __could__ say ten words when she was one.\nIt was very dark, and I __couldn’t|could not__ find my keys.\nI lost my homework yesterday, so I __had to__ do it again.\nLucy wanted to come to my party, but she __couldn’t|could not__ because she was ill.",
+    "skill": "grammar"
+   }
+  ],
+  [
+   "order",
+   {
+    "title": "Read the answers and put the words in order to make the questions.",
+    "items": [
+     {
+      "words": [
+       "What time",
+       "does",
+       "she",
+       "have to",
+       "start",
+       "work?"
+      ],
+      "sentence": "What time does she have to start work?",
+      "prompt": "At six o’clock in the morning."
+     },
+     {
+      "words": [
+       "Why",
+       "did",
+       "he",
+       "have to",
+       "stay",
+       "in bed?"
+      ],
+      "sentence": "Why did he have to stay in bed?",
+      "prompt": "Because he broke his leg."
+     },
+     {
+      "words": [
+       "Could",
+       "they",
+       "find",
+       "the village?"
+      ],
+      "sentence": "Could they find the village?",
+      "prompt": "Yes, they could. They had a good map."
+     },
+     {
+      "words": [
+       "Do",
+       "you",
+       "have to",
+       "wear",
+       "a tie?"
+      ],
+      "sentence": "Do you have to wear a tie?",
+      "prompt": "Yes, I do. It’s a rule at our school."
+     }
+    ],
+    "skill": "grammar"
+   }
+  ],
+  [
+   "task",
+   {
+    "title": "WRITING ✍️ Write about a job.",
+    "needs_review": true,
+    "skill": "writing",
+    "html": "<p>Choose a job you would like to do. Write six or seven sentences. Answer the questions:</p><ol><li>What is the job? What do people do in this job?</li><li>What do they have to do?</li><li>What don’t they have to do?</li><li>What is the job like? (safe, dangerous, well-paid, challenging …)</li><li>Why would you like to do it?</li></ol>"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "Read the text and answer the questions.",
+    "material": "<h3>A very cool job</h3><p>Lena Novak has one of the coolest jobs in the world: she tests water slides! She visits swimming pools in different countries and tries all the slides. “People think it’s easy, but it’s challenging,” she says. “I have to go down every slide ten times. Then I have to write a report about it.”</p><p>When Lena finished school, she worked as a secretary. The job was safe, but Lena was bored. One day she read about a competition in an online newspaper. People had to make a short video about themselves, and the prize was this job! Lena couldn’t swim very well, so she had some swimming lessons first. Two months later, she won the competition.</p><p>“I don’t make a lot of money, but I travel a lot and I don’t have to wear smart clothes,” Lena says. “And there’s one important rule: you mustn’t be afraid of water!”</p>",
+    "questions": [
+     {
+      "q": "What does Lena have to do after she tries a slide?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "write a report"
+       },
+       {
+        "text": "make a video"
+       },
+       {
+        "text": "clean the pool"
+       }
+      ]
+     },
+     {
+      "q": "Why did Lena want to change her first job?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Because it was dangerous."
+       },
+       {
+        "text": "Because it was boring for her."
+       },
+       {
+        "text": "Because it was challenging."
+       }
+      ]
+     },
+     {
+      "q": "Why did Lena have swimming lessons?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "Because she was afraid of water."
+       },
+       {
+        "text": "Because her first job was at a swimming pool."
+       },
+       {
+        "text": "Because she wasn’t a good swimmer."
+       }
+      ]
+     },
+     {
+      "q": "What did people have to do in the competition?",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "make a video"
+       },
+       {
+        "text": "write for a newspaper"
+       },
+       {
+        "text": "go down a slide ten times"
+       }
+      ]
+     },
+     {
+      "q": "What does Lena say about her job now?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "It’s easy."
+       },
+       {
+        "text": "It isn’t well-paid."
+       },
+       {
+        "text": "She has to wear smart clothes."
+       }
+      ]
+     }
+    ],
+    "skill": "reading"
+   }
+  ],
+  [
+   "quiz",
+   {
+    "title": "LISTENING 🎧 Listen to Helen talking to her friend about her new Saturday job. Choose the correct answer.",
+    "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/gg4/WB/GG%20L4%20WkBk%20A06.mp3",
+    "questions": [
+     {
+      "q": "Where is High Five Clothes?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "Fly Street"
+       },
+       {
+        "text": "High Street"
+       },
+       {
+        "text": "Wye Street"
+       }
+      ]
+     },
+     {
+      "q": "What did Helen sell after five minutes?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "a coat"
+       },
+       {
+        "text": "a cardigan"
+       },
+       {
+        "text": "a pair of socks"
+       }
+      ]
+     },
+     {
+      "q": "How much did the cardigan cost?",
+      "type": "single",
+      "correct": [
+       1
+      ],
+      "options": [
+       {
+        "text": "five pounds"
+       },
+       {
+        "text": "ten pounds"
+       },
+       {
+        "text": "twenty pounds"
+       }
+      ]
+     },
+     {
+      "q": "Most of the customers were …",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "impolite."
+       },
+       {
+        "text": "talkative."
+       },
+       {
+        "text": "friendly."
+       }
+      ]
+     },
+     {
+      "q": "Helen had to wear …",
+      "type": "single",
+      "correct": [
+       0
+      ],
+      "options": [
+       {
+        "text": "smart clothes."
+       },
+       {
+        "text": "a cardigan and a skirt."
+       },
+       {
+        "text": "a dress."
+       }
+      ]
+     },
+     {
+      "q": "What did Helen’s friend do yesterday?",
+      "type": "single",
+      "correct": [
+       2
+      ],
+      "options": [
+       {
+        "text": "He started a new job."
+       },
+       {
+        "text": "He bought some clothes."
+       },
+       {
+        "text": "He revised for a test."
+       }
+      ]
+     }
+    ],
+    "skill": "listening"
+   }
+  ],
+  [
+   "speaking",
+   {
+    "title": "SPEAKING 🎤 Answer the questions.",
+    "needs_review": true,
+    "skill": "speaking",
+    "html": "<p>Answer each question in one or two sentences.</p><ol><li>What do you have to do at home every week?</li><li>What mustn’t students do at your school?</li><li>What could you do when you were six? What couldn’t you do?</li><li>Your friend has a difficult exam next week. What advice can you give him or her?</li></ol>"
+   }
+  ],
+  [
+   "text",
+   {
+    "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/gg/bye_trophy.webp\" alt=\"\" style=\"height:200px\"></p><p>You’ve finished the test! Press «Сдать» — your teacher will check your work.</p>"
+   }
+  ]
+ ],
+ "kartinki": [
+  [
+   "comfortable",
+   "chelovek",
+   "девочка-подросток блаженно полулежит в большом мягком кресле с подушками, ноги на пуфике, глаза прикрыты, ей очень удобно"
+  ],
+  [
+   "do_well_in_a_test",
+   "predmet",
+   "проверенная контрольная работа: лист с десятью строчками-полосками вместо текста, рядом с КАЖДОЙ строчкой зелёная галочка, сверху блестящая золотая звезда. Без людей, без букв и цифр"
+  ],
+  [
+   "cleaner",
+   "chelovek",
+   "уборщица в синем фартуке и жёлтых резиновых перчатках моет шваброй пол, рядом ведро с водой"
+  ],
+  [
+   "journalist",
+   "chelovek",
+   "женщина-журналист протягивает микрофон мужчине и берёт у него интервью, в другой руке раскрытый блокнот. Микрофон и блокнот хорошо видны"
+  ],
+  [
+   "firefighter",
+   "chelovek",
+   "пожарный в защитной форме со светоотражающими полосами и в шлеме держит шланг, из шланга бьёт сильная струя воды. Огня нет"
+  ],
+  [
+   "architect",
+   "chelovek",
+   "женщина-архитектор за чертёжным столом рисует карандашом и линейкой план дома, на столе стоит белый макет дома. БЕЗ каски"
+  ],
+  [
+   "engineer",
+   "chelovek",
+   "мужчина-инженер в белой строительной каске и оранжевом жилете держит развёрнутый чертёж, рядом небольшая модель моста через реку. Каска и мост хорошо видны, макета дома нет"
+  ],
+  [
+   "hairdresser",
+   "chelovek",
+   "парикмахер ножницами стрижёт волосы девушке, которая сидит в кресле в накидке, рядом на столике фен и расчёска"
+  ],
+  [
+   "computer_programmer",
+   "chelovek",
+   "молодой мужчина-программист в толстовке и очках сидит за столом с двумя большими мониторами и печатает, на экранах ряды цветных полосок вместо текста. Телефона и папок нет"
+  ],
+  [
+   "factory_worker",
+   "chelovek",
+   "рабочий в синем комбинезоне и защитных очках стоит у ленты конвейера, по ленте едут одинаковые игрушечные машинки, он собирает одну из них"
+  ],
+  [
+   "tour_guide",
+   "chelovek",
+   "женщина-экскурсовод с высоко поднятым маленьким красным флажком показывает рукой на старинную башню, рядом три туриста с фотоаппаратами и рюкзаками смотрят туда же"
+  ],
+  [
+   "dentist",
+   "chelovek",
+   "стоматолог в белом халате и перчатках с маленьким круглым зеркальцем в руке осматривает зубы улыбающегося мальчика в стоматологическом кресле"
+  ],
+  [
+   "secretary",
+   "chelovek",
+   "женщина-секретарь в деловой блузке сидит за офисным столом, говорит по стационарному телефону с трубкой и проводом, на столе стопка папок, конверты и один закрытый ноутбук"
+  ],
+  [
+   "challenging",
+   "chelovek",
+   "молодая женщина в рабочем халате увлечённо собирает сложного робота из множества деталей, задумчиво чешет висок и улыбается: работа трудная, но интересная. Вокруг много деталей и инструментов"
+  ],
+  [
+   "well_paid",
+   "chelovek",
+   "довольная женщина в деловом костюме держит толстую пачку денег, рядом с ней высокая стопка золотых монет выше её колена. Купюры без цифр и надписей"
+  ],
+  [
+   "badly_paid",
+   "chelovek",
+   "усталый молодой официант в фартуке грустно смотрит на раскрытую ладонь, на ней всего две маленькие монеты, рядом высокая гора грязной посуды"
+  ],
+  [
+   "make_a_mess",
+   "chelovek",
+   "мальчик-подросток стоит на кухне у стола, вокруг полный беспорядок: рассыпанная мука, разлитое молоко, разбитые яйца, грязные миски, мука на его лице и футболке, он виновато улыбается"
+  ],
+  [
+   "do_your_best",
+   "chelovek",
+   "девочка-подросток в спортивной форме бежит изо всех сил к финишной ленте, лицо сосредоточенное, на лбу пот; рядом болеет и хлопает подруга"
+  ],
+  [
+   "hotel_inspector",
+   "chelovek",
+   "женщина в строгом пиджаке в гостиничном номере проводит пальцем в белой перчатке по изголовью аккуратно застеленной кровати, проверяя пыль, в другой руке планшет-дощечка с листом. Рядом маленький чемодан"
+  ],
+  [
+   "zookeeper",
+   "chelovek",
+   "женщина в зелёной форме смотрителя зоопарка сидит на корточках и кормит из миски трёх сурикатов, сурикаты стоят столбиком вокруг неё"
+  ],
+  [
+   "co_pilot",
+   "chelovek",
+   "два пилота в белых рубашках с погонами и в наушниках сидят рядом в кабине самолёта, вид сзади-сбоку; на ВТОРОГО пилота, справа, указывает крупная красная стрелка с белой обводкой"
+  ],
+  [
+   "staff",
+   "chelovek",
+   "шесть сотрудников одного отеля стоят вместе в ряд и улыбаются: администратор в костюме, повар в колпаке, официант с подносом, горничная с полотенцами, носильщик с чемоданом, садовник с лейкой"
+  ],
+  [
+   "report",
+   "predmet",
+   "отчёт: несколько скреплённых листов в открытой папке, на верхнем листе ряды серых линий вместо текста, столбчатая диаграмма и маленький рисунок отеля, рядом ручка"
+  ],
+  [
+   "check_up",
+   "chelovek",
+   "врач слушает стетоскопом грудь здорового улыбающегося мужчины в футболке, который сидит на кушетке, рядом весы и прибор для измерения давления"
+  ],
+  [
+   "take_notes",
+   "chelovek",
+   "девочка-подросток на уроке смотрит на учителя у доски и записывает за ним в тетрадь, ручка в руке, на странице ряды линий вместо текста. Доска с простым рисунком цветка"
+  ],
+  [
+   "revise_for_a_test",
+   "chelovek",
+   "мальчик-подросток вечером дома за столом с настольной лампой перечитывает учебник, вокруг открытые тетради и цветные карточки, на столе чашка чая. Он один, учителя нет"
+  ],
+  [
+   "hand_in_your_homework",
+   "chelovek",
+   "девочка-подросток протягивает учителю за учительским столом свою тетрадь, на столе уже лежит стопка таких же тетрадей, учитель берёт тетрадь"
+  ],
+  [
+   "copy_someones_work",
+   "chelovek",
+   "два мальчика-подростка сидят за одной партой: левый, вытянув шею, подглядывает в тетрадь соседа и списывает к себе, правый пишет и не замечает этого"
+  ],
+  [
+   "take_an_exam",
+   "chelovek",
+   "класс во время экзамена: четыре подростка сидят за отдельными партами далеко друг от друга и сосредоточенно пишут, на стене круглые часы без цифр, учитель стоит и наблюдает"
+  ],
+  [
+   "pass_an_exam",
+   "chelovek",
+   "радостный мальчик-подросток подпрыгивает, подняв кулак, в другой руке лист с крупной ЗЕЛЁНОЙ галочкой"
+  ],
+  [
+   "fail_an_exam",
+   "chelovek",
+   "расстроенный мальчик-подросток сидит за партой, подперев голову рукой, перед ним лист с крупным КРАСНЫМ крестом"
+  ],
+  [
+   "get_a_good_mark",
+   "chelovek",
+   "учительница с улыбкой отдаёт девочке-подростку её тетрадь, на открытой странице три крупные золотые звёздочки, девочка счастлива. Без цифр"
+  ],
+  [
+   "beanbag",
+   "predmet",
+   "большое мягкое бирюзовое кресло-мешок, без человека"
+  ],
+  [
+   "komiks_party",
+   "komiks",
+   "Постоянные героини: Салли, 13 лет, рыжие волосы собраны в пучок, красная водолазка и жёлтые брюки; её подруга, 13 лет, каштановые волосы до плеч, фиолетовая кофта и синие джинсы. Всё происходит в спальне подруги. 1. подруга встречает Салли в спальне и растерянно разводит руками перед открытым шкафом с одеждой; 2. подруга рассказывает, над ней облачко-мысль без текста: бабушка с седыми волосами и праздничный торт со свечами, все вокруг нарядные; 3. Салли держит чёрные джинсы и гладкую розовую рубашку, подруга качает головой, над ней облачко-мысль: её мама в этой же розовой рубашке; 4. Салли протягивает топ в цветочек, подруга радостно прижимает его к себе и улыбается"
+  ]
+ ],
+ "listening": null
+}

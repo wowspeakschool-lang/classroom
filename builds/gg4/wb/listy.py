@@ -4,8 +4,8 @@ python3 builds/gg4/wb/listy.py <куда> <образец.png>   → N_….zip (
 import json, sys, zipfile, os
 KUDA, OBR = sys.argv[1], sys.argv[2]
 ARH = [('1_Go_Getter_4_юниты_0_1', [0, 1]), ('2_Go_Getter_4_юниты_2_3', [2, 3]), ('3_Go_Getter_4_юниты_4_5', [4, 5]), ('4_Go_Getter_4_юниты_6_7', [6, 7]), ('5_Go_Getter_4_юнит_8', [8])]
-SETKA = {'predmet': 9, 'chelovek': 9, 'portret': 6, 'scena': 2, 'komiks': 1}
-PODP = {'predmet': 'предметы по одному, без людей, если они не названы', 'chelovek': 'люди, фигуры видны целиком', 'portret': 'портреты до плеч, лица крупно', 'scena': 'широкие сцены, ФОН НУЖЕН', 'komiks': 'комикс: четыре кадра одной истории, ФОН НУЖЕН'}
+SETKA = {'predmet': 9, 'chelovek': 9, 'portret': 6, 'scena': 4, 'scena2': 2, 'komiks': 1}
+PODP = {'predmet': 'предметы по одному, без людей, если они не названы', 'chelovek': 'люди, фигуры видны целиком', 'portret': 'портреты до плеч, лица крупно', 'scena': 'сцены с фоном, ФОН НУЖЕН, широкие белые полосы между ними', 'scena2': 'две широкие подробные сцены, ФОН НУЖЕН, широкая белая полоса между ними', 'komiks': 'комикс: четыре кадра одной истории, ФОН НУЖЕН'}
 RZ = {1: (1, 1), 2: (2, 1), 3: (3, 1), 4: (2, 2), 5: (3, 2), 6: (3, 2), 7: (4, 2), 8: (4, 2), 9: (3, 3)}
 def delit(n, m):
     """n картинок на листы не больше m, поровну"""
@@ -32,15 +32,15 @@ for naz, un in ARH:
     for u in un:
         f = f'builds/gg4/wb/u{u}/u{u}.json'
         if not os.path.exists(f): print('нет', f); continue
-        for n, v, o in json.load(open(f))['kartinki']: K.setdefault(v, []).append((u, n, o))
+        for n, v, o in json.load(open(f))['kartinki']: K.setdefault('scena2' if v == 'scena' and n.startswith('scene_') else v, []).append((u, n, o))
     L = []
-    for v in ('predmet', 'chelovek', 'portret', 'scena', 'komiks'):
+    for v in ('predmet', 'chelovek', 'portret', 'scena', 'scena2', 'komiks'):
         x = K.get(v, [])
         for q in (delit(len(x), SETKA[v]) if x else []): L.append((v, x[:q])); x = x[q:]
     if not L: continue
     T = ''; s_fonom = []
     for i, (v, x) in enumerate(L, 1):
-        if v in ('scena', 'komiks'): s_fonom.append(i)
+        if v in ('scena', 'scena2', 'komiks'): s_fonom.append(i)
         if v == 'komiks':
             u, n, o = x[0]; T += f'\nЛИСТ {i} (сетка 2×2, {PODP[v]}, порядок кадров: слева направо, сверху вниз, ровные прямоугольные края, широкие белые промежутки между кадрами, без облачков с речью).\n{o.rstrip(".")}.\n'
             PLAN.append(dict(arh=naz, list=i, vid=v, setka=[2, 2], kart=[f'u{u}/{n}'])); continue

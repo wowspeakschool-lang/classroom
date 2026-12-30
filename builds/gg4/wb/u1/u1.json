@@ -2662,7 +2662,7 @@
       ]
      },
      {
-      "q": "My uncle is going to the opera. He’s wearing a suit and a tie, so he looks very ___.",
+      "q": "My uncle is going to a wedding. He’s wearing a suit and a tie, so he looks very ___.",
       "type": "single",
       "correct": [
        2
@@ -2757,7 +2757,7 @@
    {
     "title": "Complete the sentences. Make the adjectives negative with un-, dis- or im-.",
     "mode": "type",
-    "text": "It’s __impolite__ (polite) to use your phone at dinner.\nOur neighbour never says hello. She’s very __unfriendly__ (friendly).\nHe’s so __disorganised|disorganized__ (organised) that he loses his keys every day.\nSue is __impatient__ (patient). She hates waiting.\nDon’t laugh at him! That’s __unkind__ (kind).",
+    "text": "It’s __impolite__ (polite) to use your phone at dinner.\nOur neighbour never says hello. She’s very __unfriendly__ (friendly).\nHe’s so __disorganised|disorganized__ (organised) that he loses his keys every day.\nSue is very __impatient__ (patient). She can’t wait five minutes for a bus!\nDon’t laugh at him! That’s __unkind__ (kind).",
     "skill": "vocabulary"
    }
   ],
@@ -2766,7 +2766,7 @@
    {
     "title": "Read the dialogue and choose the correct phrases.",
     "mode": "choice",
-    "text": "Amy: __Guess what happened__ this morning!\nDan: What?\nAmy: I was running to school when I fell over.\nDan: __Poor you!__ Then what?\nAmy: A man stopped his car and helped me. It was my favourite singer!\nDan: __No way!__ Did you talk to him?\nAmy: Yes, I did. He gave me two tickets for his concert.\nDan: __Lucky you!__ Can I come with you?",
+    "text": "Amy: __Guess what happened__ at the bus stop today!\nDan: What?\nAmy: I was running for the bus when I fell over.\nDan: __Poor you!__ Then what?\nAmy: A man stopped his car and helped me. It was my favourite singer!\nDan: __No way!__ Did you talk to him?\nAmy: Yes, I did. He gave me two tickets for his concert.\nDan: __Lucky you!__ Can I come with you?",
     "choices": [
      [
       "So, what happened next",
@@ -2921,7 +2921,7 @@
        "yesterday?"
       ],
       "sentence": "What was he wearing yesterday?",
-      "prompt": "A black cardigan and leggings."
+      "prompt": "A black cardigan and baggy jeans."
      },
      {
       "words": [
@@ -2960,7 +2960,7 @@
    "quiz",
    {
     "title": "Read the text and answer the questions.",
-    "material": "<h3>The school photo</h3><p>Every June our school has a photo day. This year Mr Grant, the photographer, arrived at nine o’clock. He’s a tall, well-built man with a grey moustache, and he’s very patient. He needs to be!</p><p>First, the teachers sat down in front. Miss Long, our Art teacher, was wearing a floral dress and a big necklace. She looked fantastic. Then the students stood behind them. Everyone was wearing smart clothes, but not Freddie. He forgot about photo day, so he was wearing baggy old trousers and a spotted T-shirt.</p><p>Mr Grant was counting ‘one, two …’ when a dog ran into the garden. It was Miss Long’s little dog, Coco! While everyone was laughing, Coco jumped into Freddie’s arms – and Mr Grant took the photo.</p><p>It isn’t a very serious picture, but the head teacher says it’s the best school photo ever. Now it’s on the wall next to her office.</p>",
+    "material": "<h3>The school photo</h3><p>Every June our school has a photo day. This year Mr Grant, the photographer, arrived at nine o’clock. He’s a tall, well-built man with a grey moustache, and he’s very patient. He needs to be!</p><p>We took the photo in the school garden. First, the teachers sat down in the front row. Miss Long, our Art teacher, was wearing a floral dress and a big necklace. She looked fantastic. Then the students stood behind them. Everyone was wearing smart clothes, but not Freddie. He forgot about photo day, so he was wearing baggy old trousers and a spotted T-shirt.</p><p>Mr Grant was counting ‘one, two …’ when a dog ran into the garden. It was Miss Long’s little dog, Coco! While everyone was laughing, Coco jumped into Freddie’s arms – and Mr Grant took the photo.</p><p>It isn’t a very serious picture, but the head teacher says it’s the best school photo ever. Now it’s on the wall next to her office.</p>",
     "questions": [
      {
       "q": "What is Mr Grant like?",
@@ -3030,7 +3030,7 @@
         "text": "He was counting."
        },
        {
-        "text": "He was sitting in front."
+        "text": "He was sitting in the front row."
        }
       ]
      },
@@ -3159,10 +3159,10 @@
   [
    "speaking",
    {
-    "title": "SPEAKING 🎤 Tell a story about something funny or strange that happened to you.",
+    "title": "SPEAKING 🎤 Tell a story about a day when something went wrong.",
     "needs_review": true,
     "skill": "speaking",
-    "html": "<p>You can make the story up. Say five or six sentences. Answer these questions:</p><ol><li>Where were you and what were you doing?</li><li>What happened?</li><li>What did you do?</li><li>How did the story end?</li></ol>"
+    "html": "<p>It can be a real story or not. Say five or six sentences. Answer these questions:</p><ol><li>Where were you and what were you doing?</li><li>What happened?</li><li>What did you do?</li><li>How did the story end?</li></ol>"
    }
   ],
   [

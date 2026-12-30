@@ -166,7 +166,7 @@
  {
   "arh": "1_Go_Getter_4_юниты_0_1",
   "list": 10,
-  "vid": "scena",
+  "vid": "scena2",
   "setka": [
    2,
    1
@@ -179,7 +179,7 @@
  {
   "arh": "1_Go_Getter_4_юниты_0_1",
   "list": 11,
-  "vid": "scena",
+  "vid": "scena2",
   "setka": [
    2,
    1
@@ -199,6 +199,708 @@
   ],
   "kart": [
    "u1/komiks_cake"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u2/do_well_in_a_test",
+   "u2/report",
+   "u2/beanbag",
+   "u3/hot_air_balloon",
+   "u3/tennis_racket",
+   "u3/snorkel_mask",
+   "u3/helmet"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 2,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u3/swimsuit",
+   "u3/ski_boots",
+   "u3/skis",
+   "u3/goggles",
+   "u3/rollerblades",
+   "u3/ice_skates",
+   "u3/hockey_stick"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 3,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u2/comfortable",
+   "u2/cleaner",
+   "u2/journalist",
+   "u2/firefighter",
+   "u2/architect",
+   "u2/engineer",
+   "u2/hairdresser",
+   "u2/computer_programmer",
+   "u2/factory_worker"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 4,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u2/tour_guide",
+   "u2/dentist",
+   "u2/secretary",
+   "u2/challenging",
+   "u2/well_paid",
+   "u2/badly_paid",
+   "u2/make_a_mess",
+   "u2/do_your_best",
+   "u2/hotel_inspector"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 5,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u2/zookeeper",
+   "u2/co_pilot",
+   "u2/staff",
+   "u2/check_up",
+   "u2/take_notes",
+   "u2/revise_for_a_test",
+   "u2/hand_in_your_homework",
+   "u2/copy_someones_work"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 6,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u2/take_an_exam",
+   "u2/pass_an_exam",
+   "u2/fail_an_exam",
+   "u2/get_a_good_mark",
+   "u3/win_match",
+   "u3/parachute_jump",
+   "u3/famous_person",
+   "u3/camel"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 7,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u3/win_competition",
+   "u3/rock_climbing",
+   "u3/taekwondo",
+   "u3/go_kart",
+   "u3/captain",
+   "u3/mad_about",
+   "u3/train",
+   "u3/lose_match"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 8,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u3/scuba_diving",
+   "u3/learn_to_ski",
+   "u3/castle"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 9,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u3/course",
+   "u3/cross_country_skiing",
+   "u3/compete"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 10,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u3/support",
+   "u3/score_goal",
+   "u3/ice_rink"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 11,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u2/komiks_party"
+  ]
+ },
+ {
+  "arh": "2_Go_Getter_4_юниты_2_3",
+  "list": 12,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u3/komiks_televizor"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/action_film",
+   "u4/adventure_film",
+   "u4/animation",
+   "u4/comedy",
+   "u4/fantasy_film",
+   "u4/historical_film",
+   "u4/horror_film",
+   "u4/musical"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 2,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/science_fiction_film",
+   "u4/novel",
+   "u4/romance",
+   "u4/cookbook",
+   "u5/piano",
+   "u5/drums",
+   "u5/cello",
+   "u5/violin"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 3,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u5/electric_guitar",
+   "u5/flute",
+   "u5/keyboards",
+   "u5/saxophone",
+   "u5/trumpet",
+   "u5/fingerprints",
+   "u5/footprints"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 4,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/autobiography",
+   "u4/be_born",
+   "u4/grow_up",
+   "u4/go_to_university",
+   "u4/graduate",
+   "u4/fall_in_love",
+   "u4/get_married",
+   "u4/have_children"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 5,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/retire",
+   "u4/actress",
+   "u4/cameraman",
+   "u4/costume_designer",
+   "u4/director",
+   "u4/extra",
+   "u4/make_up_artist",
+   "u4/scriptwriter"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 6,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u4/stuntwoman",
+   "u4/special_effects",
+   "u4/character",
+   "u5/jazz",
+   "u5/pop",
+   "u5/punk",
+   "u5/heavy_metal",
+   "u5/hard_work"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 7,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u5/criminal",
+   "u5/classical",
+   "u5/folk",
+   "u5/latin",
+   "u5/techno",
+   "u5/hip_hop",
+   "u5/practise",
+   "u5/audition"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 8,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u5/join_band",
+   "u5/concert",
+   "u5/record_album",
+   "u5/world_tour",
+   "u5/autographs",
+   "u5/compose",
+   "u5/thief",
+   "u5/detective"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 9,
+  "vid": "chelovek",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u5/witness",
+   "u5/confidence",
+   "u5/determination",
+   "u5/good_looks",
+   "u5/intelligence",
+   "u5/style",
+   "u5/talent"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 10,
+  "vid": "scena",
+  "setka": [
+   1,
+   1
+  ],
+  "kart": [
+   "u5/robbery"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 11,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u4/komiks_cookbook"
+  ]
+ },
+ {
+  "arh": "3_Go_Getter_4_юниты_4_5",
+  "list": 12,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u5/komiks_plans"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u6/reduce",
+   "u6/eagle",
+   "u6/gorilla",
+   "u6/leopard",
+   "u6/lizard",
+   "u6/panda",
+   "u6/penguin",
+   "u6/polar_bear"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 2,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u6/rhino",
+   "u6/turtle",
+   "u6/pollute",
+   "u6/hunt",
+   "u6/produce",
+   "u6/roof",
+   "u6/sand",
+   "u6/bricks"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 3,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u6/compost",
+   "u7/wood",
+   "u7/cotton",
+   "u7/paper",
+   "u7/shiny",
+   "u7/produce",
+   "u7/colourful",
+   "u7/charge"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 4,
+  "vid": "predmet",
+  "setka": [
+   4,
+   2
+  ],
+  "kart": [
+   "u7/download",
+   "u7/upload",
+   "u7/click_on",
+   "u7/turn_up",
+   "u7/turn_down",
+   "u7/fitness_tracker",
+   "u7/robot_vacuum"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 5,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u6/waste_water",
+   "u6/cut_down",
+   "u6/recycle",
+   "u6/save",
+   "u6/protect",
+   "u6/clean_up",
+   "u6/blow",
+   "u6/organisation",
+   "u7/warm_up"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 6,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u7/hard",
+   "u7/soft",
+   "u7/heavy",
+   "u7/light",
+   "u7/strong",
+   "u7/transparent",
+   "u7/compose",
+   "u7/design",
+   "u7/discover"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 7,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u7/invent",
+   "u7/paint",
+   "u7/create",
+   "u7/exhibition",
+   "u7/knit",
+   "u7/raise_money",
+   "u7/speed_up",
+   "u7/slow_down",
+   "u7/cool_down"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 8,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u6/habitat",
+   "u6/drought",
+   "u6/earthquake"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 9,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u6/flood",
+   "u6/forest_fire",
+   "u6/thunderstorm"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 10,
+  "vid": "scena",
+  "setka": [
+   3,
+   1
+  ],
+  "kart": [
+   "u6/tornado",
+   "u6/tsunami",
+   "u6/volcanic_eruption"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 11,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u6/komiks_beach"
+  ]
+ },
+ {
+  "arh": "4_Go_Getter_4_юниты_6_7",
+  "list": 12,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u7/komiks_number"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 1,
+  "vid": "predmet",
+  "setka": [
+   2,
+   1
+  ],
+  "kart": [
+   "u8/ancient",
+   "u8/damaged"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 2,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u8/argue",
+   "u8/be_angry",
+   "u8/shout",
+   "u8/be_rude",
+   "u8/be_nice",
+   "u8/say_sorry",
+   "u8/forgive",
+   "u8/be_friends",
+   "u8/get_on_well"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 3,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u8/good_mood",
+   "u8/bad_mood",
+   "u8/strict",
+   "u8/stay_out_late",
+   "u8/borrow",
+   "u8/cheerful",
+   "u8/nightmare",
+   "u8/feel_sorry",
+   "u8/annoyed"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 4,
+  "vid": "chelovek",
+  "setka": [
+   3,
+   3
+  ],
+  "kart": [
+   "u8/upset",
+   "u8/jealous",
+   "u8/embarrassed",
+   "u8/disappointed",
+   "u8/depressed",
+   "u8/frightened",
+   "u8/terrified",
+   "u8/furious",
+   "u8/cant_afford"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 5,
+  "vid": "scena",
+  "setka": [
+   1,
+   1
+  ],
+  "kart": [
+   "u8/share_bedroom"
+  ]
+ },
+ {
+  "arh": "5_Go_Getter_4_юнит_8",
+  "list": 6,
+  "vid": "komiks",
+  "setka": [
+   2,
+   2
+  ],
+  "kart": [
+   "u8/komiks_skateboard"
   ]
  }
 ]
