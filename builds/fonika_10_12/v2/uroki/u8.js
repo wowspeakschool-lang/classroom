@@ -31,4 +31,4 @@ C.homework();
 C.feedback();
 M['missing code']({ extra: true, opts: ['sh', 'ch', 'th'], items: ['ship', 'thin', 'chips', 'bath', 'fish', 'chin'] });
 M['sea battle 8']({ extra: true, ships: 4, items: ['shop', 'chin', 'this', 'fish', 'much', 'then', 'ship', 'chat', 'bath'] });
-M['detector 8']({ extra: true, items: [['fish', 1], ['thip', 0], ['chin', 1], ['shub', 0], ['ship', 1], ['chom', 0], ['bath', 1], ['thish', 0]] });
+M['detector 8']({ extra: true, items: [['fish', 1], ['thip', 0], ['chin', 1], ['sheb', 0], ['ship', 1], ['chom', 0], ['bath', 1], ['desh', 0]] });

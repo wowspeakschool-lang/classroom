@@ -237,7 +237,7 @@
     "title": "Послушай строку и вставь слово, которое услышал.",
     "text": "I __tap__ it.\nI __sit__.\nI __pat__ it.\nI __tip__ it.",
     "line_audio": [
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_i_tap_it.mp3",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_i_tap_it_2.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_i_sit.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_i_pat_it.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_i_tip_it.mp3"
@@ -287,7 +287,7 @@
    {
     "title": "Прочитай записку вслух и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u1_story.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6;background:#FFFDF6;border:2px dashed #D9C9A8;border-radius:14px;padding:12px 16px\">Tap, tap, tap! I tap it.<br>I tip it.<br>I sit.<br>I sat. I sip it.<br><i>— Agent X</i></p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tap_tap_i_tap_it.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tap_tap_i_tap_it_2.mp3",
     "sample_tts": {
      "text": "Tap, tap, tap! I tap it.",
      "voice": "en_GB-alba"
@@ -300,7 +300,7 @@
    {
     "title": "Прочитай вслух скороговорку и запиши себя 🎤",
     "html": "<p style=\"font-size:1.3em;line-height:1.6\">Tap, tap, tap!<br>I sit. I tap.<br>Pat sits. Pat taps.<br>Tap it, Pat! Tap it!</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tap_tap.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tap_tap_2.mp3",
     "sample_tts": {
      "text": "Tap, tap, tap!",
      "voice": "en_GB-alba"
@@ -619,7 +619,7 @@
    {
     "title": "Прочитай историю вслух и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u2_story.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">Sam and Dan dig in the pit.<br>Dig, dig, dig!<br>Dan stops. A tin!<br>In the tin — a top!<br>Dan spins it: spin, spin, spin!</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_dig_in_the_pit.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_dig_in_the_pit_2.mp3",
     "sample_tts": {
      "text": "Sam and Dan dig in the pit.",
      "voice": "en_GB-alba"
@@ -911,7 +911,7 @@
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_get_the_red_cup.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_the_cup_sits_on_a_mat.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_in_the_cup_a_map.mp3",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_run.mp3"
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_run_2.mp3"
     ],
     "line_audio_tts": [
      {
@@ -945,7 +945,7 @@
    {
     "title": "Прочитай историю вслух и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/u3/scene_cup.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">“Run! Get the red cup!” said Sam.<br>The red cup sits on a mat.<br>Dan gets it. In the cup — a map!<br>Sam and Dan run.</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_run_get_the_red_cup_said_sam.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_run_get_the_red_cup_said_sam_2.mp3",
     "sample_tts": {
      "text": "“Run! Get the red cup!” said Sam.",
      "voice": "en_GB-alba"
@@ -1241,7 +1241,7 @@
    {
     "title": "Прочитай историю вслух (часть 1 из 2) и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u4_msg.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">Sam and Dan run to the bus stop.<br>The big red bus is at the stop.<br>Sam and Dan get on the bus and sit at the top.</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_run_to_the_bus_stop.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_run_to_the_bus_stop_2.mp3",
     "sample_tts": {
      "text": "Sam and Dan run to the bus stop.",
      "voice": "en_GB-alba"
@@ -1618,7 +1618,7 @@
    {
     "title": "Прочитай историю вслух (часть 1 из 2) и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u5_msg.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">Sam and Dan get off the bus. Dan has the bag.<br>A van is at the stop.<br>“Quick! The box is in the van!” said Sam.</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_get_off_the_bus_dan_has_the_bag.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_get_off_the_bus_dan_has_the_bag_2.mp3",
     "sample_tts": {
      "text": "Sam and Dan get off the bus. Dan has the bag.",
      "voice": "en_GB-alba"
@@ -1880,7 +1880,7 @@
    {
     "title": "Прочитай вслух скороговорку и запиши себя 🎤",
     "html": "<p style=\"font-size:1.3em;line-height:1.6\">A, B, C, D — from A to Z!<br>S-A-M, Sam! D-A-N, Dan!<br>A, E, I, O, U —<br>Spell it! I can! Can you?</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_a_b_c_d_from_a_to_z.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_a_b_c_d_from_a_to_z_2.mp3",
     "sample_tts": {
      "text": "A, B, C, D — from A to Z!",
      "voice": "en_GB-alba"
@@ -2127,7 +2127,7 @@
     "title": "Послушай строку и вставь слово, которое услышал.",
     "text": "Sam and Dan have one __bike__.\nDan rides it to the big __pine__.\nSam hides the __code__ in a hole.\nAt __nine__ — at the pine!",
     "line_audio": [
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_have_one_bike.mp3",
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_have_one_bike_2.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_dan_rides_it_to_the_big_pine.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_hides_the_code_in_a_hole.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_at_nine_at_the_pine.mp3"
@@ -2177,7 +2177,7 @@
    {
     "title": "Прочитай историю вслух и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u7_story.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">Sam and Dan have one bike.<br>“Take the bike!” said Sam.<br>Dan rides it to the big pine.<br>Sam hides the code in a hole at the pine.<br>“At nine — at the pine!” said Dan.</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_have_one_bike.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_have_one_bike_2.mp3",
     "sample_tts": {
      "text": "Sam and Dan have one bike.",
      "voice": "en_GB-alba"
@@ -2190,7 +2190,7 @@
    {
     "title": "Прочитай вслух скороговорку и запиши себя 🎤",
     "html": "<p style=\"font-size:1.3em;line-height:1.6\">Tap — tape! Pin — pine!<br>Hop — hope! Cub — cube!<br>Take the bike at nine —<br>hide the code at the big pine!</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tape_pin_pine.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_tap_tape_pin_pine_2.mp3",
     "sample_tts": {
      "text": "Tap — tape! Pin — pine!",
      "voice": "en_GB-alba"
@@ -2339,7 +2339,7 @@
        {
         "text": "",
         "image": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/shared/listen/n4.webp",
-        "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_thin.mp3",
+        "audio": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_thin_2.mp3",
         "audio_tts": {
          "text": "thin.",
          "voice": "en_GB-alba"
@@ -2371,7 +2371,7 @@
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_chips.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_much.mp3",
      "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_bath.mp3",
-     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_thin.mp3"
+     "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/w_thin_2.mp3"
     ],
     "line_audio_tts": [
      {
@@ -2945,7 +2945,7 @@
    {
     "title": "Прочитай историю вслух (часть 1 из 2) и запиши себя 🎤",
     "html": "<p><img src=\"https://api.wowteach.ru/storage/v1/object/public/classroom-media/site/media/reading10/sceny/u9_msg.webp\" alt=\"\" style=\"height:auto;max-width:100%;border-radius:12px\"></p><p style=\"font-size:1.25em;line-height:1.6\">Sam and Dan get to the park at noon.<br>A green car is at the park.<br>Who is in the car?</p>",
-    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_get_to_the_park_at_noon.mp3",
+    "sample": "https://api.wowteach.ru/storage/v1/object/public/classroom-media/reading10/dz/f_sam_and_dan_get_to_the_park_at_noon_2.mp3",
     "sample_tts": {
      "text": "Sam and Dan get to the park at noon.",
      "voice": "en_GB-alba"
