@@ -56,7 +56,7 @@ const pic = (w, st = 'max-height:220px') => { if (!PIC[w.toLowerCase()]) throw n
 const allPic = ws => ws.every(w => PIC[w.toLowerCase()]);
 const tw = t => t.split(' ').map(w => TRICKY.includes(w.toLowerCase().replace(/[^a-z]/g, '')) ? `<b style="color:var(--pur-d)">${w}</b>` : w).join(' ');
 const shuf = (a, seed = 7) => { a = [...a]; let s = seed * 9301 + 49297; for (let k = a.length - 1; k > 0; k--) { s = (s * 9301 + 49297) % 233280; const j = Math.floor(s / 233280 * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
-const hit = el => { el.classList.remove('missd', 'pick'); el.classList.add('hit'); }, miss = el => { el.classList.add('missd'); setTimeout(() => el.classList.remove('missd'), 600); };
+const hit = el => { el.classList.remove('missd', 'pick'); el.classList.add('hit'); }, miss = el => { el.classList.add('missd'); el.classList.remove('stepped'); setTimeout(() => el.classList.remove('stepped'), 0); setTimeout(() => el.classList.remove('missd'), 600); };
 const keep = b => b.classList.remove('stepped');            // Next нажмёт этот элемент ещё раз
 
 // ---------- шифр ----------
@@ -73,6 +73,7 @@ function seq(o) {
  (o.extra ? bonus : add)({ t: o.t, plus: o.plus, html: () => `${lab(o.label || o.t, o.extra ? 'x' : o.plus ? 'plus' : '')}${ins(...o.ins)}<div class="sq" id="sq"></div><div class="sqn"><div class="sqc">${o.items.length > 1 ? o.items.map(() => '<i></i>').join('') : ''}</div><button class="btn soft" id="sqb" data-step="r">→</button></div>`,
   after: () => { let k = 0; const ds = $$('.sqc i');
    const show = () => { const it = o.items[k], box = $('sq'); clearInterval(window._tm); delete $('fit').dataset.z; box.innerHTML = o.view(it, k); ds.forEach((d, j) => d.classList.toggle('on', j === k)); const last = k === o.items.length - 1; $('sqb').style.display = last ? 'none' : ''; if (last) delete $('sqb').dataset.step;
+    if (last && !o.on && ds[k]) ds[k].classList.add('d');
     if (o.on) o.on(it, box, k, () => ds[k] && ds[k].classList.add('d')); };
    $('sqb').onclick = () => { ds[k] && ds[k].classList.add('d'); if (k < o.items.length - 1) { k++; show(); } }; show(); } });
 }
@@ -89,12 +90,12 @@ function dnd(src, dst, drop) {
  dst().forEach(b => b.addEventListener('click', () => { if (sel && live(sel)) go1(sel, b); }));
 }
 // Next выполняет верный ответ: el.dataset.step = '1'…; для перетаскивания — auto(el, () => …) вешает «сделай сам»; вернул false — Next попробует ещё раз
-const auto = (el, f, n = 1) => { el.dataset.step = n; el.addEventListener('click', e => { if (!e.isTrusted) { if (f() === false) setTimeout(() => keep(el), 0); e.stopImmediatePropagation(); } }, true); };
+const auto = (el, f, n = 1) => { el.dataset.step = n; el.addEventListener('click', e => { if (!e.isTrusted) { if (f() === false) setTimeout(() => keep(el), 0); e.stopImmediatePropagation(); } else setTimeout(() => keep(el), 0); }, true); };
 
 // ---------- общие экраны урока ----------
 const C = {
  mission() { add({ t: 'Mission', html: () => `${lab('Mission ' + D.n)}${ins('look', 'read')}
-  <div class="row" style="gap:30px;align-items:center">${img(D.sceneMsg, 'width:430px;flex:none;border-radius:24px;box-shadow:var(--sh)')}
+  <div class="row" style="gap:30px;align-items:center">${img(D.sceneMsg, 'width:430px;max-width:none;aspect-ratio:auto;flex:none;border-radius:24px;box-shadow:var(--sh)')}
   <div class="phone" style="width:min(${D.message.length > 44 ? 520 : D.message.length > 20 ? 460 : 340}px,100%)"><div class="bub">${coded(D.message, 'brief', D.message.length > 20 ? 34 : 42, D.n >= 6 ? [] : OLD)}</div></div></div>`,
   after: () => $$('#brief .gl').forEach(g => { if (!OLD.includes(g.dataset.l)) { g.classList.add('dim'); g.classList.remove('nw'); } }) }); },
  // слова-исключения прошлых уроков: по одному; нажал — звучит и подсвечено
@@ -120,7 +121,7 @@ const C = {
  tf(items = D.tf) { seq({ t: 'True or false', ins: ['read', 'tap'], items, view: ([q, y, p]) => `<div class="tfd"><div class="story">${D.parts[p][1].map(tw).join('<br>')}</div><div class="q"><div class="s">${tw(q)}</div><button class="btn ok" ${y ? 'data-step' : ''} data-v="1">True</button><button class="btn no" ${y ? '' : 'data-step'} data-v="0">False</button></div></div>`,
   on: ([q, y], box, k, done) => box.querySelectorAll('.btn').forEach(b => b.onclick = () => { if (+b.dataset.v === y) { box.querySelector('.q').classList.add('hit'); box.querySelectorAll('.btn').forEach(x => { x.classList.add('stepped'); if (x !== b) x.style.opacity = .3; }); done(); } else miss(box.querySelector('.q')); }) }); },
  // скороговорка: how — подача урока (together / roles / gaps / whisper), сами слова — D.chant / D.chantOld
- chant(text, how = 'together', t = 'Chant') { const L = text.split('<br>'); add({ t, html: () => `${lab('Chant')}${ins('read', 'speak')}<div class="chant${L.some(l => l.length > 30) ? ' long' : ''}" id="cht">${how === 'roles' ? L.map((l, k) => `<div style="display:flex;gap:18px;align-items:center;justify-content:center;margin:8px 0">${img(k % 2 ? 'u3t/dan_wave' : 'u3t/sam_wave', 'height:110px')}<span>${l}</span></div>`).join('') : how === 'whisper' ? L.map((l, k) => `<div style="${k % 2 ? 'font-size:1.15em' : 'font-size:.72em;opacity:.7'};margin:12px 0">${l}</div>`).join('') : how === 'gaps' ? L.map(l => { const w = l.split(' '), g = w.length - 1; return w.map((x, j) => j === g ? `<button class="cgp" data-step data-w="${x}" style="font:inherit;min-width:2.2em;border-bottom:6px solid var(--or);color:transparent">${x}</button>` : x).join(' '); }).join('<br>') : L.join('<br>')}</div>`,
+ chant(text, how = 'together', t = 'Chant') { const L = text.split('<br>'); add({ t, html: () => `${lab('Chant')}${ins('read', 'speak')}<div class="chant${L.some(l => l.length > 30) ? ' long' : ''}" id="cht">${how === 'roles' ? L.map((l, k) => `<div style="display:flex;gap:18px;align-items:center;justify-content:center;margin:8px 0">${img(k % 2 ? 'u3t/dan_wave' : 'u3t/sam_wave', 'height:110px')}<span>${l}</span></div>`).join('') : how === 'whisper' ? L.map((l, k) => `<div style="${k % 2 ? 'font-size:1.15em' : 'font-size:.72em;opacity:.7'};margin:12px 0">${l}</div>`).join('') : how === 'gaps' ? L.map(l => { const w = l.split(' '), g = w.findLastIndex(x => /[a-z]/i.test(x)); return w.map((x, j) => j === g ? `<button class="cgp" data-step data-w="${x}" style="font:inherit;min-width:2.2em;border-bottom:6px solid var(--or);color:transparent">${x}</button>` : x).join(' '); }).join('<br>') : L.join('<br>')}</div>`,
   after: () => $$('.cgp').forEach(b => b.onclick = () => { b.style.color = 'var(--pink)'; }) }); },
  nowICan(ls = D.can) { add({ t: 'Now I can', html: () => `${lab('Now I can', 'ok')}<h1>Now I can…</h1><div class="row" style="gap:26px;align-items:center"><div style="max-width:560px;width:100%">${ls.map(t => `<button class="tile" data-step style="display:flex;align-items:center;gap:14px;width:100%;margin:8px 0;text-align:left;font-size:26px;font-weight:700" onclick="this.querySelector('.ck').textContent='✅'"><span class="ck" style="font-size:30px">⬜</span>${t}</button>`).join('')}</div>
   <div class="tile" style="padding:26px 40px;text-align:center"><div class="big" style="color:var(--pur)">${D.words}</div><div class="row" style="margin-top:12px;gap:6px">${(D.show || NEW).map(l => l.length > 1 && l !== 'qu' ? `<span class="dg">${[...l].map(c => glyph(c, 40)).join('')}</span>` : glyph(l[0], 44)).join('')}</div></div></div>` }); },
@@ -130,6 +131,6 @@ const C = {
   <div class="row" style="gap:40px;margin-top:22px;align-items:flex-end">${img('u3t/sam_wave', 'height:180px')}${img('u3t/dan_wave', 'height:180px')}</div>` }); },
 };
 function flyToKey(l) { const src = document.querySelector('#sym img'), slot = $('key').children[ALPHA.indexOf(l)]; if (!src || !slot) { renderKey([l]); return; }
- const a = src.getBoundingClientRect(), b = slot.getBoundingClientRect(), c = src.cloneNode(); Object.assign(c.style, { position: 'fixed', left: a.left + 'px', top: a.top + 'px', width: a.width + 'px', height: a.height + 'px', zIndex: 50, transition: 'all .9s cubic-bezier(.5,-0.2,.3,1)', pointerEvents: 'none' }); document.body.appendChild(c);
+ const a = src.getBoundingClientRect(), b = slot.getBoundingClientRect(), c = src.cloneNode(); c.className = 'flyc'; Object.assign(c.style, { position: 'fixed', left: a.left + 'px', top: a.top + 'px', width: a.width + 'px', height: a.height + 'px', zIndex: 50, transition: 'all .9s cubic-bezier(.5,-0.2,.3,1)', pointerEvents: 'none' }); document.body.appendChild(c);
  setTimeout(() => Object.assign(c.style, { left: (b.left + b.width / 2 - 17) + 'px', top: (b.top + 4) + 'px', width: '34px', height: '34px', opacity: .9 }), 350); setTimeout(() => { c.remove(); renderKey([l]); }, 1300); }
 const M = {};   // механики: mehaniki/*.js дописывают сюда M['имя'] = настройки => экран
